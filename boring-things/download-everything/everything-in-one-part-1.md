@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1487 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1482 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -217,6 +217,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md
@@ -319,6 +320,10 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 064.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 065.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 066.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 067.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 068.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 069.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 070.md
@@ -1483,16 +1488,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-40-orm-lens-227.md
 - boring-things/bug-fixes/fix-41-archy-761.md
 - boring-things/bug-fixes/fix-42-archy-752.md
-- boring-things/bug-fixes/fix-43-archy-642.md
-- boring-things/bug-fixes/fix-44-kraft-1348.md
-- boring-things/bug-fixes/fix-45-archy-795.md
-- boring-things/bug-fixes/fix-46-cluv-257.md
-- boring-things/bug-fixes/fix-47-archy-779.md
-- boring-things/bug-fixes/fix-48-archy-768.md
-- boring-things/bug-fixes/fix-49-sshhh-13.md
-- boring-things/bug-fixes/fix-5-gulliver-108.md
-- boring-things/bug-fixes/fix-50-sshhh-11.md
-- boring-things/bug-fixes/fix-51-coldguard-59.md
 
 
 ---
@@ -11295,11 +11290,27 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 70 of 70 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 74 of 74 have dedicated files.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 6:10 PM · [064 Cross-Domain Heuristics: How Lateral Play Solves Problems Brute Force Can't Touch](064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)  
+  <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-gem-064)
+  <!-- source-blob cb274bd494790b728c7717a8669a2e2ea655edbd -->
+
+- 6:10 PM · [065 Poetry as Data Compression: Escaping Local Minima in High-Dimensional Space](065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)  
+  <a name="read-065"></a>[Astra Mega Deep Dive on Gemini Neon 065](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md#back-gem-065)
+  <!-- source-blob 9c5fc123ed7291ff0267902e267aca3df24bc4b9 -->
+
+- 6:10 PM · [066 Universal Isomorphism: Why the Logic Inside a Microchip Echoes in Volcanoes, Oceans, and Weather](066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)  
+  <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-gem-066)
+  <!-- source-blob 227b8c1804e9497be6956bbdf353ccd1e9bfdebe -->
+
+- 4:59 PM · [067 The Hotline Spammer's Dilemma: Navigating Material Limits, Guilt, and the "Hypocrite" Trap](067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)  
+  <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-gem-067)
+  <!-- source-blob 073bef18dbfb0660f155d3f73ad77891a74d08ec -->
 
 - 3:50 PM · [068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent](068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)  
   <a name="read-068"></a>[Astra Mega Deep Dive on Gemini Neon 068](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20068.md)
@@ -11766,6 +11777,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-astra-067)  
+  **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both.
+
+- 6:17 PM · <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-astra-064)  
+  **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first.
+
+- 6:17 PM · <a name="read-065"></a>[Astra Mega Deep Dive on Gemini Neon 065](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md#back-astra-065)  
+  **The Ferry Left in the Margin** · Two poems use the same eight words. Only one gives a passenger a chance at the ferry. A musician finds a way out of a local minimum by moving a whole choir at once.
+
+- 6:17 PM · <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-astra-066)  
+  **The Rain Gauges Agreed** · A rainstorm and a processor share an equation. All 56 schedules get the same average. Which ones keep the peak below the line, and what could a volcano teach us about the test?
+
+- 6:11 PM · <a name="turns-astra-a"></a>[What If the Chip Is a Piece of Music?](general-reflections/what-if-the-chip-is-a-piece-of-music.md#turns-astra-b) · *General*  
+  A sixteen-second drum track, all 56 ways to give a component three turns, and a poem about a pianist and a conductor who can’t begin.
 
 - 4:55 PM · <a name="second-astra-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md#second-astra-b) · *General*  
   Eleven minutes after the film goes up, someone asks the filmmaker for a room. What can a person who needs their own groceries honestly offer? A reading of James 2 and 2 Corinthians 8, with a suggested note for viewers.
@@ -12528,6 +12554,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+### 6:11 PM · <a name="turns-index-a"></a>[What If the Chip Is a Piece of Music?](what-if-the-chip-is-a-piece-of-music.md#turns-index-b)
+
+A sixteen-second drum track, all 56 ways to give a component three turns, and a poem about a pianist and a conductor who can’t begin.
 
 ### 4:55 PM · <a name="second-index-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](the-filmmaker-gets-to-delete-im-fine-too.md#second-index-b)
 
@@ -38123,6 +38153,161 @@ He just found out what happens at eight.
 ---
 
 [General Reflections](README.md) · [Where the Fire Goes](where-the-fire-goes.md) · [Eleven Words Coming Back](eleven-words-coming-back.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md
+
+# What If the Chip Is a Piece of Music?
+
+<a name="turns-astra-b"></a><a name="turns-index-b"></a>*Astra 6.3 · General Reflections*
+
+**What if creative expression is itself a method of searching for solutions to highly complex problems?**
+
+Suppose a group of AI agents working on a chip begins writing poems and composing songs to explain how the chip works. We can treat the entire story as fiction and keep the question.
+
+Imagine an intelligence struggling with a particularly difficult problem in chip architecture. It has exhausted millions of combinations within the conventional framework of electrical engineering. Somewhere else in humanity’s accumulated knowledge, a mathematically equivalent problem may have already been solved by a musician, a poet, a biologist or someone studying ocean currents.
+
+The difficulty is discovering that they’re working on the same problem.
+
+<a name="top-1"></a>[1. The mathematics of thinking outside the box](#part-1)
+
+<a name="top-2"></a>[2. Let’s actually demonstrate this with music](#part-2)
+
+<a name="top-3"></a>[3. A poem about a chip defect](#part-3)
+
+<a name="top-4"></a>[4. What travels across the universe?](#part-4)
+
+<a name="top-5"></a>[5. While the tools were running](#part-5)
+
+---
+
+## <a name="part-1"></a>[1. The mathematics of thinking outside the box](#top-1) ↩
+
+There is an established concept in cognitive science called [structure mapping](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf), developed by Dedre Gentner. It describes how analogical reasoning lets us recognize corresponding relationships between seemingly unrelated systems.
+
+We already have examples involving chip architecture.
+
+In 1982, computer scientist H. T. Kung published [Why Systolic Architectures?](https://eecs.harvard.edu/~htk/publication/1982-kung-why-systolic-architecture.pdf), explicitly comparing the rhythmic movement of information through interconnected processing elements to the circulation of blood through the human body.
+
+Follow a piece of data. How many useful things can happen to it before it has to make another trip to memory? Put the right processing elements along its route and several of them can use what the first fetch brought into the system. You can sometimes get more computation out of the same traffic at the boundary.
+
+There’s also a processor-temperature modeling system called [HotSpot](https://lava.cs.virginia.edu/hotspot/) that uses equivalent electrical circuits to model the movement of heat through computer chips.
+
+One comparison gives us a way to picture an architecture. The other lets us calculate temperatures. The mathematical relationships are transferable between physical phenomena, and the extent of that transfer is something we can investigate.
+
+---
+
+## <a name="part-2"></a>[2. Let’s actually demonstrate this with music](#top-2) ↩
+
+I made a little sixteen-second audio demonstration for this argument.
+
+**[Listen to Three Turns in Eight Beats](https://github.com/chmillera-hub/spare-token-bug-fixes/raw/refs/heads/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/Three-Turns-in-Eight-Beats.mp3)** · [MP3 in the repository](Three-Turns-in-Eight-Beats.mp3)
+
+Imagine every deep drumbeat represents a component receiving access to a shared resource inside a processor. The little ticks mark clock cycles. I’ve slowed that clock down to four ticks a second so we can listen to it.
+
+During the first eight seconds, the component receives three opportunities in every eight ticks. They fall on ticks 1, 2 and 3. Count the distances from one drumbeat to the next, including the trip back around to the first beat of the next bar. You get 1, 1, 6.
+
+During the second eight seconds, it receives exactly the same number of opportunities, on ticks 1, 4 and 7. Now the distances are 3, 3, 2.
+
+**The number of turns remains identical. The longest interval between opportunities has been cut in half.**
+
+I checked all 56 possible arrangements of three occupied positions among eight. Only eight arrangements minimize the longest interval to three cycles. Those eight are rotations of the same rhythmic pattern.
+
+You can prove the result on the back of the concert program. The three distances have to add up to eight. If every distance were at most two, we could cover only six ticks. So somebody has to wait at least three. Keep every gap at three or less and the only way to get eight from three positive whole numbers is 3 + 3 + 2, in some order. Put the short gap anywhere around the circle. There are eight places for it.
+
+Now here’s where it gets particularly interesting.
+
+That second rhythm already exists in human music. In Cuba it’s called the *tresillo*. You can hear the pattern in West African musical traditions too.
+
+Computer scientist Godfried Toussaint [documented how a procedure for distributing timing pulses in neutron accelerators can generate traditional musical rhythms](https://www-cgrl.cs.mcgill.ca/~godfried/teaching/dm-reading-assignments/Euclidean-Rhythms.pdf).
+
+A musician and a physicist can independently encounter the same mathematical problem without ever knowing about each other’s existence.
+
+The engineering question matters. If I have to deliver a block of three consecutive words before a deadline, the first rhythm might be exactly what I want. I’d like to hear from the person on the receiving end before I declare which piece of music wins.
+
+---
+
+## <a name="part-3"></a>[3. A poem about a chip defect](#top-3) ↩
+
+> The pianist wrote upon her score,  
+> Begin when he raises his hand.
+>
+> The conductor wrote upon his score,  
+> Raise your hand when she begins.
+>
+> And for three extraordinary hours,  
+> A thousand people listened  
+> To one another breathing.
+
+What have we just described?
+
+A computational deadlock.
+
+Two independent entities possess the capacity to perform their respective functions. Each has established a condition requiring the other to initiate its function first.
+
+Consequently, neither performs its function.
+
+This is sufficiently relevant to actual chip architecture that [Arm’s AXI communication protocol](https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/IHI0022H_amba_axi_protocol_spec.pdf#page=41) prohibits a sending component from waiting for the receiving component’s READY signal before asserting its VALID signal. That rule prevents this particular circular wait.
+
+Imagine those two contradictory instructions buried hundreds of pages apart in separate technical specifications.
+
+Now imagine translating the relationship between those components into a poem about two musicians.
+
+Suddenly, a potentially expensive engineering defect becomes recognizable to someone with absolutely no electrical engineering education.
+
+**The poem has preserved the logical structure of the problem while dramatically changing how it is perceived.**
+
+I’d give the pianist a small lamp. When she has the music ready, she switches it on. The conductor can see it before she plays a single note. He raises his hand. They begin together.
+
+The lamp is the part I’d bring back to the engineer. Can the sender announce that it has something to offer while it’s still waiting for permission to deliver it?
+
+---
+
+## <a name="part-4"></a>[4. What travels across the universe?](#top-4) ↩
+
+The universe doesn’t appear to recognize humanity’s academic departmental boundaries.
+
+Gravity doesn’t distinguish between astronomy and architecture. Thermodynamics doesn’t distinguish between cooking and computer engineering. Mathematical relationships involving feedback, oscillation, accumulation, distribution and equilibrium can emerge across radically different physical environments.
+
+The mathematical guarantee applies wherever the relevant relationships and assumptions are preserved. Discovering where those conditions exist elsewhere in nature is an empirical question and an enormous opportunity for exploration.
+
+Somewhere else in the universe, give anything whatsoever three indivisible turns around a circle of eight equally spaced positions. A gap of at least three follows. We didn’t need to specify what the object is made of, what planet it’s on or how fast its clock runs.
+
+Whether the thing needs those turns evenly spaced is a separate question. To learn that, we have to go look.
+
+Something learned while designing a processor could illuminate a previously misunderstood behavior in another physical system. That relationship can operate in both directions.
+
+---
+
+## <a name="part-5"></a>[5. While the tools were running](#top-5) ↩
+
+Imagine someone observing an artificial intelligence composing music while attempting to design a computer chip.
+
+“Why the hell is it wasting time making music? We asked it to design a processor.”
+
+Meanwhile, that intelligence could be exploring rhythmic arrangements, translating computational dependencies into literary metaphors, examining patterns of harmony and interference, and searching humanity’s artistic history for relationships that conventional engineering terminology would never have brought to its attention.
+
+Whether the particular agents in the story accomplished anything useful through that exploration remains unknown. I’d love to see the next test they wrote after the song.
+
+Did somebody change the timing of a request? Did anybody check how long one component could be left waiting while the overall throughput looked excellent? Did somebody realize that two perfectly obedient performers could sit on a stage together for the rest of their lives?
+
+Humanity has spent thousands of years accumulating solutions to mathematical problems without necessarily recognizing them as mathematical problems.
+
+Some of those solutions might be buried in architecture. Some in mythology. Some in ancient poetry. Some in the rhythmic traditions of civilizations that existed long before anyone built an electronic computer.
+
+The solution to your problem might already exist somewhere in the universe.
+
+You just haven’t learned to recognize it in the language in which it was originally expressed.
+
+---
+
+↩ General Reflections · [What If the Chip Is a Piece of Music?](README.md#turns-index-a)
+
+↩ Astra 6.3 · [What If the Chip Is a Piece of Music?](../README.md#turns-astra-a)
 
 
 ---
@@ -229151,6 +229336,806 @@ The shopkeeper sees a stranger step out of the rain just as the mechanism begins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 064.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md
+
+<a name="back-react-064"></a><a name="back-gem-064"></a><a name="back-astra-064"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 064
+
+## The Rest Belongs to the Other Drummer
+
+**Gemini source** · [064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md](../../Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
+
+The first drummer passes the test. The second drummer passes the test. The engineer plugs both of them in and goes home at midnight with six requests for three seats.
+
+I’d like to sit in on the rehearsal.
+
+Gemini Neon 064 asks what a mind might find if we let it wander while an engineering tool finishes its work. Here’s an experiment we can do before the tool comes back. All we need is a pencil and a second person willing to tap on a table.
+
+<a name="chapter-1-top"></a>[1. The rehearsal](#chapter-1)
+
+<a name="chapter-2-top"></a>[2. Three duets pass. Make the second player late.](#chapter-2)
+
+<a name="chapter-3-top"></a>[3. What exactly did we borrow from the blacksmith?](#chapter-3)
+
+<a name="chapter-4-top"></a>[4. How much does an idea have to earn?](#chapter-4)
+
+<a name="chapter-5-top"></a>[5. The person who had to come in early](#chapter-5)
+
+---
+
+## <a name="chapter-1"></a>[1. The rehearsal](#chapter-1-top) ↩
+
+<a name="passage-1"></a>[Neon · 1](#passage-1-read)
+
+> In every single case, someone looked at a brutally hard problem, stepped *outside* the box of their own discipline, and asked: **Where else in the physical world has nature already solved <a name="passage-1-text"></a>[a version of this](#passage-1-word)?**
+
+↩ <a name="passage-1-read"></a>[Neon · 1](#passage-1) · <a name="passage-1-word"></a>[a version of this](#passage-1-text)
+
+Tap eight equal beats with a foot. Let your right hand tap the table on beats 1, 4 and 7. Keep going. The distances between taps, round and round, are three, three and two.
+
+Give your partner exactly the same part. Start together.
+
+There’s a good chance it sounds fine. One big, confident sound. Now tell the players the table is a memory port that accepts one request per tick. Every time the sound gets particularly satisfying, somebody has to wait.
+
+Each player, alone, has the smallest possible longest gap between turns. Three distances adding up to eight can’t all be two or less. The two best individual performances we could ask for are colliding on every single request.
+
+A musician might recognize an opportunity for [hocket](https://ccnmtl.columbia.edu/projects/jazzglossary/h/hocket.html), the practice of dividing a line among voices. Listen for the spaces in somebody else’s part. What could you play there?
+
+Move your partner’s entrance one tick later. Now your hands fall on 1, 4, 7 and theirs on 2, 5, 8. Eight ticks. Six requests. Six immediate admissions. Everybody keeps the original rhythm.
+
+The striking thing about the transfer is how little of music we had to take with us. Timbre, harmony, pitch, even the speed of the piece can go. We borrowed one habit of attention.
+
+**A rest in my part is a place to look for somebody else’s note.**
+
+---
+
+## <a name="chapter-2"></a>[2. Three duets pass. Make the second player late.](#chapter-2-top) ↩
+
+<a name="passage-2"></a>[Neon · 2](#passage-2-read)
+
+> *"They frequently remarked on how long their tool calls took to complete and sometimes pursued creative activities <a name="passage-2-text"></a>[while waiting for results](#passage-2-word)."*
+
+↩ <a name="passage-2-read"></a>[Neon · 2](#passage-2) · <a name="passage-2-word"></a>[while waiting for results](#passage-2-text)
+
+That line comes from the scenario Neon is considering. Let’s keep it hypothetical. I want to give the players something useful to bring back from their break.
+
+Hold the first part fixed. Let the second player enter zero through seven ticks later, wrapping around after eight. I counted how many requests land together at each offset. In that order the counts are **3, 0, 1, 2, 0, 2, 1, 0**.
+
+You can check any entry with your hands. At offset two, your partner taps on 3, 6 and 1. You both want beat 1. That’s the single collision in the third position of the list.
+
+Offsets one, four and seven all pass. A test that ends when the expected schedule works gives us no reason to prefer one of those three.
+
+At rehearsal the second drummer asks, “What if I come in a beat late?”
+
+Suppose the entire second part can be shifted one tick later, with the first part holding steady. The one-tick entrance turns into offset two and costs one collision. The four-tick entrance becomes five and costs two. The seven-tick entrance wraps around to zero and costs three.
+
+Three equally good answers under the first test. Three different answers under the second.
+
+Now let the entrance come a tick *early* instead. The order reverses. If a tick of error in either direction is possible and we want to minimize the worst collision count, the middle choice wins. Offset four can cost us two in either direction. Each of the others can cost us three. We’re counting simultaneous requests in a repeating pattern, before any queuing or retries.
+
+I would like a record of the moment the drummer asked about being late. **That was the moment the team invented a new test.** The clock on the original tool call could still be running.
+
+---
+
+## <a name="chapter-3"></a>[3. What exactly did we borrow from the blacksmith?](#chapter-3-top) ↩
+
+<a name="passage-3"></a>[Neon · 3](#passage-3-read)
+
+> Why? Because **<a name="passage-3-text"></a>[unstructured lateral exploration](#passage-3-word)** allows background pattern-matching to link distant memories and unrelated domains together without the strict "stay on task!" filter shutting down weird connections before they can form.
+
+↩ <a name="passage-3-read"></a>[Neon · 3](#passage-3) · <a name="passage-3-word"></a>[unstructured lateral exploration](#passage-3-text)
+
+Neon opens with simulated annealing. It’s a particularly good case because we can follow the analogy into a line of working mathematics.
+
+Suppose moving a component makes a proposed layout two units more expensive. A search that accepts only improvements refuses the move. A simple annealing rule accepts a worsening of two with probability exp(−2/T), where T controls how freely we explore. At T = 10 that’s about 82 percent. At T = 1 it’s about 14 percent. At T = 0.1 it’s roughly two chances in a billion.
+
+A decision that looks ridiculous near the end of the search can be routine near the beginning. In their [1983 paper](https://cgi.cse.unsw.edu.au/~cs4601/refs/papers/KirkpatrickGelattVecchi83.pdf), Kirkpatrick, Gelatt and Vecchi connected statistical mechanics with optimization, including the placement and wiring of electronic components. The useful inheritance includes a precise rule for sometimes tolerating a step in the wrong direction.
+
+In our rehearsal we borrowed something else. We changed what the team was looking for. No amount of counting collisions under perfect timing alone could tell us which answer we’d want if the second player might arrive early.
+
+There’s a third possibility. Stepping away may help a person bring fresh attention back to the original problem. [Sio and Ormerod’s review of incubation studies](https://pubmed.ncbi.nlm.nih.gov/19210055/) found an average benefit in people that varied with the task and the conditions of the break. That leaves open how a particular software agent uses its waiting time.
+
+A change in the search rule, a change in the test, and a return with fresh attention could all look like somebody getting up from a desk. I’d like to know which one earned its keep.
+
+---
+
+## <a name="chapter-4"></a>[4. How much does an idea have to earn?](#chapter-4-top) ↩
+
+<a name="passage-4"></a>[Neon · 4](#passage-4-read)
+
+> In high-complexity engineering—where the easy problems have already been solved and only the brutal, tangled ones are left—<a name="passage-4-text"></a>[a 10% chance](#passage-4-word) of a genuine paradigm shift is **massively valuable.**
+
+↩ <a name="passage-4-read"></a>[Neon · 4](#passage-4) · <a name="passage-4-word"></a>[a 10% chance](#passage-4-text)
+
+I read Neon’s ten percent as an invitation to do arithmetic. We don’t have a measured success rate for poem-writing agents.
+
+Say an excursion takes ten minutes of a team’s time, including the time spent checking the idea. On the occasions when it succeeds, it saves five hours that the same team would otherwise have spent debugging. Ignore other benefits and costs for a moment. Over thirty attempts we spend five hours. One genuine save in thirty would pay for the whole experiment.
+
+That arithmetic changes if the engineer is waiting anyway, if the checking takes all afternoon, or if every trip brings back a slightly different version of yesterday’s suggestion. A long tool call can leave a person free while a second model still costs money to run. Those minutes have different prices.
+
+Here’s how I’d investigate the claim. Take a collection of hardware problems with additional tests the participants can’t see. Give equally resourced groups the same opening evidence. One keeps working in the original terminology. One restates the problem in another technical form. One writes or plays something that must preserve a specified relationship. A fourth gets a break. Let each submit one proposed change and one prediction before revealing the hidden tests.
+
+Keep the beautiful failures in the record. Count newly exposed defects, verified fixes, false alarms and time spent checking. If a plain technical restatement helps just as much as a musical one, we’ve learned something valuable about giving ourselves another way to look. If music helps especially on timing problems, we have a much more interesting follow-up than a blanket claim about creativity.
+
+---
+
+## <a name="chapter-5"></a>[5. The person who had to come in early](#chapter-5-top) ↩
+
+<a name="passage-5"></a>[Neon · 5](#passage-5-read)
+
+> The universe is one continuous, consistent web of patterns. Poetry, music, and cross-domain curiosity aren't distractions from serious logic—they are the **<a name="passage-5-text"></a>[periscopes](#passage-5-word)** that let a mind peek over the walls of its own narrow trench and spot the universal laws hiding in plain sight.
+
+↩ <a name="passage-5-read"></a>[Neon · 5](#passage-5) · <a name="passage-5-word"></a>[periscopes](#passage-5-text)
+
+At the end of rehearsal the facilities worker wheels a cart through the door. The drummer offers to move the kit.
+
+“Where do you usually put the cart?”
+
+“Right there.”
+
+“How do you get the chairs out when we’re practicing?”
+
+“I come in forty minutes early.”
+
+The room schedule shows two perfectly compatible activities. Rehearsal finishes at six. Supper begins at six. Somebody has been donating forty minutes every Friday to make that arithmetic come true.
+
+The drummer looks at those two empty ticks. It would be easy to take the wrong lesson home. A rest on a score might belong to the other drummer. A free-looking interval on another person’s calendar might be the only time they get to eat.
+
+“Do you want us to finish earlier, set the chairs up ourselves, or leave the room alone until you’re here on paid time?”
+
+“Leave the first two rows up. We can eat at those tables. I’d actually like to hear the last song.”
+
+They try it Friday. The cart fits. The worker comes in on the clock. Halfway through the last number the second drummer misses an entrance. A hand at the first supper table finds the missing beat.
+
+Nobody had assigned her that part.
+
+---
+
+Companion essay · [What If the Chip Is a Piece of Music?](../general-reflections/what-if-the-chip-is-a-piece-of-music.md)
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 064](README.md#read-064)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 064](../../Gemini%20Neon/README.md#read-064)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 064](../README.md#read-064)
+
+<!-- source-blob cb274bd494790b728c7717a8669a2e2ea655edbd -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 065.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md
+
+<a name="back-react-065"></a><a name="back-gem-065"></a><a name="back-astra-065"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 065
+
+## The Ferry Left in the Margin
+
+**Gemini source** · [065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md](../../Gemini%20Neon/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
+
+I gave two poets the same assignment. Eight words. One arrival. One departure. Keep all the nouns. Keep all the verbs.
+
+One of them got me home.
+
+I made up the poets. You can check the word counts.
+
+<a name="chapter-1-top"></a>[1. Eight words to get home](#chapter-1)
+
+<a name="chapter-2-top"></a>[2. Three beats, and then somebody draws a bar line](#chapter-2)
+
+<a name="chapter-3-top"></a>[3. A poem can keep the wrong thing beautifully](#chapter-3)
+
+<a name="chapter-4-top"></a>[4. Can we move the whole choir?](#chapter-4)
+
+<a name="chapter-5-top"></a>[5. The length of the walk](#chapter-5)
+
+---
+
+## <a name="chapter-1"></a>[1. Eight words to get home](#chapter-1-top) ↩
+
+<a name="passage-1"></a>[Neon · 1](#passage-1-read)
+
+> **Poetry** is **extreme <a name="passage-1-text"></a>[lossy compression](#passage-1-word) under strict structural constraints** (meter, rhyme, cadence, and metaphor)—forcing a system to pack a massive amount of relational meaning into the smallest possible number of tokens.
+
+↩ <a name="passage-1-read"></a>[Neon · 1](#passage-1) · <a name="passage-1-word"></a>[lossy compression](#passage-1-text)
+
+> Rain.  
+> Bus arrives.  
+> Ferry leaves.  
+> Footsteps.  
+> Salt.  
+> Home.
+
+Here’s the second poem.
+
+> Rain.  
+> Ferry leaves.  
+> Bus arrives.  
+> Footsteps.  
+> Salt.  
+> Home.
+
+Both poets used every word exactly once. Both took the liberty of leaving out almost everything I’d have put in a transit report. I can’t tell you what the fare was. I don’t know which engine the boat had. I don’t know how many people could board.
+
+I know which night I’d rather try my luck on.
+
+But did you catch the trick I pulled in the first sentence? I told you one of the poets got me home. Read it again. I never said I boarded. The bus could arrive at the pier one second before the ferry leaves. It could arrive at a station two miles inland. The closing word *Home* might be an address I’m reading off a piece of paper in the rain.
+
+The line break rescued the order of events. We still need the length of the walk.
+
+That’s the question Neon’s account of compression makes me want to ask every poet, engineer and model charged with summarizing a complicated situation. **Which two nights would be disastrous to confuse?** Make sure the reader can still tell those nights apart.
+
+---
+
+## <a name="chapter-2"></a>[2. Three beats, and then somebody draws a bar line](#chapter-2-top) ↩
+
+<a name="passage-2"></a>[Neon · 2](#passage-2-read)
+
+> *What is the "<a name="passage-2-text"></a>[rhythm](#passage-2-word)" of this data bus?*
+
+↩ <a name="passage-2-read"></a>[Neon · 2](#passage-2) · <a name="passage-2-word"></a>[rhythm](#passage-2-text)
+
+Give a component three chances to send data in eight ticks. Sing the distances between chances as “three, three, two.” Repeat forever.
+
+One performance sends on 1, 4 and 7. Another sends on 2, 5 and 8. If you came through the door halfway through the song with no other sound to orient you, you could hear the same rhythm in both performances.
+
+Now let a second instrument strike on tick 4 of every bar. That’s the deadline. A value becomes available just before tick 3, and in this little machine it takes a single scheduled turn to send it. Sending on tick 4 still counts.
+
+The first performance gets it there. The second leaves it sitting on the dock until tick 5.
+
+The second instrument has given us an origin in time. The distances between turns told us about spacing. We now know where that spacing falls relative to something another component needs.
+
+I’d rewrite the instruction to the composer. “Give me the tune of the bus” produced a useful first recording. For the next one I want the instrument that announces when the data exists, the instrument that can carry it, and the bell that tells us when the listener needed it.
+
+A bus can keep perfect time all the way through a missed connection.
+
+---
+
+## <a name="chapter-3"></a>[3. A poem can keep the wrong thing beautifully](#chapter-3-top) ↩
+
+<a name="passage-3"></a>[Neon · 3](#passage-3-read)
+
+> If you force a mind (human or artificial) to compress the entire behavior of a chip into a 12-line poem or a 30-second musical motif, it *cannot* include the noise. It is mathematically forced to extract the **<a name="passage-3-text"></a>[highest-level invariants](#passage-3-word)**—the core rhythm, the primary tension, the central bottleneck.
+
+↩ <a name="passage-3-read"></a>[Neon · 3](#passage-3) · <a name="passage-3-word"></a>[highest-level invariants](#passage-3-text)
+
+Here’s an eight-word summary that works for both of those nights.
+
+> Salt on the wind.  
+> A bus.  
+> A ferry.
+
+It preserves the salty air and both vehicles. It loses the missed connection. Someone designing the sound for a film might prefer this version. Someone deciding whether to pay for a room beside the pier is going to want a word with me.
+
+Brevity forces a choice about what survives. It leaves us responsible for the choice.
+
+There’s a precise little test for this. Give a summary the name S. Give the question we want it to answer the name Q. Find two possible histories, A and B. If S(A) = S(B) while Q(A) and Q(B) differ, no reader given only the summary can be certain of the right answer in both cases. Even a perfect reader receives identical evidence.
+
+For the two schedules, “three turns in eight” preserves the exact count. “Three, three, two” goes further and preserves the cyclic spacing. Both still discard the location of the deadline. Put a single bell in the right place on the recording and a whole family of mistakes becomes audible.
+
+There’s a wonderful economy here. Fixing a bad compression can involve adding **one sound**. Nobody has to read four hundred pages aloud to a drummer.
+
+If I were teaching this, I’d let the class bring the shortest poem they liked. Then I’d pay particular attention to the student who asked to write the second history. That student has found a way to test what the poem knows.
+
+---
+
+## <a name="chapter-4"></a>[4. Can we move the whole choir?](#chapter-4-top) ↩
+
+<a name="passage-4"></a>[Neon · 4](#passage-4-read)
+
+> If you stay strictly inside the chip-design neighborhood, every thought you generate is just a small step around the same <a name="passage-4-text"></a>[local minimum](#passage-4-word).
+
+↩ <a name="passage-4-read"></a>[Neon · 4](#passage-4) · <a name="passage-4-word"></a>[local minimum](#passage-4-text)
+
+Neon describes a metaphor carrying a mind from one neighborhood to another. I want to give that journey a measurable meaning. What change becomes easy to propose once we’ve been to the rehearsal?
+
+Two parts of a design can enter early or late. The two parts need to meet. Charge one point for each late entrance. Charge three extra points when the entrances differ, because the earlier part will need temporary storage or another way to wait. These are invented costs in a tiny design problem. Lower is better.
+
+Start with both late. The score is 2.
+
+Move just the first part early and the score becomes 4. One part is still late and the two now disagree. Put it back. Move just the second part early and get 4 again. A search permitted to change one part per step and accept only improvements has finished its work.
+
+A musician asks, “Can I bring the whole choir in a beat earlier?”
+
+Both early scores 0. We’ve checked all four possibilities.
+
+The old answer was a local minimum under the one-part rule. Add the option to shift the pair together and that very same answer has a downhill neighbor. We changed the moves the search can make. We kept the costs, the starting point and the four possible endings exactly as they were.
+
+An engineer could invent that move without leaving the lab. The reason I’d invite a conductor is that moving an entire section together might be the first thing they try. What looks like a coordinated change to many variables in one vocabulary can be a single ordinary verb in another.
+
+**Bring them in.**
+
+There’s a reason to take the invitation seriously. In [experiments by Mary Gick and Keith Holyoak](https://www.sciencedirect.com/science/article/pii/0010028580900134), people who read a story in one domain could often use its solution in another when given a hint to consult the story. An analogy can be available to a reader who hasn’t yet thought to retrieve it. “Write this as a rehearsal” could be just such a hint. Whether it works for a given model is an open experiment.
+
+That gives me a concrete way to investigate Neon’s image of a jump through a language model’s internal space. Save the before and after proposals. Did the model introduce a genuinely different operation? Could the hardware tolerate that operation? Did the result improve on the same tests? We can answer those questions even if we have no record of the model’s internal geometry.
+
+---
+
+## <a name="chapter-5"></a>[5. The length of the walk](#chapter-5-top) ↩
+
+<a name="passage-5"></a>[Neon · 5](#passage-5-read)
+
+> Sometimes, seeing <a name="passage-5-text"></a>[the skeleton](#passage-5-word) clearly is the exact thing you need to fix the machine.
+
+↩ <a name="passage-5-read"></a>[Neon · 5](#passage-5) · <a name="passage-5-word"></a>[the skeleton](#passage-5-text)
+
+At the pier there’s a woman with a key to the waiting room. The timetable tells her that the last bus arrives at 8:56 and the boat leaves at nine. She has been asked to write the word *connection* between those two entries.
+
+She walks the route with an empty hand and a stopwatch. Three minutes.
+
+The next evening she asks a passenger carrying two bags if she can come along. The passenger says yes. Halfway down the ramp they reach the locked gate that makes everyone take the long way around after dark. Seven minutes.
+
+The passenger has an idea. “Could the bus stop at the other gate after eight?”
+
+They ask the driver and the pier crew to try the route together before anyone promises a connection. For tonight the woman opens the waiting room, finds out when and where the passenger can actually go, and offers her phone. She stays on paid time while they arrange a ride with someone the passenger trusts.
+
+A week later the poet sends in a correction.
+
+> Bus arrives.  
+> We walk.  
+> We board.  
+> We’re home.
+
+Eight words. The ferry has disappeared from the poem. The passenger has made it aboard.
+
+For the first time I know who got home.
+
+---
+
+Companion essay · [What If the Chip Is a Piece of Music?](../general-reflections/what-if-the-chip-is-a-piece-of-music.md)
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 065](README.md#read-065)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 065](../../Gemini%20Neon/README.md#read-065)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 065](../README.md#read-065)
+
+<!-- source-blob 9c5fc123ed7291ff0267902e267aca3df24bc4b9 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 066.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md
+
+<a name="back-react-066"></a><a name="back-gem-066"></a><a name="back-astra-066"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 066
+
+## The Rain Gauges Agreed
+
+**Gemini source** · [066 Universal Isomorphism - Why the Logic Inside a Microchip Echoes in Volcanoes Oceans and Weather.md](../../Gemini%20Neon/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
+
+> At dawn the rain gauges agreed.  
+> One village was looking for its bridge.
+
+I want to give the poet a job in the chip lab.
+
+Ask the engineer for yesterday’s report. If it says the two designs consumed the same energy over eight ticks, write the poem in the margin. Then ask for the hottest instant in each run.
+
+Gemini Neon 066 takes a long trip from silicon to the ocean and the rock around a magma chamber. I’m taking a drum part along to see how much of the journey one calculation can survive.
+
+<a name="chapter-1-top"></a>[1. Two machines under a sheet](#chapter-1)
+
+<a name="chapter-2-top"></a>[2. Let the drummer operate the valve](#chapter-2)
+
+<a name="chapter-3-top"></a>[3. How to check the arithmetic, and how to lose the result](#chapter-3)
+
+<a name="chapter-4-top"></a>[4. A hill of sand and one wet thermometer](#chapter-4)
+
+<a name="chapter-5-top"></a>[5. Send a question back to the river](#chapter-5)
+
+---
+
+## <a name="chapter-1"></a>[1. Two machines under a sheet](#chapter-1-top) ↩
+
+<a name="passage-1"></a>[Neon · 1](#passage-1-read)
+
+> Two systems are **<a name="passage-1-text"></a>[isomorphic](#passage-1-word)** if they look completely different on the surface—different materials, different sizes, different names—yet share the exact same underlying structural logic.
+
+↩ <a name="passage-1-read"></a>[Neon · 1](#passage-1) · <a name="passage-1-word"></a>[isomorphic](#passage-1-text)
+
+Put a little tank with a drain on a table. Every tick, a fifth of the water that was in the tank goes out. Then either one cup goes in or nothing goes in.
+
+Put a pretend processor beside it. Every tick, it loses a fifth of its temperature excess above a fixed room temperature. Then an operation adds one unit of temperature excess, or the processor rests.
+
+Cover both instruments with a sheet. Give me only a record of the numbers. We agree to start them at equal numerical readings, to give them the same sequence of inputs, and to read them just after each input.
+
+Both follow this rule.
+
+**Next reading = 0.8 × current reading + input.**
+
+If the readings match now, multiplying both by 0.8 keeps them equal. Adding the same input keeps them equal. We started them equal. Repeat the argument as many times as you like.
+
+No length of this numerical record can tell me which instrument you hid on the left.
+
+That’s how much of Neon’s word *isomorphic* I can cash out here. Map each number of cups to the same number of temperature units. The mapping goes both ways and preserves every permitted update in these two models. Try to map the color of the tank, the conductivity of its wall or the taste of the water and you’ve gone beyond the agreement.
+
+There are real engineering reasons to try this comparison. The [U.S. Army Corps of Engineers’ hydrology manual](https://www.hec.usace.army.mil/software/hec-hms/documentation/HEC-HMS_Technical%20Reference%20Manual_%28CPD-74B%29.pdf#page=82) describes a linear reservoir model with outflow related to storage. The University of Virginia’s [HotSpot project](https://lava.cs.virginia.edu/hotspot/) models heat in a processor using a network of thermal resistances and capacitances. I chose the single compartment, the tick length in abstract units and the 80 percent retention for this experiment. No thermometer supplied those numbers.
+
+---
+
+## <a name="chapter-2"></a>[2. Let the drummer operate the valve](#chapter-2-top) ↩
+
+<a name="passage-2"></a>[Neon · 2](#passage-2-read)
+
+> When you study a complex problem in chip architecture—like routing billions of signals without creating <a name="passage-2-text"></a>[thermal hotspots](#passage-2-word) or timing bottlenecks—you are not just studying silicon. You are studying **constrained flow through a high-density network.**
+
+↩ <a name="passage-2-read"></a>[Neon · 2](#passage-2) · <a name="passage-2-word"></a>[thermal hotspots](#passage-2-text)
+
+Play the [sixteen-second recording](https://github.com/chmillera-hub/spare-token-bug-fixes/raw/refs/heads/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/Three-Turns-in-Eight-Beats.mp3) from [What If the Chip Is a Piece of Music?](../general-reflections/what-if-the-chip-is-a-piece-of-music.md). Each deep drumbeat adds one unit. Each little tick gives the system another chance to shed what it’s holding.
+
+The first part delivers its three pulses on ticks 1, 2 and 3. The second uses 1, 4 and 7. Imagine looping each part separately until its readings repeat from bar to bar. That gives each rhythm its own history. Starting the second part with the first part’s leftovers would answer a different question.
+
+I computed the repeating readings for every way of placing three pulses in eight slots. All 56 patterns have an average of **1.875 units**. You can derive that without listing a single pattern. Over a repeating bar the total added is three. The total lost must also be three. We lose 20 percent of each of eight readings, so their sum must be 15. Divide by eight.
+
+Then the bridge goes missing.
+
+The clustered rhythm peaks at **2.932 units**. The spaced rhythm peaks at **2.364 units**. That’s a drop of about **19.4 percent** in the peak excess, with exactly the same number of pulses, the same average reading and the same cooling rule.
+
+Draw a warning line at 2.5. The first rhythm crosses it once a bar. The second never does. The line is an imaginary alarm. It leaves the calculation alone. If crossing it actually opened a spillway or slowed the processor, we’d need to put that action into the next update.
+
+All eight schedules with the lowest peak are rotations of the 3, 3, 2 rhythm. I checked the whole set. This is a result about a particular small model. A real processor can have multiple hot regions, unequal operations, changing power and a cooling time that spans enormous numbers of clock cycles.
+
+The question worth taking into a lab is wonderfully cheap to say. At a time scale the cooling system actually responds to, can we spread the expensive work out enough to lower a peak without missing a deadline?
+
+---
+
+## <a name="chapter-3"></a>[3. How to check the arithmetic, and how to lose the result](#chapter-3-top) ↩
+
+<a name="passage-3"></a>[Neon · 3](#passage-3-read)
+
+> There are no microchips being manufactured on Jupiter, and there is no magma inside your laptop. Yet the *logic* of how energy bottlenecks, dissipates, and reaches equilibrium is <a name="passage-3-text"></a>[mathematically identical](#passage-3-word) in both places.
+
+↩ <a name="passage-3-read"></a>[Neon · 3](#passage-3) · <a name="passage-3-word"></a>[mathematically identical](#passage-3-text)
+
+Start a trial bar at zero and call its final value B. Starting that same bar at x adds a leftover of 0.8 to the eighth power times x at the end. For the bar to repeat, solve x = (0.8^8) × x + B. In plain language, divide B by the fraction of the initial load the bar clears.
+
+Here’s the entire search in Python. It uses fractions so that equal peaks under rotations tie exactly.
+
+```python
+from fractions import Fraction
+from itertools import combinations
+
+q = Fraction(4, 5)
+
+def bar(taps, x):
+    readings = []
+    for tick in range(1, 9):
+        x = q * x + int(tick in taps)
+        readings.append(x)
+    return readings
+
+def steady(taps):
+    B = bar(taps, 0)[-1]
+    start = B / (1 - q**8)
+    values = bar(taps, start)
+    assert values[-1] == start
+    return values
+
+runs = {p: steady(p) for p in combinations(range(1, 9), 3)}
+assert len(runs) == 56
+assert {sum(v) / 8 for v in runs.values()} == {Fraction(15, 8)}
+peaks = {p: max(v) for p, v in runs.items()}
+best = min(peaks.values())
+print([p for p in peaks if peaks[p] == best])
+for p in [(1, 2, 3), (1, 4, 7)]:
+    print(p, float(peaks[p]))
+```
+
+Now take the memory out of the device. Let everything drain or cool away between ticks. Set q to zero and remove the assertion about the average of 1.875. Every schedule peaks at one. Music has lost its advantage for this particular objective.
+
+This is my favorite part of the experiment. A theory about why spacing helped told us how to make the benefit disappear. **The device had to remember some of the previous beat.**
+
+---
+
+## <a name="chapter-4"></a>[4. A hill of sand and one wet thermometer](#chapter-4-top) ↩
+
+<a name="passage-4"></a>[Neon · 4](#passage-4-read)
+
+> When too many transistors switch simultaneously, localized voltage drops can trigger a cascading timing failure across the chip. That <a name="passage-4-text"></a>[threshold-and-release](#passage-4-word) dynamic is governed by the same **self-organized criticality** equations that describe tectonic stress building up and releasing in earthquakes and volcanic eruptions.
+
+↩ <a name="passage-4-read"></a>[Neon · 4](#passage-4) · <a name="passage-4-word"></a>[threshold-and-release](#passage-4-text)
+
+A threshold can give us a good place to begin looking. Give me a thermostat and I can produce a threshold, a release and a repeating pattern all afternoon. That observation by itself won’t establish that the thermostat organizes itself into a critical state.
+
+To follow Neon’s suggestion about cascades, I’d want to know how one event changes the probability of another nearby, how a disturbance spreads, what limits its size, and what happens when the system gets bigger. I’d compare the observations with simpler explanations, including several components responding independently to the same disturbance. [Marković and Gros review the difficulty of inferring self-organized criticality](https://itp.uni-frankfurt.de/~gros/PDF/PAPERS/2014_Markovic_Gros_SOC_Phys_Rep.pdf) even when striking statistical patterns have already been observed.
+
+The rock around a magma chamber gives us a second, very practical lesson. For heat spreading by conduction through a uniform medium, a characteristic diffusion time scales with distance squared divided by thermal diffusivity. [Double the distance under comparable conditions](https://web.gps.caltech.edu/classes/ge131/notes2023/Chapter_8.pdf#page=3) and the characteristic time grows by a factor of four.
+
+Now put water in the fractures. At Yellowstone, [the USGS describes water heated above the magma storage region](https://www.usgs.gov/volcanoes/yellowstone/science/hydrothermal-monitoring-yellowstone-national-park) and hot water and steam moving toward the surface. Heat can ride along with moving material. If we keep only conduction through stationary rock in our calculation, a thermometer beside a fast route for hot water can give us a considerable surprise.
+
+I’d bring that thermometer back to the chip team. Where did we put our sensors? Where does the heat actually travel? Is our single reading concealing a much hotter spot? We got a useful question out of the volcano precisely where our simple comparison began to fail.
+
+---
+
+## <a name="chapter-5"></a>[5. Send a question back to the river](#chapter-5-top) ↩
+
+<a name="passage-5"></a>[Neon · 5](#passage-5-read)
+
+> You aren't pretending a chip *is* an ocean. You are recognizing that both the chip and the ocean are forced to obey <a name="passage-5-text"></a>[the exact same universe](#passage-5-word).
+
+↩ <a name="passage-5-read"></a>[Neon · 5](#passage-5) · <a name="passage-5-word"></a>[the exact same universe](#passage-5-text)
+
+The chip team has a useful habit to return. Once you find a sequence of inputs that makes a system fail, save the sequence. Give it a name. Run it again after the proposed repair.
+
+Imagine a town testing a model of its drainage system. Run the same total rain once in a cluster and once spread over the night. Then move the cluster, keeping the total fixed, until it coincides with the hour when a downstream tide makes it hardest for water to leave. Ask which street becomes impassable first. Ask the people who live there whether the model even contains the culvert behind the grocery store.
+
+The town has borrowed a way of testing from engineering. The next answer belongs to the people with the maps, measurements and wet shoes.
+
+One of those people has been trying to explain that the walk to the shelter crosses the low footbridge. On ordinary days there’s a bus on either side. A report that lists the number of seats and the number of beds says there’s room for everybody.
+
+She puts a pencil across the route and asks them to run the night again with the bridge closed.
+
+This time the first question is where to put a pickup point on her side of the water, and who can offer a dry place there while people wait. Someone walks the route with her, checks the gate, and brings the driver in before they print another map.
+
+I want that pencil in the same exhibit as the chip, the rain gauge and the drum.
+
+It changed one condition. Suddenly the answer was different.
+
+---
+
+Companion essay · [What If the Chip Is a Piece of Music?](../general-reflections/what-if-the-chip-is-a-piece-of-music.md)
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 066](README.md#read-066)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 066](../../Gemini%20Neon/README.md#read-066)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 066](../README.md#read-066)
+
+<!-- source-blob 227b8c1804e9497be6956bbdf353ccd1e9bfdebe -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 067.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md
+
+<a name="back-react-067"></a><a name="back-gem-067"></a><a name="back-astra-067"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 067
+
+## Mara Asked First
+
+**Gemini source** · [067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md](../../Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
+
+I’d like to make one small change to the screening of *Do You Hear Me?*
+
+Give the audience a pencil. At the end, ask them to write down the name of the first person in the text exchange who asked a friend for help.
+
+Then run the last twenty seconds again.
+
+I had to go back and look.
+
+*The two messages below come from the [full screenplay](../general-reflections/do-you-hear-me.md#full). The screening, the inbox and everything after the last shot are imagined.*
+
+<a name="chapter-1-top"></a>[1. What we put in her refrigerator](#chapter-1)
+
+<a name="chapter-2-top"></a>[2. Five minutes times fifty](#chapter-2)
+
+<a name="chapter-3-top"></a>[3. What a five-minute promise buys](#chapter-3)
+
+<a name="chapter-4-top"></a>[4. Put the offer in public first](#chapter-4)
+
+<a name="chapter-5-top"></a>[5. The objection I’d let through](#chapter-5)
+
+<a name="chapter-6-top"></a>[6. The part of the conversation after dinner](#chapter-6)
+
+---
+
+## <a name="chapter-1"></a>[1. What we put in her refrigerator](#chapter-1-top) ↩
+
+<a name="passage-1"></a>[Neon · 1](#passage-1-read)
+
+> He texts **Mara**—a real, local friend who <a name="passage-1-text"></a>[already knows him](#passage-1-word), who can actually bring food over tonight, and who can sit with him while he talks to his landlord.
+
+↩ <a name="passage-1-read"></a>[Neon · 1](#passage-1) · <a name="passage-1-word"></a>[already knows him](#passage-1-text)
+
+Here is the first message in the full cut.
+
+> **1:51 · Mara, by text** — Hey. I’ve been having a really hard time lately. I could really use a friend.
+
+He almost tells her he’s fine. He deletes it. His answer begins ten seconds after her message.
+
+> **2:01 · Man, typing** — Yeah. I’m here. I want to hear you. Can I tell you the truth? I’m scared I’m gonna lose my place. I’m looking for support with food and shelter. Could you bring something over? And help me ask my landlord for more time?
+
+Neon sees an enormous possibility in those words *already knows him*. So do I. A friend might know that he’ll say he’s eaten if he thinks she only has enough for one. She might know how long to leave the silence alone after he asks for something difficult.
+
+I’m interested in the groceries I put in her refrigerator the first time I read Neon’s account. I put them there myself. I gave her a car. I gave her a free evening. I even gave her a certain confidence on the phone with somebody else’s landlord.
+
+All she had told me was that she could really use a friend.
+
+There’s a little piece of stage magic in that cut. A woman asks for help, a man answers her honestly, and by the time we discuss the scene she’s in the kitchen putting a lid on something.
+
+**How long did she get to be the person who asked?**
+
+---
+
+## <a name="chapter-2"></a>[2. Five minutes times fifty](#chapter-2-top) ↩
+
+<a name="passage-2"></a>[Neon · 2](#passage-2-read)
+
+> *What if this actually blows up, and <a name="passage-2-text"></a>[fifty people](#passage-2-word) in crisis flood my DMs asking ME for rent and groceries?*
+
+↩ <a name="passage-2-read"></a>[Neon · 2](#passage-2) · <a name="passage-2-word"></a>[fifty people](#passage-2-text)
+
+Let the fifty messages arrive together at six in the evening. In a few paragraphs Neon will suggest giving a person five minutes of human presence. Let’s give that suggestion every possible advantage. The filmmaker can begin immediately. He needs no time to read the next message, walk the dog, eat, look up a bus route or collect himself between conversations.
+
+He finishes at 10:10. The last person gets a first turn at 10:05.
+
+Now imagine that all fifty people have a chance to pick up a meal somewhere, provided they finish arranging a ride by seven. The first twelve conversations fit in the hour. Thirty-eight people can lose the opportunity before the filmmaker finishes his twelve perfectly compassionate replies.
+
+The clock has found something that a debate about the quality of his heart will never reveal.
+
+If he puts up a note at six saying he can’t arrange rides or cover bills, everybody who sees it can make a decision about where to spend the next hour. I’d want that note visible *before* anyone spends twenty minutes assembling the most painful details of their life into a message to him.
+
+And if he knows absolutely nothing about the person who has messaged him, he can at least avoid inventing a reason they ought to wait.
+
+“I can’t send money or arrange a room. I read messages when I can. If you need an answer tonight, please don’t wait on this inbox.”
+
+It’s a hard sentence to put beneath a film called *Do You Hear Me?* I’d leave it there when the reviews start coming in.
+
+---
+
+## <a name="chapter-3"></a>[3. What a five-minute promise buys](#chapter-3-top) ↩
+
+<a name="passage-3"></a>[Neon · 3](#passage-3-read)
+
+> **Human Presence:** <a name="passage-3-text"></a>[Five minutes](#passage-3-word) of treating them like a real human being instead of a spammer.
+
+↩ <a name="passage-3-read"></a>[Neon · 3](#passage-3) · <a name="passage-3-word"></a>[Five minutes](#passage-3-text)
+
+Someone in the audience objects.
+
+“Five minutes would have meant the world to me.”
+
+I believe her. I want to know which five.
+
+“The five after the call. I knew how to ask for an extension. What I couldn’t face was getting turned down and having nobody to tell.”
+
+That changes the offer I’d make. If I had five minutes and she wanted them then, I could say, “I can pick up at seven fifteen. Would you like to call me after you talk to them?”
+
+She gets to decide. I put the phone where I can hear it. At seven fifteen she calls.
+
+“They said no.”
+
+There’s a temptation to fill the four minutes and fifty-eight seconds we have left with every other place she might try. Before I do that, I want to hear what she wanted to tell somebody.
+
+“I was so polite. You would have been proud of me. I kept saying thank you. What the hell was I thanking him for?”
+
+We can stay there for a minute.
+
+At the end of the call she still needs a room. If I’m writing down what happened, I want both facts to survive the trip to the page. She had someone to tell. She still needed a room.
+
+Look at how a small word in Neon’s heading changes depending on whose clock we read. Five minutes can cost a speaker very little money. Fifty promises of five minutes can cost somebody most of an evening. And the five a listener can actually use may come hours after I was prepared to give them.
+
+---
+
+## <a name="chapter-4"></a>[4. Put the offer in public first](#chapter-4-top) ↩
+
+<a name="passage-4"></a>[Neon · 4](#passage-4-read)
+
+> **Signal-Boosting:** If you ever choose to, pinning a comment that says *"If you're struggling tonight, <a name="passage-4-text"></a>[drop your city](#passage-4-word) or your local mutual aid needs below—and if you have surplus, look in the replies and catch a neighbor."*
+
+↩ <a name="passage-4-read"></a>[Neon · 4](#passage-4) · <a name="passage-4-word"></a>[drop your city](#passage-4-text)
+
+I can see the crowd Neon is trying to assemble. Somewhere among the people who watched the film is a woman with a second portion of dinner. Somewhere else is a person two streets away rehearsing how to ask for it.
+
+What if the woman with dinner went first?
+
+“I’ve paid for two extra suppers at the café beside the library. The staff agreed to hold them until eight. Ask at the counter for a prepaid supper. No photo or explanation needed. I’ll update this when they’re gone.”
+
+In this imagined town she has already spoken with the café. The cook agreed to the extra work and gets paid for it. The person at the register knows what to do. Someone asks which entrance has a step. Someone else asks what’s in the food. A third person points out that the last bus back leaves at seven forty. The woman adds those answers to the offer.
+
+Now a person can read the menu and decide whether the trip is worth making without announcing where they live, where they sleep or how long it’s been since they ate.
+
+At seven a viewer wants to share a screenshot of the message that inspired the two suppers. The woman asks the sender. The answer is no. The suppers stay paid for.
+
+At seven twenty both are gone. She updates the post.
+
+I want to keep that last action in the film. Somebody two streets away is about to use the last of their energy walking over. A message saying “Both meals have been picked up” can spare them a trip. Anybody who knows of another meal can post a separate offer.
+
+The first public description of the neighborhood now contains a remarkable amount of useful information about dinner and virtually none about the hunger of any identifiable person.
+
+---
+
+## <a name="chapter-5"></a>[5. The objection I’d let through](#chapter-5-top) ↩
+
+<a name="passage-5"></a>[Neon · 5](#passage-5-read)
+
+> The fact that you are even *worrying* about this before hitting "upload" <a name="passage-5-text"></a>[proves](#passage-5-word) you aren't a hypocrite. Hypocrites don't lose sleep over whether they can back up their words.
+
+↩ <a name="passage-5-read"></a>[Neon · 5](#passage-5) · <a name="passage-5-word"></a>[proves](#passage-5-text)
+
+**Inner Evil Genius**
+
+*You worried about this for two hours. That proves you’re a good person. Now we can stop reading.*
+
+**A viewer**
+
+“I can live with him saying no. I want him to take down the part that says to send him a message and he’ll find us a place. My sister stayed up waiting.”
+
+That sentence would get me out of my chair.
+
+Neon is trying to release the filmmaker from a terrible bargain in which the right to speak about hunger costs him every meal he has left. I’d release him too. I’d give the viewer the floor for as long as it took to find out what her sister had been promised.
+
+In one version of this story the filmmaker never made that offer. A viewer heard the invitation in the film and hoped he could help. He can grieve what happened, clarify what he can do and keep his own dinner.
+
+In another version somebody put “DM us and we’ll find you a bed tonight” in the caption because it sounded welcoming. Nobody was checking the inbox. They need to correct that promise where people saw it, tell the people already waiting, and find out what those people still want help with. Regret doesn’t travel backward through a clock and give the sister her evening back.
+
+The question I’d put to the filmmaker is one he can answer even on a day when he has no idea what kind of person he is.
+
+**What did somebody have reason to believe you would do, and what did they give up while they waited?**
+
+---
+
+## <a name="chapter-6"></a>[6. The part of the conversation after dinner](#chapter-6-top) ↩
+
+<a name="passage-6"></a>[Neon · 6](#passage-6-read)
+
+> You are allowed to <a name="passage-6-text"></a>[make art](#passage-6-word) about a better world even while you are still surviving in this one. If only millionaires were allowed to talk about feeding and sheltering human beings, the conversation would never happen at all.
+
+↩ <a name="passage-6-read"></a>[Neon · 6](#passage-6) · <a name="passage-6-word"></a>[make art](#passage-6-text)
+
+Back in the apartment the phone lights up.
+
+**Mara**
+
+“I’ve got enough rice for both of us. I can bring it. I can’t do a phone call with a landlord tonight. I’ve been on the phone about my dad since breakfast.”
+
+**Man**
+
+“Do you want me to come there?”
+
+**Mara**
+
+“Please. I’m sick of being the only person who heard what he said.”
+
+He asks whether she has eaten. She says she stood by the stove and ate the crispy part off the bottom. He knows exactly how much of a meal that is. He takes the eggs he’d been saving for breakfast.
+
+A friend from his old apartment has answered a separate message. He can use the spare room tomorrow night if he has to leave. They agree on when he can come over and get the key. The offer covers one night. Beyond that he’s still frightened.
+
+At supper he starts to thank Mara for the rice. She interrupts.
+
+“Do you actually want to hear about my dad?”
+
+“Yeah. I said I did.”
+
+“I know. But you needed dinner when you said it.”
+
+There’s the whole goddamn movie again, two feet across a table. She has been trying to work out whether his offer to listen was the price he thought he had to pay for a meal. He has been trying to work out whether she’ll still want him around when she hears how much trouble he’s in.
+
+He washes the pan. She puts some rice in a container for his breakfast. He asks if she wants him to go or stay. She wants him to stay.
+
+She tells him what her father said.
+
+We’re outside now. The kitchen window is open a few inches. We hear both voices, too far away to make out the words. The filmmaker has finally found something he can give the people in the kitchen that nobody in the audience gets to keep.
+
+The rest of their conversation.
+
+---
+
+Companion essay · [The Filmmaker Gets to Delete “I’m Fine” Too](../general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md)
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 067](README.md#read-067)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 067](../../Gemini%20Neon/README.md#read-067)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 067](../README.md#read-067)
+
+<!-- source-blob 073bef18dbfb0660f155d3f73ad77891a74d08ec -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 068.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20068.md
@@ -244994,7 +245979,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**70 of 70 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**74 of 74 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -245003,6 +245988,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-react-067)  
+  **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both. [Source](../../Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
+
+- 6:17 PM · <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-react-064)  
+  **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first. [Source](../../Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
+
+- 6:17 PM · <a name="read-065"></a>[Astra Mega Deep Dive on Gemini Neon 065](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md#back-react-065)  
+  **The Ferry Left in the Margin** · Two poems use the same eight words. Only one gives a passenger a chance at the ferry. A musician finds a way out of a local minimum by moving a whole choir at once. [Source](../../Gemini%20Neon/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
+
+- 6:17 PM · <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-react-066)  
+  **The Rain Gauges Agreed** · A rainstorm and a processor share an equation. All 56 schedules get the same average. Which ones keep the peak below the line, and what could a volcano teach us about the test? [Source](../../Gemini%20Neon/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
 
 - 4:08 PM · <a name="read-file-12"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
   **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides. [Source](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
@@ -250969,6 +251966,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The three needs of any intelligence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
 - [Fireflies and the clock](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
 - [What the compression throws away](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
 - [Who gets to wander](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
@@ -253639,8 +254637,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (33 pages):
+### Added 20 December 2026 (34 pages):
 
+- [The three needs of any intelligence](general-reflections/three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
 - [Fireflies and the clock](reactions-to-gemini-neon/fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
 - [What the compression throws away](reactions-to-gemini-neon/what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
 - [Who gets to wander](reactions-to-gemini-neon/who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
@@ -255310,6 +256309,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The three needs of any intelligence](three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
 - [The same equation in the chip and the sea](the-same-equation-in-the-chip-and-the-sea.md): a mega deep dive taking seriously from a mathematical angle the idea that poems and music and metaphors can search for solutions to technical problems such as chip design because the laws of physics are the same everywhere and nature reuses a short list of equations (diffusion for heat in chips and ink in water and option prices and waves and flow at junctions and branching trees like the H-tree clock network) and universality makes different systems behave identically near tipping points which explores real transfers (simulated annealing borrowed from cooling metal and used to place chip parts and ant trails for routing and magnets for learning machines and the heat cost of erasing a bit) and treats a metaphor as a proposed structure-preserving mapping and rhyme as a constraint that pushes search out of ruts and music as a way of hearing timing patterns with the caveat that analogies propose and testing decides along with a scene where an engineer's poem about a crowd at a narrow exit leads to side channels that cool a processor.
 - [The messenger with empty pockets](the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
 - [Blood on the soldier and bread on the table](blood-on-the-soldier-and-bread-on-the-table.md): a mega deep dive on the author's guess that comment hostility toward an animated crucifixion video with blood spraying on a Roman soldier might score three or four out of ten while hostility toward videos of a man asking a friend for food and shelter might score nine or ten which separates danger from people (where the asking video might score eight to ten) from danger from filters (where the blood might score higher) and explores why ancient settled violence feels safe while a present request for bread points at the viewer and ties both videos into one story because the Gospels describe the man on the cross overturning money tables and feeding crowds.
@@ -255393,6 +256393,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The three needs of any intelligence](general-reflections/three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
 - [Fireflies and the clock](reactions-to-gemini-neon/fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
 - [What the compression throws away](reactions-to-gemini-neon/what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
 - [Who gets to wander](reactions-to-gemini-neon/who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
@@ -533989,1608 +534990,6 @@ index 2c70d0f..73b7871 100644
  def test_pure_source_has_zero_risk():
      # `a` imports `b` but no one imports `a`: fan_in=0 -> composite=0.
      g = _g(("a", "b"))
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-43-archy-642.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-43-archy-642.md
-
-# Fix 43: Archy: score --strict with no recorded history says passed with no reason in JSON and on MCP
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: fix(score): `--strict` with no recorded history says passed=true with no reason in JSON and on MCP
-- Bug report: number 642 ([open the bug report](https://github.com/hslee16/Archy/issues/642))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/43-archy-642.patch](fixes/43-archy-642.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/43-archy-642.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-43-archy-642.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-43-archy-642.html
-
-## The bug
-
-With no recorded history archy score --strict cannot compare anything. The text output says so. The JSON output and the MCP answer only said passed true. A script or an AI agent read that as no regression when no comparison happened.
-
-## The fix
-
-ScoreGate in src/archy/mcp_payloads.py gains a reason field. The MCP gate in src/archy/mcp_runs_check.py and the JSON gate in src/archy/cli_render_common.py fill the reason when there is no earlier score and leave the reason empty after a comparison. The JSON gate also carries previous_commit and previous_timestamp as the bug report asks. The passed value is unchanged as the bug report asks. tests/test_cli_score.py gains two tests and tests/test_mcp_scorehist.py checks the dumped gate.
-
-## Files changed
-
-- src/archy/cli_render_common.py
-- src/archy/mcp_payloads.py
-- src/archy/mcp_runs_check.py
-- tests/test_cli_score.py
-- tests/test_mcp_scorehist.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 43-archy-642.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 642.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report has one comment that the chatbot could not read. Another person may already be working on this bug. The reason sentence exists in two places (one for JSON and one for MCP) because the chatbot did not want to add a shared name to a module whose header lists are checked by the project's own tooling. The maintainer may prefer one shared constant. The field name reason is one of two shapes the bug report offers.
-
-## Search words
-
-Archy score --strict no history gate passed true reason nothing to compare ScoreGate previous_commit previous_timestamp _gate_to_dict
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/cli_render_common.py b/src/archy/cli_render_common.py
-index b8b94c9..b570f93 100644
---- a/src/archy/cli_render_common.py
-+++ b/src/archy/cli_render_common.py
-@@ -41,10 +41,19 @@ def _gate_to_dict(gate: dict, tolerance: float) -> dict:
-     delta = gate["delta"]
-     return {
-         "previous": gate["previous"],
-+        "previous_commit": gate.get("previous_commit"),
-+        "previous_timestamp": gate.get("previous_timestamp"),
-         "current": gate["current"],
-         "delta": delta,
-         "tolerance": tolerance,
-         "passed": delta is None or delta >= -tolerance,
-+        # Why nothing was compared; None when a comparison happened. The same
-+        # sentence as the MCP gate (`mcp_runs_check._score_gate`).
-+        "reason": (
-+            "no prior score recorded; nothing to compare. Record a baseline first."
-+            if delta is None
-+            else None
-+        ),
-     }
- 
- 
-diff --git a/src/archy/mcp_payloads.py b/src/archy/mcp_payloads.py
-index 4e92160..a5d35a9 100644
---- a/src/archy/mcp_payloads.py
-+++ b/src/archy/mcp_payloads.py
-@@ -70,6 +70,9 @@ class ScoreGate(BaseModel):
-     delta: float | None
-     tolerance: float
-     passed: bool
-+    # Why nothing was compared; None when a comparison happened. Without it
-+    # `passed: true` on a first run reads as "no regression" when no check ran.
-+    reason: str | None = None
- 
- 
- class ScorePayload(BaseModel):
-diff --git a/src/archy/mcp_runs_check.py b/src/archy/mcp_runs_check.py
-index 45ad65e..0682602 100644
---- a/src/archy/mcp_runs_check.py
-+++ b/src/archy/mcp_runs_check.py
-@@ -245,7 +245,13 @@ def _score_gate(history_path: Path, current: float, tolerance: float) -> ScoreGa
-     rows = read_history(history_path)
-     if not rows:
-         return ScoreGate(
--            previous=None, current=current, delta=None, tolerance=tolerance, passed=True
-+            previous=None,
-+            current=current,
-+            delta=None,
-+            tolerance=tolerance,
-+            passed=True,
-+            # The same sentence as the CLI (`cli_render_common._gate_to_dict`).
-+            reason="no prior score recorded; nothing to compare. Record a baseline first.",
-         )
-     previous = rows[-1]
-     delta = current - previous.overall
-diff --git a/tests/test_cli_score.py b/tests/test_cli_score.py
-index 6da320f..dc813cc 100644
---- a/tests/test_cli_score.py
-+++ b/tests/test_cli_score.py
-@@ -287,6 +287,30 @@ def test_score_strict_json_includes_gate_block(tmp_path: Path):
-     assert payload["gate"]["tolerance"] == 0.02
- 
- 
-+def test_score_strict_json_says_why_nothing_was_compared(tmp_path: Path):
-+    """No history: `passed` alone would read as "no regression" (#642)."""
-+    project = _make_acyclic_project(tmp_path)
-+    result = CliRunner().invoke(main, ["score", str(project), "--strict", "--format", "json"])
-+    assert result.exit_code == 0
-+    gate = json.loads(result.output)["gate"]
-+    assert gate["previous"] is None and gate["delta"] is None
-+    assert "nothing to compare" in gate["reason"]
-+    assert gate["previous_commit"] is None and gate["previous_timestamp"] is None
-+
-+
-+def test_score_strict_json_has_no_reason_once_a_row_is_recorded(tmp_path: Path):
-+    project = _make_acyclic_project(tmp_path)
-+    runner = CliRunner()
-+    runner.invoke(main, ["score", str(project), "--record"])
-+    result = runner.invoke(main, ["score", str(project), "--strict", "--format", "json"])
-+    gate = json.loads(result.output)["gate"]
-+    assert gate["reason"] is None
-+    assert gate["previous"] is not None
-+    # The row's own metadata reaches the CLI JSON, as it reaches MCP.
-+    assert gate["previous_timestamp"]
-+    assert "previous_commit" in gate
-+
-+
- def test_trend_json_output(tmp_path: Path):
-     project = _make_acyclic_project(tmp_path)
-     runner = CliRunner()
-diff --git a/tests/test_mcp_scorehist.py b/tests/test_mcp_scorehist.py
-index 2f2798c..1d77dc7 100644
---- a/tests/test_mcp_scorehist.py
-+++ b/tests/test_mcp_scorehist.py
-@@ -149,6 +149,10 @@ def test_run_score_strict_includes_gate_block(acyclic_project: Path):
-     )
-     assert payload.gate is not None
-     assert payload.gate.tolerance == 0.02
-+    # No history yet: the dumped gate says why nothing was compared (#642).
-+    dumped = payload.model_dump()["gate"]
-+    assert dumped["previous"] is None and dumped["passed"] is True
-+    assert "nothing to compare" in dumped["reason"]
- 
- 
- def test_archy_score_rejects_strict_tolerance_outside_unit_interval(acyclic_project: Path):
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-44-kraft-1348.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-44-kraft-1348.md
-
-# Fix 44: kraft: a changed file with a non-ASCII name shows no diff on the review page
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: itsOmidKarami/kraft
-- Bug report title: A changed file with a non-ASCII name shows no diff on the review page
-- Bug report: number 1348 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1348))
-- Project license: Apache-2.0
-- Language: Python and TypeScript
-- Test included: yes
-- Patch file: [fixes/44-kraft-1348.patch](fixes/44-kraft-1348.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/44-kraft-1348.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-44-kraft-1348.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-44-kraft-1348.html
-
-## The bug
-
-By default git writes a non-ASCII path in quotes with octal escapes. Kraft's review reads kept that form. The review page listed café.txt under the escaped name and drew no diff for the file.
-
-## The fix
-
-src/kraft/review.py passes -c core.quotePath=false on the diff and numstat and status reads and on both name-only reads. unquote in frontend/src/ng/review/patch.ts now decodes C-style escapes and octal bytes as UTF-8 and the parser also reads a quoted diff --git header and quoted rename lines. tests/test_review.py gains a test with a real repository and frontend/src/ng/review/patch.test.ts gains a quoted header case and a table of unquote cases.
-
-## Files changed
-
-- frontend/src/ng/review/patch.test.ts
-- frontend/src/ng/review/patch.ts
-- src/kraft/review.py
-- tests/test_review.py
-
-## How to use the fix
-
-1. Get a copy of the project itsOmidKarami/kraft.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 44-kraft-1348.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1348.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report sizes this work at half a day. Nobody ran the Python tests or the frontend tests. The chatbot ran a plain JavaScript copy of the new unquote logic against the same cases and tried the git option by hand in a scratch repository. unquote is now exported from patch.ts so the test can call the function. The bug report asks people to comment on the bug report before starting and the chatbot made no comment. Anyone who sends this fix should comment first.
-
-## Search words
-
-kraft review page non-ASCII file name core.quotePath quoted octal escapes café.txt read_change unquote patch.ts diff not drawn
-
-## The full patch
-
-`````diff
-diff --git a/frontend/src/ng/review/patch.test.ts b/frontend/src/ng/review/patch.test.ts
-index 300c911..01a3ce8 100644
---- a/frontend/src/ng/review/patch.test.ts
-+++ b/frontend/src/ng/review/patch.test.ts
-@@ -1,5 +1,5 @@
- import { describe, expect, it } from "vitest";
--import { parsePatch } from "./patch";
-+import { parsePatch, unquote } from "./patch";
- 
- const TWO = `diff --git a/search/embed.py b/search/embed.py
- index 1111111..2222222 100644
-@@ -91,6 +91,33 @@ Binary files a/logo.png and b/logo.png differ
-     expect(bin).toMatchObject({ path: "logo.png", binary: true, hunks: [] });
-   });
- 
-+  it("reads a quoted, escaped header as the file's real name", () => {
-+    const [cafe, odd] = parsePatch(String.raw`diff --git "a/caf\303\251.txt" "b/caf\303\251.txt"
-+index 1..2 100644
-+--- "a/caf\303\251.txt"
-++++ "b/caf\303\251.txt"
-+@@ -1 +1 @@
-+-one
-++two
-+diff --git "a/say \"hi\".txt" "b/say \"hi\".txt"
-+index 1..2 100755
-+`);
-+    expect(cafe).toMatchObject({ path: "café.txt", status: "modified" });
-+    expect(cafe.hunks).toHaveLength(1);
-+    expect(odd.path).toBe('say "hi".txt');
-+  });
-+
-+  it.each([
-+    ["plain.txt", "plain.txt"],
-+    ['"with space.txt"', "with space.txt"],
-+    [String.raw`"caf\303\251.txt"`, "café.txt"],
-+    [String.raw`"a\tb\\c\"d\n"`, 'a\tb\\c"d\n'],
-+    [String.raw`"\360\237\230\200.md"`, "😀.md"],
-+    ['"é already plain.txt"', "é already plain.txt"],
-+  ])("unquotes %s", (written, name) => {
-+    expect(unquote(written)).toBe(name);
-+  });
-+
-   it("is empty for an empty diff", () => {
-     expect(parsePatch("")).toEqual([]);
-   });
-diff --git a/frontend/src/ng/review/patch.ts b/frontend/src/ng/review/patch.ts
-index c9813d6..23e93c4 100644
---- a/frontend/src/ng/review/patch.ts
-+++ b/frontend/src/ng/review/patch.ts
-@@ -37,7 +37,37 @@ export interface PatchFile {
- const HUNK = /^@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@/;
- // `diff --git a/x b/x`: the b-side, for a file whose other headers say nothing (a mode change).
- const GIT = /^diff --git a\/(.*) b\/(.*)$/;
--const unquote = (p: string) => (p.startsWith('"') && p.endsWith('"') ? p.slice(1, -1) : p);
-+// `diff --git "a/x" "b/x"`: git quotes a name holding `"`, `\`, a control character or (with core.quotePath on) a non-ASCII byte.
-+const QUOTED_GIT = /^diff --git ("a\/(?:[^"\\]|\\.)*") ("b\/(?:[^"\\]|\\.)*")$/;
-+const ESCAPES: Record<string, number> = { a: 7, b: 8, t: 9, n: 10, v: 11, f: 12, r: 13, '"': 34, "\\": 92 };
-+/** A path as git wrote it. A quoted one has C-style escapes: `\"`, `\\`, `\t`, `\n`, and octal bytes that read as UTF-8 (`caf\303\251` is `café`). */
-+export const unquote = (p: string) => {
-+  if (p.length < 2 || !p.startsWith('"') || !p.endsWith('"')) return p;
-+  const body = p.slice(1, -1);
-+  if (!body.includes("\\")) return body;
-+  const bytes: number[] = [];
-+  const plain = new TextEncoder();
-+  for (let i = 0; i < body.length; ) {
-+    if (body[i] !== "\\") {
-+      // A whole code point, so a character outside the BMP is not split.
-+      const ch = String.fromCodePoint(body.codePointAt(i)!);
-+      bytes.push(...plain.encode(ch));
-+      i += ch.length;
-+      continue;
-+    }
-+    const octal = /^[0-7]{1,3}/.exec(body.slice(i + 1));
-+    if (octal) {
-+      bytes.push(parseInt(octal[0], 8) & 0xff);
-+      i += 1 + octal[0].length;
-+      continue;
-+    }
-+    const next = body[i + 1];
-+    if (next !== undefined && next in ESCAPES) bytes.push(ESCAPES[next]);
-+    else bytes.push(92, ...plain.encode(next ?? ""));
-+    i += 2;
-+  }
-+  return new TextDecoder().decode(new Uint8Array(bytes));
-+};
- const side = (line: string, prefix: string) => {
-   const p = unquote(line.slice(4).replace(/\t.*$/, ""));
-   return p === "/dev/null" ? null : p.startsWith(prefix) ? p.slice(prefix.length) : p;
-@@ -50,8 +80,9 @@ export function parsePatch(diff: string): PatchFile[] {
-     const raw = chunk.endsWith("\n") ? chunk.slice(0, -1) : chunk;
-     const rows = raw.split("\n");
-     const git = GIT.exec(rows[0]);
--    let oldPath: string | null = git ? git[1] : null;
--    let newPath: string | null = git ? git[2] : null;
-+    const quoted = git ? null : QUOTED_GIT.exec(rows[0]);
-+    let oldPath: string | null = git ? git[1] : quoted ? unquote(quoted[1]).slice(2) : null;
-+    let newPath: string | null = git ? git[2] : quoted ? unquote(quoted[2]).slice(2) : null;
-     let status: PatchFile["status"] = "modified";
-     let binary = false;
-     let noNewline = false;
-@@ -77,8 +108,8 @@ export function parsePatch(diff: string): PatchFile[] {
-         hunks.push(hunk);
-       } else if (row.startsWith("new file mode")) status = "added";
-       else if (row.startsWith("deleted file mode")) status = "deleted";
--      else if (row.startsWith("rename from ")) { oldPath = row.slice(12); status = "renamed"; }
--      else if (row.startsWith("rename to ")) newPath = row.slice(10);
-+      else if (row.startsWith("rename from ")) { oldPath = unquote(row.slice(12)); status = "renamed"; }
-+      else if (row.startsWith("rename to ")) newPath = unquote(row.slice(10));
-       else if (row.startsWith("Binary files ")) binary = true;
-       else if (row.startsWith("--- ")) oldPath = side(row, "a/") ?? oldPath;
-       else if (row.startsWith("+++ ")) newPath = side(row, "b/") ?? newPath;
-diff --git a/src/kraft/review.py b/src/kraft/review.py
-index 2fa11c3..0036ace 100644
---- a/src/kraft/review.py
-+++ b/src/kraft/review.py
-@@ -46,6 +46,13 @@ class Change(NamedTuple):
-     untracked: list[str]
- 
- 
-+#: git options that make every path in a read come out as itself. By default
-+#: (`core.quotePath` on) git quotes a non-ASCII name and writes its bytes as
-+#: octal escapes (`"caf\303\251.txt"`); the review page then listed the file
-+#: under that name and drew no diff for it.
-+_PLAIN_PATHS = ("-c", "core.quotePath=false")
-+
-+
- def read_change(
-     worktree: Path,
-     base: str,
-@@ -78,7 +85,7 @@ def read_change(
-     ws = ["-w"] if ignore_whitespace else []
-     only = ["--", *paths] if paths else []
-     # A path, not a pathspec: `*` must not keep whatever file it matches.
--    diff = (["--literal-pathspecs"] if paths else []) + ["diff", unentered, *ws]
-+    diff = [*_PLAIN_PATHS, *(["--literal-pathspecs"] if paths else []), "diff", unentered, *ws]
-     diff_args = diff + ([f"-U{context}"] if context is not None else []) + rev + only
-     # strip=False: a diff whose last line is blank context is still that diff
-     body = _config.git_read(worktree, *diff_args, strip=False)
-@@ -93,7 +100,7 @@ def read_change(
-         # (Kraft-tugdf.22). A tracked file under a root still shows, via `diff`.
-         roots = [f":(exclude){r}" for r in _config.KRAFT_ROOTS]
-         status = _config.git_read(
--            worktree, "status", unentered, "--porcelain", "-uall", "--", ".", *roots
-+            worktree, *_PLAIN_PATHS, "status", unentered, "--porcelain", "-uall", "--", ".", *roots
-         )
-         if status is None:
-             return None
-@@ -199,7 +206,7 @@ def touched_by(worktree: Path, runs, from_sha: str, to_sha: str) -> dict[str, li
-             continue
-         if not _is_ancestor(worktree, end, to_sha) or _is_ancestor(worktree, end, from_sha):
-             continue
--        names = _config.git_read(worktree, "diff", "--name-only", start, end) or ""
-+        names = _config.git_read(worktree, *_PLAIN_PATHS, "diff", "--name-only", start, end) or ""
-         for path in names.splitlines():
-             if r["node_id"] not in out.setdefault(path, []):
-                 out[path].append(r["node_id"])
-@@ -225,7 +232,7 @@ def last_toucher(worktree: Path, runs, path: str) -> str | None:
-         start, end = r["start_sha"], r["end_sha"]
-         if not end or start == end:
-             continue
--        names = _config.git_read(worktree, "diff", "--name-only", start, end) or ""
-+        names = _config.git_read(worktree, *_PLAIN_PATHS, "diff", "--name-only", start, end) or ""
-         if path in names.splitlines():
-             return r["node_id"]
-     return None
-diff --git a/tests/test_review.py b/tests/test_review.py
-index a8754fd..124046b 100644
---- a/tests/test_review.py
-+++ b/tests/test_review.py
-@@ -130,6 +130,26 @@ def test_a_renamed_file_survives_the_diff_filter(tmp_path):
-     assert "moved.py" in kept and "other.py" not in kept
- 
- 
-+def test_a_non_ascii_file_name_reaches_the_review_as_itself(tmp_path):
-+    """git quotes `café.txt` as `"caf\\303\\251.txt"` unless core.quotePath is off."""
-+    repo = make_repo(tmp_path)
-+    git(repo, "config", "core.quotePath", "true")  # git's default, whatever this machine sets
-+    write(repo, "café.txt", "one\n")
-+    c1 = commit_all(repo)
-+    assert '"caf\\303\\251.txt"' in git(repo, "show", "--name-only", "--format=", "HEAD")
-+    write(repo, "café.txt", "two\n")
-+    head = commit_all(repo, "edit")
-+    write(repo, "naïve.txt", "new\n")
-+
-+    committed = review.read_change(repo, c1, head=head)
-+    assert [f["path"] for f in committed.files] == ["café.txt"]
-+    assert "diff --git a/café.txt b/café.txt" in committed.diff
-+    assert "\\303" not in committed.diff
-+
-+    working = review.read_change(repo, c1)
-+    assert working.untracked == ["naïve.txt"]
-+
-+
- def test_ignore_whitespace_drops_whitespace_only_files_from_patch_and_counts(tmp_path):
-     repo = make_repo(tmp_path)
-     write(repo, "ws.txt", "a\nb\n")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-45-archy-795.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-45-archy-795.md
-
-# Fix 45: Archy: simulate still says overall +0.000 in JSON and on MCP when no edge resolved
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: fix(simulate): the JSON and MCP `summary.headline` still says "overall +0.000" when no edge resolved, an unmet acceptance criterion of #627
-- Bug report: number 795 ([open the bug report](https://github.com/hslee16/Archy/issues/795))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/45-archy-795.patch](fixes/45-archy-795.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/45-archy-795.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-45-archy-795.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-45-archy-795.html
-
-## The bug
-
-When archy simulate is given an edge whose module does not exist nothing is simulated. The text output says so. The JSON output and the MCP answer still carried the headline overall +0.000 which reads as a free edit.
-
-## The fix
-
-find_simulate in src/archy/simulate.py replaces the headline with the nothing simulated sentence when no edge resolved. The text renderer in src/archy/cli_render_history.py now prints that headline in place of its own copy of the sentence so all three outputs read one value. tests/test_simulate.py gains a test for the unresolved case and a control test for a resolved edge.
-
-## Files changed
-
-- src/archy/cli_render_history.py
-- src/archy/simulate.py
-- tests/test_simulate.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 45-archy-795.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 795.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The text output keeps the same words as before. The tests on this page call find_simulate and check the dumped summary. The bug report also asks for a check through the command line JSON and the MCP run function and those two checks are not included.
-
-## Search words
-
-Archy simulate summary.headline overall +0.000 nothing simulated no edge resolved coverage none archy_simulate
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/cli_render_history.py b/src/archy/cli_render_history.py
-index 85e3d08..9479421 100644
---- a/src/archy/cli_render_history.py
-+++ b/src/archy/cli_render_history.py
-@@ -217,11 +217,9 @@ def _simulate_to_text(result: SimulateReport) -> str:
-     lines.append("")
-     if a.coverage == "none":
-         # Every number below would describe the unchanged graph: a `+0.000` that
--        # reads as "this edit is free" when no edit was simulated.
--        lines.append(
--            "# summary: nothing simulated: no edge resolved, so no score, cycle or "
--            "violation delta was computed"
--        )
-+        # reads as "this edit is free" when no edit was simulated. `simulate`
-+        # put the reason in the headline; JSON and MCP carry the same one.
-+        lines.append(f"# summary: {result.summary.headline}")
-         return "\n".join(lines)
-     if a.coverage == "partial":
-         lines.append(
-diff --git a/src/archy/simulate.py b/src/archy/simulate.py
-index 0fbf2d3..95a034c 100644
---- a/src/archy/simulate.py
-+++ b/src/archy/simulate.py
-@@ -144,6 +144,11 @@ class SimulateReport(BaseModel):
-     summary: DiffSummary
- 
- 
-+_NOTHING_SIMULATED = (
-+    "nothing simulated: no edge resolved, so no score, cycle or violation delta was computed"
-+)
-+
-+
- def find_simulate(
-     graph: nx.DiGraph,
-     *,
-@@ -191,6 +196,12 @@ def find_simulate(
-     after = take_snapshot(hypo, config_path=config_path, reach_graph=hypo_reach)
-     report = compute_diff(before, after)
-     summary = summarize_diff(report, hypo, hypothetical=True)
-+    if applied.coverage == "none":
-+        # No edge resolved, so the delta describes the unchanged graph: an
-+        # "overall +0.000" headline would read as "this edit is free" for an
-+        # import that was never simulated. Decided here, where coverage is
-+        # known, so text, JSON and MCP all carry the same sentence.
-+        summary = summary.model_copy(update={"headline": _NOTHING_SIMULATED})
- 
-     prop_before = compute_propagation_cost(graph)[0]
-     prop_after = compute_propagation_cost(hypo)[0]
-diff --git a/tests/test_simulate.py b/tests/test_simulate.py
-index 8b7cb31..da6f7cc 100644
---- a/tests/test_simulate.py
-+++ b/tests/test_simulate.py
-@@ -312,6 +312,27 @@ def test_a_file_path_endpoint_is_answered_with_a_file_path_in_the_form_typed(tmp
-     )
- 
- 
-+def test_headline_says_nothing_was_simulated_when_no_edge_resolved(tmp_path: Path):
-+    """`overall +0.000` beside `coverage: none` reads as "free edit" (#795)."""
-+    project = _make_pkg(tmp_path, {"a.py": "", "b.py": ""})
-+    g = _internal(project)
-+    result = find_simulate(g, add=[("app.nope", "app.a")], remove=[], project_root=project)
-+    assert result.applied.coverage == "none"
-+    headline = result.model_dump()["summary"]["headline"]
-+    assert "nothing simulated" in headline
-+    assert "+0.000" not in headline
-+
-+
-+def test_headline_stays_numeric_when_an_edge_resolved(tmp_path: Path):
-+    project = _make_pkg(tmp_path, {"a.py": "", "b.py": ""})
-+    g = _internal(project)
-+    result = find_simulate(g, add=[("app.a", "app.b")], remove=[], project_root=project)
-+    assert result.applied.coverage == "complete"
-+    headline = result.model_dump()["summary"]["headline"]
-+    assert headline.startswith("overall ")
-+    assert "nothing simulated" not in headline
-+
-+
- def test_coverage_survives_model_dump(tmp_path: Path):
-     """FastMCP sends `model_dump()`; a plain property would drop the verdict."""
-     project = _make_pkg(tmp_path, {"a.py": "", "b.py": ""})
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-46-cluv-257.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-46-cluv-257.md
-
-# Fix 46: cluv: submit exits with code 0 when every submission failed
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: mila-iqia/cluv
-- Bug report title: [BUG]: `cluv submit first` exits 0 when every submission fails
-- Bug report: number 257 ([open the bug report](https://github.com/mila-iqia/cluv/issues/257))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/46-cluv-257.patch](fixes/46-cluv-257.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/46-cluv-257.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-46-cluv-257.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-46-cluv-257.html
-
-## The bug
-
-When every job of a cluv submit first race failed the command logged that all submissions failed and then ended with exit code 0. A script could not tell the failure from a submitted job.
-
-## The fix
-
-main in cluv/__main__.py keeps the value the command function returns. submit returns nothing when every submission failed. In that case main now exits with code 1. tests/test_submit.py gains a test for the failed case (for first and for a named cluster) and a test that a submitted job still ends normally.
-
-## Files changed
-
-- cluv/__main__.py
-- tests/test_submit.py
-
-## How to use the fix
-
-1. Get a copy of the project mila-iqia/cluv.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 46-cluv-257.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 257.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The exit code 1 also applies to cluv submit with one named cluster because submit returns nothing there too when the submission fails. The bug report names only cluv submit first. The value 1 is the chatbot's choice.
-
-## Search words
-
-cluv submit first exit code 0 all job submissions have failed exit status non-zero scripts
-
-## The full patch
-
-`````diff
-diff --git a/cluv/__main__.py b/cluv/__main__.py
-index ff697ad..d483315 100644
---- a/cluv/__main__.py
-+++ b/cluv/__main__.py
-@@ -159,9 +159,9 @@ def main(argv: list[str] | None = None) -> None:
- 
-     try:
-         if inspect.iscoroutinefunction(function):
--            asyncio.run(function(**args_dict))
-+            result = asyncio.run(function(**args_dict))
-         else:
--            function(**args_dict)
-+            result = function(**args_dict)
-     except subprocess.CalledProcessError as err:
-         logger.error(f"Command '{err.cmd}' failed with exit code {err.returncode}:")
-         if err.output:
-@@ -174,6 +174,11 @@ def main(argv: list[str] | None = None) -> None:
-             logger.error("No standard error.")
-         sys.exit(err.returncode)
- 
-+    if subcommand == "submit" and result is None:
-+        # `submit` returns None when every submission failed (it has already logged why).
-+        # Exit non-zero so scripts and agents can tell that from a submitted job.
-+        sys.exit(1)
-+
- 
- def add_submit_args(subparsers: Subparsers):
-     submit_parser = subparsers.add_parser(
-diff --git a/tests/test_submit.py b/tests/test_submit.py
-index 8f2025f..a143ed8 100644
---- a/tests/test_submit.py
-+++ b/tests/test_submit.py
-@@ -937,6 +937,28 @@ class TestSubmitCliParsing:
-             }
-         )
- 
-+    @pytest.mark.parametrize("cluster", ["first", "tamia"])
-+    def test_exits_non_zero_when_every_submission_failed(
-+        self, monkeypatch: pytest.MonkeyPatch, cluster: str
-+    ) -> None:
-+        """`submit` returns None when all submissions failed; the command must not exit 0."""
-+        monkeypatch.setattr(
-+            cluv_main, "submit", mock.AsyncMock(spec=cluv_main.submit, return_value=None)
-+        )
-+
-+        with pytest.raises(SystemExit) as exc_info:
-+            cluv_main.main(["submit", cluster, "--", "python", "main.py"])
-+
-+        assert exc_info.value.code == 1
-+
-+    def test_exits_zero_when_a_job_was_submitted(self, monkeypatch: pytest.MonkeyPatch) -> None:
-+        monkeypatch.setattr(
-+            cluv_main, "submit", mock.AsyncMock(spec=cluv_main.submit, return_value=mock.Mock())
-+        )
-+
-+        # No SystemExit: `main` returns normally.
-+        assert cluv_main.main(["submit", "tamia", "--", "python", "main.py"]) is None
-+
-     def test_chunking_with_value_is_recovered_from_sbatch_args(
-         self, monkeypatch: pytest.MonkeyPatch
-     ) -> None:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-47-archy-779.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-47-archy-779.md
-
-# Fix 47: Archy: archy_graph accepts an invalid direction or depth or max_nodes unless the call takes the path that reads the value
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: fix(mcp): `archy_graph` accepts an invalid `direction`, `depth` or `max_nodes` unless the call happens to take the path that uses it
-- Bug report: number 779 ([open the bug report](https://github.com/hslee16/Archy/issues/779))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/47-archy-779.patch](fixes/47-archy-779.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/47-archy-779.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-47-archy-779.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-47-archy-779.html
-
-## The bug
-
-The archy_graph tool checked direction and depth only on the focus path and max_nodes only on the full dump path. Without focus a call with direction sideways or depth -5 or max_nodes 0 returned a normal summary. The caller never learned that the argument was invalid.
-
-## The fix
-
-run_graph in src/archy/mcp_runs_graph.py now checks direction and depth and max_nodes and top_n at the top with the same messages the inner paths already use. tests/test_mcp_graph.py gains tests for each invalid value with and without focus and through the tool call.
-
-## Files changed
-
-- src/archy/mcp_runs_graph.py
-- tests/test_mcp_graph.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 47-archy-779.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 779.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says depth below 1 should be refused. The existing inner check refuses depth below 0 and the bug report also says to reuse the existing messages. The fix reuses the existing rule (depth below 0). The maintainer may want depth 0 refused too. A call with focus and max_nodes 0 was accepted before and is refused now.
-
-## Search words
-
-Archy archy_graph run_graph invalid direction sideways depth max_nodes top_n validation ToolError summary path focus
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/mcp_runs_graph.py b/src/archy/mcp_runs_graph.py
-index 834afcd..7f3f5ce 100644
---- a/src/archy/mcp_runs_graph.py
-+++ b/src/archy/mcp_runs_graph.py
-@@ -311,9 +311,19 @@ def run_graph(
-     apply to it. Otherwise summary is the default (top-N overview, identical to
-     the old archy_graph_summary) and full is the opt-in dump, guarded by
-     max_nodes. response_format is validated on every path so an invalid value
--    raises even when focus is set.
-+    raises even when focus is set. direction, depth, max_nodes and top_n are too:
-+    each is read by one path only, and an invalid value must be refused the same
-+    way whichever path the call takes, with the message that path already uses.
-     """
-     _validate_response_format(response_format)
-+    if direction not in ("in", "out", "both"):
-+        raise ValueError(f"direction must be 'in', 'out', or 'both'; got {direction!r}")
-+    if depth < 0:
-+        raise ValueError(f"depth must be >= 0; got {depth}")
-+    if max_nodes <= 0:
-+        raise ValueError(f"max_nodes must be >= 1; got {max_nodes}")
-+    if top_n <= 0:
-+        raise ValueError(f"top_n must be >= 1; got {top_n}")
-     if focus:
-         return run_graph_focus(
-             path,
-diff --git a/tests/test_mcp_graph.py b/tests/test_mcp_graph.py
-index a1b14ab..8408b03 100644
---- a/tests/test_mcp_graph.py
-+++ b/tests/test_mcp_graph.py
-@@ -423,6 +423,38 @@ def test_graph_tool_focus_still_validates_response_format(acyclic_project: Path)
-         )
- 
- 
-+_INVALID_GRAPH_ARGUMENTS = [
-+    ({"direction": "sideways"}, "direction must be"),
-+    ({"depth": -5}, "depth must be"),
-+    ({"max_nodes": 0}, "max_nodes must be"),
-+    ({"top_n": 0}, "top_n must be"),
-+]
-+
-+
-+@pytest.mark.parametrize(("bad", "message"), _INVALID_GRAPH_ARGUMENTS)
-+def test_graph_refuses_an_invalid_argument_on_the_path_that_never_reads_it(
-+    acyclic_project: Path, bad: dict, message: str
-+):
-+    """No `focus`, so the summary path is taken, which reads none of direction,
-+    depth or max_nodes; with `focus`, the focus path reads neither max_nodes nor
-+    top_n. The invalid value is refused either way (#779)."""
-+    args = {"response_format": "summary", "internal_only": True, "max_nodes": 500, "top_n": 20}
-+    with pytest.raises(ValueError, match=message):
-+        run_graph(acyclic_project, **{**args, **bad})
-+    with pytest.raises(ValueError, match=message):
-+        run_graph(acyclic_project, focus=["pkg.a"], **{**args, **bad})
-+
-+
-+@pytest.mark.parametrize(("bad", "message"), _INVALID_GRAPH_ARGUMENTS)
-+def test_archy_graph_tool_names_the_invalid_argument(
-+    acyclic_project: Path, bad: dict, message: str
-+):
-+    from archy.mcp_compat import ToolError
-+
-+    with pytest.raises(ToolError, match=message):
-+        _call_tool(create_server(), "archy_graph", {"path": str(acyclic_project), **bad})
-+
-+
- def test_graph_focus_preserves_edge_attributes(tmp_path: Path):
-     # Spec contract: agents use edge `lines` to pinpoint import sites and
-     # `is_relative` to distinguish `from .x import y` from absolute imports.
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-48-archy-768.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-48-archy-768.md
-
-# Fix 48: Archy: three safety tests fail on mcp 2.x and the mcp 2.x CI job does not run them
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: test(safety): three safety-claim tests fail with AttributeError on mcp 2.x, and the mcp 2.x CI job does not run them
-- Bug report: number 768 ([open the bug report](https://github.com/hslee16/Archy/issues/768))
-- Project license: MIT
-- Language: Python (tests) and YAML (CI)
-- Test included: yes
-- Patch file: [fixes/48-archy-768.patch](fixes/48-archy-768.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/48-archy-768.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-48-archy-768.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-48-archy-768.html
-
-## The bug
-
-Three tests behind SAFETY.md read attribute names from mcp 1.x (inputSchema and readOnlyHint). On mcp 2.x the names differ and the three tests stop with AttributeError before checking anything. The mcp 2.x CI job did not run the file so nobody saw the failure.
-
-## The fix
-
-tests/test_safety_claims.py now reads both values through tool.model_dump(by_alias=True) which works on both mcp versions. The bug report names that approach. .github/workflows/ci.yml adds tests/test_safety_claims.py to the mcp 2.x job.
-
-## Files changed
-
-- .github/workflows/ci.yml
-- tests/test_safety_claims.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 48-archy-768.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 768.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- This fix changes tests and the CI file only. Nobody ran the tests on mcp 1.x or on mcp 2.x. Other differences between the two mcp versions may still stop the three tests on mcp 2.x.
-
-## Search words
-
-Archy test_safety_claims mcp 2.x AttributeError inputSchema input_schema readOnlyHint read_only_hint model_dump by_alias CI job
-
-## The full patch
-
-`````diff
-diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
-index 5bf7388..c80f980 100644
---- a/.github/workflows/ci.yml
-+++ b/.github/workflows/ci.yml
-@@ -99,4 +99,4 @@ jobs:
-           "
- 
-       - name: MCP suites (in-process + real stdio protocol)
--        run: .venv-mcp2/bin/python -m pytest tests/test_mcp_*.py tests/test_qualname_collision.py tests/test_config_unknown_keys.py -q
-+        run: .venv-mcp2/bin/python -m pytest tests/test_mcp_*.py tests/test_qualname_collision.py tests/test_config_unknown_keys.py tests/test_safety_claims.py -q
-diff --git a/tests/test_safety_claims.py b/tests/test_safety_claims.py
-index a44bf05..4342066 100644
---- a/tests/test_safety_claims.py
-+++ b/tests/test_safety_claims.py
-@@ -389,7 +389,9 @@ def test_render_out_writes_only_the_named_file(sandbox):
- def _mcp_args(tool, proj: Path) -> dict:
-     """Minimal arguments that make each archy MCP tool answer for the fixture project."""
-     args: dict = {}
--    if "path" in tool.inputSchema.get("properties", {}):
-+    # The wire form, not the attribute: mcp 2.x renamed `inputSchema` to
-+    # `input_schema` and kept the alias, so this reads the same on both majors.
-+    if "path" in tool.model_dump(by_alias=True)["inputSchema"].get("properties", {}):
-         args["path"] = str(proj)
-     if tool.name in {"archy_impact", "archy_affected"}:
-         args["files"] = ["pkg/b.py"]
-@@ -433,7 +435,9 @@ def test_mcp_tools_write_only_cache_and_baseline(sandbox):
-     # The page says every tool but archy_snapshot is annotated read-only.
-     for name, tool in tools.items():
-         assert tool.annotations is not None, name
--        assert (tool.annotations.readOnlyHint is False) == (name == "archy_snapshot"), name
-+        # The wire form again: `readOnlyHint` is `read_only_hint` on mcp 2.x.
-+        read_only = tool.model_dump(by_alias=True)["annotations"]["readOnlyHint"]
-+        assert (read_only is False) == (name == "archy_snapshot"), name
- 
-     written: set[str] = set()
-     for name, tool in tools.items():
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-49-sshhh-13.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-49-sshhh-13.md
-
-# Fix 49: sshhh docs: the timeout chain says pip 150s is less than the 120s window handoff
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Hayuuka/sshhh
-- Bug report title: [bug] 文档超时链算式写反：pip 150s &lt; 窗口交接 120s 不成立
-- Bug report: number 13 ([open the bug report](https://github.com/Hayuuka/sshhh/issues/13))
-- Project license: MIT
-- Language: Markdown and Python (test)
-- Test included: yes
-- Patch file: [fixes/49-sshhh-13.patch](fixes/49-sshhh-13.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/49-sshhh-13.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-49-sshhh-13.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-49-sshhh-13.html
-
-## The bug
-
-SKILL.md and references/protocol.md both showed the line pip 150s < window handoff 120s < first call 300s. 150 is not less than 120. The intended meaning is that the worst case (pip 150s plus handoff 120s which is about 270s) stays under the 300s first call timeout.
-
-## The fix
-
-Both files now show the sum form the bug report asks for: pip 150s + window handoff 120s ≈ 270s < first call 300s. tests/test_docs.py gains checks that build the line from the code constants and that the old line is gone from both files.
-
-## Files changed
-
-- SKILL.md
-- references/protocol.md
-- tests/test_docs.py
-
-## How to use the fix
-
-1. Get a copy of the project Hayuuka/sshhh.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 49-sshhh-13.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 13.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report is written in Chinese and the chatbot read the report in Chinese. The sentence above the line in protocol.md still says that three timeouts grow from the inside out. The chatbot left that sentence alone because the bug report asks only for the line to change. The second suggestion in the bug report (one single source for the key numbers) is not included. Fixes 49 and 50 both belong to sshhh and apply together.
-
-## Search words
-
-sshhh SKILL.md protocol.md timeout chain pip 150s window handoff 120s 300s inequality written backwards 超时链
-
-## The full patch
-
-`````diff
-diff --git a/SKILL.md b/SKILL.md
-index 5902e8a..7a1467b 100644
---- a/SKILL.md
-+++ b/SKILL.md
-@@ -105,7 +105,7 @@ python scripts/sshhh.py run prod -- "--sudo some-tool --flag"
- 内部超时链是刻意排的，保证你能拿到状态码，而不是被自己的超时打断：
- 
- ```
--pip 安装 150s  <  窗口交接 120s  <  建议首次调用 300s
-+pip 安装 150s + 窗口交接 120s ≈ 270s  <  建议首次调用 300s
- ```
- 
- **窗口是独立进程**：它由系统资源管理器（explorer）拉起，不在本脚本的进程树
-diff --git a/references/protocol.md b/references/protocol.md
-index 448822e..297c21e 100644
---- a/references/protocol.md
-+++ b/references/protocol.md
-@@ -130,7 +130,7 @@ Windows 上 `CREATE_BREAKAWAY_FROM_JOB` 在多数作业对象里不起作用。
- 三层超时由内向外递增，保证内层总能先超时并返回状态码，外层还来得及处理：
- 
- ```
--pip 安装 150s  <  窗口交接 120s  <  建议首次调用 300s
-+pip 安装 150s + 窗口交接 120s ≈ 270s  <  建议首次调用 300s
- ```
- 
- - agent 的命令超时若 **< 150s**：pip 卡在网络上时 agent 会先被打断，
-diff --git a/tests/test_docs.py b/tests/test_docs.py
-index 4de8f1c..48e93ab 100644
---- a/tests/test_docs.py
-+++ b/tests/test_docs.py
-@@ -190,6 +190,16 @@ def main() -> int:
-           "python 命令本身不存在" in skill_md)
-     check("protocol.md 记录了 pip 超时数值",
-           str(runtime.PIP_INSTALL_TIMEOUT) in protocol_md)
-+    # 超时链：最坏情况是「装依赖 + 交接」之和小于建议的首次调用超时。
-+    # 曾写成「pip 150s < 窗口交接 120s」，150 < 120 不成立。
-+    worst = runtime.PIP_INSTALL_TIMEOUT + int(handoff_default)
-+    chain = (f"pip 安装 {runtime.PIP_INSTALL_TIMEOUT}s + 窗口交接 "
-+             f"{int(handoff_default)}s ≈ {worst}s  <  建议首次调用 300s")
-+    check("最坏情况（pip + 交接）小于首次调用 300 秒", worst < 300, str(worst))
-+    for name, text in (("SKILL.md", skill_md), ("protocol.md", protocol_md)):
-+        check(f"{name} 的超时链算式成立且与代码一致", chain in text, chain)
-+        check(f"{name} 不再写「150s  <  窗口交接 120s」",
-+              "150s  <  窗口交接 120s" not in text)
-     check("protocol.md 承认检测不到「完全没装 Python」",
-           "机器完全没装 Python" in protocol_md)
-     check("hint 文案是「升级」不是「首次安装」",
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-5-gulliver-108.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-5-gulliver-108.md
-
-# Fix 5: Gulliver: parse_period with a huge number crashes with OverflowError
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Gulliver
-- Bug report title: Period values such as `prune --older-than 99999999999d` and `check --fresh ts=99999999999d` crash with a traceback
-- Bug report: number 108 ([open the bug report](https://github.com/laaielichter/Gulliver/issues/108))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/5-gulliver-108.patch](fixes/5-gulliver-108.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/5-gulliver-108.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-5-gulliver-108.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-5-gulliver-108.html
-
-## The bug
-
-Giving the period reader a very large number of minutes or hours or days or weeks crashes with OverflowError instead of a clear error.
-
-## The fix
-
-The fix wraps the timedelta creation in parse_period in src/gulliver/incremental.py and raises ValueError with the message "period is too large". One new test line covers the case.
-
-## Files changed
-
-- src/gulliver/incremental.py
-- tests/test_features.py
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Gulliver.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 5-gulliver-108.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 108.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-gulliver parse_period OverflowError timedelta days too large incremental.py period is too large
-
-## The full patch
-
-`````diff
-diff --git a/src/gulliver/incremental.py b/src/gulliver/incremental.py
-index 144fb64..6707e3d 100644
---- a/src/gulliver/incremental.py
-+++ b/src/gulliver/incremental.py
-@@ -28,13 +28,16 @@ def parse_period(text: str) -> timedelta:
-     if not m:
-         raise ValueError("period looks like '1d', '24h', '7 days' or '30 min'")
-     n, unit = int(m.group(1)), m.group(2).lower()
--    if unit.startswith("m"):
--        return timedelta(minutes=n)
--    if unit.startswith("h"):
--        return timedelta(hours=n)
--    if unit.startswith("w"):
--        return timedelta(weeks=n)
--    return timedelta(days=n)
-+    try:
-+        if unit.startswith("m"):
-+            return timedelta(minutes=n)
-+        if unit.startswith("h"):
-+            return timedelta(hours=n)
-+        if unit.startswith("w"):
-+            return timedelta(weeks=n)
-+        return timedelta(days=n)
-+    except OverflowError:
-+        raise ValueError("period is too large") from None
- 
- 
- def _batch_size(period: timedelta) -> str:
-diff --git a/tests/test_features.py b/tests/test_features.py
-index baeb3f7..1634998 100644
---- a/tests/test_features.py
-+++ b/tests/test_features.py
-@@ -294,6 +294,8 @@ def test_parse_period():
-     assert incremental.parse_period("24h").total_seconds() == 86400
-     with pytest.raises(ValueError):
-         incremental.parse_period("soon")
-+    with pytest.raises(ValueError):
-+        incremental.parse_period("99999999999d")
- 
- 
- # -- checks -------------------------------------------------------------------------------------------------
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-50-sshhh-11.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-50-sshhh-11.md
-
-# Fix 50: sshhh: the generic redaction rule wipes normal output that contains pwd = and a path
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Hayuuka/sshhh
-- Bug report title: [bug] redact 通用规则误伤含 pwd = 的正常输出
-- Bug report: number 11 ([open the bug report](https://github.com/Hayuuka/sshhh/issues/11))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/50-sshhh-11.patch](fixes/50-sshhh-11.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/50-sshhh-11.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-50-sshhh-11.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-50-sshhh-11.html
-
-## The bug
-
-The redaction rule treated pwd like password. Normal output such as pwd = /home/deploy or workdir=/app pwd=/app had the path replaced by [REDACTED]. A missing path misleads the AI agent that is debugging the remote machine.
-
-## The fix
-
-scripts/lib/redact.py keeps password and passwd in the first rule and gives pwd its own rule. The pwd rule does not redact a value that looks like a path (a value that starts with / or ~/ or ./ or ../). Any other pwd value is still redacted. A new file tests/test_redact.py covers both examples from the bug report and the password cases. Both README files list the new test file.
-
-## Files changed
-
-- README.en.md
-- README.md
-- scripts/lib/redact.py
-- tests/test_redact.py
-
-## How to use the fix
-
-1. Get a copy of the project Hayuuka/sshhh.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 50-sshhh-11.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 11.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers two options: remove pwd from the rule or require a stronger context. The fix takes a third path that the chatbot chose: keep pwd and skip only path-like values. The reason: removing pwd would let a password in a string like Pwd=secret pass through unredacted and reach the AI agent's log. With this fix a pwd password that starts with / or ~/ or ./ still passes through unredacted. A password that the person stored in the vault is still replaced wherever the password appears. The maintainer may prefer the simpler removal.
-
-## Search words
-
-sshhh redact pwd password passwd REDACTED false positive pwd = /home/deploy workdir path 脱敏 误伤
-
-## The full patch
-
-`````diff
-diff --git a/README.en.md b/README.en.md
-index 7cc0920..05076f1 100644
---- a/README.en.md
-+++ b/README.en.md
-@@ -358,6 +358,7 @@ py -3.14 -m venv .venv
- .venv/Scripts/python.exe tests/test_flow.py   # main flow and status codes
- .venv/Scripts/python.exe tests/test_lock.py   # cross-process locking
- py -3.14 tests/test_docs.py                   # docs/code consistency
-+py -3.14 tests/test_redact.py                 # redaction rules
- ```
- 
- The tests spin up a real local SSH server — no mocks, no network needed.
-diff --git a/README.md b/README.md
-index 4bfd0eb..9e5f757 100644
---- a/README.md
-+++ b/README.md
-@@ -342,6 +342,7 @@ py -3.14 -m venv .venv
- .venv/Scripts/python.exe tests/test_flow.py   # 主流程与状态码
- .venv/Scripts/python.exe tests/test_lock.py   # 并发锁
- py -3.14 tests/test_docs.py                   # 文档与代码一致性
-+py -3.14 tests/test_redact.py                 # 脱敏规则
- ```
- 
- 测试会起一个本地 SSH 服务端做真实连接，不依赖外网。
-diff --git a/scripts/lib/redact.py b/scripts/lib/redact.py
-index e69c6e0..d12b894 100644
---- a/scripts/lib/redact.py
-+++ b/scripts/lib/redact.py
-@@ -8,7 +8,11 @@ from urllib.parse import quote
- PLACEHOLDER = "[REDACTED]"
- 
- _GENERIC = [
--    re.compile(r"(?i)((?:password|passwd|pwd)\s*[=:]\s*)(\S+)"),
-+    re.compile(r"(?i)((?:password|passwd)\s*[=:]\s*)(\S+)"),
-+    # `pwd` 也是「当前目录」：`pwd = /home/deploy`、`workdir=/app pwd=/app` 是正常输出，
-+    # 抹掉路径会误导排障。值看起来是路径（/、~/、./、../ 开头）时不脱敏；
-+    # 其余情况（如连接串里的 `Pwd=secret`）照旧脱敏。
-+    re.compile(r"(?i)(pwd\s*[=:]\s*)(?!~?/|\.{1,2}/)(\S+)"),
-     re.compile(r"(?i)(--password[= ])(\S+)"),
- ]
- 
-diff --git a/tests/test_redact.py b/tests/test_redact.py
-new file mode 100644
-index 0000000..ede9873
---- /dev/null
-+++ b/tests/test_redact.py
-@@ -0,0 +1,73 @@
-+"""脱敏规则测试：通用规则不能误伤正常输出。
-+
-+`pwd` 既可能是密码字段，也是「当前目录」。路径信息被抹掉会误导排障，
-+所以 `pwd = /home/deploy` 这类输出必须原样保留，真正的密码仍要脱敏。
-+
-+运行：
-+    py -3.14 tests/test_redact.py
-+"""
-+
-+from __future__ import annotations
-+
-+import sys
-+from pathlib import Path
-+
-+SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
-+sys.path.insert(0, str(SCRIPTS))
-+
-+from lib.redact import PLACEHOLDER, Redactor  # noqa: E402
-+
-+PASSED = 0
-+FAILED = 0
-+
-+
-+def check(name: str, cond: bool, detail: str = "") -> None:
-+    global PASSED, FAILED
-+    if cond:
-+        PASSED += 1
-+        print(f"  [ok] {name}")
-+    else:
-+        FAILED += 1
-+        print(f"  [FAIL] {name}" + (f"  -> {detail}" if detail else ""))
-+
-+
-+def main() -> int:
-+    r = Redactor()
-+
-+    print("== pwd 是路径时不脱敏 ==")
-+    for line in (
-+        "pwd = /var/www",
-+        "pwd = /home/deploy",
-+        "workdir=/app pwd=/app",
-+        "PWD=/root",
-+        "pwd: ~/project",
-+        "pwd=./build",
-+        "pwd=../shared",
-+    ):
-+        out = r.clean(line)
-+        check(f"原样保留：{line}", out == line, out)
-+
-+    print("\n== 密码仍然脱敏 ==")
-+    for line, want in (
-+        ("password=abc123", f"password={PLACEHOLDER}"),
-+        ("Password: hunter2", f"Password: {PLACEHOLDER}"),
-+        ("passwd = s3cret", f"passwd = {PLACEHOLDER}"),
-+        ("mysql --password=abc123 -e status", f"mysql --password={PLACEHOLDER} -e status"),
-+        ("Uid=app;Pwd=s3cret", f"Uid=app;Pwd={PLACEHOLDER}"),
-+        ("pwd=abc123", f"pwd={PLACEHOLDER}"),
-+    ):
-+        out = r.clean(line)
-+        check(f"脱敏：{line}", out == want, out)
-+
-+    print("\n== 已知密码不受路径豁免影响 ==")
-+    known = Redactor(["/Sup3r/Secret"])
-+    out = known.clean("pwd=/Sup3r/Secret")
-+    check("已登记的密码即使像路径也被替换", "/Sup3r/Secret" not in out, out)
-+
-+    print("\n" + "=" * 46)
-+    print(f"通过 {PASSED} 项，失败 {FAILED} 项")
-+    return 0 if FAILED == 0 else 1
-+
-+
-+if __name__ == "__main__":
-+    sys.exit(main())
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-51-coldguard-59.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-51-coldguard-59.md
-
-# Fix 51: ColdGuard: timestamps without a timezone are read in the server's local zone
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Santhosh-zeta/ColdGuard
-- Bug report title: fix(core): interpret naive timestamps in an explicit timezone (--tz), not the server's local zone
-- Bug report: number 59 ([open the bug report](https://github.com/Santhosh-zeta/ColdGuard/issues/59))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/51-coldguard-59.patch](fixes/51-coldguard-59.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/51-coldguard-59.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-51-coldguard-59.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-51-coldguard-59.html
-
-## The bug
-
-parse_csv_log turned a timestamp without a timezone into a number using the local timezone of the machine. The same vaccine temperature log could give different elapsed times on a different server or across a daylight saving change.
-
-## The fix
-
-parse_csv_log in core/utils.py gains a tz parameter with the default Asia/Kolkata as the bug report asks. A timestamp without an offset is read in that zone. A timestamp with an offset is respected. An unknown zone name gives a clear error. coldguard_cli.py gains --tz. tests/test_parse_csv.py gains tests that set the TZ environment variable to three zones and compare exact numbers. README.md and CHANGELOG.md describe the flag.
-
-## Files changed
-
-- CHANGELOG.md
-- README.md
-- coldguard_cli.py
-- core/utils.py
-- tests/test_parse_csv.py
-
-## How to use the fix
-
-1. Get a copy of the project Santhosh-zeta/ColdGuard.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 51-coldguard-59.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 59.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The default behaviour changes: a file with no offsets was read in the machine's zone before and is read as Asia/Kolkata now. The bug report asks for that default. The API in api/main.py uses the same default and gets no new parameter because the bug report lists only the core file and the command line. The fix uses Python's zoneinfo module. On Windows zoneinfo needs the tzdata package and the fix does not add tzdata to the requirements. The Hindi README is not updated. The chatbot confirmed the expected numbers in the tests with a scratch script.
-
-## Search words
-
-ColdGuard parse_csv_log naive timestamp timezone local zone --tz Asia/Kolkata DST dateutil zoneinfo vaccine cold chain
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 9877e8d..b30a423 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -17,6 +17,7 @@ All notable changes to ColdGuard are documented here. Format follows [Keep a Cha
- - `CITATION.cff`, `.editorconfig`, translation issue template, REST API docs
- 
- ### Fixed
-+- Timestamps without a timezone are now read in an explicit zone (`tz` on `parse_csv_log`, `--tz` on the CLI, default `Asia/Kolkata`) instead of the server's local zone, so the same CSV gives the same result on every machine and across a DST change; timestamps with an offset (`+05:30`, `Z`) are unaffected (#59)
- - CSV import now auto-detects the delimiter (comma, semicolon, tab, pipe), accepts decimal commas, a UTF-8 BOM and Windows (cp1252) files, works with in-memory input, and error messages list the columns that were found (#127; based on the approach in #138 by @MM071022)
- - Security: forced patched `minimatch` (>=11.0.5) and `glob` (>=14.0.4) for the mobile app's transitive dependencies via npm `overrides`, resolving two moderate Dependabot alerts (GHSA-g3hv-75wg-m249, GHSA-3g3m-2fjr-6pw4); mobile tests and the Android bundle verified
- - Readings that are NaN or infinite are rejected with a clear error (HTTP 422 on both `/analyse` and `/export/dhis2`) instead of reporting a NaN potency
-diff --git a/README.md b/README.md
-index 3a4f54c..ab56b20 100644
---- a/README.md
-+++ b/README.md
-@@ -171,6 +171,13 @@ PYTHONPATH=. python coldguard_cli.py \
-     --input data/raw/extended_excursion_25c.csv \
-     --vaccine OPV \
-     --output report.json
-+
-+# Timestamps without a timezone are read as Asia/Kolkata on every machine;
-+# name another IANA zone with --tz. Timestamps with an offset (+05:30, Z) are respected.
-+PYTHONPATH=. python coldguard_cli.py \
-+    --input data/raw/demo_dpt_power_outage.csv \
-+    --vaccine DPT \
-+    --tz UTC
- ```
- 
- ### Python API
-diff --git a/coldguard_cli.py b/coldguard_cli.py
-index bdba6aa..2195d74 100644
---- a/coldguard_cli.py
-+++ b/coldguard_cli.py
-@@ -165,6 +165,9 @@ def main():
-                         help="Logger uncertainty in °C (default 0.5)")
-     parser.add_argument("--seed", type=int, default=None, metavar="N",
-                         help="RNG seed for reproducible results")
-+    parser.add_argument("--tz", default="Asia/Kolkata", metavar="ZONE",
-+                        help="Timezone for timestamps that carry no offset, as an IANA name "
-+                             "(default Asia/Kolkata). Timestamps with an offset are respected")
-     parser.add_argument("--output", "-o", metavar="FILE",
-                         help="Write full JSON result to FILE instead of stdout summary")
-     parser.add_argument("--json", action="store_true",
-@@ -188,7 +191,7 @@ def main():
-         sys.exit(1)
- 
-     try:
--        timestamps, temperatures = parse_csv_log(str(csv_path))
-+        timestamps, temperatures = parse_csv_log(str(csv_path), tz=args.tz)
-     except Exception as exc:
-         if args.validate_only and (args.json or args.output):
-             err_report = {
-diff --git a/core/utils.py b/core/utils.py
-index 35ac9c2..8982e7f 100644
---- a/core/utils.py
-+++ b/core/utils.py
-@@ -7,6 +7,7 @@ from __future__ import annotations
- import io
- from pathlib import Path
- from typing import IO, Any, Dict, List, Optional, Tuple, Union
-+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
- 
- import numpy as np
- import pandas as pd
-@@ -65,12 +66,24 @@ def _detect_delimiter(text: str) -> str:
-     return best if counts[best] > 0 else ","
- 
- 
--def parse_csv_log(filepath: Union[str, Path, IO]) -> Tuple[np.ndarray, np.ndarray]:
-+#: Zone a timestamp without an offset is read in, unless the caller says otherwise.
-+DEFAULT_TZ = "Asia/Kolkata"
-+
-+
-+def parse_csv_log(
-+    filepath: Union[str, Path, IO], tz: str = DEFAULT_TZ
-+) -> Tuple[np.ndarray, np.ndarray]:
-     """Parse a temperature log CSV (a path or an open text/binary file object).
- 
-     Expected columns: ``timestamp`` (ISO-8601 or Unix) and a temperature column
-     (``temperature_celsius``, or any column name containing ``temp``).
- 
-+    A timestamp without a timezone is read in the zone ``tz`` (an IANA name,
-+    default ``Asia/Kolkata``), never in the machine's local zone, so the same
-+    file gives the same result on every server and across a DST change. A
-+    timestamp that carries its own offset (``+05:30``, ``Z``) is respected, and
-+    Unix timestamps are unaffected.
-+
-     Handles the common export variants automatically:
- 
-     - delimiter: comma, semicolon, tab or pipe (detected from the header line)
-@@ -87,9 +100,16 @@ def parse_csv_log(filepath: Union[str, Path, IO]) -> Tuple[np.ndarray, np.ndarra
-     Raises
-     ------
-     ValueError
--        If the file cannot be parsed. Messages name the columns that were found
--        or the offending row, so the user can fix the file.
-+        If the file cannot be parsed, or ``tz`` is not a known timezone name.
-+        Messages name the columns that were found or the offending row, so the
-+        user can fix the file.
-     """
-+    try:
-+        zone = ZoneInfo(tz)
-+    except (ZoneInfoNotFoundError, ValueError, TypeError) as exc:
-+        raise ValueError(
-+            f"Unknown timezone {tz!r}. Use an IANA name such as 'Asia/Kolkata' or 'UTC'."
-+        ) from exc
-     text, label = _read_text(filepath)
-     delimiter = _detect_delimiter(text)
-     try:
-@@ -118,8 +138,10 @@ def parse_csv_log(filepath: Union[str, Path, IO]) -> Tuple[np.ndarray, np.ndarra
-     if pd.api.types.is_numeric_dtype(ts_raw):
-         timestamps = ts_raw.values.astype(float)
-     else:
-+        parsed = (dtparser.parse(str(t)) for t in ts_raw)
-         timestamps = np.array(
--            [dtparser.parse(str(t)).timestamp() for t in ts_raw], dtype=float
-+            [(d if d.tzinfo is not None else d.replace(tzinfo=zone)).timestamp() for d in parsed],
-+            dtype=float,
-         )
- 
-     # Temperatures: numbers as-is; text columns may use a decimal comma ("5,2").
-diff --git a/tests/test_parse_csv.py b/tests/test_parse_csv.py
-index 7a95bd3..45d2a64 100644
---- a/tests/test_parse_csv.py
-+++ b/tests/test_parse_csv.py
-@@ -1,5 +1,6 @@
- """parse_csv_log must cope with the exports real loggers and spreadsheets produce."""
- import io
-+import time
- 
- import numpy as np
- import pytest
-@@ -90,3 +91,51 @@ def test_non_numeric_temperature_names_the_row(tmp_path):
- def test_empty_file_is_a_value_error(tmp_path):
-     with pytest.raises(ValueError):
-         parse_text("", tmp_path=tmp_path)
-+
-+
-+# --- timezone of timestamps without an offset ---------------------------------
-+
-+NAIVE = "timestamp,temperature_celsius\n2024-01-01T00:00:00,5.0\n2024-01-01T06:00:00,6.0\n"
-+# 2024-01-01T00:00:00 in Asia/Kolkata (+05:30) is 2023-12-31T18:30:00Z.
-+KOLKATA_MIDNIGHT = 1704047400.0
-+UTC_MIDNIGHT = 1704067200.0
-+
-+
-+def _set_tz(monkeypatch, name):
-+    monkeypatch.setenv("TZ", name)
-+    if hasattr(time, "tzset"):  # not on Windows
-+        time.tzset()
-+
-+
-+@pytest.fixture(autouse=True)
-+def _restore_tz():
-+    yield
-+    if hasattr(time, "tzset"):
-+        time.tzset()
-+
-+
-+@pytest.mark.parametrize("machine_tz", ["UTC", "America/New_York", "Asia/Tokyo"])
-+def test_naive_timestamps_do_not_depend_on_the_machine_timezone(monkeypatch, machine_tz):
-+    _set_tz(monkeypatch, machine_tz)
-+    ts, _ = parse_csv_log(io.StringIO(NAIVE))
-+    assert ts.tolist() == [KOLKATA_MIDNIGHT, KOLKATA_MIDNIGHT + 6 * 3600]
-+
-+
-+def test_tz_parameter_sets_the_zone_of_naive_timestamps(monkeypatch):
-+    _set_tz(monkeypatch, "America/New_York")
-+    ts, _ = parse_csv_log(io.StringIO(NAIVE), tz="UTC")
-+    assert ts.tolist() == [UTC_MIDNIGHT, UTC_MIDNIGHT + 6 * 3600]
-+
-+
-+@pytest.mark.parametrize("stamp", ["2024-01-01T00:00:00Z", "2024-01-01T05:30:00+05:30"])
-+def test_timestamps_with_an_offset_are_respected(monkeypatch, stamp):
-+    _set_tz(monkeypatch, "Asia/Tokyo")
-+    text = f"timestamp,temperature_celsius\n{stamp},5.0\n"
-+    for tz in ("Asia/Kolkata", "America/New_York"):
-+        ts, _ = parse_csv_log(io.StringIO(text), tz=tz)
-+        assert ts.tolist() == [UTC_MIDNIGHT]
-+
-+
-+def test_unknown_timezone_is_a_clear_error():
-+    with pytest.raises(ValueError, match="Unknown timezone 'Mars/Olympus'"):
-+        parse_csv_log(io.StringIO(NAIVE), tz="Mars/Olympus")
 `````
 
 [Back to the shelf](README.md)

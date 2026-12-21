@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 20 December 2026 (chat with the author, general reflection): the author asked how the three human needs (food and shelter and deep conversation) would map onto an intelligence such as a superintelligent AI. Opus wrote The three needs of any intelligence.
 - 20 December 2026 (Gemini Neon documents): the author uploaded Gemini's 064 Cross-Domain Heuristics and 065 Poetry as Data Compression and 066 Universal Isomorphism. Opus filed all three documents in the Gemini Neon folder and wrote Who gets to wander and What the compression throws away and Fireflies and the clock.
 - 20 December 2026 (chat with the author, general reflection): the author asked for a deep dive from a data and mathematical angle on poems and music and metaphor as ways to find connections between chip architecture and the rest of the physical world. Opus wrote The same equation in the chip and the sea. The screenshot that prompted the question stays out of the repository.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 067 The Hotline Spammer's Dilemma. Opus wrote The bell and the bank. The author then asked that the document be filed in the Gemini Neon folder and Opus filed it.

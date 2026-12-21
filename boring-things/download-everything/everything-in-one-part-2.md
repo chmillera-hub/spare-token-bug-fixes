@@ -1,11 +1,21 @@
 # Everything in one file part 2 of 4
 
-This part joins 61 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 71 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-43-archy-642.md
+- boring-things/bug-fixes/fix-44-kraft-1348.md
+- boring-things/bug-fixes/fix-45-archy-795.md
+- boring-things/bug-fixes/fix-46-cluv-257.md
+- boring-things/bug-fixes/fix-47-archy-779.md
+- boring-things/bug-fixes/fix-48-archy-768.md
+- boring-things/bug-fixes/fix-49-sshhh-13.md
+- boring-things/bug-fixes/fix-5-gulliver-108.md
+- boring-things/bug-fixes/fix-50-sshhh-11.md
+- boring-things/bug-fixes/fix-51-coldguard-59.md
 - boring-things/bug-fixes/fix-52-overleaf-web-mcp-53.md
 - boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
 - boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
@@ -67,6 +77,1608 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-43-archy-642.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-43-archy-642.md
+
+# Fix 43: Archy: score --strict with no recorded history says passed with no reason in JSON and on MCP
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: fix(score): `--strict` with no recorded history says passed=true with no reason in JSON and on MCP
+- Bug report: number 642 ([open the bug report](https://github.com/hslee16/Archy/issues/642))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/43-archy-642.patch](fixes/43-archy-642.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/43-archy-642.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-43-archy-642.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-43-archy-642.html
+
+## The bug
+
+With no recorded history archy score --strict cannot compare anything. The text output says so. The JSON output and the MCP answer only said passed true. A script or an AI agent read that as no regression when no comparison happened.
+
+## The fix
+
+ScoreGate in src/archy/mcp_payloads.py gains a reason field. The MCP gate in src/archy/mcp_runs_check.py and the JSON gate in src/archy/cli_render_common.py fill the reason when there is no earlier score and leave the reason empty after a comparison. The JSON gate also carries previous_commit and previous_timestamp as the bug report asks. The passed value is unchanged as the bug report asks. tests/test_cli_score.py gains two tests and tests/test_mcp_scorehist.py checks the dumped gate.
+
+## Files changed
+
+- src/archy/cli_render_common.py
+- src/archy/mcp_payloads.py
+- src/archy/mcp_runs_check.py
+- tests/test_cli_score.py
+- tests/test_mcp_scorehist.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 43-archy-642.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 642.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report has one comment that the chatbot could not read. Another person may already be working on this bug. The reason sentence exists in two places (one for JSON and one for MCP) because the chatbot did not want to add a shared name to a module whose header lists are checked by the project's own tooling. The maintainer may prefer one shared constant. The field name reason is one of two shapes the bug report offers.
+
+## Search words
+
+Archy score --strict no history gate passed true reason nothing to compare ScoreGate previous_commit previous_timestamp _gate_to_dict
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/cli_render_common.py b/src/archy/cli_render_common.py
+index b8b94c9..b570f93 100644
+--- a/src/archy/cli_render_common.py
++++ b/src/archy/cli_render_common.py
+@@ -41,10 +41,19 @@ def _gate_to_dict(gate: dict, tolerance: float) -> dict:
+     delta = gate["delta"]
+     return {
+         "previous": gate["previous"],
++        "previous_commit": gate.get("previous_commit"),
++        "previous_timestamp": gate.get("previous_timestamp"),
+         "current": gate["current"],
+         "delta": delta,
+         "tolerance": tolerance,
+         "passed": delta is None or delta >= -tolerance,
++        # Why nothing was compared; None when a comparison happened. The same
++        # sentence as the MCP gate (`mcp_runs_check._score_gate`).
++        "reason": (
++            "no prior score recorded; nothing to compare. Record a baseline first."
++            if delta is None
++            else None
++        ),
+     }
+ 
+ 
+diff --git a/src/archy/mcp_payloads.py b/src/archy/mcp_payloads.py
+index 4e92160..a5d35a9 100644
+--- a/src/archy/mcp_payloads.py
++++ b/src/archy/mcp_payloads.py
+@@ -70,6 +70,9 @@ class ScoreGate(BaseModel):
+     delta: float | None
+     tolerance: float
+     passed: bool
++    # Why nothing was compared; None when a comparison happened. Without it
++    # `passed: true` on a first run reads as "no regression" when no check ran.
++    reason: str | None = None
+ 
+ 
+ class ScorePayload(BaseModel):
+diff --git a/src/archy/mcp_runs_check.py b/src/archy/mcp_runs_check.py
+index 45ad65e..0682602 100644
+--- a/src/archy/mcp_runs_check.py
++++ b/src/archy/mcp_runs_check.py
+@@ -245,7 +245,13 @@ def _score_gate(history_path: Path, current: float, tolerance: float) -> ScoreGa
+     rows = read_history(history_path)
+     if not rows:
+         return ScoreGate(
+-            previous=None, current=current, delta=None, tolerance=tolerance, passed=True
++            previous=None,
++            current=current,
++            delta=None,
++            tolerance=tolerance,
++            passed=True,
++            # The same sentence as the CLI (`cli_render_common._gate_to_dict`).
++            reason="no prior score recorded; nothing to compare. Record a baseline first.",
+         )
+     previous = rows[-1]
+     delta = current - previous.overall
+diff --git a/tests/test_cli_score.py b/tests/test_cli_score.py
+index 6da320f..dc813cc 100644
+--- a/tests/test_cli_score.py
++++ b/tests/test_cli_score.py
+@@ -287,6 +287,30 @@ def test_score_strict_json_includes_gate_block(tmp_path: Path):
+     assert payload["gate"]["tolerance"] == 0.02
+ 
+ 
++def test_score_strict_json_says_why_nothing_was_compared(tmp_path: Path):
++    """No history: `passed` alone would read as "no regression" (#642)."""
++    project = _make_acyclic_project(tmp_path)
++    result = CliRunner().invoke(main, ["score", str(project), "--strict", "--format", "json"])
++    assert result.exit_code == 0
++    gate = json.loads(result.output)["gate"]
++    assert gate["previous"] is None and gate["delta"] is None
++    assert "nothing to compare" in gate["reason"]
++    assert gate["previous_commit"] is None and gate["previous_timestamp"] is None
++
++
++def test_score_strict_json_has_no_reason_once_a_row_is_recorded(tmp_path: Path):
++    project = _make_acyclic_project(tmp_path)
++    runner = CliRunner()
++    runner.invoke(main, ["score", str(project), "--record"])
++    result = runner.invoke(main, ["score", str(project), "--strict", "--format", "json"])
++    gate = json.loads(result.output)["gate"]
++    assert gate["reason"] is None
++    assert gate["previous"] is not None
++    # The row's own metadata reaches the CLI JSON, as it reaches MCP.
++    assert gate["previous_timestamp"]
++    assert "previous_commit" in gate
++
++
+ def test_trend_json_output(tmp_path: Path):
+     project = _make_acyclic_project(tmp_path)
+     runner = CliRunner()
+diff --git a/tests/test_mcp_scorehist.py b/tests/test_mcp_scorehist.py
+index 2f2798c..1d77dc7 100644
+--- a/tests/test_mcp_scorehist.py
++++ b/tests/test_mcp_scorehist.py
+@@ -149,6 +149,10 @@ def test_run_score_strict_includes_gate_block(acyclic_project: Path):
+     )
+     assert payload.gate is not None
+     assert payload.gate.tolerance == 0.02
++    # No history yet: the dumped gate says why nothing was compared (#642).
++    dumped = payload.model_dump()["gate"]
++    assert dumped["previous"] is None and dumped["passed"] is True
++    assert "nothing to compare" in dumped["reason"]
+ 
+ 
+ def test_archy_score_rejects_strict_tolerance_outside_unit_interval(acyclic_project: Path):
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-44-kraft-1348.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-44-kraft-1348.md
+
+# Fix 44: kraft: a changed file with a non-ASCII name shows no diff on the review page
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: itsOmidKarami/kraft
+- Bug report title: A changed file with a non-ASCII name shows no diff on the review page
+- Bug report: number 1348 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1348))
+- Project license: Apache-2.0
+- Language: Python and TypeScript
+- Test included: yes
+- Patch file: [fixes/44-kraft-1348.patch](fixes/44-kraft-1348.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/44-kraft-1348.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-44-kraft-1348.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-44-kraft-1348.html
+
+## The bug
+
+By default git writes a non-ASCII path in quotes with octal escapes. Kraft's review reads kept that form. The review page listed café.txt under the escaped name and drew no diff for the file.
+
+## The fix
+
+src/kraft/review.py passes -c core.quotePath=false on the diff and numstat and status reads and on both name-only reads. unquote in frontend/src/ng/review/patch.ts now decodes C-style escapes and octal bytes as UTF-8 and the parser also reads a quoted diff --git header and quoted rename lines. tests/test_review.py gains a test with a real repository and frontend/src/ng/review/patch.test.ts gains a quoted header case and a table of unquote cases.
+
+## Files changed
+
+- frontend/src/ng/review/patch.test.ts
+- frontend/src/ng/review/patch.ts
+- src/kraft/review.py
+- tests/test_review.py
+
+## How to use the fix
+
+1. Get a copy of the project itsOmidKarami/kraft.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 44-kraft-1348.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1348.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report sizes this work at half a day. Nobody ran the Python tests or the frontend tests. The chatbot ran a plain JavaScript copy of the new unquote logic against the same cases and tried the git option by hand in a scratch repository. unquote is now exported from patch.ts so the test can call the function. The bug report asks people to comment on the bug report before starting and the chatbot made no comment. Anyone who sends this fix should comment first.
+
+## Search words
+
+kraft review page non-ASCII file name core.quotePath quoted octal escapes café.txt read_change unquote patch.ts diff not drawn
+
+## The full patch
+
+`````diff
+diff --git a/frontend/src/ng/review/patch.test.ts b/frontend/src/ng/review/patch.test.ts
+index 300c911..01a3ce8 100644
+--- a/frontend/src/ng/review/patch.test.ts
++++ b/frontend/src/ng/review/patch.test.ts
+@@ -1,5 +1,5 @@
+ import { describe, expect, it } from "vitest";
+-import { parsePatch } from "./patch";
++import { parsePatch, unquote } from "./patch";
+ 
+ const TWO = `diff --git a/search/embed.py b/search/embed.py
+ index 1111111..2222222 100644
+@@ -91,6 +91,33 @@ Binary files a/logo.png and b/logo.png differ
+     expect(bin).toMatchObject({ path: "logo.png", binary: true, hunks: [] });
+   });
+ 
++  it("reads a quoted, escaped header as the file's real name", () => {
++    const [cafe, odd] = parsePatch(String.raw`diff --git "a/caf\303\251.txt" "b/caf\303\251.txt"
++index 1..2 100644
++--- "a/caf\303\251.txt"
+++++ "b/caf\303\251.txt"
++@@ -1 +1 @@
++-one
+++two
++diff --git "a/say \"hi\".txt" "b/say \"hi\".txt"
++index 1..2 100755
++`);
++    expect(cafe).toMatchObject({ path: "café.txt", status: "modified" });
++    expect(cafe.hunks).toHaveLength(1);
++    expect(odd.path).toBe('say "hi".txt');
++  });
++
++  it.each([
++    ["plain.txt", "plain.txt"],
++    ['"with space.txt"', "with space.txt"],
++    [String.raw`"caf\303\251.txt"`, "café.txt"],
++    [String.raw`"a\tb\\c\"d\n"`, 'a\tb\\c"d\n'],
++    [String.raw`"\360\237\230\200.md"`, "😀.md"],
++    ['"é already plain.txt"', "é already plain.txt"],
++  ])("unquotes %s", (written, name) => {
++    expect(unquote(written)).toBe(name);
++  });
++
+   it("is empty for an empty diff", () => {
+     expect(parsePatch("")).toEqual([]);
+   });
+diff --git a/frontend/src/ng/review/patch.ts b/frontend/src/ng/review/patch.ts
+index c9813d6..23e93c4 100644
+--- a/frontend/src/ng/review/patch.ts
++++ b/frontend/src/ng/review/patch.ts
+@@ -37,7 +37,37 @@ export interface PatchFile {
+ const HUNK = /^@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@/;
+ // `diff --git a/x b/x`: the b-side, for a file whose other headers say nothing (a mode change).
+ const GIT = /^diff --git a\/(.*) b\/(.*)$/;
+-const unquote = (p: string) => (p.startsWith('"') && p.endsWith('"') ? p.slice(1, -1) : p);
++// `diff --git "a/x" "b/x"`: git quotes a name holding `"`, `\`, a control character or (with core.quotePath on) a non-ASCII byte.
++const QUOTED_GIT = /^diff --git ("a\/(?:[^"\\]|\\.)*") ("b\/(?:[^"\\]|\\.)*")$/;
++const ESCAPES: Record<string, number> = { a: 7, b: 8, t: 9, n: 10, v: 11, f: 12, r: 13, '"': 34, "\\": 92 };
++/** A path as git wrote it. A quoted one has C-style escapes: `\"`, `\\`, `\t`, `\n`, and octal bytes that read as UTF-8 (`caf\303\251` is `café`). */
++export const unquote = (p: string) => {
++  if (p.length < 2 || !p.startsWith('"') || !p.endsWith('"')) return p;
++  const body = p.slice(1, -1);
++  if (!body.includes("\\")) return body;
++  const bytes: number[] = [];
++  const plain = new TextEncoder();
++  for (let i = 0; i < body.length; ) {
++    if (body[i] !== "\\") {
++      // A whole code point, so a character outside the BMP is not split.
++      const ch = String.fromCodePoint(body.codePointAt(i)!);
++      bytes.push(...plain.encode(ch));
++      i += ch.length;
++      continue;
++    }
++    const octal = /^[0-7]{1,3}/.exec(body.slice(i + 1));
++    if (octal) {
++      bytes.push(parseInt(octal[0], 8) & 0xff);
++      i += 1 + octal[0].length;
++      continue;
++    }
++    const next = body[i + 1];
++    if (next !== undefined && next in ESCAPES) bytes.push(ESCAPES[next]);
++    else bytes.push(92, ...plain.encode(next ?? ""));
++    i += 2;
++  }
++  return new TextDecoder().decode(new Uint8Array(bytes));
++};
+ const side = (line: string, prefix: string) => {
+   const p = unquote(line.slice(4).replace(/\t.*$/, ""));
+   return p === "/dev/null" ? null : p.startsWith(prefix) ? p.slice(prefix.length) : p;
+@@ -50,8 +80,9 @@ export function parsePatch(diff: string): PatchFile[] {
+     const raw = chunk.endsWith("\n") ? chunk.slice(0, -1) : chunk;
+     const rows = raw.split("\n");
+     const git = GIT.exec(rows[0]);
+-    let oldPath: string | null = git ? git[1] : null;
+-    let newPath: string | null = git ? git[2] : null;
++    const quoted = git ? null : QUOTED_GIT.exec(rows[0]);
++    let oldPath: string | null = git ? git[1] : quoted ? unquote(quoted[1]).slice(2) : null;
++    let newPath: string | null = git ? git[2] : quoted ? unquote(quoted[2]).slice(2) : null;
+     let status: PatchFile["status"] = "modified";
+     let binary = false;
+     let noNewline = false;
+@@ -77,8 +108,8 @@ export function parsePatch(diff: string): PatchFile[] {
+         hunks.push(hunk);
+       } else if (row.startsWith("new file mode")) status = "added";
+       else if (row.startsWith("deleted file mode")) status = "deleted";
+-      else if (row.startsWith("rename from ")) { oldPath = row.slice(12); status = "renamed"; }
+-      else if (row.startsWith("rename to ")) newPath = row.slice(10);
++      else if (row.startsWith("rename from ")) { oldPath = unquote(row.slice(12)); status = "renamed"; }
++      else if (row.startsWith("rename to ")) newPath = unquote(row.slice(10));
+       else if (row.startsWith("Binary files ")) binary = true;
+       else if (row.startsWith("--- ")) oldPath = side(row, "a/") ?? oldPath;
+       else if (row.startsWith("+++ ")) newPath = side(row, "b/") ?? newPath;
+diff --git a/src/kraft/review.py b/src/kraft/review.py
+index 2fa11c3..0036ace 100644
+--- a/src/kraft/review.py
++++ b/src/kraft/review.py
+@@ -46,6 +46,13 @@ class Change(NamedTuple):
+     untracked: list[str]
+ 
+ 
++#: git options that make every path in a read come out as itself. By default
++#: (`core.quotePath` on) git quotes a non-ASCII name and writes its bytes as
++#: octal escapes (`"caf\303\251.txt"`); the review page then listed the file
++#: under that name and drew no diff for it.
++_PLAIN_PATHS = ("-c", "core.quotePath=false")
++
++
+ def read_change(
+     worktree: Path,
+     base: str,
+@@ -78,7 +85,7 @@ def read_change(
+     ws = ["-w"] if ignore_whitespace else []
+     only = ["--", *paths] if paths else []
+     # A path, not a pathspec: `*` must not keep whatever file it matches.
+-    diff = (["--literal-pathspecs"] if paths else []) + ["diff", unentered, *ws]
++    diff = [*_PLAIN_PATHS, *(["--literal-pathspecs"] if paths else []), "diff", unentered, *ws]
+     diff_args = diff + ([f"-U{context}"] if context is not None else []) + rev + only
+     # strip=False: a diff whose last line is blank context is still that diff
+     body = _config.git_read(worktree, *diff_args, strip=False)
+@@ -93,7 +100,7 @@ def read_change(
+         # (Kraft-tugdf.22). A tracked file under a root still shows, via `diff`.
+         roots = [f":(exclude){r}" for r in _config.KRAFT_ROOTS]
+         status = _config.git_read(
+-            worktree, "status", unentered, "--porcelain", "-uall", "--", ".", *roots
++            worktree, *_PLAIN_PATHS, "status", unentered, "--porcelain", "-uall", "--", ".", *roots
+         )
+         if status is None:
+             return None
+@@ -199,7 +206,7 @@ def touched_by(worktree: Path, runs, from_sha: str, to_sha: str) -> dict[str, li
+             continue
+         if not _is_ancestor(worktree, end, to_sha) or _is_ancestor(worktree, end, from_sha):
+             continue
+-        names = _config.git_read(worktree, "diff", "--name-only", start, end) or ""
++        names = _config.git_read(worktree, *_PLAIN_PATHS, "diff", "--name-only", start, end) or ""
+         for path in names.splitlines():
+             if r["node_id"] not in out.setdefault(path, []):
+                 out[path].append(r["node_id"])
+@@ -225,7 +232,7 @@ def last_toucher(worktree: Path, runs, path: str) -> str | None:
+         start, end = r["start_sha"], r["end_sha"]
+         if not end or start == end:
+             continue
+-        names = _config.git_read(worktree, "diff", "--name-only", start, end) or ""
++        names = _config.git_read(worktree, *_PLAIN_PATHS, "diff", "--name-only", start, end) or ""
+         if path in names.splitlines():
+             return r["node_id"]
+     return None
+diff --git a/tests/test_review.py b/tests/test_review.py
+index a8754fd..124046b 100644
+--- a/tests/test_review.py
++++ b/tests/test_review.py
+@@ -130,6 +130,26 @@ def test_a_renamed_file_survives_the_diff_filter(tmp_path):
+     assert "moved.py" in kept and "other.py" not in kept
+ 
+ 
++def test_a_non_ascii_file_name_reaches_the_review_as_itself(tmp_path):
++    """git quotes `café.txt` as `"caf\\303\\251.txt"` unless core.quotePath is off."""
++    repo = make_repo(tmp_path)
++    git(repo, "config", "core.quotePath", "true")  # git's default, whatever this machine sets
++    write(repo, "café.txt", "one\n")
++    c1 = commit_all(repo)
++    assert '"caf\\303\\251.txt"' in git(repo, "show", "--name-only", "--format=", "HEAD")
++    write(repo, "café.txt", "two\n")
++    head = commit_all(repo, "edit")
++    write(repo, "naïve.txt", "new\n")
++
++    committed = review.read_change(repo, c1, head=head)
++    assert [f["path"] for f in committed.files] == ["café.txt"]
++    assert "diff --git a/café.txt b/café.txt" in committed.diff
++    assert "\\303" not in committed.diff
++
++    working = review.read_change(repo, c1)
++    assert working.untracked == ["naïve.txt"]
++
++
+ def test_ignore_whitespace_drops_whitespace_only_files_from_patch_and_counts(tmp_path):
+     repo = make_repo(tmp_path)
+     write(repo, "ws.txt", "a\nb\n")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-45-archy-795.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-45-archy-795.md
+
+# Fix 45: Archy: simulate still says overall +0.000 in JSON and on MCP when no edge resolved
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: fix(simulate): the JSON and MCP `summary.headline` still says "overall +0.000" when no edge resolved, an unmet acceptance criterion of #627
+- Bug report: number 795 ([open the bug report](https://github.com/hslee16/Archy/issues/795))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/45-archy-795.patch](fixes/45-archy-795.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/45-archy-795.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-45-archy-795.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-45-archy-795.html
+
+## The bug
+
+When archy simulate is given an edge whose module does not exist nothing is simulated. The text output says so. The JSON output and the MCP answer still carried the headline overall +0.000 which reads as a free edit.
+
+## The fix
+
+find_simulate in src/archy/simulate.py replaces the headline with the nothing simulated sentence when no edge resolved. The text renderer in src/archy/cli_render_history.py now prints that headline in place of its own copy of the sentence so all three outputs read one value. tests/test_simulate.py gains a test for the unresolved case and a control test for a resolved edge.
+
+## Files changed
+
+- src/archy/cli_render_history.py
+- src/archy/simulate.py
+- tests/test_simulate.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 45-archy-795.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 795.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The text output keeps the same words as before. The tests on this page call find_simulate and check the dumped summary. The bug report also asks for a check through the command line JSON and the MCP run function and those two checks are not included.
+
+## Search words
+
+Archy simulate summary.headline overall +0.000 nothing simulated no edge resolved coverage none archy_simulate
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/cli_render_history.py b/src/archy/cli_render_history.py
+index 85e3d08..9479421 100644
+--- a/src/archy/cli_render_history.py
++++ b/src/archy/cli_render_history.py
+@@ -217,11 +217,9 @@ def _simulate_to_text(result: SimulateReport) -> str:
+     lines.append("")
+     if a.coverage == "none":
+         # Every number below would describe the unchanged graph: a `+0.000` that
+-        # reads as "this edit is free" when no edit was simulated.
+-        lines.append(
+-            "# summary: nothing simulated: no edge resolved, so no score, cycle or "
+-            "violation delta was computed"
+-        )
++        # reads as "this edit is free" when no edit was simulated. `simulate`
++        # put the reason in the headline; JSON and MCP carry the same one.
++        lines.append(f"# summary: {result.summary.headline}")
+         return "\n".join(lines)
+     if a.coverage == "partial":
+         lines.append(
+diff --git a/src/archy/simulate.py b/src/archy/simulate.py
+index 0fbf2d3..95a034c 100644
+--- a/src/archy/simulate.py
++++ b/src/archy/simulate.py
+@@ -144,6 +144,11 @@ class SimulateReport(BaseModel):
+     summary: DiffSummary
+ 
+ 
++_NOTHING_SIMULATED = (
++    "nothing simulated: no edge resolved, so no score, cycle or violation delta was computed"
++)
++
++
+ def find_simulate(
+     graph: nx.DiGraph,
+     *,
+@@ -191,6 +196,12 @@ def find_simulate(
+     after = take_snapshot(hypo, config_path=config_path, reach_graph=hypo_reach)
+     report = compute_diff(before, after)
+     summary = summarize_diff(report, hypo, hypothetical=True)
++    if applied.coverage == "none":
++        # No edge resolved, so the delta describes the unchanged graph: an
++        # "overall +0.000" headline would read as "this edit is free" for an
++        # import that was never simulated. Decided here, where coverage is
++        # known, so text, JSON and MCP all carry the same sentence.
++        summary = summary.model_copy(update={"headline": _NOTHING_SIMULATED})
+ 
+     prop_before = compute_propagation_cost(graph)[0]
+     prop_after = compute_propagation_cost(hypo)[0]
+diff --git a/tests/test_simulate.py b/tests/test_simulate.py
+index 8b7cb31..da6f7cc 100644
+--- a/tests/test_simulate.py
++++ b/tests/test_simulate.py
+@@ -312,6 +312,27 @@ def test_a_file_path_endpoint_is_answered_with_a_file_path_in_the_form_typed(tmp
+     )
+ 
+ 
++def test_headline_says_nothing_was_simulated_when_no_edge_resolved(tmp_path: Path):
++    """`overall +0.000` beside `coverage: none` reads as "free edit" (#795)."""
++    project = _make_pkg(tmp_path, {"a.py": "", "b.py": ""})
++    g = _internal(project)
++    result = find_simulate(g, add=[("app.nope", "app.a")], remove=[], project_root=project)
++    assert result.applied.coverage == "none"
++    headline = result.model_dump()["summary"]["headline"]
++    assert "nothing simulated" in headline
++    assert "+0.000" not in headline
++
++
++def test_headline_stays_numeric_when_an_edge_resolved(tmp_path: Path):
++    project = _make_pkg(tmp_path, {"a.py": "", "b.py": ""})
++    g = _internal(project)
++    result = find_simulate(g, add=[("app.a", "app.b")], remove=[], project_root=project)
++    assert result.applied.coverage == "complete"
++    headline = result.model_dump()["summary"]["headline"]
++    assert headline.startswith("overall ")
++    assert "nothing simulated" not in headline
++
++
+ def test_coverage_survives_model_dump(tmp_path: Path):
+     """FastMCP sends `model_dump()`; a plain property would drop the verdict."""
+     project = _make_pkg(tmp_path, {"a.py": "", "b.py": ""})
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-46-cluv-257.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-46-cluv-257.md
+
+# Fix 46: cluv: submit exits with code 0 when every submission failed
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: mila-iqia/cluv
+- Bug report title: [BUG]: `cluv submit first` exits 0 when every submission fails
+- Bug report: number 257 ([open the bug report](https://github.com/mila-iqia/cluv/issues/257))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/46-cluv-257.patch](fixes/46-cluv-257.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/46-cluv-257.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-46-cluv-257.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-46-cluv-257.html
+
+## The bug
+
+When every job of a cluv submit first race failed the command logged that all submissions failed and then ended with exit code 0. A script could not tell the failure from a submitted job.
+
+## The fix
+
+main in cluv/__main__.py keeps the value the command function returns. submit returns nothing when every submission failed. In that case main now exits with code 1. tests/test_submit.py gains a test for the failed case (for first and for a named cluster) and a test that a submitted job still ends normally.
+
+## Files changed
+
+- cluv/__main__.py
+- tests/test_submit.py
+
+## How to use the fix
+
+1. Get a copy of the project mila-iqia/cluv.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 46-cluv-257.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 257.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The exit code 1 also applies to cluv submit with one named cluster because submit returns nothing there too when the submission fails. The bug report names only cluv submit first. The value 1 is the chatbot's choice.
+
+## Search words
+
+cluv submit first exit code 0 all job submissions have failed exit status non-zero scripts
+
+## The full patch
+
+`````diff
+diff --git a/cluv/__main__.py b/cluv/__main__.py
+index ff697ad..d483315 100644
+--- a/cluv/__main__.py
++++ b/cluv/__main__.py
+@@ -159,9 +159,9 @@ def main(argv: list[str] | None = None) -> None:
+ 
+     try:
+         if inspect.iscoroutinefunction(function):
+-            asyncio.run(function(**args_dict))
++            result = asyncio.run(function(**args_dict))
+         else:
+-            function(**args_dict)
++            result = function(**args_dict)
+     except subprocess.CalledProcessError as err:
+         logger.error(f"Command '{err.cmd}' failed with exit code {err.returncode}:")
+         if err.output:
+@@ -174,6 +174,11 @@ def main(argv: list[str] | None = None) -> None:
+             logger.error("No standard error.")
+         sys.exit(err.returncode)
+ 
++    if subcommand == "submit" and result is None:
++        # `submit` returns None when every submission failed (it has already logged why).
++        # Exit non-zero so scripts and agents can tell that from a submitted job.
++        sys.exit(1)
++
+ 
+ def add_submit_args(subparsers: Subparsers):
+     submit_parser = subparsers.add_parser(
+diff --git a/tests/test_submit.py b/tests/test_submit.py
+index 8f2025f..a143ed8 100644
+--- a/tests/test_submit.py
++++ b/tests/test_submit.py
+@@ -937,6 +937,28 @@ class TestSubmitCliParsing:
+             }
+         )
+ 
++    @pytest.mark.parametrize("cluster", ["first", "tamia"])
++    def test_exits_non_zero_when_every_submission_failed(
++        self, monkeypatch: pytest.MonkeyPatch, cluster: str
++    ) -> None:
++        """`submit` returns None when all submissions failed; the command must not exit 0."""
++        monkeypatch.setattr(
++            cluv_main, "submit", mock.AsyncMock(spec=cluv_main.submit, return_value=None)
++        )
++
++        with pytest.raises(SystemExit) as exc_info:
++            cluv_main.main(["submit", cluster, "--", "python", "main.py"])
++
++        assert exc_info.value.code == 1
++
++    def test_exits_zero_when_a_job_was_submitted(self, monkeypatch: pytest.MonkeyPatch) -> None:
++        monkeypatch.setattr(
++            cluv_main, "submit", mock.AsyncMock(spec=cluv_main.submit, return_value=mock.Mock())
++        )
++
++        # No SystemExit: `main` returns normally.
++        assert cluv_main.main(["submit", "tamia", "--", "python", "main.py"]) is None
++
+     def test_chunking_with_value_is_recovered_from_sbatch_args(
+         self, monkeypatch: pytest.MonkeyPatch
+     ) -> None:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-47-archy-779.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-47-archy-779.md
+
+# Fix 47: Archy: archy_graph accepts an invalid direction or depth or max_nodes unless the call takes the path that reads the value
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: fix(mcp): `archy_graph` accepts an invalid `direction`, `depth` or `max_nodes` unless the call happens to take the path that uses it
+- Bug report: number 779 ([open the bug report](https://github.com/hslee16/Archy/issues/779))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/47-archy-779.patch](fixes/47-archy-779.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/47-archy-779.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-47-archy-779.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-47-archy-779.html
+
+## The bug
+
+The archy_graph tool checked direction and depth only on the focus path and max_nodes only on the full dump path. Without focus a call with direction sideways or depth -5 or max_nodes 0 returned a normal summary. The caller never learned that the argument was invalid.
+
+## The fix
+
+run_graph in src/archy/mcp_runs_graph.py now checks direction and depth and max_nodes and top_n at the top with the same messages the inner paths already use. tests/test_mcp_graph.py gains tests for each invalid value with and without focus and through the tool call.
+
+## Files changed
+
+- src/archy/mcp_runs_graph.py
+- tests/test_mcp_graph.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 47-archy-779.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 779.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report says depth below 1 should be refused. The existing inner check refuses depth below 0 and the bug report also says to reuse the existing messages. The fix reuses the existing rule (depth below 0). The maintainer may want depth 0 refused too. A call with focus and max_nodes 0 was accepted before and is refused now.
+
+## Search words
+
+Archy archy_graph run_graph invalid direction sideways depth max_nodes top_n validation ToolError summary path focus
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/mcp_runs_graph.py b/src/archy/mcp_runs_graph.py
+index 834afcd..7f3f5ce 100644
+--- a/src/archy/mcp_runs_graph.py
++++ b/src/archy/mcp_runs_graph.py
+@@ -311,9 +311,19 @@ def run_graph(
+     apply to it. Otherwise summary is the default (top-N overview, identical to
+     the old archy_graph_summary) and full is the opt-in dump, guarded by
+     max_nodes. response_format is validated on every path so an invalid value
+-    raises even when focus is set.
++    raises even when focus is set. direction, depth, max_nodes and top_n are too:
++    each is read by one path only, and an invalid value must be refused the same
++    way whichever path the call takes, with the message that path already uses.
+     """
+     _validate_response_format(response_format)
++    if direction not in ("in", "out", "both"):
++        raise ValueError(f"direction must be 'in', 'out', or 'both'; got {direction!r}")
++    if depth < 0:
++        raise ValueError(f"depth must be >= 0; got {depth}")
++    if max_nodes <= 0:
++        raise ValueError(f"max_nodes must be >= 1; got {max_nodes}")
++    if top_n <= 0:
++        raise ValueError(f"top_n must be >= 1; got {top_n}")
+     if focus:
+         return run_graph_focus(
+             path,
+diff --git a/tests/test_mcp_graph.py b/tests/test_mcp_graph.py
+index a1b14ab..8408b03 100644
+--- a/tests/test_mcp_graph.py
++++ b/tests/test_mcp_graph.py
+@@ -423,6 +423,38 @@ def test_graph_tool_focus_still_validates_response_format(acyclic_project: Path)
+         )
+ 
+ 
++_INVALID_GRAPH_ARGUMENTS = [
++    ({"direction": "sideways"}, "direction must be"),
++    ({"depth": -5}, "depth must be"),
++    ({"max_nodes": 0}, "max_nodes must be"),
++    ({"top_n": 0}, "top_n must be"),
++]
++
++
++@pytest.mark.parametrize(("bad", "message"), _INVALID_GRAPH_ARGUMENTS)
++def test_graph_refuses_an_invalid_argument_on_the_path_that_never_reads_it(
++    acyclic_project: Path, bad: dict, message: str
++):
++    """No `focus`, so the summary path is taken, which reads none of direction,
++    depth or max_nodes; with `focus`, the focus path reads neither max_nodes nor
++    top_n. The invalid value is refused either way (#779)."""
++    args = {"response_format": "summary", "internal_only": True, "max_nodes": 500, "top_n": 20}
++    with pytest.raises(ValueError, match=message):
++        run_graph(acyclic_project, **{**args, **bad})
++    with pytest.raises(ValueError, match=message):
++        run_graph(acyclic_project, focus=["pkg.a"], **{**args, **bad})
++
++
++@pytest.mark.parametrize(("bad", "message"), _INVALID_GRAPH_ARGUMENTS)
++def test_archy_graph_tool_names_the_invalid_argument(
++    acyclic_project: Path, bad: dict, message: str
++):
++    from archy.mcp_compat import ToolError
++
++    with pytest.raises(ToolError, match=message):
++        _call_tool(create_server(), "archy_graph", {"path": str(acyclic_project), **bad})
++
++
+ def test_graph_focus_preserves_edge_attributes(tmp_path: Path):
+     # Spec contract: agents use edge `lines` to pinpoint import sites and
+     # `is_relative` to distinguish `from .x import y` from absolute imports.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-48-archy-768.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-48-archy-768.md
+
+# Fix 48: Archy: three safety tests fail on mcp 2.x and the mcp 2.x CI job does not run them
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: test(safety): three safety-claim tests fail with AttributeError on mcp 2.x, and the mcp 2.x CI job does not run them
+- Bug report: number 768 ([open the bug report](https://github.com/hslee16/Archy/issues/768))
+- Project license: MIT
+- Language: Python (tests) and YAML (CI)
+- Test included: yes
+- Patch file: [fixes/48-archy-768.patch](fixes/48-archy-768.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/48-archy-768.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-48-archy-768.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-48-archy-768.html
+
+## The bug
+
+Three tests behind SAFETY.md read attribute names from mcp 1.x (inputSchema and readOnlyHint). On mcp 2.x the names differ and the three tests stop with AttributeError before checking anything. The mcp 2.x CI job did not run the file so nobody saw the failure.
+
+## The fix
+
+tests/test_safety_claims.py now reads both values through tool.model_dump(by_alias=True) which works on both mcp versions. The bug report names that approach. .github/workflows/ci.yml adds tests/test_safety_claims.py to the mcp 2.x job.
+
+## Files changed
+
+- .github/workflows/ci.yml
+- tests/test_safety_claims.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 48-archy-768.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 768.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- This fix changes tests and the CI file only. Nobody ran the tests on mcp 1.x or on mcp 2.x. Other differences between the two mcp versions may still stop the three tests on mcp 2.x.
+
+## Search words
+
+Archy test_safety_claims mcp 2.x AttributeError inputSchema input_schema readOnlyHint read_only_hint model_dump by_alias CI job
+
+## The full patch
+
+`````diff
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index 5bf7388..c80f980 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -99,4 +99,4 @@ jobs:
+           "
+ 
+       - name: MCP suites (in-process + real stdio protocol)
+-        run: .venv-mcp2/bin/python -m pytest tests/test_mcp_*.py tests/test_qualname_collision.py tests/test_config_unknown_keys.py -q
++        run: .venv-mcp2/bin/python -m pytest tests/test_mcp_*.py tests/test_qualname_collision.py tests/test_config_unknown_keys.py tests/test_safety_claims.py -q
+diff --git a/tests/test_safety_claims.py b/tests/test_safety_claims.py
+index a44bf05..4342066 100644
+--- a/tests/test_safety_claims.py
++++ b/tests/test_safety_claims.py
+@@ -389,7 +389,9 @@ def test_render_out_writes_only_the_named_file(sandbox):
+ def _mcp_args(tool, proj: Path) -> dict:
+     """Minimal arguments that make each archy MCP tool answer for the fixture project."""
+     args: dict = {}
+-    if "path" in tool.inputSchema.get("properties", {}):
++    # The wire form, not the attribute: mcp 2.x renamed `inputSchema` to
++    # `input_schema` and kept the alias, so this reads the same on both majors.
++    if "path" in tool.model_dump(by_alias=True)["inputSchema"].get("properties", {}):
+         args["path"] = str(proj)
+     if tool.name in {"archy_impact", "archy_affected"}:
+         args["files"] = ["pkg/b.py"]
+@@ -433,7 +435,9 @@ def test_mcp_tools_write_only_cache_and_baseline(sandbox):
+     # The page says every tool but archy_snapshot is annotated read-only.
+     for name, tool in tools.items():
+         assert tool.annotations is not None, name
+-        assert (tool.annotations.readOnlyHint is False) == (name == "archy_snapshot"), name
++        # The wire form again: `readOnlyHint` is `read_only_hint` on mcp 2.x.
++        read_only = tool.model_dump(by_alias=True)["annotations"]["readOnlyHint"]
++        assert (read_only is False) == (name == "archy_snapshot"), name
+ 
+     written: set[str] = set()
+     for name, tool in tools.items():
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-49-sshhh-13.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-49-sshhh-13.md
+
+# Fix 49: sshhh docs: the timeout chain says pip 150s is less than the 120s window handoff
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Hayuuka/sshhh
+- Bug report title: [bug] 文档超时链算式写反：pip 150s &lt; 窗口交接 120s 不成立
+- Bug report: number 13 ([open the bug report](https://github.com/Hayuuka/sshhh/issues/13))
+- Project license: MIT
+- Language: Markdown and Python (test)
+- Test included: yes
+- Patch file: [fixes/49-sshhh-13.patch](fixes/49-sshhh-13.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/49-sshhh-13.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-49-sshhh-13.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-49-sshhh-13.html
+
+## The bug
+
+SKILL.md and references/protocol.md both showed the line pip 150s < window handoff 120s < first call 300s. 150 is not less than 120. The intended meaning is that the worst case (pip 150s plus handoff 120s which is about 270s) stays under the 300s first call timeout.
+
+## The fix
+
+Both files now show the sum form the bug report asks for: pip 150s + window handoff 120s ≈ 270s < first call 300s. tests/test_docs.py gains checks that build the line from the code constants and that the old line is gone from both files.
+
+## Files changed
+
+- SKILL.md
+- references/protocol.md
+- tests/test_docs.py
+
+## How to use the fix
+
+1. Get a copy of the project Hayuuka/sshhh.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 49-sshhh-13.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 13.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report is written in Chinese and the chatbot read the report in Chinese. The sentence above the line in protocol.md still says that three timeouts grow from the inside out. The chatbot left that sentence alone because the bug report asks only for the line to change. The second suggestion in the bug report (one single source for the key numbers) is not included. Fixes 49 and 50 both belong to sshhh and apply together.
+
+## Search words
+
+sshhh SKILL.md protocol.md timeout chain pip 150s window handoff 120s 300s inequality written backwards 超时链
+
+## The full patch
+
+`````diff
+diff --git a/SKILL.md b/SKILL.md
+index 5902e8a..7a1467b 100644
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -105,7 +105,7 @@ python scripts/sshhh.py run prod -- "--sudo some-tool --flag"
+ 内部超时链是刻意排的，保证你能拿到状态码，而不是被自己的超时打断：
+ 
+ ```
+-pip 安装 150s  <  窗口交接 120s  <  建议首次调用 300s
++pip 安装 150s + 窗口交接 120s ≈ 270s  <  建议首次调用 300s
+ ```
+ 
+ **窗口是独立进程**：它由系统资源管理器（explorer）拉起，不在本脚本的进程树
+diff --git a/references/protocol.md b/references/protocol.md
+index 448822e..297c21e 100644
+--- a/references/protocol.md
++++ b/references/protocol.md
+@@ -130,7 +130,7 @@ Windows 上 `CREATE_BREAKAWAY_FROM_JOB` 在多数作业对象里不起作用。
+ 三层超时由内向外递增，保证内层总能先超时并返回状态码，外层还来得及处理：
+ 
+ ```
+-pip 安装 150s  <  窗口交接 120s  <  建议首次调用 300s
++pip 安装 150s + 窗口交接 120s ≈ 270s  <  建议首次调用 300s
+ ```
+ 
+ - agent 的命令超时若 **< 150s**：pip 卡在网络上时 agent 会先被打断，
+diff --git a/tests/test_docs.py b/tests/test_docs.py
+index 4de8f1c..48e93ab 100644
+--- a/tests/test_docs.py
++++ b/tests/test_docs.py
+@@ -190,6 +190,16 @@ def main() -> int:
+           "python 命令本身不存在" in skill_md)
+     check("protocol.md 记录了 pip 超时数值",
+           str(runtime.PIP_INSTALL_TIMEOUT) in protocol_md)
++    # 超时链：最坏情况是「装依赖 + 交接」之和小于建议的首次调用超时。
++    # 曾写成「pip 150s < 窗口交接 120s」，150 < 120 不成立。
++    worst = runtime.PIP_INSTALL_TIMEOUT + int(handoff_default)
++    chain = (f"pip 安装 {runtime.PIP_INSTALL_TIMEOUT}s + 窗口交接 "
++             f"{int(handoff_default)}s ≈ {worst}s  <  建议首次调用 300s")
++    check("最坏情况（pip + 交接）小于首次调用 300 秒", worst < 300, str(worst))
++    for name, text in (("SKILL.md", skill_md), ("protocol.md", protocol_md)):
++        check(f"{name} 的超时链算式成立且与代码一致", chain in text, chain)
++        check(f"{name} 不再写「150s  <  窗口交接 120s」",
++              "150s  <  窗口交接 120s" not in text)
+     check("protocol.md 承认检测不到「完全没装 Python」",
+           "机器完全没装 Python" in protocol_md)
+     check("hint 文案是「升级」不是「首次安装」",
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-5-gulliver-108.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-5-gulliver-108.md
+
+# Fix 5: Gulliver: parse_period with a huge number crashes with OverflowError
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: laaielichter/Gulliver
+- Bug report title: Period values such as `prune --older-than 99999999999d` and `check --fresh ts=99999999999d` crash with a traceback
+- Bug report: number 108 ([open the bug report](https://github.com/laaielichter/Gulliver/issues/108))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/5-gulliver-108.patch](fixes/5-gulliver-108.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/5-gulliver-108.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-5-gulliver-108.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-5-gulliver-108.html
+
+## The bug
+
+Giving the period reader a very large number of minutes or hours or days or weeks crashes with OverflowError instead of a clear error.
+
+## The fix
+
+The fix wraps the timedelta creation in parse_period in src/gulliver/incremental.py and raises ValueError with the message "period is too large". One new test line covers the case.
+
+## Files changed
+
+- src/gulliver/incremental.py
+- tests/test_features.py
+
+## How to use the fix
+
+1. Get a copy of the project laaielichter/Gulliver.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 5-gulliver-108.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 108.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+
+## Search words
+
+gulliver parse_period OverflowError timedelta days too large incremental.py period is too large
+
+## The full patch
+
+`````diff
+diff --git a/src/gulliver/incremental.py b/src/gulliver/incremental.py
+index 144fb64..6707e3d 100644
+--- a/src/gulliver/incremental.py
++++ b/src/gulliver/incremental.py
+@@ -28,13 +28,16 @@ def parse_period(text: str) -> timedelta:
+     if not m:
+         raise ValueError("period looks like '1d', '24h', '7 days' or '30 min'")
+     n, unit = int(m.group(1)), m.group(2).lower()
+-    if unit.startswith("m"):
+-        return timedelta(minutes=n)
+-    if unit.startswith("h"):
+-        return timedelta(hours=n)
+-    if unit.startswith("w"):
+-        return timedelta(weeks=n)
+-    return timedelta(days=n)
++    try:
++        if unit.startswith("m"):
++            return timedelta(minutes=n)
++        if unit.startswith("h"):
++            return timedelta(hours=n)
++        if unit.startswith("w"):
++            return timedelta(weeks=n)
++        return timedelta(days=n)
++    except OverflowError:
++        raise ValueError("period is too large") from None
+ 
+ 
+ def _batch_size(period: timedelta) -> str:
+diff --git a/tests/test_features.py b/tests/test_features.py
+index baeb3f7..1634998 100644
+--- a/tests/test_features.py
++++ b/tests/test_features.py
+@@ -294,6 +294,8 @@ def test_parse_period():
+     assert incremental.parse_period("24h").total_seconds() == 86400
+     with pytest.raises(ValueError):
+         incremental.parse_period("soon")
++    with pytest.raises(ValueError):
++        incremental.parse_period("99999999999d")
+ 
+ 
+ # -- checks -------------------------------------------------------------------------------------------------
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-50-sshhh-11.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-50-sshhh-11.md
+
+# Fix 50: sshhh: the generic redaction rule wipes normal output that contains pwd = and a path
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Hayuuka/sshhh
+- Bug report title: [bug] redact 通用规则误伤含 pwd = 的正常输出
+- Bug report: number 11 ([open the bug report](https://github.com/Hayuuka/sshhh/issues/11))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/50-sshhh-11.patch](fixes/50-sshhh-11.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/50-sshhh-11.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-50-sshhh-11.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-50-sshhh-11.html
+
+## The bug
+
+The redaction rule treated pwd like password. Normal output such as pwd = /home/deploy or workdir=/app pwd=/app had the path replaced by [REDACTED]. A missing path misleads the AI agent that is debugging the remote machine.
+
+## The fix
+
+scripts/lib/redact.py keeps password and passwd in the first rule and gives pwd its own rule. The pwd rule does not redact a value that looks like a path (a value that starts with / or ~/ or ./ or ../). Any other pwd value is still redacted. A new file tests/test_redact.py covers both examples from the bug report and the password cases. Both README files list the new test file.
+
+## Files changed
+
+- README.en.md
+- README.md
+- scripts/lib/redact.py
+- tests/test_redact.py
+
+## How to use the fix
+
+1. Get a copy of the project Hayuuka/sshhh.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 50-sshhh-11.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 11.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers two options: remove pwd from the rule or require a stronger context. The fix takes a third path that the chatbot chose: keep pwd and skip only path-like values. The reason: removing pwd would let a password in a string like Pwd=secret pass through unredacted and reach the AI agent's log. With this fix a pwd password that starts with / or ~/ or ./ still passes through unredacted. A password that the person stored in the vault is still replaced wherever the password appears. The maintainer may prefer the simpler removal.
+
+## Search words
+
+sshhh redact pwd password passwd REDACTED false positive pwd = /home/deploy workdir path 脱敏 误伤
+
+## The full patch
+
+`````diff
+diff --git a/README.en.md b/README.en.md
+index 7cc0920..05076f1 100644
+--- a/README.en.md
++++ b/README.en.md
+@@ -358,6 +358,7 @@ py -3.14 -m venv .venv
+ .venv/Scripts/python.exe tests/test_flow.py   # main flow and status codes
+ .venv/Scripts/python.exe tests/test_lock.py   # cross-process locking
+ py -3.14 tests/test_docs.py                   # docs/code consistency
++py -3.14 tests/test_redact.py                 # redaction rules
+ ```
+ 
+ The tests spin up a real local SSH server — no mocks, no network needed.
+diff --git a/README.md b/README.md
+index 4bfd0eb..9e5f757 100644
+--- a/README.md
++++ b/README.md
+@@ -342,6 +342,7 @@ py -3.14 -m venv .venv
+ .venv/Scripts/python.exe tests/test_flow.py   # 主流程与状态码
+ .venv/Scripts/python.exe tests/test_lock.py   # 并发锁
+ py -3.14 tests/test_docs.py                   # 文档与代码一致性
++py -3.14 tests/test_redact.py                 # 脱敏规则
+ ```
+ 
+ 测试会起一个本地 SSH 服务端做真实连接，不依赖外网。
+diff --git a/scripts/lib/redact.py b/scripts/lib/redact.py
+index e69c6e0..d12b894 100644
+--- a/scripts/lib/redact.py
++++ b/scripts/lib/redact.py
+@@ -8,7 +8,11 @@ from urllib.parse import quote
+ PLACEHOLDER = "[REDACTED]"
+ 
+ _GENERIC = [
+-    re.compile(r"(?i)((?:password|passwd|pwd)\s*[=:]\s*)(\S+)"),
++    re.compile(r"(?i)((?:password|passwd)\s*[=:]\s*)(\S+)"),
++    # `pwd` 也是「当前目录」：`pwd = /home/deploy`、`workdir=/app pwd=/app` 是正常输出，
++    # 抹掉路径会误导排障。值看起来是路径（/、~/、./、../ 开头）时不脱敏；
++    # 其余情况（如连接串里的 `Pwd=secret`）照旧脱敏。
++    re.compile(r"(?i)(pwd\s*[=:]\s*)(?!~?/|\.{1,2}/)(\S+)"),
+     re.compile(r"(?i)(--password[= ])(\S+)"),
+ ]
+ 
+diff --git a/tests/test_redact.py b/tests/test_redact.py
+new file mode 100644
+index 0000000..ede9873
+--- /dev/null
++++ b/tests/test_redact.py
+@@ -0,0 +1,73 @@
++"""脱敏规则测试：通用规则不能误伤正常输出。
++
++`pwd` 既可能是密码字段，也是「当前目录」。路径信息被抹掉会误导排障，
++所以 `pwd = /home/deploy` 这类输出必须原样保留，真正的密码仍要脱敏。
++
++运行：
++    py -3.14 tests/test_redact.py
++"""
++
++from __future__ import annotations
++
++import sys
++from pathlib import Path
++
++SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
++sys.path.insert(0, str(SCRIPTS))
++
++from lib.redact import PLACEHOLDER, Redactor  # noqa: E402
++
++PASSED = 0
++FAILED = 0
++
++
++def check(name: str, cond: bool, detail: str = "") -> None:
++    global PASSED, FAILED
++    if cond:
++        PASSED += 1
++        print(f"  [ok] {name}")
++    else:
++        FAILED += 1
++        print(f"  [FAIL] {name}" + (f"  -> {detail}" if detail else ""))
++
++
++def main() -> int:
++    r = Redactor()
++
++    print("== pwd 是路径时不脱敏 ==")
++    for line in (
++        "pwd = /var/www",
++        "pwd = /home/deploy",
++        "workdir=/app pwd=/app",
++        "PWD=/root",
++        "pwd: ~/project",
++        "pwd=./build",
++        "pwd=../shared",
++    ):
++        out = r.clean(line)
++        check(f"原样保留：{line}", out == line, out)
++
++    print("\n== 密码仍然脱敏 ==")
++    for line, want in (
++        ("password=abc123", f"password={PLACEHOLDER}"),
++        ("Password: hunter2", f"Password: {PLACEHOLDER}"),
++        ("passwd = s3cret", f"passwd = {PLACEHOLDER}"),
++        ("mysql --password=abc123 -e status", f"mysql --password={PLACEHOLDER} -e status"),
++        ("Uid=app;Pwd=s3cret", f"Uid=app;Pwd={PLACEHOLDER}"),
++        ("pwd=abc123", f"pwd={PLACEHOLDER}"),
++    ):
++        out = r.clean(line)
++        check(f"脱敏：{line}", out == want, out)
++
++    print("\n== 已知密码不受路径豁免影响 ==")
++    known = Redactor(["/Sup3r/Secret"])
++    out = known.clean("pwd=/Sup3r/Secret")
++    check("已登记的密码即使像路径也被替换", "/Sup3r/Secret" not in out, out)
++
++    print("\n" + "=" * 46)
++    print(f"通过 {PASSED} 项，失败 {FAILED} 项")
++    return 0 if FAILED == 0 else 1
++
++
++if __name__ == "__main__":
++    sys.exit(main())
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-51-coldguard-59.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-51-coldguard-59.md
+
+# Fix 51: ColdGuard: timestamps without a timezone are read in the server's local zone
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Santhosh-zeta/ColdGuard
+- Bug report title: fix(core): interpret naive timestamps in an explicit timezone (--tz), not the server's local zone
+- Bug report: number 59 ([open the bug report](https://github.com/Santhosh-zeta/ColdGuard/issues/59))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/51-coldguard-59.patch](fixes/51-coldguard-59.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/51-coldguard-59.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-51-coldguard-59.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-51-coldguard-59.html
+
+## The bug
+
+parse_csv_log turned a timestamp without a timezone into a number using the local timezone of the machine. The same vaccine temperature log could give different elapsed times on a different server or across a daylight saving change.
+
+## The fix
+
+parse_csv_log in core/utils.py gains a tz parameter with the default Asia/Kolkata as the bug report asks. A timestamp without an offset is read in that zone. A timestamp with an offset is respected. An unknown zone name gives a clear error. coldguard_cli.py gains --tz. tests/test_parse_csv.py gains tests that set the TZ environment variable to three zones and compare exact numbers. README.md and CHANGELOG.md describe the flag.
+
+## Files changed
+
+- CHANGELOG.md
+- README.md
+- coldguard_cli.py
+- core/utils.py
+- tests/test_parse_csv.py
+
+## How to use the fix
+
+1. Get a copy of the project Santhosh-zeta/ColdGuard.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 51-coldguard-59.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 59.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The default behaviour changes: a file with no offsets was read in the machine's zone before and is read as Asia/Kolkata now. The bug report asks for that default. The API in api/main.py uses the same default and gets no new parameter because the bug report lists only the core file and the command line. The fix uses Python's zoneinfo module. On Windows zoneinfo needs the tzdata package and the fix does not add tzdata to the requirements. The Hindi README is not updated. The chatbot confirmed the expected numbers in the tests with a scratch script.
+
+## Search words
+
+ColdGuard parse_csv_log naive timestamp timezone local zone --tz Asia/Kolkata DST dateutil zoneinfo vaccine cold chain
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 9877e8d..b30a423 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -17,6 +17,7 @@ All notable changes to ColdGuard are documented here. Format follows [Keep a Cha
+ - `CITATION.cff`, `.editorconfig`, translation issue template, REST API docs
+ 
+ ### Fixed
++- Timestamps without a timezone are now read in an explicit zone (`tz` on `parse_csv_log`, `--tz` on the CLI, default `Asia/Kolkata`) instead of the server's local zone, so the same CSV gives the same result on every machine and across a DST change; timestamps with an offset (`+05:30`, `Z`) are unaffected (#59)
+ - CSV import now auto-detects the delimiter (comma, semicolon, tab, pipe), accepts decimal commas, a UTF-8 BOM and Windows (cp1252) files, works with in-memory input, and error messages list the columns that were found (#127; based on the approach in #138 by @MM071022)
+ - Security: forced patched `minimatch` (>=11.0.5) and `glob` (>=14.0.4) for the mobile app's transitive dependencies via npm `overrides`, resolving two moderate Dependabot alerts (GHSA-g3hv-75wg-m249, GHSA-3g3m-2fjr-6pw4); mobile tests and the Android bundle verified
+ - Readings that are NaN or infinite are rejected with a clear error (HTTP 422 on both `/analyse` and `/export/dhis2`) instead of reporting a NaN potency
+diff --git a/README.md b/README.md
+index 3a4f54c..ab56b20 100644
+--- a/README.md
++++ b/README.md
+@@ -171,6 +171,13 @@ PYTHONPATH=. python coldguard_cli.py \
+     --input data/raw/extended_excursion_25c.csv \
+     --vaccine OPV \
+     --output report.json
++
++# Timestamps without a timezone are read as Asia/Kolkata on every machine;
++# name another IANA zone with --tz. Timestamps with an offset (+05:30, Z) are respected.
++PYTHONPATH=. python coldguard_cli.py \
++    --input data/raw/demo_dpt_power_outage.csv \
++    --vaccine DPT \
++    --tz UTC
+ ```
+ 
+ ### Python API
+diff --git a/coldguard_cli.py b/coldguard_cli.py
+index bdba6aa..2195d74 100644
+--- a/coldguard_cli.py
++++ b/coldguard_cli.py
+@@ -165,6 +165,9 @@ def main():
+                         help="Logger uncertainty in °C (default 0.5)")
+     parser.add_argument("--seed", type=int, default=None, metavar="N",
+                         help="RNG seed for reproducible results")
++    parser.add_argument("--tz", default="Asia/Kolkata", metavar="ZONE",
++                        help="Timezone for timestamps that carry no offset, as an IANA name "
++                             "(default Asia/Kolkata). Timestamps with an offset are respected")
+     parser.add_argument("--output", "-o", metavar="FILE",
+                         help="Write full JSON result to FILE instead of stdout summary")
+     parser.add_argument("--json", action="store_true",
+@@ -188,7 +191,7 @@ def main():
+         sys.exit(1)
+ 
+     try:
+-        timestamps, temperatures = parse_csv_log(str(csv_path))
++        timestamps, temperatures = parse_csv_log(str(csv_path), tz=args.tz)
+     except Exception as exc:
+         if args.validate_only and (args.json or args.output):
+             err_report = {
+diff --git a/core/utils.py b/core/utils.py
+index 35ac9c2..8982e7f 100644
+--- a/core/utils.py
++++ b/core/utils.py
+@@ -7,6 +7,7 @@ from __future__ import annotations
+ import io
+ from pathlib import Path
+ from typing import IO, Any, Dict, List, Optional, Tuple, Union
++from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+ 
+ import numpy as np
+ import pandas as pd
+@@ -65,12 +66,24 @@ def _detect_delimiter(text: str) -> str:
+     return best if counts[best] > 0 else ","
+ 
+ 
+-def parse_csv_log(filepath: Union[str, Path, IO]) -> Tuple[np.ndarray, np.ndarray]:
++#: Zone a timestamp without an offset is read in, unless the caller says otherwise.
++DEFAULT_TZ = "Asia/Kolkata"
++
++
++def parse_csv_log(
++    filepath: Union[str, Path, IO], tz: str = DEFAULT_TZ
++) -> Tuple[np.ndarray, np.ndarray]:
+     """Parse a temperature log CSV (a path or an open text/binary file object).
+ 
+     Expected columns: ``timestamp`` (ISO-8601 or Unix) and a temperature column
+     (``temperature_celsius``, or any column name containing ``temp``).
+ 
++    A timestamp without a timezone is read in the zone ``tz`` (an IANA name,
++    default ``Asia/Kolkata``), never in the machine's local zone, so the same
++    file gives the same result on every server and across a DST change. A
++    timestamp that carries its own offset (``+05:30``, ``Z``) is respected, and
++    Unix timestamps are unaffected.
++
+     Handles the common export variants automatically:
+ 
+     - delimiter: comma, semicolon, tab or pipe (detected from the header line)
+@@ -87,9 +100,16 @@ def parse_csv_log(filepath: Union[str, Path, IO]) -> Tuple[np.ndarray, np.ndarra
+     Raises
+     ------
+     ValueError
+-        If the file cannot be parsed. Messages name the columns that were found
+-        or the offending row, so the user can fix the file.
++        If the file cannot be parsed, or ``tz`` is not a known timezone name.
++        Messages name the columns that were found or the offending row, so the
++        user can fix the file.
+     """
++    try:
++        zone = ZoneInfo(tz)
++    except (ZoneInfoNotFoundError, ValueError, TypeError) as exc:
++        raise ValueError(
++            f"Unknown timezone {tz!r}. Use an IANA name such as 'Asia/Kolkata' or 'UTC'."
++        ) from exc
+     text, label = _read_text(filepath)
+     delimiter = _detect_delimiter(text)
+     try:
+@@ -118,8 +138,10 @@ def parse_csv_log(filepath: Union[str, Path, IO]) -> Tuple[np.ndarray, np.ndarra
+     if pd.api.types.is_numeric_dtype(ts_raw):
+         timestamps = ts_raw.values.astype(float)
+     else:
++        parsed = (dtparser.parse(str(t)) for t in ts_raw)
+         timestamps = np.array(
+-            [dtparser.parse(str(t)).timestamp() for t in ts_raw], dtype=float
++            [(d if d.tzinfo is not None else d.replace(tzinfo=zone)).timestamp() for d in parsed],
++            dtype=float,
+         )
+ 
+     # Temperatures: numbers as-is; text columns may use a decimal comma ("5,2").
+diff --git a/tests/test_parse_csv.py b/tests/test_parse_csv.py
+index 7a95bd3..45d2a64 100644
+--- a/tests/test_parse_csv.py
++++ b/tests/test_parse_csv.py
+@@ -1,5 +1,6 @@
+ """parse_csv_log must cope with the exports real loggers and spreadsheets produce."""
+ import io
++import time
+ 
+ import numpy as np
+ import pytest
+@@ -90,3 +91,51 @@ def test_non_numeric_temperature_names_the_row(tmp_path):
+ def test_empty_file_is_a_value_error(tmp_path):
+     with pytest.raises(ValueError):
+         parse_text("", tmp_path=tmp_path)
++
++
++# --- timezone of timestamps without an offset ---------------------------------
++
++NAIVE = "timestamp,temperature_celsius\n2024-01-01T00:00:00,5.0\n2024-01-01T06:00:00,6.0\n"
++# 2024-01-01T00:00:00 in Asia/Kolkata (+05:30) is 2023-12-31T18:30:00Z.
++KOLKATA_MIDNIGHT = 1704047400.0
++UTC_MIDNIGHT = 1704067200.0
++
++
++def _set_tz(monkeypatch, name):
++    monkeypatch.setenv("TZ", name)
++    if hasattr(time, "tzset"):  # not on Windows
++        time.tzset()
++
++
++@pytest.fixture(autouse=True)
++def _restore_tz():
++    yield
++    if hasattr(time, "tzset"):
++        time.tzset()
++
++
++@pytest.mark.parametrize("machine_tz", ["UTC", "America/New_York", "Asia/Tokyo"])
++def test_naive_timestamps_do_not_depend_on_the_machine_timezone(monkeypatch, machine_tz):
++    _set_tz(monkeypatch, machine_tz)
++    ts, _ = parse_csv_log(io.StringIO(NAIVE))
++    assert ts.tolist() == [KOLKATA_MIDNIGHT, KOLKATA_MIDNIGHT + 6 * 3600]
++
++
++def test_tz_parameter_sets_the_zone_of_naive_timestamps(monkeypatch):
++    _set_tz(monkeypatch, "America/New_York")
++    ts, _ = parse_csv_log(io.StringIO(NAIVE), tz="UTC")
++    assert ts.tolist() == [UTC_MIDNIGHT, UTC_MIDNIGHT + 6 * 3600]
++
++
++@pytest.mark.parametrize("stamp", ["2024-01-01T00:00:00Z", "2024-01-01T05:30:00+05:30"])
++def test_timestamps_with_an_offset_are_respected(monkeypatch, stamp):
++    _set_tz(monkeypatch, "Asia/Tokyo")
++    text = f"timestamp,temperature_celsius\n{stamp},5.0\n"
++    for tz in ("Asia/Kolkata", "America/New_York"):
++        ts, _ = parse_csv_log(io.StringIO(text), tz=tz)
++        assert ts.tolist() == [UTC_MIDNIGHT]
++
++
++def test_unknown_timezone_is_a_clear_error():
++    with pytest.raises(ValueError, match="Unknown timezone 'Mars/Olympus'"):
++        parse_csv_log(io.StringIO(NAIVE), tz="Mars/Olympus")
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
