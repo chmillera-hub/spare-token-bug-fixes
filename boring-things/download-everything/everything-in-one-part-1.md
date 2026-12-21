@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1455 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1454 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1460,7 +1460,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-337-security-checker-196.md
 - boring-things/bug-fixes/fix-338-security-checker-249.md
 - boring-things/bug-fixes/fix-339-security-checker-330.md
-- boring-things/bug-fixes/fix-34-archy-781.md
 
 
 ---
@@ -255166,6 +255165,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The gospel with no blood](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [Keep the writer alive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
@@ -257909,8 +257909,9 @@ These pages were changed on this day after they were first added, for example wi
 - [Reactions to Gemini Neon](reactions-to-gemini-neon/README.md): at the author's request every reaction page (32 pages) traded its push-back section for a section of surprising and weird but fruitful finds that keeps the useful facts and drops the corrections that read as nitpicks.
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (42 pages):
+### Added 20 December 2026 (43 pages):
 
+- [The gospel with no blood](general-reflections/the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [Keep the writer alive](reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
@@ -259589,6 +259590,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The gospel with no blood](the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [If Jesus had left a library](if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [The book that arrived as a conversation](the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
 - [Clicking from dog to wolf](clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
@@ -259677,6 +259679,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The gospel with no blood](general-reflections/the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [Keep the writer alive](reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
@@ -533266,150 +533269,3 @@ index 7250be2..285169e 100644
 [Back to the shelf](README.md)
 
 <!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-34-archy-781.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-34-archy-781.md
-
-# Fix 34: Archy: graph --format dot writes node names unescaped so a quote mark in a path gives invalid DOT
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: fix(graph): `archy graph --format dot` writes node names unescaped, so a `"` in a path produces invalid DOT
-- Bug report: number 781 ([open the bug report](https://github.com/hslee16/Archy/issues/781))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/34-archy-781.patch](fixes/34-archy-781.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/34-archy-781.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-34-archy-781.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-34-archy-781.html
-
-## The bug
-
-archy graph --format dot put node names straight between quote marks. A directory name that holds a quote mark or a backslash ended the DOT name early and Graphviz rejected the file.
-
-## The fix
-
-src/archy/cli_graph.py gains a _dot_id helper that escapes the backslash first and then the quote mark. Node lines and edge lines both use the helper. tests/test_cli_graph.py gains a test that builds a graph directly and checks the escaped output and reads the quoted strings back with a small tokenizer.
-
-## Files changed
-
-- src/archy/cli_graph.py
-- tests/test_cli_graph.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 34-archy-781.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 781.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report names src/archy/cli.py as the file. The function had moved to src/archy/cli_graph.py by the day of writing and the fix is made there.
-
-## Search words
-
-Archy graph --format dot _graph_to_dot escape quote backslash invalid DOT id Graphviz _dot_id
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/cli_graph.py b/src/archy/cli_graph.py
-index 5e25b90..44bb2f6 100644
---- a/src/archy/cli_graph.py
-+++ b/src/archy/cli_graph.py
-@@ -517,12 +517,18 @@ def _affected_test_paths(graph: nx.DiGraph, result: Affected) -> list[str]:
-     return out
- 
- 
-+def _dot_id(name: str) -> str:
-+    """`name` as a quoted DOT id, with `\\` and then `"` escaped so the string stays one id."""
-+    escaped = str(name).replace("\\", "\\\\").replace('"', '\\"')
-+    return f'"{escaped}"'
-+
-+
- def _graph_to_dot(g: nx.DiGraph) -> str:
-     lines = ["digraph imports {", '  rankdir="LR";']
-     for n, d in sorted(g.nodes(data=True)):
-         style = ' style="dashed" color="gray"' if d.get("external") else ""
--        lines.append(f'  "{n}"[{style.strip()}];')
-+        lines.append(f"  {_dot_id(n)}[{style.strip()}];")
-     for u, v in sorted(g.edges()):
--        lines.append(f'  "{u}" -> "{v}";')
-+        lines.append(f"  {_dot_id(u)} -> {_dot_id(v)};")
-     lines.append("}")
-     return "\n".join(lines)
-diff --git a/tests/test_cli_graph.py b/tests/test_cli_graph.py
-index 8ba19c1..bcbc8e4 100644
---- a/tests/test_cli_graph.py
-+++ b/tests/test_cli_graph.py
-@@ -672,3 +672,52 @@ def test_impact_headline_is_unchanged_when_any_file_resolves(tmp_path: Path):
-     result = CliRunner().invoke(main, args)
-     assert result.output.startswith("# 1 module(s) depend on 1 changed module(s)")
-     assert "(did you mean" in result.output
-+
-+
-+def _dot_strings(text: str) -> list[str]:
-+    """The quoted strings of a DOT file, unescaped; raises on a quote that never closes."""
-+    out: list[str] = []
-+    i = 0
-+    while i < len(text):
-+        if text[i] != '"':
-+            i += 1
-+            continue
-+        i += 1
-+        chars: list[str] = []
-+        while text[i] != '"':
-+            if text[i] == "\\":
-+                i += 1
-+            chars.append(text[i])
-+            i += 1
-+        out.append("".join(chars))
-+        i += 1
-+    return out
-+
-+
-+def test_graph_to_dot_escapes_quotes_and_backslashes_in_node_names() -> None:
-+    """A `"` or `\\` in a directory name must not end the DOT id early (#781)."""
-+    import networkx as nx
-+
-+    from archy.cli_graph import _graph_to_dot
-+
-+    g = nx.DiGraph()
-+    g.add_node('pkg.q"x.m', external=False)
-+    g.add_node("pkg.back\\slash", external=False)
-+    g.add_node("pkg.with space.m", external=False)
-+    g.add_node("pkg.a", external=False)
-+    g.add_edge('pkg.q"x.m', "pkg.a")
-+    g.add_edge("pkg.back\\slash", "pkg.a")
-+    g.add_edge("pkg.with space.m", "pkg.a")
-+
-+    dot = _graph_to_dot(g)
-+
-+    assert '  "pkg.q\\"x.m"[];' in dot
-+    assert '  "pkg.q\\"x.m" -> "pkg.a";' in dot
-+    assert '  "pkg.back\\\\slash" -> "pkg.a";' in dot
-+    # Already valid DOT, and unchanged.
-+    assert '  "pkg.with space.m" -> "pkg.a";' in dot
-+    # Every quote closes, and the ids read back as the node names.
-+    strings = _dot_strings(dot)
-+    for name in g.nodes:
-+        assert name in strings
-+    assert dot.count('"pkg.q"x') == 0
-`````
-
-[Back to the shelf](README.md)
