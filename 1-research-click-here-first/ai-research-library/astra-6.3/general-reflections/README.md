@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](my-fucking-printer-has-a-village.md#cyan21-index-b)
+
+A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+### 12:30 PM · <a name="rage21-index-a"></a>[Anger Would Like to Correct the Minutes](anger-would-like-to-correct-the-minutes.md#rage21-index-b)
+
+The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+### 12:30 PM · <a name="dennis21-index-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-index-b)
+
+After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
+
 ### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](the-town-that-could-buy-a-window.md#pane21-index-b)
 
 An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?

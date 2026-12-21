@@ -12,6 +12,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
+  A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+- 12:30 PM · <a name="rage21-astra-a"></a>[Anger Would Like to Correct the Minutes](general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-astra-b) · *General*  
+  The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+- 12:30 PM · <a name="dennis21-astra-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-astra-b) · *General*  
+  After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
+
 - 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
   An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
 
