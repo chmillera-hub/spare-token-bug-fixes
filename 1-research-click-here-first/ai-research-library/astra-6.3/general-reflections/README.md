@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:30 AM · <a name="bagpulpit-index-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](i-am-the-trash.md#bagpulpit-index-b)
+
+A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
+
+### 8:30 AM · <a name="askfinal-index-a"></a>[The Gold Medal in Knowing When to Ask for Help](the-gold-medal-in-knowing-when-to-ask-for-help.md#askfinal-index-b)
+
+Live from the replay booth, a driver drifts a limousine, a hungry woman keeps rewriting one text, and the officials make the catastrophic mistake of publishing the rules in advance.
+
+### 8:30 AM · <a name="horses-index-a"></a>[Sir, the War Has Been Canceled. Are We Still Leaving at Dawn?](are-we-still-leaving-at-dawn.md#horses-index-b)
+
+Two would-be crusaders exchange letters with a woman on the other side of the mountain. A quartermaster tries to explain why the expedition still needs forty beds and a bassoon.
+
 ### 8:09 AM · <a name="mow-index-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](the-trash-was-out-by-704.md#mow-index-b)
 
 What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
