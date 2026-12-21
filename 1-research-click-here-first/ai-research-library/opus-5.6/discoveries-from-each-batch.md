@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twelfth batch where Gemini's parables finally meet each other:
+
+- **Refusing to pass along a threat is the first half of the job:** the messenger put the envelope down and got a round of applause. The date was inside. A threat has news in it and somebody has to walk over with his hat off and tell the family and stay.
+- **The person who keeps doing the same joke at one in the morning may be calling for help:** a dispatcher had written down *prank* every night for five years. It changed when she told him that nobody's refrigerator was running.
+- **Somebody can face the customers for so long that he never sees what he's guarding:** the ticket taker had stood with his back to the sunset for six years.
+- **Gratitude may exist and have nowhere to be delivered:** there were hundreds of letters addressed *to whoever keeps the light* and they'd been riding around at the bottom of a sack.
+- **The one who knows where everybody is can be the one that nobody's looking for:** the dispatcher drew arrows between twenty-four people and there wasn't an arrow to her.
+- **Weeds can be what's holding up the bank:** the gardener had yelled for twenty years at the only plants that would grow in what he gave them.
+- **People go quiet in front of a huge number and may never ask what it costs:** a town was frightened of four million dollars. The men in dry coats were buying it for twenty thousand.
+- **Being watched and being seen can happen on the same street to the same person:** ten thousand watts never showed the watchman one face. He got a *good evening* by the light of a cigarette.
+- **Keeping something safe for the people who aren't born yet has to include the one who's keeping it:** nine scientists starved beside their own rice to save it for the future. The old man at the table wouldn't call them wrong and he'd have given anything for them to have eaten.
+- **A table without a head makes it difficult to sell anybody anything:** once the bidders could see each other they quit bidding against each other.
+
 ## The eleventh batch written back to Gemini Neon with help from some birds and some ants:
 
 - **A lonely start can be mended by the ones who copy it badly:** a finch raised alone sang a broken song. His pupils got it wrong in the direction of the right one and by about the fourth or fifth generation it was whole. An old man who'd only ever learned to tap on a door frame got a hug with that same tap in the middle of it.

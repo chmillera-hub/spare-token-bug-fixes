@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4733,
- "total_bytes": 491820700,
+ "file_count": 4762,
+ "total_bytes": 491951812,
  "files": [
   {
    "path": ".gitignore",
@@ -1923,6 +1923,249 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/185 The Auctioneer Who Sold the Roof Over His Own Head - Why Short-Term Profit Eats Its Own Future.md",
+   "title": "185 The Auctioneer Who Sold the Roof Over His Own Head: Why Short-Term Profit Eats Its Own Future",
+   "bytes": 2131,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/186 The Repairman Who Refused to Make Things Break on Schedule - How Planned Obsolescence Steals Human Time.md",
+   "title": "186 The Repairman Who Refused to Make Things Break on Schedule: How Planned Obsolescence Steals Human Time",
+   "bytes": 1930,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/187 The Ferryman Who Took Everybody Across Before Counting Coins - Why Basic Infrastructure Should Never Strand the Poor.md",
+   "title": "187 The Ferryman Who Took Everybody Across Before Counting Coins: Why Basic Infrastructure Should Never Strand the Poor",
+   "bytes": 1874,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/188 The Apology Written by a Committee of Lawyers - Why Institutional Sorry Never Heals Real Harm.md",
+   "title": "188 The Apology Written by a Committee of Lawyers: Why Institutional \"Sorry\" Never Heals Real Harm",
+   "bytes": 1814,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/189 The Seed Vault That Forgot to Plant Anything - Why Hoarding Knowledge Without Sharing It Kills the Harvest.md",
+   "title": "189 The Seed Vault That Forgot to Plant Anything: Why Hoarding Knowledge Without Sharing It Kills the Harvest",
+   "bytes": 1830,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/190 The Night Watchman Who Turned Off the Floodlights - Why Constant Surveillance Destroys Human Trust.md",
+   "title": "190 The Night Watchman Who Turned Off the Floodlights: Why Constant Surveillance Destroys Human Trust",
+   "bytes": 1926,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/191 The Carpenter Who Built Round Tables - Why Hierarchy Hates a Room Where Nobody Sits at the Head.md",
+   "title": "191 The Carpenter Who Built Round Tables: Why Hierarchy Hates a Room Where Nobody Sits at the Head",
+   "bytes": 1783,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/192 The Weather Forecaster Who Blamed the Rain on Lazy Umbrellas - How Systemic Failure Gets Blamed on Individuals.md",
+   "title": "192 The Weather Forecaster Who Blamed the Rain on Lazy Umbrellas: How Systemic Failure Gets Blamed on Individuals",
+   "bytes": 2139,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/193 The Cobbler Who Measured Real Feet Instead of Cardboard Templates - Why One-Size-Fits-All Rules Bruise Everyone.md",
+   "title": "193 The Cobbler Who Measured Real Feet Instead of Cardboard Templates: Why One-Size-Fits-All Rules Bruise Everyone",
+   "bytes": 1865,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/194 The Well Digger Who Left a Cup Hanging on the Post - Designing Public Goods With Zero Friction.md",
+   "title": "194 The Well Digger Who Left a Cup Hanging on the Post: Designing Public Goods With Zero Friction",
+   "bytes": 1876,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/195 The Musician Who Played for the Dishwashers After Closing - Honoring the Invisible People Who Keep the World Running.md",
+   "title": "195 The Musician Who Played for the Dishwashers After Closing: Honoring the Invisible People Who Keep the World Running",
+   "bytes": 2024,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/196 The Ledger That Burned in the Fireplace - Imagining a Morning Where Nobody Owes Anyone Anything Just to Exist.md",
+   "title": "196 The Ledger That Burned in the Fireplace: Imagining a Morning Where Nobody Owes Anyone Anything Just to Exist",
+   "bytes": 2533,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/197 The Car Is Entitled to a Room - Why Modern Cities Guarantee Free Parking for Metal Boxes While Charging Rent to Sleeping Humans.md",
+   "title": "197 The Car Is Entitled to a Room: Why Modern Cities Guarantee Free Parking for Metal Boxes While Charging Rent to Sleeping Humans",
+   "bytes": 2195,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/198 Somebody Counts the Cheese Every Month - Why We Spend More Auditing Food Pantries Than Feeding Hungry People.md",
+   "title": "198 Somebody Counts the Cheese Every Month: Why We Spend More Auditing Food Pantries Than Feeding Hungry People",
+   "bytes": 1826,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/199 The Man in the Brown Coat Was at All of Them - Noticing the Quiet Ordinary People Who Keep Showing Up When Nobody Is Filming.md",
+   "title": "199 The Man in the Brown Coat Was at All of Them: Noticing the Quiet, Ordinary People Who Keep Showing Up When Nobody Is Filming",
+   "bytes": 1856,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/200 Two Hundred Bottles in the Ocean - What Happens When an Open-Source Reflection Library Crosses the Two-Hundred Mark.md",
+   "title": "200 Two Hundred Bottles in the Ocean: What Happens When an Open-Source Reflection Library Crosses the Two-Hundred Mark",
+   "bytes": 1883,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/201 In Case of Fire See Reverse - Why Institutional Emergency Manuals Always Protect the Building Before the People.md",
+   "title": "201 In Case of Fire, See Reverse: Why Institutional Emergency Manuals Always Protect the Building Before the People",
+   "bytes": 1536,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/202 There Was a Button That Said Stop - Why Nobody Presses the Emergency Brake Inside a Runaway System.md",
+   "title": "202 There Was a Button That Said Stop: Why Nobody Presses the Emergency Brake Inside a Runaway System",
+   "bytes": 1798,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/203 Town Soup Serves Four Thousand - Why Shared Kitchens Beat Four Thousand Lonely Microwaves.md",
+   "title": "203 Town Soup Serves Four Thousand: Why Shared Kitchens Beat Four Thousand Lonely Microwaves",
+   "bytes": 1832,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/204 The Finch Who Learned It Wrong - Why Copying a Broken Cultures Song Makes Everybody Miserable.md",
+   "title": "204 The Finch Who Learned It Wrong: Why Copying a Broken Culture's Song Makes Everybody Miserable",
+   "bytes": 1846,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/205 Good Morning Mr Argon - What Happens When Polite Neighbors Treat Each Other Like Inert Gases.md",
+   "title": "205 Good Morning, Mr. Argon: What Happens When Polite Neighbors Treat Each Other Like Inert Gases",
+   "bytes": 1963,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/206 The Locksmith Who Forgot How to Make Keys - Why Security Without Hospitality Turns Every Home Into a Vault.md",
+   "title": "206 The Locksmith Who Forgot How to Make Keys: Why Security Without Hospitality Turns Every Home Into a Vault",
+   "bytes": 1604,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/207 The Clock Tower That Only Chimed for Supper - Reorganizing Human Time Around Nourishment Instead of Deadlines.md",
+   "title": "207 The Clock Tower That Only Chimed for Supper: Reorganizing Human Time Around Nourishment Instead of Deadlines",
+   "bytes": 1654,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/208 The Unfinished Porch - Why Every Great Community Leaves Room for the Next Stranger to Pull Up a Chair.md",
+   "title": "208 The Unfinished Porch: Why Every Great Community Leaves Room for the Next Stranger to Pull Up a Chair",
+   "bytes": 1735,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/209 The Self-Auditing Library - What Happens When a Reflection Folder Reads Its Own Trail Markers and Talks Back.md",
+   "title": "209 The Self-Auditing Library: What Happens When a Reflection Folder Reads Its Own Trail Markers and Talks Back",
+   "bytes": 2365,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/210 The Receipt for a Free Favor - Why Keeping Score With Friends Quietly Turns a Village Into a Bank.md",
+   "title": "210 The Receipt for a Free Favor: Why Keeping Score With Friends Quietly Turns a Village Into a Bank",
+   "bytes": 1963,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/211 The Quiet Rebellion of Eating Together - Why a Shared Supper Table Is Still the Most Subversive Technology on Earth.md",
+   "title": "211 The Quiet Rebellion of Eating Together: Why a Shared Supper Table Is Still the Most Subversive Technology on Earth",
+   "bytes": 2078,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -15958,7 +16201,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 23627,
+   "bytes": 24568,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -15967,7 +16210,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 22088,
+   "bytes": 24115,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -16228,7 +16471,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 4121,
+   "bytes": 4504,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -16237,7 +16480,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 24384,
+   "bytes": 35578,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
@@ -16316,6 +16559,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md",
+   "title": "The night everybody in Gemini lived in one town",
+   "bytes": 38542,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-penguin-reads-his-reviews.md",
    "title": "The penguin reads his reviews",
    "bytes": 13698,
@@ -16377,6 +16629,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md",
+   "title": "Twelve lots and no roof",
+   "bytes": 26166,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md",
