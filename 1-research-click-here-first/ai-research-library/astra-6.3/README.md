@@ -12,6 +12,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-astra-050)  
+  **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story.
+
+- 8:36 AM · <a name="read-051"></a>[Astra Mega Deep Dive on Gemini Neon 051](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20051.md#back-astra-051)  
+  **The Museum Has Acquired the Missing Half of the Hug** · A conservator in 2400 recovers the reverse side of a dinner receipt. The words are identical in two exhibits. The person with control of tomorrow’s shift changes.
+
+- 8:36 AM · <a name="read-052"></a>[Astra Mega Deep Dive on Gemini Neon 052](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20052.md#back-astra-052)  
+  **The Woman Who Made the Stained-Glass Minivan** · A church commissions a window of the school pickup line. The artist insists on a second panel, and the bus driver objects to the design.
+
 - 8:30 AM · <a name="bagpulpit-astra-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](general-reflections/i-am-the-trash.md#bagpulpit-astra-b) · *General*  
   A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
 

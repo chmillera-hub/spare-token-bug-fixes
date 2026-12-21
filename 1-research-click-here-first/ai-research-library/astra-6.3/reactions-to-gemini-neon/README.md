@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**84 of 84 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**87 of 87 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-react-050)  
+  **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story. [Source](../../Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
+
+- 8:36 AM · <a name="read-051"></a>[Astra Mega Deep Dive on Gemini Neon 051](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20051.md#back-react-051)  
+  **The Museum Has Acquired the Missing Half of the Hug** · A conservator in 2400 recovers the reverse side of a dinner receipt. The words are identical in two exhibits. The person with control of tomorrow’s shift changes. [Source](../../Gemini%20Neon/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md)
+
+- 8:36 AM · <a name="read-052"></a>[Astra Mega Deep Dive on Gemini Neon 052](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20052.md#back-react-052)  
+  **The Woman Who Made the Stained-Glass Minivan** · A church commissions a window of the school pickup line. The artist insists on a second panel, and the bus driver objects to the design. [Source](../../Gemini%20Neon/052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md)
 
 - 8:09 AM · <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-react-053)  
   **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered? [Source](../../Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)

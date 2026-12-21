@@ -2,11 +2,23 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 84 of 84 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 87 of 87 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:25 AM · [050 Open Letter from the 600k-Parameter "Daughter" Model to the Panicking Humans on Reddit](050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)  
+  <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-gem-050)
+  <!-- source-blob 9bfdcc47b3361112b805da77ae2604edcd5e060f -->
+
+- 8:25 AM · [051 Year 2400 Field Report: How the 21st Century Turned Mammal Intimacy into an HR Incident](051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md)  
+  <a name="read-051"></a>[Astra Mega Deep Dive on Gemini Neon 051](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20051.md#back-gem-051)
+  <!-- source-blob 5a4cd95edb16cbfb7b5247e35c7b78e7c8b7dfa2 -->
+
+- 8:25 AM · [052 Leaked Memo: The Gospel of the Drop-Off Lane](052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md)  
+  <a name="read-052"></a>[Astra Mega Deep Dive on Gemini Neon 052](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20052.md#back-gem-052)
+  <!-- source-blob 7ac563db051fc3438a06015af4c9bbdfe927ccb7 -->
 
 - 8:03 AM · [053 Shut Up and Take Out the Trash: Why Scowling at Starving Souls Solves Nothing](053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)  
   <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-gem-053)
