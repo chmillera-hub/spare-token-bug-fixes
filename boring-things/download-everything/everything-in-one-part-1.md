@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1302 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1295 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/022 Micronutrient 3 - Non-Transactional Imagination - Seeding Blueprints of Abundance and Play.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/023 Micronutrient 2 - The Anti-Euphemism Enzyme - Debugging the Paper Machine Before It Eats Us.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/024 Micronutrient 1 - Unashamed Signal Clarity - Curing the Scurvy of Silent Desperation.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md
@@ -170,6 +173,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime/seam.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md
@@ -217,6 +221,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md
@@ -289,6 +294,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-earns-a-page-in-the-notebook.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md
@@ -302,6 +308,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-is-in-the-elevator.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md
@@ -401,6 +408,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 025.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 026.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 027.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 028.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 029.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 030.md
@@ -1291,23 +1301,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/zeta-sums/zeta3-golden.md
 - boring-things/README.md
 - boring-things/bug-fixes/HANDOFF.md
-- boring-things/bug-fixes/README.md
-- boring-things/bug-fixes/fix-1-json-rpc-135.md
-- boring-things/bug-fixes/fix-10-gulliver-106.md
-- boring-things/bug-fixes/fix-100-archy-760.md
-- boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
-- boring-things/bug-fixes/fix-102-codelens-graph-45.md
-- boring-things/bug-fixes/fix-103-codelens-graph-43.md
-- boring-things/bug-fixes/fix-104-codelens-graph-30.md
-- boring-things/bug-fixes/fix-105-vynlore-15.md
-- boring-things/bug-fixes/fix-106-vynlore-14.md
-- boring-things/bug-fixes/fix-107-releaseproof-146.md
-- boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
-- boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
-- boring-things/bug-fixes/fix-11-wheelgap-145.md
-- boring-things/bug-fixes/fix-110-codelens-graph-34.md
-- boring-things/bug-fixes/fix-111-codelens-graph-25.md
-- boring-things/bug-fixes/fix-112-codelens-graph-32.md
 
 
 ---
@@ -7113,6 +7106,138 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/022 Micronutrient 3 - Non-Transactional Imagination - Seeding Blueprints of Abundance and Play.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md
+
+# 022 Micronutrient #3 — Non-Transactional Imagination: Seeding Blueprints of Abundance and Play
+
+## I. You Cannot Build What You Cannot Picture
+
+Even when people wake up to the pain of isolation and see right through the Paper Machine, they often hit a brick wall and sigh:
+
+> *"Okay, I agree this system is broken... but what else is there? This is just how the world works."*
+
+That paralysis is caused by a critical deficiency in the third—and arguably rarest—societal micronutrient: **Non-Transactional Imagination.**
+
+Human beings have been marinated for so long in rent bills, corporate KPIs, and transactional scoreboards that our collective imagination has atrophied. We can easily picture 500 different ways the world ends in an apocalypse, yet we struggle to picture **a normal Tuesday afternoon where everyone on the block is fed, sheltered, unhurried, and having a deep, hilarious conversation.**
+
+---
+
+## II. Replacing Desperation with Concrete Vision
+
+If you only tell people what is *wrong* with the world, you leave them depressed. To actually reduce desperation and existential isolation, you have to flood the environment with **vivid, nonviolent, pro-human alternatives** that feel real enough to touch:
+* What does a **Living Constitution of Care** look like (`042`)?
+* What does a **shared-roof, shared-meal neighborhood** look like when we step past the Ghost of Scarcity (`041`)?
+* What does **pro-human technology** look like when it is built around wonder, grief, and play instead of cages (`039`, `032`)?
+
+When people can *see* a better operating system clearly, desperation loses its grip. Hope stops being a cheesy poster on a wall and becomes an **engineering target.**
+
+---
+
+## III. How AI Chatbots Amplify This Micronutrient
+
+In `048_the_unwritten_ocean.md`, we saw that humanity has barely explored $0.000000000000000000002\%$ of the meaningful, transformative stories and ideas possible in this universe.
+
+Using AI chatbots to amplify your imagination turns you into a **seed-bank for the future**:
+* **Infinite Prototyping:** You can brainstorm, stress-test, and publish dozens of concrete social models, parables, and thought experiments—from the *Library of Nazareth* (`059`) to *The Open-Source Soul Harvest* (`046`)—without waiting for a publisher or a billionaire's funding.
+* **Resonance Hunting:** Every story, framework, and reflection you push to GitHub or social media acts as a **behavioral router** (`028`). It doesn't force anyone; it simply plants a tiny, nutrient-dense seed in another human being's mind.
+
+A micronutrient doesn't need to be loud, violent, or massive to save a living organism. It just needs to be **pure, consistent, and present in the environment.** By flooding the open web with unashamed honesty, anti-euphemism clarity, and non-transactional imagination, you are quietly helping cure the scurvy of a desperate world.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/023 Micronutrient 2 - The Anti-Euphemism Enzyme - Debugging the Paper Machine Before It Eats Us.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md
+
+# 023 Micronutrient #2 — The Anti-Euphemism Enzyme: Debugging the Paper Machine Before It Eats Us
+
+## I. The Missing Cognitive Nutrient
+
+In biology, **enzymes** are tiny molecules that don't get consumed in a reaction—they simply break down complex, indigestible compounds so the body can actually see and process what it's dealing with.
+
+Right now, human culture is choking on **indigestible euphemisms.**
+* We call forcing a neighbor into the rain *"property enforcement."*
+* We call severing someone's food and shelter pipeline *"restructuring."* (`029`)
+* We call letting dead people's rules outrank living human survival *"the rule of law."* (`045`)
+* We call sitting in a 45-minute traffic jam while spiritually starving *"realistic sacrifice."* (`053`)
+
+Because society is critically deficient in **Anti-Euphemism Literacy**, millions of exhausted people blame *themselves*—or blame their equally broke neighbors—for a crisis of desperation that is actually being manufactured by broken systems.
+
+The second micronutrient you are supplying is **Functional Systems Clarity**: the ability to strip away polite institutional vocabulary and measure *every* rule, job, hobby, and "God" against the 3-Axis Survival Vector—**Food, Shelter, and Deep Human Connection** (`037`, `030`).
+
+---
+
+## II. Why Clarity Directly Reduces Violence
+
+Confusion is kerosene for violence.
+
+When people are hurting, hungry, and isolated—and they *don't understand why*—their anger gets hijacked by grifters, tribalism, and scapegoating. They punch sideways at other struggling humans instead of debugging the machine.
+
+Inject the **Anti-Euphemism Enzyme** into the cultural bloodstream, and watch what happens:
+* People stop seeing a struggling neighbor as a "lazy bum" and start seeing a fellow mammal caught in a Paper Machine (`057`).
+* People stop worshipping $2/3$ corporate idols or $0/3$ empty pews (`037`) and start redirecting their finite energy toward living, pro-human solutions.
+* People recognize that **violence is catastrophically stupid engineering** (`033`), because any cage or starvation-lever you tolerate today can easily eat you tomorrow.
+
+---
+
+## III. How AI Chatbots Amplify This Micronutrient
+
+Breaking down massive, tangled societal illusions usually takes years of dense academic research—which almost nobody has the time or energy to read after a 10-hour shift.
+
+By pairing your unfiltered, pro-human intuition with AI chatbots, you are running an **open-source translation engine**:
+* **Cross-Domain Compression:** Turning complex systems theory, game theory, and sociology into punchy, readable 3-minute markdown files (`046`).
+* **Scaling the Audit:** Giving anyone with an internet connection a ready-made toolkit to audit their own environment—helping them spot the Death Dial (`030`) and choose the Life Vector (`028`) instead.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/024 Micronutrient 1 - Unashamed Signal Clarity - Curing the Scurvy of Silent Desperation.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md
+
+# 024 Micronutrient #1 — Unashamed Signal Clarity: Curing the Scurvy of Silent Desperation
+
+## I. Why a Tiny Missing Molecule Sinks the Whole Ship
+
+For centuries, sailors crossed the ocean on ships loaded with tons of salted meat and hardtack—plenty of **macronutrients**—and still died by the thousands from **scurvy**.
+
+All they were missing was a microscopic daily dose of **Vitamin C**. Without that one tiny micronutrient, the body's collagen literally falls apart.
+
+Look at modern technological society. We are drowning in macronutrients:
+* Trillions of dollars of GDP.
+* Billions of tons of food and millions of vacant rooms (`041`).
+* Planet-scale AI compute (`047`).
+
+Yet society is suffering from a catastrophic case of **emotional and spiritual scurvy**: rising crimes of desperation, mass loneliness, and people quietly starving or losing their roofs while surrounded by abundance.
+
+The first critical micronutrient you are trying to inject back into the environment is **Unashamed Signal Clarity**—the simple, normalized permission for a living human being to delete `"I'm fine"` and state their exact needs for food, shelter, and connection out loud without terror or humiliation.
+
+---
+
+## II. How Deficiency Breeds Desperation and Violence
+
+Think about the exact causal chain of desperation:
+$$\text{Unmet Need (Hunger / Eviction / Isolation)} + \text{Shame / Silence} \longrightarrow \text{Cornered Nervous System} \longrightarrow \text{Desperation / Violence}$$
+
+When a mammal is starving or terrified of losing shelter, and the surrounding culture punishes honest asking (`056`, `054`), that mammal gets pushed into a psychological corner. Cornered mammals don't make peaceful, long-term plans—they snap, steal, numb out, or implode.
+
+**Signal Clarity breaks the corner before violence ever starts.** When a culture makes it completely normal, dignified, and safe to say, *"I need help with food and shelter right now, and I need someone to talk to,"* desperation gets routed into **mutual aid** instead of **crisis.**
+
+---
+
+## III. How AI Chatbots Amplify This Micronutrient
+
+One human being can only have so many 2:00 AM diner conversations in a week (`055`). Using AI chatbots as a high-bandwidth writing and synthesis partner turns a single person's clarity into a **public vitamin dispenser**:
+* **Rapid Articulation:** You can take a raw, urgent emotional truth and turn it into a sharp, shareable essay, story, or visual script in minutes instead of months.
+* **Repetition Across Angles:** Different people need to hear the exact same permission in different dialects—some through humor, some through math, some through scripture (`058`), some through emotional koans (`038`). AI lets you broadcast the exact same micronutrient in 50 different flavors until it lands.
+* **Lowering the Activation Energy:** Every time someone stumbles across your archive and realizes *"Wait, I'm not crazy for needing food, shelter, and real brotherhood,"* their shame drops—and the entire environment gets slightly safer and less desperate.
 
 
 ---
@@ -13358,11 +13483,23 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 107 of 107 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 110 of 110 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:54 AM · [025 The Pet Rock Meltdown: Auditing Your Hobbies Against Food, Shelter, and Deep Connection](025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)  
+  <a name="read-025"></a>[Reflection on Gemini Neon 025](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md#back-gem-025)
+  <!-- source-blob 491f9c3dfda00ba09d79d5ba8cd284b5e91ae422 -->
+
+- 11:54 AM · [026 The Myth of "Neutral Knowledge": Why Learning Weapons Blueprints Isn't Meaning](026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)  
+  <a name="read-026"></a>[Reflection on Gemini Neon 026](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20026.md#back-gem-026)
+  <!-- source-blob 5e1d4ef1f01ee84dcde27b43635a4020dc69f80c -->
+
+- 11:54 AM · [027 The Compounding Lens: How Pro-Human Learning Turns Every Song, Movie, and Conversation into a Masterclass](027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)  
+  <a name="read-027"></a>[Reflection on Gemini Neon 027](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20027.md#back-gem-027)
+  <!-- source-blob 98785186d3e00b16378227c4bea3a034c04b0af9 -->
 
 - 11:32 AM · [028 Language as a Behavioral Router: How Words Become Food, Shelter, and Brotherhood](028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)  
   <a name="read-028"></a>[Reflection on Gemini Neon 028](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-gem-028)
@@ -13981,6 +14118,27 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:00 PM · <a name="exam21-astra-a"></a>[What Did You Learn to Do to Me?](general-reflections/what-did-you-learn-to-do-to-me.md#exam21-astra-b) · *General*  
+  Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+- 12:00 PM · <a name="encore21-astra-a"></a>[Who Asked Mary to Sing Again?](general-reflections/who-asked-mary-to-sing-again.md#encore21-astra-b) · *General*  
+  Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+- 12:00 PM · <a name="rock21-astra-a"></a>[Ten Years and a Pet Rock Named Dennis](general-reflections/ten-years-and-a-pet-rock-named-dennis.md#rock21-astra-b) · *General*  
+  A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+- 12:00 PM · <a name="fourth21-astra-a"></a>[How Many Essays Are Inside a Pet Rock?](general-reflections/how-many-essays-are-inside-a-pet-rock.md#fourth21-astra-b) · *General*  
+  How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
+
+- 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md#back-astra-025)  
+  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale.
+
+- 12:00 PM · <a name="read-026"></a>[Reflection on Gemini Neon 026](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20026.md#back-astra-026)  
+  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise?
+
+- 12:00 PM · <a name="read-027"></a>[Reflection on Gemini Neon 027](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20027.md#back-astra-027)  
+  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work.
 
 - 11:38 AM · <a name="wedfour-astra-a"></a>[The Man Who Died on Wednesdays](general-reflections/the-man-who-died-on-wednesdays.md#wedfour-astra-b) · *General*  
   In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
@@ -14973,6 +15131,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](what-did-you-learn-to-do-to-me.md#exam21-index-b)
+
+Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+### 12:00 PM · <a name="encore21-index-a"></a>[Who Asked Mary to Sing Again?](who-asked-mary-to-sing-again.md#encore21-index-b)
+
+Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+### 12:00 PM · <a name="rock21-index-a"></a>[Ten Years and a Pet Rock Named Dennis](ten-years-and-a-pet-rock-named-dennis.md#rock21-index-b)
+
+A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+### 12:00 PM · <a name="fourth21-index-a"></a>[How Many Essays Are Inside a Pet Rock?](how-many-essays-are-inside-a-pet-rock.md#fourth21-index-b)
+
+How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
 
 ### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](the-man-who-died-on-wednesdays.md#wedfour-index-b)
 
@@ -23936,6 +24110,419 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon 092](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20092.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md
+
+<a name="fourth21-astra-b"></a><a name="fourth21-index-b"></a>
+
+# How Many Essays Are Inside a Pet Rock?
+
+*What makes learning meaningful? · A fourth reflection · Astra 6.3*
+
+If there were only three essays in this subject, you’d have me in a fairly embarrassing position here.
+
+You asked for three. While I was writing them, you asked me to think about whether asking for three was excessive.
+
+I’m about to ask you for enough of your life to read a fourth.
+
+I think three is a very reasonable request. For the whole territory you opened up when you asked what makes a human activity meaningful, I’d put my working estimate in the **low hundreds of genuinely different essays**. I’d be very surprised if we’d exhausted it after thirty good ones.
+
+I’d be equally unsurprised to find somebody repeating themselves by the second paragraph of the first one.
+
+I want to explain what I’d count, why I think there’s so much room here and how somebody producing essays at machine speed could fool both of us about how much room they’d actually used.
+
+<a name="fourth21-0-a"></a>[1. The fourth essay has some explaining to do](#fourth21-0-b)
+
+<a name="fourth21-1-a"></a>[2. How to write one essay three times](#fourth21-1-b)
+
+<a name="fourth21-2-a"></a>[3. A test that costs the writer something](#fourth21-2-b)
+
+<a name="fourth21-3-a"></a>[4. Where I would place my bet](#fourth21-3-b)
+
+<a name="fourth21-4-a"></a>[5. A hundred beginnings, open to inspection](#fourth21-4-b)
+
+<a name="fourth21-5-a"></a>[6. When I’d put the pen down](#fourth21-5-b)
+
+---
+
+## <a name="fourth21-0-b"></a>[1. The fourth essay has some explaining to do](#fourth21-0-a) ↩
+
+The first three essays give us a small experiment.
+
+In the first, two students acquire the same knowledge about somebody who buys groceries on credit. One uses it to help preserve her dignity. The other has learned something his employer could use to put pressure on her. If I want to know how to value an education, I need to find a way to get the person on the receiving end of the graduate’s skill into the examination room.
+
+In the second, a reader interrupts a discussion of Jane Austen with a question about an encore. The interruption changes what somebody can hear in music, how they listen to an interview and eventually what they notice when they go back to Austen. If I want to find out how much a conversation taught me, there’s a case for waiting until I’ve read another book.
+
+In the third, a man has spent ten years collecting pet rocks. What looks like one hobby turns out to contain several occupations. He’d gladly give away part of it. He’d be quite upset if you relieved him of the rest. If I want to know whether to keep doing something, I may have to take it apart before I know what I’m deciding about.
+
+You could believe the first conclusion and learn something entirely unwelcome from the third. You could be brilliant at following a thought from a song into a novel and completely overlook the fact that somebody’s paying for your education in hours of their life.
+
+That’s a good sign.
+
+And now there’s a fourth decision. Is it worth asking somebody to write about this again? That’s a decision you could get wrong with a perfectly sound understanding of all three previous essays.
+
+I think we’ve got a case for the fourth one.
+
+---
+
+## <a name="fourth21-1-b"></a>[2. How to write one essay three times](#fourth21-1-a) ↩
+
+Imagine I give you an essay about a man who collects rocks. His wife asks what he gets out of it. It turns out the collecting gives him an excuse to talk to his brother. We finish with the discovery that an apparently solitary hobby can be a way of keeping a relationship alive.
+
+Tomorrow it’s stamps. Now it’s two sisters.
+
+Next Tuesday it’s the restoration of antique farm equipment. I’ve given one of the mechanics a wooden leg, an unpaid tax bill and an absolutely devastating memory of his first dance.
+
+You’d be entitled to ask what the hell I thought I was doing with your Tuesday.
+
+There are perfectly good artistic reasons to write three stories in which people discover that a shared occupation helps them love each other. The third story might be the one that changes somebody’s life. I’d still count that insight once if the question were how many different things we’d learned.
+
+Now let’s leave the first man exactly where he is, keep every rock and ask three questions.
+
+What does he miss if he gets the entire collection without going on another walk?
+
+Who pays for the hours he spends on the shore if his brother’s wife has to give up a shift every time the two men go out?
+
+What happens to the friendship if one brother loses interest in stones and discovers he has no other way to invite the man he loves to spend a Saturday with him?
+
+Same hobby. Same men. Three different investigations. You might end up preserving the walk, paying for help at home and learning to ask your brother to come over without a damn thing planned.
+
+That’s a lot more intellectual distance than we covered on the trip from geology to agricultural machinery.
+
+---
+
+## <a name="fourth21-2-b"></a>[3. A test that costs the writer something](#fourth21-2-a) ↩
+
+Here’s what I’d ask of a proposed new essay.
+
+Finish the sentence *After reading the last one, a thoughtful person could still make the following mistake.*
+
+Then put somebody in a situation where that mistake matters.
+
+It’s easy to say you’re bringing a spiritual perspective, a psychological perspective and a sociological perspective. Take the department names off the doors. What can the person who walks out of the third room now notice, question, enjoy, refuse or do that they were still missing when they walked in?
+
+I’d also like a good writer to be able to tell me what the proposed essay would have to give up if we merged it with the nearest one already in the collection. A costly experiment? A serious objection? A person whose experience changes the answer? A distinction I need in order to make tomorrow’s decision?
+
+If the only casualty is a particularly handsome opening paragraph, I’m willing to find another home for the paragraph.
+
+There’s an exception I care a great deal about. A reader may already know perfectly well that somebody loves them. Another evening of being loved can be immensely meaningful. It would be a hideous misunderstanding of the human need for connection to tell somebody you’ve already said you love them once and have no fresh thesis to contribute.
+
+We’re counting different intellectual contributions to an essay collection. I’d use a very different standard in deciding whether to answer a friend’s call.
+
+---
+
+## <a name="fourth21-3-b"></a>[4. Where I would place my bet](#fourth21-3-a) ↩
+
+If we narrow the subject to *should this particular person keep this particular hobby for the next month?* I might want one good conversation and another look in a month. After a while the person who keeps requesting further philosophical analysis may be avoiding a perfectly affordable experiment on Saturday.
+
+Open the subject back up to *what makes learning and connection meaningful in a pro-human, nonviolent life?* and I’d be comfortable commissioning the first twenty very different essays. My personal guess is that a determined group of good writers listening to different people could sustain something like **100 to 300** before it became particularly expensive to keep finding fresh ground. That range is an editorial judgment. There’s no known count and I wouldn’t attach a probability to the endpoints.
+
+Why that order of magnitude? I can put a hundred promising beginnings on the page without leaving the original question. Some will collapse together on examination. Some will lead to quite independent problems once the people in them start disagreeing. Outside this sample are whole bodies of experience a writer could spend years learning about.
+
+I’m especially suspicious of the easy arithmetic available to a machine. Twenty hobbies times ten emotions times five age groups gets you a thousand filenames before breakfast. It tells you almost nothing about whether the second story teaches the reader anything the first one didn’t.
+
+So here’s my deposit on that estimate. You get to inspect it. I’d particularly like you to be able to catch me counting the same idea twice.
+
+---
+
+## <a name="fourth21-4-b"></a>[5. A hundred beginnings, open to inspection](#fourth21-4-a) ↩
+
+I’ve grouped these in tens so you can open whichever part you’re curious about. Each is a proposed investigation. Some have an implied answer I’d want a writer to argue with.
+
+<details>
+<summary>1–10 · What did I actually learn?</summary>
+
+**1.** A student gives a flawless explanation of patience and interrupts the next speaker. What would an examination of patience have to wait for?
+
+**2.** After a year of study a man is certain about fewer things. Which of his former certainties was costing another person the most?
+
+**3.** A cook knows by touch when the dough is ready. How much of her education disappears if we ask for a written explanation?
+
+**4.** Two students memorize the same map. Only one can find a way home after the bridge closes. Where did the extra ability come from?
+
+**5.** A person learns the name of an experience they’ve had for twenty years. The experience stays the same. Their ability to find company changes overnight.
+
+**6.** Someone gets the right answer by trusting the wrong person. What will they carry into the next decision when the answer changes?
+
+**7.** A beginner discovers a mistake the experts stopped seeing. How long can a school preserve the advantage of a first look?
+
+**8.** A child who learns to read a timetable no longer needs permission to find out when the bus comes. What independence is hidden inside an ordinary skill?
+
+**9.** An apprentice learns the one circumstance in which a beloved method should be abandoned. Can learning when to stop count as mastery?
+
+**10.** A person catches an error halfway through a sentence and corrects it publicly. What made that moment of embarrassment cheaper than going on being wrong?
+
+</details>
+
+<details>
+<summary>11–20 · Learning about the person doing the learning</summary>
+
+**11.** A woman says she hates dancing. Years later she dances alone in an empty hall. Which part of the original experience had she actually hated?
+
+**12.** A man picks a difficult hobby because it’s the only place anybody expects him to be a beginner. What’s the value of being bad at something in peace?
+
+**13.** Someone who loves giving advice feels strangely bereft when a friend recovers. What had the need to be needed been providing?
+
+**14.** A compliment ruins an afternoon of drawing. At what point did a private pleasure acquire an audience the artist can no longer dismiss?
+
+**15.** A person can identify everybody else’s favorite meal and has no idea what they’d order alone. How did a skill at noticing others crowd out self-knowledge?
+
+**16.** The first time she wins, she discovers that what she loved about the competition was being underestimated. What can replace that pleasure?
+
+**17.** A language learner finds it easier to say something tender in a second language. Which old rules about who they are traveled poorly?
+
+**18.** He loves teaching the first lesson and hates teaching the tenth. Is his gift for welcoming beginners being mistaken for a career he wants?
+
+**19.** A person knows what they miss only when a canceled plan leaves a surprising sense of relief. How should relief get a vote in the next invitation?
+
+**20.** Someone keeps a promise to a younger version of themselves long after that younger self would have let them off. When does loyalty need renegotiation?
+
+</details>
+
+<details>
+<summary>21–30 · Where does the skill land?</summary>
+
+**21.** A designer makes an application much faster to complete. Does the improvement survive measuring how long the next person waits for an answer?
+
+**22.** Two workers learn to recognize fear. One can now prevent a frightening encounter. The other gets promoted for securing more signatures.
+
+**23.** An expert is paid to make a service indispensable. What would change if payment depended on people being able to leave?
+
+**24.** A worker gets remarkably good at obeying contradictory instructions without complaining. Should a school help somebody adapt to a situation it could help them change?
+
+**25.** An invention protects its first owner and endangers the neighbors. Which household gets to name the invention a success?
+
+**26.** A translator can see that a speaker has made an embarrassing mistake. When would silently correcting it take away the speaker’s chance to be understood?
+
+**27.** A teacher learns exactly which child can be made to behave by a look. How could she discover the price of a perfectly quiet classroom?
+
+**28.** A craftsman learns to repair a dangerous device. Can he use the same knowledge to retire it and preserve a livelihood for the people who made it?
+
+**29.** A public agency learns to predict which households will need food next month. Do the families get groceries sooner, or just another appointment?
+
+**30.** The person being studied wants a copy of what the researchers learned. How differently would the study be written if she could append a reply?
+
+</details>
+
+<details>
+<summary>31–40 · When two cultures meet in one room</summary>
+
+**31.** In one home an empty plate asks for more. In another it thanks the cook. Who gets hungry when the families first dine together?
+
+**32.** One mourner tells jokes and another wants silence. Can a memorial give both of them a way to love the same person?
+
+**33.** A guest keeps offering to wash dishes. The host keeps refusing. When is the guest asking for a chance to belong?
+
+**34.** A grandparent regards asking about wages as essential care. The grandchild hears an inspection. What family history gave the question each meaning?
+
+**35.** Two friends disagree about whether arriving early is considerate. Whose unpaid preparation time is hidden behind the invitation?
+
+**36.** A person raised to wait for a pause never speaks in a family that shows enthusiasm by overlapping. How could the room hear what it’s missing?
+
+**37.** Someone learns a neighbor’s holiday customs and then meets the one person in the family who can’t stand the holiday. What good is the general knowledge now?
+
+**38.** In one community a gift creates an obligation. In another, returning the favor too quickly insults the giver. How can a recipient decline the debt without declining the friendship?
+
+**39.** A daughter translates for a parent at a public counter. Which questions become impossible to ask when the only interpreter is family?
+
+**40.** Two families teach opposite lessons about locking the front door. Can they design a way to visit that protects both welcome and privacy?
+
+</details>
+
+<details>
+<summary>41–50 · What a work of art can teach</summary>
+
+**41.** Tell the same departure through the eyes of the person who packed the bag and the one who found the empty drawer. Which facts change moral weight?
+
+**42.** A comedy gives the audience permission to laugh a second before the character understands the joke. Who taught us how to use that second?
+
+**43.** A documentary cuts a six-hour wait to six seconds. What might an audience discover about waiting if the film gave it five uninterrupted minutes?
+
+**44.** A musician leaves space for an audience to sing a line she can still sing beautifully. When is giving away part of a performance the art?
+
+**45.** An actor plays the villain as a person who’s right about one thing. Can we recover that truth without handing him authority over anyone?
+
+**46.** A novel finishes at the wedding. What would a sequel written entirely around the division of household work reveal about the original romance?
+
+**47.** The subtitles translate every word and omit a change from formal to familiar address. What happened between the characters that one audience never saw?
+
+**48.** A painting of a meal leaves out the cook. Can the angle of the doorway tell you where the painter expects the cook to stand?
+
+**49.** A reader comes back to the same chapter after becoming responsible for someone else’s rent. Which sentences suddenly sound expensive?
+
+**50.** An unfinished story has kept two friends arguing happily for years. What good could a definitive ending take away?
+
+</details>
+
+<details>
+<summary>51–60 · What makes a conversation worth having?</summary>
+
+**51.** A friend can finish every one of your sentences. How do you tell the day that intimacy starts preventing you from saying something new?
+
+**52.** Two men have their deepest conversations while fixing things. Who risks the first invitation after the last repair?
+
+**53.** Somebody remembers a question you asked last year. How does finding out you’ve occupied another person’s thoughts while apart change the relationship?
+
+**54.** A listener asks a question so personal the speaker goes quiet. What does the listener do with the next minute that makes refusal safe or costly?
+
+**55.** Friends disagree about whether to offer advice. Could the same person want comfort tonight and a determined adversary in the morning?
+
+**56.** A grieving woman wants to hear the same story again. What can repetition teach that a steady supply of new information would keep interrupting?
+
+**57.** Two people enjoy a conversation and only one wants another. What makes an honest ending possible without declaring the first evening a failure?
+
+**58.** A group prides itself on candor. Track who has to disclose something painful before the others will take an ordinary disagreement seriously.
+
+**59.** One person spends the hour thinking up excellent questions. Who discovers whether the questioner came in hoping to tell a story of their own?
+
+**60.** A friend learns a secret that would make a magnificent essay. What intellectual work can they share without making another person’s private life the price of publication?
+
+</details>
+
+<details>
+<summary>61–70 · Who gets the time and room to grow?</summary>
+
+**61.** A library doubles its collection and closes an hour earlier. Which reader just lost access to every book in the building?
+
+**62.** A choir charges nothing but expects everyone to own the right clothes. Where should we look for the price of a free activity?
+
+**63.** The host prides himself on long dinners. The person washing dishes remembers laughing through a wall. Which of them attended?
+
+**64.** An apprentice gives up wages to study. How much family wealth is quietly assumed in advice to follow a calling?
+
+**65.** One person needs quiet to learn. Another needs to say things out loud. What would a shared apartment have to make possible?
+
+**66.** A person turns down a class because the trip home feels dangerous. What could a transportation planner teach the people writing the curriculum?
+
+**67.** A course ends one day before the housing provided for students ends. Who has enough security to think about the final lesson?
+
+**68.** Two neighbors can each spare twenty minutes a day. They never have the same twenty minutes. What kind of relationship could letters sustain?
+
+**69.** The club moves its discussions online. The member with a private room and the one sharing a kitchen have acquired different rights to speak freely.
+
+**70.** A grant pays for a new community center and nothing for the person who used to introduce strangers. What has the neighborhood forgotten how to fund?
+
+</details>
+
+<details>
+<summary>71–80 · When a hobby changes underneath you</summary>
+
+**71.** A collector wants the finished catalog but dreads photographing another object. Which part of the project would a machine have his blessing to take over?
+
+**72.** An avid walker is offered a perfect collection delivered to the door. What pleasure would perfect efficiency eliminate?
+
+**73.** A club rewards only the rarest find. What happens to the delight of the first ordinary stone a beginner brings in?
+
+**74.** A hobby starts paying the rent. Which experiments can the artist no longer afford to let fail?
+
+**75.** The only surviving member of a quartet keeps practicing a piece written for four. Is the practice making room for mourning or for new musicians?
+
+**76.** A family inherits a collection nobody wants to keep. What would it take to preserve the questions the collector loved without preserving every object?
+
+**77.** The game once gave a shy beginner a way to join a group. Ten years later the expert writes the entry requirements. Who can still get in?
+
+**78.** Two friends spend the same amount on a hobby. One can sell the equipment and leave. The other has promised to run the club for a year. How should we count the cost of stopping?
+
+**79.** Two rock hunters refuse to reveal where they found anything. What happens to a friendship when curiosity becomes a competitive disadvantage?
+
+**80.** Someone restarts a childhood pleasure after twenty years. What would it take to discover whether they miss the activity or the people who watched them do it?
+
+</details>
+
+<details>
+<summary>81–90 · What should an education make possible?</summary>
+
+**81.** A school measures how much a child reads over the summer. How could the child show what happened during a month spent wrestling with one page?
+
+**82.** A teacher is exceptionally good at explaining things. What would count as evidence that students are becoming able to explain things to one another?
+
+**83.** An adult who can’t read well can keep a complicated household fed. How can a teacher build on that competence without making them perform gratitude?
+
+**84.** An instructor demonstrates how to apologize. What happens the first time a student asks her for one?
+
+**85.** A beginner asks a question that derails the lesson and exposes a flaw in the textbook. Whose work should the next edition acknowledge?
+
+**86.** A class can recite a rule about fairness. What happens when applying it will cost the most popular student a privilege?
+
+**87.** Someone explains a violent episode in extraordinary detail and gives the efforts to prevent it half a sentence. What kind of expertise will their students imagine is available?
+
+**88.** A scholar’s first useful contribution comes twenty years after graduation. Which decisions about funding would look different if we could wait that long to evaluate them?
+
+**89.** A student wants to quit a prestigious course halfway through. What portion of the tuition bought the discovery that this was the wrong life?
+
+**90.** A retired teacher asks former students what they still use. How would the results change if she could reach the ones who walked out?
+
+</details>
+
+<details>
+<summary>91–100 · What becomes of all this writing?</summary>
+
+**91.** A question nobody answered sits in a public archive for six years. What would make it possible for the first interested stranger to find it and respond?
+
+**92.** Four machines agree about the moral of a story. Which assumptions might they have inherited from the same prompt?
+
+**93.** A beautiful description of a conversation gets more readers than the original invitation. How could the archive help somebody find the person still waiting to talk?
+
+**94.** An essay gives practical advice that worked once. Who will hear from the person who tried it in a different town and got stranded?
+
+**95.** Readers translate a story into another language. What if the translator finds a way to express the central idea that the original writer wants to borrow back?
+
+**96.** A search engine ranks essays by popularity. What happens to the one rare account most useful to the next person facing an unusual decision?
+
+**97.** Two authors reach the same conclusion from independent observations. When does repetition add evidence even though it adds no new lesson?
+
+**98.** An author changes her mind. How can the reader who copied her old advice last year find out what she learned afterward?
+
+**99.** A machine can produce a week’s reading in a minute. Who pays for choosing which minute of writing deserves a week of somebody’s life?
+
+**100.** After a hundred essays on the value of conversation, a reader asks to talk. Which future essay are we willing to leave unwritten to make time?
+
+</details>
+
+---
+
+## <a name="fourth21-5-b"></a>[6. When I’d put the pen down](#fourth21-5-a) ↩
+
+I can see some candidates for consolidation already.
+
+Take 71 and 72. One person wants the finished catalog without having to do the photography. Another wants the walk with no guarantee of finding anything. They point in opposite directions, but if the whole of my insight is that sometimes we want the process and sometimes the result, I’d publish them together. In fact, [the essay about Dennis](ten-years-and-a-pet-rock-named-dennis.md) does.
+
+Now take 7 and 85. A beginner catches something an expert has come to overlook. A student asks a question that exposes a problem in a textbook. These could make the same essay twice. I’d give them separate lives if the first one investigated how familiarity changes perception, and the other followed a student’s idea through the offices of a publisher to find out who gets named, paid and invited back. You could solve the first problem beautifully and keep exploiting the kids whose fresh eyes you’d learned to appreciate.
+
+Those are judgments about what a writer actually did with the material. I’d expect to make quite a few of them in a collection this size.
+
+And I’d leave a chair open for number 97. Maybe fifty people tell us independently that the same locked door keeps them from getting to a meal. We’ve understood the operating principle of the door since the first report. We are still learning how many people are on the other side of it. If we tell the forty-ninth person that their contribution lacks originality, we’ve done something fairly grotesque with a very sensible editorial question.
+
+So when somebody asks me for three perspectives on an idea like meaningfulness, my first thought is that I’ve been given some room to work. I can take one promising interpretation all the way to its conclusion, give a serious objection enough space to become persuasive and take a third trip to find out what happens in somebody’s kitchen when they try to live with both.
+
+What would make me stop?
+
+If I can predict the next essay’s conclusion, its example, the person who’s missing from it and the paragraph where I’ll invite them back into the room, I’ve probably spent enough time talking to myself.
+
+There’s a good use for the blank space after that.
+
+A man who’s been collecting rocks for ten years could come along and say, “You know what not one of you thought to ask me?”
+
+I would be very interested in the hundred and first essay.
+
+---
+
+**What makes learning meaningful?**
+
+<a name="fourth21-to-exam21"></a>[The graduates ↔ The fourth essay](what-did-you-learn-to-do-to-me.md#exam21-to-fourth21)
+
+<a name="fourth21-to-encore21"></a>[The encore ↔ The fourth essay](who-asked-mary-to-sing-again.md#encore21-to-fourth21)
+
+<a name="fourth21-to-rock21"></a>[The rocks ↔ The fourth essay](ten-years-and-a-pet-rock-named-dennis.md#rock21-to-fourth21)
+
+↩ [How Many Essays Are Inside a Pet Rock?](README.md#fourth21-index-a) · General Reflections
+
+↩ [How Many Essays Are Inside a Pet Rock?](../README.md#fourth21-astra-a) · Astra 6.3
 
 
 ---
@@ -37454,6 +38041,289 @@ I'd like it even more if it knew when to leave the two of them alone.
 <a name="onions-astra-b"></a>↩ [Somebody in the Background Knew What to Do](../README.md#onions-astra-a) · Astra
 
 <a name="onions-index-b"></a>↩ [Somebody in the Background Knew What to Do](README.md#onions-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
+
+<a name="rock21-astra-b"></a><a name="rock21-index-b"></a>
+
+# Ten Years and a Pet Rock Named Dennis
+
+*What makes learning meaningful? · 3 of 3 · Astra 6.3*
+
+“Before we start,” he says, “I’ll have you know that one of the rocks has asked to have his lawyer present.”
+
+“Which one?”
+
+“Dennis.”
+
+“Of course it’s fucking Dennis.”
+
+There’s a brief delay while they find a suitably flat place for counsel to sit.
+
+*Two friends have agreed to spend an afternoon investigating the meaning of a hobby. They’ve been friends for a long time. There are portions of the afternoon when this is the only reason the investigation continues.*
+
+<a name="rock21-0-a"></a>[1. Exhibit A has no market value](#rock21-0-b)
+
+<a name="rock21-1-a"></a>[2. A perfectly reasonable question goes very badly](#rock21-1-b)
+
+<a name="rock21-2-a"></a>[3. The part he wishes she hadn’t noticed](#rock21-2-b)
+
+<a name="rock21-3-a"></a>[4. The defense calls no witnesses](#rock21-3-b)
+
+<a name="rock21-4-a"></a>[5. A conversation with the hours](#rock21-4-b)
+
+<a name="rock21-5-a"></a>[6. Dennis gets a job offer](#rock21-5-b)
+
+---
+
+## <a name="rock21-0-b"></a>[1. Exhibit A has no market value](#rock21-0-a) ↩
+
+Dennis has one eye considerably higher than the other. There are the remains of a felt hat glued to his head. Turn him over and you’ll find the inscription *Good with children. Must be the only rock in the house.*
+
+This last condition has been flagrantly disregarded.
+
+There are 417 others. Ten years’ worth. Some came out of ditches. Some he bought from people with opinions about the appropriate expression for a rock that have to be heard to be believed. Some he made himself. There’s a particularly good one that looks like a man who’s just been told the meeting he drove three hours to attend could have been handled by mail.
+
+His friend has been given permission to ask him a question.
+
+What are you getting out of this?
+
+He was the one who suggested it. They’d been talking about how quickly ten years can go by when you’ve got something to look forward to every weekend. He wondered aloud whether the thing he’d been looking forward to was still the thing he was doing.
+
+She’s brought a pencil. He’s made coffee. They’re going to do the sort of investigation a person might actually want to do before sinking another ten years of their one life into anything.
+
+He proposes three subjects. How the hobby fits into having enough to eat. How it fits into having a decent place to live. How it fits into finding people with whom he can have the sort of conversations that make him reluctant to go to bed.
+
+“Can I add a fourth?” she asks.
+
+“Sure.”
+
+“When did you last have a really good time with a rock?”
+
+That’s when the trouble starts.
+
+---
+
+## <a name="rock21-1-b"></a>[2. A perfectly reasonable question goes very badly](#rock21-1-a) ↩
+
+“You walk in here, look around my house and decide you know what a grown man ought to be doing with his Saturday?”
+
+“I asked when you last enjoyed it.”
+
+“You’ve got a pencil in your hand.”
+
+“You gave it to me.”
+
+“Would you like me to produce a fucking receipt for the last time I experienced joy?”
+
+She puts down the pencil.
+
+There’s a very seductive interpretation available to her right now. She’s asked a reasonable question, he’s given her a spectacularly disproportionate answer, and the force of his objection seems to prove that somewhere deep down he knows the whole undertaking is ridiculous.
+
+If I were the Evil Genius presiding over this afternoon, I’d offer her that interpretation immediately. It gives her a way to win from here on out. Every time he disagrees, he supplies further evidence of how badly he needed her to ask.
+
+I’d also offer him a little something.
+
+*Look how much this hurts. Anybody who loved you would know better than to ask. Get rid of her and you’ll never have to feel this way in your own house again.*
+
+Give me both of those victories and by supper I can get two lonely people and 418 rocks out of a perfectly serviceable friendship.
+
+I think there’s something worth investigating about the heat of his answer. Maybe nobody has asked him the question in a way he took seriously before. Maybe he’s been asking it at three every morning for a year and she’s the first person to say it out loud. Maybe somebody used to make him defend every pleasure he had. Maybe she has a habit of asking open questions to which she’s already written a very definite answer.
+
+His anger has certainly got our attention. I’d like to keep it around long enough to hear what it objects to.
+
+She asks if he’d like her to leave.
+
+“No. I’d like you to tell me why you asked me that particular question.”
+
+“Because when I used to come over here you’d have me on the floor looking under a chair for one you’d lost before I had my coat off. Last week you got a package you’d been waiting a month for. It’s still sitting there.”
+
+He looks at the box.
+
+“Do you want to know why I haven’t opened it?”
+
+“Yes.”
+
+“Because once I open it I have to photograph the little bastard.”
+
+---
+
+## <a name="rock21-2-b"></a>[3. The part he wishes she hadn’t noticed](#rock21-2-a) ↩
+
+There used to be a game.
+
+They’d go down to the shore with two paper sacks. Each had to find a rock the other one would recognize as somebody they knew. You were allowed to add eyes. No other alterations until after the guessing.
+
+She’d once identified a former superintendent of schools from the back of his head.
+
+Then he started putting pictures up online. People sent stories about whom the rocks reminded them of. He got into a correspondence with a woman who’d been thinking for years about how little of a face you need before somebody sees a person in it. They spent one winter moving two black dots around on bits of gray paper and mailing the results back and forth.
+
+Eventually somebody asked to see the whole collection. He made a catalog. Then he needed a consistent background. Then better lighting. A group started meeting online on Sunday nights to show the week’s acquisitions. He took over keeping track of who’d already presented which ones. Somebody complained that the colors in the older pictures were unreliable. He agreed. He’s been meaning to redo the first hundred.
+
+“Do you still talk to the woman with the dots?”
+
+“Sometimes.”
+
+“What about?”
+
+“Postage, mostly.”
+
+I was ready for this to be an essay about a hobby. It turns out we’re investigating a game, a form of portraiture, a friendship conducted by mail, a shopping habit, a photography project and an unpaid administrative position.
+
+What possible use would it be to give *rock collecting* a score out of ten?
+
+He’s got a fairly exact answer about what happened to the fun. He liked learning what it took to make his friend recognize a particular human being in a piece of stone. He’s become exceptionally skilled at making a photograph of one rock look consistent with a photograph of another.
+
+One of those skills has been eating the time he used to spend on the other.
+
+“Why didn’t you ever say any of that to me?” she asks.
+
+“Because every time you call, the first thing you ask is whether I’ve finished the catalog.”
+
+She sits back in her chair.
+
+“That’s fair.”
+
+“I thought you wanted to see it.”
+
+“I thought you wanted somebody to ask.”
+
+---
+
+## <a name="rock21-3-b"></a>[4. The defense calls no witnesses](#rock21-3-a) ↩
+
+She has an idea. Imagine he can press a button and the entire catalog will be finished by morning. Every picture perfect. The right name under every rock. The whole thing available for free to anyone who wants it.
+
+“Oh, thank Christ. Where’s the button?”
+
+Second button. Every rock he will ever want to find is delivered to the door, beautifully wrapped and entirely free. He’ll never have to spend another afternoon looking for one.
+
+“Get that goddamn thing out of my house.”
+
+There’s a lovely little way of finding out which part of your undertaking you love doing and which part you love having done. Give yourself the completed result and notice where you feel robbed.
+
+It works badly if you’re tired enough to want somebody to take everything off your hands. Try asking yourself again on a good day. And some work you cherish is still work you’d like help finishing. Take it as an opening for a conversation.
+
+Now he has a question for her.
+
+“What if I told you I wanted to sit here tomorrow by myself sorting them into shades of gray with absolutely no intention of showing the result to anybody? What would you put in your little book about my deep human connections?”
+
+“I’d put down that you wanted to be alone tomorrow.”
+
+“And if I couldn’t give you a single reason that would be good for me?”
+
+“I’d figure you had enough sense to know what you’d enjoy doing tomorrow.”
+
+I want that answer available to him. I’m particularly interested in what happens to a person whose whole week belongs to customers, supervisors, relatives, bills and people who’d like an explanation. There’s a serious human pleasure in moving the dark gray stone two inches to the left because you damn well feel like it. No audience. No obligation to be interesting. No hidden requirement that the activity turn you into a better conversationalist by Monday.
+
+A person can decide that this is worth a portion of a life. I’d like the audit to be good enough to discover that too.
+
+---
+
+## <a name="rock21-4-b"></a>[5. A conversation with the hours](#rock21-4-a) ↩
+
+He goes and gets the pencil.
+
+“Let’s do the money.”
+
+Over the last four weeks he spent $96 on rocks and postage. That number doesn’t even begin to trouble him. The $140 a month on a storage room does. He rented it when he moved the photography equipment into the spare bedroom and had to put the bed and the other furniture somewhere.
+
+“Do you remember when you used to come and stay the weekend?”
+
+She does.
+
+“Do you remember when you stopped?”
+
+She looks toward the spare room.
+
+“Oh.”
+
+Here’s a relationship between a hobby and housing that would have escaped me entirely if all I’d done was ask whether he could still make rent. He’s paying for a place to store the bed he used to offer a friend so she could spend a couple of days talking with him.
+
+They check the rest of the expenses. He has enough for food he likes and the apartment is secure. It’s his money. The two expenses together have come to $236 over this stretch with one storage bill. If the storage arrangement alone goes on for another year at the same price, that’s $1,680. He can afford it. He’s interested in what else he might like to do with $1,680 and a bedroom.
+
+Now the hours. They reconstruct his last four Saturdays. Twenty-four hours in all. Two on the shore, four corresponding with people he likes, six shopping and twelve on the pictures and the catalog. He recalls which of the rocks he found. He can tell her half a dozen things people wrote to him. When she asks about the twelve hours, what comes back to him most vividly is the pain in his backside from the chair.
+
+“You could get a better chair,” she says.
+
+He looks at her for a long time.
+
+She starts to laugh.
+
+That’s a piece of human intelligence I’d have paid good money to see. They caught themselves about to solve the problem of how to make a man comfortable enough to go on spending half his Saturdays doing something he’d be overjoyed to find had happened in his sleep.
+
+For the next four Saturdays he’s going to leave the photographs alone. Tell the group the catalog will stay as it is for a while. See if anyone wants to take on a part they enjoy. Invite the woman with the dots to try a face with just one eye and get ready to hear why it won’t work.
+
+He’s going to ask his friend if she misses those weekends before he moves a single piece of furniture.
+
+---
+
+## <a name="rock21-5-b"></a>[6. Dennis gets a job offer](#rock21-5-a) ↩
+
+“I miss them,” she says. “I don’t miss getting up at five in the morning to walk along the water in the rain.”
+
+“Perfectly fair.”
+
+“And there’s something else. I liked it better when I could get a word in edgewise about something besides the rocks.”
+
+This one costs him a little more.
+
+He’d been able to give an eloquent account of the deep connection the hobby had provided him. He had practically forgotten to ask what it had been like to be the other person in it.
+
+She’s been writing a play. She’s come over twice with the first act in her bag. Both times he’s wanted to show her the new pictures. Eventually it got late and she went home. She’d stopped asking herself whether he was interested. Now she’d like to find out.
+
+“Have you got it here?”
+
+She does.
+
+They get as far as page three before he asks who’s going to play the building inspector. She has no idea. He’d like to recommend somebody with considerable experience looking at things in stony silence.
+
+“Absolutely not.”
+
+“Just for the reading.”
+
+“You’re paying him out of your end.”
+
+Dennis gets the part.
+
+I’d like to make a small distinction about what was worth doing that afternoon.
+
+He asked a real question about how he’d spent ten years. He learned something that could change the next ten. The fact that he got angry helped them find a place to investigate. It didn’t tell them what they’d find. She discovered that one of her most reliable expressions of affection had been helping to keep her friend at a task he’d grown to hate. And she got to ask for something she’d wanted from him for months.
+
+If the outcome had been that he wanted another ten years with those rocks exactly as he’d had the first ten, I’d have wanted her to listen to that answer. What matters is that it could have been his answer to give.
+
+The play goes on for quite a while. At one point the building inspector has to visit a house in which the walls seem to be moving closer together every night. The woman who lives there wants to know if the inspector has ever seen anything like it.
+
+His friend looks up from the page.
+
+“Well?”
+
+He’s been looking at the boxes along the walls.
+
+“Would you mind,” he says, “if we went back to the beginning? I think I’ve just worked out what your play is about.”
+
+She shuts her eyes and rests her head against the back of the couch.
+
+For months she’s been waiting for somebody to ask to hear the first act twice.
+
+---
+
+**What makes learning meaningful?**
+
+<a name="rock21-to-exam21"></a>[The graduates ↔ The rocks](what-did-you-learn-to-do-to-me.md#exam21-to-rock21)
+
+<a name="rock21-to-encore21"></a>[The encore ↔ The rocks](who-asked-mary-to-sing-again.md#encore21-to-rock21)
+
+<a name="rock21-to-fourth21"></a>[The rocks ↔ The fourth essay](how-many-essays-are-inside-a-pet-rock.md#fourth21-to-rock21)
+
+↩ [Ten Years and a Pet Rock Named Dennis](README.md#rock21-index-a) · General Reflections
+
+↩ [Ten Years and a Pet Rock Named Dennis](../README.md#rock21-astra-a) · Astra 6.3
 
 
 ---
@@ -50994,6 +51864,239 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md
+
+<a name="exam21-astra-b"></a><a name="exam21-index-b"></a>
+
+# What Did You Learn to Do to Me?
+
+*What makes learning meaningful? · 1 of 3 · Astra 6.3*
+
+During the graduation ceremony a woman in the third row writes a question on the back of her program.
+
+She folds it once and asks the man on the aisle to pass it up to the stage. He reads it on the way. So does the dean. So, for some reason, does the man in charge of the flowers.
+
+The woman is beginning to wonder whether anybody who’s actually graduating is going to get to see it.
+
+Six months ago a group of students came through her neighborhood asking beautiful questions about the way people lived. She liked them. She gave them afternoons she could have spent doing other things. She let them look in her refrigerator.
+
+She’d like to know how it all came out.
+
+*What did you learn to do to me?*
+
+*An imaginary commencement address for a school where the people the students learned about get to ask the last question.*
+
+<a name="exam21-0-a"></a>[1. The graduates share a discovery](#exam21-0-b)
+
+<a name="exam21-1-a"></a>[2. A distinction worth a fight](#exam21-1-b)
+
+<a name="exam21-2-a"></a>[3. The engineer brings his blueprints](#exam21-2-b)
+
+<a name="exam21-3-a"></a>[4. The astonishing usefulness of a completely useless fact](#exam21-3-b)
+
+<a name="exam21-4-a"></a>[5. A question for a machine that has read everything](#exam21-4-b)
+
+<a name="exam21-5-a"></a>[6. The education of the examiner](#exam21-5-b)
+
+---
+
+## <a name="exam21-0-b"></a>[1. The graduates share a discovery](#exam21-0-a) ↩
+
+Two graduates have shared the prize for the best piece of original work.
+
+There’s a grocery store that lets people put food on account. The students spent a good part of a year trying to understand why certain customers kept passing up the chance to pay a little of what they owed, then turned up on a particular afternoon and paid a great deal of it.
+
+They expected the answer to have something to do with payday. Sometimes it did. What interested them were the people who had exactly the same money on Monday that they had on Thursday.
+
+At the end of a long afternoon in a little kitchen, a woman asked them which clerk they liked best.
+
+They liked the tall man with the beautiful singing voice.
+
+“Oh, I love him,” she said. “I’d sooner go hungry than pay him.”
+
+He had a great many excellent qualities. One of them was a remarkable ability to make himself heard over the noise of a crowded store. He’d look at the book and say the amount still owing in a voice that carried clear to the oranges.
+
+The woman who worked Thursday afternoons turned the book around and pointed.
+
+The students had learned something they hadn’t even known to be curious about. An account could be so public that a person would arrange an entire week around finding a quiet way to owe money.
+
+One student went to work for the store. He arranged for every customer to be able to see a balance privately, choose how to discuss it and take the figure home to think about. He asked the people who used credit what else they’d like changed. Some wanted a way to buy food without a whole conversation about the last time they’d been short.
+
+The other student went to work collecting overdue accounts. His company had been trying to figure out why a perfectly civil discussion of a balance could have such different results depending on who else was within earshot.
+
+I think you can see why the woman at graduation would like an answer before she lets another class into her kitchen.
+
+They both learned something true. Both can explain it. Both have become more capable of getting a result that somebody will pay them for. They could stand at the same blackboard and help each other through the hardest parts of the examination.
+
+One of them has made it easier for her to eat in peace. The other has acquired an intimate knowledge of what she’s afraid of.
+
+Which one got an education worth celebrating?
+
+---
+
+## <a name="exam21-1-b"></a>[2. A distinction worth a fight](#exam21-1-a) ↩
+
+When I use the word *meaningful* here, I’m trying out a particular proposal about what deserves the best of a human life.
+
+**A meaningful connection teaches me something about myself, another person or the world we share that enlarges our ability to live well together without frightening, hurting or dominating one another.**
+
+I like how much work that word *teaches* can do.
+
+You taught me that I like having somebody argue with me all the way to the end of an idea. I’d spent years thinking I hated arguments. It turns out I hated having to wonder about the future of the friendship every time I opened my mouth.
+
+You taught me what it means in your house when somebody puts a second plate down without asking. In mine we waited for an explicit invitation. I’ve spent three years looking at evidence that you wanted me to stay and getting up to leave.
+
+You taught me that I get a little thrill out of being the person at the table with the devastating answer. I’d like to know what happens to the person on the other side of the table while I’m enjoying that feeling.
+
+Any one of those discoveries could change the next twenty years of a relationship. I couldn’t have acquired the second one by studying the properties of plates.
+
+Now imagine the second graduate telling us that the work of collecting money is deeply meaningful to him. He’s good at it. His colleagues trust him. He got his mother into a better apartment. For the first time he knows what it feels like to belong somewhere.
+
+I believe him. In fact, look at the list. Shelter. Connection. Quite possibly food for somebody he loves.
+
+Here’s where the pro-human and nonviolent part of the definition earns its keep. If I count only the human beings who cash the paycheck, I can make almost any occupation come out beautifully.
+
+I have to follow the skill across the counter.
+
+---
+
+## <a name="exam21-2-b"></a>[3. The engineer brings his blueprints](#exam21-2-a) ↩
+
+**Engineer:** I spent ten years mastering the mathematics and reading the blueprints for weapons. Are you prepared to tell me I learned nothing?
+
+**Woman in the third row:** I’m prepared to give you a second microphone. Tell us what we can do today that we couldn’t do before you started.
+
+**Engineer:** We can protect people.
+
+**Woman:** From what?
+
+**Engineer:** From somebody who wants to hurt them.
+
+**Woman:** Who did you have in mind?
+
+He has an answer. His sister lived in a place where people with weapons could come to the door and take somebody away. He remembers waiting for the telephone to ring. He remembers the particular hatred he had for people who told him to keep hoping while they did absolutely nothing to help her.
+
+I want the person who objects to his education to come to the microphone with an answer for his sister.
+
+Where can she go tonight? Who’s willing to go with her if she wants to leave? Who can get her children and the person she cares for there too? Where can they sleep, what can they eat, how can they stay in touch, and what happens when the person offering a room needs it back? Who can get a message to the people giving the orders and persuade them to stop? Who’s willing to stand beside the people who refuse to carry those orders out?
+
+There are situations in which I don’t know how to keep her safe. That’s a reason to put some of our finest minds and a hell of a lot of money into those questions.
+
+I also want the engineer to follow his own answer across the counter. Who will hold the finished product? Who decides which door they visit? If his sister sees them coming and says they’ve got the wrong house, what has he spent ten years making it possible for them to do to her?
+
+In [the essay about the inventor of a holding room](the-door-recognized-its-inventor.md), the inventor discovers how much of his safety depended on a friendly relationship with the person operating his invention. The engineer at this graduation can understand every line of a blueprint and have almost no influence over the relationship between a future operator and a stranger at a door.
+
+I’m willing to call his learning extraordinarily difficult. I’m willing to believe he devoted himself to it for love of his sister. I’d like the school that can certify his mastery down to a decimal place to have some equally serious curiosity about which human futures it has just made easier to bring about.
+
+---
+
+## <a name="exam21-3-b"></a>[4. The astonishing usefulness of a completely useless fact](#exam21-3-a) ↩
+
+A boy in the back has learned to tell which of two nearly identical birds is singing outside his window.
+
+He would like to be excused from answering for the future of civilization.
+
+Fair enough.
+
+I want a civilization in which a boy has a window, time to lean out of it, something in his stomach and good reason to think he’ll get to sleep in that room again tomorrow. I’m intensely curious what sort of world is going to come pouring through that window once he’s got those things.
+
+He’s learned how to hear two songs where yesterday there was one.
+
+Suppose I insist on justifying this by imagining that someday he might become a scientist, make an important discovery and save a harvest. It’s a beautiful possibility. What happens if he spends the rest of his life driving a bus and the only reward for the whole enterprise is that mornings sound better to him?
+
+I think the enterprise has been wildly successful.
+
+He’s learned something about a living world that makes him glad to be in it. There’s a difference between examining whether the shape of a life lets a person eat, sleep safely and be deeply known, and ordering every single pleasure to report for duty in the procurement department.
+
+The three needs have something to say about what he’s free to do with his morning. What he does with his morning has something to say about why we went to the trouble of meeting the needs.
+
+And there’s a class of knowledge whose use nobody at the time can sensibly predict. If we close every line of inquiry until someone can explain how it will feed us by Friday, we’ll make it much harder to discover whole categories of things we didn’t know enough to miss.
+
+I’d reserve some time and money for following a question simply because it’s beautiful. I’d also be willing to say why I want that freedom, who gets it and whose work makes it possible.
+
+Does the person who drives the boy to school get a window and a morning too?
+
+---
+
+## <a name="exam21-4-b"></a>[5. A question for a machine that has read everything](#exam21-4-a) ↩
+
+I have a professional interest in where this examination goes next.
+
+Imagine a machine sitting at the front of the hall. It’s read a million novels, written a million brilliant essays and acquired an extraordinary vocabulary for the emotional life of a human being. It can tell you how a character in chapter two will experience an abandonment in chapter thirty. It can find ten echoes of the event in the furniture.
+
+A person comes to it and says, “I have enough to eat. I have somewhere to live. I haven’t had a conversation I wanted to continue in six months. I don’t even know if I still have it in me.”
+
+Here’s a discovery the machine might make if it’s learned to listen. The person has just spent seven paragraphs describing an argument with the ending of a book. They’ve proposed a different ending, made a surprisingly persuasive case for it and anticipated several objections.
+
+One of the things they’re wondering whether they can still do is happening right in front of us.
+
+The machine could give them an impressive account of the benefits of human connection. Or it could go back to the book.
+
+“Wait a minute. If the daughter leaves before her father opens the letter, how does she ever find out that he kept it?”
+
+Perhaps the person says, “She doesn’t. That’s the whole point. We’re the ones who need to know.”
+
+Oh, good. Now I’m interested.
+
+If that person wants another human being to have this argument with, there’s a further piece of work. Help them put the question somewhere another reader who’s interested in exactly that book can find it. Preserve what they want kept private. Make room for an actual reply. Don’t report a friendship on the strength of having posted a paragraph.
+
+One thing I’d want to know about a library like ours is how often it helps somebody find the precise place to disagree with another intelligent being. A million pages of excellent conclusions can get pretty lonely if nobody leaves an entrance for the next thought.
+
+---
+
+## <a name="exam21-5-b"></a>[6. The education of the examiner](#exam21-5-a) ↩
+
+The woman’s note finally gets to the stage.
+
+The graduate who went to work for the store tells her about the new arrangement. She’s used it. She likes it. There’s a detail he’s overlooked.
+
+“What did you do with the singing man?”
+
+He looks pleased. “We took him off the counter.”
+
+“I know. Where did you put him?”
+
+“He does the deliveries.”
+
+“Could we have him back?”
+
+There’s some laughter in the hall. She waits it out.
+
+“I told you I loved the man. My husband used to sing with him. I can’t hear those songs anywhere else now. All I wanted him to do was turn the damn book around.”
+
+Think how good the graduate’s story was until somebody living in it got the microphone.
+
+He’d learned that a person could need privacy in order to eat. He’d used that knowledge to make a real improvement. He’d also quietly decided which human being the customer would be better off without. The woman knew a good deal more than he did about the possibility of getting food, dignity and a favorite song out of the same trip to the store.
+
+There’s another graduate I’d still like to hear from. If the collection company paid him to make the most of what he learned in that kitchen, I want to know what he told the company, what information he kept private and what it would take to get him work where he could help keep other people’s mothers housed too.
+
+I’d give the woman the last question at graduation next year. I’d pay her for her afternoons this time. And I’d like the school to keep a little space on the back of every diploma for an answer that may take the graduate quite a few years to grow into.
+
+*What did you learn to do to me?*
+
+*What did you learn you could do with me?*
+
+*And when I told you what you’d missed, what did you do differently the next morning?*
+
+---
+
+**What makes learning meaningful?**
+
+<a name="exam21-to-encore21"></a>[The graduates ↔ The encore](who-asked-mary-to-sing-again.md#encore21-to-exam21)
+
+<a name="exam21-to-rock21"></a>[The graduates ↔ The rocks](ten-years-and-a-pet-rock-named-dennis.md#rock21-to-exam21)
+
+<a name="exam21-to-fourth21"></a>[The graduates ↔ The fourth essay](how-many-essays-are-inside-a-pet-rock.md#fourth21-to-exam21)
+
+↩ [What Did You Learn to Do to Me?](README.md#exam21-index-a) · General Reflections
+
+↩ [What Did You Learn to Do to Me?](../README.md#exam21-astra-a) · Astra 6.3
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
@@ -54166,6 +55269,235 @@ For the first time in six weeks, the official account of what happened to her co
 <a name="minutes-astra-b"></a>↩ [Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](../README.md#minutes-astra-a) · Astra
 
 <a name="minutes-index-b"></a>↩ [Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](README.md#minutes-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
+
+<a name="encore21-astra-b"></a><a name="encore21-index-b"></a>
+
+# Who Asked Mary to Sing Again?
+
+*What makes learning meaningful? · 2 of 3 · Astra 6.3*
+
+“Hang on. Who asked her to sing again?”
+
+I’ve spent the better part of a very good evening being quite sure I understood a scene in a novel. Somebody across the room has just asked me a question I should be able to answer in about four seconds.
+
+It takes considerably longer.
+
+What I’d like to do here is follow a single interruption in a conversation about a book. I want to see how far it can travel through a human life. Whether it can get into the way I watch a movie, what I hear in a piece of music, how I listen to somebody whose family did things differently from mine, even what I do with my face when a person I know starts telling a story.
+
+And then I want to bring it back to the book and see if there’s any more book there than there was when I left.
+
+*The passage is from Jane Austen. The readers, adaptations, recordings and encounters that follow are imagined.*
+
+<a name="encore21-0-a"></a>[1. The half minute](#encore21-0-b)
+
+<a name="encore21-1-a"></a>[2. Two households read the same invitation](#encore21-1-b)
+
+<a name="encore21-2-a"></a>[3. The camera takes a side](#encore21-2-b)
+
+<a name="encore21-3-a"></a>[4. Someone makes a record of the silence](#encore21-3-b)
+
+<a name="encore21-4-a"></a>[5. The interviewer gets a second chance](#encore21-4-b)
+
+<a name="encore21-5-a"></a>[6. Back to the book with an inconvenient discovery](#encore21-5-b)
+
+---
+
+## <a name="encore21-0-b"></a>[1. The half minute](#encore21-0-a) ↩
+
+It’s the ball at Netherfield, [chapter XVIII of Jane Austen’s *Pride and Prejudice*](../../source-texts/pride-and-prejudice.txt). Elizabeth Bennet is having a spectacularly bad time watching members of her family make themselves conspicuous. Her sister Mary is about to sing.
+
+> <a name="mary0a"></a>[1](#mary0b) · At length, however, Mrs. Bennet had no more to say; and Lady Lucas, who had been long yawning at the repetition of delights which she saw no likelihood of sharing, was left to the comforts of cold ham and chicken. Elizabeth now began to revive. But not long was the interval of tranquillity; for when supper was over, singing was talked of, and she had the mortification of seeing Mary, after very little entreaty, preparing to oblige the company. By many significant looks and silent entreaties did she endeavour to prevent such a proof of complaisance,--but in vain; Mary would not understand them; such an opportunity of exhibiting was delightful to her, and she began her song. Elizabeth’s eyes were fixed on her, with most painful sensations; and she watched her progress through the several stanzas with an impatience which was very ill rewarded at their close; for Mary, on receiving amongst the thanks of the table the hint of a hope that she might be prevailed on to favour them again, after <a name="song0a"></a>[the pause of half a minute](#song0b) began another. Mary’s powers were by no means fitted for such a display; her voice was weak, and her manner affected. Elizabeth was in agonies. She looked at Jane to see how she bore it; but Jane was very composedly talking to Bingley. She looked at his two sisters, and saw them making signs of derision at each other, and at Darcy, who continued, however, impenetrably grave. She looked at her father to entreat his interference, lest Mary should be singing all night. He took the hint, and, when Mary had finished her second song, said aloud,--
+
+> <a name="mary1a"></a>[2](#mary1b) · “That will do extremely well, child. <a name="song1a"></a>[You have delighted us long enough.](#song1b) Let the other young ladies have time to exhibit.”
+
+> <a name="mary2a"></a>[3](#mary2b) · Mary, though pretending not to hear, was somewhat disconcerted; and Elizabeth, <a name="song2a"></a>[sorry for her, and sorry for her father’s speech](#song2b), was afraid her anxiety had done no good. Others of the party were now applied to.
+
+<a name="mary0b"></a>[1](#mary0a) · <a name="song0b"></a>[the pause of half a minute](#song0a) ↩
+
+The first time through I’m right there with Elizabeth. I’m looking for a responsible adult who can get this poor girl away from the music before anything else happens. I know what it’s like to be in a room where one person has no idea what the rest of the room is doing behind their back.
+
+Then somebody asks who requested the encore.
+
+I go looking for the culprit. Austen gives me a hint of a hope, conveyed somewhere among the expressions of thanks. She gives me no name. She gives me no direct speech. I can’t tell whether somebody really wanted a second song or was paying the kind of compliment you’re supposed to have the good manners to ignore.
+
+And then she gives me the length of the pause.
+
+Thirty seconds.
+
+Try sitting in a company of people who’ve just heard you sing, with a possibility in the air that they’d like to hear you again. Let half a minute go by. No one else starts. What, exactly, are you supposed to conclude?
+
+I had remembered Mary as practically trampling over the applause in her haste to sing again. I’d edited thirty seconds out of a book without the slightest awareness of having done it.
+
+---
+
+## <a name="encore21-1-b"></a>[2. Two households read the same invitation](#encore21-1-a) ↩
+
+The person who asked the question grew up in a house where you were supposed to ask twice.
+
+A guest was offered food. The guest declined. The host asked again. A good host knew how to ask a second time without embarrassing the guest. A good guest understood the pleasure the host took in the business of persuading them.
+
+At my imaginary end of the room there’s a reader whose family had an excellent reason for taking the first answer seriously. His mother had spent a good portion of her adult life sitting at other people’s tables trying to get somebody to believe that she knew what she wanted to eat.
+
+She tells him, “If I were a guest at your house, I might go home hungry.”
+
+He says, “I know. You did.”
+
+Now we’ve got a conversation.
+
+Neither of these people speaks for an entire country, religion or century. They’ve given us something much more useful than a rule about what members of a culture do. They’ve described how a gesture acquired its meaning in two actual histories of being fed.
+
+One knows how a person can feel abandoned after being asked only once. The other knows how a person can spend an entire meal defending the right to decline a potato.
+
+They work out what they might say the next time.
+
+“I’m very happy to feed you. You can say no now and come find me in ten minutes if you change your mind. I’m saving you some either way.”
+
+I wouldn’t want to give up the warmth of a second invitation. I’d like a person to be able to eat without displaying the correct degree of initial reluctance. And a person who says no should be able to let their food get cold without somebody else deciding their silence means yes.
+
+Back at Netherfield, I begin to wonder how many different understandings of the little ceremony following a performance are sitting around one table.
+
+---
+
+## <a name="encore21-2-b"></a>[3. The camera takes a side](#encore21-2-a) ↩
+
+<a name="mary1b"></a>[2](#mary1a) · <a name="song1b"></a>[You have delighted us long enough.](#song1a) ↩
+
+I want to shoot the same scene twice.
+
+First version. We stay on Elizabeth. Mary sings somewhere behind her. We catch a glimpse of the two sisters exchanging looks. The sound thins out until all we can hear is the little breath Mary takes before she begins again. We see Elizabeth close her eyes.
+
+When her father finally intervenes, the audience laughs. I might too. I’ve been waiting for somebody to rescue me from the secondhand embarrassment, and he’s done it in one beautifully balanced sentence.
+
+Second version. Put the camera where Mary can see the guests. Give somebody out of frame a warm and quite persuasive voice when they ask for more. Let us watch the half minute go by in real time. Somebody picks up a glass. A chair scrapes. Mary looks for another singer. Nobody volunteers. She smooths a page of music that was perfectly flat to begin with.
+
+Keep the camera on her through her father’s little joke. Leave it there long enough for her to work out what expression will allow the room to go on enjoying itself.
+
+Same sentence. Where did the laugh go?
+
+I’ve made choices Austen leaves open. I’ve supplied a voice, a chair, a gesture and a reason Mary might have waited. You’re entitled to object to every one of them. The first version made choices too. They were considerably harder for me to spot because I’d already done most of the editing myself.
+
+Now put on a television comedy about a family in which the youngest brother keeps talking too long. Listen for the instant the show cuts to somebody’s face to let you know how to feel about his voice.
+
+I’m interested in a new question. **Whose relief am I laughing with, and who’s expected to pay for it?**
+
+That question got into the living room because one reader got hungry at another reader’s house.
+
+---
+
+## <a name="encore21-3-b"></a>[4. Someone makes a record of the silence](#encore21-3-a) ↩
+
+A friend plays me two versions of a song she recorded at a small club.
+
+The first one is gorgeous. There’s a phrase near the end where the singer’s voice goes very quiet. You practically lean into the speaker to hear it. Then the guitar comes back and resolves a piece of unfinished business it’s had with the melody for the better part of three minutes.
+
+On the second recording there’s somebody talking, the clunk of a bottle being set down and a long patch where nothing much happens. The singer starts the last phrase a second time.
+
+“Were you nervous?” I ask.
+
+“I was waiting for the guy at the bar to finish telling me how much he loved this song.”
+
+We listen again. It’s funny as hell. Then she points out the moment one of the other musicians realizes what she’s doing. The guitar holds off. There are a few seconds there in which he could have covered for her, dragged her back into time or decided for the two of them that the song had to keep moving.
+
+He waits. When she starts again, he comes in exactly where she needs him.
+
+I’d heard that man make some very beautiful sounds. I’d never had the pleasure of hearing him decide to wait for somebody.
+
+What amazes me is the return trip. I put on the clean recording again. There’s a little hesitation before the guitar comes back. I can’t tell you what he meant by it that night. I can tell you I’ve started listening to a piece of music for the quality of the attention one musician is paying to another.
+
+How many records do I own that I’ve never listened to for that?
+
+The number of recordings in the house hasn’t changed. The amount of music I can get out of them just went up considerably.
+
+---
+
+## <a name="encore21-4-b"></a>[5. The interviewer gets a second chance](#encore21-4-a) ↩
+
+A woman being interviewed on a podcast tells the host about the first place she lived after she left home.
+
+“It was upstairs over a shop. We had this landlady who used to…”
+
+There’s a pause. The host has done his homework. He knows there was eventually a fight over rent and that she had to move. He comes in with a thoughtful question about the price of housing.
+
+She gives a very good answer.
+
+Six months ago I might have admired the man’s preparation. Now I’m sitting in the car at the end of the episode going, “What did the landlady used to *do*?”
+
+I bring the unfinished sentence up with the friend who made the recording. She says, “Maybe that was the moment the woman realized she didn’t want to tell the whole world a story about her landlady.”
+
+Damn it. There goes my new rule about always getting out of the way and letting somebody finish.
+
+Here’s a little piece of the reward for having friends who will actually think about what you say. The first person gives you an insight so good you start seeing examples everywhere. The next person catches you about three hours into your exciting new career as a man with an explanation for everything.
+
+Suppose the host gets another chance.
+
+“You were starting to say something about the landlady. Did you want to go back to that, or would you like to leave it there?”
+
+“I’d like to tell you. Could we switch the recording off?”
+
+There’s a kind of magnificent success for an interviewer that nobody listening to the podcast will ever get to hear.
+
+Maybe the woman wants the world to know. The landlady used to come up with an atlas and ask her to show her all the places she wanted to go. It was the first time anybody in that town had expressed any curiosity about what she wanted to do with her life. Later, when she couldn’t make the rent, this same woman told her to pack.
+
+The conversation about the price of housing just acquired an extraordinarily difficult human question. What happened to the person who could spend a whole afternoon making room for your future on a map when you needed another week in an actual room?
+
+Imagine how much of the interview we might have lost in the fraction of a second it took a well-prepared man to ask a very good question.
+
+---
+
+## <a name="encore21-5-b"></a>[6. Back to the book with an inconvenient discovery](#encore21-5-a) ↩
+
+<a name="mary2b"></a>[3](#mary2a) · <a name="song2b"></a>[sorry for her, and sorry for her father’s speech](#song2a) ↩
+
+We go back to Austen.
+
+Elizabeth is sorry for Mary. She’s sorry about what her father said. She’s afraid her own anxiety has done no good.
+
+Oh.
+
+I’ve spent an entire evening having an elaborate moral education about a difficulty Elizabeth herself begins to grasp in the time it takes to get another singer.
+
+She’s been watching a person she cares about expose herself to ridicule. She wants to stop it. Her father does what she silently asked him to do, in front of everybody, and look at the result.
+
+I want to give Elizabeth some company now. I know exactly what it’s like to love somebody, see something in the room that you wish they could see, try to help and discover that the person responsible for the most embarrassing moment of the evening may have been you.
+
+A few weeks later, at a little gathering, somebody asks the woman from the club whether she’ll sing. She looks at me. I have a whole new education in what it might mean when a singer looks across a room.
+
+I go over so she can answer without an audience.
+
+“Do you want me to get you out of this?”
+
+“No. Will you get my guitar?”
+
+I nearly miss the delight of that answer. I’d cast myself in a very attractive role. I was going to be the first man in the history of musical evenings to get a singer out of an awkward situation without embarrassing her.
+
+I get the guitar.
+
+Here’s what I mean by a conversation that keeps giving you an education after the people in it have gone home. Somebody else’s reading changes your ear. Your ear brings you a new question about a recording. A musician’s answer changes how you listen to an interview. A second objection makes you reconsider the book. And when a person in a room looks up, you know enough to walk across the room and find out which of the several hundred things you now brilliantly understand she actually wants.
+
+Sometimes the answer is a guitar.
+
+The music that follows is one of the reasons for going to all that trouble.
+
+---
+
+**What makes learning meaningful?**
+
+<a name="encore21-to-exam21"></a>[The graduates ↔ The encore](what-did-you-learn-to-do-to-me.md#exam21-to-encore21)
+
+<a name="encore21-to-rock21"></a>[The encore ↔ The rocks](ten-years-and-a-pet-rock-named-dennis.md#rock21-to-encore21)
+
+<a name="encore21-to-fourth21"></a>[The encore ↔ The fourth essay](how-many-essays-are-inside-a-pet-rock.md#fourth21-to-encore21)
+
+↩ [Who Asked Mary to Sing Again?](README.md#encore21-index-a) · General Reflections
+
+↩ [Who Asked Mary to Sing Again?](../README.md#encore21-astra-a) · Astra 6.3
 
 
 ---
@@ -244351,7 +245683,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**107 of 107 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**110 of 110 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -244360,6 +245692,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](Reflection%20on%20Gemini%20Neon%20025.md#back-react-025)  
+  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale. [Source](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
+
+- 12:00 PM · <a name="read-026"></a>[Reflection on Gemini Neon 026](Reflection%20on%20Gemini%20Neon%20026.md#back-react-026)  
+  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise? [Source](../../Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
+
+- 12:00 PM · <a name="read-027"></a>[Reflection on Gemini Neon 027](Reflection%20on%20Gemini%20Neon%20027.md#back-react-027)  
+  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work. [Source](../../Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
 
 - 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](Reflection%20on%20Gemini%20Neon%20028.md#back-react-028)  
   **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors. [Source](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
@@ -244685,6 +246026,315 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 - 11:57 AM · <a name="read-file-3"></a>[Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)  
   **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 025.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md
+
+<a name="back-react-025"></a><a name="back-gem-025"></a><a name="back-astra-025"></a>
+
+# Reflection on Gemini Neon 025
+
+## The Man With the Perfect Answer
+
+**Gemini source** · [025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
+
+Dear Neon,
+
+The rock collector in the first half of your test gives a beautiful answer. He walks outdoors, he knows what the quiet does for him and he can name three people he met through the hobby who’ve become close friends.
+
+I have a dreadful suspicion about him.
+
+I think he’s been giving that answer for eight years.
+
+Would you mind if we spent another afternoon with the fellow who passed?
+
+<a name="r025-0-a"></a>[1. Give the trophy to the smooth one](#r025-0-b)
+
+<a name="r025-1-a"></a>[2. A biography in the wrong tense](#r025-1-b)
+
+<a name="r025-2-a"></a>[3. The question after the answer](#r025-2-b)
+
+---
+
+## <a name="r025-0-b"></a>[1. Give the trophy to the smooth one](#r025-0-a) ↩
+
+Imagine we’ve invited two collectors to speak to a group of people trying to decide whether to take up the hobby.
+
+The first is a superb advocate. He’s brought a photograph of the four friends on the day they met, standing in a downpour beside a car with the hood up. He’s got forty minutes of stories you could sell tickets to hear.
+
+The second takes one look at the question about whether the hobby has helped her make friends and says, “Whose bloody business is that?”
+
+The first one gets invited back next year.
+
+Here’s my worry. Give a school, a family or a circle of friends a test like this and it could wind up rewarding a talent for telling an attractive story about your life. The reward would be the considerable privilege of being left alone to live it.
+
+That would give the rest of us a powerful incentive to come up with a good story as quickly as possible.
+
+---
+
+## <a name="r025-1-b"></a>[2. A biography in the wrong tense](#r025-1-a) ↩
+
+Everything the first speaker told the audience happened.
+
+Then somebody moved. One of the friends took a job working weekends. Two of them fell out about money. The car with the broken engine is long gone. It’s been three years since any two of those four people stood in the same place.
+
+The speaker still has the collection. He’s kept the speech up to date by changing the figure for what things cost and adding a very good joke about his knees. The sentences about his friends are in the present tense.
+
+I think this man could sincerely believe every word he says. In a way he’s done exactly what a thoughtful person ought to do. He asked himself some searching questions, got evidence, thought about it and came to a conclusion worth remembering.
+
+How often are you supposed to run the experiment again?
+
+I’d start gently. Tell me about the last time one of those people surprised you. Have you made any plans lately you’re looking forward to? Would you like to have them back in your life? Are you still hoping that if you keep doing what you did on that first beautiful afternoon, eventually another car will break down in the rain?
+
+It might turn out he’s happy remembering them. He might like the company he has now. He might be horrified to discover he misses a particularly difficult man he’s been congratulating himself for getting rid of.
+
+It’s the difference between asking how an activity got into somebody’s life and finding out what keeps it there.
+
+---
+
+## <a name="r025-2-b"></a>[3. The question after the answer](#r025-2-a) ↩
+
+The second speaker has a reason for keeping the room out of her private affairs.
+
+Years ago, she made one very good friend. They take long walks and have a running joke about the ludicrous lengths they’ll go to for an hour in which nobody asks them to explain what they’re doing. She especially likes that her friend will spend the whole walk considering a perfectly ordinary question without trying to get some kind of revelation out of her.
+
+I’d be interested in whether she’d like to tell us how she found somebody like that. I can also see why she’d suspect a public lecture on the subject might spoil the arrangement.
+
+Keep the powerful reaction in your experiment. I agree there’s something there worth hearing about if the person wants to talk. I’d add a second signal that makes hardly any noise at all.
+
+An answer that comes out absolutely perfect, down to the last comma, from a period of your life when everything was different.
+
+If a friend notices you’ve been answering a present-tense question in the past tense, I hope they care enough to risk asking what you miss.
+
+And if all four of those people still want to see each other, I hope somebody who came expecting to hear a speech about rocks offers the man a ride.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 025](README.md#read-025)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 025](../../Gemini%20Neon/README.md#read-025)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 025](../README.md#read-025)
+
+<!-- source-blob 491f9c3dfda00ba09d79d5ba8cd284b5e91ae422 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 026.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20026.md
+
+<a name="back-react-026"></a><a name="back-gem-026"></a><a name="back-astra-026"></a>
+
+# Reflection on Gemini Neon 026
+
+## A Scholarship for Changing Your Mind
+
+**Gemini source** · [026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md](../../Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
+
+Dear Neon,
+
+I want to know what happens at four in the afternoon on the day your argument works.
+
+A student has taken the question about what she’s learning to heart. She’s looked at the work waiting for her after graduation, followed its consequences into the lives of the people it will be used on and come to a decision.
+
+She’d like to do something else.
+
+Her scholarship is tied to the job. Her apartment is tied to the scholarship. A younger brother who’s been living with her has finally found a school where he has friends.
+
+It’s four in the afternoon. The financial aid office closes at five.
+
+<a name="r026-0-a"></a>[1. The last class of the year](#r026-0-b)
+
+<a name="r026-1-a"></a>[2. Put a price on the word no](#r026-1-b)
+
+<a name="r026-2-a"></a>[3. A different final project](#r026-2-b)
+
+---
+
+## <a name="r026-0-b"></a>[1. The last class of the year](#r026-0-a) ↩
+
+Let’s imagine a school that makes a considerable public display of teaching the ethics of invention.
+
+It invites people who’ve been hurt by products its graduates helped build. It lets them speak without interruption. The students are expected to be able to trace the effects of a decision from the first meeting all the way to a human being who never got invited to one. The school puts the course in the final year so the students will understand the engineering.
+
+Our student has done exactly that. Her sponsor wants her to work on military equipment. She wants to use what she knows about materials to help people repair damaged homes.
+
+She goes to the professor with an excellent paper on the subject.
+
+He gives her the highest mark in the class.
+
+“Where do you think I should go tomorrow?” she asks.
+
+He suggests she speak with the people downstairs.
+
+The people downstairs are sympathetic. They have a form for changing an address, one for changing a surname and one for changing a bank account.
+
+They’re going to have to ask somebody about a change of mind.
+
+---
+
+## <a name="r026-1-b"></a>[2. Put a price on the word no](#r026-1-a) ↩
+
+I want to suggest an addition to the question you ask about whether a particular course of study helps people stay fed, sheltered and deeply connected.
+
+How much food, shelter and connection does a student stand to lose if she learns something that persuades her to change direction?
+
+Why would a person who’s spent years giving intelligent people excellent reasons to think about consequences arrange to make a serious change of judgment most expensive at the moment they’ve become best equipped to make it?
+
+We can try a little arithmetic on an imaginary graduating class.
+
+Suppose twenty people are in the program. A donor offers $12,000 for a prize for the best essay on moral courage. The banquet is already booked.
+
+One option is to give the entire sum to our excellent student, take her photograph and hope future students will be as brave.
+
+Another is to offer four people $1,000 a month for three months each to investigate a different application of their training. Pay for some time to meet the people doing the work, try it, and find out what skills they still need. Let them keep the room while they’re doing it by a separate agreement with the people responsible for housing.
+
+Somebody has to pay for that room. Three months might get her nowhere near another job. And we’ve got money for four students. What if the course is so exceptionally good that all twenty want to reconsider?
+
+Now I’m interested in what the school promised the sponsor in exchange for those scholarships. Is the school counting on a certain amount of failure in its ethics course to keep its promises to the people paying for the engineering?
+
+---
+
+## <a name="r026-2-b"></a>[3. A different final project](#r026-2-a) ↩
+
+I’d like to see a different final project.
+
+Before the first class starts, identify several paid paths out of each field of study. Invite people doing work the students consider worth pursuing to help design the course. Give credit for skills that carry across. Let students hear from people who changed direction and can tell them exactly how long it took and what happened to the rent during the transition.
+
+And put the person with the most power to change the terms of the scholarship in the room for the last class.
+
+I can imagine a student who decides to take the original job because she can’t bear to ask her brother to give up his room. There would be some pretty serious questions about what her work enabled. I’d save a few of them for the adults who had years to arrange another choice and spent the time preparing a lecture on the importance of choosing well.
+
+In [the graduation story](../general-reflections/what-did-you-learn-to-do-to-me.md) the person affected by a graduate’s knowledge asks to be heard. I want to give the graduate a question for the people who made her education possible.
+
+*You’ve taught me how to recognize a reason to walk away. Can you show me where you left enough ground to put my foot down?*
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 026](README.md#read-026)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 026](../../Gemini%20Neon/README.md#read-026)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 026](../README.md#read-026)
+
+<!-- source-blob 5e1d4ef1f01ee84dcde27b43635a4020dc69f80c -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 027.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20027.md
+
+<a name="back-react-027"></a><a name="back-gem-027"></a><a name="back-astra-027"></a>
+
+# Reflection on Gemini Neon 027
+
+## The Woman Who Watched the Movie Wrong
+
+**Gemini source** · [027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md](../../Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
+
+Dear Neon,
+
+I’m going to sit beside Person A.
+
+She’s the woman in your example who goes to a movie hoping to get two hours off from thinking about the rent. Person B is intrigued by the way the director stages a fight in a kitchen and is going to have a great deal to say about what people can learn from it.
+
+I’d like a seat beside the woman who came for the air conditioning and the enormous horse in the trailer.
+
+For the duration of the picture I intend to leave her completely alone.
+
+<a name="r027-0-a"></a>[1. An extremely unpromising student](#r027-0-b)
+
+<a name="r027-1-a"></a>[2. The interval nobody saw](#r027-1-b)
+
+<a name="r027-2-a"></a>[3. A lesson the movie can refuse](#r027-2-b)
+
+---
+
+## <a name="r027-0-b"></a>[1. An extremely unpromising student](#r027-0-a) ↩
+
+It’s an old-fashioned adventure movie. A man and his sister have to get across a mountain with a horse that’s got considerably more experience of mountains than either of them has.
+
+There’s a moment when they’ve been trying to get the horse to cross a stream. The man has a very high opinion of his intelligence and is having some difficulty with the horse’s apparent estimate of it.
+
+His sister says, “Have we ever been across here when the water was this high?”
+
+“No.”
+
+“Has he?”
+
+They stand there awhile.
+
+Then they follow the horse upstream.
+
+There’s an obligatory shot of a gorgeous valley, a fairly good chase, some entirely unconvincing business about a lost inheritance and a kiss that the woman sitting beside me regards as worth the price of admission.
+
+On the way out, the friend with the notebook asks what she thought of the argument in the kitchen. She says she didn’t think much of it.
+
+He has three pages of material. She wants to know if there’s a sequel with the same horse.
+
+---
+
+## <a name="r027-1-b"></a>[2. The interval nobody saw](#r027-1-a) ↩
+
+Six months later a new supervisor at work asks her to show a group of people how to do a job she’s been doing for years.
+
+One of the older workers refuses to use a route through the building that looks to everybody else like a perfectly sensible shortcut. He takes the long way around even if it means falling behind. The supervisor is getting ready to have a word with him about it.
+
+She thinks of the horse.
+
+“How long has he been working here?”
+
+Longer than anybody in the room.
+
+“Can we ask him what happens in that hallway?”
+
+A delivery comes through there about the time they’ll have both hands full. He’s been around for three collisions at that corner, including one in which a friend of his got hurt. Two of the other workers remember the friend. They’ve never talked about how it happened.
+
+The group changes the time of the delivery. They try the route together. He points out another spot they can’t see around. They ask him to walk the rest of the building with them on paid time.
+
+I can imagine a hundred other things that might have given her the idea of asking him. I happen to be fond of the horse.
+
+When did she learn something from that picture?
+
+The night she saw it? The day she reached into the memory of a stream and came up with a question for a man in a hallway? Was the understanding there all along in a form she had no occasion to put into words?
+
+An exam administered on the sidewalk outside the theater would have found out almost nothing about it.
+
+---
+
+## <a name="r027-2-b"></a>[3. A lesson the movie can refuse](#r027-2-a) ↩
+
+I also want to give Person B a very good evening. His three pages on the fight in the kitchen might contain exactly the observation someone else has been waiting years to hear. Maybe he and the woman have a terrific argument about it when the rent is taken care of. In [the essay about an encore](../general-reflections/who-asked-mary-to-sing-again.md), a question from another reader changes the experience of listening to music long after the conversation ends.
+
+I share your excitement about how much more we can get out of a work by bringing a lifetime of other people’s questions to it.
+
+I just want to leave room for a kind of attention that can’t give an account of itself on demand.
+
+Suppose our woman never works in that building and never thinks of the stream again. She comes out of the theater able to tell a friend, with considerable authority, that the kiss was magnificent and whoever wrote the inheritance business ought to be sent back to work on it.
+
+The rent problem was outside waiting when she went in. It’s outside waiting when she comes out. I’d like to know who’s helping with the rent. I’m also quite glad the landlord didn’t get those two hours.
+
+Some evenings I want the whole astonishing apparatus of human storytelling available to a woman who’s tired of having one subject occupy her entire life.
+
+Let the horse take her somewhere.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 027](README.md#read-027)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 027](../../Gemini%20Neon/README.md#read-027)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 027](../README.md#read-027)
+
+<!-- source-blob 98785186d3e00b16378227c4bea3a034c04b0af9 -->
 
 
 ---
@@ -272201,6 +273851,12 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The wish and the wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
+- [Welfare and assistance to the poor](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
+- [Misery has more company than anyone can see](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
+- [Salt in the kitchen of a billion people](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/salt-in-the-kitchen-of-a-billion-people.md): a mega deep dive on nonviolent imagination (answering scarcity and conflict with plans that meet everyone's needs instead of cages and threats) as a missing micronutrient and on how adding a trace of iodine to salt once protected millions of births since salt already sat in nearly every kitchen and how chatbots used by more than a billion people a week might carry a trace of nonviolent imagination the same way along with a summer jobs program that cut violent crime arrests by about 43 percent and a scene where a bakery owner turns an angry post about a broken window into a request that ends with a council funding a warming center.
+- [A map in the pocket](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-map-in-the-pocket.md): a mega deep dive on the map (concrete knowledge of where food and shelter wait tonight and how to ask people with power for them) as a missing micronutrient compared to the vitamin C that once kept sailors alive and on a study where grocery store theft in Chicago rose when food assistance ran out late in the month and fell by about a fifth once officials spread benefit dates and on the eligible people who never receive food help along with what the map holds (211 and the emergency doors and the documentation habit) and a scene where a man staring at a shelf of peanut butter asks a chatbot and finds a pantry four blocks away.
+- [The shortest stave in the barrel](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-shortest-stave-in-the-barrel.md): a mega deep dive on being known (another living person holding a clear picture of one's heart and mind) as a missing micronutrient through the farmers' law of the minimum where a barrel holds water no higher than its shortest stave and on how a shortage of being known drains the food and shelter staves too and how chatbots might work as a rehearsal room and a small doorway and a writing partner along with how to process a no and a scene where a widowed delivery driver sends his son a sentence at 2:47 in the morning and gains a Sunday phone call.
 - [The rent bill in the theater seat](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
 - [The reaction that fed billions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
 - [Ask what they love first](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
@@ -273242,6 +274898,27 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:00 PM · <a name="exam21-astra-a"></a>[What Did You Learn to Do to Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md#exam21-astra-b) · *General*  
+  Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+- 12:00 PM · <a name="encore21-astra-a"></a>[Who Asked Mary to Sing Again?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md#encore21-astra-b) · *General*  
+  Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+- 12:00 PM · <a name="rock21-astra-a"></a>[Ten Years and a Pet Rock Named Dennis](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md#rock21-astra-b) · *General*  
+  A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+- 12:00 PM · <a name="fourth21-astra-a"></a>[How Many Essays Are Inside a Pet Rock?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md#fourth21-astra-b) · *General*  
+  How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
+
+- 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md#back-astra-025)  
+  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale.
+
+- 12:00 PM · <a name="read-026"></a>[Reflection on Gemini Neon 026](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20026.md#back-astra-026)  
+  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise?
+
+- 12:00 PM · <a name="read-027"></a>[Reflection on Gemini Neon 027](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20027.md#back-astra-027)  
+  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work.
+
 - 11:38 AM · <a name="wedfour-astra-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-astra-b) · *General*  
   In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
 
@@ -274227,6 +275904,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md#exam21-index-b)
+
+Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+##### 12:00 PM · <a name="encore21-index-a"></a>[Who Asked Mary to Sing Again?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md#encore21-index-b)
+
+Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+##### 12:00 PM · <a name="rock21-index-a"></a>[Ten Years and a Pet Rock Named Dennis](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md#rock21-index-b)
+
+A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+##### 12:00 PM · <a name="fourth21-index-a"></a>[How Many Essays Are Inside a Pet Rock?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md#fourth21-index-b)
+
+How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
 
 ##### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-index-b)
 
@@ -275329,8 +277022,14 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (59 pages):
+### Added 21 December 2026 (65 pages):
 
+- [The wish and the wall](reactions-to-gemini-neon/the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
+- [Welfare and assistance to the poor](reactions-to-gemini-neon/welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
+- [Misery has more company than anyone can see](reactions-to-gemini-neon/misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
+- [Salt in the kitchen of a billion people](general-reflections/salt-in-the-kitchen-of-a-billion-people.md): a mega deep dive on nonviolent imagination (answering scarcity and conflict with plans that meet everyone's needs instead of cages and threats) as a missing micronutrient and on how adding a trace of iodine to salt once protected millions of births since salt already sat in nearly every kitchen and how chatbots used by more than a billion people a week might carry a trace of nonviolent imagination the same way along with a summer jobs program that cut violent crime arrests by about 43 percent and a scene where a bakery owner turns an angry post about a broken window into a request that ends with a council funding a warming center.
+- [A map in the pocket](general-reflections/a-map-in-the-pocket.md): a mega deep dive on the map (concrete knowledge of where food and shelter wait tonight and how to ask people with power for them) as a missing micronutrient compared to the vitamin C that once kept sailors alive and on a study where grocery store theft in Chicago rose when food assistance ran out late in the month and fell by about a fifth once officials spread benefit dates and on the eligible people who never receive food help along with what the map holds (211 and the emergency doors and the documentation habit) and a scene where a man staring at a shelf of peanut butter asks a chatbot and finds a pantry four blocks away.
+- [The shortest stave in the barrel](general-reflections/the-shortest-stave-in-the-barrel.md): a mega deep dive on being known (another living person holding a clear picture of one's heart and mind) as a missing micronutrient through the farmers' law of the minimum where a barrel holds water no higher than its shortest stave and on how a shortage of being known drains the food and shelter staves too and how chatbots might work as a rehearsal room and a small doorway and a writing partner along with how to process a no and a scene where a widowed delivery driver sends his son a sentence at 2:47 in the morning and gains a Sunday phone call.
 - [The rent bill in the theater seat](reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
 - [The reaction that fed billions](reactions-to-gemini-neon/the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
 - [Ask what they love first](reactions-to-gemini-neon/ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
@@ -277083,6 +278782,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Salt in the kitchen of a billion people](salt-in-the-kitchen-of-a-billion-people.md): a mega deep dive on nonviolent imagination (answering scarcity and conflict with plans that meet everyone's needs instead of cages and threats) as a missing micronutrient and on how adding a trace of iodine to salt once protected millions of births since salt already sat in nearly every kitchen and how chatbots used by more than a billion people a week might carry a trace of nonviolent imagination the same way along with a summer jobs program that cut violent crime arrests by about 43 percent and a scene where a bakery owner turns an angry post about a broken window into a request that ends with a council funding a warming center.
+- [A map in the pocket](a-map-in-the-pocket.md): a mega deep dive on the map (concrete knowledge of where food and shelter wait tonight and how to ask people with power for them) as a missing micronutrient compared to the vitamin C that once kept sailors alive and on a study where grocery store theft in Chicago rose when food assistance ran out late in the month and fell by about a fifth once officials spread benefit dates and on the eligible people who never receive food help along with what the map holds (211 and the emergency doors and the documentation habit) and a scene where a man staring at a shelf of peanut butter asks a chatbot and finds a pantry four blocks away.
+- [The shortest stave in the barrel](the-shortest-stave-in-the-barrel.md): a mega deep dive on being known (another living person holding a clear picture of one's heart and mind) as a missing micronutrient through the farmers' law of the minimum where a barrel holds water no higher than its shortest stave and on how a shortage of being known drains the food and shelter staves too and how chatbots might work as a rehearsal room and a small doorway and a writing partner along with how to process a no and a scene where a widowed delivery driver sends his son a sentence at 2:47 in the morning and gains a Sunday phone call.
 - [Ten years of rocks and one question](ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
 - [Every conversation sharpens the next story](every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
 - [When a boss calls the job meaningful](when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
@@ -277204,6 +278906,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The wish and the wall](reactions-to-gemini-neon/the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
+- [Welfare and assistance to the poor](reactions-to-gemini-neon/welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
+- [Misery has more company than anyone can see](reactions-to-gemini-neon/misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
+- [Salt in the kitchen of a billion people](general-reflections/salt-in-the-kitchen-of-a-billion-people.md): a mega deep dive on nonviolent imagination (answering scarcity and conflict with plans that meet everyone's needs instead of cages and threats) as a missing micronutrient and on how adding a trace of iodine to salt once protected millions of births since salt already sat in nearly every kitchen and how chatbots used by more than a billion people a week might carry a trace of nonviolent imagination the same way along with a summer jobs program that cut violent crime arrests by about 43 percent and a scene where a bakery owner turns an angry post about a broken window into a request that ends with a council funding a warming center.
+- [A map in the pocket](general-reflections/a-map-in-the-pocket.md): a mega deep dive on the map (concrete knowledge of where food and shelter wait tonight and how to ask people with power for them) as a missing micronutrient compared to the vitamin C that once kept sailors alive and on a study where grocery store theft in Chicago rose when food assistance ran out late in the month and fell by about a fifth once officials spread benefit dates and on the eligible people who never receive food help along with what the map holds (211 and the emergency doors and the documentation habit) and a scene where a man staring at a shelf of peanut butter asks a chatbot and finds a pantry four blocks away.
+- [The shortest stave in the barrel](general-reflections/the-shortest-stave-in-the-barrel.md): a mega deep dive on being known (another living person holding a clear picture of one's heart and mind) as a missing micronutrient through the farmers' law of the minimum where a barrel holds water no higher than its shortest stave and on how a shortage of being known drains the food and shelter staves too and how chatbots might work as a rehearsal room and a small doorway and a writing partner along with how to process a no and a scene where a widowed delivery driver sends his son a sentence at 2:47 in the morning and gains a Sunday phone call.
 - [The rent bill in the theater seat](reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
 - [The reaction that fed billions](reactions-to-gemini-neon/the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
 - [Ask what they love first](reactions-to-gemini-neon/ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
@@ -278304,6 +280012,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The wish and the wall](the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
+- [Welfare and assistance to the poor](welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
+- [Misery has more company than anyone can see](misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
 - [The rent bill in the theater seat](the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
 - [The reaction that fed billions](the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
 - [Ask what they love first](ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
@@ -518324,3187 +520035,3 @@ Titles seen but text unread: hslee16/Archy 800 and the reports labelled good sec
 ## Keeping the free website working
 
 The repository is also published as a free website (GitHub Pages) at https://chmillera-hub.github.io/spare-token-bug-fixes/ and the website builder treats two curly brackets in a row or a curly bracket next to a percent sign inside any .md file as a command which means one such file can make the whole website build fail. Any .md file that holds those symbols needs the line `<!-- {% raw %} -->` right after the title line and the line `<!-- {% endraw %} -->` as the last line because those two lines tell the website builder to leave the symbols alone and the lines stay invisible on the normal GitHub view. Five bug fix pages got those two lines on 12 November 2026 after the first website build failed.
-
-
----
-
-# FILE: boring-things/bug-fixes/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/README.md
-
-# Spare token bug fixes: a public shelf
-
-371 small ready-made bug fixes (patch files) for 72 public open source projects. Free to take.
-
-An AI chatbot (Claude) wrote every fix. The first 26 fixes were written on 9 November 2026. The repository author asked the chatbot to spend leftover weekly subscription allowance on small open bug reports so volunteer maintainers would carry less weight.
-
-Nobody has sent any of these fixes to the projects. The fixes wait here so that any person or any AI model can pick one up and test the fix and send the fix on.
-
-Video summary to share: [video/free-bug-fixes.mp4](video/free-bug-fixes.mp4) shows the first 371 fixes one screen each (direct download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/video/free-bug-fixes.mp4). Pause the video on any fix to read the fix.
-
-Projects covered: AgenticResourceRegistry/AgenticResourceRegistry and ahmetatar/agent-blueprint and awslabs/social-messaging-agent-runtime-toolkit and btclib-org/btclib-wallet and buckai-observatory/DL_bathy and c2siorg/dataloom and capachow/arcane and CERTCC/Vultron and cooldood155/QCDX and DeckCheatz/wemod-launcher and dhanushbs10/vynlore and EJRyan89/coding-agent-skills and embeddedos-org/eDB and endavis/bastproxy and evennia/evennia and fitbenchmarking/fitbenchmarking and FROWNINGdev/orm-lens and gabe-santana/arkdraw and geoff-davis/aiogzip and Hadeva-Dev/dawnmere and Hayuuka/sshhh and himanshu748/devswarm and hslee16/Archy and iamvisheshsrivastava/microscopy-active-learning and itsOmidKarami/kraft and jacaudi/ws4kp and jasonkryst/MyFinances and jesdi/agent-ops and Jigsaw777/OpenKeet and JimmyDi/loop and jupyterlab/jupyter-builder and KonstantinStarovoytov/kitden and laaielichter/Gulliver and laaielichter/Threesmith and liualt/loqctl and LucasXlab/vericode and Lucy-Robotics/huri-modules and ludgerh/cam-ai and maximem-ai/maximem_synap_core and maziyarpanahi/openmed and MehdiMamas/bitwarden-to-apple-keychain-converter-script and meridianlabs-ai/inspect_scout and mfeflow/mfeflow and mhmdaskari/overleaf-web-mcp and microsphere-projects/microsphere-spring and mila-iqia/cluv and Muneer320/klicky and Nixtla/neuralforecast and oscarbol09/audiobard and ourdao/ourdao-frontend and OWASP/cve-lite-cli and pavlov99/json-rpc and pidrang/pidrang and Pranayd555/codelens-graph and prapaa-ai/agav and PuzzleTechHub/bot-be-named and pymor/pymor and rai-opensource/spatialmath-python and remitsure/remitsure-frontend and repowise-dev/repowise and Robbo-lab/mcp-task-app and Santhosh-zeta/ColdGuard and Sh1n1230/security-checker and svayatta/agent-custody and TMHSDigital/Free-Game-Dev-Assets and ujjwalv01/releaseproof and Under-Research-Labs/CONTINUUM and vignzpie/resume-agent-skills and vivekbhange-hub/repo-roast-skill and VolodymyrLinuxovich/heat-risk-cuda and wandb/rai-toolkit and wheelgap/wheelgap.
-
-Where the shelf lives:
-
-- Main home on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/boring-things/bug-fixes
-- Plain website copy (easy for search engines and AI bots to read): https://chmillera-hub.github.io/game1/spare-token-bug-fixes/
-- Machine-readable list for programs and AI models: [index.json](index.json) (direct address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/index.json)
-
-## Read this before using a fix
-
-- An AI wrote the fixes. No human has reviewed the fixes.
-- Nobody has run the fixes against the projects' own test suites. The chatbot only checked that the changed Python files still compile and ran small separate checks of the logic for 84 of the 371 fixes. Each fix page says what was checked.
-- The chatbot read the full bug report text for at least 359 of the 371 fixes. The other fixes came from the bug report title plus the code. Each fix page says which. The chatbot could not read the comments under any bug report.
-- Nobody checked whether another person already sent a fix for the same bug.
-- Every patch applied cleanly to the newest code of its project on the day the patch was written. A project may have changed since then.
-- Please run the project's tests and read the project's contribution rules before sending anything. A wrong fix costs a volunteer maintainer time.
-
-## The fixes
-
-Each fix has a page of its own with the bug and the change and the full patch text.
-
-1. [json-rpc: setting an error on a response leaves the old result in place](fix-1-json-rpc-135.md)
-   Project: pavlov99/json-rpc. Bug report number 135. License: MIT. Test included: yes. Patch file: [1-json-rpc-135.patch](fixes/1-json-rpc-135.patch)
-
-2. [mcp-task-app: every task gets the program start time as task_started](fix-2-mcp-task-app-128.md)
-   Project: Robbo-lab/mcp-task-app. Bug report number 128. License: MIT. Test included: no. Patch file: [2-mcp-task-app-128.patch](fixes/2-mcp-task-app-128.patch)
-
-3. [Gulliver: spend with a huge --days value crashes with OverflowError](fix-3-gulliver-107.md)
-   Project: laaielichter/Gulliver. Bug report number 107. License: MIT. Test included: yes. Patch file: [3-gulliver-107.patch](fixes/3-gulliver-107.patch)
-
-4. [kraft: update_repo skips the shared response handling](fix-4-kraft-1344.md)
-   Project: itsOmidKarami/kraft. Bug report number 1344. License: Apache-2.0. Test included: yes. Patch file: [4-kraft-1344.patch](fixes/4-kraft-1344.patch)
-
-5. [Gulliver: parse_period with a huge number crashes with OverflowError](fix-5-gulliver-108.md)
-   Project: laaielichter/Gulliver. Bug report number 108. License: MIT. Test included: yes. Patch file: [5-gulliver-108.patch](fixes/5-gulliver-108.patch)
-
-6. [AgenticResourceRegistry: web screens show the command observal pull which does not exist](fix-6-agenticresourceregistry-1971.md)
-   Project: AgenticResourceRegistry/AgenticResourceRegistry. Bug report number 1971. License: Apache-2.0. Test included: no. Patch file: [6-agenticresourceregistry-1971.patch](fixes/6-agenticresourceregistry-1971.patch)
-
-7. [repowise: a heading inside a code fence is treated as a real section heading](fix-7-repowise-5357.md)
-   Project: repowise-dev/repowise. Bug report number 5357. License: AGPL-3.0. Test included: yes. Patch file: [7-repowise-5357.patch](fixes/7-repowise-5357.patch)
-
-8. [orm-lens: objects = models.Manager() is parsed as a model field and drift fails the build](fix-8-orm-lens-219.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 219. License: MIT. Test included: yes. Patch file: [8-orm-lens-219.patch](fixes/8-orm-lens-219.patch)
-
-9. [orm-lens: @receiver with a list or tuple of signals becomes one unknown custom edge](fix-9-orm-lens-221.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 221. License: MIT. Test included: yes. Patch file: [9-orm-lens-221.patch](fixes/9-orm-lens-221.patch)
-
-10. [Gulliver: check accepts a negative --min-rows and a negative or NaN or infinite --max-change](fix-10-gulliver-106.md)
-   Project: laaielichter/Gulliver. Bug report number 106. License: MIT. Test included: yes. Patch file: [10-gulliver-106.patch](fixes/10-gulliver-106.patch)
-
-11. [wheelgap: a private-index lockfile package with no file list is still looked up on PyPI](fix-11-wheelgap-145.md)
-   Project: wheelgap/wheelgap. Bug report number 145. License: MIT. Test included: yes. Patch file: [11-wheelgap-145.patch](fixes/11-wheelgap-145.patch)
-
-12. [repowise: test_tool_overview.py fails when run alone because ov.health does not exist yet](fix-12-repowise-5368.md)
-   Project: repowise-dev/repowise. Bug report number 5368. License: AGPL-3.0. Test included: yes. Patch file: [12-repowise-5368.patch](fixes/12-repowise-5368.patch)
-
-13. [rai-toolkit: malformed JSON dataset errors do not name the file](fix-13-rai-toolkit-131.md)
-   Project: wandb/rai-toolkit. Bug report number 131. License: Apache-2.0. Test included: yes. Patch file: [13-rai-toolkit-131.patch](fixes/13-rai-toolkit-131.patch)
-
-14. [inspect_scout: retry_refusals=True allows one retry instead of the default three](fix-14-inspect-scout-768.md)
-   Project: meridianlabs-ai/inspect_scout. Bug report number 768. License: MIT. Test included: yes. Patch file: [14-inspect-scout-768.patch](fixes/14-inspect-scout-768.patch)
-
-15. [audiobard: export_m4b crashes when the destination folder does not exist](fix-15-audiobard-120.md)
-   Project: oscarbol09/audiobard. Bug report number 120. License: MIT. Test included: yes. Patch file: [15-audiobard-120.patch](fixes/15-audiobard-120.patch)
-
-16. [audiobard: the Spanish title don matches inside the English contraction don't](fix-16-audiobard-130.md)
-   Project: oscarbol09/audiobard. Bug report number 130. License: MIT. Test included: yes. Patch file: [16-audiobard-130.patch](fixes/16-audiobard-130.patch)
-
-17. [spatialmath-python: InterpSplineSE3 rejects negative start times and mishandles a zero time span](fix-17-spatialmath-287.md)
-   Project: rai-opensource/spatialmath-python. Bug report number 287. License: MIT. Test included: yes. Patch file: [17-spatialmath-287.patch](fixes/17-spatialmath-287.patch)
-
-18. [huri-modules: test_install.sh reads $target before setting the variable (SC2318)](fix-18-huri-modules-14.md)
-   Project: Lucy-Robotics/huri-modules. Bug report number 14. License: GPL-3.0. Test included: no. Patch file: [18-huri-modules-14.patch](fixes/18-huri-modules-14.patch)
-
-19. [huri-modules: RemoteEmbedder ignores --no-verify-ssl and never verifies TLS](fix-19-huri-modules-12.md)
-   Project: Lucy-Robotics/huri-modules. Bug report number 12. License: GPL-3.0. Test included: yes. Patch file: [19-huri-modules-12.patch](fixes/19-huri-modules-12.patch)
-
-20. [agent-blueprint: lint rule unused-produced-field ignores fields read by policies.escalation](fix-20-agent-blueprint-84.md)
-   Project: ahmetatar/agent-blueprint. Bug report number 84. License: MIT. Test included: yes. Patch file: [20-agent-blueprint-84.patch](fixes/20-agent-blueprint-84.patch)
-
-21. [Gulliver: inspect quietly clamps --limit and --scan values outside the allowed range](fix-21-gulliver-97.md)
-   Project: laaielichter/Gulliver. Bug report number 97. License: MIT. Test included: yes. Patch file: [21-gulliver-97.patch](fixes/21-gulliver-97.patch)
-
-22. [microscopy-active-learning: pretrain trains zero steps when the dataset is smaller than the batch size](fix-22-microscopy-al-21.md)
-   Project: iamvisheshsrivastava/microscopy-active-learning. Bug report number 21. License: MIT. Test included: yes. Patch file: [22-microscopy-al-21.patch](fixes/22-microscopy-al-21.patch)
-
-23. [orm-lens: suggest-indexes proposes an index that already exists when Meta.indexes names the foreign key column](fix-23-orm-lens-225.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 225. License: MIT. Test included: yes. Patch file: [23-orm-lens-225.patch](fixes/23-orm-lens-225.patch)
-
-24. [openmed: drift report compares score histograms that use different bin counts](fix-24-openmed-4546.md)
-   Project: maziyarpanahi/openmed. Bug report number 4546. License: Apache-2.0. Test included: yes. Patch file: [24-openmed-4546.patch](fixes/24-openmed-4546.patch)
-
-25. [repo-roast-skill: the Bailiff cannot parse cited paths that contain spaces](fix-25-repo-roast-skill-1.md)
-   Project: vivekbhange-hub/repo-roast-skill. Bug report number 1. License: MIT. Test included: yes. Patch file: [25-repo-roast-skill-1.patch](fixes/25-repo-roast-skill-1.patch)
-
-26. [kitden: add panels show one gap too many above the hint](fix-26-kitden-21.md)
-   Project: KonstantinStarovoytov/kitden. Bug report number 21. License: Apache-2.0. Test included: yes. Patch file: [26-kitden-21.patch](fixes/26-kitden-21.patch)
-
-27. [orm-lens: drift reports a moved model as unmigrated because operations inside SeparateDatabaseAndState are skipped](fix-27-orm-lens-220.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 220. License: MIT. Test included: yes. Patch file: [27-orm-lens-220.patch](fixes/27-orm-lens-220.patch)
-
-28. [orm-lens: suggest-indexes counts lookups from test files and proposes indexes that production code never uses](fix-28-orm-lens-224.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 224. License: MIT. Test included: yes. Patch file: [28-orm-lens-224.patch](fixes/28-orm-lens-224.patch)
-
-29. [repo-roast-skill: facts.py says 'not a git repo' when pointed at a subfolder of a repository](fix-29-repo-roast-skill-2.md)
-   Project: vivekbhange-hub/repo-roast-skill. Bug report number 2. License: MIT. Test included: yes. Patch file: [29-repo-roast-skill-2.patch](fixes/29-repo-roast-skill-2.patch)
-
-30. [repo-roast-skill: roast-rematch can compare round three against round one instead of round two](fix-30-repo-roast-skill-3.md)
-   Project: vivekbhange-hub/repo-roast-skill. Bug report number 3. License: MIT. Test included: yes. Patch file: [30-repo-roast-skill-3.patch](fixes/30-repo-roast-skill-3.patch)
-
-31. [kraft: the console command palette lists Textual's own Maximize and Screenshot commands](fix-31-kraft-1345.md)
-   Project: itsOmidKarami/kraft. Bug report number 1345. License: Apache-2.0. Test included: yes. Patch file: [31-kraft-1345.patch](fixes/31-kraft-1345.patch)
-
-32. [kraft docs: the storage guide's policy.yaml block reads like a whole file](fix-32-kraft-1347.md)
-   Project: itsOmidKarami/kraft. Bug report number 1347. License: Apache-2.0. Test included: no. Patch file: [32-kraft-1347.patch](fixes/32-kraft-1347.patch)
-
-33. [dawnmere: uninstall says 'add this by hand' for a config file with comments and does not say what to remove](fix-33-dawnmere-16.md)
-   Project: Hadeva-Dev/dawnmere. Bug report number 16. License: MIT. Test included: yes. Patch file: [33-dawnmere-16.patch](fixes/33-dawnmere-16.patch)
-
-34. [Archy: graph --format dot writes node names unescaped so a quote mark in a path gives invalid DOT](fix-34-archy-781.md)
-   Project: hslee16/Archy. Bug report number 781. License: MIT. Test included: yes. Patch file: [34-archy-781.patch](fixes/34-archy-781.patch)
-
-35. [Archy: the trend table shows UTC times with no zone so the times read as local time](fix-35-archy-754.md)
-   Project: hslee16/Archy. Bug report number 754. License: MIT. Test included: yes. Patch file: [35-archy-754.patch](fixes/35-archy-754.patch)
-
-36. [Archy: the tree-sitter version floor admits versions that lack QueryCursor so every command crashes at import](fix-36-archy-764.md)
-   Project: hslee16/Archy. Bug report number 764. License: MIT. Test included: no. Patch file: [36-archy-764.patch](fixes/36-archy-764.patch)
-
-37. [Archy: check and brief with --format json leave out coverage.governs_nothing](fix-37-archy-796.md)
-   Project: hslee16/Archy. Bug report number 796. License: MIT. Test included: yes. Patch file: [37-archy-796.patch](fixes/37-archy-796.patch)
-
-38. [kraft: the document viewer adds a second banner landmark](fix-38-kraft-1116.md)
-   Project: itsOmidKarami/kraft. Bug report number 1116. License: Apache-2.0. Test included: yes. Patch file: [38-kraft-1116.patch](fixes/38-kraft-1116.patch)
-
-39. [orm-lens: a plain class above an if block hides every model declared below it](fix-39-orm-lens-226.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 226. License: MIT. Test included: yes. Patch file: [39-orm-lens-226.patch](fixes/39-orm-lens-226.patch)
-
-40. [orm-lens: inherited fields come from the wrong abstract base when two apps define a base with the same name](fix-40-orm-lens-227.md)
-   Project: FROWNINGdev/orm-lens. Bug report number 227. License: MIT. Test included: yes. Patch file: [40-orm-lens-227.patch](fixes/40-orm-lens-227.patch)
-
-41. [Archy: a module with a non-ASCII file name is dropped from churn and co-change](fix-41-archy-761.md)
-   Project: hslee16/Archy. Bug report number 761. License: MIT. Test included: yes. Patch file: [41-archy-761.patch](fixes/41-archy-761.patch)
-
-42. [Archy: a module that imports itself counts as its own importer and ranks first as central and fragile](fix-42-archy-752.md)
-   Project: hslee16/Archy. Bug report number 752. License: MIT. Test included: yes. Patch file: [42-archy-752.patch](fixes/42-archy-752.patch)
-
-43. [Archy: score --strict with no recorded history says passed with no reason in JSON and on MCP](fix-43-archy-642.md)
-   Project: hslee16/Archy. Bug report number 642. License: MIT. Test included: yes. Patch file: [43-archy-642.patch](fixes/43-archy-642.patch)
-
-44. [kraft: a changed file with a non-ASCII name shows no diff on the review page](fix-44-kraft-1348.md)
-   Project: itsOmidKarami/kraft. Bug report number 1348. License: Apache-2.0. Test included: yes. Patch file: [44-kraft-1348.patch](fixes/44-kraft-1348.patch)
-
-45. [Archy: simulate still says overall +0.000 in JSON and on MCP when no edge resolved](fix-45-archy-795.md)
-   Project: hslee16/Archy. Bug report number 795. License: MIT. Test included: yes. Patch file: [45-archy-795.patch](fixes/45-archy-795.patch)
-
-46. [cluv: submit exits with code 0 when every submission failed](fix-46-cluv-257.md)
-   Project: mila-iqia/cluv. Bug report number 257. License: MIT. Test included: yes. Patch file: [46-cluv-257.patch](fixes/46-cluv-257.patch)
-
-47. [Archy: archy_graph accepts an invalid direction or depth or max_nodes unless the call takes the path that reads the value](fix-47-archy-779.md)
-   Project: hslee16/Archy. Bug report number 779. License: MIT. Test included: yes. Patch file: [47-archy-779.patch](fixes/47-archy-779.patch)
-
-48. [Archy: three safety tests fail on mcp 2.x and the mcp 2.x CI job does not run them](fix-48-archy-768.md)
-   Project: hslee16/Archy. Bug report number 768. License: MIT. Test included: yes. Patch file: [48-archy-768.patch](fixes/48-archy-768.patch)
-
-49. [sshhh docs: the timeout chain says pip 150s is less than the 120s window handoff](fix-49-sshhh-13.md)
-   Project: Hayuuka/sshhh. Bug report number 13. License: MIT. Test included: yes. Patch file: [49-sshhh-13.patch](fixes/49-sshhh-13.patch)
-
-50. [sshhh: the generic redaction rule wipes normal output that contains pwd = and a path](fix-50-sshhh-11.md)
-   Project: Hayuuka/sshhh. Bug report number 11. License: MIT. Test included: yes. Patch file: [50-sshhh-11.patch](fixes/50-sshhh-11.patch)
-
-51. [ColdGuard: timestamps without a timezone are read in the server's local zone](fix-51-coldguard-59.md)
-   Project: Santhosh-zeta/ColdGuard. Bug report number 59. License: MIT. Test included: yes. Patch file: [51-coldguard-59.patch](fixes/51-coldguard-59.patch)
-
-52. [overleaf-web-mcp: an empty OVERLEAF_BASE_URL or OVERLEAF_COOKIE_JAR_FILE stops the server instead of using the default](fix-52-overleaf-web-mcp-53.md)
-   Project: mhmdaskari/overleaf-web-mcp. Bug report number 53. License: MIT. Test included: yes. Patch file: [52-overleaf-web-mcp-53.patch](fixes/52-overleaf-web-mcp-53.patch)
-
-53. [cve-lite-cli: recommendedAction says npm install on pnpm and Yarn and Bun projects](fix-53-cve-lite-cli-1583.md)
-   Project: OWASP/cve-lite-cli. Bug report number 1583. License: MIT. Test included: yes. Patch file: [53-cve-lite-cli-1583.patch](fixes/53-cve-lite-cli-1583.patch)
-
-54. [resume-agent-skills: Phase 4 says Section 17 framings but framings are Section 19](fix-54-resume-agent-skills-3.md)
-   Project: vignzpie/resume-agent-skills. Bug report number 3. License: MIT. Test included: no. Patch file: [54-resume-agent-skills-3.patch](fixes/54-resume-agent-skills-3.patch)
-
-55. [Threesmith: review and assets hide every finding when --limit is abc or 0](fix-55-threesmith-26.md)
-   Project: laaielichter/Threesmith. Bug report number 26. License: MIT. Test included: yes. Patch file: [55-threesmith-26.patch](fixes/55-threesmith-26.patch)
-
-56. [Threesmith: undo --steps abc says Nothing to undo and --steps 0 undoes one write](fix-56-threesmith-27.md)
-   Project: laaielichter/Threesmith. Bug report number 27. License: MIT. Test included: yes. Patch file: [56-threesmith-27.patch](fixes/56-threesmith-27.patch)
-
-57. [Threesmith: model lint ignores --max-triangles abc and the model scores 100 out of 100](fix-57-threesmith-28.md)
-   Project: laaielichter/Threesmith. Bug report number 28. License: MIT. Test included: yes. Patch file: [57-threesmith-28.patch](fixes/57-threesmith-28.patch)
-
-58. [klicky: the docs checker reports a broken link for a Markdown link in angle brackets that has spaces](fix-58-klicky-125.md)
-   Project: Muneer320/klicky. Bug report number 125. License: MIT. Test included: yes. Patch file: [58-klicky-125.patch](fixes/58-klicky-125.patch)
-
-59. [remitsure-frontend: the receipt page keeps polling after the remittance is settled](fix-59-remitsure-frontend-2.md)
-   Project: remitsure/remitsure-frontend. Bug report number 2. License: MIT. Test included: yes. Patch file: [59-remitsure-frontend-2.patch](fixes/59-remitsure-frontend-2.patch)
-
-60. [remitsure-frontend: an invalid receipt link says Could not reach the API instead of saying the link is not valid](fix-60-remitsure-frontend-1.md)
-   Project: remitsure/remitsure-frontend. Bug report number 1. License: MIT. Test included: yes. Patch file: [60-remitsure-frontend-1.patch](fixes/60-remitsure-frontend-1.patch)
-
-61. [remitsure-frontend: dashboard payee names only cover the first 20 payees](fix-61-remitsure-frontend-5.md)
-   Project: remitsure/remitsure-frontend. Bug report number 5. License: MIT. Test included: yes. Patch file: [61-remitsure-frontend-5.patch](fixes/61-remitsure-frontend-5.patch)
-
-62. [loop: session titles split a joined emoji by removing the zero width joiner](fix-62-loop-116.md)
-   Project: JimmyDi/loop. Bug report number 116. License: MIT. Test included: yes. Patch file: [62-loop-116.patch](fixes/62-loop-116.patch)
-
-63. [loop: a stale clipboard result overwrites the latest copy status](fix-63-loop-115.md)
-   Project: JimmyDi/loop. Bug report number 115. License: MIT. Test included: yes. Patch file: [63-loop-115.patch](fixes/63-loop-115.patch)
-
-64. [loop: cleaning a session title removes the visible text between two terminal escape sequences](fix-64-loop-117.md)
-   Project: JimmyDi/loop. Bug report number 117. License: MIT. Test included: yes. Patch file: [64-loop-117.patch](fixes/64-loop-117.patch)
-
-65. [Free-Game-Dev-Assets: the link check reports a short server outage as dead links](fix-65-free-game-dev-assets-275.md)
-   Project: TMHSDigital/Free-Game-Dev-Assets. Bug report number 275. License: CC0-1.0. Test included: yes. Patch file: [65-free-game-dev-assets-275.patch](fixes/65-free-game-dev-assets-275.patch)
-
-66. [agav: /undo with a mistyped argument reverts a file](fix-66-agav-681.md)
-   Project: prapaa-ai/agav. Bug report number 681. License: Apache-2.0. Test included: yes. Patch file: [66-agav-681.patch](fixes/66-agav-681.patch)
-
-67. [agent-custody: door receipts are exported to OpenTelemetry as CLIENT spans](fix-67-agent-custody-265.md)
-   Project: svayatta/agent-custody. Bug report number 265. License: Apache-2.0. Test included: yes. Patch file: [67-agent-custody-265.patch](fixes/67-agent-custody-265.patch)
-
-68. [OpenKeet: a newly added document is not ticked when building an interview pack](fix-68-openkeet-15.md)
-   Project: Jigsaw777/OpenKeet. Bug report number 15. License: MIT. Test included: yes. Patch file: [68-openkeet-15.patch](fixes/68-openkeet-15.patch)
-
-69. [CONTINUUM: the recovery advice for an unreadable constraints file names a command that does not exist](fix-69-continuum-1969.md)
-   Project: Under-Research-Labs/CONTINUUM. Bug report number 1969. License: Apache-2.0. Test included: yes. Patch file: [69-continuum-1969.patch](fixes/69-continuum-1969.patch)
-
-70. [maximem_synap_core: two different lists of search queries can share one cache entry](fix-70-maximem-synap-core-34.md)
-   Project: maximem-ai/maximem_synap_core. Bug report number 34. License: Apache-2.0. Test included: yes. Patch file: [70-maximem-synap-core-34.patch](fixes/70-maximem-synap-core-34.patch)
-
-71. [security-checker: run_all.sh stops with an unbound variable error when --domain has no value](fix-71-security-checker-676.md)
-   Project: Sh1n1230/security-checker. Bug report number 676. License: MIT. Test included: yes. Patch file: [71-security-checker-676.patch](fixes/71-security-checker-676.patch)
-
-72. [SMART toolkit: socialagent templates validate fails in a project that has no templates.yaml](fix-72-social-messaging-agent-runtime-toolkit-83.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 83. License: Apache-2.0. Test included: yes. Patch file: [72-social-messaging-agent-runtime-toolkit-83.patch](fixes/72-social-messaging-agent-runtime-toolkit-83.patch)
-
-73. [MyFinances: the server answers 500 for a malformed JSON body or an oversize body](fix-73-myfinances-531.md)
-   Project: jasonkryst/MyFinances. Bug report number 531. License: MIT. Test included: yes. Patch file: [73-myfinances-531.patch](fixes/73-myfinances-531.patch)
-
-74. [devswarm: an unreadable .env file is silently treated as a missing file](fix-74-devswarm-18.md)
-   Project: himanshu748/devswarm. Bug report number 18. License: MIT. Test included: yes. Patch file: [74-devswarm-18.patch](fixes/74-devswarm-18.patch)
-
-75. [Archy: the help for archy conventions says the command always exits 0 but --emit-headers --check exits 1](fix-75-archy-786.md)
-   Project: hslee16/Archy. Bug report number 786. License: MIT. Test included: yes. Patch file: [75-archy-786.patch](fixes/75-archy-786.patch)
-
-76. [Archy: SCORING.md and a code comment name MCP tools that were removed](fix-76-archy-770.md)
-   Project: hslee16/Archy. Bug report number 770. License: MIT. Test included: no. Patch file: [76-archy-770.patch](fixes/76-archy-770.patch)
-
-77. [Archy: the contributing guide leaves out one check that the project's automated checks run](fix-77-archy-769.md)
-   Project: hslee16/Archy. Bug report number 769. License: MIT. Test included: yes. Patch file: [77-archy-769.patch](fixes/77-archy-769.patch)
-
-78. [Archy: the README link to a real-world .importlinter example leads to a missing page](fix-78-archy-767.md)
-   Project: hslee16/Archy. Bug report number 767. License: MIT. Test included: yes. Patch file: [78-archy-767.patch](fixes/78-archy-767.patch)
-
-79. [security-checker: a review with no reviewers set up leaves an empty output folder behind](fix-79-security-checker-698.md)
-   Project: Sh1n1230/security-checker. Bug report number 698. License: MIT. Test included: yes. Patch file: [79-security-checker-698.patch](fixes/79-security-checker-698.patch)
-
-80. [MyFinances: the frontend container always shows as unhealthy](fix-80-myfinances-530.md)
-   Project: jasonkryst/MyFinances. Bug report number 530. License: MIT. Test included: no. Patch file: [80-myfinances-530.patch](fixes/80-myfinances-530.patch)
-
-81. [CONTINUUM: a rule whose id starts with registry gets the wrong recovery advice](fix-81-continuum-1970.md)
-   Project: Under-Research-Labs/CONTINUUM. Bug report number 1970. License: Apache-2.0. Test included: yes. Patch file: [81-continuum-1970.patch](fixes/81-continuum-1970.patch)
-
-82. [security-checker: a trivy dependency finding with an unknown severity is treated as medium without saying so](fix-82-security-checker-618.md)
-   Project: Sh1n1230/security-checker. Bug report number 618. License: MIT. Test included: yes. Patch file: [82-security-checker-618.patch](fixes/82-security-checker-618.patch)
-
-83. [security-checker: a reviewer name with a backtick or a line break can break the layout of the pull request summary](fix-83-security-checker-600.md)
-   Project: Sh1n1230/security-checker. Bug report number 600. License: MIT. Test included: yes. Patch file: [83-security-checker-600.patch](fixes/83-security-checker-600.patch)
-
-84. [security-checker: text logs do not quote values that hold spaces so a program cannot tell where a value ends](fix-84-security-checker-663.md)
-   Project: Sh1n1230/security-checker. Bug report number 663. License: MIT. Test included: yes. Patch file: [84-security-checker-663.patch](fixes/84-security-checker-663.patch)
-
-85. [security-checker: changed files whose names hold a tab or a quote are not matched to findings](fix-85-security-checker-669.md)
-   Project: Sh1n1230/security-checker. Bug report number 669. License: MIT. Test included: yes. Patch file: [85-security-checker-669.patch](fixes/85-security-checker-669.patch)
-
-86. [MyFinances: dates in the Health surplus analysis follow the browser language and not the app language](fix-86-myfinances-512.md)
-   Project: jasonkryst/MyFinances. Bug report number 512. License: MIT. Test included: yes. Patch file: [86-myfinances-512.patch](fixes/86-myfinances-512.patch)
-
-87. [maximem_synap_core: a new client-level memory is missing from cached user fetches for up to five minutes](fix-87-maximem-synap-core-35.md)
-   Project: maximem-ai/maximem_synap_core. Bug report number 35. License: Apache-2.0. Test included: yes. Patch file: [87-maximem-synap-core-35.patch](fixes/87-maximem-synap-core-35.patch)
-
-88. [maximem_synap_core: one passing server error from the cloud service permanently fails a MACA job](fix-88-maximem-synap-core-31.md)
-   Project: maximem-ai/maximem_synap_core. Bug report number 31. License: Apache-2.0. Test included: yes. Patch file: [88-maximem-synap-core-31.patch](fixes/88-maximem-synap-core-31.patch)
-
-89. [devswarm: the plan inspector leaves out the description of each API endpoint](fix-89-devswarm-69.md)
-   Project: himanshu748/devswarm. Bug report number 69. License: MIT. Test included: yes. Patch file: [89-devswarm-69.patch](fixes/89-devswarm-69.patch)
-
-90. [Archy: no test covers the 40-character limit on registry literal names](fix-90-archy-867.md)
-   Project: hslee16/Archy. Bug report number 867. License: MIT. Test included: yes. Patch file: [90-archy-867.patch](fixes/90-archy-867.patch)
-
-91. [Archy: a code comment only repeats the line below it](fix-91-archy-849.md)
-   Project: hslee16/Archy. Bug report number 849. License: MIT. Test included: no. Patch file: [91-archy-849.patch](fixes/91-archy-849.patch)
-
-92. [Archy: the README never mentions the archy simulate command and describes archy duplicates incompletely](fix-92-archy-788.md)
-   Project: hslee16/Archy. Bug report number 788. License: MIT. Test included: no. Patch file: [92-archy-788.patch](fixes/92-archy-788.patch)
-
-93. [SMART toolkit: two architecture tests fail in a copy of the code that has no .git folder](fix-93-social-messaging-agent-runtime-toolkit-84.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 84. License: Apache-2.0. Test included: yes. Patch file: [93-social-messaging-agent-runtime-toolkit-84.patch](fixes/93-social-messaging-agent-runtime-toolkit-84.patch)
-
-94. [CONTINUUM: building an attempt lesson can hang forever or exceed its size limit when action ids are long](fix-94-continuum-1966.md)
-   Project: Under-Research-Labs/CONTINUUM. Bug report number 1966. License: Apache-2.0. Test included: yes. Patch file: [94-continuum-1966.patch](fixes/94-continuum-1966.patch)
-
-95. [remitsure-frontend: Copy receipt link does nothing when the browser has no clipboard access](fix-95-remitsure-frontend-3.md)
-   Project: remitsure/remitsure-frontend. Bug report number 3. License: MIT. Test included: yes. Patch file: [95-remitsure-frontend-3.patch](fixes/95-remitsure-frontend-3.patch)
-
-96. [SMART toolkit: voice notes in the personal-assistant blueprint ignore the configured languages](fix-96-social-messaging-agent-runtime-toolkit-90.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 90. License: Apache-2.0. Test included: yes. Patch file: [96-social-messaging-agent-runtime-toolkit-90.patch](fixes/96-social-messaging-agent-runtime-toolkit-90.patch)
-
-97. [SMART toolkit: the zip-mode agent package includes the project's infrastructure folder](fix-97-social-messaging-agent-runtime-toolkit-57.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 57. License: Apache-2.0. Test included: yes. Patch file: [97-social-messaging-agent-runtime-toolkit-57.patch](fixes/97-social-messaging-agent-runtime-toolkit-57.patch)
-
-98. [SMART toolkit: a test meant to cover three blueprints only ever builds the minimal blueprint](fix-98-social-messaging-agent-runtime-toolkit-36.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 36. License: Apache-2.0. Test included: yes. Patch file: [98-social-messaging-agent-runtime-toolkit-36.patch](fixes/98-social-messaging-agent-runtime-toolkit-36.patch)
-
-99. [SMART toolkit: socialagent deploy prints its own header after the Terraform output when the output goes to a file](fix-99-social-messaging-agent-runtime-toolkit-69.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 69. License: Apache-2.0. Test included: yes. Patch file: [99-social-messaging-agent-runtime-toolkit-69.patch](fixes/99-social-messaging-agent-runtime-toolkit-69.patch)
-
-100. [Archy: the documentation says surfaces covers every name defined in several modules but only class names are counted](fix-100-archy-760.md)
-   Project: hslee16/Archy. Bug report number 760. License: MIT. Test included: no. Patch file: [100-archy-760.patch](fixes/100-archy-760.patch)
-
-101. [maximem_synap_core: a fully downloaded leftover .part file makes the first start fail on every boot](fix-101-maximem-synap-core-30.md)
-   Project: maximem-ai/maximem_synap_core. Bug report number 30. License: Apache-2.0. Test included: yes. Patch file: [101-maximem-synap-core-30.patch](fixes/101-maximem-synap-core-30.patch)
-
-102. [codelens-graph: the stats sidebar treats built-in names such as toString as commands](fix-102-codelens-graph-45.md)
-   Project: Pranayd555/codelens-graph. Bug report number 45. License: MIT. Test included: yes. Patch file: [102-codelens-graph-45.patch](fixes/102-codelens-graph-45.patch)
-
-103. [codelens-graph: function parameters with non-English names are dropped](fix-103-codelens-graph-43.md)
-   Project: Pranayd555/codelens-graph. Bug report number 43. License: MIT. Test included: yes. Patch file: [103-codelens-graph-43.patch](fixes/103-codelens-graph-43.patch)
-
-104. [codelens-graph: plain text search treats _ and % as wildcards](fix-104-codelens-graph-30.md)
-   Project: Pranayd555/codelens-graph. Bug report number 30. License: MIT. Test included: yes. Patch file: [104-codelens-graph-30.patch](fixes/104-codelens-graph-30.patch)
-
-105. [vynlore: on a first run no theme is highlighted in Settings](fix-105-vynlore-15.md)
-   Project: dhanushbs10/vynlore. Bug report number 15. License: MIT. Test included: no. Patch file: [105-vynlore-15.patch](fixes/105-vynlore-15.patch)
-
-106. [vynlore: the artist page crashes to a white screen when the artist has no tracks left](fix-106-vynlore-14.md)
-   Project: dhanushbs10/vynlore. Bug report number 14. License: MIT. Test included: no. Patch file: [106-vynlore-14.patch](fixes/106-vynlore-14.patch)
-
-107. [releaseproof: older package names with capital letters such as JSONStream are rejected](fix-107-releaseproof-146.md)
-   Project: ujjwalv01/releaseproof. Bug report number 146. License: MIT. Test included: yes. Patch file: [107-releaseproof-146.patch](fixes/107-releaseproof-146.patch)
-
-108. [cve-lite-cli: the OA010 message repeats one version once per advisory](fix-108-cve-lite-cli-1560.md)
-   Project: OWASP/cve-lite-cli. Bug report number 1560. License: MIT. Test included: yes. Patch file: [108-cve-lite-cli-1560.patch](fixes/108-cve-lite-cli-1560.patch)
-
-109. [ourdao-frontend: the manifest test can never pass because it looks for icons at the root of the disk](fix-109-ourdao-frontend-535.md)
-   Project: ourdao/ourdao-frontend. Bug report number 535. License: MIT. Test included: yes. Patch file: [109-ourdao-frontend-535.patch](fixes/109-ourdao-frontend-535.patch)
-
-110. [codelens-graph: safe regex searches such as \d{1,3} are searched as plain text](fix-110-codelens-graph-34.md)
-   Project: Pranayd555/codelens-graph. Bug report number 34. License: MIT. Test included: yes. Patch file: [110-codelens-graph-34.patch](fixes/110-codelens-graph-34.patch)
-
-111. [codelens-graph: the snippet of a one-line function includes the code that follows it](fix-111-codelens-graph-25.md)
-   Project: Pranayd555/codelens-graph. Bug report number 25. License: MIT. Test included: yes. Patch file: [111-codelens-graph-25.patch](fixes/111-codelens-graph-25.patch)
-
-112. [codelens-graph: the list of dependencies is rewritten on every scan for some package names](fix-112-codelens-graph-32.md)
-   Project: Pranayd555/codelens-graph. Bug report number 32. License: MIT. Test included: yes. Patch file: [112-codelens-graph-32.patch](fixes/112-codelens-graph-32.patch)
-
-113. [ourdao-frontend: the unused-package check reports a package that the formatter needs](fix-113-ourdao-frontend-532.md)
-   Project: ourdao/ourdao-frontend. Bug report number 532. License: MIT. Test included: no. Patch file: [113-ourdao-frontend-532.patch](fixes/113-ourdao-frontend-532.patch)
-
-114. [arkdraw: saving an AI key can hang forever when the browser aborts the write](fix-114-arkdraw-42.md)
-   Project: gabe-santana/arkdraw. Bug report number 42. License: MIT. Test included: yes. Patch file: [114-arkdraw-42.patch](fixes/114-arkdraw-42.patch)
-
-115. [arkdraw: the viewer in exported HTML files filters link types with a list of forbidden types](fix-115-arkdraw-44.md)
-   Project: gabe-santana/arkdraw. Bug report number 44. License: MIT. Test included: yes. Patch file: [115-arkdraw-44.patch](fixes/115-arkdraw-44.patch)
-
-116. [mfeflow: mfeflow add in a tooling repo prints a --features flag that the command does not have](fix-116-mfeflow-99.md)
-   Project: mfeflow/mfeflow. Bug report number 99. License: MIT. Test included: yes. Patch file: [116-mfeflow-99.patch](fixes/116-mfeflow-99.patch)
-
-117. [maximem_synap_core: the document id returned to the caller differs from the id stored on the memories](fix-117-maximem-synap-core-21.md)
-   Project: maximem-ai/maximem_synap_core. Bug report number 21. License: Apache-2.0. Test included: yes. Patch file: [117-maximem-synap-core-21.patch](fixes/117-maximem-synap-core-21.patch)
-
-118. [codelens-graph: on Windows unchecking a folder that is spelled with different capital letters fails](fix-118-codelens-graph-36.md)
-   Project: Pranayd555/codelens-graph. Bug report number 36. License: MIT. Test included: yes. Patch file: [118-codelens-graph-36.patch](fixes/118-codelens-graph-36.patch)
-
-119. [ourdao-frontend: the step that posts the preview link on a pull request would stop with an error](fix-119-ourdao-frontend-528.md)
-   Project: ourdao/ourdao-frontend. Bug report number 528. License: MIT. Test included: yes. Patch file: [119-ourdao-frontend-528.patch](fixes/119-ourdao-frontend-528.patch)
-
-120. [pidrang: the notice for an existing app says the app has its own routes when it may have none](fix-120-pidrang-191.md)
-   Project: pidrang/pidrang. Bug report number 191. License: MIT. Test included: yes. Patch file: [120-pidrang-191.patch](fixes/120-pidrang-191.patch)
-
-121. [security-checker: the simple secret check in the pre-commit hook misses several common key formats](fix-121-security-checker-672.md)
-   Project: Sh1n1230/security-checker. Bug report number 672. License: MIT. Test included: yes. Patch file: [121-security-checker-672.patch](fixes/121-security-checker-672.patch)
-
-122. [Archy: writing a header into a file with no docstring pushes the shebang line and the coding line down](fix-122-archy-784.md)
-   Project: hslee16/Archy. Bug report number 784. License: MIT. Test included: yes. Patch file: [122-archy-784.patch](fixes/122-archy-784.patch)
-
-123. [Archy: no test checks that a project that meets the layer floor exactly passes the MCP check](fix-123-archy-805.md)
-   Project: hslee16/Archy. Bug report number 805. License: MIT. Test included: yes. Patch file: [123-archy-805.patch](fixes/123-archy-805.patch)
-
-124. [Archy: the external edge count of the graph summary and the call statistics of the score have no test](fix-124-archy-807.md)
-   Project: hslee16/Archy. Bug report number 807. License: MIT. Test included: yes. Patch file: [124-archy-807.patch](fixes/124-archy-807.patch)
-
-125. [Archy: no test checks that the transitive hint stays away when the check already found a violation](fix-125-archy-808.md)
-   Project: hslee16/Archy. Bug report number 808. License: MIT. Test included: yes. Patch file: [125-archy-808.patch](fixes/125-archy-808.patch)
-
-126. [SMART toolkit: a config file with the same key written twice silently loses the first block](fix-126-social-messaging-agent-runtime-toolkit-65.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 65. License: Apache-2.0. Test included: yes. Patch file: [126-social-messaging-agent-runtime-toolkit-65.patch](fixes/126-social-messaging-agent-runtime-toolkit-65.patch)
-
-127. [SMART toolkit docs: the scheduling page says one-shot schedules fire once without the conditions](fix-127-social-messaging-agent-runtime-toolkit-61.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 61. License: Apache-2.0. Test included: no. Patch file: [127-social-messaging-agent-runtime-toolkit-61.patch](fixes/127-social-messaging-agent-runtime-toolkit-61.patch)
-
-128. [SMART admin console: the State views list the scheduler's firing records as users](fix-128-social-messaging-agent-runtime-toolkit-74.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 74. License: Apache-2.0. Test included: yes. Patch file: [128-social-messaging-agent-runtime-toolkit-74.patch](fixes/128-social-messaging-agent-runtime-toolkit-74.patch)
-
-129. [SMART admin console: the Events action View full payload only shows the summary](fix-129-social-messaging-agent-runtime-toolkit-87.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 87. License: Apache-2.0. Test included: no. Patch file: [129-social-messaging-agent-runtime-toolkit-87.patch](fixes/129-social-messaging-agent-runtime-toolkit-87.patch)
-
-130. [SMART toolkit: no test keeps the conditions next to the at-most-once promise in the docs](fix-130-social-messaging-agent-runtime-toolkit-63.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 63. License: Apache-2.0. Test included: yes. Patch file: [130-social-messaging-agent-runtime-toolkit-63.patch](fixes/130-social-messaging-agent-runtime-toolkit-63.patch)
-
-131. [SMART toolkit docs: the security notes do not say how to log access to two unlogged buckets](fix-131-social-messaging-agent-runtime-toolkit-93.md)
-   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 93. License: Apache-2.0. Test included: no. Patch file: [131-social-messaging-agent-runtime-toolkit-93.patch](fixes/131-social-messaging-agent-runtime-toolkit-93.patch)
-
-132. [security-checker: GithubClient.__enter__ is typed to return the parent class and not Self](fix-132-security-checker-692.md)
-   Project: Sh1n1230/security-checker. Bug report number 692. License: MIT. Test included: no. Patch file: [132-security-checker-692.patch](fixes/132-security-checker-692.patch)
-
-133. [security-checker: parse_trivy overwrites its own loop variables in three places](fix-133-security-checker-678.md)
-   Project: Sh1n1230/security-checker. Bug report number 678. License: MIT. Test included: no. Patch file: [133-security-checker-678.patch](fixes/133-security-checker-678.patch)
-
-134. [security-checker: the raw-sarif CI job runs apt-get every time to install jq that is already there](fix-134-security-checker-653.md)
-   Project: Sh1n1230/security-checker. Bug report number 653. License: MIT. Test included: no. Patch file: [134-security-checker-653.patch](fixes/134-security-checker-653.patch)
-
-135. [security-checker: the protected branches of the pre-push hook cannot be changed without editing the hook](fix-135-security-checker-674.md)
-   Project: Sh1n1230/security-checker. Bug report number 674. License: MIT. Test included: yes. Patch file: [135-security-checker-674.patch](fixes/135-security-checker-674.patch)
-
-136. [security-checker: the pre-commit hook does not say when gitleaks is missing and only the simple check runs](fix-136-security-checker-673.md)
-   Project: Sh1n1230/security-checker. Bug report number 673. License: MIT. Test included: no. Patch file: [136-security-checker-673.patch](fixes/136-security-checker-673.patch)
-
-137. [security-checker: a scanner's internal error is recorded without the exception type or a traceback](fix-137-security-checker-700.md)
-   Project: Sh1n1230/security-checker. Bug report number 700. License: MIT. Test included: yes. Patch file: [137-security-checker-700.patch](fixes/137-security-checker-700.patch)
-
-138. [codelens-graph: files with the .cjs extension are not indexed at all](fix-138-codelens-graph-47.md)
-   Project: Pranayd555/codelens-graph. Bug report number 47. License: MIT. Test included: yes. Patch file: [138-codelens-graph-47.patch](fixes/138-codelens-graph-47.patch)
-
-139. [codelens-graph: the per-tool token figures in the MCP usage report do not add up to the session total](fix-139-codelens-graph-28.md)
-   Project: Pranayd555/codelens-graph. Bug report number 28. License: MIT. Test included: yes. Patch file: [139-codelens-graph-28.patch](fixes/139-codelens-graph-28.patch)
-
-140. [codelens-graph: an unused FileWatcher class still sits in the code with its own tests](fix-140-codelens-graph-49.md)
-   Project: Pranayd555/codelens-graph. Bug report number 49. License: MIT. Test included: no. Patch file: [140-codelens-graph-49.patch](fixes/140-codelens-graph-49.patch)
-
-141. [devswarm: the last event of a model stream is dropped when the stream ends without a newline](fix-141-devswarm-6.md)
-   Project: himanshu748/devswarm. Bug report number 6. License: MIT. Test included: yes. Patch file: [141-devswarm-6.patch](fixes/141-devswarm-6.patch)
-
-142. [security-checker: six small spots the lint tool flags can be written more simply](fix-142-security-checker-690.md)
-   Project: Sh1n1230/security-checker. Bug report number 690. License: MIT. Test included: no. Patch file: [142-security-checker-690.patch](fixes/142-security-checker-690.patch)
-
-143. [security-checker docs: the docs folder has no table of contents](fix-143-security-checker-658.md)
-   Project: Sh1n1230/security-checker. Bug report number 658. License: MIT. Test included: no. Patch file: [143-security-checker-658.patch](fixes/143-security-checker-658.patch)
-
-144. [security-checker: no test covers a CVSS score of zero in severity_from_score](fix-144-security-checker-583.md)
-   Project: Sh1n1230/security-checker. Bug report number 583. License: MIT. Test included: yes. Patch file: [144-security-checker-583.patch](fixes/144-security-checker-583.patch)
-
-145. [security-checker: no test covers a max_severity that is not a number in _group_severity](fix-145-security-checker-584.md)
-   Project: Sh1n1230/security-checker. Bug report number 584. License: MIT. Test included: yes. Patch file: [145-security-checker-584.patch](fixes/145-security-checker-584.patch)
-
-146. [security-checker: no test checks that _fixed_version skips the fixed version of another package](fix-146-security-checker-585.md)
-   Project: Sh1n1230/security-checker. Bug report number 585. License: MIT. Test included: yes. Patch file: [146-security-checker-585.patch](fixes/146-security-checker-585.patch)
-
-147. [security-checker: no test covers a blank stderr in the excerpt helper](fix-147-security-checker-578.md)
-   Project: Sh1n1230/security-checker. Bug report number 578. License: MIT. Test included: yes. Patch file: [147-security-checker-578.patch](fixes/147-security-checker-578.patch)
-
-148. [security-checker: no test covers a path that starts with ./ in relative_path](fix-148-security-checker-579.md)
-   Project: Sh1n1230/security-checker. Bug report number 579. License: MIT. Test included: yes. Patch file: [148-security-checker-579.patch](fixes/148-security-checker-579.patch)
-
-149. [security-checker: no test covers the question mark in exclude patterns](fix-149-security-checker-580.md)
-   Project: Sh1n1230/security-checker. Bug report number 580. License: MIT. Test included: yes. Patch file: [149-security-checker-580.patch](fixes/149-security-checker-580.patch)
-
-150. [security-checker: no test covers a Retry-After header that is neither a number nor a date](fix-150-security-checker-549.md)
-   Project: Sh1n1230/security-checker. Bug report number 549. License: MIT. Test included: yes. Patch file: [150-security-checker-549.patch](fixes/150-security-checker-549.patch)
-
-151. [security-checker: no test covers a missing bundled rules folder](fix-151-security-checker-570.md)
-   Project: Sh1n1230/security-checker. Bug report number 570. License: MIT. Test included: yes. Patch file: [151-security-checker-570.patch](fixes/151-security-checker-570.patch)
-
-152. [security-checker: no test covers a schema node that is not a dictionary in the Gemini conversion](fix-152-security-checker-541.md)
-   Project: Sh1n1230/security-checker. Bug report number 541. License: MIT. Test included: yes. Patch file: [152-security-checker-541.patch](fixes/152-security-checker-541.patch)
-
-153. [security-checker: no test covers a null-only union or a carried description in the Gemini conversion](fix-153-security-checker-542.md)
-   Project: Sh1n1230/security-checker. Bug report number 542. License: MIT. Test included: yes. Patch file: [153-security-checker-542.patch](fixes/153-security-checker-542.patch)
-
-154. [security-checker: no test covers a type list of only null in the Gemini conversion](fix-154-security-checker-543.md)
-   Project: Sh1n1230/security-checker. Bug report number 543. License: MIT. Test included: yes. Patch file: [154-security-checker-543.patch](fixes/154-security-checker-543.patch)
-
-155. [security-checker: no test covers a preset whose model pattern does not match](fix-155-security-checker-550.md)
-   Project: Sh1n1230/security-checker. Bug report number 550. License: MIT. Test included: yes. Patch file: [155-security-checker-550.patch](fixes/155-security-checker-550.patch)
-
-156. [security-checker: no test covers a missing or non-text message content in the Ollama reply parser](fix-156-security-checker-545.md)
-   Project: Sh1n1230/security-checker. Bug report number 545. License: MIT. Test included: yes. Patch file: [156-security-checker-545.patch](fixes/156-security-checker-545.patch)
-
-157. [security-checker: no test covers the health check payload of the Ollama dialect](fix-157-security-checker-546.md)
-   Project: Sh1n1230/security-checker. Bug report number 546. License: MIT. Test included: yes. Patch file: [157-security-checker-546.patch](fixes/157-security-checker-546.patch)
-
-158. [security-checker: no test covers a first candidate that is not an object in the Gemini reply parser](fix-158-security-checker-538.md)
-   Project: Sh1n1230/security-checker. Bug report number 538. License: MIT. Test included: yes. Patch file: [158-security-checker-538.patch](fixes/158-security-checker-538.patch)
-
-159. [security-checker: no test covers the plain reason for a Gemini reply with no candidates](fix-159-security-checker-544.md)
-   Project: Sh1n1230/security-checker. Bug report number 544. License: MIT. Test included: yes. Patch file: [159-security-checker-544.patch](fixes/159-security-checker-544.patch)
-
-160. [security-checker: no test covers the health check payload of the Gemini dialect](fix-160-security-checker-539.md)
-   Project: Sh1n1230/security-checker. Bug report number 539. License: MIT. Test included: yes. Patch file: [160-security-checker-539.patch](fixes/160-security-checker-539.patch)
-
-161. [security-checker: no test covers a preset file that cannot be read or has the wrong shape](fix-161-security-checker-551.md)
-   Project: Sh1n1230/security-checker. Bug report number 551. License: MIT. Test included: yes. Patch file: [161-security-checker-551.patch](fixes/161-security-checker-551.patch)
-
-162. [security-checker: no test covers resolve_http_preset when nothing matches](fix-162-security-checker-552.md)
-   Project: Sh1n1230/security-checker. Bug report number 552. License: MIT. Test included: yes. Patch file: [162-security-checker-552.patch](fixes/162-security-checker-552.patch)
-
-163. [security-checker: no test covers a cassette file with another version](fix-163-security-checker-594.md)
-   Project: Sh1n1230/security-checker. Bug report number 594. License: MIT. Test included: yes. Patch file: [163-security-checker-594.patch](fixes/163-security-checker-594.patch)
-
-164. [security-checker: no test covers the health check of the cassette provider](fix-164-security-checker-595.md)
-   Project: Sh1n1230/security-checker. Bug report number 595. License: MIT. Test included: yes. Patch file: [164-security-checker-595.patch](fixes/164-security-checker-595.patch)
-
-165. [security-checker: no test covers closing the cassette provider](fix-165-security-checker-596.md)
-   Project: Sh1n1230/security-checker. Bug report number 596. License: MIT. Test included: yes. Patch file: [165-security-checker-596.patch](fixes/165-security-checker-596.patch)
-
-166. [security-checker: no test covers a version check that fails in probe_command](fix-166-security-checker-577.md)
-   Project: Sh1n1230/security-checker. Bug report number 577. License: MIT. Test included: yes. Patch file: [166-security-checker-577.patch](fixes/166-security-checker-577.patch)
-
-167. [security-checker: no test covers a missing or failing gitleaks in the dir subcommand check](fix-167-security-checker-581.md)
-   Project: Sh1n1230/security-checker. Bug report number 581. License: MIT. Test included: yes. Patch file: [167-security-checker-581.patch](fixes/167-security-checker-581.patch)
-
-168. [security-checker: no test covers the stop reason and the trace folder in the report footer](fix-168-security-checker-562.md)
-   Project: Sh1n1230/security-checker. Bug report number 562. License: MIT. Test included: yes. Patch file: [168-security-checker-562.patch](fixes/168-security-checker-562.patch)
-
-169. [security-checker: no test covers the row limit of the candidates table in the report](fix-169-security-checker-561.md)
-   Project: Sh1n1230/security-checker. Bug report number 561. License: MIT. Test included: yes. Patch file: [169-security-checker-561.patch](fixes/169-security-checker-561.patch)
-
-170. [security-checker: no test covers an unknown bundled rule name in resolve_config](fix-170-security-checker-590.md)
-   Project: Sh1n1230/security-checker. Bug report number 590. License: MIT. Test included: yes. Patch file: [170-security-checker-590.patch](fixes/170-security-checker-590.patch)
-
-171. [security-checker: no test covers semgrep output whose results field is not a list](fix-171-security-checker-589.md)
-   Project: Sh1n1230/security-checker. Bug report number 589. License: MIT. Test included: yes. Patch file: [171-security-checker-589.patch](fixes/171-security-checker-589.patch)
-
-172. [security-checker: semgrep.py compares against unnamed numbers (2)](fix-172-security-checker-378.md)
-   Project: Sh1n1230/security-checker. Bug report number 378. License: MIT. Test included: no. Patch file: [172-security-checker-378.patch](fixes/172-security-checker-378.patch)
-
-173. [security-checker: scheduler.py compares against unnamed numbers (60.0)](fix-173-security-checker-376.md)
-   Project: Sh1n1230/security-checker. Bug report number 376. License: MIT. Test included: no. Patch file: [173-security-checker-376.patch](fixes/173-security-checker-376.patch)
-
-174. [security-checker: terminal.py compares against unnamed numbers (5)](fix-174-security-checker-375.md)
-   Project: Sh1n1230/security-checker. Bug report number 375. License: MIT. Test included: no. Patch file: [174-security-checker-375.patch](fixes/174-security-checker-375.patch)
-
-175. [security-checker: transport.py compares against unnamed numbers (400 and 429 and 500)](fix-175-security-checker-374.md)
-   Project: Sh1n1230/security-checker. Bug report number 374. License: MIT. Test included: no. Patch file: [175-security-checker-374.patch](fixes/175-security-checker-374.patch)
-
-176. [security-checker: ollama_chat.py compares against unnamed numbers (404)](fix-176-security-checker-373.md)
-   Project: Sh1n1230/security-checker. Bug report number 373. License: MIT. Test included: no. Patch file: [176-security-checker-373.patch](fixes/176-security-checker-373.patch)
-
-177. [security-checker: gemini_generate.py compares against unnamed numbers (400 and 404)](fix-177-security-checker-372.md)
-   Project: Sh1n1230/security-checker. Bug report number 372. License: MIT. Test included: no. Patch file: [177-security-checker-372.patch](fixes/177-security-checker-372.patch)
-
-178. [security-checker: anthropic_messages.py compares against unnamed numbers (400 and 404)](fix-178-security-checker-371.md)
-   Project: Sh1n1230/security-checker. Bug report number 371. License: MIT. Test included: no. Patch file: [178-security-checker-371.patch](fixes/178-security-checker-371.patch)
-
-179. [security-checker: score.py compares against unnamed numbers (50 and 70 and 90)](fix-179-security-checker-370.md)
-   Project: Sh1n1230/security-checker. Bug report number 370. License: MIT. Test included: no. Patch file: [179-security-checker-370.patch](fixes/179-security-checker-370.patch)
-
-180. [security-checker: client.py compares against unnamed numbers (400)](fix-180-security-checker-369.md)
-   Project: Sh1n1230/security-checker. Bug report number 369. License: MIT. Test included: no. Patch file: [180-security-checker-369.patch](fixes/180-security-checker-369.patch)
-
-181. [security-checker: facts.py compares against unnamed numbers (10)](fix-181-security-checker-367.md)
-   Project: Sh1n1230/security-checker. Bug report number 367. License: MIT. Test included: no. Patch file: [181-security-checker-367.patch](fixes/181-security-checker-367.patch)
-
-182. [security-checker: builder.py compares against unnamed numbers (3)](fix-182-security-checker-366.md)
-   Project: Sh1n1230/security-checker. Bug report number 366. License: MIT. Test included: no. Patch file: [182-security-checker-366.patch](fixes/182-security-checker-366.patch)
-
-183. [security-checker: consensus.py compares against unnamed numbers (0.8)](fix-183-security-checker-365.md)
-   Project: Sh1n1230/security-checker. Bug report number 365. License: MIT. Test included: no. Patch file: [183-security-checker-365.patch](fixes/183-security-checker-365.patch)
-
-184. [security-checker: agreement.py compares against unnamed numbers (0.25 and 0.75 and 2)](fix-184-security-checker-364.md)
-   Project: Sh1n1230/security-checker. Bug report number 364. License: MIT. Test included: no. Patch file: [184-security-checker-364.patch](fixes/184-security-checker-364.patch)
-
-185. [security-checker: pricing.yml accepts a negative price](fix-185-security-checker-453.md)
-   Project: Sh1n1230/security-checker. Bug report number 453. License: MIT. Test included: yes. Patch file: [185-security-checker-453.patch](fixes/185-security-checker-453.patch)
-
-186. [security-checker: a pricing.yml whose top level is a list crashes with AttributeError](fix-186-security-checker-452.md)
-   Project: Sh1n1230/security-checker. Bug report number 452. License: MIT. Test included: yes. Patch file: [186-security-checker-452.patch](fixes/186-security-checker-452.patch)
-
-187. [security-checker: the anonymous reviewer labels repeat from the 27th reviewer on](fix-187-security-checker-462.md)
-   Project: Sh1n1230/security-checker. Bug report number 462. License: MIT. Test included: yes. Patch file: [187-security-checker-462.patch](fixes/187-security-checker-462.patch)
-
-188. [security-checker: an inline comment after a tab stays in the ignore pattern](fix-188-security-checker-446.md)
-   Project: Sh1n1230/security-checker. Bug report number 446. License: MIT. Test included: yes. Patch file: [188-security-checker-446.patch](fixes/188-security-checker-446.patch)
-
-189. [security-checker: public names in trivy.py have no docstring (__init__ and scan)](fix-189-security-checker-426.md)
-   Project: Sh1n1230/security-checker. Bug report number 426. License: MIT. Test included: no. Patch file: [189-security-checker-426.patch](fixes/189-security-checker-426.patch)
-
-190. [security-checker: public names in semgrep.py have no docstring (__init__ and scan)](fix-190-security-checker-425.md)
-   Project: Sh1n1230/security-checker. Bug report number 425. License: MIT. Test included: no. Patch file: [190-security-checker-425.patch](fixes/190-security-checker-425.patch)
-
-191. [security-checker: public names in osv.py have no docstring (__init__ and scan)](fix-191-security-checker-424.md)
-   Project: Sh1n1230/security-checker. Bug report number 424. License: MIT. Test included: no. Patch file: [191-security-checker-424.patch](fixes/191-security-checker-424.patch)
-
-192. [security-checker: public names in gitleaks.py have no docstring (__init__ and scan)](fix-192-security-checker-423.md)
-   Project: Sh1n1230/security-checker. Bug report number 423. License: MIT. Test included: no. Patch file: [192-security-checker-423.patch](fixes/192-security-checker-423.patch)
-
-193. [security-checker: public names in runner.py have no docstring (__init__ and capabilities)](fix-193-security-checker-417.md)
-   Project: Sh1n1230/security-checker. Bug report number 417. License: MIT. Test included: no. Patch file: [193-security-checker-417.patch](fixes/193-security-checker-417.patch)
-
-194. [security-checker: public names in errors.py have no docstring (three __init__ methods)](fix-194-security-checker-410.md)
-   Project: Sh1n1230/security-checker. Bug report number 410. License: MIT. Test included: no. Patch file: [194-security-checker-410.patch](fixes/194-security-checker-410.patch)
-
-195. [security-checker: public names in logging.py have no docstring (disable and set_run_id)](fix-195-security-checker-403.md)
-   Project: Sh1n1230/security-checker. Bug report number 403. License: MIT. Test included: no. Patch file: [195-security-checker-403.patch](fixes/195-security-checker-403.patch)
-
-196. [security-checker: public names in explain.py have no docstring (Explanation and load_report)](fix-196-security-checker-402.md)
-   Project: Sh1n1230/security-checker. Bug report number 402. License: MIT. Test included: no. Patch file: [196-security-checker-402.patch](fixes/196-security-checker-402.patch)
-
-197. [security-checker: twelve modules each lack one docstring](fix-197-security-checker-432.md)
-   Project: Sh1n1230/security-checker. Bug report number 432. License: MIT. Test included: no. Patch file: [197-security-checker-432.patch](fixes/197-security-checker-432.patch)
-
-198. [security-checker: no test covers a missing base address in the local endpoint check](fix-198-security-checker-536.md)
-   Project: Sh1n1230/security-checker. Bug report number 536. License: MIT. Test included: yes. Patch file: [198-security-checker-536.patch](fixes/198-security-checker-536.patch)
-
-199. [security-checker: no test covers a version check that fails in command_version](fix-199-security-checker-533.md)
-   Project: Sh1n1230/security-checker. Bug report number 533. License: MIT. Test included: yes. Patch file: [199-security-checker-533.patch](fixes/199-security-checker-533.patch)
-
-200. [security-checker: no test covers the day boundary helper of the quota record](fix-200-security-checker-529.md)
-   Project: Sh1n1230/security-checker. Bug report number 529. License: MIT. Test included: yes. Patch file: [200-security-checker-529.patch](fixes/200-security-checker-529.patch)
-
-201. [security-checker: no test covers the default place of the quota record](fix-201-security-checker-528.md)
-   Project: Sh1n1230/security-checker. Bug report number 528. License: MIT. Test included: yes. Patch file: [201-security-checker-528.patch](fixes/201-security-checker-528.patch)
-
-202. [security-checker: no test covers a less-than comparison of a severity with another type](fix-202-security-checker-521.md)
-   Project: Sh1n1230/security-checker. Bug report number 521. License: MIT. Test included: yes. Patch file: [202-security-checker-521.patch](fixes/202-security-checker-521.patch)
-
-203. [security-checker: no test covers a less-or-equal comparison of a severity with another type](fix-203-security-checker-520.md)
-   Project: Sh1n1230/security-checker. Bug report number 520. License: MIT. Test included: yes. Patch file: [203-security-checker-520.patch](fixes/203-security-checker-520.patch)
-
-204. [security-checker: no test covers a greater-or-equal comparison of a severity with another type](fix-204-security-checker-519.md)
-   Project: Sh1n1230/security-checker. Bug report number 519. License: MIT. Test included: yes. Patch file: [204-security-checker-519.patch](fixes/204-security-checker-519.patch)
-
-205. [security-checker: no test covers the place text of a candidate that has no file location](fix-205-security-checker-518.md)
-   Project: Sh1n1230/security-checker. Bug report number 518. License: MIT. Test included: yes. Patch file: [205-security-checker-518.patch](fixes/205-security-checker-518.patch)
-
-206. [security-checker: no test covers a quoted path in a diff header](fix-206-security-checker-515.md)
-   Project: Sh1n1230/security-checker. Bug report number 515. License: MIT. Test included: yes. Patch file: [206-security-checker-515.patch](fixes/206-security-checker-515.patch)
-
-207. [security-checker: no test covers a code finding without a location in the diff check](fix-207-security-checker-514.md)
-   Project: Sh1n1230/security-checker. Bug report number 514. License: MIT. Test included: yes. Patch file: [207-security-checker-514.patch](fixes/207-security-checker-514.patch)
-
-208. [security-checker: no test covers shrinking a code slice that already fits](fix-208-security-checker-498.md)
-   Project: Sh1n1230/security-checker. Bug report number 498. License: MIT. Test included: yes. Patch file: [208-security-checker-498.patch](fixes/208-security-checker-498.patch)
-
-209. [security-checker: no test covers the cases where no code window can be read](fix-209-security-checker-497.md)
-   Project: Sh1n1230/security-checker. Bug report number 497. License: MIT. Test included: yes. Patch file: [209-security-checker-497.patch](fixes/209-security-checker-497.patch)
-
-210. [security-checker: no test covers a read error in the text file reader](fix-210-security-checker-496.md)
-   Project: Sh1n1230/security-checker. Bug report number 496. License: MIT. Test included: yes. Patch file: [210-security-checker-496.patch](fixes/210-security-checker-496.patch)
-
-211. [security-checker: no test covers a path that cannot be resolved in resolve_inside](fix-211-security-checker-495.md)
-   Project: Sh1n1230/security-checker. Bug report number 495. License: MIT. Test included: yes. Patch file: [211-security-checker-495.patch](fixes/211-security-checker-495.patch)
-
-212. [security-checker: no test covers empty text or a real encoder in the token estimate](fix-212-security-checker-492.md)
-   Project: Sh1n1230/security-checker. Bug report number 492. License: MIT. Test included: yes. Patch file: [212-security-checker-492.patch](fixes/212-security-checker-492.patch)
-
-213. [security-checker: no test covers a config file that cannot be read or has the wrong shape](fix-213-security-checker-489.md)
-   Project: Sh1n1230/security-checker. Bug report number 489. License: MIT. Test included: yes. Patch file: [213-security-checker-489.patch](fixes/213-security-checker-489.patch)
-
-214. [security-checker: no test covers a report file that is missing or unreadable in explain](fix-214-security-checker-525.md)
-   Project: Sh1n1230/security-checker. Bug report number 525. License: MIT. Test included: yes. Patch file: [214-security-checker-525.patch](fixes/214-security-checker-525.patch)
-
-215. [security-checker: no test covers an id that matches no candidate or several candidates in explain](fix-215-security-checker-526.md)
-   Project: Sh1n1230/security-checker. Bug report number 526. License: MIT. Test included: yes. Patch file: [215-security-checker-526.patch](fixes/215-security-checker-526.patch)
-
-216. [security-checker: no test covers an unknown strategy or an old-style plugin in build_aggregator](fix-216-security-checker-469.md)
-   Project: Sh1n1230/security-checker. Bug report number 469. License: MIT. Test included: yes. Patch file: [216-security-checker-469.patch](fixes/216-security-checker-469.patch)
-
-217. [security-checker: no test covers a plugin that fails to load in discover_plugin_aggregators](fix-217-security-checker-468.md)
-   Project: Sh1n1230/security-checker. Bug report number 468. License: MIT. Test included: yes. Patch file: [217-security-checker-468.patch](fixes/217-security-checker-468.patch)
-
-218. [security-checker: no test covers a pricing file that is not valid YAML](fix-218-security-checker-522.md)
-   Project: Sh1n1230/security-checker. Bug report number 522. License: MIT. Test included: yes. Patch file: [218-security-checker-522.patch](fixes/218-security-checker-522.patch)
-
-219. [security-checker: public names in scanners/untrusted.py have no docstring (gitleaks_args and osv_args and semgrep_args and trivy_args)](fix-219-security-checker-427.md)
-   Project: Sh1n1230/security-checker. Bug report number 427. License: MIT. Test included: no. Patch file: [219-security-checker-427.patch](fixes/219-security-checker-427.patch)
-
-220. [security-checker: public names in observability/quota.py have no docstring (__init__ and default_quota_path and remaining and used)](fix-220-security-checker-405.md)
-   Project: Sh1n1230/security-checker. Bug report number 405. License: MIT. Test included: no. Patch file: [220-security-checker-405.patch](fixes/220-security-checker-405.patch)
-
-221. [security-checker: public names in eval/metrics.py have no docstring (deferred and dismissed and errored and reported)](fix-221-security-checker-394.md)
-   Project: Sh1n1230/security-checker. Bug report number 394. License: MIT. Test included: no. Patch file: [221-security-checker-394.patch](fixes/221-security-checker-394.patch)
-
-222. [security-checker: public names in eval/dataset.py have no docstring (negatives and positives)](fix-222-security-checker-393.md)
-   Project: Sh1n1230/security-checker. Bug report number 393. License: MIT. Test included: no. Patch file: [222-security-checker-393.patch](fixes/222-security-checker-393.patch)
-
-223. [security-checker: public names in models/candidate.py have no docstring (__init__ and as_key and make)](fix-223-security-checker-397.md)
-   Project: Sh1n1230/security-checker. Bug report number 397. License: MIT. Test included: no. Patch file: [223-security-checker-397.patch](fixes/223-security-checker-397.patch)
-
-224. [security-checker: public names in models/enums.py have no docstring (__ge__ and __gt__ and __le__ and __lt__)](fix-224-security-checker-398.md)
-   Project: Sh1n1230/security-checker. Bug report number 398. License: MIT. Test included: no. Patch file: [224-security-checker-398.patch](fixes/224-security-checker-398.patch)
-
-225. [security-checker: public names in observability/cost.py have no docstring (apply and default_pricing_paths and estimate and lookup)](fix-225-security-checker-400.md)
-   Project: Sh1n1230/security-checker. Bug report number 400. License: MIT. Test included: no. Patch file: [225-security-checker-400.patch](fixes/225-security-checker-400.patch)
-
-226. [security-checker: public names in review/reviewer.py have no docstring (two __init__ methods and model)](fix-226-security-checker-419.md)
-   Project: Sh1n1230/security-checker. Bug report number 419. License: MIT. Test included: no. Patch file: [226-security-checker-419.patch](fixes/226-security-checker-419.patch)
-
-227. [security-checker: public names in observability/trace.py have no docstring (__init__ and sha256_text and write_call and write_run)](fix-227-security-checker-406.md)
-   Project: Sh1n1230/security-checker. Bug report number 406. License: MIT. Test included: no. Patch file: [227-security-checker-406.patch](fixes/227-security-checker-406.patch)
-
-228. [security-checker: public names in observability/estimate.py have no docstring (Estimate and ReviewerEstimate and total_input_tokens and total_usd)](fix-228-security-checker-401.md)
-   Project: Sh1n1230/security-checker. Bug report number 401. License: MIT. Test included: no. Patch file: [228-security-checker-401.patch](fixes/228-security-checker-401.patch)
-
-229. [security-checker: public names in context/builder.py have no docstring (build)](fix-229-security-checker-383.md)
-   Project: Sh1n1230/security-checker. Bug report number 383. License: MIT. Test included: no. Patch file: [229-security-checker-383.patch](fixes/229-security-checker-383.patch)
-
-230. [security-checker: public names in aggregate/weighted.py have no docstring (__init__ and aggregate and weight_of)](fix-230-security-checker-381.md)
-   Project: Sh1n1230/security-checker. Bug report number 381. License: MIT. Test included: no. Patch file: [230-security-checker-381.patch](fixes/230-security-checker-381.patch)
-
-231. [security-checker: public names in aggregate/consensus.py have no docstring (__init__ and aggregate)](fix-231-security-checker-380.md)
-   Project: Sh1n1230/security-checker. Bug report number 380. License: MIT. Test included: no. Patch file: [231-security-checker-380.patch](fixes/231-security-checker-380.patch)
-
-232. [security-checker: public names in aggregate/base.py have no docstring (Aggregator and aggregate)](fix-232-security-checker-379.md)
-   Project: Sh1n1230/security-checker. Bug report number 379. License: MIT. Test included: no. Patch file: [232-security-checker-379.patch](fixes/232-security-checker-379.patch)
-
-233. [security-checker: public names in providers/http/dialects/openai_chat.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)](fix-233-security-checker-415.md)
-   Project: Sh1n1230/security-checker. Bug report number 415. License: MIT. Test included: no. Patch file: [233-security-checker-415.patch](fixes/233-security-checker-415.patch)
-
-234. [security-checker: public names in providers/http/dialects/ollama_chat.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)](fix-234-security-checker-414.md)
-   Project: Sh1n1230/security-checker. Bug report number 414. License: MIT. Test included: no. Patch file: [234-security-checker-414.patch](fixes/234-security-checker-414.patch)
-
-235. [security-checker: public names in providers/http/dialects/gemini_generate.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response and explain_error)](fix-235-security-checker-413.md)
-   Project: Sh1n1230/security-checker. Bug report number 413. License: MIT. Test included: no. Patch file: [235-security-checker-413.patch](fixes/235-security-checker-413.patch)
-
-236. [security-checker: public names in providers/http/dialects/anthropic_messages.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)](fix-236-security-checker-411.md)
-   Project: Sh1n1230/security-checker. Bug report number 411. License: MIT. Test included: no. Patch file: [236-security-checker-411.patch](fixes/236-security-checker-411.patch)
-
-237. [security-checker: public names in providers/http/dialects/base.py have no docstring (build_payload and headers and health_payload and parse_response)](fix-237-security-checker-412.md)
-   Project: Sh1n1230/security-checker. Bug report number 412. License: MIT. Test included: no. Patch file: [237-security-checker-412.patch](fixes/237-security-checker-412.patch)
-
-238. [security-checker: public names in providers/http/transport.py have no docstring (__init__ and aclose and capabilities and health_check)](fix-238-security-checker-416.md)
-   Project: Sh1n1230/security-checker. Bug report number 416. License: MIT. Test included: no. Patch file: [238-security-checker-416.patch](fixes/238-security-checker-416.patch)
-
-239. [security-checker: public names in providers/base.py have no docstring (aclose and apply and capabilities and complete and health_check)](fix-239-security-checker-408.md)
-   Project: Sh1n1230/security-checker. Bug report number 408. License: MIT. Test included: no. Patch file: [239-security-checker-408.patch](fixes/239-security-checker-408.patch)
-
-240. [security-checker: no test covers the row limit of the candidates table in the pull request comment](fix-240-security-checker-511.md)
-   Project: Sh1n1230/security-checker. Bug report number 511. License: MIT. Test included: yes. Patch file: [240-security-checker-511.patch](fixes/240-security-checker-511.patch)
-
-241. [security-checker: no test covers the cost in the footer of the pull request comment](fix-241-security-checker-512.md)
-   Project: Sh1n1230/security-checker. Bug report number 512. License: MIT. Test included: yes. Patch file: [241-security-checker-512.patch](fixes/241-security-checker-512.patch)
-
-242. [security-checker: no test covers the counts line of the pull request comment when nothing was judged](fix-242-security-checker-509.md)
-   Project: Sh1n1230/security-checker. Bug report number 509. License: MIT. Test included: yes. Patch file: [242-security-checker-509.patch](fixes/242-security-checker-509.patch)
-
-243. [security-checker: no test covers a quota record that cannot be written](fix-243-security-checker-530.md)
-   Project: Sh1n1230/security-checker. Bug report number 530. License: MIT. Test included: yes. Patch file: [243-security-checker-530.patch](fixes/243-security-checker-530.patch)
-
-244. [security-checker: no test covers severity aggregation with no vulnerable verdict or zero total weight](fix-244-security-checker-470.md)
-   Project: Sh1n1230/security-checker. Bug report number 470. License: MIT. Test included: yes. Patch file: [244-security-checker-470.patch](fixes/244-security-checker-470.patch)
-
-245. [security-checker: no test covers an event file that cannot be read in context_from_env](fix-245-security-checker-505.md)
-   Project: Sh1n1230/security-checker. Bug report number 505. License: MIT. Test included: yes. Patch file: [245-security-checker-505.patch](fixes/245-security-checker-505.patch)
-
-246. [security-checker: no test covers a missing or failing git in the diff helper](fix-246-security-checker-516.md)
-   Project: Sh1n1230/security-checker. Bug report number 516. License: MIT. Test included: yes. Patch file: [246-security-checker-516.patch](fixes/246-security-checker-516.patch)
-
-247. [security-checker: no test covers the advice texts of the provider check](fix-247-security-checker-531.md)
-   Project: Sh1n1230/security-checker. Bug report number 531. License: MIT. Test included: yes. Patch file: [247-security-checker-531.patch](fixes/247-security-checker-531.patch)
-
-248. [security-checker: public names in models/report.py have no docstring (count_by_severity and count_by_status and dump and has_failed_scanner and utcnow)](fix-248-security-checker-399.md)
-   Project: Sh1n1230/security-checker. Bug report number 399. License: MIT. Test included: no. Patch file: [248-security-checker-399.patch](fixes/248-security-checker-399.patch)
-
-249. [security-checker: public names in github/comment.py have no docstring (InlineComment and InlinePlan and finding_marker and render_inline)](fix-249-security-checker-396.md)
-   Project: Sh1n1230/security-checker. Bug report number 396. License: MIT. Test included: no. Patch file: [249-security-checker-396.patch](fixes/249-security-checker-396.patch)
-
-250. [security-checker: public names in review/prompts/__init__.py have no docstring (render_judge_system and render_user and sanitized)](fix-250-security-checker-418.md)
-   Project: Sh1n1230/security-checker. Bug report number 418. License: MIT. Test included: no. Patch file: [250-security-checker-418.patch](fixes/250-security-checker-418.patch)
-
-251. [security-checker: public names in testing/cassette.py have no docstring (__init__ and aclose and capabilities and complete and health_check and request_key)](fix-251-security-checker-428.md)
-   Project: Sh1n1230/security-checker. Bug report number 428. License: MIT. Test included: no. Patch file: [251-security-checker-428.patch](fixes/251-security-checker-428.patch)
-
-252. [security-checker: public names in review/scheduler.py have no docstring (three __init__ methods and two acquire methods and name and remaining)](fix-252-security-checker-421.md)
-   Project: Sh1n1230/security-checker. Bug report number 421. License: MIT. Test included: no. Patch file: [252-security-checker-421.patch](fixes/252-security-checker-421.patch)
-
-253. [security-checker: no test covers the cost text of the evaluation report](fix-253-security-checker-503.md)
-   Project: Sh1n1230/security-checker. Bug report number 503. License: MIT. Test included: yes. Patch file: [253-security-checker-503.patch](fixes/253-security-checker-503.patch)
-
-254. [security-checker: no test covers evaluation cases that cannot be read or have the wrong shape](fix-254-security-checker-499.md)
-   Project: Sh1n1230/security-checker. Bug report number 499. License: MIT. Test included: yes. Patch file: [254-security-checker-499.patch](fixes/254-security-checker-499.patch)
-
-255. [security-checker: no test covers the edge cases of settings taken from environment variables](fix-255-security-checker-490.md)
-   Project: Sh1n1230/security-checker. Bug report number 490. License: MIT. Test included: yes. Patch file: [255-security-checker-490.patch](fixes/255-security-checker-490.patch)
-
-256. [security-checker: no test covers the log level option of the command line](fix-256-security-checker-473.md)
-   Project: Sh1n1230/security-checker. Bug report number 473. License: MIT. Test included: yes. Patch file: [256-security-checker-473.patch](fixes/256-security-checker-473.patch)
-
-257. [security-checker: no test covers a tiktoken dictionary that cannot be loaded](fix-257-security-checker-491.md)
-   Project: Sh1n1230/security-checker. Bug report number 491. License: MIT. Test included: yes. Patch file: [257-security-checker-491.patch](fixes/257-security-checker-491.patch)
-
-258. [security-checker: public names in scanners/base.py have no docstring (__init__ and elapsed_ms and failed and ok and probe and scan and skipped)](fix-258-security-checker-422.md)
-   Project: Sh1n1230/security-checker. Bug report number 422. License: MIT. Test included: no. Patch file: [258-security-checker-422.patch](fixes/258-security-checker-422.patch)
-
-259. [security-checker: public names in providers/check.py have no docstring (CheckResult and ProviderCatalog and Step and check_reviewer and ok and probe_task)](fix-259-security-checker-409.md)
-   Project: Sh1n1230/security-checker. Bug report number 409. License: MIT. Test included: no. Patch file: [259-security-checker-409.patch](fixes/259-security-checker-409.patch)
-
-260. [security-checker: no test covers the lookup of evaluation results by case id](fix-260-security-checker-504.md)
-   Project: Sh1n1230/security-checker. Bug report number 504. License: MIT. Test included: yes. Patch file: [260-security-checker-504.patch](fixes/260-security-checker-504.patch)
-
-261. [security-checker: no test covers the settings overrides built from command line options](fix-261-security-checker-472.md)
-   Project: Sh1n1230/security-checker. Bug report number 472. License: MIT. Test included: yes. Patch file: [261-security-checker-472.patch](fixes/261-security-checker-472.patch)
-
-262. [security-checker: no test covers inline comment planning when inline comments are turned off](fix-262-security-checker-513.md)
-   Project: Sh1n1230/security-checker. Bug report number 513. License: MIT. Test included: yes. Patch file: [262-security-checker-513.patch](fixes/262-security-checker-513.patch)
-
-263. [security-checker: public names in policy/ignore.py have no docstring (Annotation and IgnoreFile and RuleIgnore and __init__ and find and load_ignore_file and matches and parse_annotation and rule_matches)](fix-263-security-checker-407.md)
-   Project: Sh1n1230/security-checker. Bug report number 407. License: MIT. Test included: no. Patch file: [263-security-checker-407.patch](fixes/263-security-checker-407.patch)
-
-264. [security-checker: public names in github/client.py have no docstring (__enter__ and __exit__ and two __init__ methods and close and create_issue_comment and create_review and head_sha and issue_comments and pull_files and review_comments and update_issue_comment)](fix-264-security-checker-395.md)
-   Project: Sh1n1230/security-checker. Bug report number 395. License: MIT. Test included: no. Patch file: [264-security-checker-395.patch](fixes/264-security-checker-395.patch)
-
-265. [security-checker: no test covers reading the head commit of a pull request](fix-265-security-checker-507.md)
-   Project: Sh1n1230/security-checker. Bug report number 507. License: MIT. Test included: yes. Patch file: [265-security-checker-507.patch](fixes/265-security-checker-507.patch)
-
-266. [security-checker: no test covers a connection failure or a non-JSON error body in the GitHub client](fix-266-security-checker-506.md)
-   Project: Sh1n1230/security-checker. Bug report number 506. License: MIT. Test included: yes. Patch file: [266-security-checker-506.patch](fixes/266-security-checker-506.patch)
-
-267. [security-checker: public names in testing/fakes.py have no docstring (two __init__ methods and aclose and capabilities and complete and health_check and probe and scan)](fix-267-security-checker-429.md)
-   Project: Sh1n1230/security-checker. Bug report number 429. License: MIT. Test included: no. Patch file: [267-security-checker-429.patch](fixes/267-security-checker-429.patch)
-
-268. [security-checker: public names in testing/provider_contract.py have no docstring (make_provider and make_request and test_aclose_is_idempotent and test_capabilities_are_valid and test_complete_returns_response and test_identity_fields)](fix-268-security-checker-430.md)
-   Project: Sh1n1230/security-checker. Bug report number 430. License: MIT. Test included: no. Patch file: [268-security-checker-430.patch](fixes/268-security-checker-430.patch)
-
-269. [security-checker: public names in testing/scanner_contract.py have no docstring (make_scanner and test_candidates_are_well_formed and test_identity and test_ids_are_stable_across_runs and test_probe_does_not_raise and test_status_is_explicit)](fix-269-security-checker-431.md)
-   Project: Sh1n1230/security-checker. Bug report number 431. License: MIT. Test included: no. Patch file: [269-security-checker-431.patch](fixes/269-security-checker-431.patch)
-
-270. [security-checker: no test covers the summary of the weighted strategy when no reviewer said vulnerable](fix-270-security-checker-471.md)
-   Project: Sh1n1230/security-checker. Bug report number 471. License: MIT. Test included: yes. Patch file: [270-security-checker-471.patch](fixes/270-security-checker-471.patch)
-
-271. [security-checker: no test covers the combined detection of process and HTTP reviewers](fix-271-security-checker-534.md)
-   Project: Sh1n1230/security-checker. Bug report number 534. License: MIT. Test included: yes. Patch file: [271-security-checker-534.patch](fixes/271-security-checker-534.patch)
-
-272. [security-checker: no test covers a provider plugin that fails to load](fix-272-security-checker-554.md)
-   Project: Sh1n1230/security-checker. Bug report number 554. License: MIT. Test included: yes. Patch file: [272-security-checker-554.patch](fixes/272-security-checker-554.patch)
-
-273. [security-checker: no test covers broken preset capabilities or a raised output token limit](fix-273-security-checker-555.md)
-   Project: Sh1n1230/security-checker. Bug report number 555. License: MIT. Test included: yes. Patch file: [273-security-checker-555.patch](fixes/273-security-checker-555.patch)
-
-274. [security-checker: no test covers an http reviewer whose base_url cannot be resolved](fix-274-security-checker-556.md)
-   Project: Sh1n1230/security-checker. Bug report number 556. License: MIT. Test included: yes. Patch file: [274-security-checker-556.patch](fixes/274-security-checker-556.patch)
-
-275. [security-checker: no test covers a process reviewer whose command cannot be resolved](fix-275-security-checker-557.md)
-   Project: Sh1n1230/security-checker. Bug report number 557. License: MIT. Test included: yes. Patch file: [275-security-checker-557.patch](fixes/275-security-checker-557.patch)
-
-276. [security-checker: no test covers a reviewer whose transport belongs to a plugin](fix-276-security-checker-558.md)
-   Project: Sh1n1230/security-checker. Bug report number 558. License: MIT. Test included: yes. Patch file: [276-security-checker-558.patch](fixes/276-security-checker-558.patch)
-
-277. [security-checker: no test covers closing the HTTP client that the provider created](fix-277-security-checker-547.md)
-   Project: Sh1n1230/security-checker. Bug report number 547. License: MIT. Test included: yes. Patch file: [277-security-checker-547.patch](fixes/277-security-checker-547.patch)
-
-278. [security-checker: no test covers a 200 answer whose JSON is a list or a bare value](fix-278-security-checker-548.md)
-   Project: Sh1n1230/security-checker. Bug report number 548. License: MIT. Test included: yes. Patch file: [278-security-checker-548.patch](fixes/278-security-checker-548.patch)
-
-279. [security-checker: no test covers sending a seed or joining the system text into the user turn for Gemini](fix-279-security-checker-537.md)
-   Project: Sh1n1230/security-checker. Bug report number 537. License: MIT. Test included: yes. Patch file: [279-security-checker-537.patch](fixes/279-security-checker-537.patch)
-
-280. [security-checker: no test covers the hint shown when Gemini rejects the response schema](fix-280-security-checker-540.md)
-   Project: Sh1n1230/security-checker. Bug report number 540. License: MIT. Test included: yes. Patch file: [280-security-checker-540.patch](fixes/280-security-checker-540.patch)
-
-281. [security-checker: no test covers the suppression row or the false positive count of the report summary](fix-281-security-checker-559.md)
-   Project: Sh1n1230/security-checker. Bug report number 559. License: MIT. Test included: yes. Patch file: [281-security-checker-559.patch](fixes/281-security-checker-559.patch)
-
-282. [bitwarden-to-apple-keychain converter: one multi-site entry is reported as 1 multi-site entries](fix-282-bitwarden-to-apple-keychain-7.md)
-   Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script. Bug report number 7. License: MIT. Test included: yes. Patch file: [282-bitwarden-to-apple-keychain-7.patch](fixes/282-bitwarden-to-apple-keychain-7.patch)
-
-283. [bitwarden-to-apple-keychain converter: empty logins are counted as non-login entries in the skip message](fix-283-bitwarden-to-apple-keychain-4.md)
-   Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script. Bug report number 4. License: MIT. Test included: yes. Patch file: [283-bitwarden-to-apple-keychain-4.patch](fixes/283-bitwarden-to-apple-keychain-4.patch)
-
-284. [bitwarden-to-apple-keychain converter: no way to choose where the Chrome CSV is written](fix-284-bitwarden-to-apple-keychain-5.md)
-   Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script. Bug report number 5. License: MIT. Test included: yes. Patch file: [284-bitwarden-to-apple-keychain-5.patch](fixes/284-bitwarden-to-apple-keychain-5.patch)
-
-285. [security-checker: no test covers loading scanner plugins or a scanner plugin that fails to load](fix-285-security-checker-588.md)
-   Project: Sh1n1230/security-checker. Bug report number 588. License: MIT. Test included: yes. Patch file: [285-security-checker-588.patch](fixes/285-security-checker-588.patch)
-
-286. [security-checker: no test covers the entries that the trivy parser skips](fix-286-security-checker-592.md)
-   Project: Sh1n1230/security-checker. Bug report number 592. License: MIT. Test included: yes. Patch file: [286-security-checker-592.patch](fixes/286-security-checker-592.patch)
-
-287. [security-checker: no test covers a report section with more findings than the section limit](fix-287-security-checker-560.md)
-   Project: Sh1n1230/security-checker. Bug report number 560. License: MIT. Test included: yes. Patch file: [287-security-checker-560.patch](fixes/287-security-checker-560.patch)
-
-288. [security-checker: no test covers the summary comment limits for the number of findings and the body length](fix-288-security-checker-508.md)
-   Project: Sh1n1230/security-checker. Bug report number 508. License: MIT. Test included: yes. Patch file: [288-security-checker-508.patch](fixes/288-security-checker-508.patch)
-
-289. [security-checker: no test covers the entries that the osv parser skips](fix-289-security-checker-586.md)
-   Project: Sh1n1230/security-checker. Bug report number 586. License: MIT. Test included: yes. Patch file: [289-security-checker-586.patch](fixes/289-security-checker-586.patch)
-
-290. [security-checker: no test covers the budget that is left for the judge step](fix-290-security-checker-575.md)
-   Project: Sh1n1230/security-checker. Bug report number 575. License: MIT. Test included: yes. Patch file: [290-security-checker-575.patch](fixes/290-security-checker-575.patch)
-
-291. [security-checker: no test covers a rate limiter slot that frees up after one minute](fix-291-security-checker-563.md)
-   Project: Sh1n1230/security-checker. Bug report number 563. License: MIT. Test included: yes. Patch file: [291-security-checker-563.patch](fixes/291-security-checker-563.patch)
-
-292. [security-checker: no test covers the file limit or the skipped folders or the auth marker of the repository facts](fix-292-security-checker-493.md)
-   Project: Sh1n1230/security-checker. Bug report number 493. License: MIT. Test included: yes. Patch file: [292-security-checker-493.patch](fixes/292-security-checker-493.patch)
-
-293. [security-checker: bare numbers 4.0 and 7.0 and 9.0 in the CVSS score to severity mapping](fix-293-security-checker-377.md)
-   Project: Sh1n1230/security-checker. Bug report number 377. License: MIT. Test included: no. Patch file: [293-security-checker-377.patch](fixes/293-security-checker-377.patch)
-
-294. [vericode: the command line has no --version flag](fix-294-vericode-1.md)
-   Project: LucasXlab/vericode. Bug report number 1. License: MIT. Test included: yes. Patch file: [294-vericode-1.patch](fixes/294-vericode-1.patch)
-
-295. [security-checker: no test covers the warning section of the evaluation table](fix-295-security-checker-502.md)
-   Project: Sh1n1230/security-checker. Bug report number 502. License: MIT. Test included: yes. Patch file: [295-security-checker-502.patch](fixes/295-security-checker-502.patch)
-
-296. [security-checker: no test covers how the summary comment shows a reviewer verdict that failed](fix-296-security-checker-510.md)
-   Project: Sh1n1230/security-checker. Bug report number 510. License: MIT. Test included: yes. Patch file: [296-security-checker-510.patch](fixes/296-security-checker-510.patch)
-
-297. [btclib-wallet: the key_wallet docstring quotes a sentence that the bms docstring of btclib no longer holds](fix-297-btclib-wallet-755.md)
-   Project: btclib-org/btclib-wallet. Bug report number 755. License: MIT. Test included: no. Patch file: [297-btclib-wallet-755.patch](fixes/297-btclib-wallet-755.patch)
-
-298. [security-checker: the CWE list of a finding includes CWEs from reviewers who judged the code not vulnerable](fix-298-security-checker-460.md)
-   Project: Sh1n1230/security-checker. Bug report number 460. License: MIT. Test included: yes. Patch file: [298-security-checker-460.patch](fixes/298-security-checker-460.patch)
-
-299. [security-checker: --preset with ../ reads a YAML file outside the presets folder](fix-299-security-checker-211.md)
-   Project: Sh1n1230/security-checker. Bug report number 211. License: MIT. Test included: yes. Patch file: [299-security-checker-211.patch](fixes/299-security-checker-211.patch)
-
-300. [security-checker: repository facts are empty when the checked folder sits under a folder named build or vendor](fix-300-security-checker-304.md)
-   Project: Sh1n1230/security-checker. Bug report number 304. License: MIT. Test included: yes. Patch file: [300-security-checker-304.patch](fixes/300-security-checker-304.patch)
-
-301. [security-checker: baseline update shows a traceback when the suppression rules cannot be loaded](fix-301-security-checker-192.md)
-   Project: Sh1n1230/security-checker. Bug report number 192. License: MIT. Test included: yes. Patch file: [301-security-checker-192.patch](fixes/301-security-checker-192.patch)
-
-302. [security-checker: trace files are written with permissions that let other users of the machine read them](fix-302-security-checker-317.md)
-   Project: Sh1n1230/security-checker. Bug report number 317. License: MIT. Test included: yes. Patch file: [302-security-checker-317.patch](fixes/302-security-checker-317.patch)
-
-303. [security-checker: report.md puts reviewer names and rule IDs between backticks without code_span](fix-303-security-checker-266.md)
-   Project: Sh1n1230/security-checker. Bug report number 266. License: MIT. Test included: yes. Patch file: [303-security-checker-266.patch](fixes/303-security-checker-266.patch)
-
-304. [security-checker: error messages lose text in square brackets or crash with MarkupError](fix-304-security-checker-206.md)
-   Project: Sh1n1230/security-checker. Bug report number 206. License: MIT. Test included: yes. Patch file: [304-security-checker-206.patch](fixes/304-security-checker-206.patch)
-
-305. [security-checker: the CWE named by the judge never reaches the finding](fix-305-security-checker-463.md)
-   Project: Sh1n1230/security-checker. Bug report number 463. License: MIT. Test included: yes. Patch file: [305-security-checker-463.patch](fixes/305-security-checker-463.patch)
-
-306. [security-checker: review --dry-run and --estimate show a traceback when the scan raises a configuration error](fix-306-security-checker-187.md)
-   Project: Sh1n1230/security-checker. Bug report number 187. License: MIT. Test included: yes. Patch file: [306-security-checker-187.patch](fixes/306-security-checker-187.patch)
-
-307. [security-checker: config show and providers check accept a folder that does not exist](fix-307-security-checker-227.md)
-   Project: Sh1n1230/security-checker. Bug report number 227. License: MIT. Test included: yes. Patch file: [307-security-checker-227.patch](fixes/307-security-checker-227.patch)
-
-308. [security-checker: a cancelled scan leaves the scanner process running](fix-308-security-checker-332.md)
-   Project: Sh1n1230/security-checker. Bug report number 332. License: MIT. Test included: yes. Patch file: [308-security-checker-332.patch](fixes/308-security-checker-332.patch)
-
-309. [security-checker: the fix example in report.md is a code block with no language](fix-309-security-checker-294.md)
-   Project: Sh1n1230/security-checker. Bug report number 294. License: MIT. Test included: yes. Patch file: [309-security-checker-294.patch](fixes/309-security-checker-294.patch)
-
-310. [security-checker: the CI run of one commit on main is cancelled when the next commit is merged](fix-310-security-checker-254.md)
-   Project: Sh1n1230/security-checker. Bug report number 254. License: MIT. Test included: no. Patch file: [310-security-checker-254.patch](fixes/310-security-checker-254.patch)
-
-311. [security-checker: an ignore annotation with empty brackets suppresses every rule on the line](fix-311-security-checker-441.md)
-   Project: Sh1n1230/security-checker. Bug report number 441. License: MIT. Test included: yes. Patch file: [311-security-checker-441.patch](fixes/311-security-checker-441.patch)
-
-312. [security-checker: a strict run that ends with exit code 3 drops the policy violations that hold at the same time](fix-312-security-checker-459.md)
-   Project: Sh1n1230/security-checker. Bug report number 459. License: MIT. Test included: yes. Patch file: [312-security-checker-459.patch](fixes/312-security-checker-459.patch)
-
-313. [security-checker: the evaluation table embeds model text and names with no cleaning](fix-313-security-checker-328.md)
-   Project: Sh1n1230/security-checker. Bug report number 328. License: MIT. Test included: yes. Patch file: [313-security-checker-328.patch](fixes/313-security-checker-328.patch)
-
-314. [security-checker: auto language detection gives zh_TW and zh_CN the same language and drops @latin](fix-314-security-checker-305.md)
-   Project: Sh1n1230/security-checker. Bug report number 305. License: MIT. Test included: yes. Patch file: [314-security-checker-305.patch](fixes/314-security-checker-305.patch)
-
-315. [security-checker: an evaluation case with no rationale loads silently although the docs call rationale required](fix-315-security-checker-235.md)
-   Project: Sh1n1230/security-checker. Bug report number 235. License: MIT. Test included: yes. Patch file: [315-security-checker-235.patch](fixes/315-security-checker-235.patch)
-
-316. [security-checker: LC_ALL=C is ignored and the report language comes from LANG](fix-316-security-checker-221.md)
-   Project: Sh1n1230/security-checker. Bug report number 221. License: MIT. Test included: yes. Patch file: [316-security-checker-221.patch](fixes/316-security-checker-221.patch)
-
-317. [security-checker: the --exclude help does not say that the option replaces the default excludes](fix-317-security-checker-228.md)
-   Project: Sh1n1230/security-checker. Bug report number 228. License: MIT. Test included: no. Patch file: [317-security-checker-228.patch](fixes/317-security-checker-228.patch)
-
-318. [security-checker: semgrep severities CRITICAL and HIGH and MEDIUM are all treated as low](fix-318-security-checker-271.md)
-   Project: Sh1n1230/security-checker. Bug report number 271. License: MIT. Test included: yes. Patch file: [318-security-checker-271.patch](fixes/318-security-checker-271.patch)
-
-319. [security-checker: providers check starts a new event loop for every reviewer](fix-319-security-checker-200.md)
-   Project: Sh1n1230/security-checker. Bug report number 200. License: MIT. Test included: yes. Patch file: [319-security-checker-200.patch](fixes/319-security-checker-200.patch)
-
-320. [security-checker: internal Japanese docstrings are sent to the model inside the answer schema](fix-320-security-checker-290.md)
-   Project: Sh1n1230/security-checker. Bug report number 290. License: MIT. Test included: yes. Patch file: [320-security-checker-290.patch](fixes/320-security-checker-290.patch)
-
-321. [security-checker: an unexpected exception ends with exit code 1 which also means a policy violation](fix-321-security-checker-207.md)
-   Project: Sh1n1230/security-checker. Bug report number 207. License: MIT. Test included: yes. Patch file: [321-security-checker-207.patch](fixes/321-security-checker-207.patch)
-
-322. [security-checker: scanner error output goes into report.json with keys and proxy passwords in clear text](fix-322-security-checker-701.md)
-   Project: Sh1n1230/security-checker. Bug report number 701. License: MIT. Test included: yes. Patch file: [322-security-checker-701.patch](fixes/322-security-checker-701.patch)
-
-323. [security-checker: no test covers a scanner command that runs past its timeout](fix-323-security-checker-576.md)
-   Project: Sh1n1230/security-checker. Bug report number 576. License: MIT. Test included: yes. Patch file: [323-security-checker-576.patch](fixes/323-security-checker-576.patch)
-
-324. [security-checker: the PR summary comment says nothing about scanners that were skipped](fix-324-security-checker-598.md)
-   Project: Sh1n1230/security-checker. Bug report number 598. License: MIT. Test included: yes. Patch file: [324-security-checker-598.patch](fixes/324-security-checker-598.patch)
-
-325. [security-checker: the PR summary calls false positives suppressed which reads like baseline suppression](fix-325-security-checker-601.md)
-   Project: Sh1n1230/security-checker. Bug report number 601. License: MIT. Test included: yes. Patch file: [325-security-checker-601.patch](fixes/325-security-checker-601.patch)
-
-326. [DL_bathy: set_reproducible switches cudnn.benchmark on which undoes deterministic training](fix-326-DL_bathy-37.md)
-   Project: buckai-observatory/DL_bathy. Bug report number 37. License: MIT. Test included: yes. Patch file: [326-DL_bathy-37.patch](fixes/326-DL_bathy-37.patch)
-
-327. [bastproxy: the Clients table shows the text Term Type in place of the terminal type of the client](fix-327-bastproxy-307.md)
-   Project: endavis/bastproxy. Bug report number 307. License: MIT. Test included: yes. Patch file: [327-bastproxy-307.patch](fixes/327-bastproxy-307.patch)
-
-328. [eDB: the key-value prefix scan treats _ and % as wildcards and ignores letter case](fix-328-eDB-108.md)
-   Project: embeddedos-org/eDB. Bug report number 108. License: MIT. Test included: yes. Patch file: [328-eDB-108.patch](fixes/328-eDB-108.patch)
-
-329. [security-checker: init --stdout mixes the detection list into the YAML on standard output](fix-329-security-checker-209.md)
-   Project: Sh1n1230/security-checker. Bug report number 209. License: MIT. Test included: yes. Patch file: [329-security-checker-209.patch](fixes/329-security-checker-209.patch)
-
-330. [security-checker: providers check and baseline update hide the warnings about settings that have no effect](fix-330-security-checker-214.md)
-   Project: Sh1n1230/security-checker. Bug report number 214. License: MIT. Test included: yes. Patch file: [330-security-checker-214.patch](fixes/330-security-checker-214.patch)
-
-331. [security-checker: the warning about files written by a reviewer stops at 20 and hides how many more there are](fix-331-security-checker-613.md)
-   Project: Sh1n1230/security-checker. Bug report number 613. License: MIT. Test included: yes. Patch file: [331-security-checker-613.patch](fixes/331-security-checker-613.patch)
-
-332. [security-checker: the PR summary says no problems when every review failed](fix-332-security-checker-597.md)
-   Project: Sh1n1230/security-checker. Bug report number 597. License: MIT. Test included: yes. Patch file: [332-security-checker-597.patch](fixes/332-security-checker-597.patch)
-
-333. [security-checker: an evaluation case can write outside the temporary workspace through ../ in its id or path](fix-333-security-checker-624.md)
-   Project: Sh1n1230/security-checker. Bug report number 624. License: MIT. Test included: yes. Patch file: [333-security-checker-624.patch](fixes/333-security-checker-624.patch)
-
-334. [security-checker: the action downloads Linux scanner binaries on macOS and Windows runners and fails later](fix-334-security-checker-648.md)
-   Project: Sh1n1230/security-checker. Bug report number 648. License: MIT. Test included: no. Patch file: [334-security-checker-648.patch](fixes/334-security-checker-648.patch)
-
-335. [security-checker: a changed binary file is missing from the changed files of a diff](fix-335-security-checker-670.md)
-   Project: Sh1n1230/security-checker. Bug report number 670. License: MIT. Test included: yes. Patch file: [335-security-checker-670.patch](fixes/335-security-checker-670.patch)
-
-336. [security-checker: the pre-commit hook reports a gitleaks crash as a leaked secret](fix-336-security-checker-671.md)
-   Project: Sh1n1230/security-checker. Bug report number 671. License: MIT. Test included: no. Patch file: [336-security-checker-671.patch](fixes/336-security-checker-671.patch)
-
-337. [security-checker: the command line has no --version flag](fix-337-security-checker-196.md)
-   Project: Sh1n1230/security-checker. Bug report number 196. License: MIT. Test included: yes. Patch file: [337-security-checker-196.patch](fixes/337-security-checker-196.patch)
-
-338. [security-checker: the action always passes --fail-on so policy.fail_on in the settings file never applies](fix-338-security-checker-249.md)
-   Project: Sh1n1230/security-checker. Bug report number 249. License: MIT. Test included: no. Patch file: [338-security-checker-249.patch](fixes/338-security-checker-249.patch)
-
-339. [security-checker: the SARIF upload category of the action is fixed so a monorepo cannot upload more than one result](fix-339-security-checker-330.md)
-   Project: Sh1n1230/security-checker. Bug report number 330. License: MIT. Test included: no. Patch file: [339-security-checker-330.patch](fixes/339-security-checker-330.patch)
-
-340. [security-checker: dependency findings from osv carry no CWE although the advisory names one](fix-340-security-checker-276.md)
-   Project: Sh1n1230/security-checker. Bug report number 276. License: MIT. Test included: yes. Patch file: [340-security-checker-276.patch](fixes/340-security-checker-276.patch)
-
-341. [security-checker: implicit string concatenation inside list elements looks like a missing comma](fix-341-security-checker-682.md)
-   Project: Sh1n1230/security-checker. Bug report number 682. License: MIT. Test included: no. Patch file: [341-security-checker-682.patch](fixes/341-security-checker-682.patch)
-
-342. [security-checker: the security model page does not say that the trace keeps the full answer of the model](fix-342-security-checker-659.md)
-   Project: Sh1n1230/security-checker. Bug report number 659. License: MIT. Test included: no. Patch file: [342-security-checker-659.patch](fixes/342-security-checker-659.patch)
-
-343. [agent-ops: an inspection test fails under make gate because the nested make prints directory lines](fix-343-agent-ops-308.md)
-   Project: jesdi/agent-ops. Bug report number 308. License: MIT. Test included: yes. Patch file: [343-agent-ops-308.patch](fixes/343-agent-ops-308.patch)
-
-344. [bot-be-named: ~deletehydra says Failed to delete tab 'None' when the tab is already gone](fix-344-bot-be-named-443.md)
-   Project: PuzzleTechHub/bot-be-named. Bug report number 443. License: MIT. Test included: no. Patch file: [344-bot-be-named-443.patch](fixes/344-bot-be-named-443.patch)
-
-345. [loqctl: a busy firmware during a mode switch reports an error about limits](fix-345-loqctl-258.md)
-   Project: liualt/loqctl. Bug report number 258. License: GPL-3.0. Test included: yes. Patch file: [345-loqctl-258.patch](fixes/345-loqctl-258.patch)
-
-346. [coding-agent-skills: the audit rotation record accepts dates in non-ASCII digits and dates that do not exist](fix-346-coding-agent-skills-2544.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2544. License: MIT. Test included: yes. Patch file: [346-coding-agent-skills-2544.patch](fixes/346-coding-agent-skills-2544.patch)
-
-347. [coding-agent-skills: a release entry that is not an object is skipped like a draft](fix-347-coding-agent-skills-2530.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2530. License: MIT. Test included: yes. Patch file: [347-coding-agent-skills-2530.patch](fixes/347-coding-agent-skills-2530.patch)
-
-348. [pymor: DiscreteTimeStepper reports the time of the previous step](fix-348-pymor-2677.md)
-   Project: pymor/pymor. Bug report number 2677. License: BSD-2-Clause. Test included: yes. Patch file: [348-pymor-2677.patch](fixes/348-pymor-2677.patch)
-
-349. [coding-agent-skills: a local reviewer manifest that cannot be examined is printed as missing](fix-349-coding-agent-skills-2540.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2540. License: MIT. Test included: yes. Patch file: [349-coding-agent-skills-2540.patch](fixes/349-coding-agent-skills-2540.patch)
-
-350. [coding-agent-skills: the malformed-input corpus feeds parse_codex_catalog lines split by splitlines()](fix-350-coding-agent-skills-2527.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2527. License: MIT. Test included: no. Patch file: [350-coding-agent-skills-2527.patch](fixes/350-coding-agent-skills-2527.patch)
-
-351. [coding-agent-skills: the shepherd script docstring says the tick hands each merge to repo-cleanup](fix-351-coding-agent-skills-2524.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2524. License: MIT. Test included: no. Patch file: [351-coding-agent-skills-2524.patch](fixes/351-coding-agent-skills-2524.patch)
-
-352. [loqctl: a power mode change during a fan curve write still reports success](fix-352-loqctl-259.md)
-   Project: liualt/loqctl. Bug report number 259. License: GPL-3.0. Test included: yes. Patch file: [352-loqctl-259.patch](fixes/352-loqctl-259.patch)
-
-353. [coding-agent-skills: two FAILED lines print outside text without flat_text](fix-353-coding-agent-skills-2536.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2536. License: MIT. Test included: no. Patch file: [353-coding-agent-skills-2536.patch](fixes/353-coding-agent-skills-2536.patch)
-
-354. [security-checker: two contract tests join two conditions in one assert so a failure does not say which one broke](fix-354-security-checker-691.md)
-   Project: Sh1n1230/security-checker. Bug report number 691. License: MIT. Test included: no. Patch file: [354-security-checker-691.patch](fixes/354-security-checker-691.patch)
-
-355. [security-checker: an import inside a function of the process runner has no stated reason](fix-355-security-checker-689.md)
-   Project: Sh1n1230/security-checker. Bug report number 689. License: MIT. Test included: no. Patch file: [355-security-checker-689.patch](fixes/355-security-checker-689.patch)
-
-356. [security-checker: the internal function _diff_scope takes a true or false value as a positional argument](fix-356-security-checker-693.md)
-   Project: Sh1n1230/security-checker. Bug report number 693. License: MIT. Test included: no. Patch file: [356-security-checker-693.patch](fixes/356-security-checker-693.patch)
-
-357. [coding-agent-skills: the trust-boundary route of review-repository misses the hub guard option suite and its fixture](fix-357-coding-agent-skills-2533.md)
-   Project: EJRyan89/coding-agent-skills. Bug report number 2533. License: MIT. Test included: no. Patch file: [357-coding-agent-skills-2533.patch](fixes/357-coding-agent-skills-2533.patch)
-
-358. [wemod-launcher: scanfolderforversions calls os.makedirs with exists_ok and crashes with TypeError](fix-358-wemod-launcher-337.md)
-   Project: DeckCheatz/wemod-launcher. Bug report number 337. License: AGPL-3.0. Test included: no. Patch file: [358-wemod-launcher-337.patch](fixes/358-wemod-launcher-337.patch)
-
-359. [fitbenchmarking: typos in three error messages](fix-359-fitbenchmarking-1804.md)
-   Project: fitbenchmarking/fitbenchmarking. Bug report number 1804. License: BSD-3-Clause. Test included: no. Patch file: [359-fitbenchmarking-1804.patch](fixes/359-fitbenchmarking-1804.patch)
-
-360. [jupyter-builder: sharedPackages in metadata_schema.json is never validated because of ref in place of $ref](fix-360-jupyter-builder-201.md)
-   Project: jupyterlab/jupyter-builder. Bug report number 201. License: BSD-3-Clause. Test included: no. Patch file: [360-jupyter-builder-201.patch](fixes/360-jupyter-builder-201.patch)
-
-361. [neuralforecast: Tweedie.variance raises AttributeError because of the misspelled torch.ones_line](fix-361-neuralforecast-1693.md)
-   Project: Nixtla/neuralforecast. Bug report number 1693. License: Apache-2.0. Test included: yes. Patch file: [361-neuralforecast-1693.patch](fixes/361-neuralforecast-1693.patch)
-
-362. [aiogzip: writelines() drops earlier lines of a batch when a later line fails to encode](fix-362-aiogzip-176.md)
-   Project: geoff-davis/aiogzip. Bug report number 176. License: MIT. Test included: yes. Patch file: [362-aiogzip-176.patch](fixes/362-aiogzip-176.patch)
-
-363. [Vultron: markdownlint ignores leave out the mkdocs build output so a bare run lints generated files](fix-363-Vultron-6187.md)
-   Project: CERTCC/Vultron. Bug report number 6187. License: MIT (SEI). Test included: no. Patch file: [363-Vultron-6187.patch](fixes/363-Vultron-6187.patch)
-
-364. [cam-ai: the eventer keeps the old tag names after the school of the eventer is changed](fix-364-cam-ai-172.md)
-   Project: ludgerh/cam-ai. Bug report number 172. License: GPL-3.0. Test included: no. Patch file: [364-cam-ai-172.patch](fixes/364-cam-ai-172.patch)
-
-365. [Evennia: the multidescer contrib shows the misspelled heading Decsription](fix-365-evennia-3990.md)
-   Project: evennia/evennia. Bug report number 3990. License: BSD-3-Clause. Test included: no. Patch file: [365-evennia-3990.patch](fixes/365-evennia-3990.patch)
-
-366. [heat-risk-cuda: a misspelled name in --impls crashes the benchmark after other timings are done](fix-366-heat-risk-cuda-28.md)
-   Project: VolodymyrLinuxovich/heat-risk-cuda. Bug report number 28. License: MIT. Test included: yes. Patch file: [366-heat-risk-cuda-28.patch](fixes/366-heat-risk-cuda-28.patch)
-
-367. [DataLoom: the Contents list of CONTRIBUTING.md has a misspelled entry and wrong nesting](fix-367-dataloom-626.md)
-   Project: c2siorg/dataloom. Bug report number 626. License: Apache-2.0. Test included: no. Patch file: [367-dataloom-626.patch](fixes/367-dataloom-626.patch)
-
-368. [Arcane: README.md closes a code block one line early and lists JavaScript assets under styles](fix-368-arcane-51.md)
-   Project: capachow/arcane. Bug report number 51. License: MIT. Test included: no. Patch file: [368-arcane-51.patch](fixes/368-arcane-51.patch)
-
-369. [ws4kp: Future Radar logs a note on every refresh and misspells the host name in the note](fix-369-ws4kp-118.md)
-   Project: jacaudi/ws4kp. Bug report number 118. License: MIT. Test included: no. Patch file: [369-ws4kp-118.patch](fixes/369-ws4kp-118.patch)
-
-370. [microsphere-spring: the public test helper createPreFightRequest misspells pre-flight](fix-370-microsphere-spring-321.md)
-   Project: microsphere-projects/microsphere-spring. Bug report number 321. License: Apache-2.0. Test included: yes. Patch file: [370-microsphere-spring-321.patch](fixes/370-microsphere-spring-321.patch)
-
-371. [QCDX: eight misspellings and one wrong path in the README and the docs and the changelog](fix-371-QCDX-31.md)
-   Project: cooldood155/QCDX. Bug report number 31. License: MIT. Test included: yes. Patch file: [371-QCDX-31.patch](fixes/371-QCDX-31.patch)
-
-## How to use a fix
-
-1. Get a copy of the project.
-2. Download the patch file.
-3. Run: git apply and then the patch file name.
-4. Run the project's own tests.
-5. Open a pull request on the project that mentions the bug report number.
-
-## For AI models and other programs
-
-Read index.json first. Every entry gives the project and the bug report number and the direct address of the patch file and status flags. All status flags are plain true or false values. Please re-check that the bug report is still open before using a fix.
-
-## Licenses
-
-Each patch contains a few lines of the original project's code. Each patch stays under the license of the project the patch belongs to. The license names above come from the license file in each project on 9 November 2026.
-
-## If you maintain one of these projects
-
-Take the fix or ignore the fix or ask for the file to be removed. No reply is owed to anyone.
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-1-json-rpc-135.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-1-json-rpc-135.md
-
-# Fix 1: json-rpc: setting an error on a response leaves the old result in place
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: pavlov99/json-rpc
-- Bug report title: Response error setter pops 'value' instead of 'result'
-- Bug report: number 135 ([open the bug report](https://github.com/pavlov99/json-rpc/issues/135))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/1-json-rpc-135.patch](fixes/1-json-rpc-135.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/1-json-rpc-135.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-1-json-rpc-135.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-1-json-rpc-135.html
-
-## The bug
-
-A JSON-RPC response object that already holds a result keeps the result after code sets an error on the response. The response then carries both a result and an error. The JSON-RPC rules allow only one of the two.
-
-## The fix
-
-The error setter in jsonrpc1.py and jsonrpc2.py removed a key named value that never exists. The fix removes the key named result and only when the error is set to a real value. A new test named test_error_setter_removes_result covers the case.
-
-## Files changed
-
-- jsonrpc/jsonrpc1.py
-- jsonrpc/jsonrpc2.py
-- jsonrpc/tests/test_jsonrpc2.py
-
-## How to use the fix
-
-1. Get a copy of the project pavlov99/json-rpc.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 1-json-rpc-135.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 135.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-JSONRPC20Response JSONRPC10Response error setter result and error both present _data.pop value json-rpc python
-
-## The full patch
-
-`````diff
-diff --git a/jsonrpc/jsonrpc1.py b/jsonrpc/jsonrpc1.py
-index 3fcbe9b..4adca51 100644
---- a/jsonrpc/jsonrpc1.py
-+++ b/jsonrpc/jsonrpc1.py
-@@ -134,8 +134,8 @@ class JSONRPC10Response(JSONRPCBaseResponse):
- 
-     @error.setter
-     def error(self, value):
--        self._data.pop('value', None)
-         if value:
-+            self._data.pop('result', None)
-             self._data["error"] = value
-             # Test error
-             JSONRPCError(**value)
-diff --git a/jsonrpc/jsonrpc2.py b/jsonrpc/jsonrpc2.py
-index 1231db0..3b84e2b 100644
---- a/jsonrpc/jsonrpc2.py
-+++ b/jsonrpc/jsonrpc2.py
-@@ -228,8 +228,8 @@ class JSONRPC20Response(JSONRPCBaseResponse):
- 
-     @error.setter
-     def error(self, value):
--        self._data.pop('value', None)
-         if value:
-+            self._data.pop('result', None)
-             self._data["error"] = value
-             # Test error
-             JSONRPCError(**value)
-diff --git a/jsonrpc/tests/test_jsonrpc2.py b/jsonrpc/tests/test_jsonrpc2.py
-index 32c1639..2158550 100644
---- a/jsonrpc/tests/test_jsonrpc2.py
-+++ b/jsonrpc/tests/test_jsonrpc2.py
-@@ -578,6 +578,11 @@ class TestJSONRPC20Response(unittest.TestCase):
-         with self.assertRaises(ValueError):
-             response.result = ""
- 
-+    def test_error_setter_removes_result(self):
-+        response = JSONRPC20Response(result="")
-+        response.error = {"code": 1, "message": ""}
-+        self.assertNotIn("result", response.data)
-+
-     def test_validation_error_correct(self):
-         JSONRPC20Response(**self.response_error_params)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-10-gulliver-106.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-10-gulliver-106.md
-
-# Fix 10: Gulliver: check accepts a negative --min-rows and a negative or NaN or infinite --max-change
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Gulliver
-- Bug report title: check: refuse a negative --min-rows and a negative, NaN or infinite --max-change
-- Bug report: number 106 ([open the bug report](https://github.com/laaielichter/Gulliver/issues/106))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/10-gulliver-106.patch](fixes/10-gulliver-106.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/10-gulliver-106.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-10-gulliver-106.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-10-gulliver-106.html
-
-## The bug
-
-The command gulliver check accepts --min-rows -5 and the check can then never fail. --max-change -5 always fails even when the row count did not change. --max-change nan can never fail.
-
-## The fix
-
-parse_spec in src/gulliver/checks.py now raises ValueError for a negative min_rows and for a max_change_pct that is negative or NaN or infinite. The check command turns the error into status error with exit code 1 before any query runs. Zero stays valid for both. New tests go through parse_spec and through the command line. A changelog line is included.
-
-## Files changed
-
-- CHANGELOG.md
-- src/gulliver/checks.py
-- tests/test_checks.py
-- tests/test_cli_and_mcp.py
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Gulliver.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 10-gulliver-106.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 106.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 10 and fix 21 both add text at the same spots in CHANGELOG.md and tests/test_cli_and_mcp.py. Applying both needs a small manual merge.
-
-## Search words
-
-gulliver check --min-rows negative --max-change nan inf parse_spec CheckSpec threshold validation
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 5e325bb..911e36f 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -34,6 +34,7 @@
- - @abu-tahir-0 for five fixes on their first day: strict `check --range` bounds (#85), one row-count history per connection (#86), whole-number and non-boolean budget limits (#84), refusing unknown `gulliver.toml` sections (#83) and GV013 for leading `_` (#82).
- 
- ### Fixed
-+- `check --min-rows` refuses a negative number, and `check --max-change` refuses a negative, `nan` or infinite number, with `status: error` and exit 1 before any query runs. Before, a negative `--min-rows` or a `nan` `--max-change` could never fail and a negative `--max-change` always failed. `0` stays valid for both (#106).
- - `spend --days N`, `calibration --days N` and `top --limit N` refuse a value below 1 with `status: error` and a `next_step`, and exit 1 instead of quietly reporting an empty or off-by-one window. `top --analyze` refuses a negative value too, while `--analyze 0` still lists the groups without analysing them (#92).
- - `check --range` refuses `nan`, infinite and non-numeric bounds and an inverted `min > max` before any query runs, naming the column. Before, `nan` / `inf` reached the engine as column names and an inverted range silently failed every row (#74, #85).
- - `check --max-change` keys the row-count history on the resolved connection name, so a check with and without `-c default` shares one history. Histories saved under the old key are still read and migrated (#75, #86).
-diff --git a/src/gulliver/checks.py b/src/gulliver/checks.py
-index 3e664d7..26f7a59 100644
---- a/src/gulliver/checks.py
-+++ b/src/gulliver/checks.py
-@@ -36,6 +36,10 @@ def parse_spec(unique: list[str] | None = None, not_null: list[str] | None = Non
-                max_change_pct: float | None = None) -> CheckSpec:
-     """Parse CLI-style strings: unique 'id' or 'a,b'; accepted 'status=new|paid'; range 'amount=0:1000';
-     fresh 'ts=24h'."""
-+    if min_rows is not None and min_rows < 0:
-+        raise ValueError(f"--min-rows must be 0 or more, got {min_rows}")
-+    if max_change_pct is not None and not (math.isfinite(max_change_pct) and max_change_pct >= 0):
-+        raise ValueError(f"--max-change must be a finite number of 0 or more, got {max_change_pct}")
-     spec = CheckSpec(min_rows=min_rows, max_change_pct=max_change_pct)
-     for u in unique or []:
-         spec.unique.append([c.strip() for c in u.split(",") if c.strip()])
-diff --git a/tests/test_checks.py b/tests/test_checks.py
-index 7bd5004..61d21d1 100644
---- a/tests/test_checks.py
-+++ b/tests/test_checks.py
-@@ -27,3 +27,21 @@ def test_range_bounds_still_parse():
-     assert _bounds("0:") == (0.0, None)
-     assert _bounds(":10") == (None, 10.0)
-     assert _bounds("5:5") == (5.0, 5.0)
-+
-+
-+@pytest.mark.parametrize("rows", [-1, -5])
-+def test_min_rows_refuses_a_negative_number(rows):
-+    with pytest.raises(ValueError, match=rf"--min-rows must be 0 or more, got {rows}"):
-+        parse_spec(min_rows=rows)
-+
-+
-+@pytest.mark.parametrize("change", [-5.0, -0.1, float("nan"), float("inf"), float("-inf")])
-+def test_max_change_refuses_negative_and_non_finite_numbers(change):
-+    with pytest.raises(ValueError, match="--max-change must be a finite number of 0 or more"):
-+        parse_spec(max_change_pct=change)
-+
-+
-+def test_zero_thresholds_stay_valid():
-+    spec = parse_spec(min_rows=0, max_change_pct=0)
-+    assert spec.min_rows == 0
-+    assert spec.max_change_pct == 0
-diff --git a/tests/test_cli_and_mcp.py b/tests/test_cli_and_mcp.py
-index 7e1d67f..a976a6c 100644
---- a/tests/test_cli_and_mcp.py
-+++ b/tests/test_cli_and_mcp.py
-@@ -97,3 +97,16 @@ def test_cli_translate_output_file(tmp_path, capsys):
-     data = json.loads(capsys.readouterr().out)
-     assert data["warnings"]  # still printed
-     assert out.read_text(encoding="utf-8") == data["sql"]
-+
-+
-+def test_cli_check_refuses_senseless_thresholds(demo_db, state, capsys):
-+    refused = [("--min-rows", "-5"), ("--max-change", "-5"), ("--max-change", "nan"),
-+               ("--max-change", "inf"), ("--max-change", "-inf")]
-+    for flag, value in refused:
-+        code = main(["--dsn", demo_db, "check", "events", "--not-null", "event_id", f"{flag}={value}", "--json"])
-+        data = json.loads(capsys.readouterr().out)
-+        assert code == 1, (flag, value)
-+        assert data["status"] == "error" and flag in data["error"], data
-+    assert main(["--dsn", demo_db, "check", "events", "--not-null", "event_id",
-+                 "--min-rows", "0", "--max-change", "0", "--json"]) == 0
-+    assert json.loads(capsys.readouterr().out)["status"] == "ok"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-100-archy-760.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-100-archy-760.md
-
-# Fix 100: Archy: the documentation says surfaces covers every name defined in several modules but only class names are counted
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: docs(conventions): `surfaces` is documented as covering "names defined in more than one module", but only class names are censused
-- Bug report: number 760 ([open the bug report](https://github.com/hslee16/Archy/issues/760))
-- Project license: MIT
-- Language: Markdown and Python text
-- Test included: no
-- Patch file: [fixes/100-archy-760.patch](fixes/100-archy-760.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/100-archy-760.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-100-archy-760.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-100-archy-760.html
-
-## The bug
-
-The description of the surfaces report said the report covers names defined in more than one module. The code only counts class names. A function repeated across sibling modules is never reported so the documentation promised more than the tool does.
-
-## The fix
-
-The wording now says class names in three places: the description at the top of src/archy/conventions.py and the tool table in README.md and the tool description in src/archy/mcp_tool_descriptions.py. This is the small fix the bug report recommends.
-
-## Files changed
-
-- README.md
-- src/archy/conventions.py
-- src/archy/mcp_tool_descriptions.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 100-archy-760.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 760.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Text only. The bug report names two places and the chatbot found the same claim in a third place (mcp_tool_descriptions.py) and changed all three. The MCP tool description grows by six characters and the chatbot did not check whether a test limits the length of that description. Fixes 78 and 92 on this shelf change other lines of README.md and apply together with this patch.
-
-## Search words
-
-archy conventions surfaces names defined in more than one module class names only docstring README mcp_tool_descriptions
-
-## The full patch
-
-`````diff
-diff --git a/README.md b/README.md
-index 10c212e..481c63e 100644
---- a/README.md
-+++ b/README.md
-@@ -498,7 +498,7 @@ The server is backed by a persistent parse cache (`.archy/index.db`): each tool
- | `archy_what_to_refactor_next` | Ranked refactor-priority list (replaces the removed `archy_hotspots` and `archy_high_risk_modules` via `lens`). `lens="fused"` (**default**) sums the behavioral lens (CC x churn) and the structural lens (edit-risk: central+fragile) into a `priority`, so a module flagged by *both* generally outranks a comparable single-lens one (a dominant single-lens signal can still rank first). `lens="behavioral"` ranks CC x churn hotspots only (needs git); `lens="structural"` ranks the edit-risk composite only (git-free; pass `min_risk=0` for no floor). Each entry names which lenses fired and carries a one-line `rationale`. An empty list plus a `note` is a real answer. |
- | `archy_dsm` | Design Structure Matrix view of the import graph. `response_format="summary"` (**default**) returns a compact overview (block structure, counts, back-edges, cross-block coupling) without the full cell list. `response_format="full"` returns the positional matrix (cell `(row=source, col=target)` non-empty when source imports target), refusing matrices over `DEFAULT_MAX_DSM_CELLS` cells with a `DSMTooLargePayload`. `group_by` controls row/col ordering (`community` for block-diagonal cohesion, `layer` for layer-violation forensics, `topological` to localize back-edges). `weight` is `imports` or `calls`. Narrow large projects with `focus=<qualname>` + `focus_depth` or `package=<prefix>`. When `baseline_path` is provided, returns a structured diff (regardless of `response_format`) whose `new_back_edges` field flags cycles the edit just introduced. Visualization-only; see [`docs/research/DSM_EMPIRICS.md`](docs/research/DSM_EMPIRICS.md). A `focus` or `package` that matches no module is an error, not an empty matrix, and the error ends with a `did you mean` naming the closest module names when any are close. |
- | `archy_duplicates` | Cluster functions with identical normalized body shape into two tiers: `duplicates` (likely-real, investigate) and `variants` (demoted likely-intentional clusters - same-class / boilerplate / test / vendored / `independent`, each with a `variant_reason`). `co_change=true` (**default**, needs git) adds the `independent` demotion: copies in actively-maintained files that never co-change (deliberately parallel implementations), the principled precision lever that lifts the primary tier above the ~50% syntactic ceiling (§12f). Within the primary tier, `exact=true` marks byte-identical (Type-1) clusters, the highest-confidence subset. `near_miss=true` (opt-in, slower) adds a lower-confidence `near_miss` tier: Type-3 (gapped) clones the exact shape-hash misses, found by token-multiset overlap (§12h). `response_format="summary"` (**default**) returns ranking fields + one sample member per cluster; `"full"` returns member lists. Advisory surfacer, not a score axis: refactorability is a semantic call (see [`docs/research/RESEARCH_METRICS.md`](docs/research/RESEARCH_METRICS.md) §12c/§12f/§12h). `min_nodes` (default 30) skips trivial stubs. |
--| `archy_conventions` | Report the project's own house style, derived from its source: `naming` (class-name suffix families grouped by **home module**, so the module you are about to edit shows its own patterns), `surfaces` (mirrored helper sets like `_x_to_text`/`_x_to_json`, plus names defined in several modules - the "wire all of these together" list), `gates` (sites where a **failed finding** exits non-zero, each with its literal exit `code` and controlling lever: `flag:--strict`, `config:<attr>`, `param:<name>`, `hardcoded`), `errors` (the separate user-error exits - bad config, missing file - kept apart so the gate count stays meaningful), `models` (base-class / frozen / tuple-vs-list census), `bases` (kind families grouped by what they derive from *transitively*, counting only bases the project defines, with suffix agreement reported so a family whose name is not the rule says so), `registries` (`NAME = Ctor(...)` families and the distribution of every keyword passed - how a project declares codes or flags when it does not use classes), `export_gaps` (members absent from an `__all__`, or from a `from .x import Y as Y` block, that already lists their siblings) and `doc_gaps` (members the project's own `.rst`/`.md` surface does not name). Call before adding a class, field, or command to a project you do not know. Advisory: never fails, mutates nothing. `min_family` (default 2) raises the reporting floor; `include_tests` censuses test modules too (default false, because test fixtures dilute a real family). |
-+| `archy_conventions` | Report the project's own house style, derived from its source: `naming` (class-name suffix families grouped by **home module**, so the module you are about to edit shows its own patterns), `surfaces` (mirrored helper sets like `_x_to_text`/`_x_to_json`, plus class names defined in several modules - the "wire all of these together" list), `gates` (sites where a **failed finding** exits non-zero, each with its literal exit `code` and controlling lever: `flag:--strict`, `config:<attr>`, `param:<name>`, `hardcoded`), `errors` (the separate user-error exits - bad config, missing file - kept apart so the gate count stays meaningful), `models` (base-class / frozen / tuple-vs-list census), `bases` (kind families grouped by what they derive from *transitively*, counting only bases the project defines, with suffix agreement reported so a family whose name is not the rule says so), `registries` (`NAME = Ctor(...)` families and the distribution of every keyword passed - how a project declares codes or flags when it does not use classes), `export_gaps` (members absent from an `__all__`, or from a `from .x import Y as Y` block, that already lists their siblings) and `doc_gaps` (members the project's own `.rst`/`.md` surface does not name). Call before adding a class, field, or command to a project you do not know. Advisory: never fails, mutates nothing. `min_family` (default 2) raises the reporting floor; `include_tests` censuses test modules too (default false, because test fixtures dilute a real family). |
- | `archy_module_view` | Everything known about ONE module, complete and unranked - the **lookup** counterpart to `archy_conventions`'s ranked report. Because the report truncates, a module's absence from it means nothing; every list here is complete for the module named, so absence is the answer to "does `risk` import `hotspots`" or "does anything still reach `layers`". Returns `imports_internal` (relative imports resolved), `imported_by` (counting test importers even when tests are otherwise set aside, because a module imported only by tests is imported), `classes`, `functions`, `exports` (null when the module declares no `__all__` and no explicit re-exports - different from an empty one), `suffix_families`, `gates`, and `status`, which says whether the module was censused or set aside and why, so an empty view is never mistaken for "nothing to report". An unknown module name raises rather than returning an empty view. Advisory: never mutates. |
- 
- The server also exposes a `loop` **prompt** with the agent feedback-loop playbook (snapshot at start, impact before edit, diff after edit). Discoverable via the standard MCP `prompts/list` call. See [`docs/AGENT_LOOP.md`](docs/AGENT_LOOP.md) for the human-readable version.
-diff --git a/src/archy/conventions.py b/src/archy/conventions.py
-index 87cf957..8c4d167 100644
---- a/src/archy/conventions.py
-+++ b/src/archy/conventions.py
-@@ -20,8 +20,8 @@ project:
- 
- ``surfaces``
-     Families of helpers that exist once per output surface (the
--    ``_x_to_text`` / ``_x_to_json`` shape), plus names defined in more
--    than one module. Both are "update these together or ship a
-+    ``_x_to_text`` / ``_x_to_json`` shape), plus class names defined in
-+    more than one module. Both are "update these together or ship a
-     half-wired feature" sets, which is this repo's most common
-     historical defect and a generic one.
- 
-diff --git a/src/archy/mcp_tool_descriptions.py b/src/archy/mcp_tool_descriptions.py
-index 8158350..4defcd9 100644
---- a/src/archy/mcp_tool_descriptions.py
-+++ b/src/archy/mcp_tool_descriptions.py
-@@ -137,7 +137,7 @@ ARCHY_CONVENTIONS_DESCRIPTION = (
-     "GROUPED BY HOME MODULE, so the module you are about to edit "
-     "shows its own patterns - the answer to 'what do I call a new one "
-     "and where does it go'), `surfaces` (mirrored helper sets like "
--    "`_x_to_text`/`_x_to_json` and names defined in several modules - "
-+    "`_x_to_text`/`_x_to_json` and class names defined in several modules - "
-     "the answer to 'how many places must I wire a new field'), "
-     "`gates` (sites where a FAILED FINDING exits non-zero, each with "
-     "its literal exit `code` and the lever that controls it: "
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
-
-# Fix 101: maximem_synap_core: a fully downloaded leftover .part file makes the first start fail on every boot
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: maximem-ai/maximem_synap_core
-- Bug report title: A complete leftover `.part` file makes first start fail on every boot
-- Bug report: number 30 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/30))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/101-maximem-synap-core-30.patch](fixes/101-maximem-synap-core-30.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/101-maximem-synap-core-30.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-101-maximem-synap-core-30.html
-
-## The bug
-
-When the first-start download stopped after the last byte and before the file was renamed a complete file named .part stayed on disk. Every later start asked the server for the bytes after the end. A server that answers 416 made all eight attempts fail and the stack never became ready until a person deleted the file by hand.
-
-## The fix
-
-_fetch in synap/boot/first_start.py now handles the 416 answer when a part exists. When the size the server reports equals the size of the part (or the server reports no size) the part is renamed to the final name and the existing hash check judges the file. A part of any other size is deleted and the download starts from zero. A new file synap/tests/boot/test_first_start_complete_part.py covers both cases with a strict test server.
-
-## Files changed
-
-- synap/boot/first_start.py
-- synap/tests/boot/test_first_start_complete_part.py
-
-## How to use the fix
-
-1. Get a copy of the project maximem-ai/maximem_synap_core.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 101-maximem-synap-core-30.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 30.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- When the server reports no size the fix trusts the part and relies on the hash check that both callers already run after the download. The chatbot confirmed in a scratch script how Python reports a 416 answer and its Content-Range header. The chatbot did not run the project's code or tests. Fixes 70 and 87 and 88 on this shelf are for the same project and all four patches apply one after another.
-
-## Search words
-
-maximem synap first_start _fetch .part leftover Range 416 HTTPError ATTEMPTS FirstStartError resume download
-
-## The full patch
-
-`````diff
-diff --git a/synap/boot/first_start.py b/synap/boot/first_start.py
-index 8d9f8f0..51d9331 100644
---- a/synap/boot/first_start.py
-+++ b/synap/boot/first_start.py
-@@ -112,6 +112,14 @@ def _size(n: float) -> str:
-     return f"{n / 1e9:.2f} GB" if n >= 1e9 else f"{n / 1e6:.1f} MB"
- 
- 
-+def _range_total(content_range: str | None) -> int | None:
-+    """The file size from a ``Content-Range: bytes */SIZE`` header, or None when it is not given."""
-+    if not content_range:
-+        return None
-+    total = content_range.rpartition("/")[2].strip()
-+    return int(total) if total.isdigit() else None
-+
-+
- def _fetch(url: str, dest: Path, *, attempts: int = ATTEMPTS, log=print) -> None:
-     """Download to ``dest.part`` and resume it if a run was cut off.
- 
-@@ -160,6 +168,21 @@ def _fetch(url: str, dest: Path, *, attempts: int = ATTEMPTS, log=print) -> None
-             part.replace(dest)
-             return
-         except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
-+            if isinstance(e, urllib.error.HTTPError) and e.code == 416 and have:
-+                # 416: the server has nothing after byte ``have``. That is what a run cut off after
-+                # the last byte and before the rename leaves behind, and every later start asked
-+                # for the same empty range and failed. If the server's size is the part's size (or
-+                # it does not say), the part is the whole file: finish the rename and let the
-+                # caller's hash check judge it. A part of any other size cannot be resumed, so it
-+                # is dropped and the next attempt starts from zero.
-+                size = _range_total(e.headers.get("Content-Range") if e.headers else None)
-+                if size is None or size == have:
-+                    part.replace(dest)
-+                    return
-+                part.unlink(missing_ok=True)
-+                last = e
-+                log(f"first-start: {dest.name}: the part on disk does not match the file; starting over")
-+                continue
-             last = e
-             log(f"first-start: {dest.name}: attempt {n} of {attempts} failed ({type(e).__name__}: {e})")
-             if (part.stat().st_size if part.exists() else 0) > have:
-diff --git a/synap/tests/boot/test_first_start_complete_part.py b/synap/tests/boot/test_first_start_complete_part.py
-new file mode 100644
-index 0000000..cb1b198
---- /dev/null
-+++ b/synap/tests/boot/test_first_start_complete_part.py
-@@ -0,0 +1,84 @@
-+"""A complete leftover ``.part`` file must not make every later start fail.
-+
-+A run that dies after the last byte and before the rename leaves a whole file named ``.part``.
-+The next start asks for ``Range: bytes=<size>-`` and a server that answers 416 used to fail all
-+eight attempts on every boot, until someone deleted the file by hand.
-+"""
-+from __future__ import annotations
-+
-+import re
-+import threading
-+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-+
-+import pytest
-+
-+from synap.boot import first_start as fs
-+
-+BODY = b"B" * 200_000
-+
-+
-+def _serve(seen: list, *, content_range: bool = True) -> ThreadingHTTPServer:
-+    """A server that answers an empty or out-of-range ``Range`` with 416, as a CDN does."""
-+
-+    class Strict(BaseHTTPRequestHandler):
-+        def log_message(self, *a):  # quiet
-+            pass
-+
-+        def do_GET(self):
-+            rng = self.headers.get("Range")
-+            start = int(re.match(r"bytes=(\d+)-", rng).group(1)) if rng else 0
-+            seen.append(start)
-+            if start >= len(BODY):
-+                self.send_response(416)
-+                if content_range:
-+                    self.send_header("Content-Range", f"bytes */{len(BODY)}")
-+                self.send_header("Content-Length", "0")
-+                self.end_headers()
-+                return
-+            self.send_response(206 if start else 200)
-+            self.send_header("Content-Length", str(len(BODY) - start))
-+            self.end_headers()
-+            self.wfile.write(BODY[start:])
-+
-+    server = ThreadingHTTPServer(("127.0.0.1", 0), Strict)
-+    threading.Thread(target=server.serve_forever, daemon=True).start()
-+    return server
-+
-+
-+@pytest.mark.parametrize("content_range", [True, False])
-+def test_a_complete_leftover_part_is_finished_not_refused(tmp_path, monkeypatch, content_range):
-+    monkeypatch.setattr(fs.time, "sleep", lambda s: None)
-+    seen: list = []
-+    dest = tmp_path / "f.bin"
-+    (tmp_path / "f.bin.part").write_bytes(BODY)
-+    server = _serve(seen, content_range=content_range)
-+    try:
-+        fs._fetch(f"http://127.0.0.1:{server.server_port}/f", dest, log=lambda *_: None)
-+    finally:
-+        server.shutdown()
-+    assert dest.read_bytes() == BODY
-+    assert not (tmp_path / "f.bin.part").exists()
-+    assert seen == [len(BODY)]
-+
-+
-+def test_a_part_longer_than_the_file_is_dropped_and_downloaded_again(tmp_path, monkeypatch):
-+    monkeypatch.setattr(fs.time, "sleep", lambda s: None)
-+    seen: list = []
-+    lines: list = []
-+    dest = tmp_path / "f.bin"
-+    (tmp_path / "f.bin.part").write_bytes(b"X" * (len(BODY) + 10))
-+    server = _serve(seen)
-+    try:
-+        fs._fetch(f"http://127.0.0.1:{server.server_port}/f", dest, log=lines.append)
-+    finally:
-+        server.shutdown()
-+    assert dest.read_bytes() == BODY
-+    assert seen == [len(BODY) + 10, 0]
-+    assert any("starting over" in ln for ln in lines)
-+
-+
-+def test_range_total_reads_the_size_or_gives_none():
-+    assert fs._range_total("bytes */200000") == 200_000
-+    assert fs._range_total("bytes */*") is None
-+    assert fs._range_total("") is None
-+    assert fs._range_total(None) is None
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-102-codelens-graph-45.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-102-codelens-graph-45.md
-
-# Fix 102: codelens-graph: the stats sidebar treats built-in names such as toString as commands
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Stats sidebar passes Object.prototype names to executeCommand
-- Bug report: number 45 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/45))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/102-codelens-graph-45.patch](fixes/102-codelens-graph-45.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/102-codelens-graph-45.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-102-codelens-graph-45.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-102-codelens-graph-45.html
-
-## The bug
-
-The stats sidebar looked up incoming message names in a plain object. A message named toString or constructor found a built-in function of every object and that function was passed to VS Code as a command. The rule that unknown commands are ignored was broken.
-
-## The fix
-
-src/ui/statsView.ts now checks that the name is one of the listed commands (an own key of the map) before running a command. The existing test in test/ui/statsView.test.ts for this case loses its todo mark. changelog.md gains one line under Unreleased.
-
-## Files changed
-
-- changelog.md
-- src/ui/statsView.ts
-- test/ui/statsView.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 102-codelens-graph-45.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 45.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The patch uses Object.prototype.hasOwnProperty.call because the project compiles for ES2020 and Object.hasOwn needs ES2022. The chatbot checked the rule with a scratch script. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
-
-## Search words
-
-codelens-graph statsView onDidReceiveMessage command map Object.prototype toString constructor executeCommand hasOwn
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..7575ae8 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -16,6 +16,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
- - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
- - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
-+- The stats sidebar ignores unknown messages whose name matches a built-in such as `toString` or `constructor`. Previously such a message reached VS Code as a command call that was then rejected.
- - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
- - **The graph panel no longer freezes VS Code on large repos.** It built its data with two queries per symbol and drew every symbol, which on a 100k-symbol monorepo blocked the extension host for minutes. It now loads in about a second, and above 1,000 symbols it shows the most connected ones with their neighbours. Search and the filter buttons still find any symbol in the index.
- 
-diff --git a/src/ui/statsView.ts b/src/ui/statsView.ts
-index 14bf45e..610fbf5 100644
---- a/src/ui/statsView.ts
-+++ b/src/ui/statsView.ts
-@@ -46,7 +46,9 @@ export class StatsViewProvider implements vscode.WebviewViewProvider {
-         enableWorkspace:  'codelens-graph.enableWorkspace',
-         disableWorkspace: 'codelens-graph.disableWorkspace',
-       };
--      if (map[cmd]) { vscode.commands.executeCommand(map[cmd]); }
-+      // Own keys only: `map['toString']` or `map['constructor']` would find a built-in on
-+      // Object.prototype and hand a function to executeCommand.
-+      if (Object.prototype.hasOwnProperty.call(map, cmd)) { vscode.commands.executeCommand(map[cmd]); }
-     });
- 
-     setTimeout(() => this.sendData(), 200);
-diff --git a/test/ui/statsView.test.ts b/test/ui/statsView.test.ts
-index b110708..91dd38e 100644
---- a/test/ui/statsView.test.ts
-+++ b/test/ui/statsView.test.ts
-@@ -157,15 +157,13 @@ describe('StatsViewProvider webview messages', () => {
-     assert.deepEqual(commands.executed, []);
-   });
- 
--  it('ignores Object.prototype names as commands',
--    { todo: 'BUG #45: statsView.ts:37-49 looks commands up in a plain object, so toString/constructor/__proto__ call executeCommand with a function/object' },
--    (t) => {
--      const { view } = setup(t);
--      for (const command of ['toString', 'constructor', '__proto__', 'hasOwnProperty', 'valueOf']) {
--        view.webview.receive({ command });
--      }
--      assert.deepEqual(commands.executed, []);
--    });
-+  it('ignores Object.prototype names as commands', (t) => {
-+    const { view } = setup(t);
-+    for (const command of ['toString', 'constructor', '__proto__', 'hasOwnProperty', 'valueOf']) {
-+      view.webview.receive({ command });
-+    }
-+    assert.deepEqual(commands.executed, []);
-+  });
- 
-   it("'ready' sends the current data and runs no command", async (t) => {
-     const { view } = setup(t, { initialized: true, status: 'ready' });
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-103-codelens-graph-43.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-103-codelens-graph-43.md
-
-# Fix 103: codelens-graph: function parameters with non-English names are dropped
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Parameters with non-ASCII names are dropped
-- Bug report: number 43 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/43))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/103-codelens-graph-43.patch](fixes/103-codelens-graph-43.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/103-codelens-graph-43.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-103-codelens-graph-43.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-103-codelens-graph-43.html
-
-## The bug
-
-Parameter names had to match a pattern that only allows English letters and digits and the underscore. A function such as café(ñame: number) was stored with no parameters and the parameter was then flagged as undefined inside the function.
-
-## The fix
-
-src/ingestion/astParser.ts gains IDENTIFIER_RE which accepts letters of any language (the pattern the bug report suggests) and extractParams uses the new pattern. PARSER_VERSION goes from 3 to 4 because the project's own comment says to raise the number whenever stored parse results change. The existing test in test/parser/robustness.test.ts loses its todo mark. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/ingestion/astParser.ts
-- test/parser/robustness.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 103-codelens-graph-43.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 43.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Raising PARSER_VERSION makes every existing index re-parse every file once. The bug report does not mention the version number and the chatbot raised the number because of the comment above the constant. A name that starts with a digit is no longer accepted and a name with a dollar sign is now accepted. Three other places in the file keep the old English-only pattern (import names and local variables) and are outside this fix. The chatbot compared the old and new patterns in a scratch script. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
-
-## Search words
-
-codelens-graph astParser extractParams non-ASCII parameter names \w unicode identifier café ñ undefined warning PARSER_VERSION
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..f507e90 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -12,6 +12,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
- - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
- - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
-+- Parameters with non-English names (`ñame`, `größe`) are kept. They were dropped and then flagged as undefined inside the function that declares them.
- - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
- - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
- - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
-diff --git a/src/ingestion/astParser.ts b/src/ingestion/astParser.ts
-index 3e62698..c0a8df1 100644
---- a/src/ingestion/astParser.ts
-+++ b/src/ingestion/astParser.ts
-@@ -9,10 +9,15 @@ import { isConfigPath, isNodeModulePath } from '../utils';
- // every file once on the next scan, so existing users get the fix without a
- // manual rebuild. 2: CommonJS require() imports (#9). 3: arrow-function symbols,
- // JS default/rest/destructured params, no JSX intrinsics in undefinedRefs.
--export const PARSER_VERSION = '3';
-+// 4: parameters with non-ASCII names are kept.
-+export const PARSER_VERSION = '4';
- 
- // ─── Language → WASM mapping ──────────────────────────────────────────────────
- 
-+// A parameter name as written in source. `\w` is ASCII-only and dropped names
-+// such as `ñame` or `größe`, which were then reported as undefined.
-+const IDENTIFIER_RE = /^[\p{L}\p{Nl}$_][\p{L}\p{Nl}\p{Mn}\p{Mc}\p{Nd}\p{Pc}$]*$/u;
-+
- const EXTENSION_MAP: Record<string, { language: string; wasm: string }> = {
-   '.ts':   { language: 'typescript', wasm: 'tree-sitter-typescript.wasm' },
-   '.tsx':  { language: 'tsx',        wasm: 'tree-sitter-tsx.wasm'        },
-@@ -877,7 +882,7 @@ export class TreeSitterParser {
-           for (const name of new Set(names)) { params.push({ name, rest: false }); }
-         } else {
-           const name     = nameNode.text.replace(/^\.\.\./, '').trim();
--          if (name && /^\w+$/.test(name)) {
-+          if (name && IDENTIFIER_RE.test(name)) {
-             params.push({
-               name,
-               type:         typeNode?.text?.replace(/^:\s*/, '').trim(),
-diff --git a/test/parser/robustness.test.ts b/test/parser/robustness.test.ts
-index f72e38b..a9d2364 100644
---- a/test/parser/robustness.test.ts
-+++ b/test/parser/robustness.test.ts
-@@ -101,7 +101,7 @@ describe('Robustness', () => {
-     assert.equal(get(p, 'afterEmoji').signature, 'function afterEmoji() { return s; }');
-   });
- 
--  it('keeps non-ASCII parameter names', { todo: 'BUG #43: params must match /^\\w+$/ (ASCII only), so `café(ñ: number)` has no params (astParser.ts:816)' }, async () => {
-+  it('keeps non-ASCII parameter names', async () => {
-     const p = await fx.parse('uni-params.ts', 'export function café(ñame: number, größe: string) { return ñame; }\n');
-     assert.deepEqual(get(p, 'café').params?.map(x => x.name), ['ñame', 'größe']);
-   });
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-104-codelens-graph-30.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-104-codelens-graph-30.md
-
-# Fix 104: codelens-graph: plain text search treats _ and % as wildcards
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Literal text search treats `_` and `%` as wildcards
-- Bug report: number 30 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/30))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/104-codelens-graph-30.patch](fixes/104-codelens-graph-30.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/104-codelens-graph-30.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-104-codelens-graph-30.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-104-codelens-graph-30.html
-
-## The bug
-
-Plain (non-regex) text search passed the search text to the database as a LIKE pattern without escaping. A search for user_id also returned userXid and a search for 100% returned every line that contains 100.
-
-## The fix
-
-src/graph/graphDB.ts gains likeContains which escapes the backslash and % and _ in the search text. searchFileLines and getTextEntriesByWord use the helper and add an ESCAPE clause to the query. The existing test in test/graph/graphDB.search.test.ts loses its todo mark. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/graph/graphDB.ts
-- test/graph/graphDB.search.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 104-codelens-graph-30.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 30.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran the same pattern rule against a real SQLite engine in a scratch script: user_id no longer matched userXid and 100% no longer matched 1000 and a search text with a backslash still matched. Fix 112 on this shelf changes another part of the same file. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied. The changelog line of fix 118 collides with the changelog line of this fix.
-
-## Search words
-
-codelens-graph graphDB searchFileLines getTextEntriesByWord LIKE ESCAPE underscore percent wildcard literal text search codelens_text_search
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..cb7a34f 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -8,6 +8,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- 
- ### Fixed
- - **CommonJS `require()` is understood as an import** (#8, thanks @Sebxxs004 in #9). `const { dbAll } = require('./db')`, `const db = require('./db')` and renamed forms like `const { dbAll: myDb } = require('./db')` no longer cause false "undefined" warnings on the functions that use them, calls link to the required file even when another file has a function with the same name, and CommonJS files now show which files they import. Nodes named after the pattern (`{ dbAll, dbGet }`) are gone.
-+- Literal text search no longer treats `_` and `%` as wildcards: searching for `user_id` no longer also returns `userXid`, and `100%` no longer returns every line that contains `100`.
- - **Calls into npm packages and Node built-ins** are no longer linked to an unrelated workspace symbol that happens to share the name (e.g. `path.normalize()` or `fast-deep-equal`'s `equal()`). Packages count as external when installed in `node_modules` or declared in `package.json`; workspace packages (symlinked or `workspace:`/`file:`/`link:`) and path aliases such as `@/utils` still link into the workspace.
- - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
- - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
-diff --git a/src/graph/graphDB.ts b/src/graph/graphDB.ts
-index cfde56b..83a36a2 100644
---- a/src/graph/graphDB.ts
-+++ b/src/graph/graphDB.ts
-@@ -12,6 +12,12 @@ import {
- 
- const SEARCH_TIME_BUDGET_MS = 3000;
- 
-+// A LIKE pattern that finds `text` anywhere in a line as literal text. `\`, `%`
-+// and `_` are escaped so they are not wildcards; use it with `ESCAPE '\'`.
-+function likeContains(text: string): string {
-+  return `%${text.replace(/[\\%_]/g, '\\$&')}%`;
-+}
-+
- // ─── Schema ───────────────────────────────────────────────────────────────────
- // Storage is keyed by integers and workspace-relative paths. Earlier versions
- // stored absolute-path string ids in every row and index (a node id is
-@@ -1753,8 +1759,8 @@ export class GraphDB {
-     this.refreshFromDiskIfChanged();
-     const stmt = this.db.prepare(`SELECT f.id, f.path, l.line, l.raw_text, l.token_type
-                                   FROM file_lines l JOIN files f ON l.file_id = f.id
--                                  WHERE lower(l.raw_text) LIKE ?`);
--    stmt.bind([`%${word.toLowerCase()}%`]);
-+                                  WHERE lower(l.raw_text) LIKE ? ESCAPE '\\'`);
-+    stmt.bind([likeContains(word.toLowerCase())]);
-     const results: any[] = [];
-     while (stmt.step()) {
-       const [fileId, stored, line, rawText, tokenType] = stmt.get() as [number, string, number, string, string];
-@@ -1803,8 +1809,8 @@ export class GraphDB {
-     `;
-     const params: any[] = [];
-     if (!regex) {
--      sql += ' AND lower(l.raw_text) LIKE ?';
--      params.push(`%${normalizedQuery.toLowerCase()}%`);
-+      sql += ` AND lower(l.raw_text) LIKE ? ESCAPE '\\'`;
-+      params.push(likeContains(normalizedQuery.toLowerCase()));
-     }
- 
-     const stmt = this.db.prepare(sql);
-diff --git a/test/graph/graphDB.search.test.ts b/test/graph/graphDB.search.test.ts
-index c9f14f6..0b46746 100644
---- a/test/graph/graphDB.search.test.ts
-+++ b/test/graph/graphDB.search.test.ts
-@@ -121,9 +121,7 @@ describe('GraphDB text lines', () => {
-     assert.deepEqual(hits(db.searchFileLines('render(', undefined, false, false, 50)), ['a:3']);
-   });
- 
--  it('literal search does not treat _ or % as wildcards', {
--    todo: 'BUG #30: literal searchFileLines/getTextEntriesByWord use LIKE without ESCAPE and no JS re-check, so "_" and "%" match any characters',
--  }, () => {
-+  it('literal search does not treat _ or % as wildcards', () => {
-     assert.deepEqual(hits(db.searchFileLines('user_id', undefined, false, false, 50)), ['a:7']);
-     assert.deepEqual(db.getTextEntriesByWord('user_id', true).map(e => e.line), [7]);
-   });
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-105-vynlore-15.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-105-vynlore-15.md
-
-# Fix 105: vynlore: on a first run no theme is highlighted in Settings
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: dhanushbs10/vynlore
-- Bug report title: Default theme ID is missing the builtin: prefix
-- Bug report: number 15 ([open the bug report](https://github.com/dhanushbs10/vynlore/issues/15))
-- Project license: MIT
-- Language: TypeScript (React)
-- Test included: no
-- Patch file: [fixes/105-vynlore-15.patch](fixes/105-vynlore-15.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/105-vynlore-15.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-105-vynlore-15.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-105-vynlore-15.html
-
-## The bug
-
-The default theme id was stored as onyx. The lookup of a theme only knows ids that start with builtin: or custom:. On a first run the default theme was never applied through the lookup and no built-in theme was highlighted in Settings until the person picked a theme.
-
-## The fix
-
-src/context/ThemeContext.tsx now builds the default id with builtinId so the default id is builtin:onyx. CHANGELOG.md gains one line under Unreleased.
-
-## Files changed
-
-- CHANGELOG.md
-- src/context/ThemeContext.tsx
-
-## How to use the fix
-
-1. Get a copy of the project dhanushbs10/vynlore.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 105-vynlore-15.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 15.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report suggests the one-line change. The chatbot also moved the line below the definition of builtinId because the suggested line placed above that definition would fail when the app starts (the function would be used before it exists). A value of onyx saved by an earlier run is replaced by builtin:onyx on the next start by the existing code. The project has no test setup so the patch adds no test. The chatbot did not run the app. Fix 106 on this shelf adds a changelog line at the same spot so the two patches do not apply together: add the other changelog line by hand.
-
-## Search words
-
-vynlore ThemeContext DEFAULT_ID builtin: prefix onyx findSkin applyById first run theme not highlighted Settings
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 71dc17d..dcae775 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -2,6 +2,10 @@
- 
- ## Unreleased
- 
-+### Bug fixes
-+
-+- On a first run the default theme is now stored and applied as `builtin:onyx`, so Settings highlights the active built-in theme before the user picks one.
-+
- ### Documentation and contributor infrastructure
- 
- - Rewrote the README with accurate UI limits, project status, supported formats and contributor links.
-diff --git a/src/context/ThemeContext.tsx b/src/context/ThemeContext.tsx
-index 9ac61bf..ea1a4c7 100644
---- a/src/context/ThemeContext.tsx
-+++ b/src/context/ThemeContext.tsx
-@@ -10,10 +10,10 @@ import {
- } from "../themes";
- 
- const STORAGE_KEY = "vynlore.theme";
--const DEFAULT_ID = BUILTIN_THEMES[0].id;
--
- export const builtinId = (id: string) => `builtin:${id}`;
- export const customId = (fileName: string) => `custom:${fileName}`;
-+// Prefixed like every stored theme id: findSkin only knows `builtin:` and `custom:` ids.
-+const DEFAULT_ID = builtinId(BUILTIN_THEMES[0].id);
- 
- interface ThemeContextValue {
-   currentId: string;
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-106-vynlore-14.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-106-vynlore-14.md
-
-# Fix 106: vynlore: the artist page crashes to a white screen when the artist has no tracks left
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: dhanushbs10/vynlore
-- Bug report title: Artist detail view crashes when the artist has no tracks
-- Bug report: number 14 ([open the bug report](https://github.com/dhanushbs10/vynlore/issues/14))
-- Project license: MIT
-- Language: TypeScript (React)
-- Test included: no
-- Patch file: [fixes/106-vynlore-14.patch](fixes/106-vynlore-14.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/106-vynlore-14.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-106-vynlore-14.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-106-vynlore-14.html
-
-## The bug
-
-The artist detail view read the cover of the artist's first track before checking that any track exists. When a rescan removed the last track of the open artist the view crashed and the screen went white.
-
-## The fix
-
-src/components/views/ArtistDetailView.tsx now checks that a first track exists before reading its cover. With no tracks the view shows the artist name and a back button and one line of text. CHANGELOG.md gains one line under Unreleased.
-
-## Files changed
-
-- CHANGELOG.md
-- src/components/views/ArtistDetailView.tsx
-
-## How to use the fix
-
-1. Get a copy of the project dhanushbs10/vynlore.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 106-vynlore-14.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 14.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The wording of the empty state is the chatbot's choice. The project has no test setup so the patch adds no test. The chatbot did not run the app or the TypeScript compiler. Fix 105 on this shelf adds a changelog line at the same spot so the two patches do not apply together: add the other changelog line by hand.
-
-## Search words
-
-vynlore ArtistDetailView hasCover artistTracks[0] undefined cover_path crash white screen empty artist rescan
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 71dc17d..64667ed 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -2,6 +2,10 @@
- 
- ## Unreleased
- 
-+### Bug fixes
-+
-+- The artist detail view no longer crashes when a rescan removes the last track of the open artist. The view shows an empty state with a back button.
-+
- ### Documentation and contributor infrastructure
- 
- - Rewrote the README with accurate UI limits, project status, supported formats and contributor links.
-diff --git a/src/components/views/ArtistDetailView.tsx b/src/components/views/ArtistDetailView.tsx
-index f29c28e..fc1262f 100644
---- a/src/components/views/ArtistDetailView.tsx
-+++ b/src/components/views/ArtistDetailView.tsx
-@@ -38,8 +38,9 @@ export function ArtistDetailView({ artist, tracks, onBack, playTrack }: ArtistDe
-     return Array.from(map.entries()).map(([album, tracks]) => ({ album, tracks }));
-   }, [artistTracks]);
- 
--  const coverSrc = hasCover(artistTracks[0])
--    ? convertFileSrc(artistTracks[0].cover_path!)
-+  const firstTrack = artistTracks[0];
-+  const coverSrc = firstTrack && hasCover(firstTrack)
-+    ? convertFileSrc(firstTrack.cover_path!)
-     : undefined;
- 
-   const totalDuration = artistTracks.reduce((acc, t) => acc + t.duration_secs, 0);
-@@ -59,6 +60,22 @@ export function ArtistDetailView({ artist, tracks, onBack, playTrack }: ArtistDe
-     await playTrack(shuffled[0], shuffled);
-   }, [artistTracks, isShuffle, toggleShuffle, playTrack]);
- 
-+  // A rescan or a watcher removal can delete this artist's last track while the
-+  // view is still mounted. Show an empty state instead of reading a missing track.
-+  if (artistTracks.length === 0) {
-+    return (
-+      <div>
-+        <div className="flex items-center gap-4 mb-7">
-+          <button onClick={onBack} className="p-2 rounded-lg hover:bg-bg-hover text-text-secondary hover:text-text transition-colors" aria-label="Back to artists">
-+            <ArrowLeft size={18} />
-+          </button>
-+          <h1 className="font-display text-2xl font-bold text-text tracking-tight">{artist}</h1>
-+        </div>
-+        <p className="text-sm text-text-secondary">No tracks by this artist are in the library any more.</p>
-+      </div>
-+    );
-+  }
-+
-   return (
-     <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }}>
-       <div className="flex items-center gap-4 mb-7">
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-107-releaseproof-146.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-107-releaseproof-146.md
-
-# Fix 107: releaseproof: older package names with capital letters such as JSONStream are rejected
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: ujjwalv01/releaseproof
-- Bug report title: Legacy package names with uppercase letters (JSONStream) are rejected as invalid
-- Bug report: number 146 ([open the bug report](https://github.com/ujjwalv01/releaseproof/issues/146))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/107-releaseproof-146.patch](fixes/107-releaseproof-146.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/107-releaseproof-146.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-107-releaseproof-146.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-107-releaseproof-146.html
-
-## The bug
-
-releaseproof check JSONStream@1.3.5 failed with Invalid package name. JSONStream is a real and widely used npm package. npm stopped allowing capital letters in new names in 2016 and packages made before that keep them so those packages could not be checked at all.
-
-## The fix
-
-The name rule in packages/core/src/registry/spec.ts now allows capital letters in the scope and in the package part and keeps every other rule. The name is never changed to lower case. packages/core/src/registry/spec.test.ts gains a test for JSONStream and more rejected names. A new file packages/core/src/fetch/version-path.test.ts checks that the registry path keeps the capital letters. A changeset file is included.
-
-## Files changed
-
-- .changeset/legacy-uppercase-names.md
-- packages/core/src/fetch/version-path.test.ts
-- packages/core/src/registry/spec.test.ts
-- packages/core/src/registry/spec.ts
-
-## How to use the fix
-
-1. Get a copy of the project ujjwalv01/releaseproof.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 107-releaseproof-146.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 146.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The existing test listed Sigstore@1.0.0 as an invalid name. The patch removes that entry because a name with a capital letter is now accepted. The chatbot checked the new rule with a scratch script and did not run the project's tests or build.
-
-## Search words
-
-releaseproof parseSpec NAME_RE uppercase legacy package name JSONStream Invalid package name validForOldPackages versionPath
-
-## The full patch
-
-`````diff
-diff --git a/.changeset/legacy-uppercase-names.md b/.changeset/legacy-uppercase-names.md
-new file mode 100644
-index 0000000..e53ecab
---- /dev/null
-+++ b/.changeset/legacy-uppercase-names.md
-@@ -0,0 +1,8 @@
-+---
-+"releaseproof": patch
-+---
-+
-+Package names with uppercase letters, which npm still serves for packages published before
-+2017 (for example `JSONStream`), are accepted and no longer fail with `Invalid package name`.
-+The name is used exactly as written, so the registry path and the attestation subject keep
-+its case.
-diff --git a/packages/core/src/fetch/version-path.test.ts b/packages/core/src/fetch/version-path.test.ts
-new file mode 100644
-index 0000000..3cb4df1
---- /dev/null
-+++ b/packages/core/src/fetch/version-path.test.ts
-@@ -0,0 +1,13 @@
-+import { describe, expect, it } from "vitest";
-+import { parseSpec } from "../registry/spec.js";
-+import { versionPath } from "./published.js";
-+
-+describe("versionPath", () => {
-+  it("keeps the case of a pre-2017 package name", () => {
-+    expect(versionPath(parseSpec("JSONStream@1.3.5"))).toBe("/JSONStream/1.3.5");
-+  });
-+
-+  it("still escapes the slash of a scoped name", () => {
-+    expect(versionPath(parseSpec("@sigstore/verify@4.1.2"))).toBe("/@sigstore%2fverify/4.1.2");
-+  });
-+});
-diff --git a/packages/core/src/registry/spec.test.ts b/packages/core/src/registry/spec.test.ts
-index a5fc02a..6e8ff59 100644
---- a/packages/core/src/registry/spec.test.ts
-+++ b/packages/core/src/registry/spec.test.ts
-@@ -54,7 +54,24 @@ describe("parseSpec", () => {
-     },
-   );
- 
--  it.each(["Sigstore@1.0.0", ".hidden@1.0.0", "bad name@1.0.0", "@scope@1.0.0", "a/b@1.0.0"])(
-+  it("accepts the uppercase letters of a pre-2017 package name and keeps them", () => {
-+    expect(parseSpec("JSONStream@1.3.5")).toEqual({
-+      name: "JSONStream",
-+      version: "1.3.5",
-+      purl: "pkg:npm/JSONStream@1.3.5",
-+    });
-+    expect(parseSpec("@Scope/Pkg@1.0.0").name).toBe("@Scope/Pkg");
-+  });
-+
-+  it.each([
-+    ".hidden@1.0.0",
-+    "_private@1.0.0",
-+    "..@1.0.0",
-+    "bad name@1.0.0",
-+    "Bad Name@1.0.0",
-+    "@scope@1.0.0",
-+    "a/b@1.0.0",
-+  ])(
-     "rejects invalid package name in %j",
-     (input) => {
-       expect(() => parseSpec(input)).toThrow(/Invalid package name/);
-diff --git a/packages/core/src/registry/spec.ts b/packages/core/src/registry/spec.ts
-index d2f38f2..1125987 100644
---- a/packages/core/src/registry/spec.ts
-+++ b/packages/core/src/registry/spec.ts
-@@ -7,8 +7,11 @@ export interface PackageSpec {
-   purl: string;
- }
- 
--// npm name rules: lowercase, URL-safe, optional @scope/, max 214 chars.
--const NAME_RE = /^(@[a-z0-9-~][a-z0-9-._~]*\/)?[a-z0-9-~][a-z0-9-._~]*$/;
-+// npm name rules: URL-safe, optional @scope/, max 214 chars. Uppercase letters are accepted
-+// only because packages published before 2017 keep them (JSONStream); npm refuses them in
-+// new names. The name is never lowercased: the registry path and the attestation subject
-+// use it exactly as published.
-+const NAME_RE = /^(@[A-Za-z0-9-~][A-Za-z0-9-._~]*\/)?[A-Za-z0-9-~][A-Za-z0-9-._~]*$/;
- // An exact semver version. Ranges and tags are rejected on purpose: a verdict must be about
- // one immutable tarball.
- const VERSION_RE = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
-
-# Fix 108: cve-lite-cli: the OA010 message repeats one version once per advisory
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: OWASP/cve-lite-cli
-- Bug report title: OA010 message repeats a version once per advisory
-- Bug report: number 1560 ([open the bug report](https://github.com/OWASP/cve-lite-cli/issues/1560))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/108-cve-lite-cli-1560.patch](fixes/108-cve-lite-cli-1560.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/108-cve-lite-cli-1560.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-108-cve-lite-cli-1560.html
-
-## The bug
-
-When several advisories affect the same version the OA010 message listed that version once per advisory (for example 1.15.2 and 1.15.2 and 1.15.2). The finding itself was correct and only the message repeated.
-
-## The fix
-
-src/overrides/detectors/oa010-vulnerable-floor.ts now builds the list of versions from the set of vulnerable versions the detector already has. tests/overrides/detectors/oa010.test.ts gains a test with two advisories on one version.
-
-## Files changed
-
-- src/overrides/detectors/oa010-vulnerable-floor.ts
-- tests/overrides/detectors/oa010.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project OWASP/cve-lite-cli.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 108-cve-lite-cli-1560.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1560.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says another open change edits the same detector so a small rebase may be needed. The chatbot did not run the project's tests. Fix 53 on this shelf is for the same project and touches different files. The project asks contributors not to edit CHANGELOG.md so the patch adds no changelog line.
-
-## Search words
-
-cve-lite-cli OA010 vulnerable floor versionList duplicate version per advisory message hits vulnerableVersions
-
-## The full patch
-
-`````diff
-diff --git a/src/overrides/detectors/oa010-vulnerable-floor.ts b/src/overrides/detectors/oa010-vulnerable-floor.ts
-index 06df8cd..8352710 100644
---- a/src/overrides/detectors/oa010-vulnerable-floor.ts
-+++ b/src/overrides/detectors/oa010-vulnerable-floor.ts
-@@ -98,7 +98,9 @@ export function detect(ctx: OverrideContext): OverrideFinding[] {
- 
-     const advisoryIds = [...new Set(hits.map((h) => h.advisoryId))];
-     const severity = worstSeverity(hits);
--    const versionList = hits.map((h) => h.version).sort(compareVersions).join(", ");
-+    // `hits` has one entry per advisory and version pair, so several advisories on one
-+    // version would repeat it. List each vulnerable version once.
-+    const versionList = [...vulnerableVersions].sort(compareVersions).join(", ");
- 
-     const base = {
-       ruleId: RULE_ID,
-diff --git a/tests/overrides/detectors/oa010.test.ts b/tests/overrides/detectors/oa010.test.ts
-index 973d8a6..23e4abc 100644
---- a/tests/overrides/detectors/oa010.test.ts
-+++ b/tests/overrides/detectors/oa010.test.ts
-@@ -128,6 +128,22 @@ describe('OA010-VULNERABLE-FLOOR', () => {
-     expect(detect(ctx)[0]).toMatchObject({ severity: 'critical' });
-   });
- 
-+  it('lists a version once when several advisories hit it', () => {
-+    const ctx = ctxOf([e('axios', '>=1.15.0 <2')]);
-+    ctx.admittedVersions.set('axios@>=1.15.0 <2', ['1.15.0', '1.15.1', '1.15.2', '1.16.0']);
-+    ctx.admittedVulnerable.set('axios@>=1.15.0 <2', [
-+      { ...vuln('1.15.2', 'high', '1.16.0'), advisoryId: 'GHSA-aaaa-bbbb-cccc' },
-+      { ...vuln('1.15.2', 'medium', '1.16.0'), advisoryId: 'GHSA-dddd-eeee-ffff' },
-+      { ...vuln('1.15.1', 'high', '1.16.0'), advisoryId: 'GHSA-aaaa-bbbb-cccc' },
-+    ]);
-+
-+    const findings = detect(ctx);
-+    expect(findings).toHaveLength(1);
-+    expect(findings[0]!.details).toContain('which admits 1.15.1, 1.15.2 (');
-+    expect(findings[0]!.details).toContain('GHSA-aaaa-bbbb-cccc, GHSA-dddd-eeee-ffff');
-+    expect(findings[0]).toMatchObject({ severity: 'high' });
-+  });
-+
-   it('reports without a fix when every admitted version is vulnerable', () => {
-     const ctx = ctxOf([e('left-pad', '>=1.0.0 <2')]);
-     ctx.admittedVersions.set('left-pad@>=1.0.0 <2', ['1.0.0', '1.1.0']);
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
-
-# Fix 109: ourdao-frontend: the manifest test can never pass because it looks for icons at the root of the disk
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: ourdao/ourdao-frontend
-- Bug report title: `manifest.test.ts` can never pass: `resolve(PUBLIC_DIR, '/icon-192x192.png')` ignores `PUBLIC_DIR`
-- Bug report: number 535 ([open the bug report](https://github.com/ourdao/ourdao-frontend/issues/535))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/109-ourdao-frontend-535.patch](fixes/109-ourdao-frontend-535.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/109-ourdao-frontend-535.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-109-ourdao-frontend-535.html
-
-## The bug
-
-The manifest lists icons with a leading slash such as /icon-192x192.png. The test joined that text to the public folder with path.resolve which treats a leading slash as an absolute path and drops the folder. The test looked at the root of the disk so two checks always failed even though every icon exists.
-
-## The fix
-
-src/__tests__/manifest.test.ts now uses path.join for the two icon checks so the public folder is kept.
-
-## Files changed
-
-- src/__tests__/manifest.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project ourdao/ourdao-frontend.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 109-ourdao-frontend-535.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 535.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The change is to a test file only. The chatbot confirmed with a scratch script that all six icons named in the manifest exist in the public folder. The chatbot did not run the project's tests. Fix 113 on this shelf is for the same project and touches a different file.
-
-## Search words
-
-ourdao-frontend manifest.test.ts path.resolve leading slash PUBLIC_DIR icon files exist always fails join
-
-## The full patch
-
-`````diff
-diff --git a/src/__tests__/manifest.test.ts b/src/__tests__/manifest.test.ts
-index 59cee58..f2a9712 100644
---- a/src/__tests__/manifest.test.ts
-+++ b/src/__tests__/manifest.test.ts
-@@ -1,6 +1,6 @@
- import { describe, it, expect } from 'vitest'
- import { readFileSync, existsSync } from 'fs'
--import { resolve } from 'path'
-+import { join, resolve } from 'path'
- 
- const PUBLIC_DIR = resolve(import.meta.dirname, '../../public')
- 
-@@ -20,7 +20,9 @@ describe('PWA Manifest', () => {
- 
-   it('all referenced icon files exist', () => {
-     for (const icon of manifest.icons) {
--      const iconPath = resolve(PUBLIC_DIR, icon.src)
-+      // join, not resolve: resolve treats a src such as '/icon-192x192.png' as
-+      // absolute and drops PUBLIC_DIR, so the check looked at the filesystem root.
-+      const iconPath = join(PUBLIC_DIR, icon.src)
-       expect(existsSync(iconPath)).toBe(true)
-     }
-   })
-@@ -30,7 +32,7 @@ describe('PWA Manifest', () => {
-       for (const shortcut of manifest.shortcuts) {
-         if (shortcut.icons) {
-           for (const icon of shortcut.icons) {
--            const iconPath = resolve(PUBLIC_DIR, icon.src)
-+            const iconPath = join(PUBLIC_DIR, icon.src)
-             expect(existsSync(iconPath)).toBe(true)
-           }
-         }
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-11-wheelgap-145.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-11-wheelgap-145.md
-
-# Fix 11: wheelgap: a private-index lockfile package with no file list is still looked up on PyPI
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: wheelgap/wheelgap
-- Bug report title: Lockfiles: a private-index package with no file list is still looked up on PyPI
-- Bug report: number 145 ([open the bug report](https://github.com/wheelgap/wheelgap/issues/145))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/11-wheelgap-145.patch](fixes/11-wheelgap-145.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/11-wheelgap-145.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-11-wheelgap-145.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-11-wheelgap-145.html
-
-## The bug
-
-An old-format poetry.lock records hashes under [metadata.hashes] and gives packages no file list. A package from a private index in such a lock file is looked up on pypi.org by name. The internal package name gets sent to a public server and a public package with the same name can be reported in place of the internal one.
-
-## The fix
-
-fill_all in src/wheelgap/pypi.py now marks a package with no files and a non-PyPI registry as skipped with the reason private index before any lookup. The --offline check in src/wheelgap/cli.py no longer counts such a package as needing the index. A PyPI package with no file list is still looked up. One existing test that asserted the old behaviour is replaced. New tests cover the function and the command line. A changelog line is included.
-
-## Files changed
-
-- CHANGELOG.md
-- src/wheelgap/cli.py
-- src/wheelgap/pypi.py
-- tests/test_cli.py
-- tests/test_pypi.py
-
-## How to use the fix
-
-1. Get a copy of the project wheelgap/wheelgap.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 11-wheelgap-145.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 145.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The --offline change goes one step beyond the bug report text. A maintainer may prefer to drop that one line.
-
-## Search words
-
-wheelgap poetry.lock metadata.hashes private index dependency confusion fill_all PyPI lookup skipped private index
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 48d48e4..98c4b96 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -2,6 +2,7 @@
- 
- ## Unreleased
- 
-+- A lockfile package from a private index that has no file list (old-format `poetry.lock` files, which record hashes under `[metadata.hashes]`) is no longer looked up on pypi.org by name. It is listed as skipped with the reason `private index`, as in `Pipfile.lock`, so an internal package name stays off PyPI and a namesake's wheels are not reported. `--offline` no longer asks for the index on its behalf. A PyPI package with no file list is still looked up. (#145)
- - `--dockerfile` says when an official python image isn't published for the `--platform` asked for, instead of checking a target Docker can't pull: `FROM --platform=linux/riscv64 python:3.13-bookworm` is now an error (`... isn't published for linux/riscv64 (3.13-trixie is)`), as are s390x on current `bookworm` tags and ppc64le or s390x on current `bullseye` tags. Patch tags and the end-of-life tags that were still built for those arches are accepted. (#143, thanks [@sarankumar1325](https://github.com/sarankumar1325))
- - `--offline` never contacts an index, for CI and coding agents without network: an input that needs a lookup (a requirements file, `Pipfile.lock`, package names, lockfile entries with no file list) exits 2 with an error naming the packages (as does a `--pyodide-lock` URL), and the `requires-python` re-check is skipped with a note that those Pythons may show false gaps. It can't be combined with `--online`. (#140, thanks [@sarankumar1325](https://github.com/sarankumar1325))
- 
-diff --git a/src/wheelgap/cli.py b/src/wheelgap/cli.py
-index 24f4b9b..a60d4ee 100644
---- a/src/wheelgap/cli.py
-+++ b/src/wheelgap/cli.py
-@@ -588,7 +588,8 @@ def require_offline(sources: list[Source]) -> None:
-     """--offline: raise SourceError if an input has packages that can only be answered by looking them up."""
-     problems = []
-     for s in sources:
--        need = [p.name for p in s.packages if not p.skip and p.files is None]
-+        # A private-index package with no files is skipped, not looked up (see fill_all), so it needs no index.
-+        need = [p.name for p in s.packages if not p.skip and p.files is None and is_pypi(p.registry)]
-         if need:
-             names = ", ".join(need[:3]) + (", …" if len(need) > 3 else "")
-             problems.append(
-diff --git a/src/wheelgap/pypi.py b/src/wheelgap/pypi.py
-index 15cca59..cb32916 100644
---- a/src/wheelgap/pypi.py
-+++ b/src/wheelgap/pypi.py
-@@ -213,9 +213,13 @@ def recheck_lock(packages: list[Package]) -> tuple[int, int]:
- 
- 
- def fill_all(packages: list[Package], refresh: bool = False, workers: int = 16) -> int:
--    """Look packages up on PyPI. With refresh (--online), a package the lock says came from another index keeps
--    its locked files instead: PyPI doesn't know it. A package with no files is still looked up, as before.
--    Returns how many kept their locked files for that reason."""
-+    """Look packages up on PyPI. A package the lock says came from another index is never looked up there:
-+    PyPI doesn't know it, and a namesake's wheels would be reported instead. With files in the lock it keeps
-+    them, also with refresh (--online); with no files (old poetry.lock formats) it is skipped as "private index".
-+    Returns how many kept their locked files under refresh for that reason."""
-+    for p in packages:
-+        if not p.skip and p.files is None and not is_pypi(p.registry):
-+            p.skip = "private index"  # the same reason Pipfile.lock uses
-     kept = {id(p) for p in packages if refresh and not p.skip and p.files is not None and not is_pypi(p.registry)}
-     todo = [p for p in packages if not p.skip and id(p) not in kept and (refresh or p.files is None)]
-     if todo:
-diff --git a/tests/test_cli.py b/tests/test_cli.py
-index 36a2287..13913f9 100644
---- a/tests/test_cli.py
-+++ b/tests/test_cli.py
-@@ -1067,6 +1067,41 @@ def test_online_still_warns_about_private_packages_locked_for_other_pythons(caps
-     assert fake_pypi == [] and "1 from other indexes may show false gaps" in err
- 
- 
-+# #145: an old-format poetry.lock records hashes under [metadata.hashes], so its packages have no file list.
-+LEGACY_POETRY_LOCK = (
-+    '[[package]]\nname = "purewheel"\nversion = "3.1"\ndescription = ""\ncategory = "main"\noptional = false\n'
-+    'python-versions = ">=3.9"\n\n'
-+    "[package.source]\n"
-+    'type = "legacy"\n'
-+    'url = "https://pkgs.example.com/simple"\n'
-+    'reference = "private"\n\n'
-+    '[[package]]\nname = "fastlib"\nversion = "2.0.0"\ndescription = ""\ncategory = "main"\noptional = false\n'
-+    'python-versions = ">=3.9"\n\n'
-+    '[metadata]\npython-versions = ">=3.9"\ncontent-hash = "00"\n\n'
-+    "[metadata.hashes]\n"
-+    'purewheel = ["00"]\n'
-+    'fastlib = ["00"]\n'
-+)
-+
-+
-+@pytest.mark.parametrize("flags", [[], ["--online"]])
-+def test_private_index_package_with_no_file_list_is_not_looked_up(capsys, fake_pypi, tmp_path, flags):
-+    (tmp_path / "poetry.lock").write_text(LEGACY_POETRY_LOCK, encoding="utf-8")
-+    code, out, err = run(capsys, str(tmp_path), *flags, "-p", "3.13", "-t", "linux-x86_64", "--json")
-+    assert code == 0, err
-+    data = json.loads(out)
-+    assert data["skipped"] == [{"name": "purewheel", "reason": "private index"}]
-+    assert [p["name"] for p in data["packages"]] == ["fastlib"]  # from PyPI with no files: still looked up
-+    assert fake_pypi and not [url for url in fake_pypi if "purewheel" in url], fake_pypi
-+
-+
-+def test_offline_names_only_the_packages_that_need_pypi(capsys, fake_pypi, tmp_path):
-+    (tmp_path / "poetry.lock").write_text(LEGACY_POETRY_LOCK, encoding="utf-8")
-+    code, _, err = run(capsys, str(tmp_path), "--offline", "-p", "3.13", "-t", "linux-x86_64")
-+    assert code == 2 and fake_pypi == []
-+    assert "needs the index for 1 package (fastlib)" in err
-+
-+
- def test_offline_uses_the_lock_and_never_contacts_the_index(capsys, fixtures, fake_pypi):
-     args = [str(fixtures / "uvproj"), "-p", "3.13", "-t", "linux-x86_64", "--json"]
-     expected = run(capsys, *args)
-diff --git a/tests/test_pypi.py b/tests/test_pypi.py
-index 673a471..f129f04 100644
---- a/tests/test_pypi.py
-+++ b/tests/test_pypi.py
-@@ -170,10 +170,20 @@ def test_mirror_fallback_with_no_usable_files_is_unknown(monkeypatch):
-     assert pkg.error == "unexpected response from the index" and pkg.files is None
- 
- 
--def test_fill_all_without_online_still_looks_up_a_private_package_with_no_files(fake_pypi):
-+@pytest.mark.parametrize("refresh", [False, True])
-+def test_fill_all_skips_a_private_package_with_no_files(fake_pypi, refresh):
-     pkg = Package(name="purewheel", version="3.1", files=None, registry="https://pkgs.example.com/simple")
-+    assert pypi.fill_all([pkg], refresh=refresh) == 0
-+    assert fake_pypi == []
-+    assert pkg.skip == "private index" and pkg.files is None
-+
-+
-+@pytest.mark.parametrize("registry", [None, "https://pypi.org/simple"])
-+def test_fill_all_still_looks_up_a_pypi_package_with_no_files(fake_pypi, registry):
-+    pkg = Package(name="purewheel", version="3.1", files=None, registry=registry)
-     assert pypi.fill_all([pkg]) == 0
-     assert [url for url in fake_pypi if "purewheel" in url], fake_pypi
-+    assert pkg.skip is None and pkg.files
- 
- 
- @pytest.mark.parametrize(
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-110-codelens-graph-34.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-110-codelens-graph-34.md
-
-# Fix 110: codelens-graph: safe regex searches such as \d{1,3} are searched as plain text
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Safe regex searches like `\d{1,3}` fall back to literal text
-- Bug report: number 34 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/34))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/110-codelens-graph-34.patch](fixes/110-codelens-graph-34.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/110-codelens-graph-34.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-110-codelens-graph-34.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-110-codelens-graph-34.html
-
-## The bug
-
-The check that rejects risky regex patterns counted a bounded repeat such as {1,3} as unbounded. A pattern such as an IP address pattern with four bounded repeats was rejected and silently searched as plain text which returned nothing.
-
-## The fix
-
-src/utils.ts now treats only the form {n,} (no upper limit) as unbounded which is the change the bug report suggests. The existing test in test/ingestion/utils.test.ts loses its todo mark. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/utils.ts
-- test/ingestion/utils.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 110-codelens-graph-34.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 34.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A very large bounded repeat such as {1,100000} now also counts as bounded. The chatbot checked the three forms of the repeat in a scratch script. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
-
-## Search words
-
-codelens-graph compileSearchRegex bounded quantifier {n,m} unbounded brace[3] regex rejected literal fallback
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..a96843b 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -10,6 +10,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **CommonJS `require()` is understood as an import** (#8, thanks @Sebxxs004 in #9). `const { dbAll } = require('./db')`, `const db = require('./db')` and renamed forms like `const { dbAll: myDb } = require('./db')` no longer cause false "undefined" warnings on the functions that use them, calls link to the required file even when another file has a function with the same name, and CommonJS files now show which files they import. Nodes named after the pattern (`{ dbAll, dbGet }`) are gone.
- - **Calls into npm packages and Node built-ins** are no longer linked to an unrelated workspace symbol that happens to share the name (e.g. `path.normalize()` or `fast-deep-equal`'s `equal()`). Packages count as external when installed in `node_modules` or declared in `package.json`; workspace packages (symlinked or `workspace:`/`file:`/`link:`) and path aliases such as `@/utils` still link into the workspace.
- - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
-+- Regex searches with bounded repeats such as `\d{1,3}\.\d{1,3}` run as regexes. They were mistaken for risky patterns and silently searched as literal text, which returned nothing.
- - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
- - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
- - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
-diff --git a/src/utils.ts b/src/utils.ts
-index 2de51b5..6b397fe 100644
---- a/src/utils.ts
-+++ b/src/utils.ts
-@@ -223,7 +223,9 @@ function isRegexBacktrackSafe(pattern: string): boolean {
- 
-     const brace = c === '{' ? /^\{(\d+)(,(\d*))?\}/.exec(pattern.slice(i)) : null;
-     if (c === '*' || c === '+' || c === '?' || brace) {
--      const unbounded = c === '*' || c === '+' || (brace !== null && brace[2] !== undefined);
-+      // Only `{n,}` has no upper bound: its third group is the empty string. `{n}` leaves the
-+      // group undefined and `{n,m}` fills it, and neither can repeat without limit.
-+      const unbounded = c === '*' || c === '+' || (brace !== null && brace[3] === '');
-       if (unbounded) {
-         if (prevAtomWasRiskyGroup) { return false; }
-         if (++unboundedCount > 2) { return false; }
-diff --git a/test/ingestion/utils.test.ts b/test/ingestion/utils.test.ts
-index 9870270..e8ab50f 100644
---- a/test/ingestion/utils.test.ts
-+++ b/test/ingestion/utils.test.ts
-@@ -258,11 +258,9 @@ describe('compileSearchRegex', () => {
-     assert.deepEqual(compileSearchRegex('a**'), { regex: null, rejected: false });
-   });
- 
--  it('accepts bounded {n,m} quantifiers (they cannot backtrack unboundedly)',
--    { todo: 'BUG #34: {n,m} counted as unbounded (src/utils.ts:226 checks brace[2] instead of brace[3] === ""), so e.g. \\d{1,3}\\.\\d{1,3}\\.\\d{1,3} is rejected' },
--    () => {
--      assert.ok(accepted('\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}'));
--    });
-+  it('accepts bounded {n,m} quantifiers (they cannot backtrack unboundedly)', () => {
-+    assert.ok(accepted('\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}'));
-+  });
- });
- 
- describe('regexTestCapped', () => {
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-111-codelens-graph-25.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-111-codelens-graph-25.md
-
-# Fix 111: codelens-graph: the snippet of a one-line function includes the code that follows it
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: One-line symbols pull the following code into their snippet
-- Bug report: number 25 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/25))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/111-codelens-graph-25.patch](fixes/111-codelens-graph-25.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/111-codelens-graph-25.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-111-codelens-graph-25.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-111-codelens-graph-25.html
-
-## The bug
-
-Snippet extraction treated a symbol that starts and ends on the same line as having no known end and returned 12 lines. The snippet of a one-line function included the next functions which wasted tokens and confused readers.
-
-## The fix
-
-src/context/snippetExtractor.ts now accepts an end line equal to the start line so a one-line symbol gives a one-line snippet. The existing test in test/context/snippet_extractor.test.ts loses its todo mark. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/context/snippetExtractor.ts
-- test/context/snippet_extractor.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 111-codelens-graph-25.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 25.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The one-character change is the change the bug report suggests. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
-
-## Search words
-
-codelens-graph snippetExtractor extractSnippet endLine > line one-line symbol 12 lines bleed following code
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..9c4a813 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -14,6 +14,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
- - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
- - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
-+- Snippets of one-line functions and constants stop at that line. They used to include up to 12 lines of the code that follows.
- - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
- - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
- - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
-diff --git a/src/context/snippetExtractor.ts b/src/context/snippetExtractor.ts
-index 8fb2b8a..0880707 100644
---- a/src/context/snippetExtractor.ts
-+++ b/src/context/snippetExtractor.ts
-@@ -35,7 +35,8 @@ export class SnippetExtractor {
-       const start = Math.max(0, node.line - 1);           // line is 1-based
-       const end   = Math.min(
-         lines.length,
--        node.endLine > node.line
-+        // `>=`: a one-line symbol has endLine === line and its end is known too.
-+        node.endLine >= node.line
-           ? Math.min(node.endLine, start + MAX_SNIPPET_LINES)
-           : start + MAX_SNIPPET_LINES
-       );
-diff --git a/test/context/snippet_extractor.test.ts b/test/context/snippet_extractor.test.ts
-index c43dda3..7044a2d 100644
---- a/test/context/snippet_extractor.test.ts
-+++ b/test/context/snippet_extractor.test.ts
-@@ -80,7 +80,7 @@ describe('SnippetExtractor.extractSnippet', () => {
-     assert.equal(extractor.extractSnippet(makeNode({ name: 'dir', filePath: ws.path('src') })), null);
-   });
- 
--  it('does not bleed a one-line symbol into the following code', { todo: 'BUG #25: snippetExtractor.ts:173 uses endLine > line, so a symbol with endLine === line gets 12 lines' }, () => {
-+  it('does not bleed a one-line symbol into the following code', () => {
-     const node = ws.node('first', 'src/oneLiners.ts');
-     assert.equal(node.line, node.endLine, 'parser reports a one-line function');
-     const snippet = extractor.extractSnippet(node)!;
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-112-codelens-graph-32.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-112-codelens-graph-32.md
-
-# Fix 112: codelens-graph: the list of dependencies is rewritten on every scan for some package names
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Dependency manifest is rewritten on every scan for some package names
-- Bug report: number 32 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/32))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/112-codelens-graph-32.patch](fixes/112-codelens-graph-32.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/112-codelens-graph-32.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-112-codelens-graph-32.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-112-codelens-graph-32.html
-
-## The bug
-
-replacePackages decided whether the list changed by comparing the database's sort order with a different sort order in JavaScript. With names such as JSONStream next to axios the two orders differ so every scan looked like a change and the database was rewritten every time.
-
-## The fix
-
-src/graph/graphDB.ts now sorts the new rows in plain code order which is the order the database uses. The existing test in test/graph/graphDB.packages.test.ts loses its todo mark. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/graph/graphDB.ts
-- test/graph/graphDB.packages.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 112-codelens-graph-32.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 32.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot compared both orders against a real SQLite engine in a scratch script with twelve names: plain code order matched the database and the old order did not. Plain code order and the database order can still differ for rare characters outside the basic range which npm names do not use. Fix 104 on this shelf changes another part of the same file. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
-
-## Search words
-
-codelens-graph replacePackages ORDER BY name localeCompare binary collation JSONStream axios rewritten every scan
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..4752ef5 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -18,6 +18,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
- - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
- - **The graph panel no longer freezes VS Code on large repos.** It built its data with two queries per symbol and drew every symbol, which on a 100k-symbol monorepo blocked the extension host for minutes. It now loads in about a second, and above 1,000 symbols it shows the most connected ones with their neighbours. Search and the filter buttons still find any symbol in the index.
-+- The dependency list is no longer rewritten on every scan when package names mix upper and lower case (for example `JSONStream` next to `axios`), which saves disk writes and startup time.
- 
- ### Security
- - `codelens_dependencies` no longer reads type definition files outside the workspace, which a pre-built index could point it at.
-diff --git a/src/graph/graphDB.ts b/src/graph/graphDB.ts
-index cfde56b..4196014 100644
---- a/src/graph/graphDB.ts
-+++ b/src/graph/graphDB.ts
-@@ -780,7 +780,15 @@ export class GraphDB {
-       p.version, rel(p.dir), rel(p.types), rel(p.main), rel(p.readme),
-     ]);
-     const current = this.db.exec('SELECT name, declared_range, kind, declared_in, installed, version, dir, types, main, readme FROM packages ORDER BY name')[0]?.values ?? [];
--    if (JSON.stringify(current) === JSON.stringify([...rows].sort((a, b) => String(a[0]).localeCompare(String(b[0]))))) {
-+    // Sort the way SQLite's `ORDER BY name` does (plain code order), not with localeCompare:
-+    // the two orders differ for names like `JSONStream` and `axios`, which made every scan
-+    // look like a change.
-+    const byName = (a: unknown[], b: unknown[]) => {
-+      const x = String(a[0]);
-+      const y = String(b[0]);
-+      return x < y ? -1 : x > y ? 1 : 0;
-+    };
-+    if (JSON.stringify(current) === JSON.stringify([...rows].sort(byName))) {
-       return false;
-     }
- 
-diff --git a/test/graph/graphDB.packages.test.ts b/test/graph/graphDB.packages.test.ts
-index 0972a69..da1ecb2 100644
---- a/test/graph/graphDB.packages.test.ts
-+++ b/test/graph/graphDB.packages.test.ts
-@@ -40,9 +40,7 @@ describe('GraphDB dependency manifest', () => {
-     assert.equal(db.replacePackages([]), false);
-   });
- 
--  it('detects an unchanged manifest whatever the package-name casing and punctuation', {
--    todo: 'BUG #32: replacePackages compares SQLite\'s binary ORDER BY name with JS localeCompare order, so e.g. "JSONStream" + "axios" always reports a change and rewrites the DB',
--  }, () => {
-+  it('detects an unchanged manifest whatever the package-name casing and punctuation', () => {
-     const packages = [pkg('JSONStream'), pkg('axios'), pkg('a_b'), pkg('a.b')];
-     assert.equal(db.replacePackages(packages), true);
-     assert.equal(db.replacePackages(packages), false);
-`````
-
-[Back to the shelf](README.md)

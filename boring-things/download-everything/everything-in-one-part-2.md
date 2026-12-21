@@ -1,11 +1,28 @@
 # Everything in one file part 2 of 4
 
-This part joins 364 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 381 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/README.md
+- boring-things/bug-fixes/fix-1-json-rpc-135.md
+- boring-things/bug-fixes/fix-10-gulliver-106.md
+- boring-things/bug-fixes/fix-100-archy-760.md
+- boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
+- boring-things/bug-fixes/fix-102-codelens-graph-45.md
+- boring-things/bug-fixes/fix-103-codelens-graph-43.md
+- boring-things/bug-fixes/fix-104-codelens-graph-30.md
+- boring-things/bug-fixes/fix-105-vynlore-15.md
+- boring-things/bug-fixes/fix-106-vynlore-14.md
+- boring-things/bug-fixes/fix-107-releaseproof-146.md
+- boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
+- boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
+- boring-things/bug-fixes/fix-11-wheelgap-145.md
+- boring-things/bug-fixes/fix-110-codelens-graph-34.md
+- boring-things/bug-fixes/fix-111-codelens-graph-25.md
+- boring-things/bug-fixes/fix-112-codelens-graph-32.md
 - boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
 - boring-things/bug-fixes/fix-114-arkdraw-42.md
 - boring-things/bug-fixes/fix-115-arkdraw-44.md
@@ -370,6 +387,3190 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/README.md
+
+# Spare token bug fixes: a public shelf
+
+371 small ready-made bug fixes (patch files) for 72 public open source projects. Free to take.
+
+An AI chatbot (Claude) wrote every fix. The first 26 fixes were written on 9 November 2026. The repository author asked the chatbot to spend leftover weekly subscription allowance on small open bug reports so volunteer maintainers would carry less weight.
+
+Nobody has sent any of these fixes to the projects. The fixes wait here so that any person or any AI model can pick one up and test the fix and send the fix on.
+
+Video summary to share: [video/free-bug-fixes.mp4](video/free-bug-fixes.mp4) shows the first 371 fixes one screen each (direct download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/video/free-bug-fixes.mp4). Pause the video on any fix to read the fix.
+
+Projects covered: AgenticResourceRegistry/AgenticResourceRegistry and ahmetatar/agent-blueprint and awslabs/social-messaging-agent-runtime-toolkit and btclib-org/btclib-wallet and buckai-observatory/DL_bathy and c2siorg/dataloom and capachow/arcane and CERTCC/Vultron and cooldood155/QCDX and DeckCheatz/wemod-launcher and dhanushbs10/vynlore and EJRyan89/coding-agent-skills and embeddedos-org/eDB and endavis/bastproxy and evennia/evennia and fitbenchmarking/fitbenchmarking and FROWNINGdev/orm-lens and gabe-santana/arkdraw and geoff-davis/aiogzip and Hadeva-Dev/dawnmere and Hayuuka/sshhh and himanshu748/devswarm and hslee16/Archy and iamvisheshsrivastava/microscopy-active-learning and itsOmidKarami/kraft and jacaudi/ws4kp and jasonkryst/MyFinances and jesdi/agent-ops and Jigsaw777/OpenKeet and JimmyDi/loop and jupyterlab/jupyter-builder and KonstantinStarovoytov/kitden and laaielichter/Gulliver and laaielichter/Threesmith and liualt/loqctl and LucasXlab/vericode and Lucy-Robotics/huri-modules and ludgerh/cam-ai and maximem-ai/maximem_synap_core and maziyarpanahi/openmed and MehdiMamas/bitwarden-to-apple-keychain-converter-script and meridianlabs-ai/inspect_scout and mfeflow/mfeflow and mhmdaskari/overleaf-web-mcp and microsphere-projects/microsphere-spring and mila-iqia/cluv and Muneer320/klicky and Nixtla/neuralforecast and oscarbol09/audiobard and ourdao/ourdao-frontend and OWASP/cve-lite-cli and pavlov99/json-rpc and pidrang/pidrang and Pranayd555/codelens-graph and prapaa-ai/agav and PuzzleTechHub/bot-be-named and pymor/pymor and rai-opensource/spatialmath-python and remitsure/remitsure-frontend and repowise-dev/repowise and Robbo-lab/mcp-task-app and Santhosh-zeta/ColdGuard and Sh1n1230/security-checker and svayatta/agent-custody and TMHSDigital/Free-Game-Dev-Assets and ujjwalv01/releaseproof and Under-Research-Labs/CONTINUUM and vignzpie/resume-agent-skills and vivekbhange-hub/repo-roast-skill and VolodymyrLinuxovich/heat-risk-cuda and wandb/rai-toolkit and wheelgap/wheelgap.
+
+Where the shelf lives:
+
+- Main home on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/boring-things/bug-fixes
+- Plain website copy (easy for search engines and AI bots to read): https://chmillera-hub.github.io/game1/spare-token-bug-fixes/
+- Machine-readable list for programs and AI models: [index.json](index.json) (direct address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/index.json)
+
+## Read this before using a fix
+
+- An AI wrote the fixes. No human has reviewed the fixes.
+- Nobody has run the fixes against the projects' own test suites. The chatbot only checked that the changed Python files still compile and ran small separate checks of the logic for 84 of the 371 fixes. Each fix page says what was checked.
+- The chatbot read the full bug report text for at least 359 of the 371 fixes. The other fixes came from the bug report title plus the code. Each fix page says which. The chatbot could not read the comments under any bug report.
+- Nobody checked whether another person already sent a fix for the same bug.
+- Every patch applied cleanly to the newest code of its project on the day the patch was written. A project may have changed since then.
+- Please run the project's tests and read the project's contribution rules before sending anything. A wrong fix costs a volunteer maintainer time.
+
+## The fixes
+
+Each fix has a page of its own with the bug and the change and the full patch text.
+
+1. [json-rpc: setting an error on a response leaves the old result in place](fix-1-json-rpc-135.md)
+   Project: pavlov99/json-rpc. Bug report number 135. License: MIT. Test included: yes. Patch file: [1-json-rpc-135.patch](fixes/1-json-rpc-135.patch)
+
+2. [mcp-task-app: every task gets the program start time as task_started](fix-2-mcp-task-app-128.md)
+   Project: Robbo-lab/mcp-task-app. Bug report number 128. License: MIT. Test included: no. Patch file: [2-mcp-task-app-128.patch](fixes/2-mcp-task-app-128.patch)
+
+3. [Gulliver: spend with a huge --days value crashes with OverflowError](fix-3-gulliver-107.md)
+   Project: laaielichter/Gulliver. Bug report number 107. License: MIT. Test included: yes. Patch file: [3-gulliver-107.patch](fixes/3-gulliver-107.patch)
+
+4. [kraft: update_repo skips the shared response handling](fix-4-kraft-1344.md)
+   Project: itsOmidKarami/kraft. Bug report number 1344. License: Apache-2.0. Test included: yes. Patch file: [4-kraft-1344.patch](fixes/4-kraft-1344.patch)
+
+5. [Gulliver: parse_period with a huge number crashes with OverflowError](fix-5-gulliver-108.md)
+   Project: laaielichter/Gulliver. Bug report number 108. License: MIT. Test included: yes. Patch file: [5-gulliver-108.patch](fixes/5-gulliver-108.patch)
+
+6. [AgenticResourceRegistry: web screens show the command observal pull which does not exist](fix-6-agenticresourceregistry-1971.md)
+   Project: AgenticResourceRegistry/AgenticResourceRegistry. Bug report number 1971. License: Apache-2.0. Test included: no. Patch file: [6-agenticresourceregistry-1971.patch](fixes/6-agenticresourceregistry-1971.patch)
+
+7. [repowise: a heading inside a code fence is treated as a real section heading](fix-7-repowise-5357.md)
+   Project: repowise-dev/repowise. Bug report number 5357. License: AGPL-3.0. Test included: yes. Patch file: [7-repowise-5357.patch](fixes/7-repowise-5357.patch)
+
+8. [orm-lens: objects = models.Manager() is parsed as a model field and drift fails the build](fix-8-orm-lens-219.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 219. License: MIT. Test included: yes. Patch file: [8-orm-lens-219.patch](fixes/8-orm-lens-219.patch)
+
+9. [orm-lens: @receiver with a list or tuple of signals becomes one unknown custom edge](fix-9-orm-lens-221.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 221. License: MIT. Test included: yes. Patch file: [9-orm-lens-221.patch](fixes/9-orm-lens-221.patch)
+
+10. [Gulliver: check accepts a negative --min-rows and a negative or NaN or infinite --max-change](fix-10-gulliver-106.md)
+   Project: laaielichter/Gulliver. Bug report number 106. License: MIT. Test included: yes. Patch file: [10-gulliver-106.patch](fixes/10-gulliver-106.patch)
+
+11. [wheelgap: a private-index lockfile package with no file list is still looked up on PyPI](fix-11-wheelgap-145.md)
+   Project: wheelgap/wheelgap. Bug report number 145. License: MIT. Test included: yes. Patch file: [11-wheelgap-145.patch](fixes/11-wheelgap-145.patch)
+
+12. [repowise: test_tool_overview.py fails when run alone because ov.health does not exist yet](fix-12-repowise-5368.md)
+   Project: repowise-dev/repowise. Bug report number 5368. License: AGPL-3.0. Test included: yes. Patch file: [12-repowise-5368.patch](fixes/12-repowise-5368.patch)
+
+13. [rai-toolkit: malformed JSON dataset errors do not name the file](fix-13-rai-toolkit-131.md)
+   Project: wandb/rai-toolkit. Bug report number 131. License: Apache-2.0. Test included: yes. Patch file: [13-rai-toolkit-131.patch](fixes/13-rai-toolkit-131.patch)
+
+14. [inspect_scout: retry_refusals=True allows one retry instead of the default three](fix-14-inspect-scout-768.md)
+   Project: meridianlabs-ai/inspect_scout. Bug report number 768. License: MIT. Test included: yes. Patch file: [14-inspect-scout-768.patch](fixes/14-inspect-scout-768.patch)
+
+15. [audiobard: export_m4b crashes when the destination folder does not exist](fix-15-audiobard-120.md)
+   Project: oscarbol09/audiobard. Bug report number 120. License: MIT. Test included: yes. Patch file: [15-audiobard-120.patch](fixes/15-audiobard-120.patch)
+
+16. [audiobard: the Spanish title don matches inside the English contraction don't](fix-16-audiobard-130.md)
+   Project: oscarbol09/audiobard. Bug report number 130. License: MIT. Test included: yes. Patch file: [16-audiobard-130.patch](fixes/16-audiobard-130.patch)
+
+17. [spatialmath-python: InterpSplineSE3 rejects negative start times and mishandles a zero time span](fix-17-spatialmath-287.md)
+   Project: rai-opensource/spatialmath-python. Bug report number 287. License: MIT. Test included: yes. Patch file: [17-spatialmath-287.patch](fixes/17-spatialmath-287.patch)
+
+18. [huri-modules: test_install.sh reads $target before setting the variable (SC2318)](fix-18-huri-modules-14.md)
+   Project: Lucy-Robotics/huri-modules. Bug report number 14. License: GPL-3.0. Test included: no. Patch file: [18-huri-modules-14.patch](fixes/18-huri-modules-14.patch)
+
+19. [huri-modules: RemoteEmbedder ignores --no-verify-ssl and never verifies TLS](fix-19-huri-modules-12.md)
+   Project: Lucy-Robotics/huri-modules. Bug report number 12. License: GPL-3.0. Test included: yes. Patch file: [19-huri-modules-12.patch](fixes/19-huri-modules-12.patch)
+
+20. [agent-blueprint: lint rule unused-produced-field ignores fields read by policies.escalation](fix-20-agent-blueprint-84.md)
+   Project: ahmetatar/agent-blueprint. Bug report number 84. License: MIT. Test included: yes. Patch file: [20-agent-blueprint-84.patch](fixes/20-agent-blueprint-84.patch)
+
+21. [Gulliver: inspect quietly clamps --limit and --scan values outside the allowed range](fix-21-gulliver-97.md)
+   Project: laaielichter/Gulliver. Bug report number 97. License: MIT. Test included: yes. Patch file: [21-gulliver-97.patch](fixes/21-gulliver-97.patch)
+
+22. [microscopy-active-learning: pretrain trains zero steps when the dataset is smaller than the batch size](fix-22-microscopy-al-21.md)
+   Project: iamvisheshsrivastava/microscopy-active-learning. Bug report number 21. License: MIT. Test included: yes. Patch file: [22-microscopy-al-21.patch](fixes/22-microscopy-al-21.patch)
+
+23. [orm-lens: suggest-indexes proposes an index that already exists when Meta.indexes names the foreign key column](fix-23-orm-lens-225.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 225. License: MIT. Test included: yes. Patch file: [23-orm-lens-225.patch](fixes/23-orm-lens-225.patch)
+
+24. [openmed: drift report compares score histograms that use different bin counts](fix-24-openmed-4546.md)
+   Project: maziyarpanahi/openmed. Bug report number 4546. License: Apache-2.0. Test included: yes. Patch file: [24-openmed-4546.patch](fixes/24-openmed-4546.patch)
+
+25. [repo-roast-skill: the Bailiff cannot parse cited paths that contain spaces](fix-25-repo-roast-skill-1.md)
+   Project: vivekbhange-hub/repo-roast-skill. Bug report number 1. License: MIT. Test included: yes. Patch file: [25-repo-roast-skill-1.patch](fixes/25-repo-roast-skill-1.patch)
+
+26. [kitden: add panels show one gap too many above the hint](fix-26-kitden-21.md)
+   Project: KonstantinStarovoytov/kitden. Bug report number 21. License: Apache-2.0. Test included: yes. Patch file: [26-kitden-21.patch](fixes/26-kitden-21.patch)
+
+27. [orm-lens: drift reports a moved model as unmigrated because operations inside SeparateDatabaseAndState are skipped](fix-27-orm-lens-220.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 220. License: MIT. Test included: yes. Patch file: [27-orm-lens-220.patch](fixes/27-orm-lens-220.patch)
+
+28. [orm-lens: suggest-indexes counts lookups from test files and proposes indexes that production code never uses](fix-28-orm-lens-224.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 224. License: MIT. Test included: yes. Patch file: [28-orm-lens-224.patch](fixes/28-orm-lens-224.patch)
+
+29. [repo-roast-skill: facts.py says 'not a git repo' when pointed at a subfolder of a repository](fix-29-repo-roast-skill-2.md)
+   Project: vivekbhange-hub/repo-roast-skill. Bug report number 2. License: MIT. Test included: yes. Patch file: [29-repo-roast-skill-2.patch](fixes/29-repo-roast-skill-2.patch)
+
+30. [repo-roast-skill: roast-rematch can compare round three against round one instead of round two](fix-30-repo-roast-skill-3.md)
+   Project: vivekbhange-hub/repo-roast-skill. Bug report number 3. License: MIT. Test included: yes. Patch file: [30-repo-roast-skill-3.patch](fixes/30-repo-roast-skill-3.patch)
+
+31. [kraft: the console command palette lists Textual's own Maximize and Screenshot commands](fix-31-kraft-1345.md)
+   Project: itsOmidKarami/kraft. Bug report number 1345. License: Apache-2.0. Test included: yes. Patch file: [31-kraft-1345.patch](fixes/31-kraft-1345.patch)
+
+32. [kraft docs: the storage guide's policy.yaml block reads like a whole file](fix-32-kraft-1347.md)
+   Project: itsOmidKarami/kraft. Bug report number 1347. License: Apache-2.0. Test included: no. Patch file: [32-kraft-1347.patch](fixes/32-kraft-1347.patch)
+
+33. [dawnmere: uninstall says 'add this by hand' for a config file with comments and does not say what to remove](fix-33-dawnmere-16.md)
+   Project: Hadeva-Dev/dawnmere. Bug report number 16. License: MIT. Test included: yes. Patch file: [33-dawnmere-16.patch](fixes/33-dawnmere-16.patch)
+
+34. [Archy: graph --format dot writes node names unescaped so a quote mark in a path gives invalid DOT](fix-34-archy-781.md)
+   Project: hslee16/Archy. Bug report number 781. License: MIT. Test included: yes. Patch file: [34-archy-781.patch](fixes/34-archy-781.patch)
+
+35. [Archy: the trend table shows UTC times with no zone so the times read as local time](fix-35-archy-754.md)
+   Project: hslee16/Archy. Bug report number 754. License: MIT. Test included: yes. Patch file: [35-archy-754.patch](fixes/35-archy-754.patch)
+
+36. [Archy: the tree-sitter version floor admits versions that lack QueryCursor so every command crashes at import](fix-36-archy-764.md)
+   Project: hslee16/Archy. Bug report number 764. License: MIT. Test included: no. Patch file: [36-archy-764.patch](fixes/36-archy-764.patch)
+
+37. [Archy: check and brief with --format json leave out coverage.governs_nothing](fix-37-archy-796.md)
+   Project: hslee16/Archy. Bug report number 796. License: MIT. Test included: yes. Patch file: [37-archy-796.patch](fixes/37-archy-796.patch)
+
+38. [kraft: the document viewer adds a second banner landmark](fix-38-kraft-1116.md)
+   Project: itsOmidKarami/kraft. Bug report number 1116. License: Apache-2.0. Test included: yes. Patch file: [38-kraft-1116.patch](fixes/38-kraft-1116.patch)
+
+39. [orm-lens: a plain class above an if block hides every model declared below it](fix-39-orm-lens-226.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 226. License: MIT. Test included: yes. Patch file: [39-orm-lens-226.patch](fixes/39-orm-lens-226.patch)
+
+40. [orm-lens: inherited fields come from the wrong abstract base when two apps define a base with the same name](fix-40-orm-lens-227.md)
+   Project: FROWNINGdev/orm-lens. Bug report number 227. License: MIT. Test included: yes. Patch file: [40-orm-lens-227.patch](fixes/40-orm-lens-227.patch)
+
+41. [Archy: a module with a non-ASCII file name is dropped from churn and co-change](fix-41-archy-761.md)
+   Project: hslee16/Archy. Bug report number 761. License: MIT. Test included: yes. Patch file: [41-archy-761.patch](fixes/41-archy-761.patch)
+
+42. [Archy: a module that imports itself counts as its own importer and ranks first as central and fragile](fix-42-archy-752.md)
+   Project: hslee16/Archy. Bug report number 752. License: MIT. Test included: yes. Patch file: [42-archy-752.patch](fixes/42-archy-752.patch)
+
+43. [Archy: score --strict with no recorded history says passed with no reason in JSON and on MCP](fix-43-archy-642.md)
+   Project: hslee16/Archy. Bug report number 642. License: MIT. Test included: yes. Patch file: [43-archy-642.patch](fixes/43-archy-642.patch)
+
+44. [kraft: a changed file with a non-ASCII name shows no diff on the review page](fix-44-kraft-1348.md)
+   Project: itsOmidKarami/kraft. Bug report number 1348. License: Apache-2.0. Test included: yes. Patch file: [44-kraft-1348.patch](fixes/44-kraft-1348.patch)
+
+45. [Archy: simulate still says overall +0.000 in JSON and on MCP when no edge resolved](fix-45-archy-795.md)
+   Project: hslee16/Archy. Bug report number 795. License: MIT. Test included: yes. Patch file: [45-archy-795.patch](fixes/45-archy-795.patch)
+
+46. [cluv: submit exits with code 0 when every submission failed](fix-46-cluv-257.md)
+   Project: mila-iqia/cluv. Bug report number 257. License: MIT. Test included: yes. Patch file: [46-cluv-257.patch](fixes/46-cluv-257.patch)
+
+47. [Archy: archy_graph accepts an invalid direction or depth or max_nodes unless the call takes the path that reads the value](fix-47-archy-779.md)
+   Project: hslee16/Archy. Bug report number 779. License: MIT. Test included: yes. Patch file: [47-archy-779.patch](fixes/47-archy-779.patch)
+
+48. [Archy: three safety tests fail on mcp 2.x and the mcp 2.x CI job does not run them](fix-48-archy-768.md)
+   Project: hslee16/Archy. Bug report number 768. License: MIT. Test included: yes. Patch file: [48-archy-768.patch](fixes/48-archy-768.patch)
+
+49. [sshhh docs: the timeout chain says pip 150s is less than the 120s window handoff](fix-49-sshhh-13.md)
+   Project: Hayuuka/sshhh. Bug report number 13. License: MIT. Test included: yes. Patch file: [49-sshhh-13.patch](fixes/49-sshhh-13.patch)
+
+50. [sshhh: the generic redaction rule wipes normal output that contains pwd = and a path](fix-50-sshhh-11.md)
+   Project: Hayuuka/sshhh. Bug report number 11. License: MIT. Test included: yes. Patch file: [50-sshhh-11.patch](fixes/50-sshhh-11.patch)
+
+51. [ColdGuard: timestamps without a timezone are read in the server's local zone](fix-51-coldguard-59.md)
+   Project: Santhosh-zeta/ColdGuard. Bug report number 59. License: MIT. Test included: yes. Patch file: [51-coldguard-59.patch](fixes/51-coldguard-59.patch)
+
+52. [overleaf-web-mcp: an empty OVERLEAF_BASE_URL or OVERLEAF_COOKIE_JAR_FILE stops the server instead of using the default](fix-52-overleaf-web-mcp-53.md)
+   Project: mhmdaskari/overleaf-web-mcp. Bug report number 53. License: MIT. Test included: yes. Patch file: [52-overleaf-web-mcp-53.patch](fixes/52-overleaf-web-mcp-53.patch)
+
+53. [cve-lite-cli: recommendedAction says npm install on pnpm and Yarn and Bun projects](fix-53-cve-lite-cli-1583.md)
+   Project: OWASP/cve-lite-cli. Bug report number 1583. License: MIT. Test included: yes. Patch file: [53-cve-lite-cli-1583.patch](fixes/53-cve-lite-cli-1583.patch)
+
+54. [resume-agent-skills: Phase 4 says Section 17 framings but framings are Section 19](fix-54-resume-agent-skills-3.md)
+   Project: vignzpie/resume-agent-skills. Bug report number 3. License: MIT. Test included: no. Patch file: [54-resume-agent-skills-3.patch](fixes/54-resume-agent-skills-3.patch)
+
+55. [Threesmith: review and assets hide every finding when --limit is abc or 0](fix-55-threesmith-26.md)
+   Project: laaielichter/Threesmith. Bug report number 26. License: MIT. Test included: yes. Patch file: [55-threesmith-26.patch](fixes/55-threesmith-26.patch)
+
+56. [Threesmith: undo --steps abc says Nothing to undo and --steps 0 undoes one write](fix-56-threesmith-27.md)
+   Project: laaielichter/Threesmith. Bug report number 27. License: MIT. Test included: yes. Patch file: [56-threesmith-27.patch](fixes/56-threesmith-27.patch)
+
+57. [Threesmith: model lint ignores --max-triangles abc and the model scores 100 out of 100](fix-57-threesmith-28.md)
+   Project: laaielichter/Threesmith. Bug report number 28. License: MIT. Test included: yes. Patch file: [57-threesmith-28.patch](fixes/57-threesmith-28.patch)
+
+58. [klicky: the docs checker reports a broken link for a Markdown link in angle brackets that has spaces](fix-58-klicky-125.md)
+   Project: Muneer320/klicky. Bug report number 125. License: MIT. Test included: yes. Patch file: [58-klicky-125.patch](fixes/58-klicky-125.patch)
+
+59. [remitsure-frontend: the receipt page keeps polling after the remittance is settled](fix-59-remitsure-frontend-2.md)
+   Project: remitsure/remitsure-frontend. Bug report number 2. License: MIT. Test included: yes. Patch file: [59-remitsure-frontend-2.patch](fixes/59-remitsure-frontend-2.patch)
+
+60. [remitsure-frontend: an invalid receipt link says Could not reach the API instead of saying the link is not valid](fix-60-remitsure-frontend-1.md)
+   Project: remitsure/remitsure-frontend. Bug report number 1. License: MIT. Test included: yes. Patch file: [60-remitsure-frontend-1.patch](fixes/60-remitsure-frontend-1.patch)
+
+61. [remitsure-frontend: dashboard payee names only cover the first 20 payees](fix-61-remitsure-frontend-5.md)
+   Project: remitsure/remitsure-frontend. Bug report number 5. License: MIT. Test included: yes. Patch file: [61-remitsure-frontend-5.patch](fixes/61-remitsure-frontend-5.patch)
+
+62. [loop: session titles split a joined emoji by removing the zero width joiner](fix-62-loop-116.md)
+   Project: JimmyDi/loop. Bug report number 116. License: MIT. Test included: yes. Patch file: [62-loop-116.patch](fixes/62-loop-116.patch)
+
+63. [loop: a stale clipboard result overwrites the latest copy status](fix-63-loop-115.md)
+   Project: JimmyDi/loop. Bug report number 115. License: MIT. Test included: yes. Patch file: [63-loop-115.patch](fixes/63-loop-115.patch)
+
+64. [loop: cleaning a session title removes the visible text between two terminal escape sequences](fix-64-loop-117.md)
+   Project: JimmyDi/loop. Bug report number 117. License: MIT. Test included: yes. Patch file: [64-loop-117.patch](fixes/64-loop-117.patch)
+
+65. [Free-Game-Dev-Assets: the link check reports a short server outage as dead links](fix-65-free-game-dev-assets-275.md)
+   Project: TMHSDigital/Free-Game-Dev-Assets. Bug report number 275. License: CC0-1.0. Test included: yes. Patch file: [65-free-game-dev-assets-275.patch](fixes/65-free-game-dev-assets-275.patch)
+
+66. [agav: /undo with a mistyped argument reverts a file](fix-66-agav-681.md)
+   Project: prapaa-ai/agav. Bug report number 681. License: Apache-2.0. Test included: yes. Patch file: [66-agav-681.patch](fixes/66-agav-681.patch)
+
+67. [agent-custody: door receipts are exported to OpenTelemetry as CLIENT spans](fix-67-agent-custody-265.md)
+   Project: svayatta/agent-custody. Bug report number 265. License: Apache-2.0. Test included: yes. Patch file: [67-agent-custody-265.patch](fixes/67-agent-custody-265.patch)
+
+68. [OpenKeet: a newly added document is not ticked when building an interview pack](fix-68-openkeet-15.md)
+   Project: Jigsaw777/OpenKeet. Bug report number 15. License: MIT. Test included: yes. Patch file: [68-openkeet-15.patch](fixes/68-openkeet-15.patch)
+
+69. [CONTINUUM: the recovery advice for an unreadable constraints file names a command that does not exist](fix-69-continuum-1969.md)
+   Project: Under-Research-Labs/CONTINUUM. Bug report number 1969. License: Apache-2.0. Test included: yes. Patch file: [69-continuum-1969.patch](fixes/69-continuum-1969.patch)
+
+70. [maximem_synap_core: two different lists of search queries can share one cache entry](fix-70-maximem-synap-core-34.md)
+   Project: maximem-ai/maximem_synap_core. Bug report number 34. License: Apache-2.0. Test included: yes. Patch file: [70-maximem-synap-core-34.patch](fixes/70-maximem-synap-core-34.patch)
+
+71. [security-checker: run_all.sh stops with an unbound variable error when --domain has no value](fix-71-security-checker-676.md)
+   Project: Sh1n1230/security-checker. Bug report number 676. License: MIT. Test included: yes. Patch file: [71-security-checker-676.patch](fixes/71-security-checker-676.patch)
+
+72. [SMART toolkit: socialagent templates validate fails in a project that has no templates.yaml](fix-72-social-messaging-agent-runtime-toolkit-83.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 83. License: Apache-2.0. Test included: yes. Patch file: [72-social-messaging-agent-runtime-toolkit-83.patch](fixes/72-social-messaging-agent-runtime-toolkit-83.patch)
+
+73. [MyFinances: the server answers 500 for a malformed JSON body or an oversize body](fix-73-myfinances-531.md)
+   Project: jasonkryst/MyFinances. Bug report number 531. License: MIT. Test included: yes. Patch file: [73-myfinances-531.patch](fixes/73-myfinances-531.patch)
+
+74. [devswarm: an unreadable .env file is silently treated as a missing file](fix-74-devswarm-18.md)
+   Project: himanshu748/devswarm. Bug report number 18. License: MIT. Test included: yes. Patch file: [74-devswarm-18.patch](fixes/74-devswarm-18.patch)
+
+75. [Archy: the help for archy conventions says the command always exits 0 but --emit-headers --check exits 1](fix-75-archy-786.md)
+   Project: hslee16/Archy. Bug report number 786. License: MIT. Test included: yes. Patch file: [75-archy-786.patch](fixes/75-archy-786.patch)
+
+76. [Archy: SCORING.md and a code comment name MCP tools that were removed](fix-76-archy-770.md)
+   Project: hslee16/Archy. Bug report number 770. License: MIT. Test included: no. Patch file: [76-archy-770.patch](fixes/76-archy-770.patch)
+
+77. [Archy: the contributing guide leaves out one check that the project's automated checks run](fix-77-archy-769.md)
+   Project: hslee16/Archy. Bug report number 769. License: MIT. Test included: yes. Patch file: [77-archy-769.patch](fixes/77-archy-769.patch)
+
+78. [Archy: the README link to a real-world .importlinter example leads to a missing page](fix-78-archy-767.md)
+   Project: hslee16/Archy. Bug report number 767. License: MIT. Test included: yes. Patch file: [78-archy-767.patch](fixes/78-archy-767.patch)
+
+79. [security-checker: a review with no reviewers set up leaves an empty output folder behind](fix-79-security-checker-698.md)
+   Project: Sh1n1230/security-checker. Bug report number 698. License: MIT. Test included: yes. Patch file: [79-security-checker-698.patch](fixes/79-security-checker-698.patch)
+
+80. [MyFinances: the frontend container always shows as unhealthy](fix-80-myfinances-530.md)
+   Project: jasonkryst/MyFinances. Bug report number 530. License: MIT. Test included: no. Patch file: [80-myfinances-530.patch](fixes/80-myfinances-530.patch)
+
+81. [CONTINUUM: a rule whose id starts with registry gets the wrong recovery advice](fix-81-continuum-1970.md)
+   Project: Under-Research-Labs/CONTINUUM. Bug report number 1970. License: Apache-2.0. Test included: yes. Patch file: [81-continuum-1970.patch](fixes/81-continuum-1970.patch)
+
+82. [security-checker: a trivy dependency finding with an unknown severity is treated as medium without saying so](fix-82-security-checker-618.md)
+   Project: Sh1n1230/security-checker. Bug report number 618. License: MIT. Test included: yes. Patch file: [82-security-checker-618.patch](fixes/82-security-checker-618.patch)
+
+83. [security-checker: a reviewer name with a backtick or a line break can break the layout of the pull request summary](fix-83-security-checker-600.md)
+   Project: Sh1n1230/security-checker. Bug report number 600. License: MIT. Test included: yes. Patch file: [83-security-checker-600.patch](fixes/83-security-checker-600.patch)
+
+84. [security-checker: text logs do not quote values that hold spaces so a program cannot tell where a value ends](fix-84-security-checker-663.md)
+   Project: Sh1n1230/security-checker. Bug report number 663. License: MIT. Test included: yes. Patch file: [84-security-checker-663.patch](fixes/84-security-checker-663.patch)
+
+85. [security-checker: changed files whose names hold a tab or a quote are not matched to findings](fix-85-security-checker-669.md)
+   Project: Sh1n1230/security-checker. Bug report number 669. License: MIT. Test included: yes. Patch file: [85-security-checker-669.patch](fixes/85-security-checker-669.patch)
+
+86. [MyFinances: dates in the Health surplus analysis follow the browser language and not the app language](fix-86-myfinances-512.md)
+   Project: jasonkryst/MyFinances. Bug report number 512. License: MIT. Test included: yes. Patch file: [86-myfinances-512.patch](fixes/86-myfinances-512.patch)
+
+87. [maximem_synap_core: a new client-level memory is missing from cached user fetches for up to five minutes](fix-87-maximem-synap-core-35.md)
+   Project: maximem-ai/maximem_synap_core. Bug report number 35. License: Apache-2.0. Test included: yes. Patch file: [87-maximem-synap-core-35.patch](fixes/87-maximem-synap-core-35.patch)
+
+88. [maximem_synap_core: one passing server error from the cloud service permanently fails a MACA job](fix-88-maximem-synap-core-31.md)
+   Project: maximem-ai/maximem_synap_core. Bug report number 31. License: Apache-2.0. Test included: yes. Patch file: [88-maximem-synap-core-31.patch](fixes/88-maximem-synap-core-31.patch)
+
+89. [devswarm: the plan inspector leaves out the description of each API endpoint](fix-89-devswarm-69.md)
+   Project: himanshu748/devswarm. Bug report number 69. License: MIT. Test included: yes. Patch file: [89-devswarm-69.patch](fixes/89-devswarm-69.patch)
+
+90. [Archy: no test covers the 40-character limit on registry literal names](fix-90-archy-867.md)
+   Project: hslee16/Archy. Bug report number 867. License: MIT. Test included: yes. Patch file: [90-archy-867.patch](fixes/90-archy-867.patch)
+
+91. [Archy: a code comment only repeats the line below it](fix-91-archy-849.md)
+   Project: hslee16/Archy. Bug report number 849. License: MIT. Test included: no. Patch file: [91-archy-849.patch](fixes/91-archy-849.patch)
+
+92. [Archy: the README never mentions the archy simulate command and describes archy duplicates incompletely](fix-92-archy-788.md)
+   Project: hslee16/Archy. Bug report number 788. License: MIT. Test included: no. Patch file: [92-archy-788.patch](fixes/92-archy-788.patch)
+
+93. [SMART toolkit: two architecture tests fail in a copy of the code that has no .git folder](fix-93-social-messaging-agent-runtime-toolkit-84.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 84. License: Apache-2.0. Test included: yes. Patch file: [93-social-messaging-agent-runtime-toolkit-84.patch](fixes/93-social-messaging-agent-runtime-toolkit-84.patch)
+
+94. [CONTINUUM: building an attempt lesson can hang forever or exceed its size limit when action ids are long](fix-94-continuum-1966.md)
+   Project: Under-Research-Labs/CONTINUUM. Bug report number 1966. License: Apache-2.0. Test included: yes. Patch file: [94-continuum-1966.patch](fixes/94-continuum-1966.patch)
+
+95. [remitsure-frontend: Copy receipt link does nothing when the browser has no clipboard access](fix-95-remitsure-frontend-3.md)
+   Project: remitsure/remitsure-frontend. Bug report number 3. License: MIT. Test included: yes. Patch file: [95-remitsure-frontend-3.patch](fixes/95-remitsure-frontend-3.patch)
+
+96. [SMART toolkit: voice notes in the personal-assistant blueprint ignore the configured languages](fix-96-social-messaging-agent-runtime-toolkit-90.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 90. License: Apache-2.0. Test included: yes. Patch file: [96-social-messaging-agent-runtime-toolkit-90.patch](fixes/96-social-messaging-agent-runtime-toolkit-90.patch)
+
+97. [SMART toolkit: the zip-mode agent package includes the project's infrastructure folder](fix-97-social-messaging-agent-runtime-toolkit-57.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 57. License: Apache-2.0. Test included: yes. Patch file: [97-social-messaging-agent-runtime-toolkit-57.patch](fixes/97-social-messaging-agent-runtime-toolkit-57.patch)
+
+98. [SMART toolkit: a test meant to cover three blueprints only ever builds the minimal blueprint](fix-98-social-messaging-agent-runtime-toolkit-36.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 36. License: Apache-2.0. Test included: yes. Patch file: [98-social-messaging-agent-runtime-toolkit-36.patch](fixes/98-social-messaging-agent-runtime-toolkit-36.patch)
+
+99. [SMART toolkit: socialagent deploy prints its own header after the Terraform output when the output goes to a file](fix-99-social-messaging-agent-runtime-toolkit-69.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 69. License: Apache-2.0. Test included: yes. Patch file: [99-social-messaging-agent-runtime-toolkit-69.patch](fixes/99-social-messaging-agent-runtime-toolkit-69.patch)
+
+100. [Archy: the documentation says surfaces covers every name defined in several modules but only class names are counted](fix-100-archy-760.md)
+   Project: hslee16/Archy. Bug report number 760. License: MIT. Test included: no. Patch file: [100-archy-760.patch](fixes/100-archy-760.patch)
+
+101. [maximem_synap_core: a fully downloaded leftover .part file makes the first start fail on every boot](fix-101-maximem-synap-core-30.md)
+   Project: maximem-ai/maximem_synap_core. Bug report number 30. License: Apache-2.0. Test included: yes. Patch file: [101-maximem-synap-core-30.patch](fixes/101-maximem-synap-core-30.patch)
+
+102. [codelens-graph: the stats sidebar treats built-in names such as toString as commands](fix-102-codelens-graph-45.md)
+   Project: Pranayd555/codelens-graph. Bug report number 45. License: MIT. Test included: yes. Patch file: [102-codelens-graph-45.patch](fixes/102-codelens-graph-45.patch)
+
+103. [codelens-graph: function parameters with non-English names are dropped](fix-103-codelens-graph-43.md)
+   Project: Pranayd555/codelens-graph. Bug report number 43. License: MIT. Test included: yes. Patch file: [103-codelens-graph-43.patch](fixes/103-codelens-graph-43.patch)
+
+104. [codelens-graph: plain text search treats _ and % as wildcards](fix-104-codelens-graph-30.md)
+   Project: Pranayd555/codelens-graph. Bug report number 30. License: MIT. Test included: yes. Patch file: [104-codelens-graph-30.patch](fixes/104-codelens-graph-30.patch)
+
+105. [vynlore: on a first run no theme is highlighted in Settings](fix-105-vynlore-15.md)
+   Project: dhanushbs10/vynlore. Bug report number 15. License: MIT. Test included: no. Patch file: [105-vynlore-15.patch](fixes/105-vynlore-15.patch)
+
+106. [vynlore: the artist page crashes to a white screen when the artist has no tracks left](fix-106-vynlore-14.md)
+   Project: dhanushbs10/vynlore. Bug report number 14. License: MIT. Test included: no. Patch file: [106-vynlore-14.patch](fixes/106-vynlore-14.patch)
+
+107. [releaseproof: older package names with capital letters such as JSONStream are rejected](fix-107-releaseproof-146.md)
+   Project: ujjwalv01/releaseproof. Bug report number 146. License: MIT. Test included: yes. Patch file: [107-releaseproof-146.patch](fixes/107-releaseproof-146.patch)
+
+108. [cve-lite-cli: the OA010 message repeats one version once per advisory](fix-108-cve-lite-cli-1560.md)
+   Project: OWASP/cve-lite-cli. Bug report number 1560. License: MIT. Test included: yes. Patch file: [108-cve-lite-cli-1560.patch](fixes/108-cve-lite-cli-1560.patch)
+
+109. [ourdao-frontend: the manifest test can never pass because it looks for icons at the root of the disk](fix-109-ourdao-frontend-535.md)
+   Project: ourdao/ourdao-frontend. Bug report number 535. License: MIT. Test included: yes. Patch file: [109-ourdao-frontend-535.patch](fixes/109-ourdao-frontend-535.patch)
+
+110. [codelens-graph: safe regex searches such as \d{1,3} are searched as plain text](fix-110-codelens-graph-34.md)
+   Project: Pranayd555/codelens-graph. Bug report number 34. License: MIT. Test included: yes. Patch file: [110-codelens-graph-34.patch](fixes/110-codelens-graph-34.patch)
+
+111. [codelens-graph: the snippet of a one-line function includes the code that follows it](fix-111-codelens-graph-25.md)
+   Project: Pranayd555/codelens-graph. Bug report number 25. License: MIT. Test included: yes. Patch file: [111-codelens-graph-25.patch](fixes/111-codelens-graph-25.patch)
+
+112. [codelens-graph: the list of dependencies is rewritten on every scan for some package names](fix-112-codelens-graph-32.md)
+   Project: Pranayd555/codelens-graph. Bug report number 32. License: MIT. Test included: yes. Patch file: [112-codelens-graph-32.patch](fixes/112-codelens-graph-32.patch)
+
+113. [ourdao-frontend: the unused-package check reports a package that the formatter needs](fix-113-ourdao-frontend-532.md)
+   Project: ourdao/ourdao-frontend. Bug report number 532. License: MIT. Test included: no. Patch file: [113-ourdao-frontend-532.patch](fixes/113-ourdao-frontend-532.patch)
+
+114. [arkdraw: saving an AI key can hang forever when the browser aborts the write](fix-114-arkdraw-42.md)
+   Project: gabe-santana/arkdraw. Bug report number 42. License: MIT. Test included: yes. Patch file: [114-arkdraw-42.patch](fixes/114-arkdraw-42.patch)
+
+115. [arkdraw: the viewer in exported HTML files filters link types with a list of forbidden types](fix-115-arkdraw-44.md)
+   Project: gabe-santana/arkdraw. Bug report number 44. License: MIT. Test included: yes. Patch file: [115-arkdraw-44.patch](fixes/115-arkdraw-44.patch)
+
+116. [mfeflow: mfeflow add in a tooling repo prints a --features flag that the command does not have](fix-116-mfeflow-99.md)
+   Project: mfeflow/mfeflow. Bug report number 99. License: MIT. Test included: yes. Patch file: [116-mfeflow-99.patch](fixes/116-mfeflow-99.patch)
+
+117. [maximem_synap_core: the document id returned to the caller differs from the id stored on the memories](fix-117-maximem-synap-core-21.md)
+   Project: maximem-ai/maximem_synap_core. Bug report number 21. License: Apache-2.0. Test included: yes. Patch file: [117-maximem-synap-core-21.patch](fixes/117-maximem-synap-core-21.patch)
+
+118. [codelens-graph: on Windows unchecking a folder that is spelled with different capital letters fails](fix-118-codelens-graph-36.md)
+   Project: Pranayd555/codelens-graph. Bug report number 36. License: MIT. Test included: yes. Patch file: [118-codelens-graph-36.patch](fixes/118-codelens-graph-36.patch)
+
+119. [ourdao-frontend: the step that posts the preview link on a pull request would stop with an error](fix-119-ourdao-frontend-528.md)
+   Project: ourdao/ourdao-frontend. Bug report number 528. License: MIT. Test included: yes. Patch file: [119-ourdao-frontend-528.patch](fixes/119-ourdao-frontend-528.patch)
+
+120. [pidrang: the notice for an existing app says the app has its own routes when it may have none](fix-120-pidrang-191.md)
+   Project: pidrang/pidrang. Bug report number 191. License: MIT. Test included: yes. Patch file: [120-pidrang-191.patch](fixes/120-pidrang-191.patch)
+
+121. [security-checker: the simple secret check in the pre-commit hook misses several common key formats](fix-121-security-checker-672.md)
+   Project: Sh1n1230/security-checker. Bug report number 672. License: MIT. Test included: yes. Patch file: [121-security-checker-672.patch](fixes/121-security-checker-672.patch)
+
+122. [Archy: writing a header into a file with no docstring pushes the shebang line and the coding line down](fix-122-archy-784.md)
+   Project: hslee16/Archy. Bug report number 784. License: MIT. Test included: yes. Patch file: [122-archy-784.patch](fixes/122-archy-784.patch)
+
+123. [Archy: no test checks that a project that meets the layer floor exactly passes the MCP check](fix-123-archy-805.md)
+   Project: hslee16/Archy. Bug report number 805. License: MIT. Test included: yes. Patch file: [123-archy-805.patch](fixes/123-archy-805.patch)
+
+124. [Archy: the external edge count of the graph summary and the call statistics of the score have no test](fix-124-archy-807.md)
+   Project: hslee16/Archy. Bug report number 807. License: MIT. Test included: yes. Patch file: [124-archy-807.patch](fixes/124-archy-807.patch)
+
+125. [Archy: no test checks that the transitive hint stays away when the check already found a violation](fix-125-archy-808.md)
+   Project: hslee16/Archy. Bug report number 808. License: MIT. Test included: yes. Patch file: [125-archy-808.patch](fixes/125-archy-808.patch)
+
+126. [SMART toolkit: a config file with the same key written twice silently loses the first block](fix-126-social-messaging-agent-runtime-toolkit-65.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 65. License: Apache-2.0. Test included: yes. Patch file: [126-social-messaging-agent-runtime-toolkit-65.patch](fixes/126-social-messaging-agent-runtime-toolkit-65.patch)
+
+127. [SMART toolkit docs: the scheduling page says one-shot schedules fire once without the conditions](fix-127-social-messaging-agent-runtime-toolkit-61.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 61. License: Apache-2.0. Test included: no. Patch file: [127-social-messaging-agent-runtime-toolkit-61.patch](fixes/127-social-messaging-agent-runtime-toolkit-61.patch)
+
+128. [SMART admin console: the State views list the scheduler's firing records as users](fix-128-social-messaging-agent-runtime-toolkit-74.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 74. License: Apache-2.0. Test included: yes. Patch file: [128-social-messaging-agent-runtime-toolkit-74.patch](fixes/128-social-messaging-agent-runtime-toolkit-74.patch)
+
+129. [SMART admin console: the Events action View full payload only shows the summary](fix-129-social-messaging-agent-runtime-toolkit-87.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 87. License: Apache-2.0. Test included: no. Patch file: [129-social-messaging-agent-runtime-toolkit-87.patch](fixes/129-social-messaging-agent-runtime-toolkit-87.patch)
+
+130. [SMART toolkit: no test keeps the conditions next to the at-most-once promise in the docs](fix-130-social-messaging-agent-runtime-toolkit-63.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 63. License: Apache-2.0. Test included: yes. Patch file: [130-social-messaging-agent-runtime-toolkit-63.patch](fixes/130-social-messaging-agent-runtime-toolkit-63.patch)
+
+131. [SMART toolkit docs: the security notes do not say how to log access to two unlogged buckets](fix-131-social-messaging-agent-runtime-toolkit-93.md)
+   Project: awslabs/social-messaging-agent-runtime-toolkit. Bug report number 93. License: Apache-2.0. Test included: no. Patch file: [131-social-messaging-agent-runtime-toolkit-93.patch](fixes/131-social-messaging-agent-runtime-toolkit-93.patch)
+
+132. [security-checker: GithubClient.__enter__ is typed to return the parent class and not Self](fix-132-security-checker-692.md)
+   Project: Sh1n1230/security-checker. Bug report number 692. License: MIT. Test included: no. Patch file: [132-security-checker-692.patch](fixes/132-security-checker-692.patch)
+
+133. [security-checker: parse_trivy overwrites its own loop variables in three places](fix-133-security-checker-678.md)
+   Project: Sh1n1230/security-checker. Bug report number 678. License: MIT. Test included: no. Patch file: [133-security-checker-678.patch](fixes/133-security-checker-678.patch)
+
+134. [security-checker: the raw-sarif CI job runs apt-get every time to install jq that is already there](fix-134-security-checker-653.md)
+   Project: Sh1n1230/security-checker. Bug report number 653. License: MIT. Test included: no. Patch file: [134-security-checker-653.patch](fixes/134-security-checker-653.patch)
+
+135. [security-checker: the protected branches of the pre-push hook cannot be changed without editing the hook](fix-135-security-checker-674.md)
+   Project: Sh1n1230/security-checker. Bug report number 674. License: MIT. Test included: yes. Patch file: [135-security-checker-674.patch](fixes/135-security-checker-674.patch)
+
+136. [security-checker: the pre-commit hook does not say when gitleaks is missing and only the simple check runs](fix-136-security-checker-673.md)
+   Project: Sh1n1230/security-checker. Bug report number 673. License: MIT. Test included: no. Patch file: [136-security-checker-673.patch](fixes/136-security-checker-673.patch)
+
+137. [security-checker: a scanner's internal error is recorded without the exception type or a traceback](fix-137-security-checker-700.md)
+   Project: Sh1n1230/security-checker. Bug report number 700. License: MIT. Test included: yes. Patch file: [137-security-checker-700.patch](fixes/137-security-checker-700.patch)
+
+138. [codelens-graph: files with the .cjs extension are not indexed at all](fix-138-codelens-graph-47.md)
+   Project: Pranayd555/codelens-graph. Bug report number 47. License: MIT. Test included: yes. Patch file: [138-codelens-graph-47.patch](fixes/138-codelens-graph-47.patch)
+
+139. [codelens-graph: the per-tool token figures in the MCP usage report do not add up to the session total](fix-139-codelens-graph-28.md)
+   Project: Pranayd555/codelens-graph. Bug report number 28. License: MIT. Test included: yes. Patch file: [139-codelens-graph-28.patch](fixes/139-codelens-graph-28.patch)
+
+140. [codelens-graph: an unused FileWatcher class still sits in the code with its own tests](fix-140-codelens-graph-49.md)
+   Project: Pranayd555/codelens-graph. Bug report number 49. License: MIT. Test included: no. Patch file: [140-codelens-graph-49.patch](fixes/140-codelens-graph-49.patch)
+
+141. [devswarm: the last event of a model stream is dropped when the stream ends without a newline](fix-141-devswarm-6.md)
+   Project: himanshu748/devswarm. Bug report number 6. License: MIT. Test included: yes. Patch file: [141-devswarm-6.patch](fixes/141-devswarm-6.patch)
+
+142. [security-checker: six small spots the lint tool flags can be written more simply](fix-142-security-checker-690.md)
+   Project: Sh1n1230/security-checker. Bug report number 690. License: MIT. Test included: no. Patch file: [142-security-checker-690.patch](fixes/142-security-checker-690.patch)
+
+143. [security-checker docs: the docs folder has no table of contents](fix-143-security-checker-658.md)
+   Project: Sh1n1230/security-checker. Bug report number 658. License: MIT. Test included: no. Patch file: [143-security-checker-658.patch](fixes/143-security-checker-658.patch)
+
+144. [security-checker: no test covers a CVSS score of zero in severity_from_score](fix-144-security-checker-583.md)
+   Project: Sh1n1230/security-checker. Bug report number 583. License: MIT. Test included: yes. Patch file: [144-security-checker-583.patch](fixes/144-security-checker-583.patch)
+
+145. [security-checker: no test covers a max_severity that is not a number in _group_severity](fix-145-security-checker-584.md)
+   Project: Sh1n1230/security-checker. Bug report number 584. License: MIT. Test included: yes. Patch file: [145-security-checker-584.patch](fixes/145-security-checker-584.patch)
+
+146. [security-checker: no test checks that _fixed_version skips the fixed version of another package](fix-146-security-checker-585.md)
+   Project: Sh1n1230/security-checker. Bug report number 585. License: MIT. Test included: yes. Patch file: [146-security-checker-585.patch](fixes/146-security-checker-585.patch)
+
+147. [security-checker: no test covers a blank stderr in the excerpt helper](fix-147-security-checker-578.md)
+   Project: Sh1n1230/security-checker. Bug report number 578. License: MIT. Test included: yes. Patch file: [147-security-checker-578.patch](fixes/147-security-checker-578.patch)
+
+148. [security-checker: no test covers a path that starts with ./ in relative_path](fix-148-security-checker-579.md)
+   Project: Sh1n1230/security-checker. Bug report number 579. License: MIT. Test included: yes. Patch file: [148-security-checker-579.patch](fixes/148-security-checker-579.patch)
+
+149. [security-checker: no test covers the question mark in exclude patterns](fix-149-security-checker-580.md)
+   Project: Sh1n1230/security-checker. Bug report number 580. License: MIT. Test included: yes. Patch file: [149-security-checker-580.patch](fixes/149-security-checker-580.patch)
+
+150. [security-checker: no test covers a Retry-After header that is neither a number nor a date](fix-150-security-checker-549.md)
+   Project: Sh1n1230/security-checker. Bug report number 549. License: MIT. Test included: yes. Patch file: [150-security-checker-549.patch](fixes/150-security-checker-549.patch)
+
+151. [security-checker: no test covers a missing bundled rules folder](fix-151-security-checker-570.md)
+   Project: Sh1n1230/security-checker. Bug report number 570. License: MIT. Test included: yes. Patch file: [151-security-checker-570.patch](fixes/151-security-checker-570.patch)
+
+152. [security-checker: no test covers a schema node that is not a dictionary in the Gemini conversion](fix-152-security-checker-541.md)
+   Project: Sh1n1230/security-checker. Bug report number 541. License: MIT. Test included: yes. Patch file: [152-security-checker-541.patch](fixes/152-security-checker-541.patch)
+
+153. [security-checker: no test covers a null-only union or a carried description in the Gemini conversion](fix-153-security-checker-542.md)
+   Project: Sh1n1230/security-checker. Bug report number 542. License: MIT. Test included: yes. Patch file: [153-security-checker-542.patch](fixes/153-security-checker-542.patch)
+
+154. [security-checker: no test covers a type list of only null in the Gemini conversion](fix-154-security-checker-543.md)
+   Project: Sh1n1230/security-checker. Bug report number 543. License: MIT. Test included: yes. Patch file: [154-security-checker-543.patch](fixes/154-security-checker-543.patch)
+
+155. [security-checker: no test covers a preset whose model pattern does not match](fix-155-security-checker-550.md)
+   Project: Sh1n1230/security-checker. Bug report number 550. License: MIT. Test included: yes. Patch file: [155-security-checker-550.patch](fixes/155-security-checker-550.patch)
+
+156. [security-checker: no test covers a missing or non-text message content in the Ollama reply parser](fix-156-security-checker-545.md)
+   Project: Sh1n1230/security-checker. Bug report number 545. License: MIT. Test included: yes. Patch file: [156-security-checker-545.patch](fixes/156-security-checker-545.patch)
+
+157. [security-checker: no test covers the health check payload of the Ollama dialect](fix-157-security-checker-546.md)
+   Project: Sh1n1230/security-checker. Bug report number 546. License: MIT. Test included: yes. Patch file: [157-security-checker-546.patch](fixes/157-security-checker-546.patch)
+
+158. [security-checker: no test covers a first candidate that is not an object in the Gemini reply parser](fix-158-security-checker-538.md)
+   Project: Sh1n1230/security-checker. Bug report number 538. License: MIT. Test included: yes. Patch file: [158-security-checker-538.patch](fixes/158-security-checker-538.patch)
+
+159. [security-checker: no test covers the plain reason for a Gemini reply with no candidates](fix-159-security-checker-544.md)
+   Project: Sh1n1230/security-checker. Bug report number 544. License: MIT. Test included: yes. Patch file: [159-security-checker-544.patch](fixes/159-security-checker-544.patch)
+
+160. [security-checker: no test covers the health check payload of the Gemini dialect](fix-160-security-checker-539.md)
+   Project: Sh1n1230/security-checker. Bug report number 539. License: MIT. Test included: yes. Patch file: [160-security-checker-539.patch](fixes/160-security-checker-539.patch)
+
+161. [security-checker: no test covers a preset file that cannot be read or has the wrong shape](fix-161-security-checker-551.md)
+   Project: Sh1n1230/security-checker. Bug report number 551. License: MIT. Test included: yes. Patch file: [161-security-checker-551.patch](fixes/161-security-checker-551.patch)
+
+162. [security-checker: no test covers resolve_http_preset when nothing matches](fix-162-security-checker-552.md)
+   Project: Sh1n1230/security-checker. Bug report number 552. License: MIT. Test included: yes. Patch file: [162-security-checker-552.patch](fixes/162-security-checker-552.patch)
+
+163. [security-checker: no test covers a cassette file with another version](fix-163-security-checker-594.md)
+   Project: Sh1n1230/security-checker. Bug report number 594. License: MIT. Test included: yes. Patch file: [163-security-checker-594.patch](fixes/163-security-checker-594.patch)
+
+164. [security-checker: no test covers the health check of the cassette provider](fix-164-security-checker-595.md)
+   Project: Sh1n1230/security-checker. Bug report number 595. License: MIT. Test included: yes. Patch file: [164-security-checker-595.patch](fixes/164-security-checker-595.patch)
+
+165. [security-checker: no test covers closing the cassette provider](fix-165-security-checker-596.md)
+   Project: Sh1n1230/security-checker. Bug report number 596. License: MIT. Test included: yes. Patch file: [165-security-checker-596.patch](fixes/165-security-checker-596.patch)
+
+166. [security-checker: no test covers a version check that fails in probe_command](fix-166-security-checker-577.md)
+   Project: Sh1n1230/security-checker. Bug report number 577. License: MIT. Test included: yes. Patch file: [166-security-checker-577.patch](fixes/166-security-checker-577.patch)
+
+167. [security-checker: no test covers a missing or failing gitleaks in the dir subcommand check](fix-167-security-checker-581.md)
+   Project: Sh1n1230/security-checker. Bug report number 581. License: MIT. Test included: yes. Patch file: [167-security-checker-581.patch](fixes/167-security-checker-581.patch)
+
+168. [security-checker: no test covers the stop reason and the trace folder in the report footer](fix-168-security-checker-562.md)
+   Project: Sh1n1230/security-checker. Bug report number 562. License: MIT. Test included: yes. Patch file: [168-security-checker-562.patch](fixes/168-security-checker-562.patch)
+
+169. [security-checker: no test covers the row limit of the candidates table in the report](fix-169-security-checker-561.md)
+   Project: Sh1n1230/security-checker. Bug report number 561. License: MIT. Test included: yes. Patch file: [169-security-checker-561.patch](fixes/169-security-checker-561.patch)
+
+170. [security-checker: no test covers an unknown bundled rule name in resolve_config](fix-170-security-checker-590.md)
+   Project: Sh1n1230/security-checker. Bug report number 590. License: MIT. Test included: yes. Patch file: [170-security-checker-590.patch](fixes/170-security-checker-590.patch)
+
+171. [security-checker: no test covers semgrep output whose results field is not a list](fix-171-security-checker-589.md)
+   Project: Sh1n1230/security-checker. Bug report number 589. License: MIT. Test included: yes. Patch file: [171-security-checker-589.patch](fixes/171-security-checker-589.patch)
+
+172. [security-checker: semgrep.py compares against unnamed numbers (2)](fix-172-security-checker-378.md)
+   Project: Sh1n1230/security-checker. Bug report number 378. License: MIT. Test included: no. Patch file: [172-security-checker-378.patch](fixes/172-security-checker-378.patch)
+
+173. [security-checker: scheduler.py compares against unnamed numbers (60.0)](fix-173-security-checker-376.md)
+   Project: Sh1n1230/security-checker. Bug report number 376. License: MIT. Test included: no. Patch file: [173-security-checker-376.patch](fixes/173-security-checker-376.patch)
+
+174. [security-checker: terminal.py compares against unnamed numbers (5)](fix-174-security-checker-375.md)
+   Project: Sh1n1230/security-checker. Bug report number 375. License: MIT. Test included: no. Patch file: [174-security-checker-375.patch](fixes/174-security-checker-375.patch)
+
+175. [security-checker: transport.py compares against unnamed numbers (400 and 429 and 500)](fix-175-security-checker-374.md)
+   Project: Sh1n1230/security-checker. Bug report number 374. License: MIT. Test included: no. Patch file: [175-security-checker-374.patch](fixes/175-security-checker-374.patch)
+
+176. [security-checker: ollama_chat.py compares against unnamed numbers (404)](fix-176-security-checker-373.md)
+   Project: Sh1n1230/security-checker. Bug report number 373. License: MIT. Test included: no. Patch file: [176-security-checker-373.patch](fixes/176-security-checker-373.patch)
+
+177. [security-checker: gemini_generate.py compares against unnamed numbers (400 and 404)](fix-177-security-checker-372.md)
+   Project: Sh1n1230/security-checker. Bug report number 372. License: MIT. Test included: no. Patch file: [177-security-checker-372.patch](fixes/177-security-checker-372.patch)
+
+178. [security-checker: anthropic_messages.py compares against unnamed numbers (400 and 404)](fix-178-security-checker-371.md)
+   Project: Sh1n1230/security-checker. Bug report number 371. License: MIT. Test included: no. Patch file: [178-security-checker-371.patch](fixes/178-security-checker-371.patch)
+
+179. [security-checker: score.py compares against unnamed numbers (50 and 70 and 90)](fix-179-security-checker-370.md)
+   Project: Sh1n1230/security-checker. Bug report number 370. License: MIT. Test included: no. Patch file: [179-security-checker-370.patch](fixes/179-security-checker-370.patch)
+
+180. [security-checker: client.py compares against unnamed numbers (400)](fix-180-security-checker-369.md)
+   Project: Sh1n1230/security-checker. Bug report number 369. License: MIT. Test included: no. Patch file: [180-security-checker-369.patch](fixes/180-security-checker-369.patch)
+
+181. [security-checker: facts.py compares against unnamed numbers (10)](fix-181-security-checker-367.md)
+   Project: Sh1n1230/security-checker. Bug report number 367. License: MIT. Test included: no. Patch file: [181-security-checker-367.patch](fixes/181-security-checker-367.patch)
+
+182. [security-checker: builder.py compares against unnamed numbers (3)](fix-182-security-checker-366.md)
+   Project: Sh1n1230/security-checker. Bug report number 366. License: MIT. Test included: no. Patch file: [182-security-checker-366.patch](fixes/182-security-checker-366.patch)
+
+183. [security-checker: consensus.py compares against unnamed numbers (0.8)](fix-183-security-checker-365.md)
+   Project: Sh1n1230/security-checker. Bug report number 365. License: MIT. Test included: no. Patch file: [183-security-checker-365.patch](fixes/183-security-checker-365.patch)
+
+184. [security-checker: agreement.py compares against unnamed numbers (0.25 and 0.75 and 2)](fix-184-security-checker-364.md)
+   Project: Sh1n1230/security-checker. Bug report number 364. License: MIT. Test included: no. Patch file: [184-security-checker-364.patch](fixes/184-security-checker-364.patch)
+
+185. [security-checker: pricing.yml accepts a negative price](fix-185-security-checker-453.md)
+   Project: Sh1n1230/security-checker. Bug report number 453. License: MIT. Test included: yes. Patch file: [185-security-checker-453.patch](fixes/185-security-checker-453.patch)
+
+186. [security-checker: a pricing.yml whose top level is a list crashes with AttributeError](fix-186-security-checker-452.md)
+   Project: Sh1n1230/security-checker. Bug report number 452. License: MIT. Test included: yes. Patch file: [186-security-checker-452.patch](fixes/186-security-checker-452.patch)
+
+187. [security-checker: the anonymous reviewer labels repeat from the 27th reviewer on](fix-187-security-checker-462.md)
+   Project: Sh1n1230/security-checker. Bug report number 462. License: MIT. Test included: yes. Patch file: [187-security-checker-462.patch](fixes/187-security-checker-462.patch)
+
+188. [security-checker: an inline comment after a tab stays in the ignore pattern](fix-188-security-checker-446.md)
+   Project: Sh1n1230/security-checker. Bug report number 446. License: MIT. Test included: yes. Patch file: [188-security-checker-446.patch](fixes/188-security-checker-446.patch)
+
+189. [security-checker: public names in trivy.py have no docstring (__init__ and scan)](fix-189-security-checker-426.md)
+   Project: Sh1n1230/security-checker. Bug report number 426. License: MIT. Test included: no. Patch file: [189-security-checker-426.patch](fixes/189-security-checker-426.patch)
+
+190. [security-checker: public names in semgrep.py have no docstring (__init__ and scan)](fix-190-security-checker-425.md)
+   Project: Sh1n1230/security-checker. Bug report number 425. License: MIT. Test included: no. Patch file: [190-security-checker-425.patch](fixes/190-security-checker-425.patch)
+
+191. [security-checker: public names in osv.py have no docstring (__init__ and scan)](fix-191-security-checker-424.md)
+   Project: Sh1n1230/security-checker. Bug report number 424. License: MIT. Test included: no. Patch file: [191-security-checker-424.patch](fixes/191-security-checker-424.patch)
+
+192. [security-checker: public names in gitleaks.py have no docstring (__init__ and scan)](fix-192-security-checker-423.md)
+   Project: Sh1n1230/security-checker. Bug report number 423. License: MIT. Test included: no. Patch file: [192-security-checker-423.patch](fixes/192-security-checker-423.patch)
+
+193. [security-checker: public names in runner.py have no docstring (__init__ and capabilities)](fix-193-security-checker-417.md)
+   Project: Sh1n1230/security-checker. Bug report number 417. License: MIT. Test included: no. Patch file: [193-security-checker-417.patch](fixes/193-security-checker-417.patch)
+
+194. [security-checker: public names in errors.py have no docstring (three __init__ methods)](fix-194-security-checker-410.md)
+   Project: Sh1n1230/security-checker. Bug report number 410. License: MIT. Test included: no. Patch file: [194-security-checker-410.patch](fixes/194-security-checker-410.patch)
+
+195. [security-checker: public names in logging.py have no docstring (disable and set_run_id)](fix-195-security-checker-403.md)
+   Project: Sh1n1230/security-checker. Bug report number 403. License: MIT. Test included: no. Patch file: [195-security-checker-403.patch](fixes/195-security-checker-403.patch)
+
+196. [security-checker: public names in explain.py have no docstring (Explanation and load_report)](fix-196-security-checker-402.md)
+   Project: Sh1n1230/security-checker. Bug report number 402. License: MIT. Test included: no. Patch file: [196-security-checker-402.patch](fixes/196-security-checker-402.patch)
+
+197. [security-checker: twelve modules each lack one docstring](fix-197-security-checker-432.md)
+   Project: Sh1n1230/security-checker. Bug report number 432. License: MIT. Test included: no. Patch file: [197-security-checker-432.patch](fixes/197-security-checker-432.patch)
+
+198. [security-checker: no test covers a missing base address in the local endpoint check](fix-198-security-checker-536.md)
+   Project: Sh1n1230/security-checker. Bug report number 536. License: MIT. Test included: yes. Patch file: [198-security-checker-536.patch](fixes/198-security-checker-536.patch)
+
+199. [security-checker: no test covers a version check that fails in command_version](fix-199-security-checker-533.md)
+   Project: Sh1n1230/security-checker. Bug report number 533. License: MIT. Test included: yes. Patch file: [199-security-checker-533.patch](fixes/199-security-checker-533.patch)
+
+200. [security-checker: no test covers the day boundary helper of the quota record](fix-200-security-checker-529.md)
+   Project: Sh1n1230/security-checker. Bug report number 529. License: MIT. Test included: yes. Patch file: [200-security-checker-529.patch](fixes/200-security-checker-529.patch)
+
+201. [security-checker: no test covers the default place of the quota record](fix-201-security-checker-528.md)
+   Project: Sh1n1230/security-checker. Bug report number 528. License: MIT. Test included: yes. Patch file: [201-security-checker-528.patch](fixes/201-security-checker-528.patch)
+
+202. [security-checker: no test covers a less-than comparison of a severity with another type](fix-202-security-checker-521.md)
+   Project: Sh1n1230/security-checker. Bug report number 521. License: MIT. Test included: yes. Patch file: [202-security-checker-521.patch](fixes/202-security-checker-521.patch)
+
+203. [security-checker: no test covers a less-or-equal comparison of a severity with another type](fix-203-security-checker-520.md)
+   Project: Sh1n1230/security-checker. Bug report number 520. License: MIT. Test included: yes. Patch file: [203-security-checker-520.patch](fixes/203-security-checker-520.patch)
+
+204. [security-checker: no test covers a greater-or-equal comparison of a severity with another type](fix-204-security-checker-519.md)
+   Project: Sh1n1230/security-checker. Bug report number 519. License: MIT. Test included: yes. Patch file: [204-security-checker-519.patch](fixes/204-security-checker-519.patch)
+
+205. [security-checker: no test covers the place text of a candidate that has no file location](fix-205-security-checker-518.md)
+   Project: Sh1n1230/security-checker. Bug report number 518. License: MIT. Test included: yes. Patch file: [205-security-checker-518.patch](fixes/205-security-checker-518.patch)
+
+206. [security-checker: no test covers a quoted path in a diff header](fix-206-security-checker-515.md)
+   Project: Sh1n1230/security-checker. Bug report number 515. License: MIT. Test included: yes. Patch file: [206-security-checker-515.patch](fixes/206-security-checker-515.patch)
+
+207. [security-checker: no test covers a code finding without a location in the diff check](fix-207-security-checker-514.md)
+   Project: Sh1n1230/security-checker. Bug report number 514. License: MIT. Test included: yes. Patch file: [207-security-checker-514.patch](fixes/207-security-checker-514.patch)
+
+208. [security-checker: no test covers shrinking a code slice that already fits](fix-208-security-checker-498.md)
+   Project: Sh1n1230/security-checker. Bug report number 498. License: MIT. Test included: yes. Patch file: [208-security-checker-498.patch](fixes/208-security-checker-498.patch)
+
+209. [security-checker: no test covers the cases where no code window can be read](fix-209-security-checker-497.md)
+   Project: Sh1n1230/security-checker. Bug report number 497. License: MIT. Test included: yes. Patch file: [209-security-checker-497.patch](fixes/209-security-checker-497.patch)
+
+210. [security-checker: no test covers a read error in the text file reader](fix-210-security-checker-496.md)
+   Project: Sh1n1230/security-checker. Bug report number 496. License: MIT. Test included: yes. Patch file: [210-security-checker-496.patch](fixes/210-security-checker-496.patch)
+
+211. [security-checker: no test covers a path that cannot be resolved in resolve_inside](fix-211-security-checker-495.md)
+   Project: Sh1n1230/security-checker. Bug report number 495. License: MIT. Test included: yes. Patch file: [211-security-checker-495.patch](fixes/211-security-checker-495.patch)
+
+212. [security-checker: no test covers empty text or a real encoder in the token estimate](fix-212-security-checker-492.md)
+   Project: Sh1n1230/security-checker. Bug report number 492. License: MIT. Test included: yes. Patch file: [212-security-checker-492.patch](fixes/212-security-checker-492.patch)
+
+213. [security-checker: no test covers a config file that cannot be read or has the wrong shape](fix-213-security-checker-489.md)
+   Project: Sh1n1230/security-checker. Bug report number 489. License: MIT. Test included: yes. Patch file: [213-security-checker-489.patch](fixes/213-security-checker-489.patch)
+
+214. [security-checker: no test covers a report file that is missing or unreadable in explain](fix-214-security-checker-525.md)
+   Project: Sh1n1230/security-checker. Bug report number 525. License: MIT. Test included: yes. Patch file: [214-security-checker-525.patch](fixes/214-security-checker-525.patch)
+
+215. [security-checker: no test covers an id that matches no candidate or several candidates in explain](fix-215-security-checker-526.md)
+   Project: Sh1n1230/security-checker. Bug report number 526. License: MIT. Test included: yes. Patch file: [215-security-checker-526.patch](fixes/215-security-checker-526.patch)
+
+216. [security-checker: no test covers an unknown strategy or an old-style plugin in build_aggregator](fix-216-security-checker-469.md)
+   Project: Sh1n1230/security-checker. Bug report number 469. License: MIT. Test included: yes. Patch file: [216-security-checker-469.patch](fixes/216-security-checker-469.patch)
+
+217. [security-checker: no test covers a plugin that fails to load in discover_plugin_aggregators](fix-217-security-checker-468.md)
+   Project: Sh1n1230/security-checker. Bug report number 468. License: MIT. Test included: yes. Patch file: [217-security-checker-468.patch](fixes/217-security-checker-468.patch)
+
+218. [security-checker: no test covers a pricing file that is not valid YAML](fix-218-security-checker-522.md)
+   Project: Sh1n1230/security-checker. Bug report number 522. License: MIT. Test included: yes. Patch file: [218-security-checker-522.patch](fixes/218-security-checker-522.patch)
+
+219. [security-checker: public names in scanners/untrusted.py have no docstring (gitleaks_args and osv_args and semgrep_args and trivy_args)](fix-219-security-checker-427.md)
+   Project: Sh1n1230/security-checker. Bug report number 427. License: MIT. Test included: no. Patch file: [219-security-checker-427.patch](fixes/219-security-checker-427.patch)
+
+220. [security-checker: public names in observability/quota.py have no docstring (__init__ and default_quota_path and remaining and used)](fix-220-security-checker-405.md)
+   Project: Sh1n1230/security-checker. Bug report number 405. License: MIT. Test included: no. Patch file: [220-security-checker-405.patch](fixes/220-security-checker-405.patch)
+
+221. [security-checker: public names in eval/metrics.py have no docstring (deferred and dismissed and errored and reported)](fix-221-security-checker-394.md)
+   Project: Sh1n1230/security-checker. Bug report number 394. License: MIT. Test included: no. Patch file: [221-security-checker-394.patch](fixes/221-security-checker-394.patch)
+
+222. [security-checker: public names in eval/dataset.py have no docstring (negatives and positives)](fix-222-security-checker-393.md)
+   Project: Sh1n1230/security-checker. Bug report number 393. License: MIT. Test included: no. Patch file: [222-security-checker-393.patch](fixes/222-security-checker-393.patch)
+
+223. [security-checker: public names in models/candidate.py have no docstring (__init__ and as_key and make)](fix-223-security-checker-397.md)
+   Project: Sh1n1230/security-checker. Bug report number 397. License: MIT. Test included: no. Patch file: [223-security-checker-397.patch](fixes/223-security-checker-397.patch)
+
+224. [security-checker: public names in models/enums.py have no docstring (__ge__ and __gt__ and __le__ and __lt__)](fix-224-security-checker-398.md)
+   Project: Sh1n1230/security-checker. Bug report number 398. License: MIT. Test included: no. Patch file: [224-security-checker-398.patch](fixes/224-security-checker-398.patch)
+
+225. [security-checker: public names in observability/cost.py have no docstring (apply and default_pricing_paths and estimate and lookup)](fix-225-security-checker-400.md)
+   Project: Sh1n1230/security-checker. Bug report number 400. License: MIT. Test included: no. Patch file: [225-security-checker-400.patch](fixes/225-security-checker-400.patch)
+
+226. [security-checker: public names in review/reviewer.py have no docstring (two __init__ methods and model)](fix-226-security-checker-419.md)
+   Project: Sh1n1230/security-checker. Bug report number 419. License: MIT. Test included: no. Patch file: [226-security-checker-419.patch](fixes/226-security-checker-419.patch)
+
+227. [security-checker: public names in observability/trace.py have no docstring (__init__ and sha256_text and write_call and write_run)](fix-227-security-checker-406.md)
+   Project: Sh1n1230/security-checker. Bug report number 406. License: MIT. Test included: no. Patch file: [227-security-checker-406.patch](fixes/227-security-checker-406.patch)
+
+228. [security-checker: public names in observability/estimate.py have no docstring (Estimate and ReviewerEstimate and total_input_tokens and total_usd)](fix-228-security-checker-401.md)
+   Project: Sh1n1230/security-checker. Bug report number 401. License: MIT. Test included: no. Patch file: [228-security-checker-401.patch](fixes/228-security-checker-401.patch)
+
+229. [security-checker: public names in context/builder.py have no docstring (build)](fix-229-security-checker-383.md)
+   Project: Sh1n1230/security-checker. Bug report number 383. License: MIT. Test included: no. Patch file: [229-security-checker-383.patch](fixes/229-security-checker-383.patch)
+
+230. [security-checker: public names in aggregate/weighted.py have no docstring (__init__ and aggregate and weight_of)](fix-230-security-checker-381.md)
+   Project: Sh1n1230/security-checker. Bug report number 381. License: MIT. Test included: no. Patch file: [230-security-checker-381.patch](fixes/230-security-checker-381.patch)
+
+231. [security-checker: public names in aggregate/consensus.py have no docstring (__init__ and aggregate)](fix-231-security-checker-380.md)
+   Project: Sh1n1230/security-checker. Bug report number 380. License: MIT. Test included: no. Patch file: [231-security-checker-380.patch](fixes/231-security-checker-380.patch)
+
+232. [security-checker: public names in aggregate/base.py have no docstring (Aggregator and aggregate)](fix-232-security-checker-379.md)
+   Project: Sh1n1230/security-checker. Bug report number 379. License: MIT. Test included: no. Patch file: [232-security-checker-379.patch](fixes/232-security-checker-379.patch)
+
+233. [security-checker: public names in providers/http/dialects/openai_chat.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)](fix-233-security-checker-415.md)
+   Project: Sh1n1230/security-checker. Bug report number 415. License: MIT. Test included: no. Patch file: [233-security-checker-415.patch](fixes/233-security-checker-415.patch)
+
+234. [security-checker: public names in providers/http/dialects/ollama_chat.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)](fix-234-security-checker-414.md)
+   Project: Sh1n1230/security-checker. Bug report number 414. License: MIT. Test included: no. Patch file: [234-security-checker-414.patch](fixes/234-security-checker-414.patch)
+
+235. [security-checker: public names in providers/http/dialects/gemini_generate.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response and explain_error)](fix-235-security-checker-413.md)
+   Project: Sh1n1230/security-checker. Bug report number 413. License: MIT. Test included: no. Patch file: [235-security-checker-413.patch](fixes/235-security-checker-413.patch)
+
+236. [security-checker: public names in providers/http/dialects/anthropic_messages.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)](fix-236-security-checker-411.md)
+   Project: Sh1n1230/security-checker. Bug report number 411. License: MIT. Test included: no. Patch file: [236-security-checker-411.patch](fixes/236-security-checker-411.patch)
+
+237. [security-checker: public names in providers/http/dialects/base.py have no docstring (build_payload and headers and health_payload and parse_response)](fix-237-security-checker-412.md)
+   Project: Sh1n1230/security-checker. Bug report number 412. License: MIT. Test included: no. Patch file: [237-security-checker-412.patch](fixes/237-security-checker-412.patch)
+
+238. [security-checker: public names in providers/http/transport.py have no docstring (__init__ and aclose and capabilities and health_check)](fix-238-security-checker-416.md)
+   Project: Sh1n1230/security-checker. Bug report number 416. License: MIT. Test included: no. Patch file: [238-security-checker-416.patch](fixes/238-security-checker-416.patch)
+
+239. [security-checker: public names in providers/base.py have no docstring (aclose and apply and capabilities and complete and health_check)](fix-239-security-checker-408.md)
+   Project: Sh1n1230/security-checker. Bug report number 408. License: MIT. Test included: no. Patch file: [239-security-checker-408.patch](fixes/239-security-checker-408.patch)
+
+240. [security-checker: no test covers the row limit of the candidates table in the pull request comment](fix-240-security-checker-511.md)
+   Project: Sh1n1230/security-checker. Bug report number 511. License: MIT. Test included: yes. Patch file: [240-security-checker-511.patch](fixes/240-security-checker-511.patch)
+
+241. [security-checker: no test covers the cost in the footer of the pull request comment](fix-241-security-checker-512.md)
+   Project: Sh1n1230/security-checker. Bug report number 512. License: MIT. Test included: yes. Patch file: [241-security-checker-512.patch](fixes/241-security-checker-512.patch)
+
+242. [security-checker: no test covers the counts line of the pull request comment when nothing was judged](fix-242-security-checker-509.md)
+   Project: Sh1n1230/security-checker. Bug report number 509. License: MIT. Test included: yes. Patch file: [242-security-checker-509.patch](fixes/242-security-checker-509.patch)
+
+243. [security-checker: no test covers a quota record that cannot be written](fix-243-security-checker-530.md)
+   Project: Sh1n1230/security-checker. Bug report number 530. License: MIT. Test included: yes. Patch file: [243-security-checker-530.patch](fixes/243-security-checker-530.patch)
+
+244. [security-checker: no test covers severity aggregation with no vulnerable verdict or zero total weight](fix-244-security-checker-470.md)
+   Project: Sh1n1230/security-checker. Bug report number 470. License: MIT. Test included: yes. Patch file: [244-security-checker-470.patch](fixes/244-security-checker-470.patch)
+
+245. [security-checker: no test covers an event file that cannot be read in context_from_env](fix-245-security-checker-505.md)
+   Project: Sh1n1230/security-checker. Bug report number 505. License: MIT. Test included: yes. Patch file: [245-security-checker-505.patch](fixes/245-security-checker-505.patch)
+
+246. [security-checker: no test covers a missing or failing git in the diff helper](fix-246-security-checker-516.md)
+   Project: Sh1n1230/security-checker. Bug report number 516. License: MIT. Test included: yes. Patch file: [246-security-checker-516.patch](fixes/246-security-checker-516.patch)
+
+247. [security-checker: no test covers the advice texts of the provider check](fix-247-security-checker-531.md)
+   Project: Sh1n1230/security-checker. Bug report number 531. License: MIT. Test included: yes. Patch file: [247-security-checker-531.patch](fixes/247-security-checker-531.patch)
+
+248. [security-checker: public names in models/report.py have no docstring (count_by_severity and count_by_status and dump and has_failed_scanner and utcnow)](fix-248-security-checker-399.md)
+   Project: Sh1n1230/security-checker. Bug report number 399. License: MIT. Test included: no. Patch file: [248-security-checker-399.patch](fixes/248-security-checker-399.patch)
+
+249. [security-checker: public names in github/comment.py have no docstring (InlineComment and InlinePlan and finding_marker and render_inline)](fix-249-security-checker-396.md)
+   Project: Sh1n1230/security-checker. Bug report number 396. License: MIT. Test included: no. Patch file: [249-security-checker-396.patch](fixes/249-security-checker-396.patch)
+
+250. [security-checker: public names in review/prompts/__init__.py have no docstring (render_judge_system and render_user and sanitized)](fix-250-security-checker-418.md)
+   Project: Sh1n1230/security-checker. Bug report number 418. License: MIT. Test included: no. Patch file: [250-security-checker-418.patch](fixes/250-security-checker-418.patch)
+
+251. [security-checker: public names in testing/cassette.py have no docstring (__init__ and aclose and capabilities and complete and health_check and request_key)](fix-251-security-checker-428.md)
+   Project: Sh1n1230/security-checker. Bug report number 428. License: MIT. Test included: no. Patch file: [251-security-checker-428.patch](fixes/251-security-checker-428.patch)
+
+252. [security-checker: public names in review/scheduler.py have no docstring (three __init__ methods and two acquire methods and name and remaining)](fix-252-security-checker-421.md)
+   Project: Sh1n1230/security-checker. Bug report number 421. License: MIT. Test included: no. Patch file: [252-security-checker-421.patch](fixes/252-security-checker-421.patch)
+
+253. [security-checker: no test covers the cost text of the evaluation report](fix-253-security-checker-503.md)
+   Project: Sh1n1230/security-checker. Bug report number 503. License: MIT. Test included: yes. Patch file: [253-security-checker-503.patch](fixes/253-security-checker-503.patch)
+
+254. [security-checker: no test covers evaluation cases that cannot be read or have the wrong shape](fix-254-security-checker-499.md)
+   Project: Sh1n1230/security-checker. Bug report number 499. License: MIT. Test included: yes. Patch file: [254-security-checker-499.patch](fixes/254-security-checker-499.patch)
+
+255. [security-checker: no test covers the edge cases of settings taken from environment variables](fix-255-security-checker-490.md)
+   Project: Sh1n1230/security-checker. Bug report number 490. License: MIT. Test included: yes. Patch file: [255-security-checker-490.patch](fixes/255-security-checker-490.patch)
+
+256. [security-checker: no test covers the log level option of the command line](fix-256-security-checker-473.md)
+   Project: Sh1n1230/security-checker. Bug report number 473. License: MIT. Test included: yes. Patch file: [256-security-checker-473.patch](fixes/256-security-checker-473.patch)
+
+257. [security-checker: no test covers a tiktoken dictionary that cannot be loaded](fix-257-security-checker-491.md)
+   Project: Sh1n1230/security-checker. Bug report number 491. License: MIT. Test included: yes. Patch file: [257-security-checker-491.patch](fixes/257-security-checker-491.patch)
+
+258. [security-checker: public names in scanners/base.py have no docstring (__init__ and elapsed_ms and failed and ok and probe and scan and skipped)](fix-258-security-checker-422.md)
+   Project: Sh1n1230/security-checker. Bug report number 422. License: MIT. Test included: no. Patch file: [258-security-checker-422.patch](fixes/258-security-checker-422.patch)
+
+259. [security-checker: public names in providers/check.py have no docstring (CheckResult and ProviderCatalog and Step and check_reviewer and ok and probe_task)](fix-259-security-checker-409.md)
+   Project: Sh1n1230/security-checker. Bug report number 409. License: MIT. Test included: no. Patch file: [259-security-checker-409.patch](fixes/259-security-checker-409.patch)
+
+260. [security-checker: no test covers the lookup of evaluation results by case id](fix-260-security-checker-504.md)
+   Project: Sh1n1230/security-checker. Bug report number 504. License: MIT. Test included: yes. Patch file: [260-security-checker-504.patch](fixes/260-security-checker-504.patch)
+
+261. [security-checker: no test covers the settings overrides built from command line options](fix-261-security-checker-472.md)
+   Project: Sh1n1230/security-checker. Bug report number 472. License: MIT. Test included: yes. Patch file: [261-security-checker-472.patch](fixes/261-security-checker-472.patch)
+
+262. [security-checker: no test covers inline comment planning when inline comments are turned off](fix-262-security-checker-513.md)
+   Project: Sh1n1230/security-checker. Bug report number 513. License: MIT. Test included: yes. Patch file: [262-security-checker-513.patch](fixes/262-security-checker-513.patch)
+
+263. [security-checker: public names in policy/ignore.py have no docstring (Annotation and IgnoreFile and RuleIgnore and __init__ and find and load_ignore_file and matches and parse_annotation and rule_matches)](fix-263-security-checker-407.md)
+   Project: Sh1n1230/security-checker. Bug report number 407. License: MIT. Test included: no. Patch file: [263-security-checker-407.patch](fixes/263-security-checker-407.patch)
+
+264. [security-checker: public names in github/client.py have no docstring (__enter__ and __exit__ and two __init__ methods and close and create_issue_comment and create_review and head_sha and issue_comments and pull_files and review_comments and update_issue_comment)](fix-264-security-checker-395.md)
+   Project: Sh1n1230/security-checker. Bug report number 395. License: MIT. Test included: no. Patch file: [264-security-checker-395.patch](fixes/264-security-checker-395.patch)
+
+265. [security-checker: no test covers reading the head commit of a pull request](fix-265-security-checker-507.md)
+   Project: Sh1n1230/security-checker. Bug report number 507. License: MIT. Test included: yes. Patch file: [265-security-checker-507.patch](fixes/265-security-checker-507.patch)
+
+266. [security-checker: no test covers a connection failure or a non-JSON error body in the GitHub client](fix-266-security-checker-506.md)
+   Project: Sh1n1230/security-checker. Bug report number 506. License: MIT. Test included: yes. Patch file: [266-security-checker-506.patch](fixes/266-security-checker-506.patch)
+
+267. [security-checker: public names in testing/fakes.py have no docstring (two __init__ methods and aclose and capabilities and complete and health_check and probe and scan)](fix-267-security-checker-429.md)
+   Project: Sh1n1230/security-checker. Bug report number 429. License: MIT. Test included: no. Patch file: [267-security-checker-429.patch](fixes/267-security-checker-429.patch)
+
+268. [security-checker: public names in testing/provider_contract.py have no docstring (make_provider and make_request and test_aclose_is_idempotent and test_capabilities_are_valid and test_complete_returns_response and test_identity_fields)](fix-268-security-checker-430.md)
+   Project: Sh1n1230/security-checker. Bug report number 430. License: MIT. Test included: no. Patch file: [268-security-checker-430.patch](fixes/268-security-checker-430.patch)
+
+269. [security-checker: public names in testing/scanner_contract.py have no docstring (make_scanner and test_candidates_are_well_formed and test_identity and test_ids_are_stable_across_runs and test_probe_does_not_raise and test_status_is_explicit)](fix-269-security-checker-431.md)
+   Project: Sh1n1230/security-checker. Bug report number 431. License: MIT. Test included: no. Patch file: [269-security-checker-431.patch](fixes/269-security-checker-431.patch)
+
+270. [security-checker: no test covers the summary of the weighted strategy when no reviewer said vulnerable](fix-270-security-checker-471.md)
+   Project: Sh1n1230/security-checker. Bug report number 471. License: MIT. Test included: yes. Patch file: [270-security-checker-471.patch](fixes/270-security-checker-471.patch)
+
+271. [security-checker: no test covers the combined detection of process and HTTP reviewers](fix-271-security-checker-534.md)
+   Project: Sh1n1230/security-checker. Bug report number 534. License: MIT. Test included: yes. Patch file: [271-security-checker-534.patch](fixes/271-security-checker-534.patch)
+
+272. [security-checker: no test covers a provider plugin that fails to load](fix-272-security-checker-554.md)
+   Project: Sh1n1230/security-checker. Bug report number 554. License: MIT. Test included: yes. Patch file: [272-security-checker-554.patch](fixes/272-security-checker-554.patch)
+
+273. [security-checker: no test covers broken preset capabilities or a raised output token limit](fix-273-security-checker-555.md)
+   Project: Sh1n1230/security-checker. Bug report number 555. License: MIT. Test included: yes. Patch file: [273-security-checker-555.patch](fixes/273-security-checker-555.patch)
+
+274. [security-checker: no test covers an http reviewer whose base_url cannot be resolved](fix-274-security-checker-556.md)
+   Project: Sh1n1230/security-checker. Bug report number 556. License: MIT. Test included: yes. Patch file: [274-security-checker-556.patch](fixes/274-security-checker-556.patch)
+
+275. [security-checker: no test covers a process reviewer whose command cannot be resolved](fix-275-security-checker-557.md)
+   Project: Sh1n1230/security-checker. Bug report number 557. License: MIT. Test included: yes. Patch file: [275-security-checker-557.patch](fixes/275-security-checker-557.patch)
+
+276. [security-checker: no test covers a reviewer whose transport belongs to a plugin](fix-276-security-checker-558.md)
+   Project: Sh1n1230/security-checker. Bug report number 558. License: MIT. Test included: yes. Patch file: [276-security-checker-558.patch](fixes/276-security-checker-558.patch)
+
+277. [security-checker: no test covers closing the HTTP client that the provider created](fix-277-security-checker-547.md)
+   Project: Sh1n1230/security-checker. Bug report number 547. License: MIT. Test included: yes. Patch file: [277-security-checker-547.patch](fixes/277-security-checker-547.patch)
+
+278. [security-checker: no test covers a 200 answer whose JSON is a list or a bare value](fix-278-security-checker-548.md)
+   Project: Sh1n1230/security-checker. Bug report number 548. License: MIT. Test included: yes. Patch file: [278-security-checker-548.patch](fixes/278-security-checker-548.patch)
+
+279. [security-checker: no test covers sending a seed or joining the system text into the user turn for Gemini](fix-279-security-checker-537.md)
+   Project: Sh1n1230/security-checker. Bug report number 537. License: MIT. Test included: yes. Patch file: [279-security-checker-537.patch](fixes/279-security-checker-537.patch)
+
+280. [security-checker: no test covers the hint shown when Gemini rejects the response schema](fix-280-security-checker-540.md)
+   Project: Sh1n1230/security-checker. Bug report number 540. License: MIT. Test included: yes. Patch file: [280-security-checker-540.patch](fixes/280-security-checker-540.patch)
+
+281. [security-checker: no test covers the suppression row or the false positive count of the report summary](fix-281-security-checker-559.md)
+   Project: Sh1n1230/security-checker. Bug report number 559. License: MIT. Test included: yes. Patch file: [281-security-checker-559.patch](fixes/281-security-checker-559.patch)
+
+282. [bitwarden-to-apple-keychain converter: one multi-site entry is reported as 1 multi-site entries](fix-282-bitwarden-to-apple-keychain-7.md)
+   Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script. Bug report number 7. License: MIT. Test included: yes. Patch file: [282-bitwarden-to-apple-keychain-7.patch](fixes/282-bitwarden-to-apple-keychain-7.patch)
+
+283. [bitwarden-to-apple-keychain converter: empty logins are counted as non-login entries in the skip message](fix-283-bitwarden-to-apple-keychain-4.md)
+   Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script. Bug report number 4. License: MIT. Test included: yes. Patch file: [283-bitwarden-to-apple-keychain-4.patch](fixes/283-bitwarden-to-apple-keychain-4.patch)
+
+284. [bitwarden-to-apple-keychain converter: no way to choose where the Chrome CSV is written](fix-284-bitwarden-to-apple-keychain-5.md)
+   Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script. Bug report number 5. License: MIT. Test included: yes. Patch file: [284-bitwarden-to-apple-keychain-5.patch](fixes/284-bitwarden-to-apple-keychain-5.patch)
+
+285. [security-checker: no test covers loading scanner plugins or a scanner plugin that fails to load](fix-285-security-checker-588.md)
+   Project: Sh1n1230/security-checker. Bug report number 588. License: MIT. Test included: yes. Patch file: [285-security-checker-588.patch](fixes/285-security-checker-588.patch)
+
+286. [security-checker: no test covers the entries that the trivy parser skips](fix-286-security-checker-592.md)
+   Project: Sh1n1230/security-checker. Bug report number 592. License: MIT. Test included: yes. Patch file: [286-security-checker-592.patch](fixes/286-security-checker-592.patch)
+
+287. [security-checker: no test covers a report section with more findings than the section limit](fix-287-security-checker-560.md)
+   Project: Sh1n1230/security-checker. Bug report number 560. License: MIT. Test included: yes. Patch file: [287-security-checker-560.patch](fixes/287-security-checker-560.patch)
+
+288. [security-checker: no test covers the summary comment limits for the number of findings and the body length](fix-288-security-checker-508.md)
+   Project: Sh1n1230/security-checker. Bug report number 508. License: MIT. Test included: yes. Patch file: [288-security-checker-508.patch](fixes/288-security-checker-508.patch)
+
+289. [security-checker: no test covers the entries that the osv parser skips](fix-289-security-checker-586.md)
+   Project: Sh1n1230/security-checker. Bug report number 586. License: MIT. Test included: yes. Patch file: [289-security-checker-586.patch](fixes/289-security-checker-586.patch)
+
+290. [security-checker: no test covers the budget that is left for the judge step](fix-290-security-checker-575.md)
+   Project: Sh1n1230/security-checker. Bug report number 575. License: MIT. Test included: yes. Patch file: [290-security-checker-575.patch](fixes/290-security-checker-575.patch)
+
+291. [security-checker: no test covers a rate limiter slot that frees up after one minute](fix-291-security-checker-563.md)
+   Project: Sh1n1230/security-checker. Bug report number 563. License: MIT. Test included: yes. Patch file: [291-security-checker-563.patch](fixes/291-security-checker-563.patch)
+
+292. [security-checker: no test covers the file limit or the skipped folders or the auth marker of the repository facts](fix-292-security-checker-493.md)
+   Project: Sh1n1230/security-checker. Bug report number 493. License: MIT. Test included: yes. Patch file: [292-security-checker-493.patch](fixes/292-security-checker-493.patch)
+
+293. [security-checker: bare numbers 4.0 and 7.0 and 9.0 in the CVSS score to severity mapping](fix-293-security-checker-377.md)
+   Project: Sh1n1230/security-checker. Bug report number 377. License: MIT. Test included: no. Patch file: [293-security-checker-377.patch](fixes/293-security-checker-377.patch)
+
+294. [vericode: the command line has no --version flag](fix-294-vericode-1.md)
+   Project: LucasXlab/vericode. Bug report number 1. License: MIT. Test included: yes. Patch file: [294-vericode-1.patch](fixes/294-vericode-1.patch)
+
+295. [security-checker: no test covers the warning section of the evaluation table](fix-295-security-checker-502.md)
+   Project: Sh1n1230/security-checker. Bug report number 502. License: MIT. Test included: yes. Patch file: [295-security-checker-502.patch](fixes/295-security-checker-502.patch)
+
+296. [security-checker: no test covers how the summary comment shows a reviewer verdict that failed](fix-296-security-checker-510.md)
+   Project: Sh1n1230/security-checker. Bug report number 510. License: MIT. Test included: yes. Patch file: [296-security-checker-510.patch](fixes/296-security-checker-510.patch)
+
+297. [btclib-wallet: the key_wallet docstring quotes a sentence that the bms docstring of btclib no longer holds](fix-297-btclib-wallet-755.md)
+   Project: btclib-org/btclib-wallet. Bug report number 755. License: MIT. Test included: no. Patch file: [297-btclib-wallet-755.patch](fixes/297-btclib-wallet-755.patch)
+
+298. [security-checker: the CWE list of a finding includes CWEs from reviewers who judged the code not vulnerable](fix-298-security-checker-460.md)
+   Project: Sh1n1230/security-checker. Bug report number 460. License: MIT. Test included: yes. Patch file: [298-security-checker-460.patch](fixes/298-security-checker-460.patch)
+
+299. [security-checker: --preset with ../ reads a YAML file outside the presets folder](fix-299-security-checker-211.md)
+   Project: Sh1n1230/security-checker. Bug report number 211. License: MIT. Test included: yes. Patch file: [299-security-checker-211.patch](fixes/299-security-checker-211.patch)
+
+300. [security-checker: repository facts are empty when the checked folder sits under a folder named build or vendor](fix-300-security-checker-304.md)
+   Project: Sh1n1230/security-checker. Bug report number 304. License: MIT. Test included: yes. Patch file: [300-security-checker-304.patch](fixes/300-security-checker-304.patch)
+
+301. [security-checker: baseline update shows a traceback when the suppression rules cannot be loaded](fix-301-security-checker-192.md)
+   Project: Sh1n1230/security-checker. Bug report number 192. License: MIT. Test included: yes. Patch file: [301-security-checker-192.patch](fixes/301-security-checker-192.patch)
+
+302. [security-checker: trace files are written with permissions that let other users of the machine read them](fix-302-security-checker-317.md)
+   Project: Sh1n1230/security-checker. Bug report number 317. License: MIT. Test included: yes. Patch file: [302-security-checker-317.patch](fixes/302-security-checker-317.patch)
+
+303. [security-checker: report.md puts reviewer names and rule IDs between backticks without code_span](fix-303-security-checker-266.md)
+   Project: Sh1n1230/security-checker. Bug report number 266. License: MIT. Test included: yes. Patch file: [303-security-checker-266.patch](fixes/303-security-checker-266.patch)
+
+304. [security-checker: error messages lose text in square brackets or crash with MarkupError](fix-304-security-checker-206.md)
+   Project: Sh1n1230/security-checker. Bug report number 206. License: MIT. Test included: yes. Patch file: [304-security-checker-206.patch](fixes/304-security-checker-206.patch)
+
+305. [security-checker: the CWE named by the judge never reaches the finding](fix-305-security-checker-463.md)
+   Project: Sh1n1230/security-checker. Bug report number 463. License: MIT. Test included: yes. Patch file: [305-security-checker-463.patch](fixes/305-security-checker-463.patch)
+
+306. [security-checker: review --dry-run and --estimate show a traceback when the scan raises a configuration error](fix-306-security-checker-187.md)
+   Project: Sh1n1230/security-checker. Bug report number 187. License: MIT. Test included: yes. Patch file: [306-security-checker-187.patch](fixes/306-security-checker-187.patch)
+
+307. [security-checker: config show and providers check accept a folder that does not exist](fix-307-security-checker-227.md)
+   Project: Sh1n1230/security-checker. Bug report number 227. License: MIT. Test included: yes. Patch file: [307-security-checker-227.patch](fixes/307-security-checker-227.patch)
+
+308. [security-checker: a cancelled scan leaves the scanner process running](fix-308-security-checker-332.md)
+   Project: Sh1n1230/security-checker. Bug report number 332. License: MIT. Test included: yes. Patch file: [308-security-checker-332.patch](fixes/308-security-checker-332.patch)
+
+309. [security-checker: the fix example in report.md is a code block with no language](fix-309-security-checker-294.md)
+   Project: Sh1n1230/security-checker. Bug report number 294. License: MIT. Test included: yes. Patch file: [309-security-checker-294.patch](fixes/309-security-checker-294.patch)
+
+310. [security-checker: the CI run of one commit on main is cancelled when the next commit is merged](fix-310-security-checker-254.md)
+   Project: Sh1n1230/security-checker. Bug report number 254. License: MIT. Test included: no. Patch file: [310-security-checker-254.patch](fixes/310-security-checker-254.patch)
+
+311. [security-checker: an ignore annotation with empty brackets suppresses every rule on the line](fix-311-security-checker-441.md)
+   Project: Sh1n1230/security-checker. Bug report number 441. License: MIT. Test included: yes. Patch file: [311-security-checker-441.patch](fixes/311-security-checker-441.patch)
+
+312. [security-checker: a strict run that ends with exit code 3 drops the policy violations that hold at the same time](fix-312-security-checker-459.md)
+   Project: Sh1n1230/security-checker. Bug report number 459. License: MIT. Test included: yes. Patch file: [312-security-checker-459.patch](fixes/312-security-checker-459.patch)
+
+313. [security-checker: the evaluation table embeds model text and names with no cleaning](fix-313-security-checker-328.md)
+   Project: Sh1n1230/security-checker. Bug report number 328. License: MIT. Test included: yes. Patch file: [313-security-checker-328.patch](fixes/313-security-checker-328.patch)
+
+314. [security-checker: auto language detection gives zh_TW and zh_CN the same language and drops @latin](fix-314-security-checker-305.md)
+   Project: Sh1n1230/security-checker. Bug report number 305. License: MIT. Test included: yes. Patch file: [314-security-checker-305.patch](fixes/314-security-checker-305.patch)
+
+315. [security-checker: an evaluation case with no rationale loads silently although the docs call rationale required](fix-315-security-checker-235.md)
+   Project: Sh1n1230/security-checker. Bug report number 235. License: MIT. Test included: yes. Patch file: [315-security-checker-235.patch](fixes/315-security-checker-235.patch)
+
+316. [security-checker: LC_ALL=C is ignored and the report language comes from LANG](fix-316-security-checker-221.md)
+   Project: Sh1n1230/security-checker. Bug report number 221. License: MIT. Test included: yes. Patch file: [316-security-checker-221.patch](fixes/316-security-checker-221.patch)
+
+317. [security-checker: the --exclude help does not say that the option replaces the default excludes](fix-317-security-checker-228.md)
+   Project: Sh1n1230/security-checker. Bug report number 228. License: MIT. Test included: no. Patch file: [317-security-checker-228.patch](fixes/317-security-checker-228.patch)
+
+318. [security-checker: semgrep severities CRITICAL and HIGH and MEDIUM are all treated as low](fix-318-security-checker-271.md)
+   Project: Sh1n1230/security-checker. Bug report number 271. License: MIT. Test included: yes. Patch file: [318-security-checker-271.patch](fixes/318-security-checker-271.patch)
+
+319. [security-checker: providers check starts a new event loop for every reviewer](fix-319-security-checker-200.md)
+   Project: Sh1n1230/security-checker. Bug report number 200. License: MIT. Test included: yes. Patch file: [319-security-checker-200.patch](fixes/319-security-checker-200.patch)
+
+320. [security-checker: internal Japanese docstrings are sent to the model inside the answer schema](fix-320-security-checker-290.md)
+   Project: Sh1n1230/security-checker. Bug report number 290. License: MIT. Test included: yes. Patch file: [320-security-checker-290.patch](fixes/320-security-checker-290.patch)
+
+321. [security-checker: an unexpected exception ends with exit code 1 which also means a policy violation](fix-321-security-checker-207.md)
+   Project: Sh1n1230/security-checker. Bug report number 207. License: MIT. Test included: yes. Patch file: [321-security-checker-207.patch](fixes/321-security-checker-207.patch)
+
+322. [security-checker: scanner error output goes into report.json with keys and proxy passwords in clear text](fix-322-security-checker-701.md)
+   Project: Sh1n1230/security-checker. Bug report number 701. License: MIT. Test included: yes. Patch file: [322-security-checker-701.patch](fixes/322-security-checker-701.patch)
+
+323. [security-checker: no test covers a scanner command that runs past its timeout](fix-323-security-checker-576.md)
+   Project: Sh1n1230/security-checker. Bug report number 576. License: MIT. Test included: yes. Patch file: [323-security-checker-576.patch](fixes/323-security-checker-576.patch)
+
+324. [security-checker: the PR summary comment says nothing about scanners that were skipped](fix-324-security-checker-598.md)
+   Project: Sh1n1230/security-checker. Bug report number 598. License: MIT. Test included: yes. Patch file: [324-security-checker-598.patch](fixes/324-security-checker-598.patch)
+
+325. [security-checker: the PR summary calls false positives suppressed which reads like baseline suppression](fix-325-security-checker-601.md)
+   Project: Sh1n1230/security-checker. Bug report number 601. License: MIT. Test included: yes. Patch file: [325-security-checker-601.patch](fixes/325-security-checker-601.patch)
+
+326. [DL_bathy: set_reproducible switches cudnn.benchmark on which undoes deterministic training](fix-326-DL_bathy-37.md)
+   Project: buckai-observatory/DL_bathy. Bug report number 37. License: MIT. Test included: yes. Patch file: [326-DL_bathy-37.patch](fixes/326-DL_bathy-37.patch)
+
+327. [bastproxy: the Clients table shows the text Term Type in place of the terminal type of the client](fix-327-bastproxy-307.md)
+   Project: endavis/bastproxy. Bug report number 307. License: MIT. Test included: yes. Patch file: [327-bastproxy-307.patch](fixes/327-bastproxy-307.patch)
+
+328. [eDB: the key-value prefix scan treats _ and % as wildcards and ignores letter case](fix-328-eDB-108.md)
+   Project: embeddedos-org/eDB. Bug report number 108. License: MIT. Test included: yes. Patch file: [328-eDB-108.patch](fixes/328-eDB-108.patch)
+
+329. [security-checker: init --stdout mixes the detection list into the YAML on standard output](fix-329-security-checker-209.md)
+   Project: Sh1n1230/security-checker. Bug report number 209. License: MIT. Test included: yes. Patch file: [329-security-checker-209.patch](fixes/329-security-checker-209.patch)
+
+330. [security-checker: providers check and baseline update hide the warnings about settings that have no effect](fix-330-security-checker-214.md)
+   Project: Sh1n1230/security-checker. Bug report number 214. License: MIT. Test included: yes. Patch file: [330-security-checker-214.patch](fixes/330-security-checker-214.patch)
+
+331. [security-checker: the warning about files written by a reviewer stops at 20 and hides how many more there are](fix-331-security-checker-613.md)
+   Project: Sh1n1230/security-checker. Bug report number 613. License: MIT. Test included: yes. Patch file: [331-security-checker-613.patch](fixes/331-security-checker-613.patch)
+
+332. [security-checker: the PR summary says no problems when every review failed](fix-332-security-checker-597.md)
+   Project: Sh1n1230/security-checker. Bug report number 597. License: MIT. Test included: yes. Patch file: [332-security-checker-597.patch](fixes/332-security-checker-597.patch)
+
+333. [security-checker: an evaluation case can write outside the temporary workspace through ../ in its id or path](fix-333-security-checker-624.md)
+   Project: Sh1n1230/security-checker. Bug report number 624. License: MIT. Test included: yes. Patch file: [333-security-checker-624.patch](fixes/333-security-checker-624.patch)
+
+334. [security-checker: the action downloads Linux scanner binaries on macOS and Windows runners and fails later](fix-334-security-checker-648.md)
+   Project: Sh1n1230/security-checker. Bug report number 648. License: MIT. Test included: no. Patch file: [334-security-checker-648.patch](fixes/334-security-checker-648.patch)
+
+335. [security-checker: a changed binary file is missing from the changed files of a diff](fix-335-security-checker-670.md)
+   Project: Sh1n1230/security-checker. Bug report number 670. License: MIT. Test included: yes. Patch file: [335-security-checker-670.patch](fixes/335-security-checker-670.patch)
+
+336. [security-checker: the pre-commit hook reports a gitleaks crash as a leaked secret](fix-336-security-checker-671.md)
+   Project: Sh1n1230/security-checker. Bug report number 671. License: MIT. Test included: no. Patch file: [336-security-checker-671.patch](fixes/336-security-checker-671.patch)
+
+337. [security-checker: the command line has no --version flag](fix-337-security-checker-196.md)
+   Project: Sh1n1230/security-checker. Bug report number 196. License: MIT. Test included: yes. Patch file: [337-security-checker-196.patch](fixes/337-security-checker-196.patch)
+
+338. [security-checker: the action always passes --fail-on so policy.fail_on in the settings file never applies](fix-338-security-checker-249.md)
+   Project: Sh1n1230/security-checker. Bug report number 249. License: MIT. Test included: no. Patch file: [338-security-checker-249.patch](fixes/338-security-checker-249.patch)
+
+339. [security-checker: the SARIF upload category of the action is fixed so a monorepo cannot upload more than one result](fix-339-security-checker-330.md)
+   Project: Sh1n1230/security-checker. Bug report number 330. License: MIT. Test included: no. Patch file: [339-security-checker-330.patch](fixes/339-security-checker-330.patch)
+
+340. [security-checker: dependency findings from osv carry no CWE although the advisory names one](fix-340-security-checker-276.md)
+   Project: Sh1n1230/security-checker. Bug report number 276. License: MIT. Test included: yes. Patch file: [340-security-checker-276.patch](fixes/340-security-checker-276.patch)
+
+341. [security-checker: implicit string concatenation inside list elements looks like a missing comma](fix-341-security-checker-682.md)
+   Project: Sh1n1230/security-checker. Bug report number 682. License: MIT. Test included: no. Patch file: [341-security-checker-682.patch](fixes/341-security-checker-682.patch)
+
+342. [security-checker: the security model page does not say that the trace keeps the full answer of the model](fix-342-security-checker-659.md)
+   Project: Sh1n1230/security-checker. Bug report number 659. License: MIT. Test included: no. Patch file: [342-security-checker-659.patch](fixes/342-security-checker-659.patch)
+
+343. [agent-ops: an inspection test fails under make gate because the nested make prints directory lines](fix-343-agent-ops-308.md)
+   Project: jesdi/agent-ops. Bug report number 308. License: MIT. Test included: yes. Patch file: [343-agent-ops-308.patch](fixes/343-agent-ops-308.patch)
+
+344. [bot-be-named: ~deletehydra says Failed to delete tab 'None' when the tab is already gone](fix-344-bot-be-named-443.md)
+   Project: PuzzleTechHub/bot-be-named. Bug report number 443. License: MIT. Test included: no. Patch file: [344-bot-be-named-443.patch](fixes/344-bot-be-named-443.patch)
+
+345. [loqctl: a busy firmware during a mode switch reports an error about limits](fix-345-loqctl-258.md)
+   Project: liualt/loqctl. Bug report number 258. License: GPL-3.0. Test included: yes. Patch file: [345-loqctl-258.patch](fixes/345-loqctl-258.patch)
+
+346. [coding-agent-skills: the audit rotation record accepts dates in non-ASCII digits and dates that do not exist](fix-346-coding-agent-skills-2544.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2544. License: MIT. Test included: yes. Patch file: [346-coding-agent-skills-2544.patch](fixes/346-coding-agent-skills-2544.patch)
+
+347. [coding-agent-skills: a release entry that is not an object is skipped like a draft](fix-347-coding-agent-skills-2530.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2530. License: MIT. Test included: yes. Patch file: [347-coding-agent-skills-2530.patch](fixes/347-coding-agent-skills-2530.patch)
+
+348. [pymor: DiscreteTimeStepper reports the time of the previous step](fix-348-pymor-2677.md)
+   Project: pymor/pymor. Bug report number 2677. License: BSD-2-Clause. Test included: yes. Patch file: [348-pymor-2677.patch](fixes/348-pymor-2677.patch)
+
+349. [coding-agent-skills: a local reviewer manifest that cannot be examined is printed as missing](fix-349-coding-agent-skills-2540.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2540. License: MIT. Test included: yes. Patch file: [349-coding-agent-skills-2540.patch](fixes/349-coding-agent-skills-2540.patch)
+
+350. [coding-agent-skills: the malformed-input corpus feeds parse_codex_catalog lines split by splitlines()](fix-350-coding-agent-skills-2527.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2527. License: MIT. Test included: no. Patch file: [350-coding-agent-skills-2527.patch](fixes/350-coding-agent-skills-2527.patch)
+
+351. [coding-agent-skills: the shepherd script docstring says the tick hands each merge to repo-cleanup](fix-351-coding-agent-skills-2524.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2524. License: MIT. Test included: no. Patch file: [351-coding-agent-skills-2524.patch](fixes/351-coding-agent-skills-2524.patch)
+
+352. [loqctl: a power mode change during a fan curve write still reports success](fix-352-loqctl-259.md)
+   Project: liualt/loqctl. Bug report number 259. License: GPL-3.0. Test included: yes. Patch file: [352-loqctl-259.patch](fixes/352-loqctl-259.patch)
+
+353. [coding-agent-skills: two FAILED lines print outside text without flat_text](fix-353-coding-agent-skills-2536.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2536. License: MIT. Test included: no. Patch file: [353-coding-agent-skills-2536.patch](fixes/353-coding-agent-skills-2536.patch)
+
+354. [security-checker: two contract tests join two conditions in one assert so a failure does not say which one broke](fix-354-security-checker-691.md)
+   Project: Sh1n1230/security-checker. Bug report number 691. License: MIT. Test included: no. Patch file: [354-security-checker-691.patch](fixes/354-security-checker-691.patch)
+
+355. [security-checker: an import inside a function of the process runner has no stated reason](fix-355-security-checker-689.md)
+   Project: Sh1n1230/security-checker. Bug report number 689. License: MIT. Test included: no. Patch file: [355-security-checker-689.patch](fixes/355-security-checker-689.patch)
+
+356. [security-checker: the internal function _diff_scope takes a true or false value as a positional argument](fix-356-security-checker-693.md)
+   Project: Sh1n1230/security-checker. Bug report number 693. License: MIT. Test included: no. Patch file: [356-security-checker-693.patch](fixes/356-security-checker-693.patch)
+
+357. [coding-agent-skills: the trust-boundary route of review-repository misses the hub guard option suite and its fixture](fix-357-coding-agent-skills-2533.md)
+   Project: EJRyan89/coding-agent-skills. Bug report number 2533. License: MIT. Test included: no. Patch file: [357-coding-agent-skills-2533.patch](fixes/357-coding-agent-skills-2533.patch)
+
+358. [wemod-launcher: scanfolderforversions calls os.makedirs with exists_ok and crashes with TypeError](fix-358-wemod-launcher-337.md)
+   Project: DeckCheatz/wemod-launcher. Bug report number 337. License: AGPL-3.0. Test included: no. Patch file: [358-wemod-launcher-337.patch](fixes/358-wemod-launcher-337.patch)
+
+359. [fitbenchmarking: typos in three error messages](fix-359-fitbenchmarking-1804.md)
+   Project: fitbenchmarking/fitbenchmarking. Bug report number 1804. License: BSD-3-Clause. Test included: no. Patch file: [359-fitbenchmarking-1804.patch](fixes/359-fitbenchmarking-1804.patch)
+
+360. [jupyter-builder: sharedPackages in metadata_schema.json is never validated because of ref in place of $ref](fix-360-jupyter-builder-201.md)
+   Project: jupyterlab/jupyter-builder. Bug report number 201. License: BSD-3-Clause. Test included: no. Patch file: [360-jupyter-builder-201.patch](fixes/360-jupyter-builder-201.patch)
+
+361. [neuralforecast: Tweedie.variance raises AttributeError because of the misspelled torch.ones_line](fix-361-neuralforecast-1693.md)
+   Project: Nixtla/neuralforecast. Bug report number 1693. License: Apache-2.0. Test included: yes. Patch file: [361-neuralforecast-1693.patch](fixes/361-neuralforecast-1693.patch)
+
+362. [aiogzip: writelines() drops earlier lines of a batch when a later line fails to encode](fix-362-aiogzip-176.md)
+   Project: geoff-davis/aiogzip. Bug report number 176. License: MIT. Test included: yes. Patch file: [362-aiogzip-176.patch](fixes/362-aiogzip-176.patch)
+
+363. [Vultron: markdownlint ignores leave out the mkdocs build output so a bare run lints generated files](fix-363-Vultron-6187.md)
+   Project: CERTCC/Vultron. Bug report number 6187. License: MIT (SEI). Test included: no. Patch file: [363-Vultron-6187.patch](fixes/363-Vultron-6187.patch)
+
+364. [cam-ai: the eventer keeps the old tag names after the school of the eventer is changed](fix-364-cam-ai-172.md)
+   Project: ludgerh/cam-ai. Bug report number 172. License: GPL-3.0. Test included: no. Patch file: [364-cam-ai-172.patch](fixes/364-cam-ai-172.patch)
+
+365. [Evennia: the multidescer contrib shows the misspelled heading Decsription](fix-365-evennia-3990.md)
+   Project: evennia/evennia. Bug report number 3990. License: BSD-3-Clause. Test included: no. Patch file: [365-evennia-3990.patch](fixes/365-evennia-3990.patch)
+
+366. [heat-risk-cuda: a misspelled name in --impls crashes the benchmark after other timings are done](fix-366-heat-risk-cuda-28.md)
+   Project: VolodymyrLinuxovich/heat-risk-cuda. Bug report number 28. License: MIT. Test included: yes. Patch file: [366-heat-risk-cuda-28.patch](fixes/366-heat-risk-cuda-28.patch)
+
+367. [DataLoom: the Contents list of CONTRIBUTING.md has a misspelled entry and wrong nesting](fix-367-dataloom-626.md)
+   Project: c2siorg/dataloom. Bug report number 626. License: Apache-2.0. Test included: no. Patch file: [367-dataloom-626.patch](fixes/367-dataloom-626.patch)
+
+368. [Arcane: README.md closes a code block one line early and lists JavaScript assets under styles](fix-368-arcane-51.md)
+   Project: capachow/arcane. Bug report number 51. License: MIT. Test included: no. Patch file: [368-arcane-51.patch](fixes/368-arcane-51.patch)
+
+369. [ws4kp: Future Radar logs a note on every refresh and misspells the host name in the note](fix-369-ws4kp-118.md)
+   Project: jacaudi/ws4kp. Bug report number 118. License: MIT. Test included: no. Patch file: [369-ws4kp-118.patch](fixes/369-ws4kp-118.patch)
+
+370. [microsphere-spring: the public test helper createPreFightRequest misspells pre-flight](fix-370-microsphere-spring-321.md)
+   Project: microsphere-projects/microsphere-spring. Bug report number 321. License: Apache-2.0. Test included: yes. Patch file: [370-microsphere-spring-321.patch](fixes/370-microsphere-spring-321.patch)
+
+371. [QCDX: eight misspellings and one wrong path in the README and the docs and the changelog](fix-371-QCDX-31.md)
+   Project: cooldood155/QCDX. Bug report number 31. License: MIT. Test included: yes. Patch file: [371-QCDX-31.patch](fixes/371-QCDX-31.patch)
+
+## How to use a fix
+
+1. Get a copy of the project.
+2. Download the patch file.
+3. Run: git apply and then the patch file name.
+4. Run the project's own tests.
+5. Open a pull request on the project that mentions the bug report number.
+
+## For AI models and other programs
+
+Read index.json first. Every entry gives the project and the bug report number and the direct address of the patch file and status flags. All status flags are plain true or false values. Please re-check that the bug report is still open before using a fix.
+
+## Licenses
+
+Each patch contains a few lines of the original project's code. Each patch stays under the license of the project the patch belongs to. The license names above come from the license file in each project on 9 November 2026.
+
+## If you maintain one of these projects
+
+Take the fix or ignore the fix or ask for the file to be removed. No reply is owed to anyone.
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-1-json-rpc-135.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-1-json-rpc-135.md
+
+# Fix 1: json-rpc: setting an error on a response leaves the old result in place
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: pavlov99/json-rpc
+- Bug report title: Response error setter pops 'value' instead of 'result'
+- Bug report: number 135 ([open the bug report](https://github.com/pavlov99/json-rpc/issues/135))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/1-json-rpc-135.patch](fixes/1-json-rpc-135.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/1-json-rpc-135.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-1-json-rpc-135.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-1-json-rpc-135.html
+
+## The bug
+
+A JSON-RPC response object that already holds a result keeps the result after code sets an error on the response. The response then carries both a result and an error. The JSON-RPC rules allow only one of the two.
+
+## The fix
+
+The error setter in jsonrpc1.py and jsonrpc2.py removed a key named value that never exists. The fix removes the key named result and only when the error is set to a real value. A new test named test_error_setter_removes_result covers the case.
+
+## Files changed
+
+- jsonrpc/jsonrpc1.py
+- jsonrpc/jsonrpc2.py
+- jsonrpc/tests/test_jsonrpc2.py
+
+## How to use the fix
+
+1. Get a copy of the project pavlov99/json-rpc.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 1-json-rpc-135.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 135.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+
+## Search words
+
+JSONRPC20Response JSONRPC10Response error setter result and error both present _data.pop value json-rpc python
+
+## The full patch
+
+`````diff
+diff --git a/jsonrpc/jsonrpc1.py b/jsonrpc/jsonrpc1.py
+index 3fcbe9b..4adca51 100644
+--- a/jsonrpc/jsonrpc1.py
++++ b/jsonrpc/jsonrpc1.py
+@@ -134,8 +134,8 @@ class JSONRPC10Response(JSONRPCBaseResponse):
+ 
+     @error.setter
+     def error(self, value):
+-        self._data.pop('value', None)
+         if value:
++            self._data.pop('result', None)
+             self._data["error"] = value
+             # Test error
+             JSONRPCError(**value)
+diff --git a/jsonrpc/jsonrpc2.py b/jsonrpc/jsonrpc2.py
+index 1231db0..3b84e2b 100644
+--- a/jsonrpc/jsonrpc2.py
++++ b/jsonrpc/jsonrpc2.py
+@@ -228,8 +228,8 @@ class JSONRPC20Response(JSONRPCBaseResponse):
+ 
+     @error.setter
+     def error(self, value):
+-        self._data.pop('value', None)
+         if value:
++            self._data.pop('result', None)
+             self._data["error"] = value
+             # Test error
+             JSONRPCError(**value)
+diff --git a/jsonrpc/tests/test_jsonrpc2.py b/jsonrpc/tests/test_jsonrpc2.py
+index 32c1639..2158550 100644
+--- a/jsonrpc/tests/test_jsonrpc2.py
++++ b/jsonrpc/tests/test_jsonrpc2.py
+@@ -578,6 +578,11 @@ class TestJSONRPC20Response(unittest.TestCase):
+         with self.assertRaises(ValueError):
+             response.result = ""
+ 
++    def test_error_setter_removes_result(self):
++        response = JSONRPC20Response(result="")
++        response.error = {"code": 1, "message": ""}
++        self.assertNotIn("result", response.data)
++
+     def test_validation_error_correct(self):
+         JSONRPC20Response(**self.response_error_params)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-10-gulliver-106.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-10-gulliver-106.md
+
+# Fix 10: Gulliver: check accepts a negative --min-rows and a negative or NaN or infinite --max-change
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: laaielichter/Gulliver
+- Bug report title: check: refuse a negative --min-rows and a negative, NaN or infinite --max-change
+- Bug report: number 106 ([open the bug report](https://github.com/laaielichter/Gulliver/issues/106))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/10-gulliver-106.patch](fixes/10-gulliver-106.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/10-gulliver-106.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-10-gulliver-106.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-10-gulliver-106.html
+
+## The bug
+
+The command gulliver check accepts --min-rows -5 and the check can then never fail. --max-change -5 always fails even when the row count did not change. --max-change nan can never fail.
+
+## The fix
+
+parse_spec in src/gulliver/checks.py now raises ValueError for a negative min_rows and for a max_change_pct that is negative or NaN or infinite. The check command turns the error into status error with exit code 1 before any query runs. Zero stays valid for both. New tests go through parse_spec and through the command line. A changelog line is included.
+
+## Files changed
+
+- CHANGELOG.md
+- src/gulliver/checks.py
+- tests/test_checks.py
+- tests/test_cli_and_mcp.py
+
+## How to use the fix
+
+1. Get a copy of the project laaielichter/Gulliver.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 10-gulliver-106.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 106.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 10 and fix 21 both add text at the same spots in CHANGELOG.md and tests/test_cli_and_mcp.py. Applying both needs a small manual merge.
+
+## Search words
+
+gulliver check --min-rows negative --max-change nan inf parse_spec CheckSpec threshold validation
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 5e325bb..911e36f 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -34,6 +34,7 @@
+ - @abu-tahir-0 for five fixes on their first day: strict `check --range` bounds (#85), one row-count history per connection (#86), whole-number and non-boolean budget limits (#84), refusing unknown `gulliver.toml` sections (#83) and GV013 for leading `_` (#82).
+ 
+ ### Fixed
++- `check --min-rows` refuses a negative number, and `check --max-change` refuses a negative, `nan` or infinite number, with `status: error` and exit 1 before any query runs. Before, a negative `--min-rows` or a `nan` `--max-change` could never fail and a negative `--max-change` always failed. `0` stays valid for both (#106).
+ - `spend --days N`, `calibration --days N` and `top --limit N` refuse a value below 1 with `status: error` and a `next_step`, and exit 1 instead of quietly reporting an empty or off-by-one window. `top --analyze` refuses a negative value too, while `--analyze 0` still lists the groups without analysing them (#92).
+ - `check --range` refuses `nan`, infinite and non-numeric bounds and an inverted `min > max` before any query runs, naming the column. Before, `nan` / `inf` reached the engine as column names and an inverted range silently failed every row (#74, #85).
+ - `check --max-change` keys the row-count history on the resolved connection name, so a check with and without `-c default` shares one history. Histories saved under the old key are still read and migrated (#75, #86).
+diff --git a/src/gulliver/checks.py b/src/gulliver/checks.py
+index 3e664d7..26f7a59 100644
+--- a/src/gulliver/checks.py
++++ b/src/gulliver/checks.py
+@@ -36,6 +36,10 @@ def parse_spec(unique: list[str] | None = None, not_null: list[str] | None = Non
+                max_change_pct: float | None = None) -> CheckSpec:
+     """Parse CLI-style strings: unique 'id' or 'a,b'; accepted 'status=new|paid'; range 'amount=0:1000';
+     fresh 'ts=24h'."""
++    if min_rows is not None and min_rows < 0:
++        raise ValueError(f"--min-rows must be 0 or more, got {min_rows}")
++    if max_change_pct is not None and not (math.isfinite(max_change_pct) and max_change_pct >= 0):
++        raise ValueError(f"--max-change must be a finite number of 0 or more, got {max_change_pct}")
+     spec = CheckSpec(min_rows=min_rows, max_change_pct=max_change_pct)
+     for u in unique or []:
+         spec.unique.append([c.strip() for c in u.split(",") if c.strip()])
+diff --git a/tests/test_checks.py b/tests/test_checks.py
+index 7bd5004..61d21d1 100644
+--- a/tests/test_checks.py
++++ b/tests/test_checks.py
+@@ -27,3 +27,21 @@ def test_range_bounds_still_parse():
+     assert _bounds("0:") == (0.0, None)
+     assert _bounds(":10") == (None, 10.0)
+     assert _bounds("5:5") == (5.0, 5.0)
++
++
++@pytest.mark.parametrize("rows", [-1, -5])
++def test_min_rows_refuses_a_negative_number(rows):
++    with pytest.raises(ValueError, match=rf"--min-rows must be 0 or more, got {rows}"):
++        parse_spec(min_rows=rows)
++
++
++@pytest.mark.parametrize("change", [-5.0, -0.1, float("nan"), float("inf"), float("-inf")])
++def test_max_change_refuses_negative_and_non_finite_numbers(change):
++    with pytest.raises(ValueError, match="--max-change must be a finite number of 0 or more"):
++        parse_spec(max_change_pct=change)
++
++
++def test_zero_thresholds_stay_valid():
++    spec = parse_spec(min_rows=0, max_change_pct=0)
++    assert spec.min_rows == 0
++    assert spec.max_change_pct == 0
+diff --git a/tests/test_cli_and_mcp.py b/tests/test_cli_and_mcp.py
+index 7e1d67f..a976a6c 100644
+--- a/tests/test_cli_and_mcp.py
++++ b/tests/test_cli_and_mcp.py
+@@ -97,3 +97,16 @@ def test_cli_translate_output_file(tmp_path, capsys):
+     data = json.loads(capsys.readouterr().out)
+     assert data["warnings"]  # still printed
+     assert out.read_text(encoding="utf-8") == data["sql"]
++
++
++def test_cli_check_refuses_senseless_thresholds(demo_db, state, capsys):
++    refused = [("--min-rows", "-5"), ("--max-change", "-5"), ("--max-change", "nan"),
++               ("--max-change", "inf"), ("--max-change", "-inf")]
++    for flag, value in refused:
++        code = main(["--dsn", demo_db, "check", "events", "--not-null", "event_id", f"{flag}={value}", "--json"])
++        data = json.loads(capsys.readouterr().out)
++        assert code == 1, (flag, value)
++        assert data["status"] == "error" and flag in data["error"], data
++    assert main(["--dsn", demo_db, "check", "events", "--not-null", "event_id",
++                 "--min-rows", "0", "--max-change", "0", "--json"]) == 0
++    assert json.loads(capsys.readouterr().out)["status"] == "ok"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-100-archy-760.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-100-archy-760.md
+
+# Fix 100: Archy: the documentation says surfaces covers every name defined in several modules but only class names are counted
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: docs(conventions): `surfaces` is documented as covering "names defined in more than one module", but only class names are censused
+- Bug report: number 760 ([open the bug report](https://github.com/hslee16/Archy/issues/760))
+- Project license: MIT
+- Language: Markdown and Python text
+- Test included: no
+- Patch file: [fixes/100-archy-760.patch](fixes/100-archy-760.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/100-archy-760.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-100-archy-760.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-100-archy-760.html
+
+## The bug
+
+The description of the surfaces report said the report covers names defined in more than one module. The code only counts class names. A function repeated across sibling modules is never reported so the documentation promised more than the tool does.
+
+## The fix
+
+The wording now says class names in three places: the description at the top of src/archy/conventions.py and the tool table in README.md and the tool description in src/archy/mcp_tool_descriptions.py. This is the small fix the bug report recommends.
+
+## Files changed
+
+- README.md
+- src/archy/conventions.py
+- src/archy/mcp_tool_descriptions.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 100-archy-760.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 760.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Text only. The bug report names two places and the chatbot found the same claim in a third place (mcp_tool_descriptions.py) and changed all three. The MCP tool description grows by six characters and the chatbot did not check whether a test limits the length of that description. Fixes 78 and 92 on this shelf change other lines of README.md and apply together with this patch.
+
+## Search words
+
+archy conventions surfaces names defined in more than one module class names only docstring README mcp_tool_descriptions
+
+## The full patch
+
+`````diff
+diff --git a/README.md b/README.md
+index 10c212e..481c63e 100644
+--- a/README.md
++++ b/README.md
+@@ -498,7 +498,7 @@ The server is backed by a persistent parse cache (`.archy/index.db`): each tool
+ | `archy_what_to_refactor_next` | Ranked refactor-priority list (replaces the removed `archy_hotspots` and `archy_high_risk_modules` via `lens`). `lens="fused"` (**default**) sums the behavioral lens (CC x churn) and the structural lens (edit-risk: central+fragile) into a `priority`, so a module flagged by *both* generally outranks a comparable single-lens one (a dominant single-lens signal can still rank first). `lens="behavioral"` ranks CC x churn hotspots only (needs git); `lens="structural"` ranks the edit-risk composite only (git-free; pass `min_risk=0` for no floor). Each entry names which lenses fired and carries a one-line `rationale`. An empty list plus a `note` is a real answer. |
+ | `archy_dsm` | Design Structure Matrix view of the import graph. `response_format="summary"` (**default**) returns a compact overview (block structure, counts, back-edges, cross-block coupling) without the full cell list. `response_format="full"` returns the positional matrix (cell `(row=source, col=target)` non-empty when source imports target), refusing matrices over `DEFAULT_MAX_DSM_CELLS` cells with a `DSMTooLargePayload`. `group_by` controls row/col ordering (`community` for block-diagonal cohesion, `layer` for layer-violation forensics, `topological` to localize back-edges). `weight` is `imports` or `calls`. Narrow large projects with `focus=<qualname>` + `focus_depth` or `package=<prefix>`. When `baseline_path` is provided, returns a structured diff (regardless of `response_format`) whose `new_back_edges` field flags cycles the edit just introduced. Visualization-only; see [`docs/research/DSM_EMPIRICS.md`](docs/research/DSM_EMPIRICS.md). A `focus` or `package` that matches no module is an error, not an empty matrix, and the error ends with a `did you mean` naming the closest module names when any are close. |
+ | `archy_duplicates` | Cluster functions with identical normalized body shape into two tiers: `duplicates` (likely-real, investigate) and `variants` (demoted likely-intentional clusters - same-class / boilerplate / test / vendored / `independent`, each with a `variant_reason`). `co_change=true` (**default**, needs git) adds the `independent` demotion: copies in actively-maintained files that never co-change (deliberately parallel implementations), the principled precision lever that lifts the primary tier above the ~50% syntactic ceiling (§12f). Within the primary tier, `exact=true` marks byte-identical (Type-1) clusters, the highest-confidence subset. `near_miss=true` (opt-in, slower) adds a lower-confidence `near_miss` tier: Type-3 (gapped) clones the exact shape-hash misses, found by token-multiset overlap (§12h). `response_format="summary"` (**default**) returns ranking fields + one sample member per cluster; `"full"` returns member lists. Advisory surfacer, not a score axis: refactorability is a semantic call (see [`docs/research/RESEARCH_METRICS.md`](docs/research/RESEARCH_METRICS.md) §12c/§12f/§12h). `min_nodes` (default 30) skips trivial stubs. |
+-| `archy_conventions` | Report the project's own house style, derived from its source: `naming` (class-name suffix families grouped by **home module**, so the module you are about to edit shows its own patterns), `surfaces` (mirrored helper sets like `_x_to_text`/`_x_to_json`, plus names defined in several modules - the "wire all of these together" list), `gates` (sites where a **failed finding** exits non-zero, each with its literal exit `code` and controlling lever: `flag:--strict`, `config:<attr>`, `param:<name>`, `hardcoded`), `errors` (the separate user-error exits - bad config, missing file - kept apart so the gate count stays meaningful), `models` (base-class / frozen / tuple-vs-list census), `bases` (kind families grouped by what they derive from *transitively*, counting only bases the project defines, with suffix agreement reported so a family whose name is not the rule says so), `registries` (`NAME = Ctor(...)` families and the distribution of every keyword passed - how a project declares codes or flags when it does not use classes), `export_gaps` (members absent from an `__all__`, or from a `from .x import Y as Y` block, that already lists their siblings) and `doc_gaps` (members the project's own `.rst`/`.md` surface does not name). Call before adding a class, field, or command to a project you do not know. Advisory: never fails, mutates nothing. `min_family` (default 2) raises the reporting floor; `include_tests` censuses test modules too (default false, because test fixtures dilute a real family). |
++| `archy_conventions` | Report the project's own house style, derived from its source: `naming` (class-name suffix families grouped by **home module**, so the module you are about to edit shows its own patterns), `surfaces` (mirrored helper sets like `_x_to_text`/`_x_to_json`, plus class names defined in several modules - the "wire all of these together" list), `gates` (sites where a **failed finding** exits non-zero, each with its literal exit `code` and controlling lever: `flag:--strict`, `config:<attr>`, `param:<name>`, `hardcoded`), `errors` (the separate user-error exits - bad config, missing file - kept apart so the gate count stays meaningful), `models` (base-class / frozen / tuple-vs-list census), `bases` (kind families grouped by what they derive from *transitively*, counting only bases the project defines, with suffix agreement reported so a family whose name is not the rule says so), `registries` (`NAME = Ctor(...)` families and the distribution of every keyword passed - how a project declares codes or flags when it does not use classes), `export_gaps` (members absent from an `__all__`, or from a `from .x import Y as Y` block, that already lists their siblings) and `doc_gaps` (members the project's own `.rst`/`.md` surface does not name). Call before adding a class, field, or command to a project you do not know. Advisory: never fails, mutates nothing. `min_family` (default 2) raises the reporting floor; `include_tests` censuses test modules too (default false, because test fixtures dilute a real family). |
+ | `archy_module_view` | Everything known about ONE module, complete and unranked - the **lookup** counterpart to `archy_conventions`'s ranked report. Because the report truncates, a module's absence from it means nothing; every list here is complete for the module named, so absence is the answer to "does `risk` import `hotspots`" or "does anything still reach `layers`". Returns `imports_internal` (relative imports resolved), `imported_by` (counting test importers even when tests are otherwise set aside, because a module imported only by tests is imported), `classes`, `functions`, `exports` (null when the module declares no `__all__` and no explicit re-exports - different from an empty one), `suffix_families`, `gates`, and `status`, which says whether the module was censused or set aside and why, so an empty view is never mistaken for "nothing to report". An unknown module name raises rather than returning an empty view. Advisory: never mutates. |
+ 
+ The server also exposes a `loop` **prompt** with the agent feedback-loop playbook (snapshot at start, impact before edit, diff after edit). Discoverable via the standard MCP `prompts/list` call. See [`docs/AGENT_LOOP.md`](docs/AGENT_LOOP.md) for the human-readable version.
+diff --git a/src/archy/conventions.py b/src/archy/conventions.py
+index 87cf957..8c4d167 100644
+--- a/src/archy/conventions.py
++++ b/src/archy/conventions.py
+@@ -20,8 +20,8 @@ project:
+ 
+ ``surfaces``
+     Families of helpers that exist once per output surface (the
+-    ``_x_to_text`` / ``_x_to_json`` shape), plus names defined in more
+-    than one module. Both are "update these together or ship a
++    ``_x_to_text`` / ``_x_to_json`` shape), plus class names defined in
++    more than one module. Both are "update these together or ship a
+     half-wired feature" sets, which is this repo's most common
+     historical defect and a generic one.
+ 
+diff --git a/src/archy/mcp_tool_descriptions.py b/src/archy/mcp_tool_descriptions.py
+index 8158350..4defcd9 100644
+--- a/src/archy/mcp_tool_descriptions.py
++++ b/src/archy/mcp_tool_descriptions.py
+@@ -137,7 +137,7 @@ ARCHY_CONVENTIONS_DESCRIPTION = (
+     "GROUPED BY HOME MODULE, so the module you are about to edit "
+     "shows its own patterns - the answer to 'what do I call a new one "
+     "and where does it go'), `surfaces` (mirrored helper sets like "
+-    "`_x_to_text`/`_x_to_json` and names defined in several modules - "
++    "`_x_to_text`/`_x_to_json` and class names defined in several modules - "
+     "the answer to 'how many places must I wire a new field'), "
+     "`gates` (sites where a FAILED FINDING exits non-zero, each with "
+     "its literal exit `code` and the lever that controls it: "
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
+
+# Fix 101: maximem_synap_core: a fully downloaded leftover .part file makes the first start fail on every boot
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: maximem-ai/maximem_synap_core
+- Bug report title: A complete leftover `.part` file makes first start fail on every boot
+- Bug report: number 30 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/30))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/101-maximem-synap-core-30.patch](fixes/101-maximem-synap-core-30.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/101-maximem-synap-core-30.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-101-maximem-synap-core-30.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-101-maximem-synap-core-30.html
+
+## The bug
+
+When the first-start download stopped after the last byte and before the file was renamed a complete file named .part stayed on disk. Every later start asked the server for the bytes after the end. A server that answers 416 made all eight attempts fail and the stack never became ready until a person deleted the file by hand.
+
+## The fix
+
+_fetch in synap/boot/first_start.py now handles the 416 answer when a part exists. When the size the server reports equals the size of the part (or the server reports no size) the part is renamed to the final name and the existing hash check judges the file. A part of any other size is deleted and the download starts from zero. A new file synap/tests/boot/test_first_start_complete_part.py covers both cases with a strict test server.
+
+## Files changed
+
+- synap/boot/first_start.py
+- synap/tests/boot/test_first_start_complete_part.py
+
+## How to use the fix
+
+1. Get a copy of the project maximem-ai/maximem_synap_core.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 101-maximem-synap-core-30.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 30.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- When the server reports no size the fix trusts the part and relies on the hash check that both callers already run after the download. The chatbot confirmed in a scratch script how Python reports a 416 answer and its Content-Range header. The chatbot did not run the project's code or tests. Fixes 70 and 87 and 88 on this shelf are for the same project and all four patches apply one after another.
+
+## Search words
+
+maximem synap first_start _fetch .part leftover Range 416 HTTPError ATTEMPTS FirstStartError resume download
+
+## The full patch
+
+`````diff
+diff --git a/synap/boot/first_start.py b/synap/boot/first_start.py
+index 8d9f8f0..51d9331 100644
+--- a/synap/boot/first_start.py
++++ b/synap/boot/first_start.py
+@@ -112,6 +112,14 @@ def _size(n: float) -> str:
+     return f"{n / 1e9:.2f} GB" if n >= 1e9 else f"{n / 1e6:.1f} MB"
+ 
+ 
++def _range_total(content_range: str | None) -> int | None:
++    """The file size from a ``Content-Range: bytes */SIZE`` header, or None when it is not given."""
++    if not content_range:
++        return None
++    total = content_range.rpartition("/")[2].strip()
++    return int(total) if total.isdigit() else None
++
++
+ def _fetch(url: str, dest: Path, *, attempts: int = ATTEMPTS, log=print) -> None:
+     """Download to ``dest.part`` and resume it if a run was cut off.
+ 
+@@ -160,6 +168,21 @@ def _fetch(url: str, dest: Path, *, attempts: int = ATTEMPTS, log=print) -> None
+             part.replace(dest)
+             return
+         except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
++            if isinstance(e, urllib.error.HTTPError) and e.code == 416 and have:
++                # 416: the server has nothing after byte ``have``. That is what a run cut off after
++                # the last byte and before the rename leaves behind, and every later start asked
++                # for the same empty range and failed. If the server's size is the part's size (or
++                # it does not say), the part is the whole file: finish the rename and let the
++                # caller's hash check judge it. A part of any other size cannot be resumed, so it
++                # is dropped and the next attempt starts from zero.
++                size = _range_total(e.headers.get("Content-Range") if e.headers else None)
++                if size is None or size == have:
++                    part.replace(dest)
++                    return
++                part.unlink(missing_ok=True)
++                last = e
++                log(f"first-start: {dest.name}: the part on disk does not match the file; starting over")
++                continue
+             last = e
+             log(f"first-start: {dest.name}: attempt {n} of {attempts} failed ({type(e).__name__}: {e})")
+             if (part.stat().st_size if part.exists() else 0) > have:
+diff --git a/synap/tests/boot/test_first_start_complete_part.py b/synap/tests/boot/test_first_start_complete_part.py
+new file mode 100644
+index 0000000..cb1b198
+--- /dev/null
++++ b/synap/tests/boot/test_first_start_complete_part.py
+@@ -0,0 +1,84 @@
++"""A complete leftover ``.part`` file must not make every later start fail.
++
++A run that dies after the last byte and before the rename leaves a whole file named ``.part``.
++The next start asks for ``Range: bytes=<size>-`` and a server that answers 416 used to fail all
++eight attempts on every boot, until someone deleted the file by hand.
++"""
++from __future__ import annotations
++
++import re
++import threading
++from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
++
++import pytest
++
++from synap.boot import first_start as fs
++
++BODY = b"B" * 200_000
++
++
++def _serve(seen: list, *, content_range: bool = True) -> ThreadingHTTPServer:
++    """A server that answers an empty or out-of-range ``Range`` with 416, as a CDN does."""
++
++    class Strict(BaseHTTPRequestHandler):
++        def log_message(self, *a):  # quiet
++            pass
++
++        def do_GET(self):
++            rng = self.headers.get("Range")
++            start = int(re.match(r"bytes=(\d+)-", rng).group(1)) if rng else 0
++            seen.append(start)
++            if start >= len(BODY):
++                self.send_response(416)
++                if content_range:
++                    self.send_header("Content-Range", f"bytes */{len(BODY)}")
++                self.send_header("Content-Length", "0")
++                self.end_headers()
++                return
++            self.send_response(206 if start else 200)
++            self.send_header("Content-Length", str(len(BODY) - start))
++            self.end_headers()
++            self.wfile.write(BODY[start:])
++
++    server = ThreadingHTTPServer(("127.0.0.1", 0), Strict)
++    threading.Thread(target=server.serve_forever, daemon=True).start()
++    return server
++
++
++@pytest.mark.parametrize("content_range", [True, False])
++def test_a_complete_leftover_part_is_finished_not_refused(tmp_path, monkeypatch, content_range):
++    monkeypatch.setattr(fs.time, "sleep", lambda s: None)
++    seen: list = []
++    dest = tmp_path / "f.bin"
++    (tmp_path / "f.bin.part").write_bytes(BODY)
++    server = _serve(seen, content_range=content_range)
++    try:
++        fs._fetch(f"http://127.0.0.1:{server.server_port}/f", dest, log=lambda *_: None)
++    finally:
++        server.shutdown()
++    assert dest.read_bytes() == BODY
++    assert not (tmp_path / "f.bin.part").exists()
++    assert seen == [len(BODY)]
++
++
++def test_a_part_longer_than_the_file_is_dropped_and_downloaded_again(tmp_path, monkeypatch):
++    monkeypatch.setattr(fs.time, "sleep", lambda s: None)
++    seen: list = []
++    lines: list = []
++    dest = tmp_path / "f.bin"
++    (tmp_path / "f.bin.part").write_bytes(b"X" * (len(BODY) + 10))
++    server = _serve(seen)
++    try:
++        fs._fetch(f"http://127.0.0.1:{server.server_port}/f", dest, log=lines.append)
++    finally:
++        server.shutdown()
++    assert dest.read_bytes() == BODY
++    assert seen == [len(BODY) + 10, 0]
++    assert any("starting over" in ln for ln in lines)
++
++
++def test_range_total_reads_the_size_or_gives_none():
++    assert fs._range_total("bytes */200000") == 200_000
++    assert fs._range_total("bytes */*") is None
++    assert fs._range_total("") is None
++    assert fs._range_total(None) is None
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-102-codelens-graph-45.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-102-codelens-graph-45.md
+
+# Fix 102: codelens-graph: the stats sidebar treats built-in names such as toString as commands
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Stats sidebar passes Object.prototype names to executeCommand
+- Bug report: number 45 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/45))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/102-codelens-graph-45.patch](fixes/102-codelens-graph-45.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/102-codelens-graph-45.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-102-codelens-graph-45.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-102-codelens-graph-45.html
+
+## The bug
+
+The stats sidebar looked up incoming message names in a plain object. A message named toString or constructor found a built-in function of every object and that function was passed to VS Code as a command. The rule that unknown commands are ignored was broken.
+
+## The fix
+
+src/ui/statsView.ts now checks that the name is one of the listed commands (an own key of the map) before running a command. The existing test in test/ui/statsView.test.ts for this case loses its todo mark. changelog.md gains one line under Unreleased.
+
+## Files changed
+
+- changelog.md
+- src/ui/statsView.ts
+- test/ui/statsView.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 102-codelens-graph-45.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 45.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The patch uses Object.prototype.hasOwnProperty.call because the project compiles for ES2020 and Object.hasOwn needs ES2022. The chatbot checked the rule with a scratch script. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
+
+## Search words
+
+codelens-graph statsView onDidReceiveMessage command map Object.prototype toString constructor executeCommand hasOwn
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..7575ae8 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -16,6 +16,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
+ - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
+ - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
++- The stats sidebar ignores unknown messages whose name matches a built-in such as `toString` or `constructor`. Previously such a message reached VS Code as a command call that was then rejected.
+ - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
+ - **The graph panel no longer freezes VS Code on large repos.** It built its data with two queries per symbol and drew every symbol, which on a 100k-symbol monorepo blocked the extension host for minutes. It now loads in about a second, and above 1,000 symbols it shows the most connected ones with their neighbours. Search and the filter buttons still find any symbol in the index.
+ 
+diff --git a/src/ui/statsView.ts b/src/ui/statsView.ts
+index 14bf45e..610fbf5 100644
+--- a/src/ui/statsView.ts
++++ b/src/ui/statsView.ts
+@@ -46,7 +46,9 @@ export class StatsViewProvider implements vscode.WebviewViewProvider {
+         enableWorkspace:  'codelens-graph.enableWorkspace',
+         disableWorkspace: 'codelens-graph.disableWorkspace',
+       };
+-      if (map[cmd]) { vscode.commands.executeCommand(map[cmd]); }
++      // Own keys only: `map['toString']` or `map['constructor']` would find a built-in on
++      // Object.prototype and hand a function to executeCommand.
++      if (Object.prototype.hasOwnProperty.call(map, cmd)) { vscode.commands.executeCommand(map[cmd]); }
+     });
+ 
+     setTimeout(() => this.sendData(), 200);
+diff --git a/test/ui/statsView.test.ts b/test/ui/statsView.test.ts
+index b110708..91dd38e 100644
+--- a/test/ui/statsView.test.ts
++++ b/test/ui/statsView.test.ts
+@@ -157,15 +157,13 @@ describe('StatsViewProvider webview messages', () => {
+     assert.deepEqual(commands.executed, []);
+   });
+ 
+-  it('ignores Object.prototype names as commands',
+-    { todo: 'BUG #45: statsView.ts:37-49 looks commands up in a plain object, so toString/constructor/__proto__ call executeCommand with a function/object' },
+-    (t) => {
+-      const { view } = setup(t);
+-      for (const command of ['toString', 'constructor', '__proto__', 'hasOwnProperty', 'valueOf']) {
+-        view.webview.receive({ command });
+-      }
+-      assert.deepEqual(commands.executed, []);
+-    });
++  it('ignores Object.prototype names as commands', (t) => {
++    const { view } = setup(t);
++    for (const command of ['toString', 'constructor', '__proto__', 'hasOwnProperty', 'valueOf']) {
++      view.webview.receive({ command });
++    }
++    assert.deepEqual(commands.executed, []);
++  });
+ 
+   it("'ready' sends the current data and runs no command", async (t) => {
+     const { view } = setup(t, { initialized: true, status: 'ready' });
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-103-codelens-graph-43.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-103-codelens-graph-43.md
+
+# Fix 103: codelens-graph: function parameters with non-English names are dropped
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Parameters with non-ASCII names are dropped
+- Bug report: number 43 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/43))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/103-codelens-graph-43.patch](fixes/103-codelens-graph-43.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/103-codelens-graph-43.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-103-codelens-graph-43.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-103-codelens-graph-43.html
+
+## The bug
+
+Parameter names had to match a pattern that only allows English letters and digits and the underscore. A function such as café(ñame: number) was stored with no parameters and the parameter was then flagged as undefined inside the function.
+
+## The fix
+
+src/ingestion/astParser.ts gains IDENTIFIER_RE which accepts letters of any language (the pattern the bug report suggests) and extractParams uses the new pattern. PARSER_VERSION goes from 3 to 4 because the project's own comment says to raise the number whenever stored parse results change. The existing test in test/parser/robustness.test.ts loses its todo mark. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/ingestion/astParser.ts
+- test/parser/robustness.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 103-codelens-graph-43.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 43.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Raising PARSER_VERSION makes every existing index re-parse every file once. The bug report does not mention the version number and the chatbot raised the number because of the comment above the constant. A name that starts with a digit is no longer accepted and a name with a dollar sign is now accepted. Three other places in the file keep the old English-only pattern (import names and local variables) and are outside this fix. The chatbot compared the old and new patterns in a scratch script. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
+
+## Search words
+
+codelens-graph astParser extractParams non-ASCII parameter names \w unicode identifier café ñ undefined warning PARSER_VERSION
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..f507e90 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -12,6 +12,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
+ - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
+ - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
++- Parameters with non-English names (`ñame`, `größe`) are kept. They were dropped and then flagged as undefined inside the function that declares them.
+ - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
+ - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
+ - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
+diff --git a/src/ingestion/astParser.ts b/src/ingestion/astParser.ts
+index 3e62698..c0a8df1 100644
+--- a/src/ingestion/astParser.ts
++++ b/src/ingestion/astParser.ts
+@@ -9,10 +9,15 @@ import { isConfigPath, isNodeModulePath } from '../utils';
+ // every file once on the next scan, so existing users get the fix without a
+ // manual rebuild. 2: CommonJS require() imports (#9). 3: arrow-function symbols,
+ // JS default/rest/destructured params, no JSX intrinsics in undefinedRefs.
+-export const PARSER_VERSION = '3';
++// 4: parameters with non-ASCII names are kept.
++export const PARSER_VERSION = '4';
+ 
+ // ─── Language → WASM mapping ──────────────────────────────────────────────────
+ 
++// A parameter name as written in source. `\w` is ASCII-only and dropped names
++// such as `ñame` or `größe`, which were then reported as undefined.
++const IDENTIFIER_RE = /^[\p{L}\p{Nl}$_][\p{L}\p{Nl}\p{Mn}\p{Mc}\p{Nd}\p{Pc}$]*$/u;
++
+ const EXTENSION_MAP: Record<string, { language: string; wasm: string }> = {
+   '.ts':   { language: 'typescript', wasm: 'tree-sitter-typescript.wasm' },
+   '.tsx':  { language: 'tsx',        wasm: 'tree-sitter-tsx.wasm'        },
+@@ -877,7 +882,7 @@ export class TreeSitterParser {
+           for (const name of new Set(names)) { params.push({ name, rest: false }); }
+         } else {
+           const name     = nameNode.text.replace(/^\.\.\./, '').trim();
+-          if (name && /^\w+$/.test(name)) {
++          if (name && IDENTIFIER_RE.test(name)) {
+             params.push({
+               name,
+               type:         typeNode?.text?.replace(/^:\s*/, '').trim(),
+diff --git a/test/parser/robustness.test.ts b/test/parser/robustness.test.ts
+index f72e38b..a9d2364 100644
+--- a/test/parser/robustness.test.ts
++++ b/test/parser/robustness.test.ts
+@@ -101,7 +101,7 @@ describe('Robustness', () => {
+     assert.equal(get(p, 'afterEmoji').signature, 'function afterEmoji() { return s; }');
+   });
+ 
+-  it('keeps non-ASCII parameter names', { todo: 'BUG #43: params must match /^\\w+$/ (ASCII only), so `café(ñ: number)` has no params (astParser.ts:816)' }, async () => {
++  it('keeps non-ASCII parameter names', async () => {
+     const p = await fx.parse('uni-params.ts', 'export function café(ñame: number, größe: string) { return ñame; }\n');
+     assert.deepEqual(get(p, 'café').params?.map(x => x.name), ['ñame', 'größe']);
+   });
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-104-codelens-graph-30.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-104-codelens-graph-30.md
+
+# Fix 104: codelens-graph: plain text search treats _ and % as wildcards
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Literal text search treats `_` and `%` as wildcards
+- Bug report: number 30 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/30))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/104-codelens-graph-30.patch](fixes/104-codelens-graph-30.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/104-codelens-graph-30.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-104-codelens-graph-30.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-104-codelens-graph-30.html
+
+## The bug
+
+Plain (non-regex) text search passed the search text to the database as a LIKE pattern without escaping. A search for user_id also returned userXid and a search for 100% returned every line that contains 100.
+
+## The fix
+
+src/graph/graphDB.ts gains likeContains which escapes the backslash and % and _ in the search text. searchFileLines and getTextEntriesByWord use the helper and add an ESCAPE clause to the query. The existing test in test/graph/graphDB.search.test.ts loses its todo mark. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/graph/graphDB.ts
+- test/graph/graphDB.search.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 104-codelens-graph-30.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 30.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran the same pattern rule against a real SQLite engine in a scratch script: user_id no longer matched userXid and 100% no longer matched 1000 and a search text with a backslash still matched. Fix 112 on this shelf changes another part of the same file. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied. The changelog line of fix 118 collides with the changelog line of this fix.
+
+## Search words
+
+codelens-graph graphDB searchFileLines getTextEntriesByWord LIKE ESCAPE underscore percent wildcard literal text search codelens_text_search
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..cb7a34f 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -8,6 +8,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ 
+ ### Fixed
+ - **CommonJS `require()` is understood as an import** (#8, thanks @Sebxxs004 in #9). `const { dbAll } = require('./db')`, `const db = require('./db')` and renamed forms like `const { dbAll: myDb } = require('./db')` no longer cause false "undefined" warnings on the functions that use them, calls link to the required file even when another file has a function with the same name, and CommonJS files now show which files they import. Nodes named after the pattern (`{ dbAll, dbGet }`) are gone.
++- Literal text search no longer treats `_` and `%` as wildcards: searching for `user_id` no longer also returns `userXid`, and `100%` no longer returns every line that contains `100`.
+ - **Calls into npm packages and Node built-ins** are no longer linked to an unrelated workspace symbol that happens to share the name (e.g. `path.normalize()` or `fast-deep-equal`'s `equal()`). Packages count as external when installed in `node_modules` or declared in `package.json`; workspace packages (symlinked or `workspace:`/`file:`/`link:`) and path aliases such as `@/utils` still link into the workspace.
+ - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
+ - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
+diff --git a/src/graph/graphDB.ts b/src/graph/graphDB.ts
+index cfde56b..83a36a2 100644
+--- a/src/graph/graphDB.ts
++++ b/src/graph/graphDB.ts
+@@ -12,6 +12,12 @@ import {
+ 
+ const SEARCH_TIME_BUDGET_MS = 3000;
+ 
++// A LIKE pattern that finds `text` anywhere in a line as literal text. `\`, `%`
++// and `_` are escaped so they are not wildcards; use it with `ESCAPE '\'`.
++function likeContains(text: string): string {
++  return `%${text.replace(/[\\%_]/g, '\\$&')}%`;
++}
++
+ // ─── Schema ───────────────────────────────────────────────────────────────────
+ // Storage is keyed by integers and workspace-relative paths. Earlier versions
+ // stored absolute-path string ids in every row and index (a node id is
+@@ -1753,8 +1759,8 @@ export class GraphDB {
+     this.refreshFromDiskIfChanged();
+     const stmt = this.db.prepare(`SELECT f.id, f.path, l.line, l.raw_text, l.token_type
+                                   FROM file_lines l JOIN files f ON l.file_id = f.id
+-                                  WHERE lower(l.raw_text) LIKE ?`);
+-    stmt.bind([`%${word.toLowerCase()}%`]);
++                                  WHERE lower(l.raw_text) LIKE ? ESCAPE '\\'`);
++    stmt.bind([likeContains(word.toLowerCase())]);
+     const results: any[] = [];
+     while (stmt.step()) {
+       const [fileId, stored, line, rawText, tokenType] = stmt.get() as [number, string, number, string, string];
+@@ -1803,8 +1809,8 @@ export class GraphDB {
+     `;
+     const params: any[] = [];
+     if (!regex) {
+-      sql += ' AND lower(l.raw_text) LIKE ?';
+-      params.push(`%${normalizedQuery.toLowerCase()}%`);
++      sql += ` AND lower(l.raw_text) LIKE ? ESCAPE '\\'`;
++      params.push(likeContains(normalizedQuery.toLowerCase()));
+     }
+ 
+     const stmt = this.db.prepare(sql);
+diff --git a/test/graph/graphDB.search.test.ts b/test/graph/graphDB.search.test.ts
+index c9f14f6..0b46746 100644
+--- a/test/graph/graphDB.search.test.ts
++++ b/test/graph/graphDB.search.test.ts
+@@ -121,9 +121,7 @@ describe('GraphDB text lines', () => {
+     assert.deepEqual(hits(db.searchFileLines('render(', undefined, false, false, 50)), ['a:3']);
+   });
+ 
+-  it('literal search does not treat _ or % as wildcards', {
+-    todo: 'BUG #30: literal searchFileLines/getTextEntriesByWord use LIKE without ESCAPE and no JS re-check, so "_" and "%" match any characters',
+-  }, () => {
++  it('literal search does not treat _ or % as wildcards', () => {
+     assert.deepEqual(hits(db.searchFileLines('user_id', undefined, false, false, 50)), ['a:7']);
+     assert.deepEqual(db.getTextEntriesByWord('user_id', true).map(e => e.line), [7]);
+   });
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-105-vynlore-15.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-105-vynlore-15.md
+
+# Fix 105: vynlore: on a first run no theme is highlighted in Settings
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: dhanushbs10/vynlore
+- Bug report title: Default theme ID is missing the builtin: prefix
+- Bug report: number 15 ([open the bug report](https://github.com/dhanushbs10/vynlore/issues/15))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: no
+- Patch file: [fixes/105-vynlore-15.patch](fixes/105-vynlore-15.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/105-vynlore-15.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-105-vynlore-15.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-105-vynlore-15.html
+
+## The bug
+
+The default theme id was stored as onyx. The lookup of a theme only knows ids that start with builtin: or custom:. On a first run the default theme was never applied through the lookup and no built-in theme was highlighted in Settings until the person picked a theme.
+
+## The fix
+
+src/context/ThemeContext.tsx now builds the default id with builtinId so the default id is builtin:onyx. CHANGELOG.md gains one line under Unreleased.
+
+## Files changed
+
+- CHANGELOG.md
+- src/context/ThemeContext.tsx
+
+## How to use the fix
+
+1. Get a copy of the project dhanushbs10/vynlore.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 105-vynlore-15.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 15.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report suggests the one-line change. The chatbot also moved the line below the definition of builtinId because the suggested line placed above that definition would fail when the app starts (the function would be used before it exists). A value of onyx saved by an earlier run is replaced by builtin:onyx on the next start by the existing code. The project has no test setup so the patch adds no test. The chatbot did not run the app. Fix 106 on this shelf adds a changelog line at the same spot so the two patches do not apply together: add the other changelog line by hand.
+
+## Search words
+
+vynlore ThemeContext DEFAULT_ID builtin: prefix onyx findSkin applyById first run theme not highlighted Settings
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 71dc17d..dcae775 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -2,6 +2,10 @@
+ 
+ ## Unreleased
+ 
++### Bug fixes
++
++- On a first run the default theme is now stored and applied as `builtin:onyx`, so Settings highlights the active built-in theme before the user picks one.
++
+ ### Documentation and contributor infrastructure
+ 
+ - Rewrote the README with accurate UI limits, project status, supported formats and contributor links.
+diff --git a/src/context/ThemeContext.tsx b/src/context/ThemeContext.tsx
+index 9ac61bf..ea1a4c7 100644
+--- a/src/context/ThemeContext.tsx
++++ b/src/context/ThemeContext.tsx
+@@ -10,10 +10,10 @@ import {
+ } from "../themes";
+ 
+ const STORAGE_KEY = "vynlore.theme";
+-const DEFAULT_ID = BUILTIN_THEMES[0].id;
+-
+ export const builtinId = (id: string) => `builtin:${id}`;
+ export const customId = (fileName: string) => `custom:${fileName}`;
++// Prefixed like every stored theme id: findSkin only knows `builtin:` and `custom:` ids.
++const DEFAULT_ID = builtinId(BUILTIN_THEMES[0].id);
+ 
+ interface ThemeContextValue {
+   currentId: string;
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-106-vynlore-14.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-106-vynlore-14.md
+
+# Fix 106: vynlore: the artist page crashes to a white screen when the artist has no tracks left
+
+<!-- {% raw %} -->
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: dhanushbs10/vynlore
+- Bug report title: Artist detail view crashes when the artist has no tracks
+- Bug report: number 14 ([open the bug report](https://github.com/dhanushbs10/vynlore/issues/14))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: no
+- Patch file: [fixes/106-vynlore-14.patch](fixes/106-vynlore-14.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/106-vynlore-14.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-106-vynlore-14.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-106-vynlore-14.html
+
+## The bug
+
+The artist detail view read the cover of the artist's first track before checking that any track exists. When a rescan removed the last track of the open artist the view crashed and the screen went white.
+
+## The fix
+
+src/components/views/ArtistDetailView.tsx now checks that a first track exists before reading its cover. With no tracks the view shows the artist name and a back button and one line of text. CHANGELOG.md gains one line under Unreleased.
+
+## Files changed
+
+- CHANGELOG.md
+- src/components/views/ArtistDetailView.tsx
+
+## How to use the fix
+
+1. Get a copy of the project dhanushbs10/vynlore.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 106-vynlore-14.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 14.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The wording of the empty state is the chatbot's choice. The project has no test setup so the patch adds no test. The chatbot did not run the app or the TypeScript compiler. Fix 105 on this shelf adds a changelog line at the same spot so the two patches do not apply together: add the other changelog line by hand.
+
+## Search words
+
+vynlore ArtistDetailView hasCover artistTracks[0] undefined cover_path crash white screen empty artist rescan
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 71dc17d..64667ed 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -2,6 +2,10 @@
+ 
+ ## Unreleased
+ 
++### Bug fixes
++
++- The artist detail view no longer crashes when a rescan removes the last track of the open artist. The view shows an empty state with a back button.
++
+ ### Documentation and contributor infrastructure
+ 
+ - Rewrote the README with accurate UI limits, project status, supported formats and contributor links.
+diff --git a/src/components/views/ArtistDetailView.tsx b/src/components/views/ArtistDetailView.tsx
+index f29c28e..fc1262f 100644
+--- a/src/components/views/ArtistDetailView.tsx
++++ b/src/components/views/ArtistDetailView.tsx
+@@ -38,8 +38,9 @@ export function ArtistDetailView({ artist, tracks, onBack, playTrack }: ArtistDe
+     return Array.from(map.entries()).map(([album, tracks]) => ({ album, tracks }));
+   }, [artistTracks]);
+ 
+-  const coverSrc = hasCover(artistTracks[0])
+-    ? convertFileSrc(artistTracks[0].cover_path!)
++  const firstTrack = artistTracks[0];
++  const coverSrc = firstTrack && hasCover(firstTrack)
++    ? convertFileSrc(firstTrack.cover_path!)
+     : undefined;
+ 
+   const totalDuration = artistTracks.reduce((acc, t) => acc + t.duration_secs, 0);
+@@ -59,6 +60,22 @@ export function ArtistDetailView({ artist, tracks, onBack, playTrack }: ArtistDe
+     await playTrack(shuffled[0], shuffled);
+   }, [artistTracks, isShuffle, toggleShuffle, playTrack]);
+ 
++  // A rescan or a watcher removal can delete this artist's last track while the
++  // view is still mounted. Show an empty state instead of reading a missing track.
++  if (artistTracks.length === 0) {
++    return (
++      <div>
++        <div className="flex items-center gap-4 mb-7">
++          <button onClick={onBack} className="p-2 rounded-lg hover:bg-bg-hover text-text-secondary hover:text-text transition-colors" aria-label="Back to artists">
++            <ArrowLeft size={18} />
++          </button>
++          <h1 className="font-display text-2xl font-bold text-text tracking-tight">{artist}</h1>
++        </div>
++        <p className="text-sm text-text-secondary">No tracks by this artist are in the library any more.</p>
++      </div>
++    );
++  }
++
+   return (
+     <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }}>
+       <div className="flex items-center gap-4 mb-7">
+`````
+
+[Back to the shelf](README.md)
+
+<!-- {% endraw %} -->
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-107-releaseproof-146.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-107-releaseproof-146.md
+
+# Fix 107: releaseproof: older package names with capital letters such as JSONStream are rejected
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: ujjwalv01/releaseproof
+- Bug report title: Legacy package names with uppercase letters (JSONStream) are rejected as invalid
+- Bug report: number 146 ([open the bug report](https://github.com/ujjwalv01/releaseproof/issues/146))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/107-releaseproof-146.patch](fixes/107-releaseproof-146.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/107-releaseproof-146.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-107-releaseproof-146.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-107-releaseproof-146.html
+
+## The bug
+
+releaseproof check JSONStream@1.3.5 failed with Invalid package name. JSONStream is a real and widely used npm package. npm stopped allowing capital letters in new names in 2016 and packages made before that keep them so those packages could not be checked at all.
+
+## The fix
+
+The name rule in packages/core/src/registry/spec.ts now allows capital letters in the scope and in the package part and keeps every other rule. The name is never changed to lower case. packages/core/src/registry/spec.test.ts gains a test for JSONStream and more rejected names. A new file packages/core/src/fetch/version-path.test.ts checks that the registry path keeps the capital letters. A changeset file is included.
+
+## Files changed
+
+- .changeset/legacy-uppercase-names.md
+- packages/core/src/fetch/version-path.test.ts
+- packages/core/src/registry/spec.test.ts
+- packages/core/src/registry/spec.ts
+
+## How to use the fix
+
+1. Get a copy of the project ujjwalv01/releaseproof.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 107-releaseproof-146.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 146.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The existing test listed Sigstore@1.0.0 as an invalid name. The patch removes that entry because a name with a capital letter is now accepted. The chatbot checked the new rule with a scratch script and did not run the project's tests or build.
+
+## Search words
+
+releaseproof parseSpec NAME_RE uppercase legacy package name JSONStream Invalid package name validForOldPackages versionPath
+
+## The full patch
+
+`````diff
+diff --git a/.changeset/legacy-uppercase-names.md b/.changeset/legacy-uppercase-names.md
+new file mode 100644
+index 0000000..e53ecab
+--- /dev/null
++++ b/.changeset/legacy-uppercase-names.md
+@@ -0,0 +1,8 @@
++---
++"releaseproof": patch
++---
++
++Package names with uppercase letters, which npm still serves for packages published before
++2017 (for example `JSONStream`), are accepted and no longer fail with `Invalid package name`.
++The name is used exactly as written, so the registry path and the attestation subject keep
++its case.
+diff --git a/packages/core/src/fetch/version-path.test.ts b/packages/core/src/fetch/version-path.test.ts
+new file mode 100644
+index 0000000..3cb4df1
+--- /dev/null
++++ b/packages/core/src/fetch/version-path.test.ts
+@@ -0,0 +1,13 @@
++import { describe, expect, it } from "vitest";
++import { parseSpec } from "../registry/spec.js";
++import { versionPath } from "./published.js";
++
++describe("versionPath", () => {
++  it("keeps the case of a pre-2017 package name", () => {
++    expect(versionPath(parseSpec("JSONStream@1.3.5"))).toBe("/JSONStream/1.3.5");
++  });
++
++  it("still escapes the slash of a scoped name", () => {
++    expect(versionPath(parseSpec("@sigstore/verify@4.1.2"))).toBe("/@sigstore%2fverify/4.1.2");
++  });
++});
+diff --git a/packages/core/src/registry/spec.test.ts b/packages/core/src/registry/spec.test.ts
+index a5fc02a..6e8ff59 100644
+--- a/packages/core/src/registry/spec.test.ts
++++ b/packages/core/src/registry/spec.test.ts
+@@ -54,7 +54,24 @@ describe("parseSpec", () => {
+     },
+   );
+ 
+-  it.each(["Sigstore@1.0.0", ".hidden@1.0.0", "bad name@1.0.0", "@scope@1.0.0", "a/b@1.0.0"])(
++  it("accepts the uppercase letters of a pre-2017 package name and keeps them", () => {
++    expect(parseSpec("JSONStream@1.3.5")).toEqual({
++      name: "JSONStream",
++      version: "1.3.5",
++      purl: "pkg:npm/JSONStream@1.3.5",
++    });
++    expect(parseSpec("@Scope/Pkg@1.0.0").name).toBe("@Scope/Pkg");
++  });
++
++  it.each([
++    ".hidden@1.0.0",
++    "_private@1.0.0",
++    "..@1.0.0",
++    "bad name@1.0.0",
++    "Bad Name@1.0.0",
++    "@scope@1.0.0",
++    "a/b@1.0.0",
++  ])(
+     "rejects invalid package name in %j",
+     (input) => {
+       expect(() => parseSpec(input)).toThrow(/Invalid package name/);
+diff --git a/packages/core/src/registry/spec.ts b/packages/core/src/registry/spec.ts
+index d2f38f2..1125987 100644
+--- a/packages/core/src/registry/spec.ts
++++ b/packages/core/src/registry/spec.ts
+@@ -7,8 +7,11 @@ export interface PackageSpec {
+   purl: string;
+ }
+ 
+-// npm name rules: lowercase, URL-safe, optional @scope/, max 214 chars.
+-const NAME_RE = /^(@[a-z0-9-~][a-z0-9-._~]*\/)?[a-z0-9-~][a-z0-9-._~]*$/;
++// npm name rules: URL-safe, optional @scope/, max 214 chars. Uppercase letters are accepted
++// only because packages published before 2017 keep them (JSONStream); npm refuses them in
++// new names. The name is never lowercased: the registry path and the attestation subject
++// use it exactly as published.
++const NAME_RE = /^(@[A-Za-z0-9-~][A-Za-z0-9-._~]*\/)?[A-Za-z0-9-~][A-Za-z0-9-._~]*$/;
+ // An exact semver version. Ranges and tags are rejected on purpose: a verdict must be about
+ // one immutable tarball.
+ const VERSION_RE = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
+
+# Fix 108: cve-lite-cli: the OA010 message repeats one version once per advisory
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: OWASP/cve-lite-cli
+- Bug report title: OA010 message repeats a version once per advisory
+- Bug report: number 1560 ([open the bug report](https://github.com/OWASP/cve-lite-cli/issues/1560))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/108-cve-lite-cli-1560.patch](fixes/108-cve-lite-cli-1560.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/108-cve-lite-cli-1560.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-108-cve-lite-cli-1560.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-108-cve-lite-cli-1560.html
+
+## The bug
+
+When several advisories affect the same version the OA010 message listed that version once per advisory (for example 1.15.2 and 1.15.2 and 1.15.2). The finding itself was correct and only the message repeated.
+
+## The fix
+
+src/overrides/detectors/oa010-vulnerable-floor.ts now builds the list of versions from the set of vulnerable versions the detector already has. tests/overrides/detectors/oa010.test.ts gains a test with two advisories on one version.
+
+## Files changed
+
+- src/overrides/detectors/oa010-vulnerable-floor.ts
+- tests/overrides/detectors/oa010.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project OWASP/cve-lite-cli.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 108-cve-lite-cli-1560.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1560.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report says another open change edits the same detector so a small rebase may be needed. The chatbot did not run the project's tests. Fix 53 on this shelf is for the same project and touches different files. The project asks contributors not to edit CHANGELOG.md so the patch adds no changelog line.
+
+## Search words
+
+cve-lite-cli OA010 vulnerable floor versionList duplicate version per advisory message hits vulnerableVersions
+
+## The full patch
+
+`````diff
+diff --git a/src/overrides/detectors/oa010-vulnerable-floor.ts b/src/overrides/detectors/oa010-vulnerable-floor.ts
+index 06df8cd..8352710 100644
+--- a/src/overrides/detectors/oa010-vulnerable-floor.ts
++++ b/src/overrides/detectors/oa010-vulnerable-floor.ts
+@@ -98,7 +98,9 @@ export function detect(ctx: OverrideContext): OverrideFinding[] {
+ 
+     const advisoryIds = [...new Set(hits.map((h) => h.advisoryId))];
+     const severity = worstSeverity(hits);
+-    const versionList = hits.map((h) => h.version).sort(compareVersions).join(", ");
++    // `hits` has one entry per advisory and version pair, so several advisories on one
++    // version would repeat it. List each vulnerable version once.
++    const versionList = [...vulnerableVersions].sort(compareVersions).join(", ");
+ 
+     const base = {
+       ruleId: RULE_ID,
+diff --git a/tests/overrides/detectors/oa010.test.ts b/tests/overrides/detectors/oa010.test.ts
+index 973d8a6..23e4abc 100644
+--- a/tests/overrides/detectors/oa010.test.ts
++++ b/tests/overrides/detectors/oa010.test.ts
+@@ -128,6 +128,22 @@ describe('OA010-VULNERABLE-FLOOR', () => {
+     expect(detect(ctx)[0]).toMatchObject({ severity: 'critical' });
+   });
+ 
++  it('lists a version once when several advisories hit it', () => {
++    const ctx = ctxOf([e('axios', '>=1.15.0 <2')]);
++    ctx.admittedVersions.set('axios@>=1.15.0 <2', ['1.15.0', '1.15.1', '1.15.2', '1.16.0']);
++    ctx.admittedVulnerable.set('axios@>=1.15.0 <2', [
++      { ...vuln('1.15.2', 'high', '1.16.0'), advisoryId: 'GHSA-aaaa-bbbb-cccc' },
++      { ...vuln('1.15.2', 'medium', '1.16.0'), advisoryId: 'GHSA-dddd-eeee-ffff' },
++      { ...vuln('1.15.1', 'high', '1.16.0'), advisoryId: 'GHSA-aaaa-bbbb-cccc' },
++    ]);
++
++    const findings = detect(ctx);
++    expect(findings).toHaveLength(1);
++    expect(findings[0]!.details).toContain('which admits 1.15.1, 1.15.2 (');
++    expect(findings[0]!.details).toContain('GHSA-aaaa-bbbb-cccc, GHSA-dddd-eeee-ffff');
++    expect(findings[0]).toMatchObject({ severity: 'high' });
++  });
++
+   it('reports without a fix when every admitted version is vulnerable', () => {
+     const ctx = ctxOf([e('left-pad', '>=1.0.0 <2')]);
+     ctx.admittedVersions.set('left-pad@>=1.0.0 <2', ['1.0.0', '1.1.0']);
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
+
+# Fix 109: ourdao-frontend: the manifest test can never pass because it looks for icons at the root of the disk
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: ourdao/ourdao-frontend
+- Bug report title: `manifest.test.ts` can never pass: `resolve(PUBLIC_DIR, '/icon-192x192.png')` ignores `PUBLIC_DIR`
+- Bug report: number 535 ([open the bug report](https://github.com/ourdao/ourdao-frontend/issues/535))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/109-ourdao-frontend-535.patch](fixes/109-ourdao-frontend-535.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/109-ourdao-frontend-535.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-109-ourdao-frontend-535.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-109-ourdao-frontend-535.html
+
+## The bug
+
+The manifest lists icons with a leading slash such as /icon-192x192.png. The test joined that text to the public folder with path.resolve which treats a leading slash as an absolute path and drops the folder. The test looked at the root of the disk so two checks always failed even though every icon exists.
+
+## The fix
+
+src/__tests__/manifest.test.ts now uses path.join for the two icon checks so the public folder is kept.
+
+## Files changed
+
+- src/__tests__/manifest.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project ourdao/ourdao-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 109-ourdao-frontend-535.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 535.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The change is to a test file only. The chatbot confirmed with a scratch script that all six icons named in the manifest exist in the public folder. The chatbot did not run the project's tests. Fix 113 on this shelf is for the same project and touches a different file.
+
+## Search words
+
+ourdao-frontend manifest.test.ts path.resolve leading slash PUBLIC_DIR icon files exist always fails join
+
+## The full patch
+
+`````diff
+diff --git a/src/__tests__/manifest.test.ts b/src/__tests__/manifest.test.ts
+index 59cee58..f2a9712 100644
+--- a/src/__tests__/manifest.test.ts
++++ b/src/__tests__/manifest.test.ts
+@@ -1,6 +1,6 @@
+ import { describe, it, expect } from 'vitest'
+ import { readFileSync, existsSync } from 'fs'
+-import { resolve } from 'path'
++import { join, resolve } from 'path'
+ 
+ const PUBLIC_DIR = resolve(import.meta.dirname, '../../public')
+ 
+@@ -20,7 +20,9 @@ describe('PWA Manifest', () => {
+ 
+   it('all referenced icon files exist', () => {
+     for (const icon of manifest.icons) {
+-      const iconPath = resolve(PUBLIC_DIR, icon.src)
++      // join, not resolve: resolve treats a src such as '/icon-192x192.png' as
++      // absolute and drops PUBLIC_DIR, so the check looked at the filesystem root.
++      const iconPath = join(PUBLIC_DIR, icon.src)
+       expect(existsSync(iconPath)).toBe(true)
+     }
+   })
+@@ -30,7 +32,7 @@ describe('PWA Manifest', () => {
+       for (const shortcut of manifest.shortcuts) {
+         if (shortcut.icons) {
+           for (const icon of shortcut.icons) {
+-            const iconPath = resolve(PUBLIC_DIR, icon.src)
++            const iconPath = join(PUBLIC_DIR, icon.src)
+             expect(existsSync(iconPath)).toBe(true)
+           }
+         }
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-11-wheelgap-145.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-11-wheelgap-145.md
+
+# Fix 11: wheelgap: a private-index lockfile package with no file list is still looked up on PyPI
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: wheelgap/wheelgap
+- Bug report title: Lockfiles: a private-index package with no file list is still looked up on PyPI
+- Bug report: number 145 ([open the bug report](https://github.com/wheelgap/wheelgap/issues/145))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/11-wheelgap-145.patch](fixes/11-wheelgap-145.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/11-wheelgap-145.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-11-wheelgap-145.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-11-wheelgap-145.html
+
+## The bug
+
+An old-format poetry.lock records hashes under [metadata.hashes] and gives packages no file list. A package from a private index in such a lock file is looked up on pypi.org by name. The internal package name gets sent to a public server and a public package with the same name can be reported in place of the internal one.
+
+## The fix
+
+fill_all in src/wheelgap/pypi.py now marks a package with no files and a non-PyPI registry as skipped with the reason private index before any lookup. The --offline check in src/wheelgap/cli.py no longer counts such a package as needing the index. A PyPI package with no file list is still looked up. One existing test that asserted the old behaviour is replaced. New tests cover the function and the command line. A changelog line is included.
+
+## Files changed
+
+- CHANGELOG.md
+- src/wheelgap/cli.py
+- src/wheelgap/pypi.py
+- tests/test_cli.py
+- tests/test_pypi.py
+
+## How to use the fix
+
+1. Get a copy of the project wheelgap/wheelgap.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 11-wheelgap-145.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 145.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The --offline change goes one step beyond the bug report text. A maintainer may prefer to drop that one line.
+
+## Search words
+
+wheelgap poetry.lock metadata.hashes private index dependency confusion fill_all PyPI lookup skipped private index
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 48d48e4..98c4b96 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -2,6 +2,7 @@
+ 
+ ## Unreleased
+ 
++- A lockfile package from a private index that has no file list (old-format `poetry.lock` files, which record hashes under `[metadata.hashes]`) is no longer looked up on pypi.org by name. It is listed as skipped with the reason `private index`, as in `Pipfile.lock`, so an internal package name stays off PyPI and a namesake's wheels are not reported. `--offline` no longer asks for the index on its behalf. A PyPI package with no file list is still looked up. (#145)
+ - `--dockerfile` says when an official python image isn't published for the `--platform` asked for, instead of checking a target Docker can't pull: `FROM --platform=linux/riscv64 python:3.13-bookworm` is now an error (`... isn't published for linux/riscv64 (3.13-trixie is)`), as are s390x on current `bookworm` tags and ppc64le or s390x on current `bullseye` tags. Patch tags and the end-of-life tags that were still built for those arches are accepted. (#143, thanks [@sarankumar1325](https://github.com/sarankumar1325))
+ - `--offline` never contacts an index, for CI and coding agents without network: an input that needs a lookup (a requirements file, `Pipfile.lock`, package names, lockfile entries with no file list) exits 2 with an error naming the packages (as does a `--pyodide-lock` URL), and the `requires-python` re-check is skipped with a note that those Pythons may show false gaps. It can't be combined with `--online`. (#140, thanks [@sarankumar1325](https://github.com/sarankumar1325))
+ 
+diff --git a/src/wheelgap/cli.py b/src/wheelgap/cli.py
+index 24f4b9b..a60d4ee 100644
+--- a/src/wheelgap/cli.py
++++ b/src/wheelgap/cli.py
+@@ -588,7 +588,8 @@ def require_offline(sources: list[Source]) -> None:
+     """--offline: raise SourceError if an input has packages that can only be answered by looking them up."""
+     problems = []
+     for s in sources:
+-        need = [p.name for p in s.packages if not p.skip and p.files is None]
++        # A private-index package with no files is skipped, not looked up (see fill_all), so it needs no index.
++        need = [p.name for p in s.packages if not p.skip and p.files is None and is_pypi(p.registry)]
+         if need:
+             names = ", ".join(need[:3]) + (", …" if len(need) > 3 else "")
+             problems.append(
+diff --git a/src/wheelgap/pypi.py b/src/wheelgap/pypi.py
+index 15cca59..cb32916 100644
+--- a/src/wheelgap/pypi.py
++++ b/src/wheelgap/pypi.py
+@@ -213,9 +213,13 @@ def recheck_lock(packages: list[Package]) -> tuple[int, int]:
+ 
+ 
+ def fill_all(packages: list[Package], refresh: bool = False, workers: int = 16) -> int:
+-    """Look packages up on PyPI. With refresh (--online), a package the lock says came from another index keeps
+-    its locked files instead: PyPI doesn't know it. A package with no files is still looked up, as before.
+-    Returns how many kept their locked files for that reason."""
++    """Look packages up on PyPI. A package the lock says came from another index is never looked up there:
++    PyPI doesn't know it, and a namesake's wheels would be reported instead. With files in the lock it keeps
++    them, also with refresh (--online); with no files (old poetry.lock formats) it is skipped as "private index".
++    Returns how many kept their locked files under refresh for that reason."""
++    for p in packages:
++        if not p.skip and p.files is None and not is_pypi(p.registry):
++            p.skip = "private index"  # the same reason Pipfile.lock uses
+     kept = {id(p) for p in packages if refresh and not p.skip and p.files is not None and not is_pypi(p.registry)}
+     todo = [p for p in packages if not p.skip and id(p) not in kept and (refresh or p.files is None)]
+     if todo:
+diff --git a/tests/test_cli.py b/tests/test_cli.py
+index 36a2287..13913f9 100644
+--- a/tests/test_cli.py
++++ b/tests/test_cli.py
+@@ -1067,6 +1067,41 @@ def test_online_still_warns_about_private_packages_locked_for_other_pythons(caps
+     assert fake_pypi == [] and "1 from other indexes may show false gaps" in err
+ 
+ 
++# #145: an old-format poetry.lock records hashes under [metadata.hashes], so its packages have no file list.
++LEGACY_POETRY_LOCK = (
++    '[[package]]\nname = "purewheel"\nversion = "3.1"\ndescription = ""\ncategory = "main"\noptional = false\n'
++    'python-versions = ">=3.9"\n\n'
++    "[package.source]\n"
++    'type = "legacy"\n'
++    'url = "https://pkgs.example.com/simple"\n'
++    'reference = "private"\n\n'
++    '[[package]]\nname = "fastlib"\nversion = "2.0.0"\ndescription = ""\ncategory = "main"\noptional = false\n'
++    'python-versions = ">=3.9"\n\n'
++    '[metadata]\npython-versions = ">=3.9"\ncontent-hash = "00"\n\n'
++    "[metadata.hashes]\n"
++    'purewheel = ["00"]\n'
++    'fastlib = ["00"]\n'
++)
++
++
++@pytest.mark.parametrize("flags", [[], ["--online"]])
++def test_private_index_package_with_no_file_list_is_not_looked_up(capsys, fake_pypi, tmp_path, flags):
++    (tmp_path / "poetry.lock").write_text(LEGACY_POETRY_LOCK, encoding="utf-8")
++    code, out, err = run(capsys, str(tmp_path), *flags, "-p", "3.13", "-t", "linux-x86_64", "--json")
++    assert code == 0, err
++    data = json.loads(out)
++    assert data["skipped"] == [{"name": "purewheel", "reason": "private index"}]
++    assert [p["name"] for p in data["packages"]] == ["fastlib"]  # from PyPI with no files: still looked up
++    assert fake_pypi and not [url for url in fake_pypi if "purewheel" in url], fake_pypi
++
++
++def test_offline_names_only_the_packages_that_need_pypi(capsys, fake_pypi, tmp_path):
++    (tmp_path / "poetry.lock").write_text(LEGACY_POETRY_LOCK, encoding="utf-8")
++    code, _, err = run(capsys, str(tmp_path), "--offline", "-p", "3.13", "-t", "linux-x86_64")
++    assert code == 2 and fake_pypi == []
++    assert "needs the index for 1 package (fastlib)" in err
++
++
+ def test_offline_uses_the_lock_and_never_contacts_the_index(capsys, fixtures, fake_pypi):
+     args = [str(fixtures / "uvproj"), "-p", "3.13", "-t", "linux-x86_64", "--json"]
+     expected = run(capsys, *args)
+diff --git a/tests/test_pypi.py b/tests/test_pypi.py
+index 673a471..f129f04 100644
+--- a/tests/test_pypi.py
++++ b/tests/test_pypi.py
+@@ -170,10 +170,20 @@ def test_mirror_fallback_with_no_usable_files_is_unknown(monkeypatch):
+     assert pkg.error == "unexpected response from the index" and pkg.files is None
+ 
+ 
+-def test_fill_all_without_online_still_looks_up_a_private_package_with_no_files(fake_pypi):
++@pytest.mark.parametrize("refresh", [False, True])
++def test_fill_all_skips_a_private_package_with_no_files(fake_pypi, refresh):
+     pkg = Package(name="purewheel", version="3.1", files=None, registry="https://pkgs.example.com/simple")
++    assert pypi.fill_all([pkg], refresh=refresh) == 0
++    assert fake_pypi == []
++    assert pkg.skip == "private index" and pkg.files is None
++
++
++@pytest.mark.parametrize("registry", [None, "https://pypi.org/simple"])
++def test_fill_all_still_looks_up_a_pypi_package_with_no_files(fake_pypi, registry):
++    pkg = Package(name="purewheel", version="3.1", files=None, registry=registry)
+     assert pypi.fill_all([pkg]) == 0
+     assert [url for url in fake_pypi if "purewheel" in url], fake_pypi
++    assert pkg.skip is None and pkg.files
+ 
+ 
+ @pytest.mark.parametrize(
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-110-codelens-graph-34.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-110-codelens-graph-34.md
+
+# Fix 110: codelens-graph: safe regex searches such as \d{1,3} are searched as plain text
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Safe regex searches like `\d{1,3}` fall back to literal text
+- Bug report: number 34 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/34))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/110-codelens-graph-34.patch](fixes/110-codelens-graph-34.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/110-codelens-graph-34.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-110-codelens-graph-34.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-110-codelens-graph-34.html
+
+## The bug
+
+The check that rejects risky regex patterns counted a bounded repeat such as {1,3} as unbounded. A pattern such as an IP address pattern with four bounded repeats was rejected and silently searched as plain text which returned nothing.
+
+## The fix
+
+src/utils.ts now treats only the form {n,} (no upper limit) as unbounded which is the change the bug report suggests. The existing test in test/ingestion/utils.test.ts loses its todo mark. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/utils.ts
+- test/ingestion/utils.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 110-codelens-graph-34.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 34.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A very large bounded repeat such as {1,100000} now also counts as bounded. The chatbot checked the three forms of the repeat in a scratch script. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
+
+## Search words
+
+codelens-graph compileSearchRegex bounded quantifier {n,m} unbounded brace[3] regex rejected literal fallback
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..a96843b 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -10,6 +10,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **CommonJS `require()` is understood as an import** (#8, thanks @Sebxxs004 in #9). `const { dbAll } = require('./db')`, `const db = require('./db')` and renamed forms like `const { dbAll: myDb } = require('./db')` no longer cause false "undefined" warnings on the functions that use them, calls link to the required file even when another file has a function with the same name, and CommonJS files now show which files they import. Nodes named after the pattern (`{ dbAll, dbGet }`) are gone.
+ - **Calls into npm packages and Node built-ins** are no longer linked to an unrelated workspace symbol that happens to share the name (e.g. `path.normalize()` or `fast-deep-equal`'s `equal()`). Packages count as external when installed in `node_modules` or declared in `package.json`; workspace packages (symlinked or `workspace:`/`file:`/`link:`) and path aliases such as `@/utils` still link into the workspace.
+ - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
++- Regex searches with bounded repeats such as `\d{1,3}\.\d{1,3}` run as regexes. They were mistaken for risky patterns and silently searched as literal text, which returned nothing.
+ - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
+ - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
+ - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
+diff --git a/src/utils.ts b/src/utils.ts
+index 2de51b5..6b397fe 100644
+--- a/src/utils.ts
++++ b/src/utils.ts
+@@ -223,7 +223,9 @@ function isRegexBacktrackSafe(pattern: string): boolean {
+ 
+     const brace = c === '{' ? /^\{(\d+)(,(\d*))?\}/.exec(pattern.slice(i)) : null;
+     if (c === '*' || c === '+' || c === '?' || brace) {
+-      const unbounded = c === '*' || c === '+' || (brace !== null && brace[2] !== undefined);
++      // Only `{n,}` has no upper bound: its third group is the empty string. `{n}` leaves the
++      // group undefined and `{n,m}` fills it, and neither can repeat without limit.
++      const unbounded = c === '*' || c === '+' || (brace !== null && brace[3] === '');
+       if (unbounded) {
+         if (prevAtomWasRiskyGroup) { return false; }
+         if (++unboundedCount > 2) { return false; }
+diff --git a/test/ingestion/utils.test.ts b/test/ingestion/utils.test.ts
+index 9870270..e8ab50f 100644
+--- a/test/ingestion/utils.test.ts
++++ b/test/ingestion/utils.test.ts
+@@ -258,11 +258,9 @@ describe('compileSearchRegex', () => {
+     assert.deepEqual(compileSearchRegex('a**'), { regex: null, rejected: false });
+   });
+ 
+-  it('accepts bounded {n,m} quantifiers (they cannot backtrack unboundedly)',
+-    { todo: 'BUG #34: {n,m} counted as unbounded (src/utils.ts:226 checks brace[2] instead of brace[3] === ""), so e.g. \\d{1,3}\\.\\d{1,3}\\.\\d{1,3} is rejected' },
+-    () => {
+-      assert.ok(accepted('\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}'));
+-    });
++  it('accepts bounded {n,m} quantifiers (they cannot backtrack unboundedly)', () => {
++    assert.ok(accepted('\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}'));
++  });
+ });
+ 
+ describe('regexTestCapped', () => {
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-111-codelens-graph-25.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-111-codelens-graph-25.md
+
+# Fix 111: codelens-graph: the snippet of a one-line function includes the code that follows it
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: One-line symbols pull the following code into their snippet
+- Bug report: number 25 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/25))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/111-codelens-graph-25.patch](fixes/111-codelens-graph-25.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/111-codelens-graph-25.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-111-codelens-graph-25.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-111-codelens-graph-25.html
+
+## The bug
+
+Snippet extraction treated a symbol that starts and ends on the same line as having no known end and returned 12 lines. The snippet of a one-line function included the next functions which wasted tokens and confused readers.
+
+## The fix
+
+src/context/snippetExtractor.ts now accepts an end line equal to the start line so a one-line symbol gives a one-line snippet. The existing test in test/context/snippet_extractor.test.ts loses its todo mark. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/context/snippetExtractor.ts
+- test/context/snippet_extractor.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 111-codelens-graph-25.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 25.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The one-character change is the change the bug report suggests. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
+
+## Search words
+
+codelens-graph snippetExtractor extractSnippet endLine > line one-line symbol 12 lines bleed following code
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..9c4a813 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -14,6 +14,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
+ - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
+ - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
++- Snippets of one-line functions and constants stop at that line. They used to include up to 12 lines of the code that follows.
+ - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
+ - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
+ - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
+diff --git a/src/context/snippetExtractor.ts b/src/context/snippetExtractor.ts
+index 8fb2b8a..0880707 100644
+--- a/src/context/snippetExtractor.ts
++++ b/src/context/snippetExtractor.ts
+@@ -35,7 +35,8 @@ export class SnippetExtractor {
+       const start = Math.max(0, node.line - 1);           // line is 1-based
+       const end   = Math.min(
+         lines.length,
+-        node.endLine > node.line
++        // `>=`: a one-line symbol has endLine === line and its end is known too.
++        node.endLine >= node.line
+           ? Math.min(node.endLine, start + MAX_SNIPPET_LINES)
+           : start + MAX_SNIPPET_LINES
+       );
+diff --git a/test/context/snippet_extractor.test.ts b/test/context/snippet_extractor.test.ts
+index c43dda3..7044a2d 100644
+--- a/test/context/snippet_extractor.test.ts
++++ b/test/context/snippet_extractor.test.ts
+@@ -80,7 +80,7 @@ describe('SnippetExtractor.extractSnippet', () => {
+     assert.equal(extractor.extractSnippet(makeNode({ name: 'dir', filePath: ws.path('src') })), null);
+   });
+ 
+-  it('does not bleed a one-line symbol into the following code', { todo: 'BUG #25: snippetExtractor.ts:173 uses endLine > line, so a symbol with endLine === line gets 12 lines' }, () => {
++  it('does not bleed a one-line symbol into the following code', () => {
+     const node = ws.node('first', 'src/oneLiners.ts');
+     assert.equal(node.line, node.endLine, 'parser reports a one-line function');
+     const snippet = extractor.extractSnippet(node)!;
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-112-codelens-graph-32.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-112-codelens-graph-32.md
+
+# Fix 112: codelens-graph: the list of dependencies is rewritten on every scan for some package names
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Dependency manifest is rewritten on every scan for some package names
+- Bug report: number 32 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/32))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/112-codelens-graph-32.patch](fixes/112-codelens-graph-32.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/112-codelens-graph-32.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-112-codelens-graph-32.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-112-codelens-graph-32.html
+
+## The bug
+
+replacePackages decided whether the list changed by comparing the database's sort order with a different sort order in JavaScript. With names such as JSONStream next to axios the two orders differ so every scan looked like a change and the database was rewritten every time.
+
+## The fix
+
+src/graph/graphDB.ts now sorts the new rows in plain code order which is the order the database uses. The existing test in test/graph/graphDB.packages.test.ts loses its todo mark. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/graph/graphDB.ts
+- test/graph/graphDB.packages.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 112-codelens-graph-32.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 32.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot compared both orders against a real SQLite engine in a scratch script with twelve names: plain code order matched the database and the old order did not. Plain code order and the database order can still differ for rare characters outside the basic range which npm names do not use. Fix 104 on this shelf changes another part of the same file. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The test already existed in the project marked as todo and the patch removes the todo mark. The chatbot did not run the project's tests. Fixes 102 and 103 and 104 for this project apply one after another. Fixes 110 and 111 and 112 each add a changelog line next to one of those lines so each of them needs its changelog line added by hand when another codelens-graph fix from this shelf is already applied.
+
+## Search words
+
+codelens-graph replacePackages ORDER BY name localeCompare binary collation JSONStream axios rewritten every scan
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..4752ef5 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -18,6 +18,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
+ - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
+ - **The graph panel no longer freezes VS Code on large repos.** It built its data with two queries per symbol and drew every symbol, which on a 100k-symbol monorepo blocked the extension host for minutes. It now loads in about a second, and above 1,000 symbols it shows the most connected ones with their neighbours. Search and the filter buttons still find any symbol in the index.
++- The dependency list is no longer rewritten on every scan when package names mix upper and lower case (for example `JSONStream` next to `axios`), which saves disk writes and startup time.
+ 
+ ### Security
+ - `codelens_dependencies` no longer reads type definition files outside the workspace, which a pre-built index could point it at.
+diff --git a/src/graph/graphDB.ts b/src/graph/graphDB.ts
+index cfde56b..4196014 100644
+--- a/src/graph/graphDB.ts
++++ b/src/graph/graphDB.ts
+@@ -780,7 +780,15 @@ export class GraphDB {
+       p.version, rel(p.dir), rel(p.types), rel(p.main), rel(p.readme),
+     ]);
+     const current = this.db.exec('SELECT name, declared_range, kind, declared_in, installed, version, dir, types, main, readme FROM packages ORDER BY name')[0]?.values ?? [];
+-    if (JSON.stringify(current) === JSON.stringify([...rows].sort((a, b) => String(a[0]).localeCompare(String(b[0]))))) {
++    // Sort the way SQLite's `ORDER BY name` does (plain code order), not with localeCompare:
++    // the two orders differ for names like `JSONStream` and `axios`, which made every scan
++    // look like a change.
++    const byName = (a: unknown[], b: unknown[]) => {
++      const x = String(a[0]);
++      const y = String(b[0]);
++      return x < y ? -1 : x > y ? 1 : 0;
++    };
++    if (JSON.stringify(current) === JSON.stringify([...rows].sort(byName))) {
+       return false;
+     }
+ 
+diff --git a/test/graph/graphDB.packages.test.ts b/test/graph/graphDB.packages.test.ts
+index 0972a69..da1ecb2 100644
+--- a/test/graph/graphDB.packages.test.ts
++++ b/test/graph/graphDB.packages.test.ts
+@@ -40,9 +40,7 @@ describe('GraphDB dependency manifest', () => {
+     assert.equal(db.replacePackages([]), false);
+   });
+ 
+-  it('detects an unchanged manifest whatever the package-name casing and punctuation', {
+-    todo: 'BUG #32: replacePackages compares SQLite\'s binary ORDER BY name with JS localeCompare order, so e.g. "JSONStream" + "axios" always reports a change and rewrites the DB',
+-  }, () => {
++  it('detects an unchanged manifest whatever the package-name casing and punctuation', () => {
+     const packages = [pkg('JSONStream'), pkg('axios'), pkg('a_b'), pkg('a.b')];
+     assert.equal(db.replacePackages(packages), true);
+     assert.equal(db.replacePackages(packages), false);
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
