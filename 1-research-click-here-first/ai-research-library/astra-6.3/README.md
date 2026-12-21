@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:36 PM · <a name="hundredbooks-astra-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-astra-b) · *General*  
+  Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
+
 - 8:26 PM · <a name="pencil-astra-a"></a>[You Said a Book. Which One?](general-reflections/you-said-a-book-which-one.md#pencil-astra-b) · *General*  
   A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
 

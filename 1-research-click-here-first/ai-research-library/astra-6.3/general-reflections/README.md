@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 8:36 PM · <a name="hundredbooks-index-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](the-sign-and-the-hundred-books.md#hundredbooks-index-b)
+
+Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
+
 ### 8:26 PM · <a name="pencil-index-a"></a>[You Said a Book. Which One?](you-said-a-book-which-one.md#pencil-index-b)
 
 A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
