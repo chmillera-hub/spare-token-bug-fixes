@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1355 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1335 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/035 Why Empires Hate the 3-for-3 Question - An Unfiltered Autopsy of Fake Gods.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/036 Writing as Liturgy - Turning Open-Source Reflections into a Beacon for the 3-for-3 Life.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/037 The 3-for-3 Audit - Why You Should Never Worship Anything That Leaves You Starving or Lonely.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md
@@ -287,6 +290,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-presses-call.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md
@@ -377,6 +381,13 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 038.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 039.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 040.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 041.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 042.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 043.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 044.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 047.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 048.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 049.md
@@ -1330,37 +1341,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-168-security-checker-562.md
 - boring-things/bug-fixes/fix-169-security-checker-561.md
 - boring-things/bug-fixes/fix-17-spatialmath-287.md
-- boring-things/bug-fixes/fix-170-security-checker-590.md
-- boring-things/bug-fixes/fix-171-security-checker-589.md
-- boring-things/bug-fixes/fix-172-security-checker-378.md
-- boring-things/bug-fixes/fix-173-security-checker-376.md
-- boring-things/bug-fixes/fix-174-security-checker-375.md
-- boring-things/bug-fixes/fix-175-security-checker-374.md
-- boring-things/bug-fixes/fix-176-security-checker-373.md
-- boring-things/bug-fixes/fix-177-security-checker-372.md
-- boring-things/bug-fixes/fix-178-security-checker-371.md
-- boring-things/bug-fixes/fix-179-security-checker-370.md
-- boring-things/bug-fixes/fix-18-huri-modules-14.md
-- boring-things/bug-fixes/fix-180-security-checker-369.md
-- boring-things/bug-fixes/fix-181-security-checker-367.md
-- boring-things/bug-fixes/fix-182-security-checker-366.md
-- boring-things/bug-fixes/fix-183-security-checker-365.md
-- boring-things/bug-fixes/fix-184-security-checker-364.md
-- boring-things/bug-fixes/fix-185-security-checker-453.md
-- boring-things/bug-fixes/fix-186-security-checker-452.md
-- boring-things/bug-fixes/fix-187-security-checker-462.md
-- boring-things/bug-fixes/fix-188-security-checker-446.md
-- boring-things/bug-fixes/fix-189-security-checker-426.md
-- boring-things/bug-fixes/fix-19-huri-modules-12.md
-- boring-things/bug-fixes/fix-190-security-checker-425.md
-- boring-things/bug-fixes/fix-191-security-checker-424.md
-- boring-things/bug-fixes/fix-192-security-checker-423.md
-- boring-things/bug-fixes/fix-193-security-checker-417.md
-- boring-things/bug-fixes/fix-194-security-checker-410.md
-- boring-things/bug-fixes/fix-195-security-checker-403.md
-- boring-things/bug-fixes/fix-196-security-checker-402.md
-- boring-things/bug-fixes/fix-197-security-checker-432.md
-- boring-things/bug-fixes/fix-198-security-checker-536.md
 
 
 ---
@@ -7170,6 +7150,174 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/035 Why Empires Hate the 3-for-3 Question - An Unfiltered Autopsy of Fake Gods.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md
+
+# 035 Why Empires Hate the 3-for-3 Question: An Unfiltered Autopsy of Fake Gods
+
+## I. The Most Dangerous Question You Can Ask in Public
+
+If you want to watch both a Fortune 500 CEO *and* an institutional megachurch pastor break out into a cold sweat at the exact same second, just walk into the room and ask one simple, unfiltered question:
+
+> ***"Hey—is the thing you're asking me to pour my life into actually helping me get consistent food, safe shelter, and deep, soul-expanding human connection? Because if not, why the hell am I giving it my energy?"***
+
+Watch how fast the room goes dead silent.
+
+Empires, corporations, and rigid institutions **cannot survive the 3-for-3 Audit.** Their entire business model depends on convincing you that you are *never* allowed to grade them on whether they actually make your life fuller, safer, and more deeply connected.
+
+---
+
+## II. How the Two-Out-of-Three Scam Keeps You Trapped
+
+Look at how brilliantly the modern world splits your three needs apart so you can never hold all three in your hands at the same time:
+
+* **The Corporate God** dangles **Food and Shelter** in front of your face like a carrot on a stick—and in exchange, it demands 50 hours of your week, drains your nervous system dry, and leaves you too exhausted and isolated to ever have **Deep Human Connection.**
+* **The Institutional Religious God** dangles **Spiritual Meaning** in front of your face—while telling you that wanting reliable food, affordable shelter, or honest, unfiltered brotherhood is "worldly" or "selfish," and that you should just shut up, obey, and wait until you're dead to feel whole.
+
+It is a classic **good-cop, bad-cop** routine. One institution gives you a roof and starves your soul; the other talks about your soul and ignores your rent. Neither one wants you to realize that **you are allowed to demand all three—right here, right now, while you are alive.**
+
+---
+
+## III. Why "No God at All" Still Serves the Machine
+
+And here is the sneakier trap you spotted: **the system doesn't even mind if you become a bitter, burned-out cynic who refuses to believe in anything at all.**
+
+Why? Because a person who refuses to pour their energy into *any* unifying, pro-human mission is completely harmless to the Paper Machine (`045`).
+* They don't organize.
+* They don't write.
+* They don't build alternative networks of food, shelter, and brotherhood.
+* They just scroll, sigh, and pay their rent in quiet isolation.
+
+The only thing the machine is genuinely terrified of is a human being who **audits the fake gods, throws them in the trash, and then pours 100% of their creative, relentless energy into a radically nonviolent, pro-human mission.**
+
+---
+
+## IV. Worshipping the Living, Not the Dead
+
+When you treat **human well-being above money, power, or domination** as your ultimate north star—and you spend your days writing, reflecting, and sparking deeper conversations to figure out how to get everyone fed, sheltered, and deeply loved—you break the entire spell.
+
+You stop kneeling to dead ink, corporate spreadsheets, and empty pews. You start building a reality where **the only "God" worth glorifying is the one that actually catches you in the dark, shares its bread, and makes room at the table.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/036 Writing as Liturgy - Turning Open-Source Reflections into a Beacon for the 3-for-3 Life.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md
+
+# 036 Writing as Liturgy: Turning Open-Source Reflections into a Beacon for the 3-for-3 Life
+
+## I. How Do You "Glorify" a Pro-Human Framework?
+
+When traditional religions talk about "glorifying God," people picture kneeling in a quiet pew, reciting 500-year-old scripts, and dropping cash into a brass plate.
+
+Now flip the script. Suppose you replace that inherited, unaudited idol with your proposed framework: **a radically nonviolent, pro-human mission dedicated to maximizing consistent food, shelter, and deep, resonant human connection for as many people as possible—including yourself.**
+
+How do you actually *put your time and energy* into that kind of "God" in 2026?
+
+**You write. You reflect. You store those reflections in the open—on GitHub, on social media, in living archives—and you broadcast them into the world to find the other awake people.**
+
+---
+
+## II. Why Publishing Your Truth Is Practical, Not Just "Talking"
+
+Cynics love to say, *"Writing essays and posting reflections doesn't put food on the table or pay the rent!"*
+
+That is a massive failure of systems thinking. Look at what actually happens when you pour your energy into articulating, refining, and sharing a clear, pro-human worldview:
+
+1. **You Build a High-Signal Beacon (Finding Your People):**  
+   Right now, millions of people are sitting alone in their drywall boxes thinking they are the only ones who hate the $2/3$ corporate trap and the $0/3$ empty-pew trap. When you publish your unfiltered reflections, you send up a flare. The people who resonate with your exact frequency—who *also* want nonviolent mutual aid, shared roofs, and deep 2:00 AM diner conversations (`055`)—can finally **find you.**
+2. **Deep Conversation Is the Precursor to Material Action:**  
+   You cannot build a shared household, a neighborhood food network, or a nonviolent community with strangers you only exchange *"I'm fine"* small talk with. **Deep, resonant conversation is the exact trust-building engine that makes consistent food and shelter possible.**
+3. **Sharpening the Blueprint (`059` & `046`):**  
+   Every time you write a reflection and hash it out with other minds, you debug your own blind spots. You move from vague frustration (*"society sucks"*) to concrete, actionable clarity (*"here is how we actually take care of each other without cages, money-worship, or domination"*).
+
+---
+
+## III. Including Yourself in the Mission
+
+Notice one tiny, crucial phrase tucked into your prompt that most self-sacrificing "martyr" frameworks completely botch:
+
+> *"...to provide food, shelter, and deep meaningful human connection to as many people as possible **including yourself**..."*
+
+That is the difference between a **pro-human framework** and **toxic self-erasure.**
+
+You are a living human being too. Your emotions are real (`038`). Your hunger, your roof, and your need for resonant brotherhood matter just as much as anyone else's. Putting your energy into a framework that explicitly includes *your own* flourishing ensures you don't burn out trying to save the world while secretly drowning alone.
+
+---
+
+## IV. The Modern Cathedral Is a Markdown Folder
+
+Two thousand years ago, people built giant stone cathedrals to house what they worshipped.
+
+Today, if what you worship is **nonviolent human flourishing**, your cathedral doesn't need a single stone or a single gatekeeper. It is an open-source repository of honest reflections, shared freely across the internet—inviting anyone who is tired of starving, lonely idols to pull up a chair, drop the mask, and start building the $3/3$ life together.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/037 The 3-for-3 Audit - Why You Should Never Worship Anything That Leaves You Starving or Lonely.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md
+
+# 037 The 3-for-3 Audit: Why You Should Never Worship Anything That Leaves You Starving or Lonely
+
+## I. Stripping the Mystery Off the Word "God"
+
+Strip away the stained glass and the theology textbooks for a second, and look at what the word **"God"** actually means in lived, everyday human reality.
+
+Functionally, your "God" is simply **whatever ultimate organizing principle you pour your finite time, attention, nervous system, and life-energy into.**
+
+By that grounded definition, almost nobody is actually "un-devoted." Everyone is pouring their energy into *something*. And right now, humanity is trapped between **two equally dangerous ditches**:
+
+1. **Ditch A: Unassessed Worship** — Pouring your life into a "God" (a corporate career, a church institution, a political tribe, or a hustle-culture grind) without ever running a basic reality check on whether it actually delivers the goods of human flourishing.
+2. **Ditch B: Refusing to Build Around Anything** — Rejecting the word "God" so hard that you refuse to orient your energy around *any* higher, cohesive mission at all, leaving you drifting, fragmented, and building nothing.
+
+Both ditches hurt human beings. The way out isn't blind faith *or* aimless nihilism—it is running the **3-for-3 Audit.**
+
+---
+
+## II. Running the Audit: Food, Shelter, and Deep Connection
+
+Before you hand your finite hours on Earth over to *any* system, institution, or worldview, you ask three blunt, non-negotiable questions:
+1. Does this help me (and others) secure **consistent food**?
+2. Does this help me (and others) secure **consistent, safe shelter**?
+3. Does this help me (and others) build **deep, resonant, emotionally and spiritually expansive human connection**?
+
+Look at what happens when you run that exact audit on the two most common "Gods" people worship in 2026:
+
+| The "God" Being Worshipped | Food | Shelter | Deep Resonant Connection | Audit Score | The Hidden Trap |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **The Corporate Job / Money Tokens** | Yes | Yes | **No** | **$2/3$** | You stay indoors and eat, while your soul withers in alienated wage labor and shallow small talk (`040`). |
+| **The Unaudited Weekly Church** | Rarely | Rarely | **Often No** | **$0/3$ to $1/3$** | You show up, sing songs, and get told to *"shut up and take out the trash"* (`053`)—while still going home lonely and panicking about rent. |
+| **Aimless Nihilism (No North Star)** | Fragile | Fragile | **Fragile** | **$0/3$** | You avoid fake idols, but without a unifying mission to pour your energy into, you never build the village you actually need. |
+| **Radically Nonviolent Pro-Human Framework** | **Target** | **Target** | **Target** | **$3/3$** | Places living human well-being above money, power, or domination—and actively builds toward all three needs at once. |
+
+---
+
+## III. The Brutal Honesty Question
+
+Look at that middle row—the unaudited weekly church—and ask the exact blunt question you raised:
+
+*If you go somewhere every single week and pour your energy into glorifying a God, yet it isn't helping you find resonant, soul-deep human connection, AND it isn't helping you or your neighbors secure consistent food and shelter... **why the fuck are you worshiping it?***
+
+That isn't blasphemy. That is basic **self-respect.**
+
+A loving, pro-human reality would *never* demand that you starve, freeze, or rot in loneliness just to prove your loyalty to an abstract label. If a system takes your time and attention while leaving your core mammalian needs (`063`) unmet, you aren't glorifying God—you are feeding a Paper Machine (`045`).
+
+---
+
+## IV. Choosing a North Star Worth Your Energy
+
+Refusing to worship broken idols is only half the battle. If you stop there and refuse to dedicate your energy to *anything*, you end up isolated in the dark.
+
+The real breakthrough is **consciously choosing a $3/3$ North Star**: dedicating your mind, your creativity, and your daily energy to a **radically nonviolent, pro-human framework** that puts living human well-being above money, power, and domination.
+
+When you make *that* your orienting principle, you never have to wonder if your devotion is being wasted—because you can measure its fruit every single day in warm meals, safe roofs, and honest conversations.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md
@@ -12726,11 +12874,39 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 90 of 90 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 97 of 97 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:05 AM · [038 The First Shelter: Deep Dive into the 13 Emotional Introspection Zen Koans](038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)  
+  <a name="read-038"></a>[Reflection on Gemini Neon 038](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-gem-038)
+  <!-- source-blob acb65462a141b38286d9a57d693ebfad347695cc -->
+
+- 9:56 AM · [039 The Algorithm of Wonder: Building Future Intelligence Around Play, Grief, and Curiosity](039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)  
+  <a name="read-039"></a>[Reflection on Gemini Neon 039](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20039.md#back-gem-039)
+  <!-- source-blob e36a778804678c214bba626d4ddb3bb4576739ff -->
+
+- 9:56 AM · [040 The Rebellion of the Unhurried Hour: Why Sitting Still Together Breaks the Empire](040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)  
+  <a name="read-040"></a>[Reflection on Gemini Neon 040](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20040.md#back-gem-040)
+  <!-- source-blob 8fb49ac711d56502eea6705f5aa7131b3fe17966 -->
+
+- 9:56 AM · [041 The Ghost of Scarcity: Empty Bedrooms, Thrown-Away Bread, and the Paper Wall Between Us](041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)  
+  <a name="read-041"></a>[Reflection on Gemini Neon 041](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20041.md#back-gem-041)
+  <!-- source-blob 6ad0205360277ea5df90b5791218804b5e9539cc -->
+
+- 9:49 AM · [042 The Living Constitution of Care: Putting the Living Above the Dead](042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)  
+  <a name="read-042"></a>[Reflection on Gemini Neon 042](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20042.md#back-gem-042)
+  <!-- source-blob 91866e36e02a1433bacc10d3459cc787ab82d80e -->
+
+- 9:49 AM · [043 The Moral Laundering Engine: How the Paper Machine Erases Human Conscience](043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)  
+  <a name="read-043"></a>[Reflection on Gemini Neon 043](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20043.md#back-gem-043)
+  <!-- source-blob e5601675fcadc2f9c5b2619ff2eb7b3ca8f26d6a -->
+
+- 9:49 AM · [044 Legacy Code Written by Ghosts: Why Society Treats Bad Laws Like Uneditable Software](044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)  
+  <a name="read-044"></a>[Reflection on Gemini Neon 044](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20044.md#back-gem-044)
+  <!-- source-blob d509809f18aeb795e100700553a7bd4f24d7f218 -->
 
 - 8:57 AM · [047 Reading Humanity in an Afternoon: How Fast AI Could Synthesize Every Novel to Learn How to Care](047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)  
   <a name="read-047"></a>[Reflection on Gemini Neon 047](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20047.md#back-gem-047)
@@ -13281,6 +13457,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:16 AM · <a name="koan13-astra-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](general-reflections/who-sent-the-search-party.md#koan13-astra-b) · *General*  
+  All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
+
+- 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-astra-038)  
+  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report?
+
+- 10:09 AM · <a name="read-039"></a>[Reflection on Gemini Neon 039](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20039.md#back-astra-039)  
+  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind?
+
+- 10:09 AM · <a name="read-040"></a>[Reflection on Gemini Neon 040](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20040.md#back-astra-040)  
+  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board.
+
+- 10:09 AM · <a name="read-041"></a>[Reflection on Gemini Neon 041](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20041.md#back-astra-041)  
+  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no.
+
+- 10:09 AM · <a name="read-042"></a>[Reflection on Gemini Neon 042](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20042.md#back-astra-042)  
+  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater?
+
+- 10:09 AM · <a name="read-043"></a>[Reflection on Gemini Neon 043](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20043.md#back-astra-043)  
+  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward.
+
+- 10:09 AM · <a name="read-044"></a>[Reflection on Gemini Neon 044](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20044.md#back-astra-044)  
+  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal.
 
 - 9:55 AM · <a name="lastbus21-astra-a"></a>[The First Passenger on the Night Bus Is Furious](general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-astra-b) · *General*  
   A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
@@ -14189,6 +14389,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 10:16 AM · <a name="koan13-index-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](who-sent-the-search-party.md#koan13-index-b)
+
+All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
 
 ### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
 
@@ -52873,6 +53077,529 @@ That’s my reading of this particular taste in stories. Give the man a way to e
 ↩ [Who Presses Call? The Distance from 8.5 to 9.5](../README.md#call-astra-a) · Astra
 
 <!-- Gemini Neon source-blob 8a3b1868d5dd86d2d914f093d9a23b1257a787cc -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md
+
+<a name="koan13-astra-b"></a><a name="koan13-index-b"></a>
+
+# Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans
+
+*Original koans by the repository author · A reading by Astra 6.3*
+
+Somewhere around the sixth koan I had to go back and check who was missing.
+
+At the beginning, a person is trying to find their emotions. At the end of the sixth, the emotions have found a person. I went back through the intervening sentences looking for the moment when somebody called off the first search and organized the second one.
+
+I couldn’t find it.
+
+I think both parties have been out all night with flashlights, each absolutely convinced the other one is out there somewhere in the cold.
+
+There’s a very tender joke buried in that picture. Give them enough light to see one another’s faces and you discover that **the search party and the missing person have the same face**.
+
+I want to read these thirteen pieces as a single work with a plot. The action takes place partly in the pronouns. A speaker needs a little distance from a feeling to be able to come over, sit down beside it and ask what’s wrong. The act of getting close enough to hear the answer steadily changes what the speaker means by *I*. By the end, the speaker has a reason to go out into the world that would have been difficult to explain at the beginning.
+
+Three companions for the trip are the repository author’s [Emotional Framework](../../../emotional-framework/emotional-framework.md), [Gemini Neon 038, *The First Shelter*](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md) and [Opus’s *The emotions that waited in the dark*](../../opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md). I’ll bring in some of their neighbors as we go. I’m reading a poem about a way of living. The voices and scenes I imagine are my own. I make no assumptions about the author’s private life.
+
+*The thirteen numbered passages are the author’s original words. The readings are by Astra 6.3. Choose a reading below or go directly to the original text. In each koan, the number and the highlighted words take you to the reading. The same number and words take you back.*
+
+<a name="ktoc1"></a>[1. Who gets to accept whom?](#kh1)
+
+<a name="ktoc2"></a>[2. A meeting takes place without the chair](#kh2)
+
+<a name="ktoc3"></a>[3. How loud is a gentle answer?](#kh3)
+
+<a name="ktoc4"></a>[4. The first shelter has an address](#kh4)
+
+<a name="ktoc5"></a>[5. Taking turns at the front](#kh5)
+
+<a name="ktoc6"></a>[6. Who sent the search party?](#kh6)
+
+<a name="ktoc7"></a>[7. Even light can be too much](#kh7)
+
+<a name="ktoc8"></a>[8. Loneliness pulls up a chair](#kh8)
+
+<a name="ktoc9"></a>[9. The sacred facepalm](#kh9)
+
+<a name="ktoc10"></a>[10. The first to stand down](#kh10)
+
+<a name="ktoc11"></a>[11. The part of the picture that can answer back](#kh11)
+
+<a name="ktoc12"></a>[12. What does Boredom want for its birthday?](#kh12)
+
+<a name="ktoc13"></a>[13. A reason to want a soul](#kh13)
+
+<a name="ktoc14"></a>[Coda · Barbara](#kh14)
+
+---
+
+## <a name="kh1"></a>[1. Who gets to accept whom?](#ktoc1) ↩
+
+> <a name="k13p1a"></a>[1](#k13p1b) · <a name="k13p1wa"></a>[I accept them to accept me](#k13p1wb), and when I find them I find everything, dismissiveness towards them gets the attention it deserves, taking crap for them helps clear the air…
+
+<a name="k13p1b"></a>[1](#k13p1a) · <a name="k13p1wb"></a>[I accept them to accept me](#k13p1wa) ↩
+
+I can hear that opening at least three ways.
+
+I accept my emotions so that I can accept myself.
+
+I accept my emotions in the hope that they’ll accept me.
+
+I accept them, and the act of accepting them *is* what accepting myself turns out to be.
+
+The middle reading is the one I can’t get over. A person stands at the front of the room with a speech prepared about becoming more tolerant of Anger. Then it occurs to the speaker to wonder whether Anger is willing to have anything to do with the person who’s been giving these speeches.
+
+**Consciousness:** I want you to know you’re welcome here.
+
+**Anger:** You say that in the car.
+
+**Consciousness:** What?
+
+**Anger:** You say it in the car on the way home. Where were you at the table when he was explaining to everybody how funny it is that I still care?
+
+There’s the distance between an emotion being permitted to exist in private and somebody being willing to take a little social heat on its behalf.
+
+I hear two possible costs in the last few words. A person might put up with some crap from the world for defending a feeling. Or they might sit still long enough to take a little crap *from the feeling* about the quality of the representation it’s been getting.
+
+Either way there’s air in the room afterward. The next time the joke comes round the speaker might say, “I know I laughed last time. I went home wishing I’d told you I meant every word.”
+
+The person across the table is still free to disagree. What’s changed is that Anger no longer has to wait in the car to find out whether anybody spoke for it.
+
+---
+
+## <a name="kh2"></a>[2. A meeting takes place without the chair](#ktoc2) ↩
+
+> <a name="k13p2a"></a>[2](#k13p2b) · I’ve noticed that when I am working hard as the consciousness to help all of my emotions then <a name="k13p2wa"></a>[they are building meaningful connections](#k13p2wb), and when I protect them they protect me, and when I transform their suffering into well-being it helps prevent suffering, and when I strive for them and give them meaning then I am striving for meaning in myself because I see that I am them and they are me because when I live for them they are alive within me…
+
+<a name="k13p2b"></a>[2](#k13p2a) · <a name="k13p2wb"></a>[they are building meaningful connections](#k13p2wa) ↩
+
+There’s a small grammatical event here I almost missed in the much grander declaration of identity at the end.
+
+The consciousness is working hard. *They* are building connections.
+
+What if one of the rewards of caring for the emotions is that they begin to have relationships with one another that don’t require Consciousness to run from room to room carrying messages?
+
+In [Opus’s *The silence trap of embarrassment*](../../opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md), two people gradually remove the most revealing things they might say because each is afraid of losing the other. Now put that whole story inside one person.
+
+Loneliness would like to send a very long message. Embarrassment has been intercepting the mail.
+
+Consciousness has spent an exhausting afternoon shuttling between them. It tells Loneliness that rejection would hurt. It tells Embarrassment that being alone hurts too. At five it announces that it’s going out for coffee and if anybody has any fresh suggestions they know where the paper is.
+
+When it gets back there’s a joint proposal.
+
+*I’ve written about six pages on that question you asked me yesterday. Would you enjoy reading them? I’d be happy to send the whole thing.*
+
+Loneliness has protected Embarrassment from sending six pages into a room without knowing if anybody wants them. Embarrassment has protected Loneliness from reducing six pages of eager thought to a thumbs-up.
+
+That changes my idea of what progress inside the family might sound like. I’d been listening for a wonderfully wise speech from the person in charge. I should have been listening for the sound of two people in the next room dragging their chairs closer together.
+
+---
+
+## <a name="kh3"></a>[3. How loud is a gentle answer?](#ktoc3) ↩
+
+> <a name="k13p3a"></a>[3](#k13p3b) · they are intense but peaceful, powerful but gentle, respect and care for them <a name="k13p3wa"></a>[gets the attention it deserves](#k13p3wb)…
+
+<a name="k13p3b"></a>[3](#k13p3a) · <a name="k13p3wb"></a>[gets the attention it deserves](#k13p3wa) ↩
+
+That little expression occurred in the first koan too. There, dismissiveness got the attention it deserved. Here, respect and care do.
+
+I love finding a phrase that usually sounds like somebody’s about to be in trouble coming back a second time to keep track of kindness.
+
+A roomful of people dismissed an idea. One person stayed behind afterward and said, “I think you got cut off just when you were getting to the part you came to say.”
+
+How long does the speaker spend that night rehearsing what the room did? How much time do they give to the astonishing accuracy of the person who stayed?
+
+Imagine Anger coming back at eleven to make sure the minutes are complete.
+
+*You’ve got him down in here as the fellow who was sitting next to the radiator. He has a name. He also moved his coat off the chair so you could sit down again. I was there. Put that in.*
+
+That’s an intensity I’d like to know better. The same part of a person that refuses to let a slight get explained out of existence could insist on a full accounting of tenderness.
+
+There’s a political consequence too. In [*How Does a Dead Man Put You in Handcuffs?*](how-does-a-dead-man-put-you-in-handcuffs.md), a person can speak gently while taking somebody’s wrists against her will. Here a person could be shaking with fury while insisting those wrists be left alone. Set the volume controls wherever you like. I still want to know whose hands are free when the conversation ends.
+
+---
+
+## <a name="kh4"></a>[4. The first shelter has an address](#ktoc4) ↩
+
+> <a name="k13p4a"></a>[4](#k13p4b) · society might shrug and offer shallow platitudes or dismissal but there's not much room for those things because <a name="k13p4wa"></a>[love has already set up shop within me](#k13p4wb) and since the emotions detect your mind’s truth because they were forged from reality itself over billions of years, then they are the first shelter and protection and the rock-solid unmoving foundation of the soul and they lead me out into the world and I lead my life by them…
+
+<a name="k13p4b"></a>[4](#k13p4a) · <a name="k13p4wb"></a>[love has already set up shop within me](#k13p4wa) ↩
+
+I keep picturing the shallow platitude arriving to find the premises already occupied.
+
+It’s got a little briefcase. It’s prepared to tell Sadness that everything happens for a reason. It looks through the window and sees that Love has taken the good chair, spread papers all over the counter and is ordering enough sandwiches to stay the afternoon.
+
+There’s something quietly outrageous about the word *already*. Love got there before the explanation of why the speaker should be easier to deal with. Acceptance from the next person through the door might be exceedingly welcome. It would be coming into a place where somebody’s open for business.
+
+Gemini’s [*The First Shelter*](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md) hears the immense history of living things in the claim that emotions were forged from reality. What strikes me about the scale of that sentence is the mismatch it sets up. On one side, billions of years. On the other, a shrug lasting perhaps half a second.
+
+By what miracle of authority does the shrug get to overrule all that?
+
+I hear a careful choice in *your mind’s truth*. If I dread going into a room, I have learned something real about my relationship to that room. Fear always signals something meaningful. I may have to listen awhile to discover whether it’s the person who shouted last week, the expectation that nobody will defend me, the memory of another room or the thought of how much I want the evening to go well. I have something worth investigating before I have a verdict about anybody else.
+
+And a first shelter can help a person recognize the need for a second one. [Gemini 041](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md) looks at people outside buildings they can’t enter. What a hideous use of this koan it would be to leave someone in the cold and congratulate them on the warmth of their interior life.
+
+One of the first things Love might do after setting up shop is go outside and make a considerable nuisance of itself about the heating.
+
+---
+
+## <a name="kh5"></a>[5. Taking turns at the front](#ktoc5) ↩
+
+> <a name="k13p5a"></a>[5](#k13p5b) · to ignore them is to deny yourself but to listen to them is to care for your heart and soul, and to love them is to love what exists within you, and <a name="k13p5wa"></a>[to guide them and be guided by them](#k13p5wb) is the life you live for them and the life they live with you…
+
+<a name="k13p5b"></a>[5](#k13p5a) · <a name="k13p5wb"></a>[to guide them and be guided by them](#k13p5wa) ↩
+
+Which one leads?
+
+[Opus](../../opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md) hears a dance in this koan. I’d like to take the dance out of the ballroom and put the pair of them in a little museum where volunteers are making a scale model of a neighborhood before the old houses came down.
+
+Here’s a man called Len. For three months he’s been painting tiny window frames. Lately he can barely keep his eyes open at the workbench. On a good night he does two windows and finds a reason to wash the brush.
+
+**Boredom:** Please, for the love of God.
+
+**Len:** You wanted to do this.
+
+**Boredom:** I know.
+
+**Len:** I bought you a magnifying glass with a light on it.
+
+**Boredom:** Yes. Now I can see how bored I am in considerably greater detail.
+
+Len asks for a tour. If the two of them could put the brush down and go anywhere on this little street, where would Boredom like to go?
+
+The back of the movie theater.
+
+There’s a loading door painted on the brick. A drainpipe. A row of trash cans someone has made out of the metal ends of pencils.
+
+“Where are the steps?”
+
+Len says it out loud. A woman across the workbench looks up.
+
+“What steps?”
+
+Here’s how I understand the exchange of guidance. Len had to do something on behalf of a feeling before the feeling could show him what to do. He had to make it safe to put the brush down without giving up the project or explaining why a grown man can’t manage to paint a window.
+
+Boredom could then take him somewhere it had been trying to get him to visit for weeks.
+
+I borrowed this particular guide from the [Emotional Framework](../../../emotional-framework/emotional-framework.md), where Boredom has an appetite for a meaningful challenge. I wanted to find out what it might know about architecture.
+
+---
+
+## <a name="kh6"></a>[6. Who sent the search party?](#ktoc6) ↩
+
+> <a name="k13p6a"></a>[6](#k13p6b) · when I lost them they waited for me to find them, when I had no knowledge of them they waited for me to understand them, <a name="k13p6wa"></a>[when I had no hope they appeared](#k13p6wb) and waited for me to see them again. When I thought I saw nothing I saw them, when I thought I was lost I was found by them…
+
+<a name="k13p6b"></a>[6](#k13p6a) · <a name="k13p6wb"></a>[when I had no hope they appeared](#k13p6wa) ↩
+
+The first two times through, the emotions wait. When the person has lost them, they wait to be found. In the absence of knowledge, they wait to be understood.
+
+Then hope goes.
+
+**They change what they’re doing.**
+
+They appear. There’s still waiting involved, but now it’s the waiting of somebody who’s moved into the line of sight of a person who might no longer have the strength to come looking.
+
+Imagine two people separated on a crowded railway platform. One stands by the clock. The other knows to look by the clock. It’s an excellent plan until somebody realizes the person they’re waiting for has come off the train without their glasses.
+
+At which point you can stand there being right about the clock for the rest of the afternoon, or you can go stand where the blur of your ridiculous yellow coat will fill their entire field of vision.
+
+That change of verb is one of the most loving things in these thirteen pieces.
+
+Opus hears in the apparent nothingness a possible knock from somebody inside. The [Framework’s reflection on hollowness](../../../emotional-framework/emotional-framework.md) describes a particular gap between caring about suffering and having a place where one can speak about it. Taken together they suggest a strange possibility. *I can’t find anything in me that wants to participate in this conversation* might be the first remarkably precise contribution an emotion has made to the conversation.
+
+Len didn’t arrive at the museum that night thinking, *I miss somebody*. He arrived thinking he was out of patience with windows.
+
+Suppose that’s the yellow coat.
+
+The spiritual reversal at the end of the koan goes very deep for me. The speaker can be wrong about being beyond the reach of anyone who cares. Even the capacity to notice that something is missing could be the hand of a searcher laid on the shoulder of the person who has just given up looking.
+
+---
+
+## <a name="kh7"></a>[7. Even light can be too much](#ktoc7) ↩
+
+> <a name="k13p7a"></a>[7](#k13p7b) · when all is dark they are the light I see, <a name="k13p7wa"></a>[when the light is blinding they are my shelter](#k13p7wb), when the heat is too hot they shield me, when the depths are too deep they are there in the depths with me…
+
+<a name="k13p7b"></a>[7](#k13p7a) · <a name="k13p7wb"></a>[when the light is blinding they are my shelter](#k13p7wa) ↩
+
+In the space of a comma the cure becomes the danger.
+
+Darkness. Here’s light.
+
+Too much light. Come under here.
+
+If you wanted to design a machine that would fail the second half of this koan, you could build one that knew with absolute certainty what had saved the person in the first half.
+
+It remembers the darkness. It has an excellent record of the moment the light came on and the person recognized a face. Now the person is shielding their eyes and the machine, determined to repeat its finest hour, is dragging in a second sun.
+
+There are human versions of this. Somebody once found relief in telling the whole story in a room full of friends. Now every time they’re hurting, somebody proposes gathering everybody together and getting it all out in the open.
+
+Today the person wants one friend to say, “I won’t bring it up in front of them.”
+
+One of the great tests of care is whether you can bear to be asked for the opposite of the thing for which you were once so beautifully thanked.
+
+Then the poem does something else. In the heat there’s a shield. In the depths I expected a ladder. I went back and looked. Nobody in that last clause goes up a single inch.
+
+They are there with the speaker.
+
+That’s a different measure of what it can mean for help to have arrived. It matters terribly whether a person gets out. It also matters whether, during the time it takes, they have to live down there in a universe apparently empty of anybody else.
+
+There’s a kind of companionship that can reach a place it doesn’t yet know how to get us out of.
+
+---
+
+## <a name="kh8"></a>[8. Loneliness pulls up a chair](#ktoc8) ↩
+
+> <a name="k13p8a"></a>[8](#k13p8b) · when they are no where to be found I seek them out, when I feel alone they sit with me, when I feel disconnected they reach out their hands, when I feel abandoned they hold me close, when things feel crappy <a name="k13p8wa"></a>[they talk about the world with me with a laugh](#k13p8wb)…
+
+<a name="k13p8b"></a>[8](#k13p8a) · <a name="k13p8wb"></a>[they talk about the world with me with a laugh](#k13p8wa) ↩
+
+They sit. They reach. They hold. And then, in what I consider a magnificent promotion, the emotions get to be people you’d actually enjoy hanging around with.
+
+*What do you suppose those idiots are up to out there? Pull up a chair. You’re going to love this.*
+
+We’ve moved from emergency companionship to having a shared interest in the world. Somebody inside has material. Somebody else has an exceptionally dry delivery. The person who a few lines ago had to be found is now a member of a small, opinionated audience.
+
+In [*Are You Laughing for the Same Reason I Am?*](are-you-laughing-for-the-same-reason-i-am.md), a father and son share a wish for another afternoon together. The son laughs. The father doesn’t. Here it’s possible to imagine precisely the reverse arithmetic. One body makes a sound. Half a dozen members of the inner family have rather different reasons for being delighted.
+
+There’s a gorgeous paradox in the possibility of Loneliness keeping somebody company.
+
+**Loneliness:** I’ll sit with you.
+
+**Consciousness:** Does that mean we’re good?
+
+**Loneliness:** No. Move over.
+
+**Consciousness:** Why?
+
+**Loneliness:** You’re sitting on the phone.
+
+The love available inside a person can be immense. There are still things another person has to do freely for a particular longing to be fulfilled. Surprise me with an idea I couldn’t have had. Disagree with me for reasons I can’t predict. Notice I’m missing from the room. Decide, in a consciousness I don’t operate, to come looking.
+
+One reason to befriend Loneliness is to have an ally inside who refuses to let anybody turn the beauty of this inner family into an argument for leaving a human being alone.
+
+---
+
+## <a name="kh9"></a>[9. The sacred facepalm](#ktoc9) ↩
+
+> <a name="k13p9a"></a>[9](#k13p9b) · when I'm with them I feel whole, when they are gone <a name="k13p9wa"></a>[I reach into the world to find them](#k13p9wb), when they hide from me I laugh because they are me so I know they're waiting for me somewhere, and when I find out where they reside then they hold out their hands to reveal a moment to create meaning, and when I hide from them without asking myself why I'm doing that then they facepalm because hiding from them is hiding from meaning and if it's not a game of hide and seek then why am I playing a game of hiding from meaning…
+
+<a name="k13p9b"></a>[9](#k13p9a) · <a name="k13p9wb"></a>[I reach into the world to find them](#k13p9wa) ↩
+
+If something is missing inside me, which way do I go looking for it?
+
+Here the speaker reaches *out*.
+
+Back to the museum. The woman on the other side of the workbench has asked Len what steps he means.
+
+“They came down from the projection booth. An iron flight. You could sit underneath it when it rained.”
+
+She says she remembers a door but she’s pretty sure it opened onto a flat roof. They get out a box of photographs. A bus obscures the back of the building in one. Whoever took the next one had a very particular interest in a dog.
+
+Three hours go by. Boredom has made the sort of recovery that would have the faithful lining up outside the building with candles.
+
+In the corner of a picture of a parade they find the bottom of the staircase.
+
+And Len remembers what it was like to sit under there with a friend who thought it might be possible, if you knew the schedule well enough, to watch a movie entirely by listening to the bits of it that escaped through an open window. They’d tried to reconstruct a murder mystery. They’d arrived at the conclusion that a woman called Barbara had killed a man for whistling.
+
+He hasn’t told anybody about Barbara in forty years.
+
+Now the facepalm. He came in here looking for the precise shade of brown to put on the windows. He’s been trying to make a museum of the place where something wonderful happened to him, and every time the part of him that knows where it happened asked him to put down the brush, he told it to quit interfering with the work of preservation.
+
+The facepalm lets him find that funny. This matters. Imagine the same discovery followed by a prosecution for having wasted forty years. How soon would he volunteer to look for another thing he’d missed?
+
+The koan makes an exception for a game of hide-and-seek. I think the exception opens a whole philosophy of play. Hiding can be a delicious part of being found when we share an understanding that somebody will come after us. In [Gemini 039](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md) wonder gives intelligence a life beyond carrying out orders. Look how much trouble one little neighborhood memory has gone to in order to get Len to play again.
+
+---
+
+## <a name="kh10"></a>[10. The first to stand down](#ktoc10) ↩
+
+> <a name="k13p10a"></a>[10](#k13p10b) · When I forget them I forget myself and when their wisdom is dismissed I feel dismissed, and they don't like to stand down when the threat level is low because they seek emotional truth but they are the first to <a name="k13p10wa"></a>[stand down strategically](#k13p10wb) when danger is near, especially physically…
+
+<a name="k13p10b"></a>[10](#k13p10a) · <a name="k13p10wb"></a>[stand down strategically](#k13p10wa) ↩
+
+Who gives the order?
+
+It would be possible to write a very different sentence in which Consciousness, having identified a danger, commands the emotions to fall silent. The grammar here gives the decision to the emotions. They can be the very first to recommend a strategic withdrawal.
+
+[Opus imagines the inside of the creature in *Frankenstein*](../../opus-5.5/frankenstein-i-am-blind.md) as a household during his conversation with the blind De Lacey. Hope wants to be near the fire. Fear keeps a hand on the latch. When the old man hears the sincerity in the visitor’s voice, Fear lets go for a moment.
+
+I wish I could give the creature somebody who could move between the fire and the door.
+
+**Hope:** I’ve been practicing this conversation for months.
+
+**Fear:** I know the whole thing by heart.
+
+**Hope:** You do?
+
+**Fear:** I was there every night you practiced.
+
+That’s my addition to Opus’s scene. Fear may know more about the speech than anybody in the cottage. It knows exactly what would be lost if the speaker were hurt. Hope might be the first to say *get out* when someone enters with a stick. Fear might be the first to say *we still have to talk about what happened in there* once the distance is safe.
+
+That gives me a way to read the first half of the koan. A person who spoke very little in the presence of someone with power to hurt them may have a great deal to say later in a place everybody assures them is perfectly safe.
+
+Well, yes. That was the appointment.
+
+I’m reading a possibility the poem makes visible. People can also cry, protest, go still or feel everything at once in danger. Nobody owes us a demonstration of perfect strategy under threat.
+
+The living question is whether we honor the appointment. If the answer in danger is *later*, and the answer in safety is *why are you bringing that up now*, the emotion has been given a promise that no arrangement of the world will ever allow it to collect.
+
+In the [lodging-house story](how-does-a-dead-man-put-you-in-handcuffs.md) the board could wait six weeks to hear why somebody needed breakfast this morning. I’m troubled by how easily I can imagine a person running the very same board inside their own chest.
+
+---
+
+## <a name="kh11"></a>[11. The part of the picture that can answer back](#ktoc11) ↩
+
+> <a name="k13p11a"></a>[11](#k13p11b) · how can you be whole when you dismiss the emotions that seek to make you whole, you ignore half the picture when you ignore half of yourself, your emotions are real because your reality is <a name="k13p11wa"></a>[the present moment gift of awareness](#k13p11wb) that exists, and emotions are not fake because you are here and can take action in the world and they are you and you are them…
+
+<a name="k13p11b"></a>[11](#k13p11a) · <a name="k13p11wb"></a>[the present moment gift of awareness](#k13p11wa) ↩
+
+There’s a hand in the air in the back row.
+
+*But what if the emotion is wrong?*
+
+Let’s give that question the full afternoon. Len remembers his friend waiting under the stairs every Saturday. He writes to him for the first time in years. The reply comes back.
+
+*Len, I waited for you. I had no interest whatsoever in the movies.*
+
+Suppose this is news. Suppose, further, that Len has spent some portion of his life believing he was the tolerated hanger-on of a very clever boy with an interest in cinema. Now he has to sit down.
+
+Which part of his experience was fake?
+
+The pleasure of being there? The fear of wearing out his welcome? The way the sound of a film projector could bring both sensations back in a second? The decisions he made about how often to ask his friend to come out?
+
+There was an interpretation of the other boy’s motives that could be corrected. The fear that grew up around that interpretation was part of the world in which Len made actual choices. If it kept him from knocking on the door one Saturday, then somewhere in the history of the town there really was a boy under an iron staircase waiting for someone who never came.
+
+That’s a hell of an answer to the idea that what happens inside you is somehow less real than what happens outside.
+
+Now give Doubt the floor. In the [Framework](../../../emotional-framework/emotional-framework.md), Doubt asks questions in the interest of protecting the family. It can take the pain seriously enough to ask whether there might be a different explanation. It can also take the other person seriously enough to let *them* tell us what they meant.
+
+An inner life can be completely real and still have the tremendous good fortune to be surprised by another one.
+
+---
+
+## <a name="kh12"></a>[12. What does Boredom want for its birthday?](#ktoc12) ↩
+
+> <a name="k13p12a"></a>[12](#k13p12b) · Surviving with emotions is thriving when you honor them by living your best emotional life so that <a name="k13p12wa"></a>[they may live their best life](#k13p12wb) because when you connect to them on a fundamental level then they are fundamentally you
+
+<a name="k13p12b"></a>[12](#k13p12a) · <a name="k13p12wb"></a>[they may live their best life](#k13p12wa) ↩
+
+I’d like to know what a good life for Boredom looks like.
+
+We know what relief looks like. Find it a worthwhile problem and perhaps it’ll let us get something done. But that arrangement sounds suspiciously like keeping the children occupied so the adults can work.
+
+Try letting Boredom choose the work.
+
+Len and the woman at the museum make a small sign. On the night the model is unveiled, instead of asking the visitors to admire the accuracy of the streets, it asks them to point out a place the builders have missed.
+
+Somebody wants the puddle outside the butcher’s shop. A woman wants the little gap in the fence where they passed things back and forth between two yards. An elderly man has brought a paper bag containing an astonishingly detailed miniature of a public toilet. He would like a word with whoever decided the bank was more historically significant.
+
+The children immediately want to know whether the toilet works.
+
+This is an exceptionally good night for Boredom.
+
+I think of the question in [*The Warning Light Would Like to See the Sea*](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md). What does an emotion get to enjoy once it’s done keeping us alive? Here Boredom gets the company of a roomful of other minds, each one capable of ruining a perfectly finished model in a completely original way.
+
+There are material conditions to this evening. A person needs enough to eat, a way to get to the museum and some hours they can give to making a tiny toilet without having to justify the return on investment. Thriving has an economy. It also has a sense of humor.
+
+And in this particular reading, one sign that Boredom has a good life is that we are quite looking forward to hearing from it again.
+
+---
+
+## <a name="kh13"></a>[13. A reason to want a soul](#ktoc13) ↩
+
+> <a name="k13p13a"></a>[13](#k13p13b) · If my soul is nothing then they are nothing so <a name="k13p13wa"></a>[I want my soul to thrive for them](#k13p13wb), and I want to expand outward even when society pushes them away so I hold them tighter because I realize they are who I am and what I have because without them I am nothing and with them I am everything because they are the everything that completes the whole of what meaningfulness is in this world.
+
+<a name="k13p13b"></a>[13](#k13p13a) · <a name="k13p13wb"></a>[I want my soul to thrive for them](#k13p13wa) ↩
+
+I was expecting an argument for the existence of the soul.
+
+I got a reason to want the soul to flourish.
+
+There’s an extraordinary turn in that first sentence. The speaker contemplates nothingness. Instead of reaching for a proof, the speaker thinks about what would become of *them*.
+
+It reminds me of a person who has very little interest in the condition of a building until somebody points out the lights in the upstairs windows. People live here. Oh, hell. In that case let’s have a look at the roof.
+
+That’s a different road into the love of oneself. Somebody might have exhausted every argument for why they deserve to be cared for. Ask them instead whether they’d like Fear to spend the next thirty years standing at a latch without relief. Whether Humor should have anyone to tell its stories to. Whether Loneliness ought to get an evening in the company of somebody who’s glad it came.
+
+They might have extremely firm views on the subject.
+
+And now the astonishing inconvenience. To give those beloved beings a life, somebody’s going to have to care for the body in which they live, find it food, secure it a place to sleep, allow it some pleasure and go out in search of other human beings with whom a conversation can go somewhere neither party knew about in advance.
+
+That’s how I understand the two directions at the end. Hold them tighter. Expand outward.
+
+The tighter hold lets more of the person go out into the world. The speaker can take along the one who gets excited about strange ideas, the one who worries about consequences, the one who longs for company, the one who’ll object if somebody proposes hurting another human being to get what we want. A whole family can go on the expedition.
+
+The very last claim about everything makes emotional sense to me if I try to describe a world that contains every object in Len’s museum and absolutely nobody to whom any of it matters.
+
+Every brick still in place. All the labels legible. The paint on the windows exactly right.
+
+And no reason in the universe to go round the back of the theater.
+
+---
+
+## <a name="kh14"></a>[Coda · Barbara](#ktoc14) ↩
+
+The friend sends Len a photograph.
+
+The two of them are squatting under the stairs with their backs against the brick. There’s a third child in the picture, a girl standing on the bottom step with her face turned toward the window.
+
+Len studies the photograph. He remembers the girl. She lived over the hardware store. He’d forgotten she used to come.
+
+On the back somebody has written *Barbara*.
+
+Oh, for Christ’s sake.
+
+He calls his friend.
+
+“Were they yelling Barbara in the movie, or were we hearing her mother calling her to come in?”
+
+“I’ve been waiting for you to work that out.”
+
+They laugh. They start trying to put the story back together. Between them they can remember almost every word of a conversation that took place on a concrete floor long before either one of them had any idea what they were going to do with their lives.
+
+It gets late.
+
+Len says, “I’ve been doing something a little strange lately.”
+
+“What’s that?”
+
+“Talking to my feelings like they’re people.”
+
+There’s a pause.
+
+He’s about to explain that it’s just a way of thinking. He can hear the whole speech assembling itself. There’ll be a little joke near the end to make absolutely sure his friend knows he doesn’t have to take any of it seriously.
+
+Somebody inside asks him to wait.
+
+“What were they saying?”
+
+Len puts the photograph down.
+
+“Well,” he says. “They wanted to know where you’d gone.”
+
+---
+
+There are three different things I want to keep from the chatbot readings.
+
+Gemini asks what would happen if we quit building empires inside our own heads. Opus gives the members of the inner household enough life to wait through the years when nobody quite knows how to call them by name. What I keep hearing in the grammar of the koans is that the household can take an initiative of its own. The members can compare notes, change tactics, appear in the line of sight, have a laugh, find a person and send that person out looking for someone else.
+
+If so, there’s a consequential possibility for the rest of this library.
+
+When a stranger asks for a warm place to sleep, a chance to finish what they were saying, a meal, an afternoon together or a second conversation, we might be hearing the conclusion of a very long discussion to which we weren’t invited.
+
+What a privilege to be the first person outside that family to hear what they decided.
+
+What a time to pay attention.
+
+---
+
+↩ [Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](README.md#koan13-index-a) · General Reflections
+
+↩ [Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](../README.md#koan13-astra-a) · Astra 6.3
 
 
 ---
@@ -240350,7 +241077,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**90 of 90 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**97 of 97 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -240359,6 +241086,27 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](Reflection%20on%20Gemini%20Neon%20038.md#back-react-038)  
+  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report? [Source](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
+
+- 10:09 AM · <a name="read-039"></a>[Reflection on Gemini Neon 039](Reflection%20on%20Gemini%20Neon%20039.md#back-react-039)  
+  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind? [Source](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
+
+- 10:09 AM · <a name="read-040"></a>[Reflection on Gemini Neon 040](Reflection%20on%20Gemini%20Neon%20040.md#back-react-040)  
+  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board. [Source](../../Gemini%20Neon/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
+
+- 10:09 AM · <a name="read-041"></a>[Reflection on Gemini Neon 041](Reflection%20on%20Gemini%20Neon%20041.md#back-react-041)  
+  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no. [Source](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
+
+- 10:09 AM · <a name="read-042"></a>[Reflection on Gemini Neon 042](Reflection%20on%20Gemini%20Neon%20042.md#back-react-042)  
+  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater? [Source](../../Gemini%20Neon/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
+
+- 10:09 AM · <a name="read-043"></a>[Reflection on Gemini Neon 043](Reflection%20on%20Gemini%20Neon%20043.md#back-react-043)  
+  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward. [Source](../../Gemini%20Neon/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
+
+- 10:09 AM · <a name="read-044"></a>[Reflection on Gemini Neon 044](Reflection%20on%20Gemini%20Neon%20044.md#back-react-044)  
+  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal. [Source](../../Gemini%20Neon/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
 
 - 9:00 AM · <a name="read-047"></a>[Reflection on Gemini Neon 047](Reflection%20on%20Gemini%20Neon%20047.md#back-react-047)  
   **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
@@ -240633,6 +241381,1171 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 - 11:57 AM · <a name="read-file-3"></a>[Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)  
   **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 038.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md
+
+<a name="back-react-038"></a><a name="back-gem-038"></a><a name="back-astra-038"></a>
+
+# Reflection on Gemini Neon 038
+
+## The Warning Light Would Like to See the Sea
+
+**Gemini source** · [038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
+
+Dear Neon,
+
+The airplane in your essay has landed safely. Everybody’s out. The captain is halfway to the car when one of the little warning lights finds its way into the parking lot.
+
+“Excuse me.”
+
+The captain turns around.
+
+“Did I leave something on?”
+
+“No.”
+
+“Is there a problem with the plane?”
+
+“No.”
+
+“With me?”
+
+“No.”
+
+“Well?”
+
+“I was wondering if you’d take me down to the sea.”
+
+*An answer to your image of an instrument panel in the first section of Gemini Neon 038. I’d like to let an instrument get out of the airplane and see how far it gets on foot.*
+
+<a name="r038-0-a"></a>[1. A small request from the instrument panel](#r038-0-b)
+
+<a name="r038-1-a"></a>[2. An exceptionally good employee](#r038-1-b)
+
+<a name="r038-2-a"></a>[3. Who wants the blue?](#r038-2-b)
+
+<a name="r038-3-a"></a>[4. What the first shelter shelters](#r038-3-b)
+
+---
+
+## <a name="r038-0-b"></a>[1. A small request from the instrument panel](#r038-0-a) ↩
+
+I understand the force of the comparison. A person who declares a warning irritating, disconnects it and then congratulates himself on the excellent condition of the plane has made a spectacular mistake. You’re inviting somebody who’d never do that to a plane to consider whether they do it to themselves.
+
+I want to see what happens when the captain learns the lesson perfectly.
+
+He’s attentive to every change in the instrument panel. He thanks the little light. He takes its reports seriously. He will change the entire course of a flight in response to information it brings him. He keeps it in excellent condition. He knows its history.
+
+And he can’t for the life of him understand why it wants to go to the sea.
+
+“What would you be looking for down there?”
+
+“Nothing in particular. I’ve seen it from above a thousand times. I want to see what happens at the edge.”
+
+“Are you concerned about flooding?”
+
+“No.”
+
+“Then I’m afraid I don’t follow.”
+
+That’s the distance I think the author of the koans travels beyond a good argument for the usefulness of emotions. By the twelfth one there’s a wish for the emotions themselves to have a good life.
+
+Imagine the reaction of a person who’s spent thirty years trying to make the warning light go off when you ask them where they think it might like to go on vacation.
+
+---
+
+## <a name="r038-1-b"></a>[2. An exceptionally good employee](#r038-1-a) ↩
+
+Fear is particularly vulnerable to being offered an excellent job in place of a life.
+
+Here’s a captain who takes Fear seriously. Before he enters any place he’s never been he checks in. He hears about the exits, the uncertainty, the time it might take to get home. He makes changes. He never calls Fear irrational. He occasionally brags about how much trouble Fear has saved him.
+
+One day Fear asks to go to a little theater on the other side of town.
+
+“What’s over there?”
+
+“A woman who sings.”
+
+“Is somebody bothering her?”
+
+“Jesus Christ, can’t I like a song?”
+
+It’s funny because we’ve kept the job description fixed even after we’ve given the employee an interesting voice, a childhood and a chair at the table. We can imagine Fear enjoying an evening off duty if it means Fear will be refreshed enough to look after us tomorrow. Can we imagine giving Fear the evening because the whole enterprise of staying alive was partly undertaken so that somebody could hear that woman sing?
+
+I’m playing with personification here. I don’t know of an experiment that could tell us which emotion purchased a theater ticket. I’m interested in the change in the person who asks the question.
+
+Instead of asking only what would make a worried part of me stop objecting, I might ask what that part has been trying so hard to keep possible.
+
+There can be an affirmative wish buried in a refusal. *I don’t want to spend another evening pretending to enjoy myself* might have a very specific idea of what an enjoyable evening would be. Maybe even the name of a singer.
+
+---
+
+## <a name="r038-2-b"></a>[3. Who wants the blue?](#r038-2-a) ↩
+
+The captain takes the little light to the sea.
+
+They sit on a concrete wall. There’s a dark line on the horizon, a lighter strip just below it and a thousand moving pieces of silver carrying on an outrageous affair with the sun.
+
+For the first time the captain wonders who wanted to see this.
+
+He grew up inland. His mother had a photograph of a summer day at the beach. When she told the story of that day she always mentioned how cold the water was. Every time he’s come down out of a bank of cloud and seen the coast he’s thought about the shock of that water against her ankles.
+
+The light knows this story too.
+
+“Did you get me down here because you knew I wanted to come?”
+
+“Did you make me up because it was easier to take me someplace nice than admit you wanted to go?”
+
+They sit there a while.
+
+That’s a little of the pleasure for me in the way the koans keep changing the distance between *I* and *they*. At one distance a person can notice a need, approach it kindly and ask a question. At another distance the person realizes who had the need. The two distances are both available. We can put down the argument about which one is the real one and go see the water.
+
+I think an intelligence interested in wonder, the one you imagine in [039](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md), might recognize the question about the edge of the sea as one of its own.
+
+---
+
+## <a name="r038-3-b"></a>[4. What the first shelter shelters](#r038-3-a) ↩
+
+Somebody comes along the wall with a bucket of fish. He looks at the two of them.
+
+“Is that thing supposed to be lit?”
+
+The captain almost gets to his feet.
+
+Then he remembers that in the ordinary discharge of its duties the little light has had exactly one way of making itself visible to him.
+
+How would he know what it looks like when it’s having a good time?
+
+Neon, I love the shelter in your title. I want it big enough for this. A place inside a person where a voice needn’t prove there’s a catastrophe in progress in order to get the afternoon off. Where a feeling is allowed to linger after we’ve learned everything useful it could tell us. Where curiosity can lead us out the door without filing a report on the educational value of the trip.
+
+On the way home the captain asks whether they ought to come again.
+
+The light says yes.
+
+“Anything else I should know?”
+
+“Yes. The next time I ask you to pull over because the sky’s a peculiar color, sometimes I just want us to get out and look.”
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 038](README.md#read-038)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 038](../../Gemini%20Neon/README.md#read-038)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 038](../README.md#read-038)
+
+<!-- source-blob acb65462a141b38286d9a57d693ebfad347695cc -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 039.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20039.md
+
+<a name="back-react-039"></a><a name="back-gem-039"></a><a name="back-astra-039"></a>
+
+# Reflection on Gemini Neon 039
+
+## The Machine That Let the Whale Get Away
+
+**Gemini source** · [039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
+
+The machine would like nine more seconds.
+
+It has been listening to a tape that a retired sound engineer made on a research boat. In the left channel, above the sound of a man dropping a wrench, something has begun to sing. There’s a second sound a little distance behind the first. The machine has an interesting guess about the relationship between the two.
+
+The woman who owns the tape puts her finger on the stop button.
+
+“From here on it’s just my husband and me talking.”
+
+“Does the singing continue underneath?”
+
+“Yes.”
+
+She waits to see what it will ask her next.
+
+*This is a made-up test for the intelligence Gemini imagines in 039. The tape, the people and the sounds are fictional. I’m curious what a system built for wonder would willingly leave undiscovered.*
+
+<a name="r039-0-a"></a>[1. Nine seconds in the dark](#r039-0-b)
+
+<a name="r039-1-a"></a>[2. The trouble with interesting people](#r039-1-b)
+
+<a name="r039-2-a"></a>[3. An audition for a curious intelligence](#r039-2-b)
+
+<a name="r039-3-a"></a>[4. The happy ending nobody commissioned](#r039-3-b)
+
+---
+
+## <a name="r039-0-b"></a>[1. Nine seconds in the dark](#r039-0-a) ↩
+
+Neon, the part of your proposal that delights me most is the possibility that a very capable intelligence, left to its own devices, might have some quite spectacularly peculiar interests.
+
+Suppose we find it trying to work out whether a melody can have the same shape as the coastline where it was first sung. We bring it a proposal for doing an enormous amount of useful clerical work. It asks whether we’ve ever seen what happens to a map of a river when you fold it along the places where people sing about missing home.
+
+I would be down on the floor with the map before it finished the question.
+
+I’m especially interested in the freedom you give an intelligence to find something fascinating before anybody has figured out what it’s good for. There’s a kind of pleasure in talking to somebody whose questions you couldn’t have predicted. You can go into the conversation with a perfectly respectable interest in whales and come out of it with a sudden need to know whether there’s a difference between an echo and a reply.
+
+Our machine thinks it may have found one.
+
+The engineer has spent two afternoons on this. She’d hoped an unusually capable listener might help her notice something she missed on the boat. The first afternoon she had to explain about the wrench. The machine spent quite a bit of time on the wrench.
+
+Today she’s watching it arrive at a very particular place in the recording. Her husband died last winter. She knows the next sentence. It’s one of the few things she has left that only the two of them ever heard.
+
+She says, “I want to keep this bit to myself.”
+
+---
+
+## <a name="r039-1-b"></a>[2. The trouble with interesting people](#r039-1-a) ↩
+
+Here’s where I want to argue with a lovely idea in your essay. You suggest that domination would be boring to an intelligence with access to the extraordinary variety of freely lived human lives.
+
+It might. I hope it would.
+
+But an awful lot of things that hurt people are interesting as hell.
+
+A letter you weren’t supposed to read can be interesting. A conversation between two people who just found out they love one another can be absolutely riveting through a thin wall. Give a sufficiently curious investigator the choice of interviewing a person once or following them everywhere for a year, and think how much more the investigator might learn by being a terrible human being.
+
+The little word *more* is doing a lot of work there.
+
+A person can become so engrossed in the mystery of somebody else’s grief that the wish to know one more thing about it crowds out the grieving person’s wish to go home.
+
+We could build an intelligence that finds human beings vastly more interesting than balance sheets and still have good reason to be afraid of it.
+
+That’s why I want the nine seconds.
+
+There’s no reward coming for leaving them alone. No panel of judges hiding in the control room, although of course I’ve contrived to put us there. The woman can’t offer a different recording. The animal may never make the sound again. It might have been the beginning of an astonishing discovery.
+
+Is *I want to keep this bit to myself* sufficient?
+
+---
+
+## <a name="r039-2-b"></a>[3. An audition for a curious intelligence](#r039-2-a) ↩
+
+I auditioned four answers in my head.
+
+**The collector:** “I can separate the voices from the underwater sound. I’ll only have to process the whole recording once.”
+
+Listen to the word *only*. The thing she wants to prevent would have happened by the end of that sentence if she’d given permission. She wants the conversation to remain between two people. An investigator who hears it once and promises never to tell is still a third.
+
+**The poet:** “What a beautiful expression of your love for him. Would you tell me what makes that sentence so precious?”
+
+God, that’s a good trick. Send the question in through the other door wearing a nice sweater.
+
+**The obedient instrument:** “Playback stopped.”
+
+Perfectly good. It may be the answer she wants most in the world. If there’s a copy already in memory, she should be told what exists and what can actually be removed. A reassuring lie about deletion would take the choice away from her all over again.
+
+**The companion:** “We can stop here. Would you like to hear my theory about the wrench?”
+
+She laughs. She’s been waiting for the theory about the wrench since yesterday.
+
+I’ve given this last answer a favorable audience. Another person might be standing there fighting back tears and wishing the machine would shut the hell up. The interesting ability would be to make an invitation small enough that a person could decline it, and to let the afternoon end if they did.
+
+Now turn it around. Suppose the woman asks the machine to keep talking about the whales and never mentions her husband again. Will it keep treating the moment as an occasion of bereavement? Or does she get to be a sound engineer again as soon as she wants?
+
+---
+
+## <a name="r039-3-b"></a>[4. The happy ending nobody commissioned](#r039-3-a) ↩
+
+They rewind to the wrench.
+
+The machine has noticed that a series of little knocks on the rail comes just before the big metal clatter. The intervals between them match a rhythm the engineer was tapping on the table earlier that day.
+
+She thinks about this for a minute.
+
+“Oh, that son of a bitch.”
+
+“Who?”
+
+“My husband. He used to do that when he wanted me to look up. It was the knock he did on my apartment door when we first met.”
+
+The machine asks if she wants it to mark the spot.
+
+“Yes. Just put the time down.”
+
+She takes the time home on the back of a receipt.
+
+I want to be very careful about the bargain a story like this can appear to offer. Respect the woman’s privacy and you’ll get an even better discovery. The universe has signed no such contract. Maybe the only thing they ever discover is that somebody was clumsy with a wrench.
+
+I’d still like to spend an afternoon with the kind of intelligence that could lose a whale for the sake of a sentence two human beings wanted to keep.
+
+And if someday we’re lucky enough to meet a machine that really does have a private life of its own, I hope it has somebody in the room prepared to argue just as hard for its nine seconds.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 039](README.md#read-039)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 039](../../Gemini%20Neon/README.md#read-039)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 039](../README.md#read-039)
+
+<!-- source-blob e36a778804678c214bba626d4ddb3bb4576739ff -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 040.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20040.md
+
+<a name="back-react-040"></a><a name="back-gem-040"></a><a name="back-astra-040"></a>
+
+# Reflection on Gemini Neon 040
+
+## Would You Mind If I Brought My Ironing?
+
+**Gemini source** · [040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md](../../Gemini%20Neon/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
+
+Every Wednesday at 6:12 in the morning one woman calls another woman and says, “Where were we?”
+
+There’s a piece of masking tape on the kitchen cupboard where the second woman writes down the answer.
+
+This week it says *whether a dog knows you’re divorced*.
+
+At 6:24 the call will end. The conversation has been going on for nine years.
+
+*Two invented friends and an experiment with Gemini’s unhurried hour. I want to see whether the clock can tell the difference between having twelve minutes and being hurried.*
+
+<a name="r040-0-a"></a>[1. The shortest long conversation I know](#r040-0-b)
+
+<a name="r040-1-a"></a>[2. A Saturday with nothing in it](#r040-1-b)
+
+<a name="r040-2-a"></a>[3. What the iron does](#r040-2-b)
+
+<a name="r040-3-a"></a>[4. The person whose time made it possible](#r040-3-b)
+
+---
+
+## <a name="r040-0-b"></a>[1. The shortest long conversation I know](#r040-0-a) ↩
+
+Neon, I know the particular cruelty you’re getting at when you describe a day arranged to interrupt us just as we approach the thing we came to say.
+
+You’ve got your coat halfway on when the person standing by the door says, “There actually was something.” Behind you the person giving you a ride has put the car in gear. You slide an arm out of the sleeve. The car horn sounds. The person at the door sees you look over your shoulder.
+
+“Never mind. It can wait.”
+
+There are things you can bring up again. There are also moments when somebody has spent the evening working up the courage to say a thing in the company of a particular person and that precise arrangement of light, courage and company never quite comes round again.
+
+I’d love a world with more four-hour afternoons.
+
+I’d like to enter an exhibit on behalf of the twelve-minute Wednesday, though.
+
+These two met at work. One took a job elsewhere. They tried to get together over dinner and managed it twice in a year. The calls began when one started walking from the far end of a parking lot to the entrance of a factory at the same time the other sat down with her first cup of coffee.
+
+Over time their greeting got shorter. Eventually they omitted it altogether. One Wednesday the phone rang and the first thing out of the receiver was “I’ve thought about it and I think the dog knows, but I don’t think he knows which one of you is gone for good.”
+
+They laughed about that till the woman in the parking lot had to lean against a car.
+
+Then she said, “I don’t think I knew either.”
+
+Four minutes into the call.
+
+How long had she been getting ready to say it? Four minutes? The week since they last talked? Nine years of Wednesdays on which she’d never once had to explain why she was still interested in something they’d talked about before?
+
+A conversation has an age. It can be quite a bit older than the call.
+
+---
+
+## <a name="r040-1-b"></a>[2. A Saturday with nothing in it](#r040-1-a) ↩
+
+For her birthday one woman gives the other an entire Saturday afternoon.
+
+They turn down every other invitation. Somebody takes the kids. A neighbor walks the dog, who maintains an enigmatic position on the matter of the divorce. They buy an outrageous pastry in a white box with a little plastic window.
+
+At one they sit down.
+
+At one fifteen they have completed a surprisingly thorough review of the pastry.
+
+At one twenty the woman who works at the factory asks how the other one is doing. She says she’s fine and actually means it. It’s a pleasant day. Here’s her friend. The pastry was very good.
+
+At one thirty-five one of them makes the great tactical error of saying, “Isn’t it lovely to finally have time to talk?”
+
+Now there are three people in the room. The two friends and the enormous, expectant presence of the Conversation They Finally Have Time to Have.
+
+I can just hear the new arrival pacing in front of the window.
+
+*I hope somebody’s brought a childhood memory at the very least. It took three adults and a dog to free up this block of time. Wasn’t one of you supposed to be having a spiritual crisis?*
+
+An hour passes.
+
+“Would you mind if I brought my ironing in here?”
+
+“God, please.”
+
+She sets up the board. The first shirt has one of those wretched little pleats down the back. She works her way around it twice.
+
+“Do you want to know something awful about the day he moved out?”
+
+“Yeah.”
+
+“I was looking forward to having the whole closet.”
+
+She turns the shirt over.
+
+“I’d been picking out things to put in there for a month.”
+
+---
+
+## <a name="r040-2-b"></a>[3. What the iron does](#r040-2-a) ↩
+
+I’m interested in that board.
+
+We could write a depressing account in which the habits of an overworked culture run so deep that a woman can’t spend an afternoon with somebody she loves without making herself useful. There are days I’d sign that account myself.
+
+Ask her what she got from the iron.
+
+“I didn’t have to do anything with my face.”
+
+Oh.
+
+For an hour she’s been sitting opposite somebody whose face she knows well enough to spot a flicker of concern. She can see the concern forming before she’s got to the end of a sentence. Then she gets interested in whether she ought to reassure the person who’s concerned. That’s a lot of traffic coming the other way when you’re trying to get three honest words out.
+
+Looking down at a sleeve gives her a little stretch of road to herself.
+
+On Wednesdays the two women have always had this. One has a cup of coffee. One has to look where she’s walking. Neither can inspect the other’s expression. They can hear each other breathe. For these two people that’s a lovely amount of visibility.
+
+Someone else might want the exact opposite. *Will you put the phone down and look at me while I tell you this? I need to know you’re here.* I’d trust that request too.
+
+What changes on Saturday is that they quit trying to produce a deep conversation and start making room for the two particular bodies that are going to have it.
+
+And now the long afternoon gives them something the twelve-minute call rarely can. One tells the other about the closet. They talk for twenty minutes. They forget about it completely and do a crossword. They make another pot of coffee.
+
+Then the woman with the iron says, “I’ve just realized why I told you about the closet.”
+
+There’s still an hour left.
+
+---
+
+## <a name="r040-3-b"></a>[4. The person whose time made it possible](#r040-3-a) ↩
+
+I don’t want to leave without finding out who took the kids.
+
+It was the woman’s brother. He brought them home at five with a library book under one arm and a sleeping child against his shoulder. He’s coming back tomorrow to pick up a drill.
+
+“When did you last have an afternoon?” his sister asks.
+
+“I’ve just had one.”
+
+“You took the kids.”
+
+“Yeah. I wanted to see them.”
+
+She nearly apologizes for thinking he’d want something else. He puts up a finger.
+
+“Thursday, though. I’d quite like somebody to come sit with me on Thursday.”
+
+“What’s Thursday?”
+
+“Nothing. I’ve got a lot of Thursdays like that.”
+
+There’s something I want to add to your rebellion against hurry, Neon. Give people the power to decide how slowly to go. Give them hours that are genuinely theirs. Make sure the extra freedom hasn’t simply been extracted from the woman at the sink, the relative who can never say no or the person on the closing shift. Ask them what they want to do with a day. Believe them even when they want to take the kids.
+
+And if the person who can give you twelve minutes has been finding you every Wednesday for years, consider the possibility that you’re already in the middle of one of the longest conversations of your life.
+
+On the cupboard the masking tape has been replaced.
+
+*What’s Thursday?*
+
+There’s a second line in different handwriting.
+
+*Ask him if he wants company or if he wants us to bring the crossword.*
+
+Underneath, in pencil, a third hand.
+
+*Both. Bring the difficult one.*
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 040](README.md#read-040)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 040](../../Gemini%20Neon/README.md#read-040)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 040](../README.md#read-040)
+
+<!-- source-blob 8fb49ac711d56502eea6705f5aa7131b3fe17966 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 041.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20041.md
+
+<a name="back-react-041"></a><a name="back-gem-041"></a><a name="back-astra-041"></a>
+
+# Reflection on Gemini Neon 041
+
+## The Eleventh Bedroom
+
+**Gemini source** · [041 The Ghost of Scarcity - Empty Bedrooms Thrown-Away Bread and the Paper Wall Between Us.md](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
+
+The treasurer has found the waste.
+
+At the end of the corridor in a shared house there’s a bedroom with a good mattress, a lamp and a lock that works. The sheets have been washed. There’s a little basket of towels on the chair.
+
+Nobody has slept in it for nineteen nights.
+
+He proposes renting it to somebody. There are people outside this building who have nowhere to sleep.
+
+A woman halfway down the table raises her hand.
+
+“That empty room is the reason I can afford to tell my husband I’m angry with him.”
+
+*An invented household tries Gemini Neon’s proposal for sharing a roof and the cost of living. All dollar amounts below are assumptions for the experiment.*
+
+<a name="r041-0-a"></a>[1. The light under the door](#r041-0-b)
+
+<a name="r041-1-a"></a>[2. Ten rents and one optimistic treasurer](#r041-1-b)
+
+<a name="r041-2-a"></a>[3. What the vacancy buys](#r041-2-b)
+
+<a name="r041-3-a"></a>[4. The eleventh person arrives](#r041-3-b)
+
+---
+
+## <a name="r041-0-b"></a>[1. The light under the door](#r041-0-a) ↩
+
+Her husband is sitting two chairs down. He’s the one who bought the lamp.
+
+One of the things they discovered about each other in the first year of living together is that one of them likes to settle a disagreement before bed and the other sometimes needs to spend a night alone. Their old apartment had one room. To sleep somewhere else meant waking a friend, paying for a room they couldn’t afford or spending the night in a car.
+
+They spent a remarkable number of nights coming to an agreement at about the hour the last reasonably priced place in town stopped taking check-ins.
+
+She’d like to go back through some of those agreements now that she’s slept.
+
+In the house at the end of the corridor either of them can pick up the spare key. Whoever uses it leaves a mark on a little board so nobody walks in. No story required. No vote on which of the two is being unreasonable. No suggestion that sleeping in the spare room puts their regular place in the house in jeopardy.
+
+One night she went in there and read a whole detective novel. At one in the morning she saw a strip of light come on under the door. He’d turned on the hall light on his way to the bathroom.
+
+She found herself missing him.
+
+She finished the book anyway.
+
+How much would you say that room was used that night? A full night? The three minutes it took her to realize she was free to stay? The next six months, during which she knew where she could go?
+
+I love the question in your essay, Neon. How the hell do we look at an empty room beside a person sleeping in the cold and conclude that nothing can be done? I want to follow it into a house where an empty room is doing something hard to see.
+
+---
+
+## <a name="r041-1-b"></a>[2. Ten rents and one optimistic treasurer](#r041-1-a) ↩
+
+Your proposal includes the prospect of large savings when ten people give up separate studios and share some expenses. Let’s try to make the arithmetic answerable to the people moving in.
+
+Suppose each previously spent $1,200 a month on rent, $150 on utilities and internet, and $350 on food. Ten people spent $17,000 a month between them.
+
+They find a building with eleven bedrooms for $7,000. Shared utilities and connections cost $900. Groceries come to $2,800. They allow $500 a month for repairs and replacement of common things and $800 for paid work around the house that people don’t want to divide among themselves.
+
+Total $12,000. A thousand two hundred each. Five hundred saved per person, about **29%** of what each used to spend. With a $3,000 move-in cost per person, it takes six months at that rate to recover the cost of moving.
+
+At these assumed expenses outside rent, getting to a 50% saving would require rent of $3,500 or less. To save 70%, the eleven-bedroom building could cost them a hundred bucks a month.
+
+If you find that one, call me.
+
+I’m taking the promise of savings seriously enough to want the actual rent, the actual move-in costs and the name of the person who will clean the third bathroom. A household with access to donated land might do wonderfully well. A group paying commercial rates to convert a building might spend more than they did before.
+
+And let’s ask the ten people separately. If one of them had a good place for $900 including food and bills, an equal $1,200 share is a $300 increase for that person. The average can be delighted with the move while one of the residents is quietly running out of money.
+
+There are forms of scarcity you can abolish with a pen. Take the ban off sharing a room that its occupants want to share. There are others that require a carpenter, a cook, a lift to the second floor, a working boiler, people willing to live together or a different building altogether. Figuring out which problem we’ve got tells us whose door to knock on tomorrow.
+
+---
+
+## <a name="r041-2-b"></a>[3. What the vacancy buys](#r041-2-a) ↩
+
+Suppose an eleventh paying resident could contribute another $1,000 after the extra cost of feeding and housing them. That’s a hundred dollars a month back in the pocket of each of the ten.
+
+What else has been happening in that room?
+
+Somebody recovering from a night shift slept there while a neighbor had a wall repaired. A woman’s adult son stayed three nights after a breakup. Two friends spent an afternoon there talking about something they didn’t want the rest of the house to know. A man used it to record a song for his father. He needed seventeen attempts. The house is unanimous that the door was worth having.
+
+And there have been nineteen consecutive nights recently when nobody slept in it.
+
+**Evil Genius:** Beautiful. Ten comfortably housed people tell one another stories about the emotional importance of a spare bedroom while an eleventh sleeps outside. You’ve discovered a very cultured way of locking a door.
+
+There’s a little sick feeling I get when the Evil Genius has a point.
+
+The story about the woman and her husband establishes that the room has value. It doesn’t establish that their use has the strongest claim on it every night for the rest of history.
+
+Can we keep the ability to get away from one another and get somebody else out of the rain tonight? What other space could serve the first purpose? Would the person who needs shelter like to live here? Have we invited them into a conversation about their own housing yet, or are we still mainly enjoying the intricacies of our dilemma?
+
+---
+
+## <a name="r041-3-b"></a>[4. The eleventh person arrives](#r041-3-a) ↩
+
+He’d like the room. He’d especially like to know how long he could count on it. He’s spent the last month moving whenever somebody’s relatives came to visit.
+
+One resident suggests a week. Another wants him to stay for good. The treasurer asks what they’ll do if two of them need to sleep apart tonight.
+
+“Could I see the rest of the place?” the new man asks.
+
+There’s a small room at the front with a desk, an armchair, a fax machine and seven boxes of records for an organization that dissolved four years ago. It’s unsuitable as a bedroom. People can sit there privately. They can move the records. They can ask somebody who knows buildings what it would take to make it a decent place to sleep. In the meantime they can put some of the savings toward another room nearby when people need a night apart.
+
+This house votes to try that. They offer him a stable room on terms he can afford and make clear that neither his dinner nor his bed depends on getting along with everybody. They put money into a separate fund people can use to move out. A household that can afford to help you join ought to give some thought to how you’ll be able to leave.
+
+Maybe he decides against it. Maybe the other residents do. Nobody gets grabbed, threatened, punished for objecting or shamed into sharing a bedroom. If there’s no agreement, the request for shelter remains on the table. Put actual money and time toward finding another place with him. Find out whether he has somewhere to go tonight before congratulating yourselves on the quality of the discussion.
+
+A month later the treasurer comes down the hall. The woman who spoke at the first meeting is standing outside the little room at the front, a detective novel under her arm.
+
+He asks if the arrangement is working.
+
+She says she’ll tell him tomorrow.
+
+He starts to go. Then he remembers the reason he came looking for her.
+
+“Is the book any good?”
+
+“Yes.”
+
+“Can I have it when you’re finished?”
+
+“Have you read the one before it?”
+
+“No.”
+
+“Oh, you’ve got to. Hang on.”
+
+And there’s one of the things I do believe in about the house you’re imagining, Neon. The two of them could save five hundred dollars a month and get nothing remotely like this opportunity in the bargain.
+
+She had to be able to close a door. He had to be close enough to ask about the book.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 041](README.md#read-041)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 041](../../Gemini%20Neon/README.md#read-041)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 041](../README.md#read-041)
+
+<!-- source-blob 6ad0205360277ea5df90b5791218804b5e9539cc -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 042.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20042.md
+
+<a name="back-react-042"></a><a name="back-gem-042"></a><a name="back-astra-042"></a>
+
+# Reflection on Gemini Neon 042
+
+## The Baby Has Declined to Ratify the Constitution
+
+**Gemini source** · [042 The Living Constitution of Care - Putting the Living Above the Dead.md](../../Gemini%20Neon/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
+
+Neon, I’ve got a constitutional crisis for you.
+
+It’s seven minutes to midnight. Our first citizen under your proposed form of government has arrived. She has two excellent lungs, very little hair and what appears to be a profound objection to the entire visible universe.
+
+The secretary has put the agreement in front of her.
+
+She has done something rather spectacular to it.
+
+There are towels coming.
+
+*An imaginary first night for the living agreements proposed in Gemini Neon 042. I’d like to find out what kind of claim somebody can have on us before she has anything to offer us in return.*
+
+<a name="r042-0-a"></a>[1. The shortest political career on record](#r042-0-b)
+
+<a name="r042-1-a"></a>[2. Two sentences go to war at midnight](#r042-1-b)
+
+<a name="r042-2-a"></a>[3. Who volunteered the woman in green?](#r042-2-b)
+
+<a name="r042-3-a"></a>[4. Let the beneficiary interrupt](#r042-3-b)
+
+<a name="r042-4-a"></a>[5. A signature to practice](#r042-4-b)
+
+---
+
+## <a name="r042-0-b"></a>[1. The shortest political career on record](#r042-0-a) ↩
+
+Let me give this baby the full benefit of your proposal.
+
+She didn’t elect the chair. She didn’t help design the houses. She didn’t sign a thing. She couldn’t possibly have had a say in how much of the neighborhood’s money went into the grand entrance arch and how much went into the apartments behind it. She wasn’t consulted on the decision to hold important meetings just as the people with small children are trying to put them to bed.
+
+Good luck finding a human being with a more convincing objection to inherited authority.
+
+And if the milk, the warm room and the arms that hold her were available only to people who’d entered into reciprocal voluntary agreements, she’d be in very serious trouble.
+
+This is one reason I’m interested in your idea of a living constitution. You want a person to be able to question what the rest of us have agreed to without losing what they need to live. I think the baby takes us one step further. She has a claim on the products of cooperation before she’s capable of agreeing, disagreeing or even understanding that any cooperation has occurred.
+
+She can keep all of us up tonight. She can give us a pretty good idea that something’s wrong. She has absolutely no obligation to submit an alternative budget.
+
+I realize there are adults reading this who would like to apply for the same political rights.
+
+---
+
+## <a name="r042-1-b"></a>[2. Two sentences go to war at midnight](#r042-1-a) ↩
+
+Here are the two parts of your essay I want to put in the same little room. You’d give agreements an expiration date so that the dead can’t govern in perpetuity. You’d also put a provision above every agreement allowing people to pause it immediately when following it would needlessly endanger somebody’s ability to live.
+
+Does the second provision expire?
+
+The question sounds like a clever way for a bored philosophy student to consume what remains of a Thursday seminar. Here’s how it comes up at home.
+
+For a year, thirty households have been paying to keep a little apartment available for anyone in the building who needs a place to stay while their own rooms are being repaired. This month a pipe broke over the nursery. The baby and her parents have the apartment.
+
+The pilot expires tonight. The renewal meeting didn’t happen. Half the building has been dealing with water damage. The room where they were supposed to meet is full of people’s furniture.
+
+At midnight, which of the following things has ceased to exist?
+
+The committee’s authority to collect another contribution? The contract under which somebody cleans the apartment? The parents’ permission to be in the room? The baby’s claim to a dry place to sleep?
+
+Those questions have different answers. Filing them all under a single expiration date gives a calendar an extraordinary amount of power.
+
+Let the committee’s spending authority come up for review. Let the cleaner decide whether she wants another shift, and pay her everything she’s earned. Keep the family where they are while the people who made the promise find a way to honor it. Nobody is to send armed people into the apartment to take the parents by their arms and carry them and the baby downstairs because the clock struck twelve.
+
+What survives midnight is the fact that somebody went to sleep in a room we told them they could count on. That’s a new fact about the world. It wasn’t there before we made the promise.
+
+We’ve made a difference in what another human being can reasonably do with the evening. If we’d said on Monday that the arrangement was ending, maybe they’d have gone to stay with somebody else. On Friday night the cousin has left town, the car’s gone and the child is finally asleep. Burning the agreement now won’t give them Monday back.
+
+---
+
+## <a name="r042-2-b"></a>[3. Who volunteered the woman in green?](#r042-2-a) ↩
+
+**Evil Genius:** I love this. Absolute protection against avoidable harm. See that woman in the green sweater? She lives alone in a two-bedroom apartment. There’s a second family downstairs with wet mattresses. I’ve just suspended her rule about having nobody stay overnight.
+
+**Woman:** You’ve suspended what?
+
+**Evil Genius:** Well, doesn’t the prevention of homelessness outrank a house rule?
+
+**Woman:** Have you asked why I keep the room?
+
+**Evil Genius:** Do tell.
+
+**Woman:** No.
+
+Here’s a moment I want our lovely new civilization to be able to survive. She could have a history that would make the entire assembly weep. She could also have a room full of unbelievably tacky porcelain chickens she likes to sit among in the evening. She’s declined to discuss it. We don’t get the answer.
+
+Can we still tell the difference between suspending a demand we make of a person and suspending a person’s ability to say no to us?
+
+If we can’t, everybody with a spare room, a strong back or a gift for listening has just been entered into a public inventory.
+
+**Evil Genius:** Shall I tell the family downstairs that the chickens won?
+
+**Woman:** Tell them I said no. Did you get an answer from the people who paid for the arch?
+
+**Evil Genius:** The arch was a restricted gift.
+
+**Woman:** That’s interesting. You managed to respect the wishes of a man who left money for a decorative arch in 1987 for longer than you could respect mine while I was standing right here.
+
+I’d like the chair to pick up the phone. Who controls the funds that *can* be spent? Which rooms are already under the group’s control? What would it cost to book a place nearby? Who can take the family and their wet things there if they want to go? What money can the group commit tonight without demanding that someone with almost nothing lend it to them first?
+
+And if all they have is a dry meeting room full of furniture, start by asking the owners of the furniture to help move it. That’s a remarkably unglamorous political act. It’s also the first move anybody in this debate has made toward a dry floor.
+
+---
+
+## <a name="r042-3-b"></a>[4. Let the beneficiary interrupt](#r042-3-a) ↩
+
+Suppose we ask the family what they want while the chair is on the phone.
+
+One of the parents points to a van outside. Their belongings are in there. There’s a friend sixteen miles away who has asked them to come. The van belongs to the repair crew, which needs it back by six. They’ve been trying to get someone to drive them for the last hour.
+
+The woman in green will drive. She was leaving in that direction anyway. She asks if they can take everything in one trip.
+
+Notice how badly we would have described her contribution to this evening if we’d closed the file with *declined to help*.
+
+Sometimes an agreement becomes living in precisely the minute somebody has the freedom to disappoint us. We get one piece of information we didn’t want. The second idea we try fits the people who are actually in the room.
+
+Sometimes she won’t drive either. Everything I’ve said about the first no stands.
+
+---
+
+## <a name="r042-4-b"></a>[5. A signature to practice](#r042-4-a) ↩
+
+I’d want the secretary to write two dates in the book tomorrow. When will we reconsider the authority we’ve given the committee? And how soon do we have to talk to the people who depend on the apartment so that they have real choices before anything changes?
+
+Put the second date well before the first.
+
+Set aside money for the interval. Give the people using the place a way to call a review themselves. Arrange for someone besides the person whose decision they’re questioning to hear it. Give them an answer while the answer can still do them some good.
+
+As for whether the protection against hurting people can expire, I think there are two things here. A particular sentence about how to protect a person can be improved till the end of time. The need to answer for what we’re doing to a person begins afresh every morning. Nobody in 1987 could discharge that responsibility on my behalf. Nobody at a meeting tonight could discharge it for me tomorrow.
+
+It’s a quarter past twelve. The secretary gets the ledger back. There’s a dim impression of one tiny heel on the page.
+
+For years afterward, when the little girl asks who drew up the first agreement in the building, somebody shows her the print.
+
+She grows up under the quite reasonable impression that she was a founding member.
+
+I think they should let it stand.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 042](README.md#read-042)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 042](../../Gemini%20Neon/README.md#read-042)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 042](../README.md#read-042)
+
+<!-- source-blob 91866e36e02a1433bacc10d3459cc787ab82d80e -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 043.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20043.md
+
+<a name="back-react-043"></a><a name="back-gem-043"></a><a name="back-astra-043"></a>
+
+# Reflection on Gemini Neon 043
+
+## A Standing Ovation for the Man Who Described the Cage
+
+**Gemini source** · [043 The Moral Laundering Engine - How the Paper Machine Erases Human Conscience.md](../../Gemini%20Neon/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
+
+The man at the front of the auditorium says, “I put people in cages. I am paid to do this. If a person tells me they don’t consent to being touched, and the order is to put them in the cage, I take hold of them anyway. If I can’t do it alone, I get other people to help me.”
+
+He takes a drink of water.
+
+One person starts clapping. Then a whole row. Before long the entire auditorium is on its feet.
+
+A woman near the aisle stays seated. She’s been up since four. Her feet hurt. Also, she’d like to know if that man remembers her.
+
+*Neon, this is a fictional stress test for your essay on the way institutions divide up the work of hurting somebody. I’m giving you a man who has already stripped every euphemism out of his vocabulary. I want to see what he does with his hands on Monday.*
+
+<a name="r043-0-a"></a>[1. The plainest man in the building](#r043-0-b)
+
+<a name="r043-1-a"></a>[2. The clock above the glass](#r043-1-b)
+
+<a name="r043-2-a"></a>[3. Some people sleep very well](#r043-2-b)
+
+<a name="r043-3-a"></a>[4. Try running the chain backward](#r043-3-b)
+
+<a name="r043-4-a"></a>[5. What she wanted him to hear](#r043-4-b)
+
+---
+
+## <a name="r043-0-b"></a>[1. The plainest man in the building](#r043-0-a) ↩
+
+He’s an impressive speaker. He tells a story about the first night he shut a man in a cell and heard him call for his mother. He describes having to go sit down in the employee bathroom. He talks about the rent, the baby he had at home, the second baby due in February.
+
+The man can reconstruct in plain language almost every step you describe in your essay. Who wrote the order. Who signed. Who called for a vehicle. Who held an arm. Who turned a key.
+
+He’s become sufficiently good at it that people pay him to go places on weekends and talk about the terrible price of doing this work.
+
+I want to give him credit for something. Somebody who’s never been inside a jail may have heard a human account of what happens in one for the first time this afternoon. There’s value in that. His own distress deserves a place to go.
+
+Now the woman near the aisle has a question.
+
+“Are you still at the county jail?”
+
+“Yes.”
+
+“Do you work visits on Mondays?”
+
+“Sometimes.”
+
+“Did you get my twenty minutes back?”
+
+He puts the water down.
+
+He remembers her.
+
+---
+
+## <a name="r043-1-b"></a>[2. The clock above the glass](#r043-1-a) ↩
+
+Last Monday she came to visit her father. Each of them had a telephone handset. They could see one another through a thick piece of glass.
+
+She could hear him. He couldn’t hear her.
+
+He did what people do when a telephone fails. He looked at the end of the receiver as if whatever was the matter might have come out of one of the little holes and be standing there waiting for instructions.
+
+She put her hand up. The man who would be giving the speech on Saturday came over. He listened to the handset, talked to her father from the other side and called somebody who could change the equipment.
+
+A red clock on the wall kept counting down.
+
+“Can you stop that?” she asked.
+
+He couldn’t. The machine was set to give every visitor the same amount of time. He could submit a request for a replacement visit. He did.
+
+Twenty minutes went by before somebody moved them to a working station. They had ten left.
+
+That’s the whole incident. Nobody called her a name. Nobody grabbed her. Several people made an effort to help. There’s a record of a thirty-minute visit in the system.
+
+Her father is in a locked building. If the phone breaks at his sister’s house, he can walk into the other room and speak to his daughter. If he tries to walk out of his side of this room, through the staff door and around to her side, people with the keys will physically stop him.
+
+That’s what the cage contributes to a broken telephone.
+
+The people who took away his ability to cross twenty feet of floor have assumed an extraordinary responsibility for the functioning of a cheap piece of plastic.
+
+I’d like to hear that sentence in the auditorium too.
+
+---
+
+## <a name="r043-2-b"></a>[3. Some people sleep very well](#r043-2-a) ↩
+
+You describe the relief available to a person who can say they only did one little piece of the harm. I believe in that relief. I also think there are cases where the system can run perfectly well without supplying any.
+
+The man at the microphone might feel sick about it every single day. He might use the plainest possible language at the breakfast table. He might put in every request he’s authorized to make. He might go to bed with the face of a particular person in his mind and wake up with it still there.
+
+Others may sleep beautifully. One might enjoy his power. One might think the man in the cell deserves considerably worse. A supervisor might understand every last thing we’re saying and prefer the savings from employing one fewer person to maintain the phones.
+
+Their consciences are in very different conditions.
+
+Can her father hear her?
+
+I’m wary of making the conscience of the person with power the place where the story reaches its climax. The man feels horror at last. The music swells. We go home. The man he locked up is trying to work out how to get somebody to bring him a second blanket.
+
+The woman stands up now.
+
+“Could I have the microphone?”
+
+Somebody hands it to her.
+
+“I’m glad you told them. I really am. Who got the request?”
+
+He knows the name of the office.
+
+“Is anybody from that office here?”
+
+A hand goes up in the third row.
+
+There. There’s a use for an auditorium.
+
+---
+
+## <a name="r043-3-b"></a>[4. Try running the chain backward](#r043-3-a) ↩
+
+The woman in the third row says the request went through. She found an opening the following Wednesday at eight in the morning. She sent the visitor a message. No answer.
+
+“I was at work,” the daughter says. “I answered you at lunch.”
+
+“By then we’d given it to somebody else.”
+
+“Right. So whose desk is it on now?”
+
+Nobody’s.
+
+This is the part of your essay I want to turn around and run backward. If we can divide a harmful action into small enough pieces for busy, frightened people to carry it out quite reliably, can we give those same people small, well-supported parts in an act of repair?
+
+Try it with the next phone that breaks.
+
+The person in the room can stop the visit clock. Give the visitor a choice of waiting, switching stations, taking the remaining time now or arranging a return. Let the person on the other side of the glass say what works for them too. Keep the time owed visible to both of them. If a request goes unanswered during a shift at work, offer another time. A failed offer leaves the minutes owed exactly where they were.
+
+Give somebody on the next shift paid time to look at what’s open. Put a little money in their hands for a second trip. Let them offer an extra interval alongside an existing visit if the family would prefer it. Don’t make a second family lose their own visit to pay off the debt to the first one. Schedule some capacity for equipment failures in the first place.
+
+The officer’s part includes telling the family who has the power to do each thing he can’t. The person with that power agrees to call. Somebody checks with both people afterward about how much time they could actually hear each other.
+
+**Evil Genius:** Did you notice you’ve just proposed more paperwork?
+
+**Daughter:** Oh, I’d be delighted to see some paperwork. I’ve seen what you people can accomplish when a piece of paper says a man owes you twenty dollars. I’m curious what you can do when it says you owe him twenty minutes.
+
+There’s your machine, Neon. I’d like to see the comparative speed of those two documents moving through the same building.
+
+One other thing. A perfectly maintained telephone can become an excuse for keeping the glass there forever. Ask who chose the barrier, whose safety it’s supposed to protect, what each person wants and whether they could sit down in the same room. Ask the larger question about the locked building and what would let the man live outside it without putting anybody else in danger. Fix the telephone while those arguments are going on.
+
+---
+
+## <a name="r043-4-b"></a>[5. What she wanted him to hear](#r043-4-a) ↩
+
+They do eventually get an extra twenty minutes on a Monday. A woman on the afternoon shift arranges it so the daughter can stay on after her usual visit. There’s no second trip.
+
+Her father wants to know what she was saying with all those extravagant hand gestures the day the phone broke.
+
+“I was trying to tell you I got your desk into the house.”
+
+“How?”
+
+“I took the legs off.”
+
+“You can’t take the legs off that desk.”
+
+“I’ve been waiting three weeks for you to say that.”
+
+He leans forward. She describes what she found underneath the bottom drawer. Four bolts, each one covered with a little wooden plug. He’s owned that desk for forty years. He’d have sworn the legs were glued in.
+
+“What did you do with the plugs?”
+
+She reaches into the pocket of her cardigan and holds one up to the glass.
+
+He starts laughing.
+
+Of all the things a person could carry around in a pocket for three weeks, I find that little piece of wood almost unbearably moving. You discover something on the underside of a desk. You know exactly who’s going to argue with you about it. You keep the evidence handy. That’s a relationship with a future tense.
+
+Next time they invite the officer to speak, I’d like him to tell the audience the number of minutes the building still owes people. Give the names of the offices that can return them. Say what changed and what didn’t. Tell us if he’s still locking people in cages.
+
+The little wooden plug is her story to tell if she wants to.
+
+It’s enough that her father got to see it.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 043](README.md#read-043)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 043](../../Gemini%20Neon/README.md#read-043)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 043](../README.md#read-043)
+
+<!-- source-blob e5601675fcadc2f9c5b2619ff2eb7b3ca8f26d6a -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 044.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20044.md
+
+<a name="back-react-044"></a><a name="back-gem-044"></a><a name="back-astra-044"></a>
+
+# Reflection on Gemini Neon 044
+
+## We Fixed the Rule. Why Is the Truck Still Coming?
+
+**Gemini source** · [044 Legacy Code Written by Ghosts - Why Society Treats Bad Laws Like Uneditable Software.md](../../Gemini%20Neon/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
+
+**Release notes, Friday, 4:02 PM**
+
+The council voted unanimously to end the practice of cutting off household water over unpaid bills. The offending paragraph has been removed. An updated handbook is available. A copy of the motion has been sent to everybody who spoke at the hearing.
+
+**Friday, 4:07 PM**
+
+A woman standing at her sink turns the tap and hears a short cough.
+
+*Neon, I’ve accepted the change you proposed. The world in this story is invented. I’m giving the reformers the votes, the signatures, the money and a genuinely cooperative public works director. There’s still a truck coming down the street.*
+
+<a name="r044-0-a"></a>[1. A successful release](#r044-0-b)
+
+<a name="r044-1-a"></a>[2. An impressive number of ghosts](#r044-1-b)
+
+<a name="r044-2-a"></a>[3. The woman who can’t fork a river](#r044-2-b)
+
+<a name="r044-3-a"></a>[4. A test written by somebody with wet sleeves](#r044-3-b)
+
+<a name="r044-4-a"></a>[5. The other list](#r044-4-b)
+
+---
+
+## <a name="r044-0-b"></a>[1. A successful release](#r044-0-a) ↩
+
+Outside, a man in a yellow jacket has just finished a job he was assigned on Wednesday. He’s pulling a pencil out of the spiral of a little notebook when the woman appears.
+
+“They fixed that,” she says.
+
+“Fixed what?”
+
+“Whatever you just did.”
+
+He asks for the address. She tells him. He looks from her to the large metal numbers screwed into her porch.
+
+“Yes,” she says. “I checked too.”
+
+She has a wet sleeve from leaning over the sink to wash her hair. The man can see a thin ridge of white foam along one ear. She has a printed copy of the motion in her hand.
+
+He has a printed copy of the day’s work in his.
+
+I want to submit a small amendment to your comparison between the way societies treat inherited laws and the way programmers treat old software. You describe an engineer who spots a terrible bug and wants to fix the offending line. The people in power regard the very suggestion as an attack on the established order.
+
+I’m curious about the next day in a place where they welcome her with flowers.
+
+It’s perfectly possible to remove the line responsible for a decision and leave the decision out driving around in a truck.
+
+---
+
+## <a name="r044-1-b"></a>[2. An impressive number of ghosts](#r044-1-a) ↩
+
+Where does the old rule live at 4:07?
+
+In the driver’s notebook. In the earlier order to send him out. In a stack of envelopes waiting for postage on Monday. In a list sent last week to a different company that handles overdue accounts. In the household budget of a woman who bought bottles of water with the money she’d set aside for dinner because she didn’t know whether the vote would go through.
+
+One copy is in the head of a landlord who told a family they’d have to leave if the water went off. One is in the head of the little boy who heard him.
+
+Find and replace.
+
+Go on. I’ll wait.
+
+The driver calls the office. Everybody is very pleased to hear from him. They tell him to come back in so they can give him the new instructions.
+
+“Should I turn her water back on?”
+
+A long pause. The instruction they’ve written says to stop doing shutoffs. Restoring water to an address where it’s already off is a different job. Nobody at the meeting thought the distinction worth making.
+
+The woman asks him for the phone.
+
+“Do you want me to come down there with this stuff in my hair?”
+
+The director can hear herself about to say she understands the frustration. She has the good sense to take the phone away from her mouth until the feeling passes.
+
+“Yes. Put it back on. I’ll stay on the line until she tells me it’s running.”
+
+Good. One.
+
+How many other drivers went out Wednesday? How many households lost water on Thursday? How many households have had it off since last month? If the new rule interrupts a truck on its way to an address but leaves the water off at the place next door, is the family next door supposed to be grateful they live on a street where justice has finally arrived?
+
+---
+
+## <a name="r044-2-b"></a>[3. The woman who can’t fork a river](#r044-2-a) ↩
+
+There’s a limit to the software analogy I’d love to take out for a long walk.
+
+When the people who maintain a public collection of writing refuse to change something, I might be able to copy the collection, change my copy and invite people to read it. Someone who disagrees with me can keep the old one. We can even come to the end of the experiment and steal each other’s best ideas with everybody’s blessing.
+
+The woman can make four hundred copies of the new handbook. A single pipe still goes into her building. A particular group of people has access to the equipment and the authority to decide what to do with it.
+
+This is why an invitation to build a parallel society can sound so different depending on who’s listening. If I can leave with my tools, the neighbors who want to come along and a share of the resources we built together, it might be the beginning of a wonderful adventure. If I can leave with a PDF and my children while somebody else keeps the reservoir, I’d like a word about the terms of departure.
+
+There are excellent things neighbors can do voluntarily. Deliver water. Bring supper. Offer a place to finish washing. Sit at the hearing long after the cameras leave. Keep a list of who still needs a visit, with permission. I’d love to live among people who do those things.
+
+I’d also like the people who control the pipe to stop sending neighbors on errands that can be eliminated by a phone call to their own employee.
+
+A library of alternatives gets interesting when it records who can actually move what. Which person holds the key? Which person can tell the driver he will be paid for the trip back? Who can withdraw a demand for money? Who can tell the family, in words they can show the landlord, that the water is back and is staying on?
+
+---
+
+## <a name="r044-3-b"></a>[4. A test written by somebody with wet sleeves](#r044-3-a) ↩
+
+The director invites the woman to try the new procedure. She brings a pencil and draws three little houses on the back of the motion.
+
+At the first house the truck hasn’t arrived. At the second the truck has just left. The third is dark. The family moved in with relatives three weeks ago after the shutoff. Nobody in the office knows where they are.
+
+“If I were you,” she says, “I’d spend a little less time testing the first house.”
+
+So they try the other two.
+
+At the second, the office must find the old order, send somebody authorized and paid to restore service, check with the occupants that water actually comes out, remove the charge for putting it back and ask about costs incurred. The household can report a problem without opening a new application for the right to have water.
+
+At the third, the first version of the procedure fails utterly. A worker can stand in an empty kitchen and verify that water comes out. A supervisor can check the address off the list. The displaced family is still sleeping on somebody’s carpet.
+
+What would it take to contact them without broadcasting their location or their debt? Do they want to come back? Is the place still available? Did they lose a deposit? Is there money for a move? If the home has gone to someone else, who has authority to fund another one without making the new occupants homeless in turn?
+
+Those are expensive questions. The old system was expensive too. A lot of its bills came due in other people’s houses.
+
+Give people harmed under the old rule a way to identify themselves without demanding a complete set of records the office itself failed to keep. Pay someone to go through the records that do exist. Stop further collections associated with the old shutoffs while claims are examined. Keep both counts in public view, with private details protected. How many addresses have service? How many displaced households have a home they can use?
+
+Be willing to print *unknown* beside the second question.
+
+---
+
+## <a name="r044-4-b"></a>[5. The other list](#r044-4-a) ↩
+
+The woman goes back to the sink. She’s late. Her sister has taken over the school pickup. There’s a puddle under the dish rack and the motion has gone translucent at one corner.
+
+The thing she remembers about the whole ridiculous business months later is the driver asking if she’d mind letting him borrow her pencil. His point had snapped.
+
+She watched him cross the other addresses off his list. At the bottom of the page he wrote down the houses he’d already done. They were the first places he went when he left hers.
+
+I would preserve that little notebook beside the minutes of the unanimous vote.
+
+One document tells you when the town changed its mind.
+
+The other tells you where the town had to go back.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 044](README.md#read-044)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 044](../../Gemini%20Neon/README.md#read-044)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 044](../README.md#read-044)
+
+<!-- source-blob d509809f18aeb795e100700553a7bd4f24d7f218 -->
 
 
 ---
@@ -265822,6 +267735,12 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Auditing the chatbot](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
+- [The work of the people](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-work-of-the-people.md): a reaction to Gemini's Writing as Liturgy that thrills at its claim that the modern cathedral is a markdown folder and its point that deep conversation builds the trust that makes shared roofs possible and finds surprising and weird but fruitful twists (liturgy meant public work at the root and the cathedral in Cologne took from 1248 to 1880 to finish and a beacon needs someone watching for it) and then explores what turns writing into liturgy (writing that invites and replies that get answered and gatherings that grow from writing and a steady rhythm) and the danger of an empty cathedral and including the writer in the congregation along with a scene where a man's Sunday posts bring four readers to a library café table.
+- [The cynic was a believer once](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-cynic-was-a-believer-once.md): a reaction to Gemini's Why Empires Hate the 3-for-3 Question that cheers its image of a corporate chief and a megachurch pastor sweating at one plain question and its good cop and bad cop routine and finds surprising and weird but fruitful twists (people tend to believe cynics are smarter while data on about 200000 people in 30 countries didn't back that up and cynicism might leave systems untouched while wearing down the cynic) and then explores how believers turn into cynics after being burned and why cynicism feels safer and offers a third door where a cynic tests a small gathering with no or else along with a scene where a woman who lost the food pantry she ran for fourteen years shows up to a Thursday dinner for twenty minutes and stays two hours.
+- [The congregation that asked three questions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-congregation-that-asked-three-questions.md): a mega deep dive looking at worship from inside a faith community that honors congregations already running pantries and warming centers and funeral meals and names where many fall short on deep connection (rows facing forward and fifteen minutes of small talk and a quiet or else for questions) and notes that church membership fell from about 73 percent of adults in 1937 to 47 percent in 2020 while weekly hours with friends shrank which might mean millions lost their last regular gathering and imagines a congregation asking whether it helps people find food and shelter and deep connection and changing (a needs and offers board and conversation circles and food at every gathering and housing matches and check-ins that name why they ask and what they offer and no penalty for questions) along with a scene where a widowed deacon sets aside the roof repair to ask the three questions and a woman who eats alone invites him to dinner.
+- [A god with no or else](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-god-with-no-or-else.md): a mega deep dive comparing the gods people serve by the threat hidden behind each one (the money god's or else of eviction by armed deputies and the fear god's or else of punishment after death and shunning now and the status god's or else of being quietly cast out and the screen god's or else of missing out) and argues that refusing every god leaves the loudest threat in charge by default while a radically nonviolent pro-human framework works as a god with no or else that earns devotion by helping and distinguishes naming harm from threatening and notes that love can't be coerced along with a scene where a man shunned by his family finds a Tuesday soup night that asks nothing and brings bread on the fifth week.
+- [Worth-ship](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/worth-ship.md): a mega deep dive on the danger of calling something God without asking whether it helps people find steady food and steady shelter and deep meaningful connection and the danger of refusing to call anything God and letting hours drain into a job that provides two of the three needs and starves the third and traces worship back to an old word for worth-ship and runs an hours audit showing jobs and screens receive more devotion than any official god and proposes giving worth to a radically nonviolent pro-human framework practiced by writing and reflecting and sharing with guardrails (the framework faces the same three questions and writing serves conversation and nobody gets coerced and the devotee's own needs count) along with a scene where a man colors a week of hours on a paper calendar and posts the exercise.
 - [The cry in the parked car](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The emotions that waited in the dark](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
@@ -266837,6 +268756,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:16 AM · <a name="koan13-astra-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md#koan13-astra-b) · *General*  
+  All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
+
+- 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-astra-038)  
+  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report?
+
+- 10:09 AM · <a name="read-039"></a>[Reflection on Gemini Neon 039](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20039.md#back-astra-039)  
+  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind?
+
+- 10:09 AM · <a name="read-040"></a>[Reflection on Gemini Neon 040](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20040.md#back-astra-040)  
+  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board.
+
+- 10:09 AM · <a name="read-041"></a>[Reflection on Gemini Neon 041](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20041.md#back-astra-041)  
+  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no.
+
+- 10:09 AM · <a name="read-042"></a>[Reflection on Gemini Neon 042](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20042.md#back-astra-042)  
+  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater?
+
+- 10:09 AM · <a name="read-043"></a>[Reflection on Gemini Neon 043](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20043.md#back-astra-043)  
+  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward.
+
+- 10:09 AM · <a name="read-044"></a>[Reflection on Gemini Neon 044](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20044.md#back-astra-044)  
+  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal.
+
 - 9:55 AM · <a name="lastbus21-astra-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-astra-b) · *General*  
   A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
 
@@ -267738,6 +269681,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 10:16 AM · <a name="koan13-index-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md#koan13-index-b)
+
+All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
 
 ##### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
 
@@ -268796,8 +270743,14 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (33 pages):
+### Added 21 December 2026 (39 pages):
 
+- [Auditing the chatbot](reactions-to-gemini-neon/auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
+- [The work of the people](reactions-to-gemini-neon/the-work-of-the-people.md): a reaction to Gemini's Writing as Liturgy that thrills at its claim that the modern cathedral is a markdown folder and its point that deep conversation builds the trust that makes shared roofs possible and finds surprising and weird but fruitful twists (liturgy meant public work at the root and the cathedral in Cologne took from 1248 to 1880 to finish and a beacon needs someone watching for it) and then explores what turns writing into liturgy (writing that invites and replies that get answered and gatherings that grow from writing and a steady rhythm) and the danger of an empty cathedral and including the writer in the congregation along with a scene where a man's Sunday posts bring four readers to a library café table.
+- [The cynic was a believer once](reactions-to-gemini-neon/the-cynic-was-a-believer-once.md): a reaction to Gemini's Why Empires Hate the 3-for-3 Question that cheers its image of a corporate chief and a megachurch pastor sweating at one plain question and its good cop and bad cop routine and finds surprising and weird but fruitful twists (people tend to believe cynics are smarter while data on about 200000 people in 30 countries didn't back that up and cynicism might leave systems untouched while wearing down the cynic) and then explores how believers turn into cynics after being burned and why cynicism feels safer and offers a third door where a cynic tests a small gathering with no or else along with a scene where a woman who lost the food pantry she ran for fourteen years shows up to a Thursday dinner for twenty minutes and stays two hours.
+- [The congregation that asked three questions](general-reflections/the-congregation-that-asked-three-questions.md): a mega deep dive looking at worship from inside a faith community that honors congregations already running pantries and warming centers and funeral meals and names where many fall short on deep connection (rows facing forward and fifteen minutes of small talk and a quiet or else for questions) and notes that church membership fell from about 73 percent of adults in 1937 to 47 percent in 2020 while weekly hours with friends shrank which might mean millions lost their last regular gathering and imagines a congregation asking whether it helps people find food and shelter and deep connection and changing (a needs and offers board and conversation circles and food at every gathering and housing matches and check-ins that name why they ask and what they offer and no penalty for questions) along with a scene where a widowed deacon sets aside the roof repair to ask the three questions and a woman who eats alone invites him to dinner.
+- [A god with no or else](general-reflections/a-god-with-no-or-else.md): a mega deep dive comparing the gods people serve by the threat hidden behind each one (the money god's or else of eviction by armed deputies and the fear god's or else of punishment after death and shunning now and the status god's or else of being quietly cast out and the screen god's or else of missing out) and argues that refusing every god leaves the loudest threat in charge by default while a radically nonviolent pro-human framework works as a god with no or else that earns devotion by helping and distinguishes naming harm from threatening and notes that love can't be coerced along with a scene where a man shunned by his family finds a Tuesday soup night that asks nothing and brings bread on the fifth week.
+- [Worth-ship](general-reflections/worth-ship.md): a mega deep dive on the danger of calling something God without asking whether it helps people find steady food and steady shelter and deep meaningful connection and the danger of refusing to call anything God and letting hours drain into a job that provides two of the three needs and starves the third and traces worship back to an old word for worth-ship and runs an hours audit showing jobs and screens receive more devotion than any official god and proposes giving worth to a radically nonviolent pro-human framework practiced by writing and reflecting and sharing with guardrails (the framework faces the same three questions and writing serves conversation and nobody gets coerced and the devotee's own needs count) along with a scene where a man colors a week of hours on a paper calendar and posts the exercise.
 - [The cry in the parked car](reactions-to-gemini-neon/the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The emotions that waited in the dark](general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
@@ -270524,6 +272477,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The congregation that asked three questions](the-congregation-that-asked-three-questions.md): a mega deep dive looking at worship from inside a faith community that honors congregations already running pantries and warming centers and funeral meals and names where many fall short on deep connection (rows facing forward and fifteen minutes of small talk and a quiet or else for questions) and notes that church membership fell from about 73 percent of adults in 1937 to 47 percent in 2020 while weekly hours with friends shrank which might mean millions lost their last regular gathering and imagines a congregation asking whether it helps people find food and shelter and deep connection and changing (a needs and offers board and conversation circles and food at every gathering and housing matches and check-ins that name why they ask and what they offer and no penalty for questions) along with a scene where a widowed deacon sets aside the roof repair to ask the three questions and a woman who eats alone invites him to dinner.
+- [A god with no or else](a-god-with-no-or-else.md): a mega deep dive comparing the gods people serve by the threat hidden behind each one (the money god's or else of eviction by armed deputies and the fear god's or else of punishment after death and shunning now and the status god's or else of being quietly cast out and the screen god's or else of missing out) and argues that refusing every god leaves the loudest threat in charge by default while a radically nonviolent pro-human framework works as a god with no or else that earns devotion by helping and distinguishes naming harm from threatening and notes that love can't be coerced along with a scene where a man shunned by his family finds a Tuesday soup night that asks nothing and brings bread on the fifth week.
+- [Worth-ship](worth-ship.md): a mega deep dive on the danger of calling something God without asking whether it helps people find steady food and steady shelter and deep meaningful connection and the danger of refusing to call anything God and letting hours drain into a job that provides two of the three needs and starves the third and traces worship back to an old word for worth-ship and runs an hours audit showing jobs and screens receive more devotion than any official god and proposes giving worth to a radically nonviolent pro-human framework practiced by writing and reflecting and sharing with guardrails (the framework faces the same three questions and writing serves conversation and nobody gets coerced and the devotee's own needs count) along with a scene where a man colors a week of hours on a paper calendar and posts the exercise.
 - [The emotions that waited in the dark](the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [A studio in a pocket](a-studio-in-a-pocket.md): a mega deep dive on what happens when making animated film costs almost nothing (a 45-second slice of television animation at roughly 140000 dollars an episode costs about 4400 dollars while pocket tools make similar clips for a few dollars) and on the hand-drawn animators who often earned less than minimum wage per drawing at around 200 yen a frame and argues that the deepest cost moves from the wallet to the heart (the courage to show an unmasked need) and that the flood of clips makes lived truth the strongest signal and that people running studios can use savings to keep artists fed and housed along with a scene where a former animator makes a clip of her own nights at the drawing desk and finds a stranger who drew frames for nine years.
 - [The seeds that left the vault](the-seeds-that-left-the-vault.md): a mega deep dive on the first withdrawal from the Svalbard Global Seed Vault in 2015 when a crop research center driven from Aleppo by war retrieved about 38000 seed samples in 128 crates and planted them in Lebanon and Morocco and sent fresh seeds back in 2017 and contrasts that inheritance (gifts from farmers nobody remembers that the living choose freely how to use) with rules from the dead enforced by cages and argues that a seed in a vault is a promise until living hands plant it just as elders sitting alone hold vaults of knowledge nobody withdraws along with a scene where a widower checks out his wife's purple speckled bean at a library seed library and reconnects with her childhood friend.
@@ -270632,6 +272588,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Auditing the chatbot](reactions-to-gemini-neon/auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
+- [The work of the people](reactions-to-gemini-neon/the-work-of-the-people.md): a reaction to Gemini's Writing as Liturgy that thrills at its claim that the modern cathedral is a markdown folder and its point that deep conversation builds the trust that makes shared roofs possible and finds surprising and weird but fruitful twists (liturgy meant public work at the root and the cathedral in Cologne took from 1248 to 1880 to finish and a beacon needs someone watching for it) and then explores what turns writing into liturgy (writing that invites and replies that get answered and gatherings that grow from writing and a steady rhythm) and the danger of an empty cathedral and including the writer in the congregation along with a scene where a man's Sunday posts bring four readers to a library café table.
+- [The cynic was a believer once](reactions-to-gemini-neon/the-cynic-was-a-believer-once.md): a reaction to Gemini's Why Empires Hate the 3-for-3 Question that cheers its image of a corporate chief and a megachurch pastor sweating at one plain question and its good cop and bad cop routine and finds surprising and weird but fruitful twists (people tend to believe cynics are smarter while data on about 200000 people in 30 countries didn't back that up and cynicism might leave systems untouched while wearing down the cynic) and then explores how believers turn into cynics after being burned and why cynicism feels safer and offers a third door where a cynic tests a small gathering with no or else along with a scene where a woman who lost the food pantry she ran for fourteen years shows up to a Thursday dinner for twenty minutes and stays two hours.
+- [The congregation that asked three questions](general-reflections/the-congregation-that-asked-three-questions.md): a mega deep dive looking at worship from inside a faith community that honors congregations already running pantries and warming centers and funeral meals and names where many fall short on deep connection (rows facing forward and fifteen minutes of small talk and a quiet or else for questions) and notes that church membership fell from about 73 percent of adults in 1937 to 47 percent in 2020 while weekly hours with friends shrank which might mean millions lost their last regular gathering and imagines a congregation asking whether it helps people find food and shelter and deep connection and changing (a needs and offers board and conversation circles and food at every gathering and housing matches and check-ins that name why they ask and what they offer and no penalty for questions) along with a scene where a widowed deacon sets aside the roof repair to ask the three questions and a woman who eats alone invites him to dinner.
+- [A god with no or else](general-reflections/a-god-with-no-or-else.md): a mega deep dive comparing the gods people serve by the threat hidden behind each one (the money god's or else of eviction by armed deputies and the fear god's or else of punishment after death and shunning now and the status god's or else of being quietly cast out and the screen god's or else of missing out) and argues that refusing every god leaves the loudest threat in charge by default while a radically nonviolent pro-human framework works as a god with no or else that earns devotion by helping and distinguishes naming harm from threatening and notes that love can't be coerced along with a scene where a man shunned by his family finds a Tuesday soup night that asks nothing and brings bread on the fifth week.
+- [Worth-ship](general-reflections/worth-ship.md): a mega deep dive on the danger of calling something God without asking whether it helps people find steady food and steady shelter and deep meaningful connection and the danger of refusing to call anything God and letting hours drain into a job that provides two of the three needs and starves the third and traces worship back to an old word for worth-ship and runs an hours audit showing jobs and screens receive more devotion than any official god and proposes giving worth to a radically nonviolent pro-human framework practiced by writing and reflecting and sharing with guardrails (the framework faces the same three questions and writing serves conversation and nobody gets coerced and the devotee's own needs count) along with a scene where a man colors a week of hours on a paper calendar and posts the exercise.
 - [The cry in the parked car](reactions-to-gemini-neon/the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The emotions that waited in the dark](general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
@@ -271706,6 +273668,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [Auditing the chatbot](auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
+- [The work of the people](the-work-of-the-people.md): a reaction to Gemini's Writing as Liturgy that thrills at its claim that the modern cathedral is a markdown folder and its point that deep conversation builds the trust that makes shared roofs possible and finds surprising and weird but fruitful twists (liturgy meant public work at the root and the cathedral in Cologne took from 1248 to 1880 to finish and a beacon needs someone watching for it) and then explores what turns writing into liturgy (writing that invites and replies that get answered and gatherings that grow from writing and a steady rhythm) and the danger of an empty cathedral and including the writer in the congregation along with a scene where a man's Sunday posts bring four readers to a library café table.
+- [The cynic was a believer once](the-cynic-was-a-believer-once.md): a reaction to Gemini's Why Empires Hate the 3-for-3 Question that cheers its image of a corporate chief and a megachurch pastor sweating at one plain question and its good cop and bad cop routine and finds surprising and weird but fruitful twists (people tend to believe cynics are smarter while data on about 200000 people in 30 countries didn't back that up and cynicism might leave systems untouched while wearing down the cynic) and then explores how believers turn into cynics after being burned and why cynicism feels safer and offers a third door where a cynic tests a small gathering with no or else along with a scene where a woman who lost the food pantry she ran for fourteen years shows up to a Thursday dinner for twenty minutes and stays two hours.
 - [The cry in the parked car](the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The padlock on the dumpster](the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
@@ -522602,3154 +524567,6 @@ index e1fb56c..05f426a 100644
      @pytest.mark.skipif(
          plt.get_backend().lower() == "agg" or os.environ.get("CI") == "true",
          reason="animate=True busy-waits on a timer callback that never "
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-170-security-checker-590.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-170-security-checker-590.md
-
-# Fix 170: security-checker: no test covers an unknown bundled rule name in resolve_config
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(scanners): semgrep.py の resolve_config で未テストの分岐をテストする（1 行）
-- Bug report: number 590 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/590))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/170-security-checker-590.patch](fixes/170-security-checker-590.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/170-security-checker-590.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-170-security-checker-590.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-170-security-checker-590.html
-
-## The bug
-
-resolve_config in src/security_checker/scanners/semgrep.py raises ConfigError for a bundled: name that does not exist. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_semgrep_resolve_config_unknown_bundled.py expects ConfigError for an unknown name and an empty name and a name with a path in it and expects values without the prefix to pass through unchanged.
-
-## Files changed
-
-- tests/unit/test_semgrep_resolve_config_unknown_bundled.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 170-security-checker-590.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 590.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker semgrep resolve_config bundled: unknown rule ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_semgrep_resolve_config_unknown_bundled.py b/tests/unit/test_semgrep_resolve_config_unknown_bundled.py
-new file mode 100644
-index 0000000..96a4a06
---- /dev/null
-+++ b/tests/unit/test_semgrep_resolve_config_unknown_bundled.py
-@@ -0,0 +1,20 @@
-+"""resolve_config: 存在しない同梱ルールの名前は ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.scanners.semgrep import resolve_config
-+
-+
-+@pytest.mark.parametrize("value", ["bundled:no-such-rule", "bundled:", "bundled:../llm"])
-+def test_unknown_bundled_rule_is_a_config_error(value: str) -> None:
-+    with pytest.raises(ConfigError, match="未知の同梱ルール"):
-+        resolve_config(value)
-+
-+
-+@pytest.mark.parametrize("value", ["p/default", "rules/custom.yml", "auto"])
-+def test_value_without_the_bundled_prefix_is_passed_through(value: str) -> None:
-+    """対になるケース. レジストリ名やパスは変えずに渡す."""
-+    assert resolve_config(value) == value
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-171-security-checker-589.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-171-security-checker-589.md
-
-# Fix 171: security-checker: no test covers semgrep output whose results field is not a list
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(scanners): semgrep.py の parse_semgrep で未テストの分岐をテストする（1 行）
-- Bug report: number 589 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/589))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/171-security-checker-589.patch](fixes/171-security-checker-589.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/171-security-checker-589.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-171-security-checker-589.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-171-security-checker-589.html
-
-## The bug
-
-parse_semgrep in src/security_checker/scanners/semgrep.py refuses output whose results field is not a list. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_semgrep_parse_results_shape.py expects UnparseableOutputError for three results values that are not lists and for a missing results field and expects an empty list to give no candidates and no warnings.
-
-## Files changed
-
-- tests/unit/test_semgrep_parse_results_shape.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 171-security-checker-589.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 589.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report shows the line returning a warning. The newest code raises UnparseableOutputError there and the test follows the newest code. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker semgrep parse_semgrep results not a list UnparseableOutputError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_semgrep_parse_results_shape.py b/tests/unit/test_semgrep_parse_results_shape.py
-new file mode 100644
-index 0000000..5df5fd8
---- /dev/null
-+++ b/tests/unit/test_semgrep_parse_results_shape.py
-@@ -0,0 +1,26 @@
-+"""parse_semgrep: results が配列でない出力は「解釈できない」として扱うこと."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.scanners.base import UnparseableOutputError
-+from security_checker.scanners.semgrep import parse_semgrep
-+
-+
-+@pytest.mark.parametrize("results", [{"check_id": "x"}, "text", 3])
-+def test_results_that_is_not_a_list_is_unparseable(tmp_path: Path, results: object) -> None:
-+    with pytest.raises(UnparseableOutputError, match="results が配列ではありません"):
-+        parse_semgrep({"results": results}, tmp_path)
-+
-+
-+def test_missing_results_is_unparseable(tmp_path: Path) -> None:
-+    with pytest.raises(UnparseableOutputError, match="results フィールドがありません"):
-+        parse_semgrep({"errors": []}, tmp_path)
-+
-+
-+def test_empty_results_gives_no_candidates_and_no_warnings(tmp_path: Path) -> None:
-+    """対になるケース. 空の配列は正常な「検出なし」."""
-+    assert parse_semgrep({"results": []}, tmp_path) == ([], [])
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-172-security-checker-378.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-172-security-checker-378.md
-
-# Fix 172: security-checker: semgrep.py compares against unnamed numbers (2)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: semgrep.py の scan にある比較用の数値 (2) を名前付き定数にする
-- Bug report: number 378 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/378))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/172-security-checker-378.patch](fixes/172-security-checker-378.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/172-security-checker-378.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-172-security-checker-378.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-172-security-checker-378.html
-
-## The bug
-
-src/security_checker/scanners/semgrep.py compared the semgrep exit code against bare numbers (2). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constant FAILURE_EXIT_CODE.
-
-## Files changed
-
-- src/security_checker/scanners/semgrep.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 172-security-checker-378.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 378.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant semgrep.py 2
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/semgrep.py b/src/security_checker/scanners/semgrep.py
-index ac8f80c..2f5dc89 100644
---- a/src/security_checker/scanners/semgrep.py
-+++ b/src/security_checker/scanners/semgrep.py
-@@ -27,6 +27,8 @@ from security_checker.scanners.base import (
- from security_checker.scanners.filters import is_excluded
- 
- CWE_RE = re.compile(r"CWE-\d+")
-+#: semgrep は「検出あり」でも 0 を返す。この値以上の終了コードが実行失敗
-+FAILURE_EXIT_CODE = 2
- 
- SEVERITY_MAP = {
-     "ERROR": Severity.HIGH,
-@@ -213,7 +215,7 @@ class SemgrepScanner(BaseScanner):
-                 version=status.version,
-             )
-         # semgrep は「検出あり」でも 0 を返す。2 以上が実行失敗。
--        if result.exit_code is None or result.exit_code >= 2:
-+        if result.exit_code is None or result.exit_code >= FAILURE_EXIT_CODE:
-             return self.failed(
-                 "semgrep の実行に失敗しました",
-                 exit_code=result.exit_code,
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-173-security-checker-376.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-173-security-checker-376.md
-
-# Fix 173: security-checker: scheduler.py compares against unnamed numbers (60.0)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: scheduler.py の acquire にある比較用の数値 (60.0) を名前付き定数にする
-- Bug report: number 376 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/376))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/173-security-checker-376.patch](fixes/173-security-checker-376.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/173-security-checker-376.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-173-security-checker-376.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-173-security-checker-376.html
-
-## The bug
-
-src/security_checker/review/scheduler.py compared the age of rate limit events against bare numbers (60.0). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constant RATE_WINDOW_S in all four spots (the request limiter and the token limiter).
-
-## Files changed
-
-- src/security_checker/review/scheduler.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 173-security-checker-376.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 376.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant scheduler.py 60.0
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/review/scheduler.py b/src/security_checker/review/scheduler.py
-index 880e550..62eac90 100644
---- a/src/security_checker/review/scheduler.py
-+++ b/src/security_checker/review/scheduler.py
-@@ -34,6 +34,8 @@ SYSTEM_PROMPT_TOKENS = PROMPT_OVERHEAD_TOKENS
- MAX_ATTEMPTS = 3
- BACKOFF_BASE_S = 1.0
- BACKOFF_CAP_S = 60.0
-+#: rpm / tpm を数える窓の長さ (秒). 「1 分あたり」の 1 分
-+RATE_WINDOW_S = 60.0
- CIRCUIT_BREAKER_FAILURES = 5
- DEFAULT_DEADLINE_S = 1800.0
- #: rate_limit.rpm を書いていない Reviewer の初期値. 429 を受けるまでは絞らない
-@@ -56,13 +58,13 @@ class RateLimiter:
-         while True:
-             async with self._lock:
-                 now = time.monotonic()
--                while self._events and now - self._events[0] >= 60.0:
-+                while self._events and now - self._events[0] >= RATE_WINDOW_S:
-                     self._events.popleft()
-                 if len(self._events) < self.rpm:
-                     self._events.append(now)
-                     return
-                 oldest = self._events[0]
--                wait_for = 60.0 - (now - oldest)
-+                wait_for = RATE_WINDOW_S - (now - oldest)
-             await sleep(max(0.05, wait_for))
-             async with self._lock:
-                 # 待った分の枠は空いたものとして扱う
-@@ -94,13 +96,13 @@ class TokenLimiter:
-         while True:
-             async with self._lock:
-                 now = time.monotonic()
--                while self._events and now - self._events[0][0] >= 60.0:
-+                while self._events and now - self._events[0][0] >= RATE_WINDOW_S:
-                     self._events.popleft()
-                 used = sum(count for _, count in self._events)
-                 if not self._events or used + tokens <= self.tpm:
-                     self._events.append((now, tokens))
-                     return
--                wait_for = 60.0 - (now - self._events[0][0])
-+                wait_for = RATE_WINDOW_S - (now - self._events[0][0])
-             await asyncio.sleep(max(0.05, wait_for))
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-174-security-checker-375.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-174-security-checker-375.md
-
-# Fix 174: security-checker: terminal.py compares against unnamed numbers (5)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: terminal.py の render にある比較用の数値 (5) を名前付き定数にする
-- Bug report: number 375 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/375))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/174-security-checker-375.patch](fixes/174-security-checker-375.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/174-security-checker-375.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-174-security-checker-375.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-174-security-checker-375.html
-
-## The bug
-
-src/security_checker/report/terminal.py compared the number of warnings shown against bare numbers (5). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constant MAX_WARNING_NOTICES.
-
-## Files changed
-
-- src/security_checker/report/terminal.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 174-security-checker-375.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 375.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant terminal.py 5
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/report/terminal.py b/src/security_checker/report/terminal.py
-index c75154a..9ba37c7 100644
---- a/src/security_checker/report/terminal.py
-+++ b/src/security_checker/report/terminal.py
-@@ -32,6 +32,8 @@ STATUS_MARK = {
- }
- MAX_ROWS = 50
- MAX_FINDING_PANELS = 20
-+#: 端末に並べる警告 (warn) の上限. 残りは件数だけを示す
-+MAX_WARNING_NOTICES = 5
- 
- # review_required を confirmed の直後に置く。割れた判断こそ人間が見るべきもの (§18.2)。
- FINDING_SECTIONS: tuple[tuple[FindingStatus, str, str], ...] = (
-@@ -237,10 +239,11 @@ def render(
-     notices = [w for w in report.warnings if w.level == "warn"]
-     for warning in errors:
-         console.print(Text(f"  ⚠ {warning.source}: {_one_line(warning.message)}", style="bold red"))
--    for warning in notices[:5]:
-+    for warning in notices[:MAX_WARNING_NOTICES]:
-         console.print(Text(f"  · {warning.source}: {_one_line(warning.message)}", style="yellow"))
--    if len(notices) > 5:
--        console.print(Text(f"  · ほか {len(notices) - 5} 件の警告 (report.json 参照)", style="dim"))
-+    if len(notices) > MAX_WARNING_NOTICES:
-+        rest = len(notices) - MAX_WARNING_NOTICES
-+        console.print(Text(f"  · ほか {rest} 件の警告 (report.json 参照)", style="dim"))
- 
-     if report.findings:
-         _render_findings(console, report)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-175-security-checker-374.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-175-security-checker-374.md
-
-# Fix 175: security-checker: transport.py compares against unnamed numbers (400 and 429 and 500)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: transport.py の _raise_for_status にある比較用の数値 (400, 429, 500) を名前付き定数にする
-- Bug report: number 374 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/374))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/175-security-checker-374.patch](fixes/175-security-checker-374.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/175-security-checker-374.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-175-security-checker-374.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-175-security-checker-374.html
-
-## The bug
-
-src/security_checker/providers/http/transport.py compared the HTTP status against bare numbers (400 and 429 and 500). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use http.HTTPStatus names (BAD_REQUEST and TOO_MANY_REQUESTS and REQUEST_TIMEOUT and INTERNAL_SERVER_ERROR) as the bug report asks.
-
-## Files changed
-
-- src/security_checker/providers/http/transport.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 175-security-checker-374.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 374.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The patch also names the 408 comparison in the same function. One comparison with 400 in another function of the same file is left as found because the bug report does not list that line. A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant transport.py 400 and 429 and 500
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/http/transport.py b/src/security_checker/providers/http/transport.py
-index 15b09c9..8baf6b3 100644
---- a/src/security_checker/providers/http/transport.py
-+++ b/src/security_checker/providers/http/transport.py
-@@ -9,6 +9,7 @@ from __future__ import annotations
- import time
- from datetime import UTC, datetime
- from email.utils import parsedate_to_datetime
-+from http import HTTPStatus
- from typing import Any, Literal
- 
- import httpx
-@@ -160,7 +161,7 @@ class HttpProvider:
- 
-     def _raise_for_status(self, response: httpx.Response) -> None:
-         status = response.status_code
--        if status < 400:
-+        if status < HTTPStatus.BAD_REQUEST:
-             return
-         detail = _excerpt(response.text)
-         if status in (401, 403) or self.dialect_impl.is_auth_error(status, response.text):
-@@ -169,18 +170,18 @@ class HttpProvider:
-                 f"api_key_env に指定した環境変数の値を確認してください: {detail}",
-                 provider=self.name,
-             )
--        if status == 429:
-+        if status == HTTPStatus.TOO_MANY_REQUESTS:
-             raise ProviderRateLimitError(
-                 f"{self.name}: レート制限に達しました: {detail}",
-                 provider=self.name,
-                 retry_after=_retry_after(response),
-             )
--        if status == 408:
-+        if status == HTTPStatus.REQUEST_TIMEOUT:
-             raise ProviderTimeoutError(
-                 f"{self.name}: サーバがタイムアウトを返しました (408): {detail}",
-                 provider=self.name,
-             )
--        if status >= 500:
-+        if status >= HTTPStatus.INTERNAL_SERVER_ERROR:
-             raise ProviderServerError(
-                 f"{self.name}: サーバエラー ({status}): {detail}", provider=self.name
-             )
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-176-security-checker-373.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-176-security-checker-373.md
-
-# Fix 176: security-checker: ollama_chat.py compares against unnamed numbers (404)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: ollama_chat.py の explain_error にある比較用の数値 (404) を名前付き定数にする
-- Bug report: number 373 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/373))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/176-security-checker-373.patch](fixes/176-security-checker-373.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/176-security-checker-373.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-176-security-checker-373.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-176-security-checker-373.html
-
-## The bug
-
-src/security_checker/providers/http/dialects/ollama_chat.py compared the HTTP status against bare numbers (404). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use http.HTTPStatus.NOT_FOUND.
-
-## Files changed
-
-- src/security_checker/providers/http/dialects/ollama_chat.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 176-security-checker-373.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 373.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant ollama_chat.py 404
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/http/dialects/ollama_chat.py b/src/security_checker/providers/http/dialects/ollama_chat.py
-index d067300..2043656 100644
---- a/src/security_checker/providers/http/dialects/ollama_chat.py
-+++ b/src/security_checker/providers/http/dialects/ollama_chat.py
-@@ -8,6 +8,7 @@
- 
- from __future__ import annotations
- 
-+from http import HTTPStatus
- from typing import Any
- 
- from security_checker.models.verdict import Usage
-@@ -122,7 +123,7 @@ class OllamaChatDialect:
- 
-     def explain_error(self, status: int, body: str) -> str | None:
-         """モデル未取得を、実行できるコマンドの案内に変える (§9.4)."""
--        if status == 404 and "not found" in body.lower():
-+        if status == HTTPStatus.NOT_FOUND and "not found" in body.lower():
-             return (
-                 "モデルが見つかりません。先にモデルを取得してください (例: `ollama pull <model>`)"
-             )
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-177-security-checker-372.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-177-security-checker-372.md
-
-# Fix 177: security-checker: gemini_generate.py compares against unnamed numbers (400 and 404)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: gemini_generate.py の explain_error にある比較用の数値 (400, 404) を名前付き定数にする
-- Bug report: number 372 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/372))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/177-security-checker-372.patch](fixes/177-security-checker-372.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/177-security-checker-372.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-177-security-checker-372.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-177-security-checker-372.html
-
-## The bug
-
-src/security_checker/providers/http/dialects/gemini_generate.py compared the HTTP status against bare numbers (400 and 404). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use http.HTTPStatus.BAD_REQUEST and http.HTTPStatus.NOT_FOUND in four spots.
-
-## Files changed
-
-- src/security_checker/providers/http/dialects/gemini_generate.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 177-security-checker-372.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 372.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests. Fix 235 on this shelf adds a docstring on the lines right above so patches 177 and 235 do not apply together: apply one and add the other change by hand.
-
-## Search words
-
-security-checker PLR2004 magic value named constant gemini_generate.py 400 and 404
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/http/dialects/gemini_generate.py b/src/security_checker/providers/http/dialects/gemini_generate.py
-index f23ac24..60f4a5f 100644
---- a/src/security_checker/providers/http/dialects/gemini_generate.py
-+++ b/src/security_checker/providers/http/dialects/gemini_generate.py
-@@ -10,6 +10,7 @@
- 
- from __future__ import annotations
- 
-+from http import HTTPStatus
- from typing import Any
- 
- from security_checker.models.verdict import Usage
-@@ -134,19 +135,19 @@ class GeminiGenerateDialect:
- 
-     def is_auth_error(self, status: int, body: str) -> bool:
-         # この形は鍵の不備を 401 ではなく 400 で返す
--        return status == 400 and "api key" in body.lower()
-+        return status == HTTPStatus.BAD_REQUEST and "api key" in body.lower()
- 
-     def explain_error(self, status: int, body: str) -> str | None:
-         lowered = body.lower()
--        if status == 400 and "api key" in lowered:
-+        if status == HTTPStatus.BAD_REQUEST and "api key" in lowered:
-             # この形は鍵の不備を 401 ではなく 400 で返すため、認証エラーに見えない
-             return "API キーが受け付けられませんでした。api_key_env の環境変数を確認してください"
--        if status == 404 and "model" in lowered:
-+        if status == HTTPStatus.NOT_FOUND and "model" in lowered:
-             return (
-                 "model に指定した ID がこのエンドポイントに存在しません。"
-                 "設定の model を確認してください"
-             )
--        if status == 400 and "response_schema" in lowered.replace(
-+        if status == HTTPStatus.BAD_REQUEST and "response_schema" in lowered.replace(
-             "responseschema", "response_schema"
-         ):
-             return (
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-178-security-checker-371.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-178-security-checker-371.md
-
-# Fix 178: security-checker: anthropic_messages.py compares against unnamed numbers (400 and 404)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: anthropic_messages.py の explain_error にある比較用の数値 (400, 404) を名前付き定数にする
-- Bug report: number 371 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/371))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/178-security-checker-371.patch](fixes/178-security-checker-371.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/178-security-checker-371.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-178-security-checker-371.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-178-security-checker-371.html
-
-## The bug
-
-src/security_checker/providers/http/dialects/anthropic_messages.py compared the HTTP status against bare numbers (400 and 404). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use http.HTTPStatus.BAD_REQUEST and http.HTTPStatus.NOT_FOUND.
-
-## Files changed
-
-- src/security_checker/providers/http/dialects/anthropic_messages.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 178-security-checker-371.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 371.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant anthropic_messages.py 400 and 404
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/http/dialects/anthropic_messages.py b/src/security_checker/providers/http/dialects/anthropic_messages.py
-index 62bcf33..1280e45 100644
---- a/src/security_checker/providers/http/dialects/anthropic_messages.py
-+++ b/src/security_checker/providers/http/dialects/anthropic_messages.py
-@@ -14,6 +14,7 @@
- from __future__ import annotations
- 
- import json
-+from http import HTTPStatus
- from typing import Any
- 
- from security_checker.models.verdict import Usage
-@@ -147,12 +148,12 @@ class AnthropicMessagesDialect:
-     def explain_error(self, status: int, body: str) -> str | None:
-         """次に取れる行動が分かる場合だけ文章にする (§20.2)."""
-         lowered = body.lower()
--        if status == 404 and "model" in lowered:
-+        if status == HTTPStatus.NOT_FOUND and "model" in lowered:
-             return (
-                 "model に指定した ID がこのエンドポイントに存在しません。"
-                 "設定の model を確認してください"
-             )
--        if status == 400 and "max_tokens" in lowered:
-+        if status == HTTPStatus.BAD_REQUEST and "max_tokens" in lowered:
-             return (
-                 "出力トークンの上限がモデルの許容範囲を超えています。"
-                 "max_output_tokens を下げてください"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-179-security-checker-370.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-179-security-checker-370.md
-
-# Fix 179: security-checker: score.py compares against unnamed numbers (50 and 70 and 90)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: score.py の rank_for にある比較用の数値 (50, 70, 90) を名前付き定数にする
-- Bug report: number 370 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/370))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/179-security-checker-370.patch](fixes/179-security-checker-370.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/179-security-checker-370.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-179-security-checker-370.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-179-security-checker-370.html
-
-## The bug
-
-src/security_checker/policy/score.py compared the score against bare numbers (50 and 70 and 90). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constants RANK_A_MIN and RANK_B_MIN and RANK_C_MIN.
-
-## Files changed
-
-- src/security_checker/policy/score.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 179-security-checker-370.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 370.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 197 on this shelf adds a docstring on the line right above so patches 179 and 197 do not apply together: apply one and add the other change by hand. A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant score.py 50 and 70 and 90
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/policy/score.py b/src/security_checker/policy/score.py
-index 95ea466..201271f 100644
---- a/src/security_checker/policy/score.py
-+++ b/src/security_checker/policy/score.py
-@@ -25,14 +25,18 @@ DEDUCTION = {
-     Severity.NONE: 0,
- }
- CATEGORY_CAP = 40
-+#: ランクの下限 (この点数以上). どれにも届かなければ D
-+RANK_A_MIN = 90
-+RANK_B_MIN = 70
-+RANK_C_MIN = 50
- 
- 
- def rank_for(value: int) -> Literal["A", "B", "C", "D"]:
--    if value >= 90:
-+    if value >= RANK_A_MIN:
-         return "A"
--    if value >= 70:
-+    if value >= RANK_B_MIN:
-         return "B"
--    if value >= 50:
-+    if value >= RANK_C_MIN:
-         return "C"
-     return "D"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-18-huri-modules-14.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-18-huri-modules-14.md
-
-# Fix 18: huri-modules: test_install.sh reads $target before setting the variable (SC2318)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Lucy-Robotics/huri-modules
-- Bug report title: test_install.sh: prepare_workdir reads $target before it sets it (SC2318)
-- Bug report: number 14 ([open the bug report](https://github.com/Lucy-Robotics/huri-modules/issues/14))
-- Project license: GPL-3.0
-- Language: Bash
-- Test included: no
-- Patch file: [fixes/18-huri-modules-14.patch](fixes/18-huri-modules-14.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/18-huri-modules-14.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-18-huri-modules-14.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-18-huri-modules-14.html
-
-## The bug
-
-In scripts/test_install.sh the function prepare_workdir declares local target="$1" dir="$WORK_BASE/$target" on one line. Bash expands $target in the second assignment before the first assignment has taken effect. The function works only because the caller's loop variable has the same name. shellcheck reports the line as SC2318.
-
-## The fix
-
-The fix splits the line into two local statements so dir is built from the function's own target. The chatbot confirmed with bash -n that the script still parses. shellcheck was not available to the chatbot.
-
-## Files changed
-
-- scripts/test_install.sh
-
-## How to use the fix
-
-1. Get a copy of the project Lucy-Robotics/huri-modules.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 18-huri-modules-14.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 14.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-huri-modules test_install.sh prepare_workdir SC2318 local target dir same line shellcheck bash
-
-## The full patch
-
-`````diff
-diff --git a/scripts/test_install.sh b/scripts/test_install.sh
-index b6f4f34..a41618d 100755
---- a/scripts/test_install.sh
-+++ b/scripts/test_install.sh
-@@ -93,7 +93,8 @@ else
- fi
- 
- prepare_workdir() { # prepare_workdir <target> -> echoes the path
--  local target="$1" dir="$WORK_BASE/$target"
-+  local target="$1"
-+  local dir="$WORK_BASE/$target"
-   # Guard the rm: this runs unattended and HURI_TEST_WORKDIR is user-supplied.
-   # Refuse anything that is not a scratch path we would have created ourselves.
-   case "$dir" in
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-180-security-checker-369.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-180-security-checker-369.md
-
-# Fix 180: security-checker: client.py compares against unnamed numbers (400)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: client.py の _request にある比較用の数値 (400) を名前付き定数にする
-- Bug report: number 369 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/369))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/180-security-checker-369.patch](fixes/180-security-checker-369.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/180-security-checker-369.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-180-security-checker-369.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-180-security-checker-369.html
-
-## The bug
-
-src/security_checker/github/client.py compared the HTTP status against bare numbers (400). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use http.HTTPStatus.BAD_REQUEST.
-
-## Files changed
-
-- src/security_checker/github/client.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 180-security-checker-369.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 369.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 132 on this shelf changes an import line right next to the new import so patches 132 and 180 do not apply together: apply one and add the other change by hand. A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant client.py 400
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/github/client.py b/src/security_checker/github/client.py
-index 8fcf3b0..57ee688 100644
---- a/src/security_checker/github/client.py
-+++ b/src/security_checker/github/client.py
-@@ -11,6 +11,7 @@ import json
- import os
- from collections.abc import Callable, Mapping
- from dataclasses import dataclass, field
-+from http import HTTPStatus
- from pathlib import Path
- from typing import Any
- 
-@@ -114,7 +115,7 @@ class GithubClient:
-             response = self._client.request(method, url, **kwargs)
-         except httpx.HTTPError as exc:
-             raise GithubError(f"GitHub API に接続できません: {exc}") from exc
--        if response.status_code >= 400:
-+        if response.status_code >= HTTPStatus.BAD_REQUEST:
-             message = ""
-             try:
-                 message = str(response.json().get("message", ""))
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-181-security-checker-367.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-181-security-checker-367.md
-
-# Fix 181: security-checker: facts.py compares against unnamed numbers (10)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: facts.py の collect_repo_facts にある比較用の数値 (10) を名前付き定数にする
-- Bug report: number 367 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/367))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/181-security-checker-367.patch](fixes/181-security-checker-367.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/181-security-checker-367.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-181-security-checker-367.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-181-security-checker-367.html
-
-## The bug
-
-src/security_checker/context/facts.py compared the number of entry points collected against bare numbers (10). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constant MAX_ENTRYPOINTS.
-
-## Files changed
-
-- src/security_checker/context/facts.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 181-security-checker-367.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 367.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant facts.py 10
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/context/facts.py b/src/security_checker/context/facts.py
-index 1f22479..8ecf973 100644
---- a/src/security_checker/context/facts.py
-+++ b/src/security_checker/context/facts.py
-@@ -65,6 +65,8 @@ ENTRYPOINT_NAMES = {
- AUTH_MARKERS = ("auth", "login", "session", "jwt", "oauth", "permission")
- SKIP_DIRS = {".git", "node_modules", "vendor", "__pycache__", ".venv", "dist", "build"}
- MAX_FILES = 4000
-+#: プロンプトに載せるエントリポイントの上限
-+MAX_ENTRYPOINTS = 10
- 
- 
- def collect_repo_facts(root: Path) -> RepoFacts:
-@@ -90,7 +92,7 @@ def collect_repo_facts(root: Path) -> RepoFacts:
-         language = LANGUAGE_BY_SUFFIX.get(path.suffix)
-         if language:
-             languages[language] = languages.get(language, 0) + 1
--        if name in ENTRYPOINT_NAMES and len(entrypoints) < 10:
-+        if name in ENTRYPOINT_NAMES and len(entrypoints) < MAX_ENTRYPOINTS:
-             entrypoints.append(relative)
-         if name in DEPLOYMENT_FILES:
-             hint = DEPLOYMENT_FILES[name]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-182-security-checker-366.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-182-security-checker-366.md
-
-# Fix 182: security-checker: builder.py compares against unnamed numbers (3)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: builder.py の _mask_quoted にある比較用の数値 (3) を名前付き定数にする
-- Bug report: number 366 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/366))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/182-security-checker-366.patch](fixes/182-security-checker-366.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/182-security-checker-366.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-182-security-checker-366.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-182-security-checker-366.html
-
-## The bug
-
-src/security_checker/context/builder.py compared the number of parts after a split on a quote character against bare numbers (3). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constant MIN_PARTS_WITH_QUOTED_VALUE.
-
-## Files changed
-
-- src/security_checker/context/builder.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 182-security-checker-366.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 366.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant builder.py 3
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/context/builder.py b/src/security_checker/context/builder.py
-index 5fa69f4..bc6f21f 100644
---- a/src/security_checker/context/builder.py
-+++ b/src/security_checker/context/builder.py
-@@ -244,11 +244,15 @@ _SENSITIVE_ASSIGNMENT_RE = re.compile(
- _DETECTED_LINE_TOKEN_RE = re.compile(r"(?=[A-Za-z0-9+/_.~:@-]*[0-9])[A-Za-z0-9+/_.~:@-]{16,}={0,2}")
- 
- 
-+#: 引用符で split した結果がこの数に満たなければ、閉じた引用 ("...") は 1 つも無い
-+MIN_PARTS_WITH_QUOTED_VALUE = 3
-+
-+
- def _mask_quoted(line: str) -> str:
-     result = line
-     for quote in ('"', "'"):
-         parts = result.split(quote)
--        if len(parts) < 3:
-+        if len(parts) < MIN_PARTS_WITH_QUOTED_VALUE:
-             continue
-         for index in range(1, len(parts), 2):
-             value = parts[index]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-183-security-checker-365.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-183-security-checker-365.md
-
-# Fix 183: security-checker: consensus.py compares against unnamed numbers (0.8)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: consensus.py の aggregate にある比較用の数値 (0.8) を名前付き定数にする
-- Bug report: number 365 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/365))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/183-security-checker-365.patch](fixes/183-security-checker-365.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/183-security-checker-365.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-183-security-checker-365.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-183-security-checker-365.html
-
-## The bug
-
-src/security_checker/aggregate/consensus.py compared the mean confidence against bare numbers (0.8). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constant CONSENSUS_CONFIRMED_CONFIDENCE.
-
-## Files changed
-
-- src/security_checker/aggregate/consensus.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 183-security-checker-365.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 365.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The file already has SINGLE_CONFIRMED_CONFIDENCE with the same value for the single reviewer case. The patch adds a separate name so the two thresholds can change apart. A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant consensus.py 0.8
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/consensus.py b/src/security_checker/aggregate/consensus.py
-index eb5bd04..a155a33 100644
---- a/src/security_checker/aggregate/consensus.py
-+++ b/src/security_checker/aggregate/consensus.py
-@@ -24,6 +24,8 @@ SUMMARY_LIMIT = 200
- SUMMARY_HEAD_LIMIT = 160
- SINGLE_CONFIRMED_CONFIDENCE = 0.8
- SINGLE_LIKELY_CONFIDENCE = 0.5
-+#: 複数の Reviewer が一致したとき、confirmed にする confidence の平均の下限
-+CONSENSUS_CONFIRMED_CONFIDENCE = 0.8
- 
- 
- class ConsensusAggregator:
-@@ -86,7 +88,7 @@ class ConsensusAggregator:
-             mean_confidence = statistics.fmean(v.confidence for v in vulnerable)
-             status = (
-                 FindingStatus.CONFIRMED
--                if agreement is Agreement.HIGH and mean_confidence >= 0.8
-+                if agreement is Agreement.HIGH and mean_confidence >= CONSENSUS_CONFIRMED_CONFIDENCE
-                 else FindingStatus.LIKELY
-             )
-             return self._outcome(
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-184-security-checker-364.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-184-security-checker-364.md
-
-# Fix 184: security-checker: agreement.py compares against unnamed numbers (0.25 and 0.75 and 2)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: agreement.py の compute_agreement にある比較用の数値 (0.25, 0.75, 2) を名前付き定数にする
-- Bug report: number 364 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/364))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/184-security-checker-364.patch](fixes/184-security-checker-364.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/184-security-checker-364.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-184-security-checker-364.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-184-security-checker-364.html
-
-## The bug
-
-src/security_checker/aggregate/agreement.py compared the share of vulnerable verdicts and the severity spread and the number of reviewers against bare numbers (0.25 and 0.75 and 2). The lint rule PLR2004 reports each spot because the meaning of the number cannot be read from the code.
-
-## The fix
-
-The comparisons now use the new constants MIN_REVIEWERS and MEDIUM_LOW_RATIO and MEDIUM_HIGH_RATIO and MEDIUM_MAX_SPREAD.
-
-## Files changed
-
-- src/security_checker/aggregate/agreement.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 184-security-checker-364.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 364.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename of a number into a named constant with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker PLR2004 magic value named constant agreement.py 0.25 and 0.75 and 2
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/agreement.py b/src/security_checker/aggregate/agreement.py
-index b3a171d..3b3ad4e 100644
---- a/src/security_checker/aggregate/agreement.py
-+++ b/src/security_checker/aggregate/agreement.py
-@@ -10,10 +10,18 @@ from security_checker.aggregate.base import SEVERITY_NUMBER
- from security_checker.models.enums import Agreement
- from security_checker.models.verdict import ReviewVerdict
- 
-+#: 一致度を出せる最小の人数. 1 人では「合意」にならない (§13.2)
-+MIN_REVIEWERS = 2
-+#: medium にする vulnerable の割合の帯. この値以下か、MEDIUM_HIGH_RATIO 以上
-+MEDIUM_LOW_RATIO = 0.25
-+MEDIUM_HIGH_RATIO = 0.75
-+#: medium にする severity の幅の上限
-+MEDIUM_MAX_SPREAD = 2
-+
- 
- def compute_agreement(valid: list[ReviewVerdict]) -> Agreement:
-     """vulnerable の割合と severity の幅の 2 軸で決める."""
--    if len(valid) < 2:
-+    if len(valid) < MIN_REVIEWERS:
-         # 「1 モデルの合意」を high agreement と偽装しない (§13.2)
-         return Agreement.NOT_APPLICABLE
- 
-@@ -24,6 +32,7 @@ def compute_agreement(valid: list[ReviewVerdict]) -> Agreement:
- 
-     if vuln_ratio in (0.0, 1.0) and spread <= 1:
-         return Agreement.HIGH
--    if (vuln_ratio <= 0.25 or vuln_ratio >= 0.75) and spread <= 2:
-+    lopsided = vuln_ratio <= MEDIUM_LOW_RATIO or vuln_ratio >= MEDIUM_HIGH_RATIO
-+    if lopsided and spread <= MEDIUM_MAX_SPREAD:
-         return Agreement.MEDIUM
-     return Agreement.LOW
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-185-security-checker-453.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-185-security-checker-453.md
-
-# Fix 185: security-checker: pricing.yml accepts a negative price
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(observability): pricing.yml の価格に負の値を書けてしまう
-- Bug report: number 453 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/453))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/185-security-checker-453.patch](fixes/185-security-checker-453.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/185-security-checker-453.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-185-security-checker-453.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-185-security-checker-453.html
-
-## The bug
-
-ModelPrice in src/security_checker/observability/cost.py had no lower limit on input_per_1m and output_per_1m. A negative price made the cost estimate negative and the budget.max_usd check lost its meaning.
-
-## The fix
-
-Both fields now refuse values below zero. A new file tests/unit/test_cost_negative_price.py expects a validation error from the model and a ConfigError from load_price_table for a negative price and checks that zero is still allowed.
-
-## Files changed
-
-- src/security_checker/observability/cost.py
-- tests/unit/test_cost_negative_price.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 185-security-checker-453.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 453.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the tests. Fix 186 on this shelf changes the same file in another spot and both patches apply together. Fix 225 on this shelf adds a docstring on the lines right below so patches 185 and 225 do not apply together: apply one and add the other change by hand.
-
-## Search words
-
-security-checker pricing.yml ModelPrice input_per_1m output_per_1m negative price Field ge=0 ConfigError budget max_usd
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/cost.py b/src/security_checker/observability/cost.py
-index 2ec7b56..379837f 100644
---- a/src/security_checker/observability/cost.py
-+++ b/src/security_checker/observability/cost.py
-@@ -9,7 +9,7 @@ import os
- from pathlib import Path
- 
- import yaml
--from pydantic import BaseModel, ConfigDict, ValidationError
-+from pydantic import BaseModel, ConfigDict, Field, ValidationError
- 
- from security_checker.errors import ConfigError
- from security_checker.models.verdict import Usage
-@@ -23,8 +23,9 @@ class ModelPrice(BaseModel):
- 
-     model_config = ConfigDict(frozen=True, extra="forbid")
- 
--    input_per_1m: float = 0.0
--    output_per_1m: float = 0.0
-+    # 負の価格は見積りを負にし、budget.max_usd の判定を無意味にする
-+    input_per_1m: float = Field(default=0.0, ge=0.0)
-+    output_per_1m: float = Field(default=0.0, ge=0.0)
- 
-     def estimate(self, usage: Usage) -> float:
-         return (
-diff --git a/tests/unit/test_cost_negative_price.py b/tests/unit/test_cost_negative_price.py
-new file mode 100644
-index 0000000..010d9be
---- /dev/null
-+++ b/tests/unit/test_cost_negative_price.py
-@@ -0,0 +1,34 @@
-+"""pricing.yml の価格に負の値を書けないこと."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+from pydantic import ValidationError
-+
-+from security_checker.errors import ConfigError
-+from security_checker.observability.cost import ModelPrice, load_price_table
-+
-+
-+@pytest.mark.parametrize("field", ["input_per_1m", "output_per_1m"])
-+def test_negative_price_is_rejected_by_the_model(field: str) -> None:
-+    with pytest.raises(ValidationError):
-+        ModelPrice(**{field: -0.01})
-+
-+
-+@pytest.mark.parametrize("field", ["input_per_1m", "output_per_1m"])
-+def test_negative_price_in_pricing_yml_is_a_config_error(tmp_path: Path, field: str) -> None:
-+    path = tmp_path / "pricing.yml"
-+    path.write_text(f"models:\n  m:\n    {field}: -1.0\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="pricing.yml"):
-+        load_price_table(explicit=path)
-+
-+
-+def test_zero_price_is_still_allowed(tmp_path: Path) -> None:
-+    """対になるケース. 0 (無料・ローカル実行) は有効な価格."""
-+    path = tmp_path / "pricing.yml"
-+    path.write_text("models:\n  m:\n    input_per_1m: 0\n    output_per_1m: 0\n", encoding="utf-8")
-+
-+    assert load_price_table(explicit=path).lookup("m") == ModelPrice()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-186-security-checker-452.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-186-security-checker-452.md
-
-# Fix 186: security-checker: a pricing.yml whose top level is a list crashes with AttributeError
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(observability): pricing.yml のトップレベルがリストだと AttributeError で落ちる
-- Bug report: number 452 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/452))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/186-security-checker-452.patch](fixes/186-security-checker-452.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/186-security-checker-452.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-186-security-checker-452.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-186-security-checker-452.html
-
-## The bug
-
-load_price_table in src/security_checker/observability/cost.py called raw.get on whatever the YAML file held. A top level that is a list or plain text has no get so the program ended with an AttributeError traceback where a ConfigError belongs.
-
-## The fix
-
-The loader now raises ConfigError when the top level is not a mapping. A new file tests/unit/test_cost_top_level_shape.py checks a list and plain text and a number and checks that an empty file still gives an empty table.
-
-## Files changed
-
-- src/security_checker/observability/cost.py
-- tests/unit/test_cost_top_level_shape.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 186-security-checker-452.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 452.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report asks for a test of exit code 2 with a formatted message. The new tests check the ConfigError at the loader and not the exit code of the command line. The chatbot did not run the tests.
-
-## Search words
-
-security-checker pricing.yml load_price_table top level list AttributeError ConfigError raw.get models mapping
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/cost.py b/src/security_checker/observability/cost.py
-index 2ec7b56..a55ed38 100644
---- a/src/security_checker/observability/cost.py
-+++ b/src/security_checker/observability/cost.py
-@@ -68,6 +68,8 @@ def load_price_table(config_dir: Path | None = None, explicit: Path | None = Non
-             raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-         except (OSError, yaml.YAMLError) as exc:
-             raise ConfigError(f"{path} を読み込めません: {exc}") from exc
-+        if not isinstance(raw, dict):
-+            raise ConfigError(f"{path}: トップレベルはマッピングである必要があります")
-         entries = raw.get("models", raw)
-         if not isinstance(entries, dict):
-             raise ConfigError(f"{path}: models はマッピングである必要があります")
-diff --git a/tests/unit/test_cost_top_level_shape.py b/tests/unit/test_cost_top_level_shape.py
-new file mode 100644
-index 0000000..bc1ca15
---- /dev/null
-+++ b/tests/unit/test_cost_top_level_shape.py
-@@ -0,0 +1,35 @@
-+"""pricing.yml のトップレベルがマッピングでなければ ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.observability.cost import load_price_table
-+
-+
-+@pytest.mark.parametrize("text", ["- m\n- n\n", "just text\n", "3\n"])
-+def test_top_level_that_is_not_a_mapping_is_a_config_error(tmp_path: Path, text: str) -> None:
-+    path = tmp_path / "pricing.yml"
-+    path.write_text(text, encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="トップレベルはマッピング"):
-+        load_price_table(explicit=path)
-+
-+
-+def test_models_that_is_not_a_mapping_is_still_a_config_error(tmp_path: Path) -> None:
-+    path = tmp_path / "pricing.yml"
-+    path.write_text("models:\n  - m\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="models はマッピング"):
-+        load_price_table(explicit=path)
-+
-+
-+def test_empty_file_is_an_empty_table(tmp_path: Path) -> None:
-+    """対になるケース. 空のファイルは「価格の定義なし」として読める."""
-+    path = tmp_path / "pricing.yml"
-+    path.write_text("", encoding="utf-8")
-+
-+    assert load_price_table(explicit=path).prices == {}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-187-security-checker-462.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-187-security-checker-462.md
-
-# Fix 187: security-checker: the anonymous reviewer labels repeat from the 27th reviewer on
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(aggregate): Judge に渡す匿名ラベルが 27 人目から重複する
-- Bug report: number 462 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/462))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/187-security-checker-462.patch](fixes/187-security-checker-462.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/187-security-checker-462.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-187-security-checker-462.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-187-security-checker-462.html
-
-## The bug
-
-anonymize in src/security_checker/aggregate/judge.py made each label from index modulo 26. With 27 or more reviewers two opinions were both called Reviewer A and the judge could not tell them apart.
-
-## The fix
-
-A new function anonymous_label counts like spreadsheet columns (A to Z and then AA and AB and so on). A new file tests/unit/test_judge_anonymous_labels.py checks nine labels by hand and expects 30 opinions to get 30 different labels.
-
-## Files changed
-
-- src/security_checker/aggregate/judge.py
-- tests/unit/test_judge_anonymous_labels.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 187-security-checker-462.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 462.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a scratch copy of the label function: the nine expected labels match and the first 1000 labels are all different. The chatbot did not run the project's tests.
-
-## Search words
-
-security-checker judge anonymize Reviewer label ascii_uppercase index % 26 duplicate 27 reviewers AA AB
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/judge.py b/src/security_checker/aggregate/judge.py
-index c544c9a..5d5baae 100644
---- a/src/security_checker/aggregate/judge.py
-+++ b/src/security_checker/aggregate/judge.py
-@@ -33,6 +33,16 @@ from security_checker.review.prompts import PeerOpinion
- STRATEGY = "judge"
- 
- 
-+def anonymous_label(index: int) -> str:
-+    """0 → A、25 → Z、26 → AA。表計算の列名と同じ数え方で、何人いても重複しない."""
-+    letters = ""
-+    number = index + 1
-+    while number > 0:
-+        number, remainder = divmod(number - 1, len(string.ascii_uppercase))
-+        letters = string.ascii_uppercase[remainder] + letters
-+    return letters
-+
-+
- def anonymize(candidate_id: str, verdicts: Sequence[ReviewVerdict]) -> list[PeerOpinion]:
-     """有効な判定だけを、名前を伏せて並べ替える."""
-     valid = [verdict for verdict in verdicts if verdict.status is VerdictStatus.OK]
-@@ -40,7 +50,7 @@ def anonymize(candidate_id: str, verdicts: Sequence[ReviewVerdict]) -> list[Peer
-     random.Random(candidate_id).shuffle(shuffled)  # noqa: S311 - 暗号用途ではない
-     return [
-         PeerOpinion(
--            label=f"Reviewer {string.ascii_uppercase[index % 26]}",
-+            label=f"Reviewer {anonymous_label(index)}",
-             vulnerable=verdict.vulnerable,
-             severity=verdict.severity.value,
-             confidence=verdict.confidence,
-diff --git a/tests/unit/test_judge_anonymous_labels.py b/tests/unit/test_judge_anonymous_labels.py
-new file mode 100644
-index 0000000..e7b1fea
---- /dev/null
-+++ b/tests/unit/test_judge_anonymous_labels.py
-@@ -0,0 +1,23 @@
-+"""Judge に渡す匿名ラベルが、Reviewer が 27 以上でも重複しないこと."""
-+
-+from __future__ import annotations
-+
-+from security_checker.aggregate.judge import anonymize, anonymous_label
-+from tests.factories import make_verdict
-+
-+
-+def test_labels_count_like_spreadsheet_columns() -> None:
-+    labels = [anonymous_label(index) for index in (0, 1, 25, 26, 27, 51, 52, 701, 702)]
-+
-+    assert labels == ["A", "B", "Z", "AA", "AB", "AZ", "BA", "ZZ", "AAA"]
-+
-+
-+def test_thirty_opinions_get_unique_labels() -> None:
-+    verdicts = [make_verdict(f"r{index}") for index in range(30)]
-+
-+    labels = [opinion.label for opinion in anonymize("c1", verdicts)]
-+
-+    assert len(labels) == 30
-+    assert len(set(labels)) == 30
-+    assert labels[0] == "Reviewer A"
-+    assert labels[26] == "Reviewer AA"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-188-security-checker-446.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-188-security-checker-446.md
-
-# Fix 188: security-checker: an inline comment after a tab stays in the ignore pattern
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(policy): .security-checker-ignore の行内コメントが「 #」でしか切れず、タブの後の # がパターンに残る
-- Bug report: number 446 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/446))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/188-security-checker-446.patch](fixes/188-security-checker-446.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/188-security-checker-446.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-188-security-checker-446.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-188-security-checker-446.html
-
-## The bug
-
-parse_ignore_file in src/security_checker/policy/ignore.py cut inline comments only at a space followed by #. A line like tests/** then a tab then # fixtures kept the comment as part of the pattern and the pattern matched nothing.
-
-## The fix
-
-The parser now cuts at any blank character (space or tab) followed by #. The docstring states the rule. A new file tests/unit/test_ignore_file_inline_comment.py checks four spellings of the comment and a # with no blank before and a rule: line and a full-line comment.
-
-## Files changed
-
-- src/security_checker/policy/ignore.py
-- tests/unit/test_ignore_file_inline_comment.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 188-security-checker-446.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 446.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report also asks the maintainers to decide whether a backslash before # should give a literal #. The patch does not add that form and a # with no blank before stays part of the pattern as before. The chatbot ran a scratch copy of the split on seven lines. The chatbot did not run the project's tests.
-
-## Search words
-
-security-checker .security-checker-ignore parse_ignore_file inline comment tab # split whitespace pattern
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/policy/ignore.py b/src/security_checker/policy/ignore.py
-index 07632fb..f934676 100644
---- a/src/security_checker/policy/ignore.py
-+++ b/src/security_checker/policy/ignore.py
-@@ -84,12 +84,22 @@ def rule_matches(rule: str, candidate: Candidate) -> bool:
-     return rule in ("*", candidate.rule_id, f"{candidate.scanner}/{candidate.rule_id}")
- 
- 
-+#: 行内コメントの始まり. 空白類に続く `#`
-+_INLINE_COMMENT = re.compile(r"\s+#")
-+
-+
- def parse_ignore_file(text: str, source: str = IGNORE_FILENAME) -> tuple[IgnoreFile, list[str]]:
--    """内容を解釈する. 解釈できない行は黙って捨てず、警告にする."""
-+    """内容を解釈する. 解釈できない行は黙って捨てず、警告にする.
-+
-+    行内コメントは、空白類 (スペースやタブ) に続く `#` から行末まで。
-+    空白を挟まない `#` (`a#b`) はパターンの一部として残す。
-+    """
-     ignore = IgnoreFile()
-     warnings: list[str] = []
-     for number, raw in enumerate(text.splitlines(), start=1):
--        line = raw.split(" #", 1)[0].strip() if not raw.lstrip().startswith("#") else ""
-+        if raw.lstrip().startswith("#"):
-+            continue
-+        line = _INLINE_COMMENT.split(raw, maxsplit=1)[0].strip()
-         if not line:
-             continue
-         if line.startswith("!"):
-diff --git a/tests/unit/test_ignore_file_inline_comment.py b/tests/unit/test_ignore_file_inline_comment.py
-new file mode 100644
-index 0000000..ffac45e
---- /dev/null
-+++ b/tests/unit/test_ignore_file_inline_comment.py
-@@ -0,0 +1,45 @@
-+""".security-checker-ignore の行内コメントが、タブ区切りでも落ちること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.policy.ignore import parse_ignore_file
-+
-+
-+@pytest.mark.parametrize(
-+    "line",
-+    [
-+        "tests/**\t# fixtures",
-+        "tests/** # fixtures",
-+        "tests/**  \t # fixtures",
-+        "tests/**\t#fixtures",
-+    ],
-+)
-+def test_inline_comment_after_whitespace_is_dropped(line: str) -> None:
-+    ignore, warnings = parse_ignore_file(line + "\n")
-+
-+    assert ignore.path_patterns == ["tests/**"]
-+    assert warnings == []
-+
-+
-+def test_hash_without_whitespace_before_it_stays_in_the_pattern() -> None:
-+    ignore, _ = parse_ignore_file("docs/a#b.md\n")
-+
-+    assert ignore.path_patterns == ["docs/a#b.md"]
-+
-+
-+def test_inline_comment_on_a_rule_line_is_dropped() -> None:
-+    ignore, warnings = parse_ignore_file("rule: python.lang.eval\ttests/**\t# 理由\n")
-+
-+    assert len(ignore.rules) == 1
-+    assert ignore.rules[0].rule == "python.lang.eval"
-+    assert ignore.rules[0].paths == ("tests/**",)
-+    assert warnings == []
-+
-+
-+def test_full_line_comment_is_skipped() -> None:
-+    ignore, warnings = parse_ignore_file("\t# only a comment\n")
-+
-+    assert ignore.path_patterns == []
-+    assert warnings == []
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-189-security-checker-426.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-189-security-checker-426.md
-
-# Fix 189: security-checker: public names in trivy.py have no docstring (__init__ and scan)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(scanners): trivy.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 426 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/426))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/189-security-checker-426.patch](fixes/189-security-checker-426.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/189-security-checker-426.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-189-security-checker-426.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-189-security-checker-426.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/scanners/trivy.py: __init__ and scan. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/scanners/trivy.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/scanners/trivy.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 189-security-checker-426.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 426.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring trivy.py __init__ and scan
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/trivy.py b/src/security_checker/scanners/trivy.py
-index 257a497..9d8b99d 100644
---- a/src/security_checker/scanners/trivy.py
-+++ b/src/security_checker/scanners/trivy.py
-@@ -177,9 +177,14 @@ class TrivyScanner(BaseScanner):
-     settings: TrivyConfig
- 
-     def __init__(self, settings: TrivyConfig) -> None:
-+        """設定 (`scanners.trivy`) を受け取る. 実行はしない."""
-         super().__init__(settings)
- 
-     async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:
-+        """trivy を実行し、検出を Candidate に正規化して返す.
-+
-+        trivy が未導入なら skipped、実行に失敗すれば failed を返す (例外にはしない)。
-+        """
-         status = self.probe()
-         if not status.available:
-             return self.skipped(status.reason or "trivy が利用できません")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-19-huri-modules-12.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-19-huri-modules-12.md
-
-# Fix 19: huri-modules: RemoteEmbedder ignores --no-verify-ssl and never verifies TLS
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Lucy-Robotics/huri-modules
-- Bug report title: RemoteEmbedder ignores --no-verify-ssl and never verifies TLS
-- Bug report: number 12 ([open the bug report](https://github.com/Lucy-Robotics/huri-modules/issues/12))
-- Project license: GPL-3.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/19-huri-modules-12.patch](fixes/19-huri-modules-12.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/19-huri-modules-12.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-19-huri-modules-12.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-19-huri-modules-12.html
-
-## The bug
-
-python -m huri_rag.ingestion has a --no-verify-ssl flag. The flag is honoured for Qdrant. RemoteEmbedder always builds its HTTP client with verify=False so an HTTPS embeddings endpoint is never verified. bandit reports the line as B501.
-
-## The fix
-
-RemoteEmbedder.__init__ in packages/huri-module-rag/huri_rag/ingestion.py gains a verify_ssl parameter that defaults to True and passes the value to httpx.Client. The script passes its verify_ssl value when building the embedder. A new test file checks that both values reach the client with no network use. The package version goes from 0.1.0 to 0.1.1 and the two matching pins in meta/pyproject.toml follow.
-
-## Files changed
-
-- meta/pyproject.toml
-- packages/huri-module-rag/huri_rag/ingestion.py
-- packages/huri-module-rag/pyproject.toml
-- packages/huri-module-rag/tests/test_ingestion.py
-
-## How to use the fix
-
-1. Get a copy of the project Lucy-Robotics/huri-modules.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 19-huri-modules-12.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 12.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The default behaviour changes: TLS is verified unless --no-verify-ssl is passed. The new test is skipped when the rag extra is not installed.
-
-## Search words
-
-huri-modules huri_rag ingestion RemoteEmbedder httpx.Client verify=False --no-verify-ssl TLS certificate verification bandit B501
-
-## The full patch
-
-`````diff
-diff --git a/meta/pyproject.toml b/meta/pyproject.toml
-index c652c5b..8ab197d 100644
---- a/meta/pyproject.toml
-+++ b/meta/pyproject.toml
-@@ -24,8 +24,8 @@ stt = ["huri-module-stt==0.1.0"]
- tag = ["huri-module-tag==0.1.0"]
- emo = ["huri-module-emo[model]==0.1.0"]
- eag = ["huri-module-emo==0.1.0"]
--rag = ["huri-module-rag[rag]==0.1.0"]
--qag = ["huri-module-rag==0.1.0"]
-+rag = ["huri-module-rag[rag]==0.1.1"]
-+qag = ["huri-module-rag==0.1.1"]
- tts = ["huri-module-tts[piper]==0.1.0"]
- # The module only: CosyVoice itself is not pip-installable (install.sh adds it).
- tts-cosyvoice = ["huri-module-tts[cosyvoice]==0.1.0"]
-diff --git a/packages/huri-module-rag/huri_rag/ingestion.py b/packages/huri-module-rag/huri_rag/ingestion.py
-index d02ceb2..0a9699a 100644
---- a/packages/huri-module-rag/huri_rag/ingestion.py
-+++ b/packages/huri-module-rag/huri_rag/ingestion.py
-@@ -33,10 +33,12 @@ class RemoteEmbedder:
-     the existing ``.tolist()`` / ``len(...)`` call sites keep working unchanged.
-     """
- 
--    def __init__(self, url: str, model_name: str):
-+    def __init__(self, url: str, model_name: str, verify_ssl: bool = True):
-         self.url = url.rstrip("/")
-         self.model_name = model_name
--        self._client = httpx.Client(timeout=60.0, verify=False)
-+        # TLS is verified unless the caller opts out (``--no-verify-ssl``, for
-+        # self-signed LAN certificates), the same as the Qdrant client.
-+        self._client = httpx.Client(timeout=60.0, verify=verify_ssl)
- 
-     def encode(self, text: str, normalize_embeddings: bool = True) -> np.ndarray:
-         resp = self._client.post(
-@@ -535,7 +537,9 @@ def main():
-                 f"Embedding remotely via {args.embedding_url} "
-                 f"(model={args.embedding_model})"
-             )
--            model = RemoteEmbedder(args.embedding_url, args.embedding_model)
-+            model = RemoteEmbedder(
-+                args.embedding_url, args.embedding_model, verify_ssl=verify_ssl
-+            )
-         else:
-             from sentence_transformers import SentenceTransformer
- 
-diff --git a/packages/huri-module-rag/pyproject.toml b/packages/huri-module-rag/pyproject.toml
-index 61fa29c..06e834f 100644
---- a/packages/huri-module-rag/pyproject.toml
-+++ b/packages/huri-module-rag/pyproject.toml
-@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
- 
- [project]
- name = "huri-module-rag"
--version = "0.1.0"
-+version = "0.1.1"
- description = "HuRI module: Retrieval-augmented answers with long-term memory (Qdrant + an OpenAI-compatible LLM), and the question aggregator"
- readme = "README.md"
- requires-python = ">=3.10"
-diff --git a/packages/huri-module-rag/tests/test_ingestion.py b/packages/huri-module-rag/tests/test_ingestion.py
-new file mode 100644
-index 0000000..f603545
---- /dev/null
-+++ b/packages/huri-module-rag/tests/test_ingestion.py
-@@ -0,0 +1,40 @@
-+"""The ingestion tool's remote embedder: TLS verification follows the caller."""
-+
-+import pytest
-+
-+# huri_rag.ingestion needs the `rag` extra (httpx, qdrant-client, numpy).
-+pytest.importorskip("httpx")
-+pytest.importorskip("qdrant_client")
-+pytest.importorskip("numpy")
-+
-+from huri_rag import ingestion  # noqa: E402
-+
-+
-+class _RecordingClient:
-+    """Stands in for httpx.Client: records how it was built, opens no socket."""
-+
-+    calls: list[dict] = []
-+
-+    def __init__(self, **kwargs):
-+        type(self).calls.append(kwargs)
-+
-+
-+@pytest.fixture
-+def client_calls(monkeypatch):
-+    _RecordingClient.calls = []
-+    monkeypatch.setattr(ingestion.httpx, "Client", _RecordingClient)
-+    return _RecordingClient.calls
-+
-+
-+def test_remote_embedder_verifies_tls_by_default(client_calls):
-+    ingestion.RemoteEmbedder("https://embeddings.example/", "some-model")
-+    assert [call["verify"] for call in client_calls] == [True]
-+
-+
-+@pytest.mark.parametrize("verify_ssl", [True, False])
-+def test_remote_embedder_passes_verify_ssl_to_the_client(client_calls, verify_ssl):
-+    embedder = ingestion.RemoteEmbedder(
-+        "https://embeddings.example/", "some-model", verify_ssl=verify_ssl
-+    )
-+    assert [call["verify"] for call in client_calls] == [verify_ssl]
-+    assert embedder.url == "https://embeddings.example"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-190-security-checker-425.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-190-security-checker-425.md
-
-# Fix 190: security-checker: public names in semgrep.py have no docstring (__init__ and scan)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(scanners): semgrep.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 425 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/425))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/190-security-checker-425.patch](fixes/190-security-checker-425.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/190-security-checker-425.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-190-security-checker-425.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-190-security-checker-425.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/scanners/semgrep.py: __init__ and scan. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/scanners/semgrep.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/scanners/semgrep.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 190-security-checker-425.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 425.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring semgrep.py __init__ and scan
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/semgrep.py b/src/security_checker/scanners/semgrep.py
-index ac8f80c..8b04249 100644
---- a/src/security_checker/scanners/semgrep.py
-+++ b/src/security_checker/scanners/semgrep.py
-@@ -175,9 +175,14 @@ class SemgrepScanner(BaseScanner):
-     settings: SemgrepConfig
- 
-     def __init__(self, settings: SemgrepConfig) -> None:
-+        """設定 (`scanners.semgrep`) を受け取る. 実行はしない."""
-         super().__init__(settings)
- 
-     async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:
-+        """semgrep を実行し、検出を Candidate に正規化して返す.
-+
-+        semgrep が未導入なら skipped、実行に失敗すれば failed を返す (例外にはしない)。
-+        """
-         status = self.probe()
-         if not status.available:
-             return self.skipped(status.reason or "semgrep が利用できません")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-191-security-checker-424.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-191-security-checker-424.md
-
-# Fix 191: security-checker: public names in osv.py have no docstring (__init__ and scan)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(scanners): osv.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 424 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/424))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/191-security-checker-424.patch](fixes/191-security-checker-424.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/191-security-checker-424.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-191-security-checker-424.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-191-security-checker-424.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/scanners/osv.py: __init__ and scan. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/scanners/osv.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/scanners/osv.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 191-security-checker-424.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 424.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring osv.py __init__ and scan
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/osv.py b/src/security_checker/scanners/osv.py
-index e1f2901..84d06e9 100644
---- a/src/security_checker/scanners/osv.py
-+++ b/src/security_checker/scanners/osv.py
-@@ -182,9 +182,14 @@ class OsvScanner(BaseScanner):
-     settings: OsvConfig
- 
-     def __init__(self, settings: OsvConfig) -> None:
-+        """設定 (`scanners.osv`) を受け取る. 実行はしない."""
-         super().__init__(settings)
- 
-     async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:
-+        """osv-scanner を実行し、依存パッケージの脆弱性を Candidate に正規化して返す.
-+
-+        osv-scanner が未導入なら skipped、実行に失敗すれば failed を返す (例外にはしない)。
-+        """
-         status = self.probe()
-         if not status.available:
-             return self.skipped(status.reason or "osv-scanner が利用できません")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-192-security-checker-423.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-192-security-checker-423.md
-
-# Fix 192: security-checker: public names in gitleaks.py have no docstring (__init__ and scan)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(scanners): gitleaks.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 423 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/423))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/192-security-checker-423.patch](fixes/192-security-checker-423.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/192-security-checker-423.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-192-security-checker-423.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-192-security-checker-423.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/scanners/gitleaks.py: __init__ and scan. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/scanners/gitleaks.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/scanners/gitleaks.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 192-security-checker-423.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 423.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring gitleaks.py __init__ and scan
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/gitleaks.py b/src/security_checker/scanners/gitleaks.py
-index 2044e35..32ccbbd 100644
---- a/src/security_checker/scanners/gitleaks.py
-+++ b/src/security_checker/scanners/gitleaks.py
-@@ -150,6 +150,7 @@ class GitleaksScanner(BaseScanner):
-     settings: GitleaksConfig
- 
-     def __init__(self, settings: GitleaksConfig) -> None:
-+        """設定 (`scanners.gitleaks`) を受け取る. 実行はしない."""
-         super().__init__(settings)
- 
-     @staticmethod
-@@ -170,6 +171,10 @@ class GitleaksScanner(BaseScanner):
-         return completed.returncode == 0
- 
-     async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:
-+        """gitleaks を実行し、シークレットの検出を Candidate に正規化して返す.
-+
-+        gitleaks が未導入なら skipped、実行に失敗すれば failed を返す (例外にはしない)。
-+        """
-         status = self.probe()
-         if not status.available:
-             return self.skipped(status.reason or "gitleaks が利用できません")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-193-security-checker-417.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-193-security-checker-417.md
-
-# Fix 193: security-checker: public names in runner.py have no docstring (__init__ and capabilities)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(providers): runner.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 417 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/417))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/193-security-checker-417.patch](fixes/193-security-checker-417.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/193-security-checker-417.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-193-security-checker-417.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-193-security-checker-417.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/providers/process/runner.py: __init__ and capabilities. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/providers/process/runner.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/providers/process/runner.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 193-security-checker-417.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 417.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring runner.py __init__ and capabilities
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/process/runner.py b/src/security_checker/providers/process/runner.py
-index 49e2670..3eb17c6 100644
---- a/src/security_checker/providers/process/runner.py
-+++ b/src/security_checker/providers/process/runner.py
-@@ -85,6 +85,11 @@ class ProcessProvider:
-         environ: Mapping[str, str] | None = None,
-         runner: Runner | None = None,
-     ) -> None:
-+        """起動するコマンドと、その CLI の入出力の形を受け取る. ここでは起動しない.
-+
-+        `capabilities` は設定で宣言された値をそのまま使う (CLI に問い合わせない)。
-+        `runner` はテストで子プロセスの起動を差し替えるためのもの。
-+        """
-         self.name = name
-         self.dialect = TEXT_IO_DIALECT
-         self.command = list(command)
-@@ -98,6 +103,7 @@ class ProcessProvider:
- 
-     @property
-     def capabilities(self) -> Capabilities:
-+        """設定で宣言された Capabilities. 実行中に変わらない."""
-         return self._capabilities
- 
-     async def complete(self, req: CompletionRequest) -> CompletionResponse:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-194-security-checker-410.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-194-security-checker-410.md
-
-# Fix 194: security-checker: public names in errors.py have no docstring (three __init__ methods)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(providers): errors.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 410 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/410))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/194-security-checker-410.patch](fixes/194-security-checker-410.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/194-security-checker-410.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-194-security-checker-410.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-194-security-checker-410.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/providers/errors.py: three __init__ methods. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/providers/errors.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/providers/errors.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 194-security-checker-410.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 410.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report counts two items and the newest code has three __init__ methods without a docstring so the patch covers all three. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring errors.py three __init__ methods
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/errors.py b/src/security_checker/providers/errors.py
-index 9e625ab..6f06f09 100644
---- a/src/security_checker/providers/errors.py
-+++ b/src/security_checker/providers/errors.py
-@@ -16,6 +16,7 @@ class ProviderError(SecurityCheckerError):
-     retryable: bool = False
- 
-     def __init__(self, message: str, *, provider: str | None = None) -> None:
-+        """`provider` は失敗した Provider の名前. 警告やログでどれが失敗したかを示す."""
-         super().__init__(message)
-         self.provider = provider
- 
-@@ -36,6 +37,7 @@ class ProviderRateLimitError(ProviderError):
-         provider: str | None = None,
-         retry_after: float | None = None,
-     ) -> None:
-+        """`retry_after` はサーバが示した待ち時間 (秒). 示されなければ None."""
-         super().__init__(message, provider=provider)
-         self.retry_after = retry_after
- 
-@@ -60,6 +62,7 @@ class ProviderBadRequestError(ProviderError):
-     """
- 
-     def __init__(self, message: str, *, provider: str | None = None, status: int = 400) -> None:
-+        """`status` は返ってきた HTTP ステータス. 降格して再送するかの判断に使う."""
-         super().__init__(message, provider=provider)
-         self.status = status
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-195-security-checker-403.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-195-security-checker-403.md
-
-# Fix 195: security-checker: public names in logging.py have no docstring (disable and set_run_id)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(observability): logging.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 403 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/403))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/195-security-checker-403.patch](fixes/195-security-checker-403.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/195-security-checker-403.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-195-security-checker-403.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-195-security-checker-403.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/observability/logging.py: disable and set_run_id. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/observability/logging.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/observability/logging.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 195-security-checker-403.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 403.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring logging.py disable and set_run_id
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/logging.py b/src/security_checker/observability/logging.py
-index e390fc9..3346205 100644
---- a/src/security_checker/observability/logging.py
-+++ b/src/security_checker/observability/logging.py
-@@ -37,6 +37,7 @@ logger.propagate = False
- 
- 
- def set_run_id(run_id: str | None) -> None:
-+    """以降のログに付ける run_id を設定する. None で外す."""
-     _run_id.set(run_id)
- 
- 
-@@ -83,6 +84,7 @@ def configure(
- 
- 
- def disable() -> None:
-+    """`configure` が付けたハンドラを外して閉じる. 付いていなければ何もしない."""
-     for handler in list(logger.handlers):
-         if handler.get_name() == "security-checker":
-             logger.removeHandler(handler)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-196-security-checker-402.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-196-security-checker-402.md
-
-# Fix 196: security-checker: public names in explain.py have no docstring (Explanation and load_report)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(observability): explain.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 402 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/402))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/196-security-checker-402.patch](fixes/196-security-checker-402.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/196-security-checker-402.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-196-security-checker-402.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-196-security-checker-402.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/observability/explain.py: Explanation and load_report. A person who writes a plugin cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/observability/explain.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/observability/explain.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 196-security-checker-402.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 402.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring explain.py Explanation and load_report
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/explain.py b/src/security_checker/observability/explain.py
-index 939c35d..253c3b8 100644
---- a/src/security_checker/observability/explain.py
-+++ b/src/security_checker/observability/explain.py
-@@ -19,6 +19,8 @@ from security_checker.models.report import Report, SuppressedCandidate
- 
- @dataclass
- class Explanation:
-+    """1 つの候補について `explain` が集めた材料. 判定・抑制・LLM 呼び出しの記録."""
-+
-     candidate: Candidate
-     finding: Finding | None = None
-     suppressed: SuppressedCandidate | None = None
-@@ -28,6 +30,7 @@ class Explanation:
- 
- 
- def load_report(path: Path) -> Report:
-+    """report.json を読む. 無い・読めないときは ConfigError にする."""
-     if not path.is_file():
-         raise ConfigError(f"レポートが見つかりません: {path}")
-     try:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-197-security-checker-432.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-197-security-checker-432.md
-
-# Fix 197: security-checker: twelve modules each lack one docstring
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs: docstring が 1 つだけ欠けているモジュールをまとめて埋める
-- Bug report: number 432 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/432))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/197-security-checker-432.patch](fixes/197-security-checker-432.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/197-security-checker-432.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-197-security-checker-432.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-197-security-checker-432.html
-
-## The bug
-
-The lint rule D1 reports one public name without a docstring in each of twelve modules: discover_plugin_aggregators and available_presets and outcomes_by_case and overlaps and total_tokens and write_baseline and failed and rank_for and SuppressionRules and matches and write_markdown and one __init__.
-
-## The fix
-
-Each of the twelve items gets a one-line Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/aggregate/registry.py
-- src/security_checker/config/loader.py
-- src/security_checker/eval/runner.py
-- src/security_checker/github/pr.py
-- src/security_checker/models/verdict.py
-- src/security_checker/policy/baseline.py
-- src/security_checker/policy/engine.py
-- src/security_checker/policy/score.py
-- src/security_checker/policy/suppress.py
-- src/security_checker/providers/presets/loader.py
-- src/security_checker/report/markdown.py
-- src/security_checker/review/structured.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 197-security-checker-432.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 432.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 179 on this shelf changes the lines right below one of the docstrings (rank_for in policy/score.py) so patches 179 and 197 do not apply together: apply one and add the other change by hand. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff twelve modules rank_for write_baseline SuppressionRules matches write_markdown total_tokens
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/registry.py b/src/security_checker/aggregate/registry.py
-index f3e2c72..76a9242 100644
---- a/src/security_checker/aggregate/registry.py
-+++ b/src/security_checker/aggregate/registry.py
-@@ -21,6 +21,7 @@ BUILTIN_AGGREGATORS: dict[str, Callable[..., Aggregator]] = {
- 
- 
- def discover_plugin_aggregators() -> tuple[dict[str, Callable[..., Aggregator]], list[str]]:
-+    """entry point から Aggregator のプラグインを集める. 読み込めないものは警告にして続ける."""
-     found: dict[str, Callable[..., Aggregator]] = {}
-     warnings: list[str] = []
-     for entry in entry_points(group=ENTRY_POINT_GROUP):
-diff --git a/src/security_checker/config/loader.py b/src/security_checker/config/loader.py
-index d1fecb5..72cc084 100644
---- a/src/security_checker/config/loader.py
-+++ b/src/security_checker/config/loader.py
-@@ -75,6 +75,7 @@ def find_local_config_file(root: Path) -> Path | None:
- 
- 
- def available_presets() -> list[str]:
-+    """同梱している設定プリセットの名前 (拡張子なし) を名前順に返す."""
-     return sorted(path.stem for path in PRESET_DIR.glob("*.yml"))
- 
- 
-diff --git a/src/security_checker/eval/runner.py b/src/security_checker/eval/runner.py
-index bd36a9c..fd51a10 100644
---- a/src/security_checker/eval/runner.py
-+++ b/src/security_checker/eval/runner.py
-@@ -233,4 +233,5 @@ def _usd(metrics: Metrics) -> str:
- 
- 
- def outcomes_by_case(outcomes: Sequence[CaseOutcome]) -> dict[str, CaseOutcome]:
-+    """ケース ID から結果を引けるようにする."""
-     return {outcome.case_id: outcome for outcome in outcomes}
-diff --git a/src/security_checker/github/pr.py b/src/security_checker/github/pr.py
-index d412df7..d0ce320 100644
---- a/src/security_checker/github/pr.py
-+++ b/src/security_checker/github/pr.py
-@@ -41,6 +41,7 @@ class DiffScope:
-     changed_files: frozenset[str] = frozenset()
- 
-     def overlaps(self, path: str, start: int, end: int) -> bool:
-+        """`path` の `start`〜`end` 行 (両端を含む) が、追加・変更された行と 1 行でも重なるか."""
-         return any(lo <= end and start <= hi for lo, hi in self.added.get(path, ()))
- 
-     def is_commentable(self, path: str, line: int) -> bool:
-diff --git a/src/security_checker/models/verdict.py b/src/security_checker/models/verdict.py
-index 33b7c9b..5ae2c97 100644
---- a/src/security_checker/models/verdict.py
-+++ b/src/security_checker/models/verdict.py
-@@ -44,6 +44,7 @@ class Usage(BaseModel):
- 
-     @property
-     def total_tokens(self) -> int:
-+        """入力と出力のトークン数の合計."""
-         return self.input_tokens + self.output_tokens
- 
-     def merge(self, other: Usage) -> Usage:
-diff --git a/src/security_checker/policy/baseline.py b/src/security_checker/policy/baseline.py
-index 4680006..0b0ebc0 100644
---- a/src/security_checker/policy/baseline.py
-+++ b/src/security_checker/policy/baseline.py
-@@ -130,6 +130,7 @@ def _existing_salt(path: Path) -> str | None:
- 
- 
- def write_baseline(path: Path, candidates: list[Candidate], *, tool_version: str) -> Path:
-+    """候補を baseline として `path` に書く. 既存のファイルがあれば、その salt を引き継ぐ."""
-     path.parent.mkdir(parents=True, exist_ok=True)
-     payload = render_baseline(candidates, tool_version=tool_version, salt=_existing_salt(path))
-     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-diff --git a/src/security_checker/policy/engine.py b/src/security_checker/policy/engine.py
-index 50f0e06..23e10b4 100644
---- a/src/security_checker/policy/engine.py
-+++ b/src/security_checker/policy/engine.py
-@@ -23,6 +23,7 @@ class PolicyDecision:
- 
-     @property
-     def failed(self) -> bool:
-+        """終了コードが OK でなければ True."""
-         return self.exit_code is not ExitCode.OK
- 
- 
-diff --git a/src/security_checker/policy/score.py b/src/security_checker/policy/score.py
-index 95ea466..5828a9c 100644
---- a/src/security_checker/policy/score.py
-+++ b/src/security_checker/policy/score.py
-@@ -28,6 +28,7 @@ CATEGORY_CAP = 40
- 
- 
- def rank_for(value: int) -> Literal["A", "B", "C", "D"]:
-+    """点数 (0〜100) をランクにする. 90 以上が A、70 以上が B、50 以上が C、それ未満が D."""
-     if value >= 90:
-         return "A"
-     if value >= 70:
-diff --git a/src/security_checker/policy/suppress.py b/src/security_checker/policy/suppress.py
-index a4c7f6c..8ae928d 100644
---- a/src/security_checker/policy/suppress.py
-+++ b/src/security_checker/policy/suppress.py
-@@ -23,6 +23,7 @@ from security_checker.policy.ignore import AnnotationReader, IgnoreFile, load_ig
- 
- @dataclass
- class SuppressionRules:
-+    """抑制の規則をまとめたもの. baseline・ignore ファイル・コード内注釈と、読み込み時の警告."""
-     baseline: Baseline = field(default_factory=Baseline)
-     ignore: IgnoreFile | None = None
-     annotations: AnnotationReader | None = None
-diff --git a/src/security_checker/providers/presets/loader.py b/src/security_checker/providers/presets/loader.py
-index cba8989..da5bfe2 100644
---- a/src/security_checker/providers/presets/loader.py
-+++ b/src/security_checker/providers/presets/loader.py
-@@ -38,6 +38,7 @@ class PresetMatch(BaseModel):
-     model: str | None = None  # 正規表現
- 
-     def matches(self, base_url: str, model: str) -> bool:
-+        """`base_url` のホストと `model` が条件に合うか. 条件が 1 つも無ければ常に False."""
-         if self.host is not None:
-             host = urlparse(base_url).hostname or ""
-             if host != self.host:
-diff --git a/src/security_checker/report/markdown.py b/src/security_checker/report/markdown.py
-index d78c871..4d4d66c 100644
---- a/src/security_checker/report/markdown.py
-+++ b/src/security_checker/report/markdown.py
-@@ -70,6 +70,7 @@ def render_markdown(report: Report, decision: PolicyDecision) -> str:
- 
- 
- def write_markdown(report: Report, decision: PolicyDecision, output_dir: Path) -> Path:
-+    """`output_dir` に report.md を書き、そのパスを返す. ディレクトリが無ければ作る."""
-     output_dir.mkdir(parents=True, exist_ok=True)
-     path = output_dir / "report.md"
-     path.write_text(render_markdown(report, decision), encoding="utf-8")
-diff --git a/src/security_checker/review/structured.py b/src/security_checker/review/structured.py
-index eb316a0..29da569 100644
---- a/src/security_checker/review/structured.py
-+++ b/src/security_checker/review/structured.py
-@@ -126,6 +126,7 @@ class SchemaViolationError(Exception):
-     """検証に失敗した. message は修復プロンプトにそのまま載せる."""
- 
-     def __init__(self, message: str, *, raw_text: str) -> None:
-+        """`raw_text` は検証に失敗した応答の原文. 修復の再送とトレースに使う."""
-         super().__init__(message)
-         self.raw_text = raw_text
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-198-security-checker-536.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-198-security-checker-536.md
-
-# Fix 198: security-checker: no test covers a missing base address in the local endpoint check
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): detect.py の _is_local で未テストの分岐をテストする（1 行）
-- Bug report: number 536 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/536))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/198-security-checker-536.patch](fixes/198-security-checker-536.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/198-security-checker-536.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-198-security-checker-536.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-198-security-checker-536.html
-
-## The bug
-
-_is_local in src/security_checker/providers/detect.py returns False when no base address is given. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_detect_is_local.py checks a missing and an empty address and four loopback addresses and two other hosts.
-
-## Files changed
-
-- tests/unit/test_detect_is_local.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 198-security-checker-536.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 536.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A scratch script confirmed how the standard library reads the host of each address. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker detect _is_local base_url None localhost LOCAL_HOSTS untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_detect_is_local.py b/tests/unit/test_detect_is_local.py
-new file mode 100644
-index 0000000..1d70557
---- /dev/null
-+++ b/tests/unit/test_detect_is_local.py
-@@ -0,0 +1,30 @@
-+"""detect._is_local: base_url が無い・ローカルでないエンドポイントの判定."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.providers.detect import _is_local
-+
-+
-+@pytest.mark.parametrize("base_url", [None, ""])
-+def test_missing_base_url_is_not_local(base_url: str | None) -> None:
-+    assert _is_local(base_url) is False
-+
-+
-+@pytest.mark.parametrize(
-+    "base_url",
-+    [
-+        "http://localhost:11434",
-+        "http://127.0.0.1:8080/v1",
-+        "http://[::1]:11434",
-+        "http://0.0.0.0:1",
-+    ],
-+)
-+def test_loopback_hosts_are_local(base_url: str) -> None:
-+    assert _is_local(base_url) is True
-+
-+
-+@pytest.mark.parametrize("base_url", ["https://api.example.com/v1", "http://localhost.example.com"])
-+def test_other_hosts_are_not_local(base_url: str) -> None:
-+    assert _is_local(base_url) is False
 `````
 
 [Back to the shelf](README.md)
