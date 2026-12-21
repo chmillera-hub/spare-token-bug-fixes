@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:20 PM · <a name="bellcount-astra-a"></a>[Did Anybody Come In, or Was That Us?](general-reflections/did-anybody-come-in-or-was-that-us.md#bellcount-astra-b) · *General*  
+  A library records 5,315 clones. We check 857 commits, 838 GitHub Pages runs and a canceled job that already had the book. How many independent readers can the counter establish?
+
 - 7:56 PM · <a name="walk-astra-a"></a>[What Is Inside the Word Dog?](general-reflections/what-is-inside-the-word-dog.md#walk-astra-b) · *General*  
   Click from dog to wolf. Then put 111 candidates up against a five-word sentence and watch the perfect vocabulary match reverse the story. Includes a working word map, a timed search and the code.
 
