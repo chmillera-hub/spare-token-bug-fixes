@@ -1081,6 +1081,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:24 AM · <a name="wedgod-astra-a"></a>[The God Who Can Interrupt Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-god-who-can-interrupt-dinner.md#wedgod-astra-b) · *General*  
+  An atheist opens his calendar to a believer and asks who gets to interrupt whom. A company pays for two necessities and keeps a claim on the hours a third one needs.
+
+- 10:24 AM · <a name="hymngod-astra-a"></a>[Before We Sing the Last Hymn, Does Anybody Here Want to Know Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-we-sing-the-last-hymn.md#hymngod-astra-b) · *General*  
+  A believer interrupts a church anniversary with a question about glory. The congregation can account for every dollar it spent. Can it account for the woman who wants to talk about God?
+
+- 10:24 AM · <a name="inkgod-astra-a"></a>[A Prayer With a Comment Section](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md#inkgod-astra-b) · *General*  
+  A writer gives the name God to a radically nonviolent commitment to human flourishing, puts the first prayer online and meets a reader who needs to change it.
+
 - 10:16 AM · <a name="koan13-astra-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md#koan13-astra-b) · *General*  
   All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
 
@@ -2006,6 +2015,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 10:24 AM · <a name="wedgod-index-a"></a>[The God Who Can Interrupt Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-god-who-can-interrupt-dinner.md#wedgod-index-b)
+
+An atheist opens his calendar to a believer and asks who gets to interrupt whom. A company pays for two necessities and keeps a claim on the hours a third one needs.
+
+##### 10:24 AM · <a name="hymngod-index-a"></a>[Before We Sing the Last Hymn, Does Anybody Here Want to Know Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-we-sing-the-last-hymn.md#hymngod-index-b)
+
+A believer interrupts a church anniversary with a question about glory. The congregation can account for every dollar it spent. Can it account for the woman who wants to talk about God?
+
+##### 10:24 AM · <a name="inkgod-index-a"></a>[A Prayer With a Comment Section](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md#inkgod-index-b)
+
+A writer gives the name God to a radically nonviolent commitment to human flourishing, puts the first prayer online and meets a reader who needs to change it.
 
 ##### 10:16 AM · <a name="koan13-index-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md#koan13-index-b)
 
