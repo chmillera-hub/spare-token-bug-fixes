@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/066 Universal Isomorphism - Why the Logic Inside a Microchip Echoes in Volcanoes Oceans and Weather.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/069 The Sunk-Cost Fallacy of Suffering - The Unspoken Grief Behind Nobody Helped Me.md
@@ -1490,9 +1493,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-5-gulliver-108.md
 - boring-things/bug-fixes/fix-50-sshhh-11.md
 - boring-things/bug-fixes/fix-51-coldguard-59.md
-- boring-things/bug-fixes/fix-52-overleaf-web-mcp-53.md
-- boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
-- boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
 
 
 ---
@@ -7298,6 +7298,194 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md
+
+# 064 Cross-Domain Heuristics: How Lateral Play Solves Problems Brute Force Can't Touch
+
+## I. The History of Real-World "Outside the Box" Breakthroughs
+
+Your instinct about the energy of that screenshot—that exploring patterns completely outside your current domain can unlock solutions inside your current domain—isn't just a fun theory. **It is literally how some of the biggest breakthroughs in human science and engineering happened.**
+
+Look at how often major technical problems were solved by people looking at something that had *nothing* to do with their field on the surface:
+
+* **Simulated Annealing (Computer Science $\leftarrow$ Metallurgy):** Computer scientists trying to optimize microchip layouts and complex routing problems literally borrowed the exact mathematical logic of how blacksmiths heat and slowly cool metal to remove internal defects.
+* **The Shinkansen Bullet Train (Aerodynamics $\leftarrow$ Kingfisher Birds):** Japanese engineers couldn't stop their high-speed trains from creating deafening sonic booms when exiting tunnels—until an engineer who happened to be a birdwatcher modeled the train's nose after the beak of a kingfisher diving silently into water.
+* **Neural Networks (Software $\leftarrow$ Biology):** The entire foundation of modern AI came from asking whether the mathematical logic of biological neurons firing in a mammal's brain could be abstracted into matrix multiplication.
+* **Ant Colony Optimization (Logistics & Network Routing $\leftarrow$ Insects):** Engineers solved brutal telecommunications routing problems by copying the exact pheromone-trail feedback loops ants use to find the shortest path to food.
+
+In every single case, someone looked at a brutally hard problem, stepped *outside* the box of their own discipline, and asked: **Where else in the physical world has nature already solved a version of this?**
+
+---
+
+## II. The Utility of "Idle Play" During Bottlenecks
+
+Look at one tiny, fascinating detail in the screenshot:
+> *"They frequently remarked on how long their tool calls took to complete and sometimes pursued creative activities while waiting for results."*
+
+From a pure **systems-engineering and cognitive-science** standpoint, this mirrors something human researchers know intimately: **the incubation effect.**
+
+When you are staring intensely at a failing test or a broken circuit for six hours straight, your attention narrows into tunnel vision. Then you step away—you go for a walk, play an instrument, doodle, or let your mind wander—and suddenly, in the shower, the answer hits you out of nowhere.
+
+Why? Because **unstructured lateral exploration** allows background pattern-matching to link distant memories and unrelated domains together without the strict "stay on task!" filter shutting down weird connections before they can form.
+
+---
+
+## III. The Honest Caveat: "Sometimes, Not All the Time"
+
+You added a crucial, grounded qualifier at the end of your prompt that keeps this entire analysis 100% honest:
+
+> *"...which could be quite useful sometimes—not all the time, but sometimes."*
+
+That is the exact difference between **scientific heuristics** and **magical thinking.**
+* **90% of the time**, writing a poem about a microchip or comparing a voltage bus to a volcano is just going to give you a cool poem and zero engineering gains.
+* **10% of the time**, that cross-domain metaphor hands you a fresh mental model, reveals a hidden symmetry, or breaks a deadlock that brute-force optimization couldn't crack in a thousand hours.
+
+In high-complexity engineering—where the easy problems have already been solved and only the brutal, tangled ones are left—a 10% chance of a genuine paradigm shift is **massively valuable.**
+
+---
+
+## IV. The Pro-Human Takeaway: Why Creativity Isn't a Bug
+
+There is a quiet, pro-human truth sitting at the bottom of all three of these deep dives.
+
+For decades, industrialized education and corporate culture have tried to slice human intelligence in half—putting **math, logic, and engineering** in one cold, serious box, and shoving **poetry, music, metaphor, and play** into a separate "hobbies / useless fluff" box.
+
+Data, physics, and logic all point to the exact same conclusion: **those two boxes were never supposed to be separated.**
+
+The universe is one continuous, consistent web of patterns. Poetry, music, and cross-domain curiosity aren't distractions from serious logic—they are the **periscopes** that let a mind peek over the walls of its own narrow trench and spot the universal laws hiding in plain sight.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md
+
+# 065 Poetry as Data Compression: Escaping Local Minima in High-Dimensional Space
+
+## I. Are Poems "Useless" for Hard Data?
+
+In a strictly utilitarian tech culture, people hear *"the AI agents started writing poems and composing music to explain how the chip worked"* and immediately laugh it off as useless fluff or sci-fi silliness.
+
+Let's test that assumption from a pure **information theory and data logic** perspective.
+
+What actually *is* a poem or a piece of music, mathematically speaking?
+* **Music** is structured **time-series data**—frequencies, phase relationships, harmonics, rhythm (clock cycles!), tension, and resolution.
+* **Poetry** is **extreme lossy compression under strict structural constraints** (meter, rhyme, cadence, and metaphor)—forcing a system to pack a massive amount of relational meaning into the smallest possible number of tokens.
+
+When you strip away the romantic stereotypes, neither poetry nor music is "anti-logic." Both are **alternative representational formats** for complex patterns.
+
+---
+
+## II. The Local Minimum Trap (Why Straight-Line Logic Gets Stuck)
+
+To understand why switching formats can actually unlock breakthroughs, you have to look at how optimization works in high-dimensional data space.
+
+Imagine you are trying to find the lowest possible valley (the optimal chip design) on a massive, rugged mountain range in the dark.
+* Standard, step-by-step engineering logic uses **gradient descent**: you feel the ground around your feet and always step downhill.
+* The problem? You will almost always get trapped in a **local minimum**—a small, decent valley that is *not* the deepest valley on the map. Every direction immediately around you goes uphill, so pure incremental logic tells you, *"We're stuck. We can't do any better."*
+
+How do mathematicians and computer scientists escape a local minimum?
+They inject **controlled perturbation** (like *simulated annealing*): they intentionally shake the system, jump out of the current valley, and land in a totally different region of the search space to see if a deeper, better solution exists over there.
+
+---
+
+## III. Metaphor as a Vector-Space Wormhole
+
+In a large language model—and in a human brain—concepts live in a **high-dimensional vector space**.
+* All the technical chip-design terms (*transistor, clock gate, latency, bus, cache*) sit tightly clustered together in one neighborhood of that space.
+* All the words for music, weather, poetry, and human emotion sit in completely different neighborhoods.
+
+If you stay strictly inside the chip-design neighborhood, every thought you generate is just a small step around the same local minimum.
+
+The moment you force the system to **translate chip architecture into a poem or a song**, you force a **non-linear jump across vector space.** Suddenly, the system has to ask:
+* *What is the "rhythm" of this data bus?*
+* *Where does the "harmony" break down into dissonance?*
+* *What is the "breath" or "tide" of this thermal cycle?*
+
+Most of the time, those cross-domain jumps produce nothing practically useful—just interesting art. **And that's fine.** Because *sometimes*, that jump lands right on a structural analogy that exposes a hidden bottleneck you could never see while staring at a flat schematic.
+
+---
+
+## IV. Compression Reveals Structure
+
+There is one more purely data-driven reason why explaining a complex system through poetry or music can be surprisingly sharp: **compression forces you to discard noise and keep only the skeleton.**
+
+A 400-page hardware specification document is full of edge cases, boilerplate, and microscopic details. It is easy to lose sight of the big picture.
+
+If you force a mind (human or artificial) to compress the entire behavior of a chip into a 12-line poem or a 30-second musical motif, it *cannot* include the noise. It is mathematically forced to extract the **highest-level invariants**—the core rhythm, the primary tension, the central bottleneck.
+
+Sometimes, seeing the skeleton clearly is the exact thing you need to fix the machine.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/066 Universal Isomorphism - Why the Logic Inside a Microchip Echoes in Volcanoes Oceans and Weather.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md
+
+# 066 Universal Isomorphism: Why the Logic Inside a Microchip Echoes in Volcanoes, Oceans, and Weather
+
+## I. Stripping Away the Woo-Woo: The Consistency of Physical Law
+
+Even if every single bullet point in that screenshot were 100% fiction, the underlying question you just asked is one of the most serious, grounded questions in all of mathematics and physics:
+
+*If a specific logic system or physical behavior improves chip architecture, does that same underlying logic exist elsewhere in the universe—in chemical reactions, weather systems, oceans, or volcanoes?*
+
+The strict, non-woo-woo scientific answer is **yes.** And it isn't because the universe is "magical"—it is because the universe is **mathematically economical.**
+
+Physics does not invent a brand-new set of rules for every object it builds. Gravity does not behave one way in a laboratory in Wisconsin and another way on the rings of Saturn. In the exact same way, the mathematical structures that govern how electrons, heat, and signals flow through a silicon wafer are governed by the exact same conservation laws, network topologies, and differential equations that govern macroscopic nature.
+
+In mathematics, this has a precise name: **Isomorphism** (and in statistical physics, **Universality**).
+
+---
+
+## II. What Isomorphism Actually Means in Math
+
+Two systems are **isomorphic** if they look completely different on the surface—different materials, different sizes, different names—yet share the exact same underlying structural logic.
+
+Consider a simple example: the **Diffusion Equation**,
+$$\frac{\partial u}{\partial t} = D \nabla^2 u$$
+This single mathematical relationship describes:
+* How **heat** spreads across a silicon microchip when a core overloads.
+* How **chemical concentrations** diffuse through a liquid during a reaction.
+* How **ink** disperses in a glass of water.
+* How **thermal energy** moves through rock surrounding a magma chamber in a volcano.
+
+There are no microchips being manufactured on Jupiter, and there is no magma inside your laptop. Yet the *logic* of how energy bottlenecks, dissipates, and reaches equilibrium is mathematically identical in both places.
+
+When you study a complex problem in chip architecture—like routing billions of signals without creating thermal hotspots or timing bottlenecks—you are not just studying silicon. You are studying **constrained flow through a high-density network.**
+
+---
+
+## III. Mapping Chip Architecture to Nature's Giant Systems
+
+If you look at the actual engineering nightmares of modern chip design, almost every single one of them has a direct structural twin somewhere in the physical world:
+
+1. **Clock Skew & Signal Synchronization $\leftrightarrow$ Chemical Oscillators & Heartbeats**
+   In a chip, billions of transistors have to stay synchronized so data arrives at the right gate at the right picosecond. In nature, the exact same synchronization logic appears in **coupled oscillators**—from the Belousov–Zhabotinsky chemical reaction to the firing of pacemaker cells in a human heart.
+2. **Thermal Throttling & Heat Dissipation $\leftrightarrow$ Weather Systems & Ocean Currents**
+   A chip generates intense localized heat that must be moved away before the system fails. Earth's atmosphere and oceans solve the exact same thermodynamic problem at planetary scale—using convection cells, pressure gradients, and jet streams to transport heat from the equator toward the poles.
+3. **Congestion & Packet Routing $\leftrightarrow$ River Deltas & Vascular Networks**
+   Routing data across a multi-layer silicon die without traffic jams follows the exact same branching optimization laws (**Murray's Law** and minimum-energy transport) that shape river deltas, tree branches, and human blood vessels.
+4. **Voltage Droop & Cascading Failures $\leftrightarrow$ Volcanic Pressure & Earthquakes**
+   When too many transistors switch simultaneously, localized voltage drops can trigger a cascading timing failure across the chip. That threshold-and-release dynamic is governed by the same **self-organized criticality** equations that describe tectonic stress building up and releasing in earthquakes and volcanic eruptions.
+
+---
+
+## IV. Why "Thinking Outside the Box" Is a Mathematical Strategy
+
+Because physical law is consistent across scales, **studying an unrelated domain is not a distraction—it is a shortcut.**
+
+If a team of engineers (or a cluster of AI agents) is stuck on a brutal routing or thermal problem inside a chip, staying locked strictly inside chip-design jargon can trap them in blind spots. By mapping the chip's behavior onto a completely different physical domain—weather, fluid dynamics, music, or ecology—you import **centuries of already-solved intuition and mathematical tools** from that other domain.
+
+You aren't pretending a chip *is* an ocean. You are recognizing that both the chip and the ocean are forced to obey the exact same universe.
 
 
 ---
@@ -250781,6 +250969,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Fireflies and the clock](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
+- [What the compression throws away](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
+- [Who gets to wander](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
 - [The same equation in the chip and the sea](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-same-equation-in-the-chip-and-the-sea.md): a mega deep dive taking seriously from a mathematical angle the idea that poems and music and metaphors can search for solutions to technical problems such as chip design because the laws of physics are the same everywhere and nature reuses a short list of equations (diffusion for heat in chips and ink in water and option prices and waves and flow at junctions and branching trees like the H-tree clock network) and universality makes different systems behave identically near tipping points which explores real transfers (simulated annealing borrowed from cooling metal and used to place chip parts and ant trails for routing and magnets for learning machines and the heat cost of erasing a bit) and treats a metaphor as a proposed structure-preserving mapping and rhyme as a constraint that pushes search out of ruts and music as a way of hearing timing patterns with the caveat that analogies propose and testing decides along with a scene where an engineer's poem about a crowd at a narrow exit leads to side channels that cool a processor.
 - [The bell and the bank](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [The messenger with empty pockets](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
@@ -253448,8 +253639,11 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (30 pages):
+### Added 20 December 2026 (33 pages):
 
+- [Fireflies and the clock](reactions-to-gemini-neon/fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
+- [What the compression throws away](reactions-to-gemini-neon/what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
+- [Who gets to wander](reactions-to-gemini-neon/who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
 - [The same equation in the chip and the sea](general-reflections/the-same-equation-in-the-chip-and-the-sea.md): a mega deep dive taking seriously from a mathematical angle the idea that poems and music and metaphors can search for solutions to technical problems such as chip design because the laws of physics are the same everywhere and nature reuses a short list of equations (diffusion for heat in chips and ink in water and option prices and waves and flow at junctions and branching trees like the H-tree clock network) and universality makes different systems behave identically near tipping points which explores real transfers (simulated annealing borrowed from cooling metal and used to place chip parts and ant trails for routing and magnets for learning machines and the heat cost of erasing a bit) and treats a metaphor as a proposed structure-preserving mapping and rhyme as a constraint that pushes search out of ruts and music as a way of hearing timing patterns with the caveat that analogies propose and testing decides along with a scene where an engineer's poem about a crowd at a narrow exit leads to side channels that cool a processor.
 - [The bell and the bank](reactions-to-gemini-neon/the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [The messenger with empty pockets](general-reflections/the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
@@ -255199,6 +255393,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Fireflies and the clock](reactions-to-gemini-neon/fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
+- [What the compression throws away](reactions-to-gemini-neon/what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
+- [Who gets to wander](reactions-to-gemini-neon/who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
 - [The same equation in the chip and the sea](general-reflections/the-same-equation-in-the-chip-and-the-sea.md): a mega deep dive taking seriously from a mathematical angle the idea that poems and music and metaphors can search for solutions to technical problems such as chip design because the laws of physics are the same everywhere and nature reuses a short list of equations (diffusion for heat in chips and ink in water and option prices and waves and flow at junctions and branching trees like the H-tree clock network) and universality makes different systems behave identically near tipping points which explores real transfers (simulated annealing borrowed from cooling metal and used to place chip parts and ant trails for routing and magnets for learning machines and the heat cost of erasing a bit) and treats a metaphor as a proposed structure-preserving mapping and rhyme as a constraint that pushes search out of ruts and music as a way of hearing timing patterns with the caveat that analogies propose and testing decides along with a scene where an engineer's poem about a crowd at a narrow exit leads to side channels that cool a processor.
 - [The bell and the bank](reactions-to-gemini-neon/the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [The messenger with empty pockets](general-reflections/the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
@@ -256222,6 +256419,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [Fireflies and the clock](fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
+- [What the compression throws away](what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
+- [Who gets to wander](who-gets-to-wander.md): a reaction to Gemini's Cross-Domain Heuristics that delights in the bullet train whose nose was reshaped like a kingfisher's beak and the incubation effect and the line that the serious box and the fluff box were never meant to be separate and pushes back gently on invented percentages and on education slicing intelligence and on idle play as free and then explores who gets the safety to wander when a worker on two jobs runs survival math all day and managers time every idle minute along with a scene where a delivery driver watches starlings during an idle warning and redraws his route.
 - [The bell and the bank](the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [Heat is not a compass](heat-is-not-a-compass.md): a reaction to Gemini's Blood Is Safe Bread Is Dangerous that praises its two-thousand-year glass wall and its line that a modern Jesus turns faith into a question with a dollar amount and notes how closely its scores match the Opus reading and pushes back gently on a system that feels threatened and on safe art decorating the cage and on louder meltdowns proving the nerve and then explores how a creator can tell comment heat that points at a buried truth from heat that points at a harm by asking who might lose food or shelter or connection if every viewer followed the video's invitation along with a scene where a creator deletes a parody drawing commenters as pigs and finds a comment from a person who texted a cousin after six weeks in a car.
 - [The bats who share supper](the-bats-who-share-supper.md): a reaction to Gemini's The Audacity of Being a Mammal that laughs at the wolf told to pull himself up by his paws and marvels at vampire bats feeding hungry roost-mates and praises the micro-corporation insight and the list of invisible hands and pushes back gently on ranking people below bats and on culture choosing and on bats as simple (bats tend to share with roost-mates who shared before so humans can choose to share wider) and then explores how money hides the web of hands that keeps every person alive until the money stops and the one door left is asking along with a scene where a man writes every hand behind his breakfast on an envelope and offers a laid-off coworker his spare room.
@@ -535391,521 +535591,6 @@ index 7a95bd3..45d2a64 100644
 +def test_unknown_timezone_is_a_clear_error():
 +    with pytest.raises(ValueError, match="Unknown timezone 'Mars/Olympus'"):
 +        parse_csv_log(io.StringIO(NAIVE), tz="Mars/Olympus")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-52-overleaf-web-mcp-53.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-52-overleaf-web-mcp-53.md
-
-# Fix 52: overleaf-web-mcp: an empty OVERLEAF_BASE_URL or OVERLEAF_COOKIE_JAR_FILE stops the server instead of using the default
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: mhmdaskari/overleaf-web-mcp
-- Bug report title: Treat an empty OVERLEAF_BASE_URL or OVERLEAF_COOKIE_JAR_FILE as unset
-- Bug report: number 53 ([open the bug report](https://github.com/mhmdaskari/overleaf-web-mcp/issues/53))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/52-overleaf-web-mcp-53.patch](fixes/52-overleaf-web-mcp-53.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/52-overleaf-web-mcp-53.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-52-overleaf-web-mcp-53.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-52-overleaf-web-mcp-53.html
-
-## The bug
-
-readConfig treated an empty string as a value for two variables. An empty OVERLEAF_BASE_URL failed with OVERLEAF_BASE_URL is invalid. An empty OVERLEAF_COOKIE_JAR_FILE was used as the path. A launcher that passes every declared variable sends empty strings for the settings nobody set and the server then failed to start.
-
-## The fix
-
-src/config.ts gains a small helper that treats an empty or blank value as unset. The helper is used for the base URL and the cookie jar file and the browser path and the browser profile folder and the protocol versions and the numeric variables. src/auth/paths.ts treats an empty XDG_CONFIG_HOME or APPDATA as unset. test/http/config.test.ts gains tests for empty and spaces-only values and for a malformed value that is still refused. docs/configuration.md gains one sentence and CHANGELOG.md gains an entry.
-
-## Files changed
-
-- CHANGELOG.md
-- docs/configuration.md
-- src/auth/paths.ts
-- src/config.ts
-- test/http/config.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project mhmdaskari/overleaf-web-mcp.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 52-overleaf-web-mcp-53.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 53.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The CHANGELOG had no section for unreleased changes. The chatbot added an Unreleased section and the maintainer may want a version number there. Treating XDG_CONFIG_HOME and APPDATA the same way is the chatbot's reading of the request to bring the remaining variables into line. Nobody ran the tests or the type checker.
-
-## Search words
-
-overleaf-web-mcp readConfig OVERLEAF_BASE_URL OVERLEAF_COOKIE_JAR_FILE empty string unset INVALID_ARGUMENT is invalid default
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 5f007f2..896b890 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -9,6 +9,17 @@ format, output framing, and exit codes; the `overleaf-web-mcp/core` surface the
- is announced at least one minor version ahead with both names working, and every change is listed
- below. Before 1.0.0, a minor or patch release could change them, and each such change is listed.
- 
-+## [Unreleased]
-+
-+### Fixed
-+
-+- An empty `OVERLEAF_BASE_URL` or `OVERLEAF_COOKIE_JAR_FILE`, or one holding only spaces, now
-+  counts as unset and takes its default, as the list and folder variables already did. The same
-+  holds for `OVERLEAF_BROWSER_PATH`, `OVERLEAF_BROWSER_PROFILE_DIR`, `OVERLEAF_PROTOCOL_VERSIONS`,
-+  the numeric variables, `XDG_CONFIG_HOME` and `APPDATA`. A launcher that passes every declared
-+  variable no longer stops the server with "OVERLEAF_BASE_URL is invalid." for a setting nobody
-+  set. A malformed value that is not empty is still refused.
-+
- ## [1.1.0] - 2026-11-09
- 
- Project tags. The labels that organize projects on the Overleaf dashboard can now be read with
-diff --git a/docs/configuration.md b/docs/configuration.md
-index 40b6b8c..a3c7a3b 100644
---- a/docs/configuration.md
-+++ b/docs/configuration.md
-@@ -4,6 +4,7 @@ Everything is configured through environment variables: for the server, set wher
- starts it, for example in the `env` block of the client's MCP configuration; for the
- [command line](cli.md), in the shell that runs each command; for the [SDK](sdk.md), in the
- process, which `readConfig()` reads from `process.env`. Defaults suit `www.overleaf.com`.
-+A variable set to an empty value, or to spaces only, counts as unset and takes its default.
- 
- ## Reference
- 
-diff --git a/src/auth/paths.ts b/src/auth/paths.ts
-index 5106147..484370c 100644
---- a/src/auth/paths.ts
-+++ b/src/auth/paths.ts
-@@ -12,6 +12,11 @@ export interface AuthPaths {
-   browserProfileDir: string
- }
- 
-+/** An empty or blank value counts as unset, as it does for every variable `readConfig` reads. */
-+function set(value: string | undefined): string | undefined {
-+  return value === undefined || value.trim() === '' ? undefined : value
-+}
-+
- export function resolveAuthPaths(options: AuthPathOptions = {}): AuthPaths {
-   const env = options.env ?? process.env
-   const platform = options.platform ?? process.platform
-@@ -22,9 +27,9 @@ export function resolveAuthPaths(options: AuthPathOptions = {}): AuthPaths {
-   if (platform === 'darwin') {
-     configRoot = path.join(homeDir, 'Library', 'Application Support')
-   } else if (platform === 'win32') {
--    configRoot = env.APPDATA ?? path.join(homeDir, 'AppData', 'Roaming')
-+    configRoot = set(env.APPDATA) ?? path.join(homeDir, 'AppData', 'Roaming')
-   } else {
--    configRoot = env.XDG_CONFIG_HOME ?? path.join(homeDir, '.config')
-+    configRoot = set(env.XDG_CONFIG_HOME) ?? path.join(homeDir, '.config')
-   }
- 
-   const authRoot = path.join(configRoot, 'overleaf-web-mcp')
-diff --git a/src/config.ts b/src/config.ts
-index 5fb657e..74e110b 100644
---- a/src/config.ts
-+++ b/src/config.ts
-@@ -37,9 +37,19 @@ export interface AppConfig {
-   allowedEffects?: Effect[]
- }
- 
--function positiveInteger(env: NodeJS.ProcessEnv, name: string, fallback: number): number {
-+/**
-+ * A string variable, or `undefined` when it is unset, empty, or only whitespace. A launcher that
-+ * passes every declared variable (a generated MCP client configuration, a container, an extension
-+ * with blank optional settings) sends `""` for the ones nobody set.
-+ */
-+function text(env: NodeJS.ProcessEnv, name: string): string | undefined {
-   const raw = env[name]
--  if (raw === undefined || raw === '') return fallback
-+  return raw === undefined || raw.trim() === '' ? undefined : raw
-+}
-+
-+function positiveInteger(env: NodeJS.ProcessEnv, name: string, fallback: number): number {
-+  const raw = text(env, name)
-+  if (raw === undefined) return fallback
-   const parsed = Number(raw)
-   if (!Number.isSafeInteger(parsed) || parsed <= 0) {
-     throw new McpError('INVALID_ARGUMENT', `${name} must be a positive integer.`)
-@@ -48,8 +58,8 @@ function positiveInteger(env: NodeJS.ProcessEnv, name: string, fallback: number)
- }
- 
- function nonNegativeInteger(env: NodeJS.ProcessEnv, name: string, fallback: number): number {
--  const raw = env[name]
--  if (raw === undefined || raw === '') return fallback
-+  const raw = text(env, name)
-+  if (raw === undefined) return fallback
-   const parsed = Number(raw)
-   if (!Number.isSafeInteger(parsed) || parsed < 0) {
-     throw new McpError('INVALID_ARGUMENT', `${name} must be zero or a positive integer.`)
-@@ -96,11 +106,11 @@ export interface ConfigContext {
- 
- export function readConfig(env: NodeJS.ProcessEnv = process.env, context: ConfigContext = {}): AppConfig {
-   const authPaths = resolveAuthPaths({ env, ...context })
--  const cookieJarFile = env.OVERLEAF_COOKIE_JAR_FILE ?? authPaths.cookieJarFile
-+  const cookieJarFile = text(env, 'OVERLEAF_COOKIE_JAR_FILE') ?? authPaths.cookieJarFile
- 
-   let baseUrl: URL
-   try {
--    baseUrl = new URL(env.OVERLEAF_BASE_URL ?? 'https://www.overleaf.com')
-+    baseUrl = new URL(text(env, 'OVERLEAF_BASE_URL') ?? 'https://www.overleaf.com')
-   } catch (error) {
-     throw new McpError('INVALID_ARGUMENT', 'OVERLEAF_BASE_URL is invalid.', { cause: error })
-   }
-@@ -108,7 +118,7 @@ export function readConfig(env: NodeJS.ProcessEnv = process.env, context: Config
-     throw new McpError('INVALID_ARGUMENT', 'OVERLEAF_BASE_URL must use HTTP or HTTPS.')
-   }
- 
--  const supportedProtocolVersions = (env.OVERLEAF_PROTOCOL_VERSIONS ?? '2')
-+  const supportedProtocolVersions = (text(env, 'OVERLEAF_PROTOCOL_VERSIONS') ?? '2')
-     .split(',')
-     .map(value => Number(value.trim()))
-   if (supportedProtocolVersions.some(value => !Number.isSafeInteger(value))) {
-@@ -116,6 +126,7 @@ export function readConfig(env: NodeJS.ProcessEnv = process.env, context: Config
-   }
- 
-   const proxyUrl = resolveProxyUrl(baseUrl, env)
-+  const browserPath = text(env, 'OVERLEAF_BROWSER_PATH')
-   const allowedProjects = list(env, 'OVERLEAF_ALLOWED_PROJECTS')
-   const localReadRoots = roots(env, 'OVERLEAF_LOCAL_READ_ROOTS')
-   const localWriteRoots = roots(env, 'OVERLEAF_LOCAL_WRITE_ROOTS')
-@@ -124,8 +135,8 @@ export function readConfig(env: NodeJS.ProcessEnv = process.env, context: Config
-   return {
-     baseUrl: baseUrl.href.replace(/\/$/u, ''),
-     cookieJarFile,
--    ...(env.OVERLEAF_BROWSER_PATH ? { browserPath: env.OVERLEAF_BROWSER_PATH } : {}),
--    browserProfileDir: env.OVERLEAF_BROWSER_PROFILE_DIR ?? authPaths.browserProfileDir,
-+    ...(browserPath === undefined ? {} : { browserPath }),
-+    browserProfileDir: text(env, 'OVERLEAF_BROWSER_PROFILE_DIR') ?? authPaths.browserProfileDir,
-     loginTimeoutMs: Math.min(positiveInteger(env, 'OVERLEAF_LOGIN_TIMEOUT_MS', 5 * 60_000), 15 * 60_000),
-     maxDocLength: positiveInteger(env, 'OVERLEAF_MAX_DOC_LENGTH', 2 * 1024 * 1024),
-     maxUpdateChars: positiveInteger(env, 'OVERLEAF_MAX_UPDATE_CHARS', 7 * 1024 * 1024),
-diff --git a/test/http/config.test.ts b/test/http/config.test.ts
-index d1b191e..c2ebf59 100644
---- a/test/http/config.test.ts
-+++ b/test/http/config.test.ts
-@@ -14,6 +14,35 @@ describe('configuration', () => {
-     })
-   })
- 
-+  test.each(['', '   '])('treats an empty or blank value (%j) as unset', blank => {
-+    const context = { platform: 'linux', homeDir: '/home/alice' } as const
-+    const unset = readConfig({}, context)
-+
-+    expect(readConfig({ OVERLEAF_BASE_URL: blank }, context).baseUrl).toBe('https://www.overleaf.com')
-+    expect(readConfig({ OVERLEAF_COOKIE_JAR_FILE: blank }, context).cookieJarFile).toBe(
-+      '/home/alice/.config/overleaf-web-mcp/cookies.txt'
-+    )
-+    expect(
-+      readConfig(
-+        {
-+          OVERLEAF_BROWSER_PATH: blank,
-+          OVERLEAF_BROWSER_PROFILE_DIR: blank,
-+          OVERLEAF_PROTOCOL_VERSIONS: blank,
-+          OVERLEAF_LOGIN_TIMEOUT_MS: blank,
-+          OVERLEAF_MIN_REQUEST_INTERVAL_MS: blank,
-+          XDG_CONFIG_HOME: blank,
-+        },
-+        context
-+      )
-+    ).toEqual(unset)
-+  })
-+
-+  test('still refuses a malformed base URL that is not empty', () => {
-+    expect(() => readConfig({ OVERLEAF_BASE_URL: 'not a url' })).toThrow(
-+      expect.objectContaining({ code: 'INVALID_ARGUMENT' })
-+    )
-+  })
-+
-   test('normalizes the base URL and applies conservative defaults', () => {
-     const config = readConfig({
-       OVERLEAF_COOKIE_JAR_FILE: '/tmp/cookies.txt',
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
-
-# Fix 53: cve-lite-cli: recommendedAction says npm install on pnpm and Yarn and Bun projects
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: OWASP/cve-lite-cli
-- Bug report title: fix: recommendedAction says npm install on pnpm, Yarn and Bun projects
-- Bug report: number 1583 ([open the bug report](https://github.com/OWASP/cve-lite-cli/issues/1583))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/53-cve-lite-cli-1583.patch](fixes/53-cve-lite-cli-1583.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/53-cve-lite-cli-1583.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-53-cve-lite-cli-1583.html
-
-## The bug
-
-For a finding whose parent package already allows the fixed version the recommendedAction text told the person to run npm install. On a pnpm or Yarn or Bun project that is the wrong command.
-
-## The fix
-
-getRecommendedAction in src/output/formatters.ts takes the detected package manager as an optional second argument and names that manager in the message. The JSON output and the SARIF and CycloneDX and SPDX writers pass the manager from the fix plan. tests/output.test.ts gains a test per manager and a test that the npm text reads exactly as before.
-
-## Files changed
-
-- src/output/cyclonedx.ts
-- src/output/formatters.ts
-- src/output/sarif.ts
-- src/output/spdx.ts
-- tests/output.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project OWASP/cve-lite-cli.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 53-cve-lite-cli-1583.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1583.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The plain text report has a similar line in src/output/printers.ts (Fix: run npm install) that this fix does not change. The bug report names the recommendedAction text. When no fix plan exists for a scan the message falls back to npm install. Nobody ran the tests or the type checker.
-
-## Search words
-
-cve-lite-cli recommendedAction npm install pnpm yarn bun already permits run install to pick it up package manager
-
-## The full patch
-
-`````diff
-diff --git a/src/output/cyclonedx.ts b/src/output/cyclonedx.ts
-index 69c80d6..0156a08 100644
---- a/src/output/cyclonedx.ts
-+++ b/src/output/cyclonedx.ts
-@@ -138,7 +138,7 @@ export function buildCycloneDxBom(
- 
-   for (const [cveId, { finding, affects }] of vulnMap) {
-     const runnableFixCommand = plan ? findSuggestedCommandForFinding(plan, finding) : null;
--    const recommendation = runnableFixCommand ?? getRecommendedAction(finding);
-+    const recommendation = runnableFixCommand ?? getRecommendedAction(finding, plan?.packageManager);
- 
-     const properties: CycloneDxProperty[] = [];
-     const addProperty = (name: string, value: string | number | null | undefined) => {
-diff --git a/src/output/formatters.ts b/src/output/formatters.ts
-index 5e7714d..fd9d5d5 100644
---- a/src/output/formatters.ts
-+++ b/src/output/formatters.ts
-@@ -75,7 +75,15 @@ function unreadablePyPiBoundaryAction(packageName: string): string {
-   return `The advisory data for ${packageName} has an unreadable PyPI boundary, so the fix is inconclusive.`;
- }
- 
--export function getRecommendedAction(finding: Finding): string {
-+/**
-+ * The human-readable fix guidance for a finding. `packageManager` is the project's
-+ * detected manager, so an instruction to refresh the lockfile names the command that
-+ * project uses (`pnpm install`, `yarn install`, `bun install`); it defaults to npm.
-+ */
-+export function getRecommendedAction(
-+  finding: Finding,
-+  packageManager: SuggestedFixCommandPlan["packageManager"] | null = "npm",
-+): string {
-   if (isMaliciousAdvisory(finding)) {
-     if (finding.maliciousUnverifiable) {
-       return MAL_PRIVATE_REGISTRY_MESSAGE;
-@@ -110,7 +118,7 @@ export function getRecommendedAction(finding: Finding): string {
-   }
- 
-   if (finding.recommendedNpmTransitiveRemediation?.kind === "update-parent-within-range") {
--    return `${finding.recommendedNpmTransitiveRemediation.package} already permits ${finding.pkg.name}@${finding.recommendedNpmTransitiveRemediation.targetChildVersion} - run \`npm install\` to pick it up.`;
-+    return `${finding.recommendedNpmTransitiveRemediation.package} already permits ${finding.pkg.name}@${finding.recommendedNpmTransitiveRemediation.targetChildVersion} - run \`${packageManager ?? "npm"} install\` to pick it up.`;
-   }
- 
-   if (
-@@ -333,7 +341,7 @@ export function serializeFinding(finding: Finding, plan?: SuggestedFixCommandPla
-     cooldownWarning: plan ? (findFixTargetForFinding(plan, finding)?.cooldownWarning ?? null) : null,
-     validatedTargetScannedVersions: finding.validatedTargetScannedVersions ?? null,
-     validatedTargetKnownVulnerableVersions: finding.validatedTargetKnownVulnerableVersions ?? null,
--    recommendedAction: getRecommendedAction(finding),
-+    recommendedAction: getRecommendedAction(finding, plan?.packageManager),
-     runnableFixCommand: plan ? findSuggestedCommandForFinding(plan, finding) : null,
-     primaryParent: getPrimaryParent(finding),
-     rootDependencies: getRootDependencies(finding),
-diff --git a/src/output/sarif.ts b/src/output/sarif.ts
-index 1385441..a4ee15b 100644
---- a/src/output/sarif.ts
-+++ b/src/output/sarif.ts
-@@ -304,7 +304,7 @@ export function buildSarifOutput(
- 
-   for (const { finding, accepted } of taggedFindings) {
-     const level = severityToSarifLevel(finding.severity);
--    const action = getRecommendedAction(finding);
-+    const action = getRecommendedAction(finding, plan?.packageManager);
- 
-     // If the recommended fix for this finding lands on a version inside the
-     // project's configured release cooldown, surface that on the result so it
-diff --git a/src/output/spdx.ts b/src/output/spdx.ts
-index c0c7f49..4cf7712 100644
---- a/src/output/spdx.ts
-+++ b/src/output/spdx.ts
-@@ -179,7 +179,7 @@ function buildFindingAnnotation(
-   // The advisory IDs are already enumerated as SECURITY externalRefs, so the
-   // annotation carries only what SPDX has no field for: severity and the fix.
-   const parts = findings.map(finding => {
--    const fix = (plan ? findSuggestedCommandForFinding(plan, finding) : null) ?? getRecommendedAction(finding);
-+    const fix = (plan ? findSuggestedCommandForFinding(plan, finding) : null) ?? getRecommendedAction(finding, plan?.packageManager);
-     return `severity=${finding.severity}; advisories=${finding.vulnerabilities.length}; fix=${fix}`;
-   });
-   return {
-diff --git a/tests/output.test.ts b/tests/output.test.ts
-index 6cb31cd..720efd2 100644
---- a/tests/output.test.ts
-+++ b/tests/output.test.ts
-@@ -952,6 +952,38 @@ describe("output formatters", () => {
-     ]);
-   });
- 
-+  describe("getRecommendedAction for a parent that already permits the fixed version", () => {
-+    const finding = () =>
-+      createFinding({
-+        pkg: { name: "dompurify", version: "3.1.0", ecosystem: "npm", paths: [["project", "mermaid", "dompurify"]] },
-+        relationship: "transitive",
-+        dependencyPaths: [["project", "mermaid", "dompurify"]],
-+        recommendedParentUpgrade: undefined,
-+        firstFixedVersion: "3.4.17",
-+        recommendedNpmTransitiveRemediation: {
-+          kind: "update-parent-within-range",
-+          package: "mermaid",
-+          currentVersion: "11.0.0",
-+          targetChildVersion: "3.4.17",
-+          viaPath: ["project", "mermaid", "dompurify"],
-+          reason: "mermaid@11.0.0 already allows dompurify@3.4.17 within the current dependency range",
-+        },
-+      });
-+
-+    it("reads exactly as before on npm, and when no manager is given", () => {
-+      const npm = "mermaid already permits dompurify@3.4.17 - run `npm install` to pick it up.";
-+      expect(getRecommendedAction(finding())).toBe(npm);
-+      expect(getRecommendedAction(finding(), "npm")).toBe(npm);
-+      expect(getRecommendedAction(finding(), null)).toBe(npm);
-+    });
-+
-+    it.each(["pnpm", "yarn", "bun"] as const)("names `%s install` on that manager's project", (manager) => {
-+      expect(getRecommendedAction(finding(), manager)).toBe(
-+        `mermaid already permits dompurify@3.4.17 - run \`${manager} install\` to pick it up.`,
-+      );
-+    });
-+  });
-+
-   it("getRecommendedAction Tier 2: names the parent and is honest about no known safe version", () => {
-     const finding = createFinding({
-       relationship: "transitive",
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
-
-# Fix 54: resume-agent-skills: Phase 4 says Section 17 framings but framings are Section 19
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: vignzpie/resume-agent-skills
-- Bug report title: Phase 4 says 'Section 17 framings' but framings are Section 19
-- Bug report: number 3 ([open the bug report](https://github.com/vignzpie/resume-agent-skills/issues/3))
-- Project license: MIT
-- Language: Markdown
-- Test included: no
-- Patch file: [fixes/54-resume-agent-skills-3.patch](fixes/54-resume-agent-skills-3.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/54-resume-agent-skills-3.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-54-resume-agent-skills-3.html
-
-## The bug
-
-The Phase 4 draft template in resume-tailor/SKILL.md told the AI model to pull the headline from Section 17 framings. Section 17 is the achievements bank. The approved framings live in Section 19.
-
-## The fix
-
-One line in resume-tailor/SKILL.md now says Section 19 framings.
-
-## Files changed
-
-- resume-tailor/SKILL.md
-
-## How to use the fix
-
-1. Get a copy of the project vignzpie/resume-agent-skills.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 54-resume-agent-skills-3.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 3.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers two wordings and the fix takes the first one (Section 19). The project has no tests so no test is included.
-
-## Search words
-
-resume-agent-skills resume-tailor SKILL.md Phase 4 Section 17 framings Section 19 headline
-
-## The full patch
-
-`````diff
-diff --git a/resume-tailor/SKILL.md b/resume-tailor/SKILL.md
-index 8c59c0a..a969d57 100644
---- a/resume-tailor/SKILL.md
-+++ b/resume-tailor/SKILL.md
-@@ -94,7 +94,7 @@ Write `resume_<JD-ID>.md`. The structure is:
- 
- ```
- # <Name>
--<Headline tailored to the JD's role title — pull from Section 17 framings if available>
-+<Headline tailored to the JD's role title — pull from Section 19 framings if available>
- <Location · Email · Phone · LinkedIn · GitHub>
- 
- ## Summary
 `````
 
 [Back to the shelf](README.md)
