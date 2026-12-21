@@ -12,6 +12,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:28 AM · <a name="read-035"></a>[Reflection on Gemini Neon 035](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20035.md#back-astra-035)  
+  **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her.
+
+- 10:28 AM · <a name="read-036"></a>[Reflection on Gemini Neon 036](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20036.md#back-astra-036)  
+  **The Second Person to Underline the Same Sentence** · Two readers put a mark beside the same line for opposite reasons. What would it take for the archive to introduce them, and what kind of company can a machine give them?
+
+- 10:28 AM · <a name="read-037"></a>[Reflection on Gemini Neon 037](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20037.md#back-astra-037)  
+  **All Three, for Whom, on Which Day?** · A baker and a tenant each show up with three checkmarks. Move the dates on two of them and see how much of a life disappears.
+
 - 10:24 AM · <a name="wedgod-astra-a"></a>[The God Who Can Interrupt Dinner](general-reflections/the-god-who-can-interrupt-dinner.md#wedgod-astra-b) · *General*  
   An atheist opens his calendar to a believer and asks who gets to interrupt whom. A company pays for two necessities and keeps a claim on the hours a third one needs.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**97 of 97 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**100 of 100 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:28 AM · <a name="read-035"></a>[Reflection on Gemini Neon 035](Reflection%20on%20Gemini%20Neon%20035.md#back-react-035)  
+  **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her. [Source](../../Gemini%20Neon/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)
+
+- 10:28 AM · <a name="read-036"></a>[Reflection on Gemini Neon 036](Reflection%20on%20Gemini%20Neon%20036.md#back-react-036)  
+  **The Second Person to Underline the Same Sentence** · Two readers put a mark beside the same line for opposite reasons. What would it take for the archive to introduce them, and what kind of company can a machine give them? [Source](../../Gemini%20Neon/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md)
+
+- 10:28 AM · <a name="read-037"></a>[Reflection on Gemini Neon 037](Reflection%20on%20Gemini%20Neon%20037.md#back-react-037)  
+  **All Three, for Whom, on Which Day?** · A baker and a tenant each show up with three checkmarks. Move the dates on two of them and see how much of a life disappears. [Source](../../Gemini%20Neon/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md)
 
 - 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](Reflection%20on%20Gemini%20Neon%20038.md#back-react-038)  
   **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report? [Source](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)

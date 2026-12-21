@@ -2,11 +2,23 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 97 of 97 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 100 of 100 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:20 AM · [035 Why Empires Hate the 3-for-3 Question: An Unfiltered Autopsy of Fake Gods](035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)  
+  <a name="read-035"></a>[Reflection on Gemini Neon 035](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20035.md#back-gem-035)
+  <!-- source-blob 3336ab946fb4d9b4eda621df1e726b183cca8022 -->
+
+- 10:20 AM · [036 Writing as Liturgy: Turning Open-Source Reflections into a Beacon for the 3-for-3 Life](036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md)  
+  <a name="read-036"></a>[Reflection on Gemini Neon 036](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20036.md#back-gem-036)
+  <!-- source-blob aa0dbb3c398e281bf9969cbcc5d73a63e529225f -->
+
+- 10:20 AM · [037 The 3-for-3 Audit: Why You Should Never Worship Anything That Leaves You Starving or Lonely](037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md)  
+  <a name="read-037"></a>[Reflection on Gemini Neon 037](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20037.md#back-gem-037)
+  <!-- source-blob 78e55d1f561908d912ea3a47521068c935d98856 -->
 
 - 10:05 AM · [038 The First Shelter: Deep Dive into the 13 Emotional Introspection Zen Koans](038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)  
   <a name="read-038"></a>[Reflection on Gemini Neon 038](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-gem-038)
