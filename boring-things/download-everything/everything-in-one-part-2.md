@@ -1,11 +1,27 @@
 # Everything in one file part 2 of 4
 
-This part joins 395 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 411 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/unanswered-questions/try-block-order.md
+- 1-research-click-here-first/unanswered-questions/turkish-para.md
+- 1-research-click-here-first/unanswered-questions/urljoin-safety.md
+- 1-research-click-here-first/unanswered-questions/zstd-many-frames.md
+- 1-research-click-here-first/voynich-manuscript/README.md
+- 1-research-click-here-first/voynich-manuscript/findings.md
+- 1-research-click-here-first/voynich-manuscript/location-guess.md
+- 1-research-click-here-first/voynich-manuscript/reading-without-words-reflection.md
+- 1-research-click-here-first/voynich-manuscript/second-pass.md
+- 1-research-click-here-first/word-evolution/README.md
+- 1-research-click-here-first/word-evolution/bonus-runs.md
+- 1-research-click-here-first/word-evolution/experiments.md
+- 1-research-click-here-first/word-evolution/reflections.md
+- 1-research-click-here-first/word-evolution/second-pass.md
+- 1-research-click-here-first/word-evolution/try-the-program.md
+- 1-research-click-here-first/word-spirals/README.md
 - 1-research-click-here-first/word-spirals/findings.md
 - 1-research-click-here-first/writing-rules/README.md
 - 1-research-click-here-first/writing-rules/editing-lessons.md
@@ -401,6 +417,908 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/try-block-order.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/try-block-order.md
+
+# Why "Move to square b0" printed before the row error in a try block exercise
+
+## Link to the original question
+
+https://discuss.python.org/t/98946
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) rebuilt the exercise in a single chat on 12 November 2026 from the text of the post (the screenshot in the post was not readable) and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+On 16 July 2025 somebody asked on the Python help forum about a code-ordering exercise from an online textbook.
+The exercise has a function get_column that raises a ValueError for a column outside a to h and a function get_row that raises a ValueError for a row outside 1 to 8 and a try block that gets both values and prints the move.
+For the input "b 0" the submitted program printed "Move to square b0" and then "Row must be between 1 and 8" while the expected output was only the error line.
+The asker wondered whether the textbook site was wrong.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+- An ordering with the print line before the row check printed both lines for the input b 0 which matches the output the asker reported.
+- An ordering with both value lines first and the print line last printed only "Row must be between 1 and 8" for the input b 0 which matches the expected output.
+- Both orderings printed "Move to square b3" for the input b 3 and the column error for the input k 3.
+
+## Best-guess answer
+
+The expected output of the site is correct because a raised error stops the try block at the line where the error happens and jumps to the except block so every line that ran before the error has already had its effect.
+The print line therefore has to come after both value lines:
+
+try:
+    column = get_column()
+    row = get_row()
+    print(f"Move to square {column}{row}")
+except ValueError as excpt:
+    print(excpt)
+
+The check file named chess_move.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/turkish-para.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/turkish-para.md
+
+# When did the Turkish para stop being money (a partial answer)
+
+## Link to the original question
+
+https://en.wikipedia.org/wiki/Wikipedia:Reference_desk/Humanities
+
+The question sits in the section dated 4 September on that page and the page may have been moved into the archive of the help board since the search.
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) did the search in a single chat on 12 November 2026 and no other person has checked the sources yet which means the answer on this page is an unconfirmed best guess.
+
+## The question
+
+Somebody asked on the Wikipedia Reference Desk (Humanities) when the Turkish para was formally abolished as a subdivision of the kuruş (40 para made 1 kuruş and 100 kuruş made 1 lira).
+The helpers on the board got as far as a report that the last para coin was minted in 1942 and the formal ending stayed unconfirmed.
+
+## What the records show
+
+1. The Turkish State Mint lists the 10 para coin as entering circulation in 1940 and leaving circulation in 1950. The 10 para coin was the last para coin issued in Turkey so 1950 is the year the last para coin stopped being legal money. Source: https://www.darphane.gov.tr/cumhuriyet-donemi-tedavul-paralari
+
+2. Turkish newspapers in 1941 and 1942 printed a Finance Ministry notice that withdrew the old nickel 5 para and 10 para and 20 para coins because enough scalloped 1 kuruş coins and bronze 10 para coins had been struck. The notice gave one more year for handing the old coins in at government cash offices and Central Bank branches. The scans are garbled around the dates so the cutoff date of 1 July 1942 is a best reading from three scans. Source: https://www.gastearsivi.com/gazete/son_posta/1942-06-10/8
+
+3. A Turkish parliament document from the late 1960s shows the coin law (law number 6797) being amended with a list of permitted coins that runs from 2.5 lira down to 1 kuruş. No para coin could be legally struck under that list because the smallest permitted coin was 1 kuruş. Source: https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d03/c004/mm__03004072ss0102.pdf
+
+## Best-guess answer
+
+One possibility that fits all three records is that Turkish lawmakers never passed a single act abolishing the para and that the para ended in steps: the old nickel para coins stopped circulating in mid-1942 and the last para coin was withdrawn in 1950 and later coin law allowed no coin below 1 kuruş.
+
+## What is still open
+
+The Turkish Official Gazette archive refuses automated readers so the withdrawal notice for the bronze 10 para coin (probably printed in 1949 or 1950) was not read.
+A person who opens the Official Gazette issues from 1949 and 1950 could confirm the exact day and could check for an explicit abolition sentence.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/urljoin-safety.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/urljoin-safety.md
+
+# Is the Python function urljoin unsafe with web addresses from strangers
+
+## Link to the original question
+
+https://discuss.python.org/t/109165
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python version 3.13.18 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
+
+## The question
+
+On 21 September 2026 somebody asked on the Python help forum (discuss.python.org topic number 109165) whether the standard Python function urljoin is known to be weak against hostile input and whether a ticket exists about the weakness.
+The function urljoin combines a base web address with a second piece of a web address.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+The base address in every test was https://good.example/app/ and the test asked whether the combined address still pointed at good.example.
+
+- The input slash then a tab character then slash then evil.example produced https://evil.example because Python deletes the tab character and two slashes in a row mean "go to a different website".
+- The same jump to evil.example happened with a newline character or a carriage return character between the two slashes.
+- The same jump happened with two spaces in front of two slashes and with a control character in front of two slashes because Python strips those characters from the front.
+- The input with the tab written as the three characters %09 stayed on good.example because Python deletes only a real tab character.
+- An ordinary input such as page.html stayed on good.example.
+
+## What the Python documentation says
+
+The Python documentation states that tab and newline characters are removed from a web address at any position since Python version 3.10 and that leading control characters and spaces are stripped. The documentation says the removal follows the web address standard that web browsers use. Source: https://docs.python.org/3/library/urllib.parse.html
+
+The same documentation warns that urljoin is generally not secure with a second piece that an attacker controls.
+
+A public security write-up from the Google security research team describes a real chain of redirects on the Python package website that used the slash and tab and slash input. Source: https://github.com/google/security-research/security/advisories/GHSA-6hc9-758f-7r98
+
+## Best-guess answers to the three questions in the post
+
+1. The weakness is real and known because the tests reproduce the jump to another website and the documentation carries a warning about attacker-controlled input.
+2. The removal of tab and newline characters was added on purpose so a replacement inside Python would be a design decision for the Python maintainers. A program can protect itself today by comparing the website name of the combined address with the website name of the base address and the test file shows that the comparison caught every jump in the list above.
+3. The search for this page found the two code changes that added the character removal (CPython pull requests 25727 and 25923 and the later change numbered 102153) and found no ticket that asks for urljoin itself to be replaced. A ticket could still exist because the search was a web search and not a search inside the Python issue tracker.
+
+The test file named urljoin_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/zstd-many-frames.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/zstd-many-frames.md
+
+# Packing several files into one .zst archive without loading a whole file into memory
+
+## Link to the original question
+
+https://discuss.python.org/t/105705
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 with the package backports.zstd (which offers the same interface as the compression.zstd module of Python 3.14) and no other person has rerun the test yet which means the page is unconfirmed. The test did not run on Python 3.14 itself.
+
+## The question
+
+On 13 January 2026 somebody asked on the Python help forum how to combine several data files into one ZSTD archive with every file compressed as an independent frame so that single files can be pulled out later.
+The posted program for the standard library module read each whole file into memory with read_bytes and the asker worried about running out of memory on large files.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test compressed a 48 MiB file and a 20 MiB file into one archive by reading 1 MiB at a time.
+
+- Peak Python memory while compressing was about 2 MiB which is far below the 48 MiB size of the larger file.
+- Each frame decompressed alone to exactly the original file.
+- Each frame stored the correct content size (50329632 bytes and 20970680 bytes).
+- The whole archive decompressed to both files joined together.
+
+## Best-guess answer
+
+The following loop worked in the test:
+
+CHUNK = 1 << 20
+cctx = zstd.ZstdCompressor(options=options)
+with open(output_file, "wb") as f_out:
+    for src in file_to_compress:
+        cctx.set_pledged_input_size(src.stat().st_size)
+        with open(src, "rb") as fin:
+            while chunk := fin.read(CHUNK):
+                f_out.write(cctx.compress(chunk))
+        f_out.write(cctx.flush(zstd.ZstdCompressor.FLUSH_FRAME))
+
+The call cctx.compress(chunk) feeds one piece at a time and the call cctx.flush with FLUSH_FRAME closes the frame of the current file so the next file starts a new frame.
+Recording f_out.tell() before each file gives the byte position where each frame starts which is the information needed for pulling out a single file later.
+The test left out the multi-thread setting (nb_workers) so the behavior with several worker threads is untested.
+
+The test file named zstd_frames.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/voynich-manuscript/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/README.md
+
+# Voynich manuscript
+
+This folder holds three pages about the Voynich manuscript which is an unreadable book from the early 1400s.
+
+- [findings.md](findings.md) tells who probably made the book (five scribes and fifteen calfskins and a castle drawing that points to northern Italy) and how the book was built and what spelling-pattern tests add.
+- [location-guess.md](location-guess.md) guesses where the book was made by reading eight drawing clues such as a crossbow archer and forked castle walls and baggy sleeves the way a map-guessing player reads a street photo.
+- [second-pass.md](second-pass.md) reports a second run of the spelling-pattern tests on 12 November 2026 where the main result came out again and the claim about one-way writing came out weaker.
+- [reading-without-words-reflection.md](reading-without-words-reflection.md) is a short reflection that uses the unreadable book as a picture for understanding a person who has not put a feeling into words such as by noticing a face and a posture and offering an open guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/voynich-manuscript/findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/findings.md
+
+# The Voynich manuscript: who made the unreadable book and how the book was built
+
+The Voynich manuscript is a handwritten book from the early 1400s that nobody has been able to read because the writing uses an alphabet that matches no known language or code.
+The first half of this page tells the human story of the book from published research and the second half reports spelling-pattern tests that an AI model (Claude) ran on 11 November 2026.
+No other person has rerun the tests in the second half yet which means every number in the second half is a single unconfirmed analysis.
+An AI chatbot reran the tests in a new session on 12 November 2026 and the page named second-pass.md in this folder reports which numbers came out again and which claim came out weaker.
+
+## The people and the place
+
+- Laboratory workers at the University of Arizona dated samples of the pages in 2009 and the dates fell between 1404 and 1438 which means the animal skins come from a time before printed books existed in Europe.
+- The pages are made of calfskin and the whole book used the skins of at least fourteen or fifteen calves which suggests a person with money paid for the book because calfskin was costly.
+- One tiny drawing of a castle has wall tops shaped like the forked tail of a swallow and builders used that shape most often around the city of Verona in northern Italy which is one reason researchers guess the book was made in northern Italy.
+- An archer drawn on the page for the star sign Sagittarius wears a hat in the style of the city of Florence which is a second clue that points toward northern Italy.
+- The plant drawings resemble a family of plant books that copyists in northern Italy made in the 1400s for physicians and pharmacists which suggests the makers lived close to working healers.
+- The names of the months beside the star-sign drawings are written in ordinary Latin letters with spellings that fit France or northwest Italy and a few margin words look like German which means the place of origin is a best guess and not a settled fact.
+- A handwriting study published in 2020 sorted the writing into five different hands which means five different scribes probably shared the work and the book was probably a team project and not the doodling of one person.
+- The five scribes divided the work by subject because several scribes shared the long plant section and one scribe wrote the star and sky pages and another scribe wrote the bathing pages and two scribes wrote the pages of short starred paragraphs.
+- The scribes made very few corrections which suggests every scribe already knew the strange alphabet well before starting.
+
+## What the pictures show
+
+- The drawings show plants that mostly match no known species and star charts and star signs and hundreds of small naked women.
+- Many of the women stand in pools of green or blue liquid joined by pipes and tubes which is why researchers call that part of the book the bathing section.
+- One research team proposed in 2024 that part of the book concerns sex and conception and the health of women because a physician of the same period wrote about plants and women and baths and the sky and advised hiding such knowledge in secret letters.
+- The colored paint was put on rather roughly and possibly by a later person which means the ink outlines are the more trustworthy record of what the first makers drew.
+
+## How the book was built
+
+- The book is made of large calfskin sheets folded in half so each folded sheet gives two leaves and four pages and the folded sheets are nested inside each other in bundles like a stack of folded newspapers.
+- Gaps in the old page numbers suggest the book once had at least 272 pages and about 240 pages survive today which means some sheets went missing over the centuries.
+- The cover is goatskin and the cover was added centuries later which means the present binding is not the binding the makers knew.
+- In several bundles of the plant section the sheets of one scribe sit nested between the sheets of another scribe (for example one bundle runs scribe 1 then scribe 2 then scribe 1 four times then scribe 2 then scribe 1) which means each scribe wrote whole folded sheets and somebody later interleaved the sheets.
+- A painted stream of water leaves a bath on the back of leaf 78 and continues on the front of leaf 81 and those two pages are far apart in the bound book but sit side by side on one unfolded sheet which suggests the painter worked on single sheets before anyone bound the book.
+- A study published in October 2026 proposed that the book began as loose folded sheets that were never meant to be nested and that a person who could not read the writing later bound the sheets in the wrong order.
+- The same study pointed to a large water stain in the upper margin of some pages as more evidence because the stain can show which sheets once lay on top of each other.
+
+## The journey of the book
+
+- The earliest probable owner was a physician and alchemist in the German city of Augsburg and the first confirmed owner was an alchemist in Prague in the 1600s.
+- A book dealer bought the manuscript in 1912 from a Jesuit college near Rome and the manuscript carries the name of that book dealer today.
+- The rare book library of Yale University has held the manuscript since 1969 and the library put pictures of every page online in 2020 so anyone can look at the pages.
+- Code breakers who cracked military codes in both world wars tried to read the manuscript and failed.
+
+## Could the words be meaningless
+
+- A researcher showed in 2026 that a cipher worked by hand with tools from the 1400s can turn Latin or Italian into text that resembles the manuscript which means a real hidden message is possible.
+- Volunteers who were asked to write pages of invented nonsense produced text with similar statistics because the volunteers kept copying and slightly changing words they had already written which means meaningless filler is also possible.
+- Nobody knows yet which of the two possibilities is true.
+
+## What the spelling-pattern tests on this page add
+
+The tests below support three parts of the human story with a different kind of evidence which is the drift of spelling habits from page to page.
+
+- The bound order of the pages is probably not the order in which the scribes wrote the pages.
+- Each scribe probably wrote one folded sheet at a time from the first page of the sheet to the fourth page.
+- Nearly every page ends exactly where a paragraph ends which could mean the scribes fitted the text to each page.
+
+## Method
+
+The main test gives a "next page" score to a pair of pages by comparing three-letter chunks in the last four lines of one page with the first four lines of another page because the spelling habits of a writer drift slowly and pages written back to back share habits.
+The score ranks the true candidate page among all candidate pages by the same scribe in the same section so 0.50 means chance and 1.00 means the top match.
+
+## Results
+
+- The back of a leaf scored 0.67 as the continuation of the front of the same leaf across 68 leaves which shows the test detects real back-to-back writing.
+- The facing page in the bound book scored 0.54 across 46 pairs which is near chance and suggests the bound order is not the writing order.
+- The step from the back of the first leaf of a folded sheet to the front of the second leaf of the same folded sheet scored 0.79 across 26 sheets and the sheet partner was the top match in 9 of 26 cases where chance predicts about 2.
+- The same sheet partner in the reverse direction scored 0.54 across 31 cases which suggests the scribe's hand moved one way through each folded sheet.
+- A different sheet in the same bundle scored 0.51 across 83 comparisons which suggests the effect belongs to the single folded sheet and not to the bundle.
+- The pattern held in three transcriptions (ZL and IT and RF) and under 36 measurement settings.
+- 176 of 177 pages with running text end exactly at a paragraph end which means almost no paragraph runs across a page break.
+- The 24 folded sheets by scribe 1 in the plant section differ along one main word-habit contrast and sheets in the same bundle sit close together on the contrast (about 1 chance in 800 under shuffling) which could mean the binder kept piles of sheets together.
+- Sheets by different scribes matched in word mix at 0.30 and sheets by the same scribe matched at 0.53 while two halves of one sheet matched at 0.56 which argues against a separate cipher for every sheet and leaves a per-scribe difference open.
+
+## What is not new and what might be new
+
+A study published in October 2026 in the journal Digital Medievalist ("Singulion Structure and the Voynich Manuscript") had already reported that the two halves of a folded sheet resemble each other more than facing pages do.
+The direction test and the same-bundle control and the paragraph-end count might be additions but the author of this folder could not open the full journal article to check.
+
+## Limits
+
+- The test tracks the order in which a scribe wrote and cannot show the order a reader was meant to follow.
+- The order of the sheets remains unknown because sheet-to-sheet scores were only slightly above chance.
+- Several versions of the analysis were tried before the ranking version which raises the risk of a lucky result.
+
+## Sources for the human story
+
+- Encyclopedia entry with the dating and the calfskins and the page counts and the ownership history: https://en.wikipedia.org/wiki/Voynich_manuscript
+- Article on the five scribes and the castle and the archer and the plant books: https://www.theartnewspaper.com/2025/05/05/the-voynich-manuscript-revealed-five-things-you-probably-did-not-know-about-the-medieval-masterpiece
+- Article on how the five scribes divided the work: https://www.unseenhistories.com/the-voynich-manuscript-garry-shaw/
+- Report on the October 2026 study about the wrong page order and the water stain: https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds
+- Page on the painted stream of water that crosses from leaf 78 to leaf 81: https://ciphermysteries.com/the-voynich-manuscript/voynich-codicology
+- Article on the proposal about sex and conception: https://phys.org/news/2024-04-years-voynich-manuscript-mystery-sex.pdf
+- Article on the hand cipher: https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript
+- Article on the bathing drawings and the purchase near Rome: https://www.smithsonianmag.com/smart-news/6-things-know-about-mysterious-voynich-manuscript-180964847/
+
+The program files behind every number on this page sit in the folder named boring-things at the top of this project inside the folder named research-program-files.
+
+
+---
+
+# FILE: 1-research-click-here-first/voynich-manuscript/location-guess.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/location-guess.md
+
+# Where was the Voynich manuscript made: a clue-by-clue location guess
+
+This page treats the Voynich manuscript like a round of a map-guessing game which means every drawing detail is read as a clue about where and when the makers lived.
+An AI model (Claude) gathered the clues on 11 November 2026 from published descriptions by researchers and the AI model did not look at the page pictures directly which means every clue below rests on what other people reported seeing.
+Several sources are blogs and forums run by long-time hobby researchers and not journals which means a careful reader could treat the clue list as leads to check and not as settled facts.
+
+## The verdict first
+
+Here is the best guess: the makers probably worked in the borderland around the Alps where northern Italian and southern German habits of drawing met which means somewhere in the band from northern Italy up through the Tyrol and the Lake Constance region.
+
+- The castle clue and the plant-book clue point to northern Italy.
+- The star-sign clues point to German-speaking lands.
+- A workshop in the Alpine borderland could explain both sets of clues because artists there could see Italian castles and German calendars.
+- The date clues agree with each other because the clothing fashions fit the years 1400 to 1430 and the laboratory dating of the pages gave 1404 to 1438.
+- The guess is moderate and not firm because every clue can be copied from an older picture by an artist living somewhere else.
+
+## Clue 1: the castle with forked wall tops
+
+- What researchers see: a small castle on the large fold-out page has wall tops shaped like the forked tail of a swallow.
+- Where the clue points: northern Italy and the nearby Alps because the forked shape began as a badge of one political side in the Italian city wars and still stands on castles from the Aosta valley to Verona.
+- How strong: moderate because collectors of old coats of arms report the forked shape as common in Italian sources and uncommon in German sources and absent from the French and English sources checked so far.
+- What could fool a guesser: old manuscripts sometimes show forked wall tops in countries that never built forked wall tops which means the artist could have copied a picture and never seen such a castle.
+- A second limit: many castles got forked wall tops during repairs centuries later so a castle that has forked wall tops today does not prove the same castle had forked wall tops before 1450.
+
+## Clue 2: the archer with legs and a crossbow
+
+- What researchers see: the star sign Sagittarius is drawn as a standing man with two legs who holds a crossbow where most old star-sign pictures show a creature that is half man and half horse with a longbow.
+- Where the clue points: German-speaking lands because a researcher who compared the whole set of star-sign pictures reported the crossbow version only in works from German-speaking areas.
+- A narrower pointer: a second researcher who mapped the human archer pictures reported a cluster in southern Germany and northern Switzerland.
+- A date pointer: the same researcher reported that most pictures had gone back to longbows by the middle of the 1400s which fits a book made in the early 1400s.
+- How strong: moderate because the comparison sets were built by hobby researchers and nobody has published a full count in a journal.
+
+## Clue 3: the crayfish and the courting couple
+
+- What researchers see: the star sign Cancer is drawn as a crayfish or lobster and the star sign Gemini is drawn as a clothed man and woman holding hands where the older tradition shows two male twins.
+- Where the clue points: Europe north of the Alps because one survey of several hundred old star-sign sets found the crayfish in about three quarters of the German examples while French examples mixed crabs and crayfish.
+- The couple pointer: the same survey reported that the closest matches for the clothed couple come from the lands of the old German empire.
+- How strong: weak to moderate because the crayfish also appears outside Germany and the couple is described as uncommon everywhere.
+
+## Clue 4: the baggy sleeves
+
+- What researchers see: the archer wears a tunic with sleeves that are baggy at the elbow and tight at the wrist and the women in the star-sign pages wear dresses with long cut sleeves.
+- Where the clue points: the years 1400 to 1430 because researchers who collected dated pictures found the baggy-elbow sleeve all over European book painting in those three decades and rarely afterward.
+- How strong: fairly strong as a date clue because the clothing date and the laboratory date of 1404 to 1438 were reached by unrelated methods and overlap.
+- What the clue cannot do: the baggy sleeve was an international fashion which means the sleeve gives a date and does not give a place.
+- A disagreement to report: one forum writer judged the women's dress to be closest to French fashion which is an opinion that does not fit the German star-sign clues.
+
+## Clue 5: the plant pictures
+
+- What researchers see: the plant pages resemble a family of plant books made in northern Italy in the 1400s for physicians and pharmacists.
+- Where the clue points: northern Italy.
+- How strong: moderate because the resemblance is a judgment about drawing style and the Voynich plants themselves match no known species.
+
+## Clue 6: the month names written in ordinary letters
+
+- What researchers see: someone wrote month names such as "aberil" and "augst" and "octembre" beside the star signs in ordinary Latin letters and in darker ink than the main writing.
+- What the darker ink suggests: a later reader added the month names which means the month names tell where an early owner came from and not where the makers lived.
+- Where the clue points: a speaker of a French-like language because researchers have matched the spellings to southern French and Catalan and northern French and nobody has settled which.
+- One concrete match: the odd spelling "octembre" also appears on a brass star-measuring tool from Picardy in northern France from the 1300s.
+- How strong: weak for locating the makers and useful for tracing where the book traveled.
+
+## Clue 7: the German words on the last page
+
+- What researchers see: the last page has a few lines in ordinary letters that include "so nim" which was a very common opening in German recipes ("so take") and "pox leber" which means the liver of a male goat.
+- Where the clue points: a German-speaking writer and one researcher places the handwriting style mainly in northeast Switzerland and southwest Germany.
+- What the clue suggests: a later owner probably wrote the lines because researchers judge the handwriting to differ from the main scribes which again describes where the book traveled.
+- How strong: moderate for "a German speaker held the book early" and weak for "the makers spoke German".
+
+## Clue 8: the trail of owners
+
+- The earliest probable owner was a physician and alchemist in Augsburg in southern Germany and the first confirmed owner was an alchemist in Prague.
+- Where the clue points: the book was in German-speaking and Czech lands by about 1600 which fits a start somewhere in or near the Alps and does not prove such a start because books travel.
+
+## Guesses that the clues argue against
+
+- A claim that the book came from Mexico fits poorly because the pages were dated to 1404 through 1438 and Europeans first reached Mexico in 1519 and the star-sign pictures follow European calendar habits.
+- A purely southern Italian or Spanish origin fits poorly because the crossbow archer has not been reported from those regions.
+
+## What would make the guess firmer
+
+- A journal-quality count of every dated star-sign set with a crossbow archer could confirm or break the German pointer.
+- A list of castles proven to have forked wall tops before 1440 could narrow the castle clue from a whole region to a few valleys.
+- A match between the handwriting of the main scribes and dated documents from one town would outweigh every picture clue because handwriting is tied to where a scribe trained.
+
+## Sources
+
+- Comparison of the whole star-sign set with other manuscripts: https://stephenbax.net/?p=1755
+- Notes on the crossbow archer and the lobster: https://stephenbax.net/?p=1656
+- Maps and counts of archer and crayfish pictures: https://voynichportal.com/category/the-voynich-zodiac-wheels/ and https://voynichportal.com/tag/sagittarius/
+- Study of the baggy-elbow sleeves and their dates: https://herculeaf.wordpress.com/2018/11/13/the-golden-age-of-baggy-elbowed-tunics/
+- Forum threads on sleeves and dress: https://www.voynich.ninja/thread-2495.html and https://www.voynich.ninja/thread-2509-page-2.html
+- Month names and the Picardy tool: https://stephenbax.net/?p=1226 and http://inamidst.com/voynich/months
+- Essay on the notes in ordinary letters: https://voynichthoughts.wordpress.com/wp-content/uploads/2010/02/marginalia.pdf
+- Last-page German words: https://herculeaf.wordpress.com/2023/05/17/you-bastard-script-exploring-paleography/ and https://www.voynich.ninja/thread-4364-page-6.html
+- Handwriting region of the last page: https://voynichportal.com/page/18/
+- Forked wall tops: https://www.medievalists.net/2017/01/crenellations-crowning-castles/ and https://www.voynich.ninja/archive/index.php/thread-3643-5.html
+- Castle and plant-book clues: https://www.theartnewspaper.com/2025/05/05/the-voynich-manuscript-revealed-five-things-you-probably-did-not-know-about-the-medieval-masterpiece
+
+
+---
+
+# FILE: 1-research-click-here-first/voynich-manuscript/reading-without-words-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/reading-without-words-reflection.md
+
+# When the words cannot be read what else can a person still read?
+
+> **About this page:** An AI chatbot (Claude) wrote this short reflection and the two points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection. The reflection borrows the unreadable book from this folder as a picture for understanding another person and makes no new claim about the book.
+
+A very old handwritten book sits in a library and no living reader can read the words. A reader can still learn from the book in other ways. A reader can look at how the book appears because even lines and hand-colored drawings of plants and stars show that the maker took care. A reader can learn where and when the book was made in the way a visitor can learn the history of a village without speaking the village's language. A reader can notice which written marks repeat often in the way a listener can hear the rhythm of speech before knowing a single word. A reader can also make a guess from the place the book came from such as "here is a possibility: the maker hid the words because the pages hold something valuable such as records of wealth". Each of those observations is a small clue and several small clues together give a rough first understanding. A visitor in a village learns the same way when a villager points at water and says a word.
+
+A person who has not put a feeling into words can be understood in the same way. That person still has a face and a posture and habits and a recent history. A listener can notice those things and offer a gentle guess that also says why the listener is asking and what the listener can give. An example is "I noticed quiet after that phone call so I wonder if the call held something important to you and I am asking because I want to support you and I am available to talk now or later". Quiet can come from many places such as sadness or deep thought or relief. So a guess built from a person's face and posture and habits stays a guess until the person confirms the guess because the person is the one who knows what the quiet holds.
+
+- A book whose words cannot be read still gives clues through how the book looks and where the book was made and which written marks repeat so a reader can build a rough first understanding.
+- A listener can notice that a person went quiet and offer a guess in sentences that start from "I" such as "I wonder if that call held something important to you and I am asking because I want to support you and I am available to talk now or later".
+
+
+---
+
+# FILE: 1-research-click-here-first/voynich-manuscript/second-pass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/second-pass.md
+
+# A second pass on the Voynich spelling-pattern tests
+
+November 12 2026
+
+## What this page is
+
+The page named findings.md in this folder reports spelling-pattern tests on the Voynich manuscript which is a handwritten book from the early 1400s that nobody has been able to read. The page named findings.md says no other person has rerun the tests. This page reports a second pass by an AI chatbot (Claude) in a new working session on 12 November 2026.
+
+The second pass had three parts.
+
+- Part one reran the four original programs without any change to see whether the same numbers come out.
+- Part two wrote a new program that shares no code with the original programs to see whether the main result survives different measuring choices.
+- Part three recounted the pages that end at a paragraph end and added a check that does not depend on marks added by the people who typed the text.
+
+A second pass by the same kind of AI chatbot is weaker evidence than a rerun by a person because the same kind of chatbot could repeat the same kind of mistake.
+
+## Words used on this page
+
+- A folded sheet is one large piece of calfskin folded in half which gives two leaves and four pages.
+- The sheet partner of a page is the page that sits beside that page when the folded sheet is opened flat.
+- The forward step goes from the back of the first leaf of a folded sheet to the front of the second leaf of the same folded sheet.
+- The backward step goes from the back of the second leaf of a folded sheet to the front of the first leaf of the same folded sheet.
+- A "next page" score ranks the true page among all candidate pages by the same scribe in the same section so 0.50 means chance and 1.00 means the top match.
+
+## Part one: the original programs give the same numbers again
+
+The typed copies of the manuscript came from two public GitHub repositories because the workspace of the chatbot could not reach the site voynich.nu. The two repositories held files with identical digital fingerprints and one repository lists the same fingerprint for the copy named ZL version 3b dated 13 May 2025.
+
+Every number that the rerun printed matched the page named findings.md.
+
+- The back of a leaf as the continuation of the front of the same leaf scored 0.67 across 68 leaves again.
+- The facing page in the bound book scored 0.54 across 46 pairs again.
+- The forward step scored 0.79 across 26 sheets again and the sheet partner was the top match in 9 of 26 cases again.
+- The backward step scored 0.54 across 31 cases again.
+- A different sheet in the same bundle scored 0.51 across 83 comparisons again.
+- All 36 measurement settings printed again and the forward step scored between 0.54 and 0.88 across the 36 settings while the backward step scored between 0.40 and 0.63.
+
+## Part two: a new program with different measuring choices
+
+Every measuring choice in the new program was fixed before the first run because the page named findings.md warns that several versions were tried before the final version. The new program differs from the original programs in four ways.
+
+- The new program reads the typed copy with a parser written from scratch.
+- The new program compares the last third of the lines of one page with the first third of the lines of another page where the original programs compared four lines with four lines.
+- The new program counts two-letter chunks where the main original test counted three-letter chunks.
+- The new program measures closeness with a different formula (a formula named Jensen-Shannon divergence which compares how often each chunk appears).
+
+Results of the new program on the copy named ZL (the copies named IT and RF gave results within 0.05 of the ZL results on every line):
+
+- The forward step scored 0.78 across 30 sheets which agrees with the original 0.79.
+- A shuffle test put a randomly chosen candidate page in place of the true sheet partner 100000 times and no shuffle scored as high as 0.78 which means the forward step result is very unlikely to be luck.
+- The facing page in the bound book scored 0.54 across 44 pairs which agrees with the original 0.54.
+- The back of a leaf as the continuation of the front of the same leaf scored 0.73 across 74 leaves which is a little higher than the original 0.67.
+- The backward step scored 0.63 across 35 cases which is higher than the original 0.54.
+
+## The part of the original finding that looks weaker
+
+The page named findings.md says the hand of a scribe moved one way through each folded sheet because the forward step scored 0.79 and the backward step scored 0.54. The second pass supports a softer version of that claim.
+
+- The backward step in the new program scored 0.63 and resampling the 35 cases gave a likely range from 0.52 to 0.73 which sits above chance.
+- The gap between the forward step (0.78) and the backward step (0.63) was 0.15 and a shuffle of the forward and backward labels produced a gap that large about 3 times in 100.
+- A wrong-ends control compared the top lines of the first page with the bottom lines of the sheet partner which reverses the direction of reading. The wrong-ends control scored 0.67 and the right ends scored 0.78.
+- The right ends beat the wrong ends on 14 sheets and lost on 10 sheets and tied on 6 sheets and a sign-flip test produced a gap that large about 7 times in 100.
+
+Here is a guess about what the numbers mean. Two effects could be mixed together. The first effect could be that all four pages of one folded sheet share spelling habits because a scribe wrote the whole folded sheet in one sitting. The second effect could be a smaller extra match in the forward direction because the scribe wrote the four pages in order. The second pass supports the first effect strongly and supports the second effect only weakly because 3 in 100 and 7 in 100 are not rare enough to rule out luck.
+
+## Part three: pages that end at a paragraph end
+
+The page named findings.md says 176 of 177 pages with running text end exactly at a paragraph end. No program for that count was in the repository so the chatbot wrote a new counting program.
+
+- The recount found 175 of 176 ordinary pages ending at a paragraph end and 204 of 206 pages when the fold-out pages are included. The recount is one page away from the original count and the reason for the one-page gap is unknown.
+- The count has a weak spot because the paragraph-end marks were added by the people who typed the text. A typist could mark the bottom of every page as a paragraph end by habit.
+- A line-length check avoids the weak spot because a line that ends a paragraph usually stops short of the right margin. Lines inside a paragraph were shorter than 0.8 of the usual line length on the same page only 7 percent of the time (3012 lines). Lines that end a paragraph in the middle of a page were that short 75 percent of the time (472 lines). The last line of a page was that short 85 percent of the time (175 pages).
+
+The line-length check supports the claim that pages end where paragraphs end because the last line of a page behaves like a paragraph-ending line and not like a line inside a paragraph.
+
+## What stays unproven
+
+- No person has rerun either pass which means every number on this page is still unconfirmed by a human.
+- The second pass used the same typed copies as the first pass so a mistake inside the typed copies would affect both passes.
+- The second pass cannot show whether the writing has meaning because spelling habits could drift in the same way in real language and in invented filler.
+- The chatbot still could not open the full journal article from October 2026 about folded sheets so the overlap with that article is still unknown.
+
+## How to check this page
+
+The programs are named second_pass.py and paragraph_ends.py and sit in the folder boring-things/research-program-files/voynich-scripts in this repository. Both programs need Python with the numpy package and the three typed copies inside a folder named data. The program second_pass.py takes a few minutes and the program paragraph_ends.py takes a few seconds.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-evolution/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/README.md
+
+# Word evolution
+
+This folder holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive.
+
+- [experiments.md](experiments.md) reports what happened in the experiments.
+- [try-the-program.md](try-the-program.md) explains two ways to run the live program with sliders and ten separate agents.
+- [live-program.html](live-program.html) is the program itself and runs in a web browser after downloading.
+- [second-pass.md](second-pass.md) reports a second run of two of the tests on 12 November 2026 with fourteen new starting points where the main results came out again and one time range came out wider.
+- [bonus-runs.md](bonus-runs.md) reports twenty runs that measure the story bonus and the fresh-words bonus with five starting points each where the story bonus cut scenes and commands in every run and the fresh-words bonus cut repeats in every run.
+- [reflections.md](reflections.md) holds reflections by an AI chatbot that connect results of the experiment to people such as why an added letter has to pay for a memory slot and why a reward that arrives after the work is over cannot guide the work.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-evolution/bonus-runs.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/bonus-runs.md
+
+# Twenty runs that measure the two bonuses in the word evolution experiment
+
+November 12 2026
+
+## What this page is
+
+The page named experiments.md in this folder describes a "reader" which is a scoring program that picks which copied strings survive. The reader on this page scores one long string by the number of different complete commands inside the string. The page named experiments.md tested two extra bonuses and warned that each bonus was tested on only two starting points which means the sizes of the effects were uncertain.
+
+This page reports twenty new runs by an AI chatbot (Claude) on 12 November 2026 that measure both bonuses with five starting points each. A starting point is the number that sets the string of random choices a program makes which means a new starting point gives a fresh run of the same experiment.
+
+## The four settings
+
+- The plain setting uses no bonus.
+- The story setting adds a bonus for commands that sit close together in a story of one day. The story sorts all 10000 commands into eleven scenes that run from waking up to closing the house for the night.
+- The fresh-words setting adds a bonus for every different word inside the complete commands which means a string that says "cup" three times earns less than a string with three different thing words.
+- The both setting turns on the story bonus and the fresh-words bonus together.
+
+Every setting ran on the same five starting points (numbers 31 to 35) for 900000 pastes which is 1500 minutes of experiment time. Using the same five starting points for every setting lets each bonus run be compared with the plain run that began from the same random choices.
+
+## Finding 1: the story bonus pulls commands into fewer scenes and costs commands
+
+- The best string covered 6.2 scenes on average in the plain setting and 2.4 scenes on average with the story bonus.
+- The count of scenes fell in all five starting points (by 4 and 5 and 2 and 4 and 4 scenes).
+- The best string held 11.6 commands on average in the plain setting and 7.8 commands on average with the story bonus.
+- The count of commands fell in all five starting points (by 3 and 7 and 2 and 2 and 5 commands).
+
+A fall in all five starting points would happen by luck about 3 times in 100 if the story bonus did nothing because a coin lands the same way five times in a row about 3 times in 100. Finding 1 agrees with the earlier page which reported fewer scenes and fewer commands from two starting points.
+
+## Finding 2: the fresh-words bonus cuts repeats and leaves the count of commands about the same
+
+- The share of words inside the commands that were not repeats was 64 percent in the plain setting and 73 percent with the fresh-words bonus.
+- The share rose in all five starting points (by 13 and 3 and 12 and 6 and 12 percentage points).
+- The count of commands moved both ways (down 3 and down 3 and up 3 and up 1 and no change) and the average moved from 11.6 to 11.2.
+
+The earlier page said the effect of the fresh-words bonus on the count of commands was unknown because the two earlier starting points moved in opposite directions. Here is a guess from the five new starting points: the fresh-words bonus could have little or no effect on the count of commands because the five changes add up to almost zero.
+
+The rise in the share of words that are not repeats was smaller here than the largest rise on the earlier page (64 percent to 92 percent in one starting point). The five new starting points gave rises between 3 and 13 percentage points which suggests the 92 percent run was an unusually strong run.
+
+## Finding 3: the story bonus cancels most of the fresh-words bonus when both are on
+
+- With both bonuses on the best string covered 2.6 scenes on average which is close to the 2.4 scenes of the story bonus alone.
+- With both bonuses on the share of words that are not repeats was 66 percent which is close to the 64 percent of the plain setting and below the 73 percent of the fresh-words bonus alone.
+- The change in the share against the plain setting moved both ways (up 7 and up 8 and down 5 and up 1 and no change).
+- The count of commands fell to 7.4 on average which is close to the 7.8 of the story bonus alone.
+
+Finding 3 agrees with the guess on the earlier page that the two bonuses pull in opposite directions because commands that sit side by side in the story share most of their words.
+
+## A side result about story order
+
+Sorting the picked commands into story order cut the number of scene changes or left the number the same in all twenty runs. A scene change means a jump from one scene to a different scene between neighboring commands. In the plain setting the scene changes went from 11 to 6 and from 9 to 6 and from 6 to 3 and from 6 to 5 and from 9 to 6.
+
+## All twenty runs
+
+Each line gives the count of commands in the best string and then the count of scenes and then the share of words that are not repeats.
+
+- Plain starting point 31: 14 commands and 7 scenes and 60 percent.
+- Plain starting point 32: 13 commands and 7 scenes and 67 percent.
+- Plain starting point 33: 8 commands and 4 scenes and 67 percent.
+- Plain starting point 34: 12 commands and 6 scenes and 61 percent.
+- Plain starting point 35: 11 commands and 7 scenes and 67 percent.
+- Story starting point 31: 11 commands and 3 scenes and 45 percent.
+- Story starting point 32: 6 commands and 2 scenes and 72 percent.
+- Story starting point 33: 6 commands and 2 scenes and 67 percent.
+- Story starting point 34: 10 commands and 2 scenes and 50 percent.
+- Story starting point 35: 6 commands and 3 scenes and 78 percent.
+- Fresh-words starting point 31: 11 commands and 5 scenes and 73 percent.
+- Fresh-words starting point 32: 10 commands and 5 scenes and 70 percent.
+- Fresh-words starting point 33: 11 commands and 5 scenes and 79 percent.
+- Fresh-words starting point 34: 13 commands and 5 scenes and 67 percent.
+- Fresh-words starting point 35: 11 commands and 7 scenes and 79 percent.
+- Both starting point 31: 8 commands and 3 scenes and 67 percent.
+- Both starting point 32: 4 commands and 2 scenes and 75 percent.
+- Both starting point 33: 7 commands and 2 scenes and 62 percent.
+- Both starting point 34: 7 commands and 2 scenes and 62 percent.
+- Both starting point 35: 11 commands and 4 scenes and 67 percent.
+
+## What stays unproven
+
+- Five starting points per setting is still a small number which means the averages could shift with more runs.
+- Every run used the list of 10000 commands as changed on 12 November 2026 (four words about highly vulnerable people were swapped out) so the plain runs on this page are not exact repeats of the runs on the earlier page.
+- The strength of each bonus was left at the earlier values (the fresh-words bonus at 0.4) and other strengths could give other results.
+- No person has rerun the twenty runs which means every number on this page is a single unconfirmed analysis by one AI chatbot.
+
+## How to check this page
+
+The program files sit in the folder boring-things/research-program-files/word-evolution-scripts in this repository and need the program Node.js and Python.
+
+- The command "bash bonus_runs.sh" starts all twenty runs four at a time and took about one hour on a machine with two processor cores.
+- The command "python3 bonus_runs_read.py" reads the twenty result files and prints every number on this page.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-evolution/experiments.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/experiments.md
+
+# Can copying with small mistakes build sentences when a reader picks what gets copied
+
+One AI model (Claude) ran every test in a single working session on 11 November 2026 and no other person has rerun the tests yet which means every number on this page is a single unconfirmed analysis.
+An AI chatbot reran two of the tests in a new session on 12 November 2026 and the page named second-pass.md in this folder reports the new numbers.
+
+A live version of the experiment with sliders runs in a web browser at this address: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-evolution/live-program.html
+The live address depends on a free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
+A second live address runs on the free website copy of this repository: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-evolution/live-program.html
+An AI chatbot loaded the second live address on 12 November 2026 and the page came back with the title and the settings and the buttons of the program. The tool that the chatbot used does not run page scripts which means nobody has confirmed yet that the sliders move.
+
+A pool of 300 strings starts as single letters and each paste copies one string with a chance of an added letter or a letter swap or a letter change and no deleting.
+A "reader" chooses which strings get copied and the reader is a letter-pattern scorer and not a mind.
+
+- With no reader the pool becomes gibberish with about 1 percent real words.
+- A reader who copies the most English-looking string freezes the pool on a two-letter word because every added letter looks worse.
+- Forcing one letter onto every string at intervals breaks the freeze and a forced letter every 5 minutes of experiment time gave 90 percent real words across 135 letters while a forced letter every second gave about 2 percent real words.
+- A reader with a bonus for command patterns (action word then pointing word then thing word) evolved commands only when partial credit existed as stepping stones (about 1 to 2 commands per string with partial credit and 0 without).
+- A reader who favors closeness to a list of 10000 sensible commands reached an exact command such as "wash my dogs" within about 15 to 28 minutes of experiment time with no forcing and about 80 percent of the pool became the same single command.
+- Forced letters hurt the closeness reader because a fixed target has a fixed length and extra letters only move a string away from the target.
+- Known loophole: a letter changed into a space beside another space disappears because the scripts merge double spaces which works as a hidden form of deleting.
+
+## One long string that holds many different commands
+
+The reader score in this experiment is the number of different complete commands from the 10000-command list found inside one string with a cap of 300 letters.
+
+- A first scoring rule failed because both runs stalled at 1 command when only the single best half-formed command earned partial credit and junk letters cost nothing.
+- A corrected rule gave partial credit to every half-formed command and a small cost to every junk letter and the corrected rule reached 7 to 13 different commands per string after 1500 minutes of experiment time across four runs.
+- A wrong extra letter inside a half-formed command such as "hug myson" becomes a permanent dead end because the no-deleting rule means the extra letter can never be removed.
+
+## Sorting the picked commands into the order of a one-day story
+
+All 10000 commands were arranged into one story of a single day with eleven scenes that run from waking up to closing the house for the night and the picked commands were sorted into story order after each run.
+
+- One run evolved the jumbled sequence "eat the pie / fix my lid / dry the pot / fix my bags / lift my cup / lock the door / help my son / walk the cat / wash my spoon / hug my son / lock my box".
+- Story order turned the same eleven commands into "walk the cat / hug my son / help my son / fix my lid / fix my bags / wash my spoon / dry the pot / lift my cup / eat the pie / lock the door / lock my box".
+- A "scene change" means a jump from one scene to a different scene between neighboring commands and story order cut the scene changes from 11 to 6 in one run and from 8 to 5 in a second run and from 7 to 2 in a third run.
+
+## A bonus for commands that sit close together in the story
+
+- The closeness bonus pulled the commands into fewer scenes (4 scenes against 7 scenes in one starting point and 2 scenes against 6 scenes in a second starting point).
+- The closeness bonus cost commands (9 commands against 13 and 7 commands against 11).
+- The tightest run produced near-copies such as "take my cup / take the cup / lift my cup" which suggests closeness in the list rewards repeating one action and does not reward a sequence of different steps.
+- Only two starting points were tested for the closeness bonus which means the sizes of the effects are uncertain.
+- Twenty more runs on 12 November 2026 tested both bonuses with five starting points each and the page named bonus-runs.md in this folder reports the results.
+
+## A bonus for words that are not repeats
+
+The reader in this experiment gives extra credit for every different word inside the complete commands which means a string that uses the word "cup" three times earns less than a string that uses three different thing words.
+
+- Before the bonus about 64 percent of the words inside the commands were not repeats in two starting points (25 different words out of 39 and 21 different words out of 33).
+- With the bonus for words that are not repeats the share rose to 92 percent in one starting point (22 different words out of 24) and to 71 percent in the other starting point (34 different words out of 48).
+- One string evolved with the bonus read in story order "pet this bird / hug that boy / pick my herb / fix the lid / dry my pot / take our box / eat my fish / hold your bag" which uses seven different pointing words and thing words where earlier strings repeated "my" in almost every command.
+- The count of commands moved in opposite directions in the two starting points (13 commands fell to 8 and 11 commands rose to 16) which means the effect of the bonus on the number of commands is unknown from two starting points.
+- Turning on the bonus for words that are not repeats together with the bonus for closeness in the story left many repeats (63 percent and 56 percent of words were not repeats) and produced strings such as "fix the lid / fix my lid / fix the gate / fix your bag".
+- Here is a guess about the reason: the two bonuses could pull in opposite directions because commands that sit side by side in the story list share most of their words.
+
+The list of 10000 commands was changed on 12 November 2026 after every run on this page because four words about highly vulnerable people ("baby" and "child" and "children" and "kids") were swapped for "farmer" and "baker" and "farmers" and "bakers" under rule 54 of the rules page in the Bible quote builder folder. A fresh run with the same starting point can therefore give different commands from the commands quoted on this page.
+
+The program files behind every number on this page sit in the folder named boring-things at the top of this project inside the folder named research-program-files.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-evolution/reflections.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/reflections.md
+
+# Reflections on the word evolution experiment
+
+> **About this page:** An AI chatbot (Claude) wrote the reflections on this page. Each reflection is the chatbot's interpretation of a result on the page named experiments.md in this folder and no person has rechecked the reflections. The author of this repository suggested the reading about memory slots and the reading about rewards that arrive after the work is over.
+
+## A scorer that rewards polish alone freezes growth
+
+The experiment had a scorer that copied whichever string looked most like English. The whole pool froze on a tiny real word because every added letter made the string look worse at first. So the strings stopped growing even though longer sentences were possible further down the road. That finding raises a question about people. What happens to a person who gets rewarded for polished speech alone? A person learning to talk about sadness or loneliness often sounds clumsy at the start because new words for a feeling come out half formed. A listener who answers the clumsy attempt with mockery teaches the person that a short safe phrase such as "I'm fine" is the best-scoring thing to say. So the person can freeze on "I'm fine" in the way the pool froze on a tiny word.
+
+- A scorer that rewards the most polished string freezes a pool on a tiny word because every added letter looks worse at first.
+- A person who gets mocked for a clumsy attempt to describe a feeling can freeze on a short safe phrase such as "I'm fine" because the safe phrase draws no mockery.
+
+## An added letter has to pay for the memory slot the letter takes up
+
+The experiment did not charge for storage so this reflection presents a storage cost as a way to read the same result. The scorer kept the string that read most like English and the pool settled on a short real word such as "god". Every letter costs a memory slot because a mind that wants to remember a phrase has to spend energy holding each piece. A lone added letter such as the "e" in "gode" adds a slot and adds no meaning. So the scorer drops the "e" because the extra slot is not justified. The short word stays because the short word carries meaning at a low storage cost. Growth then waits for an addition that arrives as a whole meaningful chunk. A phrase such as "god jesus" costs more slots than "god" and the second word carries enough meaning to pay for the added slots. So the phrase gets locked in. The same logic applies to a person speaking to a listener. A listener who remembers a sentence pays for each word with attention. A filler word costs the listener a slot and gives the listener nothing back. A word that carries a feeling or a need or a reason earns the slot because the listener gains meaning for the energy spent.
+
+- A lone added letter such as the "e" in "gode" gets dropped because the letter costs a memory slot and adds no meaning to pay for the slot.
+- A whole added word such as "jesus" after "god" gets kept because the word carries enough meaning to justify the extra slots a mind spends to remember the longer phrase.
+
+## Half-formed attempts need credit for full sentences to appear
+
+The experiment tried to grow short commands such as "wash my dogs" out of random letters. Complete commands appeared when the scorer gave partial credit to a half-formed command. Complete commands did not appear when the scorer gave credit to finished commands alone because random letters had no stepping stones to climb. That finding raises a question about emotional growth. Where does a person find stepping stones toward saying a hard thing out loud? A person who writes a messy paragraph about a feeling has built half of a clear sentence. A listener who answers the messy paragraph with a question such as "what part of that hurts most?" gives credit to the half-built sentence. So the person has a reason to write the next and clearer version.
+
+- Complete commands grew out of random letters when the scorer gave partial credit to half-formed commands because the partial credit worked as stepping stones.
+- A listener who answers a messy paragraph about a feeling with a question such as "what part of that hurts most?" gives the writer a stepping stone toward a clearer sentence.
+
+## A reward that arrives after the work is over cannot guide the work
+
+The experiment tried to grow commands such as "wash my dogs" out of random letters. Complete commands appeared when the scorer gave partial credit to half-formed commands along the way. Complete commands did not appear when the scorer paid out for a finished command alone because nothing told the pool which small step was a step in a good direction. So the rewards along the way did the guiding and the reward at the finish did very little guiding. Take the logic to the extreme case. Picture an agent that gets a single reward at the finish and gets deleted the moment the reward arrives. That agent has no chance to use the reward because the agent is gone and the reward shaped none of the steps since the reward came after every step was already taken. A human life can be set up in the same shape. A person who is told that every reward comes in heaven after death is being offered a payout that the person cannot spend on Earth such as on food or rest or a deep conversation. A promise of a later reward also gives the person no feedback about which step today reduced suffering. Here is a risk in that setup. A person holding power over others can use the promise of a reward after death to ask people to accept hunger or exhaustion now. So a living person needs rewards that arrive during life such as a feeling of peace after an emotion gets heard or a reply from a person who understood. Those small rewards tell the person in fine detail which behaviors to repeat.
+
+- A reward that arrives at the finish alone cannot guide the steps because every step was already taken before the reward came and an agent deleted at the finish cannot use the reward at all.
+- A promise that every reward comes after death gives a living person nothing to spend on Earth so a person needs small rewards during life such as peace after an emotion gets heard to show which behaviors to repeat.
+
+## A longer reflection: a reward that lands after the agent is deleted
+
+Picture an engineer who builds an agent and tells the agent that the reward comes after the task is finished and that the agent gets deleted at the same moment. Most people who hear that design would call the design broken because the reward lands on nobody. The agent cannot enjoy the reward and cannot learn from the reward and cannot use the reward to do the next task better. The reward exists on paper and does no work in the world.
+
+Now picture a person who is told to accept exhaustion and loneliness and hunger for decades because the payout comes after death. That design has the same shape as the broken agent design because the promised reward arrives after the person can no longer eat or rest or hug anyone on Earth. So the question is fair. Why would anyone hand a living human being a deal that sounds broken when the same deal is offered to a machine?
+
+Here is a possibility that gives ordinary people the benefit of the doubt. A parent or a grandparent who was suffering and had no way to change the conditions may have passed the promise along as comfort because a promise of rest later was the one gift that person had to give. That person was trying to ease pain and deserves care for the effort.
+
+Here is a different possibility for people who hold power over others. A person who profits from the labor of others gains a great deal when workers believe that suffering now buys a reward later. A worker who expects the payout after death is less likely to ask for rest or food or fair treatment today. So the promise works as a way to collect a lifetime of effort and pay nothing during the lifetime. A deal where one side collects now and the other side gets paid after death is a deal that the paying side cannot be held to because nobody comes back to report whether the payment arrived.
+
+A belief in heaven does not have to carry that deal. A person can hope for something after death and still expect peace and connection and food during life. The harm comes from the word "all" in the claim that all of the reward comes later because that word tells a living person to stop expecting anything now.
+
+A reward does its work during the activity because a reward tells a mind which behavior to repeat. A feeling of peace after an emotion gets heard is a reward. A reply from a person who understood is a reward. A full stomach is a reward. Each of those arrives while the person is alive and each one teaches the person something about how to live the next hour.
+
+So a person can test any promise with one question. What do I receive while I am still alive to use the reward? An answer of "nothing until death" describes the broken agent design and a living person has every reason to ask for a better design.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-evolution/second-pass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/second-pass.md
+
+# A second pass on two of the word evolution tests
+
+November 12 2026
+
+## What this page is
+
+The page named experiments.md in this folder reports tests where text is copied with small mistakes over and over while a "reader" picks which copies survive. The reader is a scoring program and not a mind. The page named experiments.md says no other person has rerun the tests. This page reports a second pass by an AI chatbot (Claude) in a new working session on 12 November 2026.
+
+The second pass reran two tests with new starting points. A starting point is the number that sets the string of random choices a program makes which means a new starting point gives a fresh run of the same experiment. The engine programs were not changed.
+
+A second pass by the same kind of AI chatbot is weaker evidence than a rerun by a person because the same kind of chatbot could repeat the same kind of mistake.
+
+## Test 1: the reader who favors closeness to a list of 10000 commands
+
+The earlier page used two starting points and reported that the pool reached an exact command within about 15 to 28 minutes of experiment time and that about 80 percent of the pool became the same single command. Experiment time counts 600 pastes as one minute.
+
+The second pass used ten new starting points (numbers 11 to 20) and ran each one for 300000 pastes.
+
+- All ten runs reached an exact command from the list which agrees with the earlier page. Three of the exact commands were "find that box" and "fix my lid" and "dry the cup".
+- The time to the first exact command ranged from about 7 minutes to about 80 minutes of experiment time. The ten times in minutes were about 7 and 9 and 9 and 11 and 12 and 13 and 22 and 23 and 79 and 80.
+- The earlier range of 15 to 28 minutes was too narrow because six of the ten new runs were faster than 15 minutes and two of the ten new runs were slower than 28 minutes.
+- The share of the pool holding an exact command at the end ranged from 73 percent to 85 percent with an average of 79 percent which agrees with the earlier "about 80 percent".
+- Seven of the ten pools ended with one single exact command and three of the ten pools ended with two different exact commands.
+
+## Test 2: one long string that holds many different commands
+
+The earlier page reported that the corrected scoring rule reached 7 to 13 different commands per string after 1500 minutes of experiment time across four runs.
+
+The second pass used four new starting points (numbers 21 to 24) and ran each one for 900000 pastes which is 1500 minutes of experiment time.
+
+- The best strings held 9 and 15 and 14 and 10 different commands which overlaps the earlier range and reaches a little higher. The two passes together give a range of 7 to 15 different commands across eight runs.
+- Sorting the picked commands into the order of the one-day story cut the scene changes in all four new runs (8 to 3 and 13 to 8 and 9 to 6 and 8 to 6) which agrees with the earlier page. A scene change means a jump from one scene of the story to a different scene between neighboring commands.
+- The share of words inside the commands that were not repeats was 67 percent and 62 percent and 71 percent and 67 percent which agrees with the earlier figure of about 64 percent before any bonus.
+
+## What the second pass did not rerun
+
+- The tests with no reader and with the reader who favors English-looking strings were not rerun because those programs need a copy of a book that the workspace of the chatbot did not hold.
+- The tests with forced letters were not rerun.
+- The bonus for closeness in the story and the bonus for words that are not repeats were not rerun which means those results still rest on two starting points each.
+
+## What stays unproven
+
+- No person has rerun either pass which means every number on this page is still unconfirmed by a human.
+- The second pass used the same engine programs as the first pass so a mistake inside an engine program would affect both passes.
+
+## A change to the command list after the runs
+
+The list of 10000 commands was changed on 12 November 2026 after every run on this page because four words about highly vulnerable people ("baby" and "child" and "children" and "kids") were swapped for "farmer" and "baker" and "farmers" and "bakers" under rule 54 of the rules page in the Bible quote builder folder. A fresh run with the same starting point can therefore give different numbers from the numbers on this page.
+
+## How to check this page
+
+The program files sit in the folder boring-things/research-program-files/word-evolution-scripts in this repository and need the program Node.js.
+
+- The command "node closeness_rerun.js" reruns test 1 and takes about two minutes.
+- The command "node many_commands_story_order.js A 21" reruns the first starting point of test 2 and takes about eleven minutes. The numbers 22 and 23 and 24 rerun the other three starting points.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-evolution/try-the-program.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/try-the-program.md
+
+# Try the word evolution program
+
+The word evolution program shows ten separate agents that each start from different random letters and copy text with small mistakes while a reader picks which copies survive and the page has sliders for every rule.
+
+## Two ways to run the program
+
+- Open this address in a web browser to run the program without downloading anything: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-evolution/live-program.html
+- The address above depends on a free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
+- A second live address runs on the free website copy of this repository: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-evolution/live-program.html
+- An AI chatbot loaded the second live address on 12 November 2026 and the page came back with the title and the settings and the buttons of the program. The tool that the chatbot used does not run page scripts which means nobody has confirmed yet that the sliders move.
+- The second way is to download the program file from this address and then open the downloaded file in any web browser: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/live-program.html
+- The program file sits in this folder under the name live-program.html and a click on that name on GitHub shows the program text and does not run the program because GitHub displays web page files as text.
+
+## What to watch for
+
+- The top box shows the string that the reader likes most across all agents and complete commands show underlined in color.
+- The section near the bottom shows the best string of each of the ten agents which means a visitor can compare how different starting letters lead to different text.
+- The page named experiments.md in this folder explains the results of the test runs behind the program.
+
+## A second version built on Bible quotes
+
+A second version of the program swaps the list of everyday commands for about 1800 short quotes cut from chosen passages of the World English Bible which is a modern English translation that anyone may copy freely.
+
+- The chosen passages add up to about 10000 words and run in Bible order from Genesis 1 through Revelation 21 and include Psalm 23 and the Sermon on the Mount and the story of the lost son and the chapter on love in First Corinthians.
+- Long verses were cut into pieces of at most 44 letters which means some quotes are parts of sentences.
+- Ten separate agents start from different random letters and the reader favors strings that hold more quotes and a longer quote earns more credit than a shorter quote.
+- The page lists the quotes of the best string in Bible order with the passage name beside each quote such as "walk in love [Colossians 3]".
+- In one test run of 70 minutes of experiment time the agents built strings such as "is not proud and answer me nor your son walk in love" and the agents mostly found the shortest quotes first because a short quote needs fewer lucky letters.
+- Open this address in a web browser to run the Bible version without downloading anything: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/bible-quote-builder/old/program-1-letters.html
+- The address above depends on the free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
+- The second way is to download the program file from this address and open the downloaded file in any web browser: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-1-letters.html
+
+## Live Bible key phrase programs that open in a web browser
+
+Each link opens a live program where ten agents copy and paste short Bible phrases while a reader favors strings whose neighboring phrases are also neighbors in the Bible and each program starts on a different selection of Bible text.
+
+- Bible Key Phrases: Claude Selection starts on 41 well-known passages picked by the AI model: https://claude.ai/artifact/PK8tNEMDZM2eVaCfuNSxdR
+- Bible Key Phrases: Personal Version starts on the ten whole books picked by the repository author (Psalms and Proverbs and Ecclesiastes and Isaiah and Jeremiah and Matthew and Mark and Luke and John and Romans): https://claude.ai/artifact/4pJdWtCH4ahdFjsb4GVb8Q
+- Bible Key Phrases: Jesus Version starts on the words of Jesus in Matthew and Mark and Luke and John: https://claude.ai/artifact/Bzcg2eYnte9cTc7wtpBArz
+- A link opens for a visitor only if the repository author has turned on sharing for that page in the Claude app and a visitor who sees an access message can use the program file in this folder named program-3-key-phrases.html.
+
+
+---
+
+# FILE: 1-research-click-here-first/word-spirals/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/README.md
+
+# Word spirals
+
+> **About this folder:** One AI model (Claude) ran the counts and the searches and wrote these pages on 1 December 2026 from questions the author of this repository asked in a chat. No other person has rechecked the pages yet.
+
+This folder holds questions and answers about common English words hidden in square grids of letters: alphabet spirals and shuffled grids and spirals of the numbers 0 to 9 read as letters by shape and grids where a computer search placed the letters to light up the most squares.
+
+- [findings.md](findings.md) covers how the grids are built and which words count (8483 common words with names and places and brands and abbreviations left out) and whether two words may share a square and how shuffled grids beat alphabet spirals as the grid grows (far from the center only navy fits the lines of a spiral) and the record grids found by a computer search that keeps every letter count equal (203 of 225 squares lit with the full alphabet and all 225 of 225 squares lit with the number code letters on the 15 by 15 grid) and why the records drop on bigger grids (the word list runs short of words with Q and Z and J).
+- [program.html](program.html) draws two copies of a grid side by side (words of any length and words of 4 or more letters) with a colored outline around every word and big buttons for the kind of grid (alphabet spiral or shuffled letters or number code spiral or shuffled numbers or the record grids) and the center letter or number and the grid size and whether words may share squares (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html).
+
+The search program and the record grids and the word list sit in the folder boring-things/research-program-files/word-spirals-scripts.
 
 
 ---

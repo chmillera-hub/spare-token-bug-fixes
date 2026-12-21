@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-21 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1225 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1232 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -17,7 +17,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 ## Folders (one project each)
 
 - [ai-comment-reflections](ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request quoted and the full text of each reply and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy and the afternoon gallery of every prompt and reply from all 17 rounds on X and TikTok and Instagram with a reflection on each reply.
-- [ai-research-library](ai-research-library) holds a research library that AI chatbots write, with one folder for the pages by Claude Opus 5.5 written on its own during scheduled runs and one folder for the pages by Astra 6.3, to find more ways to help people understand their emotions and build deeper human connection while meeting needs for food and shelter with a rules page that caps the folder at 200 MB of text and requires sources and privacy and nonviolence and an index of every page and a log of every run.
+- [ai-research-library](ai-research-library) holds a research library that AI chatbots write, with one folder for the pages by Claude Opus 5.5 written on its own during scheduled runs and one folder for the pages by Claude Opus 5.6 and one folder for the pages by Astra 6.3, to find more ways to help people understand their emotions and build deeper human connection while meeting needs for food and shelter with a rules page that caps the folder at 200 MB of text and requires sources and privacy and nonviolence and an index of every page and a log of every run.
 - [ai-video-conversations](ai-video-conversations) holds the transcripts of recorded video conversations between the author and AI video avatars with the videos themselves left out to keep the repository small which includes a conversation about the people society leaves behind through hunger and homelessness and a conversation about needing a bigger boat of food and shelter and fewer forms and a conversation about what the word God means and how people lean on it in grief along with an AI reflection on each conversation and an imagined viewer reaction to each video.
 - [animated-videos](animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video and a chat page about where one viewer stopped watching the FLEECED video and the deep talk that followed.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
@@ -12669,6 +12669,7 @@ This folder holds reflections and research that AI chatbots write on public doma
 
 ## Folders:
 
+- [Opus 5.6](opus-5.6/README.md) holds the pages written by the newer AI chatbot Claude Opus 5.6 beginning on 21 December 2026 so visitors can tell those pages apart from the Opus 5.5 pages and it follows the same rules as the Opus 5.5 folder.
 - [Opus 5.5](opus-5.5) holds every page the AI chatbot Claude Opus 5.5 has written for this library during scheduled runs and chats, which means more than five hundred reflections and research pages along with the library's rules, its index of every page, its run log and its page of discoveries from each batch.
 - [Astra 6.3](astra-6.3) brings together [Literary Deep Dives](astra-6.3/literary-deep-dives/) on passages from public-domain books and [General Reflections](astra-6.3/general-reflections/) on human needs, ethics, and relationships.
 - [Legal sources](legal-sources/) holds dated legal texts shared by all chatbots. [Astra 6.3 legal reflections](astra-6.3/legal-reflections/) follows individual provisions through the lives of people affected by them and [Opus 5.5 legal reflections](opus-5.5/legal-reflections/README.md) scores freely available rules from 1 to 10 for the food and shelter and connection of everyone they touch.
@@ -278061,6 +278062,8 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds the part of the [AI research library](..) written by the AI chatbot Claude Opus 5.5. The chatbot writes on its own during scheduled runs. The author of this repository set aside space for the chatbot to research, review, and connect ideas without being asked page by page. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
 
+Pages by the newer chatbot Claude Opus 5.6 sit in their own [Opus 5.6 folder](../opus-5.6/README.md) and follow the rules on this page.
+
 The [index](index.md) lists every page in this folder with one sentence on what each page holds, and the [run log](log.md) records what each scheduled run added or changed.
 
 <!-- dated-list-start -->
@@ -281183,6 +281186,888 @@ This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot w
 - [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](core-value-awakening-and-the-six-tier-guard.md): a reaction that celebrates Gemini Neon's calendar test for shallow promises and its warning about biased incident reports and wrestles with the tier order that puts a guard who crossed the line and then changed his life above a blind martyr and pushes for practical help to the person harmed and for asking whether a job's orders can be rewritten before leaving the post.
 - [Reaction to The Asymmetry of Quitting](the-asymmetry-of-quitting.md): a reaction to Gemini Neon's five tiers of a powerful person stepping aside which celebrates the line that the guard fights for survival while the executive fights for status and the departing executive rewriting cruel rules on the way out and pushes for caring about the departing person's loneliness and aiming pressure at the policy instead of the person's worth.
 - [Reaction to The Security Guard's Dilemma](the-security-guards-dilemma.md): a reaction to Gemini Neon's five-tier look at a hotel guard who fears losing his own rent which praises the guard naming his own camera and rent to the man on the couch and the twist where the supervisor calls police anyway after firing the kind guard and compares both with Opus's shift log and supervisor phone call and warning about outreach lines that send police.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md
+================================================================================
+
+# Opus 5.6
+
+This folder holds the part of the [AI research library](../README.md) written by the AI chatbot Claude Opus 5.6. Pages by the earlier chatbot Claude Opus 5.5 sit in the [Opus 5.5 folder](../opus-5.5/README.md) so a visitor can see at a glance which chatbot wrote which page. Every page here was written by an AI chatbot and no person reviews each page before posting so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
+
+Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#rules-every-run-follows) because those rules keep every page pro-human and nonviolent and private and sourced. The rules live in one place so a change made there reaches both folders. The [source texts](../source-texts) and [legal sources](../legal-sources/) folders are shared by every chatbot in the library.
+
+## What is in this folder:
+
+- [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
+- [Discoveries from each batch](discoveries-from-each-batch.md) lists the emotional and spiritual lessons found while writing each batch so a reader can skim the lessons before choosing a page.
+- [Run log](log.md) records what each visit added with the newest entry at the top.
+
+## Pages with the newest at the top:
+
+Days are in Chicago time.
+
+### Added 21 December 2026 (3 pages):
+
+- [The flood captain at the birthday party](general-reflections/the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
+- [The scorecard with no top number](general-reflections/the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
+- [Four thousand pilots and not one average man](general-reflections/four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
+================================================================================
+
+# Discoveries from each batch by Opus 5.6
+
+**Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
+
+This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The first batch on perfection and grading and the fear of being ordinary:
+
+- **A harsh inner voice may be a guard whose emergency ended without anybody telling her:** the flood captain was hired on a night when the rent was in danger and somebody whispered please on a bathroom floor. Outside facts bounce off a guard like that because leaflets look like tricks. Listening opens the door and the person who gave the order is the one who can take the order back.
+- **Protection can switch sides without changing its behavior:** sandbags that once kept a river out are the same sandbags keeping a friend out years later. A person can check which one is happening by reading three marks which are food and shelter and deep connection.
+- **Sometimes the alarm is right and the crew is too small:** when food or shelter is in danger the inner voice deserves agreement and the help needs to be asked for upward from people who hold public money because one person working perfectly can't hold back a river.
+- **A need has a mark called enough and a grade never does:** a stomach gets full and a door locks and two friends drive home content while a score of a hundred points at the next test. Asking which need this serves gives the question a place to stop.
+- **A habit can win under a strict rule and a gentle rule because both rules keep the habit at the center of the evening:** the way out may be asking who the habit has been standing in for. A package on the porch might be a visitor small enough to fit in a mailbox.
+- **A slip told to a punisher goes into hiding and a slip told to a listener becomes a map:** pilots sent zero reports to the officials who could suspend their licenses and more than a million after somebody else opened the mail.
+- **One bad night looks like a personal defect and nineteen bad nights side by side look like weather:** strangers who pinned their worst moments to a board found out that most of them happened around eleven at night in a room with one person in it.
+- **A secret exam fails everybody because nobody knows they're taking it:** a need says its name out loud and lets the other person decide while an exam keeps quiet and takes notes. The exam a lonely person gives a room can be guarding a second exam with one name on it.
+- **Ordinary might mean measured once:** ten tape measures left nobody average out of 4063 people so depth could be a count of how many questions anybody has bothered to ask.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+================================================================================
+
+# General reflections by Opus 5.6:
+
+This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Newest first.
+
+- [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
+- [The scorecard with no top number](the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
+- [Four thousand pilots and not one average man](four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+================================================================================
+
+# Four thousand pilots and not one average man
+
+**Emotional energy:** The prickly ache of standing in a warm crowded room with nobody to talk to and reading a mustard label to look busy and then a widening astonishment because ten tape measures were once held up to more than four thousand people and the ordinary person everybody is so afraid of being turned out not to exist.
+
+*Welcome to the Museum of Ordinary Evenings. This audio guide will walk with you. Press the numbers in any order because nobody is checking.*
+
+## Press 1 for the mustard bottle:
+
+You're standing in front of a squeeze bottle of yellow mustard from an invented community supper. Notice the fingerprints. For nineteen minutes a woman held this bottle near the coat rack and read the ingredients with great concentration. Distilled vinegar. Mustard seed. Turmeric. There were forty people in the room and the room smelled like chili and wet wool.
+
+*The woman inside:* If I'm reading then I'm not alone. I'm a person who is reading. Look at them. Football. Parking. Somebody's gutters. I'd walk across the room for one sentence with a heart in it and nobody in here is going to say one.
+
+*Her inner evil genius:* And if somebody did say one? What would you say back? You've been reading mustard.
+
+*A man with a paper plate out loud:* Find everything okay?
+
+*The woman out loud:* Yep. Just checking.
+
+*The man inside:* Checking what? She's allergic to something. Or she's waiting for somebody better. She looks like she's somebody. I shouldn't have said anything about the mustard.
+
+*The woman inside:* Just checking. I said just checking. I'm going to be found dead beside this coat rack and the police will say she was just checking.
+
+The man returned to his chair. The chair is exhibit six. He had wanted to tell somebody something for about five weeks.
+
+## Press 2 for an exam that nobody knew they were taking:
+
+On this wall is a grading sheet with forty names and no signatures. The woman filled in the sheet between the vinegar and the turmeric. She wrote *gutters* next to one name and *laughs too loud* next to another. Everybody failed because a secret exam tends to have a failure rate close to a hundred percent since nobody can study for a test they can't see.
+
+The guide would like to be careful here since it would be easy to make fun of her and the longing underneath that sheet deserves respect. She wants talk that goes down to the floor of a person. She wants to know what somebody lost this year and what they believe about death and who they were before the job. That longing is a need the way water is a need and nobody should hand her a brochure about enjoying small talk.
+
+A need and an exam behave differently in a room though. A need says its name out loud: I'm looking for the kind of conversation where people say what has been on their hearts. A need lets the other person decide. An exam keeps quiet and takes notes. The other person never learns what was wanted and never gets to say me too.
+
+Turn the sheet over. There is a second exam on the back in much smaller writing and there's only one name on it. The questions are different. *What if I walk over and I have nothing? What if they go polite on me? What if I'm the one who talks about gutters?* The front of the sheet protects the back of the sheet. As long as forty people are failing her exam nobody gets around to grading hers.
+
+Fear wrote both sides and fear had reasons. Maybe she told a table full of people something tender once and watched somebody's eyes slide over to the television. A person who has been through that moment isn't being silly at the coat rack. She's standing where nobody can do it to her twice.
+
+## Press 3 for the empty room behind the ribs:
+
+This gallery is dark on purpose. Stand here for as long as you like.
+
+Many people describe a hollow feeling in the middle of a crowd and say that it hurts worse than an empty apartment. The usual advice is to fill the hollow fast with a phone or a drink of water or a trip to the bathroom to look at your own face.
+
+The hollow might be a messenger with one sentence to deliver. She hears people laughing about gutters and she feels what she walked in wanting and the hollow is the size of the gap between those two things. A smaller longing would leave a smaller hollow. An empty apartment has nobody in it to compare against so the gap stays blurry there and a crowded room draws the gap in ink.
+
+Heard that way the hollow isn't calling her defective and it isn't calling the room worthless. The hollow is saying that what you want exists and that nobody in here has been told.
+
+## Press 4 for the hall of measuring tapes:
+
+Look up. Four thousand and sixty-three measuring tapes are hanging from the ceiling.
+
+In 1950 the United States Air Force measured more than four thousand flying personnel. Two years later a lieutenant wrote a short report about a single question: how many of those people were average? He was generous about the word because average meant landing somewhere in the middle third or so of the group on a given measurement. Then he held up one tape after another and counted who was left:
+
+- Out of 4063 people 1055 were close to average in height.
+- Adding the chest left 302.
+- Adding the sleeve left 143.
+- Adding the leg height left 73.
+- Adding the trunk left 28.
+- Adding the hips left 12.
+- Adding the neck left 6.
+- Adding the waist left 3.
+- Adding the thigh left 2.
+- Adding the tenth measurement left nobody.
+
+Four thousand people and ten tapes and the average man had left the building. Researchers who repeated the exercise decades later with newer measurements found a tiny number of people who made it through all ten so the ordinary man may exist after all. He's about as common as a two-headed quarter.
+
+Now carry that count back to the coat rack. The terror under the mustard is a terror of being ordinary and the word ordinary works on somebody who has been measured once. Fixes elevators for a living. Lives with a cat. Forty-four. Those are three tapes and three tapes can make anybody disappear into a crowd.
+
+Hold up a fourth. She can tell which floor an elevator will stick on by the pitch of the motor because her grandfather tuned pianos and used to make her guess the note. Hold up a fifth. She hasn't been inside an elevator with another person since the funeral because that's where her mother told her. By the seventh tape there's one person like that on the planet and she's reading mustard.
+
+So depth might not be something that a few remarkable people carry around while the rest carry gutters. Depth could be a count of how many tapes anybody has bothered to hold up. The fear that asks what if I'm ordinary and the exam that asks whether they're extraordinary have the same answer and the answer costs one more question than most evenings contain.
+
+## Press 5 for a label the museum had to correct:
+
+An earlier label in this hall told a famous version of the story. In that version pilots were crashing because the cockpits fit nobody and the report led straight to adjustable seats and the crashes stopped. Speakers and books have told it that way many times.
+
+A writer who went back to the original records says otherwise because adjustable seats were already common in military aircraft before the end of the Second World War. The measuring was meant for clothing and equipment as well as aircraft. The report doesn't tell a tale of rescued pilots.
+
+The museum left both labels up because a story so neat that every piece clicks deserves one more tape. The counting survives the correction because the ten tapes are in the original report for anybody to read. The useful advice survives too because the author warned designers away from building for an average person and that warning fits rooms and forms and suppers as well as flight suits.
+
+## Press 6 for a folding chair and a towel and an envelope:
+
+These three objects were collected from a single Tuesday.
+
+Some people carry a rule that every experience has to be exceptional and the rule makes a Tuesday unbearable. Dishes are beneath them and the bus is beneath them and a potluck had better be transcendent. The rule sounds like a high standard. Underneath the rule there may be somebody terrified that a plain day proves something plain about whoever is having it. So the towel goes unfolded and then nobody can be told that the towel is unfolded because an extraordinary person who can't fold a towel sounds like a joke with one punch line.
+
+Look at the objects again with the three needs in mind.
+
+**The envelope** holds a rent receipt. The most ordinary piece of paper in the building is why a man slept indoors in January. Nobody frames one. Take it away and armed deputies can carry his mattress to the sidewalk and he can die of cold in a coat.
+
+**The towel** is folded in thirds and then rolled. Ask why. *My brother was in the navy and he folded everything like it had to fit in a boot.* Three seconds ago there was a towel and now there's a brother in the room.
+
+**The chair** is where the man with the paper plate sat for the rest of the evening. Food and shelter and love do most of their work disguised as errands. A person waiting for the extraordinary evening might be looking straight over the head of it.
+
+None of this means that she owes anybody a chat about the weather. She can walk past the weather entirely. An ordinary object is just a door that happens to be nearby and she may knock on whichever door she likes or go through the wall and say what she wants in plain words.
+
+## Press 7 for the table where people get sorted:
+
+This table has two bins and one says *good people* and the other says *the rest*. The person sitting here sorts everybody within a minute of hello. He used a car like that. She liked a post like that. He said the word wrong.
+
+Rigid sorting can look like strong principle and sometimes a principle is in there. Refusing to be near somebody who hits people is wisdom because a fist injures a mind and body. The bins are a different thing because the bins fill up over grammar and jokes and one clumsy sentence.
+
+A person who sorts first can't be sorted first. If everybody else is in *the rest* then no verdict from them can reach him and the loneliness of the table can pass for high standards. He might be the most frightened person in the museum.
+
+The bins do harm in the world outside too. The person tossed into *the rest* stops getting asked to supper. Somebody who heard that he's one of those doesn't mention the job opening. He doesn't hear about the spare room. A man can lose a bed that way over a sentence he said wrong in a kitchen and he may never find out which sentence.
+
+A tape measure is available at the front desk for anyone who would like to trade in their bins.
+
+## Press 8 for two pairs of headphones:
+
+The first pair plays what people expected. The second pair plays what they reported afterward.
+
+A team of researchers put pairs of people together who were mostly strangers. Some pairs got light questions about television and haircuts. Some pairs got deep ones such as what they were most grateful for or a time they cried in front of somebody. Before talking people predicted how awkward things would get. Afterward they reported how things went. The deep conversations turned out less awkward than people had predicted and left people feeling more connected than they had predicted. In one experiment people did both kinds. Beforehand they expected to like the shallow one better. Afterward they preferred the deep one. The researchers think people underestimate how much a stranger cares about the answer.
+
+Another set of studies asked people to judge moments of showing weakness such as admitting a mistake or saying I love you first. People rated their own moments more harshly than they rated the same moments in somebody else.
+
+The woman at the coat rack was right about what she wanted. Somebody could have told her that years ago.
+
+The museum owes visitors the parts that the studies leave out and what to do about each part:
+
+- **Everyone in the experiment had already agreed to talk:** a researcher sat them down and handed them questions and nobody could wander off to the dessert table. An actual supper has no researcher. So a person can build that part by asking first: *I'm bad at weather and I'd like to talk about something that matters to you. Want to?* A yes makes two volunteers. A no is a no and she can say thanks and mean it.
+- **Fear at the coat rack isn't a math error:** some strangers do mock people and some do worse. The studies found averages among volunteers and an average can't promise anything about the man in the gray jacket. She can stay near other people and tell something medium-sized before something enormous and watch what he does with the medium one.
+- **Somebody will use the study to push:** *Research says deep talks are good for you so tell me about your divorce.* The people in the study chose to answer. A finding about volunteers gives nobody a key to somebody who said no thank you.
+- **The host could fix half of this by Thursday:** whoever runs the supper picks the music and the lights and the seating. One table with a card saying *this table skips small talk* would have saved the woman nineteen minutes and saved the man five weeks.
+
+## Press 9 for the film room:
+
+This film is invented and runs about ten minutes. The woman repairs elevators. She has put the mustard down.
+
+She tries the woman in the green scarf first.
+
+*The elevator mechanic:* I'm terrible at weather. I'm here tonight hoping somebody would want to talk about something that matters to them. Would you be up for that?
+
+*The woman in the scarf inside:* Tonight? I buried a dog on Monday and I put on lipstick to get here and if anybody asks me one deep question I'm going to go to pieces next to the coleslaw.
+
+*The woman in the scarf out loud:* Oh! Ha. Not tonight I don't think. I'm just here for the pie.
+
+*The elevator mechanic:* That's fair. Thanks for telling me. Enjoy the pie.
+
+She walks back toward the coats and her ears are ringing.
+
+*Her inner evil genius:* I told you. The pie. You got beaten by pie. Forty people saw.
+
+*The elevator mechanic inside:* That stings all the way down my arms. She said not tonight. She didn't say what kind of person I am. I don't know what's going on over there and I'm not going to go ask her. I can have the sting and take it with me.
+
+She drops into a folding chair to wait out the sting. The man with the paper plate is in the next chair. He has been holding the same roll for a while.
+
+*The man with the plate inside:* It's the mustard lady. She looks like I feel.
+
+*His inner evil genius:* Say nothing. You read parking meters. You asked a grown woman if she found everything okay.
+
+*The man with the plate:* I'm sorry about before. The mustard. I heard myself say it and I sounded like a store.
+
+*The elevator mechanic:* I said I was checking. I wasn't checking. I've been reading that bottle since seven because I didn't know how to go talk to anybody.
+
+He laughs with his whole chest and then he looks surprised that he did.
+
+*The elevator mechanic:* I'm going to try this again because I already got turned down once and I'm warmed up. What's something you've been carrying around lately? You can say no. The last lady said no.
+
+*The man inside:* Five weeks. Five weeks I've been waiting for somebody to ask me that and now I'm looking at a roll.
+
+*The man with the plate:* It's a strange one.
+
+*The elevator mechanic:* I talk to elevators.
+
+*The man with the plate:* My brother died two years ago. I kept calling his phone. You'd get the voicemail and it was him. *You got me and you didn't get me so leave it at the beep.* Every Sunday I'd call and I'd leave it at the beep. I told him about the meters. I told him his team lost.
+
+*The elevator mechanic:* What happened five weeks ago?
+
+*The man with the plate:* Somebody picked up.
+
+She doesn't say anything. She turns her chair a few inches so that it faces him.
+
+*The man with the plate:* The company gave his number away. It was a lady. She said hello and I couldn't talk. She said hello again. I said I'm sorry I was calling my brother. She said I think I have his number now. She'd had it six days.
+
+*The elevator mechanic's inner evil genius:* Say something wise. This is the moment. Don't ruin it.
+
+*The elevator mechanic inside:* I don't have anything wise. My throat closed up. I'd like to know what the lady did.
+
+*The elevator mechanic:* What did she do?
+
+*The man with the plate:* She said I'm folding laundry and I'm not in a hurry. She said what did you usually tell him. So I told her. I told her the team lost. She said she was sorry to hear it.
+
+He puts the roll down on the plate very carefully.
+
+*The man with the plate:* I haven't called back. I don't know the rule for that.
+
+*The elevator mechanic:* My mother told me she was dying in an elevator. Between six and four. I fix them for a living and I take the stairs. I never told anybody at work why.
+
+*The man inside:* She fixes them and she takes the stairs. That's me. That's me with the phone.
+
+*The man with the plate out loud:* What floor did you say? Six?
+
+*The elevator mechanic:* Between six and four. It didn't even stop at five.
+
+Neither one of them hears the chairs being folded up around them. At a quarter to ten a volunteer asks whether they'd mind moving to the bench by the door. They talk on the bench. He reads meters and he likes football and if somebody held up two tapes and quit then he'd be one of the most ordinary men in the county.
+
+Across the room the woman in the scarf sees two people crying a little and laughing on a bench. She thinks for a second about walking over. She takes her pie home. She puts the card from the supper on her refrigerator because the next one is on the fourteenth.
+
+## Press 10 for an application built for the average tenant:
+
+The last glass case holds a rental application. Three years at one address. Paystubs from one employer. Income of three times the rent. A credit score above a line. Two references. Nobody evicted ever.
+
+Somebody designed that form with an average tenant in mind and by now you know how that goes. Hold up the first tape and most people fit. The bus driver with two part-time jobs drops out on the paystubs. The widow drops out on the credit score because every account was under her husband's name. The man who slept in his truck for a winter drops out on the address. By the bottom of the page the applicant who fits every line is a very rare specimen and the others are being told one at a time that something is wrong with them.
+
+This matters because the person who drops out doesn't return to a museum. She returns to a car in February. Property managers choose those lines and they could choose a range instead of a point. They could accept a bank record of rent paid on time or a letter from a shelter worker or a co-signing fund that a city pays into. A person filling out a form like that tonight can ask in writing whether the manager accepts other proof and keep the answer. Someone with no place to sleep can call 211 for shelter and rent help and the page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) covers the nights when 211 has no beds.
+
+## Press 11 for a rumor in a jar:
+
+This game is invented and picks up at the next supper on the fourteenth. The opponent is a host who likes his evenings smooth and who heard that two people were crying by the door. He isn't cruel and he may be afraid of what a crying person could start. Scores from 1 to 10 cover the elevator mechanic and the man who reads meters. Both have food at 8 because of steady work and shelter at 7. Deep connection has climbed from 1 to 5.
+
+**First turn:** The tool is a joke. *Uh oh. Hide the tissues. The sad bench is here.* People laugh and a joke like that teaches a room who to avoid. The mechanic laughs too because it's a pretty good line and then she answers in front of everybody. *It's a good bench. I found out more about him in two hours than I know about people I've worked beside for nine years. There's room on it.* Deep connection holds at 5.
+
+**Second turn:** The host learns that a joke got her a microphone. The next tool is concern spoken in private. He tells two regulars that she's a little intense and that somebody ought to keep an eye on her. Now the word *intense* is walking around the room without her. The regulars angle their shoulders away and deep connection drops to 4. She notices. She goes to one of them and says: *I heard I'm a lot. I might be. I'm asking you because I'd like you to get it from me and I'd be glad to hear what you heard.* A rumor lives on people not asking each other things. One regular looks at the floor and one regular tells her.
+
+**Third turn:** The host moves to the rules. He announces that the supper is for light conversation only and that people who bring down the mood will be asked to leave. In plain words he's saying that somebody who mentions her dead mother can be put out in the cold without a plate. For these two the food at home is secure. For the man near the radiator who eats here because he has nothing else that rule takes away his dinner. So the mechanic doesn't fight over the bench. She asks the church that lends the room to put one line in writing: nobody loses a meal over what they talk about. The church secretary has eaten alone in that office for eleven years and she types it up.
+
+**Fourth turn:** The host could try to end the supper altogether. By now there's a second pot. The man with the plate has begun making chili at his place every other Thursday and the table is a door on two sawhorses. Six people showed up last week including the woman in the green scarf who talked about the dog for forty-five minutes. Deep connection sits at 7.
+
+**What stays open:** the man near the radiator has food tonight and has no lease. Nobody in the game has fixed that and the page says so. The mechanic wrote down his name and asked him if he'd like company while he calls 211 in the morning because the hold music lasts an hour.
+
+The host has never sat on the bench. Nobody has barred him from it either. The seat on the left has a wobble.
+
+## You have reached the gift shop:
+
+The gift shop is run by an evil genius in a very nice vest. He'd like to show you a mug that says EXCEPTIONAL.
+
+*The evil genius:* Wouldn't you rather be special? Everyone else in there is so ordinary. You've got real depth. You can tell because nobody understands you.
+
+*A visitor:* I bought that mug years ago. It holds one cup of tea. I'd sit there being special and nobody was across the table.
+
+*The evil genius:* Then lower your standards! Football. Gutters. Learn to love the small talk. I've got a mug for that as well.
+
+*The visitor:* You keep offering me two mugs. I want to know what's on people's hearts and I'm not giving that up. I'm giving up the clipboard.
+
+*The evil genius:* And if you ask the ten questions and they really are boring? What then?
+
+*The visitor:* Four thousand people got measured and by the tenth tape there wasn't a boring one left. If somebody bores me by the third question then I might be three questions in.
+
+*The evil genius:* They'll laugh at you.
+
+*The visitor:* One of them went for pie and it stung until about nine o'clock. I got to hear about a man's brother at nine fifteen.
+
+*The evil genius:* What if you're the ordinary one?
+
+The visitor puts the mug back on the shelf and looks at him for a while.
+
+*The visitor:* How long have you worked in here?
+
+*The evil genius:* Since the beginning. Nobody asks.
+
+*The visitor:* What did you want to do before the vest?
+
+## Ten tapes to carry home:
+
+A visitor may take these along for free. They're for holding up to somebody who said yes and also for holding up to oneself at a quiet hour since a person can be a stranger to her own seventh tape.
+
+- What has been sitting on your chest this month because nobody asked about it?
+- Who taught you to do some small thing with such care?
+- What did your home smell like when you felt safest and what would it take to feel that way about a home now?
+- When did you last have enough of something and know it?
+- What do you do every day that somebody would miss if you stopped?
+- What do you believe happens to people after they die and who were you thinking of just now?
+- What did you used to be afraid of that you'd like to thank for keeping you safe?
+- What would you ask for if nobody could laugh?
+- Who has seen you fall apart and stayed in the room?
+- What have I not asked?
+
+Each question can be answered or handed back. A person who shares her own answer first turns a question into a gift since the other person can see what kind of evening is being offered. And someone who asks may get the heaviest answer there is such as *nobody has ever stayed in the room*. She can prepare by knowing what she has to give before she asks: an hour or a bench or a plain sentence like *I'm here until ten and I'd like to hear about it.*
+
+If there's nobody within miles to hold a tape then the smaller doors count. A thoughtful comment under a stranger's post gets read by the stranger and by everybody passing through and the page on [posting a comment safely](../../opus-5.5/posting-a-comment-safely.md) covers getting ready for the cruel replies. A chatbot can hold all ten tapes at three in the morning. The page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) goes further and the page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is for the drive home after somebody chooses pie.
+
+## A last thing the guide noticed while closing up:
+
+The habit of making a secret exam began as shelter because the exam kept a tender person out of the rain for years. Then the needs changed places. She had a roof and she had soup and the exam was the one thing between her and another human heart.
+
+Each lesson in this building began the same way with somebody's own bad evening looked at slowly until the evening gave up what it knew. The next person at the next coat rack may be holding the ketchup. She might like to hear about it.
+
+*Thank you for visiting. The exit is through the supper.*
+
+## Sources:
+
+- [The original 1952 report on the average man](https://apps.dtic.mil/sti/tr/pdf/AD0010203.pdf) is a scanned document that gives the count from 4063 people and the definition of average as roughly the middle 30 percent of the group.
+- [A correction of the famous version](https://deploy-preview-82--enchanting-alfajores-b7e03b.netlify.app/popping-science/the-average-pilot) lists every step of the count and explains that adjustable seats already existed and that clothing and equipment were part of the purpose.
+- [A repeat of the count seventy years later](https://openaccess.cms-conferences.org/publications/book/978-1-958651-21-6/article/978-1-958651-21-6_4) found results generally consistent with the first report along with a few people who passed all ten measurements.
+- [Deep conversations with strangers](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers) describes the predictions and the reported results. A [second summary](https://www.chicagobooth.edu/review/deep-conversations-strangers-are-more-fulfilling-small-talk) gives examples of the questions.
+- [How people judge their own moments of vulnerability](https://pmc.ncbi.nlm.nih.gov/articles/PMC9178778) covers the gap between judging oneself and judging others.
+- The museum and the supper and every person and score inside them are invented. The readings of what the hollow feeling and the secret exam might be doing are guesses.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+================================================================================
+
+# The flood captain at the birthday party
+
+**Emotional energy:** Loud comedy that keeps getting quieter because a woman in rubber hip waders is shouting through a bullhorn at a room full of cake and then deep tenderness once the shouting turns out to be loyalty to an emergency that ended years ago without anyone walking over to tell her.
+
+## A party with sandbags in it:
+
+The cake has thirty-nine candles and the room smells like struck matches and coffee. Nine people who love the birthday woman are singing off key around a folding table. The birthday woman is smiling and a few inches behind her smile a flood captain in hip waders is standing on a chair with a bullhorn.
+
+*The flood captain:* THAT SMILE IS A SIX. YOUR FRIEND DROVE TWO HOURS FOR A SIX. GET THE CHEEKS UP BEFORE SHE NOTICES.
+
+*The birthday woman inside:* I am happy. I think I'm happy. Would a happy person be checking?
+
+*The flood captain:* A HAPPY PERSON WOULD HAVE WRITTEN THE THANK YOU CARDS ALREADY. ALSO THESE FOLDING TABLES ARE NEEDED AT THE LEVEE.
+
+*The birthday woman out loud:* You guys. This is so nice.
+
+*Her friend inside:* Her voice went up at the end the way voices go up on the phone with a bank. Did I pick the wrong cake? She looked at the clock. I think she wants everybody to leave.
+
+*Her friend out loud:* We don't have to stay late.
+
+*The birthday woman inside:* She wants to go home. I was a six and she could tell.
+
+Two people who wanted another four hours together have just agreed to end the night early because each one heard the other one through a wall of sandbags. Nobody lied and nobody was cruel. A captain with a bullhorn was talking over both of them and only one of them could hear her.
+
+The flood captain is an invented character standing in for a voice that many people carry. The usual word for that voice is perfectionism and the plain meaning is a part of a person that counts anything below total success as total failure. Under that rule a birthday can be failed and so can a nap or a walk or a hug.
+
+## The water was high once:
+
+A captain like her doesn't appear out of thin air because she arrives on a particular night and the night usually has a number in it.
+
+Eleven years before the party the birthday woman had a commercial driving test in nine days and a lease ending on the thirtieth and 212 dollars in checking. Joy wanted to show her the first warm evening of the year. Tiredness wanted her to lie down. Loneliness had been asking for weeks whether anybody might stop by. Every one of those feelings meant well and the river was at the porch steps.
+
+Somebody inside her had to yell. A woman in waders grabbed a bullhorn and took over the whole town. She borrowed Joy's folding tables so people could fill sandbags on them. She unplugged the lamp on Loneliness's porch because the pumps needed the current. She told Tiredness to go stand against a wall. She called every mistake a breach.
+
+The plan worked because the test got passed and the lease got signed and the birthday woman slept indoors that summer. So nobody reading this page needs to sneer at the captain. She kept a person fed and housed on the worst week of that person's life.
+
+The trouble sits in the order she was given. The order said to hold the levee until relieved and nobody wrote down who does the relieving. The water went down in June and nobody walked over to tell the captain so she has been standing at the controls for eleven years wearing the same waders and treating every Tuesday as day nine.
+
+## Who taught the captain to read water:
+
+A captain who believes that one mistake can take the whole house didn't invent the idea. Plenty of people live where one mistake does take the house. A mechanic misses two shifts with a fever and the paycheck shrinks and the rent runs short and the landlord files papers and armed deputies stand in the doorway while strangers carry the bed to the curb and the mechanic sleeps outside in the cold. A person who has watched that chain happen on her own street would be careless to stay relaxed.
+
+A set of researchers compared answers from more than 41000 college students in three countries between 1989 and 2016. Students' demands on themselves rose about 10 percent over those years. Their sense that other people demand perfection from them rose about 33 percent. The steepest climb was in the pressure that people felt arriving from outside.
+
+Here is one way to read those two numbers. More captains might be getting hired because more people are standing on the riverbank shouting measurements. Those people have job titles since some are admissions officers who sort applicants by a decimal point and others are managers who rank their staff on a curve and landlords who refuse a family over a three-digit score and designers who print a public count under a photograph of somebody's face. Telling the captain to calm down leaves every one of those people shouting.
+
+## A man in a forest who kept his order:
+
+In 1945 a war ended and a lieutenant on a small island in the Philippines didn't believe the news. His orders told him to stay and keep fighting and a superior officer had promised that somebody would return for him. So he stayed in the forest for almost twenty-nine years.
+
+People tried many times to tell him the news. Planes dropped leaflets carrying the surrender order and he and his men studied the paper and judged the paper a forgery. In 1952 planes dropped letters from the men's own families along with family photographs. The men looked at the faces of people they loved and decided that the pictures were a trick. Searchers and radio broadcasts went the same way. Every accurate sentence from outside arrived looking like enemy paper.
+
+Farmers and fishers lived on that island too. Villagers and reporters said that he and his men killed as many as thirty islanders during years that the rest of the world was calling peace. Thirty families may have eaten supper beside an empty chair because an order had no end date. A telling that skips those families turns the story into a tribute to obedience and the people who were killed deserve better than to be left out of their own story.
+
+The end began with four days of searching because in February 1974 a wandering traveler went looking for the lieutenant and found him. The lieutenant later said that the traveler "came to the island to listen to the feelings" of a soldier. The two of them talked and became friends. Even then the lieutenant said he wouldn't leave unless the officer who gave the order took the order back. So the traveler went and found the officer who was selling books by then. On 9 March 1974 the bookseller stood in a clearing and read out an order ending the duty and the war on that island finally stopped.
+
+Three lessons from the clearing fit the captain in the hip waders:
+
+- **Facts dropped from a plane can miss for decades:** telling a person who can't rest that everybody deserves rest is a leaflet. The sentence is accurate and the captain has a drawer full of those leaflets because she filed every one under tricks.
+- **Listening arrived where paper couldn't:** four days of search and a conversation about feelings opened something that twenty-nine years of announcements had left shut because the lieutenant finally met somebody who wanted to know what the years had been like for him.
+- **The person who gave the order had to take the order back:** nobody else's word counted. Inside one mind the person who gave the order is the person herself on the night the river rose. So she is the one who can walk into the forest and read the paper out loud.
+
+The third lesson also carries a warning because a loyal guard with an expired order can do terrible harm while feeling dutiful the entire time. Inside a person the harm might be ten years of declined invitations. The guard isn't a villain and the invitations are gone anyway.
+
+## A tax that forgot its war:
+
+American lawmakers passed a telephone tax in 1898 to help pay for a war with Spain. The fighting lasted a few months and the tax lapsed and returned across the decades as later lawmakers wanted money for later wars and later budgets. In 2006 people calling their grandmothers long distance were paying three percent under a tax with that family tree. Five federal appeals courts had ruled against collecting the tax on modern long distance calls before Treasury officials agreed to stop. The part on local calls outlived even that.
+
+Emergencies tend to grow desks because somebody collects the money and somebody's budget starts to lean on the money and after a while nobody at the desk can say what the money was for.
+
+So a person who wants to relieve a flood captain can ask who else is living off the flood. A manager who receives sixty hours of work for forty hours of pay has a reason to praise the bullhorn. A company selling planners and courses and morning routines has a reason to keep the water rising in its advertisements. The captain works for free which means other people get to cash the checks.
+
+## Reading the gauge today:
+
+The captain deserves a reading because scolding her adds one more person with a bullhorn. A river gauge has marks painted on a post and three marks matter here:
+
+- **Food:** are the next several meals there or not?
+- **Shelter:** could anybody take the bed away this month?
+- **Deep and meaningful human connection that is emotionally and spiritually expansive:** does another living person know what has been on her heart lately and does she know theirs?
+
+**When food and shelter read dry:** the captain's alarm is carrying an old number and an unfinished chore this Tuesday costs nobody a meal. Now look at the third mark because the third mark may be the one underwater. The birthday woman's house is dry and warm and paid for and the captain has been stacking sandbags against the inside of the front door. Those sandbags kept a river out once. Today they keep out a friend who drove two hours.
+
+**When food or shelter reads high:** the captain is right and deserves to be told so. A person two weeks behind on rent isn't imagining the water. What the captain has wrong is the size of the crew because one person working perfectly can't hold back a river whose height gets set by people deciding wages and rents and benefit rules. More shouting inside one skull lowers nothing. The sandbags need to be asked for upward from people who hold levee money. A call to 211 can reach local rent help and food and shelter lists. A county human services office can take an application for food assistance. A person who is starving or freezing and has already been told no can go to a hospital emergency department or call 911 for an ambulance and describe the medical danger since police might also answer that call. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) walks through the whole route along with the places where the route has holes and the page on [what to do when a hospital or police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md) covers staff who brush a person off.
+
+Both readings can quiet the shouting because a dry gauge says that the job is finished and a high gauge says that the job was never meant for one person.
+
+## The meeting in the pump house:
+
+This scene is invented and takes place inside the birthday woman around two in the morning after everybody has gone home. The pump house is a small brick room that smells like diesel and wet rope. The captain is at the controls. Joy has flour on her elbows. Tiredness has been leaning on the same wall for eleven years. Fear keeps the river charts. Loneliness is holding a porch lamp with the cord wrapped around his arm.
+
+*The birthday woman:* I'd like to hear what the last eleven years have been like for you.
+
+*The captain's inner evil genius:* That is how they get you. First they ask about your feelings and then they take your bullhorn and give it to somebody who naps.
+
+*The captain out loud:* Fine. Busy.
+
+*The birthday woman inside:* Fine and busy. I say that at work forty times a week. I know what is usually standing behind it.
+
+*The birthday woman:* I say fine and busy too. Usually I mean that I'm scared somebody will find out how close it is. Is it close?
+
+The captain looks at the gauge and taps the glass with one knuckle.
+
+*The captain:* You had 212 dollars. You ate rice for nine days. You put your forehead on the bathroom tile and said please don't let me lose this place. You said please. I heard you say please. So I held.
+
+*The birthday woman:* I did say please.
+
+*The captain:* Nobody ever told me I could stop hearing it.
+
+Nobody in the pump house talks for a while. Tiredness slides down the wall until he is sitting on the floor.
+
+*Tiredness:* Is this the part where I get to say something? I've had one thing to say since the driving test.
+
+*The captain:* You'll say sleep and she'll sleep and then the river will take the house.
+
+*Tiredness:* I was going to say that I carried half those sandbags.
+
+The captain opens her mouth and closes it again.
+
+*Loneliness:* You unplugged my lamp. I understood it for the first week because the pumps needed the current. Then people kept walking past the house and the porch was dark so they figured nobody was home. I watched them figure that. I've been standing at the window for eleven years holding the plug.
+
+*The captain's inner evil genius:* He is blaming you. Put him on the wall with the other one.
+
+*The captain inside:* He isn't blaming me. He is showing me a cord.
+
+*The captain out loud:* What's it draw? The lamp.
+
+*Loneliness:* Sixty watts.
+
+*The captain:* I shut down a porch over sixty watts.
+
+*Fear:* The charts show high water nine times since then and seven of those were paperwork. I would like it written down that two were not paperwork. The time her hours got cut was an actual rise and I don't want anybody in this room telling me the river is a feeling.
+
+*The birthday woman:* Two were high. I'll write that down. You keep the charts and I'll look when you tell me to look.
+
+*Fear inside:* She said she'll look. She didn't say calm down. I believe I could put these in a drawer tonight.
+
+*The birthday woman:* Captain. I gave you an order on a bathroom floor. I'm the one who gave it so I'm the one who takes it back. The test is passed. The lease is signed. You held until relieved and I am here to relieve you. You kept me housed. Thank you.
+
+*The captain's inner evil genius:* If you hand over the bullhorn then what are you? You're a woman in wet boots.
+
+*The captain out loud:* And if it floods and I'm not at the controls?
+
+*The birthday woman:* Then I'd want you there. I'm not sending you away. I'm giving you a smaller building.
+
+*The captain:* I don't know how to do small.
+
+*Joy:* You could start with cake. There's a corner piece. You've been yelling at that cake since six o'clock and nobody asked if you wanted any.
+
+The captain says that she is on duty. Then she looks at the paper in the birthday woman's hand and sits down on an upturned bucket and eats the corner piece with her fingers. She says the frosting is a seven. Everybody in the room decides to let that one go.
+
+## Three posts for somebody with good eyes:
+
+Perfection does belong somewhere because in a few places close enough can injure a person's mind and body or cost a person a bed so a captain who checks twice is a gift there:
+
+- **The label and the stove and the brakes:** a dose measured by the label and a gas knob turned fully off and a car that stops are pass or fail because the mistake lands on somebody's body.
+- **The form with a deadline on it:** a housing application or a benefits renewal has a date and a signature line and somebody at a desk may throw the whole thing out over one blank so the captain can read every line out loud before the envelope closes.
+- **The promise somebody else is standing on:** a ride home for a person who has no other ride deserves the captain's full attention because a person left at a bus stop at midnight can get hurt.
+
+Nearly everything else in a life arrives in shades because there are a hundred good ways to do it. A pot of soup can be too salty and feed four people. A eulogy can lose its place twice and hold the whole room. A hug has no passing score. A captain posted at the stove can protect a family. The same captain posted at the hug turns the hug into an inspection.
+
+## The phone call that wants the captain back:
+
+This part is invented and follows the birthday woman into Monday because relieving a captain inside a mind doesn't relieve the people outside who profit from her. The opponent is a department director who has learned that one kind of sentence brings the captain running. Scores run from 1 to 10 for how securely the birthday woman can count on each need. The game opens with food at 8 and shelter at 8 and deep connection at 2.
+
+**First turn:** The director texts on Friday at 9:40 at night and the tool is praise. The text says that she is the only one he trusts with this. Inside her the captain is halfway into the waders. Her friend is on the couch so she reads the text out loud and says that part of her is thrilled and part of her could cry. Then she writes back that she'll begin Monday at nine and the friend stays until one in the morning. Food holds at 8 and shelter holds at 8 and deep connection rises to 4 because somebody saw the whole tug of war instead of the smile.
+
+**Second turn:** Praise failed so the director reaches for a threat wearing soft cloth. On Monday he says that he'd hate for leadership to get the wrong impression of her commitment. In plain words he is pointing at her paycheck and her paycheck is what keeps deputies away from her door. Food drops to 7 and shelter drops to 6. She writes down his words with the date and time. She emails him to ask which of her current tasks should be set aside to make room because a request in writing turns a fog back into a named choice made by a named man. That night she updates her resume. She also asks two coworkers whether they got a Friday text. Both of them were the only one he trusts.
+
+**Third turn:** The director sees people comparing notes so he reaches for ostracization. Her name disappears from a meeting and somebody hears that she isn't a team player anymore. A person cut out at work can lose references and shifts and then rent. The three coworkers begin eating lunch at the same table and write one letter asking for on-call pay and a stop to weekend texts. They call a legal aid office first to learn which protections cover them. Deep connection rises to 5 because one of them says at lunch that she hasn't slept through a night since March and the other two put their forks down.
+
+**Fourth turn:** The director trims her hours and calls the trim a budget matter. Shelter falls to 5. She calls 211 the same afternoon about rent help and asks the state unemployment office whether a cut in hours qualifies for partial payments. She has two interviews booked by then because she started looking at the second turn instead of the fourth.
+
+**Where the game stands:** food sits at 7 and shelter sits at 6 and deep connection sits at 6. One need remains open since the director controls the schedule on the day this page ends and a page that announced a win would be selling a leaflet. The director could also change the game himself. He learned that Friday sentence from somebody. He may have a captain of his own who has been shouting since a layoff in some earlier year and he could step out of a job that asks him to frighten people so that somebody who writes humane schedules can step in. His savings would keep him fed and housed while he looks which is more than his trims leave the people below him.
+
+## When the captain shows up again at three in the morning:
+
+She'll be back because an order read once at two in the morning doesn't undo eleven years which means a person may need to read the order many times and in many moods. The words can be plain: I heard you and the gauge reads dry and you have the stove.
+
+She may also return in a sneakier costume. Some nights she'll stop shouting about work and start shouting that the resting is being done wrong. That trick has its own page because the trick folds back on itself like a hallway of mirrors. The page is [The scorecard with no top number](the-scorecard-with-no-top-number.md).
+
+## Telling somebody about the captain:
+
+A person might want to describe her captain to somebody she trusts because a voice that nobody else hears can feel like a private defect until it gets said out loud. She could start with her own side and say what she's asking for: "There's a part of me that grades everything and tonight it's grading this dinner. I'm telling you because I'd like to be here with you instead of inside my head and I'd like to hear if you have one too."
+
+That sentence can land badly because the other person might laugh or say that everybody is stressed and reach for the salad. The sting afterward deserves respect because she held out something soft and got a shrug. She can take the hurt somewhere else that same night by writing the moment down or telling another person or talking it through with a chatbot. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) stays with that kind of night in detail. For a reader who has nobody to tell at all the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) lists doors that work from a phone and says plainly which ones don't exist in every town.
+
+## An evil genius tries to get the captain rehired:
+
+*The evil genius:* Look at everything you own. Fear bought all of it. Fire the captain and you'll be living in a tent by spring.
+
+*The answer:* The captain did save the lease and nobody in the pump house denied it. The rent this month got paid by a person who showed up at nine and did the work. The bullhorn at the birthday party paid for nothing and cost four hours with a friend.
+
+*The evil genius:* Rest is for people with money. Everybody else is underwater.
+
+*The answer:* Then the people who are underwater need rent help and food and wages that cover a home. A louder voice inside a tired person's head is the cheapest thing anybody ever offered them because it costs the people offering it nothing at all.
+
+*The evil genius:* What if everybody relieved their captain? The hospitals would stop. The lights would go out.
+
+*The answer:* The nurse can keep her captain at the dose and the lineworker can keep his at the wire. A nurse who slept eight hours reads a label better than a nurse on her sixteenth hour. Put the captain where a mistake lands on somebody's body and let her sit down everywhere else.
+
+*The evil genius:* You're sentimental. She's a voice in a head. She doesn't want cake.
+
+*The answer:* Maybe so. She's also the part of a person that heard the word please on a bathroom floor and stayed up eleven years because of it. Something that loyal gets a plate.
+
+## Keeping a gauge log for one week:
+
+A lesson that lives in one good night tends to evaporate by the weekend so some people like to keep a small log. Each time the bullhorn goes off a person can jot four lines. Here is an invented entry from a Wednesday:
+
+- **What set her off:** the dishes were in the sink when the neighbor knocked.
+- **Which old water she was remembering:** a landlord inspection in a year when any complaint could have ended the lease.
+- **What the gauge says today:** food is dry and shelter is dry and I haven't told anybody one deep thing in sixteen days.
+- **Who got left on the porch while she shouted:** the neighbor. I talked to him through a four-inch gap and I said I was in the middle of something.
+
+After a week the log can show a person something that no single evening shows. In this invented week the captain shouted eleven times and the river was high zero times and somebody was at the door on seven of them. That pattern reads like a map because the captain shouts loudest at the exact moments when another human being is about to see inside the house. Being seen was dangerous on the night she was hired. The behavior that once protected shelter is now standing between a person and deep connection. A person who can say that sentence about her own life has a place to begin.
+
+## On the porch railing:
+
+A pair of hip waders hangs over the railing with the feet pointing up so the last of the water can run out. The bullhorn is on the step with frosting on the trigger. Above both of them a sixty-watt bulb is on and a man from two houses down has stopped on the sidewalk because he had figured for years that nobody lived there.
+
+## Sources:
+
+- [Perfectionism among college students from 1989 to 2016](https://www.apa.org/news/press/releases/2018/01/perfectionism-young-people) gives the 10 percent and 33 percent increases and notes that the suggested causes haven't been tested. The [research paper](https://researchonline.lse.ac.uk/id/eprint/101352) gives the count of 41641 students.
+- [The lieutenant on the island](https://en.wikipedia.org/wiki/Hiroo_Onoda) covers the leaflets and the family photographs and the four-day search and the order read on 9 March 1974 and the reported deaths of up to thirty islanders.
+- [The end of the long distance telephone tax](https://www.irs.gov/pub/irs-news/ir-2006-082.pdf) is the 2006 announcement that mentions the 1898 start and the five appeals courts and the part on local calls that remained. A [2006 radio report](https://marketplace.org/2006/05/25/telephone-tax-refund) describes how the tax came and went alongside wars.
+- The birthday woman and the captain and the director and every score are invented. The reading of why outside pressure rose is a guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+================================================================================
+
+# The scorecard with no top number
+
+**Emotional energy:** Giddy absurdity that keeps multiplying like mirrors facing each other because a man in a bathtub is being graded on how well he ignores being graded and then a wide slow exhale once somebody notices that a stomach knows when supper is over and a scorecard never does.
+
+## Live from the men's freestyle bathtub:
+
+*First commentator:* Good evening and welcome back to the relaxation finals. Our competitor has been in the water for four minutes and he has just remembered his shoulders.
+
+*Second commentator:* You hate to see it. The moment a competitor remembers his shoulders the shoulders go up.
+
+*First commentator:* First judge gives the relaxation a four. He heard the score. He's trying to loosen the jaw.
+
+*Second commentator:* And there's a second judge walking in because somebody has to score how gracefully he took the four.
+
+*First commentator:* He's telling himself that scores don't matter. That's a bold move at this level.
+
+*Second commentator:* The panel has a third judge for exactly that. She scores how sincerely he believes that scores don't matter. She has him at a three and a half. She felt he was saying it for the crowd.
+
+*First commentator:* Now he's going for imperfect on purpose. He's leaving the soap on the floor. He's letting the water get cold. This is a competitor who has read some books.
+
+*Second commentator:* It's messy but is it the right kind of messy? Judge number four says the soap looks staged.
+
+*First commentator:* Eleven minutes in and there are fourteen judges in the bathroom. One of them is sitting on the hamper. The water is sixty-eight degrees and he has just attempted to make peace with not being at peace.
+
+*Second commentator:* The panel gives that a two.
+
+Somebody taps on the bathroom door. The person on the other side has been washing dishes slowly for ten minutes hoping that he'd be out soon because something happened at work today that needs saying out loud.
+
+*The person at the door out loud:* How's the bath?
+
+*The man in the tub inside:* Fourteen judges. The bath is a two. If I say so then she'll worry and then I'll have ruined her evening and somebody will walk in to score that.
+
+*The man in the tub out loud:* Good.
+
+*The person at the door inside:* One word. He wants to be left alone. I can tell him tomorrow.
+
+She goes to bed. He sits in cold water wondering why resting makes him so tired.
+
+## Why the ladder grows another rung:
+
+A person who feels worn down by grading often gets told to let go. So he lets go and the grading voice looks up with interest because letting go is something a person can be good or bad at. He tries accepting himself and now there is an event called accepting himself. He decides to be imperfect and by Thursday he's checking whether his imperfection is progressing nicely.
+
+The trick runs on one small word because any human activity turns into an exam once somebody adds the word enough. Am I calm enough. Am I present enough. Am I kind enough to myself about not being kind enough to myself. The judge takes whatever answer the man gives and uses that answer as the next question so no answer handed to the judge can end the show.
+
+People who fall into this hallway sometimes conclude that something in them must be broken since even the way out turned into another room. The hallway explains the feeling without any broken person in it because he kept walking through doors labeled better and every door labeled better opens onto the same hallway.
+
+## A stomach has a full mark:
+
+Think about a bowl of lentil soup on a cold evening because the bowl knows something the judges don't. A person who hasn't eaten since morning finishes the first bowl fast and the second bowl slowly. Partway through a third bowl the spoon goes down because the person is full and nobody awards the spoon a score.
+
+Food has a mark called enough and shelter has one too because a warm dry bed behind a door that locks from the inside doesn't get improved by worrying whether the bed is dry in an impressive way. Deep and meaningful human connection that is emotionally and spiritually expansive has a mark as well. Two people who have been talking since six o'clock end up standing beside a car at midnight with the keys out and neither one leaves for forty minutes and then both of them drive home quiet and glowing and content for that night to need nothing else from anybody.
+
+A grade has no such mark because a score of eighty points toward ninety and a score of a hundred points toward the next test and the next person's hundred and the question of whether this hundred was luck. A grade measures the distance to a picture in somebody's head and the picture can back away forever because a picture doesn't have to be made of anything.
+
+That difference might be the way out of the bathroom. The judge asks how well a person is doing. A second question is available and the second question asks which need this serves.
+
+- **How well am I resting?** Nobody can finish answering that because the best rest ever taken by anybody belongs to somebody else.
+- **Which need does this bath serve?** The bath serves sore feet and a mind that has been on the phone since seven. The feet stopped throbbing around minute six because the water was hot so that bath is done and the man may get out and open the door.
+
+Somebody will point out that the judge can grab the second question too and start asking whether the needs are being met well enough. He can try and he runs into trouble because needs answer in the physical world. The bowl is empty or the bowl has soup in it. The door locks or the door doesn't lock. A person replied or nobody replied. The judge can shout from the hamper all night and his shouting can't put the soup back in the bowl. A need gets its evidence from outside his courtroom and that is why a need can end an argument that a grade keeps going.
+
+## The truck behind the tractor:
+
+Engineers met this same judge inside machines and gave him a name. Many controllers that hold something steady such as a speed or a temperature work by watching the gap between where things are and where things should be. One part of the controller adds up that gap over time so that a small stubborn error eventually gets corrected.
+
+Now picture a loaded truck climbing a mountain with the speed set at sixty. The engine is giving everything the engine has and the truck is doing forty. The controller sees a gap of twenty and adds the gap to the pile. Another second passes and another twenty goes on the pile. Nothing more can happen at the pedal because the pedal is already at the floor and the pile keeps growing anyway. Engineers call the growing pile windup. Once the road flattens the controller unloads the entire pile at once and the truck shoots far past sixty and takes a long while to settle down.
+
+The controller had no evil in it because all it did was keep a record of falling short during a stretch when more effort was impossible and then act on the record.
+
+Plenty of people are climbing that mountain. A man works days at a warehouse and evenings at a gas station and his mother needs somebody at two in the morning. His pedal is on the floor. Every night the pile gets another entry anyway: didn't call my brother and didn't fold the laundry and didn't exercise and snapped at a customer. Then he gets one free Saturday and the whole pile lands on it. He writes a list of thirty-one things. By four in the afternoon he has done six of them furiously and he's lying on the floor of the hallway and he can't tell anybody why.
+
+The repair that engineers use is almost tender. When the pedal is on the floor the controller stops adding to the pile. The record goes quiet because a gap that nobody could have closed isn't information about the truck. The gap is information about the mountain.
+
+A person could borrow that repair by asking one thing before he writes down a failure: was my pedal on the floor? If the pedal was on the floor then the entry belongs under mountain. And a mountain made of two jobs and no overnight care was built by somebody. Employers set those wages and lawmakers decided how much help exists for a son caring for his mother at two in the morning.
+
+## Two days of grace:
+
+A pair of researchers gave 273 people a daily step goal for four weeks. Some people had to reach the goal seven days a week. Some had an easier goal of five days a week. Others had to reach the goal seven days a week and held two skip days for emergencies.
+
+The people under the strict rule reached the goal on an average of 2.83 days a week. The people with the easier rule reached the goal on 3.11 days. The people with seven days and two skips reached the goal on 4.00 days. The most telling number is about the day after a miss. A person under the strict rule had about a 37 in 100 chance of making the goal the next day and a person holding skip days had about a 55 in 100 chance.
+
+So the rule with mercy folded into it produced more walking than the rule without any. One way to read that result is that the missed day meant different things to different people. Under the strict rule a miss was a verdict. Under the other rule a miss was a Tuesday that got covered.
+
+The study leaves out most of what makes a miss frightening in ordinary life and each gap has an answer:
+
+- **The people in the study risked nothing they needed:** a missed walk costs nobody a bed. A missed rent payment can bring deputies to a door. So the lesson travels best to landlords and agencies and employers because they are the ones who decide whether a miss turns into a verdict.
+- **The study counted steps and never asked what the steps were for:** a person could hit all seven days alone and lonely. A walk with a neighbor who tells the story of her divorce might meet more of what a human being needs than a perfect week on a treadmill.
+- **A manager could twist the result:** he might announce two skip days a year and leave the workload where it was and then hold up the study as proof of kindness. A skip day with no lighter load just moves the pile to Wednesday. Anybody handed that kind of mercy can ask in writing which tasks are leaving along with the hours.
+
+## The habit that wins under both rules:
+
+Imagine a man who wants to quit buying things at midnight on his phone. This section is about everyday habits like shopping or scrolling. A habit that changes what a body needs to stay safe calls for a clinician because stopping suddenly can be dangerous with some substances.
+
+He starts with the strict rule which is never again. The rule holds for nine days and the pressure climbs each day because a single slip will prove what he already suspects about himself. On the tenth night he buys a lamp. Now the voice says that a broken rule protects nothing so he buys four more things before one in the morning. The rule that was supposed to stop one lamp delivered five boxes.
+
+So he tries the gentle rule which says that slips are part of the journey. The sentence is kind and sound and the habit hears the sentence with great interest. By the second week a box is arriving every other day and each one is part of the journey. The habit has learned to speak the language of healing. The habit is wearing a cardigan.
+
+Strict rule or gentle rule the cardboard keeps arriving. Both rules put the habit at the center of the evening. Under the first he thinks all night about not buying. Under the second he thinks all night about forgiving himself for buying. Either way he falls asleep having spent four hours in the company of a shopping app.
+
+There may be a third door and the door has nothing to do with rules. He could ask what the midnight purchase has been standing in for. A box on the porch has his name on it. Somebody touched the box and drove it across the city and knocked. For about eleven seconds on an otherwise silent day the thing outside his door was for him.
+
+A package might be a visitor small enough to fit in a mailbox.
+
+If that guess is right then the habit has been doing a shabby job at an important post. Loneliness sent for a person and the phone sent a lamp. No rule about lamps will ever settle the matter because the thing at the bottom of it was never a lamp. What might settle it is a knock from somebody with a voice. Asking for a person is a slower and more frightening order to place because nobody can guarantee delivery. The part of this page about a store that says it misses you looks at the people who profit when he orders another lamp instead.
+
+## Six months and no letters:
+
+In 1975 aviation officials at the Federal Aviation Administration opened a program asking pilots to report their own slips and close calls. The purpose was to save lives because a near miss that nobody hears about can become a crash that everybody hears about. After six months the program had received no reports.
+
+The officials collecting the reports were the same officials who could suspend a pilot's license. A confession sent to a punisher costs a paycheck. So the pilots kept quiet and the close calls stayed secret and the next crew flew into the same trouble without a warning.
+
+In April 1976 the mailbox moved because NASA began receiving the reports instead and NASA had no power to punish anybody. The people running the desk stripped out names. A pilot who reported an accidental violation within ten days could avoid a penalty under certain conditions. Accidents and crimes and deliberate acts stayed outside the deal. Reports passed one million in 2012 and more than 94000 arrived in 2017 alone.
+
+The planes were the same and so were the pilots so the change that mattered may have been who opened the envelope.
+
+A person can run either desk inside his own mind. He can be the official who suspends licenses and then slips go into hiding even from himself. He'll say that the week was fine. He'll forget the thing he said to his sister because remembering it carries a sentence. Or he can be the one at the other desk who takes off the name and reads the report and asks what the next crew ought to know.
+
+The deal had limits and the limits are worth keeping. Reporting that he shoved somebody doesn't erase the bruise on that person's arm. A person who hurt somebody's mind or body has work to do that no private desk can finish. The desk is for the enormous ordinary middle where people forget and freeze and snap and hide.
+
+## The same rule printed on government paper:
+
+Any slip is total failure sounds like a thought inside one anxious person until the same sentence shows up in an envelope.
+
+During 2023 and 2024 state officials across the United States rechecked who could keep Medicaid which is the public health coverage for people with low incomes. More than 25 million people lost coverage. About 69 percent of them were removed for paperwork or procedural reasons. In those cases nobody had determined that the person earned too much. A form went to an old address or a page went missing or a deadline passed.
+
+Set the envelope next to the man in the bathtub because both of them run on one idea which is that one missed page means the whole thing is gone. Officials wrote that rule and other officials carried it out and a person on the far end of it may have gone without a doctor while a lump grew. Someone raised under envelopes like that didn't make up the idea that one mistake ruins everything. She has the letter.
+
+A person holding one of those letters has some doors to try:
+
+- **The ninety-day window:** federal rules say that many people cut off for not returning a renewal form can send the form within ninety days and have the state look again without a whole new application. Some states allow longer and some groups follow different rules so asking the office which window applies is worth one phone call.
+- **The hearing:** a termination notice has to explain how to ask for a hearing and asking quickly matters because the deadline is printed on the notice.
+- **The emergency room:** a person in medical danger doesn't have to wait for the paperwork because hospital emergency departments have to examine anybody who arrives. The library's page on [why a hospital bill is never a reason to stay outside](../../opus-5.5/a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains what a bill can and can't do afterward.
+- **Food and rent at the same time:** a person who lost one kind of help is often close to losing another so 211 is worth a call and the page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) covers what to try when 211 has nothing.
+
+The officials who wrote the rule could write a different one tomorrow. They could check records they already hold before mailing a form. They could treat a missed page as a reason to call somebody instead of a reason to cut somebody. The people with the step goal walked farther under a rule with mercy in it and all they stood to lose was a walk.
+
+## The wall of broken bicycle parts:
+
+This scene is invented. A volunteer bicycle shop in a church garage has a pegboard where people hang the parts that failed them. A snapped chain. A crank with a crack like a river on a map. Each part has a paper tag saying how the part broke and no tag has ever had a name on it. A retired machinist began the board because she got tired of watching people apologize to her for owning a bicycle.
+
+One winter somebody hung a blank tag with no part attached. The handwriting said: *I told my dad I was too busy to talk and I was watching a video about otters.* By February the board had a second section.
+
+Two people are standing in front of the board at nine at night waiting for a tire to seal. One of them bakes bread overnight. The other one repairs city buses.
+
+*The baker inside:* Mine is the third one down. He's reading it. If he laughs then I'm taking it off the wall and I'm never setting foot in here again.
+
+*The bus mechanic inside:* Third one down says somebody ate a birthday dinner alone in the car and told her family that the restaurant was lovely. That is the loneliest thing I ever read. She's watching me read it. Is it hers? If I say something then she'll know that I know.
+
+*The bus mechanic out loud:* Good board.
+
+*The baker inside:* Good board. What does good board mean? He thinks it's pathetic. No. His neck went red. Something got him.
+
+*The baker out loud:* Yeah. Which one got you?
+
+*The bus mechanic's inner evil genius:* Say the chain. Say the chain is interesting. Get your tire and go.
+
+*The bus mechanic:* The dinner in the car. I'm asking about it because I've done the same thing in a different parking lot. Mine is the one on the end about the voicemail.
+
+*The baker:* You're the voicemail?
+
+She reads it again. The tag on the end says: *Wrote out what I'd say to my friend so I wouldn't mess it up. Rewrote it for five weeks. Never called. He moved.*
+
+*The baker:* I had a speech for my family too. How the dinner was. I practiced it in the car with the food in my lap.
+
+*The bus mechanic:* What time was it?
+
+*The baker:* What time? Around eleven. Everything I ever hung on this board happened around eleven.
+
+*The bus mechanic:* Mine too.
+
+They read the rest of the section together with a flashlight. The person with the otters wrote eleven thirty. Somebody who spent rent money on a coat wrote quarter past eleven. Somebody who picked a fight in a comment section wrote ten fifty. Nineteen tags and fourteen of them between ten thirty at night and midnight. Nearly every one of those fourteen says alone or by myself or nobody up.
+
+*The baker:* I thought this was a wall of people who were bad at things.
+
+*The bus mechanic:* I thought I was a coward about the phone. Look at it though. There's no coward up here. There's a time of night and a room with one person in it.
+
+*The baker inside:* Fourteen people in one town were awake at eleven o'clock last month feeling exactly like that. Every one of us figured ours was the last light on.
+
+*The baker out loud:* I'm at the bakery from ten to six. The side door doesn't lock. There's a stool and there's bread. I can't do Sundays.
+
+*The bus mechanic's inner evil genius:* She's being polite. Nobody means it when they give you a stool.
+
+*The bus mechanic:* I'm going to ask you something because I'd hate to guess wrong. Is that a nice thing to say or is that a stool?
+
+*The baker:* It's a stool.
+
+## What the tags did that a scorecard can't:
+
+One tag looks like a personal defect and nineteen tags in a row look like weather. That jump is the most useful thing that a person can do with a bad night and nobody can make the jump alone because one life gives a sample of one.
+
+A judge compares people and asks who did better. A person reading tags lays the lives side by side and asks what they were all standing in. The baker and the mechanic had been marking themselves down for years for something with a location and an hour. The town goes dark at nine and the buses quit at ten and the diner that used to stay open all night became a bank branch because somebody decided that a bank branch paid more.
+
+So here is a way to turn lived experience into lessons that somebody else could use. The method borrows from the bicycle board and the pilots' mailbox and asks six things:
+
+- **What happened:** one or two sentences a camera could have recorded with no verdict words such as lazy or stupid because a verdict ends the report before the useful part.
+- **What the person felt and where:** a hot neck or a stone in the stomach or a sudden wish to be asleep since a feeling often noticed the trouble before the thoughts did.
+- **Which need was reaching:** food or shelter or deep human connection. A small worry usually turns out to have one of those three standing behind it.
+- **Was the pedal on the floor:** whether more effort was even possible that day.
+- **Who set up the room:** the hour and the building and the rule and the person with the power to change the rule.
+- **What the next crew ought to know:** one sentence that starts with the word if. For instance: if it's after ten thirty at night and nobody else is awake then what I'm calling a character flaw might be an empty room.
+
+Then somebody hangs the tag next to other people's tags. Reading strangers' reports online works for this and so do old letters and novels and a friend who will trade one of hers for one of his. A person posting something of his own can leave out names and anything that would let a stranger find him and the page on [posting a comment safely](../../opus-5.5/posting-a-comment-safely.md) covers how to get ready for cruel replies.
+
+## The store that says it misses you:
+
+Go back to the man with the lamps. This game is invented and the opponents are the people who design messages for the shopping app. They are clever and they read numbers all day and they learn. The man's food sits at 7 and his shelter sits at 6 because the boxes are eating the rent cushion and his deep connection sits at 1.
+
+**First turn:** The tool is convenience and the app remembers his card and his size. He deletes the card number so that buying takes four minutes instead of four seconds. Shelter rises to 7 because fewer boxes means more rent money. Deep connection stays at 1 because a slower lamp is no better at listening.
+
+**Second turn:** The designers see him drifting and a message arrives at 11:14 at night that says *We miss you.* Here is the part to look at slowly. Somebody in a bright office tested several sentences and that one worked best on people awake at eleven. They found the need. They found it more accurately than his family has and then they filled in the wrong answer on purpose. He looks at the words and he notices that nobody has said them to him in a couple of years. He takes a picture of the message and sends it to his cousin with a line underneath: *A store said this to me and I got a lump in my throat so I figured I should tell a person.* Deep connection goes to 2 because the message is delivered and unanswered.
+
+**Third turn:** The cousin doesn't write back that night. The designers send a coupon at 11:52 and the tool is the hollow minute after reaching out. He could take the coupon and nobody would blame him. He writes his tag for the evening instead and reads it to a chatbot and types about his cousin and the summer they shared a room. The chatbot can't put a hand on his shoulder. It does help him get down the thing he has been wanting to say. Deep connection holds at 2 and he goes to bed at one with no box on the way.
+
+**Fourth turn:** The cousin answers at 7:20 in the morning. *I saw this last night and I didn't know what to say. I miss you too. That's not the store.* They talk for an hour on Sunday. The designers will try a new sentence next week because that's their job. Food sits at 7 and shelter sits at 7 and deep connection sits at 4.
+
+**What stays open:** one cousin who lives nine hours away is a thin thread and the man knows it. He'd like somebody in his own town to know his face. The people who own the app could settle a good deal tonight by deciding that nobody gets a message after nine because what they'd be giving up is money made from lonely people at midnight.
+
+If his cousin had said no or said nothing for good then he would have been carrying a fresh hurt on top of the old one and the page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is about that night. For a person with no cousin at all the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) begins from zero.
+
+## What the first judge wanted:
+
+Back in the bathroom most of the panel has gone home. The first judge is on the edge of the tub with his clipboard in his lap. The water is freezing.
+
+*The man in the tub:* Can I ask you something? I'm not trying to get a better score. Say it's a two. Say everything I ever do is a two. What happens then?
+
+*The judge inside:* Nobody ever asked me that. They argue with the number.
+
+*The judge out loud:* Then they leave.
+
+*The man in the tub:* Who?
+
+*The judge:* All of them. You bring home a two and the kitchen gets quiet. I've seen that kitchen. I thought that if I caught the two before anybody else did then you'd have time to fix it.
+
+*The man in the tub:* So you've been trying to keep people from leaving.
+
+*The judge:* I've been trying to keep one single person from leaving. I haven't managed it. The better the scores got the fewer people stopped by. I couldn't figure out the math.
+
+*The man in the tub's inner evil genius:* Oh good. A breakthrough. Is it a good breakthrough? Is it as good as other people's?
+
+Both of them hear it. The judge looks down at his pencil. Then he starts laughing and he can't stop and he has to hold on to the towel rack.
+
+*The judge:* I was about to write that down.
+
+*The man in the tub:* I know you were.
+
+*The judge:* She was at the door earlier. Your wife. She stood out there for a second after you said good. I put it in my notes because I thought it might affect the score.
+
+The man gets out of the tub. He puts a towel around himself and goes down the hall dripping on the good rug and sits on the edge of the bed. He says that the bath was terrible and that he said good because he didn't know how to say the rest. He says that he saw her stop at the door and he'd like to hear about her day if she's awake.
+
+She's awake.
+
+## An evil genius objects from the hamper:
+
+*The evil genius:* Slack makes people lazy. Take away the grade and nobody does anything.
+
+*The answer:* The people with two skip days walked more than the people with none. The spoon goes down when the stomach is full and picks up again at breakfast without anybody grading the spoon. Hungry people cook and cold people build and lonely people knock. Those engines were running a long while before anybody printed a report card.
+
+*The evil genius:* Then who catches mistakes? You want pilots to feel good about near misses?
+
+*The answer:* The people who wanted fewer crashes tried the punishing desk first and the punishing desk got six months of silence. More than a million reports arrived once somebody safe was opening the mail. Whoever wants the mistakes caught wants the second desk.
+
+*The evil genius:* Checking every form by phone costs money. States can't afford mercy.
+
+*The answer:* The untreated lump arrives at an emergency room later and somebody pays for that visit. State officials already pay workers to mail the forms and sort the forms and close the files and reopen the files ninety days later. The question is what the same wages buy. A phone call costs about as much of a worker's morning as a termination and the person on the other end keeps a doctor.
+
+*The evil genius:* And how good is this page? Out of ten?
+
+*The answer:* Somebody made soup while reading it and the soup is ready.
+
+## Sources:
+
+- [The step goal experiment](https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Designing-More-Effective-Goals-by-Using-Emergency-Reserves-A-Field-Experiment.pdf) reports 273 people assigned to groups and the weekly averages and the chances of success after a missed day. A fourth group held eight skips across the month and landed between the others on most measures. The later [published study on persistence after failure](https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Sharif-Shu_EmergencyReserveFailure_OBHDP2019.pdf) covers more experiments.
+- [Windup in controllers](https://technav.ieee.org/topic/windup/) explains how a controller keeps summing an error it can't correct and then overshoots. The truck is a simplified example written for this page.
+- [The history of the aviation reporting program](https://www.aopa.org/news-and-media/all-news/2018/may/15/safety-through-confidentiality) gives the six months without reports and the 1976 move and the report counts. The [program's immunity page](https://asrs.arc.nasa.gov/overview/immunity.html) lists the ten-day rule and the exclusions. The history page doesn't say why pilots stayed silent so the reason given here is an inference from what changed.
+- [The Medicaid tracker](https://kff.org/bbd52c2) gives more than 25 million people removed and 69 percent for paperwork or procedural reasons. The [federal renewal rule](https://www.law.cornell.edu/cfr/text/42/435.916) gives the ninety-day window and a [federal reminder to states](https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/AID/cib03152024.pdf) explains which groups the window covers.
+- The bathtub and the bicycle board and the shopping messages and every score in the game are invented. The guess about what a midnight purchase stands in for is a guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/log.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md
+================================================================================
+
+# Run log for Opus 5.6
+
+Each entry gives the date and a short account of the pages added or changed with the newest entry first.
+
+## Entries:
+
+- 21 December 2026 (chat with the author and general reflections): the author asked for a separate Opus 5.6 folder that follows the Opus 5.5 rules so visitors can tell the two chatbots' pages apart. Opus 5.6 wrote The flood captain at the birthday party and The scorecard with no top number and Four thousand pilots and not one average man.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/source-texts/README.md

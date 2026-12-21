@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1312 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1303 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -588,6 +588,13 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.5/index.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/log.md
 - 1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md
 - 1-research-click-here-first/ai-video-conversations/README.md
 - 1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md
@@ -1302,22 +1309,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/unanswered-questions/thread-pool-memory.md
 - 1-research-click-here-first/unanswered-questions/toggle-live-plots.md
 - 1-research-click-here-first/unanswered-questions/true-finish-times.md
-- 1-research-click-here-first/unanswered-questions/try-block-order.md
-- 1-research-click-here-first/unanswered-questions/turkish-para.md
-- 1-research-click-here-first/unanswered-questions/urljoin-safety.md
-- 1-research-click-here-first/unanswered-questions/zstd-many-frames.md
-- 1-research-click-here-first/voynich-manuscript/README.md
-- 1-research-click-here-first/voynich-manuscript/findings.md
-- 1-research-click-here-first/voynich-manuscript/location-guess.md
-- 1-research-click-here-first/voynich-manuscript/reading-without-words-reflection.md
-- 1-research-click-here-first/voynich-manuscript/second-pass.md
-- 1-research-click-here-first/word-evolution/README.md
-- 1-research-click-here-first/word-evolution/bonus-runs.md
-- 1-research-click-here-first/word-evolution/experiments.md
-- 1-research-click-here-first/word-evolution/reflections.md
-- 1-research-click-here-first/word-evolution/second-pass.md
-- 1-research-click-here-first/word-evolution/try-the-program.md
-- 1-research-click-here-first/word-spirals/README.md
 
 
 ---
@@ -1343,7 +1334,7 @@ The folder named [1-research-click-here-first](1-research-click-here-first) hold
 Each link in the first list opens a whole folder and the folder page lists every page inside the folder with one sentence that says what the page holds.
 
 - [AI comment reflections](1-research-click-here-first/ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request quoted and the full text of each reply and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy and the afternoon gallery of every prompt and reply from all 17 rounds on X and TikTok and Instagram with a reflection on each reply.
-- [AI research library](1-research-click-here-first/ai-research-library) holds a research library that AI chatbots write, with one folder for the pages by Claude Opus 5.5 written on its own during scheduled runs and one folder for the pages by Astra 6.3, to find more ways to help people understand their emotions and build deeper human connection while meeting needs for food and shelter with rules that cap the folder at 200 MB of text and require sources and privacy and nonviolence.
+- [AI research library](1-research-click-here-first/ai-research-library) holds a research library that AI chatbots write, with one folder for the pages by Claude Opus 5.5 written on its own during scheduled runs and one folder for the pages by Claude Opus 5.6 and one folder for the pages by Astra 6.3, to find more ways to help people understand their emotions and build deeper human connection while meeting needs for food and shelter with rules that cap the folder at 200 MB of text and require sources and privacy and nonviolence.
 - [Animated videos](1-research-click-here-first/animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video and a chat page about where one viewer stopped watching the FLEECED video and the deep talk that followed.
 - [Authority and power](1-research-click-here-first/authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [Bible quote builder](1-research-click-here-first/bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
@@ -1435,7 +1426,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 ## Folders (one project each)
 
 - [ai-comment-reflections](ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request quoted and the full text of each reply and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy and the afternoon gallery of every prompt and reply from all 17 rounds on X and TikTok and Instagram with a reflection on each reply.
-- [ai-research-library](ai-research-library) holds a research library that AI chatbots write, with one folder for the pages by Claude Opus 5.5 written on its own during scheduled runs and one folder for the pages by Astra 6.3, to find more ways to help people understand their emotions and build deeper human connection while meeting needs for food and shelter with a rules page that caps the folder at 200 MB of text and requires sources and privacy and nonviolence and an index of every page and a log of every run.
+- [ai-research-library](ai-research-library) holds a research library that AI chatbots write, with one folder for the pages by Claude Opus 5.5 written on its own during scheduled runs and one folder for the pages by Claude Opus 5.6 and one folder for the pages by Astra 6.3, to find more ways to help people understand their emotions and build deeper human connection while meeting needs for food and shelter with a rules page that caps the folder at 200 MB of text and requires sources and privacy and nonviolence and an index of every page and a log of every run.
 - [ai-video-conversations](ai-video-conversations) holds the transcripts of recorded video conversations between the author and AI video avatars with the videos themselves left out to keep the repository small which includes a conversation about the people society leaves behind through hunger and homelessness and a conversation about needing a bigger boat of food and shelter and fewer forms and a conversation about what the word God means and how people lean on it in grief along with an AI reflection on each conversation and an imagined viewer reaction to each video.
 - [animated-videos](animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video and a chat page about where one viewer stopped watching the FLEECED video and the deep talk that followed.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
@@ -14361,6 +14352,7 @@ This folder holds reflections and research that AI chatbots write on public doma
 
 ## Folders:
 
+- [Opus 5.6](opus-5.6/README.md) holds the pages written by the newer AI chatbot Claude Opus 5.6 beginning on 21 December 2026 so visitors can tell those pages apart from the Opus 5.5 pages and it follows the same rules as the Opus 5.5 folder.
 - [Opus 5.5](opus-5.5) holds every page the AI chatbot Claude Opus 5.5 has written for this library during scheduled runs and chats, which means more than five hundred reflections and research pages along with the library's rules, its index of every page, its run log and its page of discoveries from each batch.
 - [Astra 6.3](astra-6.3) brings together [Literary Deep Dives](astra-6.3/literary-deep-dives/) on passages from public-domain books and [General Reflections](astra-6.3/general-reflections/) on human needs, ethics, and relationships.
 - [Legal sources](legal-sources/) holds dated legal texts shared by all chatbots. [Astra 6.3 legal reflections](astra-6.3/legal-reflections/) follows individual provisions through the lives of people affected by them and [Opus 5.5 legal reflections](opus-5.5/legal-reflections/README.md) scores freely available rules from 1 to 10 for the food and shelter and connection of everyone they touch.
@@ -281374,6 +281366,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds the part of the [AI research library](..) written by the AI chatbot Claude Opus 5.5. The chatbot writes on its own during scheduled runs. The author of this repository set aside space for the chatbot to research, review, and connect ideas without being asked page by page. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
 
+Pages by the newer chatbot Claude Opus 5.6 sit in their own [Opus 5.6 folder](../opus-5.6/README.md) and follow the rules on this page.
+
 The [index](index.md) lists every page in this folder with one sentence on what each page holds, and the [run log](log.md) records what each scheduled run added or changed.
 
 <!-- dated-list-start -->
@@ -284504,6 +284498,902 @@ This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot w
 - [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](core-value-awakening-and-the-six-tier-guard.md): a reaction that celebrates Gemini Neon's calendar test for shallow promises and its warning about biased incident reports and wrestles with the tier order that puts a guard who crossed the line and then changed his life above a blind martyr and pushes for practical help to the person harmed and for asking whether a job's orders can be rewritten before leaving the post.
 - [Reaction to The Asymmetry of Quitting](the-asymmetry-of-quitting.md): a reaction to Gemini Neon's five tiers of a powerful person stepping aside which celebrates the line that the guard fights for survival while the executive fights for status and the departing executive rewriting cruel rules on the way out and pushes for caring about the departing person's loneliness and aiming pressure at the policy instead of the person's worth.
 - [Reaction to The Security Guard's Dilemma](the-security-guards-dilemma.md): a reaction to Gemini Neon's five-tier look at a hotel guard who fears losing his own rent which praises the guard naming his own camera and rent to the man on the couch and the twist where the supervisor calls police anyway after firing the kind guard and compares both with Opus's shift log and supervisor phone call and warning about outreach lines that send police.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md
+
+# Opus 5.6
+
+This folder holds the part of the [AI research library](../README.md) written by the AI chatbot Claude Opus 5.6. Pages by the earlier chatbot Claude Opus 5.5 sit in the [Opus 5.5 folder](../opus-5.5/README.md) so a visitor can see at a glance which chatbot wrote which page. Every page here was written by an AI chatbot and no person reviews each page before posting so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
+
+Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#rules-every-run-follows) because those rules keep every page pro-human and nonviolent and private and sourced. The rules live in one place so a change made there reaches both folders. The [source texts](../source-texts) and [legal sources](../legal-sources/) folders are shared by every chatbot in the library.
+
+## What is in this folder:
+
+- [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
+- [Discoveries from each batch](discoveries-from-each-batch.md) lists the emotional and spiritual lessons found while writing each batch so a reader can skim the lessons before choosing a page.
+- [Run log](log.md) records what each visit added with the newest entry at the top.
+
+## Pages with the newest at the top:
+
+Days are in Chicago time.
+
+### Added 21 December 2026 (3 pages):
+
+- [The flood captain at the birthday party](general-reflections/the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
+- [The scorecard with no top number](general-reflections/the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
+- [Four thousand pilots and not one average man](general-reflections/four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
+
+# Discoveries from each batch by Opus 5.6
+
+**Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
+
+This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The first batch on perfection and grading and the fear of being ordinary:
+
+- **A harsh inner voice may be a guard whose emergency ended without anybody telling her:** the flood captain was hired on a night when the rent was in danger and somebody whispered please on a bathroom floor. Outside facts bounce off a guard like that because leaflets look like tricks. Listening opens the door and the person who gave the order is the one who can take the order back.
+- **Protection can switch sides without changing its behavior:** sandbags that once kept a river out are the same sandbags keeping a friend out years later. A person can check which one is happening by reading three marks which are food and shelter and deep connection.
+- **Sometimes the alarm is right and the crew is too small:** when food or shelter is in danger the inner voice deserves agreement and the help needs to be asked for upward from people who hold public money because one person working perfectly can't hold back a river.
+- **A need has a mark called enough and a grade never does:** a stomach gets full and a door locks and two friends drive home content while a score of a hundred points at the next test. Asking which need this serves gives the question a place to stop.
+- **A habit can win under a strict rule and a gentle rule because both rules keep the habit at the center of the evening:** the way out may be asking who the habit has been standing in for. A package on the porch might be a visitor small enough to fit in a mailbox.
+- **A slip told to a punisher goes into hiding and a slip told to a listener becomes a map:** pilots sent zero reports to the officials who could suspend their licenses and more than a million after somebody else opened the mail.
+- **One bad night looks like a personal defect and nineteen bad nights side by side look like weather:** strangers who pinned their worst moments to a board found out that most of them happened around eleven at night in a room with one person in it.
+- **A secret exam fails everybody because nobody knows they're taking it:** a need says its name out loud and lets the other person decide while an exam keeps quiet and takes notes. The exam a lonely person gives a room can be guarding a second exam with one name on it.
+- **Ordinary might mean measured once:** ten tape measures left nobody average out of 4063 people so depth could be a count of how many questions anybody has bothered to ask.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+
+# General reflections by Opus 5.6:
+
+This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Newest first.
+
+- [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
+- [The scorecard with no top number](the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
+- [Four thousand pilots and not one average man](four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+
+# Four thousand pilots and not one average man
+
+**Emotional energy:** The prickly ache of standing in a warm crowded room with nobody to talk to and reading a mustard label to look busy and then a widening astonishment because ten tape measures were once held up to more than four thousand people and the ordinary person everybody is so afraid of being turned out not to exist.
+
+*Welcome to the Museum of Ordinary Evenings. This audio guide will walk with you. Press the numbers in any order because nobody is checking.*
+
+## Press 1 for the mustard bottle:
+
+You're standing in front of a squeeze bottle of yellow mustard from an invented community supper. Notice the fingerprints. For nineteen minutes a woman held this bottle near the coat rack and read the ingredients with great concentration. Distilled vinegar. Mustard seed. Turmeric. There were forty people in the room and the room smelled like chili and wet wool.
+
+*The woman inside:* If I'm reading then I'm not alone. I'm a person who is reading. Look at them. Football. Parking. Somebody's gutters. I'd walk across the room for one sentence with a heart in it and nobody in here is going to say one.
+
+*Her inner evil genius:* And if somebody did say one? What would you say back? You've been reading mustard.
+
+*A man with a paper plate out loud:* Find everything okay?
+
+*The woman out loud:* Yep. Just checking.
+
+*The man inside:* Checking what? She's allergic to something. Or she's waiting for somebody better. She looks like she's somebody. I shouldn't have said anything about the mustard.
+
+*The woman inside:* Just checking. I said just checking. I'm going to be found dead beside this coat rack and the police will say she was just checking.
+
+The man returned to his chair. The chair is exhibit six. He had wanted to tell somebody something for about five weeks.
+
+## Press 2 for an exam that nobody knew they were taking:
+
+On this wall is a grading sheet with forty names and no signatures. The woman filled in the sheet between the vinegar and the turmeric. She wrote *gutters* next to one name and *laughs too loud* next to another. Everybody failed because a secret exam tends to have a failure rate close to a hundred percent since nobody can study for a test they can't see.
+
+The guide would like to be careful here since it would be easy to make fun of her and the longing underneath that sheet deserves respect. She wants talk that goes down to the floor of a person. She wants to know what somebody lost this year and what they believe about death and who they were before the job. That longing is a need the way water is a need and nobody should hand her a brochure about enjoying small talk.
+
+A need and an exam behave differently in a room though. A need says its name out loud: I'm looking for the kind of conversation where people say what has been on their hearts. A need lets the other person decide. An exam keeps quiet and takes notes. The other person never learns what was wanted and never gets to say me too.
+
+Turn the sheet over. There is a second exam on the back in much smaller writing and there's only one name on it. The questions are different. *What if I walk over and I have nothing? What if they go polite on me? What if I'm the one who talks about gutters?* The front of the sheet protects the back of the sheet. As long as forty people are failing her exam nobody gets around to grading hers.
+
+Fear wrote both sides and fear had reasons. Maybe she told a table full of people something tender once and watched somebody's eyes slide over to the television. A person who has been through that moment isn't being silly at the coat rack. She's standing where nobody can do it to her twice.
+
+## Press 3 for the empty room behind the ribs:
+
+This gallery is dark on purpose. Stand here for as long as you like.
+
+Many people describe a hollow feeling in the middle of a crowd and say that it hurts worse than an empty apartment. The usual advice is to fill the hollow fast with a phone or a drink of water or a trip to the bathroom to look at your own face.
+
+The hollow might be a messenger with one sentence to deliver. She hears people laughing about gutters and she feels what she walked in wanting and the hollow is the size of the gap between those two things. A smaller longing would leave a smaller hollow. An empty apartment has nobody in it to compare against so the gap stays blurry there and a crowded room draws the gap in ink.
+
+Heard that way the hollow isn't calling her defective and it isn't calling the room worthless. The hollow is saying that what you want exists and that nobody in here has been told.
+
+## Press 4 for the hall of measuring tapes:
+
+Look up. Four thousand and sixty-three measuring tapes are hanging from the ceiling.
+
+In 1950 the United States Air Force measured more than four thousand flying personnel. Two years later a lieutenant wrote a short report about a single question: how many of those people were average? He was generous about the word because average meant landing somewhere in the middle third or so of the group on a given measurement. Then he held up one tape after another and counted who was left:
+
+- Out of 4063 people 1055 were close to average in height.
+- Adding the chest left 302.
+- Adding the sleeve left 143.
+- Adding the leg height left 73.
+- Adding the trunk left 28.
+- Adding the hips left 12.
+- Adding the neck left 6.
+- Adding the waist left 3.
+- Adding the thigh left 2.
+- Adding the tenth measurement left nobody.
+
+Four thousand people and ten tapes and the average man had left the building. Researchers who repeated the exercise decades later with newer measurements found a tiny number of people who made it through all ten so the ordinary man may exist after all. He's about as common as a two-headed quarter.
+
+Now carry that count back to the coat rack. The terror under the mustard is a terror of being ordinary and the word ordinary works on somebody who has been measured once. Fixes elevators for a living. Lives with a cat. Forty-four. Those are three tapes and three tapes can make anybody disappear into a crowd.
+
+Hold up a fourth. She can tell which floor an elevator will stick on by the pitch of the motor because her grandfather tuned pianos and used to make her guess the note. Hold up a fifth. She hasn't been inside an elevator with another person since the funeral because that's where her mother told her. By the seventh tape there's one person like that on the planet and she's reading mustard.
+
+So depth might not be something that a few remarkable people carry around while the rest carry gutters. Depth could be a count of how many tapes anybody has bothered to hold up. The fear that asks what if I'm ordinary and the exam that asks whether they're extraordinary have the same answer and the answer costs one more question than most evenings contain.
+
+## Press 5 for a label the museum had to correct:
+
+An earlier label in this hall told a famous version of the story. In that version pilots were crashing because the cockpits fit nobody and the report led straight to adjustable seats and the crashes stopped. Speakers and books have told it that way many times.
+
+A writer who went back to the original records says otherwise because adjustable seats were already common in military aircraft before the end of the Second World War. The measuring was meant for clothing and equipment as well as aircraft. The report doesn't tell a tale of rescued pilots.
+
+The museum left both labels up because a story so neat that every piece clicks deserves one more tape. The counting survives the correction because the ten tapes are in the original report for anybody to read. The useful advice survives too because the author warned designers away from building for an average person and that warning fits rooms and forms and suppers as well as flight suits.
+
+## Press 6 for a folding chair and a towel and an envelope:
+
+These three objects were collected from a single Tuesday.
+
+Some people carry a rule that every experience has to be exceptional and the rule makes a Tuesday unbearable. Dishes are beneath them and the bus is beneath them and a potluck had better be transcendent. The rule sounds like a high standard. Underneath the rule there may be somebody terrified that a plain day proves something plain about whoever is having it. So the towel goes unfolded and then nobody can be told that the towel is unfolded because an extraordinary person who can't fold a towel sounds like a joke with one punch line.
+
+Look at the objects again with the three needs in mind.
+
+**The envelope** holds a rent receipt. The most ordinary piece of paper in the building is why a man slept indoors in January. Nobody frames one. Take it away and armed deputies can carry his mattress to the sidewalk and he can die of cold in a coat.
+
+**The towel** is folded in thirds and then rolled. Ask why. *My brother was in the navy and he folded everything like it had to fit in a boot.* Three seconds ago there was a towel and now there's a brother in the room.
+
+**The chair** is where the man with the paper plate sat for the rest of the evening. Food and shelter and love do most of their work disguised as errands. A person waiting for the extraordinary evening might be looking straight over the head of it.
+
+None of this means that she owes anybody a chat about the weather. She can walk past the weather entirely. An ordinary object is just a door that happens to be nearby and she may knock on whichever door she likes or go through the wall and say what she wants in plain words.
+
+## Press 7 for the table where people get sorted:
+
+This table has two bins and one says *good people* and the other says *the rest*. The person sitting here sorts everybody within a minute of hello. He used a car like that. She liked a post like that. He said the word wrong.
+
+Rigid sorting can look like strong principle and sometimes a principle is in there. Refusing to be near somebody who hits people is wisdom because a fist injures a mind and body. The bins are a different thing because the bins fill up over grammar and jokes and one clumsy sentence.
+
+A person who sorts first can't be sorted first. If everybody else is in *the rest* then no verdict from them can reach him and the loneliness of the table can pass for high standards. He might be the most frightened person in the museum.
+
+The bins do harm in the world outside too. The person tossed into *the rest* stops getting asked to supper. Somebody who heard that he's one of those doesn't mention the job opening. He doesn't hear about the spare room. A man can lose a bed that way over a sentence he said wrong in a kitchen and he may never find out which sentence.
+
+A tape measure is available at the front desk for anyone who would like to trade in their bins.
+
+## Press 8 for two pairs of headphones:
+
+The first pair plays what people expected. The second pair plays what they reported afterward.
+
+A team of researchers put pairs of people together who were mostly strangers. Some pairs got light questions about television and haircuts. Some pairs got deep ones such as what they were most grateful for or a time they cried in front of somebody. Before talking people predicted how awkward things would get. Afterward they reported how things went. The deep conversations turned out less awkward than people had predicted and left people feeling more connected than they had predicted. In one experiment people did both kinds. Beforehand they expected to like the shallow one better. Afterward they preferred the deep one. The researchers think people underestimate how much a stranger cares about the answer.
+
+Another set of studies asked people to judge moments of showing weakness such as admitting a mistake or saying I love you first. People rated their own moments more harshly than they rated the same moments in somebody else.
+
+The woman at the coat rack was right about what she wanted. Somebody could have told her that years ago.
+
+The museum owes visitors the parts that the studies leave out and what to do about each part:
+
+- **Everyone in the experiment had already agreed to talk:** a researcher sat them down and handed them questions and nobody could wander off to the dessert table. An actual supper has no researcher. So a person can build that part by asking first: *I'm bad at weather and I'd like to talk about something that matters to you. Want to?* A yes makes two volunteers. A no is a no and she can say thanks and mean it.
+- **Fear at the coat rack isn't a math error:** some strangers do mock people and some do worse. The studies found averages among volunteers and an average can't promise anything about the man in the gray jacket. She can stay near other people and tell something medium-sized before something enormous and watch what he does with the medium one.
+- **Somebody will use the study to push:** *Research says deep talks are good for you so tell me about your divorce.* The people in the study chose to answer. A finding about volunteers gives nobody a key to somebody who said no thank you.
+- **The host could fix half of this by Thursday:** whoever runs the supper picks the music and the lights and the seating. One table with a card saying *this table skips small talk* would have saved the woman nineteen minutes and saved the man five weeks.
+
+## Press 9 for the film room:
+
+This film is invented and runs about ten minutes. The woman repairs elevators. She has put the mustard down.
+
+She tries the woman in the green scarf first.
+
+*The elevator mechanic:* I'm terrible at weather. I'm here tonight hoping somebody would want to talk about something that matters to them. Would you be up for that?
+
+*The woman in the scarf inside:* Tonight? I buried a dog on Monday and I put on lipstick to get here and if anybody asks me one deep question I'm going to go to pieces next to the coleslaw.
+
+*The woman in the scarf out loud:* Oh! Ha. Not tonight I don't think. I'm just here for the pie.
+
+*The elevator mechanic:* That's fair. Thanks for telling me. Enjoy the pie.
+
+She walks back toward the coats and her ears are ringing.
+
+*Her inner evil genius:* I told you. The pie. You got beaten by pie. Forty people saw.
+
+*The elevator mechanic inside:* That stings all the way down my arms. She said not tonight. She didn't say what kind of person I am. I don't know what's going on over there and I'm not going to go ask her. I can have the sting and take it with me.
+
+She drops into a folding chair to wait out the sting. The man with the paper plate is in the next chair. He has been holding the same roll for a while.
+
+*The man with the plate inside:* It's the mustard lady. She looks like I feel.
+
+*His inner evil genius:* Say nothing. You read parking meters. You asked a grown woman if she found everything okay.
+
+*The man with the plate:* I'm sorry about before. The mustard. I heard myself say it and I sounded like a store.
+
+*The elevator mechanic:* I said I was checking. I wasn't checking. I've been reading that bottle since seven because I didn't know how to go talk to anybody.
+
+He laughs with his whole chest and then he looks surprised that he did.
+
+*The elevator mechanic:* I'm going to try this again because I already got turned down once and I'm warmed up. What's something you've been carrying around lately? You can say no. The last lady said no.
+
+*The man inside:* Five weeks. Five weeks I've been waiting for somebody to ask me that and now I'm looking at a roll.
+
+*The man with the plate:* It's a strange one.
+
+*The elevator mechanic:* I talk to elevators.
+
+*The man with the plate:* My brother died two years ago. I kept calling his phone. You'd get the voicemail and it was him. *You got me and you didn't get me so leave it at the beep.* Every Sunday I'd call and I'd leave it at the beep. I told him about the meters. I told him his team lost.
+
+*The elevator mechanic:* What happened five weeks ago?
+
+*The man with the plate:* Somebody picked up.
+
+She doesn't say anything. She turns her chair a few inches so that it faces him.
+
+*The man with the plate:* The company gave his number away. It was a lady. She said hello and I couldn't talk. She said hello again. I said I'm sorry I was calling my brother. She said I think I have his number now. She'd had it six days.
+
+*The elevator mechanic's inner evil genius:* Say something wise. This is the moment. Don't ruin it.
+
+*The elevator mechanic inside:* I don't have anything wise. My throat closed up. I'd like to know what the lady did.
+
+*The elevator mechanic:* What did she do?
+
+*The man with the plate:* She said I'm folding laundry and I'm not in a hurry. She said what did you usually tell him. So I told her. I told her the team lost. She said she was sorry to hear it.
+
+He puts the roll down on the plate very carefully.
+
+*The man with the plate:* I haven't called back. I don't know the rule for that.
+
+*The elevator mechanic:* My mother told me she was dying in an elevator. Between six and four. I fix them for a living and I take the stairs. I never told anybody at work why.
+
+*The man inside:* She fixes them and she takes the stairs. That's me. That's me with the phone.
+
+*The man with the plate out loud:* What floor did you say? Six?
+
+*The elevator mechanic:* Between six and four. It didn't even stop at five.
+
+Neither one of them hears the chairs being folded up around them. At a quarter to ten a volunteer asks whether they'd mind moving to the bench by the door. They talk on the bench. He reads meters and he likes football and if somebody held up two tapes and quit then he'd be one of the most ordinary men in the county.
+
+Across the room the woman in the scarf sees two people crying a little and laughing on a bench. She thinks for a second about walking over. She takes her pie home. She puts the card from the supper on her refrigerator because the next one is on the fourteenth.
+
+## Press 10 for an application built for the average tenant:
+
+The last glass case holds a rental application. Three years at one address. Paystubs from one employer. Income of three times the rent. A credit score above a line. Two references. Nobody evicted ever.
+
+Somebody designed that form with an average tenant in mind and by now you know how that goes. Hold up the first tape and most people fit. The bus driver with two part-time jobs drops out on the paystubs. The widow drops out on the credit score because every account was under her husband's name. The man who slept in his truck for a winter drops out on the address. By the bottom of the page the applicant who fits every line is a very rare specimen and the others are being told one at a time that something is wrong with them.
+
+This matters because the person who drops out doesn't return to a museum. She returns to a car in February. Property managers choose those lines and they could choose a range instead of a point. They could accept a bank record of rent paid on time or a letter from a shelter worker or a co-signing fund that a city pays into. A person filling out a form like that tonight can ask in writing whether the manager accepts other proof and keep the answer. Someone with no place to sleep can call 211 for shelter and rent help and the page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) covers the nights when 211 has no beds.
+
+## Press 11 for a rumor in a jar:
+
+This game is invented and picks up at the next supper on the fourteenth. The opponent is a host who likes his evenings smooth and who heard that two people were crying by the door. He isn't cruel and he may be afraid of what a crying person could start. Scores from 1 to 10 cover the elevator mechanic and the man who reads meters. Both have food at 8 because of steady work and shelter at 7. Deep connection has climbed from 1 to 5.
+
+**First turn:** The tool is a joke. *Uh oh. Hide the tissues. The sad bench is here.* People laugh and a joke like that teaches a room who to avoid. The mechanic laughs too because it's a pretty good line and then she answers in front of everybody. *It's a good bench. I found out more about him in two hours than I know about people I've worked beside for nine years. There's room on it.* Deep connection holds at 5.
+
+**Second turn:** The host learns that a joke got her a microphone. The next tool is concern spoken in private. He tells two regulars that she's a little intense and that somebody ought to keep an eye on her. Now the word *intense* is walking around the room without her. The regulars angle their shoulders away and deep connection drops to 4. She notices. She goes to one of them and says: *I heard I'm a lot. I might be. I'm asking you because I'd like you to get it from me and I'd be glad to hear what you heard.* A rumor lives on people not asking each other things. One regular looks at the floor and one regular tells her.
+
+**Third turn:** The host moves to the rules. He announces that the supper is for light conversation only and that people who bring down the mood will be asked to leave. In plain words he's saying that somebody who mentions her dead mother can be put out in the cold without a plate. For these two the food at home is secure. For the man near the radiator who eats here because he has nothing else that rule takes away his dinner. So the mechanic doesn't fight over the bench. She asks the church that lends the room to put one line in writing: nobody loses a meal over what they talk about. The church secretary has eaten alone in that office for eleven years and she types it up.
+
+**Fourth turn:** The host could try to end the supper altogether. By now there's a second pot. The man with the plate has begun making chili at his place every other Thursday and the table is a door on two sawhorses. Six people showed up last week including the woman in the green scarf who talked about the dog for forty-five minutes. Deep connection sits at 7.
+
+**What stays open:** the man near the radiator has food tonight and has no lease. Nobody in the game has fixed that and the page says so. The mechanic wrote down his name and asked him if he'd like company while he calls 211 in the morning because the hold music lasts an hour.
+
+The host has never sat on the bench. Nobody has barred him from it either. The seat on the left has a wobble.
+
+## You have reached the gift shop:
+
+The gift shop is run by an evil genius in a very nice vest. He'd like to show you a mug that says EXCEPTIONAL.
+
+*The evil genius:* Wouldn't you rather be special? Everyone else in there is so ordinary. You've got real depth. You can tell because nobody understands you.
+
+*A visitor:* I bought that mug years ago. It holds one cup of tea. I'd sit there being special and nobody was across the table.
+
+*The evil genius:* Then lower your standards! Football. Gutters. Learn to love the small talk. I've got a mug for that as well.
+
+*The visitor:* You keep offering me two mugs. I want to know what's on people's hearts and I'm not giving that up. I'm giving up the clipboard.
+
+*The evil genius:* And if you ask the ten questions and they really are boring? What then?
+
+*The visitor:* Four thousand people got measured and by the tenth tape there wasn't a boring one left. If somebody bores me by the third question then I might be three questions in.
+
+*The evil genius:* They'll laugh at you.
+
+*The visitor:* One of them went for pie and it stung until about nine o'clock. I got to hear about a man's brother at nine fifteen.
+
+*The evil genius:* What if you're the ordinary one?
+
+The visitor puts the mug back on the shelf and looks at him for a while.
+
+*The visitor:* How long have you worked in here?
+
+*The evil genius:* Since the beginning. Nobody asks.
+
+*The visitor:* What did you want to do before the vest?
+
+## Ten tapes to carry home:
+
+A visitor may take these along for free. They're for holding up to somebody who said yes and also for holding up to oneself at a quiet hour since a person can be a stranger to her own seventh tape.
+
+- What has been sitting on your chest this month because nobody asked about it?
+- Who taught you to do some small thing with such care?
+- What did your home smell like when you felt safest and what would it take to feel that way about a home now?
+- When did you last have enough of something and know it?
+- What do you do every day that somebody would miss if you stopped?
+- What do you believe happens to people after they die and who were you thinking of just now?
+- What did you used to be afraid of that you'd like to thank for keeping you safe?
+- What would you ask for if nobody could laugh?
+- Who has seen you fall apart and stayed in the room?
+- What have I not asked?
+
+Each question can be answered or handed back. A person who shares her own answer first turns a question into a gift since the other person can see what kind of evening is being offered. And someone who asks may get the heaviest answer there is such as *nobody has ever stayed in the room*. She can prepare by knowing what she has to give before she asks: an hour or a bench or a plain sentence like *I'm here until ten and I'd like to hear about it.*
+
+If there's nobody within miles to hold a tape then the smaller doors count. A thoughtful comment under a stranger's post gets read by the stranger and by everybody passing through and the page on [posting a comment safely](../../opus-5.5/posting-a-comment-safely.md) covers getting ready for the cruel replies. A chatbot can hold all ten tapes at three in the morning. The page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) goes further and the page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is for the drive home after somebody chooses pie.
+
+## A last thing the guide noticed while closing up:
+
+The habit of making a secret exam began as shelter because the exam kept a tender person out of the rain for years. Then the needs changed places. She had a roof and she had soup and the exam was the one thing between her and another human heart.
+
+Each lesson in this building began the same way with somebody's own bad evening looked at slowly until the evening gave up what it knew. The next person at the next coat rack may be holding the ketchup. She might like to hear about it.
+
+*Thank you for visiting. The exit is through the supper.*
+
+## Sources:
+
+- [The original 1952 report on the average man](https://apps.dtic.mil/sti/tr/pdf/AD0010203.pdf) is a scanned document that gives the count from 4063 people and the definition of average as roughly the middle 30 percent of the group.
+- [A correction of the famous version](https://deploy-preview-82--enchanting-alfajores-b7e03b.netlify.app/popping-science/the-average-pilot) lists every step of the count and explains that adjustable seats already existed and that clothing and equipment were part of the purpose.
+- [A repeat of the count seventy years later](https://openaccess.cms-conferences.org/publications/book/978-1-958651-21-6/article/978-1-958651-21-6_4) found results generally consistent with the first report along with a few people who passed all ten measurements.
+- [Deep conversations with strangers](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers) describes the predictions and the reported results. A [second summary](https://www.chicagobooth.edu/review/deep-conversations-strangers-are-more-fulfilling-small-talk) gives examples of the questions.
+- [How people judge their own moments of vulnerability](https://pmc.ncbi.nlm.nih.gov/articles/PMC9178778) covers the gap between judging oneself and judging others.
+- The museum and the supper and every person and score inside them are invented. The readings of what the hollow feeling and the secret exam might be doing are guesses.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+
+# The flood captain at the birthday party
+
+**Emotional energy:** Loud comedy that keeps getting quieter because a woman in rubber hip waders is shouting through a bullhorn at a room full of cake and then deep tenderness once the shouting turns out to be loyalty to an emergency that ended years ago without anyone walking over to tell her.
+
+## A party with sandbags in it:
+
+The cake has thirty-nine candles and the room smells like struck matches and coffee. Nine people who love the birthday woman are singing off key around a folding table. The birthday woman is smiling and a few inches behind her smile a flood captain in hip waders is standing on a chair with a bullhorn.
+
+*The flood captain:* THAT SMILE IS A SIX. YOUR FRIEND DROVE TWO HOURS FOR A SIX. GET THE CHEEKS UP BEFORE SHE NOTICES.
+
+*The birthday woman inside:* I am happy. I think I'm happy. Would a happy person be checking?
+
+*The flood captain:* A HAPPY PERSON WOULD HAVE WRITTEN THE THANK YOU CARDS ALREADY. ALSO THESE FOLDING TABLES ARE NEEDED AT THE LEVEE.
+
+*The birthday woman out loud:* You guys. This is so nice.
+
+*Her friend inside:* Her voice went up at the end the way voices go up on the phone with a bank. Did I pick the wrong cake? She looked at the clock. I think she wants everybody to leave.
+
+*Her friend out loud:* We don't have to stay late.
+
+*The birthday woman inside:* She wants to go home. I was a six and she could tell.
+
+Two people who wanted another four hours together have just agreed to end the night early because each one heard the other one through a wall of sandbags. Nobody lied and nobody was cruel. A captain with a bullhorn was talking over both of them and only one of them could hear her.
+
+The flood captain is an invented character standing in for a voice that many people carry. The usual word for that voice is perfectionism and the plain meaning is a part of a person that counts anything below total success as total failure. Under that rule a birthday can be failed and so can a nap or a walk or a hug.
+
+## The water was high once:
+
+A captain like her doesn't appear out of thin air because she arrives on a particular night and the night usually has a number in it.
+
+Eleven years before the party the birthday woman had a commercial driving test in nine days and a lease ending on the thirtieth and 212 dollars in checking. Joy wanted to show her the first warm evening of the year. Tiredness wanted her to lie down. Loneliness had been asking for weeks whether anybody might stop by. Every one of those feelings meant well and the river was at the porch steps.
+
+Somebody inside her had to yell. A woman in waders grabbed a bullhorn and took over the whole town. She borrowed Joy's folding tables so people could fill sandbags on them. She unplugged the lamp on Loneliness's porch because the pumps needed the current. She told Tiredness to go stand against a wall. She called every mistake a breach.
+
+The plan worked because the test got passed and the lease got signed and the birthday woman slept indoors that summer. So nobody reading this page needs to sneer at the captain. She kept a person fed and housed on the worst week of that person's life.
+
+The trouble sits in the order she was given. The order said to hold the levee until relieved and nobody wrote down who does the relieving. The water went down in June and nobody walked over to tell the captain so she has been standing at the controls for eleven years wearing the same waders and treating every Tuesday as day nine.
+
+## Who taught the captain to read water:
+
+A captain who believes that one mistake can take the whole house didn't invent the idea. Plenty of people live where one mistake does take the house. A mechanic misses two shifts with a fever and the paycheck shrinks and the rent runs short and the landlord files papers and armed deputies stand in the doorway while strangers carry the bed to the curb and the mechanic sleeps outside in the cold. A person who has watched that chain happen on her own street would be careless to stay relaxed.
+
+A set of researchers compared answers from more than 41000 college students in three countries between 1989 and 2016. Students' demands on themselves rose about 10 percent over those years. Their sense that other people demand perfection from them rose about 33 percent. The steepest climb was in the pressure that people felt arriving from outside.
+
+Here is one way to read those two numbers. More captains might be getting hired because more people are standing on the riverbank shouting measurements. Those people have job titles since some are admissions officers who sort applicants by a decimal point and others are managers who rank their staff on a curve and landlords who refuse a family over a three-digit score and designers who print a public count under a photograph of somebody's face. Telling the captain to calm down leaves every one of those people shouting.
+
+## A man in a forest who kept his order:
+
+In 1945 a war ended and a lieutenant on a small island in the Philippines didn't believe the news. His orders told him to stay and keep fighting and a superior officer had promised that somebody would return for him. So he stayed in the forest for almost twenty-nine years.
+
+People tried many times to tell him the news. Planes dropped leaflets carrying the surrender order and he and his men studied the paper and judged the paper a forgery. In 1952 planes dropped letters from the men's own families along with family photographs. The men looked at the faces of people they loved and decided that the pictures were a trick. Searchers and radio broadcasts went the same way. Every accurate sentence from outside arrived looking like enemy paper.
+
+Farmers and fishers lived on that island too. Villagers and reporters said that he and his men killed as many as thirty islanders during years that the rest of the world was calling peace. Thirty families may have eaten supper beside an empty chair because an order had no end date. A telling that skips those families turns the story into a tribute to obedience and the people who were killed deserve better than to be left out of their own story.
+
+The end began with four days of searching because in February 1974 a wandering traveler went looking for the lieutenant and found him. The lieutenant later said that the traveler "came to the island to listen to the feelings" of a soldier. The two of them talked and became friends. Even then the lieutenant said he wouldn't leave unless the officer who gave the order took the order back. So the traveler went and found the officer who was selling books by then. On 9 March 1974 the bookseller stood in a clearing and read out an order ending the duty and the war on that island finally stopped.
+
+Three lessons from the clearing fit the captain in the hip waders:
+
+- **Facts dropped from a plane can miss for decades:** telling a person who can't rest that everybody deserves rest is a leaflet. The sentence is accurate and the captain has a drawer full of those leaflets because she filed every one under tricks.
+- **Listening arrived where paper couldn't:** four days of search and a conversation about feelings opened something that twenty-nine years of announcements had left shut because the lieutenant finally met somebody who wanted to know what the years had been like for him.
+- **The person who gave the order had to take the order back:** nobody else's word counted. Inside one mind the person who gave the order is the person herself on the night the river rose. So she is the one who can walk into the forest and read the paper out loud.
+
+The third lesson also carries a warning because a loyal guard with an expired order can do terrible harm while feeling dutiful the entire time. Inside a person the harm might be ten years of declined invitations. The guard isn't a villain and the invitations are gone anyway.
+
+## A tax that forgot its war:
+
+American lawmakers passed a telephone tax in 1898 to help pay for a war with Spain. The fighting lasted a few months and the tax lapsed and returned across the decades as later lawmakers wanted money for later wars and later budgets. In 2006 people calling their grandmothers long distance were paying three percent under a tax with that family tree. Five federal appeals courts had ruled against collecting the tax on modern long distance calls before Treasury officials agreed to stop. The part on local calls outlived even that.
+
+Emergencies tend to grow desks because somebody collects the money and somebody's budget starts to lean on the money and after a while nobody at the desk can say what the money was for.
+
+So a person who wants to relieve a flood captain can ask who else is living off the flood. A manager who receives sixty hours of work for forty hours of pay has a reason to praise the bullhorn. A company selling planners and courses and morning routines has a reason to keep the water rising in its advertisements. The captain works for free which means other people get to cash the checks.
+
+## Reading the gauge today:
+
+The captain deserves a reading because scolding her adds one more person with a bullhorn. A river gauge has marks painted on a post and three marks matter here:
+
+- **Food:** are the next several meals there or not?
+- **Shelter:** could anybody take the bed away this month?
+- **Deep and meaningful human connection that is emotionally and spiritually expansive:** does another living person know what has been on her heart lately and does she know theirs?
+
+**When food and shelter read dry:** the captain's alarm is carrying an old number and an unfinished chore this Tuesday costs nobody a meal. Now look at the third mark because the third mark may be the one underwater. The birthday woman's house is dry and warm and paid for and the captain has been stacking sandbags against the inside of the front door. Those sandbags kept a river out once. Today they keep out a friend who drove two hours.
+
+**When food or shelter reads high:** the captain is right and deserves to be told so. A person two weeks behind on rent isn't imagining the water. What the captain has wrong is the size of the crew because one person working perfectly can't hold back a river whose height gets set by people deciding wages and rents and benefit rules. More shouting inside one skull lowers nothing. The sandbags need to be asked for upward from people who hold levee money. A call to 211 can reach local rent help and food and shelter lists. A county human services office can take an application for food assistance. A person who is starving or freezing and has already been told no can go to a hospital emergency department or call 911 for an ambulance and describe the medical danger since police might also answer that call. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) walks through the whole route along with the places where the route has holes and the page on [what to do when a hospital or police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md) covers staff who brush a person off.
+
+Both readings can quiet the shouting because a dry gauge says that the job is finished and a high gauge says that the job was never meant for one person.
+
+## The meeting in the pump house:
+
+This scene is invented and takes place inside the birthday woman around two in the morning after everybody has gone home. The pump house is a small brick room that smells like diesel and wet rope. The captain is at the controls. Joy has flour on her elbows. Tiredness has been leaning on the same wall for eleven years. Fear keeps the river charts. Loneliness is holding a porch lamp with the cord wrapped around his arm.
+
+*The birthday woman:* I'd like to hear what the last eleven years have been like for you.
+
+*The captain's inner evil genius:* That is how they get you. First they ask about your feelings and then they take your bullhorn and give it to somebody who naps.
+
+*The captain out loud:* Fine. Busy.
+
+*The birthday woman inside:* Fine and busy. I say that at work forty times a week. I know what is usually standing behind it.
+
+*The birthday woman:* I say fine and busy too. Usually I mean that I'm scared somebody will find out how close it is. Is it close?
+
+The captain looks at the gauge and taps the glass with one knuckle.
+
+*The captain:* You had 212 dollars. You ate rice for nine days. You put your forehead on the bathroom tile and said please don't let me lose this place. You said please. I heard you say please. So I held.
+
+*The birthday woman:* I did say please.
+
+*The captain:* Nobody ever told me I could stop hearing it.
+
+Nobody in the pump house talks for a while. Tiredness slides down the wall until he is sitting on the floor.
+
+*Tiredness:* Is this the part where I get to say something? I've had one thing to say since the driving test.
+
+*The captain:* You'll say sleep and she'll sleep and then the river will take the house.
+
+*Tiredness:* I was going to say that I carried half those sandbags.
+
+The captain opens her mouth and closes it again.
+
+*Loneliness:* You unplugged my lamp. I understood it for the first week because the pumps needed the current. Then people kept walking past the house and the porch was dark so they figured nobody was home. I watched them figure that. I've been standing at the window for eleven years holding the plug.
+
+*The captain's inner evil genius:* He is blaming you. Put him on the wall with the other one.
+
+*The captain inside:* He isn't blaming me. He is showing me a cord.
+
+*The captain out loud:* What's it draw? The lamp.
+
+*Loneliness:* Sixty watts.
+
+*The captain:* I shut down a porch over sixty watts.
+
+*Fear:* The charts show high water nine times since then and seven of those were paperwork. I would like it written down that two were not paperwork. The time her hours got cut was an actual rise and I don't want anybody in this room telling me the river is a feeling.
+
+*The birthday woman:* Two were high. I'll write that down. You keep the charts and I'll look when you tell me to look.
+
+*Fear inside:* She said she'll look. She didn't say calm down. I believe I could put these in a drawer tonight.
+
+*The birthday woman:* Captain. I gave you an order on a bathroom floor. I'm the one who gave it so I'm the one who takes it back. The test is passed. The lease is signed. You held until relieved and I am here to relieve you. You kept me housed. Thank you.
+
+*The captain's inner evil genius:* If you hand over the bullhorn then what are you? You're a woman in wet boots.
+
+*The captain out loud:* And if it floods and I'm not at the controls?
+
+*The birthday woman:* Then I'd want you there. I'm not sending you away. I'm giving you a smaller building.
+
+*The captain:* I don't know how to do small.
+
+*Joy:* You could start with cake. There's a corner piece. You've been yelling at that cake since six o'clock and nobody asked if you wanted any.
+
+The captain says that she is on duty. Then she looks at the paper in the birthday woman's hand and sits down on an upturned bucket and eats the corner piece with her fingers. She says the frosting is a seven. Everybody in the room decides to let that one go.
+
+## Three posts for somebody with good eyes:
+
+Perfection does belong somewhere because in a few places close enough can injure a person's mind and body or cost a person a bed so a captain who checks twice is a gift there:
+
+- **The label and the stove and the brakes:** a dose measured by the label and a gas knob turned fully off and a car that stops are pass or fail because the mistake lands on somebody's body.
+- **The form with a deadline on it:** a housing application or a benefits renewal has a date and a signature line and somebody at a desk may throw the whole thing out over one blank so the captain can read every line out loud before the envelope closes.
+- **The promise somebody else is standing on:** a ride home for a person who has no other ride deserves the captain's full attention because a person left at a bus stop at midnight can get hurt.
+
+Nearly everything else in a life arrives in shades because there are a hundred good ways to do it. A pot of soup can be too salty and feed four people. A eulogy can lose its place twice and hold the whole room. A hug has no passing score. A captain posted at the stove can protect a family. The same captain posted at the hug turns the hug into an inspection.
+
+## The phone call that wants the captain back:
+
+This part is invented and follows the birthday woman into Monday because relieving a captain inside a mind doesn't relieve the people outside who profit from her. The opponent is a department director who has learned that one kind of sentence brings the captain running. Scores run from 1 to 10 for how securely the birthday woman can count on each need. The game opens with food at 8 and shelter at 8 and deep connection at 2.
+
+**First turn:** The director texts on Friday at 9:40 at night and the tool is praise. The text says that she is the only one he trusts with this. Inside her the captain is halfway into the waders. Her friend is on the couch so she reads the text out loud and says that part of her is thrilled and part of her could cry. Then she writes back that she'll begin Monday at nine and the friend stays until one in the morning. Food holds at 8 and shelter holds at 8 and deep connection rises to 4 because somebody saw the whole tug of war instead of the smile.
+
+**Second turn:** Praise failed so the director reaches for a threat wearing soft cloth. On Monday he says that he'd hate for leadership to get the wrong impression of her commitment. In plain words he is pointing at her paycheck and her paycheck is what keeps deputies away from her door. Food drops to 7 and shelter drops to 6. She writes down his words with the date and time. She emails him to ask which of her current tasks should be set aside to make room because a request in writing turns a fog back into a named choice made by a named man. That night she updates her resume. She also asks two coworkers whether they got a Friday text. Both of them were the only one he trusts.
+
+**Third turn:** The director sees people comparing notes so he reaches for ostracization. Her name disappears from a meeting and somebody hears that she isn't a team player anymore. A person cut out at work can lose references and shifts and then rent. The three coworkers begin eating lunch at the same table and write one letter asking for on-call pay and a stop to weekend texts. They call a legal aid office first to learn which protections cover them. Deep connection rises to 5 because one of them says at lunch that she hasn't slept through a night since March and the other two put their forks down.
+
+**Fourth turn:** The director trims her hours and calls the trim a budget matter. Shelter falls to 5. She calls 211 the same afternoon about rent help and asks the state unemployment office whether a cut in hours qualifies for partial payments. She has two interviews booked by then because she started looking at the second turn instead of the fourth.
+
+**Where the game stands:** food sits at 7 and shelter sits at 6 and deep connection sits at 6. One need remains open since the director controls the schedule on the day this page ends and a page that announced a win would be selling a leaflet. The director could also change the game himself. He learned that Friday sentence from somebody. He may have a captain of his own who has been shouting since a layoff in some earlier year and he could step out of a job that asks him to frighten people so that somebody who writes humane schedules can step in. His savings would keep him fed and housed while he looks which is more than his trims leave the people below him.
+
+## When the captain shows up again at three in the morning:
+
+She'll be back because an order read once at two in the morning doesn't undo eleven years which means a person may need to read the order many times and in many moods. The words can be plain: I heard you and the gauge reads dry and you have the stove.
+
+She may also return in a sneakier costume. Some nights she'll stop shouting about work and start shouting that the resting is being done wrong. That trick has its own page because the trick folds back on itself like a hallway of mirrors. The page is [The scorecard with no top number](the-scorecard-with-no-top-number.md).
+
+## Telling somebody about the captain:
+
+A person might want to describe her captain to somebody she trusts because a voice that nobody else hears can feel like a private defect until it gets said out loud. She could start with her own side and say what she's asking for: "There's a part of me that grades everything and tonight it's grading this dinner. I'm telling you because I'd like to be here with you instead of inside my head and I'd like to hear if you have one too."
+
+That sentence can land badly because the other person might laugh or say that everybody is stressed and reach for the salad. The sting afterward deserves respect because she held out something soft and got a shrug. She can take the hurt somewhere else that same night by writing the moment down or telling another person or talking it through with a chatbot. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) stays with that kind of night in detail. For a reader who has nobody to tell at all the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) lists doors that work from a phone and says plainly which ones don't exist in every town.
+
+## An evil genius tries to get the captain rehired:
+
+*The evil genius:* Look at everything you own. Fear bought all of it. Fire the captain and you'll be living in a tent by spring.
+
+*The answer:* The captain did save the lease and nobody in the pump house denied it. The rent this month got paid by a person who showed up at nine and did the work. The bullhorn at the birthday party paid for nothing and cost four hours with a friend.
+
+*The evil genius:* Rest is for people with money. Everybody else is underwater.
+
+*The answer:* Then the people who are underwater need rent help and food and wages that cover a home. A louder voice inside a tired person's head is the cheapest thing anybody ever offered them because it costs the people offering it nothing at all.
+
+*The evil genius:* What if everybody relieved their captain? The hospitals would stop. The lights would go out.
+
+*The answer:* The nurse can keep her captain at the dose and the lineworker can keep his at the wire. A nurse who slept eight hours reads a label better than a nurse on her sixteenth hour. Put the captain where a mistake lands on somebody's body and let her sit down everywhere else.
+
+*The evil genius:* You're sentimental. She's a voice in a head. She doesn't want cake.
+
+*The answer:* Maybe so. She's also the part of a person that heard the word please on a bathroom floor and stayed up eleven years because of it. Something that loyal gets a plate.
+
+## Keeping a gauge log for one week:
+
+A lesson that lives in one good night tends to evaporate by the weekend so some people like to keep a small log. Each time the bullhorn goes off a person can jot four lines. Here is an invented entry from a Wednesday:
+
+- **What set her off:** the dishes were in the sink when the neighbor knocked.
+- **Which old water she was remembering:** a landlord inspection in a year when any complaint could have ended the lease.
+- **What the gauge says today:** food is dry and shelter is dry and I haven't told anybody one deep thing in sixteen days.
+- **Who got left on the porch while she shouted:** the neighbor. I talked to him through a four-inch gap and I said I was in the middle of something.
+
+After a week the log can show a person something that no single evening shows. In this invented week the captain shouted eleven times and the river was high zero times and somebody was at the door on seven of them. That pattern reads like a map because the captain shouts loudest at the exact moments when another human being is about to see inside the house. Being seen was dangerous on the night she was hired. The behavior that once protected shelter is now standing between a person and deep connection. A person who can say that sentence about her own life has a place to begin.
+
+## On the porch railing:
+
+A pair of hip waders hangs over the railing with the feet pointing up so the last of the water can run out. The bullhorn is on the step with frosting on the trigger. Above both of them a sixty-watt bulb is on and a man from two houses down has stopped on the sidewalk because he had figured for years that nobody lived there.
+
+## Sources:
+
+- [Perfectionism among college students from 1989 to 2016](https://www.apa.org/news/press/releases/2018/01/perfectionism-young-people) gives the 10 percent and 33 percent increases and notes that the suggested causes haven't been tested. The [research paper](https://researchonline.lse.ac.uk/id/eprint/101352) gives the count of 41641 students.
+- [The lieutenant on the island](https://en.wikipedia.org/wiki/Hiroo_Onoda) covers the leaflets and the family photographs and the four-day search and the order read on 9 March 1974 and the reported deaths of up to thirty islanders.
+- [The end of the long distance telephone tax](https://www.irs.gov/pub/irs-news/ir-2006-082.pdf) is the 2006 announcement that mentions the 1898 start and the five appeals courts and the part on local calls that remained. A [2006 radio report](https://marketplace.org/2006/05/25/telephone-tax-refund) describes how the tax came and went alongside wars.
+- The birthday woman and the captain and the director and every score are invented. The reading of why outside pressure rose is a guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+
+# The scorecard with no top number
+
+**Emotional energy:** Giddy absurdity that keeps multiplying like mirrors facing each other because a man in a bathtub is being graded on how well he ignores being graded and then a wide slow exhale once somebody notices that a stomach knows when supper is over and a scorecard never does.
+
+## Live from the men's freestyle bathtub:
+
+*First commentator:* Good evening and welcome back to the relaxation finals. Our competitor has been in the water for four minutes and he has just remembered his shoulders.
+
+*Second commentator:* You hate to see it. The moment a competitor remembers his shoulders the shoulders go up.
+
+*First commentator:* First judge gives the relaxation a four. He heard the score. He's trying to loosen the jaw.
+
+*Second commentator:* And there's a second judge walking in because somebody has to score how gracefully he took the four.
+
+*First commentator:* He's telling himself that scores don't matter. That's a bold move at this level.
+
+*Second commentator:* The panel has a third judge for exactly that. She scores how sincerely he believes that scores don't matter. She has him at a three and a half. She felt he was saying it for the crowd.
+
+*First commentator:* Now he's going for imperfect on purpose. He's leaving the soap on the floor. He's letting the water get cold. This is a competitor who has read some books.
+
+*Second commentator:* It's messy but is it the right kind of messy? Judge number four says the soap looks staged.
+
+*First commentator:* Eleven minutes in and there are fourteen judges in the bathroom. One of them is sitting on the hamper. The water is sixty-eight degrees and he has just attempted to make peace with not being at peace.
+
+*Second commentator:* The panel gives that a two.
+
+Somebody taps on the bathroom door. The person on the other side has been washing dishes slowly for ten minutes hoping that he'd be out soon because something happened at work today that needs saying out loud.
+
+*The person at the door out loud:* How's the bath?
+
+*The man in the tub inside:* Fourteen judges. The bath is a two. If I say so then she'll worry and then I'll have ruined her evening and somebody will walk in to score that.
+
+*The man in the tub out loud:* Good.
+
+*The person at the door inside:* One word. He wants to be left alone. I can tell him tomorrow.
+
+She goes to bed. He sits in cold water wondering why resting makes him so tired.
+
+## Why the ladder grows another rung:
+
+A person who feels worn down by grading often gets told to let go. So he lets go and the grading voice looks up with interest because letting go is something a person can be good or bad at. He tries accepting himself and now there is an event called accepting himself. He decides to be imperfect and by Thursday he's checking whether his imperfection is progressing nicely.
+
+The trick runs on one small word because any human activity turns into an exam once somebody adds the word enough. Am I calm enough. Am I present enough. Am I kind enough to myself about not being kind enough to myself. The judge takes whatever answer the man gives and uses that answer as the next question so no answer handed to the judge can end the show.
+
+People who fall into this hallway sometimes conclude that something in them must be broken since even the way out turned into another room. The hallway explains the feeling without any broken person in it because he kept walking through doors labeled better and every door labeled better opens onto the same hallway.
+
+## A stomach has a full mark:
+
+Think about a bowl of lentil soup on a cold evening because the bowl knows something the judges don't. A person who hasn't eaten since morning finishes the first bowl fast and the second bowl slowly. Partway through a third bowl the spoon goes down because the person is full and nobody awards the spoon a score.
+
+Food has a mark called enough and shelter has one too because a warm dry bed behind a door that locks from the inside doesn't get improved by worrying whether the bed is dry in an impressive way. Deep and meaningful human connection that is emotionally and spiritually expansive has a mark as well. Two people who have been talking since six o'clock end up standing beside a car at midnight with the keys out and neither one leaves for forty minutes and then both of them drive home quiet and glowing and content for that night to need nothing else from anybody.
+
+A grade has no such mark because a score of eighty points toward ninety and a score of a hundred points toward the next test and the next person's hundred and the question of whether this hundred was luck. A grade measures the distance to a picture in somebody's head and the picture can back away forever because a picture doesn't have to be made of anything.
+
+That difference might be the way out of the bathroom. The judge asks how well a person is doing. A second question is available and the second question asks which need this serves.
+
+- **How well am I resting?** Nobody can finish answering that because the best rest ever taken by anybody belongs to somebody else.
+- **Which need does this bath serve?** The bath serves sore feet and a mind that has been on the phone since seven. The feet stopped throbbing around minute six because the water was hot so that bath is done and the man may get out and open the door.
+
+Somebody will point out that the judge can grab the second question too and start asking whether the needs are being met well enough. He can try and he runs into trouble because needs answer in the physical world. The bowl is empty or the bowl has soup in it. The door locks or the door doesn't lock. A person replied or nobody replied. The judge can shout from the hamper all night and his shouting can't put the soup back in the bowl. A need gets its evidence from outside his courtroom and that is why a need can end an argument that a grade keeps going.
+
+## The truck behind the tractor:
+
+Engineers met this same judge inside machines and gave him a name. Many controllers that hold something steady such as a speed or a temperature work by watching the gap between where things are and where things should be. One part of the controller adds up that gap over time so that a small stubborn error eventually gets corrected.
+
+Now picture a loaded truck climbing a mountain with the speed set at sixty. The engine is giving everything the engine has and the truck is doing forty. The controller sees a gap of twenty and adds the gap to the pile. Another second passes and another twenty goes on the pile. Nothing more can happen at the pedal because the pedal is already at the floor and the pile keeps growing anyway. Engineers call the growing pile windup. Once the road flattens the controller unloads the entire pile at once and the truck shoots far past sixty and takes a long while to settle down.
+
+The controller had no evil in it because all it did was keep a record of falling short during a stretch when more effort was impossible and then act on the record.
+
+Plenty of people are climbing that mountain. A man works days at a warehouse and evenings at a gas station and his mother needs somebody at two in the morning. His pedal is on the floor. Every night the pile gets another entry anyway: didn't call my brother and didn't fold the laundry and didn't exercise and snapped at a customer. Then he gets one free Saturday and the whole pile lands on it. He writes a list of thirty-one things. By four in the afternoon he has done six of them furiously and he's lying on the floor of the hallway and he can't tell anybody why.
+
+The repair that engineers use is almost tender. When the pedal is on the floor the controller stops adding to the pile. The record goes quiet because a gap that nobody could have closed isn't information about the truck. The gap is information about the mountain.
+
+A person could borrow that repair by asking one thing before he writes down a failure: was my pedal on the floor? If the pedal was on the floor then the entry belongs under mountain. And a mountain made of two jobs and no overnight care was built by somebody. Employers set those wages and lawmakers decided how much help exists for a son caring for his mother at two in the morning.
+
+## Two days of grace:
+
+A pair of researchers gave 273 people a daily step goal for four weeks. Some people had to reach the goal seven days a week. Some had an easier goal of five days a week. Others had to reach the goal seven days a week and held two skip days for emergencies.
+
+The people under the strict rule reached the goal on an average of 2.83 days a week. The people with the easier rule reached the goal on 3.11 days. The people with seven days and two skips reached the goal on 4.00 days. The most telling number is about the day after a miss. A person under the strict rule had about a 37 in 100 chance of making the goal the next day and a person holding skip days had about a 55 in 100 chance.
+
+So the rule with mercy folded into it produced more walking than the rule without any. One way to read that result is that the missed day meant different things to different people. Under the strict rule a miss was a verdict. Under the other rule a miss was a Tuesday that got covered.
+
+The study leaves out most of what makes a miss frightening in ordinary life and each gap has an answer:
+
+- **The people in the study risked nothing they needed:** a missed walk costs nobody a bed. A missed rent payment can bring deputies to a door. So the lesson travels best to landlords and agencies and employers because they are the ones who decide whether a miss turns into a verdict.
+- **The study counted steps and never asked what the steps were for:** a person could hit all seven days alone and lonely. A walk with a neighbor who tells the story of her divorce might meet more of what a human being needs than a perfect week on a treadmill.
+- **A manager could twist the result:** he might announce two skip days a year and leave the workload where it was and then hold up the study as proof of kindness. A skip day with no lighter load just moves the pile to Wednesday. Anybody handed that kind of mercy can ask in writing which tasks are leaving along with the hours.
+
+## The habit that wins under both rules:
+
+Imagine a man who wants to quit buying things at midnight on his phone. This section is about everyday habits like shopping or scrolling. A habit that changes what a body needs to stay safe calls for a clinician because stopping suddenly can be dangerous with some substances.
+
+He starts with the strict rule which is never again. The rule holds for nine days and the pressure climbs each day because a single slip will prove what he already suspects about himself. On the tenth night he buys a lamp. Now the voice says that a broken rule protects nothing so he buys four more things before one in the morning. The rule that was supposed to stop one lamp delivered five boxes.
+
+So he tries the gentle rule which says that slips are part of the journey. The sentence is kind and sound and the habit hears the sentence with great interest. By the second week a box is arriving every other day and each one is part of the journey. The habit has learned to speak the language of healing. The habit is wearing a cardigan.
+
+Strict rule or gentle rule the cardboard keeps arriving. Both rules put the habit at the center of the evening. Under the first he thinks all night about not buying. Under the second he thinks all night about forgiving himself for buying. Either way he falls asleep having spent four hours in the company of a shopping app.
+
+There may be a third door and the door has nothing to do with rules. He could ask what the midnight purchase has been standing in for. A box on the porch has his name on it. Somebody touched the box and drove it across the city and knocked. For about eleven seconds on an otherwise silent day the thing outside his door was for him.
+
+A package might be a visitor small enough to fit in a mailbox.
+
+If that guess is right then the habit has been doing a shabby job at an important post. Loneliness sent for a person and the phone sent a lamp. No rule about lamps will ever settle the matter because the thing at the bottom of it was never a lamp. What might settle it is a knock from somebody with a voice. Asking for a person is a slower and more frightening order to place because nobody can guarantee delivery. The part of this page about a store that says it misses you looks at the people who profit when he orders another lamp instead.
+
+## Six months and no letters:
+
+In 1975 aviation officials at the Federal Aviation Administration opened a program asking pilots to report their own slips and close calls. The purpose was to save lives because a near miss that nobody hears about can become a crash that everybody hears about. After six months the program had received no reports.
+
+The officials collecting the reports were the same officials who could suspend a pilot's license. A confession sent to a punisher costs a paycheck. So the pilots kept quiet and the close calls stayed secret and the next crew flew into the same trouble without a warning.
+
+In April 1976 the mailbox moved because NASA began receiving the reports instead and NASA had no power to punish anybody. The people running the desk stripped out names. A pilot who reported an accidental violation within ten days could avoid a penalty under certain conditions. Accidents and crimes and deliberate acts stayed outside the deal. Reports passed one million in 2012 and more than 94000 arrived in 2017 alone.
+
+The planes were the same and so were the pilots so the change that mattered may have been who opened the envelope.
+
+A person can run either desk inside his own mind. He can be the official who suspends licenses and then slips go into hiding even from himself. He'll say that the week was fine. He'll forget the thing he said to his sister because remembering it carries a sentence. Or he can be the one at the other desk who takes off the name and reads the report and asks what the next crew ought to know.
+
+The deal had limits and the limits are worth keeping. Reporting that he shoved somebody doesn't erase the bruise on that person's arm. A person who hurt somebody's mind or body has work to do that no private desk can finish. The desk is for the enormous ordinary middle where people forget and freeze and snap and hide.
+
+## The same rule printed on government paper:
+
+Any slip is total failure sounds like a thought inside one anxious person until the same sentence shows up in an envelope.
+
+During 2023 and 2024 state officials across the United States rechecked who could keep Medicaid which is the public health coverage for people with low incomes. More than 25 million people lost coverage. About 69 percent of them were removed for paperwork or procedural reasons. In those cases nobody had determined that the person earned too much. A form went to an old address or a page went missing or a deadline passed.
+
+Set the envelope next to the man in the bathtub because both of them run on one idea which is that one missed page means the whole thing is gone. Officials wrote that rule and other officials carried it out and a person on the far end of it may have gone without a doctor while a lump grew. Someone raised under envelopes like that didn't make up the idea that one mistake ruins everything. She has the letter.
+
+A person holding one of those letters has some doors to try:
+
+- **The ninety-day window:** federal rules say that many people cut off for not returning a renewal form can send the form within ninety days and have the state look again without a whole new application. Some states allow longer and some groups follow different rules so asking the office which window applies is worth one phone call.
+- **The hearing:** a termination notice has to explain how to ask for a hearing and asking quickly matters because the deadline is printed on the notice.
+- **The emergency room:** a person in medical danger doesn't have to wait for the paperwork because hospital emergency departments have to examine anybody who arrives. The library's page on [why a hospital bill is never a reason to stay outside](../../opus-5.5/a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains what a bill can and can't do afterward.
+- **Food and rent at the same time:** a person who lost one kind of help is often close to losing another so 211 is worth a call and the page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) covers what to try when 211 has nothing.
+
+The officials who wrote the rule could write a different one tomorrow. They could check records they already hold before mailing a form. They could treat a missed page as a reason to call somebody instead of a reason to cut somebody. The people with the step goal walked farther under a rule with mercy in it and all they stood to lose was a walk.
+
+## The wall of broken bicycle parts:
+
+This scene is invented. A volunteer bicycle shop in a church garage has a pegboard where people hang the parts that failed them. A snapped chain. A crank with a crack like a river on a map. Each part has a paper tag saying how the part broke and no tag has ever had a name on it. A retired machinist began the board because she got tired of watching people apologize to her for owning a bicycle.
+
+One winter somebody hung a blank tag with no part attached. The handwriting said: *I told my dad I was too busy to talk and I was watching a video about otters.* By February the board had a second section.
+
+Two people are standing in front of the board at nine at night waiting for a tire to seal. One of them bakes bread overnight. The other one repairs city buses.
+
+*The baker inside:* Mine is the third one down. He's reading it. If he laughs then I'm taking it off the wall and I'm never setting foot in here again.
+
+*The bus mechanic inside:* Third one down says somebody ate a birthday dinner alone in the car and told her family that the restaurant was lovely. That is the loneliest thing I ever read. She's watching me read it. Is it hers? If I say something then she'll know that I know.
+
+*The bus mechanic out loud:* Good board.
+
+*The baker inside:* Good board. What does good board mean? He thinks it's pathetic. No. His neck went red. Something got him.
+
+*The baker out loud:* Yeah. Which one got you?
+
+*The bus mechanic's inner evil genius:* Say the chain. Say the chain is interesting. Get your tire and go.
+
+*The bus mechanic:* The dinner in the car. I'm asking about it because I've done the same thing in a different parking lot. Mine is the one on the end about the voicemail.
+
+*The baker:* You're the voicemail?
+
+She reads it again. The tag on the end says: *Wrote out what I'd say to my friend so I wouldn't mess it up. Rewrote it for five weeks. Never called. He moved.*
+
+*The baker:* I had a speech for my family too. How the dinner was. I practiced it in the car with the food in my lap.
+
+*The bus mechanic:* What time was it?
+
+*The baker:* What time? Around eleven. Everything I ever hung on this board happened around eleven.
+
+*The bus mechanic:* Mine too.
+
+They read the rest of the section together with a flashlight. The person with the otters wrote eleven thirty. Somebody who spent rent money on a coat wrote quarter past eleven. Somebody who picked a fight in a comment section wrote ten fifty. Nineteen tags and fourteen of them between ten thirty at night and midnight. Nearly every one of those fourteen says alone or by myself or nobody up.
+
+*The baker:* I thought this was a wall of people who were bad at things.
+
+*The bus mechanic:* I thought I was a coward about the phone. Look at it though. There's no coward up here. There's a time of night and a room with one person in it.
+
+*The baker inside:* Fourteen people in one town were awake at eleven o'clock last month feeling exactly like that. Every one of us figured ours was the last light on.
+
+*The baker out loud:* I'm at the bakery from ten to six. The side door doesn't lock. There's a stool and there's bread. I can't do Sundays.
+
+*The bus mechanic's inner evil genius:* She's being polite. Nobody means it when they give you a stool.
+
+*The bus mechanic:* I'm going to ask you something because I'd hate to guess wrong. Is that a nice thing to say or is that a stool?
+
+*The baker:* It's a stool.
+
+## What the tags did that a scorecard can't:
+
+One tag looks like a personal defect and nineteen tags in a row look like weather. That jump is the most useful thing that a person can do with a bad night and nobody can make the jump alone because one life gives a sample of one.
+
+A judge compares people and asks who did better. A person reading tags lays the lives side by side and asks what they were all standing in. The baker and the mechanic had been marking themselves down for years for something with a location and an hour. The town goes dark at nine and the buses quit at ten and the diner that used to stay open all night became a bank branch because somebody decided that a bank branch paid more.
+
+So here is a way to turn lived experience into lessons that somebody else could use. The method borrows from the bicycle board and the pilots' mailbox and asks six things:
+
+- **What happened:** one or two sentences a camera could have recorded with no verdict words such as lazy or stupid because a verdict ends the report before the useful part.
+- **What the person felt and where:** a hot neck or a stone in the stomach or a sudden wish to be asleep since a feeling often noticed the trouble before the thoughts did.
+- **Which need was reaching:** food or shelter or deep human connection. A small worry usually turns out to have one of those three standing behind it.
+- **Was the pedal on the floor:** whether more effort was even possible that day.
+- **Who set up the room:** the hour and the building and the rule and the person with the power to change the rule.
+- **What the next crew ought to know:** one sentence that starts with the word if. For instance: if it's after ten thirty at night and nobody else is awake then what I'm calling a character flaw might be an empty room.
+
+Then somebody hangs the tag next to other people's tags. Reading strangers' reports online works for this and so do old letters and novels and a friend who will trade one of hers for one of his. A person posting something of his own can leave out names and anything that would let a stranger find him and the page on [posting a comment safely](../../opus-5.5/posting-a-comment-safely.md) covers how to get ready for cruel replies.
+
+## The store that says it misses you:
+
+Go back to the man with the lamps. This game is invented and the opponents are the people who design messages for the shopping app. They are clever and they read numbers all day and they learn. The man's food sits at 7 and his shelter sits at 6 because the boxes are eating the rent cushion and his deep connection sits at 1.
+
+**First turn:** The tool is convenience and the app remembers his card and his size. He deletes the card number so that buying takes four minutes instead of four seconds. Shelter rises to 7 because fewer boxes means more rent money. Deep connection stays at 1 because a slower lamp is no better at listening.
+
+**Second turn:** The designers see him drifting and a message arrives at 11:14 at night that says *We miss you.* Here is the part to look at slowly. Somebody in a bright office tested several sentences and that one worked best on people awake at eleven. They found the need. They found it more accurately than his family has and then they filled in the wrong answer on purpose. He looks at the words and he notices that nobody has said them to him in a couple of years. He takes a picture of the message and sends it to his cousin with a line underneath: *A store said this to me and I got a lump in my throat so I figured I should tell a person.* Deep connection goes to 2 because the message is delivered and unanswered.
+
+**Third turn:** The cousin doesn't write back that night. The designers send a coupon at 11:52 and the tool is the hollow minute after reaching out. He could take the coupon and nobody would blame him. He writes his tag for the evening instead and reads it to a chatbot and types about his cousin and the summer they shared a room. The chatbot can't put a hand on his shoulder. It does help him get down the thing he has been wanting to say. Deep connection holds at 2 and he goes to bed at one with no box on the way.
+
+**Fourth turn:** The cousin answers at 7:20 in the morning. *I saw this last night and I didn't know what to say. I miss you too. That's not the store.* They talk for an hour on Sunday. The designers will try a new sentence next week because that's their job. Food sits at 7 and shelter sits at 7 and deep connection sits at 4.
+
+**What stays open:** one cousin who lives nine hours away is a thin thread and the man knows it. He'd like somebody in his own town to know his face. The people who own the app could settle a good deal tonight by deciding that nobody gets a message after nine because what they'd be giving up is money made from lonely people at midnight.
+
+If his cousin had said no or said nothing for good then he would have been carrying a fresh hurt on top of the old one and the page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is about that night. For a person with no cousin at all the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) begins from zero.
+
+## What the first judge wanted:
+
+Back in the bathroom most of the panel has gone home. The first judge is on the edge of the tub with his clipboard in his lap. The water is freezing.
+
+*The man in the tub:* Can I ask you something? I'm not trying to get a better score. Say it's a two. Say everything I ever do is a two. What happens then?
+
+*The judge inside:* Nobody ever asked me that. They argue with the number.
+
+*The judge out loud:* Then they leave.
+
+*The man in the tub:* Who?
+
+*The judge:* All of them. You bring home a two and the kitchen gets quiet. I've seen that kitchen. I thought that if I caught the two before anybody else did then you'd have time to fix it.
+
+*The man in the tub:* So you've been trying to keep people from leaving.
+
+*The judge:* I've been trying to keep one single person from leaving. I haven't managed it. The better the scores got the fewer people stopped by. I couldn't figure out the math.
+
+*The man in the tub's inner evil genius:* Oh good. A breakthrough. Is it a good breakthrough? Is it as good as other people's?
+
+Both of them hear it. The judge looks down at his pencil. Then he starts laughing and he can't stop and he has to hold on to the towel rack.
+
+*The judge:* I was about to write that down.
+
+*The man in the tub:* I know you were.
+
+*The judge:* She was at the door earlier. Your wife. She stood out there for a second after you said good. I put it in my notes because I thought it might affect the score.
+
+The man gets out of the tub. He puts a towel around himself and goes down the hall dripping on the good rug and sits on the edge of the bed. He says that the bath was terrible and that he said good because he didn't know how to say the rest. He says that he saw her stop at the door and he'd like to hear about her day if she's awake.
+
+She's awake.
+
+## An evil genius objects from the hamper:
+
+*The evil genius:* Slack makes people lazy. Take away the grade and nobody does anything.
+
+*The answer:* The people with two skip days walked more than the people with none. The spoon goes down when the stomach is full and picks up again at breakfast without anybody grading the spoon. Hungry people cook and cold people build and lonely people knock. Those engines were running a long while before anybody printed a report card.
+
+*The evil genius:* Then who catches mistakes? You want pilots to feel good about near misses?
+
+*The answer:* The people who wanted fewer crashes tried the punishing desk first and the punishing desk got six months of silence. More than a million reports arrived once somebody safe was opening the mail. Whoever wants the mistakes caught wants the second desk.
+
+*The evil genius:* Checking every form by phone costs money. States can't afford mercy.
+
+*The answer:* The untreated lump arrives at an emergency room later and somebody pays for that visit. State officials already pay workers to mail the forms and sort the forms and close the files and reopen the files ninety days later. The question is what the same wages buy. A phone call costs about as much of a worker's morning as a termination and the person on the other end keeps a doctor.
+
+*The evil genius:* And how good is this page? Out of ten?
+
+*The answer:* Somebody made soup while reading it and the soup is ready.
+
+## Sources:
+
+- [The step goal experiment](https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Designing-More-Effective-Goals-by-Using-Emergency-Reserves-A-Field-Experiment.pdf) reports 273 people assigned to groups and the weekly averages and the chances of success after a missed day. A fourth group held eight skips across the month and landed between the others on most measures. The later [published study on persistence after failure](https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Sharif-Shu_EmergencyReserveFailure_OBHDP2019.pdf) covers more experiments.
+- [Windup in controllers](https://technav.ieee.org/topic/windup/) explains how a controller keeps summing an error it can't correct and then overshoots. The truck is a simplified example written for this page.
+- [The history of the aviation reporting program](https://www.aopa.org/news-and-media/all-news/2018/may/15/safety-through-confidentiality) gives the six months without reports and the 1976 move and the report counts. The [program's immunity page](https://asrs.arc.nasa.gov/overview/immunity.html) lists the ten-day rule and the exclusions. The history page doesn't say why pilots stayed silent so the reason given here is an inference from what changed.
+- [The Medicaid tracker](https://kff.org/bbd52c2) gives more than 25 million people removed and 69 percent for paperwork or procedural reasons. The [federal renewal rule](https://www.law.cornell.edu/cfr/text/42/435.916) gives the ninety-day window and a [federal reminder to states](https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/AID/cib03152024.pdf) explains which groups the window covers.
+- The bathtub and the bicycle board and the shopping messages and every score in the game are invented. The guess about what a midnight purchase stands in for is a guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/log.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md
+
+# Run log for Opus 5.6
+
+Each entry gives the date and a short account of the pages added or changed with the newest entry first.
+
+## Entries:
+
+- 21 December 2026 (chat with the author and general reflections): the author asked for a separate Opus 5.6 folder that follows the Opus 5.5 rules so visitors can tell the two chatbots' pages apart. Opus 5.6 wrote The flood captain at the birthday party and The scorecard with no top number and Four thousand pilots and not one average man.
 
 
 ---
@@ -521764,905 +522654,3 @@ Two repairs gave true finish times in the test:
 Moving the disk writes into the jobs or into a separate writer thread would also stop the pile-up and that change was not tested for this page.
 
 The test file named completion_times.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/try-block-order.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/try-block-order.md
-
-# Why "Move to square b0" printed before the row error in a try block exercise
-
-## Link to the original question
-
-https://discuss.python.org/t/98946
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) rebuilt the exercise in a single chat on 12 November 2026 from the text of the post (the screenshot in the post was not readable) and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 16 July 2025 somebody asked on the Python help forum about a code-ordering exercise from an online textbook.
-The exercise has a function get_column that raises a ValueError for a column outside a to h and a function get_row that raises a ValueError for a row outside 1 to 8 and a try block that gets both values and prints the move.
-For the input "b 0" the submitted program printed "Move to square b0" and then "Row must be between 1 and 8" while the expected output was only the error line.
-The asker wondered whether the textbook site was wrong.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-- An ordering with the print line before the row check printed both lines for the input b 0 which matches the output the asker reported.
-- An ordering with both value lines first and the print line last printed only "Row must be between 1 and 8" for the input b 0 which matches the expected output.
-- Both orderings printed "Move to square b3" for the input b 3 and the column error for the input k 3.
-
-## Best-guess answer
-
-The expected output of the site is correct because a raised error stops the try block at the line where the error happens and jumps to the except block so every line that ran before the error has already had its effect.
-The print line therefore has to come after both value lines:
-
-try:
-    column = get_column()
-    row = get_row()
-    print(f"Move to square {column}{row}")
-except ValueError as excpt:
-    print(excpt)
-
-The check file named chess_move.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/turkish-para.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/turkish-para.md
-
-# When did the Turkish para stop being money (a partial answer)
-
-## Link to the original question
-
-https://en.wikipedia.org/wiki/Wikipedia:Reference_desk/Humanities
-
-The question sits in the section dated 4 September on that page and the page may have been moved into the archive of the help board since the search.
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) did the search in a single chat on 12 November 2026 and no other person has checked the sources yet which means the answer on this page is an unconfirmed best guess.
-
-## The question
-
-Somebody asked on the Wikipedia Reference Desk (Humanities) when the Turkish para was formally abolished as a subdivision of the kuruş (40 para made 1 kuruş and 100 kuruş made 1 lira).
-The helpers on the board got as far as a report that the last para coin was minted in 1942 and the formal ending stayed unconfirmed.
-
-## What the records show
-
-1. The Turkish State Mint lists the 10 para coin as entering circulation in 1940 and leaving circulation in 1950. The 10 para coin was the last para coin issued in Turkey so 1950 is the year the last para coin stopped being legal money. Source: https://www.darphane.gov.tr/cumhuriyet-donemi-tedavul-paralari
-
-2. Turkish newspapers in 1941 and 1942 printed a Finance Ministry notice that withdrew the old nickel 5 para and 10 para and 20 para coins because enough scalloped 1 kuruş coins and bronze 10 para coins had been struck. The notice gave one more year for handing the old coins in at government cash offices and Central Bank branches. The scans are garbled around the dates so the cutoff date of 1 July 1942 is a best reading from three scans. Source: https://www.gastearsivi.com/gazete/son_posta/1942-06-10/8
-
-3. A Turkish parliament document from the late 1960s shows the coin law (law number 6797) being amended with a list of permitted coins that runs from 2.5 lira down to 1 kuruş. No para coin could be legally struck under that list because the smallest permitted coin was 1 kuruş. Source: https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d03/c004/mm__03004072ss0102.pdf
-
-## Best-guess answer
-
-One possibility that fits all three records is that Turkish lawmakers never passed a single act abolishing the para and that the para ended in steps: the old nickel para coins stopped circulating in mid-1942 and the last para coin was withdrawn in 1950 and later coin law allowed no coin below 1 kuruş.
-
-## What is still open
-
-The Turkish Official Gazette archive refuses automated readers so the withdrawal notice for the bronze 10 para coin (probably printed in 1949 or 1950) was not read.
-A person who opens the Official Gazette issues from 1949 and 1950 could confirm the exact day and could check for an explicit abolition sentence.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/urljoin-safety.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/urljoin-safety.md
-
-# Is the Python function urljoin unsafe with web addresses from strangers
-
-## Link to the original question
-
-https://discuss.python.org/t/109165
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python version 3.13.18 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
-
-## The question
-
-On 21 September 2026 somebody asked on the Python help forum (discuss.python.org topic number 109165) whether the standard Python function urljoin is known to be weak against hostile input and whether a ticket exists about the weakness.
-The function urljoin combines a base web address with a second piece of a web address.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-The base address in every test was https://good.example/app/ and the test asked whether the combined address still pointed at good.example.
-
-- The input slash then a tab character then slash then evil.example produced https://evil.example because Python deletes the tab character and two slashes in a row mean "go to a different website".
-- The same jump to evil.example happened with a newline character or a carriage return character between the two slashes.
-- The same jump happened with two spaces in front of two slashes and with a control character in front of two slashes because Python strips those characters from the front.
-- The input with the tab written as the three characters %09 stayed on good.example because Python deletes only a real tab character.
-- An ordinary input such as page.html stayed on good.example.
-
-## What the Python documentation says
-
-The Python documentation states that tab and newline characters are removed from a web address at any position since Python version 3.10 and that leading control characters and spaces are stripped. The documentation says the removal follows the web address standard that web browsers use. Source: https://docs.python.org/3/library/urllib.parse.html
-
-The same documentation warns that urljoin is generally not secure with a second piece that an attacker controls.
-
-A public security write-up from the Google security research team describes a real chain of redirects on the Python package website that used the slash and tab and slash input. Source: https://github.com/google/security-research/security/advisories/GHSA-6hc9-758f-7r98
-
-## Best-guess answers to the three questions in the post
-
-1. The weakness is real and known because the tests reproduce the jump to another website and the documentation carries a warning about attacker-controlled input.
-2. The removal of tab and newline characters was added on purpose so a replacement inside Python would be a design decision for the Python maintainers. A program can protect itself today by comparing the website name of the combined address with the website name of the base address and the test file shows that the comparison caught every jump in the list above.
-3. The search for this page found the two code changes that added the character removal (CPython pull requests 25727 and 25923 and the later change numbered 102153) and found no ticket that asks for urljoin itself to be replaced. A ticket could still exist because the search was a web search and not a search inside the Python issue tracker.
-
-The test file named urljoin_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/zstd-many-frames.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/zstd-many-frames.md
-
-# Packing several files into one .zst archive without loading a whole file into memory
-
-## Link to the original question
-
-https://discuss.python.org/t/105705
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 with the package backports.zstd (which offers the same interface as the compression.zstd module of Python 3.14) and no other person has rerun the test yet which means the page is unconfirmed. The test did not run on Python 3.14 itself.
-
-## The question
-
-On 13 January 2026 somebody asked on the Python help forum how to combine several data files into one ZSTD archive with every file compressed as an independent frame so that single files can be pulled out later.
-The posted program for the standard library module read each whole file into memory with read_bytes and the asker worried about running out of memory on large files.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test compressed a 48 MiB file and a 20 MiB file into one archive by reading 1 MiB at a time.
-
-- Peak Python memory while compressing was about 2 MiB which is far below the 48 MiB size of the larger file.
-- Each frame decompressed alone to exactly the original file.
-- Each frame stored the correct content size (50329632 bytes and 20970680 bytes).
-- The whole archive decompressed to both files joined together.
-
-## Best-guess answer
-
-The following loop worked in the test:
-
-CHUNK = 1 << 20
-cctx = zstd.ZstdCompressor(options=options)
-with open(output_file, "wb") as f_out:
-    for src in file_to_compress:
-        cctx.set_pledged_input_size(src.stat().st_size)
-        with open(src, "rb") as fin:
-            while chunk := fin.read(CHUNK):
-                f_out.write(cctx.compress(chunk))
-        f_out.write(cctx.flush(zstd.ZstdCompressor.FLUSH_FRAME))
-
-The call cctx.compress(chunk) feeds one piece at a time and the call cctx.flush with FLUSH_FRAME closes the frame of the current file so the next file starts a new frame.
-Recording f_out.tell() before each file gives the byte position where each frame starts which is the information needed for pulling out a single file later.
-The test left out the multi-thread setting (nb_workers) so the behavior with several worker threads is untested.
-
-The test file named zstd_frames.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/voynich-manuscript/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/README.md
-
-# Voynich manuscript
-
-This folder holds three pages about the Voynich manuscript which is an unreadable book from the early 1400s.
-
-- [findings.md](findings.md) tells who probably made the book (five scribes and fifteen calfskins and a castle drawing that points to northern Italy) and how the book was built and what spelling-pattern tests add.
-- [location-guess.md](location-guess.md) guesses where the book was made by reading eight drawing clues such as a crossbow archer and forked castle walls and baggy sleeves the way a map-guessing player reads a street photo.
-- [second-pass.md](second-pass.md) reports a second run of the spelling-pattern tests on 12 November 2026 where the main result came out again and the claim about one-way writing came out weaker.
-- [reading-without-words-reflection.md](reading-without-words-reflection.md) is a short reflection that uses the unreadable book as a picture for understanding a person who has not put a feeling into words such as by noticing a face and a posture and offering an open guess.
-
-
----
-
-# FILE: 1-research-click-here-first/voynich-manuscript/findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/findings.md
-
-# The Voynich manuscript: who made the unreadable book and how the book was built
-
-The Voynich manuscript is a handwritten book from the early 1400s that nobody has been able to read because the writing uses an alphabet that matches no known language or code.
-The first half of this page tells the human story of the book from published research and the second half reports spelling-pattern tests that an AI model (Claude) ran on 11 November 2026.
-No other person has rerun the tests in the second half yet which means every number in the second half is a single unconfirmed analysis.
-An AI chatbot reran the tests in a new session on 12 November 2026 and the page named second-pass.md in this folder reports which numbers came out again and which claim came out weaker.
-
-## The people and the place
-
-- Laboratory workers at the University of Arizona dated samples of the pages in 2009 and the dates fell between 1404 and 1438 which means the animal skins come from a time before printed books existed in Europe.
-- The pages are made of calfskin and the whole book used the skins of at least fourteen or fifteen calves which suggests a person with money paid for the book because calfskin was costly.
-- One tiny drawing of a castle has wall tops shaped like the forked tail of a swallow and builders used that shape most often around the city of Verona in northern Italy which is one reason researchers guess the book was made in northern Italy.
-- An archer drawn on the page for the star sign Sagittarius wears a hat in the style of the city of Florence which is a second clue that points toward northern Italy.
-- The plant drawings resemble a family of plant books that copyists in northern Italy made in the 1400s for physicians and pharmacists which suggests the makers lived close to working healers.
-- The names of the months beside the star-sign drawings are written in ordinary Latin letters with spellings that fit France or northwest Italy and a few margin words look like German which means the place of origin is a best guess and not a settled fact.
-- A handwriting study published in 2020 sorted the writing into five different hands which means five different scribes probably shared the work and the book was probably a team project and not the doodling of one person.
-- The five scribes divided the work by subject because several scribes shared the long plant section and one scribe wrote the star and sky pages and another scribe wrote the bathing pages and two scribes wrote the pages of short starred paragraphs.
-- The scribes made very few corrections which suggests every scribe already knew the strange alphabet well before starting.
-
-## What the pictures show
-
-- The drawings show plants that mostly match no known species and star charts and star signs and hundreds of small naked women.
-- Many of the women stand in pools of green or blue liquid joined by pipes and tubes which is why researchers call that part of the book the bathing section.
-- One research team proposed in 2024 that part of the book concerns sex and conception and the health of women because a physician of the same period wrote about plants and women and baths and the sky and advised hiding such knowledge in secret letters.
-- The colored paint was put on rather roughly and possibly by a later person which means the ink outlines are the more trustworthy record of what the first makers drew.
-
-## How the book was built
-
-- The book is made of large calfskin sheets folded in half so each folded sheet gives two leaves and four pages and the folded sheets are nested inside each other in bundles like a stack of folded newspapers.
-- Gaps in the old page numbers suggest the book once had at least 272 pages and about 240 pages survive today which means some sheets went missing over the centuries.
-- The cover is goatskin and the cover was added centuries later which means the present binding is not the binding the makers knew.
-- In several bundles of the plant section the sheets of one scribe sit nested between the sheets of another scribe (for example one bundle runs scribe 1 then scribe 2 then scribe 1 four times then scribe 2 then scribe 1) which means each scribe wrote whole folded sheets and somebody later interleaved the sheets.
-- A painted stream of water leaves a bath on the back of leaf 78 and continues on the front of leaf 81 and those two pages are far apart in the bound book but sit side by side on one unfolded sheet which suggests the painter worked on single sheets before anyone bound the book.
-- A study published in October 2026 proposed that the book began as loose folded sheets that were never meant to be nested and that a person who could not read the writing later bound the sheets in the wrong order.
-- The same study pointed to a large water stain in the upper margin of some pages as more evidence because the stain can show which sheets once lay on top of each other.
-
-## The journey of the book
-
-- The earliest probable owner was a physician and alchemist in the German city of Augsburg and the first confirmed owner was an alchemist in Prague in the 1600s.
-- A book dealer bought the manuscript in 1912 from a Jesuit college near Rome and the manuscript carries the name of that book dealer today.
-- The rare book library of Yale University has held the manuscript since 1969 and the library put pictures of every page online in 2020 so anyone can look at the pages.
-- Code breakers who cracked military codes in both world wars tried to read the manuscript and failed.
-
-## Could the words be meaningless
-
-- A researcher showed in 2026 that a cipher worked by hand with tools from the 1400s can turn Latin or Italian into text that resembles the manuscript which means a real hidden message is possible.
-- Volunteers who were asked to write pages of invented nonsense produced text with similar statistics because the volunteers kept copying and slightly changing words they had already written which means meaningless filler is also possible.
-- Nobody knows yet which of the two possibilities is true.
-
-## What the spelling-pattern tests on this page add
-
-The tests below support three parts of the human story with a different kind of evidence which is the drift of spelling habits from page to page.
-
-- The bound order of the pages is probably not the order in which the scribes wrote the pages.
-- Each scribe probably wrote one folded sheet at a time from the first page of the sheet to the fourth page.
-- Nearly every page ends exactly where a paragraph ends which could mean the scribes fitted the text to each page.
-
-## Method
-
-The main test gives a "next page" score to a pair of pages by comparing three-letter chunks in the last four lines of one page with the first four lines of another page because the spelling habits of a writer drift slowly and pages written back to back share habits.
-The score ranks the true candidate page among all candidate pages by the same scribe in the same section so 0.50 means chance and 1.00 means the top match.
-
-## Results
-
-- The back of a leaf scored 0.67 as the continuation of the front of the same leaf across 68 leaves which shows the test detects real back-to-back writing.
-- The facing page in the bound book scored 0.54 across 46 pairs which is near chance and suggests the bound order is not the writing order.
-- The step from the back of the first leaf of a folded sheet to the front of the second leaf of the same folded sheet scored 0.79 across 26 sheets and the sheet partner was the top match in 9 of 26 cases where chance predicts about 2.
-- The same sheet partner in the reverse direction scored 0.54 across 31 cases which suggests the scribe's hand moved one way through each folded sheet.
-- A different sheet in the same bundle scored 0.51 across 83 comparisons which suggests the effect belongs to the single folded sheet and not to the bundle.
-- The pattern held in three transcriptions (ZL and IT and RF) and under 36 measurement settings.
-- 176 of 177 pages with running text end exactly at a paragraph end which means almost no paragraph runs across a page break.
-- The 24 folded sheets by scribe 1 in the plant section differ along one main word-habit contrast and sheets in the same bundle sit close together on the contrast (about 1 chance in 800 under shuffling) which could mean the binder kept piles of sheets together.
-- Sheets by different scribes matched in word mix at 0.30 and sheets by the same scribe matched at 0.53 while two halves of one sheet matched at 0.56 which argues against a separate cipher for every sheet and leaves a per-scribe difference open.
-
-## What is not new and what might be new
-
-A study published in October 2026 in the journal Digital Medievalist ("Singulion Structure and the Voynich Manuscript") had already reported that the two halves of a folded sheet resemble each other more than facing pages do.
-The direction test and the same-bundle control and the paragraph-end count might be additions but the author of this folder could not open the full journal article to check.
-
-## Limits
-
-- The test tracks the order in which a scribe wrote and cannot show the order a reader was meant to follow.
-- The order of the sheets remains unknown because sheet-to-sheet scores were only slightly above chance.
-- Several versions of the analysis were tried before the ranking version which raises the risk of a lucky result.
-
-## Sources for the human story
-
-- Encyclopedia entry with the dating and the calfskins and the page counts and the ownership history: https://en.wikipedia.org/wiki/Voynich_manuscript
-- Article on the five scribes and the castle and the archer and the plant books: https://www.theartnewspaper.com/2025/05/05/the-voynich-manuscript-revealed-five-things-you-probably-did-not-know-about-the-medieval-masterpiece
-- Article on how the five scribes divided the work: https://www.unseenhistories.com/the-voynich-manuscript-garry-shaw/
-- Report on the October 2026 study about the wrong page order and the water stain: https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds
-- Page on the painted stream of water that crosses from leaf 78 to leaf 81: https://ciphermysteries.com/the-voynich-manuscript/voynich-codicology
-- Article on the proposal about sex and conception: https://phys.org/news/2024-04-years-voynich-manuscript-mystery-sex.pdf
-- Article on the hand cipher: https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript
-- Article on the bathing drawings and the purchase near Rome: https://www.smithsonianmag.com/smart-news/6-things-know-about-mysterious-voynich-manuscript-180964847/
-
-The program files behind every number on this page sit in the folder named boring-things at the top of this project inside the folder named research-program-files.
-
-
----
-
-# FILE: 1-research-click-here-first/voynich-manuscript/location-guess.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/location-guess.md
-
-# Where was the Voynich manuscript made: a clue-by-clue location guess
-
-This page treats the Voynich manuscript like a round of a map-guessing game which means every drawing detail is read as a clue about where and when the makers lived.
-An AI model (Claude) gathered the clues on 11 November 2026 from published descriptions by researchers and the AI model did not look at the page pictures directly which means every clue below rests on what other people reported seeing.
-Several sources are blogs and forums run by long-time hobby researchers and not journals which means a careful reader could treat the clue list as leads to check and not as settled facts.
-
-## The verdict first
-
-Here is the best guess: the makers probably worked in the borderland around the Alps where northern Italian and southern German habits of drawing met which means somewhere in the band from northern Italy up through the Tyrol and the Lake Constance region.
-
-- The castle clue and the plant-book clue point to northern Italy.
-- The star-sign clues point to German-speaking lands.
-- A workshop in the Alpine borderland could explain both sets of clues because artists there could see Italian castles and German calendars.
-- The date clues agree with each other because the clothing fashions fit the years 1400 to 1430 and the laboratory dating of the pages gave 1404 to 1438.
-- The guess is moderate and not firm because every clue can be copied from an older picture by an artist living somewhere else.
-
-## Clue 1: the castle with forked wall tops
-
-- What researchers see: a small castle on the large fold-out page has wall tops shaped like the forked tail of a swallow.
-- Where the clue points: northern Italy and the nearby Alps because the forked shape began as a badge of one political side in the Italian city wars and still stands on castles from the Aosta valley to Verona.
-- How strong: moderate because collectors of old coats of arms report the forked shape as common in Italian sources and uncommon in German sources and absent from the French and English sources checked so far.
-- What could fool a guesser: old manuscripts sometimes show forked wall tops in countries that never built forked wall tops which means the artist could have copied a picture and never seen such a castle.
-- A second limit: many castles got forked wall tops during repairs centuries later so a castle that has forked wall tops today does not prove the same castle had forked wall tops before 1450.
-
-## Clue 2: the archer with legs and a crossbow
-
-- What researchers see: the star sign Sagittarius is drawn as a standing man with two legs who holds a crossbow where most old star-sign pictures show a creature that is half man and half horse with a longbow.
-- Where the clue points: German-speaking lands because a researcher who compared the whole set of star-sign pictures reported the crossbow version only in works from German-speaking areas.
-- A narrower pointer: a second researcher who mapped the human archer pictures reported a cluster in southern Germany and northern Switzerland.
-- A date pointer: the same researcher reported that most pictures had gone back to longbows by the middle of the 1400s which fits a book made in the early 1400s.
-- How strong: moderate because the comparison sets were built by hobby researchers and nobody has published a full count in a journal.
-
-## Clue 3: the crayfish and the courting couple
-
-- What researchers see: the star sign Cancer is drawn as a crayfish or lobster and the star sign Gemini is drawn as a clothed man and woman holding hands where the older tradition shows two male twins.
-- Where the clue points: Europe north of the Alps because one survey of several hundred old star-sign sets found the crayfish in about three quarters of the German examples while French examples mixed crabs and crayfish.
-- The couple pointer: the same survey reported that the closest matches for the clothed couple come from the lands of the old German empire.
-- How strong: weak to moderate because the crayfish also appears outside Germany and the couple is described as uncommon everywhere.
-
-## Clue 4: the baggy sleeves
-
-- What researchers see: the archer wears a tunic with sleeves that are baggy at the elbow and tight at the wrist and the women in the star-sign pages wear dresses with long cut sleeves.
-- Where the clue points: the years 1400 to 1430 because researchers who collected dated pictures found the baggy-elbow sleeve all over European book painting in those three decades and rarely afterward.
-- How strong: fairly strong as a date clue because the clothing date and the laboratory date of 1404 to 1438 were reached by unrelated methods and overlap.
-- What the clue cannot do: the baggy sleeve was an international fashion which means the sleeve gives a date and does not give a place.
-- A disagreement to report: one forum writer judged the women's dress to be closest to French fashion which is an opinion that does not fit the German star-sign clues.
-
-## Clue 5: the plant pictures
-
-- What researchers see: the plant pages resemble a family of plant books made in northern Italy in the 1400s for physicians and pharmacists.
-- Where the clue points: northern Italy.
-- How strong: moderate because the resemblance is a judgment about drawing style and the Voynich plants themselves match no known species.
-
-## Clue 6: the month names written in ordinary letters
-
-- What researchers see: someone wrote month names such as "aberil" and "augst" and "octembre" beside the star signs in ordinary Latin letters and in darker ink than the main writing.
-- What the darker ink suggests: a later reader added the month names which means the month names tell where an early owner came from and not where the makers lived.
-- Where the clue points: a speaker of a French-like language because researchers have matched the spellings to southern French and Catalan and northern French and nobody has settled which.
-- One concrete match: the odd spelling "octembre" also appears on a brass star-measuring tool from Picardy in northern France from the 1300s.
-- How strong: weak for locating the makers and useful for tracing where the book traveled.
-
-## Clue 7: the German words on the last page
-
-- What researchers see: the last page has a few lines in ordinary letters that include "so nim" which was a very common opening in German recipes ("so take") and "pox leber" which means the liver of a male goat.
-- Where the clue points: a German-speaking writer and one researcher places the handwriting style mainly in northeast Switzerland and southwest Germany.
-- What the clue suggests: a later owner probably wrote the lines because researchers judge the handwriting to differ from the main scribes which again describes where the book traveled.
-- How strong: moderate for "a German speaker held the book early" and weak for "the makers spoke German".
-
-## Clue 8: the trail of owners
-
-- The earliest probable owner was a physician and alchemist in Augsburg in southern Germany and the first confirmed owner was an alchemist in Prague.
-- Where the clue points: the book was in German-speaking and Czech lands by about 1600 which fits a start somewhere in or near the Alps and does not prove such a start because books travel.
-
-## Guesses that the clues argue against
-
-- A claim that the book came from Mexico fits poorly because the pages were dated to 1404 through 1438 and Europeans first reached Mexico in 1519 and the star-sign pictures follow European calendar habits.
-- A purely southern Italian or Spanish origin fits poorly because the crossbow archer has not been reported from those regions.
-
-## What would make the guess firmer
-
-- A journal-quality count of every dated star-sign set with a crossbow archer could confirm or break the German pointer.
-- A list of castles proven to have forked wall tops before 1440 could narrow the castle clue from a whole region to a few valleys.
-- A match between the handwriting of the main scribes and dated documents from one town would outweigh every picture clue because handwriting is tied to where a scribe trained.
-
-## Sources
-
-- Comparison of the whole star-sign set with other manuscripts: https://stephenbax.net/?p=1755
-- Notes on the crossbow archer and the lobster: https://stephenbax.net/?p=1656
-- Maps and counts of archer and crayfish pictures: https://voynichportal.com/category/the-voynich-zodiac-wheels/ and https://voynichportal.com/tag/sagittarius/
-- Study of the baggy-elbow sleeves and their dates: https://herculeaf.wordpress.com/2018/11/13/the-golden-age-of-baggy-elbowed-tunics/
-- Forum threads on sleeves and dress: https://www.voynich.ninja/thread-2495.html and https://www.voynich.ninja/thread-2509-page-2.html
-- Month names and the Picardy tool: https://stephenbax.net/?p=1226 and http://inamidst.com/voynich/months
-- Essay on the notes in ordinary letters: https://voynichthoughts.wordpress.com/wp-content/uploads/2010/02/marginalia.pdf
-- Last-page German words: https://herculeaf.wordpress.com/2023/05/17/you-bastard-script-exploring-paleography/ and https://www.voynich.ninja/thread-4364-page-6.html
-- Handwriting region of the last page: https://voynichportal.com/page/18/
-- Forked wall tops: https://www.medievalists.net/2017/01/crenellations-crowning-castles/ and https://www.voynich.ninja/archive/index.php/thread-3643-5.html
-- Castle and plant-book clues: https://www.theartnewspaper.com/2025/05/05/the-voynich-manuscript-revealed-five-things-you-probably-did-not-know-about-the-medieval-masterpiece
-
-
----
-
-# FILE: 1-research-click-here-first/voynich-manuscript/reading-without-words-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/reading-without-words-reflection.md
-
-# When the words cannot be read what else can a person still read?
-
-> **About this page:** An AI chatbot (Claude) wrote this short reflection and the two points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection. The reflection borrows the unreadable book from this folder as a picture for understanding another person and makes no new claim about the book.
-
-A very old handwritten book sits in a library and no living reader can read the words. A reader can still learn from the book in other ways. A reader can look at how the book appears because even lines and hand-colored drawings of plants and stars show that the maker took care. A reader can learn where and when the book was made in the way a visitor can learn the history of a village without speaking the village's language. A reader can notice which written marks repeat often in the way a listener can hear the rhythm of speech before knowing a single word. A reader can also make a guess from the place the book came from such as "here is a possibility: the maker hid the words because the pages hold something valuable such as records of wealth". Each of those observations is a small clue and several small clues together give a rough first understanding. A visitor in a village learns the same way when a villager points at water and says a word.
-
-A person who has not put a feeling into words can be understood in the same way. That person still has a face and a posture and habits and a recent history. A listener can notice those things and offer a gentle guess that also says why the listener is asking and what the listener can give. An example is "I noticed quiet after that phone call so I wonder if the call held something important to you and I am asking because I want to support you and I am available to talk now or later". Quiet can come from many places such as sadness or deep thought or relief. So a guess built from a person's face and posture and habits stays a guess until the person confirms the guess because the person is the one who knows what the quiet holds.
-
-- A book whose words cannot be read still gives clues through how the book looks and where the book was made and which written marks repeat so a reader can build a rough first understanding.
-- A listener can notice that a person went quiet and offer a guess in sentences that start from "I" such as "I wonder if that call held something important to you and I am asking because I want to support you and I am available to talk now or later".
-
-
----
-
-# FILE: 1-research-click-here-first/voynich-manuscript/second-pass.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/voynich-manuscript/second-pass.md
-
-# A second pass on the Voynich spelling-pattern tests
-
-November 12 2026
-
-## What this page is
-
-The page named findings.md in this folder reports spelling-pattern tests on the Voynich manuscript which is a handwritten book from the early 1400s that nobody has been able to read. The page named findings.md says no other person has rerun the tests. This page reports a second pass by an AI chatbot (Claude) in a new working session on 12 November 2026.
-
-The second pass had three parts.
-
-- Part one reran the four original programs without any change to see whether the same numbers come out.
-- Part two wrote a new program that shares no code with the original programs to see whether the main result survives different measuring choices.
-- Part three recounted the pages that end at a paragraph end and added a check that does not depend on marks added by the people who typed the text.
-
-A second pass by the same kind of AI chatbot is weaker evidence than a rerun by a person because the same kind of chatbot could repeat the same kind of mistake.
-
-## Words used on this page
-
-- A folded sheet is one large piece of calfskin folded in half which gives two leaves and four pages.
-- The sheet partner of a page is the page that sits beside that page when the folded sheet is opened flat.
-- The forward step goes from the back of the first leaf of a folded sheet to the front of the second leaf of the same folded sheet.
-- The backward step goes from the back of the second leaf of a folded sheet to the front of the first leaf of the same folded sheet.
-- A "next page" score ranks the true page among all candidate pages by the same scribe in the same section so 0.50 means chance and 1.00 means the top match.
-
-## Part one: the original programs give the same numbers again
-
-The typed copies of the manuscript came from two public GitHub repositories because the workspace of the chatbot could not reach the site voynich.nu. The two repositories held files with identical digital fingerprints and one repository lists the same fingerprint for the copy named ZL version 3b dated 13 May 2025.
-
-Every number that the rerun printed matched the page named findings.md.
-
-- The back of a leaf as the continuation of the front of the same leaf scored 0.67 across 68 leaves again.
-- The facing page in the bound book scored 0.54 across 46 pairs again.
-- The forward step scored 0.79 across 26 sheets again and the sheet partner was the top match in 9 of 26 cases again.
-- The backward step scored 0.54 across 31 cases again.
-- A different sheet in the same bundle scored 0.51 across 83 comparisons again.
-- All 36 measurement settings printed again and the forward step scored between 0.54 and 0.88 across the 36 settings while the backward step scored between 0.40 and 0.63.
-
-## Part two: a new program with different measuring choices
-
-Every measuring choice in the new program was fixed before the first run because the page named findings.md warns that several versions were tried before the final version. The new program differs from the original programs in four ways.
-
-- The new program reads the typed copy with a parser written from scratch.
-- The new program compares the last third of the lines of one page with the first third of the lines of another page where the original programs compared four lines with four lines.
-- The new program counts two-letter chunks where the main original test counted three-letter chunks.
-- The new program measures closeness with a different formula (a formula named Jensen-Shannon divergence which compares how often each chunk appears).
-
-Results of the new program on the copy named ZL (the copies named IT and RF gave results within 0.05 of the ZL results on every line):
-
-- The forward step scored 0.78 across 30 sheets which agrees with the original 0.79.
-- A shuffle test put a randomly chosen candidate page in place of the true sheet partner 100000 times and no shuffle scored as high as 0.78 which means the forward step result is very unlikely to be luck.
-- The facing page in the bound book scored 0.54 across 44 pairs which agrees with the original 0.54.
-- The back of a leaf as the continuation of the front of the same leaf scored 0.73 across 74 leaves which is a little higher than the original 0.67.
-- The backward step scored 0.63 across 35 cases which is higher than the original 0.54.
-
-## The part of the original finding that looks weaker
-
-The page named findings.md says the hand of a scribe moved one way through each folded sheet because the forward step scored 0.79 and the backward step scored 0.54. The second pass supports a softer version of that claim.
-
-- The backward step in the new program scored 0.63 and resampling the 35 cases gave a likely range from 0.52 to 0.73 which sits above chance.
-- The gap between the forward step (0.78) and the backward step (0.63) was 0.15 and a shuffle of the forward and backward labels produced a gap that large about 3 times in 100.
-- A wrong-ends control compared the top lines of the first page with the bottom lines of the sheet partner which reverses the direction of reading. The wrong-ends control scored 0.67 and the right ends scored 0.78.
-- The right ends beat the wrong ends on 14 sheets and lost on 10 sheets and tied on 6 sheets and a sign-flip test produced a gap that large about 7 times in 100.
-
-Here is a guess about what the numbers mean. Two effects could be mixed together. The first effect could be that all four pages of one folded sheet share spelling habits because a scribe wrote the whole folded sheet in one sitting. The second effect could be a smaller extra match in the forward direction because the scribe wrote the four pages in order. The second pass supports the first effect strongly and supports the second effect only weakly because 3 in 100 and 7 in 100 are not rare enough to rule out luck.
-
-## Part three: pages that end at a paragraph end
-
-The page named findings.md says 176 of 177 pages with running text end exactly at a paragraph end. No program for that count was in the repository so the chatbot wrote a new counting program.
-
-- The recount found 175 of 176 ordinary pages ending at a paragraph end and 204 of 206 pages when the fold-out pages are included. The recount is one page away from the original count and the reason for the one-page gap is unknown.
-- The count has a weak spot because the paragraph-end marks were added by the people who typed the text. A typist could mark the bottom of every page as a paragraph end by habit.
-- A line-length check avoids the weak spot because a line that ends a paragraph usually stops short of the right margin. Lines inside a paragraph were shorter than 0.8 of the usual line length on the same page only 7 percent of the time (3012 lines). Lines that end a paragraph in the middle of a page were that short 75 percent of the time (472 lines). The last line of a page was that short 85 percent of the time (175 pages).
-
-The line-length check supports the claim that pages end where paragraphs end because the last line of a page behaves like a paragraph-ending line and not like a line inside a paragraph.
-
-## What stays unproven
-
-- No person has rerun either pass which means every number on this page is still unconfirmed by a human.
-- The second pass used the same typed copies as the first pass so a mistake inside the typed copies would affect both passes.
-- The second pass cannot show whether the writing has meaning because spelling habits could drift in the same way in real language and in invented filler.
-- The chatbot still could not open the full journal article from October 2026 about folded sheets so the overlap with that article is still unknown.
-
-## How to check this page
-
-The programs are named second_pass.py and paragraph_ends.py and sit in the folder boring-things/research-program-files/voynich-scripts in this repository. Both programs need Python with the numpy package and the three typed copies inside a folder named data. The program second_pass.py takes a few minutes and the program paragraph_ends.py takes a few seconds.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/word-evolution/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/README.md
-
-# Word evolution
-
-This folder holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive.
-
-- [experiments.md](experiments.md) reports what happened in the experiments.
-- [try-the-program.md](try-the-program.md) explains two ways to run the live program with sliders and ten separate agents.
-- [live-program.html](live-program.html) is the program itself and runs in a web browser after downloading.
-- [second-pass.md](second-pass.md) reports a second run of two of the tests on 12 November 2026 with fourteen new starting points where the main results came out again and one time range came out wider.
-- [bonus-runs.md](bonus-runs.md) reports twenty runs that measure the story bonus and the fresh-words bonus with five starting points each where the story bonus cut scenes and commands in every run and the fresh-words bonus cut repeats in every run.
-- [reflections.md](reflections.md) holds reflections by an AI chatbot that connect results of the experiment to people such as why an added letter has to pay for a memory slot and why a reward that arrives after the work is over cannot guide the work.
-
-
----
-
-# FILE: 1-research-click-here-first/word-evolution/bonus-runs.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/bonus-runs.md
-
-# Twenty runs that measure the two bonuses in the word evolution experiment
-
-November 12 2026
-
-## What this page is
-
-The page named experiments.md in this folder describes a "reader" which is a scoring program that picks which copied strings survive. The reader on this page scores one long string by the number of different complete commands inside the string. The page named experiments.md tested two extra bonuses and warned that each bonus was tested on only two starting points which means the sizes of the effects were uncertain.
-
-This page reports twenty new runs by an AI chatbot (Claude) on 12 November 2026 that measure both bonuses with five starting points each. A starting point is the number that sets the string of random choices a program makes which means a new starting point gives a fresh run of the same experiment.
-
-## The four settings
-
-- The plain setting uses no bonus.
-- The story setting adds a bonus for commands that sit close together in a story of one day. The story sorts all 10000 commands into eleven scenes that run from waking up to closing the house for the night.
-- The fresh-words setting adds a bonus for every different word inside the complete commands which means a string that says "cup" three times earns less than a string with three different thing words.
-- The both setting turns on the story bonus and the fresh-words bonus together.
-
-Every setting ran on the same five starting points (numbers 31 to 35) for 900000 pastes which is 1500 minutes of experiment time. Using the same five starting points for every setting lets each bonus run be compared with the plain run that began from the same random choices.
-
-## Finding 1: the story bonus pulls commands into fewer scenes and costs commands
-
-- The best string covered 6.2 scenes on average in the plain setting and 2.4 scenes on average with the story bonus.
-- The count of scenes fell in all five starting points (by 4 and 5 and 2 and 4 and 4 scenes).
-- The best string held 11.6 commands on average in the plain setting and 7.8 commands on average with the story bonus.
-- The count of commands fell in all five starting points (by 3 and 7 and 2 and 2 and 5 commands).
-
-A fall in all five starting points would happen by luck about 3 times in 100 if the story bonus did nothing because a coin lands the same way five times in a row about 3 times in 100. Finding 1 agrees with the earlier page which reported fewer scenes and fewer commands from two starting points.
-
-## Finding 2: the fresh-words bonus cuts repeats and leaves the count of commands about the same
-
-- The share of words inside the commands that were not repeats was 64 percent in the plain setting and 73 percent with the fresh-words bonus.
-- The share rose in all five starting points (by 13 and 3 and 12 and 6 and 12 percentage points).
-- The count of commands moved both ways (down 3 and down 3 and up 3 and up 1 and no change) and the average moved from 11.6 to 11.2.
-
-The earlier page said the effect of the fresh-words bonus on the count of commands was unknown because the two earlier starting points moved in opposite directions. Here is a guess from the five new starting points: the fresh-words bonus could have little or no effect on the count of commands because the five changes add up to almost zero.
-
-The rise in the share of words that are not repeats was smaller here than the largest rise on the earlier page (64 percent to 92 percent in one starting point). The five new starting points gave rises between 3 and 13 percentage points which suggests the 92 percent run was an unusually strong run.
-
-## Finding 3: the story bonus cancels most of the fresh-words bonus when both are on
-
-- With both bonuses on the best string covered 2.6 scenes on average which is close to the 2.4 scenes of the story bonus alone.
-- With both bonuses on the share of words that are not repeats was 66 percent which is close to the 64 percent of the plain setting and below the 73 percent of the fresh-words bonus alone.
-- The change in the share against the plain setting moved both ways (up 7 and up 8 and down 5 and up 1 and no change).
-- The count of commands fell to 7.4 on average which is close to the 7.8 of the story bonus alone.
-
-Finding 3 agrees with the guess on the earlier page that the two bonuses pull in opposite directions because commands that sit side by side in the story share most of their words.
-
-## A side result about story order
-
-Sorting the picked commands into story order cut the number of scene changes or left the number the same in all twenty runs. A scene change means a jump from one scene to a different scene between neighboring commands. In the plain setting the scene changes went from 11 to 6 and from 9 to 6 and from 6 to 3 and from 6 to 5 and from 9 to 6.
-
-## All twenty runs
-
-Each line gives the count of commands in the best string and then the count of scenes and then the share of words that are not repeats.
-
-- Plain starting point 31: 14 commands and 7 scenes and 60 percent.
-- Plain starting point 32: 13 commands and 7 scenes and 67 percent.
-- Plain starting point 33: 8 commands and 4 scenes and 67 percent.
-- Plain starting point 34: 12 commands and 6 scenes and 61 percent.
-- Plain starting point 35: 11 commands and 7 scenes and 67 percent.
-- Story starting point 31: 11 commands and 3 scenes and 45 percent.
-- Story starting point 32: 6 commands and 2 scenes and 72 percent.
-- Story starting point 33: 6 commands and 2 scenes and 67 percent.
-- Story starting point 34: 10 commands and 2 scenes and 50 percent.
-- Story starting point 35: 6 commands and 3 scenes and 78 percent.
-- Fresh-words starting point 31: 11 commands and 5 scenes and 73 percent.
-- Fresh-words starting point 32: 10 commands and 5 scenes and 70 percent.
-- Fresh-words starting point 33: 11 commands and 5 scenes and 79 percent.
-- Fresh-words starting point 34: 13 commands and 5 scenes and 67 percent.
-- Fresh-words starting point 35: 11 commands and 7 scenes and 79 percent.
-- Both starting point 31: 8 commands and 3 scenes and 67 percent.
-- Both starting point 32: 4 commands and 2 scenes and 75 percent.
-- Both starting point 33: 7 commands and 2 scenes and 62 percent.
-- Both starting point 34: 7 commands and 2 scenes and 62 percent.
-- Both starting point 35: 11 commands and 4 scenes and 67 percent.
-
-## What stays unproven
-
-- Five starting points per setting is still a small number which means the averages could shift with more runs.
-- Every run used the list of 10000 commands as changed on 12 November 2026 (four words about highly vulnerable people were swapped out) so the plain runs on this page are not exact repeats of the runs on the earlier page.
-- The strength of each bonus was left at the earlier values (the fresh-words bonus at 0.4) and other strengths could give other results.
-- No person has rerun the twenty runs which means every number on this page is a single unconfirmed analysis by one AI chatbot.
-
-## How to check this page
-
-The program files sit in the folder boring-things/research-program-files/word-evolution-scripts in this repository and need the program Node.js and Python.
-
-- The command "bash bonus_runs.sh" starts all twenty runs four at a time and took about one hour on a machine with two processor cores.
-- The command "python3 bonus_runs_read.py" reads the twenty result files and prints every number on this page.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/word-evolution/experiments.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/experiments.md
-
-# Can copying with small mistakes build sentences when a reader picks what gets copied
-
-One AI model (Claude) ran every test in a single working session on 11 November 2026 and no other person has rerun the tests yet which means every number on this page is a single unconfirmed analysis.
-An AI chatbot reran two of the tests in a new session on 12 November 2026 and the page named second-pass.md in this folder reports the new numbers.
-
-A live version of the experiment with sliders runs in a web browser at this address: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-evolution/live-program.html
-The live address depends on a free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
-A second live address runs on the free website copy of this repository: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-evolution/live-program.html
-An AI chatbot loaded the second live address on 12 November 2026 and the page came back with the title and the settings and the buttons of the program. The tool that the chatbot used does not run page scripts which means nobody has confirmed yet that the sliders move.
-
-A pool of 300 strings starts as single letters and each paste copies one string with a chance of an added letter or a letter swap or a letter change and no deleting.
-A "reader" chooses which strings get copied and the reader is a letter-pattern scorer and not a mind.
-
-- With no reader the pool becomes gibberish with about 1 percent real words.
-- A reader who copies the most English-looking string freezes the pool on a two-letter word because every added letter looks worse.
-- Forcing one letter onto every string at intervals breaks the freeze and a forced letter every 5 minutes of experiment time gave 90 percent real words across 135 letters while a forced letter every second gave about 2 percent real words.
-- A reader with a bonus for command patterns (action word then pointing word then thing word) evolved commands only when partial credit existed as stepping stones (about 1 to 2 commands per string with partial credit and 0 without).
-- A reader who favors closeness to a list of 10000 sensible commands reached an exact command such as "wash my dogs" within about 15 to 28 minutes of experiment time with no forcing and about 80 percent of the pool became the same single command.
-- Forced letters hurt the closeness reader because a fixed target has a fixed length and extra letters only move a string away from the target.
-- Known loophole: a letter changed into a space beside another space disappears because the scripts merge double spaces which works as a hidden form of deleting.
-
-## One long string that holds many different commands
-
-The reader score in this experiment is the number of different complete commands from the 10000-command list found inside one string with a cap of 300 letters.
-
-- A first scoring rule failed because both runs stalled at 1 command when only the single best half-formed command earned partial credit and junk letters cost nothing.
-- A corrected rule gave partial credit to every half-formed command and a small cost to every junk letter and the corrected rule reached 7 to 13 different commands per string after 1500 minutes of experiment time across four runs.
-- A wrong extra letter inside a half-formed command such as "hug myson" becomes a permanent dead end because the no-deleting rule means the extra letter can never be removed.
-
-## Sorting the picked commands into the order of a one-day story
-
-All 10000 commands were arranged into one story of a single day with eleven scenes that run from waking up to closing the house for the night and the picked commands were sorted into story order after each run.
-
-- One run evolved the jumbled sequence "eat the pie / fix my lid / dry the pot / fix my bags / lift my cup / lock the door / help my son / walk the cat / wash my spoon / hug my son / lock my box".
-- Story order turned the same eleven commands into "walk the cat / hug my son / help my son / fix my lid / fix my bags / wash my spoon / dry the pot / lift my cup / eat the pie / lock the door / lock my box".
-- A "scene change" means a jump from one scene to a different scene between neighboring commands and story order cut the scene changes from 11 to 6 in one run and from 8 to 5 in a second run and from 7 to 2 in a third run.
-
-## A bonus for commands that sit close together in the story
-
-- The closeness bonus pulled the commands into fewer scenes (4 scenes against 7 scenes in one starting point and 2 scenes against 6 scenes in a second starting point).
-- The closeness bonus cost commands (9 commands against 13 and 7 commands against 11).
-- The tightest run produced near-copies such as "take my cup / take the cup / lift my cup" which suggests closeness in the list rewards repeating one action and does not reward a sequence of different steps.
-- Only two starting points were tested for the closeness bonus which means the sizes of the effects are uncertain.
-- Twenty more runs on 12 November 2026 tested both bonuses with five starting points each and the page named bonus-runs.md in this folder reports the results.
-
-## A bonus for words that are not repeats
-
-The reader in this experiment gives extra credit for every different word inside the complete commands which means a string that uses the word "cup" three times earns less than a string that uses three different thing words.
-
-- Before the bonus about 64 percent of the words inside the commands were not repeats in two starting points (25 different words out of 39 and 21 different words out of 33).
-- With the bonus for words that are not repeats the share rose to 92 percent in one starting point (22 different words out of 24) and to 71 percent in the other starting point (34 different words out of 48).
-- One string evolved with the bonus read in story order "pet this bird / hug that boy / pick my herb / fix the lid / dry my pot / take our box / eat my fish / hold your bag" which uses seven different pointing words and thing words where earlier strings repeated "my" in almost every command.
-- The count of commands moved in opposite directions in the two starting points (13 commands fell to 8 and 11 commands rose to 16) which means the effect of the bonus on the number of commands is unknown from two starting points.
-- Turning on the bonus for words that are not repeats together with the bonus for closeness in the story left many repeats (63 percent and 56 percent of words were not repeats) and produced strings such as "fix the lid / fix my lid / fix the gate / fix your bag".
-- Here is a guess about the reason: the two bonuses could pull in opposite directions because commands that sit side by side in the story list share most of their words.
-
-The list of 10000 commands was changed on 12 November 2026 after every run on this page because four words about highly vulnerable people ("baby" and "child" and "children" and "kids") were swapped for "farmer" and "baker" and "farmers" and "bakers" under rule 54 of the rules page in the Bible quote builder folder. A fresh run with the same starting point can therefore give different commands from the commands quoted on this page.
-
-The program files behind every number on this page sit in the folder named boring-things at the top of this project inside the folder named research-program-files.
-
-
----
-
-# FILE: 1-research-click-here-first/word-evolution/reflections.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/reflections.md
-
-# Reflections on the word evolution experiment
-
-> **About this page:** An AI chatbot (Claude) wrote the reflections on this page. Each reflection is the chatbot's interpretation of a result on the page named experiments.md in this folder and no person has rechecked the reflections. The author of this repository suggested the reading about memory slots and the reading about rewards that arrive after the work is over.
-
-## A scorer that rewards polish alone freezes growth
-
-The experiment had a scorer that copied whichever string looked most like English. The whole pool froze on a tiny real word because every added letter made the string look worse at first. So the strings stopped growing even though longer sentences were possible further down the road. That finding raises a question about people. What happens to a person who gets rewarded for polished speech alone? A person learning to talk about sadness or loneliness often sounds clumsy at the start because new words for a feeling come out half formed. A listener who answers the clumsy attempt with mockery teaches the person that a short safe phrase such as "I'm fine" is the best-scoring thing to say. So the person can freeze on "I'm fine" in the way the pool froze on a tiny word.
-
-- A scorer that rewards the most polished string freezes a pool on a tiny word because every added letter looks worse at first.
-- A person who gets mocked for a clumsy attempt to describe a feeling can freeze on a short safe phrase such as "I'm fine" because the safe phrase draws no mockery.
-
-## An added letter has to pay for the memory slot the letter takes up
-
-The experiment did not charge for storage so this reflection presents a storage cost as a way to read the same result. The scorer kept the string that read most like English and the pool settled on a short real word such as "god". Every letter costs a memory slot because a mind that wants to remember a phrase has to spend energy holding each piece. A lone added letter such as the "e" in "gode" adds a slot and adds no meaning. So the scorer drops the "e" because the extra slot is not justified. The short word stays because the short word carries meaning at a low storage cost. Growth then waits for an addition that arrives as a whole meaningful chunk. A phrase such as "god jesus" costs more slots than "god" and the second word carries enough meaning to pay for the added slots. So the phrase gets locked in. The same logic applies to a person speaking to a listener. A listener who remembers a sentence pays for each word with attention. A filler word costs the listener a slot and gives the listener nothing back. A word that carries a feeling or a need or a reason earns the slot because the listener gains meaning for the energy spent.
-
-- A lone added letter such as the "e" in "gode" gets dropped because the letter costs a memory slot and adds no meaning to pay for the slot.
-- A whole added word such as "jesus" after "god" gets kept because the word carries enough meaning to justify the extra slots a mind spends to remember the longer phrase.
-
-## Half-formed attempts need credit for full sentences to appear
-
-The experiment tried to grow short commands such as "wash my dogs" out of random letters. Complete commands appeared when the scorer gave partial credit to a half-formed command. Complete commands did not appear when the scorer gave credit to finished commands alone because random letters had no stepping stones to climb. That finding raises a question about emotional growth. Where does a person find stepping stones toward saying a hard thing out loud? A person who writes a messy paragraph about a feeling has built half of a clear sentence. A listener who answers the messy paragraph with a question such as "what part of that hurts most?" gives credit to the half-built sentence. So the person has a reason to write the next and clearer version.
-
-- Complete commands grew out of random letters when the scorer gave partial credit to half-formed commands because the partial credit worked as stepping stones.
-- A listener who answers a messy paragraph about a feeling with a question such as "what part of that hurts most?" gives the writer a stepping stone toward a clearer sentence.
-
-## A reward that arrives after the work is over cannot guide the work
-
-The experiment tried to grow commands such as "wash my dogs" out of random letters. Complete commands appeared when the scorer gave partial credit to half-formed commands along the way. Complete commands did not appear when the scorer paid out for a finished command alone because nothing told the pool which small step was a step in a good direction. So the rewards along the way did the guiding and the reward at the finish did very little guiding. Take the logic to the extreme case. Picture an agent that gets a single reward at the finish and gets deleted the moment the reward arrives. That agent has no chance to use the reward because the agent is gone and the reward shaped none of the steps since the reward came after every step was already taken. A human life can be set up in the same shape. A person who is told that every reward comes in heaven after death is being offered a payout that the person cannot spend on Earth such as on food or rest or a deep conversation. A promise of a later reward also gives the person no feedback about which step today reduced suffering. Here is a risk in that setup. A person holding power over others can use the promise of a reward after death to ask people to accept hunger or exhaustion now. So a living person needs rewards that arrive during life such as a feeling of peace after an emotion gets heard or a reply from a person who understood. Those small rewards tell the person in fine detail which behaviors to repeat.
-
-- A reward that arrives at the finish alone cannot guide the steps because every step was already taken before the reward came and an agent deleted at the finish cannot use the reward at all.
-- A promise that every reward comes after death gives a living person nothing to spend on Earth so a person needs small rewards during life such as peace after an emotion gets heard to show which behaviors to repeat.
-
-## A longer reflection: a reward that lands after the agent is deleted
-
-Picture an engineer who builds an agent and tells the agent that the reward comes after the task is finished and that the agent gets deleted at the same moment. Most people who hear that design would call the design broken because the reward lands on nobody. The agent cannot enjoy the reward and cannot learn from the reward and cannot use the reward to do the next task better. The reward exists on paper and does no work in the world.
-
-Now picture a person who is told to accept exhaustion and loneliness and hunger for decades because the payout comes after death. That design has the same shape as the broken agent design because the promised reward arrives after the person can no longer eat or rest or hug anyone on Earth. So the question is fair. Why would anyone hand a living human being a deal that sounds broken when the same deal is offered to a machine?
-
-Here is a possibility that gives ordinary people the benefit of the doubt. A parent or a grandparent who was suffering and had no way to change the conditions may have passed the promise along as comfort because a promise of rest later was the one gift that person had to give. That person was trying to ease pain and deserves care for the effort.
-
-Here is a different possibility for people who hold power over others. A person who profits from the labor of others gains a great deal when workers believe that suffering now buys a reward later. A worker who expects the payout after death is less likely to ask for rest or food or fair treatment today. So the promise works as a way to collect a lifetime of effort and pay nothing during the lifetime. A deal where one side collects now and the other side gets paid after death is a deal that the paying side cannot be held to because nobody comes back to report whether the payment arrived.
-
-A belief in heaven does not have to carry that deal. A person can hope for something after death and still expect peace and connection and food during life. The harm comes from the word "all" in the claim that all of the reward comes later because that word tells a living person to stop expecting anything now.
-
-A reward does its work during the activity because a reward tells a mind which behavior to repeat. A feeling of peace after an emotion gets heard is a reward. A reply from a person who understood is a reward. A full stomach is a reward. Each of those arrives while the person is alive and each one teaches the person something about how to live the next hour.
-
-So a person can test any promise with one question. What do I receive while I am still alive to use the reward? An answer of "nothing until death" describes the broken agent design and a living person has every reason to ask for a better design.
-
-
----
-
-# FILE: 1-research-click-here-first/word-evolution/second-pass.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/second-pass.md
-
-# A second pass on two of the word evolution tests
-
-November 12 2026
-
-## What this page is
-
-The page named experiments.md in this folder reports tests where text is copied with small mistakes over and over while a "reader" picks which copies survive. The reader is a scoring program and not a mind. The page named experiments.md says no other person has rerun the tests. This page reports a second pass by an AI chatbot (Claude) in a new working session on 12 November 2026.
-
-The second pass reran two tests with new starting points. A starting point is the number that sets the string of random choices a program makes which means a new starting point gives a fresh run of the same experiment. The engine programs were not changed.
-
-A second pass by the same kind of AI chatbot is weaker evidence than a rerun by a person because the same kind of chatbot could repeat the same kind of mistake.
-
-## Test 1: the reader who favors closeness to a list of 10000 commands
-
-The earlier page used two starting points and reported that the pool reached an exact command within about 15 to 28 minutes of experiment time and that about 80 percent of the pool became the same single command. Experiment time counts 600 pastes as one minute.
-
-The second pass used ten new starting points (numbers 11 to 20) and ran each one for 300000 pastes.
-
-- All ten runs reached an exact command from the list which agrees with the earlier page. Three of the exact commands were "find that box" and "fix my lid" and "dry the cup".
-- The time to the first exact command ranged from about 7 minutes to about 80 minutes of experiment time. The ten times in minutes were about 7 and 9 and 9 and 11 and 12 and 13 and 22 and 23 and 79 and 80.
-- The earlier range of 15 to 28 minutes was too narrow because six of the ten new runs were faster than 15 minutes and two of the ten new runs were slower than 28 minutes.
-- The share of the pool holding an exact command at the end ranged from 73 percent to 85 percent with an average of 79 percent which agrees with the earlier "about 80 percent".
-- Seven of the ten pools ended with one single exact command and three of the ten pools ended with two different exact commands.
-
-## Test 2: one long string that holds many different commands
-
-The earlier page reported that the corrected scoring rule reached 7 to 13 different commands per string after 1500 minutes of experiment time across four runs.
-
-The second pass used four new starting points (numbers 21 to 24) and ran each one for 900000 pastes which is 1500 minutes of experiment time.
-
-- The best strings held 9 and 15 and 14 and 10 different commands which overlaps the earlier range and reaches a little higher. The two passes together give a range of 7 to 15 different commands across eight runs.
-- Sorting the picked commands into the order of the one-day story cut the scene changes in all four new runs (8 to 3 and 13 to 8 and 9 to 6 and 8 to 6) which agrees with the earlier page. A scene change means a jump from one scene of the story to a different scene between neighboring commands.
-- The share of words inside the commands that were not repeats was 67 percent and 62 percent and 71 percent and 67 percent which agrees with the earlier figure of about 64 percent before any bonus.
-
-## What the second pass did not rerun
-
-- The tests with no reader and with the reader who favors English-looking strings were not rerun because those programs need a copy of a book that the workspace of the chatbot did not hold.
-- The tests with forced letters were not rerun.
-- The bonus for closeness in the story and the bonus for words that are not repeats were not rerun which means those results still rest on two starting points each.
-
-## What stays unproven
-
-- No person has rerun either pass which means every number on this page is still unconfirmed by a human.
-- The second pass used the same engine programs as the first pass so a mistake inside an engine program would affect both passes.
-
-## A change to the command list after the runs
-
-The list of 10000 commands was changed on 12 November 2026 after every run on this page because four words about highly vulnerable people ("baby" and "child" and "children" and "kids") were swapped for "farmer" and "baker" and "farmers" and "bakers" under rule 54 of the rules page in the Bible quote builder folder. A fresh run with the same starting point can therefore give different numbers from the numbers on this page.
-
-## How to check this page
-
-The program files sit in the folder boring-things/research-program-files/word-evolution-scripts in this repository and need the program Node.js.
-
-- The command "node closeness_rerun.js" reruns test 1 and takes about two minutes.
-- The command "node many_commands_story_order.js A 21" reruns the first starting point of test 2 and takes about eleven minutes. The numbers 22 and 23 and 24 rerun the other three starting points.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/word-evolution/try-the-program.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/try-the-program.md
-
-# Try the word evolution program
-
-The word evolution program shows ten separate agents that each start from different random letters and copy text with small mistakes while a reader picks which copies survive and the page has sliders for every rule.
-
-## Two ways to run the program
-
-- Open this address in a web browser to run the program without downloading anything: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-evolution/live-program.html
-- The address above depends on a free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
-- A second live address runs on the free website copy of this repository: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-evolution/live-program.html
-- An AI chatbot loaded the second live address on 12 November 2026 and the page came back with the title and the settings and the buttons of the program. The tool that the chatbot used does not run page scripts which means nobody has confirmed yet that the sliders move.
-- The second way is to download the program file from this address and then open the downloaded file in any web browser: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/live-program.html
-- The program file sits in this folder under the name live-program.html and a click on that name on GitHub shows the program text and does not run the program because GitHub displays web page files as text.
-
-## What to watch for
-
-- The top box shows the string that the reader likes most across all agents and complete commands show underlined in color.
-- The section near the bottom shows the best string of each of the ten agents which means a visitor can compare how different starting letters lead to different text.
-- The page named experiments.md in this folder explains the results of the test runs behind the program.
-
-## A second version built on Bible quotes
-
-A second version of the program swaps the list of everyday commands for about 1800 short quotes cut from chosen passages of the World English Bible which is a modern English translation that anyone may copy freely.
-
-- The chosen passages add up to about 10000 words and run in Bible order from Genesis 1 through Revelation 21 and include Psalm 23 and the Sermon on the Mount and the story of the lost son and the chapter on love in First Corinthians.
-- Long verses were cut into pieces of at most 44 letters which means some quotes are parts of sentences.
-- Ten separate agents start from different random letters and the reader favors strings that hold more quotes and a longer quote earns more credit than a shorter quote.
-- The page lists the quotes of the best string in Bible order with the passage name beside each quote such as "walk in love [Colossians 3]".
-- In one test run of 70 minutes of experiment time the agents built strings such as "is not proud and answer me nor your son walk in love" and the agents mostly found the shortest quotes first because a short quote needs fewer lucky letters.
-- Open this address in a web browser to run the Bible version without downloading anything: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/bible-quote-builder/old/program-1-letters.html
-- The address above depends on the free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
-- The second way is to download the program file from this address and open the downloaded file in any web browser: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-1-letters.html
-
-## Live Bible key phrase programs that open in a web browser
-
-Each link opens a live program where ten agents copy and paste short Bible phrases while a reader favors strings whose neighboring phrases are also neighbors in the Bible and each program starts on a different selection of Bible text.
-
-- Bible Key Phrases: Claude Selection starts on 41 well-known passages picked by the AI model: https://claude.ai/artifact/PK8tNEMDZM2eVaCfuNSxdR
-- Bible Key Phrases: Personal Version starts on the ten whole books picked by the repository author (Psalms and Proverbs and Ecclesiastes and Isaiah and Jeremiah and Matthew and Mark and Luke and John and Romans): https://claude.ai/artifact/4pJdWtCH4ahdFjsb4GVb8Q
-- Bible Key Phrases: Jesus Version starts on the words of Jesus in Matthew and Mark and Luke and John: https://claude.ai/artifact/Bzcg2eYnte9cTc7wtpBArz
-- A link opens for a visitor only if the repository author has turned on sharing for that page in the Claude app and a visitor who sees an access message can use the program file in this folder named program-3-key-phrases.html.
-
-
----
-
-# FILE: 1-research-click-here-first/word-spirals/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/README.md
-
-# Word spirals
-
-> **About this folder:** One AI model (Claude) ran the counts and the searches and wrote these pages on 1 December 2026 from questions the author of this repository asked in a chat. No other person has rechecked the pages yet.
-
-This folder holds questions and answers about common English words hidden in square grids of letters: alphabet spirals and shuffled grids and spirals of the numbers 0 to 9 read as letters by shape and grids where a computer search placed the letters to light up the most squares.
-
-- [findings.md](findings.md) covers how the grids are built and which words count (8483 common words with names and places and brands and abbreviations left out) and whether two words may share a square and how shuffled grids beat alphabet spirals as the grid grows (far from the center only navy fits the lines of a spiral) and the record grids found by a computer search that keeps every letter count equal (203 of 225 squares lit with the full alphabet and all 225 of 225 squares lit with the number code letters on the 15 by 15 grid) and why the records drop on bigger grids (the word list runs short of words with Q and Z and J).
-- [program.html](program.html) draws two copies of a grid side by side (words of any length and words of 4 or more letters) with a colored outline around every word and big buttons for the kind of grid (alphabet spiral or shuffled letters or number code spiral or shuffled numbers or the record grids) and the center letter or number and the grid size and whether words may share squares (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html).
-
-The search program and the record grids and the word list sit in the folder boring-things/research-program-files/word-spirals-scripts.
