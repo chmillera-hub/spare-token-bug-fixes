@@ -1,11 +1,37 @@
 # Everything in one file part 2 of 4
 
-This part joins 411 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 437 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/unanswered-questions/pool-finalizer-cut-off.md
+- 1-research-click-here-first/unanswered-questions/prime-set-pairs.md
+- 1-research-click-here-first/unanswered-questions/profile-c-slots.md
+- 1-research-click-here-first/unanswered-questions/protocol-vs-abc.md
+- 1-research-click-here-first/unanswered-questions/pygame-arc-holes.md
+- 1-research-click-here-first/unanswered-questions/quadruple-link.md
+- 1-research-click-here-first/unanswered-questions/rdflib-two-prefixes.md
+- 1-research-click-here-first/unanswered-questions/recorded-warning-format.md
+- 1-research-click-here-first/unanswered-questions/red-missing-cells.md
+- 1-research-click-here-first/unanswered-questions/restricted-matching.md
+- 1-research-click-here-first/unanswered-questions/riemann-integral-step.md
+- 1-research-click-here-first/unanswered-questions/s3-triangle-matrices.md
+- 1-research-click-here-first/unanswered-questions/scatter-animation.md
+- 1-research-click-here-first/unanswered-questions/sentinel-typing.md
+- 1-research-click-here-first/unanswered-questions/shared-telnet-writer.md
+- 1-research-click-here-first/unanswered-questions/side-plot-layout.md
+- 1-research-click-here-first/unanswered-questions/silence-after-a-question-reflection.md
+- 1-research-click-here-first/unanswered-questions/spawn-warning-filter.md
+- 1-research-click-here-first/unanswered-questions/srgb-to-webp.md
+- 1-research-click-here-first/unanswered-questions/stop-pool-task.md
+- 1-research-click-here-first/unanswered-questions/strptime-zone-name.md
+- 1-research-click-here-first/unanswered-questions/svg-points-by-colour.md
+- 1-research-click-here-first/unanswered-questions/tensor-grand-sum.md
+- 1-research-click-here-first/unanswered-questions/thread-pool-memory.md
+- 1-research-click-here-first/unanswered-questions/toggle-live-plots.md
+- 1-research-click-here-first/unanswered-questions/true-finish-times.md
 - 1-research-click-here-first/unanswered-questions/try-block-order.md
 - 1-research-click-here-first/unanswered-questions/turkish-para.md
 - 1-research-click-here-first/unanswered-questions/urljoin-safety.md
@@ -417,6 +443,1172 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/pool-finalizer-cut-off.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/pool-finalizer-cut-off.md
+
+# Why clean-up callbacks in multiprocessing Pool workers get cut off
+
+## Link to the original question
+
+https://discuss.python.org/t/104155
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux with the spawn start method and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 4 October 2025 somebody asked on the Python help forum why a clean-up callback registered with multiprocessing.util.Finalize finishes in a stand-alone Process and gets cut off half way in a worker of a multiprocessing.Pool.
+In the posted program the callback starts when the pool block ends and the worker process is shut down before the callback can finish.
+The asker warned that a lock held by such a worker might never be released and asked whether the behaviour is known and how to let the callback finish.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+- A pool used with a "with" block: the callback did not finish (the event was never set) which matches the report.
+- The source code of Pool.__exit__ calls terminate() so leaving the "with" block stops the workers abruptly.
+- Calling pool.terminate() directly gave the same cut-off.
+- Calling pool.close() followed by pool.join(): the callback finished.
+- Calling close() and join() as the last two lines inside the "with" block: the callback finished.
+
+## Best-guess answer
+
+The cut-off comes from terminate() and the "with" block of a Pool calls terminate() at its end by design (the Python documentation states that leaving the block calls terminate as remembered).
+The repair that worked in the test is to shut the pool down gently: call pool.close() and then pool.join() before the block ends because close() lets every worker finish its work and exit normally and a normal exit runs the registered callbacks to the end.
+A library that cannot control how its users close their pools cannot rely on Finalize callbacks finishing in pool workers because any user who relies on the "with" block triggers the abrupt stop.
+
+The test file named pool_finalize.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/prime-set-pairs.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/prime-set-pairs.md
+
+# All number pairs 1 or 2 apart that are built from a small set of primes
+
+## Link to the original question
+
+https://ask.sagemath.org/question/91375/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) wrote the program and ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed.
+
+## The question
+
+On 29 September 2026 somebody asked on the SageMath question board (ask.sagemath.org question number 91375) how to find every pair of whole numbers A and B with A − B equal to 1 or 2 where A and B contain only primes from a chosen set.
+The question listed the expected pairs for the prime set {2 and 31} and for the prime set {2 and 3 and 11}.
+The asker reported that the Sage routine named solve_S_unit_equation needs a number field and does not accept the plain whole numbers.
+The question had zero answers and zero comments when the board was read on 12 November 2026.
+
+## What the checks show
+
+A Python program found the pairs with two independent methods.
+
+- Method 1 lists every number up to 10^60 (a 1 followed by 60 zeros) that contains only the chosen primes and keeps the pairs that sit 1 or 2 apart.
+- Method 2 uses an old theorem about Pell equations (equations of the form x² − D·y² = 1). The theorem says that every pair 1 apart or 2 apart shows up among the first few solutions of a short list of Pell equations so checking those few solutions gives the complete list with no upper limit. The statement of the theorem was written from memory and not looked up today.
+
+Both methods returned exactly the 4 pairs from the question for the prime set {2 and 31}.
+Both methods returned exactly the 16 pairs from the question for the prime set {2 and 3 and 11}.
+Both methods also agreed on a third prime set {2 and 3 and 5 and 7} which has 52 pairs with (8750 and 8748) as the largest pair.
+
+## Best-guess answer
+
+The two lists in the question are complete up to 10^60 by direct search and complete with no limit if the Pell equation theorem is stated correctly.
+The Python program is a working substitute for the Sage routine because the program needs only whole numbers and finishes in under a second.
+No Sage command was tested for this page because Sage was not installed so the question of how to call solve_S_unit_equation itself stays open.
+
+The program named smooth_pairs.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/profile-c-slots.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/profile-c-slots.md
+
+# Which calls into C code reach sys.setprofile and which reach sys.monitoring
+
+## Link to the original question
+
+https://discuss.python.org/t/92391
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 with C types from the standard library in place of the hand-written extension from the post and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+On 18 May 2025 somebody asked on the Python help forum why special methods (such as __init__) defined in a C extension produce no events in sys.setprofile while ordinary C functions and Python-level __init__ methods do.
+The asker wanted to know whether the behaviour is expected and whether another route exists for logging those calls.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test ran eight kinds of calls into C code under both tools.
+
+- sys.setprofile reported c_call events only for array.append (an ordinary C method) and len (a built-in function).
+- sys.setprofile reported nothing for creating objects of C types and nothing for item access and nothing for addition and nothing for d.__init__() or a.__len__() called by name.
+- sys.monitoring (available since Python 3.12) reported CALL events for creating the two objects (with the type itself as the thing being called) and for array.append and len and also for OrderedDict.__init__ and array.__len__ called by name.
+- sys.monitoring reported nothing for item access and nothing for addition.
+
+## Best-guess answer
+
+The missing events fit the design of the profiler hook: c_call events are tied to calls of built-in function and method objects. Creating an object of a C type runs the creation and init slots of the type directly inside the interpreter with no function object involved so no c_call event exists to report. The same applies to operators.
+The route that worked in the test for logging object creation is sys.monitoring with the CALL event because the event fires for every call made by Python code and hands over the type being called. The init slot itself still stays invisible and the event for the type call stands in for the init slot.
+Operators and item access on C types stayed invisible to both tools in the test.
+
+The test file named profile_slots.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/protocol-vs-abc.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/protocol-vs-abc.md
+
+# What Python Protocol classes and ABC classes each enforce
+
+## Link to the original question
+
+https://discuss.python.org/t/97537
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 3 July 2025 somebody asked on the Python help forum why a Protocol class can carry a method with a real body that subclasses inherit and whether any reason remains to use ABC classes and what the catch is.
+A Protocol describes the shape a class needs (structural typing) and an ABC is a base class with abstract methods that subclasses have to fill in.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+1. A class that inherits a protocol method with a body can be created and the body runs. Python allows protocol methods with bodies as default behaviour for classes that inherit the protocol on purpose.
+2. A class that inherits a protocol and forgets the method can still be created and calling the method silently runs the empty placeholder and returns None. Nothing warns at run time.
+3. An ABC subclass that forgets an abstract method cannot be created because Python raises a TypeError that names the missing method.
+4. A protocol method marked with abstractmethod is enforced the same way for classes that inherit the protocol.
+5. An isinstance check against a runtime_checkable protocol only looks for the method name: a class with a method of the wrong signature passed the check.
+6. A class that never inherits anything counted as an instance of the protocol and did not count as an instance of the ABC.
+7. An ABC can carry stored state and shared helper methods.
+8. A protocol class itself cannot be created directly.
+
+## Best-guess answer
+
+The catch is in results 2 and 5: a plain Protocol enforces nothing at run time for subclasses that forget a method and the isinstance check is shallow so the protection of a Protocol comes mostly from a type checker run before the program starts.
+An ABC still fits when missing methods should stop the program at object creation and when subclasses should share stored state or helper methods and when "is a member of this family" should mean "inherits from this base class on purpose".
+A Protocol fits when unrelated classes (including classes from other libraries) should count without inheriting anything.
+The two tools combine because abstractmethod works inside a Protocol (result 4).
+
+The test file named protocol_vs_abc.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/pygame-arc-holes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/pygame-arc-holes.md
+
+# Why the same thick pygame arc can look different in a new project
+
+## Link to the original question
+
+https://discuss.python.org/t/101403
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 with pygame 2.6.1 and pygame-ce 2.5.8 without a screen and no other person has rerun the test yet which means the page is unconfirmed. The picture and the code of the asker were not readable so the answer is one possibility that fits the report.
+
+## The question
+
+On 6 August 2025 somebody asked on the Python help forum why a curly bracket drawn with pygame line and arc calls with thick lines looks correct in an old PyCharm project and looks different after copying the same code into a new project.
+The asker wondered about an accidental setting change or an installed package.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+Two separate Python environments drew the same arc (6 pixels thick from 20 to 250 degrees inside a 200 by 200 box).
+
+- The package named pygame (version 2.6.1) left 70 white holes inside the band of the arc.
+- The package named pygame-ce (version 2.5.8) left 0 white holes inside the band of the arc.
+- The two pictures sit in this folder under the names arc-pygame.png and arc-pygame-ce.png.
+
+Both packages are imported with the same line (import pygame) so the same code can run on either package without any visible sign in the code.
+
+## Best-guess answer
+
+One possibility that fits the report is that the two PyCharm projects use different Python environments with different pygame packages or versions because every PyCharm project normally gets its own environment with its own installed packages.
+A check worth running in both projects is the line print(pygame.version.ver, getattr(pygame, "IS_CE", False)) because the output shows the version and whether the community edition is installed.
+Installing the same package and version in the new project as in the old project (through the package settings of the project) is the step that could bring the old look back.
+
+The test file named arc_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/quadruple-link.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/quadruple-link.md
+
+# Linking two formulas for special Pythagorean quadruples (and why the solver choked)
+
+## Link to the original question
+
+https://ask.sagemath.org/question/85649/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library sympy and no other person has rerun the checks yet which means the page is unconfirmed.
+
+## The question
+
+On 28 October 2025 somebody asked on the SageMath question board how to connect two descriptions of whole-number solutions of a² + b² + c² = d² that also satisfy d + a = c².
+The first description uses four numbers u and v and s and t and the second description uses two numbers m and n.
+The asker put eleven equations with N = 65 into the Sage solver and the solver failed and a later attempt reported "the dimension of the ideal is 7".
+The question had zero answers when the board was read on 12 November 2026.
+
+## What the checks show
+
+- The formulas in m and n satisfy a² + b² + c² = d² for every m and n (the difference expands to zero).
+- The formulas in m and n satisfy d + a = c² for every m and n (the difference expands to zero).
+- The extra equation a = 3·(3N − 3)/6 + 1 turns into N = (4m + 1)·(4n + 1). The number N is therefore tied to m and n by a simple product.
+- For N = 65 the product rule leaves exactly four whole-number pairs: (m and n) = (0 and 16) or (1 and 3) or (3 and 1) or (16 and 0).
+- Each pair gives one quadruple: (97 and −1054 and 34 and 1059) and (97 and 14 and 14 and 99) and (97 and 374 and 22 and 387) and (97 and 9506 and 98 and 9507). All four pass both equations.
+- Each quadruple has exactly 4 whole-number choices of (u and v and s and t). For example (m and n) = (1 and 3) matches (u and v and s and t) = (−7 and 7 and 1 and 0).
+
+## Best-guess answer
+
+The link between the two descriptions is a short chain: split N into two factors of the form 4m + 1 and 4n + 1 and compute a and b and c and d from m and n and then find u and v and s and t from u² + v² = (d + a)/2 and s² + t² = (d − a)/2 with b and c picking out the matching signs.
+One possibility for the solver failure is that two of the eleven equations are identities that add no information so the system has more freedom than a general solver expects and searching whole numbers directly (as the program does) avoids the problem.
+
+The check file named quadruple_link.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/rdflib-two-prefixes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/rdflib-two-prefixes.md
+
+# Why rdflib turns the prefix dct into dcterms
+
+## Link to the original question
+
+https://github.com/aigora-de/rdf-construct/issues/457
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on rdflib version 7.6.0 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
+
+## The question
+
+An open GitHub issue with zero comments (aigora-de/rdf-construct issue number 457) has the title "Two prefixes for one namespace: rdflib keeps one, so a source's dct: comes back as dcterms".
+Only the title was readable because the request to open the issue page was not approved in time so the answer on this page responds to the title and not to the full text of the issue.
+The library rdflib is a Python library for linked data files and a prefix is a short nickname for a long web address inside such a file.
+
+## What the tests show
+
+- A Turtle file that declares the nicknames dct and dcterms for the same web address (http://purl.org/dc/terms/) comes back from rdflib with only one nickname because rdflib stores one nickname per web address.
+- The nickname declared last in the file is the nickname that rdflib keeps. Declaring dct then dcterms kept dcterms and declaring dcterms then dct kept dct.
+- Turning off the built-in nicknames of rdflib (the setting bind_namespaces="none") did not change which nickname was kept.
+- Calling g.bind("dct", "http://purl.org/dc/terms/", override=True, replace=True) after reading the file made rdflib write dct in the output.
+
+## Best-guess answer
+
+A program that wants the nickname from the source file to survive can remember the wanted nickname and call bind with override=True and replace=True after reading the file.
+Keeping both nicknames at once was not possible in any test because rdflib 7.6.0 stores one nickname per web address.
+
+The test file named rdflib_prefix_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/recorded-warning-format.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/recorded-warning-format.md
+
+# Getting custom-formatted text for warnings recorded with catch_warnings
+
+## Link to the original question
+
+https://discuss.python.org/t/83807
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 9 March 2025 somebody asked on the Python help forum why a custom warnings.formatwarning function leaves no trace in the list returned by warnings.catch_warnings(record=True).
+The asker maintains a testing tool that has to record warnings and also has to test code that formats warnings and asked for alternatives that avoid private parts of the Python library.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+1. Without recording the custom formatter was called and the printed text carried the custom prefix.
+2. With record=True the custom formatter was not called at all. The recorded entry is a WarningMessage object that keeps the raw parts: the message and the category and the file name and the line number.
+3. Calling the public function warnings.formatwarning on the raw parts of a recorded entry afterwards produced the custom-formatted text.
+4. A small custom recorder that replaces warnings.showwarning inside a catch_warnings block stored both the entry and the custom-formatted text at the moment of the warning and printed nothing.
+5. After the block ended normal printing with the custom formatter was back.
+
+## Best-guess answer
+
+Recording skips formatting because formatting only happens on the way to printing and recording stores the raw parts in place of printing.
+Two routes that use only public functions worked in the tests:
+
+- Format later: text = warnings.formatwarning(w.message, w.category, w.filename, w.lineno, w.line) for each recorded entry w.
+- Format at the moment of the warning: inside "with warnings.catch_warnings():" set warnings.showwarning to a function that appends both a warnings.WarningMessage(...) and warnings.formatwarning(...) to a list.
+
+The second route matters when the custom formatter depends on the state of the program at the moment of the warning.
+
+The test file named record_format.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/red-missing-cells.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/red-missing-cells.md
+
+# Turning the text "(missing)" red in one spreadsheet column with pandas and xlsxwriter
+
+## Link to the original question
+
+https://discuss.python.org/t/74598
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 with pandas 3.0.5 and xlsxwriter 3.2.9 and no other person has rerun the test yet which means the page is unconfirmed. The file was read back with a second library and was not opened in Excel itself.
+
+## The question
+
+On 18 December 2024 somebody asked on the Python help forum how to make the text "(missing)" red in column D of a spreadsheet written with pandas and the xlsxwriter engine.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test table had four data rows with "(missing)" in two rows of column D.
+
+- Route 1 (a conditional format): the finished file held one rule on the range D2:D5 of the kind "text contains (missing)" with a red font and both "(missing)" cells sat inside that range.
+- Route 2 (writing the matching cells again with a red format): the two "(missing)" cells carried a red font and the other two cells kept the default colour.
+
+## Best-guess answer
+
+Route 1 is two lines after df.to_excel:
+
+red = writer.book.add_format({"font_color": "red"})
+writer.sheets[sheetname].conditional_format(f"D2:D{len(df) + 1}", {"type": "text", "criteria": "containing", "value": "(missing)", "format": red})
+
+The range starts at D2 because row 1 is the header and ends at len(df) + 1 because the data starts one row down. A range that ends at len(df) leaves out the last data row.
+Route 2 colours only the matching cells with a fixed format:
+
+col = df.columns.get_loc("Cust code")
+for r, value in enumerate(df["Cust code"], start=1):
+    if value == "(missing)":
+        writer.sheets[sheetname].write(r, col, value, red)
+
+Route 1 keeps working when a person edits the cells later in Excel and route 2 does not react to later edits.
+
+The test file named red_missing.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/restricted-matching.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/restricted-matching.md
+
+# A fast method for the restricted matching number of a graph
+
+## Link to the original question
+
+https://ask.sagemath.org/question/83031/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) wrote the program and ran the checks in a single chat on 12 November 2026 with the Python library networkx and no other person has rerun the checks yet which means the page is unconfirmed. The page covers graphs only and not general simplicial complexes.
+
+## The question
+
+On 4 June 2025 somebody asked on the SageMath question board for an algorithm for the restricted matching number of a simplicial complex or at least of a graph.
+For a graph the definitions read as follows. Two edges form a gap when the two edges share no vertex and no edge of the graph joins a vertex of one to a vertex of the other. A matching is a set of edges that share no vertices. A restricted matching is a matching in which one chosen edge forms a gap with every other edge of the matching. The restricted matching number is the largest size of a restricted matching.
+One commenter advised writing an own algorithm and the question had zero answers when the board was read on 12 November 2026.
+
+## The method
+
+Only the chosen edge has to form gaps. The other edges only have to form an ordinary matching among themselves.
+For a chosen edge with end points u and v every other edge of the matching must avoid u and v and every neighbour of u and v.
+So the best restricted matching with that chosen edge has size 1 plus the largest ordinary matching in the graph that remains after deleting u and v and all neighbours of u and v.
+Trying every edge as the chosen edge and keeping the best result gives the restricted matching number. Largest ordinary matchings are computed quickly by a standard routine so the whole method is fast.
+
+## What the checks show
+
+- The method agreed with a brute-force search over all matchings on 255 random graphs with up to 9 vertices.
+- Sample values: a path with 7 vertices gives 3 and a cycle with 8 vertices gives 3 (ordinary matching number 4) and a complete graph with 6 vertices gives 1 and the Petersen graph gives 3 and a 5 by 5 grid gives 11 and a star with 6 leaves gives 1.
+- A random graph with 300 vertices and 951 edges took about 30 seconds.
+
+## Best-guess answer
+
+The restricted matching number of a graph equals 1 plus the largest ordinary matching number of the graph left after removing one edge together with all neighbours of its two end points with the largest taken over all edges.
+The same line of thought could carry over to simplicial complexes (choose one facet and delete everything that fails the gap condition with that facet) and that extension was not written or tested for this page.
+
+The program named restricted_matching.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/riemann-integral-step.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/riemann-integral-step.md
+
+# The step in Riemann's 1859 paper that turns one integral into a loop integral
+
+## Link to the original question
+
+https://en.wikipedia.org/wiki/Wikipedia:Reference_desk/Mathematics
+
+The copy of the page that was read turned out to be an old stored copy so the question (a section dated 10 December about the integral step in the paper by Riemann) has probably moved into the archive of the help board and may already have an answer there.
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) wrote the explanation and ran the number check in a single chat on 12 November 2026 and no other person has checked the work yet which means the page is unconfirmed.
+
+## The question
+
+Somebody asked on the Wikipedia Reference Desk for mathematics (in a section dated 10 December with the year not shown) how Riemann gets from the first formula below to the second formula and whether the second integral is a Hankel-type loop integral.
+No reply appeared in the copy of the page read on 12 November 2026 and the copy may be an old stored copy.
+
+First formula: Π(s−1) ζ(s) equals the integral from 0 to infinity of x^(s−1) / (e^x − 1) dx.
+Second formula: 2 sin(πs) Π(s−1) ζ(s) equals i times the integral "from +infinity to +infinity" of (−x)^(s−1) / (e^x − 1) dx.
+Riemann's symbol Π(s−1) means the same number as the modern Gamma(s).
+
+## The answer in words
+
+The second integral is a loop integral of the Hankel type because the path comes in from far out on the positive side just above the positive real axis and circles the origin counterclockwise and goes back out just below the positive real axis.
+
+The power (−x)^(s−1) means e raised to (s−1) times log(−x) and log(−x) is chosen to be an ordinary real number when x is negative.
+That choice forces two different values along the positive real axis because −x equals x times e^(−iπ) just above the axis and x times e^(+iπ) just below the axis.
+
+- Just above the axis the power equals e^(−iπ(s−1)) times x^(s−1) and the path runs inward from infinity to 0.
+- Just below the axis the power equals e^(+iπ(s−1)) times x^(s−1) and the path runs outward from 0 to infinity.
+- The small circle around the origin contributes nothing in the limit when the real part of s is larger than 1.
+
+Adding the two straight pieces gives (e^(iπ(s−1)) − e^(−iπ(s−1))) times the first integral.
+The bracket equals 2i sin(π(s−1)) which equals −2i sin(πs).
+Multiplying by the i in front turns −2i sin(πs) into 2 sin(πs) because i times −2i equals 2.
+The first integral equals Π(s−1) ζ(s) so the loop formula follows.
+
+The loop integral has a bonus because the loop never touches the origin and so the loop integral makes sense for every complex s which is how Riemann extends ζ(s) beyond the region where the first integral works.
+
+## The number check
+
+A program computed both sides to 25 digits at five test values of s.
+The two sides agreed to at least 21 digits at s = 2.5 and s = 3.7 and s = 1.5 + 2i and s = −1.5 (a value where the first integral does not even converge).
+The two sides agreed to 8 digits at s = 0.5 + 14.134725i where the numbers are large.
+
+The check file named riemann_step.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/s3-triangle-matrices.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/s3-triangle-matrices.md
+
+# The map from the symmetric group S3 to rotations and reflections of a triangle
+
+## Link to the original question
+
+https://ask.sagemath.org/question/87352/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library sympy and no other person has rerun the checks yet which means the page is unconfirmed. No Sage command was tested because Sage was not installed.
+
+## The question
+
+On 12 January 2026 somebody asked on the SageMath question board how to define the map from the symmetric group S3 (the six ways to rearrange three things) into 2 by 2 matrices so that the generators become a rotation by 120 degrees and a reflection.
+The question had zero answers and zero comments when the board was read on 12 November 2026.
+
+## The construction
+
+Place the three things at the corners of an equilateral triangle centered at the origin with corner k at the angle 120·k degrees.
+Every rearrangement p of the corners is carried out by exactly one 2 by 2 matrix: the matrix that sends corner k to corner p(k).
+
+- The 3-cycle 0→1→2→0 gives the rotation by 120 degrees with rows (−1/2 and −√3/2) and (√3/2 and −1/2).
+- The swap of corners 1 and 2 gives the reflection across the x axis with rows (1 and 0) and (0 and −1).
+- The other four matrices are products of those two matrices.
+
+## What the checks show
+
+- Each of the six matrices moves every corner k to corner p(k).
+- The map respects multiplication for all 36 pairs of rearrangements (doing two rearrangements in a row matches multiplying the two matrices).
+- All six matrices are different so the map loses no information.
+- Every matrix keeps lengths unchanged.
+- The traces are 2 for the identity and 0 for the three swaps and −1 for the two 3-cycles which matches the known character of the two-dimensional irreducible representation of S3.
+
+## Best-guess answer
+
+Sending the 3-cycle to the rotation matrix and the swap to the reflection matrix defines the wanted map because the two matrices satisfy the same rules as the two generators (the rotation applied three times is the identity and the reflection applied twice is the identity and the checks confirm all 36 products).
+One detail about order: sympy writes p*q for "first p then q" so the matching matrix product is M(q)·M(p) and a system that composes the other way needs M(p)·M(q).
+A Sage user can enter the same two matrices by hand and the exact Sage commands for building the map object were not tested.
+
+The check file named s3_matrices.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/scatter-animation.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/scatter-animation.md
+
+# Animating many dots at once in a matplotlib scatter chart
+
+## Link to the original question
+
+https://discourse.matplotlib.org/t/26094
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 with made-up data and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 14 January 2026 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26094) how to animate a scatter chart of 1000 moving dots.
+The data sat in two grids named cord_x and cord_y with one row per time step and one column per dot.
+The posted program worked for one dot and failed for many dots with the message "vertices must be 2D with shape (N, 2)".
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+- The posted update step produced a block of numbers with three dimensions (time steps by 2 by dots) and the tests reproduced the same kind of error at frame 1 and frame 2 because the command set_offsets accepts only a flat table with one row per dot and two columns (x and y).
+- A replacement update step that takes one single time step and builds a table with one row per dot gave a table of 1000 rows and 2 columns and the dot positions matched the data at the first frame and the second frame and the last frame.
+- The replacement update step also saved a complete 40 frame animation file without an error.
+
+## Best-guess answer
+
+The following update step worked in the test:
+
+def update(frame):
+    scat.set_offsets(np.column_stack([cord_x[frame], cord_y[frame]]))
+    return (scat,)
+
+The slice cord_x[:frame] in the posted program means "every time step before this frame" and the fix uses cord_x[frame] which means "this one time step".
+Setting the x limits and y limits once before the animation starts keeps the dots inside the chart because set_offsets does not rescale the chart.
+
+The test file named scatter_anim.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/sentinel-typing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/sentinel-typing.md
+
+# A Python "nothing was passed" marker that type checkers accept
+
+## Link to the original question
+
+https://discuss.python.org/t/107758
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python version 3.13.18 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
+
+## The question
+
+On 14 June 2026 somebody asked on the Python help forum (discuss.python.org topic number 107758) whether a one-line trick is a good method for making a sentinel in Python versions 3.12 to 3.14.
+A sentinel is a special marker object that a function uses as a default value so the function can tell "the caller passed nothing" apart from "the caller passed None".
+The trick in the post was the line "type _MISSING = _MISSING" which defines a type name in terms of itself.
+The post said the trick works when the program runs and that the type checker rejects the trick.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+- The trick runs without an error on Python 3.13.18 and the function prints the expected text.
+- The type checker named mypy rejects the first line with the message "Cannot resolve name _MISSING (possible cyclic definition)".
+- The type checker named pyright rejects the first line with the message "Type alias _MISSING cannot use itself in its definition".
+- A marker built from an enum class with exactly one member passes both type checkers with zero errors. After the check "if value is MISSING" both type checkers narrow the remaining type to plain text (str) which means string methods can be called without a complaint.
+
+## Best-guess answer
+
+The self-referencing trick is a poor fit for typed code because two widely used type checkers reject the trick at the first line.
+The enum marker is a working substitute for Python 3.12 to 3.14 because the enum marker runs correctly and passes both type checkers.
+The enum marker looks like the following six lines:
+
+import enum
+from typing import Final
+class _Missing(enum.Enum):
+    MISSING = enum.auto()
+MISSING: Final = _Missing.MISSING
+def my_func(need_value: int, not_need_value: str | _Missing = MISSING) -> None: ...
+
+The test files named sentinel_rejected.py and sentinel_enum.py sit in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/shared-telnet-writer.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/shared-telnet-writer.md
+
+# Letting several async functions send to one device over a single connection
+
+## Link to the original question
+
+https://discuss.python.org/t/93342
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 with two small local servers standing in for the two Telnet devices and plain asyncio connections standing in for telnetlib3 and no other person has rerun the test yet which means the page is unconfirmed. Real devices and the telnetlib3 library itself were not tested.
+
+## The question
+
+On 26 May 2025 somebody new to Python asked on the Python help forum about a home automation program that listens to one device and sends commands to another device over Telnet.
+Each device allows only four connections so the asker wants exactly one connection per device with one reading function per device and wanted to know how several async functions can share one outgoing writer and whether the design is workable.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## The design that was tested
+
+Each device gets one small object that owns the single connection.
+The object has an outbox (an asyncio.Queue) and one background task that takes text from the outbox and writes the text to the device.
+Any function that wants to send calls device.send(text) which only puts the text into the outbox.
+Because only the one background task ever touches the writer two functions can never write at the same moment.
+
+## What the test shows
+
+- Exactly 1 connection was opened per device.
+- Two different functions sent to the same device (a rule matcher reacting to lines from the first device and a separate heartbeat function).
+- All five lines reached the second device: both rule actions and all three heartbeat lines.
+- Every line arrived whole with no mixing of two messages.
+
+## Best-guess answer
+
+The design in the question is workable and the outbox queue is the piece that makes sharing safe.
+The core of the tested class:
+
+class Device:
+    def __init__(self): self.outbox = asyncio.Queue()
+    async def connect(self, host, port):
+        self.reader, self.writer = await telnetlib3.open_connection(host, port)
+        self.sender = asyncio.create_task(self._send_loop())
+    async def _send_loop(self):
+        while True:
+            text = await self.outbox.get()
+            self.writer.write(text + "\r\n")
+            await self.writer.drain()
+    def send(self, text): self.outbox.put_nowait(text)
+
+One line in the posted program looks wrong: tuner_writer.writelines(action, "\n") passes two arguments and writelines expects one list of lines so writer.write(action + "\r\n") is the form worth using. The telnetlib3 behaviour of that line was not tested.
+
+The test file named shared_writer.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/side-plot-layout.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/side-plot-layout.md
+
+# Putting a plot beside an image at exactly the same height in matplotlib
+
+## Link to the original question
+
+https://discourse.matplotlib.org/t/26077
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 19 November 2025 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26077) for the best layout for two number grids stacked vertically as images with a plot of the largest value of each row to the right of each image and aligned with the height of the image.
+The two grids had the same number of rows (64) and different numbers of columns (256 and 128).
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+- The posted 2 by 2 grid gave side plots that were taller than the images and the tops did not line up (off by more than 50 pixels) because an image with square pixels shrinks inside the grid cell and the side plot does not shrink.
+- Layout 1 attaches the side plot to the image with the helper make_axes_locatable. The side plot height equaled the image height for both grids and the tops differed by 0.00 pixels and the image pixels stayed square.
+- Layout 2 uses a grid with a wide column and a narrow column and stretches the image to fill the cell (aspect="auto"). The heights matched and the tops differed by 0.00 pixels and the image pixels were no longer square.
+
+## Best-guess answer
+
+Layout 1 keeps square pixels:
+
+from mpl_toolkits.axes_grid1 import make_axes_locatable
+fig, axes = plt.subplots(2, 1)
+for ax, M in zip(axes, (A, B)):
+    ax.imshow(M)
+    side = make_axes_locatable(ax).append_axes("right", size=0.8, pad=0.1, sharey=ax)
+    side.plot(M.max(axis=1), np.arange(M.shape[0]))
+    side.tick_params(labelleft=False)
+
+Layout 2 is shorter and gives both images the same width:
+
+fig, axes = plt.subplots(2, 2, width_ratios=[4, 1], sharey="row", layout="constrained")
+for (ax, side), M in zip(axes, (A, B)):
+    ax.imshow(M, aspect="auto")
+    side.plot(M.max(axis=1), np.arange(M.shape[0]))
+
+The setting sharey makes row 0 of the side plot sit level with row 0 of the image in both layouts.
+
+The test file named layout_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/silence-after-a-question-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/silence-after-a-question-reflection.md
+
+# What does a question feel like when nobody answers?
+
+> **About this page:** An AI chatbot (Claude) wrote this short reflection and the quick points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection.
+
+This folder holds questions that people posted in public places and that sat with no reply. Some of those questions sat for a long time. Each one was typed by a living person who wanted to know something and who checked back and found an empty space under the question.
+
+Asking a question in public takes a small act of courage because the asker admits to not knowing. The asker also shows hope because a question assumes that somebody out there might care enough to respond.
+
+Silence after a question can teach a painful lesson. Here is a possibility for what an asker might conclude. The asker might decide that the question was foolish or that the asker does not matter enough to answer. The silence usually says neither of those things because people scroll past for many reasons such as being tired or not knowing the answer.
+
+A hard feeling can work like an unanswered question too. A person who feels a heavy sadness and tells nobody is carrying a question that reads "does anyone see this?" The longer the question sits the more the person may believe that the answer is no.
+
+So here is a question for a reader. What question of mine has been sitting with no reply and who could I ask again?
+
+Asking again is allowed because silence the first time is not a refusal. A question can be posted in a new place or put to a different person or worded more plainly. A question about a feeling can also be put to the feeling itself such as "sadness what are you trying to show me?"
+
+A reader can also be the reply for someone else. An answer does not have to be complete to matter because a response such as "I don't know and I see that you asked" tells the asker that the question landed somewhere. Replying costs attention so a reader gives that reply when the reader has attention to spare.
+
+## Quick points
+
+- Each unanswered question was typed by a living person who wanted to know something and who checked back and found an empty space under the question.
+- Asking a question in public takes courage because the asker admits to not knowing and shows hope that somebody might care enough to respond.
+- Silence after a question can lead an asker to believe that the question was foolish when people scroll past for many reasons such as being tired or not knowing the answer.
+- A heavy sadness that a person tells nobody about works like an unanswered question that reads "does anyone see this?"
+- A person can ask again in a new place or with plainer words and a reader with attention to spare can reply "I don't know and I see that you asked" so the asker knows the question landed somewhere.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/spawn-warning-filter.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/spawn-warning-filter.md
+
+# Silencing an import warning inside a spawned Python child process
+
+## Link to the original question
+
+https://discuss.python.org/t/105472
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 31 December 2025 somebody asked on the Python help forum how to set a warning filter in a child process before the child imports a module that prints a UserWarning on import.
+The asker starts child processes with the Process class of a spawn context and that class has no setup hook that runs before imports.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+The tests used a small module that raises a UserWarning on import and a child started with the spawn method.
+
+- With the noisy import at the top of the child file and no other change the child printed the warning even though the parent had a filter because a spawned child starts as a fresh Python with default filters.
+- Route 1 worked: setting os.environ["PYTHONWARNINGS"] = "ignore::UserWarning" in the parent before starting the child silenced the warning because the child inherits the environment and Python reads that variable at startup.
+- Route 2 worked: calling warnings.filterwarnings inside the target function and importing the noisy module on the next line (inside the function) silenced the warning.
+- Route 3 worked: a tiny module whose only content is the filterwarnings call silenced the warning when the child file imports the tiny module before the noisy module.
+
+## Best-guess answer
+
+Route 1 needs one line in the parent and no change to the child code and the filter text can be narrowed to one module (for example "ignore::UserWarning:noisy_module").
+Route 2 and route 3 keep the fix inside the code and affect only the files that use them.
+All three routes returned the correct result (42) from the child in the tests.
+
+The test files sit in boring-things inside research-program-files inside unanswered-questions-scripts inside a folder named spawn-warning-test.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/srgb-to-webp.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/srgb-to-webp.md
+
+# What Pillow keeps and drops when a photo is converted to sRGB and saved as WebP
+
+## Link to the original question
+
+https://discuss.python.org/t/104246
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 with Pillow version 12.3.0 on a made-up test picture and no other person has rerun the tests yet which means the page is unconfirmed. The asker used Pillow 10 so details could differ. The page answers the parts of the question that a test could settle and leaves the rest open.
+
+## The question
+
+On 8 October 2025 somebody asked on the Python help forum about preparing gallery photos for a website: converting wide-colour JPEG files to sRGB and saving the files as WebP.
+The asker saw slight brightness shifts on iPhones and inconsistent colour profiles and asked five things: how to force sRGB cleanly and which WebP settings fit photos and how to strip extra metadata while keeping orientation and colour and whether other libraries are better and whether iPhone browsers have quirks.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+- The posted save call wrote a WebP file with no colour profile at all (0 bytes of profile in the file) because Pillow embeds a profile in WebP only when the save call receives the argument icc_profile.
+- Adding icc_profile with the bytes of the sRGB profile that Pillow builds put a 588 byte profile into the file. The bytes come from ImageCms.ImageCmsProfile(SRGB).tobytes().
+- The posted save call also dropped all camera metadata including the orientation tag. A photo that relies on the orientation tag would therefore show sideways after the conversion.
+- The picture returned by profileToProfile no longer carried the orientation tag so the turning step has to happen before the colour conversion. Calling ImageOps.exif_transpose on the opened photo first and converting second gave an upright picture (480 wide and 640 tall from a source stored as 640 by 480 with a rotate tag).
+- The picture returned by profileToProfile still carried the old source profile in its info even though the pixels were already sRGB.
+
+## Best-guess answer for the tested parts
+
+The following order worked in the test:
+
+with Image.open("in.jpg") as im:
+    im = ImageOps.exif_transpose(im)
+    im = to_srgb(im)
+    im.save("out.webp", format="WEBP", quality=82, method=6, icc_profile=ImageCms.ImageCmsProfile(SRGB).tobytes())
+
+The order turns the pixels upright and converts the colours and writes a small sRGB profile into the file so a browser does not have to guess the colour space.
+No other metadata reaches the WebP file with this call because Pillow writes metadata into WebP only when the save call receives the argument exif.
+One possibility for the brightness shifts is the missing profile in the posted output because a file without a profile leaves the colour interpretation to each device and the test did not include any iPhone.
+
+## What stays open
+
+The test picture was a simple gradient so the test says nothing reliable about file sizes for real photos.
+The questions about other libraries and about iPhone browser quirks were not tested.
+
+The test file named srgb_webp.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/stop-pool-task.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/stop-pool-task.md
+
+# Stopping a job that is already running in a Python ProcessPoolExecutor
+
+## Link to the original question
+
+https://discuss.python.org/t/100128
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 25 July 2025 somebody asked on the Python help forum what happens to a job in a ProcessPoolExecutor when the web request that started the job is cancelled and how to stop the process that is still running.
+The asker knew the approach of passing a stop signal into the heavy function and disliked adding checks throughout the function.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+The test job was a loop that burns processor time with no stop checks inside.
+
+- Calling future.cancel() on a job that was already running returned False and the job ran to the end (2 more seconds in the test). Cancelling only removes jobs that have not started yet.
+- Killing the worker process of the pool from outside stopped the job and the job raised BrokenProcessPool and after that the whole pool refused every new job. Killing a pool worker therefore costs the entire pool.
+- The executor of Python 3.13 has no method named terminate_workers and Python 3.14 added one according to the Python documentation as remembered. A test on Python 3.14 was not run.
+- Starting one dedicated process per cancellable job worked cleanly: terminate() stopped a 30 second job in under 0.01 seconds and a new dedicated process ran normally afterwards.
+
+## Best-guess answer
+
+A cancelled request does not stop a running pool job by itself because the pool has no channel for interrupting a worker in the middle of a job.
+For jobs that must be stoppable without checks inside the function a dedicated multiprocessing.Process per job (stopped with terminate()) is the route that worked in the test and the price is the start-up time of a new process for every job.
+A stop signal checked inside the function remains the only route that lets the job clean up after itself because terminate() ends the process without running clean-up code.
+
+The test file named stop_task.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/strptime-zone-name.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/strptime-zone-name.md
+
+# Why datetime.strptime with %Z returns a time without a time zone
+
+## Link to the original question
+
+https://discuss.python.org/t/86433
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on a machine set to US Central time and no other person has rerun the tests yet which means the page is unconfirmed.
+
+## The question
+
+On 29 March 2025 somebody asked on the Python help forum why datetime.strptime("2025-UTC", "%Y-%Z") returns a datetime without time zone information while "%z" with "+0000" returns a time-zone-aware datetime.
+The asker saw the same behaviour from Python 3.5 to 3.13 and asked whether the behaviour is intended and what %Z is for.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+- %Z with "UTC" returned a datetime with tzinfo None and %z with "+0000" returned a datetime with tzinfo UTC which matches the report.
+- %Z accepted only a short list of names on the test machine: UTC and GMT and CST (a local zone name of the machine). The names EST and CET and Europe/Paris were refused with an error.
+- Using %Z and %z together gave an aware datetime whose zone name is the text matched by %Z.
+
+## Best-guess answer
+
+The behaviour fits the design as far as the tests show: a zone name such as CST does not pin down an offset from UTC (the same letters are used for more than one zone in the world) so %Z only checks that the text is a known name and keeps the name for labeling when %z supplies the offset.
+The consistency across many Python versions points to intended behaviour and the page did not find a statement from the Python developers saying so.
+Two routes to an aware result worked in the tests:
+
+- When the text is known to say UTC: datetime.strptime(text, "%Y-%m-%d %H:%M %Z").replace(tzinfo=datetime.timezone.utc)
+- When the text ends in a zone name such as Europe/Paris: split the name off and attach zoneinfo.ZoneInfo(name) after parsing the rest.
+
+The test file named strptime_zone.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/svg-points-by-colour.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/svg-points-by-colour.md
+
+# Getting coordinates along the paths of one colour in an SVG file
+
+## Link to the original question
+
+https://discuss.python.org/t/104239
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 with the Python library svgpathtools on a small made-up SVG file and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+On 8 October 2025 somebody asked on the Python help forum how to get the coordinates of the path objects of one colour in an SVG drawing.
+Matching pixel colours in a PNG picture had given jagged edges so the asker moved to SVG paths and tried to turn each curve segment into a polynomial and then search the polynomial for a colour which returned nothing useful.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What went wrong in the posted program
+
+A polynomial of a curve segment holds the formula of the curve and holds no colour so comparing the polynomial with a colour finds nothing.
+The colour of an SVG path lives in the attributes of the path (inside the style text or in a separate stroke or fill attribute) and the coordinates come from asking the path for points along its length.
+
+## What the test shows
+
+The test file had a green path made of a curve and a straight line and a red path and a second green path that stored the colour in a separate attribute with capital letters.
+
+- Filtering on the colour #00ff00 kept the two green paths and skipped the red path.
+- Each green path returned 85 points from the first point to the last point of the path.
+- The largest gap between neighbouring points was under 1 unit because the points were spaced evenly along the length of the path.
+
+## Best-guess answer
+
+The following functions worked in the test:
+
+def colour_of(attribs, key="stroke"):
+    m = re.search(key + r"\s*:\s*([^;]+)", attribs.get("style", ""))
+    value = m.group(1) if m else attribs.get(key, "")
+    return value.strip().lower()
+
+def points_on(path, step=1.0):
+    n = max(2, int(np.ceil(path.length() / step)) + 1)
+    pts = [path.point(path.ilength(s)) for s in np.linspace(0, path.length(), n)]
+    return np.array([(p.real, p.imag) for p in pts])
+
+paths, attributes, svg_attributes = svg2paths2(filename)
+green = [points_on(p) for p, a in zip(paths, attributes) if colour_of(a) == "#00ff00"]
+
+Using key="fill" in place of key="stroke" filters on the fill colour.
+The library stores every point as one complex number so the x value is the real part and the y value is the imaginary part.
+Colours written as names (such as "lime") or as rgb(0,255,0) need an extra conversion step that the test did not cover.
+
+The test file named svg_by_colour.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/tensor-grand-sum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/tensor-grand-sum.md
+
+# The sum of every entry of a repeated tensor product of [z², c]
+
+## Link to the original question
+
+https://ask.sagemath.org/question/88560/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed.
+
+## The question
+
+On 18 April 2026 somebody asked on the SageMath question board (ask.sagemath.org question number 88560) how to take the tensor product of the pair [z², c] with itself again and again and then add up every entry (the grand sum) and then look at the limit as the number of copies n grows without end.
+One commenter asked for clarification and the question had zero answers when the board was read on 12 November 2026.
+
+## What the checks show
+
+The tensor product of n copies of [z², c] has 2^n entries and each entry is a product that picks either z² or c from every copy.
+Adding all 2^n entries therefore gives the same result as multiplying out (z² + c) times itself n times.
+A program built the tensor products for n = 1 to 7 (up to 128 entries) and the sum of all entries equaled (z² + c)^n exactly every time.
+
+## Best-guess answer
+
+The grand sum of n copies equals (z² + c)^n so nobody needs to build the huge tensor product to get the sum.
+The limit as n grows depends only on the single number w = z² + c:
+
+- The grand sum shrinks to 0 when the size of w is less than 1 (for example w = 1/2 or w = i/2).
+- The grand sum stays at 1 forever when w equals exactly 1.
+- The grand sum has no limit when the size of w equals 1 and w is not 1 (for example w = −1 flips between −1 and 1).
+- The grand sum grows without end when the size of w is larger than 1 (for example w = 3/2).
+
+The boundary where the size of z² + c equals 1 is a different boundary from the famous Mandelbrot picture because the Mandelbrot picture feeds each result back into z and the grand sum only raises one fixed number to higher powers.
+
+The check file named grand_sum.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/thread-pool-memory.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/thread-pool-memory.md
+
+# Where memory stays after a thread pool returned large lists
+
+## Link to the original question
+
+https://discuss.python.org/t/85149
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 on Linux with made-up data and no other person has rerun the test yet which means the page is unconfirmed. The real task of the asker (a Celery task reading cloud storage listings) was not available so the page tests one possible cause.
+
+## The question
+
+On 19 March 2025 somebody asked on the Python help forum why a worker process keeps about 1 GB of memory after a task that fetched two large object lists through a ThreadPoolExecutor with two workers.
+A ProcessPoolExecutor avoided the leftover memory and caused memory spikes from copying the lists between processes so the asker wants to stay with threads.
+The posted code stores the two futures in a set named pending_thread_tasks.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test task returned two lists of one million small records each through a thread pool and stored the futures in a set like the posted code.
+
+- Memory use was 17 MiB at the start and 768 MiB while both lists were in use.
+- After the task function returned with the set of finished futures still referenced from outside memory use stayed at 768 MiB.
+- After the last references to the futures were dropped memory use fell to 35 MiB.
+- Asking the C library to hand unused memory back to the operating system (malloc_trim) changed nothing further in the test.
+
+## Best-guess answer
+
+A finished future keeps its result. A set or list of futures that outlives the task (for example a module-level variable or an attribute of a long-lived object) therefore keeps both large lists alive after the task ends.
+One possibility that fits the report is such a surviving reference: the futures set or the variables source_objects and target_objects or a traceback or a log record that holds the lists.
+The repair that worked in the test is dropping the references when the work is done:
+
+pending_thread_tasks.clear()
+del source_objects, target_objects
+
+A process pool hides the problem because the big lists live in child processes that end.
+If memory stays high after every reference is gone the next thing worth testing is the memory allocator of the C library which can hold on to freed memory and the call ctypes.CDLL("libc.so.6").malloc_trim(0) asks the allocator to give the memory back.
+
+The test file named thread_memory.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/toggle-live-plots.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/toggle-live-plots.md
+
+# Switching between two live charts in one matplotlib window
+
+## Link to the original question
+
+https://discourse.matplotlib.org/t/26086
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on matplotlib version 3.11.2 without a screen and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+On 19 December 2025 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26086) about a small-screen Raspberry Pi project with a live 2 by 2 grid of charts and a live scatter chart.
+The asker wanted to know whether clearing a figure keeps the window open and whether two live views can be toggled and what the best method for switching is.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test kept one single figure and switched the view four times.
+
+- Calling fig.clf() removed every chart from the figure and the figure number stayed 1 and the window object stayed the same object and the count of open figures stayed 1. Clearing a figure therefore does not close the window.
+- After each switch the figure held 4 charts (the grid view) or 1 chart (the scatter view) as expected.
+- A key press handler switched the view when the t key event arrived.
+
+## Best-guess answer
+
+One figure with one redraw function per view worked in the test:
+
+def draw_grid():
+    fig.clf()
+    axes = fig.subplots(2, 2)
+    (draw the four live charts on axes)
+
+def draw_scatter():
+    fig.clf()
+    ax = fig.add_subplot(1, 1, 1)
+    (draw the live scatter chart on ax)
+
+A variable remembers which view is active and a timer made with fig.canvas.new_timer(interval=1000) calls the active redraw function once per second and a key press handler or a button flips the variable.
+The timer and the key press were tested without a real screen so behavior on a real Raspberry Pi display is untested.
+
+The test file named toggle_views.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/true-finish-times.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/true-finish-times.md
+
+# Recording true finish times when an as_completed loop also writes to disk
+
+## Link to the original question
+
+https://discuss.python.org/t/89833
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the test yet which means the page is unconfirmed. The post had no code so the test rebuilt the situation from the description.
+
+## The question
+
+On 27 April 2025 somebody asked on the Python help forum why progress lines printed inside a concurrent.futures.as_completed loop fall further and further behind the real work.
+The loop also writes each result to disk and near the end about 20 "finished" lines print within one second even though the threads finished long before.
+The asker wanted to print the completion time of each thread accurately.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test ran 24 short jobs on 8 threads and handled each result in a loop with a slow step that stands in for the disk write.
+
+- All 24 jobs had really finished after 0.15 seconds.
+- The loop reached the last result after 0.98 seconds.
+- The lag between a job really finishing and the loop seeing the result grew from 0 to 0.83 seconds.
+- A time noted by the job itself and a time noted by a done callback agreed within 0.21 milliseconds.
+
+## Best-guess answer
+
+The loop handles one result at a time so every disk write delays the moment when the loop notices the next finished job. The threads keep finishing in the background and the finished results pile up which matches the burst of lines at the end.
+Two repairs gave true finish times in the test:
+
+- Let the job note its own finish time and return the time together with the result (return result, time.perf_counter()).
+- Attach a callback with future.add_done_callback(...) because the callback runs at the moment the job finishes and does not wait for the loop.
+
+Moving the disk writes into the jobs or into a separate writer thread would also stop the pile-up and that change was not tested for this page.
+
+The test file named completion_times.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
 
 
 ---

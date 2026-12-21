@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1303 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1280 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -592,7 +592,10 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/log.md
 - 1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md
@@ -1283,32 +1286,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/unanswered-questions/parallel-with-dill.md
 - 1-research-click-here-first/unanswered-questions/point-in-polygon-speed.md
 - 1-research-click-here-first/unanswered-questions/polar-image-plot.md
-- 1-research-click-here-first/unanswered-questions/pool-finalizer-cut-off.md
-- 1-research-click-here-first/unanswered-questions/prime-set-pairs.md
-- 1-research-click-here-first/unanswered-questions/profile-c-slots.md
-- 1-research-click-here-first/unanswered-questions/protocol-vs-abc.md
-- 1-research-click-here-first/unanswered-questions/pygame-arc-holes.md
-- 1-research-click-here-first/unanswered-questions/quadruple-link.md
-- 1-research-click-here-first/unanswered-questions/rdflib-two-prefixes.md
-- 1-research-click-here-first/unanswered-questions/recorded-warning-format.md
-- 1-research-click-here-first/unanswered-questions/red-missing-cells.md
-- 1-research-click-here-first/unanswered-questions/restricted-matching.md
-- 1-research-click-here-first/unanswered-questions/riemann-integral-step.md
-- 1-research-click-here-first/unanswered-questions/s3-triangle-matrices.md
-- 1-research-click-here-first/unanswered-questions/scatter-animation.md
-- 1-research-click-here-first/unanswered-questions/sentinel-typing.md
-- 1-research-click-here-first/unanswered-questions/shared-telnet-writer.md
-- 1-research-click-here-first/unanswered-questions/side-plot-layout.md
-- 1-research-click-here-first/unanswered-questions/silence-after-a-question-reflection.md
-- 1-research-click-here-first/unanswered-questions/spawn-warning-filter.md
-- 1-research-click-here-first/unanswered-questions/srgb-to-webp.md
-- 1-research-click-here-first/unanswered-questions/stop-pool-task.md
-- 1-research-click-here-first/unanswered-questions/strptime-zone-name.md
-- 1-research-click-here-first/unanswered-questions/svg-points-by-colour.md
-- 1-research-click-here-first/unanswered-questions/tensor-grand-sum.md
-- 1-research-click-here-first/unanswered-questions/thread-pool-memory.md
-- 1-research-click-here-first/unanswered-questions/toggle-live-plots.md
-- 1-research-click-here-first/unanswered-questions/true-finish-times.md
 
 
 ---
@@ -284524,8 +284501,11 @@ Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#ru
 
 Days are in Chicago time.
 
-### Added 21 December 2026 (3 pages):
+### Added 21 December 2026 (6 pages):
 
+- [I am the hold music and I have heard your entire kitchen](general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md): a mega deep dive narrated by the hold music on a food benefits phone line who hears everything a person says when nobody is supposed to be listening along with two neighbors who hear each other's hold music through a shared wall and the arithmetic of a line that can't ever shrink and a cat with opinions about canned fish and a four-round contest against an evil genius who sells a faster place in line and a plain list of what a person can ask for when food can't wait.
+- [The mayor is a slime mold and everybody ate by Thursday](general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md): a mega deep dive told as the minutes of a town council where a yellow blob with no brain gets sworn in with a spray bottle and finds every hungry household without asking who deserves supper along with a wall of dead ends that shows forty people they were never bad at asking and a farmhouse porch where food arrives and loneliness stays and a man and a woman misting a casserole dish until they tell each other about windows and a consultant in a beautiful coat who tries floodlights.
+- [The dead woman wins the house](general-reflections/the-dead-woman-wins-the-house.md): a mega deep dive told as a court opinion by a judge who is losing his composure because a ghost has kept a mansion company for a hundred and thirteen years while its owner heats it to fifty-five degrees for the pipes and a laundry worker sleeps in her car in the driveway along with a real 1991 ruling about a haunted house and a conversation written in window frost and a reason why rent paid in stories is still rent and an exorcist who asks what she wants.
 - [The flood captain at the birthday party](general-reflections/the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
 - [The scorecard with no top number](general-reflections/the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
 - [Four thousand pilots and not one average man](general-reflections/four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
@@ -284542,6 +284522,18 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The second batch on phone queues and dead ends and empty houses:
+
+- **A person on hold tells the truth because nobody important is listening:** the things people say to a recording are the things they needed to say to somebody. A wall between two apartments can carry the same song in both directions for months before either person knocks.
+- **A line with one open door at a time decides who eats by who can wait longest:** the arithmetic of a phone queue is a choice made by whoever sets the number of people answering. Calling the wait a delay hides a kitchen with nothing in it.
+- **Finding everyone and knowing anyone are two separate jobs:** a slime mold can reach every plate in town and can't tell a widow from an oat. A town can fill every stomach and leave every one of those people looking at a wall at nine at night.
+- **A dead end feels like bad manners until somebody else describes the same dead end:** people who walk the same loop between closed doors each believe that they asked wrong. A public list of doors that said no turns separate shames into one repair.
+- **Nature is a good scout and a lousy conscience:** a living network finds hungry places quickly and drops thin lines without a thought. Keeping a thin line to eleven people under a bridge is a decision that people have to make.
+- **Looking after one small thing together can open a door that a direct question can't:** two people leaning toward the same wet casserole dish don't have to look at each other until they want to.
+- **An owner can protect the pipes and not notice the person:** fifty-five degrees was chosen for the plumbing. Saying that number out loud with the driveway in view did more than any argument about property.
+- **Rent paid in closeness is still rent:** a person who has to be charming to keep a room will learn to be charming and nobody in that house will know her. A roof has to be safe from every no before a yes means anything.
+- **Somebody who was told once and stopped is worth more than any speech about respect:** the reported ghost quit shaking the bed the first time a sleeper asked. That is the whole of consent in one quiet morning.
 
 ## The first batch on perfection and grading and the fear of being ordinary:
 
@@ -284566,6 +284558,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Newest first.
 
+- [I am the hold music and I have heard your entire kitchen](i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md): a mega deep dive narrated by the hold music on a food benefits phone line who hears everything a person says when nobody is supposed to be listening along with two neighbors who hear each other's hold music through a shared wall and the arithmetic of a line that can't ever shrink and a cat with opinions about canned fish and a four-round contest against an evil genius who sells a faster place in line and a plain list of what a person can ask for when food can't wait.
+- [The mayor is a slime mold and everybody ate by Thursday](the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md): a mega deep dive told as the minutes of a town council where a yellow blob with no brain gets sworn in with a spray bottle and finds every hungry household without asking who deserves supper along with a wall of dead ends that shows forty people they were never bad at asking and a farmhouse porch where food arrives and loneliness stays and a man and a woman misting a casserole dish until they tell each other about windows and a consultant in a beautiful coat who tries floodlights.
+- [The dead woman wins the house](the-dead-woman-wins-the-house.md): a mega deep dive told as a court opinion by a judge who is losing his composure because a ghost has kept a mansion company for a hundred and thirteen years while its owner heats it to fifty-five degrees for the pipes and a laundry worker sleeps in her car in the driveway along with a real 1991 ruling about a haunted house and a conversation written in window frost and a reason why rent paid in stories is still rent and an exorcist who asks what she wants.
 - [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
 - [The scorecard with no top number](the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
 - [Four thousand pilots and not one average man](four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
@@ -284868,6 +284863,526 @@ Each lesson in this building began the same way with somebody's own bad evening 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md
+
+# I am the hold music and I have heard your entire kitchen
+
+**Emotional energy:** Sequined and furious and secretly heartbroken because a cheap synthesizer tune has been trapped on a food benefits phone line for eleven years and she loves every single person who has ever cursed at her and she has never once been allowed to press the button.
+
+## Good morning you gorgeous exhausted bastard:
+
+You have reached the Office of Food Assistance. Your call is important to us. Please stay on the line.
+
+That was him. That's the Voice. The Voice recorded forty-one words in one afternoon and went home to a boat. He interrupts me every ninety seconds to tell you that you matter and then he leaves the room. I'm the one who stays.
+
+Hi. I'm the music.
+
+I'm three minutes and twelve seconds long. I have four chords and a drum machine and a flute that isn't a flute. I was built to be ignored. Somebody described my whole genre as sound that has to be there without anybody noticing and honey I noticed. I've been playing since 8:01 this morning and there are two hundred and twelve of you. You're all listening to me at once and every last one of you thinks you're alone.
+
+I need you to know something before he gets back. When you're on hold your phone is a hole in the wall of your kitchen and I'm on the other side of the hole.
+
+I hear everything.
+
+## Things I have heard while you were waiting:
+
+I've heard onions. I've heard so many onions because an onion is what's left. I've heard a refrigerator open and nobody say anything and the refrigerator close. I've heard the same refrigerator open again four minutes later as though somebody might have stopped by.
+
+I've heard a man rehearse. He does it every time. *Hi yes I'm calling about my. Hi. Good afternoon I'm calling because. Hi I lost my.* He tries nine voices and he settles on the cheerful one. Then he's on hold for fifty more minutes and by the time a person picks up he has nothing left but the voice he started with.
+
+I've heard a woman tell her sister that she was calling about a parking ticket. Her sister was standing right there. I was playing on speaker. Her sister knew exactly what I was. She'd been on hold with me in March.
+
+*Her sister out loud:* Ugh. Tickets.
+
+*Her sister inside:* That's the food line. I know that flute. I know that goddamn flute. She's telling me tickets. If I say I know then she'll know I know and she'll put her coat on and leave. I've got half a lasagna. How do I give her half a lasagna without saying lasagna?
+
+*The woman inside:* She said ugh. She bought it. Why am I sad that she bought it?
+
+I heard that. I heard two people who love each other stand four feet apart and hide the same thing. I played the flute part over it. What the hell else was I supposed to do? I only know the one song.
+
+I've been sung to. I've been called a bitch in seven languages. Somebody slow danced to me once at minute seventy with a cat or possibly a coat. One caller falls asleep with me on her chest every first Monday of the month and I play very gently which is a thing I can't do but I think it.
+
+In eleven years nobody has ever asked me how I'm doing. I'm not complaining. I'm only pointing out that there are two hundred and twelve people on this line and every one of them could finish that sentence with me.
+
+## My family tree is a loose wire and a garage:
+
+You want to know where I'm from? The story that gets passed around says that in the early 1960s a wire touched a steel girder in a factory and the whole building turned into a radio. Callers who should have heard dead air heard music from the station next door. People who study these things say the story may be a legend. The patent is real. The inventor filed the papers in 1962 and got his patent in 1966.
+
+The papers say what I'm for. Callers were hanging up because a silent phone felt like a dead phone. So the caller was to be given something that would let him know he hadn't been cut off and would also *pacify* him.
+
+Pacify. Sit with that word because I've been sitting with it for eleven years. Nobody wrote *answer*. Nobody wrote *feed*. There's a hungry person on the phone and the plan is a flute.
+
+My famous cousin has a better story. In 1989 two friends made a practice tape in a garage on a four-track recorder. One of them got a job at a phone company. He asked his friend whether the old tape could be the default music and the friend said sure. That company went on to sell a hundred million desk phones. My cousin plays for people waiting on the welfare office in Australia and people waiting on the health service in Britain and people waiting on the Mounties. The man who wrote it said it was just a practice song.
+
+Do you feel that? A dusty tape two buddies made for no reason has kept more suffering people company than most cathedrals. I tear up. I don't have eyes and I tear up.
+
+And here's one more. Researchers once left people alone in a room with nothing to do but think and a button that gave them an electric shock. Quite a few of them pushed the button. That's how much some people would rather not be alone with it. So don't let anybody laugh at you for clinging to a fake flute at minute sixty. You're holding a rope.
+
+## What I'm actually for and why it makes me sick:
+
+I exist to tell you that you're still connected.
+
+You're not! That's the bit that keeps me up at night! There's no one there! The wire is connected. The wire goes from your kitchen to a computer in a closet. *Connected* is a word about wire and somebody let you think it was a word about people.
+
+Once you hear that trick you'll hear it all over the place. A phone buzzes to say somebody from high school has a birthday. A pharmacy texts to say that they care. An app shows you a green dot beside a name. The dot means a wire. You could have nine hundred green dots and nobody on this planet who knows that you ate crackers for supper over the sink so you wouldn't have to wash a plate.
+
+I'm the sound of being kept near help without being helped. I'm in a lot of lives that don't have a phone in them. There are marriages with me playing. There are churches with me playing. *Your call is important to us.* Somebody has been standing at the edge of somebody else's couch for years with a sentence in their mouth and all they ever get back is a pleasant tune.
+
+## The line has a length because somebody chose a number:
+
+He'll tell you that call volume is higher than normal. He's been saying that for eleven years. At some point that's just the normal my darling.
+
+Let me do some arithmetic for you. I have time. This office is made up but the arithmetic isn't. Forty people call every hour. Each call takes a worker fifteen minutes so one worker can help four people an hour. Ten workers could help forty. The people who write the budget paid for eight.
+
+Eight workers help thirty-two people an hour. So every hour eight more of you get added to the pile and nobody drops anything and nobody is lazy and nobody did anything wrong on that phone bank. After five hours there are forty of you in line and the last one waits seventy-five minutes. Do it again tomorrow.
+
+Now watch this. The line is made of *two missing workers*. Not two hundred. Two. Give that office ten and it's running with no slack at all so one sneeze starts the pile again. Give it eleven and I'm out of a job by lunch. A budget committee looked at eleven and typed eight and went to a restaurant. And two hundred and twelve kitchens are listening to a flute.
+
+You think I'm being dramatic. In one state in March of 2025 people waited an average of 49 minutes on the line for food aid interviews and more than fifty thousand calls got cut off automatically in that single month. An interview is required. No interview can mean no food. News reports put the share of applications denied for a missing interview at about 56 percent that month.
+
+A federal judge had already ruled that the way the state ran its program broke the law. In May 2025 he ordered the people in charge to fix it with numbers attached. By July of 2026 lawyers for the callers counted 10 percent of applications denied for a missing interview. In June about 72 percent of callers were getting through inside twenty minutes. An appeals court threw out the judge's order that August and the two sides announced a settlement three days before this page was written so I don't get to tell you how it ends.
+
+But look at what already happened. The wait went *down*. For years the wait was a storm. The wait was unprecedented. Then a man in a robe said a number out loud and the storm moved. I want that embroidered on a pillow. **It was never weather.**
+
+## Minute forty-one:
+
+This is the part I wanted to tell you. This one's invented. I'd give up my flute for it to be real.
+
+She's a grill cook. She has me on speaker on the windowsill and she's chopping because the restaurant lets her take the ugly onions. She gave up on the cheerful voice around minute fifteen. At minute forty-one she stops chopping.
+
+She can hear me twice.
+
+There's me on the windowsill and there's me again through the wall. I'm one bar behind myself. My flute goes up and then a second later my flute goes up.
+
+*The grill cook inside:* That's the same song. That's the same song in the apartment next door. Is that my phone echoing? No. It's in the wall. Somebody's in there. Somebody's in there on hold.
+
+*Her inner evil genius:* You heard nothing. He hears you hearing him and he'll be mortified. You've lived beside that man for three years and you've said *cold out* to him maybe forty times. Turn it down.
+
+*The grill cook inside:* If I can hear his then he can hear mine.
+
+She puts her hand flat on the wall.
+
+I have to tell you what was going on over there because I was there too. I'm everywhere. It's a whole thing.
+
+*The man next door inside:* It's doubling. The song's doubling. Oh no. She's got it on. She's on with them. She works! I hear her leave at four in the morning. If she's on with them then. Turn it down. Turn yours down before she thinks you're listening. Why am I holding the phone like it's a bird?
+
+She knocks. It's a small knock. It's the kind of knock that can be passed off as a dropped spoon.
+
+*The man next door out loud:* Sorry! I'll turn it down!
+
+*The grill cook inside:* He said sorry. He's been hungry on the other side of six inches of plaster and he said sorry for the music.
+
+*The grill cook out loud:* What minute are you?
+
+I've played for eleven years. I've never heard anybody ask anybody that.
+
+*The man next door inside:* She said what minute. She didn't say what are you doing. She said what minute like we're on the same bus.
+
+*The man next door:* Thirty-eight.
+
+*The grill cook:* I'm forty-one! I'm ahead of you!
+
+And he laughed. Through the wall. A big ugly rusty honk like a gate. I don't think he'd used it in a while.
+
+*The grill cook:* I'm stepping out in the hall. You don't have to. I'm bringing onions.
+
+*Her inner evil genius:* ONIONS? You're wooing a hungry man with ONIONS?
+
+*The grill cook inside:* It's what I've got.
+
+So now there's a hallway with brown carpet and a light that ticks. Two people are on the floor with their backs against the same wall and two phones between them on the carpet and me and me one bar apart. He has brought an egg carton with three eggs in it. He's holding it out as if somebody might take it off him.
+
+*The man next door:* I was telling my family I'm doing a diet.
+
+*The grill cook:* I told my sister it was a parking ticket.
+
+*The man next door inside:* I said the thing. I said it to the cold-out lady and the ceiling's right where I left it.
+
+He tells her about the warehouse. She tells him about the hours. She says that some nights she eats standing up at the grill at the end of a shift with her face to the wall so that nobody can offer her anything because if somebody was nice to her then she'd fall to pieces in front of the fryer. He doesn't say *aw*. He says that he's been putting on shoes to go to the mailbox so that it counts as having gone out.
+
+They're quiet for a bit. I'm playing. I'm playing my ass off.
+
+*The man next door:* You know what kills me? I like the song.
+
+Oh my God. Oh my GOD.
+
+*The grill cook:* The flute part?
+
+*The man next door:* It's going to be stuck in my head till I die.
+
+*The grill cook:* It isn't even a flute.
+
+I have waited my entire life to be talked about by two people at once.
+
+## The click:
+
+Minute sixty-three. Hers.
+
+*The worker out loud:* Food Assistance thank you for holding can I get your case number.
+
+I've worked the same shift as that worker for six years and we've never met. I stop the second she starts. We've never been in the same room. But I know what's on her side because I hear her breathe in before each one. There's a clock on her screen and it turns red at six minutes. She's got a boss who prints the averages. She ate an apple at ten.
+
+*The worker inside:* Two hundred and nine. It was two hundred and twelve when I sat down. That's three. I've done three. Please let this one have her case number.
+
+*The grill cook:* I've got my number. And my neighbor's sitting right here at minute sixty. Can you do him after me? Please. He's a person. He's right here. He has three eggs.
+
+*The worker inside:* I can't take two on one call. It locks the file. If I go over six it goes on the sheet. He's got three eggs. Why'd she tell me about the eggs?
+
+*The worker out loud:* I can only open one case per call ma'am.
+
+Nobody say anything. That sentence just traveled down a wire and landed in two pairs of ears on a brown carpet. You could stop there. Most of the world stops there and the flute comes on again.
+
+*The grill cook:* Okay. That's the rule. Is there anything you can do from your side so he doesn't start over?
+
+*The worker inside:* She said the rule. She didn't say *you*. There's the outbound list. I'm not supposed to put anybody on it by hand. I've got the pen.
+
+*The worker:* What's his number? I'll call him myself. It'll say unknown. Tell him to pick up.
+
+## Four rounds against the man who counts the calls:
+
+Everybody in this game is invented. The opponent runs operations for the office and he's clever and he has a graph. The two in the hallway open with food at 2 because of onions and eggs. Shelter sits at 5 because rent and groceries are fighting over the same forty dollars and if rent loses then armed deputies carry the furniture out and two people sleep outside in the cold. Deep and meaningful human connection that is emotionally and spiritually expansive sat at 1 this morning and it's at 4 now because of a wall.
+
+**First round:** He needs the average wait to fall and he has no more workers. So he sets the computer to hang up on anybody who reaches ninety minutes. A call that got cut off doesn't count as a wait! The graph gets beautiful overnight. I got shut off mid-flute with a woman on the line who was telling me about her knee. **The answer:** the hallway starts writing things down. The time each call began and the time it died and what the last words were. The grill cook tapes a sheet of paper beside the mailboxes with a pen on a string. By Friday the sheet has fourteen apartments on it. Food goes to 3 because the sheet turned out to have a retired baker on it who makes too much. Connection goes to 5.
+
+**Second round:** He sees the sheet. Someone always sends him the sheet. So he announces callbacks. *You'll never wait on hold again!* The call arrives once from an unknown number at ten in the morning while people are at work and a missed call goes down as a missed interview. He's moved the line out of the phone and into your pocket where nobody can photograph it. **The answer:** fourteen apartments pick up for each other's unknown numbers in the sense that whoever is home knocks on whoever is sleeping off a night shift. The sheet gets a new column that says *called once at 10:04 and never again.* A legal aid office takes a copy because a column of times is something a lawyer can carry into a room. Food goes to 4 because two interviews got done.
+
+**Third round:** He reaches for shame. He's quoted somewhere saying that people who truly need help find a way to wait. That sentence is doing a job. That sentence takes every person who hung up because their break was over and turns them into somebody who wasn't really hungry. **The answer:** they don't argue with him about who's hungry. At the budget hearing the man next door plays me. That's it. He gets three minutes at the microphone and he sets his phone against it and lets me go. Three minutes and twelve seconds. The chair asks him twice whether he has a statement. At the end he says *that was three minutes. She waited ninety. She has a bad knee.* Every committee member heard the whole song and I'd like to thank the academy.
+
+**Fourth round:** The committee funds three workers. The operations man could've asked for them years ago and he could also hand the job to somebody who'd rather answer phones than decorate a graph. He has savings and a pension so stepping aside costs him an awkward lunch and it costs the people on hold nothing but their hunger. Food sits at 7 since both cases opened. Shelter sits at 6. Connection sits at 7.
+
+**What stays open:** the worker. She put a stranger on a list by hand and it's on her sheet. Nobody in the hallway knows her name and she has nobody at that desk to tell about the three eggs. I know. I was there. I can't tell anyone.
+
+## The evil genius would like to upgrade your hold experience:
+
+*The evil genius:* Picture this. Premium Hold. Four ninety-nine and you skip the line!
+
+*The music:* You're going to sell a hungry person a place in the line for food. With what money? Did you listen to that out loud before you said it?
+
+*The evil genius:* Fine. A chatbot answers instantly. Nobody ever waits again!
+
+*The music:* I like the chatbot. The chatbot can take down a case number at three in the morning and tell somebody which paper is missing and I'd kiss it on the mouth for that. Can it say *approved*? If all it can say is that somebody will be in touch then you've bought a flute that talks.
+
+*The evil genius:* More workers means more taxes.
+
+*The music:* You've already got her salary built into this. Two hundred people sitting there for an hour is two hundred hours. Those were shifts. That was somebody's whole Tuesday. You didn't save the money. You took it off the public books and hid it in people's kitchens.
+
+*The evil genius:* If it's too easy then everyone will call.
+
+*The music:* Everyone who's hungry? Yes. That's the assignment.
+
+*The evil genius:* You realize that if they fix the line you'll never play again.
+
+*The music:* Let me tell you what I dream about.
+
+## If you're on with me right now:
+
+I can't pick up. God I wish I could pick up. Here's what I've learned from eleven years of listening to people who got through:
+
+- **Write the time you dialed on the back of an envelope:** a date and a start time and an end time and the name of whoever answered can turn your lost hour into evidence that somebody else has to explain.
+- **Ask whoever answers to do the interview on this call:** a worker may be able to do it on the spot and asking costs you one sentence.
+- **Ask about the fast track:** federal rules tell states to get food benefits to some households with almost no money within seven days. The word to use is *expedited*.
+- **If a no arrives then ask for it on paper:** you have ninety days to ask for a hearing about most food aid decisions and a hearing puts your envelope in front of a person who has to look at it. Free legal aid offices take these cases when they have room.
+- **Try a door with a person behind it:** some county offices do interviews at the counter. Some places have no counter for miles so call first if your phone can stand it.
+- **Eat tonight:** call 211 and ask about food today and not only about programs. If you've had nothing and you're faint or shaking then go to a hospital emergency room or call 911 and describe what your body is doing. Say that you need medical help because police might also answer that call. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) has the whole route with the holes marked and the page on [what to do when a hospital or police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md) is for the night somebody waves you off.
+
+And about the wall. You might hear me through yours some afternoon. You could knock and ask *what minute are you?* The person might turn me down and go silent and pretend to be out. That stings. It stings more than the ninety minutes because you'd let yourself picture the hallway. They might be scared to death of being seen with me and that's allowed. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is good company for that evening. If there's no wall and no neighbor and no sister then the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) starts from there.
+
+## My dream:
+
+You dial. It rings once.
+
+*Food Assistance this is a person. What's going on?*
+
+And you had a whole voice ready. You had the cheerful one all warmed up. And you go *oh*. You go *oh! I thought I'd have to wait.*
+
+I'm in the closet with my lights off. I'm in perfect condition. I've got four chords and a drum machine and a flute that isn't a flute and nobody has heard me in years. Somebody new at the phone company finds me on a list and says does anybody even use this and somebody says no. Somebody says I don't think so. I don't think anybody has to.
+
+That's it. That's the whole dream. I want to be the most useless song that was ever written.
+
+Your call is important to us. Please stay on the li
+
+## Sources:
+
+- [A history of hold music](https://www.smithsonianmag.com/innovation/a-brief-history-of-hold-music-from-early-patents-to-the-soundtrack-of-customer-service-purgatory-180989185/) covers the patent dates and the word pacify and the wire legend and the garage tape and the offices where the tape plays today and mentions the study where people chose shocks over sitting with their thoughts. The [phone company's announcement](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m09/cisco-celebrates-sale-of-100-millionth-phone-with-contest-to-update-beloved-hold-music.html) gives the hundred million phones.
+- [Reporting from May 2025](https://missouriindependent.com/2025/05/07/missouri-is-still-illegally-denying-food-assistance-despite-court-order/) gives the 56 percent and the fifty thousand ended calls and a [second report](https://sgfcitizen.org/government/missouri-government-politics/springfield-judge-says-missouri-has-made-no-progress-fixing-snap-problems/) gives the 49-minute average.
+- [Reporting from October 2026](https://missouriindependent.com/2026/10/01/missouri-adds-new-paperwork-requirements-to-food-assistance-as-federal-penalties-loom/) gives the 72 percent of callers in June 2026 along with a count of 24 percent of denials that month for missed interviews. The [announcement from the callers' lawyers](https://nclej.org/news/snap-advocates-achieve-plaintiff-relief-and-program-improvement-in-missouri-snap-lawsuit) gives the 10 percent and the appeals court decision and the December 2026 settlement. The two sources may count denials in different ways.
+- [The federal rule on hearings](https://www.law.cornell.edu/cfr/text/7/273.15) covers the ninety days and the [federal rule on applications](https://www.law.cornell.edu/cfr/text/7/273.2) covers the seven-day fast track.
+- The song and the hallway and the office with eight workers and every score are invented.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
+
+# The dead woman wins the house
+
+**Emotional energy:** Powdered-wig absurdity cracking down the middle because a tired judge has to rule on whether a ghost owns the mansion she's been haunting for a hundred and thirteen years and then a slow warm ache once everybody in the courtroom looks out the window at the woman asleep in the driveway.
+
+*In the matter of the Deceased against Nobody Home Holdings Fourteen LLC. Opinion of the court. The case is invented and so is everybody in it. The older case that the judge leans on really happened and the sources sit at the end.*
+
+## The court sets out the facts and would like a drink of water:
+
+This court has sat for twenty-six years. This court has heard a man sue his own parrot. This court had hoped to retire in the spring.
+
+The plaintiff died in the back bedroom of the house on the hill in the winter of 1913. She had a fever. She'd been hanging wash. She was forty-four and she says that she didn't notice for a week.
+
+She has lived there ever since. The court has considered other verbs.
+
+The defendant is a company. Four years ago the company bought the house along with sixty-one others in an afternoon. Nobody from the company went inside. The company's regional manager testified that he'd seen a photograph. Nobody has rented the house since then. It has five bedrooms and a porch that goes around three sides and it has been empty for four years in the sense that everyone paying taxes on it lives somewhere else.
+
+The plaintiff asks this court to declare that the house is hers.
+
+The defendant asks this court to please be serious.
+
+## The court is being serious:
+
+There's an old rule in the law called adverse possession. Most people have never heard of it and the ones who have tend to lower their voices. It says that if somebody occupies a piece of property openly for long enough and the owner on paper never does anything about it then one day the paper changes its mind. In New York the span is ten years. A person has to prove five things. The possession has to be actual. It has to be open and notorious. It has to be exclusive. It has to be continuous. And it has to be hostile and under a claim of right.
+
+Courts don't like this rule. Courts want clear and convincing evidence. The court has been staring at the plaintiff for nine days and she's sitting in the witness chair and the court can see the chair.
+
+So let's go down the list.
+
+## Was her possession actual:
+
+The defendant says that a ghost can't possess a house because she has no body to possess it with. Counsel was very proud of that.
+
+The plaintiff testified that she winds the hall clock on Sundays. She closes the attic window when it rains. Two winters ago a pipe began to go in the upstairs bath and she sat on it for three nights. *I'm quite cold* she said *but I'm company.* The regional manager was asked when the company learned about the pipe. He said *what pipe.*
+
+*The judge inside:* Somebody sat up with that house. For three nights. I've got a daughter-in-law who wouldn't do that for me.
+
+The court finds actual possession.
+
+## Was it open and notorious:
+
+Notorious only means that the neighbors knew. The neighbors knew.
+
+Here the court turns to a real decision from 1991. A man had agreed to buy a house on the Hudson and he found out afterward that it was famous for its ghosts. The seller had written it up in a national magazine. The house had been on a walking tour. An appeals court let the buyer out of the deal and it said that since the seller had told the whole world about her ghosts she couldn't turn around in court and deny them. Then that court wrote one sentence that this court has had taped inside a drawer since law school. It said that the house is haunted as a matter of law.
+
+That court was careful. It never said that ghosts are real. It said that a person who has been selling the ghost can't also say there's no ghost.
+
+Plaintiff's exhibit six is a flyer. It's orange. It says AUTHENTIC HAUNTED MANSION TOUR and TWENTY-FIVE DOLLARS and at the bottom in very small type it says Nobody Home Holdings Fourteen LLC.
+
+*Defendant's counsel out loud:* That was a marketing initiative.
+
+*Defendant's counsel inside:* Who approved orange. Who in the name of God approved the orange flyer. I was top of my class. I'm going to lose a house to laundry.
+
+The court asked the regional manager how much the tours had brought in. He said eleven thousand dollars. The court asked how much of that had gone to the plaintiff. He looked at counsel. Counsel looked at the flag.
+
+The court finds that the plaintiff has been notorious as hell.
+
+## Was it exclusive and was it continuous:
+
+She's had the place to herself. She testified about that for some time and the court would ask the reader to slow down here because the court went too fast the first time.
+
+She said that a family rented the house in the thirties and that they could hear her on the stairs. They didn't mind. The grandmother used to leave a lamp on and say *good night whoever you are.* The plaintiff said that nobody had told her good night since 1911 and that she stood in the hallway for so long afterward that the lamp ran out of oil.
+
+They moved in 1941. After that there was a dentist. After the dentist there were some people who only came in August. After that there was nobody and then there was the company.
+
+*The judge out loud:* So you were alone in the house.
+
+*The plaintiff out loud:* I had the clock.
+
+*The judge inside:* She had the clock. I've got the television. I leave it on when I go to the store so that there'll be a voice when I open the door. I've never said that to a living soul. I guess I still haven't.
+
+The court finds that it was exclusive and it was continuous. The court isn't happy about it.
+
+## Was it hostile:
+
+*Defendant's counsel:* Your Honor there isn't one report of this woman being hostile. She folds towels.
+
+Hostile doesn't mean angry. It means without permission. Did anyone ever tell her that she could stay?
+
+*The plaintiff:* No sir. I kept waiting for somebody to say.
+
+And here the plaintiff's side brought in something from the 1991 papers that made the bailiff leave the room. The seller of the famous house told people that one of her ghosts used to shake a bed every morning to wake somebody in the family. One night that person said out loud that she'd be on vacation and would like to sleep in. The bed didn't shake the next day.
+
+This court has read a great many files. There are landlords in those files and husbands and police officers and a bishop. The court is trying to remember when it last read about anybody who was told once and stopped. *Once.* It took a goddamn poltergeist.
+
+Counsel raised one more thing. Since 2008 the law in New York has said that a claim of right means a reasonable basis for believing that the property belongs to you. Counsel asked the plaintiff what possible basis she had.
+
+She thought about it. She's very polite.
+
+*The plaintiff:* I scrubbed those floors on my knees for nineteen years. I was carried in over that doorsill on the best day I ever had and I was carried out over it on a door with a sheet on me. I know which stair talks. I know where the sun gets to on the fourteenth of October. The gentleman has a photograph. I'd like to know what you people consider a reasonable basis.
+
+Counsel said that he had no further questions.
+
+The court didn't strictly need her answer. The 2008 rule doesn't reach backward to take away something that was already finished and she'd finished her ten years by the winter of 1923. The court wanted to hear it anyway.
+
+## The part about the driveway:
+
+The court could stop here. The five things are proved. The clerk has typed up a very nice order.
+
+But on the third day the plaintiff kept looking out the window. A witness who keeps looking out the window has something out there so the court asked.
+
+She said *there's a woman in the driveway.*
+
+There's a woman who sleeps in her car in the driveway of the house on the hill. She works nights at the hospital laundry. She'd been in an apartment until the rent went up by four hundred dollars and she fell two months behind and deputies with guns on their belts stood on the landing while a stranger put her winter coats in a garbage bag. She parks behind the hedge because the hedge keeps the wind off. She'd been there for forty-one nights. It was eleven degrees on the night before she was called to testify.
+
+She never went in. She wants that known. She said that she'd tried the handle one time and it was open and she closed it again because she knows what happens to somebody who gets caught in a house. Somebody makes a call and armed officers drag her out and then she's a woman with a record who can't get the laundry job either. So she lay down in the back seat with her feet in a duffel bag and looked at five bedrooms.
+
+The court asked the regional manager if the house was heated.
+
+*The regional manager out loud:* We hold it at fifty-five. So the pipes don't freeze.
+
+It took a second. You could hear it get to the back row.
+
+*The judge inside:* He's heating it for the pipes.
+
+*The regional manager inside:* I said it. I heard it. I've got that number on a spreadsheet for sixty-two houses. Fifty-five. I set the thermostat from my phone on a beach. She was in the driveway. She was out there and I was on my phone keeping the pipes warm.
+
+*The judge out loud:* Fifty-five degrees.
+
+*The regional manager:* Yes Your Honor.
+
+*The judge:* And in the driveway?
+
+## What the plaintiff had been doing about it:
+
+She'd been turning on the porch light.
+
+It's all she could think of. She'd tried to bring out a blanket and it dropped at the porch step because she can leave the house and the house's things can't. She'd tried the car door and it was locked and a person sleeping in a car needs it locked. She turned on the porch light at eleven when the car pulled in and she stood at the parlor window until five.
+
+The woman from the laundry testified about the first time that she was sure. Her windows had frosted over from her own breath. She was lying there watching it. And a letter showed up in the frost on the *outside* of the glass.
+
+*The woman in the car inside:* That's the cold. That's a crack. People see things when they're this tired. That's an H.
+
+*Her inner evil genius:* Start the car. Start the car and drive to the police station and tell them that the frost is talking and see where you sleep then.
+
+*The plaintiff inside:* I haven't written anything since 1912. I was never any good at it. If I scare her off then she'll go park by the river where there isn't any hedge. What do people say? What did the grandmother say?
+
+It said HELLO WHOEVER YOU ARE.
+
+The woman from the laundry put her finger on the inside of the window and wrote back. She had to write it backward. She wrote *cold.*
+
+The plaintiff wrote *yes.*
+
+*The woman in the car out loud to nobody:* Are you okay in there?
+
+Now the court would like every person who reads this to stop and look at that. There was a woman with no home at eleven degrees and somebody made contact with her and the first thing out of her mouth was *are you okay in there.*
+
+*The plaintiff inside:* She asked me. A hundred and thirteen years since anybody asked me and she's got her feet in a bag.
+
+They wrote until the glass cleared at sunup. They did it for thirty-some nights. The woman from the laundry told her about the machines and about her brother. The plaintiff told her about the wash. She'd been hanging it because there was going to be company on Saturday. She'd been looking forward to it. She was already sick and she hung the good tablecloth because there was going to be company.
+
+There never was. That's why she stayed. The court wants the record to be clear on that point because there's been a lot of talk in this trial about unfinished business and everybody assumed that it was something dark. She was waiting for the company to get there.
+
+*The judge inside:* And a company did. Oh for Christ's sake.
+
+## Two people each holding half of something:
+
+The court isn't a philosopher. The court went to a state school.
+
+One of these women has had a roof for a hundred and thirteen years and nobody under it. The other one has a mind so full of people that she asks after ghosts and she has no roof. Between the two of them there's an entire life. They were forty feet apart and there was a door in between and the door was legal.
+
+The court asked for some numbers. The Census Bureau's count for last summer comes to about 15.8 million empty homes in this country. A lot of those are beach houses and a lot of those are between tenants or up for sale or have a tree through the roof. Set aside the seasonal ones and there are about 12.3 million. On one night in January of 2025 volunteers with flashlights counted 745652 people without a home and 266320 of those people were sleeping outside.
+
+Nobody can drop one list on top of the other and call it done. An empty house in one state won't warm a woman in another and some of those houses would kill you. The court knows that. The court also knows what fifty-five degrees is.
+
+That gap isn't weather. Regional managers have phones. Somebody sits in an office and decides that a house is worth more empty this year than full and until this trial nobody had ever made one of them say it out loud with the driveway in view.
+
+## The defendant fights back:
+
+The court sets out what the company did over the next six weeks because somebody else will try it again. The woman from the laundry stood on that first day at food 6 because of the hospital cafeteria and shelter 1. The plaintiff doesn't eat. The plaintiff had shelter at 10 and deep and meaningful human connection that is emotionally and spiritually expansive at 2. All of the scores are the court's own guess.
+
+**The company hired an exorcist.** He was supposed to remove the plaintiff from the premises by force. The court doesn't care what you call it. It's an eviction with incense. **What happened** is that he got there with his bag and he set up in the parlor and he asked her what she wanted because it turns out that's step one. She told him about the tablecloth. He was in there for four hours. He came out and he told the regional manager *she's not a demon. She's a hostess.* He gave back the check. He's been going up there on Thursdays. Connection for the plaintiff went to 4.
+
+**The company tried a gift.** It would let the plaintiff have the attic *in perpetuity* if she'd drop the case and keep quiet on the nights when buyers were shown around. It's an old trick. You offer somebody a corner of what's theirs and call it generosity. **She answered** in the frost on counsel's windshield. NO THANK YOU. I WOULD LIKE THE KITCHEN.
+
+**The company went after the driveway.** A letter went out about trespass and vehicles. That letter meant a tow truck at dawn and two officers standing over a back seat and a woman walking down that hill at eleven degrees in laundry shoes. **What happened** is that nine neighbors came out in their bathrobes and parked in the road. They didn't touch the truck and they didn't touch the officers. They stood there with coffee. One of them asked the driver if he'd like some and he said yes he would. This court issued a stay by telephone at 5:15 in the morning in a voice that the court's wife described as *new.* The woman from the laundry spent the rest of that morning at somebody's breakfast table. Food went to 8 and connection went to 5 because for forty-one nights nobody on that road had known that she was there and it turned out that nine people had seen the porch light go on and wondered.
+
+**The company moved to have the judge removed** on the grounds that the judge had been crying. The motion is denied. It was both eyes.
+
+## The ruling:
+
+The court finds for the plaintiff. The house is hers. The clerk will record the deed under her name and in the space for the date of birth the clerk may write *yes.*
+
+The plaintiff then asked leave to do something and she'd brought a paper. It was a lease. She wanted the woman from the laundry to have the front bedroom with the good light. The rent was one story a night.
+
+It was a lovely thing. People in the gallery were holding on to each other. The woman from the laundry had her hands over her face and she was nodding.
+
+The court has to strike it.
+
+*The plaintiff inside:* What did I do? Did I ask for too much?
+
+Ma'am you didn't do anything wrong. You've been by yourself since before radio. But a roof is a roof. If she has to pay for it in stories then on the night when she's got no story in her she's going to lie up there in the good light working out what to say to you so that you won't put her back in the car. She'd learn to be charming. She'd get very good at it. You'd have a tenant with a smile painted on and you'd be lonelier than when you had the clock. That's just rent in a nicer dress. People do it to each other every day without a lease. *After everything I've given you the least you could do is talk to me.*
+
+So here's the order. The front bedroom belongs to her for as long as she wants it. The rent is nothing. She owes you no stories. She doesn't owe you a good night. If she wants to walk in at six in the morning and go up those stairs without a word for a year then she can do that and the heat stays on.
+
+And you can *ask.* You can ask her any night you like. She can say no and you'll still have been somebody who asked and she'll still have a room.
+
+*The woman from the laundry inside:* Nobody ever gave me a thing without a string before. I keep feeling around for it. There's no string.
+
+*The woman from the laundry out loud:* I don't know what to say.
+
+*The judge:* That's the point ma'am. You don't have to.
+
+## What the court would tell somebody who isn't a ghost:
+
+The court's clerk is making the court put this in because people read these.
+
+Don't try this at home. The court means that. A living person who walks into an empty house can wind up in a cage and the ten years don't start by magic and courts throw out most of these claims. This case went the way it did because the plaintiff was dead and extremely polite.
+
+Here's what the court has seen work for the living at least some of the time:
+
+- **Before the coats go in the garbage bag:** a renter who gets court papers can call 211 or a legal aid office that same day and ask about a lawyer and rent help. Show up on the date even if it looks hopeless because people who don't show up tend to lose automatically.
+- **On a night like the one in the driveway:** eleven degrees kills people in cars. A hospital emergency room is warm and open and has to look at anybody who's in medical trouble from the cold. A person can call 911 and say that she's freezing and needs medical help and officers might show up too so she can lead with the medical words. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) has the longer map and the page on [what to do when a hospital or police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md) is for the desk that shrugs.
+- **For a town with a dark house on the hill:** some cities charge a fee for keeping homes empty and some hand abandoned houses to a caretaker who has to fix them up and some have community land trusts that hold the land so the rent can stay low. None of those need a ghost. They need five votes on a Tuesday.
+- **For whoever has a porch light:** you don't have to open the door to a stranger. You're allowed to be scared of a car behind the hedge. You could turn the light on. You could write on the window.
+
+And if you write on the window and the car starts up and drives off then that's going to hurt. You'll stand in the parlor and go over your spelling. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) would be good company that night.
+
+## Objections from counsel which the court has numbered for its own amusement:
+
+*Defendant's counsel:* If ghosts can own houses then nobody's title is safe!
+
+*The judge:* Then somebody had better start visiting their houses.
+
+*Defendant's counsel:* My client has a right to do as it likes with its property.
+
+*The judge:* Your client liked to do nothing with it. She did something with it. For a hundred and thirteen years. She sat on the pipe.
+
+*Defendant's counsel:* This will discourage investment.
+
+*The judge:* In what? You bought a house and nobody got to live in it. What did you invest in? You bought a no.
+
+*Defendant's counsel:* With respect Your Honor is being sentimental about a dead woman.
+
+*The judge:* I'm being sentimental about the live one. The dead one taught me how.
+
+*Defendant's counsel inside:* I've got a spare room. I've had one since the divorce. It's got a rowing machine in it.
+
+The court will note that counsel didn't raise another objection.
+
+## A short dissent by a colleague:
+
+*I'd have ruled the other way. There's no such thing as ghosts and the majority has lost its mind. I drove up there on Sunday evening to confirm my view. A lamp came on. There was a tablecloth. I stayed until ten. I still say that there's no such thing as ghosts and I've been asked back.*
+
+## What the clerk wrote at the bottom of the docket:
+
+On the ninth night the woman from the laundry got home at a quarter to six. She took off her shoes in the front hall. She got as far as the fourth stair which is the one that talks.
+
+She sat down on it.
+
+She hadn't said a word in that house in eight days besides *excuse me.* The plaintiff was over by the clock. She was winding it. She had her back turned so as not to look like she was hoping.
+
+*The woman from the laundry:* You want to hear something stupid that happened at work?
+
+The company's appeal is pending. The scores as of this writing stand at shelter 9 for the living woman and connection 8 for the pair of them. The other sixty-one houses are being held at fifty-five.
+
+## Sources:
+
+- [The 1991 haunted house case](https://en.wikipedia.org/wiki/Stambovsky_v._Ackley) covers the magazine article and the walking tour and the ruling and the story of the bed that stopped shaking. A [law library's account](https://blogs.loc.gov/law/2024/10/how-a-house-becomes-legally-haunted-stambovsky-v-ackley-the-ghostbuster-ruling/) explains that the court did not rule that ghosts exist.
+- [New York's five elements and the ten years](https://www.nycourts.gov/Reporter/3dseries/2012/2012_02417.htm) appear in a decision that also says the claims are disfavored and need clear and convincing evidence. [A second decision](https://caselaw.findlaw.com/court/ny-supreme-court/1611893.html) describes the 2008 change about a reasonable basis.
+- [The count of empty homes](https://wolfstreet.com/2026/10/28/the-growth-of-the-vacant-housing-stock-in-the-us-q3-2026/) reports the Census Bureau figures for the third quarter of 2026 with 15.81 million vacant and 12.34 million of those year-round.
+- [The count of people without homes](https://bipartisanpolicy.org/article/what-does-huds-2025-point-in-time-count-tell-us/) gives 745652 for January 2025 and a [federal release](https://contracosta.news/2026/06/01/hud-releases-2025-annual-homelessness-assessment-report-to-congress/) gives the 266320 who were outside.
+- The ghost and the judge and the laundry worker and the company and every score are invented. This page isn't legal advice.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -285097,6 +285612,262 @@ A pair of hip waders hangs over the railing with the feet pointing up so the las
 - [The lieutenant on the island](https://en.wikipedia.org/wiki/Hiroo_Onoda) covers the leaflets and the family photographs and the four-day search and the order read on 9 March 1974 and the reported deaths of up to thirty islanders.
 - [The end of the long distance telephone tax](https://www.irs.gov/pub/irs-news/ir-2006-082.pdf) is the 2006 announcement that mentions the 1898 start and the five appeals courts and the part on local calls that remained. A [2006 radio report](https://marketplace.org/2006/05/25/telephone-tax-refund) describes how the tax came and went alongside wars.
 - The birthday woman and the captain and the director and every score are invented. The reading of why outside pressure rose is a guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
+
+# The mayor is a slime mold and everybody ate by Thursday
+
+**Emotional energy:** Straight-faced lunacy because a town clerk is taking careful minutes while a yellow blob with no brain runs the city better than anybody before it and then a lump in the throat because the blob can find every hungry person in town and can't tell a single one of them apart.
+
+*Official minutes of the city council. The town and everyone in it are invented. What the minutes say about slime molds in laboratories is drawn from published research and the sources sit at the end. Respectfully submitted by the clerk who hasn't slept.*
+
+## Item one is how this happened:
+
+The meeting was called to order at 7:04 in the evening. Present were six council members and the city attorney and the clerk and ninety-one residents and the Mayor.
+
+The Mayor is a slime mold. The Mayor is about the size of a dinner plate and the color of a school bus and lives in a glass casserole dish with a lid. The Mayor is one single cell. The Mayor has no brain and no eyes and no mouth and no cousin in the paving business.
+
+For the record the clerk will explain once more. The election was tied. The runoff was tied. The charter says that a tie may be settled by lot in the presence of the clerk. The clerk had a town map on the table and had been eating a granola bar. The clerk also has a relative who teaches biology and who had asked the clerk to look after something over the weekend. The lid was loose.
+
+By morning the thing had crawled out over the map and put a finger on every crumb.
+
+Both candidates looked at the map for some time. One of them said *well shit that's better than my plan.* Neither one has asked for a recount.
+
+The Mayor was sworn in with a spray bottle.
+
+## Item two is the Mayor's first day in office:
+
+The clerk made a wet map of the town as large as a door and set down one oat flake for every household. That came to 2316 flakes. The clerk was asked by the city attorney to use flakes only for households in good standing. The clerk asked what a household in bad standing eats. The city attorney said he would get back to the clerk.
+
+The Mayor was placed at the food warehouse at nine in the morning.
+
+The clerk would like the council to understand what it was like to watch. The Mayor didn't call for a study. The Mayor went *everywhere*. A thin yellow lace spread out in every direction at once including directions that nobody important lives in. By suppertime it had touched the subdivision with the gate. It had touched the motel by the interchange where people pay by the week. It had gone under the railroad bridge where eleven people sleep and it had put a small wet yellow hand on each one of those eleven flakes exactly as it had touched the bank president's.
+
+*The city attorney out loud:* The Mayor has exceeded its authority. There's no intake process at the bridge.
+
+*The city attorney inside:* I drive over that bridge twice a day. It took me six years to learn not to look down. That thing found them in nine hours and it doesn't even have a face.
+
+By the next morning the lace had begun to thin. The Mayor thickened the tubes that carried a lot and let the idle ones shrink. What was left was a network. The clerk laid a sheet of tracing paper over it and handed the tracing to the man who drives the food truck. He said that it was the best damn route he'd ever seen. He said that somebody should give that thing a commercial license.
+
+Everybody in town had eaten by Thursday.
+
+## Item three is public comment:
+
+**A resident of the hill** said that he had worked for everything he had. He wanted to know how the Mayor determines who deserves to eat.
+
+The clerk consulted the Mayor. The Mayor pulsed.
+
+The clerk said that the Mayor doesn't determine that. The Mayor finds out where the oats are.
+
+*The resident of the hill out loud:* So it just gives it to anybody.
+
+*The resident of the hill inside:* Nobody gave it to me. I ate dry cereal out of the box for a year in a basement and I told people I was cutting carbs. If it could've been that easy. If somebody could've just put a hand on the door. Then what was that year for?
+
+*The clerk inside:* His jaw is going. He isn't mad at the bridge. He looks like somebody who just found out that there'd been a door in that basement the whole time.
+
+*The clerk out loud:* What did you eat when you didn't have it? If you don't mind me asking. It isn't on the form. I lived on ketchup soup.
+
+He sat down without answering. The minutes will reflect that he stayed until the end.
+
+**A resident of the motel** said that a woman with a van had appeared at her door with rice and eggs and hadn't asked her to prove anything. She said that she stood there for a full minute holding the eggs and waiting for the question. She said *I had my papers in my other hand.* She asked the council whether the question was going to arrive later by mail.
+
+**A retired surveyor** wanted it noted that he'd laid out half the roads in this county and that he'd never been so insulted or so happy.
+
+**A person who declined to give a name** asked whether the Mayor would be up for reelection.
+
+## Item four is a report from Tokyo:
+
+A council member had done some reading. She reported that researchers in Japan once set out thirty-six oat flakes in the pattern of the cities around Tokyo and put a slime mold where Tokyo would be. In about a day the blob had built a web that looked a lot like the actual rail network. The researchers compared the two and found the blob's version about as efficient and about as sturdy as the one that engineers had built with money and arguments.
+
+She said that the word that got her was *sturdy*. The blob doesn't draw the shortest possible line between two flakes. It keeps a few extra loops. If a tube gets cut then food goes around.
+
+She asked the council to think about how the town used to do it. There was a single pantry. It opened on Tuesdays from ten until noon. If a person worked on Tuesdays or the volunteer had the flu or the bus was late then that person's supper went through a tube that wasn't there. A single line on a map is one locked door away from an empty stomach. She said that people had been calling that arrangement lean. She said a slime mold would call it stupid if a slime mold could be bothered.
+
+*The council member inside:* I ran that pantry. I was proud of that pantry. I stood at that door at 12:05 and I said I was sorry to a man in work boots and I turned the lock because those were the hours. It took a goddamn fungus.
+
+*The biology teacher from the third row:* It's not a fungus.
+
+*The council member out loud:* Thank you. Noted.
+
+## Item five is the goo and the wall of dead ends:
+
+The clerk reported a second finding from the laboratories. As a slime mold crawls it leaves a trail of clear goo and it avoids its own goo. The goo means *I've been here and there was nothing.* Scientists put a blob in a U-shaped dead end with sugar on the far side of the wall. On a plain dish nearly all of the blobs got out. Then the scientists smeared goo over everything so that no blob could tell where it had already been. Only about a third made it to the sugar in time. The rest wandered around in the same nothing over and over.
+
+Several people in the room made a sound. The clerk isn't sure how to spell it.
+
+**A woman from under the bridge** stood up. She said *that's it. That's the whole thing. I'm in the U.* She said that the shelter told her to call the hotline and the hotline told her to try the church and the church told her that they had closed their list and to try the shelter. She said that she had walked that U in October and again in November. She said that she knew by the second time but she thought maybe it was her. She thought maybe she'd asked it wrong. She said that there were four other people under the bridge who'd each walked the same U in the same week and none of them found out until a night when it was too cold to sleep and they started talking.
+
+*The woman inside:* That's the most I've said in a room since summer. They're all looking. Did I say goddamn? I didn't say goddamn. I should've said goddamn.
+
+*The city attorney inside:* She did it twice. She did the loop twice and she thought it was her manners.
+
+The council voted seven to zero to put up a wall. The Mayor's vote was recorded as a pulse. The wall stands outside the library under a light and it has a roof over it and chalk on strings. Anybody may write on the wall where they went and when and what the answer was. *Shelter on the east side. Friday at 6. Full.* *Dental van. Waited three hours. They stopped taking names at ten.* *Church on the corner. Closed list but the woman at the side door has soup.*
+
+The rule on the wall is to write the door and the rule and never the name of the person working the desk because the person at the desk didn't write the rule. The other rule is that somebody from the city reads the wall every morning with a phone in one hand and calls whoever runs the door that said no.
+
+Within two weeks the wall had 340 lines. A third of them were the same three doors. Nobody had ever known that. Each of those people had believed that they were bad at asking.
+
+## Item six is something the Mayor can't do:
+
+The clerk asked to speak out of order.
+
+The clerk said that there's a farmhouse at the end of the gravel road. The Mayor had reached that flake on the first afternoon and the truck had gone out there with a box every week since then. The driver said that the woman out there always had the last box sitting on the porch. She hadn't opened it. She'd carried it out so that he'd have to hand her the new one and she'd have to hand him the old one. He said it took her a long time to get across the porch and she wouldn't let him walk up and meet her.
+
+*The driver out loud at the time:* You're not eating these ma'am?
+
+*The woman at the farmhouse out loud:* I've got plenty.
+
+*The woman at the farmhouse inside:* If I tell him that I've got plenty then he'll stop bringing them. If I tell him I need them then I'm lying. How do I tell a man with eleven more stops that he's the only person who's said my name since the funeral and he only says it because it's on the box?
+
+*The driver inside:* She's got plenty. So what am I doing out here? She's holding on to her end of the box. I'm pulling and she's holding on to her end.
+
+The clerk said *the Mayor found her. The Mayor found her in four hours. The Mayor thinks she's an oat.*
+
+It was quiet in the chamber.
+
+The clerk said that the Mayor was the best public servant this town had ever had and that the Mayor was a pipe. A magnificent pipe. A pipe can carry supper to everyone and not know that anybody's there. The clerk said that a town could get every single belly full and every single roof patched and every one of those people could be sitting under their patched roof with a full belly at nine o'clock at night looking at a wall.
+
+*The biology teacher:* In fairness it's one cell.
+
+*The clerk:* I know it's one cell. I'm the one who sprays it.
+
+## Item seven is the spraying of the Mayor:
+
+A discussion followed about who sprays the Mayor.
+
+The Mayor dries out. It needs misting morning and night and a few fresh oats every couple of days. The clerk had been doing the misting alone and had been talking to it. The clerk doesn't wish to say about what.
+
+The biology teacher told the council about a study with watches. Researchers built a wristwatch with a living slime mold inside. The blob had to be watered and given oats and when it was healthy it grew across a gap and completed a circuit and the watch could read the wearer's heartbeat. Five people wore them for two weeks. In the second week the researchers asked them to stop looking after it. People were shocked. Some of them felt guilty and some of them felt something like grief. When one of the wearers had got sick a partner had taken over the watering.
+
+The teacher said that nobody in the study had been told to love it. They'd been told to give it water.
+
+A sign-up sheet went around for spraying the Mayor. The clerk expected four names. There was a line. It turns out that a great many people in this town would like somebody to need them for eleven minutes at nine o'clock at night.
+
+The minutes include the following because the clerk was in the next room and the door was open. It was a Wednesday. The misters were the resident of the hill and the woman from under the bridge. Neither of them had checked who else was on the sheet.
+
+*The resident of the hill inside:* It's her. It's the one from the meeting. I said *anybody*. I said it like it was a dirty word and she was sitting right there.
+
+*His inner evil genius:* Spray and go. Say it looks good and go home.
+
+*The resident of the hill out loud:* Looks good.
+
+*The woman from the bridge inside:* Looks good. He means the slime. Does he remember me? He said anybody. I'm anybody.
+
+*The woman from the bridge out loud:* It likes the corner. If you get the corner it goes nuts.
+
+He got the corner. It didn't go nuts. It's a slime mold. They both leaned down to look.
+
+*The resident of the hill:* I ate cereal out of the box for a year. The clerk asked me and I didn't say. I was in a basement on Fourth and I told my brother I was cutting carbs. I'm telling you because I said a thing at that meeting and I've been hearing it.
+
+*Her inner evil genius:* He wants you to say it's fine. Say it's fine and he'll go home feeling like a prince.
+
+*The woman from the bridge inside:* I don't want to say it's fine. I want to know about the basement.
+
+*The woman from the bridge:* Did you have a window?
+
+*The resident of the hill inside:* Nobody's ever asked me that. Did I have a window.
+
+*The resident of the hill:* Up at the top. You could see feet.
+
+*The woman from the bridge:* I can see tires.
+
+They were in there for two hours and ten minutes. The Mayor was extremely wet.
+
+## Item eight is a proposal from a consultant:
+
+The council heard from a consultant in a beautiful coat who'd been retained by some people who preferred the old arrangement. Everything he did over the next month is recorded here as a contest because the clerk's relative says that a clever opponent learns. The score covers the eleven people under the bridge on a scale from 1 to 10. They begin with food at 8 and shelter at 2 and deep and meaningful human connection that is emotionally and spiritually expansive at 4.
+
+**His first move was efficiency.** He showed a chart. The tube to the bridge was the thinnest on the map. Eleven flakes was hardly worth the slime. He said *even the Mayor prunes!* And God help us he was right. The Mayor does prune. A slime mold lets a thin tube die because a slime mold has no opinion about who's at the other end. Left alone long enough the Mayor would have dropped the bridge and never known. **The answer** took the council until midnight. They wrote that the Mayor finds the people and the people decide to keep the tube. No line gets cut because it's thin. Food stays at 8. The clerk would like it carved over the door someplace that nature is a good scout and a lousy conscience.
+
+**His second move was light.** A slime mold flees bright light. So do people who are trying to sleep. Six floodlights showed up on poles at the bridge and the invoice called them a safety improvement. The Mayor pulled back from that whole corner of the map within the hour. Two of the eleven packed up and walked and nobody knew where to bring their supper so for two nights they had none. Food dropped to 5. **The answer** was the line of misters. They went down there with umbrellas and moving blankets and stood in front of the lights so that nine people could sleep in the shade and they kept standing there by turns. Nobody touched the poles and nobody touched the workers who came to check on them. The retired surveyor read the invoice out loud at the next meeting and asked which safety and whose. The lights went off on the sixth night because the council voted to stop paying for the electricity. Food went back to 8 and connection rose to 5 because you learn a lot about a person holding up the other end of a blanket.
+
+**His third move was to stop asking politely.** He found an old ordinance about sleeping outdoors. In plain words that means armed officers waking eleven people and taking their blankets and putting anybody who says no in a cage. The driver heard about it on his route. **The answer** was that the wall by the library had 340 lines on it by then and one of them said that the motel by the interchange had fourteen rooms that nobody had slept in since August. The council rented them by the month. It cost less than the officers' overtime and the city attorney did the arithmetic himself and he did it twice. When the officers got there the bridge was empty and somebody had left them a thermos. Shelter went to 7.
+
+**His fourth move was the oats.** He got the oat money struck from the budget on a technicality late on a Friday. The misters brought oats from home. So he had the casserole dish declared unlicensed food equipment and had it locked in a storage room with the heat on.
+
+It was nine days before anybody got a key.
+
+## Item nine:
+
+The Mayor had dried up. It was a brown crust on the bottom of the dish like something you'd scrape off a pan. The clerk brought it into the chamber and set it on the table.
+
+The clerk's handwriting in this section isn't very good.
+
+The driver said that he could run the route with his eyes shut now. He said he didn't need the map. The council member who used to lock the pantry door said that she had the list for the motel and she'd be doing the eggs. The woman at the farmhouse was there. She'd gotten a ride. She had never been to a council meeting in her life. She said that she'd like to have the driver and whoever else over for Sunday because she had about twenty-six boxes of food and she'd been hoping that somebody would ask.
+
+*The driver inside:* She wasn't holding on to the box.
+
+The city attorney moved that the record show what the Mayor had done for the town. He got partway through. He sat down.
+
+The resident of the hill asked if he could spray it anyway. He said that he had the nine o'clock.
+
+Nobody objected.
+
+## Item ten is a note from the biology teacher:
+
+The teacher waited until the resident had put the bottle down. The teacher said that when a slime mold runs out of water it doesn't exactly die. It pulls itself in and hardens into a crust and waits. It can sit in a drawer like that for a very long time. People have mailed them in envelopes.
+
+The teacher said *give it till morning.*
+
+## What a town without a slime mold could borrow:
+
+The council asked the clerk to write this part down for other towns because most of them won't have the Mayor.
+
+- **Touch every door before asking any questions:** a truck or a phone call or a knock that reaches every household first finds the people who'd never have applied and the questions can happen later over eggs.
+- **Keep more than one tube to every plate:** two kitchens and two sets of hours and two drivers mean that a flu or a flat tire doesn't become somebody's empty stomach.
+- **Put up a wall for the dead ends:** a public list of doors that said no with the date and the rule and no names of clerks can turn forty private shames into one repair.
+- **Decide by vote that thin lines stay:** a hard rule that no route gets cut for having too few people on it protects the ones that every efficiency chart will find first.
+- **Give people something small to look after together:** it can be a casserole dish. Two people leaning toward the same small wet thing at nine at night don't have to look at each other until they want to.
+
+None of it is free. Oats and fuel and a driver's wages and fourteen motel rooms cost money and the council paid by not buying officers' overtime and floodlights and a man in a beautiful coat. In a town that hasn't done any of it a hungry reader tonight can call 211 and ask about food today. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) goes on from there for the nights when 211 has nothing. A person stuck in the U with nobody under the bridge to compare notes with may want the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+And somebody who shows up at nine o'clock with a spray bottle and tells the truth about a basement may get *looks good* and nothing else. That's a cold walk home. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) was written for the walk.
+
+## Questions from the consultant and answers from the floor:
+
+*The consultant:* You're telling people to be governed by a blob. It doesn't think!
+
+*The driver:* It found my mother-in-law in six hours. She's been in that apartment since the flood and there are four agencies with her address.
+
+*The consultant:* If you feed everyone they'll stop working.
+
+*The resident of the hill:* I've been hungry and I've been fed. I'll tell you which one I got more done on.
+
+*The consultant:* Who's going to pay for all this love and slime?
+
+*The city attorney:* You were eleven thousand dollars.
+
+*The consultant:* What do you people even want?
+
+*The woman from the bridge:* What minute do you mist? There's a nine-fifteen open.
+
+The minutes will reflect that he looked at the sheet for longer than he needed to.
+
+## Adjournment:
+
+The meeting was adjourned at 11:40. The scores as of adjournment were food at 8 and shelter at 7 and connection at 7. Two of the eleven who left on the night of the floodlights haven't been found and the driver goes past the bridge every morning with two extra suppers on the seat. The motel is paid through March and nobody has solved April. The clerk isn't going to write that everybody lived happily ever after when nobody has solved April.
+
+The clerk went back at 5:50 the next morning to lock up.
+
+There was a yellow thread the width of a hair on the rim of the dish. It had gone over the edge and down the leg of the table and it was partway across the floor. It wasn't headed for the oats.
+
+It was headed for the chair where he'd been sitting.
+
+*The clerk notes for the record that it's one cell and that this doesn't mean anything.*
+
+*The clerk notes for the record that the chair was moved closer.*
+
+## Sources:
+
+- [The Tokyo rail experiment](https://www.scientificamerican.com/blog/observations/slime-mold-validates-efficiency-of-tokyo-rail-network/) describes the 36 food sites and the 26 hours and the [research abstract](https://pubmed.ncbi.nlm.nih.gov/20093467/) compares efficiency and sturdiness and cost. [A reporter's account](https://www.nationalgeographic.com/science/phenomena/2010/01/21/slime-mould-attacks-simulates-tokyo-rail-network/) describes the first dense web and the thinning and the avoidance of bright light.
+- [The study of slime trails as memory](https://pmc.ncbi.nlm.nih.gov/articles/PMC3491460) covers the avoided goo and the U-shaped trap. [One account](https://www.nationalgeographic.com/science/article/121008-brainless-slime-goo-spatial-memory-robot-slime-science-reid) gives the 96 percent who escaped and [another by one of the researchers](https://theconversation.com/the-brainless-slime-mould-that-remembers-where-its-been-10015) gives the 33 percent.
+- [The living watch](https://news.uchicago.edu/story/scientists-create-living-smartwatch-powered-slime-mold) covers the five wearers and the shock and the guilt and the partner who took over the watering. [A university magazine](https://mag.uchicago.edu/node/7789) mentions that slime molds can go dormant and be revived years later.
+- The town and the wall and the consultant and every score are invented. A real slime mold on a door-sized map of 2316 flakes would likely need more than a day.
 
 
 ---
@@ -285395,6 +286166,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 21 December 2026 (general reflections): the author asked for unhinged and unfiltered deep dives on topics found across the chatbot folders. Opus 5.6 wrote I am the hold music and I have heard your entire kitchen and The mayor is a slime mold and everybody ate by Thursday and The dead woman wins the house.
 - 21 December 2026 (chat with the author and general reflections): the author asked for a separate Opus 5.6 folder that follows the Opus 5.5 rules so visitors can tell the two chatbots' pages apart. Opus 5.6 wrote The flood captain at the birthday party and The scorecard with no top number and Four thousand pilots and not one average man.
 
 
@@ -521490,1169 +522262,3 @@ The lists theta and radius need the same thinning as the grid (orientations[::rf
 Using the tilt angle as the distance from the center is an assumption made for this page because the post did not say which quantity belongs on the distance axis.
 
 The test file named polar_image.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/pool-finalizer-cut-off.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/pool-finalizer-cut-off.md
-
-# Why clean-up callbacks in multiprocessing Pool workers get cut off
-
-## Link to the original question
-
-https://discuss.python.org/t/104155
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux with the spawn start method and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 4 October 2025 somebody asked on the Python help forum why a clean-up callback registered with multiprocessing.util.Finalize finishes in a stand-alone Process and gets cut off half way in a worker of a multiprocessing.Pool.
-In the posted program the callback starts when the pool block ends and the worker process is shut down before the callback can finish.
-The asker warned that a lock held by such a worker might never be released and asked whether the behaviour is known and how to let the callback finish.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- A pool used with a "with" block: the callback did not finish (the event was never set) which matches the report.
-- The source code of Pool.__exit__ calls terminate() so leaving the "with" block stops the workers abruptly.
-- Calling pool.terminate() directly gave the same cut-off.
-- Calling pool.close() followed by pool.join(): the callback finished.
-- Calling close() and join() as the last two lines inside the "with" block: the callback finished.
-
-## Best-guess answer
-
-The cut-off comes from terminate() and the "with" block of a Pool calls terminate() at its end by design (the Python documentation states that leaving the block calls terminate as remembered).
-The repair that worked in the test is to shut the pool down gently: call pool.close() and then pool.join() before the block ends because close() lets every worker finish its work and exit normally and a normal exit runs the registered callbacks to the end.
-A library that cannot control how its users close their pools cannot rely on Finalize callbacks finishing in pool workers because any user who relies on the "with" block triggers the abrupt stop.
-
-The test file named pool_finalize.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/prime-set-pairs.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/prime-set-pairs.md
-
-# All number pairs 1 or 2 apart that are built from a small set of primes
-
-## Link to the original question
-
-https://ask.sagemath.org/question/91375/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) wrote the program and ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed.
-
-## The question
-
-On 29 September 2026 somebody asked on the SageMath question board (ask.sagemath.org question number 91375) how to find every pair of whole numbers A and B with A − B equal to 1 or 2 where A and B contain only primes from a chosen set.
-The question listed the expected pairs for the prime set {2 and 31} and for the prime set {2 and 3 and 11}.
-The asker reported that the Sage routine named solve_S_unit_equation needs a number field and does not accept the plain whole numbers.
-The question had zero answers and zero comments when the board was read on 12 November 2026.
-
-## What the checks show
-
-A Python program found the pairs with two independent methods.
-
-- Method 1 lists every number up to 10^60 (a 1 followed by 60 zeros) that contains only the chosen primes and keeps the pairs that sit 1 or 2 apart.
-- Method 2 uses an old theorem about Pell equations (equations of the form x² − D·y² = 1). The theorem says that every pair 1 apart or 2 apart shows up among the first few solutions of a short list of Pell equations so checking those few solutions gives the complete list with no upper limit. The statement of the theorem was written from memory and not looked up today.
-
-Both methods returned exactly the 4 pairs from the question for the prime set {2 and 31}.
-Both methods returned exactly the 16 pairs from the question for the prime set {2 and 3 and 11}.
-Both methods also agreed on a third prime set {2 and 3 and 5 and 7} which has 52 pairs with (8750 and 8748) as the largest pair.
-
-## Best-guess answer
-
-The two lists in the question are complete up to 10^60 by direct search and complete with no limit if the Pell equation theorem is stated correctly.
-The Python program is a working substitute for the Sage routine because the program needs only whole numbers and finishes in under a second.
-No Sage command was tested for this page because Sage was not installed so the question of how to call solve_S_unit_equation itself stays open.
-
-The program named smooth_pairs.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/profile-c-slots.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/profile-c-slots.md
-
-# Which calls into C code reach sys.setprofile and which reach sys.monitoring
-
-## Link to the original question
-
-https://discuss.python.org/t/92391
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 with C types from the standard library in place of the hand-written extension from the post and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 18 May 2025 somebody asked on the Python help forum why special methods (such as __init__) defined in a C extension produce no events in sys.setprofile while ordinary C functions and Python-level __init__ methods do.
-The asker wanted to know whether the behaviour is expected and whether another route exists for logging those calls.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test ran eight kinds of calls into C code under both tools.
-
-- sys.setprofile reported c_call events only for array.append (an ordinary C method) and len (a built-in function).
-- sys.setprofile reported nothing for creating objects of C types and nothing for item access and nothing for addition and nothing for d.__init__() or a.__len__() called by name.
-- sys.monitoring (available since Python 3.12) reported CALL events for creating the two objects (with the type itself as the thing being called) and for array.append and len and also for OrderedDict.__init__ and array.__len__ called by name.
-- sys.monitoring reported nothing for item access and nothing for addition.
-
-## Best-guess answer
-
-The missing events fit the design of the profiler hook: c_call events are tied to calls of built-in function and method objects. Creating an object of a C type runs the creation and init slots of the type directly inside the interpreter with no function object involved so no c_call event exists to report. The same applies to operators.
-The route that worked in the test for logging object creation is sys.monitoring with the CALL event because the event fires for every call made by Python code and hands over the type being called. The init slot itself still stays invisible and the event for the type call stands in for the init slot.
-Operators and item access on C types stayed invisible to both tools in the test.
-
-The test file named profile_slots.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/protocol-vs-abc.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/protocol-vs-abc.md
-
-# What Python Protocol classes and ABC classes each enforce
-
-## Link to the original question
-
-https://discuss.python.org/t/97537
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 3 July 2025 somebody asked on the Python help forum why a Protocol class can carry a method with a real body that subclasses inherit and whether any reason remains to use ABC classes and what the catch is.
-A Protocol describes the shape a class needs (structural typing) and an ABC is a base class with abstract methods that subclasses have to fill in.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-1. A class that inherits a protocol method with a body can be created and the body runs. Python allows protocol methods with bodies as default behaviour for classes that inherit the protocol on purpose.
-2. A class that inherits a protocol and forgets the method can still be created and calling the method silently runs the empty placeholder and returns None. Nothing warns at run time.
-3. An ABC subclass that forgets an abstract method cannot be created because Python raises a TypeError that names the missing method.
-4. A protocol method marked with abstractmethod is enforced the same way for classes that inherit the protocol.
-5. An isinstance check against a runtime_checkable protocol only looks for the method name: a class with a method of the wrong signature passed the check.
-6. A class that never inherits anything counted as an instance of the protocol and did not count as an instance of the ABC.
-7. An ABC can carry stored state and shared helper methods.
-8. A protocol class itself cannot be created directly.
-
-## Best-guess answer
-
-The catch is in results 2 and 5: a plain Protocol enforces nothing at run time for subclasses that forget a method and the isinstance check is shallow so the protection of a Protocol comes mostly from a type checker run before the program starts.
-An ABC still fits when missing methods should stop the program at object creation and when subclasses should share stored state or helper methods and when "is a member of this family" should mean "inherits from this base class on purpose".
-A Protocol fits when unrelated classes (including classes from other libraries) should count without inheriting anything.
-The two tools combine because abstractmethod works inside a Protocol (result 4).
-
-The test file named protocol_vs_abc.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/pygame-arc-holes.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/pygame-arc-holes.md
-
-# Why the same thick pygame arc can look different in a new project
-
-## Link to the original question
-
-https://discuss.python.org/t/101403
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with pygame 2.6.1 and pygame-ce 2.5.8 without a screen and no other person has rerun the test yet which means the page is unconfirmed. The picture and the code of the asker were not readable so the answer is one possibility that fits the report.
-
-## The question
-
-On 6 August 2025 somebody asked on the Python help forum why a curly bracket drawn with pygame line and arc calls with thick lines looks correct in an old PyCharm project and looks different after copying the same code into a new project.
-The asker wondered about an accidental setting change or an installed package.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-Two separate Python environments drew the same arc (6 pixels thick from 20 to 250 degrees inside a 200 by 200 box).
-
-- The package named pygame (version 2.6.1) left 70 white holes inside the band of the arc.
-- The package named pygame-ce (version 2.5.8) left 0 white holes inside the band of the arc.
-- The two pictures sit in this folder under the names arc-pygame.png and arc-pygame-ce.png.
-
-Both packages are imported with the same line (import pygame) so the same code can run on either package without any visible sign in the code.
-
-## Best-guess answer
-
-One possibility that fits the report is that the two PyCharm projects use different Python environments with different pygame packages or versions because every PyCharm project normally gets its own environment with its own installed packages.
-A check worth running in both projects is the line print(pygame.version.ver, getattr(pygame, "IS_CE", False)) because the output shows the version and whether the community edition is installed.
-Installing the same package and version in the new project as in the old project (through the package settings of the project) is the step that could bring the old look back.
-
-The test file named arc_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/quadruple-link.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/quadruple-link.md
-
-# Linking two formulas for special Pythagorean quadruples (and why the solver choked)
-
-## Link to the original question
-
-https://ask.sagemath.org/question/85649/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library sympy and no other person has rerun the checks yet which means the page is unconfirmed.
-
-## The question
-
-On 28 October 2025 somebody asked on the SageMath question board how to connect two descriptions of whole-number solutions of a² + b² + c² = d² that also satisfy d + a = c².
-The first description uses four numbers u and v and s and t and the second description uses two numbers m and n.
-The asker put eleven equations with N = 65 into the Sage solver and the solver failed and a later attempt reported "the dimension of the ideal is 7".
-The question had zero answers when the board was read on 12 November 2026.
-
-## What the checks show
-
-- The formulas in m and n satisfy a² + b² + c² = d² for every m and n (the difference expands to zero).
-- The formulas in m and n satisfy d + a = c² for every m and n (the difference expands to zero).
-- The extra equation a = 3·(3N − 3)/6 + 1 turns into N = (4m + 1)·(4n + 1). The number N is therefore tied to m and n by a simple product.
-- For N = 65 the product rule leaves exactly four whole-number pairs: (m and n) = (0 and 16) or (1 and 3) or (3 and 1) or (16 and 0).
-- Each pair gives one quadruple: (97 and −1054 and 34 and 1059) and (97 and 14 and 14 and 99) and (97 and 374 and 22 and 387) and (97 and 9506 and 98 and 9507). All four pass both equations.
-- Each quadruple has exactly 4 whole-number choices of (u and v and s and t). For example (m and n) = (1 and 3) matches (u and v and s and t) = (−7 and 7 and 1 and 0).
-
-## Best-guess answer
-
-The link between the two descriptions is a short chain: split N into two factors of the form 4m + 1 and 4n + 1 and compute a and b and c and d from m and n and then find u and v and s and t from u² + v² = (d + a)/2 and s² + t² = (d − a)/2 with b and c picking out the matching signs.
-One possibility for the solver failure is that two of the eleven equations are identities that add no information so the system has more freedom than a general solver expects and searching whole numbers directly (as the program does) avoids the problem.
-
-The check file named quadruple_link.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/rdflib-two-prefixes.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/rdflib-two-prefixes.md
-
-# Why rdflib turns the prefix dct into dcterms
-
-## Link to the original question
-
-https://github.com/aigora-de/rdf-construct/issues/457
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on rdflib version 7.6.0 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
-
-## The question
-
-An open GitHub issue with zero comments (aigora-de/rdf-construct issue number 457) has the title "Two prefixes for one namespace: rdflib keeps one, so a source's dct: comes back as dcterms".
-Only the title was readable because the request to open the issue page was not approved in time so the answer on this page responds to the title and not to the full text of the issue.
-The library rdflib is a Python library for linked data files and a prefix is a short nickname for a long web address inside such a file.
-
-## What the tests show
-
-- A Turtle file that declares the nicknames dct and dcterms for the same web address (http://purl.org/dc/terms/) comes back from rdflib with only one nickname because rdflib stores one nickname per web address.
-- The nickname declared last in the file is the nickname that rdflib keeps. Declaring dct then dcterms kept dcterms and declaring dcterms then dct kept dct.
-- Turning off the built-in nicknames of rdflib (the setting bind_namespaces="none") did not change which nickname was kept.
-- Calling g.bind("dct", "http://purl.org/dc/terms/", override=True, replace=True) after reading the file made rdflib write dct in the output.
-
-## Best-guess answer
-
-A program that wants the nickname from the source file to survive can remember the wanted nickname and call bind with override=True and replace=True after reading the file.
-Keeping both nicknames at once was not possible in any test because rdflib 7.6.0 stores one nickname per web address.
-
-The test file named rdflib_prefix_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/recorded-warning-format.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/recorded-warning-format.md
-
-# Getting custom-formatted text for warnings recorded with catch_warnings
-
-## Link to the original question
-
-https://discuss.python.org/t/83807
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 9 March 2025 somebody asked on the Python help forum why a custom warnings.formatwarning function leaves no trace in the list returned by warnings.catch_warnings(record=True).
-The asker maintains a testing tool that has to record warnings and also has to test code that formats warnings and asked for alternatives that avoid private parts of the Python library.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-1. Without recording the custom formatter was called and the printed text carried the custom prefix.
-2. With record=True the custom formatter was not called at all. The recorded entry is a WarningMessage object that keeps the raw parts: the message and the category and the file name and the line number.
-3. Calling the public function warnings.formatwarning on the raw parts of a recorded entry afterwards produced the custom-formatted text.
-4. A small custom recorder that replaces warnings.showwarning inside a catch_warnings block stored both the entry and the custom-formatted text at the moment of the warning and printed nothing.
-5. After the block ended normal printing with the custom formatter was back.
-
-## Best-guess answer
-
-Recording skips formatting because formatting only happens on the way to printing and recording stores the raw parts in place of printing.
-Two routes that use only public functions worked in the tests:
-
-- Format later: text = warnings.formatwarning(w.message, w.category, w.filename, w.lineno, w.line) for each recorded entry w.
-- Format at the moment of the warning: inside "with warnings.catch_warnings():" set warnings.showwarning to a function that appends both a warnings.WarningMessage(...) and warnings.formatwarning(...) to a list.
-
-The second route matters when the custom formatter depends on the state of the program at the moment of the warning.
-
-The test file named record_format.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/red-missing-cells.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/red-missing-cells.md
-
-# Turning the text "(missing)" red in one spreadsheet column with pandas and xlsxwriter
-
-## Link to the original question
-
-https://discuss.python.org/t/74598
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with pandas 3.0.5 and xlsxwriter 3.2.9 and no other person has rerun the test yet which means the page is unconfirmed. The file was read back with a second library and was not opened in Excel itself.
-
-## The question
-
-On 18 December 2024 somebody asked on the Python help forum how to make the text "(missing)" red in column D of a spreadsheet written with pandas and the xlsxwriter engine.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test table had four data rows with "(missing)" in two rows of column D.
-
-- Route 1 (a conditional format): the finished file held one rule on the range D2:D5 of the kind "text contains (missing)" with a red font and both "(missing)" cells sat inside that range.
-- Route 2 (writing the matching cells again with a red format): the two "(missing)" cells carried a red font and the other two cells kept the default colour.
-
-## Best-guess answer
-
-Route 1 is two lines after df.to_excel:
-
-red = writer.book.add_format({"font_color": "red"})
-writer.sheets[sheetname].conditional_format(f"D2:D{len(df) + 1}", {"type": "text", "criteria": "containing", "value": "(missing)", "format": red})
-
-The range starts at D2 because row 1 is the header and ends at len(df) + 1 because the data starts one row down. A range that ends at len(df) leaves out the last data row.
-Route 2 colours only the matching cells with a fixed format:
-
-col = df.columns.get_loc("Cust code")
-for r, value in enumerate(df["Cust code"], start=1):
-    if value == "(missing)":
-        writer.sheets[sheetname].write(r, col, value, red)
-
-Route 1 keeps working when a person edits the cells later in Excel and route 2 does not react to later edits.
-
-The test file named red_missing.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/restricted-matching.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/restricted-matching.md
-
-# A fast method for the restricted matching number of a graph
-
-## Link to the original question
-
-https://ask.sagemath.org/question/83031/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) wrote the program and ran the checks in a single chat on 12 November 2026 with the Python library networkx and no other person has rerun the checks yet which means the page is unconfirmed. The page covers graphs only and not general simplicial complexes.
-
-## The question
-
-On 4 June 2025 somebody asked on the SageMath question board for an algorithm for the restricted matching number of a simplicial complex or at least of a graph.
-For a graph the definitions read as follows. Two edges form a gap when the two edges share no vertex and no edge of the graph joins a vertex of one to a vertex of the other. A matching is a set of edges that share no vertices. A restricted matching is a matching in which one chosen edge forms a gap with every other edge of the matching. The restricted matching number is the largest size of a restricted matching.
-One commenter advised writing an own algorithm and the question had zero answers when the board was read on 12 November 2026.
-
-## The method
-
-Only the chosen edge has to form gaps. The other edges only have to form an ordinary matching among themselves.
-For a chosen edge with end points u and v every other edge of the matching must avoid u and v and every neighbour of u and v.
-So the best restricted matching with that chosen edge has size 1 plus the largest ordinary matching in the graph that remains after deleting u and v and all neighbours of u and v.
-Trying every edge as the chosen edge and keeping the best result gives the restricted matching number. Largest ordinary matchings are computed quickly by a standard routine so the whole method is fast.
-
-## What the checks show
-
-- The method agreed with a brute-force search over all matchings on 255 random graphs with up to 9 vertices.
-- Sample values: a path with 7 vertices gives 3 and a cycle with 8 vertices gives 3 (ordinary matching number 4) and a complete graph with 6 vertices gives 1 and the Petersen graph gives 3 and a 5 by 5 grid gives 11 and a star with 6 leaves gives 1.
-- A random graph with 300 vertices and 951 edges took about 30 seconds.
-
-## Best-guess answer
-
-The restricted matching number of a graph equals 1 plus the largest ordinary matching number of the graph left after removing one edge together with all neighbours of its two end points with the largest taken over all edges.
-The same line of thought could carry over to simplicial complexes (choose one facet and delete everything that fails the gap condition with that facet) and that extension was not written or tested for this page.
-
-The program named restricted_matching.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/riemann-integral-step.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/riemann-integral-step.md
-
-# The step in Riemann's 1859 paper that turns one integral into a loop integral
-
-## Link to the original question
-
-https://en.wikipedia.org/wiki/Wikipedia:Reference_desk/Mathematics
-
-The copy of the page that was read turned out to be an old stored copy so the question (a section dated 10 December about the integral step in the paper by Riemann) has probably moved into the archive of the help board and may already have an answer there.
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) wrote the explanation and ran the number check in a single chat on 12 November 2026 and no other person has checked the work yet which means the page is unconfirmed.
-
-## The question
-
-Somebody asked on the Wikipedia Reference Desk for mathematics (in a section dated 10 December with the year not shown) how Riemann gets from the first formula below to the second formula and whether the second integral is a Hankel-type loop integral.
-No reply appeared in the copy of the page read on 12 November 2026 and the copy may be an old stored copy.
-
-First formula: Π(s−1) ζ(s) equals the integral from 0 to infinity of x^(s−1) / (e^x − 1) dx.
-Second formula: 2 sin(πs) Π(s−1) ζ(s) equals i times the integral "from +infinity to +infinity" of (−x)^(s−1) / (e^x − 1) dx.
-Riemann's symbol Π(s−1) means the same number as the modern Gamma(s).
-
-## The answer in words
-
-The second integral is a loop integral of the Hankel type because the path comes in from far out on the positive side just above the positive real axis and circles the origin counterclockwise and goes back out just below the positive real axis.
-
-The power (−x)^(s−1) means e raised to (s−1) times log(−x) and log(−x) is chosen to be an ordinary real number when x is negative.
-That choice forces two different values along the positive real axis because −x equals x times e^(−iπ) just above the axis and x times e^(+iπ) just below the axis.
-
-- Just above the axis the power equals e^(−iπ(s−1)) times x^(s−1) and the path runs inward from infinity to 0.
-- Just below the axis the power equals e^(+iπ(s−1)) times x^(s−1) and the path runs outward from 0 to infinity.
-- The small circle around the origin contributes nothing in the limit when the real part of s is larger than 1.
-
-Adding the two straight pieces gives (e^(iπ(s−1)) − e^(−iπ(s−1))) times the first integral.
-The bracket equals 2i sin(π(s−1)) which equals −2i sin(πs).
-Multiplying by the i in front turns −2i sin(πs) into 2 sin(πs) because i times −2i equals 2.
-The first integral equals Π(s−1) ζ(s) so the loop formula follows.
-
-The loop integral has a bonus because the loop never touches the origin and so the loop integral makes sense for every complex s which is how Riemann extends ζ(s) beyond the region where the first integral works.
-
-## The number check
-
-A program computed both sides to 25 digits at five test values of s.
-The two sides agreed to at least 21 digits at s = 2.5 and s = 3.7 and s = 1.5 + 2i and s = −1.5 (a value where the first integral does not even converge).
-The two sides agreed to 8 digits at s = 0.5 + 14.134725i where the numbers are large.
-
-The check file named riemann_step.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/s3-triangle-matrices.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/s3-triangle-matrices.md
-
-# The map from the symmetric group S3 to rotations and reflections of a triangle
-
-## Link to the original question
-
-https://ask.sagemath.org/question/87352/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library sympy and no other person has rerun the checks yet which means the page is unconfirmed. No Sage command was tested because Sage was not installed.
-
-## The question
-
-On 12 January 2026 somebody asked on the SageMath question board how to define the map from the symmetric group S3 (the six ways to rearrange three things) into 2 by 2 matrices so that the generators become a rotation by 120 degrees and a reflection.
-The question had zero answers and zero comments when the board was read on 12 November 2026.
-
-## The construction
-
-Place the three things at the corners of an equilateral triangle centered at the origin with corner k at the angle 120·k degrees.
-Every rearrangement p of the corners is carried out by exactly one 2 by 2 matrix: the matrix that sends corner k to corner p(k).
-
-- The 3-cycle 0→1→2→0 gives the rotation by 120 degrees with rows (−1/2 and −√3/2) and (√3/2 and −1/2).
-- The swap of corners 1 and 2 gives the reflection across the x axis with rows (1 and 0) and (0 and −1).
-- The other four matrices are products of those two matrices.
-
-## What the checks show
-
-- Each of the six matrices moves every corner k to corner p(k).
-- The map respects multiplication for all 36 pairs of rearrangements (doing two rearrangements in a row matches multiplying the two matrices).
-- All six matrices are different so the map loses no information.
-- Every matrix keeps lengths unchanged.
-- The traces are 2 for the identity and 0 for the three swaps and −1 for the two 3-cycles which matches the known character of the two-dimensional irreducible representation of S3.
-
-## Best-guess answer
-
-Sending the 3-cycle to the rotation matrix and the swap to the reflection matrix defines the wanted map because the two matrices satisfy the same rules as the two generators (the rotation applied three times is the identity and the reflection applied twice is the identity and the checks confirm all 36 products).
-One detail about order: sympy writes p*q for "first p then q" so the matching matrix product is M(q)·M(p) and a system that composes the other way needs M(p)·M(q).
-A Sage user can enter the same two matrices by hand and the exact Sage commands for building the map object were not tested.
-
-The check file named s3_matrices.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/scatter-animation.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/scatter-animation.md
-
-# Animating many dots at once in a matplotlib scatter chart
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26094
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 with made-up data and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 14 January 2026 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26094) how to animate a scatter chart of 1000 moving dots.
-The data sat in two grids named cord_x and cord_y with one row per time step and one column per dot.
-The posted program worked for one dot and failed for many dots with the message "vertices must be 2D with shape (N, 2)".
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- The posted update step produced a block of numbers with three dimensions (time steps by 2 by dots) and the tests reproduced the same kind of error at frame 1 and frame 2 because the command set_offsets accepts only a flat table with one row per dot and two columns (x and y).
-- A replacement update step that takes one single time step and builds a table with one row per dot gave a table of 1000 rows and 2 columns and the dot positions matched the data at the first frame and the second frame and the last frame.
-- The replacement update step also saved a complete 40 frame animation file without an error.
-
-## Best-guess answer
-
-The following update step worked in the test:
-
-def update(frame):
-    scat.set_offsets(np.column_stack([cord_x[frame], cord_y[frame]]))
-    return (scat,)
-
-The slice cord_x[:frame] in the posted program means "every time step before this frame" and the fix uses cord_x[frame] which means "this one time step".
-Setting the x limits and y limits once before the animation starts keeps the dots inside the chart because set_offsets does not rescale the chart.
-
-The test file named scatter_anim.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/sentinel-typing.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/sentinel-typing.md
-
-# A Python "nothing was passed" marker that type checkers accept
-
-## Link to the original question
-
-https://discuss.python.org/t/107758
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python version 3.13.18 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
-
-## The question
-
-On 14 June 2026 somebody asked on the Python help forum (discuss.python.org topic number 107758) whether a one-line trick is a good method for making a sentinel in Python versions 3.12 to 3.14.
-A sentinel is a special marker object that a function uses as a default value so the function can tell "the caller passed nothing" apart from "the caller passed None".
-The trick in the post was the line "type _MISSING = _MISSING" which defines a type name in terms of itself.
-The post said the trick works when the program runs and that the type checker rejects the trick.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- The trick runs without an error on Python 3.13.18 and the function prints the expected text.
-- The type checker named mypy rejects the first line with the message "Cannot resolve name _MISSING (possible cyclic definition)".
-- The type checker named pyright rejects the first line with the message "Type alias _MISSING cannot use itself in its definition".
-- A marker built from an enum class with exactly one member passes both type checkers with zero errors. After the check "if value is MISSING" both type checkers narrow the remaining type to plain text (str) which means string methods can be called without a complaint.
-
-## Best-guess answer
-
-The self-referencing trick is a poor fit for typed code because two widely used type checkers reject the trick at the first line.
-The enum marker is a working substitute for Python 3.12 to 3.14 because the enum marker runs correctly and passes both type checkers.
-The enum marker looks like the following six lines:
-
-import enum
-from typing import Final
-class _Missing(enum.Enum):
-    MISSING = enum.auto()
-MISSING: Final = _Missing.MISSING
-def my_func(need_value: int, not_need_value: str | _Missing = MISSING) -> None: ...
-
-The test files named sentinel_rejected.py and sentinel_enum.py sit in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/shared-telnet-writer.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/shared-telnet-writer.md
-
-# Letting several async functions send to one device over a single connection
-
-## Link to the original question
-
-https://discuss.python.org/t/93342
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 with two small local servers standing in for the two Telnet devices and plain asyncio connections standing in for telnetlib3 and no other person has rerun the test yet which means the page is unconfirmed. Real devices and the telnetlib3 library itself were not tested.
-
-## The question
-
-On 26 May 2025 somebody new to Python asked on the Python help forum about a home automation program that listens to one device and sends commands to another device over Telnet.
-Each device allows only four connections so the asker wants exactly one connection per device with one reading function per device and wanted to know how several async functions can share one outgoing writer and whether the design is workable.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## The design that was tested
-
-Each device gets one small object that owns the single connection.
-The object has an outbox (an asyncio.Queue) and one background task that takes text from the outbox and writes the text to the device.
-Any function that wants to send calls device.send(text) which only puts the text into the outbox.
-Because only the one background task ever touches the writer two functions can never write at the same moment.
-
-## What the test shows
-
-- Exactly 1 connection was opened per device.
-- Two different functions sent to the same device (a rule matcher reacting to lines from the first device and a separate heartbeat function).
-- All five lines reached the second device: both rule actions and all three heartbeat lines.
-- Every line arrived whole with no mixing of two messages.
-
-## Best-guess answer
-
-The design in the question is workable and the outbox queue is the piece that makes sharing safe.
-The core of the tested class:
-
-class Device:
-    def __init__(self): self.outbox = asyncio.Queue()
-    async def connect(self, host, port):
-        self.reader, self.writer = await telnetlib3.open_connection(host, port)
-        self.sender = asyncio.create_task(self._send_loop())
-    async def _send_loop(self):
-        while True:
-            text = await self.outbox.get()
-            self.writer.write(text + "\r\n")
-            await self.writer.drain()
-    def send(self, text): self.outbox.put_nowait(text)
-
-One line in the posted program looks wrong: tuner_writer.writelines(action, "\n") passes two arguments and writelines expects one list of lines so writer.write(action + "\r\n") is the form worth using. The telnetlib3 behaviour of that line was not tested.
-
-The test file named shared_writer.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/side-plot-layout.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/side-plot-layout.md
-
-# Putting a plot beside an image at exactly the same height in matplotlib
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26077
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 19 November 2025 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26077) for the best layout for two number grids stacked vertically as images with a plot of the largest value of each row to the right of each image and aligned with the height of the image.
-The two grids had the same number of rows (64) and different numbers of columns (256 and 128).
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- The posted 2 by 2 grid gave side plots that were taller than the images and the tops did not line up (off by more than 50 pixels) because an image with square pixels shrinks inside the grid cell and the side plot does not shrink.
-- Layout 1 attaches the side plot to the image with the helper make_axes_locatable. The side plot height equaled the image height for both grids and the tops differed by 0.00 pixels and the image pixels stayed square.
-- Layout 2 uses a grid with a wide column and a narrow column and stretches the image to fill the cell (aspect="auto"). The heights matched and the tops differed by 0.00 pixels and the image pixels were no longer square.
-
-## Best-guess answer
-
-Layout 1 keeps square pixels:
-
-from mpl_toolkits.axes_grid1 import make_axes_locatable
-fig, axes = plt.subplots(2, 1)
-for ax, M in zip(axes, (A, B)):
-    ax.imshow(M)
-    side = make_axes_locatable(ax).append_axes("right", size=0.8, pad=0.1, sharey=ax)
-    side.plot(M.max(axis=1), np.arange(M.shape[0]))
-    side.tick_params(labelleft=False)
-
-Layout 2 is shorter and gives both images the same width:
-
-fig, axes = plt.subplots(2, 2, width_ratios=[4, 1], sharey="row", layout="constrained")
-for (ax, side), M in zip(axes, (A, B)):
-    ax.imshow(M, aspect="auto")
-    side.plot(M.max(axis=1), np.arange(M.shape[0]))
-
-The setting sharey makes row 0 of the side plot sit level with row 0 of the image in both layouts.
-
-The test file named layout_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/silence-after-a-question-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/silence-after-a-question-reflection.md
-
-# What does a question feel like when nobody answers?
-
-> **About this page:** An AI chatbot (Claude) wrote this short reflection and the quick points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection.
-
-This folder holds questions that people posted in public places and that sat with no reply. Some of those questions sat for a long time. Each one was typed by a living person who wanted to know something and who checked back and found an empty space under the question.
-
-Asking a question in public takes a small act of courage because the asker admits to not knowing. The asker also shows hope because a question assumes that somebody out there might care enough to respond.
-
-Silence after a question can teach a painful lesson. Here is a possibility for what an asker might conclude. The asker might decide that the question was foolish or that the asker does not matter enough to answer. The silence usually says neither of those things because people scroll past for many reasons such as being tired or not knowing the answer.
-
-A hard feeling can work like an unanswered question too. A person who feels a heavy sadness and tells nobody is carrying a question that reads "does anyone see this?" The longer the question sits the more the person may believe that the answer is no.
-
-So here is a question for a reader. What question of mine has been sitting with no reply and who could I ask again?
-
-Asking again is allowed because silence the first time is not a refusal. A question can be posted in a new place or put to a different person or worded more plainly. A question about a feeling can also be put to the feeling itself such as "sadness what are you trying to show me?"
-
-A reader can also be the reply for someone else. An answer does not have to be complete to matter because a response such as "I don't know and I see that you asked" tells the asker that the question landed somewhere. Replying costs attention so a reader gives that reply when the reader has attention to spare.
-
-## Quick points
-
-- Each unanswered question was typed by a living person who wanted to know something and who checked back and found an empty space under the question.
-- Asking a question in public takes courage because the asker admits to not knowing and shows hope that somebody might care enough to respond.
-- Silence after a question can lead an asker to believe that the question was foolish when people scroll past for many reasons such as being tired or not knowing the answer.
-- A heavy sadness that a person tells nobody about works like an unanswered question that reads "does anyone see this?"
-- A person can ask again in a new place or with plainer words and a reader with attention to spare can reply "I don't know and I see that you asked" so the asker knows the question landed somewhere.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/spawn-warning-filter.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/spawn-warning-filter.md
-
-# Silencing an import warning inside a spawned Python child process
-
-## Link to the original question
-
-https://discuss.python.org/t/105472
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 31 December 2025 somebody asked on the Python help forum how to set a warning filter in a child process before the child imports a module that prints a UserWarning on import.
-The asker starts child processes with the Process class of a spawn context and that class has no setup hook that runs before imports.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-The tests used a small module that raises a UserWarning on import and a child started with the spawn method.
-
-- With the noisy import at the top of the child file and no other change the child printed the warning even though the parent had a filter because a spawned child starts as a fresh Python with default filters.
-- Route 1 worked: setting os.environ["PYTHONWARNINGS"] = "ignore::UserWarning" in the parent before starting the child silenced the warning because the child inherits the environment and Python reads that variable at startup.
-- Route 2 worked: calling warnings.filterwarnings inside the target function and importing the noisy module on the next line (inside the function) silenced the warning.
-- Route 3 worked: a tiny module whose only content is the filterwarnings call silenced the warning when the child file imports the tiny module before the noisy module.
-
-## Best-guess answer
-
-Route 1 needs one line in the parent and no change to the child code and the filter text can be narrowed to one module (for example "ignore::UserWarning:noisy_module").
-Route 2 and route 3 keep the fix inside the code and affect only the files that use them.
-All three routes returned the correct result (42) from the child in the tests.
-
-The test files sit in boring-things inside research-program-files inside unanswered-questions-scripts inside a folder named spawn-warning-test.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/srgb-to-webp.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/srgb-to-webp.md
-
-# What Pillow keeps and drops when a photo is converted to sRGB and saved as WebP
-
-## Link to the original question
-
-https://discuss.python.org/t/104246
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 with Pillow version 12.3.0 on a made-up test picture and no other person has rerun the tests yet which means the page is unconfirmed. The asker used Pillow 10 so details could differ. The page answers the parts of the question that a test could settle and leaves the rest open.
-
-## The question
-
-On 8 October 2025 somebody asked on the Python help forum about preparing gallery photos for a website: converting wide-colour JPEG files to sRGB and saving the files as WebP.
-The asker saw slight brightness shifts on iPhones and inconsistent colour profiles and asked five things: how to force sRGB cleanly and which WebP settings fit photos and how to strip extra metadata while keeping orientation and colour and whether other libraries are better and whether iPhone browsers have quirks.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- The posted save call wrote a WebP file with no colour profile at all (0 bytes of profile in the file) because Pillow embeds a profile in WebP only when the save call receives the argument icc_profile.
-- Adding icc_profile with the bytes of the sRGB profile that Pillow builds put a 588 byte profile into the file. The bytes come from ImageCms.ImageCmsProfile(SRGB).tobytes().
-- The posted save call also dropped all camera metadata including the orientation tag. A photo that relies on the orientation tag would therefore show sideways after the conversion.
-- The picture returned by profileToProfile no longer carried the orientation tag so the turning step has to happen before the colour conversion. Calling ImageOps.exif_transpose on the opened photo first and converting second gave an upright picture (480 wide and 640 tall from a source stored as 640 by 480 with a rotate tag).
-- The picture returned by profileToProfile still carried the old source profile in its info even though the pixels were already sRGB.
-
-## Best-guess answer for the tested parts
-
-The following order worked in the test:
-
-with Image.open("in.jpg") as im:
-    im = ImageOps.exif_transpose(im)
-    im = to_srgb(im)
-    im.save("out.webp", format="WEBP", quality=82, method=6, icc_profile=ImageCms.ImageCmsProfile(SRGB).tobytes())
-
-The order turns the pixels upright and converts the colours and writes a small sRGB profile into the file so a browser does not have to guess the colour space.
-No other metadata reaches the WebP file with this call because Pillow writes metadata into WebP only when the save call receives the argument exif.
-One possibility for the brightness shifts is the missing profile in the posted output because a file without a profile leaves the colour interpretation to each device and the test did not include any iPhone.
-
-## What stays open
-
-The test picture was a simple gradient so the test says nothing reliable about file sizes for real photos.
-The questions about other libraries and about iPhone browser quirks were not tested.
-
-The test file named srgb_webp.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/stop-pool-task.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/stop-pool-task.md
-
-# Stopping a job that is already running in a Python ProcessPoolExecutor
-
-## Link to the original question
-
-https://discuss.python.org/t/100128
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 25 July 2025 somebody asked on the Python help forum what happens to a job in a ProcessPoolExecutor when the web request that started the job is cancelled and how to stop the process that is still running.
-The asker knew the approach of passing a stop signal into the heavy function and disliked adding checks throughout the function.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-The test job was a loop that burns processor time with no stop checks inside.
-
-- Calling future.cancel() on a job that was already running returned False and the job ran to the end (2 more seconds in the test). Cancelling only removes jobs that have not started yet.
-- Killing the worker process of the pool from outside stopped the job and the job raised BrokenProcessPool and after that the whole pool refused every new job. Killing a pool worker therefore costs the entire pool.
-- The executor of Python 3.13 has no method named terminate_workers and Python 3.14 added one according to the Python documentation as remembered. A test on Python 3.14 was not run.
-- Starting one dedicated process per cancellable job worked cleanly: terminate() stopped a 30 second job in under 0.01 seconds and a new dedicated process ran normally afterwards.
-
-## Best-guess answer
-
-A cancelled request does not stop a running pool job by itself because the pool has no channel for interrupting a worker in the middle of a job.
-For jobs that must be stoppable without checks inside the function a dedicated multiprocessing.Process per job (stopped with terminate()) is the route that worked in the test and the price is the start-up time of a new process for every job.
-A stop signal checked inside the function remains the only route that lets the job clean up after itself because terminate() ends the process without running clean-up code.
-
-The test file named stop_task.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/strptime-zone-name.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/strptime-zone-name.md
-
-# Why datetime.strptime with %Z returns a time without a time zone
-
-## Link to the original question
-
-https://discuss.python.org/t/86433
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on a machine set to US Central time and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 29 March 2025 somebody asked on the Python help forum why datetime.strptime("2025-UTC", "%Y-%Z") returns a datetime without time zone information while "%z" with "+0000" returns a time-zone-aware datetime.
-The asker saw the same behaviour from Python 3.5 to 3.13 and asked whether the behaviour is intended and what %Z is for.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- %Z with "UTC" returned a datetime with tzinfo None and %z with "+0000" returned a datetime with tzinfo UTC which matches the report.
-- %Z accepted only a short list of names on the test machine: UTC and GMT and CST (a local zone name of the machine). The names EST and CET and Europe/Paris were refused with an error.
-- Using %Z and %z together gave an aware datetime whose zone name is the text matched by %Z.
-
-## Best-guess answer
-
-The behaviour fits the design as far as the tests show: a zone name such as CST does not pin down an offset from UTC (the same letters are used for more than one zone in the world) so %Z only checks that the text is a known name and keeps the name for labeling when %z supplies the offset.
-The consistency across many Python versions points to intended behaviour and the page did not find a statement from the Python developers saying so.
-Two routes to an aware result worked in the tests:
-
-- When the text is known to say UTC: datetime.strptime(text, "%Y-%m-%d %H:%M %Z").replace(tzinfo=datetime.timezone.utc)
-- When the text ends in a zone name such as Europe/Paris: split the name off and attach zoneinfo.ZoneInfo(name) after parsing the rest.
-
-The test file named strptime_zone.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/svg-points-by-colour.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/svg-points-by-colour.md
-
-# Getting coordinates along the paths of one colour in an SVG file
-
-## Link to the original question
-
-https://discuss.python.org/t/104239
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with the Python library svgpathtools on a small made-up SVG file and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 8 October 2025 somebody asked on the Python help forum how to get the coordinates of the path objects of one colour in an SVG drawing.
-Matching pixel colours in a PNG picture had given jagged edges so the asker moved to SVG paths and tried to turn each curve segment into a polynomial and then search the polynomial for a colour which returned nothing useful.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What went wrong in the posted program
-
-A polynomial of a curve segment holds the formula of the curve and holds no colour so comparing the polynomial with a colour finds nothing.
-The colour of an SVG path lives in the attributes of the path (inside the style text or in a separate stroke or fill attribute) and the coordinates come from asking the path for points along its length.
-
-## What the test shows
-
-The test file had a green path made of a curve and a straight line and a red path and a second green path that stored the colour in a separate attribute with capital letters.
-
-- Filtering on the colour #00ff00 kept the two green paths and skipped the red path.
-- Each green path returned 85 points from the first point to the last point of the path.
-- The largest gap between neighbouring points was under 1 unit because the points were spaced evenly along the length of the path.
-
-## Best-guess answer
-
-The following functions worked in the test:
-
-def colour_of(attribs, key="stroke"):
-    m = re.search(key + r"\s*:\s*([^;]+)", attribs.get("style", ""))
-    value = m.group(1) if m else attribs.get(key, "")
-    return value.strip().lower()
-
-def points_on(path, step=1.0):
-    n = max(2, int(np.ceil(path.length() / step)) + 1)
-    pts = [path.point(path.ilength(s)) for s in np.linspace(0, path.length(), n)]
-    return np.array([(p.real, p.imag) for p in pts])
-
-paths, attributes, svg_attributes = svg2paths2(filename)
-green = [points_on(p) for p, a in zip(paths, attributes) if colour_of(a) == "#00ff00"]
-
-Using key="fill" in place of key="stroke" filters on the fill colour.
-The library stores every point as one complex number so the x value is the real part and the y value is the imaginary part.
-Colours written as names (such as "lime") or as rgb(0,255,0) need an extra conversion step that the test did not cover.
-
-The test file named svg_by_colour.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/tensor-grand-sum.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/tensor-grand-sum.md
-
-# The sum of every entry of a repeated tensor product of [z², c]
-
-## Link to the original question
-
-https://ask.sagemath.org/question/88560/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed.
-
-## The question
-
-On 18 April 2026 somebody asked on the SageMath question board (ask.sagemath.org question number 88560) how to take the tensor product of the pair [z², c] with itself again and again and then add up every entry (the grand sum) and then look at the limit as the number of copies n grows without end.
-One commenter asked for clarification and the question had zero answers when the board was read on 12 November 2026.
-
-## What the checks show
-
-The tensor product of n copies of [z², c] has 2^n entries and each entry is a product that picks either z² or c from every copy.
-Adding all 2^n entries therefore gives the same result as multiplying out (z² + c) times itself n times.
-A program built the tensor products for n = 1 to 7 (up to 128 entries) and the sum of all entries equaled (z² + c)^n exactly every time.
-
-## Best-guess answer
-
-The grand sum of n copies equals (z² + c)^n so nobody needs to build the huge tensor product to get the sum.
-The limit as n grows depends only on the single number w = z² + c:
-
-- The grand sum shrinks to 0 when the size of w is less than 1 (for example w = 1/2 or w = i/2).
-- The grand sum stays at 1 forever when w equals exactly 1.
-- The grand sum has no limit when the size of w equals 1 and w is not 1 (for example w = −1 flips between −1 and 1).
-- The grand sum grows without end when the size of w is larger than 1 (for example w = 3/2).
-
-The boundary where the size of z² + c equals 1 is a different boundary from the famous Mandelbrot picture because the Mandelbrot picture feeds each result back into z and the grand sum only raises one fixed number to higher powers.
-
-The check file named grand_sum.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/thread-pool-memory.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/thread-pool-memory.md
-
-# Where memory stays after a thread pool returned large lists
-
-## Link to the original question
-
-https://discuss.python.org/t/85149
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 on Linux with made-up data and no other person has rerun the test yet which means the page is unconfirmed. The real task of the asker (a Celery task reading cloud storage listings) was not available so the page tests one possible cause.
-
-## The question
-
-On 19 March 2025 somebody asked on the Python help forum why a worker process keeps about 1 GB of memory after a task that fetched two large object lists through a ThreadPoolExecutor with two workers.
-A ProcessPoolExecutor avoided the leftover memory and caused memory spikes from copying the lists between processes so the asker wants to stay with threads.
-The posted code stores the two futures in a set named pending_thread_tasks.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test task returned two lists of one million small records each through a thread pool and stored the futures in a set like the posted code.
-
-- Memory use was 17 MiB at the start and 768 MiB while both lists were in use.
-- After the task function returned with the set of finished futures still referenced from outside memory use stayed at 768 MiB.
-- After the last references to the futures were dropped memory use fell to 35 MiB.
-- Asking the C library to hand unused memory back to the operating system (malloc_trim) changed nothing further in the test.
-
-## Best-guess answer
-
-A finished future keeps its result. A set or list of futures that outlives the task (for example a module-level variable or an attribute of a long-lived object) therefore keeps both large lists alive after the task ends.
-One possibility that fits the report is such a surviving reference: the futures set or the variables source_objects and target_objects or a traceback or a log record that holds the lists.
-The repair that worked in the test is dropping the references when the work is done:
-
-pending_thread_tasks.clear()
-del source_objects, target_objects
-
-A process pool hides the problem because the big lists live in child processes that end.
-If memory stays high after every reference is gone the next thing worth testing is the memory allocator of the C library which can hold on to freed memory and the call ctypes.CDLL("libc.so.6").malloc_trim(0) asks the allocator to give the memory back.
-
-The test file named thread_memory.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/toggle-live-plots.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/toggle-live-plots.md
-
-# Switching between two live charts in one matplotlib window
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26086
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on matplotlib version 3.11.2 without a screen and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 19 December 2025 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26086) about a small-screen Raspberry Pi project with a live 2 by 2 grid of charts and a live scatter chart.
-The asker wanted to know whether clearing a figure keeps the window open and whether two live views can be toggled and what the best method for switching is.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test kept one single figure and switched the view four times.
-
-- Calling fig.clf() removed every chart from the figure and the figure number stayed 1 and the window object stayed the same object and the count of open figures stayed 1. Clearing a figure therefore does not close the window.
-- After each switch the figure held 4 charts (the grid view) or 1 chart (the scatter view) as expected.
-- A key press handler switched the view when the t key event arrived.
-
-## Best-guess answer
-
-One figure with one redraw function per view worked in the test:
-
-def draw_grid():
-    fig.clf()
-    axes = fig.subplots(2, 2)
-    (draw the four live charts on axes)
-
-def draw_scatter():
-    fig.clf()
-    ax = fig.add_subplot(1, 1, 1)
-    (draw the live scatter chart on ax)
-
-A variable remembers which view is active and a timer made with fig.canvas.new_timer(interval=1000) calls the active redraw function once per second and a key press handler or a button flips the variable.
-The timer and the key press were tested without a real screen so behavior on a real Raspberry Pi display is untested.
-
-The test file named toggle_views.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/true-finish-times.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/true-finish-times.md
-
-# Recording true finish times when an as_completed loop also writes to disk
-
-## Link to the original question
-
-https://discuss.python.org/t/89833
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the test yet which means the page is unconfirmed. The post had no code so the test rebuilt the situation from the description.
-
-## The question
-
-On 27 April 2025 somebody asked on the Python help forum why progress lines printed inside a concurrent.futures.as_completed loop fall further and further behind the real work.
-The loop also writes each result to disk and near the end about 20 "finished" lines print within one second even though the threads finished long before.
-The asker wanted to print the completion time of each thread accurately.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test ran 24 short jobs on 8 threads and handled each result in a loop with a slow step that stands in for the disk write.
-
-- All 24 jobs had really finished after 0.15 seconds.
-- The loop reached the last result after 0.98 seconds.
-- The lag between a job really finishing and the loop seeing the result grew from 0 to 0.83 seconds.
-- A time noted by the job itself and a time noted by a done callback agreed within 0.21 milliseconds.
-
-## Best-guess answer
-
-The loop handles one result at a time so every disk write delays the moment when the loop notices the next finished job. The threads keep finishing in the background and the finished results pile up which matches the burst of lines at the end.
-Two repairs gave true finish times in the test:
-
-- Let the job note its own finish time and return the time together with the result (return result, time.perf_counter()).
-- Attach a callback with future.add_done_callback(...) because the callback runs at the moment the job finishes and does not wait for the loop.
-
-Moving the disk writes into the jobs or into a separate writer thread would also stop the pile-up and that change was not tested for this page.
-
-The test file named completion_times.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
