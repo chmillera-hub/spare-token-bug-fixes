@@ -1,11 +1,20 @@
 # Everything in one file part 2 of 4
 
-This part joins 224 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 233 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-231-security-checker-380.md
+- boring-things/bug-fixes/fix-232-security-checker-379.md
+- boring-things/bug-fixes/fix-233-security-checker-415.md
+- boring-things/bug-fixes/fix-234-security-checker-414.md
+- boring-things/bug-fixes/fix-235-security-checker-413.md
+- boring-things/bug-fixes/fix-236-security-checker-411.md
+- boring-things/bug-fixes/fix-237-security-checker-412.md
+- boring-things/bug-fixes/fix-238-security-checker-416.md
+- boring-things/bug-fixes/fix-239-security-checker-408.md
 - boring-things/bug-fixes/fix-24-openmed-4546.md
 - boring-things/bug-fixes/fix-240-security-checker-511.md
 - boring-things/bug-fixes/fix-241-security-checker-512.md
@@ -230,6 +239,928 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-231-security-checker-380.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-231-security-checker-380.md
+
+# Fix 231: security-checker: public names in aggregate/consensus.py have no docstring (__init__ and aggregate)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(aggregate): consensus.py の公開クラス・メソッド 2 個に docstring が無い
+- Bug report: number 380 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/380))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/231-security-checker-380.patch](fixes/231-security-checker-380.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/231-security-checker-380.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-231-security-checker-380.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-231-security-checker-380.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/aggregate/consensus.py: __init__ and aggregate. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/aggregate/consensus.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/aggregate/consensus.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 231-security-checker-380.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 380.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring consensus.py __init__ and aggregate
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/aggregate/consensus.py b/src/security_checker/aggregate/consensus.py
+index eb5bd04..64272df 100644
+--- a/src/security_checker/aggregate/consensus.py
++++ b/src/security_checker/aggregate/consensus.py
+@@ -32,6 +32,7 @@ class ConsensusAggregator:
+     name = "consensus"
+ 
+     def __init__(self, weights: Mapping[str, float] | None = None) -> None:
++        """`weights` は Reviewer 名 → 重み. 票の数え方には使わず、severity の加重平均にだけ使う."""
+         # 票の数え方に重みは使わない。使うのは severity: weighted_mean のときだけ (§14.1)
+         self.weights = dict(weights or {})
+ 
+@@ -44,6 +45,7 @@ class ConsensusAggregator:
+         verdicts: list[ReviewVerdict],
+         cfg: AggregationConfig,
+     ) -> AggregationOutcome:
++        """有効な判定の多数決で 1 つの結論にまとめる (設計書 §14.1)."""
+         valid = [verdict for verdict in verdicts if verdict.status is VerdictStatus.OK]
+         if not valid:
+             return AggregationOutcome(
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-232-security-checker-379.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-232-security-checker-379.md
+
+# Fix 232: security-checker: public names in aggregate/base.py have no docstring (Aggregator and aggregate)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(aggregate): base.py の公開クラス・メソッド 2 個に docstring が無い
+- Bug report: number 379 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/379))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/232-security-checker-379.patch](fixes/232-security-checker-379.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/232-security-checker-379.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-232-security-checker-379.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-232-security-checker-379.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/aggregate/base.py: Aggregator and aggregate. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/aggregate/base.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/aggregate/base.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 232-security-checker-379.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 379.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring base.py Aggregator and aggregate
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/aggregate/base.py b/src/security_checker/aggregate/base.py
+index 5bbf3d5..d56f9e3 100644
+--- a/src/security_checker/aggregate/base.py
++++ b/src/security_checker/aggregate/base.py
+@@ -75,6 +75,8 @@ class AggregationOutcome(BaseModel):
+ 
+ 
+ class Aggregator(Protocol):
++    """複数の Reviewer の判定を 1 つの結論にまとめる戦略. `name` が設定の strategy に対応する."""
++
+     name: str
+ 
+     def aggregate(
+@@ -82,4 +84,6 @@ class Aggregator(Protocol):
+         candidate: Candidate,
+         verdicts: list[ReviewVerdict],
+         cfg: AggregationConfig,
+-    ) -> AggregationOutcome: ...
++    ) -> AggregationOutcome:
++        """候補 1 件に対する全 Reviewer の判定 (失敗したものを含む) から結論を作る."""
++        ...
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-233-security-checker-415.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-233-security-checker-415.md
+
+# Fix 233: security-checker: public names in providers/http/dialects/openai_chat.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): openai_chat.py の公開クラス・メソッド 6 個に docstring が無い
+- Bug report: number 415 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/415))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/233-security-checker-415.patch](fixes/233-security-checker-415.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/233-security-checker-415.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-233-security-checker-415.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-233-security-checker-415.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/http/dialects/openai_chat.py: __init__ and build_payload and endpoint and headers and health_payload and parse_response. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/http/dialects/openai_chat.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/http/dialects/openai_chat.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 233-security-checker-415.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 415.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring openai_chat.py __init__ and build_payload and endpoint and headers and health_payload and parse_response
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/http/dialects/openai_chat.py b/src/security_checker/providers/http/dialects/openai_chat.py
+index 8afc467..e6e541d 100644
+--- a/src/security_checker/providers/http/dialects/openai_chat.py
++++ b/src/security_checker/providers/http/dialects/openai_chat.py
+@@ -26,14 +26,17 @@ class OpenAIChatDialect:
+     name = "openai_chat"
+ 
+     def __init__(self, options: DialectOptions | None = None) -> None:
++        """`DialectOptions` を受け取る. この形では使わないが、全方言が同じ型を受け取る."""
+         # この形には文脈長やモデル保持の指定が無いため、受け取っても使わない
+         self.options = options or DialectOptions()
+ 
+     def endpoint(self, base_url: str, model: str) -> str:
++        """送信先は `<base_url>/chat/completions`. モデル名は URL に含めない."""
+         # この形はモデルをペイロードで送るため、URL には現れない
+         return f"{base_url.rstrip('/')}/chat/completions"
+ 
+     def headers(self, api_key: str | None) -> dict[str, str]:
++        """JSON の Content-Type と、鍵があれば `Authorization: Bearer` を付ける."""
+         headers = {"Content-Type": "application/json"}
+         if api_key:
+             headers["Authorization"] = f"Bearer {api_key}"
+@@ -47,6 +50,7 @@ class OpenAIChatDialect:
+         capabilities: Capabilities,
+         mode: StructuredMode,
+     ) -> dict[str, Any]:
++        """`/chat/completions` 形式のリクエスト本体を作る. 構造化出力の指定は `mode` に従う."""
+         messages: list[dict[str, str]] = []
+         if capabilities.supports_system_role:
+             messages.append({"role": "system", "content": req.system})
+@@ -81,6 +85,7 @@ class OpenAIChatDialect:
+         return payload
+ 
+     def parse_response(self, payload: dict[str, Any]) -> DialectResponse:
++        """`choices[0].message` から本文・使用量・終了理由を取り出す."""
+         choices = payload.get("choices")
+         if not isinstance(choices, list) or not choices:
+             raise ProviderResponseError("応答に choices がありません")
+@@ -126,6 +131,7 @@ class OpenAIChatDialect:
+         )
+ 
+     def health_payload(self, model: str, capabilities: Capabilities) -> dict[str, Any]:
++        """疎通確認用の最小のリクエスト本体. 出力を 1 トークンに抑えて送る."""
+         return {
+             "model": model,
+             "messages": [{"role": "user", "content": "ping"}],
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-234-security-checker-414.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-234-security-checker-414.md
+
+# Fix 234: security-checker: public names in providers/http/dialects/ollama_chat.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): ollama_chat.py の公開クラス・メソッド 6 個に docstring が無い
+- Bug report: number 414 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/414))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/234-security-checker-414.patch](fixes/234-security-checker-414.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/234-security-checker-414.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-234-security-checker-414.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-234-security-checker-414.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/http/dialects/ollama_chat.py: __init__ and build_payload and endpoint and headers and health_payload and parse_response. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/http/dialects/ollama_chat.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/http/dialects/ollama_chat.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 234-security-checker-414.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 414.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring ollama_chat.py __init__ and build_payload and endpoint and headers and health_payload and parse_response
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/http/dialects/ollama_chat.py b/src/security_checker/providers/http/dialects/ollama_chat.py
+index d067300..0ba98c1 100644
+--- a/src/security_checker/providers/http/dialects/ollama_chat.py
++++ b/src/security_checker/providers/http/dialects/ollama_chat.py
+@@ -29,14 +29,17 @@ class OllamaChatDialect:
+     name = "ollama_chat"
+ 
+     def __init__(self, options: DialectOptions | None = None) -> None:
++        """num_ctx と keep_alive を受け取る. num_ctx が無ければ既定値を使う."""
+         resolved = options or DialectOptions()
+         self.num_ctx = resolved.num_ctx or DEFAULT_NUM_CTX
+         self.keep_alive = resolved.keep_alive
+ 
+     def endpoint(self, base_url: str, model: str) -> str:
++        """送信先は `<base_url>/api/chat`. モデル名は URL に含めない."""
+         return f"{base_url.rstrip('/')}/api/chat"
+ 
+     def headers(self, api_key: str | None) -> dict[str, str]:
++        """JSON の Content-Type と、鍵があれば `Authorization: Bearer` を付ける."""
+         headers = {"Content-Type": "application/json"}
+         # ローカルで動かす前提の形だが、認証を挟むプロキシの背後に置く構成もある
+         if api_key:
+@@ -51,6 +54,7 @@ class OllamaChatDialect:
+         capabilities: Capabilities,
+         mode: StructuredMode,
+     ) -> dict[str, Any]:
++        """`/api/chat` 形式のリクエスト本体を作る. num_ctx は必ず明示して送る (§9.4)."""
+         messages: list[dict[str, str]] = []
+         if capabilities.supports_system_role:
+             messages.append({"role": "system", "content": req.system})
+@@ -88,6 +92,7 @@ class OllamaChatDialect:
+         return payload
+ 
+     def parse_response(self, payload: dict[str, Any]) -> DialectResponse:
++        """`message.content` から本文を、`prompt_eval_count` / `eval_count` から使用量を取り出す."""
+         message = payload.get("message")
+         if not isinstance(message, dict):
+             raise ProviderResponseError("応答に message がありません")
+@@ -110,6 +115,7 @@ class OllamaChatDialect:
+         )
+ 
+     def health_payload(self, model: str, capabilities: Capabilities) -> dict[str, Any]:
++        """疎通確認用の最小のリクエスト本体. 出力を 1 トークンに抑えて送る."""
+         return {
+             "model": model,
+             "messages": [{"role": "user", "content": "ping"}],
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-235-security-checker-413.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-235-security-checker-413.md
+
+# Fix 235: security-checker: public names in providers/http/dialects/gemini_generate.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response and explain_error)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): gemini_generate.py の公開クラス・メソッド 7 個に docstring が無い
+- Bug report: number 413 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/413))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/235-security-checker-413.patch](fixes/235-security-checker-413.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/235-security-checker-413.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-235-security-checker-413.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-235-security-checker-413.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/http/dialects/gemini_generate.py: __init__ and build_payload and endpoint and headers and health_payload and parse_response and explain_error. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/http/dialects/gemini_generate.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/http/dialects/gemini_generate.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 235-security-checker-413.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 413.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 177 on this shelf changes the lines right below one of the docstrings (explain_error) so patches 177 and 235 do not apply together: apply one and add the other change by hand. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring gemini_generate.py __init__ and build_payload and endpoint and headers and health_payload and parse_response and explain_error
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/http/dialects/gemini_generate.py b/src/security_checker/providers/http/dialects/gemini_generate.py
+index f23ac24..4ce6d1a 100644
+--- a/src/security_checker/providers/http/dialects/gemini_generate.py
++++ b/src/security_checker/providers/http/dialects/gemini_generate.py
+@@ -44,13 +44,16 @@ class GeminiGenerateDialect:
+     name = "gemini_generate"
+ 
+     def __init__(self, options: DialectOptions | None = None) -> None:
++        """`DialectOptions` を受け取る. この形では使わないが、全方言が同じ型を受け取る."""
+         # この形には文脈長やモデル保持の指定が無いため、受け取っても使わない
+         self.options = options or DialectOptions()
+ 
+     def endpoint(self, base_url: str, model: str) -> str:
++        """送信先は `<base_url>/models/<model>:generateContent`. モデル名を URL に含める."""
+         return f"{base_url.rstrip('/')}/models/{model}:generateContent"
+ 
+     def headers(self, api_key: str | None) -> dict[str, str]:
++        """JSON の Content-Type と、鍵があれば `x-goog-api-key` ヘッダを付ける."""
+         headers = {"Content-Type": "application/json"}
+         if api_key:
+             # クエリ文字列ではなくヘッダで渡す。URL はログや履歴に残りうるため
+@@ -65,6 +68,7 @@ class GeminiGenerateDialect:
+         capabilities: Capabilities,
+         mode: StructuredMode,
+     ) -> dict[str, Any]:
++        """`:generateContent` 形式のリクエスト本体を作る. スキーマは responseSchema 用に変換する."""
+         generation: dict[str, Any] = {"maxOutputTokens": output_limit(req, capabilities)}
+         if capabilities.supports_temperature:
+             generation["temperature"] = req.temperature
+@@ -92,6 +96,7 @@ class GeminiGenerateDialect:
+         return payload
+ 
+     def parse_response(self, payload: dict[str, Any]) -> DialectResponse:
++        """`candidates[0]` の parts から本文を、`usageMetadata` から使用量を取り出す."""
+         candidates = payload.get("candidates")
+         if not isinstance(candidates, list) or not candidates:
+             raise ProviderResponseError(_no_candidates_reason(payload))
+@@ -127,6 +132,7 @@ class GeminiGenerateDialect:
+         )
+ 
+     def health_payload(self, model: str, capabilities: Capabilities) -> dict[str, Any]:
++        """疎通確認用の最小のリクエスト本体. 出力を 1 トークンに抑えて送る."""
+         return {
+             "contents": [{"role": "user", "parts": [{"text": "ping"}]}],
+             "generationConfig": {"maxOutputTokens": 1},
+@@ -137,6 +143,7 @@ class GeminiGenerateDialect:
+         return status == 400 and "api key" in body.lower()
+ 
+     def explain_error(self, status: int, body: str) -> str | None:
++        """鍵の不備・モデル名の誤り・未対応のスキーマを、次に取れる行動の文章にする (§20.2)."""
+         lowered = body.lower()
+         if status == 400 and "api key" in lowered:
+             # この形は鍵の不備を 401 ではなく 400 で返すため、認証エラーに見えない
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-236-security-checker-411.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-236-security-checker-411.md
+
+# Fix 236: security-checker: public names in providers/http/dialects/anthropic_messages.py have no docstring (__init__ and build_payload and endpoint and headers and health_payload and parse_response)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): anthropic_messages.py の公開クラス・メソッド 6 個に docstring が無い
+- Bug report: number 411 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/411))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/236-security-checker-411.patch](fixes/236-security-checker-411.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/236-security-checker-411.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-236-security-checker-411.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-236-security-checker-411.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/http/dialects/anthropic_messages.py: __init__ and build_payload and endpoint and headers and health_payload and parse_response. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/http/dialects/anthropic_messages.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/http/dialects/anthropic_messages.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 236-security-checker-411.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 411.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring anthropic_messages.py __init__ and build_payload and endpoint and headers and health_payload and parse_response
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/http/dialects/anthropic_messages.py b/src/security_checker/providers/http/dialects/anthropic_messages.py
+index 62bcf33..b1643c3 100644
+--- a/src/security_checker/providers/http/dialects/anthropic_messages.py
++++ b/src/security_checker/providers/http/dialects/anthropic_messages.py
+@@ -37,10 +37,12 @@ class AnthropicMessagesDialect:
+     name = "anthropic_messages"
+ 
+     def __init__(self, options: DialectOptions | None = None) -> None:
++        """`DialectOptions` を受け取る. この形では使わないが、全方言が同じ型を受け取る."""
+         # この形には文脈長やモデル保持の指定が無いため、受け取っても使わない
+         self.options = options or DialectOptions()
+ 
+     def endpoint(self, base_url: str, model: str) -> str:
++        """送信先は `<base_url>/v1/messages`. base_url が /v1 で終わっていても重ねない."""
+         # base_url に /v1 を含めて書く人と含めない人の両方がいる。
+         # どちらでも同じ URL になるよう正規化する (二重の /v1 を作らない)。
+         trimmed = base_url.rstrip("/")
+@@ -49,6 +51,7 @@ class AnthropicMessagesDialect:
+         return f"{trimmed}/v1/messages"
+ 
+     def headers(self, api_key: str | None) -> dict[str, str]:
++        """JSON の Content-Type と anthropic-version、鍵があれば `x-api-key` ヘッダを付ける."""
+         headers = {
+             "Content-Type": "application/json",
+             "anthropic-version": DEFAULT_API_VERSION,
+@@ -66,6 +69,7 @@ class AnthropicMessagesDialect:
+         capabilities: Capabilities,
+         mode: StructuredMode,
+     ) -> dict[str, Any]:
++        """`/v1/messages` 形式のリクエスト本体を作る. 構造化出力の指定は `mode` に従う."""
+         payload: dict[str, Any] = {
+             "model": model,
+             "max_tokens": output_limit(req, capabilities),
+@@ -93,6 +97,7 @@ class AnthropicMessagesDialect:
+         return payload
+ 
+     def parse_response(self, payload: dict[str, Any]) -> DialectResponse:
++        """応答の content ブロックから本文 (または tool の入力) と使用量を取り出す."""
+         content = payload.get("content")
+         if not isinstance(content, list):
+             raise ProviderResponseError("応答に content がありません")
+@@ -135,6 +140,7 @@ class AnthropicMessagesDialect:
+         )
+ 
+     def health_payload(self, model: str, capabilities: Capabilities) -> dict[str, Any]:
++        """疎通確認用の最小のリクエスト本体. 出力を 1 トークンに抑えて送る."""
+         return {
+             "model": model,
+             "max_tokens": 1,
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-237-security-checker-412.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-237-security-checker-412.md
+
+# Fix 237: security-checker: public names in providers/http/dialects/base.py have no docstring (build_payload and headers and health_payload and parse_response)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): base.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 412 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/412))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/237-security-checker-412.patch](fixes/237-security-checker-412.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/237-security-checker-412.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-237-security-checker-412.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-237-security-checker-412.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/http/dialects/base.py: build_payload and headers and health_payload and parse_response. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/http/dialects/base.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/http/dialects/base.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 237-security-checker-412.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 412.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring base.py build_payload and headers and health_payload and parse_response
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/http/dialects/base.py b/src/security_checker/providers/http/dialects/base.py
+index b65918f..7a09f6f 100644
+--- a/src/security_checker/providers/http/dialects/base.py
++++ b/src/security_checker/providers/http/dialects/base.py
+@@ -61,7 +61,9 @@ class Dialect(Protocol):
+         """送信先 URL. モデル名を URL に含める形もあるため model を受け取る."""
+         ...
+ 
+-    def headers(self, api_key: str | None) -> dict[str, str]: ...
++    def headers(self, api_key: str | None) -> dict[str, str]:
++        """リクエストヘッダ. 鍵の渡し方 (どのヘッダか) は方言ごとに違う."""
++        ...
+ 
+     def build_payload(
+         self,
+@@ -70,11 +72,17 @@ class Dialect(Protocol):
+         model: str,
+         capabilities: Capabilities,
+         mode: StructuredMode,
+-    ) -> dict[str, Any]: ...
++    ) -> dict[str, Any]:
++        """リクエスト本体を作る. `mode` は構造化出力の指定のしかた (降格後の値が渡る)."""
++        ...
+ 
+-    def parse_response(self, payload: dict[str, Any]) -> DialectResponse: ...
++    def parse_response(self, payload: dict[str, Any]) -> DialectResponse:
++        """応答の JSON を共通形にする. 形が違えば ProviderResponseError を投げる."""
++        ...
+ 
+-    def health_payload(self, model: str, capabilities: Capabilities) -> dict[str, Any]: ...
++    def health_payload(self, model: str, capabilities: Capabilities) -> dict[str, Any]:
++        """疎通確認 (`providers check`) 用の最小のリクエスト本体."""
++        ...
+ 
+     def is_auth_error(self, status: int, body: str) -> bool:
+         """401/403 以外で返る認証エラーか. 鍵の不備を別のコードで返す形のために置く."""
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-238-security-checker-416.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-238-security-checker-416.md
+
+# Fix 238: security-checker: public names in providers/http/transport.py have no docstring (__init__ and aclose and capabilities and health_check)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): transport.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 416 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/416))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/238-security-checker-416.patch](fixes/238-security-checker-416.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/238-security-checker-416.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-238-security-checker-416.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-238-security-checker-416.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/http/transport.py: __init__ and aclose and capabilities and health_check. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/http/transport.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/http/transport.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 238-security-checker-416.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 416.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring transport.py __init__ and aclose and capabilities and health_check
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/http/transport.py b/src/security_checker/providers/http/transport.py
+index 15b09c9..cf2aabd 100644
+--- a/src/security_checker/providers/http/transport.py
++++ b/src/security_checker/providers/http/transport.py
+@@ -51,6 +51,10 @@ class HttpProvider:
+         extra_headers: dict[str, str] | None = None,
+         client: httpx.AsyncClient | None = None,
+     ) -> None:
++        """`dialect` がリクエストとレスポンスの形を受け持つ.
++
++        `client` を渡さなければ自前で作り、`aclose` で閉じる。渡された client は閉じない。
++        """
+         self.name = name
+         self.dialect_impl = dialect
+         self.dialect = dialect.name
+@@ -66,6 +70,7 @@ class HttpProvider:
+ 
+     @property
+     def capabilities(self) -> Capabilities:
++        """設定とプリセットから決まった Capabilities. 降格しても書き換えない."""
+         return self._capabilities
+ 
+     @property
+@@ -114,6 +119,7 @@ class HttpProvider:
+             )
+ 
+     async def health_check(self) -> HealthStatus:
++        """疎通確認. 最小のリクエストを 1 回送り、失敗は例外にせず結果に入れて返す."""
+         started = time.monotonic()
+         try:
+             await self._post(
+@@ -124,6 +130,7 @@ class HttpProvider:
+         return HealthStatus(ok=True, latency_ms=int((time.monotonic() - started) * 1000))
+ 
+     async def aclose(self) -> None:
++        """自前で作った HTTP クライアントを閉じる. 外から渡されたものは閉じない."""
+         if self._owns_client:
+             await self._client.aclose()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-239-security-checker-408.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-239-security-checker-408.md
+
+# Fix 239: security-checker: public names in providers/base.py have no docstring (aclose and apply and capabilities and complete and health_check)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(providers): base.py の公開クラス・メソッド 5 個に docstring が無い
+- Bug report: number 408 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/408))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/239-security-checker-408.patch](fixes/239-security-checker-408.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/239-security-checker-408.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-239-security-checker-408.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-239-security-checker-408.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/providers/base.py: aclose and apply and capabilities and complete and health_check. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/providers/base.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/providers/base.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 239-security-checker-408.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 408.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring base.py aclose and apply and capabilities and complete and health_check
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/base.py b/src/security_checker/providers/base.py
+index 4594a69..0544392 100644
+--- a/src/security_checker/providers/base.py
++++ b/src/security_checker/providers/base.py
+@@ -110,13 +110,21 @@ class LLMProvider(Protocol):
+     dialect: str
+ 
+     @property
+-    def capabilities(self) -> Capabilities: ...
++    def capabilities(self) -> Capabilities:
++        """このエンドポイントができること. 文脈長や構造化出力の方式を上位が読む."""
++        ...
+ 
+-    async def complete(self, req: CompletionRequest) -> CompletionResponse: ...
++    async def complete(self, req: CompletionRequest) -> CompletionResponse:
++        """1 リクエスト = 1 判定. 失敗は ProviderError の系統で知らせ、リトライはしない."""
++        ...
+ 
+-    async def health_check(self) -> HealthStatus: ...
++    async def health_check(self) -> HealthStatus:
++        """到達できるかを確かめる. 失敗しても例外にせず HealthStatus で返す."""
++        ...
+ 
+-    async def aclose(self) -> None: ...
++    async def aclose(self) -> None:
++        """保持している資源を解放する. 2 回呼んでも安全であること."""
++        ...
+ 
+ 
+ class CapabilityOverrides(BaseModel):
+@@ -134,5 +142,6 @@ class CapabilityOverrides(BaseModel):
+     output_limit_param: Literal["max_tokens", "max_completion_tokens"] | None = None
+ 
+     def apply(self, base: Capabilities) -> Capabilities:
++        """指定された項目だけを `base` に上書きした写しを返す. None の項目は触らない."""
+         updates = {key: value for key, value in self.model_dump().items() if value is not None}
+         return base.model_copy(update=updates)
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
