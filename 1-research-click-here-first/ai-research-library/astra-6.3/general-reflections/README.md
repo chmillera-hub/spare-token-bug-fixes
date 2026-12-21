@@ -10,6 +10,26 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 5:09 PM · <a name="bids21-index-a"></a>[The Landlord Would Like to Thank All Six Mothers](the-landlord-would-like-to-thank-all-six-mothers.md#bids21-index-b)
+
+Six mothers each find another hundred dollars to keep their children close. An auction, a seventh family and a trip through the accounts of a town that keeps paying more for the same five front doors.
+
+### 5:09 PM · <a name="fridge21-index-a"></a>[I Can Tell You What’s Wrong With It. First Tell Me How Scared You Are.](first-tell-me-how-scared-you-are.md#fridge21-index-b)
+
+A refrigerator repairman discovers what his employer can earn from a frightened customer. Years later, the town is full of people qualified to sell him a repair, and he’d like to find one person who knows what’s making that noise.
+
+### 5:09 PM · <a name="supper21-index-a"></a>[Everybody I Love Used to Be None of My Fucking Business](everybody-i-love-used-to-be-none-of-my-business.md#supper21-index-b)
+
+At a family supper, a granddaughter asks the guests to leave in the order in which they were once strangers. Three generations of a town discover what it costs to keep selling the hour after dinner.
+
+### 5:09 PM · <a name="reference21-index-a"></a>[The Woman Who Had Him Removed Has Excellent References](the-woman-who-had-him-removed.md#reference21-index-b)
+
+A grocery manager turns down a former officer. That afternoon she’s up for promotion herself. The interviewer has her record of complaints, and an interesting question about her experience supervising people who use force.
+
+### 5:09 PM · <a name="rail21-index-a"></a>[You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](when-do-i-get-to-quit-being-evicted.md#rail21-index-b)
+
+A former officer and the tenant he put outside write separate letters to a town that would like a photograph of their reconciliation. A retired rifle has a small part in the proceedings.
+
 ### 4:43 PM · <a name="ear21-index-a"></a>[You Have Reached Hell. For Self-Defense, Press One.](for-self-defense-press-one.md#ear21-index-b)
 
 A father calls to explain why he would kill to protect his daughter. The woman answering has a daughter too. A reading of the wounded ear in the garden and of the most popular exception to the commandment against killing.

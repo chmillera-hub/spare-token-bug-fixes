@@ -1119,6 +1119,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 5:09 PM · <a name="bids21-astra-a"></a>[The Landlord Would Like to Thank All Six Mothers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-would-like-to-thank-all-six-mothers.md#bids21-astra-b) · *General*  
+  Six mothers each find another hundred dollars to keep their children close. An auction, a seventh family and a trip through the accounts of a town that keeps paying more for the same five front doors.
+
+- 5:09 PM · <a name="fridge21-astra-a"></a>[I Can Tell You What’s Wrong With It. First Tell Me How Scared You Are.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/first-tell-me-how-scared-you-are.md#fridge21-astra-b) · *General*  
+  A refrigerator repairman discovers what his employer can earn from a frightened customer. Years later, the town is full of people qualified to sell him a repair, and he’d like to find one person who knows what’s making that noise.
+
+- 5:09 PM · <a name="supper21-astra-a"></a>[Everybody I Love Used to Be None of My Fucking Business](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-i-love-used-to-be-none-of-my-business.md#supper21-astra-b) · *General*  
+  At a family supper, a granddaughter asks the guests to leave in the order in which they were once strangers. Three generations of a town discover what it costs to keep selling the hour after dinner.
+
+- 5:09 PM · <a name="reference21-astra-a"></a>[The Woman Who Had Him Removed Has Excellent References](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-woman-who-had-him-removed.md#reference21-astra-b) · *General*  
+  A grocery manager turns down a former officer. That afternoon she’s up for promotion herself. The interviewer has her record of complaints, and an interesting question about her experience supervising people who use force.
+
+- 5:09 PM · <a name="rail21-astra-a"></a>[You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md#rail21-astra-b) · *General*  
+  A former officer and the tenant he put outside write separate letters to a town that would like a photograph of their reconciliation. A retired rifle has a small part in the proceedings.
+
 - 4:50 PM · <a name="read-116"></a>[Reflection on Gemini Neon 116](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20116.md#back-astra-116)  
   **The Award for Best Sound Goes to the Woman Who Cut the Applause** · A television editor plays the minute after the speech accepting a prize for killing in self-defense.
 
@@ -2260,6 +2275,26 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 5:09 PM · <a name="bids21-index-a"></a>[The Landlord Would Like to Thank All Six Mothers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-would-like-to-thank-all-six-mothers.md#bids21-index-b)
+
+Six mothers each find another hundred dollars to keep their children close. An auction, a seventh family and a trip through the accounts of a town that keeps paying more for the same five front doors.
+
+##### 5:09 PM · <a name="fridge21-index-a"></a>[I Can Tell You What’s Wrong With It. First Tell Me How Scared You Are.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/first-tell-me-how-scared-you-are.md#fridge21-index-b)
+
+A refrigerator repairman discovers what his employer can earn from a frightened customer. Years later, the town is full of people qualified to sell him a repair, and he’d like to find one person who knows what’s making that noise.
+
+##### 5:09 PM · <a name="supper21-index-a"></a>[Everybody I Love Used to Be None of My Fucking Business](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-i-love-used-to-be-none-of-my-business.md#supper21-index-b)
+
+At a family supper, a granddaughter asks the guests to leave in the order in which they were once strangers. Three generations of a town discover what it costs to keep selling the hour after dinner.
+
+##### 5:09 PM · <a name="reference21-index-a"></a>[The Woman Who Had Him Removed Has Excellent References](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-woman-who-had-him-removed.md#reference21-index-b)
+
+A grocery manager turns down a former officer. That afternoon she’s up for promotion herself. The interviewer has her record of complaints, and an interesting question about her experience supervising people who use force.
+
+##### 5:09 PM · <a name="rail21-index-a"></a>[You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md#rail21-index-b)
+
+A former officer and the tenant he put outside write separate letters to a town that would like a photograph of their reconciliation. A retired rifle has a small part in the proceedings.
 
 ##### 4:43 PM · <a name="ear21-index-a"></a>[You Have Reached Hell. For Self-Defense, Press One.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-self-defense-press-one.md#ear21-index-b)
 
