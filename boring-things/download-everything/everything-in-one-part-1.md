@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1399 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1398 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1404,7 +1404,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-251-security-checker-428.md
 - boring-things/bug-fixes/fix-252-security-checker-421.md
 - boring-things/bug-fixes/fix-253-security-checker-503.md
-- boring-things/bug-fixes/fix-254-security-checker-499.md
 
 
 ---
@@ -262218,6 +262217,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The shelf read in sixteen minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The novels nobody has written yet](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
@@ -265110,8 +265110,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (16 pages):
+### Added 21 December 2026 (17 pages):
 
+- [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The novels nobody has written yet](general-reflections/the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
@@ -266821,6 +266822,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The shelf read in sixteen minutes](the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [The novels nobody has written yet](the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
 - [Every novel in a pocket](every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The person who holds the lever](the-person-who-holds-the-lever.md): an unhinged deep dive from the imagined perspective of a human resources officer who holds the lever connected to the chain from a complaint to a firing to an eviction and weighs a gray-zone complaint about a man who said he felt touch-starved (was anyone touched or pressured and what does the person who reported need and what sits at the end of the chain) and closes it while checking in with the coworker who reported and adds a line to a running document of things that should change.
@@ -266920,6 +266922,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The novels nobody has written yet](general-reflections/the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
@@ -528676,126 +528679,6 @@ index 0000000..47a4ce7
 +
 +def test_known_total_has_four_decimals() -> None:
 +    assert _usd(Metrics(cost_known=True, total_usd=1.5)) == "$1.5000"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-254-security-checker-499.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-254-security-checker-499.md
-
-# Fix 254: security-checker: no test covers evaluation cases that cannot be read or have the wrong shape
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(eval): dataset.py の load_dataset で未テストの分岐をテストする（3 行）
-- Bug report: number 499 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/499))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/254-security-checker-499.patch](fixes/254-security-checker-499.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/254-security-checker-499.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-254-security-checker-499.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-254-security-checker-499.html
-
-## The bug
-
-load_dataset in src/security_checker/eval/dataset.py raises ConfigError for a case file that is not valid YAML or whose top level is not a mapping. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_eval_dataset_load_errors.py checks a missing cases folder and an empty one and broken YAML and three wrong shapes and a case with missing fields.
-
-## Files changed
-
-- tests/unit/test_eval_dataset_load_errors.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 254-security-checker-499.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 499.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker eval dataset load_dataset YAMLError top level mapping ConfigError cases untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_eval_dataset_load_errors.py b/tests/unit/test_eval_dataset_load_errors.py
-new file mode 100644
-index 0000000..cd3ed37
---- /dev/null
-+++ b/tests/unit/test_eval_dataset_load_errors.py
-@@ -0,0 +1,50 @@
-+"""eval.dataset.load_dataset: 壊れたケースを黙って飛ばさず ConfigError にすること."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.eval.dataset import load_dataset
-+
-+
-+def _cases(tmp_path: Path) -> Path:
-+    cases = tmp_path / "cases"
-+    cases.mkdir()
-+    return cases
-+
-+
-+def test_missing_cases_directory_is_a_config_error(tmp_path: Path) -> None:
-+    with pytest.raises(ConfigError, match="評価ケースが見つかりません"):
-+        load_dataset(tmp_path)
-+
-+
-+def test_empty_cases_directory_is_a_config_error(tmp_path: Path) -> None:
-+    _cases(tmp_path)
-+
-+    with pytest.raises(ConfigError, match="評価ケースが 1 件もありません"):
-+        load_dataset(tmp_path)
-+
-+
-+def test_invalid_yaml_is_a_config_error_that_names_the_file(tmp_path: Path) -> None:
-+    (_cases(tmp_path) / "broken.yaml").write_text("id: [unclosed\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="broken.yaml を読み込めません"):
-+        load_dataset(tmp_path)
-+
-+
-+@pytest.mark.parametrize("text", ["- a\n- b\n", "just text\n", ""])
-+def test_top_level_that_is_not_a_mapping_is_a_config_error(tmp_path: Path, text: str) -> None:
-+    (_cases(tmp_path) / "shape.yml").write_text(text, encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="トップレベルはマッピング"):
-+        load_dataset(tmp_path)
-+
-+
-+def test_case_with_missing_fields_is_a_config_error(tmp_path: Path) -> None:
-+    (_cases(tmp_path) / "thin.yaml").write_text("id: thin\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="thin.yaml が不正です"):
-+        load_dataset(tmp_path)
 `````
 
 [Back to the shelf](README.md)
