@@ -4,13 +4,22 @@
 
 [General Reflections](general-reflections/) · [Literary Deep Dives](literary-deep-dives/) · [Legal Reflections](legal-reflections/) · [Gemini Neon](../Gemini%20Neon/README.md)
 
-**Publishing practice.** Publish each completed nonpersonal Astra Deep Dive to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Keep private material and personal topics out of the public collection.
+**Publishing practice.** Publish each completed nonpersonal Astra Deep Dive to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Keep private material and personal topics out of the public collection. At the end of every Deep Dive request, check the actual [Gemini Neon folder](../Gemini%20Neon/) against [Astra’s responses](reactions-to-gemini-neon/README.md), including source revisions. For each new document, publish one dedicated Astra Deep Dive, link the exact source, record its blob revision and update both folders’ indexes and this page. Recheck the folder before finishing.
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 10:38 PM · <a name="deptwindow-astra-a"></a>[Why the Hell Is the Window Acting?](general-reflections/why-the-hell-is-the-window-acting.md#deptwindow-astra-b) · *General*  
+  An animator puts the rain on the payroll. A thumb gets a perfect cue. A single blink raises a question about who gets to finish a performance.
+
+- 10:38 PM · <a name="seventeendraft-astra-a"></a>[She Didn’t Ask How He Was](general-reflections/she-didnt-ask-how-he-was.md#seventeendraft-astra-b) · *General*  
+  Mara asks for time. A man types “I’m fine.” Seventeen frames pass with the period in place. Who asked the question he just answered?
+
+- 10:38 PM · <a name="rentcast-astra-a"></a>[The Landlord Has No Lines](general-reflections/the-landlord-has-no-lines.md#rentcast-astra-b) · *General*  
+  Jesus gets a close-up. A man who never appears can change where the hero wakes up. A casting director would like to know who the hell is in charge of this movie.
 
 - 8:36 PM · <a name="hundredbooks-astra-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-astra-b) · *General*  
   Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?

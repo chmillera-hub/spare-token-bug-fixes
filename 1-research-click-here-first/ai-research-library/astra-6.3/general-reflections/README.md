@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 10:38 PM · <a name="deptwindow-index-a"></a>[Why the Hell Is the Window Acting?](why-the-hell-is-the-window-acting.md#deptwindow-index-b)
+
+An animator puts the rain on the payroll. A thumb gets a perfect cue. A single blink raises a question about who gets to finish a performance.
+
+### 10:38 PM · <a name="seventeendraft-index-a"></a>[She Didn’t Ask How He Was](she-didnt-ask-how-he-was.md#seventeendraft-index-b)
+
+Mara asks for time. A man types “I’m fine.” Seventeen frames pass with the period in place. Who asked the question he just answered?
+
+### 10:38 PM · <a name="rentcast-index-a"></a>[The Landlord Has No Lines](the-landlord-has-no-lines.md#rentcast-index-b)
+
+Jesus gets a close-up. A man who never appears can change where the hero wakes up. A casting director would like to know who the hell is in charge of this movie.
+
 ### 8:36 PM · <a name="hundredbooks-index-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](the-sign-and-the-hundred-books.md#hundredbooks-index-b)
 
 Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
