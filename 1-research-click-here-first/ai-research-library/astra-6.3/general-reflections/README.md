@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](the-town-that-could-buy-a-window.md#pane21-index-b)
+
+An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
+
+### 12:15 PM · <a name="volume21-index-a"></a>[How Loud Does a Human Being Have to Get?](how-loud-does-a-human-being-have-to-get.md#volume21-index-b)
+
+A working refrigerator, an embarrassing question and a choir rehearsal. What would it take for a person to tell the truth about a need while they still have choices?
+
+### 12:15 PM · <a name="supper21-index-a"></a>[Who Was Hoping It Would Be You?](who-was-hoping-it-would-be-you.md#supper21-index-b)
+
+A dinner guest gets a meal, a room and a name tag. What would it mean for somebody to miss the peculiar thing he would have said? A spiritual argument for leaving a question open.
+
 ### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](what-did-you-learn-to-do-to-me.md#exam21-index-b)
 
 Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?

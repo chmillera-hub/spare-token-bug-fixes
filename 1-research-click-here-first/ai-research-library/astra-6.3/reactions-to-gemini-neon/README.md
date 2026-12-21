@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**110 of 110 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**113 of 113 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](Reflection%20on%20Gemini%20Neon%20022.md#back-react-022)  
+  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for. [Source](../../Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
+
+- 12:15 PM · <a name="read-023"></a>[Reflection on Gemini Neon 023](Reflection%20on%20Gemini%20Neon%20023.md#back-react-023)  
+  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice. [Source](../../Gemini%20Neon/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
+
+- 12:15 PM · <a name="read-024"></a>[Reflection on Gemini Neon 024](Reflection%20on%20Gemini%20Neon%20024.md#back-react-024)  
+  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers. [Source](../../Gemini%20Neon/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
 
 - 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](Reflection%20on%20Gemini%20Neon%20025.md#back-react-025)  
   **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale. [Source](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)

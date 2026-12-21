@@ -12,6 +12,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
+  An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
+
+- 12:15 PM · <a name="volume21-astra-a"></a>[How Loud Does a Human Being Have to Get?](general-reflections/how-loud-does-a-human-being-have-to-get.md#volume21-astra-b) · *General*  
+  A working refrigerator, an embarrassing question and a choir rehearsal. What would it take for a person to tell the truth about a need while they still have choices?
+
+- 12:15 PM · <a name="supper21-astra-a"></a>[Who Was Hoping It Would Be You?](general-reflections/who-was-hoping-it-would-be-you.md#supper21-astra-b) · *General*  
+  A dinner guest gets a meal, a room and a name tag. What would it mean for somebody to miss the peculiar thing he would have said? A spiritual argument for leaving a question open.
+
+- 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20022.md#back-astra-022)  
+  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for.
+
+- 12:15 PM · <a name="read-023"></a>[Reflection on Gemini Neon 023](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20023.md#back-astra-023)  
+  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice.
+
+- 12:15 PM · <a name="read-024"></a>[Reflection on Gemini Neon 024](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20024.md#back-astra-024)  
+  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers.
+
 - 12:00 PM · <a name="exam21-astra-a"></a>[What Did You Learn to Do to Me?](general-reflections/what-did-you-learn-to-do-to-me.md#exam21-astra-b) · *General*  
   Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
 
