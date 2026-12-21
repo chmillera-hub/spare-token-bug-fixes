@@ -2,13 +2,18 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**82 of 82 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**83 of 83 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-react-054)  
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no. [Source](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 

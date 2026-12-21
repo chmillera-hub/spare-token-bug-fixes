@@ -8,7 +8,15 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:42 AM · <a name="applause-astra-a"></a>[They Applauded the Same Sentence at His Wedding](general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-astra-b) · *General*  
+  A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
+
+- 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-astra-054)  
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no.
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
