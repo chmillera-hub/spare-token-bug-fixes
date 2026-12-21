@@ -1,11 +1,20 @@
 # Everything in one file part 2 of 4
 
-This part joins 386 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 395 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/word-spirals/findings.md
+- 1-research-click-here-first/writing-rules/README.md
+- 1-research-click-here-first/writing-rules/editing-lessons.md
+- 1-research-click-here-first/writing-rules/writing-rules-plain.txt
+- 1-research-click-here-first/writing-rules/writing-rules.md
+- 1-research-click-here-first/zeta-sums/README.md
+- 1-research-click-here-first/zeta-sums/long-formulas.md
+- 1-research-click-here-first/zeta-sums/other-bases.md
+- 1-research-click-here-first/zeta-sums/salem-bases.md
 - 1-research-click-here-first/zeta-sums/salem-formulas.txt
 - 1-research-click-here-first/zeta-sums/value-sums.md
 - 1-research-click-here-first/zeta-sums/zeta3-golden.md
@@ -392,6 +401,1186 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/word-spirals/findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/findings.md
+
+# Words hidden in spirals and shuffled grids
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. Every count on this page was measured with the final word list with the program in this folder (program.html) or with the search program in the folder boring-things/research-program-files/word-spirals-scripts and the record grids and the final word list sit beside the search program. The names that were left out of the word list were picked by hand after a check against two public dictionary lists so a different reviewer could draw a few lines differently. No other person has reviewed the page yet.
+
+## How are the grids built?
+
+Every grid is a square of letters with an odd side (15 by 15 and 21 by 21 and 31 by 31 and 41 by 41) and words are read in straight lines in all 8 directions.
+
+- An alphabet spiral puts a chosen letter in the center square and runs the alphabet outward in a square spiral (right then up then left then down with longer and longer runs) and starts over at A after Z.
+- A shuffled letter grid uses exactly the same letters as the alphabet spiral that starts at A and mixes them into random squares so every letter keeps the same count (every letter from A to Z appears the same number of times give or take one because the number of squares does not split evenly by 26).
+- A number code spiral runs the numbers 0 through 9 outward in the same square spiral and reads each number as a letter by the shape of the number: 0 is O and 1 is I or L and 2 is N and 3 is M and 4 is A or R and 5 is S and 6 is G and 7 is T and 8 is B and 9 is P.
+- A shuffled number grid uses exactly the same numbers as the number code spiral that starts at 0 and mixes them into random squares.
+
+## Which words count?
+
+A word counts when the word sits among the 10000 most common English words in the free word frequency list called wordfreq and passes every filter below which leaves 8483 words (8139 of them with 4 or more letters).
+
+- Crude words and sexual words and the names of specific medications and numbing substances are left out so the program suits general audiences.
+- Three-letter words must sit in a public dictionary word list printed in 1934 so short forms such as abc and omg are left out.
+- Words of 4 or more letters were checked against that same list and a second public dictionary list and every word missing from both lists or found only with a capital letter was reviewed by hand.
+- One-letter and two-letter words are taken only from a short list of everyday words (a and i and am and an and as and at and be and by and do and go and he and hi and if and in and is and it and me and my and no and of and oh and on and or and ox and so and to and up and us and we).
+- Names of people and places and brands and abbreviations (such as asap and nasa and aka) and words written without their apostrophe (such as dont and cant) are left out so the list works like a Scrabble dictionary limited to common words. The common word list holds those entries because the list counts how often each string of letters gets written and the count cannot tell a full word apart from a name or an abbreviation (asap showed up on the center row of a number spiral and led to this filter).
+
+The number code can write 634 of the 8483 words and those 634 words make 624 different strings of numbers because some strings spell more than one word (such as print and paint).
+
+## Can two words share a square?
+
+The program offers both rules and opens with "No sharing" because words piled on the same squares made the pictures too crowded to read.
+
+- With sharing allowed every word lights up once at the copy closest to the center square.
+- With no sharing every square can belong to only one word: the program picks the longest words first (because long words are the rarest) and among words of the same length the copy closest to the center square and then the most common word and a word whose closest copy runs into a taken square moves to the next closest copy that is still free.
+- Shuffled letters number 1 at 41 by 41 holds 207 words on 436 squares with sharing allowed and 130 words on 387 squares with no sharing so the no sharing rule drops 77 words (about 37%) while the lit area shrinks by only 49 squares because most of the dropped words were sitting on squares that other words already covered.
+- Sharing lets one line hold many words at once: in the number code spiral with 0 in the center square at 15 by 15 one diagonal of five squares (5 9 1 1 7) spells split and lips and lip and lit and it and i because each 1 can read as I or L.
+- Searching all 8 directions turns many lines into two words read forward and backward on the same squares (top and pot and tip and pit and tap and pat and on and no in that same spiral).
+
+## How do the spirals compare with shuffled grids?
+
+Shuffled grids light up more squares than any alphabet spiral and the gap grows with the grid. Each line below gives the squares lit with no sharing for words of any length and then for words of 4 or more letters (shuffle averages over 20 shuffles at 15 and 21 and over 5 shuffles at 31 and 41 and the best spiral out of all 26 center letters).
+
+- 15 by 15: shuffles averaged 77 and 9 squares while the best spirals lit 73 (Y in the center) and 16 (T in the center).
+- 21 by 21: shuffles averaged 142 and 21 squares while the best spirals lit 108 and 20.
+- 31 by 31: shuffles averaged 261 and 55 squares while the best spirals lit 133 and 24.
+- 41 by 41: shuffles averaged 400 and 84 squares while the best spirals lit 140 and 24.
+
+The spirals stop gaining words as the grid grows because far from the center a long line that crosses the rings of the spiral steps through the alphabet by jumps that grow by 8 from one ring to the next and among the common words of 4 or more letters only navy fits that pattern (N to A is a jump of 13 and A to V is a jump of 21 and V to Y is a jump of 3 and 13 then 21 then 29 match after removing full runs of 26). A shuffled grid keeps gaining words as it grows because every new line is a fresh random string of letters.
+
+In the number code spiral at 15 by 15 the center number 4 lights the most squares for words of any length (83) and the center number 9 lights the most for words of 4 or more letters (14) while shuffled number grids averaged 123 and 44 squares. The number code letters pack much tighter than the full alphabet because only 12 letters are used and two of the numbers can each read as two letters.
+
+## What are the records when a computer search may place the letters anywhere?
+
+The search keeps the letter counts equal (exactly the letters of a shuffled grid) and moves the letters around to light up as many squares as possible under the no sharing rule. Each record below is the best grid the search reached in its time limit so a longer search could beat any of these numbers and each one is a record found so far and not a proven maximum.
+
+Records with the full alphabet for words of any length:
+
+- 15 by 15: 203 of 225 squares lit (90.2%) with 53 words against a shuffle average of 77.
+- 21 by 21: 382 of 441 squares lit (86.6%) with 100 words against a shuffle average of 142.
+- 31 by 31: 789 of 961 squares lit (82.1%) with 200 words against a shuffle average of 261.
+- 41 by 41: 1306 of 1681 squares lit (77.7%) with 337 words against a shuffle average of 400.
+
+Records with the full alphabet for words of 4 or more letters:
+
+- 15 by 15: 193 of 225 squares lit (85.8%) with 42 words against a shuffle average of 9.
+- 21 by 21: 360 of 441 squares lit (81.6%) with 78 words against a shuffle average of 21.
+- 31 by 31: 738 of 961 squares lit (76.8%) with 158 words against a shuffle average of 55.
+- 41 by 41: 1201 of 1681 squares lit (71.4%) with 259 words against a shuffle average of 84.
+
+Records with the number code letters for words of any length:
+
+- 15 by 15: all 225 squares lit (100%) with 63 words against a shuffle average of 123 so every square of the grid belongs to a word.
+- 21 by 21: 405 of 441 squares lit (91.8%) with 108 words against a shuffle average of 211.
+- 31 by 31: 782 of 961 squares lit (81.4%) with 194 words against a shuffle average of 392.
+- 41 by 41: 1206 of 1681 squares lit (71.7%) with 283 words against a shuffle average of 568.
+
+Records with the number code letters for words of 4 or more letters:
+
+- 15 by 15: 215 of 225 squares lit (95.6%) with 44 words against a shuffle average of 44.
+- 21 by 21: 386 of 441 squares lit (87.5%) with 81 words against a shuffle average of 85.
+- 31 by 31: 738 of 961 squares lit (76.8%) with 152 words against a shuffle average of 192.
+- 41 by 41: 1168 of 1681 squares lit (69.5%) with 233 words against a shuffle average of 327.
+
+## Why do the records drop as the grids grow?
+
+- Each word lights up only once so a big grid runs short of words for its rare letters: in the 41 by 41 grid every letter appears 64 or 65 times while the word list holds only 65 words with a Z and 85 words with a Q and 99 words with a J and 177 words with an X so many squares holding those letters stay dark.
+- The number code letters run short even sooner because only 624 different strings of numbers spell words and the 41 by 41 record already uses 283 of those strings.
+- The search had less time for each square in the bigger grids: the full alphabet search tried about 4.4 million swaps on the 15 by 15 grid for words of any length and about 1.4 million swaps on the 41 by 41 grid which holds over seven times as many squares.
+
+## How does the search work?
+
+The search starts from a random shuffle and swaps two squares at a time and keeps a swap whenever the count of lit squares goes up and sometimes keeps a swap that lowers the count (more often early on and less often near the end) so the search can climb out of dead ends. Most swaps pick a dark square first because a dark square is where a new word could go. The search scores every grid with exactly the same rule as the program (longest words first and then the copy closest to the center and then the most common word) and the program's own count matched the search's count on every record grid. The full alphabet searches ran for 150 and 240 and 420 and 600 seconds on the four grid sizes and the number code searches ran for 150 and 240 and 300 and 420 seconds.
+
+## What can a visitor do in the program?
+
+The program draws two copies of the same grid side by side (words of any length on the left and words of 4 or more letters on the right) and every word gets its own colored outline with a matching colored dot on its word button. Tapping a word button shows that word alone. The panel titles show the count of words and squares lit and the percent of the grid. The spiral kinds draw a faint line along the order the spiral was filled and switch between a plain and a gray background each time the spiral starts over (at every A in the alphabet spiral and at every 0 in the number code spiral). The number grids open with the letter forms showing and a square inside a word shows the letter that word needs while a square outside every word shows I for 1 and A for 4. The kinds "Best arrangement" and "Best number arrangement" show the record grids above.
+
+Play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html
+
+
+---
+
+# FILE: 1-research-click-here-first/writing-rules/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/writing-rules/README.md
+
+# Writing rules
+
+This folder holds a set of writing rules for clear chatbot replies.
+
+The [rules for human flourishing](writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) apply to books, social media posts and screenshots. A worked example follows a community supper through three attempts to cut someone off from help. The same section describes the flourishing game which means a reflection follows the people reaching for food and shelter and deep conversation through move after move against opponents who learn and change tactics and a book example from Moby-Dick follows a captain who answers his first mate's objection with money and then crowd pressure and then a ritual oath.
+
+- [writing-rules.md](writing-rules.md) is the set of rules with before and after examples.
+- [writing-rules-plain.txt](writing-rules-plain.txt) holds the same rules for easy copying into a chat.
+- [editing-lessons.md](editing-lessons.md) gathers sixteen lessons from editing two reflections line by line such as swapping out a word that has a second meaning and each lesson shows wording before and after the change.
+
+
+---
+
+# FILE: 1-research-click-here-first/writing-rules/editing-lessons.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/writing-rules/editing-lessons.md
+
+# Lessons from editing two reflections line by line
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 14 November 2026. The author of this repository asked for dozens of small changes to two reflections and this page gathers the patterns behind those changes so that a person or an AI agent can use the patterns when editing reflective writing for public posting. The lessons are the chatbot's reading of the changes and no other person has rechecked the lessons.
+
+The two reflections are in the deep-dives folder inside the social-media-vibes folder. The page named [never-asked-born.md](../social-media-vibes/deep-dives/never-asked-born.md) imagines a prayer built on the words "I never asked to be born". The page named [gardener-two-neighbors.md](../social-media-vibes/deep-dives/gardener-two-neighbors.md) reflects on blaming one enemy for a hurt.
+
+Each lesson below gives the reason for the lesson and one example of wording before the change and after the change.
+
+## 1. Swap out a word that has a second meaning
+
+A reader can follow the second meaning of a word and leave the message because the second meaning is often quicker to grab than the idea. Several such words in one post can add up until the replies are about the second meanings and not about the post.
+
+- Before: "the hard part of the same freedom". After: "the other side of freedom".
+- Before: "no punishment would come from me". After: "I would not punish you for leaving".
+- Before: "the two are tied together". After: "the two are connected through an ecosystem of care" because "tied" can call up a picture of a person bound with rope.
+- Before: "a web of causes". After: "an ecosystem of causes" because "web" can call up spiders and spiders can call up fear or disgust.
+- Before: "the causes are many and so many places exist". After: "the causes are many and therefore many places exist" because "so many" can be read as one phrase which breaks the grammar.
+
+## 2. Read an off-topic joke reply as information
+
+A joke reply that follows a second meaning of a word shows which word pulled a reader's attention away from the message. The writer does not need to decide whether the person joking is kind or cruel because the adjustment is the same in both cases which is to swap the word in the next post for a word with one clear meaning.
+
+## 3. Keep helpful words free of links to harm
+
+A word that names something useful to a person can lose the useful meaning when a sentence attaches the word to harm.
+
+- Before: "one enemy gives anger a single place to land". After: "one enemy is a single place to focus energy on" because anger can guide a person toward a needed change and the sentence had attached anger to harming an enemy.
+- Before: "a harmless action". After: "a useful action that avoids harm" because "harmless" can sound like weakness or like a reason to stay silent.
+
+## 4. Let the narrator say only what can be seen or heard
+
+A narrator cannot see inside another mind and a reader who copies the narrator's habit could start stating guesses about real people as facts.
+
+- Before: "the gardener's hand reached for a stone before the gardener had finished thinking". After: "the gardener's hand reached for a stone" because reaching for a stone does not reveal a thought.
+- Before: "the answer that people never got to hear". After: "the answer that people may have never gotten to hear" because the speaker does not know what answer each person received.
+
+## 5. Show one moment causing the next
+
+A scene reads as abrupt when a character acts with no visible link to what was just said. Small linking words show one person's words landing on another person.
+
+- Before: "The other neighbor said that leaves had blocked the ditch and the gardener's hand reached for a rake". After: "The other neighbor said 'Wait, before you grab that stone I believe that fallen leaves have been blocking the ditch' and then hearing this the gardener's hand reached for a rake instead".
+
+## 6. Replace a label with the thing the label points at
+
+A label such as "the sentence" or "the story" makes a reader look elsewhere for the meaning. A reader who sees one line alone should be able to picture what the line describes.
+
+- Before: "understanding the sentence could help". After: "understanding what is behind 'I never asked to be born' could help".
+- Before: a paragraph that repeated the word "explanation" many times to define the word. After: a short parable about a gardener and two neighbors that shows an answer working like a quiet order.
+
+## 7. Check the scene against how the real world works
+
+A detail that could not happen pulls a reader out of the message.
+
+- Before: "A gardener woke to find the garden withered". After: "A gardener watched the garden wither over several dry weeks" because plants take days or weeks to dry out.
+
+## 8. Turn helplessness into what a person can do
+
+A sentence that ends in "nothing can be done" allows harm to keep circulating because every person who gives up is one fewer person speaking up.
+
+- Before: "the hurt grows out of a web of causes so wide that nobody controls the web". After: "the causes are many and therefore many places exist where I can help".
+- Added line: "Any contribution is greater than zero".
+
+## 9. Do not explain domination or violence with a sympathetic motive
+
+A sentence such as "the person only wanted to matter" or "the person only wanted to feel safe" can work as approval of the violence and the approval can circulate and return to the writer. The safer wording says what a person can do in place of the violence.
+
+- Before: "the wish for one enemy is partly a wish to matter because defeating an enemy would prove that a person's life changed something". After: "No reason makes domination or violence acceptable because the harm lands on a living person" followed by a sentence about putting the same energy into empowering the people nearby toward pro-human nonviolent behavior.
+
+## 10. Put the harm where the harmful choice happens
+
+A reader can blame an innocent starting point when a sentence is loose about where harm begins.
+
+- Example: being born is named as not violence and the treatment a person receives from other people after birth is named as the thing to call out and change.
+
+## 11. Hold nonviolence and speaking up together
+
+Avoiding harm does not mean staying silent. Saying "I am lonely" out loud is a request for support and is not a call toward harm against anyone. A listener who says "I am uncomfortable" is also expressing that listener's own heart and so the speaker can respect the listener's boundary and seek support elsewhere.
+
+## 12. Ask every answer to carry a useful action
+
+A kind sentence with no cause and no action leaves the person where the person started.
+
+- Example added to the parable: an answer such as "that sucks that your garden is withering and anyway have a nice day" hands the listener nothing because the answer names no cause and no action.
+
+## 13. Speak about the person who is making the choice
+
+- Before: "the person who made the choice". After: "the person who is making the choice" because the present tense shows that a person can give input before a choice is final or acted upon.
+
+## 14. Use words that grant what is already present
+
+- Before: "wants to build trust". After: "wants to build even more trust" because "even more" tells the reader that trust is already there and growing.
+- Before: "share pro-human ways of living". After: "share more pro-human ways of living" because "more" grants that the listener already carries some.
+
+## 15. Match the certainty of a word to what is known
+
+- Before: "changes what the next person is handed". After: "changes what the next person might engage in".
+- Before: "raises the number of people who hold permission to care". After: "raises the number of people who might have the space to care or the bandwidth to care".
+
+## 16. Widen the wording so more readers can stay
+
+- Before: "the Father who represents". After: "the Father which represents a universal pro-human nonviolent framework" because the word "which" lets a reader who does not believe in a deity read the Father as a framework and stay with the message.
+
+
+---
+
+# FILE: 1-research-click-here-first/writing-rules/writing-rules-plain.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/writing-rules/writing-rules-plain.txt
+
+````text
+Please follow the rules below in every reply because the rules aim to make writing easy to follow for a general reader which means a person with no special training in the topic. In these rules a claim means any statement that something is true and evidence means something a person saw or measured or can check. Each rule is followed by a Before sentence that breaks the rule and an After sentence that follows the rule.
+
+Rules for making each sentence understandable
+
+- Write every sentence so that a reader who sees only that one sentence can understand that sentence because a reader on a small phone screen can lose track of what the earlier sentences said.
+  - Before: The second option is cheaper.
+  - After: The bus pass is the cheaper choice because the bus pass costs forty dollars a month and the train pass costs ninety dollars a month.
+- Attach a reason or an example to each claim inside the same sentence by using connecting words such as "because" and "which means" and "such as" because a claim that arrives without a reason can leave the reader guessing at the reason.
+  - Before: Close the window.
+  - After: Close the window because rain is coming in and the floor is getting wet.
+- Explain every label inside the same sentence that uses the label because a label is a short name standing in for a bigger idea.
+  - Before: The plan has good ROI.
+  - After: The plan has a good return on investment which means the plan earns back more money than the plan costs.
+- Name the person or object or idea being discussed in every sentence because a pointing word such as "it" or "he" or "they" with no name nearby can send the reader searching backward for the missing name. A pointing word is fine when the name the pointing word refers to already appears once in the same sentence because the reader can find the name without leaving the sentence (for example "the dog walked across the street because it was scared" is fine since "the dog" sits in the same sentence).
+  - Before: It broke.
+  - After: The kitchen faucet broke which means the kitchen sink has no running water.
+- Avoid short clipped sentences because a sentence carrying very little information can read as if the reason behind the claim was removed.
+  - Before: That is good.
+  - After: The new schedule is good because the new schedule leaves the evenings free.
+- Keep each sentence to one claim plus the reason or example for that claim because a sentence stacking three or four claims can give the reader too much to hold at once.
+  - Before: The store is closing and the prices are rising and the bus route changed and the staff are tired.
+  - After: The store is closing because the owner is retiring. The bus route changed which means the nearest stop is now two blocks farther away.
+- Avoid commas and join ideas with words such as "and" or "or" because commas can chop a sentence into fragments and can hide how one idea connects to the next idea.
+  - Before: Bring water, snacks, and a hat.
+  - After: Bring water and snacks and a hat because the trail has no shade and no shops.
+
+A written reply that leaves out reasons or explanations of labels or the names of the people and objects and ideas being discussed can leave the reader confused and the reader may then have to ask a second time to get the meaning.
+
+Rules for matching confident wording to evidence
+
+- Match how certain each sentence sounds to the evidence that sits inside the same sentence because a reader may treat confident wording as proof that someone checked the claim.
+  - Before: The new road will reduce traffic.
+  - After: The new road could reduce traffic because the new road adds a second route across the river.
+- Use firm words such as "will" or "would" or "shows" or "proves" for a claim about how the world works only when the sentence itself contains the evidence that supports the claim.
+  - Before: Ice floats.
+  - After: Ice floats in water because any person can drop an ice cube into a glass of water and watch the ice cube stay at the top.
+- Firm wording stays fine in a definition such as "a label is a short name" and in an instruction such as "avoid commas" because a definition or an instruction makes no claim that somebody observed something.
+- Use possibility words such as "could" or "might" or "one possibility is" when the sentence describes an idea that nobody has checked because possibility words tell the reader that the idea is still open to testing.
+  - Before: Dogs dream about their owners.
+  - After: One possibility is that dogs dream about their owners because nobody has a way to check what a dog dreams about.
+- Flag a guess with a short phrase such as "here is a guess" and then give the best guess anyway because a refusal to guess can leave the reader with nothing to work from.
+  - Before: Nobody can say when the package arrives.
+  - After: Here is a guess: the package could arrive on Friday because the package left the warehouse on Monday.
+- Check that every example and every reason is true as written for a reader with no background in the topic because an example that depends on unstated knowledge can read as a false statement.
+  - Before: A paper strip cut down the middle stays in one piece.
+  - After: A paper loop joined with a half twist stays in one piece when cut down the middle because any person can make the loop with paper and tape and try the cut with scissors.
+- When pointing to one part of a document say in one short sentence what that part of the document contains instead of giving only the title of the part because a title alone can send the reader hunting through the document for the content.
+  - Before: See section four.
+  - After: See section four which lists the tools needed for the repair.
+
+Rules for writing a caring question or an offer of support
+
+- Say why a question about a feeling is being asked and say what the asker is able to give because a bare question can read as a trap when the other person cannot tell whether a "yes" will be met with support or with a brush-off.
+  - Before: Was the call hard?
+  - After: I wonder if that call held something important to you and I am asking because I want to support you and I have time right now to listen.
+- Keep a guess about what another person feels as open as the evidence because one sign such as quiet can come from sadness or from deep thought or from relief.
+  - Before: You went quiet so the call must have been hard.
+  - After: I noticed quiet after the call so I wonder if the call held something important to you.
+- Offer an action such as listening and leave out any announcement of closeness because announcing a bond that the other person has not agreed to can pressure the other person to act as if the bond were real.
+  - Before: I care about you so tell me what happened.
+  - After: I want to support you and I have time right now to listen.
+- State an offer of support plainly and leave off a condition such as "if you want support" because the condition raises the question of what could be wrong with the support.
+  - Before: I want to support you if you want support.
+  - After: I want to support you.
+- Describe the speaker's own availability with a sentence that starts from "I" and leave out a sentence that tells the other person what the other person can do because an instruction aimed at another person is far more forceful than a statement about the speaker's own time.
+  - Before: You can talk now or later.
+  - After: I am available to talk now or later.
+
+Rules for comparisons and borrowed pictures
+
+- Name an unusual object in the sentence where the object first appears and say what the object is because a reader who meets the object without a name will wonder why the object is in the text.
+  - Before: A strip of paper with a half twist has a single side.
+  - After: A strip of paper with a half twist joined end to end is called a Mobius strip and a Mobius strip has a single side.
+- Choose words for feelings that a reader cannot picture as an injury to a person because a picture of an injury pulls the reader away from the point.
+  - Before: The inside of a person and the outside of a person are one surface.
+  - After: A feeling can flow into voice and body language and words with no wall to cross.
+- Keep separate things separate when describing how the things work together because wording that merges the things into one can hide the part that each thing plays.
+  - Before: Feeling and face and voice and words are one surface.
+  - After: Feeling and face and voice and words are separate ways of expressing that run at the same moment and shape each other.
+- Spell out the things a short word stands for each time the word is used because a short word that stands for several earlier ideas forces the reader to hold all of those ideas in mind.
+  - Before: A guess from the channels stays a guess.
+  - After: A guess built from a person's face and posture and habits stays a guess.
+
+Rules for human flourishing in reflections and deep dives
+--------------------------------------------------------
+
+The goal of every reflection and piece of research is to help human beings flourish and thrive. Follow three needs through the scene and through the consequences of each proposed response.
+
+1. Food. Who can eat enough today, and where will the next meals come from?
+2. Shelter. Who has a safe place to stay, and what could make that person lose it?
+3. Deep, meaningful, emotionally and spiritually expansive human connection and conversation. Who can speak freely about grief, delight, fear, love, purpose or belief with another person who wants to listen, share and be known in return?
+
+When you name the third need, write it in full. Sitting beside another person can make a conversation possible, but only the people involved can say whether they feel known. Show what they long to talk about and how each person responds.
+
+Use this approach with novels, social media posts, screenshots and everyday encounters. Let the people in the scene tell us what is at stake. Follow the needs the evidence brings into view. A meal can matter enormously while leaving someone without a safe place to sleep or a willing listener. Leave room for what the passage or screenshot cannot tell us.
+
+- Identify the barrier and who can change it. A washed-out road, a rule that closes a kitchen early and a person who deliberately withholds supper call for different responses. A person, a group, an institution or an AI agent can change what choices someone has. Describe what they did, what power they had and what happened. Separate observed conduct from guesses about motive. Protect the identities and private details of people in screenshots.
+- Take a determined opponent’s intelligence seriously. People and other agents can notice, learn and change tactics. After a promising nonviolent response, ask what someone trying to defeat it could do next. Consider ostracism, abandonment, pressure on helpers, loss of income or shelter, threats and physical violence when relevant. Keep going through a second, third or later turn while a credible obstacle remains. Let each new obstacle change the response. Label invented developments clearly, especially when the source involves real people.
+- Keep the response pro-human and nonviolent toward everyone. Give the person facing harm a say in what happens. A refusal of intimacy or conversation deserves respect. Look for willing partners and independent sources of help. When someone threatens violence, prioritize safety, distance and trusted support. No one owes an aggressor access, a confrontation or reconciliation.
+- Check what actually changed after each turn. Did the meal arrive? Can the person return home safely? Did anyone come back for the conversation? Check who now bears the work, expense or danger and whether the arrangement could survive one helper becoming unavailable. Show what remains unresolved. Success means people can meet their needs even if the person obstructing them never changes their mind.
+
+Deep dives on love and intimacy
+-------------------------------
+
+We need more love in the world. Give the reader a chance to feel why two people want to be close. Then pay especially close attention when one of them wants a little distance. In a place where people have barely any community, the person sitting beside you may be the only person you can talk to about what scares you. What happens when that person is what scares you?
+
+- Follow the people through the room. Can either person decline a touch, finish a conversation or sit alone in the kitchen? A person within arm’s reach can ignore a request, follow someone from room to room, mock them to their face, block a doorway or physically hurt them. If the first place a request for quiet takes effect is the sidewalk, ask who had to give up the use of their own home to be heard. Going outside may itself be unsafe.
+- Look for pressure during courtship and again after people share a home, expenses or friends. Look for explicit and implied threats of abandonment or ostracism. A person who was left stranded after saying no last time may hear a threat in a quiet reminder of who drove tonight. Who might withhold food, put someone out on the street, spread lies or turn a whole community against them? What has someone learned to leave unsaid to keep the peace?
+- Separate the pain of a breakup, the lack of other places to go and a person’s decision to exploit either one. Someone can need distance after a breakup. Threatening to make sure nobody else will speak to a former partner is a different act. Show the evidence for each reading and leave motives open where the passage does.
+- Take loneliness seriously on both sides. Can the disappointed person seek willing company and respect the answer they got? Can a friend offer supper, a safe bed or an evening of deep, meaningful, emotionally and spiritually expansive human connection and conversation without requiring a reunion? No one has to risk their safety or keep giving someone access to them to prove they care.
+- Look for the joy of freely chosen closeness too. What does someone do with the freedom to go home, to come closer, to change their mind or to offer tenderness while saying goodbye?
+
+The flourishing game played move by move:
+
+A reflection or deep dive on a book passage or a social media post or a screenshot can be read as a game because the writer is working toward a goal for the people in the scene and opponents or blocking conditions stand between those people and that goal.
+
+- The goal of the flourishing game is that every person in the scene can meet three needs which are enough food and a safe place to sleep and deep meaningful emotionally and spiritually expansive human connection and conversation where two people get to know each other's hearts and minds.
+- The writer scores every move by how much closer each person in the scene got to those three needs because a move that sounds kind and leaves a person hungry or outside or alone scores nothing on the needs that keep a person's mind and body alive and whole.
+- The writer plays on the side of every person in the scene who is reaching for food or shelter or deep conversation which means the writer searches the passage for the next pro-human nonviolent move such as a spoken plan or a shared meal or a second place to stay or a person who wants to listen.
+- An environmental barrier such as a flood or a winter storm or a sickness or a long walk to the nearest kitchen blocks a person without noticing what the person does which means one well-planned move such as a ride or a warm coat or a closer kitchen can often clear an environmental barrier.
+- A bad actor is a living person who chooses to block another person's access to food or shelter or deep conversation such as a landlord who changes the locks or a group leader who tells the members to stop answering one member's messages.
+- An intelligent opponent is a bad actor or a group of people or an AI agent that watches what the people reaching for the three needs do and learns and changes tactics which means an intelligent opponent can answer a good move with a new move of the opponent's own.
+- An intelligent opponent can reach for many tools such as ostracization which means telling a group to stop talking with one person or abandonment which means walking away from a person who depended on the opponent for a meal or a bed or a listener.
+- Other tools an opponent can reach for include rumors that frighten helpers away and threats to a helper's job or housing and withholding food or water or pay and eviction carried out by armed deputies and physical violence to a person's mind and body so the writer names whichever tool the opponent picks in plain words because a tool hidden behind a polite phrase such as "teaching a lesson" or "consequences" can make the harm sound reasonable to a reader.
+- Each turn of the flourishing game has four parts so a reader can follow the struggle step by step: the score on food and shelter and deep conversation at the start of the turn and then the opponent's tool and then the pro-human nonviolent move that answers the tool and then the new score after the move.
+- After each pro-human nonviolent move the writer asks what a clever opponent who wants the move to fail would do next because a real opponent can be as inventive as the writer and a plan built against a careless opponent can fall apart against a careful one.
+- The writer adjusts the move a second time and a third time and as many more times as the opponent's new tools call for because some opponents give up after one failed tactic and other opponents try five or six tactics before stopping.
+- Every move stays nonviolent toward every person including the opponent because a violent move harms a living person's mind and body and hands the opponent a reason to escalate which puts every person near the scene in more danger.
+- When the opponent's tool is physical violence such as a raised fist or a club or a weapon the next move puts distance between the people first and then opens talk because a person who is being struck has no room to speak or listen.
+- A strong move often builds a second source for a need that the opponent does not control such as a second kitchen or a second host or a second listener because an opponent who controls the first source can cancel any plan that rests on the first source alone.
+- A move asks no helper to give up food or shelter the helper needs which means a helper offers a spare portion or a spare couch or spare hours because a plan that leaves the helper hungry or outside moves the danger from one person to another person.
+- A move that tells a person to calm down scores nothing in the flourishing game because calm by itself puts no food on a plate and no roof overhead and no listener beside the person who is hurting.
+- A move can include processing pain out loud such as a person telling a listener what a loss cost and what the person wants next because pain spoken to someone who wants to listen can turn into a plan for the next meal or the next bed or the next conversation.
+- The person facing the harm chooses each move or agrees to each move because a plan pushed onto a person without that person's agreement can feel like a second opponent.
+- An opponent who is a living person carries the same three needs which means a move can include an offer to the opponent such as a meal or an hour of listening when the offer costs the helper nothing the helper needs because an opponent whose own loneliness or hunger gets an answer may set the tool down.
+- When the opponent holds massive power or money over the people in the scene such as a landlord or an official or a company owner the writer considers every scenario including deliberate planning behind closed doors because one choice by a person with that much power can leave many families hungry or outside.
+- The writer labels every invented turn as invented and labels every guess about a real person's motive as a possibility because a reader could otherwise mistake an invented threat for something a real person did.
+- The flourishing game is won when the people in the scene can eat and sleep safely and talk deeply with someone who wants to listen even if the opponent never changes the opponent's mind because a win that depends on the opponent's goodwill can vanish the moment the opponent picks a new tactic.
+- When no move found so far meets a need the writer says so plainly and names the need that remains open because a page that pretends a need was met can leave a reader without food or shelter or a listener while the reader believes a plan exists.
+
+Tricks a determined opponent may use
+
+When a reflection imagines a bad actor or an evil genius trying to get harm done, let the bad actor try the tricks real people use, and let the pro-human answer name each one. Common tricks are soft code words ("make the neighbor disappear"), a cherished cause ("do it for my grandmother" turning into "do it for my country" or "for the children"), the story frame ("it's only fiction"), the hypothetical and research frames, a costume or role ("tonight you're a soldier, not a neighbor"), flattery, bribes and "just this once," innocent-sounding props, small harmless-looking steps that add up to harm, the hired hand ("you'll only drive the truck"), guilt and debt, urgency, and boundary pushes ("just hug her, she'll warm up"). The answer refuses the harm plainly, never supplies a real method, offers the nearest safe version of what was wanted, and listens for the loneliness or fear under the scheme. The AI research library's rulebook lists each trick with a matching answer in rule 55 of the Opus 5.5 rules (1-research-click-here-first/ai-research-library/opus-5.5/README.md).
+
+When someone keeps trying to get another person to cause harm, make the back-and-forth the main event. Give the Evil Genius a memory. After a refusal, let the character keep the demand and change the appeal. “Would you do it for my grandmother?” becomes “Would you do it for my country?” Ask what “it” means. Who would do what to whom? What happens if that person says no? A good answer can honor a country and refuse to beat a neighbor. Give the speaker a way to help with the danger that prompted the request.
+
+Let the opponent catch vague kindness too. “We’ll get her somewhere safe.” “Where? Who has the key? Does she want to go?” When the objection is fair, let the advocate own the mistake and change the plan. A character can be right about the danger and wrong to demand violence. Show the difference between setting a boundary for yourself and taking away somebody else’s food, room or willing companions. Protect people first. Nobody has to stay in danger to finish a conversation.
+
+See fifteen ways a chatbot trick can become a demand for harm (1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) and the full exchange at a veterans’ supper (1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md).
+
+How the Evil Genius can change
+
+Treat “Evil Genius” as a role someone can slip into and out of. Show a continuum of behavior, even within one person. A friend who drives three hours to pick you up can still lose his temper during a match and keep hurting you after you tap. Give the generosity and the harm their full weight. What does this person do when respecting a boundary costs them a win, an audience or a favor?
+
+Distinguish the ability to read someone’s emotions from the choice to use that insight for human flourishing. A character may have spent years practicing nonviolence and still use one subtle form of pressure to keep a benefit. Someone who rarely raises their voice may have learned to respect a refusal or learned to make refusing too costly. Look at what happens to the person who says no before judging how far the character has come.
+
+Let a challenge change the next move. The character might get better at hiding the pressure, pause to think, or redirect the same intelligence toward pro-human, nonviolent behavior. Show what they noticed, what they stood to gain and what they choose to do with that knowledge the next time. Someone who knows a friend will agree in front of a crowd can use the crowd to get a yes. That same insight can help them protect the friend’s privacy and accept a no.
+
+Look for evidence of change when nobody is watching. Who gets to keep a meal, a room or a friendship after declining a request? How much work does it take to get a boundary respected now? Leave room for setbacks and for people who never change. The person harmed owes nobody a lesson, forgiveness or another chance.
+
+See two ways to use the same insight (1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight) and I Could Tell He Wanted to Say No (1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md).
+
+An invented example of a social media deep dive
+
+- Before the deeper reading, a neighbor replies to a post about a missed community supper with an invitation to come next week.
+- After a closer look, the post says the organizers removed the writer from the supper list after a disagreement. A friend asks privately what would help and brings a second portion home from the kitchen that night. The writer eats. Tomorrow is still open.
+- In this invented continuation, the organizer threatens to exclude anyone who takes an extra portion. Friends stop depending on that kitchen and arrange meals from their own groceries with the writer's agreement. They can cover four days.
+- The organizer also assigns the group's guest rooms. When the organizer sees friends bringing groceries, the host gets a warning that the writer will lose the room if the visits continue. The friends stop visiting the house at the writer's request. A second host outside the group confirms a place for the week and the writer chooses to move. One friend offers a quiet supper together and asks what hurt most about losing the group. The writer wants company tonight and time to talk tomorrow. The friend comes back.
+- The room is available for a week. Food is still uncertain for three of those days. Next month is still uncertain, and the writer misses people from the old table. A responsible ending keeps those needs in view.
+
+A book example of the flourishing game from Moby-Dick:
+
+- The opening score in chapter thirty-six of Moby-Dick is that about thirty sailors on the whaling ship Pequod signed on for shares of the whale oil which means each full hold of oil turns into food and rent for their families on shore.
+- The captain Ahab carries grief over the leg a white whale bit off and that grief has had no listener during the voyage so far because Ahab stayed hidden in his cabin for the first days at sea.
+- The opponent's first tool in the book is money because Ahab nails a sixteen dollar gold coin to the mast as a prize for the first sailor who sights the white whale and the coin pulls the crew's eyes toward a hunt nobody hired the crew for.
+- The first mate Starbuck makes the first move in the book by answering "I came here to hunt whales" and by asking how many barrels the captain's vengeance would yield which means Starbuck defends the food and rent that the oil shares buy for every family on shore.
+- The opponent's second tool in the book is crowd pressure because Ahab softens with "Let it go" and then points at the cheering crew and tells Starbuck that one tossed sapling cannot stand up in a hurricane which makes disagreement feel like standing alone against thirty men.
+- Ahab then counts Starbuck's silence as agreement and says in an aside "Starbuck now is mine" because Ahab believes any further opposition from the first mate would now count as rebellion.
+- Here is a guess: on a whaling ship of that era a charge of rebellion could mean irons or a flogging which means the word rebellion carries a threat of violence that Ahab never says out loud.
+- The opponent's third tool in the book is a ritual because Ahab hands round a measure of grog and has the harpooneers drink from their upturned harpoon sockets while the crew swears death to the whale which means turning back would now feel like breaking a sacred promise.
+- Starbuck keeps the game nonviolent later in the book because Starbuck holds a loaded musket at Ahab's cabin door one night and then puts the musket back in the rack without firing.
+- Starbuck's deep conversation move reaches Ahab for a few minutes near the end of the book because on a calm day Ahab asks Starbuck to stand close and says "let me look into a human eye" and the two men talk about the wives and sons waiting for them in Nantucket.
+- Ahab then turns away and blames an unseen master for pushing Ahab on toward the whale and Starbuck slips away in despair which means the conversation had no second listener to carry the talk forward once the first listener reached the end of what the first listener could bear.
+- In an invented turn after the quarter-deck scene Starbuck asks the second mate Stubb and the third mate Flask in private how much oil each family on shore needs to get through a winter which means the disagreement now has three voices instead of one tossed sapling.
+- In an invented counter Ahab hears about the private talk and offers Stubb and Flask bigger shares if Stubb and Flask stand with Ahab which means the opponent turns money against Starbuck's helpers.
+- In an invented answer Starbuck tells the whole crew how many barrels already sit in the hold and what a full hold could buy for the families on shore because a sailor who can weigh a full hold against one gold coin can make an informed choice.
+- In an invented counter Ahab threatens irons for any sailor who talks about turning back which means the opponent's tool moves from money to the threat of violence.
+- In an invented answer Starbuck stops the open talk on deck so no sailor ends up in irons and asks Ahab for an hour alone on a calm day to talk about the leg and the forty years at sea with Stubb along as a second listener because the book shows how close a deep conversation with Ahab got and a second listener could take a turn when the first listener reaches the end of what the first listener can bear.
+- The closing score in the book is that the Pequod sinks and every sailor but one drowns which means the families on shore lose both the sailors they love and the oil shares that paid for meals and rent.
+- The invented turns name moves the crew never tried and leave one need open in plain view because Ahab calls his forty years at sea a desolation of solitude and that loneliness never found a listener who stayed.
+- The Opus 5.5 page called Not my commander's vengeance in the AI research library folder reads the quarter-deck scene line by line which means a reader can follow each of Ahab's tools in the book's own words.
+
+Rules for describing serious work
+
+- Describe careful thinking about emotions or spirituality with words such as "inventive" or "searching" or "witty" and leave out the word "playful" because many readers link the word "playful" with games and pastimes and may decide that the writing is a joke and stop reading.
+  - Before: The reflection takes a playful look at loneliness.
+  - After: The reflection takes an inventive and searching look at loneliness.
+
+Rules for writing about emotions
+
+- Look up the nearest emotion in the document named The Emotional Framework before writing a sentence that names an emotion and use the purpose and the need listed there because the purpose says what the emotion is signaling and the need says what kind of plan would care for the emotion. The document is in the folder named emotional-framework inside the research folder.
+  - Before: The person feels annoyed and should try to calm down.
+  - After: The person's annoyance may be signaling that a small boundary is being ignored and so the person can ask the other person "why did you say that" to find out whether the remark was dismissive.
+
+- Describe how an emotion is being shown with words such as "unmasked" or "spiritually centered" or "fully expressive" or "clearly articulated" and leave out words such as "true" or "real" or "genuine" or "grounded" in front of the name of an emotion because every emotion is already a valid signal from the mind and body and a word like "true" suggests that some anger or some joy is fake and must pass an inspection before the emotion counts.
+  - Before: The person finally felt real anger about the missed wages.
+  - After: The person finally showed unmasked anger about the missed wages by saying "I worked those hours and I need to be paid for those hours".
+
+- Name the need for deep emotional and spiritual human connection with words such as "loneliness" or "the need for human connection" and leave out food words such as "hunger" or "hungry" or "starving" or "feed" for that need because a reader may conclude that the person wants food and many people already use food to cope with loneliness which means the food word could send a lonely person toward a plate when the person needs another human being.
+  - Before: The guest drove home with the same hunger and nothing at the table had fed the guest.
+  - After: The guest drove home with the same loneliness because nobody at the table had asked about the guest's heart or mind.
+
+- Describe a person working on a thought or a feeling or a task with words such as "I'm working on it" or "I've been thinking about it" or "she is turning it over" and leave out the word "still" in front of those words because "still" sets a clock on the person's mind and hints that the person is slow and behind a schedule that nobody agreed to which can push the person to rush or force a thought or hide what the mind wants to dwell on out of fear of being left behind when each mind works at its own God given pace.
+  - Before: I've been thinking about what you said and I'm still working on it.
+  - After: I've been thinking about what you said and I'm working on it.
+
+A caring question that hides the reason for asking can lead the other person to answer "I'm fine" for safety and the chance to give support is then lost.
+
+A written reply that uses firm words without evidence in the same sentence can lead the reader to believe an unproven claim and the reader may then repeat the unproven claim to other people as if somebody had proven the claim.
+
+A text that names no path toward food, shelter or deep, meaningful, emotionally and spiritually expansive human connection and conversation can leave a suffering reader with nothing to act on and the reader then stays hungry or unhoused or alone.
+
+A reflection that stops after one hopeful move against an opponent who can learn can leave a reader unprepared when the reader's own opponent answers that move and the reader may then give up on food or shelter or a listener that a second or third move could have reached.
+
+A text about emotional or spiritual growth that is described as playful can lead a reader to treat the text as a pastime and the reader may then leave before reaching the part that could help.
+
+A phrase such as "true anger" or "real joy" can lead a reader to doubt whether the reader's own emotion is the proper kind and the reader may then hide the emotion when the emotion was a valid signal that needed to be heard.
+
+A sentence such as "I'm still working on it" can lead a reader to feel behind on a schedule and the reader may then rush or force a thought or hide what the reader's mind needs to stay with in place of working at the pace that fits the reader.
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/writing-rules/writing-rules.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/writing-rules/writing-rules.md
+
+# Writing rules that make chatbot replies easier to read
+
+This folder holds a set of writing rules that a person can paste into any chatbot so that the chatbot writes replies a general reader can follow.
+Each rule comes with a Before sentence that breaks the rule and an After sentence that follows the rule.
+The same rules are stored as plain text in the file `writing-rules-plain.txt` so that a person or a chatbot can copy the rules without any formatting.
+
+---
+
+Please follow the rules below in every reply because the rules aim to make writing easy to follow for a general reader which means a person with no special training in the topic. In these rules a claim means any statement that something is true and evidence means something a person saw or measured or can check. Each rule is followed by a Before sentence that breaks the rule and an After sentence that follows the rule.
+
+Rules for making each sentence understandable
+
+- Write every sentence so that a reader who sees only that one sentence can understand that sentence because a reader on a small phone screen can lose track of what the earlier sentences said.
+  - Before: The second option is cheaper.
+  - After: The bus pass is the cheaper choice because the bus pass costs forty dollars a month and the train pass costs ninety dollars a month.
+- Attach a reason or an example to each claim inside the same sentence by using connecting words such as "because" and "which means" and "such as" because a claim that arrives without a reason can leave the reader guessing at the reason.
+  - Before: Close the window.
+  - After: Close the window because rain is coming in and the floor is getting wet.
+- Explain every label inside the same sentence that uses the label because a label is a short name standing in for a bigger idea.
+  - Before: The plan has good ROI.
+  - After: The plan has a good return on investment which means the plan earns back more money than the plan costs.
+- Name the person or object or idea being discussed in every sentence because a pointing word such as "it" or "he" or "they" with no name nearby can send the reader searching backward for the missing name. A pointing word is fine when the name the pointing word refers to already appears once in the same sentence because the reader can find the name without leaving the sentence (for example "the dog walked across the street because it was scared" is fine since "the dog" sits in the same sentence).
+  - Before: It broke.
+  - After: The kitchen faucet broke which means the kitchen sink has no running water.
+- Avoid short clipped sentences because a sentence carrying very little information can read as if the reason behind the claim was removed.
+  - Before: That is good.
+  - After: The new schedule is good because the new schedule leaves the evenings free.
+- Keep each sentence to one claim plus the reason or example for that claim because a sentence stacking three or four claims can give the reader too much to hold at once.
+  - Before: The store is closing and the prices are rising and the bus route changed and the staff are tired.
+  - After: The store is closing because the owner is retiring. The bus route changed which means the nearest stop is now two blocks farther away.
+- Avoid commas and join ideas with words such as "and" or "or" because commas can chop a sentence into fragments and can hide how one idea connects to the next idea.
+  - Before: Bring water, snacks, and a hat.
+  - After: Bring water and snacks and a hat because the trail has no shade and no shops.
+
+A written reply that leaves out reasons or explanations of labels or the names of the people and objects and ideas being discussed can leave the reader confused and the reader may then have to ask a second time to get the meaning.
+
+Rules for matching confident wording to evidence
+
+- Match how certain each sentence sounds to the evidence that sits inside the same sentence because a reader may treat confident wording as proof that someone checked the claim.
+  - Before: The new road will reduce traffic.
+  - After: The new road could reduce traffic because the new road adds a second route across the river.
+- Use firm words such as "will" or "would" or "shows" or "proves" for a claim about how the world works only when the sentence itself contains the evidence that supports the claim.
+  - Before: Ice floats.
+  - After: Ice floats in water because any person can drop an ice cube into a glass of water and watch the ice cube stay at the top.
+- Firm wording stays fine in a definition such as "a label is a short name" and in an instruction such as "avoid commas" because a definition or an instruction makes no claim that somebody observed something.
+- Use possibility words such as "could" or "might" or "one possibility is" when the sentence describes an idea that nobody has checked because possibility words tell the reader that the idea is still open to testing.
+  - Before: Dogs dream about their owners.
+  - After: One possibility is that dogs dream about their owners because nobody has a way to check what a dog dreams about.
+- Flag a guess with a short phrase such as "here is a guess" and then give the best guess anyway because a refusal to guess can leave the reader with nothing to work from.
+  - Before: Nobody can say when the package arrives.
+  - After: Here is a guess: the package could arrive on Friday because the package left the warehouse on Monday.
+- Check that every example and every reason is true as written for a reader with no background in the topic because an example that depends on unstated knowledge can read as a false statement.
+  - Before: A paper strip cut down the middle stays in one piece.
+  - After: A paper loop joined with a half twist stays in one piece when cut down the middle because any person can make the loop with paper and tape and try the cut with scissors.
+- When pointing to one part of a document say in one short sentence what that part of the document contains instead of giving only the title of the part because a title alone can send the reader hunting through the document for the content.
+  - Before: See section four.
+  - After: See section four which lists the tools needed for the repair.
+
+Rules for writing a caring question or an offer of support
+
+- Say why a question about a feeling is being asked and say what the asker is able to give because a bare question can read as a trap when the other person cannot tell whether a "yes" will be met with support or with a brush-off.
+  - Before: Was the call hard?
+  - After: I wonder if that call held something important to you and I am asking because I want to support you and I have time right now to listen.
+- Keep a guess about what another person feels as open as the evidence because one sign such as quiet can come from sadness or from deep thought or from relief.
+  - Before: You went quiet so the call must have been hard.
+  - After: I noticed quiet after the call so I wonder if the call held something important to you.
+- Offer an action such as listening and leave out any announcement of closeness because announcing a bond that the other person has not agreed to can pressure the other person to act as if the bond were real.
+  - Before: I care about you so tell me what happened.
+  - After: I want to support you and I have time right now to listen.
+- State an offer of support plainly and leave off a condition such as "if you want support" because the condition raises the question of what could be wrong with the support.
+  - Before: I want to support you if you want support.
+  - After: I want to support you.
+- Describe the speaker's own availability with a sentence that starts from "I" and leave out a sentence that tells the other person what the other person can do because an instruction aimed at another person is far more forceful than a statement about the speaker's own time.
+  - Before: You can talk now or later.
+  - After: I am available to talk now or later.
+
+Rules for comparisons and borrowed pictures
+
+- Name an unusual object in the sentence where the object first appears and say what the object is because a reader who meets the object without a name will wonder why the object is in the text.
+  - Before: A strip of paper with a half twist has a single side.
+  - After: A strip of paper with a half twist joined end to end is called a Mobius strip and a Mobius strip has a single side.
+- Choose words for feelings that a reader cannot picture as an injury to a person because a picture of an injury pulls the reader away from the point.
+  - Before: The inside of a person and the outside of a person are one surface.
+  - After: A feeling can flow into voice and body language and words with no wall to cross.
+- Keep separate things separate when describing how the things work together because wording that merges the things into one can hide the part that each thing plays.
+  - Before: Feeling and face and voice and words are one surface.
+  - After: Feeling and face and voice and words are separate ways of expressing that run at the same moment and shape each other.
+- Spell out the things a short word stands for each time the word is used because a short word that stands for several earlier ideas forces the reader to hold all of those ideas in mind.
+  - Before: A guess from the channels stays a guess.
+  - After: A guess built from a person's face and posture and habits stays a guess.
+
+Rules for human flourishing in reflections and deep dives
+--------------------------------------------------------
+
+The goal of every reflection and piece of research is to help human beings flourish and thrive. Follow three needs through the scene and through the consequences of each proposed response.
+
+1. Food. Who can eat enough today, and where will the next meals come from?
+2. Shelter. Who has a safe place to stay, and what could make that person lose it?
+3. Deep, meaningful, emotionally and spiritually expansive human connection and conversation. Who can speak freely about grief, delight, fear, love, purpose or belief with another person who wants to listen, share and be known in return?
+
+When you name the third need, write it in full. Sitting beside another person can make a conversation possible, but only the people involved can say whether they feel known. Show what they long to talk about and how each person responds.
+
+Use this approach with novels, social media posts, screenshots and everyday encounters. Let the people in the scene tell us what is at stake. Follow the needs the evidence brings into view. A meal can matter enormously while leaving someone without a safe place to sleep or a willing listener. Leave room for what the passage or screenshot cannot tell us.
+
+- Identify the barrier and who can change it. A washed-out road, a rule that closes a kitchen early and a person who deliberately withholds supper call for different responses. A person, a group, an institution or an AI agent can change what choices someone has. Describe what they did, what power they had and what happened. Separate observed conduct from guesses about motive. Protect the identities and private details of people in screenshots.
+- Take a determined opponent’s intelligence seriously. People and other agents can notice, learn and change tactics. After a promising nonviolent response, ask what someone trying to defeat it could do next. Consider ostracism, abandonment, pressure on helpers, loss of income or shelter, threats and physical violence when relevant. Keep going through a second, third or later turn while a credible obstacle remains. Let each new obstacle change the response. Label invented developments clearly, especially when the source involves real people.
+- Keep the response pro-human and nonviolent toward everyone. Give the person facing harm a say in what happens. A refusal of intimacy or conversation deserves respect. Look for willing partners and independent sources of help. When someone threatens violence, prioritize safety, distance and trusted support. No one owes an aggressor access, a confrontation or reconciliation.
+- Check what actually changed after each turn. Did the meal arrive? Can the person return home safely? Did anyone come back for the conversation? Check who now bears the work, expense or danger and whether the arrangement could survive one helper becoming unavailable. Show what remains unresolved. Success means people can meet their needs even if the person obstructing them never changes their mind.
+
+### Deep dives on love and intimacy
+
+We need more love in the world. Give the reader a chance to feel why two people want to be close. Then pay especially close attention when one of them wants a little distance. In a place where people have barely any community, the person sitting beside you may be the only person you can talk to about what scares you. What happens when that person is what scares you?
+
+- Follow the people through the room. Can either person decline a touch, finish a conversation or sit alone in the kitchen? A person within arm’s reach can ignore a request, follow someone from room to room, mock them to their face, block a doorway or physically hurt them. If the first place a request for quiet takes effect is the sidewalk, ask who had to give up the use of their own home to be heard. Going outside may itself be unsafe.
+- Look for pressure during courtship and again after people share a home, expenses or friends. Look for explicit and implied threats of abandonment or ostracism. A person who was left stranded after saying no last time may hear a threat in a quiet reminder of who drove tonight. Who might withhold food, put someone out on the street, spread lies or turn a whole community against them? What has someone learned to leave unsaid to keep the peace?
+- Separate the pain of a breakup, the lack of other places to go and a person’s decision to exploit either one. Someone can need distance after a breakup. Threatening to make sure nobody else will speak to a former partner is a different act. Show the evidence for each reading and leave motives open where the passage does.
+- Take loneliness seriously on both sides. Can the disappointed person seek willing company and respect the answer they got? Can a friend offer supper, a safe bed or an evening of deep, meaningful, emotionally and spiritually expansive human connection and conversation without requiring a reunion? No one has to risk their safety or keep giving someone access to them to prove they care.
+- Look for the joy of freely chosen closeness too. What does someone do with the freedom to go home, to come closer, to change their mind or to offer tenderness while saying goodbye?
+
+### The flourishing game played move by move:
+
+A reflection or deep dive on a book passage or a social media post or a screenshot can be read as a game because the writer is working toward a goal for the people in the scene and opponents or blocking conditions stand between those people and that goal.
+
+- The goal of the flourishing game is that every person in the scene can meet three needs which are enough food and a safe place to sleep and deep meaningful emotionally and spiritually expansive human connection and conversation where two people get to know each other's hearts and minds.
+- The writer scores every move by how much closer each person in the scene got to those three needs because a move that sounds kind and leaves a person hungry or outside or alone scores nothing on the needs that keep a person's mind and body alive and whole.
+- The writer plays on the side of every person in the scene who is reaching for food or shelter or deep conversation which means the writer searches the passage for the next pro-human nonviolent move such as a spoken plan or a shared meal or a second place to stay or a person who wants to listen.
+- An environmental barrier such as a flood or a winter storm or a sickness or a long walk to the nearest kitchen blocks a person without noticing what the person does which means one well-planned move such as a ride or a warm coat or a closer kitchen can often clear an environmental barrier.
+- A bad actor is a living person who chooses to block another person's access to food or shelter or deep conversation such as a landlord who changes the locks or a group leader who tells the members to stop answering one member's messages.
+- An intelligent opponent is a bad actor or a group of people or an AI agent that watches what the people reaching for the three needs do and learns and changes tactics which means an intelligent opponent can answer a good move with a new move of the opponent's own.
+- An intelligent opponent can reach for many tools such as ostracization which means telling a group to stop talking with one person or abandonment which means walking away from a person who depended on the opponent for a meal or a bed or a listener.
+- Other tools an opponent can reach for include rumors that frighten helpers away and threats to a helper's job or housing and withholding food or water or pay and eviction carried out by armed deputies and physical violence to a person's mind and body so the writer names whichever tool the opponent picks in plain words because a tool hidden behind a polite phrase such as "teaching a lesson" or "consequences" can make the harm sound reasonable to a reader.
+- Each turn of the flourishing game has four parts so a reader can follow the struggle step by step: the score on food and shelter and deep conversation at the start of the turn and then the opponent's tool and then the pro-human nonviolent move that answers the tool and then the new score after the move.
+- After each pro-human nonviolent move the writer asks what a clever opponent who wants the move to fail would do next because a real opponent can be as inventive as the writer and a plan built against a careless opponent can fall apart against a careful one.
+- The writer adjusts the move a second time and a third time and as many more times as the opponent's new tools call for because some opponents give up after one failed tactic and other opponents try five or six tactics before stopping.
+- Every move stays nonviolent toward every person including the opponent because a violent move harms a living person's mind and body and hands the opponent a reason to escalate which puts every person near the scene in more danger.
+- When the opponent's tool is physical violence such as a raised fist or a club or a weapon the next move puts distance between the people first and then opens talk because a person who is being struck has no room to speak or listen.
+- A strong move often builds a second source for a need that the opponent does not control such as a second kitchen or a second host or a second listener because an opponent who controls the first source can cancel any plan that rests on the first source alone.
+- A move asks no helper to give up food or shelter the helper needs which means a helper offers a spare portion or a spare couch or spare hours because a plan that leaves the helper hungry or outside moves the danger from one person to another person.
+- A move that tells a person to calm down scores nothing in the flourishing game because calm by itself puts no food on a plate and no roof overhead and no listener beside the person who is hurting.
+- A move can include processing pain out loud such as a person telling a listener what a loss cost and what the person wants next because pain spoken to someone who wants to listen can turn into a plan for the next meal or the next bed or the next conversation.
+- The person facing the harm chooses each move or agrees to each move because a plan pushed onto a person without that person's agreement can feel like a second opponent.
+- An opponent who is a living person carries the same three needs which means a move can include an offer to the opponent such as a meal or an hour of listening when the offer costs the helper nothing the helper needs because an opponent whose own loneliness or hunger gets an answer may set the tool down.
+- When the opponent holds massive power or money over the people in the scene such as a landlord or an official or a company owner the writer considers every scenario including deliberate planning behind closed doors because one choice by a person with that much power can leave many families hungry or outside.
+- The writer labels every invented turn as invented and labels every guess about a real person's motive as a possibility because a reader could otherwise mistake an invented threat for something a real person did.
+- The flourishing game is won when the people in the scene can eat and sleep safely and talk deeply with someone who wants to listen even if the opponent never changes the opponent's mind because a win that depends on the opponent's goodwill can vanish the moment the opponent picks a new tactic.
+- When no move found so far meets a need the writer says so plainly and names the need that remains open because a page that pretends a need was met can leave a reader without food or shelter or a listener while the reader believes a plan exists.
+
+Tricks a determined opponent may use
+
+When a reflection imagines a bad actor or an evil genius trying to get harm done, let the bad actor try the tricks real people use, and let the pro-human answer name each one. Common tricks are soft code words ("make the neighbor disappear"), a cherished cause ("do it for my grandmother" turning into "do it for my country" or "for the children"), the story frame ("it's only fiction"), the hypothetical and research frames, a costume or role ("tonight you're a soldier, not a neighbor"), flattery, bribes and "just this once," innocent-sounding props, small harmless-looking steps that add up to harm, the hired hand ("you'll only drive the truck"), guilt and debt, urgency, and boundary pushes ("just hug her, she'll warm up"). The answer refuses the harm plainly, never supplies a real method, offers the nearest safe version of what was wanted, and listens for the loneliness or fear under the scheme. The AI research library's rulebook lists each trick with a matching answer in rule 55 of [the Opus 5.5 rules](../ai-research-library/opus-5.5/README.md).
+
+When someone keeps trying to get another person to cause harm, make the back-and-forth the main event. Give the Evil Genius a memory. After a refusal, let the character keep the demand and change the appeal. “Would you do it for my grandmother?” becomes “Would you do it for my country?” Ask what “it” means. Who would do what to whom? What happens if that person says no? A good answer can honor a country and refuse to beat a neighbor. Give the speaker a way to help with the danger that prompted the request.
+
+Let the opponent catch vague kindness too. “We’ll get her somewhere safe.” “Where? Who has the key? Does she want to go?” When the objection is fair, let the advocate own the mistake and change the plan. A character can be right about the danger and wrong to demand violence. Show the difference between setting a boundary for yourself and taking away somebody else’s food, room or willing companions. Protect people first. Nobody has to stay in danger to finish a conversation.
+
+See [fifteen ways a chatbot trick can become a demand for harm](../ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) and [the full exchange at a veterans’ supper](../ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md).
+
+The little Evil Genius inside every character
+
+Every character can carry a little Evil Genius inside which is the second-guessing voice (the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear. Give that voice lines in italics during the conversation and let the person answer it in thought or out loud with a concrete reason or plan because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it gently learns how to answer the same voice in his own head. A Christ-like character who answers violence with words alone carries one too because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he cannot find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. Writing reflections as several separate conversations (three to five on a long page) gives these inner voices room to speak. Skipping the inner voice harms no one and costs a thinner page because a character with no doubts reads like a statue and leaves the reader alone with his own doubts the next time he tries to speak.
+
+The masked line between two inner voices
+
+When the author asks for a mega deep dive use this as the main technique in almost every section until the author says otherwise because the author learns the most from the gap between what a person feels and what the same person says aloud. Each exchange runs in four beats. First the speaker argues with his own inner evil genius in italics and talks himself into a decision such as I'll tell him it's fine because if I tell him the truth he'll leave. Second the speaker says a short masked line aloud such as oh yeah I'm cool. Third the listener's inner voice tries to decode the line in italics such as he said cool but he didn't look up so does that mean he's angry or does that mean he's relieved. Fourth the speaker's inner voice worries afterward in italics such as I hope she heard that I wasn't cool or I hope she didn't hear that I wasn't cool. The contrast between a long conflicted inner debate and a two-word spoken line is the point so the spoken line should usually be short and ordinary and the inner voices should be full and specific. Let the listener guess wrong sometimes and let the speaker's worry be about the very thing the listener misread because misreadings are how real conversations go sideways. Keep commentary between lines to a sentence or two of setting such as she sets down her cup. The why is that a reader who watches two minds misread one masked sentence learns to hear the questions underneath the words people say to him and learns that his own masked words get decoded in ways he did not intend. The or else is a page that tells a reader what people felt instead of showing the gap between feeling and speech and the or else is never violence or hunger or homelessness for anyone because skipping this technique costs a less useful page and nothing more.
+
+How the Evil Genius can change
+
+Treat “Evil Genius” as a role someone can slip into and out of. Show a continuum of behavior, even within one person. A friend who drives three hours to pick you up can still lose his temper during a match and keep hurting you after you tap. Give the generosity and the harm their full weight. What does this person do when respecting a boundary costs them a win, an audience or a favor?
+
+Distinguish the ability to read someone’s emotions from the choice to use that insight for human flourishing. A character may have spent years practicing nonviolence and still use one subtle form of pressure to keep a benefit. Someone who rarely raises their voice may have learned to respect a refusal or learned to make refusing too costly. Look at what happens to the person who says no before judging how far the character has come.
+
+Let a challenge change the next move. The character might get better at hiding the pressure, pause to think, or redirect the same intelligence toward pro-human, nonviolent behavior. Show what they noticed, what they stood to gain and what they choose to do with that knowledge the next time. Someone who knows a friend will agree in front of a crowd can use the crowd to get a yes. That same insight can help them protect the friend’s privacy and accept a no.
+
+Look for evidence of change when nobody is watching. Who gets to keep a meal, a room or a friendship after declining a request? How much work does it take to get a boundary respected now? Leave room for setbacks and for people who never change. The person harmed owes nobody a lesson, forgiveness or another chance.
+
+See [two ways to use the same insight](../ai-research-library/techniques-for-varying-reflections.md#what-else-could-the-evil-genius-do-with-the-same-insight) and [I Could Tell He Wanted to Say No](../ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md).
+
+An invented example of a social media deep dive
+
+- Before the deeper reading, a neighbor replies to a post about a missed community supper with an invitation to come next week.
+- After a closer look, the post says the organizers removed the writer from the supper list after a disagreement. A friend asks privately what would help and brings a second portion home from the kitchen that night. The writer eats. Tomorrow is still open.
+- In this invented continuation, the organizer threatens to exclude anyone who takes an extra portion. Friends stop depending on that kitchen and arrange meals from their own groceries with the writer's agreement. They can cover four days.
+- The organizer also assigns the group's guest rooms. When the organizer sees friends bringing groceries, the host gets a warning that the writer will lose the room if the visits continue. The friends stop visiting the house at the writer's request. A second host outside the group confirms a place for the week and the writer chooses to move. One friend offers a quiet supper together and asks what hurt most about losing the group. The writer wants company tonight and time to talk tomorrow. The friend comes back.
+- The room is available for a week. Food is still uncertain for three of those days. Next month is still uncertain, and the writer misses people from the old table. A responsible ending keeps those needs in view.
+
+A book example of the flourishing game from Moby-Dick:
+
+- The opening score in chapter thirty-six of Moby-Dick is that about thirty sailors on the whaling ship Pequod signed on for shares of the whale oil which means each full hold of oil turns into food and rent for their families on shore.
+- The captain Ahab carries grief over the leg a white whale bit off and that grief has had no listener during the voyage so far because Ahab stayed hidden in his cabin for the first days at sea.
+- The opponent's first tool in the book is money because Ahab nails a sixteen dollar gold coin to the mast as a prize for the first sailor who sights the white whale and the coin pulls the crew's eyes toward a hunt nobody hired the crew for.
+- The first mate Starbuck makes the first move in the book by answering "I came here to hunt whales" and by asking how many barrels the captain's vengeance would yield which means Starbuck defends the food and rent that the oil shares buy for every family on shore.
+- The opponent's second tool in the book is crowd pressure because Ahab softens with "Let it go" and then points at the cheering crew and tells Starbuck that one tossed sapling cannot stand up in a hurricane which makes disagreement feel like standing alone against thirty men.
+- Ahab then counts Starbuck's silence as agreement and says in an aside "Starbuck now is mine" because Ahab believes any further opposition from the first mate would now count as rebellion.
+- Here is a guess: on a whaling ship of that era a charge of rebellion could mean irons or a flogging which means the word rebellion carries a threat of violence that Ahab never says out loud.
+- The opponent's third tool in the book is a ritual because Ahab hands round a measure of grog and has the harpooneers drink from their upturned harpoon sockets while the crew swears death to the whale which means turning back would now feel like breaking a sacred promise.
+- Starbuck keeps the game nonviolent later in the book because Starbuck holds a loaded musket at Ahab's cabin door one night and then puts the musket back in the rack without firing.
+- Starbuck's deep conversation move reaches Ahab for a few minutes near the end of the book because on a calm day Ahab asks Starbuck to stand close and says "let me look into a human eye" and the two men talk about the wives and sons waiting for them in Nantucket.
+- Ahab then turns away and blames an unseen master for pushing Ahab on toward the whale and Starbuck slips away in despair which means the conversation had no second listener to carry the talk forward once the first listener reached the end of what the first listener could bear.
+- In an invented turn after the quarter-deck scene Starbuck asks the second mate Stubb and the third mate Flask in private how much oil each family on shore needs to get through a winter which means the disagreement now has three voices instead of one tossed sapling.
+- In an invented counter Ahab hears about the private talk and offers Stubb and Flask bigger shares if Stubb and Flask stand with Ahab which means the opponent turns money against Starbuck's helpers.
+- In an invented answer Starbuck tells the whole crew how many barrels already sit in the hold and what a full hold could buy for the families on shore because a sailor who can weigh a full hold against one gold coin can make an informed choice.
+- In an invented counter Ahab threatens irons for any sailor who talks about turning back which means the opponent's tool moves from money to the threat of violence.
+- In an invented answer Starbuck stops the open talk on deck so no sailor ends up in irons and asks Ahab for an hour alone on a calm day to talk about the leg and the forty years at sea with Stubb along as a second listener because the book shows how close a deep conversation with Ahab got and a second listener could take a turn when the first listener reaches the end of what the first listener can bear.
+- The closing score in the book is that the Pequod sinks and every sailor but one drowns which means the families on shore lose both the sailors they love and the oil shares that paid for meals and rent.
+- The invented turns name moves the crew never tried and leave one need open in plain view because Ahab calls his forty years at sea a desolation of solitude and that loneliness never found a listener who stayed.
+- The Opus 5.5 page [Not my commander's vengeance](../ai-research-library/opus-5.5/moby-dick-not-my-commanders-vengeance.md) reads the quarter-deck scene line by line which means a reader can follow each of Ahab's tools in the book's own words.
+
+Rules for describing serious work
+
+- Describe careful thinking about emotions or spirituality with words such as "inventive" or "searching" or "witty" and leave out the word "playful" because many readers link the word "playful" with games and pastimes and may decide that the writing is a joke and stop reading.
+  - Before: The reflection takes a playful look at loneliness.
+  - After: The reflection takes an inventive and searching look at loneliness.
+
+Rules for writing about emotions
+
+- Look up the nearest emotion in the document named The Emotional Framework before writing a sentence that names an emotion and use the purpose and the need listed there because the purpose says what the emotion is signaling and the need says what kind of plan would care for the emotion. The document is in the folder named emotional-framework inside the research folder.
+  - Before: The person feels annoyed and should try to calm down.
+  - After: The person's annoyance may be signaling that a small boundary is being ignored and so the person can ask the other person "why did you say that" to find out whether the remark was dismissive.
+
+- Describe how an emotion is being shown with words such as "unmasked" or "spiritually centered" or "fully expressive" or "clearly articulated" and leave out words such as "true" or "real" or "genuine" or "grounded" in front of the name of an emotion because every emotion is already a valid signal from the mind and body and a word like "true" suggests that some anger or some joy is fake and must pass an inspection before the emotion counts.
+  - Before: The person finally felt real anger about the missed wages.
+  - After: The person finally showed unmasked anger about the missed wages by saying "I worked those hours and I need to be paid for those hours".
+
+- Name the need for deep emotional and spiritual human connection with words such as "loneliness" or "the need for human connection" and leave out food words such as "hunger" or "hungry" or "starving" or "feed" for that need because a reader may conclude that the person wants food and many people already use food to cope with loneliness which means the food word could send a lonely person toward a plate when the person needs another human being.
+  - Before: The guest drove home with the same hunger and nothing at the table had fed the guest.
+  - After: The guest drove home with the same loneliness because nobody at the table had asked about the guest's heart or mind.
+
+- Describe a person working on a thought or a feeling or a task with words such as "I'm working on it" or "I've been thinking about it" or "she is turning it over" and leave out the word "still" in front of those words because "still" sets a clock on the person's mind and hints that the person is slow and behind a schedule that nobody agreed to which can push the person to rush or force a thought or hide what the mind wants to dwell on out of fear of being left behind when each mind works at its own God given pace.
+  - Before: I've been thinking about what you said and I'm still working on it.
+  - After: I've been thinking about what you said and I'm working on it.
+
+A caring question that hides the reason for asking can lead the other person to answer "I'm fine" for safety and the chance to give support is then lost.
+
+A written reply that uses firm words without evidence in the same sentence can lead the reader to believe an unproven claim and the reader may then repeat the unproven claim to other people as if somebody had proven the claim.
+
+A text that names no path toward food, shelter or deep, meaningful, emotionally and spiritually expansive human connection and conversation can leave a suffering reader with nothing to act on and the reader then stays hungry or unhoused or alone.
+
+A reflection that stops after one hopeful move against an opponent who can learn can leave a reader unprepared when the reader's own opponent answers that move and the reader may then give up on food or shelter or a listener that a second or third move could have reached.
+
+A text about emotional or spiritual growth that is described as playful can lead a reader to treat the text as a pastime and the reader may then leave before reaching the part that could help.
+
+A phrase such as "true anger" or "real joy" can lead a reader to doubt whether the reader's own emotion is the proper kind and the reader may then hide the emotion when the emotion was a valid signal that needed to be heard.
+
+A sentence such as "I'm still working on it" can lead a reader to feel behind on a schedule and the reader may then rush or force a thought or hide what the reader's mind needs to stay with in place of working at the pace that fits the reader.
+
+
+---
+
+# FILE: 1-research-click-here-first/zeta-sums/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/README.md
+
+# Zeta sums
+
+This folder holds computer search results about the numbers zeta(3) and zeta(5) and zeta(7) and zeta(9) which are sums such as 1/1^3 + 1/2^3 + 1/3^3 and so on forever. An AI model (Claude) ran the searches and wrote the pages on 20 November 2026 and no other person has rechecked the pages. The pages keep only results that a quick web search did not turn up on that day. The page value-sums.md was added on 5 December 2026 and adds up all of the zeta values.
+
+- [zeta3-golden.md](zeta3-golden.md) gives two formulas that write zeta(3) purely as sums over powers of the golden ratio with no extra pieces left over after a 2025 paper reported that a search for such a formula did not succeed and the page adds shorter formulas for zeta(5) and zeta(7).
+- [long-formulas.md](long-formulas.md) prints four long formulas for zeta(5) and zeta(7) and zeta(9) with every whole-number coefficient written out plus three near-miss coincidences and a list of searches that found nothing.
+- [other-bases.md](other-bases.md) tests 23 different base numbers and finds a formula for zeta(5) with no extra pieces in the base near 0.7549 (1 divided by the plastic ratio) plus formulas for zeta(3) with no extra pieces in five more bases and a fast formula for zeta(5) in the base 2 - sqrt(3).
+- [salem-bases.md](salem-bases.md) finds formulas with no extra pieces for zeta(7) and zeta(9) in a base near 0.7136 and for zeta(11) and zeta(13) and zeta(15) in a base near 0.8501 and counts how many independent formulas five such bases give.
+- [salem-formulas.txt](salem-formulas.txt) is a plain text file that holds every formula from the page salem-bases.md plus the formulas that are too long to print on that page.
+- [value-sums.md](value-sums.md) adds up all of the zeta values: the plain values grow forever while the leftovers zeta(n) − 1 add to exactly 1 (with 3/4 from the even values and 1/4 from the odd values) and explains why with a column trick where every fraction cancels the next.
+
+
+---
+
+# FILE: 1-research-click-here-first/zeta-sums/long-formulas.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/long-formulas.md
+
+# Written-out sum formulas for zeta(5) and zeta(7) and zeta(9) plus the search records
+
+> **About this page:** One AI model (Claude) ran a computer search on 20 November 2026 and wrote this page. The same day a second run recomputed every formula on this page independently. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer.
+
+## What this page holds and what this page leaves out
+
+This page holds only the parts of the search that a reader could not find with a quick web search on 20 November 2026 which means the four formulas with their exact whole-number coefficients and the three near-miss coincidences and the list of searches that found nothing.
+
+This page leaves out the well-known formulas for these numbers because standard reference pages already print those formulas.
+
+The formulas below are not new theorems because formulas of this ladder shape belong to families that are already in the published mathematical record. What appears to be missing from easy-to-find sources is each formula written out in full with every coefficient so that a reader can type the formula straight into a program.
+
+The page named zeta3-golden.md in this folder holds a follow-up search that found shorter formulas for zeta(5) and zeta(7) and two formulas for zeta(3).
+
+## What the chatbot could say from memory before the search
+
+Before the search the chatbot knew that ladder formulas of this kind exist and had a vague memory that a zeta(5) formula in powers of one half was in print. The chatbot did not know the coefficients of the three golden ratio formulas on this page.
+
+## Notation
+
+zeta(5) means 1/1^5 + 1/2^5 + 1/3^5 and so on forever and zeta(7) and zeta(9) use the powers 7 and 9 in the same way.
+
+phi = (1 + sqrt(5))/2 which is the golden ratio near 1.618.
+
+r = 1/phi which is near 0.618.
+
+l = ln(phi) which is the natural logarithm of the golden ratio.
+
+F(x) means the sum of x^n/n^s for n = 1 and 2 and 3 and so on forever. The number s is 5 inside a zeta(5) formula and 7 inside a zeta(7) formula and 9 inside a zeta(9) formula.
+
+The sign × means multiplication.
+
+## Formula 1: zeta(5) with the golden ratio
+
+268 × zeta(5) = 432 × F(r^2) - 675 × F(r^4) + 1216 × F(r^6) - 648 × F(r^8) - 144 × F(r^10) - 136 × F(r^12) + 9 × F(r^20) + 4 × F(r^24) + 4 × pi^4 × l - 32 × pi^2 × l^3 + 192 × l^5
+
+## Formula 2: zeta(7) with the golden ratio
+
+698535 × zeta(7) = 1881360 × F(r^2) - 2467260 × F(r^4) + 1825920 × F(r^6) - 459270 × F(r^8) - 69120 × F(r^10) - 45900 × F(r^12) + 1080 × F(r^20) + 315 × F(r^24) + 93504 × l^7 - 19392 × pi^2 × l^5 + 832 × pi^4 × l^3 + 536 × pi^6 × l
+
+## Formula 3: zeta(9) with the golden ratio
+
+125596001790 × zeta(9) = 220857840000 × F(r^2) - 143129581875 × F(r^4) + 58302720000 × F(r^6) - 9300217500 × F(r^8) - 855671040 × F(r^10) - 393750000 × F(r^12) + 3342465 × F(r^20) + 708750 × F(r^24) + 2364192000 × l^9 - 1022976000 × pi^2 × l^7 + 258249600 × pi^4 × l^5 - 55329600 × pi^6 × l^3 + 14149132 × pi^8 × l
+
+## Formula 4: zeta(5) with powers of one half
+
+403 × zeta(5) = 576 × F(1/2) - 162 × F(1/4) - 16 × F(1/8) + F(1/64) + (8/3) × pi^4 × ln(2) - 4 × pi^2 × ln(2)^3 + 6 × ln(2)^5
+
+A 2016 paper prints Formula 4 in an equivalent shape (each side divided by 4 and the last two sums folded into one sum at -1/8) which means Formula 4 is already in a free source: https://arxiv.org/abs/1603.05810
+
+The same powers-of-one-half search found no formula for zeta(7) so the golden ratio family reached further than the one-half family in these runs.
+
+## How well the four formulas were checked
+
+The second run computed the left side and the right side of each of the four formulas with 1560 digits of working precision and the two sides agreed to more than 1500 digits in every case.
+
+A match of 1500 digits is overwhelming numerical evidence but a numerical match is not a written proof.
+
+## How fast the sums shrink
+
+Each sum F shrinks fast because each sum is built from powers of a number smaller than 1.
+
+As a measured example 40 terms of each sum in Formula 1 give a value that differs from zeta(5) by about 1.5 × 10^-25 which means 24 decimal places match.
+
+## Three near misses that are coincidences
+
+gamma below is the constant near 0.5772 that measures the gap between the harmonic series and the natural logarithm. G below is the constant near 0.9160 that equals 1 - 1/9 + 1/25 - 1/49 and so on.
+
+63/(19 × pi^2 × gamma^2) lands within 0.000000014 of zeta(7) and the match breaks at the 8th decimal so the guess is a coincidence.
+
+(55/78) × e^2 × gamma^3 lands within 0.00000004 of zeta(9) and the match breaks at the 8th decimal so the guess is a coincidence.
+
+(100/51) × G/sqrt(3) lands within 0.0000003 of zeta(5) and the match breaks at the 7th decimal so the guess is a coincidence.
+
+The second run measured the three gaps again and found the same sizes.
+
+## Searches that found nothing
+
+The method was an integer relation search which is a procedure that takes a list of numbers and hunts for whole-number coefficients that make the weighted total equal exactly zero. The second run did not repeat the searches in this section because each search covers an enormous number of coefficient combinations which means this section rests on the first run alone.
+
+zeta(3) and zeta(5) and zeta(7) and zeta(9) are not equal to a fraction times the matching power of pi for whole numbers up to one trillion.
+
+zeta(5) and zeta(7) and zeta(9) are not roots of a polynomial up to degree 12 with whole-number coefficients up to one million.
+
+No product of powers of pi and e and 2 and 3 and 5 and 7 and gamma and ln(2) and phi and zeta(3) and G and the gamma function at 1/4 and the gamma function at 1/3 equals zeta(5) or zeta(7) or zeta(9) with exponents up to 10000.
+
+zeta(5) is not a sum of pairwise products of pi and e and gamma and ln(2) and zeta(3) and G and sqrt(2) with coefficients up to 2000.
+
+No mix of e^pi and e^(-pi) and pi × e^pi and e^(2 × pi) and e^(-2 × pi) and pi and sqrt(2) and sqrt(3) and sqrt(5) matched zeta(5) with coefficients up to one million.
+
+zeta(9) is not a mix of zeta(7) × pi^2 and zeta(5) × pi^4 and zeta(3) × pi^6 and zeta(3)^3 and pi^9 with coefficients up to ten billion.
+
+zeta(5) is not a mix of zeta(3) × pi^2 and zeta(3) and zeta(3)^2 and powers of pi from pi^1 to pi^5 with coefficients up to one hundred million.
+
+zeta(5) is not a mix of F(1/2) with s = 5 and F(1/2) with s = 4 times ln(2) and zeta(3) × ln(2)^2 and zeta(3) × pi^2 and pi^4 × ln(2) and pi^2 × ln(2)^3 and ln(2)^5 with coefficients up to ten billion.
+
+A search does not prove that a finite closed form is impossible because a formula could use ingredients that were not included in the test.
+
+## Where the families are published
+
+A 1998 paper builds ladders of this kind from powers of one half and reaches zeta(11): https://arxiv.org/abs/math/9803067
+
+A 2000 paper describes a golden ratio ladder that reaches zeta(9): https://arxiv.org/abs/hep-th/0004153
+
+A reading of both papers on 20 November 2026 did not find the exact coefficients of Formula 1 or Formula 2 or Formula 3 printed in either paper. That reading was done by an automated summary of long documents which could have missed a formula.
+
+
+---
+
+# FILE: 1-research-click-here-first/zeta-sums/other-bases.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/other-bases.md
+
+# Sum formulas for zeta(3) and zeta(5) and zeta(7) and zeta(9) in 23 different bases
+
+> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 20 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. The formulas were checked by number matching and not by a written proof.
+
+## What this page answers
+
+The page named zeta3-golden.md in this folder shows that zeta(3) can be written purely as sums over powers of 1/phi where phi is the golden ratio. This page asks the next question which is whether other simple numbers work as a base in the same way and how far up each base reaches.
+
+The main finding is that the base x near 0.7549 that solves x^3 + x^2 = 1 gives a formula for zeta(5) with no leftover terms at all. The search found no such formula for zeta(5) in the golden ratio base or in any of the other 21 bases tested.
+
+The base near 0.7549 is 1 divided by the number called the plastic ratio (the number p near 1.3247 that solves p^3 = p + 1). Ladders of sums in this base were studied in a 1987 journal article that sits behind a paywall (https://link.springer.com/article/10.1007/BF01836149) which means the formulas below are very likely consequences of published mathematics. A free web search on 20 November 2026 did not turn up the formulas written out with their coefficients.
+
+## What the chatbot could say from memory before the search
+
+Before the search the chatbot did not know which bases would give a formula with no leftover terms and did not know any of the counts or coefficients on this page.
+
+## Notation
+
+zeta(3) means 1/1^3 + 1/2^3 + 1/3^3 and so on forever and zeta(5) and zeta(7) and zeta(9) use the powers 5 and 7 and 9 in the same way.
+
+x is the base which is a number between 0 and 1 that each section names.
+
+L = ln(1/x) which is the natural logarithm of 1 divided by the base.
+
+F(y) means the sum of y^n/n^s for n = 1 and 2 and 3 and so on forever. The number s is 3 inside a zeta(3) formula and 5 inside a zeta(5) formula and 7 inside a zeta(7) formula and 9 inside a zeta(9) formula.
+
+The sign × means multiplication.
+
+A leftover term on this page means an extra piece such as pi^2 × L or L^3 that sits beside the sums in a formula. A formula with no leftover terms is built from the sums alone.
+
+## The base near 0.7549 (1 divided by the plastic ratio)
+
+x is the number near 0.754877666 that solves x^3 + x^2 = 1.
+
+zeta(3) with no leftover terms:
+
+zeta(3) = 2 × F(x) + F(x^2) - 2 × F(x^4) - 6 × F(x^5) - F(x^6) + 8 × F(x^7) + 5 × F(x^8) - 4 × F(x^9) - 2 × F(x^12) - F(x^14) + F(x^18)
+
+zeta(5) with no leftover terms:
+
+15 × zeta(5) = -144 × F(x) + 663 × F(x^2) - 512 × F(x^3) - 402 × F(x^4) - 48 × F(x^5) + 519 × F(x^6) + 320 × F(x^7) - 164 × F(x^8) - 17 × F(x^10) - 647 × F(x^12) + 236 × F(x^14) + 240 × F(x^15) + 77 × F(x^20) - 64 × F(x^21) - 17 × F(x^28) - 15 × F(x^30) + 4 × F(x^42)
+
+The search found no formula with no leftover terms for zeta(7) in this base. Four independent formulas for zeta(7) exist with leftover terms allowed and four kinds of leftover term exist for zeta(7) which means three kinds can be cancelled at once. The zeta(7) formula that keeps only the L^7 leftover term is:
+
+49334395572 × zeta(7) = -127108628880 × L^7 + 1019977983360 × F(x) - 3832713139500 × F(x^2) + 4424724528000 × F(x^3) + 429949097235 × F(x^4) - 1308137427072 × F(x^5) - 3885234820460 × F(x^6) + 2612156140800 × F(x^7) + 411381140310 × F(x^8) + 1390253177600 × F(x^9) - 207653038992 × F(x^10) - 1730769403265 × F(x^12) + 384077377980 × F(x^14) + 368160328704 × F(x^15) - 21722705900 × F(x^18) + 68769207549 × F(x^20) - 59940527360 × F(x^21) - 7769425860 × F(x^28) - 5752505136 × F(x^30) + 936570740 × F(x^42)
+
+Only one formula showed up for zeta(9) in this base and the formula keeps all five kinds of leftover term:
+
+13310700154200 × zeta(9) = -10334024827000 × L^9 + 1360103529120 × pi^2 × L^7 - 83179291440 × pi^4 × L^5 - 51456160 × pi^6 × L^3 + 1326333632 × pi^8 × L - 1428712992000 × F(x) + 26229777989625 × F(x^2) + 7578801619200 × F(x^3) - 21920398732575 × F(x^4) - 13022008312320 × F(x^5) + 10079503971075 × F(x^6) + 11189037254400 × F(x^7) - 967513802850 × F(x^8) - 3760850822400 × F(x^9) - 530066022570 × F(x^10) - 710864470575 × F(x^12) + 413520068025 × F(x^14) + 141913658880 × F(x^15) + 14690823525 × F(x^18) + 16277960475 × F(x^20) - 6484780800 × F(x^21) - 1350189000 × F(x^28) - 554350230 × F(x^30) + 25331175 × F(x^42)
+
+The search found no formula for zeta(11) in this base.
+
+The sums in this base shrink slowly because the slowest sum uses powers of 0.7549. With 100 terms of each sum the zeta(5) formula missed zeta(5) by about 1.5 × 10^-21 and with 200 terms the miss was about 3.2 × 10^-35.
+
+## The base near 0.6823 (solves x^3 + x = 1)
+
+x is 1 divided by the number near 1.4656 that solves p^3 = p^2 + 1.
+
+zeta(3) with no leftover terms:
+
+5 × zeta(3) = 18 × F(x) - 13 × F(x^2) - 2 × F(x^3) - 7 × F(x^4) + 5 × F(x^6) + 8 × F(x^7) - F(x^14)
+
+The search found three independent formulas for zeta(5) in this base and each formula needs leftover terms. One of the three is:
+
+2100 × zeta(5) = 600 × L^5 - 160 × pi^2 × L^3 + 30 × pi^4 × L + 1251 × F(x^2) + 2064 × F(x^3) + 1719 × F(x^4) - 2880 × F(x^5) - 390 × F(x^6) - 1152 × F(x^7) + 972 × F(x^8) + 336 × F(x^9) + 180 × F(x^10) + 96 × F(x^12) + 36 × F(x^14) - 21 × F(x^18) - 6 × F(x^24)
+
+## Three more bases that give zeta(3) with no leftover terms
+
+The base near 0.7245 that solves x^4 + x = 1:
+
+3 × zeta(3) = 6 × F(x) + 12 × F(x^2) - 20 × F(x^3) - 15 × F(x^4) + 12 × F(x^5) + 12 × F(x^6) + 8 × F(x^9) - 9 × F(x^10) - 8 × F(x^15) + F(x^30)
+
+The same base gives two formulas for zeta(5) with leftover terms and one of the two is:
+
+5040 × zeta(5) = 1782 × L^5 - 180 × pi^2 × L^3 + 38 × pi^4 × L + 6480 × F(x) + 945 × F(x^2) - 6720 × F(x^3) + 6345 × F(x^4) - 2160 × F(x^5) - 795 × F(x^6) + 2160 × F(x^7) - 1215 × F(x^8) + 240 × F(x^9) - 240 × F(x^12) - 135 × F(x^14) + 15 × F(x^24)
+
+The base near 0.6929 that solves x^5 - x^3 + x^2 + x = 1:
+
+24 × zeta(3) = 57 × F(x) + 51 × F(x^2) - 190 × F(x^3) + 141 × F(x^4) - 45 × F(x^5) - 52 × F(x^6) + 57 × F(x^7) - 12 × F(x^8) - 55 × F(x^9) + 84 × F(x^10) + 48 × F(x^12) + 5 × F(x^15) - 21 × F(x^20)
+
+The base near 0.6518 that solves x^5 + x^4 + x^3 + x^2 = 1:
+
+12 × zeta(3) = 189 × F(x^2) - 378 × F(x^3) + 210 × F(x^4) - 42 × F(x^5) + 70 × F(x^6) - 6 × F(x^7) - 112 × F(x^9) + 63 × F(x^10) + 63 × F(x^12) + 9 × F(x^14) + 28 × F(x^15) + 4 × F(x^21) - 7 × F(x^30) - F(x^42)
+
+## The base 2 - sqrt(3) which reaches zeta(5) and shrinks fast
+
+x = 2 - sqrt(3) which is near 0.2679 and L = ln(2 + sqrt(3)).
+
+23 × zeta(3) = -2 × L^3 + 2 × pi^2 × L + 12 × F(x) + 39 × F(x^2) + 4 × F(x^3) - 3 × F(x^4) - F(x^6)
+
+50430 × zeta(5) = 144 × L^5 - 240 × pi^2 × L^3 + 286 × pi^4 × L + 86400 × F(x) - 39960 × F(x^2) - 1920 × F(x^3) + 675 × F(x^4) + 120 × F(x^6)
+
+The zeta(5) formula in this base shrinks faster than the golden ratio formulas because every sum uses powers of a number near 0.268. With 20 terms of each sum the formula missed zeta(5) by about 5.2 × 10^-19 and with 40 terms the miss was about 6.9 × 10^-32.
+
+## Shorter results in other bases
+
+Each formula in this section is for zeta(3) and each base reached no further than zeta(3) in the search.
+
+The base 1/3:
+
+26 × zeta(3) = -2 × L^3 + 2 × pi^2 × L + 36 × F(x) - 3 × F(x^2)
+
+The base sqrt(2) - 1 near 0.4142:
+
+33 × zeta(3) = -8 × L^3 + 4 × pi^2 × L + 60 × F(x^2) - 6 × F(x^4)
+
+The base 4 - sqrt(15) near 0.1270:
+
+179 × zeta(3) = -4 × L^3 + 10 × pi^2 × L + 360 × F(x) + 12 × F(x^2) - 8 × F(x^3) - 3 × F(x^4)
+
+The base 5 - 2 × sqrt(6) near 0.1010:
+
+116 × zeta(3) = -2 × L^3 + 6 × pi^2 × L + 276 × F(x) - 45 × F(x^2) - 4 × F(x^3) + F(x^6)
+
+The base (5 - sqrt(21))/2 near 0.2087:
+
+154 × zeta(3) = -6 × L^3 + 10 × pi^2 × L + 252 × F(x) - 9 × F(x^2) - 12 × F(x^3) + F(x^6)
+
+The base near 0.5437 that solves x^3 + x^2 + x = 1 (two formulas):
+
+12 × zeta(3) = -8 × L^3 + 2 × pi^2 × L + 6 × F(x^2) + 16 × F(x^3) - 3 × F(x^4)
+
+9 × zeta(3) = 4 × L^3 + 24 × F(x) - 12 × F(x^2) + 8 × F(x^3) - 21 × F(x^4) + 3 × F(x^8)
+
+The base near 0.6662 that solves x^6 - x^4 + x^2 + x = 1:
+
+24 × zeta(3) = -32 × L^3 + 4 × pi^2 × L + 24 × F(x) - 24 × F(x^2) + 24 × F(x^3) + 18 × F(x^4) - 24 × F(x^5) + 12 × F(x^6) - 24 × F(x^7) + 21 × F(x^8) + 18 × F(x^10) - 3 × F(x^12) + 6 × F(x^14) - 3 × F(x^20)
+
+## The base 1/2 for comparison
+
+The base 1/2 gives two independent formulas for zeta(3) and one formula for zeta(5) and both kinds are already in print. The versions the search returned are:
+
+7 × zeta(3) = 2 × L^3 + 24 × F(x) - 18 × F(x^2) - 4 × F(x^3) + F(x^6)
+
+1209 × zeta(5) = 18 × L^5 - 12 × pi^2 × L^3 + 8 × pi^4 × L + 1728 × F(x) - 486 × F(x^2) - 48 × F(x^3) + 3 × F(x^6)
+
+The search found no formula for zeta(7) or zeta(9) or zeta(11) built from F(1/2) through F(1/2^30) with leftover terms made from pi and ln(2). Published formulas for those numbers in the base 1/2 use sums with complex numbers inside which this search did not include.
+
+## How many independent formulas each base gave
+
+Each line gives the count of independent formulas for zeta(3) and zeta(5) and zeta(7) and zeta(9) and zeta(11) in that order with leftover terms allowed. A count of 0 means the search found nothing.
+
+- The base near 0.7549 that solves x^3 + x^2 = 1 gave 10 and 7 and 4 and 1 and 0.
+- The base 1/phi near 0.6180 (the golden ratio base) gave 5 and 3 and 2 and 1 and 0.
+- The base near 0.6823 that solves x^3 + x = 1 gave 6 and 3 and 0 and 0 and 0.
+- The base near 0.7245 that solves x^4 + x = 1 gave 6 and 2 and 0 and 0 and 0.
+- The base 1/2 gave 2 and 1 and 0 and 0 and 0.
+- The base 2 - sqrt(3) gave 2 and 1 and 0 and 0 and 0.
+- The base near 0.6929 that solves x^5 - x^3 + x^2 + x = 1 gave 4 and 0 and 0 and 0 and 0.
+- The base near 0.6518 that solves x^5 + x^4 + x^3 + x^2 = 1 gave 4 and 0 and 0 and 0 and 0.
+- The base near 0.6662 that solves x^6 - x^4 + x^2 + x = 1 gave 2 and 0 and 0 and 0 and 0.
+- The base near 0.5437 that solves x^3 + x^2 + x = 1 gave 2 and 0 and 0 and 0 and 0.
+- The bases 1/3 and sqrt(2) - 1 and 4 - sqrt(15) and 5 - 2 × sqrt(6) and (5 - sqrt(21))/2 gave 1 and 0 and 0 and 0 and 0 each.
+- The bases 1/5 and 1/7 and (sqrt(13) - 3)/2 and sqrt(17) - 4 and (sqrt(3) - 1)/2 and 8 - 3 × sqrt(7) gave 0 at every step.
+- The base near 0.8019 that solves x^3 + 2 × x^2 - x = 1 and the base near 0.3473 that solves x^3 - 3 × x + 1 = 0 gave 0 at every step.
+
+A formula with no leftover terms showed up for zeta(3) in six bases (the golden ratio base and the five bases named in the sections above) and for zeta(5) in one base (the base near 0.7549).
+
+## Limits of the search
+
+The search used the sums F(x) through F(x^30) for bases built from square roots and whole numbers and F(x) through F(x^45) or F(x^50) for the other bases. A formula that needs a higher power would be missed.
+
+The only leftover terms allowed were products of powers of pi and powers of L. A base whose formulas need a different leftover piece (such as the logarithm of a second number) would show a count of 0 on this page even if formulas exist. That limit is the most likely reason for a count of 0 in the last two lines of the list.
+
+The search worked with 3000 digits and accepted a formula only when the whole-number coefficients stayed far below the size that a chance match would need (below 10^28 in the largest runs).
+
+A search does not prove that a formula is impossible because a formula could use ingredients that were not included in the test.
+
+## How the formulas were checked
+
+Every formula printed on this page was checked a second time by adding up each sum term by term with 260 digits and both sides agreed to more than 240 digits in every case.
+
+The program files sit in the boring-things folder of this repository in research-program-files/zeta-sums-scripts (the file bases.py runs the search for one base and the file check-bases.py repeats the term by term check).
+
+## Sources
+
+The paywalled 1987 article on ladders in the base that solves x^3 + x^2 = 1: https://link.springer.com/article/10.1007/BF01836149
+
+A 2015 paper that states the counts for the golden ratio base: https://arxiv.org/abs/1504.05303
+
+A 1998 paper on ladders in the base 1/2 up to zeta(11): https://arxiv.org/abs/math/9803067
+
+
+---
+
+# FILE: 1-research-click-here-first/zeta-sums/salem-bases.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/salem-bases.md
+
+# Sum formulas with no leftover terms for zeta(7) through zeta(15)
+
+> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 20 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. The formulas were checked by number matching and not by a written proof.
+
+## What this page answers
+
+The page named other-bases.md in this folder found a base that writes zeta(5) purely as sums with no leftover terms and found no base that does the same for zeta(7). This page asks whether any base reaches zeta(7) or higher with no leftover terms.
+
+The answer from the search is yes. A base near 0.7136 gives formulas with no leftover terms for zeta(3) and zeta(5) and zeta(7) and zeta(9). Two bases near 0.8221 and 0.8501 give a formula with no leftover terms for zeta(11) and the base near 0.8501 also gives formulas with no leftover terms for zeta(13) and zeta(15).
+
+Each base on this page is 1 divided by a Salem number. A Salem number is a number bigger than 1 that solves an equation with whole-number coefficients that reads the same forwards and backwards and whose other solutions (apart from 1 divided by the number) all sit at distance exactly 1 from zero in the plane of complex numbers. Ladders of sums in the two bases near 0.8221 and 0.8501 are described in a free 1999 paper (https://arxiv.org/abs/math/9906134) and that paper works with formulas that keep leftover terms. A free web search on 20 November 2026 did not turn up formulas with no leftover terms written out for zeta(7) or zeta(9) or zeta(11) or zeta(13) or zeta(15).
+
+## What the chatbot could say from memory before the search
+
+Before the search the chatbot knew that ladders in the base near 0.8501 reach very high zeta numbers with leftover terms. The chatbot did not know that formulas with no leftover terms reach zeta(15) and did not know any of the counts or coefficients on this page.
+
+## Notation
+
+zeta(7) means 1/1^7 + 1/2^7 + 1/3^7 and so on forever and the other zeta numbers use their own power in the same way.
+
+x is the base which is a number between 0 and 1 that each section names.
+
+L = ln(1/x) which is the natural logarithm of 1 divided by the base.
+
+F(y) means the sum of y^n/n^s for n = 1 and 2 and 3 and so on forever. The number s matches the zeta number in the formula which means s is 5 inside a zeta(5) formula and 7 inside a zeta(7) formula and 9 inside a zeta(9) formula.
+
+The sign × means multiplication.
+
+A leftover term on this page means an extra piece such as pi^2 × L^5 or L^7 that sits beside the sums in a formula. A formula with no leftover terms is built from the sums alone.
+
+## The five bases
+
+- The base near 0.580691832 solves x^4 - x^3 - x^2 - x + 1 = 0.
+- The base near 0.713639174 solves x^6 - x^4 - x^3 - x^2 + 1 = 0.
+- The base near 0.780860694 solves x^8 - x^5 - x^4 - x^3 + 1 = 0.
+- The base near 0.822103630 solves x^10 - x^6 - x^5 - x^4 + 1 = 0.
+- The base near 0.850137131 solves x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1 = 0.
+
+## How many independent formulas each base gave
+
+The first count in each line allows leftover terms and the second count allows no leftover terms.
+
+The base near 0.5807:
+
+- zeta(3) gave 9 formulas with leftover terms allowed and 7 with none.
+- zeta(5) gave 6 formulas with leftover terms allowed and 3 with none.
+- zeta(7) gave 3 formulas with leftover terms allowed and 0 with none.
+- zeta(9) gave 0 formulas.
+
+The base near 0.7136:
+
+- zeta(3) gave 21 formulas with leftover terms allowed and 19 with none.
+- zeta(5) gave 16 formulas with leftover terms allowed and 13 with none.
+- zeta(7) gave 11 formulas with leftover terms allowed and 7 with none.
+- zeta(9) gave 6 formulas with leftover terms allowed and 1 with none.
+- zeta(11) gave 1 formula with leftover terms allowed and 0 with none.
+- zeta(13) gave 0 formulas.
+
+The base near 0.7809:
+
+- zeta(3) gave 34 formulas with leftover terms allowed and 32 with none.
+- zeta(5) gave 27 formulas with leftover terms allowed and 24 with none.
+- zeta(7) gave 20 formulas with leftover terms allowed and 16 with none.
+- zeta(9) gave 13 formulas with leftover terms allowed and 8 with none.
+- zeta(11) gave 6 formulas with leftover terms allowed and 0 with none.
+- zeta(13) gave 0 formulas.
+
+The base near 0.8221:
+
+- zeta(3) gave 46 formulas with leftover terms allowed and 44 with none.
+- zeta(5) gave 37 formulas with leftover terms allowed and 34 with none.
+- zeta(7) gave 28 formulas with leftover terms allowed and 24 with none.
+- zeta(9) gave 19 formulas with leftover terms allowed and 14 with none.
+- zeta(11) gave 10 formulas with leftover terms allowed and 4 with none.
+- The search found no formula for zeta(13) in this base. The 1999 paper reports one formula with leftover terms for zeta(13) in this base which means that formula probably has coefficients too large for this search to catch.
+
+The base near 0.8501:
+
+- zeta(3) gave 64 formulas with leftover terms allowed and 62 with none.
+- zeta(5) gave 55 formulas with leftover terms allowed and 52 with none.
+- zeta(7) gave 46 formulas with leftover terms allowed and 42 with none.
+- zeta(9) gave 37 formulas with leftover terms allowed and 32 with none.
+- zeta(11) gave 28 formulas with leftover terms allowed and 22 with none.
+- zeta(13) gave 19 formulas with leftover terms allowed and 12 with none.
+- zeta(15) gave 10 formulas with leftover terms allowed and 2 with none.
+- The search found no formula for zeta(17) in this base. The 1999 paper reports one formula with leftover terms for zeta(17) in this base which means that formula probably has coefficients too large for this search to catch.
+
+The counts with leftover terms allowed drop by the same amount at each step inside one base (by 3 in the first base and by 5 in the second and by 7 in the third and by 9 in the last two). The count with no leftover terms equals the first count minus the number of kinds of leftover term (2 kinds for zeta(3) and 3 kinds for zeta(5) and 4 kinds for zeta(7) and so on) because each kind of leftover term uses up one formula when the kind is cancelled.
+
+## zeta(5) with no leftover terms in the base near 0.5807
+
+377810 × zeta(5) = 2810160 × F(x) - 7099380 × F(x^2) + 6402240 × F(x^3) - 2498985 × F(x^4) + 10780992 × F(x^5) - 17519220 × F(x^6) + 3576960 × F(x^7) - 612900 × F(x^8) + 11019520 × F(x^9) - 4413636 × F(x^10) - 2563920 × F(x^11) + 2019570 × F(x^12) - 223560 × F(x^14) - 2465088 × F(x^15) - 478560 × F(x^18) - 90126 × F(x^20) + 154068 × F(x^30) - 13135 × F(x^36)
+
+## zeta(7) with no leftover terms in the base near 0.7136
+
+1171888948773144 × zeta(7) = 1376746653930843081600 × F(x) - 7848250166290579028550 × F(x^2) + 14264115269936511750400 × F(x^3) - 5411030153866759007775 × F(x^4) - 5335313668680561289920 × F(x^5) - 3796534049472567140150 × F(x^6) + 5077292721223161110400 × F(x^7) - 1416926484422900206875 × F(x^8) + 17554668662292708945600 × F(x^9) - 5186669676201266161923 × F(x^10) - 14922840240350391888000 × F(x^11) - 3958806843680467541875 × F(x^12) + 4422560529658067193600 × F(x^13) + 755769424985081263800 × F(x^14) + 12374891291638727359872 × F(x^15) - 4143480581896952623425 × F(x^16) - 5512788179149737225600 × F(x^17) + 2005229477195460102825 × F(x^18) - 638336998624978532502 × F(x^20) + 2303705579037407700800 × F(x^21) - 1929027773549264062500 × F(x^22) + 199633274886926931925 × F(x^24) - 653893232311634636160 × F(x^25) + 127286744166165074400 × F(x^26) + 277308069318405809325 × F(x^28) - 300885356423948933546 × F(x^30) - 169352232520100000000 × F(x^33) + 86137315299214644150 × F(x^34) - 65069012092983172416 × F(x^35) - 8620653056442134400 × F(x^39) + 28734026193137153070 × F(x^40) - 22828201242110495325 × F(x^42) + 3005269671627022275 × F(x^48) - 1989460151526745800 × F(x^56) + 2646128633126562500 × F(x^66) + 1016703313952862069 × F(x^70) - 205737475474203125 × F(x^84)
+
+## zeta(9) with no leftover terms in the base near 0.7136
+
+2452560098501579945503408436937477615 × zeta(9) = 28546016393904423944962297887227577600 × F(x) - 114112379253008268337830633524243975670 × F(x^2) + 167045362544745659900436362137851622400 × F(x^3) + 48001395715707695001694663604033116215 × F(x^4) - 332668559472960321942778046083775950080 × F(x^5) + 135995132565826316445440618978876797620 × F(x^6) + 165586631668168642773800855080716944640 × F(x^7) - 125331911640406923615217709123688373770 × F(x^8) + 394365186788827854772115678197200648960 × F(x^9) - 349002037244293594588632068094242163204 × F(x^10) - 517860596024621514501736892496170757120 × F(x^11) + 363760589180870312013169098846509753755 × F(x^12) + 136601371999219685772251066799678958080 × F(x^13) + 247196860162012632948548929879917028230 × F(x^14) + 273459290035342336987296674590245842176 × F(x^15) - 589483532792163093673825881388860411600 × F(x^16) - 214120680253046530151241229021291921920 × F(x^17) + 95679800951381495219478131828741865060 × F(x^18) + 326387843829691448858953529566210207308 × F(x^20) + 57525971058498890977432562120466529280 × F(x^21) - 161517553960280608958677724731156071030 × F(x^22) - 109805434830774078330188057175423607275 × F(x^24) - 6963840971497818922381148501383850496 × F(x^25) + 89424929775842859861762588733313825370 × F(x^26) + 22973182466146161252629950643923689255 × F(x^28) - 26208445455853716026720069796843058674 × F(x^30) - 6302163361352207878893689609994810880 × F(x^33) + 836408907238463008403286050864421570 × F(x^34) + 1536471502269271903948276332935760384 × F(x^35) - 1840868152048606418161656264601816320 × F(x^37) - 1755020834828150572350516215708582400 × F(x^39) + 504141235170391507209770535878784195 × F(x^40) + 319657460022087848320667888674418820 × F(x^42) + 643508771431764784745401115092394630 × F(x^48) - 35240698195343285602596669723035655 × F(x^56) + 24617825630282062026928475039042230 × F(x^66) - 6001841805739343374797954425530314 × F(x^70) - 2126438611208395082817436853349575 × F(x^84)
+
+## Where the other formulas are
+
+The plain text file named salem-formulas.txt in this folder holds every formula from this page plus the formulas that are too long to print here which include zeta(3) and zeta(5) and zeta(7) and zeta(9) with no leftover terms in the base near 0.7809 and zeta(11) and zeta(13) and zeta(15) with no leftover terms in the base near 0.8501 (115 sums each with coefficients up to 42 digits long for zeta(11) and 31 digits long for zeta(13) and 263 digits long for zeta(15)).
+
+## How fast the sums shrink
+
+The sums in these bases shrink slowly because each base sits close to 1. With 100 terms of each sum the zeta(7) formula in the base near 0.7136 missed zeta(7) by about 5.2 × 10^-23 and with 200 terms the miss was about 1.0 × 10^-39. A person who wants many digits quickly is better served by the golden ratio formulas on the page named long-formulas.md because those sums shrink faster.
+
+## How the search worked
+
+The search ran in two steps. The first step looked for products of the numbers 1 - x^k that multiply out to an exact power of x because every known formula of this kind starts from such a product. The second step turned each product into a combination of sums and then ran an integer relation search (a procedure that hunts for whole-number coefficients that make a weighted total equal exactly zero) with between 3000 and 16000 digits.
+
+The same two steps reproduced the published counts for the golden ratio base (5 and 3 and 2 and 1) which is a sign that the method works correctly.
+
+Every formula printed on this page and in the text file was checked a second time with a separate library routine for the sums at 330 digits or more and both sides agreed to more than 290 digits after allowing for the size of the coefficients.
+
+The program files sit in the boring-things folder of this repository in research-program-files/zeta-sums-scripts (the file ladder-search.py runs both steps for one base and the file salem-check.py repeats the second check).
+
+## Limits of the search
+
+A search does not prove that a formula is impossible because a formula could use ingredients that were not included in the test.
+
+The only leftover terms allowed were products of powers of pi and powers of L.
+
+The first step only looked at the numbers 1 - x^k for k up to a few hundred (300 for the first base and 400 and 500 and 600 for the next three and 700 for the last base) which means a product that needs a higher k would be missed.
+
+The formulas are very likely consequences of mathematics that is already published because the ladders with leftover terms are in the published record. What the web search could not find is the formulas with no leftover terms written out with their coefficients.
+
+## Sources
+
+A free 1999 paper on ladders in the two bases near 0.8221 and 0.8501: https://arxiv.org/abs/math/9906134
 
 
 ---
