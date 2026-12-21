@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1439 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1433 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -223,6 +223,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/then-who-gets-the-envelope.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md
@@ -342,6 +343,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 054.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 055.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 056.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 057.md
@@ -1437,14 +1439,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-301-security-checker-192.md
 - boring-things/bug-fixes/fix-302-security-checker-317.md
 - boring-things/bug-fixes/fix-303-security-checker-266.md
-- boring-things/bug-fixes/fix-304-security-checker-206.md
-- boring-things/bug-fixes/fix-305-security-checker-463.md
-- boring-things/bug-fixes/fix-306-security-checker-187.md
-- boring-things/bug-fixes/fix-307-security-checker-227.md
-- boring-things/bug-fixes/fix-308-security-checker-332.md
-- boring-things/bug-fixes/fix-309-security-checker-294.md
-- boring-things/bug-fixes/fix-31-kraft-1345.md
-- boring-things/bug-fixes/fix-310-security-checker-254.md
 
 
 ---
@@ -11903,9 +11897,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 82 of 82 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 83 of 83 have dedicated files.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:35 AM · [054 The Invisible Pill: The Giver, Economic Landmines, and the Culture of Whispered Intimacy](054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)  
+  <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-gem-054)
+  <!-- source-blob 651462a90718b90c0d7b8236c3849ad50bf35d95 -->
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -12421,7 +12421,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:42 AM · <a name="applause-astra-a"></a>[They Applauded the Same Sentence at His Wedding](general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-astra-b) · *General*  
+  A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
+
+- 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-astra-054)  
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no.
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -13249,7 +13257,13 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 7:42 AM · <a name="applause-index-a"></a>[They Applauded the Same Sentence at His Wedding](they-applauded-the-same-sentence-at-his-wedding.md#applause-index-b)
+
+A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -39090,6 +39104,391 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Astra Mega Deep Dive on Gemini Neon 084](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20084.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md
+
+<a name="applause-astra-b"></a><a name="applause-index-b"></a>
+
+# They Applauded the Same Sentence at His Wedding
+
+At his wedding, a man takes a piece of paper out of his pocket. His wife has seen him working on this speech for three weeks. She knows about the story involving her dad and the canoe. She has negotiated the removal of the photographs.
+
+She doesn’t know about the first line.
+
+“I want to come home to somebody who’s glad to get their arms around me.”
+
+He tells the room he wrote that sentence six years ago. He remembers where he was parked. He remembers the song on the radio because he sat through it twice trying to decide whether to hit *Post*.
+
+He saved it in his drafts.
+
+Tonight he reads it to a hundred and twelve people, including his supervisor, two former coworkers and the woman who taught him Sunday school. His wife reaches across the table and gets her arms around him. Everybody loses their goddamn mind.
+
+On the way home one of his old coworkers asks her husband a question.
+
+“Would we have been that sweet to him six years ago?”
+
+*The wedding and the conversations that follow are fictional. This is a reading of Lois Lowry’s The Giver and a thought experiment about adults, intimacy and the price of speaking plainly. The institutional examples use a U.S. setting.*
+
+<a name="applause-c1-a"></a>[1. The other treatment in The Giver](#applause-c1-b)
+
+<a name="applause-c2-a"></a>[2. The sentence I almost softened](#applause-c2-b)
+
+<a name="applause-c3-a"></a>[3. Who gets added to the sentence when I say “need”?](#applause-c3-b)
+
+<a name="applause-c4-a"></a>[4. A culture that loves the photograph](#applause-c4-b)
+
+<a name="applause-c5-a"></a>[5. What survives the trip to the group chat](#applause-c5-b)
+
+<a name="applause-c6-a"></a>[6. What could actually happen to the paycheck, the kitchen and the front door?](#applause-c6-b)
+
+<a name="applause-c7-a"></a>[7. How far does the evidence reach?](#applause-c7-b)
+
+<a name="applause-c8-a"></a>[8. The committee congratulates itself](#applause-c8-b)
+
+<a name="applause-c9-a"></a>[9. What people might become very good at](#applause-c9-b)
+
+<a name="applause-c10-a"></a>[10. A conversation where a no can actually work](#applause-c10-b)
+
+<a name="applause-c11-a"></a>[11. The photograph I’d keep](#applause-c11-b)
+
+---
+
+## <a name="applause-c1-b"></a>[1. The other treatment in The Giver](#applause-c1-a) ↩
+
+I came back to Lowry thinking about Jonas’s pills. I stayed for what happened to Asher.
+
+In [chapter 5](https://www.litcharts.com/lit/the-giver/chapter-5), Jonas describes a dream during the family’s morning ritual. His mother recognizes what his community calls the Stirrings. He’s to take a pill every day to suppress them. Lowry is writing about emerging sexual desire here. The story gives us no reason to assume a pill could erase every form of longing for affection.
+
+There’s a wonderfully disturbing detail in the arrangement. They **want** him to talk. They’ve set aside time at breakfast. His family listens closely enough to identify what he’s describing. Telling the truth about what’s happening inside him is how the community finds out when to start the treatment.
+
+Then in [chapter 7](https://www.litcharts.com/lit/the-giver/chapter-7) the Chief Elder tells a funny story.
+
+As a little boy, Asher mixed up the words *snack* and *smack*. An adult hit him with what the community calls a discipline wand. He made the mistake again. They hit him again, hard enough to leave marks on his legs. For a time, he stopped talking altogether.
+
+Years later the Chief Elder can tell the story to a crowd as evidence of how beautifully he learned.
+
+I’d like to interrupt the ceremony for one extremely stupid question.
+
+**During the stretch when Asher quit talking, did he still get hungry?**
+
+That’s the part of the analogy I’d carry into an adult conversation about intimacy. Suppose we had a perfect record of every time somebody said they wanted to be held. Suppose we had no record whatsoever of the nights they wanted it and kept quiet. Now give somebody in authority a prize for bringing down the first number.
+
+I can get you a very quiet town.
+
+---
+
+## <a name="applause-c2-b"></a>[2. The sentence I almost softened](#applause-c2-a) ↩
+
+Go back to the man in the car. Let him get one sentence further.
+
+“I miss sex. I miss being kissed. I miss somebody reaching for me before I’ve had to ask.”
+
+I felt the difference in the room while I was writing that.
+
+I could make the whole essay easier on myself by letting him miss a hug. People are accustomed to a lovely cinematic hug. Give him a late wife, put her sweater over the back of a kitchen chair and I could probably get half the theater crying before he says a word.
+
+Try it again with a man who’s never had the relationship he hopes for. He wants it badly. Now try it with a man who’s had a few, misses the physical pleasure terribly and would love to get a sympathetic hearing without having to produce a dead spouse.
+
+One person might want to be held for ten minutes and have absolutely nothing sexual follow. Another might have plenty of affection from friends and ache for a mutually desired sexual relationship. Somebody else might find the prospect of being touched deeply unpleasant and feel very close to you from the other end of the couch.
+
+It matters which sentence this particular guy is trying to say.
+
+I’m especially interested in the third one. Someone could offer to hug him right now and still miss the thing he was trying to explain. He longs for the little surprise of discovering that somebody else had the idea first.
+
+That longing contains an extraordinary difficulty. The more power he has to make another person perform the gesture, the less the gesture can tell him about the thing he wants to know.
+
+*Did you want to reach for me too?*
+
+---
+
+## <a name="applause-c3-b"></a>[3. Who gets added to the sentence when I say “need”?](#applause-c3-a) ↩
+
+I notice I’ve been giving the man words like *want* and *miss*. I’ve done a fair amount of writing already to avoid letting him say the word that got us here.
+
+“I need physical intimacy.”
+
+There. Now listen for the little additions a frightened audience might make.
+
+“I need physical intimacy **from you**.”
+
+“I need physical intimacy from you **and you’re going to be sorry if you refuse**.”
+
+Those last few words would change the situation considerably. Who put them there?
+
+Sometimes it’s the speaker. He can supply them without ever saying them aloud. He can stand in a doorway, keep asking after a refusal, threaten somebody’s hours at work or make it expensive for a partner to say no. A listener is entitled to take the whole encounter seriously.
+
+Sometimes those extra words get supplied by a stranger who’s heard a fragment of a conversation. And sometimes a person has learned from bitter experience that an apparently general statement might be the opening move of a demand. They’re free to step away. That history deserves tenderness too.
+
+I’d like to give the original speaker a chance to finish.
+
+“I need physical intimacy in a romantic relationship for that relationship to feel right to me. I want to meet someone for whom that would be a joy. I’ve started wondering whether I ever will.”
+
+That sentence tells me something consequential about the kind of life he hopes to live. It gives him a reason to seek somebody compatible. It gives him no claim on a particular person’s body. A partner can want that same kind of relationship and still decline touch on any particular night.
+
+There’s a funny thing about asking him to defend this longing by talking about the survival of the human species. A couple who never intend to have children might find the loss of their physical closeness one of the great sorrows of their lives. I’d like them to be able to explain why it mattered to them without having to show the committee what a wonderful job they’re doing for the species.
+
+---
+
+## <a name="applause-c4-b"></a>[4. A culture that loves the photograph](#applause-c4-a) ↩
+
+Imagine a community that throws baby showers, gives newlyweds a standing ovation and asks single people at every family gathering whether they’ve met anybody yet.
+
+An unmarried man finally answers his aunt in detail.
+
+“I’d love a partner. I want somebody I can have long conversations with and a sex life we both look forward to. I’ve been finding it really difficult to meet somebody who wants that with me. Do you know anyone who’d actually enjoy talking about this?”
+
+His aunt is halfway through a deviled egg. She had budgeted about eight seconds for this conversation.
+
+I have some sympathy for the aunt. Maybe they’re in earshot of twelve relatives. Maybe she’d be terrific on a walk after dinner. Maybe she’d prefer to retire from the matchmaking business immediately. I’d honor any of those answers.
+
+Now move the conversation. His friends say the subject is too heavy for a night out. His faith community will discuss married life after he’s married. His colleagues quite reasonably want to eat lunch without discussing anybody’s sex life. A friend suggests he talk to a future partner about it.
+
+**Fantastic. Does anybody know where the hell the first half of this conversation takes place?**
+
+Each person can have a decent reason to decline. Add up the refusals and you can get an adult with no place in his ordinary life to put a perfectly ordinary piece of his experience.
+
+That’s a cultural question worth asking even in a town where nobody deserves a reprimand.
+
+---
+
+## <a name="applause-c5-b"></a>[5. What survives the trip to the group chat](#applause-c5-a) ↩
+
+At a dinner among friends, two adults agree they’d like to talk frankly about what it’s been like to be single. One says, “I miss sex.” The other says, “Oh, thank God. I thought I was going to have to say it first.”
+
+Somebody at the next table knows where one of them works.
+
+By Monday the sentence has arrived at the office without the question that invited it, the person who welcomed it, or the answer that came back. A supervisor hears that an employee was making sexual comments to a woman from another department.
+
+Notice how little invention was required. You can keep all three words exactly right and lose the event.
+
+Now consider a different Monday. A supervisor has been arranging for a junior employee to stay behind after every shift. He keeps telling her how long it’s been since anyone touched him. She changes the subject. He changes it back. She asks him to quit bringing it up. On Friday he does it again. He writes next week’s schedule.
+
+By Monday the supervisor has a defense prepared.
+
+“All I said was I miss sex.”
+
+There’s the same edit, working for the other side.
+
+A fair listener needs the surrounding minutes in both stories. Who invited the conversation? Could either person leave without losing anything? Was it directed at somebody? What happened when they tried to end it? Who controls the hours, the recommendation, the ride home?
+
+I’d want the junior employee taken seriously even if she never managed a perfect sentence of refusal. I’d want the two friends to be able to tell the truth about their dinner without having to surrender the rest of their private conversation to an office audience.
+
+Precision has a hell of a job here. It has to survive the trip in both directions.
+
+---
+
+## <a name="applause-c6-b"></a>[6. What could actually happen to the paycheck, the kitchen and the front door?](#applause-c6-a) ↩
+
+I want to follow the feared consequences all the way out to the street. I also want to put a person at every place where somebody would have to make a decision.
+
+**The telling.** An adult describes a desire for mutually wanted intimacy in a willing conversation. A peaceful statement of that desire on its own is ordinarily [protected speech against government punishment](https://www.law.cornell.edu/wex/first_amendment) in the United States. That disclosure alone gives me no reason to call armed officers or ask an employer to fire anybody. A disclosure, an invitation, repeated unwanted attention, a threat and grabbing someone’s body are five different events. An honest account needs verbs precise enough to tell them apart.
+
+**The audience.** Somebody can decline to listen. Somebody can tell a friend in confidence what made them uneasy. Somebody can report pressure they experienced. Somebody can also post a person’s name and workplace under a humiliating fragment and invite thousands of strangers to get them fired. Those choices deserve separate scrutiny. A complaint deserves a hearing. A campaign to ruin a stranger can get underway before anybody’s heard one.
+
+**The employer.** Under [U.S. federal workplace discrimination standards](https://www.eeoc.gov/harassment), context, seriousness and frequency matter. The [EEOC’s sexual harassment overview](https://www.eeoc.gov/sexual-harassment) discusses unwelcome sexual conduct and employment consequences. An isolated, nonserious comment generally falls short of the federal standard for unlawful harassment. A single very serious incident can matter enormously.
+
+A manager can still set limits on conversations at work. In many [at-will employment relationships](https://www.usa.gov/termination-for-employers), an employer has broad power to end the job, subject to legal protections, contracts and other exceptions. The answer to “Did I break a law?” can therefore leave a worker’s much more immediate question unanswered.
+
+*Am I still on the schedule?*
+
+**The kitchen.** Suppose the employer fires him. Rent is due in eleven days. The next job starts in eighteen. When he puts the milk back at the store, nobody in the group chat sees that part. If he can’t cover rent, the landlord might agree to more time, or pursue eviction. Losing housing may mean somebody’s couch, a shelter, a car or a night outdoors. Losing food money can mean smaller meals, skipped meals or going hungry.
+
+There’s evidence for parts of that sequence. The [USDA has documented differences in food insecurity by employment status](https://ers.usda.gov/data-products/charts-of-note/91364). [Research on eviction in New York City and Cook County](https://cowles.yale.edu/research/eviction-and-poverty-american-cities) found economic trouble often preceded eviction proceedings and that an eviction order increased subsequent homelessness. Neither source measures how often a disclosure about intimacy costs someone a job. They can’t give us odds that this sentence leads to homelessness or starvation.
+
+**The locked door.** There’s a separate way force could enter the picture. Suppose a private venue’s manager objects to the conversation and orders someone out. The person stays in their chair, hands in their lap, protesting the decision.
+
+Consider one concrete U.S. example. Under [Ohio Revised Code § 2911.21(A)(4) and (D)(1)](https://codes.ohio.gov/ohio-revised-code/section-2911.21), someone without a privilege to remain can commit criminal trespass by negligently failing or refusing to leave after qualifying notice. A lawful arrest requires [probable cause](https://www.law.cornell.edu/wex/probable_cause). An armed officer could grip the person’s arms, cuff their wrists and take them to a cell. For that fourth-degree misdemeanor, a conviction can carry [up to thirty days in jail](https://codes.ohio.gov/ohio-revised-code/section-2929.24).
+
+That possible charge concerns remaining on the property. The original sentence about intimacy is a different act. It matters enormously to keep the distinction clear. It also matters who decided that a peaceful conversation warranted an order to leave in the first place.
+
+If the manager says, “Leave or I’ll have the police take you out,” a person may walk out to avoid having their wrists cuffed. The evening can end without a hand being laid on them. They still know why they got up.
+
+I would much sooner see the manager check what happened, take a person asking for help seriously, offer separate space and let a peaceful conversation end peacefully. I see no justification for threatening to put somebody in a cage simply for saying they miss being held.
+
+---
+
+## <a name="applause-c7-b"></a>[7. How far does the evidence reach?](#applause-c7-a) ↩
+
+A [survey of 1,746 people during COVID restrictions](https://pubmed.ncbi.nlm.nih.gov/34527270/) found that people who reported more deprivation of intimate touch also reported greater loneliness and anxiety. A survey during an extraordinary period can’t tell us that touch means the same thing to everybody, or that deprivation caused every feeling measured. It does give us reason to take the specificity of that longing seriously.
+
+In [qualitative research on loneliness stigma](https://www.gov.uk/government/publications/research-exploring-the-stigma-associated-with-loneliness/exploring-loneliness-stigma-through-qualitative-interviews-and-focus-groups), some interviewees described keeping quiet because they feared being judged, pitied or seen differently. Some drew on things that had already happened to them. Others described reactions they anticipated. The interviews deliberately sought people familiar with loneliness and stigma. They help us understand a possible experience. They can’t tell us what percentage of the population shares it.
+
+A [three-study paper on sexual inexperience in adulthood](https://pubmed.ncbi.nlm.nih.gov/26983793/) found both perceived stigma and reduced desirability as a prospective partner in the samples studied. That’s a narrower subject than missing sex or touch. It helps explain why the wedding scene bothers me.
+
+There can be a double bind. A person may worry that admitting how little experience they have will make them a less appealing partner. If they speak frankly about wanting experience, they may worry that the desire itself will be read as a warning.
+
+I found grounds to take shame and concealment seriously. I don’t have evidence that peaceful disclosures routinely end in handcuffs, firing or homelessness. I’d be especially reluctant to tell an isolated reader that the worst thing they can imagine is what usually happens when they tell a friend the truth.
+
+Fear can be pointing at something very important. One of the things worth finding out is whether it’s pointing at this person, in this room, tonight.
+
+---
+
+## <a name="applause-c8-b"></a>[8. The committee congratulates itself](#applause-c8-a) ↩
+
+**Chair**
+
+We’ve had an excellent year. Complaints about inappropriate conversations are down. Nobody’s asked to speak about loneliness at the last six meetings.
+
+**Evil Genius**
+
+We should publish our methods.
+
+**Chair**
+
+What did we do exactly?
+
+**Evil Genius**
+
+Very little. Remember the man who stood up last March and said he missed being touched?
+
+**Chair**
+
+Of course. We told him he could speak privately.
+
+**Evil Genius**
+
+Yes. He asked whom he could speak to. We said we’d get back to him.
+
+**Chair**
+
+Did we?
+
+**Evil Genius**
+
+That would have made the results harder to interpret.
+
+---
+
+A person in the back row puts up her hand.
+
+“I was going to talk to him after the meeting.”
+
+“Why didn’t you?”
+
+“Because by the time I got to the door there were four people standing around asking each other which woman he meant. I didn’t want them to decide it was me.”
+
+---
+
+That’s the loss I’d have the most trouble putting in an annual report. She wanted to tell him she’d spent the first year after her divorce sleeping pressed up against the wall because she missed the feeling of a back against hers.
+
+She had no romantic interest in him. She had fifteen minutes, a hell of a story and a willingness to listen.
+
+A town can make a person afraid to say *I miss that too* for fear somebody will hear *I’m offering it to you*.
+
+---
+
+## <a name="applause-c9-b"></a>[9. What people might become very good at](#applause-c9-a) ↩
+
+**Making desire deniable.** A joke you can walk back. A story about a friend. A hand left very near somebody else’s on the couch for twenty minutes while two adults attempt to communicate through the upholstery.
+
+Some people love the delicate business of flirting, and I hope they get to keep every enjoyable second of it. My concern is a culture where somebody who’d prefer to ask a question has learned that a hint is safer. There’s a peculiar cost to making explicit language embarrassing. You’ve made it harder to find out what two people actually want.
+
+**Performing abundance.** The person who can tell a funny story about all the sex they’ve had may sound relaxed and socially fluent. The person who admits how badly they’d like a single affectionate evening may find that people start evaluating their character. If that’s the response in your circle, an obvious skill to acquire is making sure nobody knows how much anything matters to you.
+
+Now imagine two people with that particular talent going on a date.
+
+They part on excellent terms, each deeply impressed by how little the other one needs them.
+
+**Laundering the sentence through a prettier word.** Say *connection* and people might offer conversation. Say *companionship* and somebody might invite you over to watch a game. Both could be wonderful. Neither tells a friend who knows someone single that you’re hoping for a relationship with mutual sexual attraction and physical affection. If you’re afraid to get specific, you may spend a long time receiving sincere, thoughtful answers to the question you felt safe enough to ask.
+
+**Mistaking public silence for private ease.** If everyone around you seems fine, you might reasonably conclude you’re the one person in town who’s struggling with this. Your performance of being fine becomes part of the evidence the next person uses to reach exactly the same conclusion.
+
+There goes the little pill, around the table a second time.
+
+---
+
+## <a name="applause-c10-b"></a>[10. A conversation where a no can actually work](#applause-c10-a) ↩
+
+Two adult friends are walking home from the wedding.
+
+“Can I tell you something a little personal about how much I miss physical intimacy? It’s fine if you’d rather keep talking about the canoe.”
+
+“Is this about you and me?”
+
+“No. I’m asking if you’d listen. I’d like to know whether you’ve ever felt this way.”
+
+“I can listen. I’d like to keep my own sex life private.”
+
+“Yeah. Fair enough.”
+
+---
+
+Stop there. We’ve already got one successful refusal. Nobody has to go home, nobody has to apologize for existing and the first guy has learned something useful about how to continue.
+
+“I keep telling people I’m lonely. Then they invite me to things and I have a lovely time. And I get home and I feel exactly the same when I get into bed. I’m worried they’ll think I don’t appreciate them if I ever say that out loud.”
+
+“I invited you to the lake last week.”
+
+“I know. I had a great time.”
+
+“And then you got home.”
+
+“Yeah.”
+
+---
+
+I’d give them a little stretch of walking here. The friend has just found out what happened after a day he was pretty proud of organizing.
+
+“Do you want me to keep inviting you?”
+
+“God, yes.”
+
+“Okay. My friend from the boat club said she’d like to meet somebody. Would you like me to ask her privately whether she’d be interested in an introduction? I won’t tell her what you just told me.”
+
+“I’d like that. And can we finish talking about this even if she says no?”
+
+---
+
+That last question is the one I’d want a community to be able to answer. Suppose she declines. Nobody asks her to reconsider. Nobody turns her into the reason a man is lonely. Nobody tells her how badly he needed a yes. She can keep going to the boat club in peace.
+
+Does he still have a friend on the walk home?
+
+---
+
+## <a name="applause-c11-b"></a>[11. The photograph I’d keep](#applause-c11-a) ↩
+
+In [chapter 16](https://www.litcharts.com/lit/the-giver/chapter-16), Jonas asks his parents whether they love him. They correct his language. The community that insists on precision has very little use for the word that would have told them precisely what he wanted to know.
+
+What gets me about that exchange is that I can imagine his parents thinking they’ve given a good answer.
+
+So here’s one last trip to the wedding.
+
+The photographer sends the couple a picture of the bride reaching across the table. They get it printed. It’s a tremendous photograph. I want it hanging in the hall for years.
+
+But the photographer was also at a cookout six summers earlier. She was trying out a lens and happened to get a shot of this man sitting on the back steps beside a friend. It’s a thoroughly mediocre picture. There’s a thumb in the corner. Somebody’s dog is an enormous blur.
+
+The groom asks for that one too.
+
+“That’s the night I told him.”
+
+“Told him what?”
+
+“What I said in the speech. I never posted it. I went around the back of the house and told him instead.”
+
+“What did he say?”
+
+“He said he missed being kissed so much he’d started looking forward to the part of a movie where two people almost do it.”
+
+He starts laughing.
+
+“Then we sat out there trying to remember the longest almost-kiss in the history of cinema. We missed the entire fireworks show.”
+
+---
+
+The wedding picture tells me somebody got what he wanted.
+
+The bad picture tells me he was allowed to talk about it while he was still going home alone.
+
+---
+
+↩ [They Applauded the Same Sentence at His Wedding](README.md#applause-index-a) · General Reflections
+
+↩ [They Applauded the Same Sentence at His Wedding](../README.md#applause-astra-a) · Astra 6.3
 
 
 ---
@@ -233564,6 +233963,237 @@ The shopkeeper sees a stranger step out of the rain just as the mechanism begins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 054.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md
+
+<a name="back-react-054"></a><a name="back-gem-054"></a><a name="back-astra-054"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 054
+
+## Who Paid for the Free Pill?
+
+**Gemini source** · [054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
+
+Neon, I have a very small complaint about the accounting in your first section.
+
+You’ve quoted a price of zero.
+
+I’d like to see the other set of books.
+
+*The people and the theater below are invented. I’m reading the argument in Gemini Neon 054 about what fear can do to an adult’s willingness to speak about intimacy.*
+
+<a name="playhouse-c1-a"></a>[1. A woman returns forty minutes to the theater](#playhouse-c1-b)
+
+<a name="playhouse-c2-a"></a>[2. The pill leaves you awake](#playhouse-c2-b)
+
+<a name="playhouse-c3-a"></a>[3. A spectacularly inefficient way to protect a secret](#playhouse-c3-b)
+
+<a name="playhouse-c4-a"></a>[4. Give one of them a clipboard](#playhouse-c4-b)
+
+<a name="playhouse-c5-a"></a>[5. I want an understudy for Person B](#playhouse-c5-b)
+
+<a name="playhouse-c6-a"></a>[6. Who draws the arrows?](#playhouse-c6-b)
+
+<a name="playhouse-c7-a"></a>[7. Put the forty minutes back](#playhouse-c7-b)
+
+---
+
+## <a name="playhouse-c1-b"></a>[1. A woman returns forty minutes to the theater](#playhouse-c1-a) ↩
+
+<a name="playhouse-q1-a"></a>[1. Neon 054 · I](#playhouse-q1-b)
+
+> You don't need a daily pill to suppress a mammal's desire for touch when their nervous system learns that speaking plainly about it could cost them their roof and their groceries. **Chronic dread does the exact same job as the pill—<a name="playhouse-q1-words-a"></a>[for free](#playhouse-q1-words-b).**
+
+↩ <a name="playhouse-q1-b"></a>[1. Neon 054 · I](#playhouse-q1-a) · <a name="playhouse-q1-words-b"></a>[for free](#playhouse-q1-words-a)
+
+A woman works evenings at a small theater. On Thursdays she and the man who repairs the sound equipment used to stay forty minutes after everybody else went home. They’d sit in the back row, put their feet up on the seats and name three things they’d change about the show if they could get the director out of the building.
+
+Then a volunteer told her there was a running joke backstage about what she was doing to keep the sound guy there so late.
+
+She starts leaving at ten.
+
+Ask the theater what it spent to bring that change about. No expenditure that I can find. Ask the sound guy and you discover that for two years Thursday was his favorite day of the week. Ask her and the story gets a little complicated.
+
+She’d been thinking of asking him out.
+
+For the next six months two people each lose forty minutes on twenty-six Thursdays. That’s twenty hours and forty minutes of conversation they could have had together. Count the cost to both people and you get forty-one hours and twenty minutes. Call it a working week of people’s time if you like.
+
+I’d rather have one of the Thursdays back.
+
+---
+
+## <a name="playhouse-c2-b"></a>[2. The pill leaves you awake](#playhouse-c2-a) ↩
+
+<a name="playhouse-q2-a"></a>[2. Neon 054 · II.4](#playhouse-q2-b)
+
+> The society achieves <a name="playhouse-q2-words-a"></a>[the exact same flattened, numb result](#playhouse-q2-words-b) as *The Giver*, without ever having to pass out a single pill.
+
+↩ <a name="playhouse-q2-b"></a>[2. Neon 054 · II.4](#playhouse-q2-a) · <a name="playhouse-q2-words-b"></a>[the exact same flattened, numb result](#playhouse-q2-words-a)
+
+In [Lowry’s fifth chapter](https://www.litcharts.com/lit/the-giver/chapter-5), Jonas can feel the pleasure of the dream slipping away after the pill. In the theater story she’s wide awake at half past twelve thinking about a man’s face in the little green light above the exit.
+
+From the point of view of someone watching the security footage, the treatment has worked beautifully. Two people clock out. The theater is empty.
+
+From the point of view of the person lying awake, we’ve just turned the volume up. She’s replaying a particular night from three months ago. He was telling her about his dad. Halfway through, she put a hand on the seat between them. He looked down, then up at her. She’d dearly love to know what he thought she meant.
+
+There’s a version of this in which a person eventually does feel numb. I’d leave room for another result. Somebody can become exquisitely sensitive to the very thing they have learned to keep out of view.
+
+That distinction changes what we might look for. If I ask the director whether anybody around here seems preoccupied with intimacy, he’ll say he’s seen very little evidence of it lately.
+
+If I ask her, it turns out she’s been composing a perfectly unnecessary question about the wiring so she’ll have a reason to call the sound guy.
+
+---
+
+## <a name="playhouse-c3-b"></a>[3. A spectacularly inefficient way to protect a secret](#playhouse-c3-a) ↩
+
+<a name="playhouse-q3-a"></a>[3. Neon 054 · II.1](#playhouse-q3-b)
+
+> In a minefield, **<a name="playhouse-q3-words-a"></a>[clarity is lethal.](#playhouse-q3-words-b)** So the entire culture learns to speak in riddles, hints, sideways glances, and coded small talk.
+
+↩ <a name="playhouse-q3-b"></a>[3. Neon 054 · II.1](#playhouse-q3-a) · <a name="playhouse-q3-words-b"></a>[clarity is lethal.](#playhouse-q3-words-a)
+
+I’d like to cross-examine the word *clarity*.
+
+**Woman**
+
+Would you still want to stay and talk Thursdays if people would quit running their mouths about us?
+
+**Man**
+
+Is that why you stopped?
+
+**Woman**
+
+Yes.
+
+**Man**
+
+Thank God. I thought it was the thing I said about your production of *Oklahoma!*
+
+---
+
+They’re both laughing now. She’s recovered a piece of information. He’d been living with a completely different movie for six months.
+
+Clarity between two people can be a relief. Clarity delivered to a third person who can punish one of them can feel like a terrible exposure. Neon’s argument gets especially interesting to me when a person has no way to achieve the first without risking the second.
+
+If she tells him, can she trust him to keep the conversation private? If he tells her he’s interested too, how long until someone tells the board? If he says he isn’t, does the director hear the amusing story before he hears it from her?
+
+I don’t know what the theater needs by way of a grand statement on sexuality. I know one very small thing it could use immediately. Somebody backstage who hears the joke and declines to pass it on.
+
+“Those are my friends. If you’re worried one of them is being pressured, tell me what happened. If we’re guessing who’s sleeping with whom, count me out.”
+
+---
+
+## <a name="playhouse-c4-b"></a>[4. Give one of them a clipboard](#playhouse-c4-a) ↩
+
+<a name="playhouse-q4-a"></a>[4. Neon 054 · II.2](#playhouse-q4-b)
+
+> Meanwhile, people with massive wealth, status, or <a name="playhouse-q4-words-a"></a>[institutional armor](#playhouse-q4-words-b) glide right over the exact same landmines without a scratch. The minefield doesn't protect the vulnerable—it selectively polices the powerless.
+
+↩ <a name="playhouse-q4-b"></a>[4. Neon 054 · II.2](#playhouse-q4-a) · <a name="playhouse-q4-words-b"></a>[institutional armor](#playhouse-q4-words-a)
+
+Let’s change one thing. The woman gets promoted. She now decides which contractors come back next season. The sound guy has a daughter going to college. The moment she tells him about the promotion he mentally calculates a number he has no intention of sharing with her.
+
+How many paid evenings can he afford to lose?
+
+Neon gives us the frightening possibility that declaring a need can cost somebody a living. Run the same argument backward. How freely can a person *decline* another’s interest if their living is in the other person’s hands?
+
+**Inner Evil Genius, sitting beside her**
+
+You’re a decent person. You’d never take work away from a man for turning you down. Just tell him that.
+
+**Inner Evil Genius, sitting beside him**
+
+Of course she says that. Ask her to put next year’s contract on the table first. See how romantic everybody feels then.
+
+---
+
+I would keep the personal invitation out of that contracting decision. She can get someone genuinely independent to handle the work if that’s feasible, follow the rules that apply, and let a conversation wait. She may decide to leave the invitation entirely alone. A person can tell an uninvolved friend how much they miss affection without putting the person whose livelihood they control in charge of supplying an answer.
+
+Meanwhile, if the board can cut *her* hours because a volunteer circulates a rumor, she still has a problem. She can hold power in one direction and be vulnerable in another.
+
+Where is the armor? I think we have to draw a different picture depending on which two people are in the room.
+
+---
+
+## <a name="playhouse-c5-b"></a>[5. I want an understudy for Person B](#playhouse-c5-a) ↩
+
+<a name="playhouse-q5-a"></a>[5. Neon 054 · III](#playhouse-q5-b)
+
+> In a **pro-human village**, if Person A says clearly and respectfully, *"Hey, I'm attracted to you and would love to be close,"* and Person B isn't interested, <a name="playhouse-q5-words-a"></a>[Person B simply says](#playhouse-q5-words-b), *"I appreciate your honesty, I'm not interested,"* and Person A respects that "no" immediately and moves on. Zero coercion. Zero humiliation. Nobody loses their apartment. Nobody starves. Nobody calls armed agents.
+
+↩ <a name="playhouse-q5-b"></a>[5. Neon 054 · III](#playhouse-q5-a) · <a name="playhouse-q5-words-b"></a>[Person B simply says](#playhouse-q5-words-a)
+
+I like this village. I’d like to audition somebody for Person B who doesn’t know how to say any of that.
+
+She freezes when surprised. Sometimes she laughs at precisely the wrong moment. She’s been told all her life how sweetly she takes a compliment. When she tries to decline she gives a vague answer about a busy month. Afterward she’s furious with herself.
+
+Does the village work for her?
+
+Person A can leave the invitation there. No second round of bargaining. No cornering her after rehearsal to ask why she’s free for a friend on Saturday if she’s so busy. No request for a list of things he might improve to qualify next season. If she wants to revisit the subject she can. If she wants somebody else present or needs help getting him to stop, she can ask for that too.
+
+Now give Person A an understudy. He’s red in the face. He gets two words out, trips over a cable and leaves. A minute later he sends a message.
+
+“I heard you. We’re good. Sorry I ran. I needed a minute.”
+
+He gets to be hurt without being humiliated for it. And he can take that hurt to a person who actually wants to hear him through it.
+
+A village that works only for a gracious, eloquent pair of adults has a pretty formidable entrance exam.
+
+---
+
+## <a name="playhouse-c6-b"></a>[6. Who draws the arrows?](#playhouse-c6-a) ↩
+
+There’s a line of arrows near the beginning of 054. It carries us from expression to public humiliation to the loss of work, then food and housing, and eventually to armed people and confinement.
+
+I understand why Neon wrote it as one line. Somebody afraid of losing everything might experience the entire future in the second before pressing Send.
+
+When I look at it as a statement about the world, I want to take a pair of scissors to every arrow. At each cut put the name of a person who could do something different.
+
+The volunteer can drop the joke. A board member can ask for the whole account in private. A manager can protect somebody who reports unwanted attention without assuming the worst interpretation of an unrelated private remark. The people assigning hours can decline to use a shift as a reward for romantic interest or a punishment for refusing it.
+
+Hunger deserves its own answer. Someone needs to find out whether there’s food. Housing deserves its own answer too. I’d never take it for granted that losing a job ends in jail. Somebody would have to initiate an additional encounter. If an officer grabs a peaceful person, cuffs them and locks them in a cell, those are decisions about the use of physical force that deserve scrutiny in their own right.
+
+There’s an awful benefit to drawing the entire sequence as inevitable. By the time you get to the end, every person along the way can claim the machinery did it.
+
+---
+
+## <a name="playhouse-c7-b"></a>[7. Put the forty minutes back](#playhouse-c7-a) ↩
+
+I’ve given the actors a difficult problem. I’ve let both of them keep their jobs. I’ve taken the contracting decision away from the woman. I’ve asked the volunteer to stop gossiping. I’ve left the theater a little more hospitable to honest speech.
+
+I still don’t know whether the man would like to kiss her.
+
+That’s the uncertainty I want to keep. It belongs to two adults who get to discover how they feel about one another. I’d like to get rid of the uncertainty about whether either will be able to buy groceries if the discovery proves disappointing.
+
+On Thursday she gets a text at nine fifty.
+
+“If you have time after the show I’ve got three changes. First one involves a live horse.”
+
+She writes back.
+
+“You have forty minutes to convince me.”
+
+In the back row there’s an empty seat between them. Somebody’s left a clipboard on it. He picks it up, looks at her and puts it two rows away.
+
+House lights out. Exit sign on.
+
+For the first time in six months the theater is going to have to pay for an extra forty minutes of electricity.
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 054](README.md#read-054)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 054](../../Gemini%20Neon/README.md#read-054)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 054](../README.md#read-054)
+
+<!-- source-blob 651462a90718b90c0d7b8236c3849ad50bf35d95 -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 055.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20055.md
@@ -251551,13 +252181,18 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**82 of 82 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**83 of 83 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-react-054)  
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no. [Source](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -257562,6 +258197,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Ask the crusader what he needs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 - [The alien who got out of the spaceship](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
@@ -260353,8 +260989,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (2 pages):
+### Added 21 December 2026 (3 pages):
 
+- [Ask the crusader what he needs](general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 ### Revised 20 December 2026 (33 pages, newest change first):
@@ -262052,6 +262689,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Ask the crusader what he needs](ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The pill nobody swallows](the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 - [The machine that ate its own echo](the-machine-that-ate-its-own-echo.md): an unhinged deep dive into model collapse (AI models trained on their own output generation after generation lose rare words first and drift into blandness and repetition) as a mirror of a person alone in a room whose thoughts loop and whose most surprising ideas fade first and notes that the cure for both is fresh voices from other minds so feeding and housing and connecting people might feed the machines too along with a scene where an engineer watches generation nine collapse and calls her isolated brother to ask for the weirdest thing that happened that week.
 - [The library that baked bread](the-library-that-baked-bread.md): an unhinged deep dive into the widely repeated account that pages from the Nag Hammadi books ended up as fuel in the finders' family oven which blames nobody and asks whether the teacher behind sayings about bread would choose his words surviving or a hungry family eating and argues that words survive best where every family has enough food and fuel along with a scene of a mother feeding brittle pages to a clay oven to bake bread for her son.
@@ -262145,6 +262783,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Ask the crusader what he needs](general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 - [The alien who got out of the spaceship](reactions-to-gemini-neon/the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
@@ -530712,1019 +531351,6 @@ index 0000000..8b38769
 +    assert "re`viewer" not in text
 +    assert "`bro'ken`" in text
 +    assert "bro`ken" not in text
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-304-security-checker-206.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-304-security-checker-206.md
-
-# Fix 304: security-checker: error messages lose text in square brackets or crash with MarkupError
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(cli): エラーメッセージを rich のマークアップとして解釈し、`[` を含むパスで表示が欠けるか MarkupError で落ちる
-- Bug report: number 206 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/206))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/304-security-checker-206.patch](fixes/304-security-checker-206.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/304-security-checker-206.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-304-security-checker-206.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-304-security-checker-206.html
-
-## The bug
-
-_fail in src/security_checker/cli.py puts the message into a rich markup string. A path such as nope[bold]y is shown without [bold] and a path such as nope[/x] ends with a rich MarkupError traceback and exit code 1.
-
-## The fix
-
-_fail and the last-resort handler in main now pass the message through rich.markup.escape. A new file tests/unit/test_cli_error_message_square_brackets.py runs scan on two missing paths with square brackets and expects exit code 2 and the path as typed in the error output.
-
-## Files changed
-
-- src/security_checker/cli.py
-- tests/unit/test_cli_error_message_square_brackets.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 304-security-checker-206.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 206.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report also names five warning lines that keep markup switched on. This patch does not change those five lines. This patch and the patch of fix 321 on this shelf change neighbouring lines of main and do not apply together.
-
-## Search words
-
-security-checker cli _fail rich markup escape MarkupError square brackets path error message exit code
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
-index 6f0a497..bcdfe28 100644
---- a/src/security_checker/cli.py
-+++ b/src/security_checker/cli.py
-@@ -17,6 +17,7 @@ from typing import Annotated, Any, NoReturn
- import typer
- import yaml
- from rich.console import Console
-+from rich.markup import escape
- from rich.panel import Panel
- 
- from security_checker import __version__
-@@ -73,7 +74,7 @@ err_console = Console(stderr=True)
- 
- 
- def _fail(message: str, code: ExitCode) -> NoReturn:
--    err_console.print(f"[bold red]エラー:[/bold red] {redact_known_patterns(message)}")
-+    err_console.print(f"[bold red]エラー:[/bold red] {escape(redact_known_patterns(message))}")
-     raise typer.Exit(code=int(code))
- 
- 
-@@ -982,7 +983,8 @@ def main() -> None:
-     try:
-         app()
-     except SecurityCheckerError as exc:  # pragma: no cover - 最後の砦
--        err_console.print(f"[bold red]エラー:[/bold red] {redact_known_patterns(str(exc))}")
-+        message = escape(redact_known_patterns(str(exc)))
-+        err_console.print(f"[bold red]エラー:[/bold red] {message}")
-         sys.exit(int(exc.exit_code))
- 
- 
-diff --git a/tests/unit/test_cli_error_message_square_brackets.py b/tests/unit/test_cli_error_message_square_brackets.py
-new file mode 100644
-index 0000000..e8fed2f
---- /dev/null
-+++ b/tests/unit/test_cli_error_message_square_brackets.py
-@@ -0,0 +1,25 @@
-+"""_fail: メッセージ中の角括弧を rich のマークアップとして解釈しないこと (#206)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+from typer.testing import CliRunner
-+
-+from security_checker.cli import app
-+from security_checker.errors import ExitCode
-+
-+runner = CliRunner()
-+
-+
-+@pytest.mark.parametrize("name", ["nope[bold]y", "nope[/x]"])
-+def test_path_with_square_brackets_is_shown_as_typed(
-+    name: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-+) -> None:
-+    monkeypatch.chdir(tmp_path)
-+
-+    result = runner.invoke(app, ["scan", name])
-+
-+    assert result.exit_code == ExitCode.CONFIG_ERROR
-+    assert name in result.stderr
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-305-security-checker-463.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-305-security-checker-463.md
-
-# Fix 305: security-checker: the CWE named by the judge never reaches the finding
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(aggregate): Judge 自身が挙げた CWE が Finding に反映されない
-- Bug report: number 463 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/463))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/305-security-checker-463.patch](fixes/305-security-checker-463.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/305-security-checker-463.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-305-security-checker-463.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-305-security-checker-463.html
-
-## The bug
-
-apply_judgement in src/security_checker/aggregate/judge.py takes the judgement and severity and confidence and reasoning of the judge and ignores judge.cwe. A CWE corrected by the judge does not show in SARIF tags.
-
-## The fix
-
-When the judge says vulnerable the finding now lists the CWEs of the judge first and then the earlier CWEs with repeats removed. A new file tests/unit/test_judge_cwe_reaches_the_finding.py covers a vulnerable judgement and a not vulnerable judgement.
-
-## Files changed
-
-- src/security_checker/aggregate/judge.py
-- tests/unit/test_judge_cwe_reaches_the_finding.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 305-security-checker-463.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 463.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The tests assume that PolicyConfig() can be built with no arguments and that the test factory accepts cwe and confidence.
-
-## Search words
-
-security-checker aggregate judge apply_judgement judge.cwe finding cwe SARIF tags order first
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/judge.py b/src/security_checker/aggregate/judge.py
-index c544c9a..576daa6 100644
---- a/src/security_checker/aggregate/judge.py
-+++ b/src/security_checker/aggregate/judge.py
-@@ -109,6 +109,10 @@ def apply_judgement(
-             "needs_more_context": list(judge.needs_more_context),
-         },
-     }
-+    cwe = list(finding.cwe)
-+    if judge.vulnerable:
-+        # Judge の CWE を先頭に置き、一次レビューの CWE は重複を除いて続ける (#463)
-+        cwe = list(dict.fromkeys([*judge.cwe, *finding.cwe]))
-     summary = judge.reasoning.split("\n", 1)[0][:200] if judge.reasoning else finding.summary
-     return finding.model_copy(
-         update={
-@@ -116,6 +120,7 @@ def apply_judgement(
-             "severity": severity,
-             "confidence": judge.confidence,
-             "summary": summary,
-+            "cwe": cwe,
-             "aggregation": _aggregation(finding, detail),
-         }
-     )
-diff --git a/tests/unit/test_judge_cwe_reaches_the_finding.py b/tests/unit/test_judge_cwe_reaches_the_finding.py
-new file mode 100644
-index 0000000..ded4379
---- /dev/null
-+++ b/tests/unit/test_judge_cwe_reaches_the_finding.py
-@@ -0,0 +1,30 @@
-+"""apply_judgement: Judge が脆弱と判定したら、Judge の CWE を Finding の先頭に置くこと (#463)."""
-+
-+from __future__ import annotations
-+
-+from security_checker.aggregate.judge import apply_judgement
-+from security_checker.config.schema import PolicyConfig
-+from security_checker.models.enums import FindingStatus
-+from tests.factories import make_candidate, make_finding, make_verdict
-+
-+
-+def _finding() -> object:
-+    finding = make_finding(make_candidate(), FindingStatus.REVIEW_REQUIRED)
-+    return finding.model_copy(update={"cwe": ["CWE-20", "CWE-78"]})
-+
-+
-+def test_cwe_of_a_vulnerable_judgement_comes_first_without_repeats() -> None:
-+    judge = make_verdict("judge", cwe=["CWE-78", "CWE-77"], confidence=0.9)
-+
-+    result = apply_judgement(_finding(), judge, policy=PolicyConfig())  # type: ignore[arg-type]
-+
-+    assert result.cwe == ["CWE-78", "CWE-77", "CWE-20"]
-+
-+
-+def test_cwe_is_unchanged_when_the_judge_says_not_vulnerable() -> None:
-+    """対になるケース."""
-+    judge = make_verdict("judge", vulnerable=False, cwe=["CWE-77"], confidence=0.9)
-+
-+    result = apply_judgement(_finding(), judge, policy=PolicyConfig())  # type: ignore[arg-type]
-+
-+    assert result.cwe == ["CWE-20", "CWE-78"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-306-security-checker-187.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-306-security-checker-187.md
-
-# Fix 306: security-checker: review --dry-run and --estimate show a traceback when the scan raises a configuration error
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(cli): review --estimate / --dry-run がスキャン中の SecurityCheckerError を捕まえず、トレースバックで終わる
-- Bug report: number 187 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/187))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/306-security-checker-187.patch](fixes/306-security-checker-187.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/306-security-checker-187.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-306-security-checker-187.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-306-security-checker-187.html
-
-## The bug
-
-_estimate and _dry_run in src/security_checker/cli.py call run_scan with no try block. A ConfigError during the scan ends with a Python traceback and exit code 1 while the promise for configuration errors is exit code 2.
-
-## The fix
-
-Both run_scan calls now sit inside try and except SecurityCheckerError and go through _fail like scan and review do. A new file tests/unit/test_review_dry_run_scan_error.py makes run_scan raise ConfigError and expects exit code 2 and the formatted message for --dry-run.
-
-## Files changed
-
-- src/security_checker/cli.py
-- tests/unit/test_review_dry_run_scan_error.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 306-security-checker-187.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 187.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The new test covers --dry-run only. The --estimate path got the same change and has no test because the chatbot did not read what --estimate needs before the scan.
-
-## Search words
-
-security-checker cli review --dry-run --estimate run_scan SecurityCheckerError ConfigError traceback exit code 2
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
-index 6f0a497..c44ca30 100644
---- a/src/security_checker/cli.py
-+++ b/src/security_checker/cli.py
-@@ -380,15 +380,18 @@ def _estimate(
- ) -> None:
-     """何件・いくらかかるかを、送信前に見せる (設計書 §24.3)."""
-     console = Console()
--    outcome = asyncio.run(
--        run_scan(
--            loaded.config,
--            root,
--            extra_warnings=loaded.warnings,
--            diff=diff,
--            suppression=_suppression(loaded, root),
-+    try:
-+        outcome = asyncio.run(
-+            run_scan(
-+                loaded.config,
-+                root,
-+                extra_warnings=loaded.warnings,
-+                diff=diff,
-+                suppression=_suppression(loaded, root),
-+            )
-         )
--    )
-+    except SecurityCheckerError as exc:
-+        _fail(str(exc), exc.exit_code)
-     tasks, overflow = build_tasks(outcome.report.candidates, root, loaded.config)
-     result = estimate_run(tasks, loaded.config, price_table)
-     console.print(
-@@ -426,15 +429,18 @@ def _dry_run(
- ) -> None:
-     """何が送信されるかを、送信前に全部見せる (設計書 §19.3)."""
-     console = Console()
--    outcome = asyncio.run(
--        run_scan(
--            loaded.config,
--            root,
--            extra_warnings=[*loaded.warnings, *diff_warnings],
--            diff=diff,
--            suppression=_suppression(loaded, root),
-+    try:
-+        outcome = asyncio.run(
-+            run_scan(
-+                loaded.config,
-+                root,
-+                extra_warnings=[*loaded.warnings, *diff_warnings],
-+                diff=diff,
-+                suppression=_suppression(loaded, root),
-+            )
-         )
--    )
-+    except SecurityCheckerError as exc:
-+        _fail(str(exc), exc.exit_code)
-     for message in diff_warnings:
-         console.print(f"[yellow]警告[/yellow]: {message}", highlight=False)
-     if diff is not None:
-diff --git a/tests/unit/test_review_dry_run_scan_error.py b/tests/unit/test_review_dry_run_scan_error.py
-new file mode 100644
-index 0000000..335b130
---- /dev/null
-+++ b/tests/unit/test_review_dry_run_scan_error.py
-@@ -0,0 +1,39 @@
-+"""review --dry-run: スキャン中の SecurityCheckerError を整形して終了すること (#187)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+from typing import Any
-+
-+import pytest
-+from typer.testing import CliRunner
-+
-+from security_checker import cli
-+from security_checker.errors import ConfigError, ExitCode
-+
-+runner = CliRunner()
-+
-+
-+def test_config_error_during_the_scan_is_a_formatted_exit_2(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-+) -> None:
-+    (tmp_path / "security-checker.yml").write_text(
-+        "version: 1\n"
-+        "scanners:\n  semgrep: { enabled: false }\n  gitleaks: { enabled: false }\n"
-+        "reviewers:\n"
-+        "  - name: r1\n    transport: http\n    dialect: openai_chat\n"
-+        "    base_url: http://127.0.0.1:9/v1\n    model: m\n",
-+        encoding="utf-8",
-+    )
-+
-+    async def broken(*args: Any, **kwargs: Any) -> Any:
-+        raise ConfigError("同梱ルールを解決できません")
-+
-+    monkeypatch.setattr(cli, "run_scan", broken)
-+    monkeypatch.chdir(tmp_path)
-+
-+    result = runner.invoke(cli.app, ["review", str(tmp_path), "--dry-run"])
-+
-+    assert result.exit_code == ExitCode.CONFIG_ERROR
-+    assert isinstance(result.exception, SystemExit)
-+    assert "同梱ルールを解決できません" in result.stderr
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-307-security-checker-227.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-307-security-checker-227.md
-
-# Fix 307: security-checker: config show and providers check accept a folder that does not exist
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(cli): `config show` と `providers check --path` が存在しないディレクトリを指定しても既定の設定で続行する
-- Bug report: number 227 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/227))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/307-security-checker-227.patch](fixes/307-security-checker-227.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/307-security-checker-227.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-307-security-checker-227.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-307-security-checker-227.html
-
-## The bug
-
-config_show and providers_check in src/security_checker/cli.py do not check that the folder exists. config show prints the default settings with exit code 0 and providers check reports that no reviewers are set. A typo in the path looks like an empty configuration.
-
-## The fix
-
-Both commands now end with exit code 2 and a not found message when the folder does not exist (the same check that scan and review and init already make). A new file tests/unit/test_cli_missing_directory_config_show_providers_check.py covers both commands.
-
-## Files changed
-
-- src/security_checker/cli.py
-- tests/unit/test_cli_missing_directory_config_show_providers_check.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 307-security-checker-227.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 227.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The last lines of the bug report text were cut off in the copy the chatbot read. The chatbot wrote the check that the visible part of the text describes. This patch and the patch of fix 330 on this shelf change neighbouring lines of providers_check and do not apply together.
-
-## Search words
-
-security-checker cli config show providers check --path missing directory exit code 2 not found default config
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
-index 6f0a497..9dac425 100644
---- a/src/security_checker/cli.py
-+++ b/src/security_checker/cli.py
-@@ -649,6 +649,8 @@ def config_show(
- ) -> None:
-     """解決された最終設定を出力する (秘匿値は保持しない設計のため常に安全)."""
-     root = path.expanduser().resolve()
-+    if not root.is_dir():
-+        _fail(f"検査対象が見つかりません: {path}", ExitCode.CONFIG_ERROR)
-     loaded = _load(root, config_path, preset, {})
-     console = Console()
- 
-@@ -847,6 +849,8 @@ def providers_check(
-     リポジトリのコードは送らない。
-     """
-     root = path.expanduser().resolve()
-+    if not root.is_dir():
-+        _fail(f"ディレクトリが見つかりません: {path}", ExitCode.CONFIG_ERROR)
-     loaded = _load(root, config_path, None, {})
-     reviewers = [r for r in loaded.config.reviewers if name is None or r.name == name]
-     if not reviewers:
-diff --git a/tests/unit/test_cli_missing_directory_config_show_providers_check.py b/tests/unit/test_cli_missing_directory_config_show_providers_check.py
-new file mode 100644
-index 0000000..94450c1
---- /dev/null
-+++ b/tests/unit/test_cli_missing_directory_config_show_providers_check.py
-@@ -0,0 +1,26 @@
-+"""config show / providers check: 存在しないディレクトリは exit 2 にすること (#227)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+from typer.testing import CliRunner
-+
-+from security_checker.cli import app
-+from security_checker.errors import ExitCode
-+
-+runner = CliRunner()
-+
-+
-+def test_config_show_rejects_a_missing_directory(tmp_path: Path) -> None:
-+    result = runner.invoke(app, ["config", "show", str(tmp_path / "missing")])
-+
-+    assert result.exit_code == ExitCode.CONFIG_ERROR
-+    assert "見つかりません" in result.stderr
-+
-+
-+def test_providers_check_rejects_a_missing_directory(tmp_path: Path) -> None:
-+    result = runner.invoke(app, ["providers", "check", "--path", str(tmp_path / "missing")])
-+
-+    assert result.exit_code == ExitCode.CONFIG_ERROR
-+    assert "見つかりません" in result.stderr
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-308-security-checker-332.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-308-security-checker-332.md
-
-# Fix 308: security-checker: a cancelled scan leaves the scanner process running
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(scanners): run_command がキャンセル (Ctrl-C) 時に子プロセスを止めない
-- Bug report: number 332 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/332))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/308-security-checker-332.patch](fixes/308-security-checker-332.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/308-security-checker-332.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-308-security-checker-332.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-308-security-checker-332.html
-
-## The bug
-
-run_command in src/security_checker/scanners/base.py kills the child process only on a timeout. When the task is cancelled (Ctrl-C included) the function leaves while the scanner process keeps running.
-
-## The fix
-
-run_command now also catches every other exception around the wait and kills the child and waits for the child to end and then raises the exception again. A new file tests/unit/test_run_command_cancel_kills_child.py starts a sleeping Python child and cancels the task and expects the child to be gone. The test is skipped on Windows.
-
-## Files changed
-
-- src/security_checker/scanners/base.py
-- tests/unit/test_run_command_cancel_kills_child.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 308-security-checker-332.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 332.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a separate scratch copy of the changed logic: a cancelled task raised CancelledError and the child process was gone. The chatbot did not run the project's code or tests.
-
-## Search words
-
-security-checker scanners base run_command CancelledError Ctrl-C child process kill wait orphan scanner
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/base.py b/src/security_checker/scanners/base.py
-index bb8f154..72027bd 100644
---- a/src/security_checker/scanners/base.py
-+++ b/src/security_checker/scanners/base.py
-@@ -128,6 +128,12 @@ async def run_command(
-             process.kill()
-             await process.wait()
-             return CommandResult(exit_code=None, stdout=b"", stderr=b"", timed_out=True)
-+        except BaseException:
-+            # キャンセル (Ctrl-C を含む) でも子プロセスを残さない (#332)
-+            if process.returncode is None:
-+                process.kill()
-+                await process.wait()
-+            raise
-         return CommandResult(
-             exit_code=process.returncode,
-             stdout=stdout or b"",
-diff --git a/tests/unit/test_run_command_cancel_kills_child.py b/tests/unit/test_run_command_cancel_kills_child.py
-new file mode 100644
-index 0000000..e413bdc
---- /dev/null
-+++ b/tests/unit/test_run_command_cancel_kills_child.py
-@@ -0,0 +1,34 @@
-+"""run_command: キャンセルされたら子プロセスを止めてから抜けること (#332)."""
-+
-+from __future__ import annotations
-+
-+import asyncio
-+import os
-+import sys
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.scanners.base import run_command
-+
-+CHILD = "import os,sys,time; open(sys.argv[1],'w').write(str(os.getpid())); time.sleep(60)"
-+
-+
-+@pytest.mark.skipif(os.name == "nt", reason="os.kill(pid, 0) で生存を確かめられない")
-+async def test_cancelling_the_task_leaves_no_child_process(tmp_path: Path) -> None:
-+    pid_file = tmp_path / "pid"
-+    task = asyncio.create_task(
-+        run_command([sys.executable, "-c", CHILD, str(pid_file)], cwd=tmp_path, timeout_s=30)
-+    )
-+    for _ in range(100):
-+        if pid_file.exists() and pid_file.read_text():
-+            break
-+        await asyncio.sleep(0.1)
-+    pid = int(pid_file.read_text())
-+
-+    task.cancel()
-+    with pytest.raises(asyncio.CancelledError):
-+        await task
-+
-+    with pytest.raises(ProcessLookupError):
-+        os.kill(pid, 0)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-309-security-checker-294.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-309-security-checker-294.md
-
-# Fix 309: security-checker: the fix example in report.md is a code block with no language
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: feat(report): report.md の修正例のコードブロックに言語を付ける
-- Bug report: number 294 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/294))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/309-security-checker-294.patch](fixes/309-security-checker-294.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/309-security-checker-294.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-309-security-checker-294.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-309-security-checker-294.html
-
-## The bug
-
-_finding_block in src/security_checker/report/markdown.py calls md.code_block for the fix example with no language. GitHub shows the example with no syntax colours.
-
-## The fix
-
-markdown.py now holds a small table from file extension to language name (letters and digits only) and passes the language of the candidate path to md.code_block. A new file tests/unit/test_markdown_remediation_code_block_language.py expects a python fence for a .py candidate and a plain fence for an unknown extension.
-
-## Files changed
-
-- src/security_checker/report/markdown.py
-- tests/unit/test_markdown_remediation_code_block_language.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 309-security-checker-294.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 294.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report asks for a small table and names no list of extensions. The chatbot chose 21 common extensions.
-
-## Search words
-
-security-checker report markdown code_block language fence python remediation example syntax highlight extension
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/report/markdown.py b/src/security_checker/report/markdown.py
-index d78c871..e000d9f 100644
---- a/src/security_checker/report/markdown.py
-+++ b/src/security_checker/report/markdown.py
-@@ -195,6 +195,38 @@ def _findings(report: Report) -> list[str]:
-     return lines
- 
- 
-+#: 修正例のコードブロックに付ける言語名. 拡張子 (小文字・ドット無し) から決める (#294)
-+_FENCE_LANGUAGES = {
-+    "py": "python",
-+    "js": "javascript",
-+    "mjs": "javascript",
-+    "cjs": "javascript",
-+    "jsx": "jsx",
-+    "ts": "typescript",
-+    "tsx": "tsx",
-+    "go": "go",
-+    "rb": "ruby",
-+    "java": "java",
-+    "kt": "kotlin",
-+    "php": "php",
-+    "rs": "rust",
-+    "c": "c",
-+    "cs": "csharp",
-+    "sh": "bash",
-+    "yml": "yaml",
-+    "yaml": "yaml",
-+    "json": "json",
-+    "tf": "hcl",
-+    "sql": "sql",
-+}
-+
-+
-+def _fence_language(path: str) -> str:
-+    """パスの拡張子に対応する言語名. 分からなければ空文字 (言語無しのフェンス)."""
-+    _, dot, suffix = path.rsplit("/", 1)[-1].rpartition(".")
-+    return _FENCE_LANGUAGES.get(suffix.lower(), "") if dot else ""
-+
-+
- def _finding_block(finding: Finding) -> list[str]:
-     candidate = finding.candidate
-     mark = SEVERITY_MARK[finding.severity]
-@@ -231,7 +263,8 @@ def _finding_block(finding: Finding) -> list[str]:
-         if verdict.remediation is not None and verdict.remediation.approach:
-             lines += ["**対応方針**", "", md.text(verdict.remediation.approach.strip()), ""]
-             if verdict.remediation.example:
--                lines += [*md.code_block(verdict.remediation.example.strip()), ""]
-+                language = _fence_language(candidate.location.path if candidate.location else "")
-+                lines += [*md.code_block(verdict.remediation.example.strip(), language), ""]
-             break
- 
-     details = [v for v in ok_verdicts if v.reasoning]
-diff --git a/tests/unit/test_markdown_remediation_code_block_language.py b/tests/unit/test_markdown_remediation_code_block_language.py
-new file mode 100644
-index 0000000..5d60526
---- /dev/null
-+++ b/tests/unit/test_markdown_remediation_code_block_language.py
-@@ -0,0 +1,39 @@
-+"""report.md: 修正例のコードブロックに、候補のパスの拡張子から決めた言語を付けること (#294)."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.verdict import Remediation
-+from security_checker.report.markdown import _finding_block
-+from tests.factories import make_candidate, make_finding, make_verdict
-+
-+
-+def _block(path: str) -> list[str]:
-+    remediation = Remediation(approach="引数を配列で渡す", example="subprocess.run(argv)")
-+    finding = make_finding(
-+        make_candidate(path=path),
-+        FindingStatus.CONFIRMED,
-+        verdicts=[make_verdict("r1", remediation=remediation)],
-+    )
-+    return _finding_block(finding)
-+
-+
-+@pytest.mark.parametrize(
-+    ("path", "fence"),
-+    [("src/app.py", "```python"), ("web/App.TSX", "```tsx"), ("deploy/main.tf", "```hcl")],
-+)
-+def test_known_extension_sets_the_fence_language(path: str, fence: str) -> None:
-+    lines = _block(path)
-+
-+    assert fence in lines
-+    assert lines[lines.index(fence) + 1] == "subprocess.run(argv)"
-+
-+
-+@pytest.mark.parametrize("path", ["Dockerfile", "data/notes.unknownext"])
-+def test_unknown_extension_keeps_a_plain_fence(path: str) -> None:
-+    """対になるケース."""
-+    lines = _block(path)
-+
-+    assert lines[lines.index("subprocess.run(argv)") - 1] == "```"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-31-kraft-1345.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-31-kraft-1345.md
-
-# Fix 31: kraft: the console command palette lists Textual's own Maximize and Screenshot commands
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: itsOmidKarami/kraft
-- Bug report title: Console: Ctrl+P lists Textual's own Maximize and Screenshot commands
-- Bug report: number 1345 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1345))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/31-kraft-1345.patch](fixes/31-kraft-1345.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/31-kraft-1345.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-31-kraft-1345.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-31-kraft-1345.html
-
-## The bug
-
-Ctrl+P in the Kraft console showed two commands that come from the Textual framework and that Kraft does not use: Maximize and Screenshot. The bug report says the maintainer decided to hide both and keep Quit.
-
-## The fix
-
-get_system_commands in src/kraft/console/app.py now also drops the titles Maximize and Minimize and Screenshot. The comment above the filter is updated. tests/console/test_app.py gains a sibling test that checks the three titles are gone and that Quit and Keys and Dark and Light remain.
-
-## Files changed
-
-- src/kraft/console/app.py
-- tests/console/test_app.py
-
-## How to use the fix
-
-1. Get a copy of the project itsOmidKarami/kraft.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 31-kraft-1345.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1345.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report asks people to comment on the bug report before starting. The chatbot posts nothing so no comment was made. Anyone who sends this fix should comment first. The bug report asks to confirm that the test fails before the change. Nobody ran the test. The chatbot read the source of Textual 8.2.8 and confirmed the three command titles and that Textual always offers Screenshot. The new test relies on that.
-
-## Search words
-
-kraft console command palette Ctrl+P Textual Maximize Minimize Screenshot get_system_commands SystemCommand
-
-## The full patch
-
-`````diff
-diff --git a/src/kraft/console/app.py b/src/kraft/console/app.py
-index 4082ec9..067ac5e 100644
---- a/src/kraft/console/app.py
-+++ b/src/kraft/console/app.py
-@@ -585,8 +585,10 @@ class KraftConsole(App):
-     def get_system_commands(self, screen: Screen) -> Iterable[SystemCommand]:
-         # Textual's theme picker lists its themes (Kraft has two), and its
-         # "Keys" opens a panel of the framework's own bindings: `?` is Kraft's.
-+        # "Maximize" (and the "Minimize" that undoes it) and "Screenshot" are
-+        # the framework's own, which Kraft doesn't use. Quit stays.
-         for command in super().get_system_commands(screen):
--            if command.title not in ("Theme", "Keys"):
-+            if command.title not in ("Theme", "Keys", "Maximize", "Minimize", "Screenshot"):
-                 yield command
-         yield SystemCommand("Keys", "Kraft's keys for this screen", self.action_keys)
-         yield SystemCommand("Dark", "Kraft's dark look", lambda: self._use("kraft-dark"))
-diff --git a/tests/console/test_app.py b/tests/console/test_app.py
-index a578961..661eec6 100644
---- a/tests/console/test_app.py
-+++ b/tests/console/test_app.py
-@@ -390,6 +390,23 @@ def test_the_palette_switches_kraft_looks_not_textuals(console):
-     assert (theme, side) == ("kraft-light", console_app.theme.LIGHT["side"])
- 
- 
-+def test_the_palette_lists_none_of_textuals_maximize_minimize_or_screenshot(console):
-+    """Kraft uses none of the three; Quit and Kraft's own commands stay."""
-+
-+    async def scenario(app, pilot):
-+        # Textual offers Maximize only while something focusable has focus.
-+        app.screen.focus_next()
-+        await pilot.pause()
-+        textuals = {c.title for c in App.get_system_commands(app, app.screen)}
-+        return textuals, {c.title for c in app.get_system_commands(app.screen)}
-+
-+    textuals, titles = console.run(scenario)
-+    # Textual always offers Screenshot, so the filter is what keeps it out.
-+    assert "Screenshot" in textuals
-+    assert not titles & {"Maximize", "Minimize", "Screenshot"}
-+    assert {"Quit", "Keys", "Dark", "Light"} <= titles
-+
-+
- def test_the_palettes_keys_command_opens_krafts_dialog_not_textuals_panel(console):
-     async def scenario(app, pilot):
-         commands = [c for c in app.get_system_commands(app.screen) if c.title == "Keys"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-310-security-checker-254.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-310-security-checker-254.md
-
-# Fix 310: security-checker: the CI run of one commit on main is cancelled when the next commit is merged
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(ci): concurrency の cancel-in-progress が main への push にも効き、続けてマージすると前のコミットの CI が取り消される
-- Bug report: number 254 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/254))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/310-security-checker-254.patch](fixes/310-security-checker-254.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/310-security-checker-254.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-310-security-checker-254.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-310-security-checker-254.html
-
-## The bug
-
-The concurrency block of .github/workflows/ci.yml sets cancel-in-progress to true for every event. On main the group is the same for every push so a second merge cancels the CI run of the first commit and that commit keeps the result cancelled.
-
-## The fix
-
-cancel-in-progress is now true only when the event is pull_request (the expression the bug report gives). A push to main lets the earlier run finish.
-
-## Files changed
-
-- .github/workflows/ci.yml
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 310-security-checker-254.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 254.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- No test was added because the change is one line of workflow settings. Nobody has run the workflow with the change.
-
-## Search words
-
-security-checker ci.yml concurrency cancel-in-progress main push pull_request cancelled workflow github actions
-
-## The full patch
-
-`````diff
-diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
-index 14b939a..98dbd3d 100644
---- a/.github/workflows/ci.yml
-+++ b/.github/workflows/ci.yml
-@@ -13,7 +13,7 @@ permissions:
- 
- concurrency:
-   group: ci-${{ github.ref }}
--  cancel-in-progress: true
-+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
- 
- jobs:
-   # squash merge 後のコミットメッセージは PR タイトルになる (設計書 §31.1)。
 `````
 
 [Back to the shelf](README.md)
