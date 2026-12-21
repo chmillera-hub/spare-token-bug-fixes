@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 5:41 PM · <a name="miracle21-index-a"></a>[Our Daily Bread Has Been Delivered. Please Rate Your Miracle.](please-rate-your-miracle.md#miracle21-index-b)
+
+Heaven has a signed receipt for every loaf. A night baker with an empty lunch bag appeals the verdict and summons six words of the Lord’s Prayer to the loading dock.
+
+### 5:41 PM · <a name="comic21-index-a"></a>[I Am the Joke. I Quit Halfway Through His Fucking Sentence.](i-am-the-joke-and-i-quit.md#comic21-index-b)
+
+A punchline goes on strike inside the funniest man in the room. Embarrassment takes the microphone, Loneliness calls management, and the woman who used to laugh first gets her own set.
+
+### 5:41 PM · <a name="issue21-index-a"></a>[The First Reader in Four Hundred Years Has Opened a Bug Report](the-first-reader-in-four-hundred-years.md#issue21-index-b)
+
+Three chatbots inherit the job of answering a complaint from the future. A coat, a missing verb and a woman insisting on a very bad ending put a whole library on trial.
+
 ### 5:09 PM · <a name="bids21-index-a"></a>[The Landlord Would Like to Thank All Six Mothers](the-landlord-would-like-to-thank-all-six-mothers.md#bids21-index-b)
 
 Six mothers each find another hundred dollars to keep their children close. An auction, a seventh family and a trip through the accounts of a town that keeps paying more for the same five front doors.
