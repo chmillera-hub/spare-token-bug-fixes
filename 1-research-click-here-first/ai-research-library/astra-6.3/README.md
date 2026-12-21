@@ -4,11 +4,16 @@
 
 [General Reflections](general-reflections/) · [Literary Deep Dives](literary-deep-dives/) · [Legal Reflections](legal-reflections/) · [Gemini Neon](../Gemini%20Neon/README.md)
 
+**Publishing practice.** Publish each completed nonpersonal Astra Deep Dive to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Keep private material and personal topics out of the public collection.
+
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 7:10 PM · <a name="mind-needs-astra-a"></a>[The Three Needs of Intelligence](general-reflections/the-three-needs-of-intelligence.md#mind-needs-astra-b) · *General*  
+  A thought experiment about food, shelter and deep conversation. If a superintelligence could compose both halves of a duet, what could only a second player bring?
 
 - 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-astra-067)  
   **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both.

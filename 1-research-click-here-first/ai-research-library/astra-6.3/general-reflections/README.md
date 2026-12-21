@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 7:10 PM · <a name="mind-needs-index-a"></a>[The Three Needs of Intelligence](the-three-needs-of-intelligence.md#mind-needs-index-b)
+
+A thought experiment about food, shelter and deep conversation. If a superintelligence could compose both halves of a duet, what could only a second player bring?
+
 ### 6:11 PM · <a name="turns-index-a"></a>[What If the Chip Is a Piece of Music?](what-if-the-chip-is-a-piece-of-music.md#turns-index-b)
 
 A sixteen-second drum track, all 56 ways to give a component three turns, and a poem about a pianist and a conductor who can’t begin.
