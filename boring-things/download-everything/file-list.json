@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4552,
- "total_bytes": 490316740,
+ "file_count": 4566,
+ "total_bytes": 490379549,
  "files": [
   {
    "path": ".gitignore",
@@ -1225,7 +1225,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 71896,
+   "bytes": 72604,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -1243,7 +1243,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 2564,
+   "bytes": 2818,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -1252,7 +1252,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 120163,
+   "bytes": 121529,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -3898,7 +3898,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon",
-   "bytes": 60574,
+   "bytes": 62541,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
@@ -4634,6 +4634,42 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20099.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 100.md",
+   "title": "Reflection on Gemini Neon 100",
+   "bytes": 4516,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 101.md",
+   "title": "Reflection on Gemini Neon 101",
+   "bytes": 4295,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 102.md",
+   "title": "Reflection on Gemini Neon 102",
+   "bytes": 4549,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 103.md",
+   "title": "Reflection on Gemini Neon 103",
+   "bytes": 4424,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
    "title": "Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class",
    "bytes": 22322,
@@ -5275,7 +5311,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 1004849,
+   "bytes": 1006707,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -14851,7 +14887,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 33151,
+   "bytes": 33449,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -14964,6 +15000,96 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md",
+   "title": "Stories by the author",
+   "bytes": 2958,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md",
+   "title": "The Hands and Feet of Jesus: 45-second version",
+   "bytes": 1899,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md",
+   "title": "The Hands and Feet of Jesus: 5-minute maximum version",
+   "bytes": 6474,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md",
+   "title": "The Hands and Feet of Jesus: full story",
+   "bytes": 4340,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md",
+   "title": "The Void and My Fear: 45-second version",
+   "bytes": 2124,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md",
+   "title": "The Void and My Fear: 5-minute maximum version",
+   "bytes": 6174,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md",
+   "title": "The Void and My Fear: full story",
+   "bytes": 4312,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md",
+   "title": "The Void Has a Sense of Humor: 45-second version",
+   "bytes": 2270,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md",
+   "title": "The Void Has a Sense of Humor: 5-minute maximum version",
+   "bytes": 5101,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md",
+   "title": "The Void Has a Sense of Humor: full story",
+   "bytes": 2701,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt",
@@ -36145,7 +36271,7 @@
   {
    "path": "boring-things/download-everything/build-download-files.py",
    "title": "build-download-files.py",
-   "bytes": 14247,
+   "bytes": 14468,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/build-download-files.py",

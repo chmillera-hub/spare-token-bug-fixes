@@ -1,11 +1,26 @@
 # Everything in one file part 2 of 4
 
-This part joins 462 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 477 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/two-and-four/powers-two-three.md
+- 1-research-click-here-first/two-and-four/turn-findings.md
+- 1-research-click-here-first/unanswered-questions/README.md
+- 1-research-click-here-first/unanswered-questions/animation-y-limit.md
+- 1-research-click-here-first/unanswered-questions/asyncio-condition.md
+- 1-research-click-here-first/unanswered-questions/audit-events-exists.md
+- 1-research-click-here-first/unanswered-questions/celsius-top-axis.md
+- 1-research-click-here-first/unanswered-questions/cornacchia-cost.md
+- 1-research-click-here-first/unanswered-questions/crl-without-pyopenssl.md
+- 1-research-click-here-first/unanswered-questions/crypt-heatmap.md
+- 1-research-click-here-first/unanswered-questions/ctrl-c-nested-pools.md
+- 1-research-click-here-first/unanswered-questions/curve-mod-p-squared.md
+- 1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
+- 1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
+- 1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
 - 1-research-click-here-first/unanswered-questions/first-case-claim.md
 - 1-research-click-here-first/unanswered-questions/fit-uncertainty.md
 - 1-research-click-here-first/unanswered-questions/folium-sector-map.md
@@ -468,6 +483,793 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/two-and-four/powers-two-three.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/powers-two-three.md
+
+# Powers of 2 against powers of 3 in pi and e and music
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The question is the author's question and the answers are the chatbot's answers shortened. The numbers are measurements from the program powers_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The history (the 2002 proof and the old tunings) is stated from memory. The part on other pairs of numbers and the three parts after it answer later questions from the same day. The chance estimate for the 12 fifth near miss treats each stack of fifths as a separate random landing which is only a rough model and the sea level gravity at each latitude uses a standard formula typed in from memory. The companion pages [connections.md](connections.md) and [pi-connections.md](pi-connections.md) in this folder cover 2 and 4 and 16 with e and with pi. No other person has reviewed the page yet.
+
+## How do powers of 2 and powers of 3 relate to 256/81 and e and pi and 2 and 4 and 16?
+
+256/81 is a power of 2 over a power of 3 (2 to the power 8 over 3 to the power 4) and powers of 2 measured against powers of 3 tie together the Egyptian value of pi and the e squeeze and the Collatz loops and musical scales and the start of a famous pi formula.
+
+## The Egyptian value is built from the only neighboring powers
+
+- 256/81 = 2 to the power 8 over 3 to the power 4 = (4/3) to the power 4 = (16/9) squared so 256 is at once 2 to the power 8 and 4 to the power 4 and 16 squared while 81 is 3 to the power 4 and 9 squared.
+- The Egyptian rule matched a square with sides of 8 = 2 cubed to a circle 9 = 3 squared units wide so the Egyptian value of pi is 4 × (8/9) squared.
+- 8 and 9 are the only two perfect powers above 1 (squares and cubes and higher powers of whole numbers) that sit right next to each other. A proof of that fact was finished in 2002 and the program found no other neighboring pair up to one trillion.
+
+## The e squeeze uses only 2 and 3 at the start
+
+- The pairs that squeeze e for n = 2 and n = 3 are 9/4 and 27/8 and then 64/27 and 256/81 which use only 2 and 3 because n and n + 1 there are 2 and 3 or 3 and 4 = 2 × 2. The pair for n = 1 is 2 and 4 which uses only 2 and from n = 4 onward the prime 5 enters through 5/4.
+- 3 sits just to the right of e on the hill made by the x-th root of x and the swap partner of 3 is 2.4781 because 2.4781 to the power 3 = 3 to the power 2.4781 = 15.2171. So the shared values line up in order: e to the power e = 15.1543 and then 3 at 15.2171 and then pi at 15.2862 and then 2 and 4 at 16.
+
+## Music builds the same fractions from fourths and fifths
+
+- A perfect fifth is the ratio 3/2 and a perfect fourth is 4/3 and a fifth stacked on a fourth makes an octave because 3/2 × 4/3 = 2.
+- Stacking four fourths gives (4/3) to the power 4 = 256/81 which is the Egyptian value of pi.
+- Stacking four fifths gives (3/2) to the power 4 = 81/16 = 5.0625 which is also the step for n = 2 of (1 + 1/n) to the power (n + 2) on the page connections.md.
+- 256/81 × 81/16 = 16 because four fourths plus four fifths make four octaves and four octaves multiply the frequency of a note by 2 to the power 4 = 16.
+
+## Powers of 2 chasing powers of 3 in the Collatz rule and in piano tuning
+
+- A power of 2 never equals a power of 3 apart from 1 because powers of 2 are even and powers of 3 are odd which is the one-way splitting of whole numbers into primes.
+- 2 to the power 8 over 3 to the power 5 = 256/243 = 1.0535 is the first record close pair on the page about Collatz loops (a loop needs a power of 2 just above a power of 3) and the same fraction is the small half step in the old tuning built from pure fifths.
+- Twelve pure fifths overshoot seven octaves by 3 to the power 12 over 2 to the power 19 = 1.01364 so a piano tuned with pure fifths cannot close the circle of notes and tuners spread that 1.36% across the 12 notes.
+- Both problems use the best fractions for the power of 2 that makes 3 (1.58496): 3/2 and then 8/5 and then 19/12 and then 65/41 and then 84/53 and then 485/306. The 12 notes of the piano octave grow out of 19/12 and the Collatz records 2 to the power 65 over 3 to the power 41 and 2 to the power 485 over 3 to the power 306 grow out of 65/41 and 485/306.
+
+## pi squared over 6 opens with a fourth and a whole tone
+
+The sum 1 + 1/4 + 1/9 + 1/16 + … = pi squared over 6 also equals a product with one factor for each prime: (4/3) × (9/8) × (25/24) × (49/48) × … The prime 2 gives 4/3 which is a perfect fourth and the prime 3 gives 9/8 which is a whole tone and together 4/3 × 9/8 = 3/2 which is a perfect fifth. The running product goes 1.33333 and then 1.5 and then 1.5625 and every prime below 200000 brings the product to 1.644933 against pi squared over 6 = 1.644934.
+
+## Why do 2 and 3 keep showing up?
+
+2 and 3 are the two smallest primes so every fraction built from them alone sits on a grid where the powers never meet and the interesting spots are the near misses: 8 next to 9 and 256 next to 243 and 2 to the power 19 next to 3 to the power 12. Those near misses decide the Egyptian pi and the musical commas and the Collatz near loops.
+
+## Do the powers of other pairs of numbers ever meet?
+
+The powers of any two different primes never meet so 2 and 7 never meet and neither do 2 and 5 or 3 and 5 because a power of 2 holds only 2s and a power of 7 holds only 7s and the one-way splitting into primes never lets the two lists match. The general rule: the powers of two whole numbers meet exactly when both numbers are powers of one shared smaller number.
+
+- Some numbers built from more than one prime never meet either: 6 and 12 never meet because a power of 6 holds as many 2s as 3s while a power of 12 holds twice as many 2s as 3s.
+- Among the numbers from 2 to 30 the program found these meetings: 2 meets 4 and 8 and 16 and 3 meets 9 and 27 and 4 and 8 meet at 64 and 5 meets 25 and 8 and 16 meet at 4096 and 9 and 27 meet at 729. Every one of these pairs is built from one shared smaller number and the program confirmed the rule for every pair up to 30.
+- Every pair that never meets has its own endless ladder of near misses grown from the best fractions for the power that turns one number into the other. For 2 and 5: 2 to the power 7 = 128 against 5 to the power 3 = 125 (1.024 which is also why 2 to the power 10 = 1024 sits close to 1000 and why three pure musical major thirds of 5/4 fall short of an octave by exactly 128/125) and then 2 to the power 65 against 5 to the power 28 (0.99035) and 2 to the power 137 against 5 to the power 59 (1.00434). For 2 and 7: 2 to the power 14 = 16384 against 7 to the power 5 = 16807 (0.97483) and then 2 to the power 73 against 7 to the power 26 (1.00610) and 2 to the power 306 against 7 to the power 109 (0.99883). For 3 and 5: 27 against 25 (1.08) and then 3 to the power 63 against 5 to the power 43 (1.00677). For 3 and 7: 3 to the power 62 against 7 to the power 35 (1.00713) and 3 to the power 271 against 7 to the power 153 (0.99968).
+- In plain gaps 8 and 9 sit 1 apart (the only neighboring powers) and 25 and 27 sit 2 apart and 125 and 128 sit 3 apart.
+- A curve on a donut that winds a power of 2 times one way and a power of 7 times the other also closes as one single strand because the two counts share no factor while a curve winding 4 times one way and 8 times the other splits into 4 separate loops because 4 and 8 share the factor 4. So any two primes give the same endless family of one-strand knots as 2 and 3.
+
+## Do 3 to the power 12 and 2 to the power 19 ever come that close again?
+
+Twelve pure fifths overshoot seven octaves by 23.46 cents (a cent is one hundredth of a piano half step) and stacks of fifths keep landing near stacks of octaves forever without ever landing exactly. The program checked every stack from 1 to 200000 fifths and these stacks each set a new record for closeness:
+
+- 12 fifths against 7 octaves land 23.46 cents sharp (3 to the power 12 over 2 to the power 19 = 1.01364).
+- 41 fifths against 24 octaves land 19.84 cents flat so 41 fifths fall a little short where 12 fifths overshoot.
+- 53 fifths against 31 octaves land 3.615 cents sharp which is about 6.5 times closer than 12 fifths.
+- 306 fifths against 179 octaves land 1.770 cents flat.
+- 665 fifths against 389 octaves land 0.0756 cents sharp which is about 310 times closer than 12 fifths.
+- 15601 fifths miss by 0.0315 cents and later records at 31867 and 79335 and 111202 fifths shrink the miss until 190537 fifths miss by only 0.00011 cents.
+
+The near miss at 12 is mild luck and not a one-time event. Among the first 10000 stacks 390 land within 23.46 cents of a whole number of octaves (3.90%) which matches the 3.91% expected if the landing spots were spread evenly around the octave. Treating each stack as a separate roll the first 12 stacks would have roughly a 38% chance of at least one landing that close so the 12 fifth near miss is about as surprising as rolling a 1 or a 2 on a six-sided die. The truly unusual near miss is 665 fifths: the chain of whole numbers that builds the power of 2 that makes 3 (1.58496) reads 1 1 1 2 2 3 1 5 2 23 2 2 1 1 55 and the big 23 right after 665 means no closer stack shows up until 15601 fifths which is about 23 × 665.
+
+A keyboard with 12 equal steps per octave makes each fifth 1.955 cents narrow because the 23.46 cent overshoot gets spread across 12 fifths. With 41 equal steps each fifth would be 0.484 cents wide and with 53 equal steps each fifth would be only 0.068 cents narrow.
+
+## Is the 41 in the tuning list the same 41 as in n × n + n + 41?
+
+The two 41s look like a coincidence because each one grows from a different source.
+
+- The 41 in the tuning list grows from the chain of whole numbers that builds 1.58496: 41 = 3 × 12 + 5 because the 3 in the chain says to stack three loops of 12 fifths plus one loop of 5 fifths.
+- The 41 in n × n + n + 41 grows from 163 = 4 × 41 − 1 and 163 is the largest of the nine special numbers on the page [heegner-questions.md](../prime-richness/heegner-questions.md) where every number splits into primes one way. The same rule gives n × n + n + 17 with 16 primes in a row from 67 = 4 × 17 − 1 and n × n + n + 11 with 10 in a row from 43 and n × n + n + 5 with 4 in a row from 19 while n × n + n + 13 gives only 1 prime because 51 = 4 × 13 − 1 is not special.
+- The tuning records 1 2 5 12 41 53 306 665 and the prime-run numbers 2 3 5 11 17 41 share 2 and 5 and 41. Both lists hold many small numbers so a few shared small numbers are expected and 12 and 53 and 306 and 665 never show up as prime-run numbers while 3 and 11 and 17 never show up as tuning records.
+- The square root of 163 is 12.767 which sits closer to 13 than to 12. The square root lands near 12.8 because 163 = 4 × 41 − 1 puts the square root of 163 just under 2 × the square root of 41 = 12.806.
+- 163 = 12 squared + 19 and 19/12 is the fraction behind the 12 note piano which looks striking. The match looks like a coincidence because every number sits some amount above a square and the other big special numbers give nothing from the tuning list: 67 = 8 squared + 3 and 43 = 6 squared + 7 and neither 3/8 nor 7/6 shows up among the best fractions 3/2 and 8/5 and 19/12 and 65/41 and 84/53.
+
+## Is the Egyptian pi as close to pi as gravity is to pi squared?
+
+The two gaps nearly match. The Egyptian value 256/81 sits 0.602% above pi and pi squared sits 0.642% above the standard gravity of 9.80665 meters per second squared. Gravity at sea level grows from 9.780 at the equator to 9.832 at the poles so the gap between pi squared and gravity shrinks toward the poles and the two gaps match exactly at a sea level gravity of 9.81058 which happens near latitude 49.9 degrees. The gravity gap has a known source because pi squared falls out of the formula for a pendulum that ticks once per second and the meter was first proposed as the length of such a pendulum (the page [gravity-pi-reflection.md](../mobius-strip-picture-of-physics/gravity-pi-reflection.md) covers that story). The Egyptian gap is a ratio of powers of 2 and 3 with no pendulum inside so the near match of the two gaps looks like a coincidence.
+
+
+---
+
+# FILE: 1-research-click-here-first/two-and-four/turn-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/turn-findings.md
+
+# Questions about turns of the arrow of i and the numbers near 0.577
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program turn_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. No other person has reviewed the page yet.
+
+## What does 30 degrees times 60 degrees do?
+
+Adding and multiplying do two different jobs with angles because turning one arrow after another adds the angles while multiplying the angle amounts themselves gives an area.
+
+- Turning 30 degrees and then 60 degrees lands at 30 + 60 = 90 degrees which points straight up. On the circle of i multiplying two arrows adds their angles so the 30 degree arrow times the 60 degree arrow equals the 90 degree arrow which is i itself (the same rule behind i × i = −1 because 90 + 90 = 180 degrees lands on −1).
+- Multiplying the angle amounts (pi/6 × pi/3 = pi²/18 = 0.5483) gives a plain number and not an arrow because an angle times an angle is no longer an angle. On a map of two spins (the across direction is where a first spinning arrow stops and the up direction is where a second spinning arrow stops) the whole map measures 2 × pi by 2 × pi = 4 × pi² and the 30 degree by 60 degree patch covers pi²/18 which is exactly 1/72 of the map. Spinning two arrows at random therefore gives a 1 in 72 chance that the first stops inside its first 30 degrees and the second stops inside its first 60 degrees.
+- 30 degrees and 60 degrees always add to 90 degrees because 30 degrees is the angle whose sine is 1/2 and 60 degrees is the angle whose cosine is 1/2. Two angles that add to 90 degrees give the biggest product when both are 45 degrees (pi/4 × pi/4 = pi²/16 = 0.6169) so 30 × 60 written as pi²/18 = 0.5483 sits a little below the top value.
+
+## What are the 30 degree arrow and the 60 degree arrow as numbers?
+
+Each arrow on the circle of i is a cosine part plus a sine part times i which can also be written as e to the power (i × the angle) with the angle measured in turns of pi.
+
+- The 30 degree arrow (pi/6) is 0.8660 + 0.5 × i because the cosine of 30 degrees is √3/2 = 0.8660 and the sine of 30 degrees is 1/2.
+- The 60 degree arrow (pi/3) is 0.5 + 0.8660 × i because the cosine and the sine swap places.
+- Multiplying the two arrows gives (√3/2 + i/2) × (1/2 + i × √3/2) = √3/4 + i × 3/4 + i × 1/4 + i² × √3/4 = i because i² = −1 makes the plain parts cancel (√3/4 − √3/4 = 0) while the i parts add to exactly 1 (3/4 + 1/4). The program measured 0.0000000000000002 + 1 × i which is i once rounding is allowed for.
+- Written with pi the product reads i = e^(i × pi/2) = e^(i × pi/6) × e^(i × pi/3) because pi/6 + pi/3 = pi/2.
+- The 30 degree arrow multiplied by itself three times also gives i because 30 + 30 + 30 = 90 degrees while twelve copies of the 30 degree arrow or six copies of the 60 degree arrow make a full turn back to 1.
+
+## Does pi²/18 equal i?
+
+No because the 90 degrees in i is made by adding the two angles and not from multiplying them. The program checked four ways to combine 30 degrees and 60 degrees:
+
+- Adding the angles inside the arrows gives e^(i × pi/6) × e^(i × pi/3) = e^(i × pi/2) = i.
+- Multiplying the plain angle amounts gives pi/6 × pi/3 = pi²/18 = 0.5483 which is a plain number with no direction (the area of the 30 degree by 60 degree patch on the map of two spins).
+- Multiplying the turning amounts with their i's included gives (i × pi/6) × (i × pi/3) = −pi²/18 = −0.5483 because the two i's multiply to −1. Raising e to that power gives e^(−pi²/18) = 0.5779 which shrinks a length and does not turn anything (spin times spin turned into shrink).
+- Using pi²/18 as an angle points the arrow at 0.8534 + 0.5212 × i. That angle works out to exactly 10 × pi = 31.4159 degrees (pi²/18 radians times 180/pi degrees in each radian) while landing on i would need an angle of pi/2 = 1.5708 which is almost three times larger.
+
+## How does pi/2 − 1 relate to the numbers near 0.57?
+
+pi/2 − 1 = 0.5708 is the gap between the straight line and the sine wave after exactly a quarter turn because at 90 degrees the straight line has reached pi/2 = 1.5708 while the sine wave has only reached its top at 1. The same 0.5708 is twice the sliver between a quarter circle of radius 1 and the triangle inside it because 2 × (pi/4 − 1/2) = pi/2 − 1.
+
+Four numbers from the chat land inside a window only 0.0071 wide:
+
+- 0.5708 = pi/2 − 1 (the sine wave's gap below the straight line after a quarter turn).
+- 0.5772 (the staircase leftover between 1 + 1/2 + 1/3 + … and the natural log).
+- 0.5774 = 1/√3 (the slope of a 30 degree line and the length of the zeta arrow for 3 at the first zero).
+- 0.5779 = e^(−pi²/18) (two spins multiplied into a shrink).
+
+Swapping pi/2 for i changes the meaning because i is the arrow and pi/2 is the angle the arrow points at measured as the distance walked around the circle:
+
+- i − 1 is the straight arrow from 1 to i with length √2 = 1.4142 while pi/2 − 1 compares the curved walk from 1 to i (1.5708) with the radius 1 and the curved walk is longer than the straight path by pi/2 − √2 = 0.1566.
+- Dropping the i from the angle turns a spin into a stretch or a shrink: e^(pi/2) = 4.8105 and e^(−pi/2) = 0.2079 and the 0.2079 is exactly i raised to the power i.
+
+## Is there a connection between e^(−pi²/18) and the staircase leftover and 1/√3?
+
+As far as I know none of the three are connected even though 1/√3 sits only 0.000135 above the staircase leftover and e^(−pi²/18) sits only 0.000575 above 1/√3.
+
+- The closest match between e^(−pi²/18) and 1/√3 turns out to be a hidden near miss: taking the natural log of 1/√3 gives −(ln 3)/2 = −0.5493 while −pi²/18 = −0.5483 and multiplying both by −18 turns the match into pi² = 9.8696 against 9 × ln 3 = 9.8875 which differ by only 0.18%. That is one more coincidence like gravity being close to pi² and no reason behind it is known to me.
+- The program tested how crowded the area near 0.5773 is by trying five simple shapes of number (the square root of a fraction and e^(−pi² × a fraction) and pi × a fraction and the natural log of a fraction and e^(−a fraction)) with fractions built from whole numbers up to 30. Only three values landed within 0.0007 of 0.5773: e^(−11/20) = 0.57695 and √(1/3) = 0.57735 and e^(−pi²/18) = 0.57792. That count is about what luck predicts for a window that narrow so all three closeness matches look like lookalikes (the staircase leftover landing next to 1/√3 included).
+
+## What happens when pi is isolated from i = e^(i × pi/2)?
+
+The question reads two ways and both give an answer.
+
+- Isolating pi: taking the natural log of both sides gives ln i = i × pi/2 so pi = 2 × ln(i) ÷ i = −2 × i × ln(i). The formula is true but goes in a circle because ln i already holds pi inside it. The log of i has many values because i can be reached by walking extra full turns around the circle before stopping at 90 degrees and each extra turn adds 4 × pi to the answer: the program measured pi with no extra turns and 5 × pi and 9 × pi and 13 × pi with one and two and three extra turns and −3 × pi and −7 × pi with one and two turns backward.
+- Treating i as the unknown: the equation x = e^(x × pi/2) has no plain number answer because e^(x × pi/2) always stays above x on the number line. The exact answers x = i and x = −i both work because −i = e^(−i × pi/2) is the same quarter turn the other way. Infinitely many more answers exist and each one has a plain part and an i part in mirror pairs: 1.0213 ± 4.8684 × i and 1.3995 ± 8.9007 × i and 1.6340 ± 12.9199 × i and more beyond those (each one checked to at least 19 decimal places with a known function that undoes x × e^x). The i parts climb by about 4 each time which echoes the 4 × pi steps in the first reading because both grow out of winding extra full turns around the circle.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/README.md
+
+# Unanswered questions
+
+This folder holds experiments where an AI model (Claude) looked for a question that people asked in public and that nobody had answered and then tried to answer the question with research or computing.
+
+Every page starts with a link to the original question so a reader can find the person who asked and carry the answer over.
+
+- [number-list-mistake.md](number-list-mistake.md) reports a checkable mistake in a published number list (OEIS A394252) plus eight corrected terms and a short proof.
+- [turkish-para.md](turkish-para.md) gives a partial answer to when the Turkish para coin stopped being money (the last para coin left circulation in 1950).
+- [first-case-claim.md](first-case-claim.md) checks a 2026 medical letter that calls itself the first reported case of patchy hair loss on migraine prevention drugs and finds four earlier database reports.
+- [logline-word-origin.md](logline-word-origin.md) answers a question nobody replied to on the Wiktionary word-origin board about whether the screenwriting word logline comes from a sailing rope (the dictionary record points to television program logs and a first use in 1982).
+- [urljoin-safety.md](urljoin-safety.md) answers a Python help forum question with zero replies about whether the Python function urljoin can be tricked into pointing at a different website (the tests show the trick works with a tab character).
+- [sentinel-typing.md](sentinel-typing.md) answers a Python help forum question with zero replies about a "nothing was passed" marker that type checkers reject and shows a substitute that two type checkers accept.
+- [rdflib-two-prefixes.md](rdflib-two-prefixes.md) answers an open GitHub question with zero comments about why the linked data library rdflib keeps only one nickname for a web address.
+- [animation-y-limit.md](animation-y-limit.md) answers a matplotlib forum question with zero replies about a y limit that would not stick in an animation (two causes found and a two-line fix tested).
+- [riemann-integral-step.md](riemann-integral-step.md) explains an unanswered Wikipedia math desk question about one step in Riemann's 1859 paper and checks the step with numbers to 21 digits.
+- [klein-bottle-formula.md](klein-bottle-formula.md) answers an unanswered Wikipedia math desk question about whether a formula describes a one-sided Klein bottle (the checks say the formula describes a torus).
+- [prime-set-pairs.md](prime-set-pairs.md) answers a SageMath board question with zero answers about finding every pair of numbers 1 or 2 apart that are built from a chosen set of primes (a Python program confirms both lists in the question with two methods).
+- [tensor-grand-sum.md](tensor-grand-sum.md) answers a SageMath board question with zero answers about adding up every entry of a repeated tensor product (the sum equals one number raised to the power n).
+- [polar-image-plot.md](polar-image-plot.md) answers a matplotlib forum question with zero replies about an image that lands in the wrong place on a round polar chart (a different drawing command fixes the angle range).
+- [scatter-animation.md](scatter-animation.md) answers a matplotlib forum question with zero replies about animating 1000 dots at once (a one-line change to the update step worked in the test).
+- [celsius-top-axis.md](celsius-top-axis.md) answers a matplotlib forum question with zero replies about a second axis in degrees Celsius whose ticks sit exactly above the data points.
+- [match-stack-error.md](match-stack-error.md) gives a best-guess answer to a Python help forum question with zero replies about a compiler error in a home-made match pattern (the pattern never removes the value being matched).
+- [parallel-with-dill.md](parallel-with-dill.md) answers a Python help forum question with zero replies about parallel work with objects that the standard pickle module cannot handle (two routes tested).
+- [toggle-live-plots.md](toggle-live-plots.md) answers a matplotlib forum question with zero replies about switching between two live charts in one window.
+- [graph-distance.md](graph-distance.md) offers one workable approach to a SageMath board question with zero answers about measuring the distance between two graphs drawn in the plane.
+- [side-plot-layout.md](side-plot-layout.md) answers a matplotlib forum question with zero replies about putting a plot beside an image at exactly the same height (two layouts tested).
+- [inscribed-circle-check.md](inscribed-circle-check.md) checks the geometry of a script posted on the matplotlib forum with zero replies (the circle touches all three boundaries).
+- [zstd-many-frames.md](zstd-many-frames.md) answers a Python help forum question with zero replies about packing several files into one .zst archive without loading a whole file into memory.
+- [spawn-warning-filter.md](spawn-warning-filter.md) answers a Python help forum question with zero replies about silencing an import warning inside a spawned child process (three routes tested).
+- [mypy-inference-direction.md](mypy-inference-direction.md) answers a Python help forum question with zero replies about whether the type checker mypy reads assignments the same way as the type checker pyright.
+- [fit-uncertainty.md](fit-uncertainty.md) answers a Python help forum question with zero replies about getting fit uncertainties from analytical derivatives and comparing with curve_fit.
+- [s3-triangle-matrices.md](s3-triangle-matrices.md) answers a SageMath board question with zero answers about mapping the six rearrangements of three things to rotations and reflections of a triangle.
+- [log-equation-solve.md](log-equation-solve.md) answers a SageMath board question with zero answers about an equation with a logarithm that the solver handed back unsolved (a closed-form solution exists).
+- [legendre-outside-interval.md](legendre-outside-interval.md) offers a tested workaround for a SageMath board question with zero answers about special functions that the asker found missing.
+- [svg-points-by-colour.md](svg-points-by-colour.md) answers a Python help forum question with zero replies about getting coordinates along the paths of one colour in an SVG drawing.
+- [cornacchia-cost.md](cornacchia-cost.md) answers a SageMath board question with zero answers about the cost of an algorithm that writes a number as a sum of two squares.
+- [srgb-to-webp.md](srgb-to-webp.md) answers the testable parts of a Python help forum question with zero replies about converting photos to sRGB and saving the photos as WebP.
+- [galois-group-c5.md](galois-group-c5.md) answers a SageMath board question with zero answers about getting a Galois group as a permutation group (the posted program never stored the group).
+- [quadruple-link.md](quadruple-link.md) answers a SageMath board question with zero answers about linking two formulas for special Pythagorean quadruples.
+- [crypt-heatmap.md](crypt-heatmap.md) answers a matplotlib forum question with zero replies about showing one value per cell position as colour on a U-shaped drawing (the picture crypt-example.png shows the result).
+- [live-plot-transients.md](live-plot-transients.md) answers the testable parts of a matplotlib forum question with zero replies about a live sensor display that loses fast spikes.
+- [echelon-chosen-columns.md](echelon-chosen-columns.md) answers a SageMath board question with zero answers about row-reducing a matrix so the identity appears on any chosen columns.
+- [lll-gram-identity.md](lll-gram-identity.md) answers a SageMath board question with zero answers about a lattice function that returned an identity matrix (the function returns a change of basis and not a basis).
+- [mock-method-self.md](mock-method-self.md) answers a Python help forum question with zero replies about replacing a method in a test with a stand-in that uses self (three routes tested).
+- [stop-pool-task.md](stop-pool-task.md) answers a Python help forum question with zero replies about stopping a job that is already running in a process pool.
+- [protocol-vs-abc.md](protocol-vs-abc.md) answers a Python help forum question with zero replies about what Protocol classes and ABC classes each enforce (eight small tests).
+- [forward-stdin-stdout.md](forward-stdin-stdout.md) answers a Python help forum question with zero replies about a program that hangs while passing input and output to a child process (the hang was reproduced and repaired).
+- [lambda-in-annotation.md](lambda-in-annotation.md) answers a Python help forum question with zero replies about a lambda in a type annotation that loses a global name (a namespace swap inside the standard library explains the error).
+- [try-block-order.md](try-block-order.md) answers a Python help forum question with zero replies about a textbook exercise that printed a line before an error message.
+- [histogram-centred-bars.md](histogram-centred-bars.md) answers a SageMath board question with zero answers about centering histogram bars on whole numbers.
+- [curve-mod-p-squared.md](curve-mod-p-squared.md) answers a SageMath board question with zero answers about a division error on an elliptic curve modulo p² (computed on the exact numbers from the question).
+- [graph-orbit-counts.md](graph-orbit-counts.md) answers a SageMath board question with zero answers about counting graphs up to relabeling (counts match the known totals 11 and 34 and 156 and 1044).
+- [pool-finalizer-cut-off.md](pool-finalizer-cut-off.md) answers a Python help forum question with zero replies about clean-up callbacks that get cut off in pool workers (a gentle shutdown lets the callbacks finish).
+- [restricted-matching.md](restricted-matching.md) answers a SageMath board question with zero answers with a fast method for the restricted matching number of a graph (checked against brute force on 255 graphs).
+- [pygame-arc-holes.md](pygame-arc-holes.md) offers one tested possibility for a Python help forum question with zero replies about a drawing that looks different in a new project (the pictures arc-pygame.png and arc-pygame-ce.png show the difference).
+- [asyncio-condition.md](asyncio-condition.md) answers four questions from a Python help forum post with zero replies about a broadcast built on asyncio.Condition.
+- [true-finish-times.md](true-finish-times.md) answers a Python help forum question with zero replies about progress lines that fall behind the real work.
+- [input-prompt-hidden.md](input-prompt-hidden.md) answers a Python help forum question with zero replies about a prompt that appears only after the answer is sent (the prompt has no line break and the reader waits for one).
+- [ctrl-c-nested-pools.md](ctrl-c-nested-pools.md) answers a Python help forum question with zero replies about a program that keeps running for seconds after Ctrl-C.
+- [ldap-crl-address.md](ldap-crl-address.md) answers a Python help forum question with zero replies about putting an LDAP address into a certificate.
+- [profile-c-slots.md](profile-c-slots.md) answers a Python help forum question with zero replies about calls into C code that a profiler hook never reports.
+- [point-in-polygon-speed.md](point-in-polygon-speed.md) answers one part of a Python help forum question with zero replies about a two-week point-inside-polygon computation (a bulk call was about 16 times faster in the test).
+- [dulwich-old-revision.md](dulwich-old-revision.md) answers a Python help forum question with zero replies about cloning with a pure-Python git library and switching to an older revision.
+- [shared-telnet-writer.md](shared-telnet-writer.md) answers a Python help forum question with zero replies about several functions sending to one device over a single connection.
+- [folium-sector-map.md](folium-sector-map.md) answers a Python help forum question with zero replies about a map that fails with a missing colour field.
+- [strptime-zone-name.md](strptime-zone-name.md) answers a Python help forum question with zero replies about a date parsing code that returns no time zone.
+- [recorded-warning-format.md](recorded-warning-format.md) answers a Python help forum question with zero replies about custom formatting for recorded warnings.
+- [audit-events-exists.md](audit-events-exists.md) answers a Python help forum question with zero replies about file checks that raise no audit event (one small patch saw all five existence checks).
+- [thread-pool-memory.md](thread-pool-memory.md) offers one tested possibility for a Python help forum question with zero replies about memory that stays high after a thread pool task.
+- [dollar-format-ignored.md](dollar-format-ignored.md) answers a Python help forum question with zero replies about a dollar format that a spreadsheet ignores (two causes found).
+- [red-missing-cells.md](red-missing-cells.md) answers a Python help forum question with zero replies about turning one text red in a spreadsheet column.
+- [crl-without-pyopenssl.md](crl-without-pyopenssl.md) answers a Python help forum question with zero replies about parsing certificate revocation lists after a library dropped the feature.
+- [silence-after-a-question-reflection.md](silence-after-a-question-reflection.md) is a short reflection on what a question feels like when nobody answers and on how a reply such as "I don't know and I see that you asked" tells an asker that the question landed somewhere.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/animation-y-limit.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/animation-y-limit.md
+
+# Why the y limit would not stick in a matplotlib animation
+
+## Link to the original question
+
+https://discourse.matplotlib.org/t/26073
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
+
+## The question
+
+On 10 November 2025 somebody posted an animation program on the matplotlib forum (discourse.matplotlib.org topic number 26073) and asked how to set the y limit of the plot to the range 0 to 15000.
+The program reads one value from a file on every frame and redraws a line chart and two attempts to set the y limit were commented out inside the program.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+The tests rebuilt the drawing steps of the posted program with four sample values and found two separate causes.
+
+1. The program stores each value exactly as the file returns the value which is text such as "1200" followed by a line break. Matplotlib treats text values as category names and not as numbers so the y axis showed the four raw texts as labels in arrival order and the y limits came out as about -0.15 to 3.15 (positions of categories and not real values).
+
+2. The program calls ax.clear() on every frame and ax.clear() erases any y limit that was set earlier in the frame. A y limit set before ax.clear() was gone after the redraw in the test.
+
+## Best-guess answer
+
+Two changes together gave y limits of exactly 0 to 15000 with number labels in the test:
+
+- Convert each value to a number with float(valore_y) before adding the value to the list because numbers produce a real number axis.
+- Call ax.set_ylim(0, 15000) after the line ax.plot(...) because a limit set after the drawing survives until the next ax.clear().
+
+The test file named ylim_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/asyncio-condition.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/asyncio-condition.md
+
+# Four questions about asyncio.Condition.notify_all answered by tests
+
+## Link to the original question
+
+https://discuss.python.org/t/90932
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed. The tests used plain asyncio and not the web framework from the post.
+
+## The question
+
+On 6 May 2025 somebody asked on the Python help forum four things about a broadcast built on asyncio.Condition where an admin request calls notify_all and every connected client waits on the condition in a loop and sends the newest data after each wake-up.
+
+1. With two notify_all calls in quick succession does the client loop run only once?
+2. Can a cancelled admin request interrupt notify_all half way so that some clients miss the notification?
+3. Does notify_all take longer with more waiting clients and could the admin request time out?
+4. Can one client loop run many times before another client loop runs?
+
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+1. Two notify_all calls before the waiting client got a chance to run produced exactly 1 pass through the client loop. Notifications are not counted or queued. Because the client sends the newest data after waking the client still ends up with the latest value.
+2. notify_all is an ordinary function and not a coroutine so notify_all contains no point where a cancellation can interrupt the call. Either every waiting client is marked for wake-up or the call never started.
+3. notify_all took 0.018 milliseconds with 10 waiting clients and 0.159 milliseconds with 200 waiting clients and about 15 milliseconds with 20000 waiting clients. The time grows with the number of clients and stays far below any web timeout at these sizes.
+4. Over three rounds with clients A and B and C the wake-up order was ABCABCABC so every client ran once per round. A client can only wake again after waiting again and the next notify_all.
+5. One extra finding: the posted line "broadcast_condition = asyncio.Condition" has no parentheses so the name holds the class and not a condition object and "async with broadcast_condition" fails with a TypeError. The line needs to read asyncio.Condition().
+
+## Best-guess answer
+
+The design delivers "the latest value at least once after the last change" and does not deliver "one send per change".
+A client that needs every single change needs a queue per client (asyncio.Queue) in place of one shared condition.
+The sends themselves happen while a client holds the lock of the condition in the posted code so one slow client delays the wake-up of the others and copying the data and leaving the "async with" block before sending avoids that delay. The delay was reasoned from how the lock works and was not measured.
+
+The test file named condition_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/audit-events-exists.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/audit-events-exists.md
+
+# Which file system calls raise Python audit events (and one patch that sees the existence checks)
+
+## Link to the original question
+
+https://discuss.python.org/t/84064
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the tests yet which means the page is unconfirmed. Windows was not tested and Windows uses different internal routes for some of the calls.
+
+## The question
+
+On 11 March 2025 somebody asked on the Python help forum why file system calls such as open and glob raise audit events (signals that a hook installed with sys.addaudithook can observe) while checks such as exists and isfile raise none.
+The asker builds a tool that reloads code modules on demand and needs to track which files a program looked at and saw patching pathlib and os.path as the only and ugly option.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the tests show
+
+Calls that raised audit events: open (event "open") and glob.glob (events "glob.glob" and "os.scandir") and os.listdir and os.scandir.
+
+Calls that raised no audit event: os.stat and os.path.exists and os.path.isfile and os.path.isdir and pathlib.Path.exists and pathlib.Path.is_file and os.access.
+
+A second test replaced the single function os.stat with a small wrapper that records the path and then calls the real function. With that one replacement in place os.path.exists and os.path.isfile and os.path.isdir and Path.exists and Path.is_file were all seen. os.access was not seen because os.access does not go through os.stat.
+
+## Best-guess answer
+
+The tests confirm the gap: os.stat raises no audit event and every existence check on Linux is built on os.stat so none of the checks raises an event.
+The page found no statement from the Python developers on why os.stat was left without an event so the reason stays open.
+The patching can be much smaller than the asker feared because one wrapper around os.stat covered all five existence checks in the test:
+
+real_stat = os.stat
+def watching_stat(path, *args, **kwargs):
+    record(path)
+    return real_stat(path, *args, **kwargs)
+os.stat = watching_stat
+
+The test file named audit_fs.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/celsius-top-axis.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/celsius-top-axis.md
+
+# A second axis in degrees Celsius with ticks exactly above the data points
+
+## Link to the original question
+
+https://discourse.matplotlib.org/t/26117
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on matplotlib version 3.11.2 with made-up data and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+Somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26117 created 13 February 2026) whether a chart with inverse temperature on the x axis (1 divided by the temperature in Kelvin) can carry a second axis that shows degrees Celsius with the ticks lined up with the data points and not with the ticks of the first axis.
+The asker had tried the commands ax.secondary_xaxis and ax.twiny without success.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The second axis is possible with ax.secondary_xaxis because that command accepts a pair of conversion formulas and a hand-picked list of tick positions.
+In the test the top axis showed the labels 25 and 50 and 100 and 200 and 400 and each top tick sat exactly above the matching data point (a sideways gap of 0.0 pixels).
+
+## Best-guess answer
+
+The following lines worked in the test where temps_c holds the Celsius temperature of every data point:
+
+secax = ax.secondary_xaxis("top", functions=(lambda x: 1.0 / x - 273.15, lambda c: 1.0 / (c + 273.15)))
+secax.set_xticks(temps_c)
+secax.set_xlabel("temperature (°C)")
+
+The first formula turns an x value (1/K) into Celsius and the second formula turns Celsius back into an x value.
+The command set_xticks is the step that puts the ticks above the data points because the ticks are given in Celsius at the measured temperatures.
+Matplotlib can print a "divide by zero" warning while setting up the axis because matplotlib tries the formulas on the value 0 and the warning did not change the result in the test.
+
+The test file named celsius_axis.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/cornacchia-cost.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/cornacchia-cost.md
+
+# Where the time goes in the algorithm of Cornacchia for writing N as a sum of two squares
+
+## Link to the original question
+
+https://ask.sagemath.org/question/85618/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the timings in a single chat on 12 November 2026 in Python with the library sympy and no other person has rerun the timings yet which means the page is unconfirmed. The cost statements in the last section come from standard number theory written from memory.
+
+## The question
+
+On 25 October 2025 somebody asked on the SageMath question board for the computational cost of the algorithm of Cornacchia.
+The asker hopes to factor a number N by writing N as a sum of two squares and posted a short Sage program that returned (23 and 14) for N = 725.
+One commenter pointed to timing tools and the question had zero answers when the board was read on 12 November 2026.
+
+## How the algorithm splits into two steps
+
+Step 1 finds a square root of −1 modulo N (a number r with r·r + 1 divisible by N).
+Step 2 runs the division steps of Euclid on N and r until the remainder drops below the square root of N.
+
+## What the timings show
+
+The Python version reproduced the example from the question (23 and 14 for N = 725).
+
+When N is a prime number:
+
+- At 64 bits step 1 took 0.28 milliseconds and step 2 took 0.004 milliseconds.
+- At 1024 bits step 1 took about 22 milliseconds and step 2 took 0.19 milliseconds.
+- At 2048 bits step 1 took about 160 to 200 milliseconds and step 2 took 0.9 milliseconds.
+
+Step 2 is always cheap and step 1 dominates even for a prime N.
+
+When N is a product of two unknown primes the library routine for step 1 slowed down sharply (about 1 millisecond at 40 bits and about 90 milliseconds at 64 bits and about 675 milliseconds at 72 bits) while step 2 stayed under 0.01 milliseconds.
+
+A last check showed why step 1 is the hard part for a product of two primes: two unrelated square roots of −1 modulo N = 1000033 · 1000037 gave the factor 1000033 through one greatest common divisor calculation.
+
+## Best-guess answer
+
+Step 2 costs about the same as one greatest common divisor calculation which grows roughly with the square of the number of digits.
+Step 1 costs a modest power of the number of digits when N is prime.
+Step 1 for a composite N is as hard as factoring N because the ability to find square roots modulo N hands over the factors (as the last check shows) so every known general method for step 1 factors N first.
+The plan in the question therefore runs in a circle because the algorithm of Cornacchia needs the factors of N (or something equally hard to get) before the algorithm can produce the two squares.
+
+The timing file named cornacchia_cost.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/crl-without-pyopenssl.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/crl-without-pyopenssl.md
+
+# Parsing certificate revocation lists after pyOpenSSL dropped its CRL functions
+
+## Link to the original question
+
+https://discuss.python.org/t/77561
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 with pyOpenSSL 26.4.0 and cryptography 50.0.1 and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+On 18 January 2025 somebody asked on the Python help forum whether pyOpenSSL has removed its functions for certificate revocation lists (lists of certificates that were cancelled before their end date) and whether another pyOpenSSL function can still parse such a list.
+The asker could no longer find OpenSSL.crypto.CRL and Revoked and dump_crl and load_crl.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+- In pyOpenSSL 26.4.0 the names OpenSSL.crypto.CRL and Revoked and dump_crl and load_crl do not exist.
+- The cryptography library (the library that pyOpenSSL itself is built on and installs alongside) built a revocation list with two cancelled serial numbers and read the list back from both common file encodings (PEM and DER).
+- The read-back list gave the issuer name and both serial numbers (1001 and 1002) with their reasons (key compromise and superseded) and the signature check against the issuer key passed.
+- A lookup of serial 1002 found the entry and a lookup of serial 9999 found nothing.
+
+## Best-guess answer
+
+The four functions are gone from current pyOpenSSL and the test found no replacement inside pyOpenSSL.
+The replacement that worked in the test is the cryptography library:
+
+from cryptography import x509
+crl = x509.load_pem_x509_crl(pem_bytes)        # or x509.load_der_x509_crl(der_bytes)
+for revoked in crl:
+    print(revoked.serial_number, revoked.revocation_date_utc)
+entry = crl.get_revoked_certificate_by_serial_number(serial)
+
+The asker listed cryptography.x509 among the missing things and one possibility is a very old or broken installation of the cryptography library because the module is present in the tested version.
+
+The test file named crl_parse.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/crypt-heatmap.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/crypt-heatmap.md
+
+# Drawing one value per cell position as colour on a U-shaped outline in matplotlib
+
+## Link to the original question
+
+https://discourse.matplotlib.org/t/26080
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) wrote the drawing program and ran the program in a single chat on 12 November 2026 on matplotlib version 3.11.2 with made-up numbers and no other person has rerun the program yet which means the page is unconfirmed.
+
+## The question
+
+On 26 November 2025 somebody asked on the matplotlib forum whether pyplot can show a cell death percentage for each of 20 cell positions as colour intensity on a drawing shaped like an intestinal crypt (a U-shaped pocket) in place of an ordinary line chart.
+The asker proposed making a heatmap and warping the picture into the crypt shape and mirroring the picture.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the program does
+
+The answer is yes and no picture warping is needed because matplotlib can draw each cell directly as a small four-sided patch placed along a curve.
+
+- A helper function describes the centre line of half a crypt: a quarter circle at the bottom followed by a straight wall going up.
+- The centre line is cut into 20 equal pieces and each piece becomes one patch with a fixed thickness.
+- Every patch is drawn twice (once on the right and once mirrored on the left).
+- A PatchCollection colours the patches from the list of 20 values and supplies the colour bar.
+
+## What the checks show
+
+- The program drew 40 cells (20 positions on each side).
+- Position 5 (the largest made-up value) came out darker than position 1.
+- The left copy and the right copy of every position received the same colour.
+- The picture named crypt-example.png in this folder shows the result: a red U shape with the darkest cells at positions 4 and 5 and position numbers beside the wall.
+
+## Best-guess answer
+
+Replacing the made-up list named index in the program with the real 20 percentages gives the wanted picture.
+The radius of the bottom curve and the length of the wall and the cell thickness are three numbers at the top of the helper function that can be changed to match a real crypt drawing.
+
+The program named crypt_heatmap.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/ctrl-c-nested-pools.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/ctrl-c-nested-pools.md
+
+# Stopping a thread pool inside a process pool right away on Ctrl-C
+
+## Link to the original question
+
+https://discuss.python.org/t/88003
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the test yet which means the page is unconfirmed.
+
+## The question
+
+On 11 April 2025 somebody asked on the Python help forum how to shut down a program cleanly on Ctrl-C on Linux when a process pool runs a function that itself runs a 10 second job inside a thread pool.
+The asker treats the 10 second job as a black box that cannot be changed.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test sent the Ctrl-C signal to the whole process group after 1.5 seconds (the same thing a terminal does).
+
+- The posted program exited 8.6 seconds after Ctrl-C which is the full remaining run time of the 10 second job.
+- The repaired program exited 0.0 seconds after Ctrl-C with exit code 130 and left no worker processes behind.
+
+## Why the posted program waits
+
+A thread that is inside a sleep or another blocking call cannot be interrupted from outside in Python and a thread pool waits for its threads when the pool shuts down. The worker process therefore stays alive until the job ends and the parent waits for the worker.
+
+## Best-guess answer
+
+Because the job cannot be interrupted the fast route is to end the whole worker process. The repair that worked in the test has two parts:
+
+- Workers ignore Ctrl-C (an initializer calls signal.signal(signal.SIGINT, signal.SIG_IGN)) so only the parent reacts.
+- The parent catches KeyboardInterrupt and kills the worker processes and shuts the pool down without waiting.
+
+except KeyboardInterrupt:
+    for proc in list(pool._processes.values()): proc.kill()
+    pool.shutdown(wait=False, cancel_futures=True)
+    sys.exit(130)
+
+The attribute pool._processes is a private detail of the Python library that could change in a later version and Python 3.14 added public methods for ending workers as remembered from the Python documentation.
+Killing a worker gives the job no chance to clean up after itself so half-written files are possible.
+
+The test file named sigint_nested.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/curve-mod-p-squared.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/curve-mod-p-squared.md
+
+# Computing q·P on an elliptic curve modulo p² without the division error
+
+## Link to the original question
+
+https://ask.sagemath.org/question/83276/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the computation in a single chat on 12 November 2026 in Python (with the PARI library for the point count) on the exact numbers from the question and no other person has rerun the computation yet which means the page is unconfirmed. No Sage command was tested.
+
+## The question
+
+On 30 June 2025 somebody asked on the SageMath question board why computing q·P fails with a ZeroDivisionError for a point P on an elliptic curve over the whole numbers modulo p² where q is the number of points of the same curve modulo p.
+The asker recalled that the group modulo p² is the group modulo p together with one extra cyclic part of size p so the largest order of a point should be the least common multiple of q and p.
+Comments reported that the code works on a newer Sage version and the question had zero answers when the board was read on 12 November 2026.
+
+## Why the division error happens
+
+The point q·P reduces to the neutral point (the point at infinity) modulo p and q·P is still a real non-trivial point modulo p².
+The ordinary x and y coordinates of such a point would need a division by a number that is divisible by p and no such division exists modulo p².
+Addition formulas written for a field hit exactly that impossible division.
+
+## What the computation shows
+
+The program uses projective coordinates (three numbers X and Y and Z per point) and addition formulas that contain no division at all.
+
+- The point count modulo p from PARI is q = 115792089237316195423570985008687907852611146790557618865587299996221326510560 which differs from p.
+- The point P with x = 12010 lies on the curve modulo p².
+- The point q·P lies on the curve modulo p² and has X and Z divisible by p with Y not divisible by p so q·P reduces to the neutral point modulo p.
+- The point q·P is not the neutral point modulo p².
+- Multiplying once more by p gives exactly the neutral point modulo p² (X = 0 and Z = 0).
+
+## Best-guess answer
+
+The computation confirms the expectation in the question for this point: q·P is a non-trivial point of order p inside the extra cyclic part and p·q·P is the neutral point.
+Any system can compute q·P by using projective coordinates with division-free addition formulas and the Python program does so in under a second after the point count is known.
+
+The program named curve_mod_p2.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
+
+# Why a dollar format on spreadsheet columns is ignored with pandas and xlsxwriter
+
+## Link to the original question
+
+https://discuss.python.org/t/79453
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 with pandas 3.0.5 and xlsxwriter 3.2.9 and no other person has rerun the test yet which means the page is unconfirmed. The asker used older versions on Windows.
+
+## The question
+
+On 4 February 2025 somebody asked on the Python help forum why the dollar format set with set_column is not applied to the money columns of a spreadsheet written with pandas and xlsxwriter.
+The posted script builds every row by joining values into one text line and splitting the line again and then calls set_column("E:F", 12, dlrformat).
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test rebuilt the data of the post and read the finished file back.
+
+- With the posted approach cell D2 (Proforma amt) held the text "130.8" with the format General and cell E2 (Cost) held the text "99.88" with the dollar format attached. The date cell held the text "12/1/24".
+- After converting the two money columns to numbers and the date column to dates and setting the format on columns D to E both money cells were stored as numbers with the format $0.00 and the date cell was stored as a real date.
+
+## Two causes
+
+1. Every value in the posted table is text because the rows are built from text lines. A number format changes how numbers are shown and does nothing to text so "99.88" stays as typed even with the dollar format attached.
+2. The column letters are shifted by one. The header order is Sales rep (A) and Proforma date (B) and Job id (C) and Proforma amt (D) and Cost (E) and Reason (F) so "E:F" formats Cost and Reason and leaves Proforma amt out.
+
+## Best-guess answer
+
+The repair that worked in the test:
+
+for col in ("Proforma amt", "Cost"):
+    df[col] = pandas.to_numeric(df[col])
+df["Proforma date"] = pandas.to_datetime(df["Proforma date"], format="%m/%d/%y")
+...
+worksheet.set_column("D:E", 12, dlrformat)
+
+Keeping the numbers as numbers from the start (a list of lists in place of joined text lines) avoids the conversion step.
+
+The test file named dollar_columns.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
+
+# Cloning with dulwich and then switching to one chosen older revision
+
+## Link to the original question
+
+https://discuss.python.org/t/94414
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the test in a single chat on 12 November 2026 with the Python library dulwich version 1.2.21 on a small repository made on the spot and no other person has rerun the test yet which means the page is unconfirmed. The test used a local repository and not a GitHub address.
+
+## The question
+
+On 4 June 2025 somebody asked on the Python help forum how to fetch a repository with the pure-Python git library dulwich and then check out one specific revision.
+The asker knew that porcelain.clone with refspecs=None brings the latest commit and could not work out the checkout step.
+The post had zero replies when the forum list was read on 12 November 2026.
+
+## What the test shows
+
+The test repository had three commits. Commit 2 holds "version 2" in one file and has an extra file that commit 3 removes again.
+
+- After porcelain.clone the working files showed commit 3 (one file with "version 3").
+- After porcelain.reset(target, "hard", sha_of_commit_2) the working files showed exactly commit 2 (two files with "version 2") and the branch pointed at commit 2.
+- After porcelain.checkout(target, sha_of_commit_2) in a second clone the working files also showed exactly commit 2 while the branch name still pointed at commit 3 (the state that git calls a detached head).
+
+## Best-guess answer
+
+Two lines worked in the test:
+
+porcelain.clone("https://github.com/mystuff/repo", target)
+porcelain.reset(target, "hard", "full 40 character hash of the wanted revision")
+
+The reset route moves the branch itself to the wanted revision. The checkout route (porcelain.checkout(target, hash)) leaves the branch alone and only switches the working files which fits a temporary look at an old state.
+One practical note from the test machine: a commit signing setting in the global git configuration made dulwich commits fail until the test ran with an empty configuration and reading or switching revisions was not affected.
+
+The test file named dulwich_checkout.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
+
+# Row-reducing a matrix so the identity appears on any chosen columns
+
+## Link to the original question
+
+https://ask.sagemath.org/question/83654/
+
+Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
+
+One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library sympy and no other person has rerun the checks yet which means the page is unconfirmed. No Sage command was tested because Sage was not installed.
+
+## The question
+
+On 1 August 2025 somebody asked on the SageMath question board how to get an echelon form of a matrix G with k rows and n columns (k smaller than n and rank k) where the k by k identity matrix sits on any chosen set of k columns such as the last k columns.
+The built-in command G.echelon_form() puts the identity on the first columns.
+The question had zero answers and zero comments when the board was read on 12 November 2026.
+
+## The method
+
+Take the k by k block B made of the chosen columns of G and multiply G from the left by the inverse of B.
+The product has the identity on the chosen columns because the inverse of B times B is the identity and the product has the same row space as G because multiplying from the left by an invertible matrix only recombines rows.
+The method works exactly when the chosen columns are linearly independent.
+
+## What the checks show
+
+- For a random 3 by 7 whole-number matrix the method put the identity on the columns (4 and 5 and 6) and on (1 and 3 and 6) and on (6 and 0 and 2) and the row space stayed the same in all three cases. The order of the chosen columns decides which row gets which 1.
+- The same method with arithmetic modulo 2 worked for a 4 by 8 matrix over the field with two elements (the setting of binary codes).
+- Choosing two linearly dependent columns raised a clear error because no such form exists then.
+
+## Best-guess answer
+
+In Python with sympy:
+
+block = G.extract(list(range(k)), list(cols))
+E = block.inv() * G
+
+Over a field with p elements the line becomes (block.inv_mod(p) * G) with every entry reduced modulo p.
+In Sage the matching line worth trying is G.matrix_from_columns(cols).inverse() * G and that line was not tested for this page.
+
+The check file named echelon_columns.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
 
 
 ---

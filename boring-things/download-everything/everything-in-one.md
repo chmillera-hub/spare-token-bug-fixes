@@ -4,8 +4,8 @@ Nearly all the written text of the repository at https://github.com/chmillera-hu
 
 ## The parts
 
-- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1258 files of reading pages and reflections and data files in about 40.0 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
-- [everything-in-one-part-2.md](everything-in-one-part-2.md) holds 462 files of reading pages and reflections and data files in about 2.9 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-2.md
+- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1257 files of reading pages and reflections and data files in about 40.0 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
+- [everything-in-one-part-2.md](everything-in-one-part-2.md) holds 477 files of reading pages and reflections and data files in about 2.9 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-2.md
 - [everything-in-one-part-3.md](everything-in-one-part-3.md) holds 72 files of public domain books from the shared source texts folder in about 39.5 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-3.md
 - [everything-in-one-part-4.md](everything-in-one-part-4.md) holds 29 files of public domain books from the shared source texts folder in about 11.2 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-4.md
 
@@ -495,7 +495,7 @@ The parts leave out videos and pictures and programs and patch files and the ful
 - boring-things/bug-fixes/tools/video_music.py (2407 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/tools/video_music.py
 - boring-things/bug-fixes/video/fix-count.txt (3 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/video/fix-count.txt
 - boring-things/bug-fixes/video/free-bug-fixes.mp4 (21994332 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/video/free-bug-fixes.mp4
-- boring-things/download-everything/build-download-files.py (14247 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/build-download-files.py
+- boring-things/download-everything/build-download-files.py (14468 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/build-download-files.py
 - boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py (5791 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py
 - boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt (2501 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks.py (4388 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks.py

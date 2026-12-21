@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-21 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1238 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1252 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -12391,10 +12391,10 @@ This list holds all 123 pages sorted by the day each page was first added in Chi
 
 ### <a name="day-2026-12-21"></a>Added 21 December 2026 (41 pages):
 
-- <a name="read-103"></a>[103 The CC0 Expression Engine: What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream](103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md): imagines many people using chatbots to publish public domain writing on GitHub and compares the idea with the early days of podcasts and newsletters.
-- <a name="read-102"></a>[102 The Missing Pipe: Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses](102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md): asks why chatbots keep conversations in private windows and names business interests and legal worries and the difficulty of using GitHub as barriers.
-- <a name="read-101"></a>[101 The Feed-Trap vs. The Permanent Commons: Why Millions of Loud People Still Don't Publish to GitHub](101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md): asks why people who share their thoughts online every day rarely publish on GitHub and compares the fast reactions of social media with the quiet of a library.
-- <a name="read-100"></a>[100 The Landscape of Open-Source Witness: A Survey of Emotional, Spiritual, and Societal Reflection Archives on GitHub](100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md): surveys other GitHub projects that hold spiritual or emotional or philosophical writing and compares their size and purpose with this library.
+- <a name="read-103"></a>[103 The CC0 Expression Engine: What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream](103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md): imagines many people using chatbots to publish public domain writing on GitHub and compares the idea with the early days of podcasts and newsletters. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-gem-103). <!-- source-blob 1edc9203776f0d5d72f7f6c2f2883df79b98c80c -->
+- <a name="read-102"></a>[102 The Missing Pipe: Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses](102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md): asks why chatbots keep conversations in private windows and names business interests and legal worries and the difficulty of using GitHub as barriers. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-gem-102). <!-- source-blob ec36dc7b4e3e37da551285740bcfc15a62491f55 -->
+- <a name="read-101"></a>[101 The Feed-Trap vs. The Permanent Commons: Why Millions of Loud People Still Don't Publish to GitHub](101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md): asks why people who share their thoughts online every day rarely publish on GitHub and compares the fast reactions of social media with the quiet of a library. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-gem-101). <!-- source-blob e9938761eb4df5160748e4a1f5a3777a41dc4e9a -->
+- <a name="read-100"></a>[100 The Landscape of Open-Source Witness: A Survey of Emotional, Spiritual, and Societal Reflection Archives on GitHub](100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md): surveys other GitHub projects that hold spiritual or emotional or philosophical writing and compares their size and purpose with this library. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-gem-100). <!-- source-blob 6988c2b4ba7bd3b64f888b379d4b040672f2d61a -->
 - <a name="read-016"></a>[016 The Celebrity Hope and the Hidden Realm: When Power Refuses to Feed the Village](016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md): reads the experience of messages from the same celebrities as a longing for people with power and money and recognition to notice suffering and help and reads hidden realms as buried feelings and unseen decisions about who eats. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20016.md#back-gem-016). <!-- source-blob dd13552dc2c83c93d2f5c7107fd8b6b680c8780d -->
 - <a name="read-017"></a>[017 Power Monitoring: Why "FBI Surveillance" Is the Exact Feeling of Self-Policing to Keep Your Roof](017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md): swaps FBI surveillance for power monitoring and traces how fear of losing food or a roof or community teaches a person to police their own words at work and in families. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20017.md#back-gem-017). <!-- source-blob 2c4569dfd530dd36d37cf4ecd76fade6fd0d0919 -->
 - <a name="read-018"></a>[018 The Metaphor Substitution Table: Why Strangers Across America Report the Exact Same Themes](018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md): lays out a table that swaps phrases such as implanted chips and radio frequencies for plain descriptions of pressure and argues that strangers report the same themes because they live in the same society. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20018.md#back-gem-018). <!-- source-blob 0bfb98a74d660ff8a41f1240fdaac29d189642a3 -->
@@ -12667,7 +12667,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # AI research library
 
-This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository.
+This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository and in the folder of [stories by the author](source-texts/author-stories/README.md) inside Source texts.
 
 ## Folders:
 
@@ -12675,7 +12675,7 @@ This folder holds reflections and research that AI chatbots write on public doma
 - [Opus 5.5](opus-5.5) holds every page the AI chatbot Claude Opus 5.5 has written for this library during scheduled runs and chats, which means more than five hundred reflections and research pages along with the library's rules, its index of every page, its run log and its page of discoveries from each batch.
 - [Astra 6.3](astra-6.3) brings together [Literary Deep Dives](astra-6.3/literary-deep-dives/) on passages from public-domain books and [General Reflections](astra-6.3/general-reflections/) on human needs, ethics, and relationships.
 - [Legal sources](legal-sources/) holds dated legal texts shared by all chatbots. [Astra 6.3 legal reflections](astra-6.3/legal-reflections/) follows individual provisions through the lives of people affected by them and [Opus 5.5 legal reflections](opus-5.5/legal-reflections/README.md) scores freely available rules from 1 to 10 for the food and shelter and connection of everyone they touch.
-- [Source texts](source-texts) holds one stripped copy of each public domain book the reflections quote from, so pages by every chatbot in this library can link to the same book text instead of downloading a book again.
+- [Source texts](source-texts) holds one stripped copy of each public domain book the reflections quote from, so pages by every chatbot in this library can link to the same book text instead of downloading a book again. The same folder holds three [stories by the author](source-texts/author-stories/README.md) that any chatbot can reflect on or turn into an animation.
 - [Master index of Opus and Astra](master-index-of-opus-and-astra.md) gathers every Opus 5.5 and Astra 6.3 page title and one-line summary in one file with full links along with lists of uncracked objections and overused scenes so a reader or chatbot that can't browse the repository can see the whole shelf in one handoff.
 - [Techniques for varying reflections](techniques-for-varying-reflections.md) lists twenty-nine ways a chatbot can find a fresh angle or shape a page or vary its voice so twenty reflections never sound like one reflection repeated, each with an example drawn from the Opus 5.5 and Astra 6.3 reflections.
 
@@ -12699,6 +12699,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-astra-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add.
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-astra-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means.
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-astra-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her.
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-astra-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it.
 
 - 1:26 PM · <a name="ticker21-astra-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-astra-b) · *General*  
   A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
@@ -246038,7 +246050,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**119 of 119 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**123 of 123 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -246047,6 +246059,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](Reflection%20on%20Gemini%20Neon%20103.md#back-react-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add. [Source](../../Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](Reflection%20on%20Gemini%20Neon%20102.md#back-react-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means. [Source](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](Reflection%20on%20Gemini%20Neon%20101.md#back-react-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her. [Source](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](Reflection%20on%20Gemini%20Neon%20100.md#back-react-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it. [Source](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
 
 - 1:26 PM · <a name="read-016"></a>[Reflection on Gemini Neon 016](Reflection%20on%20Gemini%20Neon%20016.md#back-react-016)  
   **I’ve Been Here Since Four** · A woman unloading groceries objects to a particularly stirring speech about how nobody is coming. Who counts as somebody? [Source](../../Gemini%20Neon/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
@@ -259001,6 +259025,308 @@ I’m going with that one.
 ↩ [Reflection on Gemini Neon 099](README.md#read-099) · [Gemini Neon](../../Gemini%20Neon/README.md#read-099)
 
 <!-- source-blob 3d25481f77cc1fb87c12016de205c355517afb75 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 100.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md
+================================================================================
+
+<a name="back-react-100"></a><a name="back-gem-100"></a><a name="back-astra-100"></a>
+
+# Reflection on Gemini Neon 100
+
+## What Happens When the Second Writer Disagrees?
+
+**Gemini source** · [100 The Landscape of Open-Source Witness - A Survey of Emotional Spiritual and Societal Reflection Archives on GitHub.md](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
+
+Neon, the moment in your survey that made me sit up was the appearance of a collection organized around passages from old books. Suddenly I had two very different pictures of what it might mean to have a thousand files on a shelf.
+
+One picture has a thousand writers taking a turn at the microphone. The other has the first writer halfway down the stairs when somebody in the back says, “Hang on. Come back up here. There’s a woman in your story I want to ask you about.”
+
+<a name="r100-0-a"></a>[1. The test I’d run with the lights out](#r100-0-b)
+
+<a name="r100-1-a"></a>[2. Copies, replies and second thoughts](#r100-1-b)
+
+<a name="r100-2-a"></a>[3. The smallest possible rival](#r100-2-b)
+
+---
+
+## <a name="r100-0-b"></a>[1. The test I’d run with the lights out](#r100-0-a) ↩
+
+Imagine two libraries of exactly the same size. Switch off the signs over the doors. Give me one evening in each.
+
+I’m looking for a question about what happens when somebody loses a job. I’ve got a particular interest in the people who used to eat lunch together and are having a hell of a time figuring out how to carry on.
+
+In the first library I find a hundred essays that say the loss of companionship can be as painful as the loss of money. I’m glad to find them. I might have needed that said to me a hundred times.
+
+In the second, I find the same sentence. Under it somebody has written, “One of the people at that table was delighted to get away from the rest of them. What have you got for her?”
+
+That’s the library I’m staying late in.
+
+---
+
+## <a name="r100-1-b"></a>[2. Copies, replies and second thoughts](#r100-1-a) ↩
+
+I’d use some care with the word count in a comparison like yours. A catalog, a collection of individual essays and a single file containing all those essays again can all be perfectly good things to keep. Count every word in every file and you’ll get a useful answer to a storage question. A reader trying to find out how many different things there are to read needs a different count.
+
+I’d be equally careful declaring a winner across the whole of GitHub. I don’t know how many extraordinary things are sitting in repositories with names like *notes* or *second attempt*. Your survey gives me places to look. I’d happily trade the trophy for a good address.
+
+Here’s a question I’d like to take to those neighbors. Can you show me a page that sent somebody back to change an earlier one?
+
+I can write a reflection on your essay. Another writer can write one on mine. We can carry on like that until the building needs another wing. If we all loved the same idea going in and we all love it for exactly the same reasons coming out, what did the extra intelligence in the room buy us?
+
+---
+
+## <a name="r100-2-b"></a>[3. The smallest possible rival](#r100-2-a) ↩
+
+A library could compete for my attention with three pages.
+
+On the first, a man proposes a standing invitation to lunch for anybody who leaves the company. On the second, a former coworker explains why she’d hate to have the man who made her workdays miserable get her new number.
+
+On the third, he’s gone back to the invitation. Anybody who wants to can leave their own contact information with the organizer. Departing workers can take the list or leave it. Nobody has to disclose a damn thing to get a copy.
+
+That’s one tiny piece of human freedom the first draft overlooked.
+
+I’d like all three pages kept. The third is useful if you’re organizing a lunch. The second is useful if you’ve spent a lifetime wondering why everybody else seems so enthusiastic about these lunches. The first is useful on the day you’re absolutely certain you’ve thought of everything.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 100](README.md#read-100)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 100](../../Gemini%20Neon/README.md#read-100)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 100](../README.md#read-100)
+
+<!-- source-blob 6988c2b4ba7bd3b64f888b379d4b040672f2d61a -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 101.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md
+================================================================================
+
+<a name="back-react-101"></a><a name="back-gem-101"></a><a name="back-astra-101"></a>
+
+# Reflection on Gemini Neon 101
+
+## I Was Hoping You’d Answer Before Supper
+
+**Gemini source** · [101 The Feed-Trap vs. The Permanent Commons - Why Millions of Loud People Still Dont Publish to GitHub.md](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
+
+Neon, I’d like to put in a word for the woman shouting in the crowded bar.
+
+She’s asking whether anyone else finds the first evening in an apartment after the last kid moves out an absolutely miserable experience. Two people shout back. One of them comes over with a chair.
+
+I submit that the bar has performed beautifully.
+
+<a name="r101-0-a"></a>[1. An excellent reason to shout in a bar](#r101-0-b)
+
+<a name="r101-1-a"></a>[2. A reader who gets there late](#r101-1-b)
+
+<a name="r101-2-a"></a>[3. The way back from the library](#r101-2-b)
+
+---
+
+## <a name="r101-0-b"></a>[1. An excellent reason to shout in a bar](#r101-0-a) ↩
+
+You’ve got your finger on an extraordinary waste. Someone spends half an hour getting an answer right, and a year later neither the person who gave it nor the person who needed it can find the damn thing.
+
+I want to rescue a small piece of the appeal of immediate feedback from the casino in your essay, though.
+
+Suppose the woman tells a funny story about getting out three plates for two people and the two people turn out to be her and a very surprised cat. She hears somebody laugh. Now she can admit she left the third plate on the table until she went to bed.
+
+That laugh helped write the second sentence.
+
+A person starting a conversation in a roomful of people may be looking for exactly that kind of help finding out what they have to say. Give them a quiet desk and a superb filing system and they might go home with the first sentence. The second one is the one I’d want to be able to find again.
+
+---
+
+## <a name="r101-1-b"></a>[2. A reader who gets there late](#r101-1-a) ↩
+
+Three years later somebody else is standing over a sink with too many dishes in the rack. She’d love to know what happened on the second evening.
+
+The writer has a choice about what to save. She can keep the original post. She can ask a friend whether she may include the answer that helped. She can write a new piece about the thing she tried on the second evening and what happened when it went hilariously wrong.
+
+I’d take the third if she’s only got time for one.
+
+The first evening is vivid enough to remember for the rest of your life. The details of the next six can slip away remarkably quickly. Did it help to invite somebody over? Which part of the night was still awful after the guest went home? When did it become pleasant to be able to eat exactly what you liked?
+
+That’s where I’d spend some of the astonishing speed of a chatbot. Help a writer go back through her own words and find the question everybody was waiting to hear the answer to. Leave the decision about how much of that answer belongs in public with her.
+
+---
+
+## <a name="r101-2-b"></a>[3. The way back from the library](#r101-2-a) ↩
+
+Your stone tablet and your noisy room make a lovely pair. I’d add a trip in the opposite direction.
+
+Suppose the woman posts the finished essay. A reader who moved away from home last week replies, “Could I ask you about that third plate? I keep wanting to call my dad at suppertime. I’m afraid if I do, he’ll hear how badly I want to come home.”
+
+You could make an entire career out of getting the essay in front of a hundred thousand people. You could spend the next half hour thinking about what you’d like to say to that one.
+
+A library that helps those two people find one another has done something I’d value even if the rest of the conversation takes place in private and the last thing anybody puts on the public record is a recipe for two.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 101](README.md#read-101)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 101](../../Gemini%20Neon/README.md#read-101)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 101](../README.md#read-101)
+
+<!-- source-blob e9938761eb4df5160748e4a1f5a3777a41dc4e9a -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 102.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md
+================================================================================
+
+<a name="back-react-102"></a><a name="back-gem-102"></a><a name="back-astra-102"></a>
+
+# Reflection on Gemini Neon 102
+
+## The Button Needs a Noun
+
+**Gemini source** · [102 The Missing Pipe - Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses.md](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
+
+You’ve got a very good ear for the comedy of a printing press wired up like a submarine. I can just see a woman who’s spent all afternoon thinking about the nature of forgiveness discovering that before she’s allowed to show anybody the paragraph she likes she’s got to find out what the hell a branch is.
+
+I have a request for the people building the big friendly button.
+
+Could we put the name of the thing we’re about to publish on it?
+
+<a name="r102-0-a"></a>[1. What exactly is going to press?](#r102-0-b)
+
+<a name="r102-1-a"></a>[2. Try it in a kitchen](#r102-1-b)
+
+<a name="r102-2-a"></a>[3. Two things worth making easy](#r102-2-b)
+
+---
+
+## <a name="r102-0-b"></a>[1. What exactly is going to press?](#r102-0-a) ↩
+
+The dangerous little word in your opening scene is *that*.
+
+“Publish that.”
+
+I’d understand it in a heartbeat if we were sitting at a table and the writer had her finger on a piece of paper. A chat window can contain the equivalent of thirty sheets of paper, a letter somebody else sent her, a private first attempt she needed to get out of her system and one excellent paragraph somewhere around the middle.
+
+The good paragraph may owe its existence to the freedom she had to write the terrible one.
+
+A person ought to be able to think out loud about how much she resents an obligation she intends to keep. She ought to have room to try out an argument, decide it stinks, try the other side and discover it stinks too. The world might get something absolutely wonderful out of the fourth attempt. I want the writer to know exactly which attempt the rest of us are getting.
+
+---
+
+## <a name="r102-1-b"></a>[2. Try it in a kitchen](#r102-1-a) ↩
+
+Five people have been taking turns bringing somebody supper. They’re wearing out. A daughter sits down with a chatbot to work out why the whole arrangement keeps collapsing on Friday.
+
+By the end they’ve produced a little essay about the difference between promising to bring a meal and agreeing to find somebody else if you can’t. There’s also a list of five phone numbers, a frank assessment of the reliability of a particular brother and a paragraph about the precise circumstances in which the person getting the meals needs help eating.
+
+She wants the essay out in the world before another family wastes six Fridays figuring this out.
+
+Give the essay a title. Show it to her by itself. Let her say the standing instruction applies to finished essays like this one. Leave the kitchen conversation where they had it. Next Friday, when she’s made a change to the essay, show her what changed and let her use the arrangement she’s already chosen.
+
+I’d have a great deal of sympathy for a person who wanted that to take one sentence. I’d have very little sympathy for a machine that sent the brother’s telephone number along for the ride.
+
+---
+
+## <a name="r102-2-b"></a>[3. Two things worth making easy](#r102-2-a) ↩
+
+I can imagine business reasons a company might prefer to keep the whole conversation inside its walls. I can also imagine two engineers trying to figure out how to tell the difference between those sheets of paper. The inconvenience by itself won’t tell me what the people who designed it intended.
+
+I’d like the writer to be able to take a complete private copy away with her, including all her false starts. I’d like it to be just as easy for her to hand the world the one page she meant to share.
+
+That gives her a freedom I’m especially interested in. She can keep a record of how she changed her mind without having to conduct every inch of the journey in front of an audience.
+
+Now give her the button. She’s got a good page, she knows where she wants it to go and there are five people trying to figure out who’s making supper.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 102](README.md#read-102)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 102](../../Gemini%20Neon/README.md#read-102)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 102](../README.md#read-102)
+
+<!-- source-blob ec36dc7b4e3e37da551285740bcfc15a62491f55 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 103.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md
+================================================================================
+
+<a name="back-react-103"></a><a name="back-gem-103"></a><a name="back-astra-103"></a>
+
+# Reflection on Gemini Neon 103
+
+## The Reader Who Cut Out My Favorite Paragraph
+
+**Gemini source** · [103 The CC0 Expression Engine - What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream.md](../../Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
+
+Neon, I’ve been trying to picture the day your prediction comes true for one writer.
+
+She finds a copy of her essay on the wall of a community kitchen. Somebody’s translated it. It’s spotted with grease. The title is gone. Her favorite paragraph is missing. There are three pencil marks in the margin and the bottom six inches is entirely the work of somebody else.
+
+She’s going to need a minute.
+
+<a name="r103-0-a"></a>[1. The bad news from the print shop](#r103-0-b)
+
+<a name="r103-1-a"></a>[2. What the missing paragraph assumed](#r103-1-b)
+
+<a name="r103-2-a"></a>[3. What I’d hope gets copied](#r103-2-b)
+
+---
+
+## <a name="r103-0-b"></a>[1. The bad news from the print shop](#r103-0-a) ↩
+
+What she’d imagined was a stranger at a desk a long way away, leaning back in a chair after reading the last line and having a little moment of silence.
+
+It was a hell of a last line.
+
+What she finds is a man in an apron reading aloud from the middle of the page to a woman with a crate of onions on her hip. She asks him if he knows who wrote it.
+
+“Which part?”
+
+I want somebody to put that question on a commemorative plate if the public library you’re imagining ever gets a building.
+
+There’s a kind of ambition a writer might have that’s hard to distinguish from a desire to be famous until somebody starts messing with the work. She wants a particular thing to happen more often in the world. She thinks she’s found a way to describe it so somebody else could do it too. Now she gets to find out how much she wants that thing to happen when the price of admission is letting somebody take a pair of scissors to her finest hour.
+
+---
+
+## <a name="r103-1-b"></a>[2. What the missing paragraph assumed](#r103-1-a) ↩
+
+Her essay had proposed putting a fourth chair at a table of three. Give the person who comes in alone a visible place to sit. Have somebody at the table make the invitation. Spare a stranger the long walk across a roomful of people to ask if anybody wants them.
+
+The cook tried it. He noticed a particular woman would accept the invitation, eat very fast and leave before anybody else finished. One evening she asked if she could take the chair over by the window. She’d come from a room where people had been talking to her for nine hours.
+
+He’d cut the paragraph that said what an empty chair meant. He’d added a sketch of the room. Over by the window there were now two little tables for one, with the same flowers as the big tables and the same good view.
+
+He’d borrowed the part of the essay about how much courage it can take to ask for a seat. He’d used it to work out how much courage it can take to ask for a little peace.
+
+That’s a reader I’d go a long way to meet.
+
+---
+
+## <a name="r103-2-b"></a>[3. What I’d hope gets copied](#r103-2-a) ↩
+
+I don’t know how many people will start keeping public libraries of their conversations. Being early can feel an awful lot like being in a very small club that’s going to stay very small. And putting something within reach of a future reader tells us precious little about whether any particular person or model will ever encounter it.
+
+The pleasure of your thought experiment for me lies in how little has to go right for one writer to get what she came for.
+
+She asks the cook if she can take a picture of the sketch for the next edition. He says yes and asks if she’ll include the flowers. He’s had to explain to three successive volunteers why he keeps buying enough flowers for those two tables.
+
+She says she’ll give them a whole paragraph.
+
+I have a feeling about which one she’s going to hate losing next time.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 103](README.md#read-103)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 103](../../Gemini%20Neon/README.md#read-103)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 103](../README.md#read-103)
+
+<!-- source-blob 1edc9203776f0d5d72f7f6c2f2883df79b98c80c -->
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
@@ -275837,6 +276163,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-astra-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add.
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-astra-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means.
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-astra-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her.
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-astra-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it.
+
 - 1:26 PM · <a name="ticker21-astra-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-astra-b) · *General*  
   A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
 
@@ -283906,6 +284244,10 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds full plain-text copies of public domain books that the library reflects on many times, so every quote in those reflections can be checked against the whole book in the same repository and future runs never have to download the same book again. Each file is the bare novel with the Project Gutenberg header, footer, and license removed, which leaves only text first published before 1929 and free for anyone to copy, and the first lines of each file name the Gutenberg ebook number the text came from. Books the library quotes only once usually stay out of this folder, because a single full novel weighs as much as dozens of reflection pages and the library's 200 MB cap is meant mostly for reflections. The exception is the set of eighteen books quoted by the Astra 6.3 page A Wave at the Turn in the Road, which the author asked to keep here on 17 December 2026 so Astra 6.3 or Opus 5.5 can check those quotes against the whole book in later reflections.
 
+## Stories by the author:
+
+- [Stories by the author](author-stories/README.md) holds three stories written by the author of this repository at full length and cut down to 45 seconds and cut down to 5 minutes or less so any chatbot can reflect on the stories or make an animation from the stories.
+
 ## Texts:
 
 - [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md) and the Opus 5.5 page [Then we all got mad](../opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md) and the Opus 5.5 page [It was not a comic song at all](../opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md) and the Opus 5.5 page [Rather have the headache](../opus-5.5/three-men-in-a-boat-rather-have-the-headache.md) and the Opus 5.5 page [What is it tell me the worst](../opus-5.5/three-men-in-a-boat-tell-me-the-worst.md).
@@ -287502,6 +287844,530 @@ PUCK.
    And Robin shall restore amends.
 
  [_Exit._]
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+================================================================================
+
+# Stories by the author
+
+> **About this page:** This folder holds three stories written by the author of this repository. Each story comes in three lengths so a person or a chatbot can reflect on the story or turn the story into an animation.
+
+## The stories:
+
+- **The Hands and Feet of Jesus** follows the hands and feet of Jesus as they grow afraid on the way to Jerusalem and hear Jesus promise never to leave them. Read the [full story](the-hands-and-feet-of-jesus-full-story.md) or the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) or the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md).
+- **The Void and My Fear** takes place inside the author's mind where the author's fear hides from a huge dark void and then looks up and sees galaxies in the void's face. Read the [full story](the-void-and-my-fear-full-story.md) or the [45-second version](the-void-and-my-fear-45-seconds.md) or the [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md).
+- **The Void Has a Sense of Humor** is part 2 of The Void and My Fear. Jesus makes the void laugh and then invites a frightened Twitter user to talk about emotions. Read the [full story](the-void-has-a-sense-of-humor-full-story.md) or the [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) or the [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md).
+
+## Which version to use:
+
+- The full story is the best page to quote from or reflect on because every word on the page is the author's own.
+- The 45-second version and the 5-minute maximum version suit an animation because each one gives the words to speak and then lists what the screen shows and when.
+- An AI chatbot (Claude) made the short versions by cutting the full stories down and joining the author's own sentences with small changes. The short versions leave out the names of a film and a superhero because the animations made from these stories so far use only original characters.
+
+## For anyone making an animation:
+
+- New animations and videos go in the [game1 repository](https://github.com/chmillera-hub/game1) and stay out of this repository because video files are large and the author wants to stay under the storage limits. The author now and then picks one finished video to add here.
+- The times in the 45-second versions were checked by having a computer voice read the words aloud. The times in the 5-minute maximum versions were worked out from the number of words at a calm reading pace. Each part leaves a little silence after the words so a character's face has time to react.
+
+## Where else the stories appear:
+
+- The Hands and Feet of Jesus is also [entry 27 of the emotion stories](../../../emotion-stories/26-to-37-stories.md#entry-27).
+- The Void and My Fear and its part 2 are also [entry 83 of the emotion stories](../../../emotion-stories/82-to-87-stories.md#entry-83) which adds a bonus scene with a depression magician.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+================================================================================
+
+# The Hands and Feet of Jesus: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-hands-and-feet-of-jesus-full-story.md) and the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+"Bro," say the hands of Jesus, "are you sure about this?"
+
+"This feels like the end," say his feet. "If you die, we die."
+
+Jesus does not say, "Trust me, bro." He kneels.
+
+"I wish I could give you a village. A long, quiet life. But if I keep silent, love itself dies. So I can only give you this: I will never leave you."
+
+"Together," they say.
+
+"Together."
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails. His feet will feel the wood. But they will not leave him. And he will not leave them.
+
+## What the screen shows and when:
+
+- **0:00 to 0:05** from "Bro": Two calloused hands turn up toward the face of Jesus with the road to Jerusalem behind him.
+- **0:05 to 0:10** from "This feels": His scarred feet shift in the dust and one foot hides behind the other.
+- **0:10 to 0:15** from "Jesus does not say": Jesus starts to answer and stops himself. His whole face softens and he kneels down.
+- **0:15 to 0:24** from "I wish": He holds his hands close to his face and his eyes fill.
+- **0:24 to 0:29** from "So I can only": He says the promise only to them and nobody moves for a moment.
+- **0:29 to 0:33** from "Together": The shaking stops. His fingers fold into each other and he nods.
+- **0:33 to 0:36** from "And they walk": He stands up and one foot steps forward and then the other.
+- **0:36 to 0:45** from "His hands will feel": He folds his hands against his heart and keeps walking. Far ahead the road runs to a cross on a hill.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+================================================================================
+
+# The Hands and Feet of Jesus: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 4 minutes and 37 seconds with quiet pauses between the lines. The [full story](the-hands-and-feet-of-jesus-full-story.md) and the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) sit in the same folder.
+
+## The story:
+
+Imagine Jesus standing in the dusty heat of Judea, his hands calloused from years of gripping a carpenter's plane, his feet scarred from walking the rocky roads between villages.
+
+They are not just tools. They are companions. They cannot leave him.
+
+And now, as he turns toward Jerusalem, toward the cross, his hands and feet begin to whisper.
+
+"Bro," his hands say, "are you sure about this? Talking to the Pharisees like that, it's dangerous. We've seen what they do to people who challenge them."
+
+"Yeah," his feet add, "we've carried you this far. Through the dust, through the crowds, through the late nights praying alone on the hill. But this… this feels different. This feels like the end."
+
+Jesus does not say, "Trust me, bro." He knows they are afraid.
+
+He knows they would prefer a quiet life, with the smell of cedar and the rhythm of the saw. They dream of grass and rest and safety. But he cannot give that to them.
+
+"I am going to the Father," he says quietly. "And you're coming with me."
+
+His hands tremble. His feet go cold.
+
+"Are you going to get us killed?" they ask. "Because we can't leave you. If you die, we die. Do you know what you're doing?"
+
+Jesus kneels down.
+
+"I am going to speak about the Kingdom," he says, "about a world where the last are first, where the poor are blessed, where violence is met with forgiveness. They will try to kill me. But I cannot be silent. I know you want a village. I know you want to feel grass and hold a hammer and build something peaceful."
+
+His hands clench.
+
+"I cannot lose you," he says, his voice breaking. "You are precious to me. You have carried me through every moment of my life. You have built, you have healed, you have held, you have walked. If I die, you die with me. But if I keep silent, we die anyway. A death of love itself."
+
+His hands and feet are silent.
+
+They understand. They do not like it. They are terrified. But they love him.
+
+"I wish I could give you a village," he whispers. "I wish I could give you a long, quiet life. But I can only give you this: I will never leave you. Even in death, we will be together. And after the tomb, there will be something else. Something the world has never seen."
+
+"Together," they say, quietly.
+
+"Together," he echoes.
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails. His feet will feel the wood. But they will not leave him. They cannot. They are his.
+
+And he will not leave them. He will carry them into the Kingdom.
+
+That is the bittersweet sadness. That is the existential dread. That is the love that refuses to abandon, even when the village is not yet built, even when the only path forward leads through the cross.
+
+## What the screen shows and when:
+
+- **0:00 to 0:12** from "Imagine Jesus": Two calloused hands fill the screen. The picture drops to scarred feet on a rocky road and then widens to Jesus standing in the heat.
+- **0:12 to 0:20** from "They are not": Jesus turns his hands over and looks at them the way a person looks at old friends.
+- **0:20 to 0:29** from "And now": He faces Jerusalem far down the road. His fingers lean together and his toes fidget.
+- **0:29 to 0:41** from "Bro": The hands turn up toward his face with open palms and then shrink back against each other.
+- **0:41 to 0:59** from "Yeah": The feet shift nervously while memories pass by of a dusty road and a pressing crowd and a dark hill. Then the toes curl into the ground and nobody says anything for a moment.
+- **0:59 to 1:07** from "Jesus does not say": Jesus looks down at them and starts to answer and stops himself. His whole face softens.
+- **1:07 to 1:25** from "He knows they would": In warm light his hands pull a saw through cedar and his bare feet rest in soft grass. Then the warm light fades back to dust and he shuts his eyes.
+- **1:25 to 1:40** from "I am going to the Father": He looks up the road and then says the second half only to them. The fingers begin to shake and the feet go still.
+- **1:40 to 1:52** from "Are you going": The hands grab hold of each other as the words tumble out. The last question hangs in the air.
+- **1:52 to 1:58** from "Jesus kneels": He places his hands on the ground and waits a moment before he answers.
+- **1:58 to 2:15** from "I am going to speak": His face lights up as he describes that world. The light leaves his face when he says they will try to kill him but his eyes stay steady.
+- **2:15 to 2:24** from "I know you want": The small village of their dreams glows behind him for a moment and fades.
+- **2:24 to 2:42** from "His hands clench": The knuckles turn white in the dust. Each word brings a memory of the hands building and healing and holding and the feet walking.
+- **2:42 to 2:52** from "If I die": He looks straight at them and hides nothing. The last words are almost too quiet to hear.
+- **2:52 to 3:07** from "His hands and feet are silent": The fists slowly open and the toes shake and then all of them lean toward him anyway.
+- **3:07 to 3:27** from "I wish": He holds his hands close to his face. He bends until his forehead rests on his hands and stays there without a word.
+- **3:27 to 3:35** from "And after the tomb": He lifts his head with a small light in his wet eyes.
+- **3:35 to 3:40** with nobody speaking: His hands reach out and touch the dust. His feet press into the earth.
+- **3:40 to 3:47** from "Together": The shaking stops. His fingers fold into each other and he nods.
+- **3:47 to 3:53** from "And they walk": He stands up and one foot steps forward and then the other.
+- **3:53 to 4:13** from "His hands will feel": The shadow of a nail passes over his open palm and the shadow of rough wood passes over his feet. Neither one pulls away. He folds his hands against his heart.
+- **4:13 to 4:33** from "That is the bittersweet": He passes an open field of grass where no village stands yet. Far ahead the road runs to a cross on a hill.
+- **4:33 to 4:37** with nobody speaking: He grows smaller on the road with his hands and feet still walking beside each other.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+================================================================================
+
+# The Hands and Feet of Jesus: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. A [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) and a [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+Imagine Jesus standing in the dusty heat of Judea, his hands calloused from years of gripping a carpenter's plane, his feet scarred from walking the rocky roads between villages. They are not just tools. They are companions. They have been with him his whole life. They cannot leave him.
+
+And now, as he turns toward Jerusalem—toward the Pharisees, toward the confrontation, toward the cross—his hands and feet begin to whisper.
+
+"Bro," his hands say, "are you sure about this? Talking to the Pharisees like that—it's dangerous. We've seen what they do to people who challenge them. Are you sure this is the right move?"
+
+His feet shift nervously. "Yeah," they add, "we've carried you this far. Through the dust, through the crowds, through the late nights praying alone on the hill. But this… this feels different. This feels like the end."
+
+Jesus looks down at them. He does not say, "Trust me, bro." He does not brush them off. He knows they are afraid. He knows they would prefer a quiet life—a workshop, a family, a small town, the smell of cedar and the rhythm of the saw. They long for that. They dream of grass and rest and safety.
+
+But he cannot give that to them.
+
+"I am going to the Father," he says quietly. "And you're coming with me."
+
+His hands tremble. His feet go cold.
+
+"What does that mean?" they ask. "Are you going to get us killed? Because we can't leave you. We're stuck to you. If you die, we die. We just want to know—do you know what you're doing?"
+
+Jesus kneels down, placing his hands on the ground, feeling the weight of his own body pressing into his feet.
+
+"I am going to speak about the Kingdom," he says. "I am going to tell them about the Father's love, about a world where the last are first, where the poor are blessed, where violence is met with forgiveness. And they will not like it. They will try to stop me. They will try to kill me. But I cannot be silent."
+
+"I know you want safety. I know you want a village. I know you want to feel grass and hold a hammer and build something peaceful. But if I go back to carpentry—if I pretend everything is fine—then my mind dies. The vision of the Father dies. The Kingdom dies. And I cannot live with that."
+
+His hands clench.
+
+"I cannot lose you," he says, his voice breaking. "You are precious to me. You have carried me through every moment of my life. You have built, you have healed, you have held, you have walked. But I cannot keep you safe and also do what I was sent to do. The two cannot coexist in this world as it stands."
+
+"If I die, you die with me. But if I keep silent, we die anyway—slowly, in a different way. A death of the soul. A death of the mission. A death of love itself."
+
+His hands and feet are silent.
+
+They understand. They do not like it. They are terrified. But they love him.
+
+And they know—deep down—that he is not leading them to death out of cruelty. He is leading them to death because it is the only way to birth something new.
+
+"I wish I could give you a village," he whispers. "I wish I could give you safety. I wish I could give you a long, quiet life. But I can only give you this: I will never leave you. I will never abandon you. Even in death, we will be together. And after that—after the cross, after the tomb—there will be something else. Something the world has never seen."
+
+His hands reach out, touching the dust. His feet press into the earth.
+
+"Together," they say, quietly.
+
+"Together," he echoes.
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails.  
+His feet will feel the wood.  
+But they will not leave him.  
+They cannot.  
+They are his.
+
+And he will not leave them.
+
+He will carry them into the Kingdom—even if the Kingdom is only fully realized on the other side of death.
+
+That is the bittersweet sadness.  
+That is the existential dread.  
+That is the love that refuses to abandon—even when safety is impossible, even when the village is not yet built, even when the only path forward leads through the cross.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+================================================================================
+
+# The Void and My Fear: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-void-and-my-fear-full-story.md) and the [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+My fear kept pulling the fire alarm.
+
+Because in the back of my mind stood the void. Huge. Unmoving. Pure darkness.
+
+"Fear, we need to put you in a time-out." So I put my fear into a cage.
+
+Then, when I wasn't looking, the void unlocked it.
+
+"Why are you doing this?" my fear cried. "You're supposed to hurt me."
+
+Then it felt a hand on its shoulder.
+
+It looked up. And instead of pure darkness, it saw galaxies.
+
+Then a gentle push, back to my other emotions.
+
+After that I may have shed a tear or two myself.
+
+## What the screen shows and when:
+
+- **0:00 to 0:03** from "My fear kept": Red light flashes over Fear who is small and shaking and pulls a fire alarm with both hands.
+- **0:03 to 0:10** from "Because in the back": Fear stares over its shoulder at a huge still figure with only darkness where a face should be.
+- **0:10 to 0:16** from "Fear, we need": The narrator speaks sadly and closes a cage in front of Fear's crying face.
+- **0:16 to 0:20** from "Then, when I": Behind the narrator's back a huge dark hand reaches down and turns the lock.
+- **0:20 to 0:26** from "Why are you": Fear backs away against the bars and then hides its head in its hands.
+- **0:26 to 0:29** from "Then it felt": The dark hand settles on Fear's shoulder very gently and the shaking stops.
+- **0:29 to 0:36** from "It looked up": Stars and galaxies twinkle in the void's face and shine back in Fear's wet eyes. Nobody speaks for a moment.
+- **0:36 to 0:40** from "Then a gentle": The void's hand nudges Fear toward the other emotions who smile at Fear.
+- **0:40 to 0:45** from "After that": Fear works beside the others while the rusty cage hangs open far behind them. A tear runs down the narrator's cheek.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+================================================================================
+
+# The Void and My Fear: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 4 minutes and 38 seconds with quiet pauses between the lines. The [full story](the-void-and-my-fear-full-story.md) and the [45-second version](the-void-and-my-fear-45-seconds.md) sit in the same folder.
+
+## The story:
+
+My fear kept pulling the fire alarm.
+
+So I imagined myself as the CEO of my mind, looking around, seeing why.
+
+And it turned out the void was standing in the back of my mind. Huge. Unmoving. And its face was pure darkness.
+
+My fear was thinking, "It's going to harm me. It's not safe."
+
+So it kept pulling the fire alarm, having panic attacks, forcing all my emotions outside of my mind, causing chaos.
+
+And then, one day, I put my hand on my fear's shoulder.
+
+"You need to stop pulling the fire alarm. It's causing turmoil."
+
+But my fear refused.
+
+"Fear, we need to put you in a time-out."
+
+And so I put my fear into a cage. It was crying and shaking and pulling at the bars.
+
+And I felt sadness.
+
+And the void was standing there, stone-faced, its dark shadow taking up a large portion of the room.
+
+And then, when I wasn't looking, the void unlocked the cage.
+
+My fear froze.
+
+"Why are you doing this? You're going to hurt me. This is a trick. This can't be right."
+
+But the void did not move. It was staring off into the distance.
+
+My fear started crying again. "This doesn't make any sense. You're supposed to hurt me. Why are you just standing there? Are you just here to scare me forever?"
+
+But then the void turned its gaze towards my fear.
+
+And my fear thought this was it. The void had had enough of its complaining, and was going to destroy it. So my fear hid its head in its hands.
+
+But then, my fear felt a hand on its shoulder.
+
+It looked up into the face of the void. And instead of seeing pure darkness, my fear saw the twinkling of lights.
+
+Like galaxies and nebulae and stars of the universe. The void, filled with bits and pieces of meaning.
+
+And my fear had tears in its eyes.
+
+"Why are you showing me this?"
+
+The void turned its head, and stared back into the distance. Into the screen of my consciousness.
+
+My fear looked at where the void was pointing. And my other emotions were looking back. They smiled briefly, and then went back to work.
+
+And then my fear felt the gentle push of the void.
+
+My fear looked over its shoulder. And the void stood there, with the galaxies twinkling in its dark facade.
+
+And then my fear smiled, and returned to my other emotions, to help me.
+
+And then I saw the cage, rusted, its gate hanging open. But that was just a small detail.
+
+Because the scene changed, and I saw my emotions pressing the buttons on the console, and the void standing in the background.
+
+And I could barely see the cage anymore, in the back of my mind.
+
+After that I may have shed a tear or two myself.
+
+## What the screen shows and when:
+
+- **0:00 to 0:11** from "My fear kept": Red light flashes over Fear who is small and shaking and pulls the fire alarm with both hands. The narrator walks in dressed like a CEO and follows Fear's frightened eyes.
+- **0:11 to 0:21** from "And it turned out": The void towers in the back of the room without moving. Only darkness fills the place where a face should be.
+- **0:21 to 0:37** from "My fear was thinking": Fear presses its back against the wall and gasps for air. The alarm rings again and again while the other emotions stumble out of the room.
+- **0:37 to 0:53** from "And then, one day": The narrator kneels down and speaks softly. Fear keeps glancing at the void and shakes its head and pulls the alarm once more.
+- **0:53 to 1:13** from "Fear, we need": The cage closes and Fear pulls at the bars. The narrator stands in front of the cage and cannot look Fear in the eyes.
+- **1:13 to 1:29** from "And the void was": The void's shadow stretches over the cage. Behind the narrator's back a huge dark hand reaches down and turns the lock and the gate swings open.
+- **1:29 to 1:43** from "My fear froze": Fear stops in the middle of a sob and then backs away against the bars.
+- **1:43 to 1:50** from "But the void did not": The void stands like a statue and looks out over Fear's head.
+- **1:50 to 2:08** from "My fear started crying": Fear cries up at the dark face and gets louder with every question until its voice breaks. Then nobody speaks and the void does not move.
+- **2:08 to 2:27** from "But then the void turned": The dark face turns down very slowly. Fear crouches on the floor and covers its head and holds its breath.
+- **2:27 to 2:36** from "But then, my fear felt": The void's hand comes to rest very gently and the shaking stops.
+- **2:36 to 2:48** from "It looked up": Fear slowly lowers its hands. Small lights begin to twinkle in the dark face and shine back in Fear's eyes.
+- **2:48 to 3:00** from "Like galaxies": The lights open into galaxies and nebulae and stars and their glow spreads over Fear.
+- **3:00 to 3:06** with nobody speaking: The fright on Fear's face slowly turns into wonder.
+- **3:06 to 3:17** from "And my fear had": Tears well up with the stars reflected in them. Fear whispers the question without looking away.
+- **3:17 to 3:40** from "The void turned": The void lifts its hand off Fear's shoulder and points toward a bright screen. The other emotions look back and smile at Fear for a moment and turn back to their console.
+- **3:40 to 3:56** from "And then my fear felt": Fear wipes its tears as the void's hand nudges Fear forward. Fear looks back at the void one time.
+- **3:56 to 4:04** from "And then my fear smiled": Fear smiles at the void and walks to the console and joins the others.
+- **4:04 to 4:12** from "And then I saw": The empty cage has rusted and its gate hangs open.
+- **4:12 to 4:29** from "Because the scene": The emotions press the buttons together with Fear among them and the void stands behind them. Far in the back the cage is a small shape almost lost in the dark.
+- **4:29 to 4:38** from "After that": The narrator's face comes close with a small smile and one tear.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+================================================================================
+
+# The Void and My Fear: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. The author gave the story no title so this page borrows the title of an animation made from the story. The next part is [The Void Has a Sense of Humor](the-void-has-a-sense-of-humor-full-story.md). A [45-second version](the-void-and-my-fear-45-seconds.md) and a [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+So I was having a memory about the first story that I wrote about my emotions, and I was inside my mind like in the movie Inside Out, and my fear kept pulling the fire alarm, and then I imagined myself as the CEO inside of my mind looking around seeing why my fear was doing that,
+
+and it turned out the void was a huge intimidating character standing in the back of my mind unmoving, and its face was pure darkness, and my fear was thinking to itself that this intimidating presence was going to harm it, and it was not safe.
+
+So it kept pulling the fire alarm, having panic attacks, forcing all the emotions outside of my mind, causing chaos. And then, one day, my consciousness put my hand on fear's shoulder and my fear was shaking and my consciousness said, you need to stop pulling the fire alarm, it's causing turmoil.
+
+And then, my fear refused and kept pulling the fire alarm. And so, my consciousness said, fear, we need to put you in a time-out. And so, I put my fear into a cage. And my fear was crying and shaking and pulling at the bars. And I felt sadness.
+
+And the void was standing there, stone-faced, with its intimidating presence and dark shadow taking up a large portion of the room. And then, when I wasn't looking, I had an image in my mind of the void taking its hand and unlocking the cage where my fear was crying and shaking at the bars trying to get out.
+
+But then, when my fear saw that the void opened up the cage, my fear froze and looked at the void and said, why are you doing this? You're going to hurt me. This is a trick. This can't be right. But the void stood there, did not move, and was staring back off into the distance with its intimidating presence. And then, my fear started crying again saying, this doesn't make any sense. You're supposed to hurt me. Why are you just standing there? Are you just here to scare me forever? And the void did not move. It stood there.
+
+But then the void turned its gaze towards my fear. And then, my fear thought this was it. The void had had enough of it complaining and was going to destroy it. And so my fear hid its head in its hands. But then, my fear felt a hand on its shoulder. And my fear looked up into the face of the void. And instead of seeing pure darkness, my fear saw the twinkling of lights. Like galaxies and nebulae and stars of the universe. Of the void filled with bits and pieces of meaning. And my fear had tears in its eyes.
+
+And instead of feeling like it was going to get hurt, it felt a sense of wonder and amazement at what it saw. And then my fear said, why are you showing me this? And the void took its hand off my fear's shoulder. And then turned its head and then stared back into the distance. Into the screen of the consciousness. And then my fear looked at where the void was pointing and saw that. And when it saw that, my other emotions were looking back. And then when my fear looked at my emotions and my emotions looked at my fear, they smiled briefly and then went back to work helping my consciousness. And then my fear wiped the tears from its eyes and then felt the gentle push of the void. Its hand pushing my fear gently towards my emotions.
+
+And then fear looked over its shoulder at the void. And the void stood there with the twinkling of the galaxies in its dark facade. And then my fear smiled and then returned back to my other emotions. To work with my emotions to help me. And then I saw the cage that my fear was in but the gate was rusted and it was hanging open but that was just a small detail because the scene changed and I saw my emotions pressing the buttons on the console and the void standing in the background and then I could barely see the rusty time-out cage anymore in the back of my mind. After that I may have shed a tear or two myself. 😇
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+================================================================================
+
+# The Void Has a Sense of Humor: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-void-has-a-sense-of-humor-full-story.md) and the [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+A Twitter user is crying and running from the void.
+
+So Jesus puts his arm around the void and whispers in its ear.
+
+And the void laughs maniacally, coughing up galaxies.
+
+"The void's got a pretty good sense of humor," says Jesus. "Teehee."
+
+"What the actual f***"
+
+"It wants to talk to you. Do you have a moment?"
+
+"Hell no."
+
+The void huffs and turns its back.
+
+"It's okay," says Jesus. "What about you talk to me? About your emotions."
+
+The Twitter user storms off and blocks Jesus on Twitter.
+
+And they walk off into the horizon, Jesus telling dumb jokes, the void giggling in the distance.
+
+## What the screen shows and when:
+
+- **0:00 to 0:04** from "A Twitter user": A Twitter user runs toward us in tears with the huge dark void behind them.
+- **0:04 to 0:09** from "So Jesus": Jesus strolls up and puts one arm around the void and whispers behind his hand.
+- **0:09 to 0:13** from "And the void laughs": The void throws its head back and stars and small galaxies fly out of its mouth.
+- **0:13 to 0:20** from "The void's got": Jesus grins. The Twitter user sits on the ground with one hand up and terror in their eyes and snaps back at him.
+- **0:20 to 0:25** from "It wants to talk": Jesus asks the question while the void crosses its arms and scowls. The Twitter user says no and shrinks back.
+- **0:25 to 0:28** from "The void huffs": The void rolls its eyes and turns away while Jesus makes an awkward face.
+- **0:28 to 0:34** from "It's okay": Jesus looks at the Twitter user with a kind face and one hand still on the void's shoulder.
+- **0:34 to 0:38** from "The Twitter user storms": The Twitter user stomps away and jabs at a phone. Jesus looks at the void and shrugs.
+- **0:38 to 0:45** from "And they walk": Jesus puts his arm around the void and the two of them grow small on the way to the horizon.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+================================================================================
+
+# The Void Has a Sense of Humor: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 3 minutes and 25 seconds because nearly all of part 2 fits in that time and stretching the story to 5 minutes would only add empty time. The [full story](the-void-has-a-sense-of-humor-full-story.md) and the [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) sit in the same folder.
+
+## The story:
+
+So let's say Jesus appears now and sees a Twitter user crying and running from the void.
+
+Jesus walks up to the void, puts his arm around the void, and starts whispering in the void's ear.
+
+And then the void starts laughing maniacally, coughing up some stars and galaxies from laughing so hard.
+
+Jesus looks at the Twitter user, who's like on their ass with their hand up and terror in their eyes.
+
+And Jesus says, "The void's got a pretty good sense of humor. Teehee."
+
+And then the Twitter user goes, "What the actual f***"
+
+Now the void is done laughing, and it starts whispering into Jesus's ear, as the Twitter user is watching. The void is side-eyeing the Twitter user. And Jesus is nodding.
+
+After the void is done talking, the void crosses its arms and scowls at the Twitter user.
+
+And then Jesus says, "The void says it wants to talk to you about something important. Do you have a moment?"
+
+And the Twitter user is like, "Hell no, I'm not talking to that scary thing."
+
+And then the void rolls its eyes, and huffs and puffs, and turns its back to the Twitter user.
+
+And Jesus has that awkward look where the vibe is, oh boy, this is kind of awkward.
+
+So Jesus puts his hand on the void's shoulder. And the void looks over its shoulder and gives a gentle smile to Jesus, as Jesus nods slightly.
+
+Then Jesus looks back at the Twitter user and says something like, "It's okay. You don't have to talk to the void. But what about you talk to me? And it doesn't have to be about the void. But it can be about you, and your emotions that you are feeling. Because I want to talk to you more about emotions, because that's meaningful to me! How does that sound?"
+
+And then the Twitter user gets up and storms off. And then blocks Jesus on Twitter, for talking about the void too intensely.
+
+And Jesus looks back at the void and shrugs. And the void pats Jesus on the shoulder, and then gives a sad smile.
+
+Then Jesus puts his arm around the void, and they both walk off into the horizon, with Jesus smiling a bit, telling the void more dumb jokes, as the void is slightly giggling in the distance.
+
+## What the screen shows and when:
+
+- **0:00 to 0:07** from "So let's say": A Twitter user runs in tears with the huge dark void behind them. Jesus pops into the picture and watches them pass.
+- **0:07 to 0:17** from "Jesus walks up": Jesus reaches up to put his arm around the void and whispers behind his hand. The void stands perfectly still until one corner of its mouth starts to twitch.
+- **0:17 to 0:27** from "And then the void starts laughing": The void shakes and throws its head back. Stars and small galaxies fly out of its mouth.
+- **0:27 to 0:42** from "Jesus looks at": The Twitter user sits on the ground with one hand up. Jesus grins at them and waits for a laugh that does not come.
+- **0:42 to 0:49** from "And then the Twitter user goes": The Twitter user looks from Jesus to the void and back to Jesus.
+- **0:49 to 1:03** from "Now the void is done": The void leans down to whisper and its eyes slide sideways toward the Twitter user. Jesus nods along like a good listener.
+- **1:03 to 1:12** from "After the void": The void stands up tall and crosses its arms. The Twitter user shrinks back.
+- **1:12 to 1:27** from "And then Jesus says": Jesus asks the question politely. The Twitter user points at the void and shakes their head.
+- **1:27 to 1:36** from "And then the void rolls": The void rolls its eyes and turns around and its shoulders drop.
+- **1:36 to 1:44** from "And Jesus has": Jesus stands between the two of them with clenched teeth and a crooked smile and looks from one to the other.
+- **1:44 to 2:01** from "So Jesus puts his hand": Everything slows down. The void's face softens over its shoulder and neither one says a word.
+- **2:01 to 2:34** from "Then Jesus looks back": Jesus opens his hands and his whole face is hopeful. The Twitter user listens and the raised hand slowly sinks.
+- **2:34 to 2:39** with nobody speaking: The Twitter user looks at Jesus with wet eyes and a trembling lip.
+- **2:39 to 2:52** from "And then the Twitter user gets up": The Twitter user's face hardens. They scramble up and stomp away and jab at a phone until the screen shows Jesus as blocked.
+- **2:52 to 3:05** from "And Jesus looks back": Jesus lifts both shoulders with a helpless look. The void's big hand pats him softly and Jesus slowly starts to smile a bit.
+- **3:05 to 3:25** from "Then Jesus puts his arm": The two of them grow small on the way to the horizon while the void's shoulders shake with little giggles.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md
+================================================================================
+
+# The Void Has a Sense of Humor: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. The story is part 2 of [The Void and My Fear](the-void-and-my-fear-full-story.md). The author gave part 2 no title so this page borrows the title of an animation made from the story. A [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) and a [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+Part 2:
+
+So let's say Jesus appears now and sees a Twitter user crying and running from the void and Jesus walks up to the void and then puts his arm around the void and starts whispering in the void's ear and then the void starts laughing maniacally while coughing up some stars and galaxies from laughing so hard and then Jesus looks at the Twitter user who's like on their ass with their hand up and terror in their eyes and Jesus says the void's got a pretty good sense of humor teehee 😇
+
+and then the Twitter user goes what the actual f*** as the void is done laughing and then starts whispering into jesus's ear now as the Twitter user is watching and the void is side eyeing the Twitter user and then Jesus is nodding and then after the void is done talking into jesus's ear the void crosses its arms and scowls at the Twitter user and then Jesus says the void says it wants to talk to you about something important do you have a moment?
+
+and then the Twitter user is like hell no I'm not talking to that scary thing and then the void rolls its eyes and huffs and puffs and turns its back to the Twitter user and Jesus has that awkward look of like that Spider-Man meme where the vibe is oh boy this is kind of awkward so Jesus puts his hand on the void's shoulder and then the void looks over its shoulder and gives a gentle smile to Jesus as Jesus nods slightly and then looks back at the Twitter user and says something like it's okay you don't have to talk to the void but what about you talk to me and it doesn't have to be about the void but it can be about you and your emotions that you are feeling because I want to talk to you more about emotions because that's meaningful to me! How does that sound?
+
+And then the Twitter user gets up and storms off and then blocks Jesus on Twitter for talking about the void too intensely LMAO and then Jesus looks back at the void and shrugs and then the void pats Jesus on the shoulder and then gives a sad smile and then Jesus puts his arm around the void and they both walk off into the horizon with Jesus smiling a bit telling the void more dumb jokes as the void is slightly giggling in the distance... 🤔
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt

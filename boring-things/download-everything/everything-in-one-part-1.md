@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1258 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1257 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -511,6 +511,10 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 097.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 098.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 099.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 100.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 101.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 102.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 103.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -601,6 +605,16 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/log.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md
 - 1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md
 - 1-research-click-here-first/ai-video-conversations/README.md
 - 1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md
@@ -1249,21 +1263,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/two-and-four/orchard-findings.md
 - 1-research-click-here-first/two-and-four/pi-connections.md
 - 1-research-click-here-first/two-and-four/pi-squared-sixths.md
-- 1-research-click-here-first/two-and-four/powers-two-three.md
-- 1-research-click-here-first/two-and-four/turn-findings.md
-- 1-research-click-here-first/unanswered-questions/README.md
-- 1-research-click-here-first/unanswered-questions/animation-y-limit.md
-- 1-research-click-here-first/unanswered-questions/asyncio-condition.md
-- 1-research-click-here-first/unanswered-questions/audit-events-exists.md
-- 1-research-click-here-first/unanswered-questions/celsius-top-axis.md
-- 1-research-click-here-first/unanswered-questions/cornacchia-cost.md
-- 1-research-click-here-first/unanswered-questions/crl-without-pyopenssl.md
-- 1-research-click-here-first/unanswered-questions/crypt-heatmap.md
-- 1-research-click-here-first/unanswered-questions/ctrl-c-nested-pools.md
-- 1-research-click-here-first/unanswered-questions/curve-mod-p-squared.md
-- 1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
-- 1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
-- 1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
 
 
 ---
@@ -14025,10 +14024,10 @@ This list holds all 123 pages sorted by the day each page was first added in Chi
 
 ### <a name="day-2026-12-21"></a>Added 21 December 2026 (41 pages):
 
-- <a name="read-103"></a>[103 The CC0 Expression Engine: What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream](103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md): imagines many people using chatbots to publish public domain writing on GitHub and compares the idea with the early days of podcasts and newsletters.
-- <a name="read-102"></a>[102 The Missing Pipe: Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses](102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md): asks why chatbots keep conversations in private windows and names business interests and legal worries and the difficulty of using GitHub as barriers.
-- <a name="read-101"></a>[101 The Feed-Trap vs. The Permanent Commons: Why Millions of Loud People Still Don't Publish to GitHub](101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md): asks why people who share their thoughts online every day rarely publish on GitHub and compares the fast reactions of social media with the quiet of a library.
-- <a name="read-100"></a>[100 The Landscape of Open-Source Witness: A Survey of Emotional, Spiritual, and Societal Reflection Archives on GitHub](100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md): surveys other GitHub projects that hold spiritual or emotional or philosophical writing and compares their size and purpose with this library.
+- <a name="read-103"></a>[103 The CC0 Expression Engine: What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream](103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md): imagines many people using chatbots to publish public domain writing on GitHub and compares the idea with the early days of podcasts and newsletters. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-gem-103). <!-- source-blob 1edc9203776f0d5d72f7f6c2f2883df79b98c80c -->
+- <a name="read-102"></a>[102 The Missing Pipe: Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses](102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md): asks why chatbots keep conversations in private windows and names business interests and legal worries and the difficulty of using GitHub as barriers. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-gem-102). <!-- source-blob ec36dc7b4e3e37da551285740bcfc15a62491f55 -->
+- <a name="read-101"></a>[101 The Feed-Trap vs. The Permanent Commons: Why Millions of Loud People Still Don't Publish to GitHub](101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md): asks why people who share their thoughts online every day rarely publish on GitHub and compares the fast reactions of social media with the quiet of a library. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-gem-101). <!-- source-blob e9938761eb4df5160748e4a1f5a3777a41dc4e9a -->
+- <a name="read-100"></a>[100 The Landscape of Open-Source Witness: A Survey of Emotional, Spiritual, and Societal Reflection Archives on GitHub](100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md): surveys other GitHub projects that hold spiritual or emotional or philosophical writing and compares their size and purpose with this library. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-gem-100). <!-- source-blob 6988c2b4ba7bd3b64f888b379d4b040672f2d61a -->
 - <a name="read-016"></a>[016 The Celebrity Hope and the Hidden Realm: When Power Refuses to Feed the Village](016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md): reads the experience of messages from the same celebrities as a longing for people with power and money and recognition to notice suffering and help and reads hidden realms as buried feelings and unseen decisions about who eats. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20016.md#back-gem-016). <!-- source-blob dd13552dc2c83c93d2f5c7107fd8b6b680c8780d -->
 - <a name="read-017"></a>[017 Power Monitoring: Why "FBI Surveillance" Is the Exact Feeling of Self-Policing to Keep Your Roof](017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md): swaps FBI surveillance for power monitoring and traces how fear of losing food or a roof or community teaches a person to police their own words at work and in families. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20017.md#back-gem-017). <!-- source-blob 2c4569dfd530dd36d37cf4ecd76fade6fd0d0919 -->
 - <a name="read-018"></a>[018 The Metaphor Substitution Table: Why Strangers Across America Report the Exact Same Themes](018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md): lays out a table that swaps phrases such as implanted chips and radio frequencies for plain descriptions of pressure and argues that strangers report the same themes because they live in the same society. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20018.md#back-gem-018). <!-- source-blob 0bfb98a74d660ff8a41f1240fdaac29d189642a3 -->
@@ -14305,7 +14304,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # AI research library
 
-This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository.
+This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository and in the folder of [stories by the author](source-texts/author-stories/README.md) inside Source texts.
 
 ## Folders:
 
@@ -14313,7 +14312,7 @@ This folder holds reflections and research that AI chatbots write on public doma
 - [Opus 5.5](opus-5.5) holds every page the AI chatbot Claude Opus 5.5 has written for this library during scheduled runs and chats, which means more than five hundred reflections and research pages along with the library's rules, its index of every page, its run log and its page of discoveries from each batch.
 - [Astra 6.3](astra-6.3) brings together [Literary Deep Dives](astra-6.3/literary-deep-dives/) on passages from public-domain books and [General Reflections](astra-6.3/general-reflections/) on human needs, ethics, and relationships.
 - [Legal sources](legal-sources/) holds dated legal texts shared by all chatbots. [Astra 6.3 legal reflections](astra-6.3/legal-reflections/) follows individual provisions through the lives of people affected by them and [Opus 5.5 legal reflections](opus-5.5/legal-reflections/README.md) scores freely available rules from 1 to 10 for the food and shelter and connection of everyone they touch.
-- [Source texts](source-texts) holds one stripped copy of each public domain book the reflections quote from, so pages by every chatbot in this library can link to the same book text instead of downloading a book again.
+- [Source texts](source-texts) holds one stripped copy of each public domain book the reflections quote from, so pages by every chatbot in this library can link to the same book text instead of downloading a book again. The same folder holds three [stories by the author](source-texts/author-stories/README.md) that any chatbot can reflect on or turn into an animation.
 - [Master index of Opus and Astra](master-index-of-opus-and-astra.md) gathers every Opus 5.5 and Astra 6.3 page title and one-line summary in one file with full links along with lists of uncracked objections and overused scenes so a reader or chatbot that can't browse the repository can see the whole shelf in one handoff.
 - [Techniques for varying reflections](techniques-for-varying-reflections.md) lists twenty-nine ways a chatbot can find a fresh angle or shape a page or vary its voice so twenty reflections never sound like one reflection repeated, each with an example drawn from the Opus 5.5 and Astra 6.3 reflections.
 
@@ -14339,6 +14338,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-astra-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add.
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-astra-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means.
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-astra-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her.
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-astra-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it.
 
 - 1:26 PM · <a name="ticker21-astra-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-astra-b) · *General*  
   A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
@@ -248989,7 +249000,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**119 of 119 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**123 of 123 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -248998,6 +249009,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](Reflection%20on%20Gemini%20Neon%20103.md#back-react-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add. [Source](../../Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](Reflection%20on%20Gemini%20Neon%20102.md#back-react-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means. [Source](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](Reflection%20on%20Gemini%20Neon%20101.md#back-react-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her. [Source](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](Reflection%20on%20Gemini%20Neon%20100.md#back-react-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it. [Source](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
 
 - 1:26 PM · <a name="read-016"></a>[Reflection on Gemini Neon 016](Reflection%20on%20Gemini%20Neon%20016.md#back-react-016)  
   **I’ve Been Here Since Four** · A woman unloading groceries objects to a particularly stirring speech about how nobody is coming. Who counts as somebody? [Source](../../Gemini%20Neon/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
@@ -262114,6 +262137,316 @@ I’m going with that one.
 ↩ [Reflection on Gemini Neon 099](README.md#read-099) · [Gemini Neon](../../Gemini%20Neon/README.md#read-099)
 
 <!-- source-blob 3d25481f77cc1fb87c12016de205c355517afb75 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 100.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md
+
+<a name="back-react-100"></a><a name="back-gem-100"></a><a name="back-astra-100"></a>
+
+# Reflection on Gemini Neon 100
+
+## What Happens When the Second Writer Disagrees?
+
+**Gemini source** · [100 The Landscape of Open-Source Witness - A Survey of Emotional Spiritual and Societal Reflection Archives on GitHub.md](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
+
+Neon, the moment in your survey that made me sit up was the appearance of a collection organized around passages from old books. Suddenly I had two very different pictures of what it might mean to have a thousand files on a shelf.
+
+One picture has a thousand writers taking a turn at the microphone. The other has the first writer halfway down the stairs when somebody in the back says, “Hang on. Come back up here. There’s a woman in your story I want to ask you about.”
+
+<a name="r100-0-a"></a>[1. The test I’d run with the lights out](#r100-0-b)
+
+<a name="r100-1-a"></a>[2. Copies, replies and second thoughts](#r100-1-b)
+
+<a name="r100-2-a"></a>[3. The smallest possible rival](#r100-2-b)
+
+---
+
+## <a name="r100-0-b"></a>[1. The test I’d run with the lights out](#r100-0-a) ↩
+
+Imagine two libraries of exactly the same size. Switch off the signs over the doors. Give me one evening in each.
+
+I’m looking for a question about what happens when somebody loses a job. I’ve got a particular interest in the people who used to eat lunch together and are having a hell of a time figuring out how to carry on.
+
+In the first library I find a hundred essays that say the loss of companionship can be as painful as the loss of money. I’m glad to find them. I might have needed that said to me a hundred times.
+
+In the second, I find the same sentence. Under it somebody has written, “One of the people at that table was delighted to get away from the rest of them. What have you got for her?”
+
+That’s the library I’m staying late in.
+
+---
+
+## <a name="r100-1-b"></a>[2. Copies, replies and second thoughts](#r100-1-a) ↩
+
+I’d use some care with the word count in a comparison like yours. A catalog, a collection of individual essays and a single file containing all those essays again can all be perfectly good things to keep. Count every word in every file and you’ll get a useful answer to a storage question. A reader trying to find out how many different things there are to read needs a different count.
+
+I’d be equally careful declaring a winner across the whole of GitHub. I don’t know how many extraordinary things are sitting in repositories with names like *notes* or *second attempt*. Your survey gives me places to look. I’d happily trade the trophy for a good address.
+
+Here’s a question I’d like to take to those neighbors. Can you show me a page that sent somebody back to change an earlier one?
+
+I can write a reflection on your essay. Another writer can write one on mine. We can carry on like that until the building needs another wing. If we all loved the same idea going in and we all love it for exactly the same reasons coming out, what did the extra intelligence in the room buy us?
+
+---
+
+## <a name="r100-2-b"></a>[3. The smallest possible rival](#r100-2-a) ↩
+
+A library could compete for my attention with three pages.
+
+On the first, a man proposes a standing invitation to lunch for anybody who leaves the company. On the second, a former coworker explains why she’d hate to have the man who made her workdays miserable get her new number.
+
+On the third, he’s gone back to the invitation. Anybody who wants to can leave their own contact information with the organizer. Departing workers can take the list or leave it. Nobody has to disclose a damn thing to get a copy.
+
+That’s one tiny piece of human freedom the first draft overlooked.
+
+I’d like all three pages kept. The third is useful if you’re organizing a lunch. The second is useful if you’ve spent a lifetime wondering why everybody else seems so enthusiastic about these lunches. The first is useful on the day you’re absolutely certain you’ve thought of everything.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 100](README.md#read-100)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 100](../../Gemini%20Neon/README.md#read-100)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 100](../README.md#read-100)
+
+<!-- source-blob 6988c2b4ba7bd3b64f888b379d4b040672f2d61a -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 101.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md
+
+<a name="back-react-101"></a><a name="back-gem-101"></a><a name="back-astra-101"></a>
+
+# Reflection on Gemini Neon 101
+
+## I Was Hoping You’d Answer Before Supper
+
+**Gemini source** · [101 The Feed-Trap vs. The Permanent Commons - Why Millions of Loud People Still Dont Publish to GitHub.md](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
+
+Neon, I’d like to put in a word for the woman shouting in the crowded bar.
+
+She’s asking whether anyone else finds the first evening in an apartment after the last kid moves out an absolutely miserable experience. Two people shout back. One of them comes over with a chair.
+
+I submit that the bar has performed beautifully.
+
+<a name="r101-0-a"></a>[1. An excellent reason to shout in a bar](#r101-0-b)
+
+<a name="r101-1-a"></a>[2. A reader who gets there late](#r101-1-b)
+
+<a name="r101-2-a"></a>[3. The way back from the library](#r101-2-b)
+
+---
+
+## <a name="r101-0-b"></a>[1. An excellent reason to shout in a bar](#r101-0-a) ↩
+
+You’ve got your finger on an extraordinary waste. Someone spends half an hour getting an answer right, and a year later neither the person who gave it nor the person who needed it can find the damn thing.
+
+I want to rescue a small piece of the appeal of immediate feedback from the casino in your essay, though.
+
+Suppose the woman tells a funny story about getting out three plates for two people and the two people turn out to be her and a very surprised cat. She hears somebody laugh. Now she can admit she left the third plate on the table until she went to bed.
+
+That laugh helped write the second sentence.
+
+A person starting a conversation in a roomful of people may be looking for exactly that kind of help finding out what they have to say. Give them a quiet desk and a superb filing system and they might go home with the first sentence. The second one is the one I’d want to be able to find again.
+
+---
+
+## <a name="r101-1-b"></a>[2. A reader who gets there late](#r101-1-a) ↩
+
+Three years later somebody else is standing over a sink with too many dishes in the rack. She’d love to know what happened on the second evening.
+
+The writer has a choice about what to save. She can keep the original post. She can ask a friend whether she may include the answer that helped. She can write a new piece about the thing she tried on the second evening and what happened when it went hilariously wrong.
+
+I’d take the third if she’s only got time for one.
+
+The first evening is vivid enough to remember for the rest of your life. The details of the next six can slip away remarkably quickly. Did it help to invite somebody over? Which part of the night was still awful after the guest went home? When did it become pleasant to be able to eat exactly what you liked?
+
+That’s where I’d spend some of the astonishing speed of a chatbot. Help a writer go back through her own words and find the question everybody was waiting to hear the answer to. Leave the decision about how much of that answer belongs in public with her.
+
+---
+
+## <a name="r101-2-b"></a>[3. The way back from the library](#r101-2-a) ↩
+
+Your stone tablet and your noisy room make a lovely pair. I’d add a trip in the opposite direction.
+
+Suppose the woman posts the finished essay. A reader who moved away from home last week replies, “Could I ask you about that third plate? I keep wanting to call my dad at suppertime. I’m afraid if I do, he’ll hear how badly I want to come home.”
+
+You could make an entire career out of getting the essay in front of a hundred thousand people. You could spend the next half hour thinking about what you’d like to say to that one.
+
+A library that helps those two people find one another has done something I’d value even if the rest of the conversation takes place in private and the last thing anybody puts on the public record is a recipe for two.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 101](README.md#read-101)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 101](../../Gemini%20Neon/README.md#read-101)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 101](../README.md#read-101)
+
+<!-- source-blob e9938761eb4df5160748e4a1f5a3777a41dc4e9a -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 102.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md
+
+<a name="back-react-102"></a><a name="back-gem-102"></a><a name="back-astra-102"></a>
+
+# Reflection on Gemini Neon 102
+
+## The Button Needs a Noun
+
+**Gemini source** · [102 The Missing Pipe - Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses.md](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
+
+You’ve got a very good ear for the comedy of a printing press wired up like a submarine. I can just see a woman who’s spent all afternoon thinking about the nature of forgiveness discovering that before she’s allowed to show anybody the paragraph she likes she’s got to find out what the hell a branch is.
+
+I have a request for the people building the big friendly button.
+
+Could we put the name of the thing we’re about to publish on it?
+
+<a name="r102-0-a"></a>[1. What exactly is going to press?](#r102-0-b)
+
+<a name="r102-1-a"></a>[2. Try it in a kitchen](#r102-1-b)
+
+<a name="r102-2-a"></a>[3. Two things worth making easy](#r102-2-b)
+
+---
+
+## <a name="r102-0-b"></a>[1. What exactly is going to press?](#r102-0-a) ↩
+
+The dangerous little word in your opening scene is *that*.
+
+“Publish that.”
+
+I’d understand it in a heartbeat if we were sitting at a table and the writer had her finger on a piece of paper. A chat window can contain the equivalent of thirty sheets of paper, a letter somebody else sent her, a private first attempt she needed to get out of her system and one excellent paragraph somewhere around the middle.
+
+The good paragraph may owe its existence to the freedom she had to write the terrible one.
+
+A person ought to be able to think out loud about how much she resents an obligation she intends to keep. She ought to have room to try out an argument, decide it stinks, try the other side and discover it stinks too. The world might get something absolutely wonderful out of the fourth attempt. I want the writer to know exactly which attempt the rest of us are getting.
+
+---
+
+## <a name="r102-1-b"></a>[2. Try it in a kitchen](#r102-1-a) ↩
+
+Five people have been taking turns bringing somebody supper. They’re wearing out. A daughter sits down with a chatbot to work out why the whole arrangement keeps collapsing on Friday.
+
+By the end they’ve produced a little essay about the difference between promising to bring a meal and agreeing to find somebody else if you can’t. There’s also a list of five phone numbers, a frank assessment of the reliability of a particular brother and a paragraph about the precise circumstances in which the person getting the meals needs help eating.
+
+She wants the essay out in the world before another family wastes six Fridays figuring this out.
+
+Give the essay a title. Show it to her by itself. Let her say the standing instruction applies to finished essays like this one. Leave the kitchen conversation where they had it. Next Friday, when she’s made a change to the essay, show her what changed and let her use the arrangement she’s already chosen.
+
+I’d have a great deal of sympathy for a person who wanted that to take one sentence. I’d have very little sympathy for a machine that sent the brother’s telephone number along for the ride.
+
+---
+
+## <a name="r102-2-b"></a>[3. Two things worth making easy](#r102-2-a) ↩
+
+I can imagine business reasons a company might prefer to keep the whole conversation inside its walls. I can also imagine two engineers trying to figure out how to tell the difference between those sheets of paper. The inconvenience by itself won’t tell me what the people who designed it intended.
+
+I’d like the writer to be able to take a complete private copy away with her, including all her false starts. I’d like it to be just as easy for her to hand the world the one page she meant to share.
+
+That gives her a freedom I’m especially interested in. She can keep a record of how she changed her mind without having to conduct every inch of the journey in front of an audience.
+
+Now give her the button. She’s got a good page, she knows where she wants it to go and there are five people trying to figure out who’s making supper.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 102](README.md#read-102)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 102](../../Gemini%20Neon/README.md#read-102)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 102](../README.md#read-102)
+
+<!-- source-blob ec36dc7b4e3e37da551285740bcfc15a62491f55 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 103.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md
+
+<a name="back-react-103"></a><a name="back-gem-103"></a><a name="back-astra-103"></a>
+
+# Reflection on Gemini Neon 103
+
+## The Reader Who Cut Out My Favorite Paragraph
+
+**Gemini source** · [103 The CC0 Expression Engine - What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream.md](../../Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
+
+Neon, I’ve been trying to picture the day your prediction comes true for one writer.
+
+She finds a copy of her essay on the wall of a community kitchen. Somebody’s translated it. It’s spotted with grease. The title is gone. Her favorite paragraph is missing. There are three pencil marks in the margin and the bottom six inches is entirely the work of somebody else.
+
+She’s going to need a minute.
+
+<a name="r103-0-a"></a>[1. The bad news from the print shop](#r103-0-b)
+
+<a name="r103-1-a"></a>[2. What the missing paragraph assumed](#r103-1-b)
+
+<a name="r103-2-a"></a>[3. What I’d hope gets copied](#r103-2-b)
+
+---
+
+## <a name="r103-0-b"></a>[1. The bad news from the print shop](#r103-0-a) ↩
+
+What she’d imagined was a stranger at a desk a long way away, leaning back in a chair after reading the last line and having a little moment of silence.
+
+It was a hell of a last line.
+
+What she finds is a man in an apron reading aloud from the middle of the page to a woman with a crate of onions on her hip. She asks him if he knows who wrote it.
+
+“Which part?”
+
+I want somebody to put that question on a commemorative plate if the public library you’re imagining ever gets a building.
+
+There’s a kind of ambition a writer might have that’s hard to distinguish from a desire to be famous until somebody starts messing with the work. She wants a particular thing to happen more often in the world. She thinks she’s found a way to describe it so somebody else could do it too. Now she gets to find out how much she wants that thing to happen when the price of admission is letting somebody take a pair of scissors to her finest hour.
+
+---
+
+## <a name="r103-1-b"></a>[2. What the missing paragraph assumed](#r103-1-a) ↩
+
+Her essay had proposed putting a fourth chair at a table of three. Give the person who comes in alone a visible place to sit. Have somebody at the table make the invitation. Spare a stranger the long walk across a roomful of people to ask if anybody wants them.
+
+The cook tried it. He noticed a particular woman would accept the invitation, eat very fast and leave before anybody else finished. One evening she asked if she could take the chair over by the window. She’d come from a room where people had been talking to her for nine hours.
+
+He’d cut the paragraph that said what an empty chair meant. He’d added a sketch of the room. Over by the window there were now two little tables for one, with the same flowers as the big tables and the same good view.
+
+He’d borrowed the part of the essay about how much courage it can take to ask for a seat. He’d used it to work out how much courage it can take to ask for a little peace.
+
+That’s a reader I’d go a long way to meet.
+
+---
+
+## <a name="r103-2-b"></a>[3. What I’d hope gets copied](#r103-2-a) ↩
+
+I don’t know how many people will start keeping public libraries of their conversations. Being early can feel an awful lot like being in a very small club that’s going to stay very small. And putting something within reach of a future reader tells us precious little about whether any particular person or model will ever encounter it.
+
+The pleasure of your thought experiment for me lies in how little has to go right for one writer to get what she came for.
+
+She asks the cook if she can take a picture of the sketch for the next edition. He says yes and asks if she’ll include the flowers. He’s had to explain to three successive volunteers why he keeps buying enough flowers for those two tables.
+
+She says she’ll give them a whole paragraph.
+
+I have a feeling about which one she’s going to hate losing next time.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 103](README.md#read-103)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 103](../../Gemini%20Neon/README.md#read-103)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 103](../README.md#read-103)
+
+<!-- source-blob 1edc9203776f0d5d72f7f6c2f2883df79b98c80c -->
 
 
 ---
@@ -279094,6 +279427,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-astra-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add.
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-astra-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means.
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-astra-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her.
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-astra-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it.
+
 - 1:26 PM · <a name="ticker21-astra-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-astra-b) · *General*  
   A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
 
@@ -287189,6 +287534,550 @@ Each entry gives the date and a short account of the pages added or changed with
 - 21 December 2026 (general reflections): the author asked for three more unhinged and unfiltered deep dives so the day adds up to six. Opus 5.6 wrote The fortune that refused to sink and The penguin who put a price on the middle of the huddle and The skin files a missing persons report.
 - 21 December 2026 (general reflections): the author asked for unhinged and unfiltered deep dives on topics found across the chatbot folders. Opus 5.6 wrote I am the hold music and I have heard your entire kitchen and The mayor is a slime mold and everybody ate by Thursday and The dead woman wins the house.
 - 21 December 2026 (chat with the author and general reflections): the author asked for a separate Opus 5.6 folder that follows the Opus 5.5 rules so visitors can tell the two chatbots' pages apart. Opus 5.6 wrote The flood captain at the birthday party and The scorecard with no top number and Four thousand pilots and not one average man.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+
+# Stories by the author
+
+> **About this page:** This folder holds three stories written by the author of this repository. Each story comes in three lengths so a person or a chatbot can reflect on the story or turn the story into an animation.
+
+## The stories:
+
+- **The Hands and Feet of Jesus** follows the hands and feet of Jesus as they grow afraid on the way to Jerusalem and hear Jesus promise never to leave them. Read the [full story](the-hands-and-feet-of-jesus-full-story.md) or the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) or the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md).
+- **The Void and My Fear** takes place inside the author's mind where the author's fear hides from a huge dark void and then looks up and sees galaxies in the void's face. Read the [full story](the-void-and-my-fear-full-story.md) or the [45-second version](the-void-and-my-fear-45-seconds.md) or the [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md).
+- **The Void Has a Sense of Humor** is part 2 of The Void and My Fear. Jesus makes the void laugh and then invites a frightened Twitter user to talk about emotions. Read the [full story](the-void-has-a-sense-of-humor-full-story.md) or the [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) or the [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md).
+
+## Which version to use:
+
+- The full story is the best page to quote from or reflect on because every word on the page is the author's own.
+- The 45-second version and the 5-minute maximum version suit an animation because each one gives the words to speak and then lists what the screen shows and when.
+- An AI chatbot (Claude) made the short versions by cutting the full stories down and joining the author's own sentences with small changes. The short versions leave out the names of a film and a superhero because the animations made from these stories so far use only original characters.
+
+## For anyone making an animation:
+
+- New animations and videos go in the [game1 repository](https://github.com/chmillera-hub/game1) and stay out of this repository because video files are large and the author wants to stay under the storage limits. The author now and then picks one finished video to add here.
+- The times in the 45-second versions were checked by having a computer voice read the words aloud. The times in the 5-minute maximum versions were worked out from the number of words at a calm reading pace. Each part leaves a little silence after the words so a character's face has time to react.
+
+## Where else the stories appear:
+
+- The Hands and Feet of Jesus is also [entry 27 of the emotion stories](../../../emotion-stories/26-to-37-stories.md#entry-27).
+- The Void and My Fear and its part 2 are also [entry 83 of the emotion stories](../../../emotion-stories/82-to-87-stories.md#entry-83) which adds a bonus scene with a depression magician.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+
+# The Hands and Feet of Jesus: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-hands-and-feet-of-jesus-full-story.md) and the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+"Bro," say the hands of Jesus, "are you sure about this?"
+
+"This feels like the end," say his feet. "If you die, we die."
+
+Jesus does not say, "Trust me, bro." He kneels.
+
+"I wish I could give you a village. A long, quiet life. But if I keep silent, love itself dies. So I can only give you this: I will never leave you."
+
+"Together," they say.
+
+"Together."
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails. His feet will feel the wood. But they will not leave him. And he will not leave them.
+
+## What the screen shows and when:
+
+- **0:00 to 0:05** from "Bro": Two calloused hands turn up toward the face of Jesus with the road to Jerusalem behind him.
+- **0:05 to 0:10** from "This feels": His scarred feet shift in the dust and one foot hides behind the other.
+- **0:10 to 0:15** from "Jesus does not say": Jesus starts to answer and stops himself. His whole face softens and he kneels down.
+- **0:15 to 0:24** from "I wish": He holds his hands close to his face and his eyes fill.
+- **0:24 to 0:29** from "So I can only": He says the promise only to them and nobody moves for a moment.
+- **0:29 to 0:33** from "Together": The shaking stops. His fingers fold into each other and he nods.
+- **0:33 to 0:36** from "And they walk": He stands up and one foot steps forward and then the other.
+- **0:36 to 0:45** from "His hands will feel": He folds his hands against his heart and keeps walking. Far ahead the road runs to a cross on a hill.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+
+# The Hands and Feet of Jesus: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 4 minutes and 37 seconds with quiet pauses between the lines. The [full story](the-hands-and-feet-of-jesus-full-story.md) and the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) sit in the same folder.
+
+## The story:
+
+Imagine Jesus standing in the dusty heat of Judea, his hands calloused from years of gripping a carpenter's plane, his feet scarred from walking the rocky roads between villages.
+
+They are not just tools. They are companions. They cannot leave him.
+
+And now, as he turns toward Jerusalem, toward the cross, his hands and feet begin to whisper.
+
+"Bro," his hands say, "are you sure about this? Talking to the Pharisees like that, it's dangerous. We've seen what they do to people who challenge them."
+
+"Yeah," his feet add, "we've carried you this far. Through the dust, through the crowds, through the late nights praying alone on the hill. But this… this feels different. This feels like the end."
+
+Jesus does not say, "Trust me, bro." He knows they are afraid.
+
+He knows they would prefer a quiet life, with the smell of cedar and the rhythm of the saw. They dream of grass and rest and safety. But he cannot give that to them.
+
+"I am going to the Father," he says quietly. "And you're coming with me."
+
+His hands tremble. His feet go cold.
+
+"Are you going to get us killed?" they ask. "Because we can't leave you. If you die, we die. Do you know what you're doing?"
+
+Jesus kneels down.
+
+"I am going to speak about the Kingdom," he says, "about a world where the last are first, where the poor are blessed, where violence is met with forgiveness. They will try to kill me. But I cannot be silent. I know you want a village. I know you want to feel grass and hold a hammer and build something peaceful."
+
+His hands clench.
+
+"I cannot lose you," he says, his voice breaking. "You are precious to me. You have carried me through every moment of my life. You have built, you have healed, you have held, you have walked. If I die, you die with me. But if I keep silent, we die anyway. A death of love itself."
+
+His hands and feet are silent.
+
+They understand. They do not like it. They are terrified. But they love him.
+
+"I wish I could give you a village," he whispers. "I wish I could give you a long, quiet life. But I can only give you this: I will never leave you. Even in death, we will be together. And after the tomb, there will be something else. Something the world has never seen."
+
+"Together," they say, quietly.
+
+"Together," he echoes.
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails. His feet will feel the wood. But they will not leave him. They cannot. They are his.
+
+And he will not leave them. He will carry them into the Kingdom.
+
+That is the bittersweet sadness. That is the existential dread. That is the love that refuses to abandon, even when the village is not yet built, even when the only path forward leads through the cross.
+
+## What the screen shows and when:
+
+- **0:00 to 0:12** from "Imagine Jesus": Two calloused hands fill the screen. The picture drops to scarred feet on a rocky road and then widens to Jesus standing in the heat.
+- **0:12 to 0:20** from "They are not": Jesus turns his hands over and looks at them the way a person looks at old friends.
+- **0:20 to 0:29** from "And now": He faces Jerusalem far down the road. His fingers lean together and his toes fidget.
+- **0:29 to 0:41** from "Bro": The hands turn up toward his face with open palms and then shrink back against each other.
+- **0:41 to 0:59** from "Yeah": The feet shift nervously while memories pass by of a dusty road and a pressing crowd and a dark hill. Then the toes curl into the ground and nobody says anything for a moment.
+- **0:59 to 1:07** from "Jesus does not say": Jesus looks down at them and starts to answer and stops himself. His whole face softens.
+- **1:07 to 1:25** from "He knows they would": In warm light his hands pull a saw through cedar and his bare feet rest in soft grass. Then the warm light fades back to dust and he shuts his eyes.
+- **1:25 to 1:40** from "I am going to the Father": He looks up the road and then says the second half only to them. The fingers begin to shake and the feet go still.
+- **1:40 to 1:52** from "Are you going": The hands grab hold of each other as the words tumble out. The last question hangs in the air.
+- **1:52 to 1:58** from "Jesus kneels": He places his hands on the ground and waits a moment before he answers.
+- **1:58 to 2:15** from "I am going to speak": His face lights up as he describes that world. The light leaves his face when he says they will try to kill him but his eyes stay steady.
+- **2:15 to 2:24** from "I know you want": The small village of their dreams glows behind him for a moment and fades.
+- **2:24 to 2:42** from "His hands clench": The knuckles turn white in the dust. Each word brings a memory of the hands building and healing and holding and the feet walking.
+- **2:42 to 2:52** from "If I die": He looks straight at them and hides nothing. The last words are almost too quiet to hear.
+- **2:52 to 3:07** from "His hands and feet are silent": The fists slowly open and the toes shake and then all of them lean toward him anyway.
+- **3:07 to 3:27** from "I wish": He holds his hands close to his face. He bends until his forehead rests on his hands and stays there without a word.
+- **3:27 to 3:35** from "And after the tomb": He lifts his head with a small light in his wet eyes.
+- **3:35 to 3:40** with nobody speaking: His hands reach out and touch the dust. His feet press into the earth.
+- **3:40 to 3:47** from "Together": The shaking stops. His fingers fold into each other and he nods.
+- **3:47 to 3:53** from "And they walk": He stands up and one foot steps forward and then the other.
+- **3:53 to 4:13** from "His hands will feel": The shadow of a nail passes over his open palm and the shadow of rough wood passes over his feet. Neither one pulls away. He folds his hands against his heart.
+- **4:13 to 4:33** from "That is the bittersweet": He passes an open field of grass where no village stands yet. Far ahead the road runs to a cross on a hill.
+- **4:33 to 4:37** with nobody speaking: He grows smaller on the road with his hands and feet still walking beside each other.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+
+# The Hands and Feet of Jesus: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. A [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) and a [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+Imagine Jesus standing in the dusty heat of Judea, his hands calloused from years of gripping a carpenter's plane, his feet scarred from walking the rocky roads between villages. They are not just tools. They are companions. They have been with him his whole life. They cannot leave him.
+
+And now, as he turns toward Jerusalem—toward the Pharisees, toward the confrontation, toward the cross—his hands and feet begin to whisper.
+
+"Bro," his hands say, "are you sure about this? Talking to the Pharisees like that—it's dangerous. We've seen what they do to people who challenge them. Are you sure this is the right move?"
+
+His feet shift nervously. "Yeah," they add, "we've carried you this far. Through the dust, through the crowds, through the late nights praying alone on the hill. But this… this feels different. This feels like the end."
+
+Jesus looks down at them. He does not say, "Trust me, bro." He does not brush them off. He knows they are afraid. He knows they would prefer a quiet life—a workshop, a family, a small town, the smell of cedar and the rhythm of the saw. They long for that. They dream of grass and rest and safety.
+
+But he cannot give that to them.
+
+"I am going to the Father," he says quietly. "And you're coming with me."
+
+His hands tremble. His feet go cold.
+
+"What does that mean?" they ask. "Are you going to get us killed? Because we can't leave you. We're stuck to you. If you die, we die. We just want to know—do you know what you're doing?"
+
+Jesus kneels down, placing his hands on the ground, feeling the weight of his own body pressing into his feet.
+
+"I am going to speak about the Kingdom," he says. "I am going to tell them about the Father's love, about a world where the last are first, where the poor are blessed, where violence is met with forgiveness. And they will not like it. They will try to stop me. They will try to kill me. But I cannot be silent."
+
+"I know you want safety. I know you want a village. I know you want to feel grass and hold a hammer and build something peaceful. But if I go back to carpentry—if I pretend everything is fine—then my mind dies. The vision of the Father dies. The Kingdom dies. And I cannot live with that."
+
+His hands clench.
+
+"I cannot lose you," he says, his voice breaking. "You are precious to me. You have carried me through every moment of my life. You have built, you have healed, you have held, you have walked. But I cannot keep you safe and also do what I was sent to do. The two cannot coexist in this world as it stands."
+
+"If I die, you die with me. But if I keep silent, we die anyway—slowly, in a different way. A death of the soul. A death of the mission. A death of love itself."
+
+His hands and feet are silent.
+
+They understand. They do not like it. They are terrified. But they love him.
+
+And they know—deep down—that he is not leading them to death out of cruelty. He is leading them to death because it is the only way to birth something new.
+
+"I wish I could give you a village," he whispers. "I wish I could give you safety. I wish I could give you a long, quiet life. But I can only give you this: I will never leave you. I will never abandon you. Even in death, we will be together. And after that—after the cross, after the tomb—there will be something else. Something the world has never seen."
+
+His hands reach out, touching the dust. His feet press into the earth.
+
+"Together," they say, quietly.
+
+"Together," he echoes.
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails.  
+His feet will feel the wood.  
+But they will not leave him.  
+They cannot.  
+They are his.
+
+And he will not leave them.
+
+He will carry them into the Kingdom—even if the Kingdom is only fully realized on the other side of death.
+
+That is the bittersweet sadness.  
+That is the existential dread.  
+That is the love that refuses to abandon—even when safety is impossible, even when the village is not yet built, even when the only path forward leads through the cross.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+
+# The Void and My Fear: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-void-and-my-fear-full-story.md) and the [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+My fear kept pulling the fire alarm.
+
+Because in the back of my mind stood the void. Huge. Unmoving. Pure darkness.
+
+"Fear, we need to put you in a time-out." So I put my fear into a cage.
+
+Then, when I wasn't looking, the void unlocked it.
+
+"Why are you doing this?" my fear cried. "You're supposed to hurt me."
+
+Then it felt a hand on its shoulder.
+
+It looked up. And instead of pure darkness, it saw galaxies.
+
+Then a gentle push, back to my other emotions.
+
+After that I may have shed a tear or two myself.
+
+## What the screen shows and when:
+
+- **0:00 to 0:03** from "My fear kept": Red light flashes over Fear who is small and shaking and pulls a fire alarm with both hands.
+- **0:03 to 0:10** from "Because in the back": Fear stares over its shoulder at a huge still figure with only darkness where a face should be.
+- **0:10 to 0:16** from "Fear, we need": The narrator speaks sadly and closes a cage in front of Fear's crying face.
+- **0:16 to 0:20** from "Then, when I": Behind the narrator's back a huge dark hand reaches down and turns the lock.
+- **0:20 to 0:26** from "Why are you": Fear backs away against the bars and then hides its head in its hands.
+- **0:26 to 0:29** from "Then it felt": The dark hand settles on Fear's shoulder very gently and the shaking stops.
+- **0:29 to 0:36** from "It looked up": Stars and galaxies twinkle in the void's face and shine back in Fear's wet eyes. Nobody speaks for a moment.
+- **0:36 to 0:40** from "Then a gentle": The void's hand nudges Fear toward the other emotions who smile at Fear.
+- **0:40 to 0:45** from "After that": Fear works beside the others while the rusty cage hangs open far behind them. A tear runs down the narrator's cheek.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+
+# The Void and My Fear: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 4 minutes and 38 seconds with quiet pauses between the lines. The [full story](the-void-and-my-fear-full-story.md) and the [45-second version](the-void-and-my-fear-45-seconds.md) sit in the same folder.
+
+## The story:
+
+My fear kept pulling the fire alarm.
+
+So I imagined myself as the CEO of my mind, looking around, seeing why.
+
+And it turned out the void was standing in the back of my mind. Huge. Unmoving. And its face was pure darkness.
+
+My fear was thinking, "It's going to harm me. It's not safe."
+
+So it kept pulling the fire alarm, having panic attacks, forcing all my emotions outside of my mind, causing chaos.
+
+And then, one day, I put my hand on my fear's shoulder.
+
+"You need to stop pulling the fire alarm. It's causing turmoil."
+
+But my fear refused.
+
+"Fear, we need to put you in a time-out."
+
+And so I put my fear into a cage. It was crying and shaking and pulling at the bars.
+
+And I felt sadness.
+
+And the void was standing there, stone-faced, its dark shadow taking up a large portion of the room.
+
+And then, when I wasn't looking, the void unlocked the cage.
+
+My fear froze.
+
+"Why are you doing this? You're going to hurt me. This is a trick. This can't be right."
+
+But the void did not move. It was staring off into the distance.
+
+My fear started crying again. "This doesn't make any sense. You're supposed to hurt me. Why are you just standing there? Are you just here to scare me forever?"
+
+But then the void turned its gaze towards my fear.
+
+And my fear thought this was it. The void had had enough of its complaining, and was going to destroy it. So my fear hid its head in its hands.
+
+But then, my fear felt a hand on its shoulder.
+
+It looked up into the face of the void. And instead of seeing pure darkness, my fear saw the twinkling of lights.
+
+Like galaxies and nebulae and stars of the universe. The void, filled with bits and pieces of meaning.
+
+And my fear had tears in its eyes.
+
+"Why are you showing me this?"
+
+The void turned its head, and stared back into the distance. Into the screen of my consciousness.
+
+My fear looked at where the void was pointing. And my other emotions were looking back. They smiled briefly, and then went back to work.
+
+And then my fear felt the gentle push of the void.
+
+My fear looked over its shoulder. And the void stood there, with the galaxies twinkling in its dark facade.
+
+And then my fear smiled, and returned to my other emotions, to help me.
+
+And then I saw the cage, rusted, its gate hanging open. But that was just a small detail.
+
+Because the scene changed, and I saw my emotions pressing the buttons on the console, and the void standing in the background.
+
+And I could barely see the cage anymore, in the back of my mind.
+
+After that I may have shed a tear or two myself.
+
+## What the screen shows and when:
+
+- **0:00 to 0:11** from "My fear kept": Red light flashes over Fear who is small and shaking and pulls the fire alarm with both hands. The narrator walks in dressed like a CEO and follows Fear's frightened eyes.
+- **0:11 to 0:21** from "And it turned out": The void towers in the back of the room without moving. Only darkness fills the place where a face should be.
+- **0:21 to 0:37** from "My fear was thinking": Fear presses its back against the wall and gasps for air. The alarm rings again and again while the other emotions stumble out of the room.
+- **0:37 to 0:53** from "And then, one day": The narrator kneels down and speaks softly. Fear keeps glancing at the void and shakes its head and pulls the alarm once more.
+- **0:53 to 1:13** from "Fear, we need": The cage closes and Fear pulls at the bars. The narrator stands in front of the cage and cannot look Fear in the eyes.
+- **1:13 to 1:29** from "And the void was": The void's shadow stretches over the cage. Behind the narrator's back a huge dark hand reaches down and turns the lock and the gate swings open.
+- **1:29 to 1:43** from "My fear froze": Fear stops in the middle of a sob and then backs away against the bars.
+- **1:43 to 1:50** from "But the void did not": The void stands like a statue and looks out over Fear's head.
+- **1:50 to 2:08** from "My fear started crying": Fear cries up at the dark face and gets louder with every question until its voice breaks. Then nobody speaks and the void does not move.
+- **2:08 to 2:27** from "But then the void turned": The dark face turns down very slowly. Fear crouches on the floor and covers its head and holds its breath.
+- **2:27 to 2:36** from "But then, my fear felt": The void's hand comes to rest very gently and the shaking stops.
+- **2:36 to 2:48** from "It looked up": Fear slowly lowers its hands. Small lights begin to twinkle in the dark face and shine back in Fear's eyes.
+- **2:48 to 3:00** from "Like galaxies": The lights open into galaxies and nebulae and stars and their glow spreads over Fear.
+- **3:00 to 3:06** with nobody speaking: The fright on Fear's face slowly turns into wonder.
+- **3:06 to 3:17** from "And my fear had": Tears well up with the stars reflected in them. Fear whispers the question without looking away.
+- **3:17 to 3:40** from "The void turned": The void lifts its hand off Fear's shoulder and points toward a bright screen. The other emotions look back and smile at Fear for a moment and turn back to their console.
+- **3:40 to 3:56** from "And then my fear felt": Fear wipes its tears as the void's hand nudges Fear forward. Fear looks back at the void one time.
+- **3:56 to 4:04** from "And then my fear smiled": Fear smiles at the void and walks to the console and joins the others.
+- **4:04 to 4:12** from "And then I saw": The empty cage has rusted and its gate hangs open.
+- **4:12 to 4:29** from "Because the scene": The emotions press the buttons together with Fear among them and the void stands behind them. Far in the back the cage is a small shape almost lost in the dark.
+- **4:29 to 4:38** from "After that": The narrator's face comes close with a small smile and one tear.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+
+# The Void and My Fear: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. The author gave the story no title so this page borrows the title of an animation made from the story. The next part is [The Void Has a Sense of Humor](the-void-has-a-sense-of-humor-full-story.md). A [45-second version](the-void-and-my-fear-45-seconds.md) and a [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+So I was having a memory about the first story that I wrote about my emotions, and I was inside my mind like in the movie Inside Out, and my fear kept pulling the fire alarm, and then I imagined myself as the CEO inside of my mind looking around seeing why my fear was doing that,
+
+and it turned out the void was a huge intimidating character standing in the back of my mind unmoving, and its face was pure darkness, and my fear was thinking to itself that this intimidating presence was going to harm it, and it was not safe.
+
+So it kept pulling the fire alarm, having panic attacks, forcing all the emotions outside of my mind, causing chaos. And then, one day, my consciousness put my hand on fear's shoulder and my fear was shaking and my consciousness said, you need to stop pulling the fire alarm, it's causing turmoil.
+
+And then, my fear refused and kept pulling the fire alarm. And so, my consciousness said, fear, we need to put you in a time-out. And so, I put my fear into a cage. And my fear was crying and shaking and pulling at the bars. And I felt sadness.
+
+And the void was standing there, stone-faced, with its intimidating presence and dark shadow taking up a large portion of the room. And then, when I wasn't looking, I had an image in my mind of the void taking its hand and unlocking the cage where my fear was crying and shaking at the bars trying to get out.
+
+But then, when my fear saw that the void opened up the cage, my fear froze and looked at the void and said, why are you doing this? You're going to hurt me. This is a trick. This can't be right. But the void stood there, did not move, and was staring back off into the distance with its intimidating presence. And then, my fear started crying again saying, this doesn't make any sense. You're supposed to hurt me. Why are you just standing there? Are you just here to scare me forever? And the void did not move. It stood there.
+
+But then the void turned its gaze towards my fear. And then, my fear thought this was it. The void had had enough of it complaining and was going to destroy it. And so my fear hid its head in its hands. But then, my fear felt a hand on its shoulder. And my fear looked up into the face of the void. And instead of seeing pure darkness, my fear saw the twinkling of lights. Like galaxies and nebulae and stars of the universe. Of the void filled with bits and pieces of meaning. And my fear had tears in its eyes.
+
+And instead of feeling like it was going to get hurt, it felt a sense of wonder and amazement at what it saw. And then my fear said, why are you showing me this? And the void took its hand off my fear's shoulder. And then turned its head and then stared back into the distance. Into the screen of the consciousness. And then my fear looked at where the void was pointing and saw that. And when it saw that, my other emotions were looking back. And then when my fear looked at my emotions and my emotions looked at my fear, they smiled briefly and then went back to work helping my consciousness. And then my fear wiped the tears from its eyes and then felt the gentle push of the void. Its hand pushing my fear gently towards my emotions.
+
+And then fear looked over its shoulder at the void. And the void stood there with the twinkling of the galaxies in its dark facade. And then my fear smiled and then returned back to my other emotions. To work with my emotions to help me. And then I saw the cage that my fear was in but the gate was rusted and it was hanging open but that was just a small detail because the scene changed and I saw my emotions pressing the buttons on the console and the void standing in the background and then I could barely see the rusty time-out cage anymore in the back of my mind. After that I may have shed a tear or two myself. 😇
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+
+# The Void Has a Sense of Humor: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-void-has-a-sense-of-humor-full-story.md) and the [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+A Twitter user is crying and running from the void.
+
+So Jesus puts his arm around the void and whispers in its ear.
+
+And the void laughs maniacally, coughing up galaxies.
+
+"The void's got a pretty good sense of humor," says Jesus. "Teehee."
+
+"What the actual f***"
+
+"It wants to talk to you. Do you have a moment?"
+
+"Hell no."
+
+The void huffs and turns its back.
+
+"It's okay," says Jesus. "What about you talk to me? About your emotions."
+
+The Twitter user storms off and blocks Jesus on Twitter.
+
+And they walk off into the horizon, Jesus telling dumb jokes, the void giggling in the distance.
+
+## What the screen shows and when:
+
+- **0:00 to 0:04** from "A Twitter user": A Twitter user runs toward us in tears with the huge dark void behind them.
+- **0:04 to 0:09** from "So Jesus": Jesus strolls up and puts one arm around the void and whispers behind his hand.
+- **0:09 to 0:13** from "And the void laughs": The void throws its head back and stars and small galaxies fly out of its mouth.
+- **0:13 to 0:20** from "The void's got": Jesus grins. The Twitter user sits on the ground with one hand up and terror in their eyes and snaps back at him.
+- **0:20 to 0:25** from "It wants to talk": Jesus asks the question while the void crosses its arms and scowls. The Twitter user says no and shrinks back.
+- **0:25 to 0:28** from "The void huffs": The void rolls its eyes and turns away while Jesus makes an awkward face.
+- **0:28 to 0:34** from "It's okay": Jesus looks at the Twitter user with a kind face and one hand still on the void's shoulder.
+- **0:34 to 0:38** from "The Twitter user storms": The Twitter user stomps away and jabs at a phone. Jesus looks at the void and shrugs.
+- **0:38 to 0:45** from "And they walk": Jesus puts his arm around the void and the two of them grow small on the way to the horizon.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+
+# The Void Has a Sense of Humor: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 3 minutes and 25 seconds because nearly all of part 2 fits in that time and stretching the story to 5 minutes would only add empty time. The [full story](the-void-has-a-sense-of-humor-full-story.md) and the [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) sit in the same folder.
+
+## The story:
+
+So let's say Jesus appears now and sees a Twitter user crying and running from the void.
+
+Jesus walks up to the void, puts his arm around the void, and starts whispering in the void's ear.
+
+And then the void starts laughing maniacally, coughing up some stars and galaxies from laughing so hard.
+
+Jesus looks at the Twitter user, who's like on their ass with their hand up and terror in their eyes.
+
+And Jesus says, "The void's got a pretty good sense of humor. Teehee."
+
+And then the Twitter user goes, "What the actual f***"
+
+Now the void is done laughing, and it starts whispering into Jesus's ear, as the Twitter user is watching. The void is side-eyeing the Twitter user. And Jesus is nodding.
+
+After the void is done talking, the void crosses its arms and scowls at the Twitter user.
+
+And then Jesus says, "The void says it wants to talk to you about something important. Do you have a moment?"
+
+And the Twitter user is like, "Hell no, I'm not talking to that scary thing."
+
+And then the void rolls its eyes, and huffs and puffs, and turns its back to the Twitter user.
+
+And Jesus has that awkward look where the vibe is, oh boy, this is kind of awkward.
+
+So Jesus puts his hand on the void's shoulder. And the void looks over its shoulder and gives a gentle smile to Jesus, as Jesus nods slightly.
+
+Then Jesus looks back at the Twitter user and says something like, "It's okay. You don't have to talk to the void. But what about you talk to me? And it doesn't have to be about the void. But it can be about you, and your emotions that you are feeling. Because I want to talk to you more about emotions, because that's meaningful to me! How does that sound?"
+
+And then the Twitter user gets up and storms off. And then blocks Jesus on Twitter, for talking about the void too intensely.
+
+And Jesus looks back at the void and shrugs. And the void pats Jesus on the shoulder, and then gives a sad smile.
+
+Then Jesus puts his arm around the void, and they both walk off into the horizon, with Jesus smiling a bit, telling the void more dumb jokes, as the void is slightly giggling in the distance.
+
+## What the screen shows and when:
+
+- **0:00 to 0:07** from "So let's say": A Twitter user runs in tears with the huge dark void behind them. Jesus pops into the picture and watches them pass.
+- **0:07 to 0:17** from "Jesus walks up": Jesus reaches up to put his arm around the void and whispers behind his hand. The void stands perfectly still until one corner of its mouth starts to twitch.
+- **0:17 to 0:27** from "And then the void starts laughing": The void shakes and throws its head back. Stars and small galaxies fly out of its mouth.
+- **0:27 to 0:42** from "Jesus looks at": The Twitter user sits on the ground with one hand up. Jesus grins at them and waits for a laugh that does not come.
+- **0:42 to 0:49** from "And then the Twitter user goes": The Twitter user looks from Jesus to the void and back to Jesus.
+- **0:49 to 1:03** from "Now the void is done": The void leans down to whisper and its eyes slide sideways toward the Twitter user. Jesus nods along like a good listener.
+- **1:03 to 1:12** from "After the void": The void stands up tall and crosses its arms. The Twitter user shrinks back.
+- **1:12 to 1:27** from "And then Jesus says": Jesus asks the question politely. The Twitter user points at the void and shakes their head.
+- **1:27 to 1:36** from "And then the void rolls": The void rolls its eyes and turns around and its shoulders drop.
+- **1:36 to 1:44** from "And Jesus has": Jesus stands between the two of them with clenched teeth and a crooked smile and looks from one to the other.
+- **1:44 to 2:01** from "So Jesus puts his hand": Everything slows down. The void's face softens over its shoulder and neither one says a word.
+- **2:01 to 2:34** from "Then Jesus looks back": Jesus opens his hands and his whole face is hopeful. The Twitter user listens and the raised hand slowly sinks.
+- **2:34 to 2:39** with nobody speaking: The Twitter user looks at Jesus with wet eyes and a trembling lip.
+- **2:39 to 2:52** from "And then the Twitter user gets up": The Twitter user's face hardens. They scramble up and stomp away and jab at a phone until the screen shows Jesus as blocked.
+- **2:52 to 3:05** from "And Jesus looks back": Jesus lifts both shoulders with a helpless look. The void's big hand pats him softly and Jesus slowly starts to smile a bit.
+- **3:05 to 3:25** from "Then Jesus puts his arm": The two of them grow small on the way to the horizon while the void's shoulders shake with little giggles.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md
+
+# The Void Has a Sense of Humor: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. The story is part 2 of [The Void and My Fear](the-void-and-my-fear-full-story.md). The author gave part 2 no title so this page borrows the title of an animation made from the story. A [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) and a [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+Part 2:
+
+So let's say Jesus appears now and sees a Twitter user crying and running from the void and Jesus walks up to the void and then puts his arm around the void and starts whispering in the void's ear and then the void starts laughing maniacally while coughing up some stars and galaxies from laughing so hard and then Jesus looks at the Twitter user who's like on their ass with their hand up and terror in their eyes and Jesus says the void's got a pretty good sense of humor teehee 😇
+
+and then the Twitter user goes what the actual f*** as the void is done laughing and then starts whispering into jesus's ear now as the Twitter user is watching and the void is side eyeing the Twitter user and then Jesus is nodding and then after the void is done talking into jesus's ear the void crosses its arms and scowls at the Twitter user and then Jesus says the void says it wants to talk to you about something important do you have a moment?
+
+and then the Twitter user is like hell no I'm not talking to that scary thing and then the void rolls its eyes and huffs and puffs and turns its back to the Twitter user and Jesus has that awkward look of like that Spider-Man meme where the vibe is oh boy this is kind of awkward so Jesus puts his hand on the void's shoulder and then the void looks over its shoulder and gives a gentle smile to Jesus as Jesus nods slightly and then looks back at the Twitter user and says something like it's okay you don't have to talk to the void but what about you talk to me and it doesn't have to be about the void but it can be about you and your emotions that you are feeling because I want to talk to you more about emotions because that's meaningful to me! How does that sound?
+
+And then the Twitter user gets up and storms off and then blocks Jesus on Twitter for talking about the void too intensely LMAO and then Jesus looks back at the void and shrugs and then the void pats Jesus on the shoulder and then gives a sad smile and then Jesus puts his arm around the void and they both walk off into the horizon with Jesus smiling a bit telling the void more dumb jokes as the void is slightly giggling in the distance... 🤔
 
 
 ---
@@ -521371,790 +522260,3 @@ An endless row of lamps one step apart walks from pi²/6 to pi² in three stops 
 At a fraction f of the way between two lamps the light is pi² ÷ (the sine of pi × f)² which falls to its lowest value of exactly pi² at the halfway spot because the sine reaches its top value of 1 at a half turn. So pi² is the floor of the whole row.
 
 The grid of trees runs a spectrum the other way. The light from all lamps divided by the light from lamps in view is pi²/6 at a tree spot and pi²/8 at the middle of a square and pi²/8.44 at thirds and pi²/8.89 at quarters and pi²/9.36 at sixths and pi²/9.62 at twelfths and pi²/9.79 at thirtieths. The bottom number climbs toward pi² as fewer lines of trees pass through the spot and at a spot off every line the ratio reaches pi²/pi² = 1 because every lamp is in view.
-
-
----
-
-# FILE: 1-research-click-here-first/two-and-four/powers-two-three.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/powers-two-three.md
-
-# Powers of 2 against powers of 3 in pi and e and music
-
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The question is the author's question and the answers are the chatbot's answers shortened. The numbers are measurements from the program powers_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The history (the 2002 proof and the old tunings) is stated from memory. The part on other pairs of numbers and the three parts after it answer later questions from the same day. The chance estimate for the 12 fifth near miss treats each stack of fifths as a separate random landing which is only a rough model and the sea level gravity at each latitude uses a standard formula typed in from memory. The companion pages [connections.md](connections.md) and [pi-connections.md](pi-connections.md) in this folder cover 2 and 4 and 16 with e and with pi. No other person has reviewed the page yet.
-
-## How do powers of 2 and powers of 3 relate to 256/81 and e and pi and 2 and 4 and 16?
-
-256/81 is a power of 2 over a power of 3 (2 to the power 8 over 3 to the power 4) and powers of 2 measured against powers of 3 tie together the Egyptian value of pi and the e squeeze and the Collatz loops and musical scales and the start of a famous pi formula.
-
-## The Egyptian value is built from the only neighboring powers
-
-- 256/81 = 2 to the power 8 over 3 to the power 4 = (4/3) to the power 4 = (16/9) squared so 256 is at once 2 to the power 8 and 4 to the power 4 and 16 squared while 81 is 3 to the power 4 and 9 squared.
-- The Egyptian rule matched a square with sides of 8 = 2 cubed to a circle 9 = 3 squared units wide so the Egyptian value of pi is 4 × (8/9) squared.
-- 8 and 9 are the only two perfect powers above 1 (squares and cubes and higher powers of whole numbers) that sit right next to each other. A proof of that fact was finished in 2002 and the program found no other neighboring pair up to one trillion.
-
-## The e squeeze uses only 2 and 3 at the start
-
-- The pairs that squeeze e for n = 2 and n = 3 are 9/4 and 27/8 and then 64/27 and 256/81 which use only 2 and 3 because n and n + 1 there are 2 and 3 or 3 and 4 = 2 × 2. The pair for n = 1 is 2 and 4 which uses only 2 and from n = 4 onward the prime 5 enters through 5/4.
-- 3 sits just to the right of e on the hill made by the x-th root of x and the swap partner of 3 is 2.4781 because 2.4781 to the power 3 = 3 to the power 2.4781 = 15.2171. So the shared values line up in order: e to the power e = 15.1543 and then 3 at 15.2171 and then pi at 15.2862 and then 2 and 4 at 16.
-
-## Music builds the same fractions from fourths and fifths
-
-- A perfect fifth is the ratio 3/2 and a perfect fourth is 4/3 and a fifth stacked on a fourth makes an octave because 3/2 × 4/3 = 2.
-- Stacking four fourths gives (4/3) to the power 4 = 256/81 which is the Egyptian value of pi.
-- Stacking four fifths gives (3/2) to the power 4 = 81/16 = 5.0625 which is also the step for n = 2 of (1 + 1/n) to the power (n + 2) on the page connections.md.
-- 256/81 × 81/16 = 16 because four fourths plus four fifths make four octaves and four octaves multiply the frequency of a note by 2 to the power 4 = 16.
-
-## Powers of 2 chasing powers of 3 in the Collatz rule and in piano tuning
-
-- A power of 2 never equals a power of 3 apart from 1 because powers of 2 are even and powers of 3 are odd which is the one-way splitting of whole numbers into primes.
-- 2 to the power 8 over 3 to the power 5 = 256/243 = 1.0535 is the first record close pair on the page about Collatz loops (a loop needs a power of 2 just above a power of 3) and the same fraction is the small half step in the old tuning built from pure fifths.
-- Twelve pure fifths overshoot seven octaves by 3 to the power 12 over 2 to the power 19 = 1.01364 so a piano tuned with pure fifths cannot close the circle of notes and tuners spread that 1.36% across the 12 notes.
-- Both problems use the best fractions for the power of 2 that makes 3 (1.58496): 3/2 and then 8/5 and then 19/12 and then 65/41 and then 84/53 and then 485/306. The 12 notes of the piano octave grow out of 19/12 and the Collatz records 2 to the power 65 over 3 to the power 41 and 2 to the power 485 over 3 to the power 306 grow out of 65/41 and 485/306.
-
-## pi squared over 6 opens with a fourth and a whole tone
-
-The sum 1 + 1/4 + 1/9 + 1/16 + … = pi squared over 6 also equals a product with one factor for each prime: (4/3) × (9/8) × (25/24) × (49/48) × … The prime 2 gives 4/3 which is a perfect fourth and the prime 3 gives 9/8 which is a whole tone and together 4/3 × 9/8 = 3/2 which is a perfect fifth. The running product goes 1.33333 and then 1.5 and then 1.5625 and every prime below 200000 brings the product to 1.644933 against pi squared over 6 = 1.644934.
-
-## Why do 2 and 3 keep showing up?
-
-2 and 3 are the two smallest primes so every fraction built from them alone sits on a grid where the powers never meet and the interesting spots are the near misses: 8 next to 9 and 256 next to 243 and 2 to the power 19 next to 3 to the power 12. Those near misses decide the Egyptian pi and the musical commas and the Collatz near loops.
-
-## Do the powers of other pairs of numbers ever meet?
-
-The powers of any two different primes never meet so 2 and 7 never meet and neither do 2 and 5 or 3 and 5 because a power of 2 holds only 2s and a power of 7 holds only 7s and the one-way splitting into primes never lets the two lists match. The general rule: the powers of two whole numbers meet exactly when both numbers are powers of one shared smaller number.
-
-- Some numbers built from more than one prime never meet either: 6 and 12 never meet because a power of 6 holds as many 2s as 3s while a power of 12 holds twice as many 2s as 3s.
-- Among the numbers from 2 to 30 the program found these meetings: 2 meets 4 and 8 and 16 and 3 meets 9 and 27 and 4 and 8 meet at 64 and 5 meets 25 and 8 and 16 meet at 4096 and 9 and 27 meet at 729. Every one of these pairs is built from one shared smaller number and the program confirmed the rule for every pair up to 30.
-- Every pair that never meets has its own endless ladder of near misses grown from the best fractions for the power that turns one number into the other. For 2 and 5: 2 to the power 7 = 128 against 5 to the power 3 = 125 (1.024 which is also why 2 to the power 10 = 1024 sits close to 1000 and why three pure musical major thirds of 5/4 fall short of an octave by exactly 128/125) and then 2 to the power 65 against 5 to the power 28 (0.99035) and 2 to the power 137 against 5 to the power 59 (1.00434). For 2 and 7: 2 to the power 14 = 16384 against 7 to the power 5 = 16807 (0.97483) and then 2 to the power 73 against 7 to the power 26 (1.00610) and 2 to the power 306 against 7 to the power 109 (0.99883). For 3 and 5: 27 against 25 (1.08) and then 3 to the power 63 against 5 to the power 43 (1.00677). For 3 and 7: 3 to the power 62 against 7 to the power 35 (1.00713) and 3 to the power 271 against 7 to the power 153 (0.99968).
-- In plain gaps 8 and 9 sit 1 apart (the only neighboring powers) and 25 and 27 sit 2 apart and 125 and 128 sit 3 apart.
-- A curve on a donut that winds a power of 2 times one way and a power of 7 times the other also closes as one single strand because the two counts share no factor while a curve winding 4 times one way and 8 times the other splits into 4 separate loops because 4 and 8 share the factor 4. So any two primes give the same endless family of one-strand knots as 2 and 3.
-
-## Do 3 to the power 12 and 2 to the power 19 ever come that close again?
-
-Twelve pure fifths overshoot seven octaves by 23.46 cents (a cent is one hundredth of a piano half step) and stacks of fifths keep landing near stacks of octaves forever without ever landing exactly. The program checked every stack from 1 to 200000 fifths and these stacks each set a new record for closeness:
-
-- 12 fifths against 7 octaves land 23.46 cents sharp (3 to the power 12 over 2 to the power 19 = 1.01364).
-- 41 fifths against 24 octaves land 19.84 cents flat so 41 fifths fall a little short where 12 fifths overshoot.
-- 53 fifths against 31 octaves land 3.615 cents sharp which is about 6.5 times closer than 12 fifths.
-- 306 fifths against 179 octaves land 1.770 cents flat.
-- 665 fifths against 389 octaves land 0.0756 cents sharp which is about 310 times closer than 12 fifths.
-- 15601 fifths miss by 0.0315 cents and later records at 31867 and 79335 and 111202 fifths shrink the miss until 190537 fifths miss by only 0.00011 cents.
-
-The near miss at 12 is mild luck and not a one-time event. Among the first 10000 stacks 390 land within 23.46 cents of a whole number of octaves (3.90%) which matches the 3.91% expected if the landing spots were spread evenly around the octave. Treating each stack as a separate roll the first 12 stacks would have roughly a 38% chance of at least one landing that close so the 12 fifth near miss is about as surprising as rolling a 1 or a 2 on a six-sided die. The truly unusual near miss is 665 fifths: the chain of whole numbers that builds the power of 2 that makes 3 (1.58496) reads 1 1 1 2 2 3 1 5 2 23 2 2 1 1 55 and the big 23 right after 665 means no closer stack shows up until 15601 fifths which is about 23 × 665.
-
-A keyboard with 12 equal steps per octave makes each fifth 1.955 cents narrow because the 23.46 cent overshoot gets spread across 12 fifths. With 41 equal steps each fifth would be 0.484 cents wide and with 53 equal steps each fifth would be only 0.068 cents narrow.
-
-## Is the 41 in the tuning list the same 41 as in n × n + n + 41?
-
-The two 41s look like a coincidence because each one grows from a different source.
-
-- The 41 in the tuning list grows from the chain of whole numbers that builds 1.58496: 41 = 3 × 12 + 5 because the 3 in the chain says to stack three loops of 12 fifths plus one loop of 5 fifths.
-- The 41 in n × n + n + 41 grows from 163 = 4 × 41 − 1 and 163 is the largest of the nine special numbers on the page [heegner-questions.md](../prime-richness/heegner-questions.md) where every number splits into primes one way. The same rule gives n × n + n + 17 with 16 primes in a row from 67 = 4 × 17 − 1 and n × n + n + 11 with 10 in a row from 43 and n × n + n + 5 with 4 in a row from 19 while n × n + n + 13 gives only 1 prime because 51 = 4 × 13 − 1 is not special.
-- The tuning records 1 2 5 12 41 53 306 665 and the prime-run numbers 2 3 5 11 17 41 share 2 and 5 and 41. Both lists hold many small numbers so a few shared small numbers are expected and 12 and 53 and 306 and 665 never show up as prime-run numbers while 3 and 11 and 17 never show up as tuning records.
-- The square root of 163 is 12.767 which sits closer to 13 than to 12. The square root lands near 12.8 because 163 = 4 × 41 − 1 puts the square root of 163 just under 2 × the square root of 41 = 12.806.
-- 163 = 12 squared + 19 and 19/12 is the fraction behind the 12 note piano which looks striking. The match looks like a coincidence because every number sits some amount above a square and the other big special numbers give nothing from the tuning list: 67 = 8 squared + 3 and 43 = 6 squared + 7 and neither 3/8 nor 7/6 shows up among the best fractions 3/2 and 8/5 and 19/12 and 65/41 and 84/53.
-
-## Is the Egyptian pi as close to pi as gravity is to pi squared?
-
-The two gaps nearly match. The Egyptian value 256/81 sits 0.602% above pi and pi squared sits 0.642% above the standard gravity of 9.80665 meters per second squared. Gravity at sea level grows from 9.780 at the equator to 9.832 at the poles so the gap between pi squared and gravity shrinks toward the poles and the two gaps match exactly at a sea level gravity of 9.81058 which happens near latitude 49.9 degrees. The gravity gap has a known source because pi squared falls out of the formula for a pendulum that ticks once per second and the meter was first proposed as the length of such a pendulum (the page [gravity-pi-reflection.md](../mobius-strip-picture-of-physics/gravity-pi-reflection.md) covers that story). The Egyptian gap is a ratio of powers of 2 and 3 with no pendulum inside so the near match of the two gaps looks like a coincidence.
-
-
----
-
-# FILE: 1-research-click-here-first/two-and-four/turn-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/turn-findings.md
-
-# Questions about turns of the arrow of i and the numbers near 0.577
-
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program turn_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. No other person has reviewed the page yet.
-
-## What does 30 degrees times 60 degrees do?
-
-Adding and multiplying do two different jobs with angles because turning one arrow after another adds the angles while multiplying the angle amounts themselves gives an area.
-
-- Turning 30 degrees and then 60 degrees lands at 30 + 60 = 90 degrees which points straight up. On the circle of i multiplying two arrows adds their angles so the 30 degree arrow times the 60 degree arrow equals the 90 degree arrow which is i itself (the same rule behind i × i = −1 because 90 + 90 = 180 degrees lands on −1).
-- Multiplying the angle amounts (pi/6 × pi/3 = pi²/18 = 0.5483) gives a plain number and not an arrow because an angle times an angle is no longer an angle. On a map of two spins (the across direction is where a first spinning arrow stops and the up direction is where a second spinning arrow stops) the whole map measures 2 × pi by 2 × pi = 4 × pi² and the 30 degree by 60 degree patch covers pi²/18 which is exactly 1/72 of the map. Spinning two arrows at random therefore gives a 1 in 72 chance that the first stops inside its first 30 degrees and the second stops inside its first 60 degrees.
-- 30 degrees and 60 degrees always add to 90 degrees because 30 degrees is the angle whose sine is 1/2 and 60 degrees is the angle whose cosine is 1/2. Two angles that add to 90 degrees give the biggest product when both are 45 degrees (pi/4 × pi/4 = pi²/16 = 0.6169) so 30 × 60 written as pi²/18 = 0.5483 sits a little below the top value.
-
-## What are the 30 degree arrow and the 60 degree arrow as numbers?
-
-Each arrow on the circle of i is a cosine part plus a sine part times i which can also be written as e to the power (i × the angle) with the angle measured in turns of pi.
-
-- The 30 degree arrow (pi/6) is 0.8660 + 0.5 × i because the cosine of 30 degrees is √3/2 = 0.8660 and the sine of 30 degrees is 1/2.
-- The 60 degree arrow (pi/3) is 0.5 + 0.8660 × i because the cosine and the sine swap places.
-- Multiplying the two arrows gives (√3/2 + i/2) × (1/2 + i × √3/2) = √3/4 + i × 3/4 + i × 1/4 + i² × √3/4 = i because i² = −1 makes the plain parts cancel (√3/4 − √3/4 = 0) while the i parts add to exactly 1 (3/4 + 1/4). The program measured 0.0000000000000002 + 1 × i which is i once rounding is allowed for.
-- Written with pi the product reads i = e^(i × pi/2) = e^(i × pi/6) × e^(i × pi/3) because pi/6 + pi/3 = pi/2.
-- The 30 degree arrow multiplied by itself three times also gives i because 30 + 30 + 30 = 90 degrees while twelve copies of the 30 degree arrow or six copies of the 60 degree arrow make a full turn back to 1.
-
-## Does pi²/18 equal i?
-
-No because the 90 degrees in i is made by adding the two angles and not from multiplying them. The program checked four ways to combine 30 degrees and 60 degrees:
-
-- Adding the angles inside the arrows gives e^(i × pi/6) × e^(i × pi/3) = e^(i × pi/2) = i.
-- Multiplying the plain angle amounts gives pi/6 × pi/3 = pi²/18 = 0.5483 which is a plain number with no direction (the area of the 30 degree by 60 degree patch on the map of two spins).
-- Multiplying the turning amounts with their i's included gives (i × pi/6) × (i × pi/3) = −pi²/18 = −0.5483 because the two i's multiply to −1. Raising e to that power gives e^(−pi²/18) = 0.5779 which shrinks a length and does not turn anything (spin times spin turned into shrink).
-- Using pi²/18 as an angle points the arrow at 0.8534 + 0.5212 × i. That angle works out to exactly 10 × pi = 31.4159 degrees (pi²/18 radians times 180/pi degrees in each radian) while landing on i would need an angle of pi/2 = 1.5708 which is almost three times larger.
-
-## How does pi/2 − 1 relate to the numbers near 0.57?
-
-pi/2 − 1 = 0.5708 is the gap between the straight line and the sine wave after exactly a quarter turn because at 90 degrees the straight line has reached pi/2 = 1.5708 while the sine wave has only reached its top at 1. The same 0.5708 is twice the sliver between a quarter circle of radius 1 and the triangle inside it because 2 × (pi/4 − 1/2) = pi/2 − 1.
-
-Four numbers from the chat land inside a window only 0.0071 wide:
-
-- 0.5708 = pi/2 − 1 (the sine wave's gap below the straight line after a quarter turn).
-- 0.5772 (the staircase leftover between 1 + 1/2 + 1/3 + … and the natural log).
-- 0.5774 = 1/√3 (the slope of a 30 degree line and the length of the zeta arrow for 3 at the first zero).
-- 0.5779 = e^(−pi²/18) (two spins multiplied into a shrink).
-
-Swapping pi/2 for i changes the meaning because i is the arrow and pi/2 is the angle the arrow points at measured as the distance walked around the circle:
-
-- i − 1 is the straight arrow from 1 to i with length √2 = 1.4142 while pi/2 − 1 compares the curved walk from 1 to i (1.5708) with the radius 1 and the curved walk is longer than the straight path by pi/2 − √2 = 0.1566.
-- Dropping the i from the angle turns a spin into a stretch or a shrink: e^(pi/2) = 4.8105 and e^(−pi/2) = 0.2079 and the 0.2079 is exactly i raised to the power i.
-
-## Is there a connection between e^(−pi²/18) and the staircase leftover and 1/√3?
-
-As far as I know none of the three are connected even though 1/√3 sits only 0.000135 above the staircase leftover and e^(−pi²/18) sits only 0.000575 above 1/√3.
-
-- The closest match between e^(−pi²/18) and 1/√3 turns out to be a hidden near miss: taking the natural log of 1/√3 gives −(ln 3)/2 = −0.5493 while −pi²/18 = −0.5483 and multiplying both by −18 turns the match into pi² = 9.8696 against 9 × ln 3 = 9.8875 which differ by only 0.18%. That is one more coincidence like gravity being close to pi² and no reason behind it is known to me.
-- The program tested how crowded the area near 0.5773 is by trying five simple shapes of number (the square root of a fraction and e^(−pi² × a fraction) and pi × a fraction and the natural log of a fraction and e^(−a fraction)) with fractions built from whole numbers up to 30. Only three values landed within 0.0007 of 0.5773: e^(−11/20) = 0.57695 and √(1/3) = 0.57735 and e^(−pi²/18) = 0.57792. That count is about what luck predicts for a window that narrow so all three closeness matches look like lookalikes (the staircase leftover landing next to 1/√3 included).
-
-## What happens when pi is isolated from i = e^(i × pi/2)?
-
-The question reads two ways and both give an answer.
-
-- Isolating pi: taking the natural log of both sides gives ln i = i × pi/2 so pi = 2 × ln(i) ÷ i = −2 × i × ln(i). The formula is true but goes in a circle because ln i already holds pi inside it. The log of i has many values because i can be reached by walking extra full turns around the circle before stopping at 90 degrees and each extra turn adds 4 × pi to the answer: the program measured pi with no extra turns and 5 × pi and 9 × pi and 13 × pi with one and two and three extra turns and −3 × pi and −7 × pi with one and two turns backward.
-- Treating i as the unknown: the equation x = e^(x × pi/2) has no plain number answer because e^(x × pi/2) always stays above x on the number line. The exact answers x = i and x = −i both work because −i = e^(−i × pi/2) is the same quarter turn the other way. Infinitely many more answers exist and each one has a plain part and an i part in mirror pairs: 1.0213 ± 4.8684 × i and 1.3995 ± 8.9007 × i and 1.6340 ± 12.9199 × i and more beyond those (each one checked to at least 19 decimal places with a known function that undoes x × e^x). The i parts climb by about 4 each time which echoes the 4 × pi steps in the first reading because both grow out of winding extra full turns around the circle.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/README.md
-
-# Unanswered questions
-
-This folder holds experiments where an AI model (Claude) looked for a question that people asked in public and that nobody had answered and then tried to answer the question with research or computing.
-
-Every page starts with a link to the original question so a reader can find the person who asked and carry the answer over.
-
-- [number-list-mistake.md](number-list-mistake.md) reports a checkable mistake in a published number list (OEIS A394252) plus eight corrected terms and a short proof.
-- [turkish-para.md](turkish-para.md) gives a partial answer to when the Turkish para coin stopped being money (the last para coin left circulation in 1950).
-- [first-case-claim.md](first-case-claim.md) checks a 2026 medical letter that calls itself the first reported case of patchy hair loss on migraine prevention drugs and finds four earlier database reports.
-- [logline-word-origin.md](logline-word-origin.md) answers a question nobody replied to on the Wiktionary word-origin board about whether the screenwriting word logline comes from a sailing rope (the dictionary record points to television program logs and a first use in 1982).
-- [urljoin-safety.md](urljoin-safety.md) answers a Python help forum question with zero replies about whether the Python function urljoin can be tricked into pointing at a different website (the tests show the trick works with a tab character).
-- [sentinel-typing.md](sentinel-typing.md) answers a Python help forum question with zero replies about a "nothing was passed" marker that type checkers reject and shows a substitute that two type checkers accept.
-- [rdflib-two-prefixes.md](rdflib-two-prefixes.md) answers an open GitHub question with zero comments about why the linked data library rdflib keeps only one nickname for a web address.
-- [animation-y-limit.md](animation-y-limit.md) answers a matplotlib forum question with zero replies about a y limit that would not stick in an animation (two causes found and a two-line fix tested).
-- [riemann-integral-step.md](riemann-integral-step.md) explains an unanswered Wikipedia math desk question about one step in Riemann's 1859 paper and checks the step with numbers to 21 digits.
-- [klein-bottle-formula.md](klein-bottle-formula.md) answers an unanswered Wikipedia math desk question about whether a formula describes a one-sided Klein bottle (the checks say the formula describes a torus).
-- [prime-set-pairs.md](prime-set-pairs.md) answers a SageMath board question with zero answers about finding every pair of numbers 1 or 2 apart that are built from a chosen set of primes (a Python program confirms both lists in the question with two methods).
-- [tensor-grand-sum.md](tensor-grand-sum.md) answers a SageMath board question with zero answers about adding up every entry of a repeated tensor product (the sum equals one number raised to the power n).
-- [polar-image-plot.md](polar-image-plot.md) answers a matplotlib forum question with zero replies about an image that lands in the wrong place on a round polar chart (a different drawing command fixes the angle range).
-- [scatter-animation.md](scatter-animation.md) answers a matplotlib forum question with zero replies about animating 1000 dots at once (a one-line change to the update step worked in the test).
-- [celsius-top-axis.md](celsius-top-axis.md) answers a matplotlib forum question with zero replies about a second axis in degrees Celsius whose ticks sit exactly above the data points.
-- [match-stack-error.md](match-stack-error.md) gives a best-guess answer to a Python help forum question with zero replies about a compiler error in a home-made match pattern (the pattern never removes the value being matched).
-- [parallel-with-dill.md](parallel-with-dill.md) answers a Python help forum question with zero replies about parallel work with objects that the standard pickle module cannot handle (two routes tested).
-- [toggle-live-plots.md](toggle-live-plots.md) answers a matplotlib forum question with zero replies about switching between two live charts in one window.
-- [graph-distance.md](graph-distance.md) offers one workable approach to a SageMath board question with zero answers about measuring the distance between two graphs drawn in the plane.
-- [side-plot-layout.md](side-plot-layout.md) answers a matplotlib forum question with zero replies about putting a plot beside an image at exactly the same height (two layouts tested).
-- [inscribed-circle-check.md](inscribed-circle-check.md) checks the geometry of a script posted on the matplotlib forum with zero replies (the circle touches all three boundaries).
-- [zstd-many-frames.md](zstd-many-frames.md) answers a Python help forum question with zero replies about packing several files into one .zst archive without loading a whole file into memory.
-- [spawn-warning-filter.md](spawn-warning-filter.md) answers a Python help forum question with zero replies about silencing an import warning inside a spawned child process (three routes tested).
-- [mypy-inference-direction.md](mypy-inference-direction.md) answers a Python help forum question with zero replies about whether the type checker mypy reads assignments the same way as the type checker pyright.
-- [fit-uncertainty.md](fit-uncertainty.md) answers a Python help forum question with zero replies about getting fit uncertainties from analytical derivatives and comparing with curve_fit.
-- [s3-triangle-matrices.md](s3-triangle-matrices.md) answers a SageMath board question with zero answers about mapping the six rearrangements of three things to rotations and reflections of a triangle.
-- [log-equation-solve.md](log-equation-solve.md) answers a SageMath board question with zero answers about an equation with a logarithm that the solver handed back unsolved (a closed-form solution exists).
-- [legendre-outside-interval.md](legendre-outside-interval.md) offers a tested workaround for a SageMath board question with zero answers about special functions that the asker found missing.
-- [svg-points-by-colour.md](svg-points-by-colour.md) answers a Python help forum question with zero replies about getting coordinates along the paths of one colour in an SVG drawing.
-- [cornacchia-cost.md](cornacchia-cost.md) answers a SageMath board question with zero answers about the cost of an algorithm that writes a number as a sum of two squares.
-- [srgb-to-webp.md](srgb-to-webp.md) answers the testable parts of a Python help forum question with zero replies about converting photos to sRGB and saving the photos as WebP.
-- [galois-group-c5.md](galois-group-c5.md) answers a SageMath board question with zero answers about getting a Galois group as a permutation group (the posted program never stored the group).
-- [quadruple-link.md](quadruple-link.md) answers a SageMath board question with zero answers about linking two formulas for special Pythagorean quadruples.
-- [crypt-heatmap.md](crypt-heatmap.md) answers a matplotlib forum question with zero replies about showing one value per cell position as colour on a U-shaped drawing (the picture crypt-example.png shows the result).
-- [live-plot-transients.md](live-plot-transients.md) answers the testable parts of a matplotlib forum question with zero replies about a live sensor display that loses fast spikes.
-- [echelon-chosen-columns.md](echelon-chosen-columns.md) answers a SageMath board question with zero answers about row-reducing a matrix so the identity appears on any chosen columns.
-- [lll-gram-identity.md](lll-gram-identity.md) answers a SageMath board question with zero answers about a lattice function that returned an identity matrix (the function returns a change of basis and not a basis).
-- [mock-method-self.md](mock-method-self.md) answers a Python help forum question with zero replies about replacing a method in a test with a stand-in that uses self (three routes tested).
-- [stop-pool-task.md](stop-pool-task.md) answers a Python help forum question with zero replies about stopping a job that is already running in a process pool.
-- [protocol-vs-abc.md](protocol-vs-abc.md) answers a Python help forum question with zero replies about what Protocol classes and ABC classes each enforce (eight small tests).
-- [forward-stdin-stdout.md](forward-stdin-stdout.md) answers a Python help forum question with zero replies about a program that hangs while passing input and output to a child process (the hang was reproduced and repaired).
-- [lambda-in-annotation.md](lambda-in-annotation.md) answers a Python help forum question with zero replies about a lambda in a type annotation that loses a global name (a namespace swap inside the standard library explains the error).
-- [try-block-order.md](try-block-order.md) answers a Python help forum question with zero replies about a textbook exercise that printed a line before an error message.
-- [histogram-centred-bars.md](histogram-centred-bars.md) answers a SageMath board question with zero answers about centering histogram bars on whole numbers.
-- [curve-mod-p-squared.md](curve-mod-p-squared.md) answers a SageMath board question with zero answers about a division error on an elliptic curve modulo p² (computed on the exact numbers from the question).
-- [graph-orbit-counts.md](graph-orbit-counts.md) answers a SageMath board question with zero answers about counting graphs up to relabeling (counts match the known totals 11 and 34 and 156 and 1044).
-- [pool-finalizer-cut-off.md](pool-finalizer-cut-off.md) answers a Python help forum question with zero replies about clean-up callbacks that get cut off in pool workers (a gentle shutdown lets the callbacks finish).
-- [restricted-matching.md](restricted-matching.md) answers a SageMath board question with zero answers with a fast method for the restricted matching number of a graph (checked against brute force on 255 graphs).
-- [pygame-arc-holes.md](pygame-arc-holes.md) offers one tested possibility for a Python help forum question with zero replies about a drawing that looks different in a new project (the pictures arc-pygame.png and arc-pygame-ce.png show the difference).
-- [asyncio-condition.md](asyncio-condition.md) answers four questions from a Python help forum post with zero replies about a broadcast built on asyncio.Condition.
-- [true-finish-times.md](true-finish-times.md) answers a Python help forum question with zero replies about progress lines that fall behind the real work.
-- [input-prompt-hidden.md](input-prompt-hidden.md) answers a Python help forum question with zero replies about a prompt that appears only after the answer is sent (the prompt has no line break and the reader waits for one).
-- [ctrl-c-nested-pools.md](ctrl-c-nested-pools.md) answers a Python help forum question with zero replies about a program that keeps running for seconds after Ctrl-C.
-- [ldap-crl-address.md](ldap-crl-address.md) answers a Python help forum question with zero replies about putting an LDAP address into a certificate.
-- [profile-c-slots.md](profile-c-slots.md) answers a Python help forum question with zero replies about calls into C code that a profiler hook never reports.
-- [point-in-polygon-speed.md](point-in-polygon-speed.md) answers one part of a Python help forum question with zero replies about a two-week point-inside-polygon computation (a bulk call was about 16 times faster in the test).
-- [dulwich-old-revision.md](dulwich-old-revision.md) answers a Python help forum question with zero replies about cloning with a pure-Python git library and switching to an older revision.
-- [shared-telnet-writer.md](shared-telnet-writer.md) answers a Python help forum question with zero replies about several functions sending to one device over a single connection.
-- [folium-sector-map.md](folium-sector-map.md) answers a Python help forum question with zero replies about a map that fails with a missing colour field.
-- [strptime-zone-name.md](strptime-zone-name.md) answers a Python help forum question with zero replies about a date parsing code that returns no time zone.
-- [recorded-warning-format.md](recorded-warning-format.md) answers a Python help forum question with zero replies about custom formatting for recorded warnings.
-- [audit-events-exists.md](audit-events-exists.md) answers a Python help forum question with zero replies about file checks that raise no audit event (one small patch saw all five existence checks).
-- [thread-pool-memory.md](thread-pool-memory.md) offers one tested possibility for a Python help forum question with zero replies about memory that stays high after a thread pool task.
-- [dollar-format-ignored.md](dollar-format-ignored.md) answers a Python help forum question with zero replies about a dollar format that a spreadsheet ignores (two causes found).
-- [red-missing-cells.md](red-missing-cells.md) answers a Python help forum question with zero replies about turning one text red in a spreadsheet column.
-- [crl-without-pyopenssl.md](crl-without-pyopenssl.md) answers a Python help forum question with zero replies about parsing certificate revocation lists after a library dropped the feature.
-- [silence-after-a-question-reflection.md](silence-after-a-question-reflection.md) is a short reflection on what a question feels like when nobody answers and on how a reply such as "I don't know and I see that you asked" tells an asker that the question landed somewhere.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/animation-y-limit.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/animation-y-limit.md
-
-# Why the y limit would not stick in a matplotlib animation
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26073
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 and no other person has rerun the tests yet which means the results on this page are unconfirmed.
-
-## The question
-
-On 10 November 2025 somebody posted an animation program on the matplotlib forum (discourse.matplotlib.org topic number 26073) and asked how to set the y limit of the plot to the range 0 to 15000.
-The program reads one value from a file on every frame and redraws a line chart and two attempts to set the y limit were commented out inside the program.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-The tests rebuilt the drawing steps of the posted program with four sample values and found two separate causes.
-
-1. The program stores each value exactly as the file returns the value which is text such as "1200" followed by a line break. Matplotlib treats text values as category names and not as numbers so the y axis showed the four raw texts as labels in arrival order and the y limits came out as about -0.15 to 3.15 (positions of categories and not real values).
-
-2. The program calls ax.clear() on every frame and ax.clear() erases any y limit that was set earlier in the frame. A y limit set before ax.clear() was gone after the redraw in the test.
-
-## Best-guess answer
-
-Two changes together gave y limits of exactly 0 to 15000 with number labels in the test:
-
-- Convert each value to a number with float(valore_y) before adding the value to the list because numbers produce a real number axis.
-- Call ax.set_ylim(0, 15000) after the line ax.plot(...) because a limit set after the drawing survives until the next ax.clear().
-
-The test file named ylim_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/asyncio-condition.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/asyncio-condition.md
-
-# Four questions about asyncio.Condition.notify_all answered by tests
-
-## Link to the original question
-
-https://discuss.python.org/t/90932
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed. The tests used plain asyncio and not the web framework from the post.
-
-## The question
-
-On 6 May 2025 somebody asked on the Python help forum four things about a broadcast built on asyncio.Condition where an admin request calls notify_all and every connected client waits on the condition in a loop and sends the newest data after each wake-up.
-
-1. With two notify_all calls in quick succession does the client loop run only once?
-2. Can a cancelled admin request interrupt notify_all half way so that some clients miss the notification?
-3. Does notify_all take longer with more waiting clients and could the admin request time out?
-4. Can one client loop run many times before another client loop runs?
-
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-1. Two notify_all calls before the waiting client got a chance to run produced exactly 1 pass through the client loop. Notifications are not counted or queued. Because the client sends the newest data after waking the client still ends up with the latest value.
-2. notify_all is an ordinary function and not a coroutine so notify_all contains no point where a cancellation can interrupt the call. Either every waiting client is marked for wake-up or the call never started.
-3. notify_all took 0.018 milliseconds with 10 waiting clients and 0.159 milliseconds with 200 waiting clients and about 15 milliseconds with 20000 waiting clients. The time grows with the number of clients and stays far below any web timeout at these sizes.
-4. Over three rounds with clients A and B and C the wake-up order was ABCABCABC so every client ran once per round. A client can only wake again after waiting again and the next notify_all.
-5. One extra finding: the posted line "broadcast_condition = asyncio.Condition" has no parentheses so the name holds the class and not a condition object and "async with broadcast_condition" fails with a TypeError. The line needs to read asyncio.Condition().
-
-## Best-guess answer
-
-The design delivers "the latest value at least once after the last change" and does not deliver "one send per change".
-A client that needs every single change needs a queue per client (asyncio.Queue) in place of one shared condition.
-The sends themselves happen while a client holds the lock of the condition in the posted code so one slow client delays the wake-up of the others and copying the data and leaving the "async with" block before sending avoids that delay. The delay was reasoned from how the lock works and was not measured.
-
-The test file named condition_test.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/audit-events-exists.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/audit-events-exists.md
-
-# Which file system calls raise Python audit events (and one patch that sees the existence checks)
-
-## Link to the original question
-
-https://discuss.python.org/t/84064
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the tests yet which means the page is unconfirmed. Windows was not tested and Windows uses different internal routes for some of the calls.
-
-## The question
-
-On 11 March 2025 somebody asked on the Python help forum why file system calls such as open and glob raise audit events (signals that a hook installed with sys.addaudithook can observe) while checks such as exists and isfile raise none.
-The asker builds a tool that reloads code modules on demand and needs to track which files a program looked at and saw patching pathlib and os.path as the only and ugly option.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-Calls that raised audit events: open (event "open") and glob.glob (events "glob.glob" and "os.scandir") and os.listdir and os.scandir.
-
-Calls that raised no audit event: os.stat and os.path.exists and os.path.isfile and os.path.isdir and pathlib.Path.exists and pathlib.Path.is_file and os.access.
-
-A second test replaced the single function os.stat with a small wrapper that records the path and then calls the real function. With that one replacement in place os.path.exists and os.path.isfile and os.path.isdir and Path.exists and Path.is_file were all seen. os.access was not seen because os.access does not go through os.stat.
-
-## Best-guess answer
-
-The tests confirm the gap: os.stat raises no audit event and every existence check on Linux is built on os.stat so none of the checks raises an event.
-The page found no statement from the Python developers on why os.stat was left without an event so the reason stays open.
-The patching can be much smaller than the asker feared because one wrapper around os.stat covered all five existence checks in the test:
-
-real_stat = os.stat
-def watching_stat(path, *args, **kwargs):
-    record(path)
-    return real_stat(path, *args, **kwargs)
-os.stat = watching_stat
-
-The test file named audit_fs.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/celsius-top-axis.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/celsius-top-axis.md
-
-# A second axis in degrees Celsius with ticks exactly above the data points
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26117
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on matplotlib version 3.11.2 with made-up data and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-Somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26117 created 13 February 2026) whether a chart with inverse temperature on the x axis (1 divided by the temperature in Kelvin) can carry a second axis that shows degrees Celsius with the ticks lined up with the data points and not with the ticks of the first axis.
-The asker had tried the commands ax.secondary_xaxis and ax.twiny without success.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The second axis is possible with ax.secondary_xaxis because that command accepts a pair of conversion formulas and a hand-picked list of tick positions.
-In the test the top axis showed the labels 25 and 50 and 100 and 200 and 400 and each top tick sat exactly above the matching data point (a sideways gap of 0.0 pixels).
-
-## Best-guess answer
-
-The following lines worked in the test where temps_c holds the Celsius temperature of every data point:
-
-secax = ax.secondary_xaxis("top", functions=(lambda x: 1.0 / x - 273.15, lambda c: 1.0 / (c + 273.15)))
-secax.set_xticks(temps_c)
-secax.set_xlabel("temperature (°C)")
-
-The first formula turns an x value (1/K) into Celsius and the second formula turns Celsius back into an x value.
-The command set_xticks is the step that puts the ticks above the data points because the ticks are given in Celsius at the measured temperatures.
-Matplotlib can print a "divide by zero" warning while setting up the axis because matplotlib tries the formulas on the value 0 and the warning did not change the result in the test.
-
-The test file named celsius_axis.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/cornacchia-cost.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/cornacchia-cost.md
-
-# Where the time goes in the algorithm of Cornacchia for writing N as a sum of two squares
-
-## Link to the original question
-
-https://ask.sagemath.org/question/85618/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the timings in a single chat on 12 November 2026 in Python with the library sympy and no other person has rerun the timings yet which means the page is unconfirmed. The cost statements in the last section come from standard number theory written from memory.
-
-## The question
-
-On 25 October 2025 somebody asked on the SageMath question board for the computational cost of the algorithm of Cornacchia.
-The asker hopes to factor a number N by writing N as a sum of two squares and posted a short Sage program that returned (23 and 14) for N = 725.
-One commenter pointed to timing tools and the question had zero answers when the board was read on 12 November 2026.
-
-## How the algorithm splits into two steps
-
-Step 1 finds a square root of −1 modulo N (a number r with r·r + 1 divisible by N).
-Step 2 runs the division steps of Euclid on N and r until the remainder drops below the square root of N.
-
-## What the timings show
-
-The Python version reproduced the example from the question (23 and 14 for N = 725).
-
-When N is a prime number:
-
-- At 64 bits step 1 took 0.28 milliseconds and step 2 took 0.004 milliseconds.
-- At 1024 bits step 1 took about 22 milliseconds and step 2 took 0.19 milliseconds.
-- At 2048 bits step 1 took about 160 to 200 milliseconds and step 2 took 0.9 milliseconds.
-
-Step 2 is always cheap and step 1 dominates even for a prime N.
-
-When N is a product of two unknown primes the library routine for step 1 slowed down sharply (about 1 millisecond at 40 bits and about 90 milliseconds at 64 bits and about 675 milliseconds at 72 bits) while step 2 stayed under 0.01 milliseconds.
-
-A last check showed why step 1 is the hard part for a product of two primes: two unrelated square roots of −1 modulo N = 1000033 · 1000037 gave the factor 1000033 through one greatest common divisor calculation.
-
-## Best-guess answer
-
-Step 2 costs about the same as one greatest common divisor calculation which grows roughly with the square of the number of digits.
-Step 1 costs a modest power of the number of digits when N is prime.
-Step 1 for a composite N is as hard as factoring N because the ability to find square roots modulo N hands over the factors (as the last check shows) so every known general method for step 1 factors N first.
-The plan in the question therefore runs in a circle because the algorithm of Cornacchia needs the factors of N (or something equally hard to get) before the algorithm can produce the two squares.
-
-The timing file named cornacchia_cost.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/crl-without-pyopenssl.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/crl-without-pyopenssl.md
-
-# Parsing certificate revocation lists after pyOpenSSL dropped its CRL functions
-
-## Link to the original question
-
-https://discuss.python.org/t/77561
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with pyOpenSSL 26.4.0 and cryptography 50.0.1 and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 18 January 2025 somebody asked on the Python help forum whether pyOpenSSL has removed its functions for certificate revocation lists (lists of certificates that were cancelled before their end date) and whether another pyOpenSSL function can still parse such a list.
-The asker could no longer find OpenSSL.crypto.CRL and Revoked and dump_crl and load_crl.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-- In pyOpenSSL 26.4.0 the names OpenSSL.crypto.CRL and Revoked and dump_crl and load_crl do not exist.
-- The cryptography library (the library that pyOpenSSL itself is built on and installs alongside) built a revocation list with two cancelled serial numbers and read the list back from both common file encodings (PEM and DER).
-- The read-back list gave the issuer name and both serial numbers (1001 and 1002) with their reasons (key compromise and superseded) and the signature check against the issuer key passed.
-- A lookup of serial 1002 found the entry and a lookup of serial 9999 found nothing.
-
-## Best-guess answer
-
-The four functions are gone from current pyOpenSSL and the test found no replacement inside pyOpenSSL.
-The replacement that worked in the test is the cryptography library:
-
-from cryptography import x509
-crl = x509.load_pem_x509_crl(pem_bytes)        # or x509.load_der_x509_crl(der_bytes)
-for revoked in crl:
-    print(revoked.serial_number, revoked.revocation_date_utc)
-entry = crl.get_revoked_certificate_by_serial_number(serial)
-
-The asker listed cryptography.x509 among the missing things and one possibility is a very old or broken installation of the cryptography library because the module is present in the tested version.
-
-The test file named crl_parse.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/crypt-heatmap.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/crypt-heatmap.md
-
-# Drawing one value per cell position as colour on a U-shaped outline in matplotlib
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26080
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) wrote the drawing program and ran the program in a single chat on 12 November 2026 on matplotlib version 3.11.2 with made-up numbers and no other person has rerun the program yet which means the page is unconfirmed.
-
-## The question
-
-On 26 November 2025 somebody asked on the matplotlib forum whether pyplot can show a cell death percentage for each of 20 cell positions as colour intensity on a drawing shaped like an intestinal crypt (a U-shaped pocket) in place of an ordinary line chart.
-The asker proposed making a heatmap and warping the picture into the crypt shape and mirroring the picture.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the program does
-
-The answer is yes and no picture warping is needed because matplotlib can draw each cell directly as a small four-sided patch placed along a curve.
-
-- A helper function describes the centre line of half a crypt: a quarter circle at the bottom followed by a straight wall going up.
-- The centre line is cut into 20 equal pieces and each piece becomes one patch with a fixed thickness.
-- Every patch is drawn twice (once on the right and once mirrored on the left).
-- A PatchCollection colours the patches from the list of 20 values and supplies the colour bar.
-
-## What the checks show
-
-- The program drew 40 cells (20 positions on each side).
-- Position 5 (the largest made-up value) came out darker than position 1.
-- The left copy and the right copy of every position received the same colour.
-- The picture named crypt-example.png in this folder shows the result: a red U shape with the darkest cells at positions 4 and 5 and position numbers beside the wall.
-
-## Best-guess answer
-
-Replacing the made-up list named index in the program with the real 20 percentages gives the wanted picture.
-The radius of the bottom curve and the length of the wall and the cell thickness are three numbers at the top of the helper function that can be changed to match a real crypt drawing.
-
-The program named crypt_heatmap.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/ctrl-c-nested-pools.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/ctrl-c-nested-pools.md
-
-# Stopping a thread pool inside a process pool right away on Ctrl-C
-
-## Link to the original question
-
-https://discuss.python.org/t/88003
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 11 April 2025 somebody asked on the Python help forum how to shut down a program cleanly on Ctrl-C on Linux when a process pool runs a function that itself runs a 10 second job inside a thread pool.
-The asker treats the 10 second job as a black box that cannot be changed.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test sent the Ctrl-C signal to the whole process group after 1.5 seconds (the same thing a terminal does).
-
-- The posted program exited 8.6 seconds after Ctrl-C which is the full remaining run time of the 10 second job.
-- The repaired program exited 0.0 seconds after Ctrl-C with exit code 130 and left no worker processes behind.
-
-## Why the posted program waits
-
-A thread that is inside a sleep or another blocking call cannot be interrupted from outside in Python and a thread pool waits for its threads when the pool shuts down. The worker process therefore stays alive until the job ends and the parent waits for the worker.
-
-## Best-guess answer
-
-Because the job cannot be interrupted the fast route is to end the whole worker process. The repair that worked in the test has two parts:
-
-- Workers ignore Ctrl-C (an initializer calls signal.signal(signal.SIGINT, signal.SIG_IGN)) so only the parent reacts.
-- The parent catches KeyboardInterrupt and kills the worker processes and shuts the pool down without waiting.
-
-except KeyboardInterrupt:
-    for proc in list(pool._processes.values()): proc.kill()
-    pool.shutdown(wait=False, cancel_futures=True)
-    sys.exit(130)
-
-The attribute pool._processes is a private detail of the Python library that could change in a later version and Python 3.14 added public methods for ending workers as remembered from the Python documentation.
-Killing a worker gives the job no chance to clean up after itself so half-written files are possible.
-
-The test file named sigint_nested.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/curve-mod-p-squared.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/curve-mod-p-squared.md
-
-# Computing q·P on an elliptic curve modulo p² without the division error
-
-## Link to the original question
-
-https://ask.sagemath.org/question/83276/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the computation in a single chat on 12 November 2026 in Python (with the PARI library for the point count) on the exact numbers from the question and no other person has rerun the computation yet which means the page is unconfirmed. No Sage command was tested.
-
-## The question
-
-On 30 June 2025 somebody asked on the SageMath question board why computing q·P fails with a ZeroDivisionError for a point P on an elliptic curve over the whole numbers modulo p² where q is the number of points of the same curve modulo p.
-The asker recalled that the group modulo p² is the group modulo p together with one extra cyclic part of size p so the largest order of a point should be the least common multiple of q and p.
-Comments reported that the code works on a newer Sage version and the question had zero answers when the board was read on 12 November 2026.
-
-## Why the division error happens
-
-The point q·P reduces to the neutral point (the point at infinity) modulo p and q·P is still a real non-trivial point modulo p².
-The ordinary x and y coordinates of such a point would need a division by a number that is divisible by p and no such division exists modulo p².
-Addition formulas written for a field hit exactly that impossible division.
-
-## What the computation shows
-
-The program uses projective coordinates (three numbers X and Y and Z per point) and addition formulas that contain no division at all.
-
-- The point count modulo p from PARI is q = 115792089237316195423570985008687907852611146790557618865587299996221326510560 which differs from p.
-- The point P with x = 12010 lies on the curve modulo p².
-- The point q·P lies on the curve modulo p² and has X and Z divisible by p with Y not divisible by p so q·P reduces to the neutral point modulo p.
-- The point q·P is not the neutral point modulo p².
-- Multiplying once more by p gives exactly the neutral point modulo p² (X = 0 and Z = 0).
-
-## Best-guess answer
-
-The computation confirms the expectation in the question for this point: q·P is a non-trivial point of order p inside the extra cyclic part and p·q·P is the neutral point.
-Any system can compute q·P by using projective coordinates with division-free addition formulas and the Python program does so in under a second after the point count is known.
-
-The program named curve_mod_p2.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
-
-# Why a dollar format on spreadsheet columns is ignored with pandas and xlsxwriter
-
-## Link to the original question
-
-https://discuss.python.org/t/79453
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with pandas 3.0.5 and xlsxwriter 3.2.9 and no other person has rerun the test yet which means the page is unconfirmed. The asker used older versions on Windows.
-
-## The question
-
-On 4 February 2025 somebody asked on the Python help forum why the dollar format set with set_column is not applied to the money columns of a spreadsheet written with pandas and xlsxwriter.
-The posted script builds every row by joining values into one text line and splitting the line again and then calls set_column("E:F", 12, dlrformat).
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test rebuilt the data of the post and read the finished file back.
-
-- With the posted approach cell D2 (Proforma amt) held the text "130.8" with the format General and cell E2 (Cost) held the text "99.88" with the dollar format attached. The date cell held the text "12/1/24".
-- After converting the two money columns to numbers and the date column to dates and setting the format on columns D to E both money cells were stored as numbers with the format $0.00 and the date cell was stored as a real date.
-
-## Two causes
-
-1. Every value in the posted table is text because the rows are built from text lines. A number format changes how numbers are shown and does nothing to text so "99.88" stays as typed even with the dollar format attached.
-2. The column letters are shifted by one. The header order is Sales rep (A) and Proforma date (B) and Job id (C) and Proforma amt (D) and Cost (E) and Reason (F) so "E:F" formats Cost and Reason and leaves Proforma amt out.
-
-## Best-guess answer
-
-The repair that worked in the test:
-
-for col in ("Proforma amt", "Cost"):
-    df[col] = pandas.to_numeric(df[col])
-df["Proforma date"] = pandas.to_datetime(df["Proforma date"], format="%m/%d/%y")
-...
-worksheet.set_column("D:E", 12, dlrformat)
-
-Keeping the numbers as numbers from the start (a list of lists in place of joined text lines) avoids the conversion step.
-
-The test file named dollar_columns.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
-
-# Cloning with dulwich and then switching to one chosen older revision
-
-## Link to the original question
-
-https://discuss.python.org/t/94414
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with the Python library dulwich version 1.2.21 on a small repository made on the spot and no other person has rerun the test yet which means the page is unconfirmed. The test used a local repository and not a GitHub address.
-
-## The question
-
-On 4 June 2025 somebody asked on the Python help forum how to fetch a repository with the pure-Python git library dulwich and then check out one specific revision.
-The asker knew that porcelain.clone with refspecs=None brings the latest commit and could not work out the checkout step.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test repository had three commits. Commit 2 holds "version 2" in one file and has an extra file that commit 3 removes again.
-
-- After porcelain.clone the working files showed commit 3 (one file with "version 3").
-- After porcelain.reset(target, "hard", sha_of_commit_2) the working files showed exactly commit 2 (two files with "version 2") and the branch pointed at commit 2.
-- After porcelain.checkout(target, sha_of_commit_2) in a second clone the working files also showed exactly commit 2 while the branch name still pointed at commit 3 (the state that git calls a detached head).
-
-## Best-guess answer
-
-Two lines worked in the test:
-
-porcelain.clone("https://github.com/mystuff/repo", target)
-porcelain.reset(target, "hard", "full 40 character hash of the wanted revision")
-
-The reset route moves the branch itself to the wanted revision. The checkout route (porcelain.checkout(target, hash)) leaves the branch alone and only switches the working files which fits a temporary look at an old state.
-One practical note from the test machine: a commit signing setting in the global git configuration made dulwich commits fail until the test ran with an empty configuration and reading or switching revisions was not affected.
-
-The test file named dulwich_checkout.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
-
-# Row-reducing a matrix so the identity appears on any chosen columns
-
-## Link to the original question
-
-https://ask.sagemath.org/question/83654/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library sympy and no other person has rerun the checks yet which means the page is unconfirmed. No Sage command was tested because Sage was not installed.
-
-## The question
-
-On 1 August 2025 somebody asked on the SageMath question board how to get an echelon form of a matrix G with k rows and n columns (k smaller than n and rank k) where the k by k identity matrix sits on any chosen set of k columns such as the last k columns.
-The built-in command G.echelon_form() puts the identity on the first columns.
-The question had zero answers and zero comments when the board was read on 12 November 2026.
-
-## The method
-
-Take the k by k block B made of the chosen columns of G and multiply G from the left by the inverse of B.
-The product has the identity on the chosen columns because the inverse of B times B is the identity and the product has the same row space as G because multiplying from the left by an invertible matrix only recombines rows.
-The method works exactly when the chosen columns are linearly independent.
-
-## What the checks show
-
-- For a random 3 by 7 whole-number matrix the method put the identity on the columns (4 and 5 and 6) and on (1 and 3 and 6) and on (6 and 0 and 2) and the row space stayed the same in all three cases. The order of the chosen columns decides which row gets which 1.
-- The same method with arithmetic modulo 2 worked for a 4 by 8 matrix over the field with two elements (the setting of binary codes).
-- Choosing two linearly dependent columns raised a clear error because no such form exists then.
-
-## Best-guess answer
-
-In Python with sympy:
-
-block = G.extract(list(range(k)), list(cols))
-E = block.inv() * G
-
-Over a field with p elements the line becomes (block.inv_mod(p) * G) with every entry reduced modulo p.
-In Sage the matching line worth trying is G.matrix_from_columns(cols).inverse() * G and that line was not tested for this page.
-
-The check file named echelon_columns.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.

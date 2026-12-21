@@ -102,8 +102,10 @@ def chunk(items):
         cur.append(x); size += b
     if cur: parts.append(cur)
     return parts
-writing = [x for x in big if not x["path"].startswith(SOURCE)]
-books = [x for x in big if x["path"].startswith(SOURCE)]
+STORIES = SOURCE + "author-stories/"  # the author's own stories sit beside the books and count as writing so a reader who skips the book parts still gets the stories
+def is_book(x): return x["path"].startswith(SOURCE) and not x["path"].startswith(STORIES)
+writing = [x for x in big if not is_book(x)]
+books = [x for x in big if is_book(x)]
 groups = [("writing", p) for p in chunk(writing)] + [("books", p) for p in chunk(books)]
 for old in glob.glob(HERE + "everything-in-one-part-*.md"): os.remove(old)
 total = len(groups)
