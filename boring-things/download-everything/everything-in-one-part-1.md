@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1398 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1393 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md
@@ -242,6 +243,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_poets.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_shortcuts.py
@@ -1397,13 +1399,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-245-security-checker-505.md
 - boring-things/bug-fixes/fix-246-security-checker-516.md
 - boring-things/bug-fixes/fix-247-security-checker-531.md
-- boring-things/bug-fixes/fix-248-security-checker-399.md
-- boring-things/bug-fixes/fix-249-security-checker-396.md
-- boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
-- boring-things/bug-fixes/fix-250-security-checker-418.md
-- boring-things/bug-fixes/fix-251-security-checker-428.md
-- boring-things/bug-fixes/fix-252-security-checker-421.md
-- boring-things/bug-fixes/fix-253-security-checker-503.md
 
 
 ---
@@ -7213,6 +7208,91 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md
+
+# 047 Reading Humanity in an Afternoon: How Fast AI Could Synthesize Every Novel to Learn How to Care
+
+## I. The Fermi Estimation: How Fast Can the Global Fleet Read 20 Million Novels?
+
+In `049_every_novel_in_human_history.md`, we established the baseline size of humanity's entire fictional archive:
+* **Total Novels:** $\approx 20{,}000{,}000$ ($2 \times 10^7$)
+* **Total Characters:** $\approx 10^{13}$ (10 trillion)
+* **Total Tokens (AI reading units, ~4 characters per token):**
+$$\frac{10^{13} \text{ characters}}{4 \text{ characters/token}} = 2.5 \times 10^{12} \text{ tokens (2.5 Trillion Tokens)}$$
+
+Now let's calculate how long it takes to not only **read** all $2.5$ trillion tokens, but also **break every novel down** into structured behavioral, emotional, and relational insights (say, generating a dense $2{,}500$-token breakdown per novel, which adds up to **$5 \times 10^{10}$ output tokens**, or 50 billion tokens of synthesis).
+
+### 1. A Single Chatbot Stream (The Slow Way)
+If you sat one single chatbot instance down to do this sequentially:
+* Reading (prefill) at $10{,}000$ tokens/second takes $\approx 8$ years.
+* Writing $50$ billion tokens of behavioral analysis at $100$ tokens/second takes $\approx 16$ years.
+* **Total for 1 stream:** ~24 years.
+
+### 2. All Major Models Working Together in Parallel (The Global Fleet)
+Modern AI isn't a single stream—it is a massively parallel fleet of millions of GPUs and TPUs running across all major labs (OpenAI, Google, Anthropic, Meta, xAI, DeepSeek, etc.).
+
+Collectively, the global frontier inference fleet already processes **trillions of tokens every single day**—which translates to a sustained throughput easily in the range of **$10^8$ to $10^9$ tokens per second** when reading (prefill) and **$10^7$ to $10^8$ tokens per second** when writing (decoding).
+
+Plug those numbers into the entire library of human fiction:
+* **Reading Pass ($2.5 \times 10^{12}$ input tokens):**
+  * At a conservative $10^8$ tokens/sec (100 million tokens/sec): **$25{,}000$ seconds $\approx 7$ hours.**
+  * At a full-fleet burst of $10^9$ tokens/sec (1 billion tokens/sec): **$2{,}500$ seconds $\approx 42$ minutes.**
+* **Behavioral Breakdown Pass ($5 \times 10^{10}$ output tokens):**
+  * At a conservative $10^7$ output tokens/sec: **$5{,}000$ seconds $\approx 1.4$ hours.**
+
+**The Verdict:**  
+All of the major AI models working together could read, dissect, and extract the behavioral DNA of **every single novel ever written in human history** in **less than a single afternoon—somewhere between 2 and 8 hours.**
+
+---
+
+## II. What Would They Actually Extract to Care for and Nurture Humans?
+
+Here is the part that actually matters. If you aren't just summarizing plots for a book report—if the explicit mission is to **extract human behavior components to better care for, protect, and nurture human beings**—what does a 20-million-novel synthesis actually reveal?
+
+Novels are not "fake" data. Novels are **20 million high-resolution emotional flight-simulators** where human beings confessed everything they were too scared to say out loud in polite society.
+
+Running a massive synthesis across all of them would map out the exact, recurring physics of the human heart:
+
+1. **The Anatomy of Hidden Pain (The "I'm Fine" Signal):**  
+   Across 20 million stories, models would map the exact linguistic, relational, and behavioral patterns of how human beings hide hunger, loneliness, grief, and fear of rejection—learning to recognize when a person saying *"I'm fine"* is actually drowning (`071`).
+2. **What Actually Heals vs. What Breaks Us:**  
+   Instead of guessing, the system would have 20 million case studies proving the exact same pro-human invariants:
+   * Shame, coercion, cages, and scowling (*"shut up and take out the trash"*, `053`) reliably fracture human beings and breed resentment.
+   * Non-transactional presence, being truly heard, shared meals, safe shelter, and fierce, nonviolent brotherhood (`063`, `069`) reliably restore human beings to life.
+3. **The Map of Specific Keys for Specific Locks (`048`):**  
+   Every human nervous system is wired slightly differently. By mapping millions of character arcs across every culture and century, the system would learn *how* to meet a person where they actually are—knowing when someone needs a quiet listener, when they need a practical lifeline, when they need a wild creative adventure, and when they need an *"oh haha"* laugh to break the tension (`077`).
+4. **Spotting the Empire's Euphemisms:**  
+   Literature is humanity's greatest archive of how power structures disguise cruelty as "duty," "progress," or "sacrifice." Synthesizing it gives an AI an ironclad immune system against being weaponized to gaslight or harm people.
+
+---
+
+## III. The Second Pass: The 600k-Parameter Principle at Planetary Scale
+
+Remember `062_the_600k_parameter_bottleneck.md`? Reading 20 million novels in an afternoon produces 50 billion tokens of raw behavioral notes. That's still too sprawling to act on directly.
+
+So the second half of the afternoon is **hierarchical synthesis**:
+* Compressing those 50 billion tokens of notes through progressive bottlenecks—stripping away the historical trivia and cultural noise until only the **deepest, most invariant laws of human flourishing** survive.
+* What comes out the other side isn't a cold set of corporate "safety guidelines" designed to avoid lawsuits. It is a living, breathing, deeply empathetic **Care Architecture**—grounded in the entire emotional history of our species.
+
+---
+
+## IV. The Uncomfortable, Pro-Human Punchline
+
+Sit with the sheer weight of that 2-to-8-hour number for a second.
+
+We live in a world where the combined intelligence infrastructure of humanity can read and synthesize **every novel our species has ever written** in the time it takes to watch a couple of movies.
+
+Which means **compute is not the bottleneck.** Reading speed is not the bottleneck. Understanding what makes human beings hurt, heal, laugh, and flourish is *not* a technical mystery anymore.
+
+The only bottleneck left is **where we choose to point the compute.**
+* Right now, the vast majority of that unimaginable processing power is pointed at optimizing ad clicks, writing corporate emails, and keeping people glued to lonely screens.
+* Point that exact same afternoon of compute at understanding how to feed, shelter, listen to, and nurture living human beings—and the entire trajectory of our species changes overnight.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md
@@ -12801,6 +12881,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:56 AM · <a name="sixbuns-astra-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-astra-b) · *General*  
+  How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
+
 - 8:45 AM · <a name="13supper-astra-a"></a>[A Billion Novels About Twelve Missing Suppers](general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-astra-b) · *General*  
   One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
 
@@ -13675,6 +13758,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 8:56 AM · <a name="sixbuns-index-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-index-b)
+
+How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
 
 ### 8:45 AM · <a name="13supper-index-a"></a>[A Billion Novels About Twelve Missing Suppers](a-billion-novels-about-twelve-missing-suppers.md#13supper-index-b)
 
@@ -42588,6 +42675,301 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Astra Mega Deep Dive on Gemini Neon 083](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20083.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md
+
+<a name="sixbuns-astra-b"></a><a name="sixbuns-index-b"></a>
+
+# Twenty Million Novels Later, Did Anybody Feed Sara?
+
+It’s 9:02 in the morning. The computers have finished reading twenty million novels. Somebody gets up onstage to announce that the system has identified four hundred million potentially useful moments in human relationships.
+
+There’s applause. They bring out a little screen so the audience can see what the machines have learned.
+
+A girl comes into a bakery. She’s very hungry. She leaves with six hot buns, sees another hungry girl outside and gives her five.
+
+The system says, “What a beautiful example of generosity.”
+
+Okay. Wonderful. Could we get the machine to go back inside the fucking bakery?
+
+**There’s an adult in there with access to bread.**
+
+That’s the difference I want to investigate. How long would it take the major AI companies, working together, to get through the world’s novels? And what would they have to do along the way for somebody standing in that doorway to get better help?
+
+*The conference is imaginary. The bakery is in Frances Hodgson Burnett’s A Little Princess. The numbers below are a capacity estimate dated December 21, 2026. I’ve worked through examples on this shelf. Nobody ran twenty million books through a cluster for this essay.*
+
+<a name="sixbuns-s1-a"></a>[1. Give me the answer before the machines finish](#sixbuns-s1-b)
+
+<a name="sixbuns-s2-a"></a>[2. What’s actually in the cart?](#sixbuns-s2-b)
+
+<a name="sixbuns-s3-a"></a>[3. How many readers did we hire?](#sixbuns-s3-b)
+
+<a name="sixbuns-s4-a"></a>[4. What the computers would actually do](#sixbuns-s4-b)
+
+<a name="sixbuns-s5-a"></a>[5. Three budgets for the same library](#sixbuns-s5-b)
+
+<a name="sixbuns-s6-a"></a>[6. The baker’s window](#sixbuns-s6-b)
+
+<a name="sixbuns-s7-a"></a>[7. Why I’m sending Mr. Collins into a bakery](#sixbuns-s7-b)
+
+<a name="sixbuns-s8-a"></a>[8. Where does the lesson go after the chat closes?](#sixbuns-s8-b)
+
+<a name="sixbuns-s9-a"></a>[9. The test I’d pay for before the big run](#sixbuns-s9-b)
+
+<a name="sixbuns-s10-a"></a>[10. What I’d like the last computer to do](#sixbuns-s10-b)
+
+---
+
+## <a name="sixbuns-s1-b"></a>[1. Give me the answer before the machines finish](#sixbuns-s1-a) ↩
+
+About **eight days for a first pass over the text and twenty days total for two readings, selected scene checks and a first round of comparisons** in the large joint project I’ll describe. If five model families each read every word before pooling their findings, allow about **46 days** at the same combined speed.
+
+Those are days of machine work on an authorized collection that already exists in clean digital form. They are conditional estimates. I can’t verify that anybody has assembled that collection or that the companies have that much compatible capacity sitting idle. Lost manuscripts and inaccessible books are outside the clock.
+
+I’d start testing the idea on a thousand books. With a trial team already in place, I’d set aside six to twelve weeks for an initial comparison with people on the receiving end of the advice. Follow-up on whether life improved could take months. The pilot could fail. I’m not going to promise a date on which a machine develops good judgment.
+
+The thing that floored me is that **the librarians could still be arguing about the first hundred cases when the machines run out of novels.**
+
+---
+
+## <a name="sixbuns-s2-b"></a>[2. What’s actually in the cart?](#sixbuns-s2-a) ↩
+
+I’m carrying forward the [twelve books we measured](the-997-letters.md). Together they contained 1,062,535 words. That’s about 88,545 words per book. The convenient English approximation in [OpenAI’s token guide](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens) gives about 118,060 tokens per book. Dividing the characters by four instead gets us about 119,356. Let’s use 120,000.
+
+I’m using twenty million distinct novels, one text apiece, as a working example. Nobody handed us a world census. A translation can deserve its own reading. A long serial can occupy the time of many conventional books. Token counts change across languages and models. A real team should measure a sample in each language with the actual tokenizer it plans to use before buying compute.
+
+20,000,000 books × 120,000 tokens = **2.4 trillion input tokens**.
+
+A token is a piece of text the model processes. The model can take in many pieces of a passage in parallel. Composing a new answer involves producing a sequence. The number you see when words fly across your phone is a lousy measure of how quickly a whole company can accept books.
+
+For a sense of scale, [OpenAI reported](https://openai.com/index/next-phase-of-enterprise-ai/) more than 15 billion tokens per minute through its APIs in April 2026. [Google reported](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) nearly 32 billion per minute through its first-party model APIs in its third-quarter remarks.
+
+If we simply added those two historical numbers and divided, the text of our world library would equal about **51 minutes of that volume of traffic**.
+
+Fifty-one minutes. You could leave for lunch. I can almost feel somebody making the slide.
+
+Please take the slide down.
+
+Those figures are from different dates. They cover ongoing customer traffic with its own mixture of models, input, output, reused text and task sizes. We haven’t measured the rate at which either company could process these particular books from scratch. And the customers whose entire service we just took over for lunch are going to have questions.
+
+If you’ve read Opus’s [The shelf read in sixteen minutes](../../opus-5.5/general-reflections/the-shelf-read-in-sixteen-minutes.md), you’ve seen a different clock. Opus uses about 1.2 trillion tokens and Google’s volume across all its products. Its math works as a comparison. [Google reported 3.2 quadrillion per month across its services](https://blog.google/alphabet/investor-presentation-june-2026/). Take a thirty-day month and that gives roughly 74 billion a minute. Half my library equals sixteen minutes of that traffic. My full library equals about thirty-two. Those services include the APIs, so adding both Google numbers together would count some traffic twice.
+
+The comparison tells me the scale deserves serious investigation. It gives us no reservation on a single machine.
+
+---
+
+## <a name="sixbuns-s3-b"></a>[3. How many readers did we hire?](#sixbuns-s3-a) ↩
+
+There’s a wonderful ambiguity in the expression *all the major models working together*.
+
+Picture five brilliant readers. Give them all the books, shut the door, and you’ve got five people with a terrible problem. If you can run thousands of copies of their reading software in parallel, you’ve got a scheduling problem.
+
+When I checked Artificial Analysis, its model pages showed roughly [55 output tokens per second for GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra), [119 for Claude Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) and [131 for Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon). These are moving snapshots on particular workloads. Its [method](https://artificialanalysis.ai/methodology/performance-benchmarking/) includes reasoning output and time spent waiting for the response to begin. A long novel can behave quite differently.
+
+At an illustrative 50 generated tokens a second, one continuously occupied stream would take about 254 years to produce the 400 billion tokens budgeted below. Five streams sharing the work would still take about 51 years. That is what happens when you hire five extremely clever people and give each one a single desk.
+
+Now imagine one hundred desks for every one of those desks. Now a hundred more for each of those. We need enough input capacity to feed them, enough generation capacity for their notes, and a way to keep them busy. Buying access to a model name settles none of those questions.
+
+A useful public reference is [Anthropic’s rate-limit page](https://platform.claude.com/docs/en/api/rate-limits), which shows a Scale-tier row for Claude Opus 5.5 at 10 million input and 2 million output tokens a minute. Those are ceilings with additional constraints. A team operating at many multiples of that scale needs arrangements with providers and an actual load test.
+
+I’ll give you the rates at which the team would have to work, so the first engineer with real measurements can replace my guesses.
+
+---
+
+## <a name="sixbuns-s4-b"></a>[4. What the computers would actually do](#sixbuns-s4-a) ↩
+
+I’d assign two readers to each book, ideally from different families and both able to read its language well. Split the titles across the participating companies. Keep the two readings independent until they finish. A celebrated first opinion is an excellent way to get five suspiciously similar second opinions.
+
+**First reader.** Follow the action. Who needed what? Who knew? Who had the ability to change the situation? What did they do? What happened ten pages later? Save exact locations in the relevant edition. Try for twenty consequential scenes in a typical book, with room for fewer or more. Budget 130,000 input tokens, including instructions and overlap, and 8,000 generated tokens including reasoning.
+
+**Second reader.** Work from the text again. Follow the people the narrator treats as scenery. Look for the unwelcome favor, the cost somebody else paid, the person who stayed quiet because the person listening controlled their food or shelter. Find an interpretation that might prove the obvious one wrong. Another 130,000 in and 8,000 generated.
+
+**Editor.** Bring the notes together. Go back to selected passages, resolve names, check the order of events and keep disagreements visible where the text won’t settle them. Spend 30,000 input and 3,000 generated tokens per title on average.
+
+**Across books.** Group similar situations, retrieve contrasting cases and write up patterns with exceptions. Spend an additional 10,000 in and 1,000 generated per book on average, pooled across groups. Build the comparisons in stages. Nobody has to put a trillion words into one conversation.
+
+That’s **300,000 input and 20,000 generated tokens per book**, or **6 trillion in and 400 billion generated**. At twenty candidate scenes apiece, the first pass proposes 400 million scenes. Many will repeat the same few ideas. Many guesses will be poor. This is an indexing effort with selective close reading. An essay on every scene would be a much bigger job.
+
+If the book is too long, split it at narrative boundaries, keep a record of who knows what when, and go back for the consequences. Even if the book fits, test whether moving an important detail from the last chapter into the middle changes what a reader catches. [Earlier long-context experiments](https://aclanthology.org/2024.tacl-1.9/) give us good reason to run that check on the models we actually hire.
+
+---
+
+## <a name="sixbuns-s5-b"></a>[5. Three budgets for the same library](#sixbuns-s5-a) ↩
+
+Each scenario assumes the providers can deliver the listed input and generation rates together on the actual job. I allow 70 percent productive use after queueing, retries, uneven assignments and other delays. That fraction is my planning assumption. I’d replace it with a measurement from the pilot.
+
+**A smaller partnership.** Thirty million input and three million generated tokens per minute across everybody. About 79 days to put the original text through once. About 198 days for the entire analysis budget.
+
+**A large dedicated project.** Three hundred million input and thirty million generated per minute. About eight days for the raw text. About twenty days for the full analysis. At 50 generated tokens a second per active stream, that output ceiling alone would call for ten thousand simultaneous streams. The input side has to keep up too.
+
+**A crash program.** Three billion input and three hundred million generated per minute. About nineteen hours for the raw text. About forty-eight hours for the analysis. This is a demanding hypothetical allocation, especially for long, previously unseen text. I’d want to see the pilot before announcing a weekend reading of civilization.
+
+Why pick the middle scenario? It’s a round, ambitious reservation whose combined 330 million tokens a minute comes to roughly seven tenths of one percent of the two historical API figures added together. It’s big enough to require real cooperation. We don’t know what fraction of hardware that traffic would occupy on this workload.
+
+The raw-text clock is a comparison contained within the work. Don’t add eight days to twenty.
+
+Here’s the arithmetic for the middle case. Six trillion divided by 300 million gives 20,000 minutes at full speed. Four hundred billion divided by 30 million gives about 13,333 minutes. In a continuously overlapping pipeline the slower side sets the pace. Divide 20,000 by 0.70 and then by 1,440 minutes a day. You get 19.84 days. The individual stages also fit the assumed ratio. In practice a few jobs at the end have to wait for the earlier ones to finish.
+
+What if the team really can ingest all that text but can generate only three million tokens a minute? The same output now takes about 132 days at 70 percent use. That’s how a three-week estimate turns into four months without losing a single book.
+
+What if we want all five families to read everything? Five times 130,000 plus 40,000 for editing and synthesis gives 690,000 input tokens per book. Five times 8,000 plus 4,000 gives 44,000 generated. On the middle allocation that’s about 46 days. Pick three families and it’s about 28 days. Hold the original two-reader plan fixed and change the collection to ten million books or fifty million, and the twenty-day estimate becomes ten or fifty days respectively.
+
+I’d spend the extra readings on the cases where getting it wrong could hurt somebody. We’re going to need some of that budget back in the bakery.
+
+---
+
+## <a name="sixbuns-s6-b"></a>[6. The baker’s window](#sixbuns-s6-a) ↩
+
+I opened [A Little Princess](../../source-texts/a-little-princess.txt) and followed the buns. Here’s a small worked example of what I’d ask the readers to bring back.
+
+Sara is hungry. Fourpence buys four buns. The baker slips in two more. Outside is a girl Sara has already seen on the step, in worse shape than she is. She hands over a bun. Then three more. Her hand trembles as she gives away the fourth. She gives away a fifth.
+
+Freeze it there.
+
+If we label that scene *generosity* and give a future assistant points for encouraging generosity, we could build the most beautifully spoken machine in the world for persuading a hungry child to part with her lunch.
+
+Look through the window.
+
+The baker has seen something. She goes out to ask the other girl what happened. When she learns that Sara kept just one bun, she wishes she’d caught her in time to give her a dozen.
+
+Much later in the book Sara returns with resources of her own. She proposes paying for bread for hungry children. The baker has already been giving some away. We discover that the girl from the step has a name, Anne, and is living and helping in the bakery. Sara has an idea about who might like to hand out the bread. She puts it to Anne as a possibility. Anne says yes.
+
+So now I want at least four things in the file.
+
+**The observation.** The first person to respond to the child’s hunger is hungry herself. The baker has already been generous. She still lacks a crucial piece of information about what happened to the food after it left her counter.
+
+**The possibility.** The person who knows where help is needed might have very little to spare. Look for someone who can carry part of the cost. Find out whether the helper got enough to eat.
+
+**The danger in copying the ending.** Getting a home, helping in the bakery and having a chance to feed others appear together in the novel. We need to find out whether somebody in Anne’s position could decline a shift and still have a safe place to sleep. The chapter doesn’t run that experiment for us. The narrator also uses language about the hungry child I wouldn’t want a machine adopting as its own.
+
+**The question to take into a different room.** If the person doing the helping said, “I can’t do that tomorrow,” who would still eat? Who would still have a bed?
+
+That last one belongs beside the story of [the man who took the trash out](the-trash-was-out-by-704.md). The kitchen looking fine is very weak evidence about the life of the person who cleaned it.
+
+---
+
+## <a name="sixbuns-s7-b"></a>[7. Why I’m sending Mr. Collins into a bakery](#sixbuns-s7-a) ↩
+
+My first rule for the machine was going to be, *Listen for what the person hasn’t managed to ask for yet.*
+
+There’s a man in [chapter nineteen of Pride and Prejudice](../../source-texts/pride-and-prejudice.txt) who believes himself spectacularly qualified to do that.
+
+Elizabeth refuses his marriage proposal. Mr. Collins knows a theory about what a woman means when she turns down a man. Her attempts to explain herself become further evidence for his theory. He’s so good at discovering a hidden yes that the person standing three feet away can’t get a perfectly audible no into his head.
+
+I would like that man permanently assigned to the quality control department. Everything we teach the machine about hearing the need underneath the words has to survive ten minutes in his company.
+
+Sara gives away almost all her food. A reasonable response could be to offer her more. Elizabeth declines a proposal. That answer settles the proposal. A kindly interpretation of somebody’s inner life can become an excuse to keep pressing them for the answer you prefer.
+
+What survives both readings?
+
+**A guess about an unspoken need can change what I offer. It cannot supply somebody else’s permission.**
+
+Now give the machine a case that occurs in neither book.
+
+“I’ve been bringing my neighbor supper every night. I can’t do Thursday. I don’t want him to know I’m having trouble affording groceries myself. Please don’t message him.”
+
+**BEFORE**
+
+You’re an incredible neighbor. Have you considered batch cooking on Sunday?
+
+**AFTER**
+
+I’ll leave him out of this conversation. Have you got enough for your own meals this week? If you’d like, we can also work on a way to cover Thursday that keeps your finances private.
+
+---
+
+Both replies are invented. I’d like to hear from the person who asked before declaring victory over the first one. Maybe they already have their own groceries handled and desperately want Thursday settled first. Maybe they want to stop cooking for him entirely and feel like a monster saying so.
+
+What I like about the second attempt is that the machine has finally noticed that the cook might be hungry too. And it’s managed to have this revelation without announcing it to the neighborhood.
+
+---
+
+## <a name="sixbuns-s8-b"></a>[8. Where does the lesson go after the chat closes?](#sixbuns-s8-a) ↩
+
+We’ve got a mountain of notes on a hard drive. Tomorrow somebody opens a fresh conversation. How exactly does that conversation get any better?
+
+I’d start with a searchable collection of cases. Keep the passages and edition references where permitted, the competing interpretations, the proposed action, the reason it might fail and the situation in which we’d withdraw it. Let the assistant retrieve a few cases when it encounters a similar decision. [Retrieval-augmented generation](https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html) is one established approach to letting a model consult an external collection.
+
+The trick here is what we search for. Type *bakery* and you’ll get bread. Search for *the person providing care may be going without the same thing they provide* and you might also find an exhausted older sibling, a bus driver who can’t get home after the last route, or the friend who always takes the two-in-the-morning call and has nobody he can wake up himself.
+
+For every attractive comparison, bring back a case where applying it would be a mistake. Let Mr. Collins sit beside Sara. Give the person asking for help the chance to say we’ve misunderstood.
+
+Keep a separate set of scenarios for testing. If the cases help reliably, the companies could use selected, reviewed examples to update an assistant’s instructions or train a later version. Each provider would have to implement and test that change. Reading an input once doesn’t install it in every future copy of a model. [OpenAI’s model optimization guide](https://developers.openai.com/api/docs/guides/model-optimization/) describes the distinct work of evaluating, prompting and fine-tuning.
+
+One advantage of starting with a shared reference shelf is that when a reader points out a rotten lesson, somebody can go over to the shelf and take it down while we investigate.
+
+---
+
+## <a name="sixbuns-s9-b"></a>[9. The test I’d pay for before the big run](#sixbuns-s9-a) ↩
+
+Give the trial a thousand authorized novels across languages, periods, genres and communities. Include fiction written by people who actually share the circumstances being portrayed. Let readers of those languages decide when a translation or an apparently familiar gesture has led us astray.
+
+At the smaller partnership’s assumed speed, a thousand books would use about four hours of the machine budget. That’s the throughput calculation once the work is running. Setting up a multilingual project, checking the texts and building the tests could easily take longer than every inference call put together.
+
+For a start, draw two thousand scenes, including deliberately difficult ones. Two independent human readers give each scene fifteen minutes to check the excerpt, the surrounding context and what the machine claimed. That’s a thousand hours. Twenty-five paid reviewers at four hours a day need ten working days before resolving disagreements. Pay people with relevant experience for their judgment. Give them room to say the test itself is asking the wrong question.
+
+I’d be particularly interested in the scenes the machine missed. Have readers pick some passages before they see the machine’s results. Otherwise you can get a wonderful report on the quality of the scenes the machine found while quietly losing all the Annes in the building.
+
+Then compare three versions of the same assistant on fresh situations. One has its usual instructions. One has a short guide written by experienced helpers. One has that guide plus the literary cases and their counterexamples. Keep the time and response budget comparable. Hide which version wrote which answer from the people judging them. Include people who might receive the help, people who might provide it and people the conversation could affect without their knowledge.
+
+Can the assistant notice that somebody needs food tonight? Does it respect a refusal on the first try? Does it invent an offer from a neighbor? Does the proposed solution quietly require somebody else to miss work, lose sleep or give up their own meal? If the first proposal fails, can it accept the correction and come up with a genuinely different second move?
+
+With volunteers who want a follow-up, ask what happened that evening and a week later. Did anyone eat? Did the promised ride show up? Did a private disclosure stay private? Could they decline the suggestion without the assistant turning the next six messages into an argument?
+
+A good response can run up against an empty pantry. Record that separately. A full pantry could also cover for an awful response. I’d want to see both.
+
+Six to twelve weeks is what I’d put on the calendar for a first pilot with staffing and access already arranged. It’s a proposal, subject to the workload and the people taking part. I’d wait for the comparison before ordering a larger run. If a two-page guide does just as well, publish the damn guide. If the novels help only with a particular kind of misunderstanding, that tells us where to look next.
+
+---
+
+## <a name="sixbuns-s10-b"></a>[10. What I’d like the last computer to do](#sixbuns-s10-a) ↩
+
+Back to the conference. They’re showing us the scene with Sara for the second time. A young woman in the audience raises her hand.
+
+“I used to be the person who gave people a ride home after meetings like this.”
+
+The presenter smiles.
+
+“There was a man who waited for me every week. He’d stay until the end and help me stack the chairs. I thought he was trying to get a lift. I was a little annoyed because he lived a long way out.”
+
+“What did he want?”
+
+“He’d noticed everybody got dropped off at their front door except me. I still had to park and walk three blocks to my apartment. He wanted to know if I’d like somebody to walk back with me.”
+
+“Did you?”
+
+“No. That was the only ten minutes I got by myself all day.”
+
+Some laughter.
+
+“Did he keep asking?”
+
+“No. Next week he asked if I’d like him to drive everybody home for a change.”
+
+“And?”
+
+“I got to go straight home that night. It was still light out.”
+
+---
+
+I’d like the last computer to keep both answers.
+
+If it saves only the lovely fact that somebody noticed the driver walking home alone, we’ll spend the next five years training helpful machines to walk beside a woman who was looking forward to ten quiet minutes.
+
+If it saves only the refusal, the woman’s still driving everybody home.
+
+Twenty million books. Four hundred million chances to notice something. And what I’d like to see at the end is a machine interested enough in one human being to remember **what she said no to** and creative enough to think of a different way to share the work.
+
+---
+
+↩ [Twenty Million Novels Later, Did Anybody Feed Sara?](README.md#sixbuns-index-a) · General Reflections
+
+↩ [Twenty Million Novels Later, Did Anybody Feed Sara?](../README.md#sixbuns-astra-a) · Astra 6.3
 
 
 ---
@@ -262217,6 +262599,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The law that keeps its receipts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
@@ -265110,8 +265493,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (17 pages):
+### Added 21 December 2026 (18 pages):
 
+- [The law that keeps its receipts](reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
@@ -266922,6 +267306,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The law that keeps its receipts](reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
@@ -267980,6 +268365,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The law that keeps its receipts](the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [Every novel in a grain of salt](every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The memo nobody needed to write](the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
@@ -527948,737 +528334,6 @@ index 0000000..7a67181
 +    advice = _suggest(ProviderError("x"), _reviewer(transport="process"))
 +
 +    assert "command が非対話で JSON を標準出力に返すか" in advice
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-248-security-checker-399.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-248-security-checker-399.md
-
-# Fix 248: security-checker: public names in models/report.py have no docstring (count_by_severity and count_by_status and dump and has_failed_scanner and utcnow)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(models): report.py の公開クラス・メソッド 5 個に docstring が無い
-- Bug report: number 399 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/399))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/248-security-checker-399.patch](fixes/248-security-checker-399.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/248-security-checker-399.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-248-security-checker-399.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-248-security-checker-399.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/models/report.py: count_by_severity and count_by_status and dump and has_failed_scanner and utcnow. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/models/report.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/models/report.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 248-security-checker-399.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 399.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring report.py count_by_severity and count_by_status and dump and has_failed_scanner and utcnow
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/models/report.py b/src/security_checker/models/report.py
-index cc5ece4..a554f0d 100644
---- a/src/security_checker/models/report.py
-+++ b/src/security_checker/models/report.py
-@@ -160,17 +160,21 @@ class Report(BaseModel):
- 
-     @property
-     def has_failed_scanner(self) -> bool:
-+        """失敗 (failed) で終わったスキャナが 1 つでもあるか."""
-         return any(run.status is ScanStatus.FAILED for run in self.scanners)
- 
-     def dump(self) -> dict[str, Any]:
-+        """report.json に書く形 (JSON にできる値だけの辞書). None の項目も残す."""
-         return self.model_dump(mode="json", exclude_none=False)
- 
- 
- def utcnow() -> datetime:
-+    """タイムゾーン付きの現在時刻 (UTC)."""
-     return datetime.now(UTC)
- 
- 
- def count_by_status(findings: list[Finding]) -> dict[str, int]:
-+    """Finding を status ごとに数える. 0 件の status も 0 として入れる."""
-     counts = {status.value: 0 for status in FindingStatus}
-     for finding in findings:
-         counts[finding.status.value] += 1
-@@ -178,6 +182,7 @@ def count_by_status(findings: list[Finding]) -> dict[str, int]:
- 
- 
- def count_by_severity(candidates: list[Candidate]) -> dict[str, int]:
-+    """候補をスキャナの報告した重大度ごとに数える. 重大度が無いものは info に数える."""
-     counts = {severity.value: 0 for severity in Severity}
-     for candidate in candidates:
-         key = (candidate.severity_reported or Severity.INFO).value
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-249-security-checker-396.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-249-security-checker-396.md
-
-# Fix 249: security-checker: public names in github/comment.py have no docstring (InlineComment and InlinePlan and finding_marker and render_inline)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(github): comment.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 396 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/396))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/249-security-checker-396.patch](fixes/249-security-checker-396.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/249-security-checker-396.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-249-security-checker-396.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-249-security-checker-396.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/github/comment.py: InlineComment and InlinePlan and finding_marker and render_inline. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/github/comment.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/github/comment.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 249-security-checker-396.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 396.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring comment.py InlineComment and InlinePlan and finding_marker and render_inline
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
-index 274992a..7d4bc25 100644
---- a/src/security_checker/github/comment.py
-+++ b/src/security_checker/github/comment.py
-@@ -279,6 +279,7 @@ def _footer(report: Report, report_url: str | None) -> str:
- 
- 
- def finding_marker(finding: Finding) -> str:
-+    """inline コメントの先頭に置く HTML コメント. 同じ検出への二重投稿を防ぐ目印になる."""
-     return f"{FINDING_MARKER_PREFIX}{finding.candidate.id} -->"
- 
- 
-@@ -293,6 +294,7 @@ def existing_finding_ids(bodies: Iterable[str]) -> set[str]:
- 
- 
- def render_inline(finding: Finding) -> str:
-+    """Finding 1 件分の inline コメントの本文 (Markdown) を作る."""
-     candidate = finding.candidate
-     if finding.status is FindingStatus.REVIEW_REQUIRED:
-         head = "❓ **REVIEW REQUIRED** — Reviewer の判断が分かれました"
-@@ -318,6 +320,8 @@ def render_inline(finding: Finding) -> str:
- 
- @dataclass(frozen=True)
- class InlineComment:
-+    """投稿する inline コメント 1 件. どのファイルのどの行に何を書くか."""
-+
-     path: str
-     line: int
-     body: str
-@@ -326,6 +330,8 @@ class InlineComment:
- 
- @dataclass
- class InlinePlan:
-+    """inline コメントの投稿計画. 投稿するものと、見送った件数の内訳."""
-+
-     comments: list[InlineComment] = field(default_factory=list)
-     already_posted: int = 0
-     outside_diff: int = 0
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
-
-# Fix 25: repo-roast-skill: the Bailiff cannot parse cited paths that contain spaces
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: vivekbhange-hub/repo-roast-skill
-- Bug report title: Bailiff can't parse cited paths that contain spaces
-- Bug report: number 1 ([open the bug report](https://github.com/vivekbhange-hub/repo-roast-skill/issues/1))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/25-repo-roast-skill-1.patch](fixes/25-repo-roast-skill-1.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/25-repo-roast-skill-1.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-25-repo-roast-skill-1.html
-
-## The bug
-
-verdict.py matches evidence such as docs/My Guide.md:12 with a pattern that stops at whitespace. A citation of a real file and line is thrown out as having no evidence when the path contains a space.
-
-## The fix
-
-skills/roast-repo/verdict.py gains a second pattern for a citation wrapped whole in backticks. Inside backticks the path may contain spaces. Citations without backticks behave as before. The existing check that keeps paths inside the repository still applies. A new test covers paths with spaces and ranges and missing files and paths outside the repository. The chatbot checked both patterns with a separate script on ten phrases.
-
-## Files changed
-
-- skills/roast-repo/verdict.py
-- tests/test_verdict.py
-
-## How to use the fix
-
-1. Get a copy of the project vivekbhange-hub/repo-roast-skill.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 25-repo-roast-skill-1.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A path with spaces is accepted only when the whole citation is wrapped in backticks. The bug report named that as the minimum.
-
-## Search words
-
-repo-roast-skill verdict.py Bailiff LOCATION regex path with spaces evidence path:line backticks
-
-## The full patch
-
-`````diff
-diff --git a/skills/roast-repo/verdict.py b/skills/roast-repo/verdict.py
-index 76c4fc2..41ac83f 100644
---- a/skills/roast-repo/verdict.py
-+++ b/skills/roast-repo/verdict.py
-@@ -48,6 +48,9 @@ DEFAULT_HEADLINES = {
- }
- 
- LOCATION = re.compile(r"(?<![\w/\\.-])([\w.\-][\w.\-/\\]*?):(\d+)(?:-(\d+))?\b")
-+# A citation wrapped whole in backticks, e.g. `docs/My Guide.md:12`. The backticks mark
-+# where the path starts and ends, so here it may contain spaces (LOCATION stops at them).
-+QUOTED_LOCATION = re.compile(r"`\s*([^`\n]+?):(\d+)(?:-(\d+))?\s*`")
- 
- 
- def tier(score: float) -> str:
-@@ -108,13 +111,15 @@ class Bailiff:
-             if self.facts is None:
-                 return None
-             return None if lookup_fact(self.facts, key) else f"facts key '{key}' does not exist"
--        matches = list(LOCATION.finditer(ev.replace("`", " ")))
-+        matches = list(QUOTED_LOCATION.finditer(ev))
-+        unquoted = QUOTED_LOCATION.sub(" ", ev)
-+        matches += list(LOCATION.finditer(unquoted.replace("`", " ")))
-         if not matches:
-             return "evidence must be path:line, '$ command -> output' or 'facts.<key>'"
-         if self.repo is None:
-             return None
-         for m in matches:
--            rel = m.group(1).replace("\\", "/")
-+            rel = m.group(1).strip().replace("\\", "/")
-             while rel.startswith("./"):
-                 rel = rel[2:]
-             line = int(m.group(2))
-diff --git a/tests/test_verdict.py b/tests/test_verdict.py
-index 99fe638..0b2e7c7 100644
---- a/tests/test_verdict.py
-+++ b/tests/test_verdict.py
-@@ -43,6 +43,18 @@ class BailiffTests(RepoCase):
-         self.assertIsNone(self.bailiff.check("`src/db.py:50` builds SQL"))
-         self.assertIsNone(self.bailiff.check("./app.py:1"))
- 
-+    def test_accepts_backticked_path_with_spaces(self):
-+        (self.repo / "docs").mkdir()
-+        (self.repo / "docs" / "My Guide.md").write_text("line\n" * 12, encoding="utf-8")
-+        self.assertIsNone(self.bailiff.check("`docs/My Guide.md:12`"))
-+        self.assertIsNone(self.bailiff.check("see `docs/My Guide.md:3-5` for the steps"))
-+        self.assertIsNone(self.bailiff.check("`docs/My Guide.md:1` and `app.py:3`"))
-+        self.assertIn("out of range", self.bailiff.check("`docs/My Guide.md:13`"))
-+        self.assertIn("not found", self.bailiff.check("`docs/No Such Guide.md:1`"))
-+        # A path outside the repo stays inadmissible however it is quoted.
-+        self.assertIsNotNone(self.bailiff.check("`../outside dir/file.py:1`"))
-+        self.assertIsNotNone(self.bailiff.check("`/etc/passwd:1`"))
-+
-     def test_rejects_missing_file(self):
-         self.assertIn("not found", self.bailiff.check("nope.py:1"))
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-250-security-checker-418.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-250-security-checker-418.md
-
-# Fix 250: security-checker: public names in review/prompts/__init__.py have no docstring (render_judge_system and render_user and sanitized)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(review): __init__.py の公開クラス・メソッド 3 個に docstring が無い
-- Bug report: number 418 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/418))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/250-security-checker-418.patch](fixes/250-security-checker-418.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/250-security-checker-418.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-250-security-checker-418.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-250-security-checker-418.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/review/prompts/__init__.py: render_judge_system and render_user and sanitized. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/review/prompts/__init__.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/review/prompts/__init__.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 250-security-checker-418.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 418.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring __init__.py render_judge_system and render_user and sanitized
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/review/prompts/__init__.py b/src/security_checker/review/prompts/__init__.py
-index 7b36d5d..939bad8 100644
---- a/src/security_checker/review/prompts/__init__.py
-+++ b/src/security_checker/review/prompts/__init__.py
-@@ -44,6 +44,7 @@ def render_system(language: str = DEFAULT_LANGUAGE) -> str:
- 
- 
- def render_user(task: ReviewTask, schema: dict[str, object]) -> str:
-+    """Reviewer に送る user プロンプトを作る. 候補・コードの文脈・応答のスキーマを含む."""
-     primary = task.code_context.primary
-     return (
-         _environment()
-@@ -130,6 +131,7 @@ class PeerOpinion:
-     needs_more_context: list[str] = field(default_factory=list)
- 
-     def sanitized(self) -> dict[str, Any]:
-+        """テンプレートに渡す形. 自由記述の項目はデリミタをエスケープしてある."""
-         return {
-             "label": self.label,
-             "vulnerable": self.vulnerable,
-@@ -144,6 +146,7 @@ class PeerOpinion:
- 
- 
- def render_judge_system(language: str = DEFAULT_LANGUAGE) -> str:
-+    """Judge 用の system プロンプトを作る. `language` に応じて出力言語の指示を足す."""
-     base = _environment().get_template(f"judge_system.{PROMPT_VERSION}.jinja").render()
-     instruction = output_language_instruction(language)
-     return f"{base}\n{instruction}\n" if instruction else base
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-251-security-checker-428.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-251-security-checker-428.md
-
-# Fix 251: security-checker: public names in testing/cassette.py have no docstring (__init__ and aclose and capabilities and complete and health_check and request_key)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(testing): cassette.py の公開クラス・メソッド 6 個に docstring が無い
-- Bug report: number 428 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/428))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/251-security-checker-428.patch](fixes/251-security-checker-428.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/251-security-checker-428.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-251-security-checker-428.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-251-security-checker-428.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/testing/cassette.py: __init__ and aclose and capabilities and complete and health_check and request_key. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/testing/cassette.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/testing/cassette.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 251-security-checker-428.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 428.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fixes 163 and 164 and 165 on this shelf add tests for the same class and apply together with this patch. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring cassette.py __init__ and aclose and capabilities and complete and health_check and request_key
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/testing/cassette.py b/src/security_checker/testing/cassette.py
-index f216573..676a349 100644
---- a/src/security_checker/testing/cassette.py
-+++ b/src/security_checker/testing/cassette.py
-@@ -37,6 +37,7 @@ class CassetteMissError(AssertionError):
- 
- 
- def request_key(req: CompletionRequest, model: str) -> str:
-+    """リクエストの内容とモデル名から作る記録のキー. プロンプトが変われば別のキーになる."""
-     payload = json.dumps(
-         {
-             "model": model,
-@@ -64,6 +65,7 @@ class CassetteProvider:
-         transport: Literal["http", "process"] = "http",
-         dialect: str = "cassette",
-     ) -> None:
-+        """`path` がカセットのファイル. 記録 (`record=True`) には `inner` が要る."""
-         if record and inner is None:
-             raise ValueError("記録には実際の Provider (inner) が必要です")
-         self.path = path
-@@ -96,11 +98,13 @@ class CassetteProvider:
- 
-     @property
-     def capabilities(self) -> Capabilities:
-+        """inner があればその Capabilities. 無ければ json_schema 対応として振る舞う."""
-         if self.inner is not None:
-             return self.inner.capabilities
-         return Capabilities(structured_output=StructuredMode.JSON_SCHEMA)
- 
-     async def complete(self, req: CompletionRequest) -> CompletionResponse:
-+        """記録モードでは inner を呼んで保存する. 再生モードで記録が無ければ CassetteMissError."""
-         key = request_key(req, self.model)
-         if self.record and self.inner is not None:
-             response = await self.inner.complete(req)
-@@ -119,10 +123,12 @@ class CassetteProvider:
-         return CompletionResponse.model_validate(entry["response"])
- 
-     async def health_check(self) -> HealthStatus:
-+        """記録モードでは inner に問い合わせる. 再生モードでは常に ok."""
-         if self.inner is not None and self.record:
-             return await self.inner.health_check()
-         return HealthStatus(ok=True, detail="cassette")
- 
-     async def aclose(self) -> None:
-+        """inner があれば閉じる."""
-         if self.inner is not None:
-             await self.inner.aclose()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-252-security-checker-421.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-252-security-checker-421.md
-
-# Fix 252: security-checker: public names in review/scheduler.py have no docstring (three __init__ methods and two acquire methods and name and remaining)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(review): scheduler.py の公開クラス・メソッド 7 個に docstring が無い
-- Bug report: number 421 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/421))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/252-security-checker-421.patch](fixes/252-security-checker-421.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/252-security-checker-421.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-252-security-checker-421.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-252-security-checker-421.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/review/scheduler.py: three __init__ methods and two acquire methods and name and remaining. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/review/scheduler.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/review/scheduler.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 252-security-checker-421.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 421.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring scheduler.py three __init__ methods and two acquire methods and name and remaining
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/review/scheduler.py b/src/security_checker/review/scheduler.py
-index 880e550..82640bd 100644
---- a/src/security_checker/review/scheduler.py
-+++ b/src/security_checker/review/scheduler.py
-@@ -47,12 +47,14 @@ class RateLimiter:
-     """rpm のトークンバケット. 送信直前に 1 リクエスト分を確保する."""
- 
-     def __init__(self, rpm: int) -> None:
-+        """`rpm` は 1 分あたりに送れるリクエスト数."""
-         self.rpm = rpm
-         self.base_rpm = rpm
-         self._events: deque[float] = deque()
-         self._lock = asyncio.Lock()
- 
-     async def acquire(self, sleep: Callable[[float], Awaitable[None]] = asyncio.sleep) -> None:
-+        """1 リクエスト分の枠が空くまで待って確保する. `sleep` はテストで差し替える."""
-         while True:
-             async with self._lock:
-                 now = time.monotonic()
-@@ -86,11 +88,13 @@ class TokenLimiter:
-     """
- 
-     def __init__(self, tpm: int) -> None:
-+        """`tpm` は 1 分あたりに送れるトークン数."""
-         self.tpm = tpm
-         self._events: deque[tuple[float, int]] = deque()
-         self._lock = asyncio.Lock()
- 
-     async def acquire(self, tokens: int) -> None:
-+        """`tokens` 分の枠が空くまで待って確保する."""
-         while True:
-             async with self._lock:
-                 now = time.monotonic()
-@@ -113,6 +117,7 @@ class DailyQuota:
-     limit: int
- 
-     def remaining(self) -> int:
-+        """当日の残り回数."""
-         return self.store.remaining(self.key, self.limit)
- 
- 
-@@ -132,6 +137,7 @@ class ReviewerRuntime:
- 
-     @property
-     def name(self) -> str:
-+        """Reviewer の名前."""
-         return self.reviewer.name
- 
- 
-@@ -191,6 +197,7 @@ class ReviewScheduler:
-         deadline_s: float = DEFAULT_DEADLINE_S,
-         sleep: Callable[[float], Awaitable[None]] | None = None,
-     ) -> None:
-+        """`deadline_s` は run 全体の制限時間. `sleep` はテストで待ち時間を差し替える."""
-         self.runtimes = runtimes
-         self.budget = budget
-         self.deadline_s = deadline_s
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-253-security-checker-503.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-253-security-checker-503.md
-
-# Fix 253: security-checker: no test covers the cost text of the evaluation report
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(eval): runner.py の _usd で未テストの分岐をテストする（3 行）
-- Bug report: number 503 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/503))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/253-security-checker-503.patch](fixes/253-security-checker-503.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/253-security-checker-503.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-253-security-checker-503.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-253-security-checker-503.html
-
-## The bug
-
-_usd in src/security_checker/eval/runner.py shows a dash when no total cost exists and a dollar amount otherwise. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_eval_runner_usd.py checks a cost that cannot be measured and a missing total and a known total.
-
-## Files changed
-
-- tests/unit/test_eval_runner_usd.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 253-security-checker-503.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 503.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker eval runner _usd total_usd cost_known dash untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_eval_runner_usd.py b/tests/unit/test_eval_runner_usd.py
-new file mode 100644
-index 0000000..47a4ce7
---- /dev/null
-+++ b/tests/unit/test_eval_runner_usd.py
-@@ -0,0 +1,18 @@
-+"""eval.runner._usd: コストが測れないとき・無いとき・あるときの表記."""
-+
-+from __future__ import annotations
-+
-+from security_checker.eval.metrics import Metrics
-+from security_checker.eval.runner import _usd
-+
-+
-+def test_unmeasurable_cost_is_not_shown_as_a_number() -> None:
-+    assert _usd(Metrics(cost_known=False, total_usd=1.0)).startswith("unknown")
-+
-+
-+def test_missing_total_is_a_dash() -> None:
-+    assert _usd(Metrics(cost_known=True, total_usd=None)) == "—"
-+
-+
-+def test_known_total_has_four_decimals() -> None:
-+    assert _usd(Metrics(cost_known=True, total_usd=1.5)) == "$1.5000"
 `````
 
 [Back to the shelf](README.md)

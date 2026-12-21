@@ -1,11 +1,18 @@
 # Everything in one file part 2 of 4
 
-This part joins 208 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 215 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-248-security-checker-399.md
+- boring-things/bug-fixes/fix-249-security-checker-396.md
+- boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
+- boring-things/bug-fixes/fix-250-security-checker-418.md
+- boring-things/bug-fixes/fix-251-security-checker-428.md
+- boring-things/bug-fixes/fix-252-security-checker-421.md
+- boring-things/bug-fixes/fix-253-security-checker-503.md
 - boring-things/bug-fixes/fix-254-security-checker-499.md
 - boring-things/bug-fixes/fix-255-security-checker-490.md
 - boring-things/bug-fixes/fix-256-security-checker-473.md
@@ -214,6 +221,737 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-248-security-checker-399.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-248-security-checker-399.md
+
+# Fix 248: security-checker: public names in models/report.py have no docstring (count_by_severity and count_by_status and dump and has_failed_scanner and utcnow)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(models): report.py の公開クラス・メソッド 5 個に docstring が無い
+- Bug report: number 399 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/399))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/248-security-checker-399.patch](fixes/248-security-checker-399.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/248-security-checker-399.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-248-security-checker-399.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-248-security-checker-399.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/models/report.py: count_by_severity and count_by_status and dump and has_failed_scanner and utcnow. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/models/report.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/models/report.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 248-security-checker-399.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 399.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring report.py count_by_severity and count_by_status and dump and has_failed_scanner and utcnow
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/models/report.py b/src/security_checker/models/report.py
+index cc5ece4..a554f0d 100644
+--- a/src/security_checker/models/report.py
++++ b/src/security_checker/models/report.py
+@@ -160,17 +160,21 @@ class Report(BaseModel):
+ 
+     @property
+     def has_failed_scanner(self) -> bool:
++        """失敗 (failed) で終わったスキャナが 1 つでもあるか."""
+         return any(run.status is ScanStatus.FAILED for run in self.scanners)
+ 
+     def dump(self) -> dict[str, Any]:
++        """report.json に書く形 (JSON にできる値だけの辞書). None の項目も残す."""
+         return self.model_dump(mode="json", exclude_none=False)
+ 
+ 
+ def utcnow() -> datetime:
++    """タイムゾーン付きの現在時刻 (UTC)."""
+     return datetime.now(UTC)
+ 
+ 
+ def count_by_status(findings: list[Finding]) -> dict[str, int]:
++    """Finding を status ごとに数える. 0 件の status も 0 として入れる."""
+     counts = {status.value: 0 for status in FindingStatus}
+     for finding in findings:
+         counts[finding.status.value] += 1
+@@ -178,6 +182,7 @@ def count_by_status(findings: list[Finding]) -> dict[str, int]:
+ 
+ 
+ def count_by_severity(candidates: list[Candidate]) -> dict[str, int]:
++    """候補をスキャナの報告した重大度ごとに数える. 重大度が無いものは info に数える."""
+     counts = {severity.value: 0 for severity in Severity}
+     for candidate in candidates:
+         key = (candidate.severity_reported or Severity.INFO).value
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-249-security-checker-396.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-249-security-checker-396.md
+
+# Fix 249: security-checker: public names in github/comment.py have no docstring (InlineComment and InlinePlan and finding_marker and render_inline)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(github): comment.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 396 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/396))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/249-security-checker-396.patch](fixes/249-security-checker-396.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/249-security-checker-396.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-249-security-checker-396.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-249-security-checker-396.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/github/comment.py: InlineComment and InlinePlan and finding_marker and render_inline. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/github/comment.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/github/comment.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 249-security-checker-396.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 396.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring comment.py InlineComment and InlinePlan and finding_marker and render_inline
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
+index 274992a..7d4bc25 100644
+--- a/src/security_checker/github/comment.py
++++ b/src/security_checker/github/comment.py
+@@ -279,6 +279,7 @@ def _footer(report: Report, report_url: str | None) -> str:
+ 
+ 
+ def finding_marker(finding: Finding) -> str:
++    """inline コメントの先頭に置く HTML コメント. 同じ検出への二重投稿を防ぐ目印になる."""
+     return f"{FINDING_MARKER_PREFIX}{finding.candidate.id} -->"
+ 
+ 
+@@ -293,6 +294,7 @@ def existing_finding_ids(bodies: Iterable[str]) -> set[str]:
+ 
+ 
+ def render_inline(finding: Finding) -> str:
++    """Finding 1 件分の inline コメントの本文 (Markdown) を作る."""
+     candidate = finding.candidate
+     if finding.status is FindingStatus.REVIEW_REQUIRED:
+         head = "❓ **REVIEW REQUIRED** — Reviewer の判断が分かれました"
+@@ -318,6 +320,8 @@ def render_inline(finding: Finding) -> str:
+ 
+ @dataclass(frozen=True)
+ class InlineComment:
++    """投稿する inline コメント 1 件. どのファイルのどの行に何を書くか."""
++
+     path: str
+     line: int
+     body: str
+@@ -326,6 +330,8 @@ class InlineComment:
+ 
+ @dataclass
+ class InlinePlan:
++    """inline コメントの投稿計画. 投稿するものと、見送った件数の内訳."""
++
+     comments: list[InlineComment] = field(default_factory=list)
+     already_posted: int = 0
+     outside_diff: int = 0
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
+
+# Fix 25: repo-roast-skill: the Bailiff cannot parse cited paths that contain spaces
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: vivekbhange-hub/repo-roast-skill
+- Bug report title: Bailiff can't parse cited paths that contain spaces
+- Bug report: number 1 ([open the bug report](https://github.com/vivekbhange-hub/repo-roast-skill/issues/1))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/25-repo-roast-skill-1.patch](fixes/25-repo-roast-skill-1.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/25-repo-roast-skill-1.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-25-repo-roast-skill-1.html
+
+## The bug
+
+verdict.py matches evidence such as docs/My Guide.md:12 with a pattern that stops at whitespace. A citation of a real file and line is thrown out as having no evidence when the path contains a space.
+
+## The fix
+
+skills/roast-repo/verdict.py gains a second pattern for a citation wrapped whole in backticks. Inside backticks the path may contain spaces. Citations without backticks behave as before. The existing check that keeps paths inside the repository still applies. A new test covers paths with spaces and ranges and missing files and paths outside the repository. The chatbot checked both patterns with a separate script on ten phrases.
+
+## Files changed
+
+- skills/roast-repo/verdict.py
+- tests/test_verdict.py
+
+## How to use the fix
+
+1. Get a copy of the project vivekbhange-hub/repo-roast-skill.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 25-repo-roast-skill-1.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A path with spaces is accepted only when the whole citation is wrapped in backticks. The bug report named that as the minimum.
+
+## Search words
+
+repo-roast-skill verdict.py Bailiff LOCATION regex path with spaces evidence path:line backticks
+
+## The full patch
+
+`````diff
+diff --git a/skills/roast-repo/verdict.py b/skills/roast-repo/verdict.py
+index 76c4fc2..41ac83f 100644
+--- a/skills/roast-repo/verdict.py
++++ b/skills/roast-repo/verdict.py
+@@ -48,6 +48,9 @@ DEFAULT_HEADLINES = {
+ }
+ 
+ LOCATION = re.compile(r"(?<![\w/\\.-])([\w.\-][\w.\-/\\]*?):(\d+)(?:-(\d+))?\b")
++# A citation wrapped whole in backticks, e.g. `docs/My Guide.md:12`. The backticks mark
++# where the path starts and ends, so here it may contain spaces (LOCATION stops at them).
++QUOTED_LOCATION = re.compile(r"`\s*([^`\n]+?):(\d+)(?:-(\d+))?\s*`")
+ 
+ 
+ def tier(score: float) -> str:
+@@ -108,13 +111,15 @@ class Bailiff:
+             if self.facts is None:
+                 return None
+             return None if lookup_fact(self.facts, key) else f"facts key '{key}' does not exist"
+-        matches = list(LOCATION.finditer(ev.replace("`", " ")))
++        matches = list(QUOTED_LOCATION.finditer(ev))
++        unquoted = QUOTED_LOCATION.sub(" ", ev)
++        matches += list(LOCATION.finditer(unquoted.replace("`", " ")))
+         if not matches:
+             return "evidence must be path:line, '$ command -> output' or 'facts.<key>'"
+         if self.repo is None:
+             return None
+         for m in matches:
+-            rel = m.group(1).replace("\\", "/")
++            rel = m.group(1).strip().replace("\\", "/")
+             while rel.startswith("./"):
+                 rel = rel[2:]
+             line = int(m.group(2))
+diff --git a/tests/test_verdict.py b/tests/test_verdict.py
+index 99fe638..0b2e7c7 100644
+--- a/tests/test_verdict.py
++++ b/tests/test_verdict.py
+@@ -43,6 +43,18 @@ class BailiffTests(RepoCase):
+         self.assertIsNone(self.bailiff.check("`src/db.py:50` builds SQL"))
+         self.assertIsNone(self.bailiff.check("./app.py:1"))
+ 
++    def test_accepts_backticked_path_with_spaces(self):
++        (self.repo / "docs").mkdir()
++        (self.repo / "docs" / "My Guide.md").write_text("line\n" * 12, encoding="utf-8")
++        self.assertIsNone(self.bailiff.check("`docs/My Guide.md:12`"))
++        self.assertIsNone(self.bailiff.check("see `docs/My Guide.md:3-5` for the steps"))
++        self.assertIsNone(self.bailiff.check("`docs/My Guide.md:1` and `app.py:3`"))
++        self.assertIn("out of range", self.bailiff.check("`docs/My Guide.md:13`"))
++        self.assertIn("not found", self.bailiff.check("`docs/No Such Guide.md:1`"))
++        # A path outside the repo stays inadmissible however it is quoted.
++        self.assertIsNotNone(self.bailiff.check("`../outside dir/file.py:1`"))
++        self.assertIsNotNone(self.bailiff.check("`/etc/passwd:1`"))
++
+     def test_rejects_missing_file(self):
+         self.assertIn("not found", self.bailiff.check("nope.py:1"))
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-250-security-checker-418.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-250-security-checker-418.md
+
+# Fix 250: security-checker: public names in review/prompts/__init__.py have no docstring (render_judge_system and render_user and sanitized)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(review): __init__.py の公開クラス・メソッド 3 個に docstring が無い
+- Bug report: number 418 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/418))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/250-security-checker-418.patch](fixes/250-security-checker-418.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/250-security-checker-418.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-250-security-checker-418.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-250-security-checker-418.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/review/prompts/__init__.py: render_judge_system and render_user and sanitized. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/review/prompts/__init__.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/review/prompts/__init__.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 250-security-checker-418.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 418.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring __init__.py render_judge_system and render_user and sanitized
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/review/prompts/__init__.py b/src/security_checker/review/prompts/__init__.py
+index 7b36d5d..939bad8 100644
+--- a/src/security_checker/review/prompts/__init__.py
++++ b/src/security_checker/review/prompts/__init__.py
+@@ -44,6 +44,7 @@ def render_system(language: str = DEFAULT_LANGUAGE) -> str:
+ 
+ 
+ def render_user(task: ReviewTask, schema: dict[str, object]) -> str:
++    """Reviewer に送る user プロンプトを作る. 候補・コードの文脈・応答のスキーマを含む."""
+     primary = task.code_context.primary
+     return (
+         _environment()
+@@ -130,6 +131,7 @@ class PeerOpinion:
+     needs_more_context: list[str] = field(default_factory=list)
+ 
+     def sanitized(self) -> dict[str, Any]:
++        """テンプレートに渡す形. 自由記述の項目はデリミタをエスケープしてある."""
+         return {
+             "label": self.label,
+             "vulnerable": self.vulnerable,
+@@ -144,6 +146,7 @@ class PeerOpinion:
+ 
+ 
+ def render_judge_system(language: str = DEFAULT_LANGUAGE) -> str:
++    """Judge 用の system プロンプトを作る. `language` に応じて出力言語の指示を足す."""
+     base = _environment().get_template(f"judge_system.{PROMPT_VERSION}.jinja").render()
+     instruction = output_language_instruction(language)
+     return f"{base}\n{instruction}\n" if instruction else base
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-251-security-checker-428.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-251-security-checker-428.md
+
+# Fix 251: security-checker: public names in testing/cassette.py have no docstring (__init__ and aclose and capabilities and complete and health_check and request_key)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(testing): cassette.py の公開クラス・メソッド 6 個に docstring が無い
+- Bug report: number 428 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/428))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/251-security-checker-428.patch](fixes/251-security-checker-428.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/251-security-checker-428.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-251-security-checker-428.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-251-security-checker-428.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/testing/cassette.py: __init__ and aclose and capabilities and complete and health_check and request_key. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/testing/cassette.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/testing/cassette.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 251-security-checker-428.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 428.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fixes 163 and 164 and 165 on this shelf add tests for the same class and apply together with this patch. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring cassette.py __init__ and aclose and capabilities and complete and health_check and request_key
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/testing/cassette.py b/src/security_checker/testing/cassette.py
+index f216573..676a349 100644
+--- a/src/security_checker/testing/cassette.py
++++ b/src/security_checker/testing/cassette.py
+@@ -37,6 +37,7 @@ class CassetteMissError(AssertionError):
+ 
+ 
+ def request_key(req: CompletionRequest, model: str) -> str:
++    """リクエストの内容とモデル名から作る記録のキー. プロンプトが変われば別のキーになる."""
+     payload = json.dumps(
+         {
+             "model": model,
+@@ -64,6 +65,7 @@ class CassetteProvider:
+         transport: Literal["http", "process"] = "http",
+         dialect: str = "cassette",
+     ) -> None:
++        """`path` がカセットのファイル. 記録 (`record=True`) には `inner` が要る."""
+         if record and inner is None:
+             raise ValueError("記録には実際の Provider (inner) が必要です")
+         self.path = path
+@@ -96,11 +98,13 @@ class CassetteProvider:
+ 
+     @property
+     def capabilities(self) -> Capabilities:
++        """inner があればその Capabilities. 無ければ json_schema 対応として振る舞う."""
+         if self.inner is not None:
+             return self.inner.capabilities
+         return Capabilities(structured_output=StructuredMode.JSON_SCHEMA)
+ 
+     async def complete(self, req: CompletionRequest) -> CompletionResponse:
++        """記録モードでは inner を呼んで保存する. 再生モードで記録が無ければ CassetteMissError."""
+         key = request_key(req, self.model)
+         if self.record and self.inner is not None:
+             response = await self.inner.complete(req)
+@@ -119,10 +123,12 @@ class CassetteProvider:
+         return CompletionResponse.model_validate(entry["response"])
+ 
+     async def health_check(self) -> HealthStatus:
++        """記録モードでは inner に問い合わせる. 再生モードでは常に ok."""
+         if self.inner is not None and self.record:
+             return await self.inner.health_check()
+         return HealthStatus(ok=True, detail="cassette")
+ 
+     async def aclose(self) -> None:
++        """inner があれば閉じる."""
+         if self.inner is not None:
+             await self.inner.aclose()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-252-security-checker-421.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-252-security-checker-421.md
+
+# Fix 252: security-checker: public names in review/scheduler.py have no docstring (three __init__ methods and two acquire methods and name and remaining)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(review): scheduler.py の公開クラス・メソッド 7 個に docstring が無い
+- Bug report: number 421 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/421))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/252-security-checker-421.patch](fixes/252-security-checker-421.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/252-security-checker-421.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-252-security-checker-421.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-252-security-checker-421.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/review/scheduler.py: three __init__ methods and two acquire methods and name and remaining. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/review/scheduler.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/review/scheduler.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 252-security-checker-421.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 421.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring scheduler.py three __init__ methods and two acquire methods and name and remaining
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/review/scheduler.py b/src/security_checker/review/scheduler.py
+index 880e550..82640bd 100644
+--- a/src/security_checker/review/scheduler.py
++++ b/src/security_checker/review/scheduler.py
+@@ -47,12 +47,14 @@ class RateLimiter:
+     """rpm のトークンバケット. 送信直前に 1 リクエスト分を確保する."""
+ 
+     def __init__(self, rpm: int) -> None:
++        """`rpm` は 1 分あたりに送れるリクエスト数."""
+         self.rpm = rpm
+         self.base_rpm = rpm
+         self._events: deque[float] = deque()
+         self._lock = asyncio.Lock()
+ 
+     async def acquire(self, sleep: Callable[[float], Awaitable[None]] = asyncio.sleep) -> None:
++        """1 リクエスト分の枠が空くまで待って確保する. `sleep` はテストで差し替える."""
+         while True:
+             async with self._lock:
+                 now = time.monotonic()
+@@ -86,11 +88,13 @@ class TokenLimiter:
+     """
+ 
+     def __init__(self, tpm: int) -> None:
++        """`tpm` は 1 分あたりに送れるトークン数."""
+         self.tpm = tpm
+         self._events: deque[tuple[float, int]] = deque()
+         self._lock = asyncio.Lock()
+ 
+     async def acquire(self, tokens: int) -> None:
++        """`tokens` 分の枠が空くまで待って確保する."""
+         while True:
+             async with self._lock:
+                 now = time.monotonic()
+@@ -113,6 +117,7 @@ class DailyQuota:
+     limit: int
+ 
+     def remaining(self) -> int:
++        """当日の残り回数."""
+         return self.store.remaining(self.key, self.limit)
+ 
+ 
+@@ -132,6 +137,7 @@ class ReviewerRuntime:
+ 
+     @property
+     def name(self) -> str:
++        """Reviewer の名前."""
+         return self.reviewer.name
+ 
+ 
+@@ -191,6 +197,7 @@ class ReviewScheduler:
+         deadline_s: float = DEFAULT_DEADLINE_S,
+         sleep: Callable[[float], Awaitable[None]] | None = None,
+     ) -> None:
++        """`deadline_s` は run 全体の制限時間. `sleep` はテストで待ち時間を差し替える."""
+         self.runtimes = runtimes
+         self.budget = budget
+         self.deadline_s = deadline_s
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-253-security-checker-503.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-253-security-checker-503.md
+
+# Fix 253: security-checker: no test covers the cost text of the evaluation report
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(eval): runner.py の _usd で未テストの分岐をテストする（3 行）
+- Bug report: number 503 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/503))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/253-security-checker-503.patch](fixes/253-security-checker-503.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/253-security-checker-503.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-253-security-checker-503.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-253-security-checker-503.html
+
+## The bug
+
+_usd in src/security_checker/eval/runner.py shows a dash when no total cost exists and a dollar amount otherwise. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_eval_runner_usd.py checks a cost that cannot be measured and a missing total and a known total.
+
+## Files changed
+
+- tests/unit/test_eval_runner_usd.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 253-security-checker-503.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 503.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker eval runner _usd total_usd cost_known dash untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_eval_runner_usd.py b/tests/unit/test_eval_runner_usd.py
+new file mode 100644
+index 0000000..47a4ce7
+--- /dev/null
++++ b/tests/unit/test_eval_runner_usd.py
+@@ -0,0 +1,18 @@
++"""eval.runner._usd: コストが測れないとき・無いとき・あるときの表記."""
++
++from __future__ import annotations
++
++from security_checker.eval.metrics import Metrics
++from security_checker.eval.runner import _usd
++
++
++def test_unmeasurable_cost_is_not_shown_as_a_number() -> None:
++    assert _usd(Metrics(cost_known=False, total_usd=1.0)).startswith("unknown")
++
++
++def test_missing_total_is_a_dash() -> None:
++    assert _usd(Metrics(cost_known=True, total_usd=None)) == "—"
++
++
++def test_known_total_has_four_decimals() -> None:
++    assert _usd(Metrics(cost_known=True, total_usd=1.5)) == "$1.5000"
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
