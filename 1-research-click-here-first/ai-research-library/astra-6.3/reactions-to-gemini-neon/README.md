@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**70 of 70 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**73 of 74 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 6:17 PM · <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-react-064)  
+  **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first. [Source](../../Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
+
+- 6:17 PM · <a name="read-065"></a>[Astra Mega Deep Dive on Gemini Neon 065](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md#back-react-065)  
+  **The Ferry Left in the Margin** · Two poems use the same eight words. Only one gives a passenger a chance at the ferry. A musician finds a way out of a local minimum by moving a whole choir at once. [Source](../../Gemini%20Neon/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
+
+- 6:17 PM · <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-react-066)  
+  **The Rain Gauges Agreed** · A rainstorm and a processor share an equation. All 56 schedules get the same average. Which ones keep the peak below the line, and what could a volcano teach us about the test? [Source](../../Gemini%20Neon/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
 
 - 4:08 PM · <a name="read-file-12"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
   **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides. [Source](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)

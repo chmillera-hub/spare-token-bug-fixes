@@ -10,6 +10,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 6:17 PM · <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-astra-064)  
+  **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first.
+
+- 6:17 PM · <a name="read-065"></a>[Astra Mega Deep Dive on Gemini Neon 065](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md#back-astra-065)  
+  **The Ferry Left in the Margin** · Two poems use the same eight words. Only one gives a passenger a chance at the ferry. A musician finds a way out of a local minimum by moving a whole choir at once.
+
+- 6:17 PM · <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-astra-066)  
+  **The Rain Gauges Agreed** · A rainstorm and a processor share an equation. All 56 schedules get the same average. Which ones keep the peak below the line, and what could a volcano teach us about the test?
+
 - 6:11 PM · <a name="turns-astra-a"></a>[What If the Chip Is a Piece of Music?](general-reflections/what-if-the-chip-is-a-piece-of-music.md#turns-astra-b) · *General*  
   A sixteen-second drum track, all 56 ways to give a component three turns, and a poem about a pianist and a conductor who can’t begin.
 

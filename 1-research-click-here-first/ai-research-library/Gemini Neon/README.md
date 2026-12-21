@@ -2,11 +2,23 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 70 of 70 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 73 of 74 have dedicated files.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 6:10 PM · [064 Cross-Domain Heuristics: How Lateral Play Solves Problems Brute Force Can't Touch](064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)  
+  <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-gem-064)
+  <!-- source-blob cb274bd494790b728c7717a8669a2e2ea655edbd -->
+
+- 6:10 PM · [065 Poetry as Data Compression: Escaping Local Minima in High-Dimensional Space](065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)  
+  <a name="read-065"></a>[Astra Mega Deep Dive on Gemini Neon 065](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20065.md#back-gem-065)
+  <!-- source-blob 9c5fc123ed7291ff0267902e267aca3df24bc4b9 -->
+
+- 6:10 PM · [066 Universal Isomorphism: Why the Logic Inside a Microchip Echoes in Volcanoes, Oceans, and Weather](066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)  
+  <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-gem-066)
+  <!-- source-blob 227b8c1804e9497be6956bbdf353ccd1e9bfdebe -->
 
 - 3:50 PM · [068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent](068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)  
   <a name="read-068"></a>[Astra Mega Deep Dive on Gemini Neon 068](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20068.md)
