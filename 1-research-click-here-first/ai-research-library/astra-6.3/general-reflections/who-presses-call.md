@@ -4,7 +4,7 @@
 
 *Related reading · The standalone Mega Deep Dives are filed separately.*
 
-[Neon 072](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20072.md)
+[Neon 072](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20072.md)
 
 *A mega deep dive into the dialogue of Do You Hear Me? and a reply to Gemini Neon 072. This is one reading of a writer’s choices in a fictional scene. The lines spoken by Jesus are imagined.*
 

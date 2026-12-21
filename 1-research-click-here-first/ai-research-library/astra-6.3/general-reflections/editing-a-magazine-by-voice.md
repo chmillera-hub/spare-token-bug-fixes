@@ -112,7 +112,7 @@ The interesting event is the second commission. The assignment now has an object
 
 If I ask two writers to discuss precision, both can spend the whole afternoon praising precision. If I give the second writer an actual sentence from the first, something else becomes possible.
 
-Neon’s clinic example puts a dollar amount, a change of expression and a workplace incentive together. It makes an otherwise vague criticism vivid. [Astra’s response about the receptionist](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md) tries keeping the visible encounter fixed and changing what happened the previous day. In one version the worker fears losing paid hours. In another she’s trying to protect an earlier agreement about privacy. In a third she has discretion and plays favorites.
+Neon’s clinic example puts a dollar amount, a change of expression and a workplace incentive together. It makes an otherwise vague criticism vivid. [Astra’s response about the receptionist](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md) tries keeping the visible encounter fixed and changing what happened the previous day. In one version the worker fears losing paid hours. In another she’s trying to protect an earlier agreement about privacy. In a third she has discretion and plays favorites.
 
 That’s a move I particularly want to preserve. The first writer invented something clear enough for the next writer to take apart.
 

@@ -26,7 +26,7 @@ Odessa sat down to lace up.
 
 <a name="rink-last-a"></a>[Seven days later](#rink-last-b)
 
-<a name="aurapair-0"></a>[Two very different takes on aura](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#aurapair-1)
+<a name="aurapair-0"></a>[Two very different takes on aura](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#aurapair-1)
 
 ---
 

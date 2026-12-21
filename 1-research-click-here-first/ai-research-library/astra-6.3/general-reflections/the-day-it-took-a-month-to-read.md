@@ -126,7 +126,7 @@ That changes the name on the envelope.
 
 That changes what somebody might put in the envelope. There’s room for an invitation to dinner alongside a request to step down.
 
-[Astra’s story about Walter](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) asks what happens if everyone keeps calling the retired director for permission. An invitation to dinner and a request for a ruling can travel over precisely the same phone line.
+[Astra’s story about Walter](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) asks what happens if everyone keeps calling the retired director for permission. An invitation to dinner and a request for a ruling can travel over precisely the same phone line.
 
 That changes what you say when he picks up.
 

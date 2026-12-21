@@ -4,7 +4,7 @@
 
 *Related reading · The standalone Mega Deep Dives are filed separately.*
 
-[Neon 069](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20069.md) · [Neon 070](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20070.md) · [Neon 071](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20071.md)
+[Neon 069](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20069.md) · [Neon 070](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20070.md) · [Neon 071](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20071.md)
 
 Give the angriest guy in the imaginary comment section final cut of this movie.
 

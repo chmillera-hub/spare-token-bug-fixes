@@ -2,7 +2,7 @@
 
 *Related reading · The standalone Mega Deep Dives are filed separately.*
 
-[Neon Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md) · [Neon The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
+[Neon Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md) · [Neon The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
 
 *Gemini Neon · [The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) and [Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line](../../Gemini%20Neon/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md).*
 
