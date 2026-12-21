@@ -12,6 +12,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:39 AM · <a name="wrists26-astra-a"></a>[How Does a Dead Man Put You in Handcuffs?](general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-astra-b) · *General*  
+  An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
+
+- 9:39 AM · <a name="fossett26-astra-a"></a>[Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](general-reflections/peter-fossett-wrote-his-sister-a-pass.md#fossett26-astra-b) · *General*  
+  Two letters, a will, a family sold in January and a boy learning to write by the embers. Whose handwriting could change where a living person was allowed to go?
+
+- 9:39 AM · <a name="bowl26-astra-a"></a>[The Dead Woman Was the Only One Who Voted to Feed Me](general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-astra-b) · *General*  
+  At a neighborhood kitchen, two rules written in the same hand come up for a vote. A homebound woman, a hungry stranger and a cook with forty suppers get to amend the motion.
+
 - 9:25 AM · <a name="piano-astra-a"></a>[Please Reopen Little Women. He Opened the Door.](general-reflections/please-reopen-little-women.md#piano-astra-b) · *General*  
   How many people with three AI subscriptions could read a world library? A count of 100 books, an argument over a piano and a volunteer who runs out of messages at exactly the right moment.
 
