@@ -1,11 +1,25 @@
 # Everything in one file part 2 of 4
 
-This part joins 233 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 247 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-219-security-checker-427.md
+- boring-things/bug-fixes/fix-22-microscopy-al-21.md
+- boring-things/bug-fixes/fix-220-security-checker-405.md
+- boring-things/bug-fixes/fix-221-security-checker-394.md
+- boring-things/bug-fixes/fix-222-security-checker-393.md
+- boring-things/bug-fixes/fix-223-security-checker-397.md
+- boring-things/bug-fixes/fix-224-security-checker-398.md
+- boring-things/bug-fixes/fix-225-security-checker-400.md
+- boring-things/bug-fixes/fix-226-security-checker-419.md
+- boring-things/bug-fixes/fix-227-security-checker-406.md
+- boring-things/bug-fixes/fix-228-security-checker-401.md
+- boring-things/bug-fixes/fix-229-security-checker-383.md
+- boring-things/bug-fixes/fix-23-orm-lens-225.md
+- boring-things/bug-fixes/fix-230-security-checker-381.md
 - boring-things/bug-fixes/fix-231-security-checker-380.md
 - boring-things/bug-fixes/fix-232-security-checker-379.md
 - boring-things/bug-fixes/fix-233-security-checker-415.md
@@ -239,6 +253,1496 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-219-security-checker-427.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-219-security-checker-427.md
+
+# Fix 219: security-checker: public names in scanners/untrusted.py have no docstring (gitleaks_args and osv_args and semgrep_args and trivy_args)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(scanners): untrusted.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 427 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/427))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/219-security-checker-427.patch](fixes/219-security-checker-427.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/219-security-checker-427.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-219-security-checker-427.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-219-security-checker-427.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/scanners/untrusted.py: gitleaks_args and osv_args and semgrep_args and trivy_args. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/scanners/untrusted.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/scanners/untrusted.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 219-security-checker-427.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 427.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring untrusted.py gitleaks_args and osv_args and semgrep_args and trivy_args
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/scanners/untrusted.py b/src/security_checker/scanners/untrusted.py
+index 21acf27..631319a 100644
+--- a/src/security_checker/scanners/untrusted.py
++++ b/src/security_checker/scanners/untrusted.py
+@@ -39,6 +39,10 @@ class UntrustedOverrides:
+     osv_config: Path
+ 
+     def gitleaks_args(self) -> list[str]:
++        """gitleaks に渡す引数.
++
++        検査対象の .gitleaks.toml・.gitleaksignore・行内の allow 注釈を読ませない。
++        """
+         return [
+             "--config",
+             str(self.gitleaks_config),
+@@ -48,13 +52,16 @@ class UntrustedOverrides:
+         ]
+ 
+     def semgrep_args(self) -> list[str]:
++        """semgrep に渡す引数. 検査対象のコードにある nosemgrep 注釈を無効にする."""
+         return ["--disable-nosem"]
+ 
+     def trivy_args(self) -> list[str]:
++        """trivy に渡す引数. 検査対象の trivy.yaml と .trivyignore を読ませない."""
+         # 空文字列は「読み込まない」(trivy の公式の指定方法)
+         return ["--config", str(self.trivy_config), "--ignorefile", ""]
+ 
+     def osv_args(self) -> list[str]:
++        """osv-scanner に渡す引数. 検査対象の osv-scanner.toml を読ませない."""
+         return ["--config", str(self.osv_config)]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-22-microscopy-al-21.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-22-microscopy-al-21.md
+
+# Fix 22: microscopy-active-learning: pretrain trains zero steps when the dataset is smaller than the batch size
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: iamvisheshsrivastava/microscopy-active-learning
+- Bug report title: pretrain() silently trains zero steps when the dataset is smaller than the batch size
+- Bug report: number 21 ([open the bug report](https://github.com/iamvisheshsrivastava/microscopy-active-learning/issues/21))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/22-microscopy-al-21.patch](fixes/22-microscopy-al-21.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/22-microscopy-al-21.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-22-microscopy-al-21.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-22-microscopy-al-21.html
+
+## The bug
+
+pretrain and pretrain_crossmodal only run full batches. With fewer images than the batch size the loop body never runs. No optimisation step happens and the function returns a loss history of 0.0 with no error.
+
+## The fix
+
+A new helper effective_batch in src/maldl/training/contrastive.py clamps the batch size to the dataset size with a warning and raises ValueError for fewer than 2 samples. Both training functions use the helper. New tests check that the encoder weights change and that the loss is above zero and that one sample is refused. The chatbot checked the batch arithmetic with a separate script.
+
+## Files changed
+
+- src/maldl/training/contrastive.py
+- src/maldl/training/crossmodal.py
+- tests/test_core.py
+
+## How to use the fix
+
+1. Get a copy of the project iamvisheshsrivastava/microscopy-active-learning.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 22-microscopy-al-21.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 21.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report allowed either clamping with a warning or raising an error. The patch clamps. A batch size below 2 now raises an error too.
+
+## Search words
+
+microscopy-active-learning maldl pretrain pretrain_crossmodal batch larger than dataset zero steps loss 0.0 contrastive NT-Xent
+
+## The full patch
+
+`````diff
+diff --git a/src/maldl/training/contrastive.py b/src/maldl/training/contrastive.py
+index 9fdb914..f666024 100644
+--- a/src/maldl/training/contrastive.py
++++ b/src/maldl/training/contrastive.py
+@@ -1,4 +1,6 @@
+ """SimCLR-style self-supervised training with multi-scale random-resized crops."""
++import warnings
++
+ import numpy as np
+ import torch
+ import torch.nn as nn
+@@ -57,12 +59,31 @@ def nt_xent(z1, z2, tau=0.2):
+     return F.cross_entropy(sim, tgt)
+ 
+ 
++def effective_batch(n, batch, what="pretrain"):
++    """Batch size to train with on a dataset of `n` samples.
++
++    The training loops only run full batches, so a dataset smaller than `batch` used to
++    train zero steps without any error. The batch is clamped to the dataset size (with a
++    warning). A contrastive loss needs at least 2 samples per batch, so fewer is an error.
++    """
++    if n < 2:
++        raise ValueError(f"{what} needs at least 2 samples for a contrastive batch, got {n}")
++    if batch < 2:
++        raise ValueError(f"{what} needs a batch size of at least 2, got {batch}")
++    if batch > n:
++        warnings.warn(f"{what}: batch size {batch} is larger than the dataset ({n} samples); "
++                      f"using batch={n}", stacklevel=3)
++        return n
++    return batch
++
++
+ def pretrain(encoder, images, epochs=15, batch=64, lr=2e-3, seed=0, tau=0.2,
+              strong=False, device="cpu"):
+     """images: (N,C,H,W) numpy. Trains encoder in place; returns loss history."""
+     if epochs <= 0:
+         encoder.eval()
+         return []
++    batch = effective_batch(len(images), batch, "pretrain")
+     rng = np.random.default_rng(seed)
+     torch.manual_seed(seed)
+     x = torch.from_numpy(images)
+diff --git a/src/maldl/training/crossmodal.py b/src/maldl/training/crossmodal.py
+index 7ad8c49..8dc0cc9 100644
+--- a/src/maldl/training/crossmodal.py
++++ b/src/maldl/training/crossmodal.py
+@@ -9,7 +9,7 @@ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+ 
+-from .contrastive import intensity_jitter, random_resized_crop
++from .contrastive import effective_batch, intensity_jitter, random_resized_crop
+ 
+ 
+ def pair_augment(sem, ebsd, rng, out=64, strong=False):
+@@ -30,6 +30,7 @@ def pretrain_crossmodal(enc_sem, enc_ebsd, sem, ebsd, epochs=15, batch=64, lr=2e
+     if epochs <= 0:
+         enc_sem.eval(), enc_ebsd.eval()
+         return []
++    batch = effective_batch(len(sem), batch, "pretrain_crossmodal")
+     rng = np.random.default_rng(seed)
+     torch.manual_seed(seed)
+     xs, xe = torch.from_numpy(sem), torch.from_numpy(ebsd)
+diff --git a/tests/test_core.py b/tests/test_core.py
+index 816082a..754aac7 100644
+--- a/tests/test_core.py
++++ b/tests/test_core.py
+@@ -286,3 +286,32 @@ def test_crossmodal_learns_alignment():
+     ts, te, ty, _ = make_paired_dataset(200, seed=2, size=32)
+     m = retrieval_class_match(embed_projected(es, ts), embed_projected(ee, te), ty)
+     assert m > 0.32  # chance is 0.25 (sd ~0.03 at n=200); seen 0.37-0.45 across platforms
++
++
++def test_pretrain_clamps_a_batch_larger_than_the_dataset():
++    # len(images) < batch used to train zero steps and return a fake loss of 0.0
++    x, _ = make_dataset(8, 0, size=32)
++    enc = Encoder()
++    before = [p.detach().clone() for p in enc.parameters()]
++    with pytest.warns(UserWarning, match="using batch=8"):
++        hist = pretrain(enc, x, epochs=1, batch=64)
++    assert len(hist) == 1 and hist[0] > 0.0
++    assert any(not torch.equal(a, b) for a, b in zip(before, enc.parameters()))
++
++
++def test_pretrain_crossmodal_clamps_a_batch_larger_than_the_dataset():
++    sem, ebsd, _, _ = make_paired_dataset(8, 0, size=32)
++    enc_sem, enc_ebsd = Encoder(in_ch=sem.shape[1]), Encoder(in_ch=ebsd.shape[1])
++    with pytest.warns(UserWarning, match="using batch=8"):
++        hist = pretrain_crossmodal(enc_sem, enc_ebsd, sem, ebsd, epochs=1, batch=64)
++    assert len(hist) == 1 and hist[0] > 0.0
++
++
++def test_pretrain_refuses_fewer_than_two_samples():
++    x, _ = make_dataset(8, 0, size=32)
++    with pytest.raises(ValueError, match="at least 2 samples"):
++        pretrain(Encoder(), x[:1], epochs=1, batch=64)
++    sem, ebsd, _, _ = make_paired_dataset(8, 0, size=32)
++    with pytest.raises(ValueError, match="at least 2 samples"):
++        pretrain_crossmodal(Encoder(in_ch=sem.shape[1]), Encoder(in_ch=ebsd.shape[1]),
++                            sem[:1], ebsd[:1], epochs=1, batch=64)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-220-security-checker-405.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-220-security-checker-405.md
+
+# Fix 220: security-checker: public names in observability/quota.py have no docstring (__init__ and default_quota_path and remaining and used)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(observability): quota.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 405 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/405))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/220-security-checker-405.patch](fixes/220-security-checker-405.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/220-security-checker-405.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-220-security-checker-405.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-220-security-checker-405.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/observability/quota.py: __init__ and default_quota_path and remaining and used. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/observability/quota.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/observability/quota.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 220-security-checker-405.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 405.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring quota.py __init__ and default_quota_path and remaining and used
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/observability/quota.py b/src/security_checker/observability/quota.py
+index 5b3d4c7..c8d4f20 100644
+--- a/src/security_checker/observability/quota.py
++++ b/src/security_checker/observability/quota.py
+@@ -23,6 +23,7 @@ KEEP_DAYS = 7
+ 
+ 
+ def default_quota_path() -> Path:
++    """クォータの記録の既定の場所. XDG_CACHE_HOME (無ければ ~/.cache) の下."""
+     base = os.environ.get("XDG_CACHE_HOME")
+     root = Path(base) if base else Path.home() / ".cache"
+     return root / "security-checker" / QUOTA_FILENAME
+@@ -36,6 +37,7 @@ class QuotaStore:
+     """Reviewer ごとの当日の呼び出し回数. 読み書きに失敗しても実行は止めない (警告にする)."""
+ 
+     def __init__(self, path: Path | None = None, *, today: Callable[[], date] = _today) -> None:
++        """`path` を省くと既定の場所を使う. `today` はテストで日付を差し替えるためのもの."""
+         self.path = path or default_quota_path()
+         self._today = today
+         self.errors: list[str] = []
+@@ -51,11 +53,13 @@ class QuotaStore:
+         return data if isinstance(data, dict) else {}
+ 
+     def used(self, key: str) -> int:
++        """`key` (Reviewer) の当日の累計. 記録が無い・読めないときは 0."""
+         day = self._load().get(self._today().isoformat(), {})
+         value = day.get(key, 0) if isinstance(day, dict) else 0
+         return value if isinstance(value, int) else 0
+ 
+     def remaining(self, key: str, limit: int) -> int:
++        """`limit` までの残り回数. 負にはならない."""
+         return max(0, limit - self.used(key))
+ 
+     def consume(self, key: str, count: int = 1) -> int:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-221-security-checker-394.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-221-security-checker-394.md
+
+# Fix 221: security-checker: public names in eval/metrics.py have no docstring (deferred and dismissed and errored and reported)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(eval): metrics.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 394 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/394))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/221-security-checker-394.patch](fixes/221-security-checker-394.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/221-security-checker-394.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-221-security-checker-394.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-221-security-checker-394.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/eval/metrics.py: deferred and dismissed and errored and reported. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/eval/metrics.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/eval/metrics.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 221-security-checker-394.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 394.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring metrics.py deferred and dismissed and errored and reported
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/eval/metrics.py b/src/security_checker/eval/metrics.py
+index 1e6b419..e41d316 100644
+--- a/src/security_checker/eval/metrics.py
++++ b/src/security_checker/eval/metrics.py
+@@ -53,18 +53,22 @@ class CaseOutcome(BaseModel):
+ 
+     @property
+     def reported(self) -> bool:
++        """脆弱と報告したか (confirmed / likely)."""
+         return self.status in REPORTED_AS_VULNERABLE
+ 
+     @property
+     def dismissed(self) -> bool:
++        """脆弱ではないと切り捨てたか (false_positive)."""
+         return self.status in DISMISSED
+ 
+     @property
+     def deferred(self) -> bool:
++        """人間に渡したか (review_required / inconclusive). 正解・不正解のどちらにも数えない."""
+         return self.status in DEFERRED
+ 
+     @property
+     def errored(self) -> bool:
++        """判定がエラーで終わったか."""
+         return self.status is FindingStatus.ERROR
+ 
+     @property
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-222-security-checker-393.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-222-security-checker-393.md
+
+# Fix 222: security-checker: public names in eval/dataset.py have no docstring (negatives and positives)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(eval): dataset.py の公開クラス・メソッド 2 個に docstring が無い
+- Bug report: number 393 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/393))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/222-security-checker-393.patch](fixes/222-security-checker-393.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/222-security-checker-393.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-222-security-checker-393.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-222-security-checker-393.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/eval/dataset.py: negatives and positives. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/eval/dataset.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/eval/dataset.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 222-security-checker-393.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 393.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring dataset.py negatives and positives
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/eval/dataset.py b/src/security_checker/eval/dataset.py
+index afc618b..c6ae656 100644
+--- a/src/security_checker/eval/dataset.py
++++ b/src/security_checker/eval/dataset.py
+@@ -90,10 +90,12 @@ class Dataset(BaseModel):
+ 
+     @property
+     def positives(self) -> int:
++        """正解が「脆弱」のケースの数."""
+         return sum(1 for case in self.cases if case.ground_truth.vulnerable)
+ 
+     @property
+     def negatives(self) -> int:
++        """正解が「脆弱ではない」のケースの数."""
+         return len(self.cases) - self.positives
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-223-security-checker-397.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-223-security-checker-397.md
+
+# Fix 223: security-checker: public names in models/candidate.py have no docstring (__init__ and as_key and make)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(models): candidate.py の公開クラス・メソッド 3 個に docstring が無い
+- Bug report: number 397 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/397))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/223-security-checker-397.patch](fixes/223-security-checker-397.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/223-security-checker-397.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-223-security-checker-397.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-223-security-checker-397.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/models/candidate.py: __init__ and as_key and make. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/models/candidate.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/models/candidate.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 223-security-checker-397.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 397.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring candidate.py __init__ and as_key and make
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/models/candidate.py b/src/security_checker/models/candidate.py
+index 14be518..fe47edc 100644
+--- a/src/security_checker/models/candidate.py
++++ b/src/security_checker/models/candidate.py
+@@ -50,6 +50,7 @@ class PackageRef(BaseModel):
+     manifest: str | None = None
+ 
+     def as_key(self) -> str:
++        """`ecosystem:name@version` の形の表記. 版が無ければ `*`."""
+         return f"{self.ecosystem}:{self.name}@{self.version or '*'}"
+ 
+ 
+@@ -114,9 +115,11 @@ class IdFactory:
+     """同一 (scanner, rule_id, path, snippet) の重複に出現順の連番を振る (設計書 §6.1)."""
+ 
+     def __init__(self) -> None:
++        """出現回数の記録を空で始める. 1 回のスキャン結果ごとに 1 つ作る."""
+         self._seen: dict[tuple[str, str, str, str], int] = {}
+ 
+     def make(self, scanner: str, rule_id: str, path: str, fingerprint_source: str) -> str:
++        """候補の安定 ID を作る. 同じ内容の 2 つ目以降には出現順の連番が入り、別の ID になる."""
+         key = (scanner, rule_id, path, normalize_snippet(fingerprint_source))
+         occurrence = self._seen.get(key, 0)
+         self._seen[key] = occurrence + 1
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-224-security-checker-398.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-224-security-checker-398.md
+
+# Fix 224: security-checker: public names in models/enums.py have no docstring (__ge__ and __gt__ and __le__ and __lt__)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(models): enums.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 398 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/398))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/224-security-checker-398.patch](fixes/224-security-checker-398.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/224-security-checker-398.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-224-security-checker-398.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-224-security-checker-398.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/models/enums.py: __ge__ and __gt__ and __le__ and __lt__. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/models/enums.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/models/enums.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 224-security-checker-398.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 398.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring enums.py __ge__ and __gt__ and __le__ and __lt__
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/models/enums.py b/src/security_checker/models/enums.py
+index dfb5450..42df028 100644
+--- a/src/security_checker/models/enums.py
++++ b/src/security_checker/models/enums.py
+@@ -21,21 +21,25 @@ class Severity(StrEnum):
+         return _SEVERITY_ORDER[self]
+ 
+     def __ge__(self, other: object) -> bool:
++        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
+         if not isinstance(other, Severity):
+             return NotImplemented
+         return self.order >= other.order
+ 
+     def __gt__(self, other: object) -> bool:
++        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
+         if not isinstance(other, Severity):
+             return NotImplemented
+         return self.order > other.order
+ 
+     def __le__(self, other: object) -> bool:
++        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
+         if not isinstance(other, Severity):
+             return NotImplemented
+         return self.order <= other.order
+ 
+     def __lt__(self, other: object) -> bool:
++        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
+         if not isinstance(other, Severity):
+             return NotImplemented
+         return self.order < other.order
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-225-security-checker-400.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-225-security-checker-400.md
+
+# Fix 225: security-checker: public names in observability/cost.py have no docstring (apply and default_pricing_paths and estimate and lookup)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(observability): cost.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 400 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/400))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/225-security-checker-400.patch](fixes/225-security-checker-400.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/225-security-checker-400.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-225-security-checker-400.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-225-security-checker-400.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/observability/cost.py: apply and default_pricing_paths and estimate and lookup. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/observability/cost.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/observability/cost.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 225-security-checker-400.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 400.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 185 on this shelf changes the lines right above one of the docstrings so patches 185 and 225 do not apply together: apply one and add the other change by hand. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring cost.py apply and default_pricing_paths and estimate and lookup
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/observability/cost.py b/src/security_checker/observability/cost.py
+index 2ec7b56..f5bc966 100644
+--- a/src/security_checker/observability/cost.py
++++ b/src/security_checker/observability/cost.py
+@@ -27,6 +27,7 @@ class ModelPrice(BaseModel):
+     output_per_1m: float = 0.0
+ 
+     def estimate(self, usage: Usage) -> float:
++        """`usage` の入力・出力トークン数にこの単価を掛けた見積り (USD)."""
+         return (
+             usage.input_tokens * self.input_per_1m + usage.output_tokens * self.output_per_1m
+         ) / PER_TOKENS
+@@ -40,9 +41,11 @@ class PriceTable(BaseModel):
+     prices: dict[str, ModelPrice] = {}
+ 
+     def lookup(self, model: str) -> ModelPrice | None:
++        """モデル名の完全一致で価格を引く. 無ければ None (推測しない)."""
+         return self.prices.get(model)
+ 
+     def apply(self, usage: Usage, model: str) -> Usage:
++        """`usage` に見積り額を入れた写しを返す. 価格が不明なら cost_known を False にする."""
+         price = self.lookup(model)
+         if price is None:
+             return usage.model_copy(update={"estimated_usd": None, "cost_known": False})
+@@ -50,6 +53,7 @@ class PriceTable(BaseModel):
+ 
+ 
+ def default_pricing_paths(config_dir: Path | None) -> list[Path]:
++    """pricing.yml を探す場所. 設定ファイルの隣が先、次にユーザーの設定ディレクトリ."""
+     base = os.environ.get("XDG_CONFIG_HOME")
+     root = Path(base) if base else Path.home() / ".config"
+     paths = [root / "security-checker" / PRICING_FILENAME]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-226-security-checker-419.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-226-security-checker-419.md
+
+# Fix 226: security-checker: public names in review/reviewer.py have no docstring (two __init__ methods and model)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(review): reviewer.py の公開クラス・メソッド 3 個に docstring が無い
+- Bug report: number 419 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/419))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/226-security-checker-419.patch](fixes/226-security-checker-419.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/226-security-checker-419.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-226-security-checker-419.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-226-security-checker-419.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/review/reviewer.py: two __init__ methods and model. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/review/reviewer.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/review/reviewer.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 226-security-checker-419.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 419.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring reviewer.py two __init__ methods and model
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/review/reviewer.py b/src/security_checker/review/reviewer.py
+index 9d760bb..95912aa 100644
+--- a/src/security_checker/review/reviewer.py
++++ b/src/security_checker/review/reviewer.py
+@@ -54,6 +54,7 @@ class ReviewOutcome:
+         attempts: int = 1,
+         trace: dict[str, Any] | None = None,
+     ) -> None:
++        """`attempts` は送信した回数 (修復の再送を含む). `raw_text` は最後の応答の原文."""
+         self.verdict = verdict
+         self.warnings = warnings or []
+         self.raw_text = raw_text
+@@ -77,6 +78,7 @@ class Reviewer:
+         save_prompts: bool = False,
+         language: str = DEFAULT_LANGUAGE,
+     ) -> None:
++        """`name` は設定上の Reviewer 名. `price` が None ならコストは不明として扱う."""
+         self.name = name
+         self.provider = provider
+         self.weight = weight
+@@ -89,6 +91,7 @@ class Reviewer:
+ 
+     @property
+     def model(self) -> str:
++        """Provider が名乗るモデル名. 持たない Provider では "unknown"."""
+         return getattr(self.provider, "model", "unknown")
+ 
+     async def review(
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-227-security-checker-406.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-227-security-checker-406.md
+
+# Fix 227: security-checker: public names in observability/trace.py have no docstring (__init__ and sha256_text and write_call and write_run)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(observability): trace.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 406 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/406))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/227-security-checker-406.patch](fixes/227-security-checker-406.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/227-security-checker-406.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-227-security-checker-406.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-227-security-checker-406.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/observability/trace.py: __init__ and sha256_text and write_call and write_run. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/observability/trace.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/observability/trace.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 227-security-checker-406.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 406.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring trace.py __init__ and sha256_text and write_call and write_run
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/observability/trace.py b/src/security_checker/observability/trace.py
+index 66459d2..b735b0a 100644
+--- a/src/security_checker/observability/trace.py
++++ b/src/security_checker/observability/trace.py
+@@ -15,6 +15,7 @@ from security_checker.context.redact import redact_known_patterns
+ 
+ 
+ def sha256_text(text: str) -> str:
++    """UTF-8 にした文字列の SHA-256 (16 進). プロンプト全文の代わりにトレースへ残す."""
+     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+ 
+ 
+@@ -22,11 +23,13 @@ class TraceWriter:
+     """run 単位のトレース出力."""
+ 
+     def __init__(self, output_dir: Path, run_id: str, *, enabled: bool = True) -> None:
++        """出力先は `<output_dir>/trace/<run_id>/`. `enabled` が False なら何も書かない."""
+         self.root = output_dir / "trace" / run_id
+         self.enabled = enabled
+         self._index = 0
+ 
+     def write_run(self, payload: dict[str, Any]) -> Path | None:
++        """run 全体の記録を run.json に書く. 無効なら None."""
+         if not self.enabled:
+             return None
+         self.root.mkdir(parents=True, exist_ok=True)
+@@ -35,6 +38,7 @@ class TraceWriter:
+         return path
+ 
+     def write_call(self, payload: dict[str, Any]) -> Path | None:
++        """LLM 呼び出し 1 回の記録を calls/NNNN.json に書く. 番号は書いた順. 無効なら None."""
+         if not self.enabled:
+             return None
+         calls = self.root / "calls"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-228-security-checker-401.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-228-security-checker-401.md
+
+# Fix 228: security-checker: public names in observability/estimate.py have no docstring (Estimate and ReviewerEstimate and total_input_tokens and total_usd)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(observability): estimate.py の公開クラス・メソッド 4 個に docstring が無い
+- Bug report: number 401 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/401))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/228-security-checker-401.patch](fixes/228-security-checker-401.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/228-security-checker-401.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-228-security-checker-401.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-228-security-checker-401.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/observability/estimate.py: Estimate and ReviewerEstimate and total_input_tokens and total_usd. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/observability/estimate.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/observability/estimate.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 228-security-checker-401.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 401.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring estimate.py Estimate and ReviewerEstimate and total_input_tokens and total_usd
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/observability/estimate.py b/src/security_checker/observability/estimate.py
+index e0100c7..bcb593f 100644
+--- a/src/security_checker/observability/estimate.py
++++ b/src/security_checker/observability/estimate.py
+@@ -24,6 +24,8 @@ from security_checker.review.structured import verdict_schema
+ 
+ @dataclass
+ class ReviewerEstimate:
++    """Reviewer 1 つ分の見積り. `usd` が None なら価格が分からない."""
++
+     name: str
+     calls: int
+     input_tokens: int
+@@ -34,17 +36,21 @@ class ReviewerEstimate:
+ 
+ @dataclass
+ class Estimate:
++    """review 全体の見積り. 候補の数と Reviewer ごとの内訳."""
++
+     tasks: int
+     reviewers: list[ReviewerEstimate] = field(default_factory=list)
+ 
+     @property
+     def total_usd(self) -> float | None:
++        """全 Reviewer の合計 (USD). 価格の分からない Reviewer が 1 つでもあれば None."""
+         if any(r.usd is None for r in self.reviewers):
+             return None
+         return sum(r.usd or 0.0 for r in self.reviewers)
+ 
+     @property
+     def total_input_tokens(self) -> int:
++        """全 Reviewer の入力トークン数の合計."""
+         return sum(r.input_tokens for r in self.reviewers)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-229-security-checker-383.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-229-security-checker-383.md
+
+# Fix 229: security-checker: public names in context/builder.py have no docstring (build)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(context): builder.py の公開クラス・メソッド 2 個に docstring が無い
+- Bug report: number 383 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/383))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/229-security-checker-383.patch](fixes/229-security-checker-383.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/229-security-checker-383.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-229-security-checker-383.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-229-security-checker-383.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/context/builder.py: build. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/context/builder.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/context/builder.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 229-security-checker-383.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 383.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report counts two items. The other one (__init__) already has a docstring in the newest code so the patch adds one docstring. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring builder.py build
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/context/builder.py b/src/security_checker/context/builder.py
+index 5fa69f4..949eb30 100644
+--- a/src/security_checker/context/builder.py
++++ b/src/security_checker/context/builder.py
+@@ -52,6 +52,7 @@ class ContextBuilder:
+         self.repo_facts = repo_facts if config.include_repo_facts else RepoFacts()
+ 
+     def build(self, candidate: Candidate) -> ReviewTask:
++        """候補 1 件の ReviewTask を作る. コード本文を出せない理由や切り詰めは notes に残す."""
+         notes: list[str] = []
+         primary: CodeSlice | None = None
+         truncated = False
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-23-orm-lens-225.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-23-orm-lens-225.md
+
+# Fix 23: orm-lens: suggest-indexes proposes an index that already exists when Meta.indexes names the foreign key column
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: FROWNINGdev/orm-lens
+- Bug report title: suggest-indexes proposes an index that exists when Meta.indexes names the FK column (`category_id`)
+- Bug report: number 225 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/225))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/23-orm-lens-225.patch](fixes/23-orm-lens-225.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/23-orm-lens-225.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-23-orm-lens-225.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-23-orm-lens-225.html
+
+## The bug
+
+A Django foreign key can be named by field (category) or by column (category_id). suggest-indexes compares the two spellings as different text. An index declared with fields category_id and slug is proposed again as category and slug. filter(category_id=x) and filter(category=y) are counted as two different fields.
+
+## The fix
+
+cli/orm_lens/query_analyzer.py gains helpers that fold a name ending in _id onto the foreign key field name when the model really has that foreign key. The folding is applied to the lookup rows and to the index groups read from Meta. A plain field that only ends in _id keeps its name. New tests cover the three cases from the bug report. A changelog line is included.
+
+## Files changed
+
+- CHANGELOG.md
+- cli/orm_lens/query_analyzer.py
+- cli/tests/test_query_analyzer.py
+
+## How to use the fix
+
+1. Get a copy of the project FROWNINGdev/orm-lens.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 23-orm-lens-225.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 225.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fixes 8 and 9 and 23 all add text at the same spot in CHANGELOG.md. Applying more than one needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+orm-lens suggest-indexes Meta.indexes category_id foreign key column alias duplicate index proposal filter(category_id=) Django
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a30b9be..f63cf15 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+ 
+ ## [Unreleased]
+ 
++### Fixed
++
++- `suggest-indexes` treats a foreign key's column name (`category_id`) and its field name (`category`) as the same field, in `Meta.indexes` and in `filter()` lookups. An index declared as `fields=["category_id", "slug"]` is no longer proposed again as `['category', 'slug']`, and the two spellings are counted as one field. A plain field that only ends in `_id` keeps its name. (#225)
++
+ ## [py-1.17.1] - 2026-11-05
+ 
+ > The orm-lens-* pre-commit hooks exist, and the old name says it is old.
+diff --git a/cli/orm_lens/query_analyzer.py b/cli/orm_lens/query_analyzer.py
+index 2061f5f..e661541 100644
+--- a/cli/orm_lens/query_analyzer.py
++++ b/cli/orm_lens/query_analyzer.py
+@@ -60,6 +60,33 @@ def _canonical_pk(field: str, pk_name: str) -> str:
+     return prefix + (pk_name if body == "pk" else body)
+ 
+ 
++def _fk_field_names(model: Any) -> set[str]:
++    """Names of the model's ``ForeignKey`` / ``OneToOneField`` fields."""
++    return {
++        f.name
++        for f in model.all_fields()
++        if getattr(f, "relation_kind", None) in ("ForeignKey", "OneToOneField")
++    }
++
++
++def _canonical_fk(field: str, fk_names: set[str]) -> str:
++    """Fold the ``<fk>_id`` column alias onto the foreign key's field name.
++
++    ``filter(category_id=…)`` and ``filter(category=…)`` hit the same column, and
++    ``Meta.indexes`` may name either. Only names that really are foreign keys on
++    the model are folded, so a plain field called ``external_id`` keeps its name.
++    Keeps any ``-`` prefix, like :func:`_canonical_pk`.
++    """
++    prefix, body = ("-", field[1:]) if field.startswith("-") else ("", field)
++    if body.endswith("_id") and body[: -len("_id")] in fk_names:
++        body = body[: -len("_id")]
++    return prefix + body
++
++
++def _canonical_fk_groups(groups: list[list[str]], fk_names: set[str]) -> list[list[str]]:
++    return [[_canonical_fk(f, fk_names) for f in group] for group in groups]
++
++
+ def _order_field(raw: str) -> str:
+     """Normalise ``-created_at`` / ``created_at`` — keep the ``-`` prefix but
+     strip any ``__`` lookup tail (rare but appears in ``order_by`` on JSONField)."""
+@@ -613,9 +640,14 @@ def suggest_indexes(
+     # and ``filter(id=…)`` are the same lookup and must not be counted as two
+     # different fields (#60).
+     pk_name = primary_key_field(target_model)
++    # ``<fk>_id`` is the column name of a foreign key, so ``filter(category_id=…)``
++    # and ``filter(category=…)`` are the same lookup too.
++    fk_names = _fk_field_names(target_model)
+     for bucket in (all_filter, all_exclude, all_get, all_order_by, all_aggregate):
+         for row in bucket:
+-            row["fields"] = [_canonical_pk(f, pk_name) for f in row["fields"]]
++            row["fields"] = [
++                _canonical_fk(_canonical_pk(f, pk_name), fk_names) for f in row["fields"]
++            ]
+ 
+     filter_singles, filter_composites = _summarise_filter_like(
+         all_filter + all_exclude + all_get
+@@ -623,15 +655,17 @@ def suggest_indexes(
+     order_by_summary = _summarise_order_by(all_order_by)
+     aggregate_summary = _summarise_order_by(all_aggregate)  # same shape
+ 
+-    existing = _existing_meta_indexes(target_model.meta)
+-    already_indexed = _indexed_single_fields(target_model)
++    # ``Meta.indexes`` may name a foreign key by its column (``category_id``):
++    # fold those too, so an index that exists is not proposed again.
++    existing = _canonical_fk_groups(_existing_meta_indexes(target_model.meta), fk_names)
++    already_indexed = {_canonical_fk(f, fk_names) for f in _indexed_single_fields(target_model)}
+     proposed = _propose_indexes(
+         filter_singles,
+         filter_composites,
+         order_by_summary,
+         existing,
+         already_indexed,
+-        _covered_field_groups(target_model),
++        _canonical_fk_groups(_covered_field_groups(target_model), fk_names),
+     )
+ 
+     filter_usages: list[dict[str, Any]] = list(filter_singles)
+diff --git a/cli/tests/test_query_analyzer.py b/cli/tests/test_query_analyzer.py
+index 19c143b..e039741 100644
+--- a/cli/tests/test_query_analyzer.py
++++ b/cli/tests/test_query_analyzer.py
+@@ -177,6 +177,70 @@ class SuggestIndexesTest(unittest.TestCase):
+             # …and the primary key is already indexed, so nothing is proposed.
+             self.assertNotIn(["id"], [p["fields"] for p in result["proposed_indexes"]])
+ 
++    _SHOP_MODELS = (
++        "from django.db import models\n\n\n"
++        "class Category(models.Model):\n"
++        "    title = models.CharField(max_length=50)\n\n\n"
++        "class Product(models.Model):\n"
++        "    category = models.ForeignKey(Category, on_delete=models.CASCADE)\n"
++        "    slug = models.SlugField()\n"
++        "    external_id = models.CharField(max_length=20)\n\n"
++        "    class Meta:\n"
++        "        indexes = [\n"
++        "            models.Index(fields=[\"category_id\", \"slug\"], name=\"product_cat_slug\"),\n"
++        "        ]\n"
++    )
++
++    def test_meta_index_naming_the_fk_column_is_not_proposed_again(self) -> None:
++        # ``Meta.indexes`` names the FK by its column (``category_id``); the
++        # lookups use the field name (``category``). Same column, same index.
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            _write(root / "shop" / "models.py", self._SHOP_MODELS)
++            _write(
++                root / "shop" / "views.py",
++                "from .models import Product\n\n"
++                "def detail(category, slug):\n"
++                "    return Product.objects.get(category=category, slug=slug)\n\n"
++                "def exists(category, slug):\n"
++                "    return Product.objects.filter(category=category, slug=slug).exists()\n",
++            )
++
++            result = suggest_indexes("shop", "Product", str(root))
++
++            proposed = [p["fields"] for p in result["proposed_indexes"]]
++            self.assertNotIn(["category", "slug"], proposed)
++            self.assertNotIn(["category_id", "slug"], proposed)
++
++    def test_fk_column_alias_counts_as_the_fk_field(self) -> None:
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            _write(root / "shop" / "models.py", self._SHOP_MODELS)
++            _write(
++                root / "shop" / "views.py",
++                "from .models import Product\n\n"
++                "def by_id(x):\n"
++                "    return Product.objects.filter(category_id=x)\n\n"
++                "def by_object(y):\n"
++                "    return Product.objects.filter(category=y)\n\n"
++                "def by_external(z):\n"
++                "    return Product.objects.filter(external_id=z)\n",
++            )
++
++            result = suggest_indexes("shop", "Product", str(root))
++
++            fields = {
++                u["field"]: u["sites"]
++                for u in result["filter_usages"]
++                if not u.get("composite")
++            }
++            self.assertEqual(fields.get("category"), 2)
++            self.assertNotIn("category_id", fields)
++            # A plain field that merely ends in ``_id`` keeps its own name.
++            self.assertEqual(fields.get("external_id"), 1)
++            self.assertNotIn("external", fields)
++
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-230-security-checker-381.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-230-security-checker-381.md
+
+# Fix 230: security-checker: public names in aggregate/weighted.py have no docstring (__init__ and aggregate and weight_of)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(aggregate): weighted.py の公開クラス・メソッド 3 個に docstring が無い
+- Bug report: number 381 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/381))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/230-security-checker-381.patch](fixes/230-security-checker-381.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/230-security-checker-381.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-230-security-checker-381.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-230-security-checker-381.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/aggregate/weighted.py: __init__ and aggregate and weight_of. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/aggregate/weighted.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/aggregate/weighted.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 230-security-checker-381.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 381.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring weighted.py __init__ and aggregate and weight_of
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/aggregate/weighted.py b/src/security_checker/aggregate/weighted.py
+index b8fa4ea..bf119fc 100644
+--- a/src/security_checker/aggregate/weighted.py
++++ b/src/security_checker/aggregate/weighted.py
+@@ -37,10 +37,12 @@ class WeightedAggregator:
+     name = "weighted"
+ 
+     def __init__(self, weights: Mapping[str, float] | None = None) -> None:
++        """`weights` は Reviewer 名 → 重み. 書かれていない Reviewer は等倍."""
+         # 設定に書かれていない Reviewer は等倍。重みの解決はここに閉じる
+         self.weights = dict(weights or {})
+ 
+     def weight_of(self, verdict: ReviewVerdict) -> float:
++        """この判定を出した Reviewer の重み."""
+         return self.weights.get(verdict.reviewer, DEFAULT_WEIGHT)
+ 
+     def aggregate(
+@@ -49,6 +51,7 @@ class WeightedAggregator:
+         verdicts: list[ReviewVerdict],
+         cfg: AggregationConfig,
+     ) -> AggregationOutcome:
++        """有効な判定を Reviewer の重みで足し合わせ、1 つの結論にまとめる."""
+         valid = [verdict for verdict in verdicts if verdict.status is VerdictStatus.OK]
+         if not valid:
+             return AggregationOutcome(
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

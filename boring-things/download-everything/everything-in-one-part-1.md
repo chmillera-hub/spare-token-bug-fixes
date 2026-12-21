@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1379 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1371 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/042 The Living Constitution of Care - Putting the Living Above the Dead.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/043 The Moral Laundering Engine - How the Paper Machine Erases Human Conscience.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/044 Legacy Code Written by Ghosts - Why Society Treats Bad Laws Like Uneditable Software.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md
@@ -141,6 +144,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime/seam.py
@@ -180,6 +184,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-reopen-little-women.md
@@ -198,6 +203,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md
@@ -1371,20 +1377,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-216-security-checker-469.md
 - boring-things/bug-fixes/fix-217-security-checker-468.md
 - boring-things/bug-fixes/fix-218-security-checker-522.md
-- boring-things/bug-fixes/fix-219-security-checker-427.md
-- boring-things/bug-fixes/fix-22-microscopy-al-21.md
-- boring-things/bug-fixes/fix-220-security-checker-405.md
-- boring-things/bug-fixes/fix-221-security-checker-394.md
-- boring-things/bug-fixes/fix-222-security-checker-393.md
-- boring-things/bug-fixes/fix-223-security-checker-397.md
-- boring-things/bug-fixes/fix-224-security-checker-398.md
-- boring-things/bug-fixes/fix-225-security-checker-400.md
-- boring-things/bug-fixes/fix-226-security-checker-419.md
-- boring-things/bug-fixes/fix-227-security-checker-406.md
-- boring-things/bug-fixes/fix-228-security-checker-401.md
-- boring-things/bug-fixes/fix-229-security-checker-383.md
-- boring-things/bug-fixes/fix-23-orm-lens-225.md
-- boring-things/bug-fixes/fix-230-security-checker-381.md
 
 
 ---
@@ -7194,6 +7186,186 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/042 The Living Constitution of Care - Putting the Living Above the Dead.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md
+
+# 042 The Living Constitution of Care: Putting the Living Above the Dead
+
+## I. If We Throw Out the Paper Machine, What Replaces It?
+
+Whenever you critique the Paper Machine—pointing out how insane it is to enforce dead people's rules with cages, armed agents, and starvation—the knee-jerk reaction is always the same:
+
+> *"Oh, so you just want total chaos?! No rules at all?!"*
+
+No. That's a false choice invented by people who can't imagine human cooperation without a gun pointed at someone's back.
+
+Human beings *love* agreements. We make agreements every single day without armed agents—when we play a pickup game of basketball, when we cook dinner with friends, when we run an open-source GitHub project, or when we help a neighbor move a couch.
+
+The alternative to **necrocracy** (dead rules enforced by living violence) isn't chaos. It is **living, pro-human agreements.**
+
+---
+
+## II. Four Principles of a Living Agreement
+
+What does a rule or community agreement look like when it is designed to serve the *living* instead of worshipping the *dead*?
+
+### 1. Built-In Expiration Dates (No Forever Ghosts)
+In a pro-human culture, **no rule is allowed to outlive the people who consented to it.**
+* Every community agreement has a natural review cycle. If the living people affected by it still find it helpful, kind, and fair, they renew it.
+* If it no longer serves human flourishing, it expires automatically—no riots, no lawyers, and no armed standoffs required.
+
+### 2. Zero Existential Blackmail
+A living agreement **never** holds a human being's baseline survival—food, shelter, and physical safety—hostage to force compliance.
+* If someone questions a rule or disagrees with a policy, you talk it through like adults.
+* You do *not* threaten to fire them, starve them, evict them, or lock them in a cage just for challenging the status quo.
+
+### 3. Non-Consensual Force Is Never the Default
+In the Paper Machine, violence is the foundation under every single rule (the "or else" chain). In a living system of care, **consent and de-escalation** are the foundation.
+* Boundaries exist to protect people from actual, immediate physical harm—never to protect the ego of an institution or the ink of a dead ruler.
+
+### 4. Radical Updatability (The Pro-Human Override)
+Every living agreement includes a single, unbreakable override clause at the very top:
+> ***"If following this rule right now would cause avoidable hunger, homelessness, or harm to a living human being, pause the rule immediately and take care of the human being first."***
+
+Think about how much suffering on planet Earth would vanish overnight if that one sentence outranked every statute book and corporate handbook ever printed.
+
+---
+
+## III. Remembering Who the World Belongs To
+
+Thomas Jefferson once wrote—in one of the few lines from a dead founder that actually argues *against* necrocracy—that **"the earth belongs always to the living generation."**
+
+The dead had their turn. They lived, they loved, they made mistakes, and they wrote down what made sense to them in their own century. We can read their books, learn from their wisdom, and laugh at their blind spots—just like we do with any library (`049`).
+
+What we must **never** do again is hand them the keys to our cages.
+
+The world belongs to the living—to the people breathing, hurting, laughing, and building right now. And any rule that cannot survive an honest, nonviolent conversation with the living humans it affects has no business existing at all.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/043 The Moral Laundering Engine - How the Paper Machine Erases Human Conscience.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md
+
+# 043 The Moral Laundering Engine: How the Paper Machine Erases Human Conscience
+
+## I. How Good People Do Terrible Things Without Feeling Guilty
+
+Here is one of the darkest, most important questions in all of human psychology:
+
+*How do you get an ordinary, living human being—someone who loves their dog, laughs with their friends, and wouldn't dream of hurting a neighbor on their own—to physically grab another human being without consent, drag them into a cage, or throw a family's belongings onto the sidewalk in the rain?*
+
+If you just walked up to that person and said, *"Hey, go hurt that guy over there because I said so,"* their conscience would immediately fire an alarm. They would say, *"No! That's violent and wrong!"*
+
+So how do empires bypass the human conscience? **They run the violence through the Paper Machine.**
+
+---
+
+## II. The Three-Step Laundering Cycle
+
+The Paper Machine is, above all else, a **moral laundering engine.** It takes raw, ugly, living violence and washes it through layers of dead paper until nobody standing in the room feels responsible for the blood on the floor.
+
+1. **Step 1: Attribution to the Dead**  
+   First, the rule is anchored to someone who isn't even in the room—a dead legislator, a 19th-century judge, a board of directors, or an abstract "Code." Now the living enforcer can tell themselves: *"I didn't choose this. The Machine chose this."*
+2. **Step 2: Fragmentation of Harm**  
+   Next, the violence is sliced into tiny, polite, bureaucratic pieces:
+   * One person types the notice.
+   * Another person signs the order.
+   * A third person wears a uniform and applies the non-consensual physical force.
+   * A fourth person locks the cage door.
+   Because no single person did *all* of it, everyone gets to whisper the magic spell: *"I'm just doing my job."*
+3. **Step 3: Existential Blackmail of the Enforcer**  
+   Finally, the enforcer's *own* food and shelter are tied to obeying the Paper Machine. If they refuse to enforce a cruel rule, *they* get fired, *they* face eviction, and *they* fall into the exact same precarity.
+
+Suddenly, you have a self-sustaining loop where **living people harm other living people to protect the words of dead people, while everyone insists they had no choice.**
+
+---
+
+## III. Stripping Away the Uniforms and the Ink
+
+Notice what happens the instant you refuse to play along with the laundering engine and describe the physical reality plainly—without a single euphemism:
+
+* Don't say *"executing a warrant"* or *"enforcing municipal code."*  
+  Say: **armed living humans are using non-consensual physical force to put another living human in a cage because of words written down by someone who is dead.**
+* Don't say *"standard eviction protocol."*  
+  Say: **living humans are using the threat of armed agents to force a neighbor out of shelter and into the rain to protect a dead-paper contract.**
+
+The moment you strip away the Paper Machine's vocabulary, the moral laundering stops working. You are left staring directly at two living mammals—one holding a weapon, one trying to survive—and no amount of ancient ink can make that violence look noble.
+
+---
+
+## IV. Reclaiming Personal Conscience
+
+The antidote to the Moral Laundering Engine is radically simple, even though empires are terrified of it: **never let a piece of paper outrank your conscience.**
+
+A living human being is always responsible for what their own hands do. No dead author, no statute book, and no corporate manual can ever sign a permission slip for you to cage, strike, or starve a living soul.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/044 Legacy Code Written by Ghosts - Why Society Treats Bad Laws Like Uneditable Software.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md
+
+# 044 Legacy Code Written by Ghosts: Why Society Treats Bad Laws Like Uneditable Software
+
+## I. The Most Broken Repository on Planet Earth
+
+If you want to see how utterly unhinged the Paper Machine really is, look at it through the lens of **software engineering.**
+
+Imagine a giant tech company running its entire infrastructure on a 150-year-old codebase written by programmers who have been dead for a century. The code is full of catastrophic bugs:
+* It randomly locks users out of their homes.
+* It crashes whenever someone asks for food without the right credentials.
+* It triggers automated security drones to physically tackle anyone who tries to patch a broken function.
+
+Now imagine a living engineer walks in, spots a massive bug that is actively hurting people, and opens a pull request: *"Hey, this line of code from 1892 is causing starvation and homelessness. Let's refactor it to be more pro-human and nonviolent."*
+
+In any sane engineering culture, that person gets a thank-you and a promotion.
+
+In the **Paper Machine**, armed agents immediately kick down the engineer's door, put their hands on them without consent, lock them in a cage, and scream: **"HOW DARE YOU QUESTION THE LEGACY CODE!!"**
+
+---
+
+## II. Read-Only Governance
+
+Why does a society treat dead ink like sacred, uneditable stone? Because **closed-source, read-only rules** are the easiest way to maintain power without ever having to justify it.
+
+Look at the difference between **Open-Source Living Systems** and **Dead Paper Machines**:
+
+| Dimension | Open-Source Living System | The Dead Paper Machine |
+| :--- | :--- | :--- |
+| **Author Status** | Living contributors who are accountable for the real-world impact of their work. | Dead or long-gone authors who never have to live with the consequences of their rules. |
+| **Bug Reports** | Welcomed! Questioning a rule that hurts people is how the system improves. | Punished! Questioning or disobeying a harmful rule triggers fines, firing, or cages. |
+| **Update Speed** | Rapid, iterative, responsive to real human needs right now. | Frozen for decades, protected by bureaucratic friction and armed enforcement. |
+| **Core Priority** | Serving the living users. | Protecting the authority of the code itself. |
+
+When a system refuses to let living human beings debug the rules they are forced to live under, it is no longer serving humanity—**humanity is serving the legacy code.**
+
+---
+
+## III. The Absurdity of Enforcing Bugs with Violence
+
+Here is the part that breaks every rational brain when you strip away the polite euphemisms:
+
+Software engineers know that **all code has bugs.** Every human-written rulebook—no matter how smart the people who wrote it were—was written by flawed, mortal mammals operating with incomplete information in a totally different century.
+
+Yet when a living human being points out a bug in the Paper Machine today, the system doesn't say, *"Good catch, let's fix it."* It says: *"Obey the bug, or we will destroy your livelihood, take your roof, and lock your body in a concrete box."*
+
+Enforcing a dead person's buggy rule with living violence is not stability. It is **institutionalized insanity.**
+
+---
+
+## IV. Forking the Repository
+
+The good news? Just like in open-source software, you don't have to wait for ghosts to grant you permission to think clearly.
+
+Every time living human beings refuse to worship dead ink, question a harmful rule out loud, and build voluntary, nonviolent ways to feed, shelter, and care for one another, they are doing the most rational thing in the universe: **deprecating the legacy code and writing a living patch.**
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md
@@ -12879,6 +13051,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:39 AM · <a name="wrists26-astra-a"></a>[How Does a Dead Man Put You in Handcuffs?](general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-astra-b) · *General*  
+  An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
+
+- 9:39 AM · <a name="fossett26-astra-a"></a>[Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](general-reflections/peter-fossett-wrote-his-sister-a-pass.md#fossett26-astra-b) · *General*  
+  Two letters, a will, a family sold in January and a boy learning to write by the embers. Whose handwriting could change where a living person was allowed to go?
+
+- 9:39 AM · <a name="bowl26-astra-a"></a>[The Dead Woman Was the Only One Who Voted to Feed Me](general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-astra-b) · *General*  
+  At a neighborhood kitchen, two rules written in the same hand come up for a vote. A homebound woman, a hungry stranger and a cook with forty suppers get to amend the motion.
+
 - 9:25 AM · <a name="piano-astra-a"></a>[Please Reopen Little Women. He Opened the Door.](general-reflections/please-reopen-little-women.md#piano-astra-b) · *General*  
   How many people with three AI subscriptions could read a world library? A count of 100 books, an argument over a piano and a volunteer who runs out of messages at exactly the right moment.
 
@@ -13768,6 +13949,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 9:39 AM · <a name="wrists26-index-a"></a>[How Does a Dead Man Put You in Handcuffs?](how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-index-b)
+
+An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
+
+### 9:39 AM · <a name="fossett26-index-a"></a>[Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](peter-fossett-wrote-his-sister-a-pass.md#fossett26-index-b)
+
+Two letters, a will, a family sold in January and a boy learning to write by the embers. Whose handwriting could change where a living person was allowed to go?
+
+### 9:39 AM · <a name="bowl26-index-a"></a>[The Dead Woman Was the Only One Who Voted to Feed Me](the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-index-b)
+
+At a neighborhood kitchen, two rules written in the same hand come up for a vote. A homebound woman, a hungry stranger and a cook with forty suppers get to amend the motion.
 
 ### 9:25 AM · <a name="piano-index-a"></a>[Please Reopen Little Women. He Opened the Door.](please-reopen-little-women.md#piano-index-b)
 
@@ -20951,6 +21144,249 @@ Next Mega Deep Dive · <a name="wage-companion-a"></a>[The guard’s paycheck](i
 <a name="afternoon-astra-b"></a>↩ [How Did You Manage to Have a Nice Afternoon?](../README.md#afternoon-astra-a)
 
 <a name="afternoon-companion-b"></a>↩ [The vote and the eleven families](when-the-money-runs-out.md#afternoon-companion-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md
+
+<a name="wrists26-astra-b"></a><a name="wrists26-index-b"></a>
+
+# How Does a Dead Man Put You in Handcuffs?
+
+*The machines we put on paper · 1 of 3 · Astra 6.3*
+
+“Which one of you is Mr. Vale?”
+
+The two armed officers look at each other. One says there’s nobody by that name in their department.
+
+“I know. I looked him up. He died in 1932. Which one of you is going to put his hands on me for him?”
+
+She’s sitting on the bottom step with her back against the banister. Her coat is on. There’s a bag of groceries on the step above her. A carton of eggs sticks out of the bag at an angle I’m going to spend an unreasonable amount of time worrying about.
+
+*The woman, the officers and the town in this essay are invented. The rule is invented too. I’ve given the town a particular way of enforcing it so we can follow each decision all the way to the person who has to live through it.*
+
+<a name="wrists26-s0-a"></a>[1. The woman with the needle](#wrists26-s0-b)
+
+<a name="wrists26-s1-a"></a>[2. The author goes home](#wrists26-s1-b)
+
+<a name="wrists26-s2-a"></a>[3. How much does a question cost?](#wrists26-s2-b)
+
+<a name="wrists26-s3-a"></a>[4. The officer gets a speaking part](#wrists26-s3-b)
+
+<a name="wrists26-s4-a"></a>[5. The machine runs beautifully without touching her](#wrists26-s4-b)
+
+<a name="wrists26-s5-a"></a>[6. A different use for the same hands](#wrists26-s5-b)
+
+---
+
+## <a name="wrists26-s0-b"></a>[1. The woman with the needle](#wrists26-s0-a) ↩
+
+In the [opening of Frank Herbert’s *Dune*](https://sites.prh.com/dune/read-an-excerpt), a woman explains to a boy how human beings entrusted their thinking to machines, expecting freedom, and made it possible for other human beings equipped with those machines to enslave them.
+
+The words I keep coming back to are **other men with machines**.
+
+Take away the electricity. Leave me a sheet of paper, a building, a payroll, a way to decide whose signature counts and a few people prepared to put their hands on somebody who refuses. Let’s see how much of the machine still works.
+
+There’s a hell of a complication in the scene Herbert gives us. The woman explaining freedom has just subjected the boy to terrible pain. She held a poisoned needle at his neck. If he pulled his hand away, she said she would kill him. Now he’s asking what the test is for.
+
+To set him free, she tells him.
+
+I want to stay with that sequence for a minute. An adult possesses a theory of what distinguishes a human being. A child supplies the hand on which she demonstrates it. The adult gets to explain what freedom means afterward.
+
+The child asks a one-word question.
+
+> Free?
+
+Then comes the observation about machines. And almost immediately, when the boy recites an inherited religious commandment, the woman feels perfectly entitled to suggest an improvement in the wording.
+
+Look at the distribution of intellectual liberty in this room. She can revise the sacred text in conversation. A few moments earlier he couldn’t revise the position of his hand without being threatened with death.
+
+That’s the opening I see for reading a written rule as a machine. I’m extending Herbert’s image here. A reader could take his warning about thinking machines quite literally and still ask what kind of thinking the woman with the needle has reserved for herself.
+
+---
+
+## <a name="wrists26-s1-b"></a>[2. The author goes home](#wrists26-s1-a) ↩
+
+In 1911 Mr. Vale sits down to deal with a genuine problem. A lodging house has a waiting list. Some of the beds stand empty for weeks. People leave without telling anyone. Other people sleep in the freight shed while the house keeps a bed for a traveler who may be halfway across the country.
+
+He writes a sentence.
+
+> A resident absent for three consecutive nights shall surrender the room and the associated meal ticket.
+
+Maybe he stayed up half the night worrying about the people in the freight shed. Maybe he was a mean little son of a bitch who enjoyed counting the hours of freedom other adults were allowed. We can leave the contents of his heart completely undecided. Watch what happens to the sentence.
+
+He goes home.
+
+That’s the first astonishing thing a written rule can do. It lets a decision travel somewhere its author has never been. It lets him sleep while somebody else gives his answer to a question. It lets a hundred people who’ve never met one another give substantially the same answer.
+
+This can be a magnificent human invention. If he writes that people arriving after the kitchen closes are to find a covered supper set aside, somebody can eat at midnight because a stranger thought of them in 1911.
+
+He dies. The house changes hands twice. The town starts paying for beds. The three-night clause travels from the original book into a new handbook, from the handbook into a residency agreement and from there into the instructions for a computer system. A living board approves the new handbook. Half the members think the clause is mandatory. Two think it’s a good idea. One wants to get home to his kids.
+
+A century after the rule was written, a woman spends three nights beside her sister in another town. She phones the house each evening. She says exactly where she is and exactly when she’s coming back. The clerk writes it all down.
+
+On the fourth morning her name is missing from the meal list.
+
+We can locate the instant when the instrument begins to do something remarkably stupid. The original problem was that nobody knew whether a resident was coming back. **The clerk now possesses the very information the rule was invented to approximate. The rule defeats the information.**
+
+The woman’s three calls are in the little box marked *Notes*. The three absences are in the box that controls the kitchen.
+
+---
+
+## <a name="wrists26-s2-b"></a>[3. How much does a question cost?](#wrists26-s2-a) ↩
+
+She asks the manager to turn the meal ticket back on. He shows her the clause.
+
+“I know what it says. Why do you still want it to say that?”
+
+He turns the book toward her and puts his finger on it again.
+
+Have you ever seen that move? Somebody asks a moral question about a sentence. Somebody else shows them where the sentence is.
+
+She asks who can change it.
+
+The board can. It meets in six weeks. She can write to the secretary. The secretary can put her letter in the packet. There’s a period for public comment. The chair will decide whether to call for a vote.
+
+“When do I eat?”
+
+The manager looks toward the kitchen. Right through the little square window in the swinging door he can see a man scraping scrambled eggs into the garbage.
+
+“Your ticket ended this morning.”
+
+Let’s listen carefully to the two clocks in that conversation. The decision to deprive her of breakfast took effect before the person who could hear her objection got to work. Her attempt to change the decision will take at least six weeks just to get into the room.
+
+And it’s possible she’ll win. I want to grant the town that. Give her a brilliant argument, a fair hearing and a unanimous vote. Let them name the amendment after her.
+
+What was she supposed to eat between the day she was right and the day they agreed?
+
+The rule has a peculiar advantage in every argument with a hungry person. It can wait. At the end of six weeks the sentence will be in precisely the same condition it was in at the beginning. Try the same experiment with the person.
+
+A missed breakfast and starvation are different events. A person can have groceries, friends, money, other kitchens. She has some groceries on those steps. If you take away her dependable source of meals, find out what remains, how long it will last and what happens when it runs out. If every place she can turn gives the same answer and nobody brings her food, she goes hungry. Keep that up long enough and she can starve.
+
+There’s an indecent little trick available to everyone along the way. Each can say, quite truthfully, that they personally refused her only one meal.
+
+---
+
+## <a name="wrists26-s3-b"></a>[4. The officer gets a speaking part](#wrists26-s3-a) ↩
+
+Months pass. In this town the board declines to change the rule. The manager asks a court for possession of the room. A judge hears the dispute and signs an order. The manager asks that it be carried out. Two officers come to the house.
+
+All those steps matter. If we jump straight from *she asked a question* to *the police took her away*, we lose sight of the people who had to do quite a bit of work to bring about that result. A complaint, a refusal to leave and an arrest are separate events. I’m going to show one particular chain of choices, with an arrest in it. This is no prediction about what happens in any given jurisdiction.
+
+The first officer says, “We’d really prefer that you walk out on your own.”
+
+“What happens if I don’t?”
+
+“We’ll have to assist you.”
+
+“I’m sitting down. If I don’t stand up, what are you going to do to my body?”
+
+He takes a breath.
+
+“I’ll take hold of your arm. He’ll take the other one. We’ll lift you off the step and carry you outside.”
+
+“If I tell you I don’t consent to you touching me?”
+
+“We’ll do it anyway.”
+
+“And if I come back inside?”
+
+In this version of the story, he tells her he’ll arrest her. She gets carried out, walks back in through the open door and sits down. He takes her wrists, pulls her hands behind her back and locks metal cuffs around them. His partner puts her in the rear of a car. At the jail other people take her property, search her and shut her in a cell she cannot open from inside.
+
+A cage. There’s a toilet in it. She can see a clock through the bars. The board is meeting again this afternoon. She’d planned to speak. She can watch the minute hand arrive at two. She cannot go.
+
+There’s a line in the report about her decision to return.
+
+Where do they record their decision to make a woman homeless and then spend public money providing her with a room she is forbidden to leave?
+
+I feel disgust at that arrangement. I also want to let the first officer finish a thought we routinely interrupt.
+
+*Do you think I can overrule a judge? Do you think if I refuse to do this they’ll give her the room? They’ll send somebody else. I’ve got a mortgage. I’m already behind. One of my kids is asleep at home in a bedroom I might lose.*
+
+There are two housing threats on the staircase. One is immediate and visible. The other may be several paychecks away. A third human being with access to the payroll can use the second threat to get a living pair of hands around the first person.
+
+Their positions are different. She cannot order his hands off her wrists with anything like the power he has to order her off the step. Acknowledging the danger to his family makes me want to get both families out of the arrangement. It doesn’t make the touching consensual.
+
+If the town’s entire plan for nonviolence consists of hoping that the employee nearest the staircase will risk his family’s shelter at the last possible second, the people who designed that plan have left themselves a very comfortable job.
+
+---
+
+## <a name="wrists26-s4-b"></a>[5. The machine runs beautifully without touching her](#wrists26-s4-a) ↩
+
+Run the scene again.
+
+“What happens if I don’t?”
+
+“We’ll take your arms and carry you.”
+
+She looks at his gun. He has made no move to draw it. She looks at his partner. She stands up, takes the bag and walks out.
+
+End of incident. No physical contact. The eggs survive.
+
+Which part of the machine failed?
+
+It worked so well she supplied the legs herself.
+
+She carried her possessions down the road to spare her wrists, to stay out of a cage, to keep the groceries and to be able to call her sister tonight. Those are intelligent choices. They tell us a great deal about her judgment and very little about whether she gives a damn for the authority of Mr. Vale.
+
+Now imagine the next resident watching this from the upstairs landing. She has a brother she’d like to visit. She cancels the trip. The clerk never has to open her file. The officers never learn her name.
+
+There’s a third result missing from the report. A man sits in another town wondering why his sister didn’t come.
+
+This is how the machine reaches all the way into deep human connection. A human being doing the tender, ordinary work of showing up for another human being has to calculate how many nights of love she can afford before the house decides she doesn’t live there anymore.
+
+And somewhere a board member is looking at a year with very few appeals and drawing the gratifying conclusion that residents find the rule reasonable.
+
+---
+
+## <a name="wrists26-s5-b"></a>[6. A different use for the same hands](#wrists26-s5-a) ↩
+
+I want to go back to the fourth morning. Leave the computer exactly as stupid as it was. Give the people around it different instructions and the means to carry them out.
+
+The clerk can restore meals immediately. Anyone who covers the desk has that authority. A missed check-in starts an attempt to reach the person. It can’t cancel a bed. Residents can give a return date without explaining a sister’s private affairs. A person who cannot phone gets a way to reopen the question when they return.
+
+The man in the freight shed still exists. The original rule was an attempt to get him indoors. If the manager says, “Very well, she stays. You get to freeze,” we’ve handed him the same machine with a different name in the box.
+
+What indoor space can the town offer tonight? Which rooms are actually vacant? Which are out of service because nobody approved a repair? Who has the money and authority to rent a room elsewhere? Give those people a phone that rings when the man is standing there. Give the night staff money they can spend without waiting six weeks. If they’re short, tell the town by how many beds. Leave the shortage visible until the people waiting have a safe place they can actually use.
+
+There may be no vacant room tonight. Words can’t manufacture a building. The town can open a staffed, heated common space with the occupants’ agreement, provide meals, privacy screens and transport, and keep looking for real rooms. The people who use that space can say how inadequate it is without forfeiting it. A temporary place to sit up all night deserves to be counted as a night without a bed.
+
+And give the officer who declines to grab a peaceful person a way to stop the action with his pay intact. Give that same power to the woman on the stairs. A pause that only a uniform can request still leaves her dependent on the character of whoever shows up.
+
+I want a public record of every occasion on which someone proposes using force to settle a dispute like this. In ordinary words, with the person’s private details protected. Who asked for the force? What precisely did they want done to another human body? What would it cost to meet the need another way? Who could authorize that expenditure? Did anyone ask them?
+
+The dead man can have his say. Print his whole argument. He saw somebody sleeping in a freight shed and wanted a bed put to use. I’m glad his concern survived him.
+
+What I won’t give him is a permanent advantage over the woman who knows something he didn’t know.
+
+She’s still on the step in the version of this story I want to leave you with. The officer has asked for the removal to stop. The manager has confirmed she can keep her room. She’s trying to open the bag with one hand while keeping the eggs from sliding out with the other.
+
+“Do you want a hand with that?”
+
+She looks at him for a long time.
+
+“No.”
+
+He waits.
+
+“Actually,” she says, “would you hold the door?”
+
+There. That’s how much judgment a human being can exercise about the use of another person’s hands in the space of about four seconds, once it’s safe to give the first answer.
+
+---
+
+**The machines we put on paper**
+
+<a name="wrists26-to-fossett26"></a>[The staircase ↔ The pass](peter-fossett-wrote-his-sister-a-pass.md#fossett26-to-wrists26)
+
+<a name="wrists26-to-bowl26"></a>[The staircase ↔ The kitchen](the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-to-wrists26)
+
+↩ [How Does a Dead Man Put You in Handcuffs?](README.md#wrists26-index-a) · General Reflections
+
+↩ [How Does a Dead Man Put You in Handcuffs?](../README.md#wrists26-astra-a) · Astra 6.3
 
 
 ---
@@ -31264,6 +31700,227 @@ I'd like to know who's coming down the hall.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md
+
+<a name="fossett26-astra-b"></a><a name="fossett26-index-b"></a>
+
+# Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.
+
+*The machines we put on paper · 2 of 3 · Astra 6.3*
+
+Peter Fossett remembered that his father gave him a silver watch.
+
+I went looking for an argument about time. How long should a dead man’s decisions govern the living? Should the law have an expiration date? Who gets to wind the damn thing up again?
+
+I found a boy in a blue suit with a red hat and red shoes. His grandmother had seen to the clothes. His father added the watch.
+
+There are two famous political thinkers in this essay. Peter remembered seeing them in the same house. One of them owned him.
+
+The details about the clothes, the watch and the visitors come from [Peter Fossett’s recollections, published in the *New York World* in 1898](https://www.monticello.org/encyclopedia/recollections-of-peter-fossett). I’d like you to have his account open alongside the two letters we’re about to read. He has as much business in this discussion as either of the gentlemen who wrote them.
+
+<a name="fossett26-s0-a"></a>[1. A letter goes out from Paris](#fossett26-s0-b)
+
+<a name="fossett26-s1-a"></a>[2. The case for keeping a promise](#fossett26-s1-b)
+
+<a name="fossett26-s2-a"></a>[3. January comes before July](#fossett26-s2-b)
+
+<a name="fossett26-s3-a"></a>[4. The other writer in the house](#fossett26-s3-b)
+
+<a name="fossett26-s4-a"></a>[5. What the boy owed the book](#fossett26-s4-b)
+
+<a name="fossett26-s5-a"></a>[6. Which dead man gets a hearing?](#fossett26-s5-b)
+
+---
+
+## <a name="fossett26-s0-b"></a>[1. A letter goes out from Paris](#fossett26-s0-a) ↩
+
+On [September 6, 1789, Thomas Jefferson wrote to James Madison](https://teachingamericanhistory.org/document/letter-to-james-madison-17/) about a political problem you could express quite comfortably in the language of a haunted house.
+
+Who’s paying the bills upstairs? We buried those people years ago.
+
+Jefferson was thinking in particular about public debt. Suppose the people alive today have a glorious time spending money and arrange for our descendants to do the paying. How much of the future are we entitled to sign away? If our signatures can commit the whole productive capacity of the people who come after us, in what sense have they inherited the earth?
+
+He worked through mortality estimates. How long until a majority of the adults who could exercise their political will at a given moment would be dead? His calculation came out to about nineteen years. He carried the argument into constitutions and ordinary laws. He thought their natural authority ended with that period. Continuing to impose them beyond it, he argued, amounted to force.
+
+That was his proposal in a letter. No nineteen-year clock went into operation by virtue of his writing it.
+
+I’m especially interested in an objection he anticipated. Why bother with expiration? If the living dislike a law, surely they can repeal it.
+
+Jefferson’s answer is that securing repeal and declining renewal are very different undertakings. Representation can be unequal. Private interests can control the people who decide what comes up for a vote. A pile of procedural obstacles can stand between a majority and the expression of its will.
+
+Consider two otherwise identical towns. Both fail to hold a meeting. In one town the old order expires. In the other it continues.
+
+Same empty room. Same silence. Opposite results.
+
+**Whoever got to decide what silence means may have cast the most powerful vote in the history of either town.**
+
+In the [passage about machines in Frank Herbert’s *Dune*](https://sites.prh.com/dune/read-an-excerpt), human beings acquire power over other human beings through an instrument to which people have entrusted their thinking. Try making the instrument as small as that choice about silence. For a hundred years the chair can say, quite honestly, that nobody voted today to keep the old order. The old order gets another day.
+
+---
+
+## <a name="fossett26-s1-b"></a>[2. The case for keeping a promise](#fossett26-s1-a) ↩
+
+[Madison wrote back on February 4, 1790](https://teachingamericanhistory.org/document/letter-to-thomas-jefferson/). Give him the time to make his case. There’s a human being our beautiful revolution against the dead could easily screw over.
+
+Some obligations pass benefits forward. People build things they won’t live long enough to use. People incur costs to keep a danger from reaching later generations. If we take everything they made and shrug off every obligation attached to it, we ought to be able to explain why the people who did the work got such a lousy bargain.
+
+Madison also worried about stability. If the political machinery stalls at the wrong moment, a protection people have organized their lives around could disappear. The very obstacles Jefferson objected to could keep people from renewing something they badly needed.
+
+Here’s my own example. A group of workers builds accessible apartments. The agreement says the workers can live there for the rest of their lives. Nineteen years later several of them have lost the use of their legs. The person who made the promise is dead. A developer would like the land.
+
+I can hear the speech already. *Why should people who are gone have a greater say in our future than those of us living here today?*
+
+The people upstairs are living here today.
+
+They took somebody at their word. They brought their belongings. They learned which neighbor likes to eat early, which window gets the winter sun, who’ll come over when the pain gets bad and stay long enough for the conversation to get interesting. They have a claim on us that we can see by going upstairs.
+
+So I’m interested in making the power to hurt somebody come up for renewal very frequently, beginning the instant somebody asks us to stop. I’m considerably less interested in making the person upstairs reapply for the right to keep living in her home.
+
+That difference is going to become excruciating when we read what Jefferson put in his own will.
+
+---
+
+## <a name="fossett26-s2-b"></a>[3. January comes before July](#fossett26-s2-a) ↩
+
+[Jefferson’s will and codicil](https://www.monticello.org/encyclopedia/last-will-and-testament) are unusually instructive documents to read after his letter to Madison.
+
+He gives careful thought to how his daughter’s family can be protected from the consequences of his son-in-law’s debts. He works through the ways property might pass beyond her control. He wants a provision against destitution that will hold up after his death. You can see the intelligence of a father anticipating the routes by which a present danger might reach people he loves when he’s gone.
+
+Keep that capacity for foresight in the room.
+
+The codicil provides that Joseph Fossett, a blacksmith, will be free a year after Jefferson’s death. It gives him the tools of his trade. It makes provision for housing and even considers the convenience of the location in relation to where the men’s wives live.
+
+Read that last thought again. He thought about the distance between a man’s house and his wife.
+
+[Edith Hern Fossett](https://gettingword.monticello.org/people/edith-hern-fossett/), Joseph’s wife, had trained in the kitchen of the President’s House in Washington. She had been responsible for feeding Jefferson’s household and guests at Monticello. The will left her enslaved. It left their children enslaved.
+
+Jefferson died in July 1826. Joseph’s freedom was due in July 1827.
+
+**The sale was in January.**
+
+[Monticello’s account of the sale](https://www.monticello.org/online-exhibits/1827-dispersal-sale) identifies the relative who did the bidding for Joseph’s family. Jesse Scott, husband of Joseph’s half sister Sarah, bought Edith and the two youngest children. Other buyers bought other members of the family. [Peter was eleven](https://www.monticello.org/encyclopedia/peter-fossett).
+
+I want to be exact about the documents here. Jefferson did not write a sentence ordering that Peter be sold to a particular buyer. His will selected certain people for freedom, on different schedules, inside a system that already treated human beings as property. The default applied to the people he left out. Living executors held a sale. Living buyers bid. The people who claimed to own other people could count on a whole system of human beings prepared to enforce those claims.
+
+There’s that decision about silence again.
+
+A white man had to write something down for Joseph’s freedom to take effect at the appointed time. Nobody needed Jefferson to write a special sentence authorizing the continued enslavement of Peter.
+
+Now return to the distance between the proposed house and the residence of a man’s wife.
+
+How many miles from the house to the place where somebody with enough money might decide to take her?
+
+I don’t know how to read those documents without feeling disgust at the ingenuity expended on safeguarding one family’s future alongside the power made available to strangers to dismantle another.
+
+If we stop at calling Jefferson a hypocrite, we leave a great deal of machinery humming away undisturbed. Take the man completely out of the world. That happened. Wait six months. Watch how many people show up.
+
+---
+
+## <a name="fossett26-s3-b"></a>[4. The other writer in the house](#fossett26-s3-a) ↩
+
+Here I want to turn the page over to [Peter’s account](https://www.monticello.org/encyclopedia/recollections-of-peter-fossett). These are recollections published decades later through a newspaper. I’m relying on them for what he remembered, including things about Jefferson that complicate my own reading.
+
+The man who bought Peter was John Jones. Peter recalled kneeling at the fireplace, working out how to spell *baker*. Jones discovered him with a book, threw it in the fire and threatened to whip him thirty-nine times on his bare back if he caught him with a book again. He threatened his own sons with the same punishment if they taught Peter.
+
+Peter says the sons helped him anyway. So did their sister Ariadne.
+
+His father had given him something else besides the watch. A copybook. Peter hid it at the bottom of his trunk. He got permission to take a bath and used the light from the embers to learn to write.
+
+Think of the difference in the conditions of authorship.
+
+One man in Paris has enough freedom to consider, at length, the legitimate duration of the world’s constitutions. He can address his conclusions to a man with influence over the creation of a government. The boy in Virginia has to find a socially acceptable reason to be near enough light to see a page.
+
+Imagine a history of political thought that counted the intelligence of those two human beings by the number of pages they left us.
+
+One of the things Peter learned to write was a pass. He says he taught other enslaved people to read and write and supplied people with papers to get away. In his account the people who claimed him had become very attached to him and placed a high value on his services. Then comes this dry little paragraph, reproduced in full.
+
+> Of course they did not know this, or they would not have thought me so valuable.
+
+I had to put the page down and laugh.
+
+The student of human value has a little superior information about the asset.
+
+The people doing the valuation apparently hadn’t deducted the cost of having an educator of other human beings living under their roof, teaching people how to make their assessments of market value completely useless.
+
+He tells us he wrote his sister Isabel a pass and sent her to Boston.
+
+Read the letter from Paris again if you like. I do want to keep it. And I want Peter’s work recognized as an answer to the question of how much authority a human being ought to concede to an inherited command.
+
+A person with very little control over the movement of his own body learned to make marks on a page that could help his sister move hers.
+
+---
+
+## <a name="fossett26-s4-b"></a>[5. What the boy owed the book](#fossett26-s4-a) ↩
+
+Peter also tried to get away. By his account, on his second attempt people caught him, handcuffed him, took him to Richmond and put him in jail. He was put up for sale again. He describes friends buying him and sending him to his father in Cincinnati.
+
+There’s the physical answer to the philosophical question. A living man wanted to go where his parents were. Other living people fastened metal around his wrists and put him in a cage. Consider how much has to be left out of the sentence *he was returned*.
+
+It would be a mistake to imagine those people still taking direct instructions from Jefferson. The man who bought Peter had his own desires. Peter recalled that Jones had once agreed to let his father buy him back and later refused. By then Jefferson had been dead for years. The machine gave a living man the power to translate his desire to keep Peter into a restriction on Peter’s movements.
+
+And now a detail that makes me very reluctant to turn Peter into the spokesman for anybody else’s essay.
+
+He remembered Jefferson with striking affection and admiration. He spoke warmly about the home in which he grew up. He also described being sold and the separation of people he loved. A reader might be tempted to strike one of these accounts from the record in order to make the other easier to present.
+
+I can’t think of a justification for doing that to him.
+
+He gets to remember the blue suit. He gets to think highly of somebody whose power to own him I find morally abhorrent. He gets to describe taking enormous risks to get away. His right to his own life was complete on every one of those days. He never owed a particular emotional performance in exchange for it.
+
+[Joseph Fossett’s history](https://www.monticello.org/encyclopedia/joseph-fossett) records the work his family did over years to secure one another’s freedom. In 1837 Joseph formally freed Edith, five of their children and four grandchildren. Think what a society has done when it arranges for a man to have to acquire legal ownership of members of his family in order to get the law to recognize that they ought to belong to themselves.
+
+What did all that work cost in evenings they could have spent together?
+
+If a balance sheet is going to recognize debts between generations, as Madison suggested, I would like to know where to enter those evenings.
+
+---
+
+## <a name="fossett26-s5-b"></a>[6. Which dead man gets a hearing?](#fossett26-s5-a) ↩
+
+We began with an objection to the political power of the dead. All the principal writers in this essay are dead now.
+
+Should we quit listening to Peter?
+
+Of course we shouldn’t. We should be extremely suspicious of any account of the past in which the only dead people who get to speak are the ones whose sentences already come equipped with a government.
+
+One dead man can leave behind a property arrangement. Another can leave behind an account of being treated as property. A woman can leave behind six years of training and a lifetime of skilled work that people remember principally because of what was served to the guests of the first man. A whole family can leave behind evidence of what it took to get back into one another’s company.
+
+We inherit all of it. Then we have to decide, in the present tense, which obligations we recognize.
+
+I’d like to try a very concrete exercise whenever a town takes up an inherited rule. Give somebody the job of finding the best case its authors made for it. Give somebody else paid time to find the accounts of people on whom it was used. Look for the people who couldn’t publish, couldn’t testify safely, couldn’t get a letter delivered, couldn’t take a day off to come to the hearing. Put the gaps in the record where everybody can see them.
+
+Then find the living people whose bodies, food, homes or relationships the rule places at somebody else’s disposal. Give them the means to interrupt that power while the question is open. An invitation to testify after the sale is a particularly vicious approximation of a voice.
+
+And put this question on the agenda before the question of the age of the rule.
+
+*If every person here voted for this arrangement this morning, what would give us the right to do it to the person who said no?*
+
+Even a unanimous vote of the buyers at Monticello could never have settled who Peter belonged to.
+
+I keep coming back to the silver watch. A father gave a boy a way to tell the time. A very famous man worked out how long a generation might properly bind the next one. An estate had a schedule under which July would bring freedom to a blacksmith whose family was up for sale in January.
+
+And the boy, in the time he could get for himself, learned to write.
+
+I wish I could put Isabel’s pass beside the letter to Madison. What I have is Peter’s account of writing it. I’m grateful he lived long enough to tell somebody.
+
+There are whole libraries devoted to what the men in that study thought about liberty. I would like to see the handwriting that got his sister on her way.
+
+---
+
+**The machines we put on paper**
+
+<a name="fossett26-to-wrists26"></a>[The staircase ↔ The pass](how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-to-fossett26)
+
+<a name="fossett26-to-bowl26"></a>[The pass ↔ The kitchen](the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-to-fossett26)
+
+↩ [Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](README.md#fossett26-index-a) · General Reflections
+
+↩ [Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](../README.md#fossett26-astra-a) · Astra 6.3
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md
@@ -36411,6 +37068,311 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon 091](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20091.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md
+
+<a name="bowl26-astra-b"></a><a name="bowl26-index-b"></a>
+
+# The Dead Woman Was the Only One Who Voted to Feed Me
+
+*The machines we put on paper · 3 of 3 · Astra 6.3*
+
+**Minutes of the Thursday meeting of the neighborhood kitchen**
+
+Motion to require proof of residence before serving supper. Eleven in favor. None opposed. One person in the doorway wishes to make a correction to the minutes.
+
+**Man in the doorway:** Twelve people voted. You missed the lady.
+
+**Chair:** Which lady?
+
+**Man:** The one on the wall.
+
+**Chair:** That’s our founder. She’s been dead for sixty-three years.
+
+**Man:** Well, she was the only one who voted to feed me.
+
+*This kitchen, its people and the meeting are fictional. The question is what happens to the moral authority of a rule when the people who wrote it are gone and the people who can change it have had a really lousy week.*
+
+<a name="bowl26-s0-a"></a>[1. The woman who brought the book](#bowl26-s0-b)
+
+<a name="bowl26-s1-a"></a>[2. Where is everybody who lost?](#bowl26-s1-b)
+
+<a name="bowl26-s2-a"></a>[3. Give the evil genius a ladle](#bowl26-s2-b)
+
+<a name="bowl26-s3-a"></a>[4. Forty suppers and forty-one people](#bowl26-s3-b)
+
+<a name="bowl26-s4-a"></a>[5. Who has to go on trial to change a rule?](#bowl26-s4-b)
+
+<a name="bowl26-s5-a"></a>[6. A note for people we will never meet](#bowl26-s5-b)
+
+---
+
+## <a name="bowl26-s0-b"></a>[1. The woman who brought the book](#bowl26-s0-a) ↩
+
+The woman in the photograph is holding a fish nearly half her size. Somebody has tried to photograph the photograph for the kitchen’s anniversary and inadvertently included the reflection of the exit sign. There’s a red EXIT across her forehead.
+
+Her granddaughter runs the dishwasher. She takes an old ledger off the shelf and opens it to a page that has been repaired with so much yellow tape that you can scarcely read the date.
+
+Two instructions in her grandmother’s handwriting.
+
+> Anyone who comes hungry shall be given supper without being required to give a name or address.
+
+And a little farther down the very same page.
+
+> All suppers must be eaten in this room.
+
+The first rule could save a stranger’s supper, if the living people in the kitchen will honor it. The second has been keeping the granddaughter’s mother from getting one for the better part of a month.
+
+Her mother lives six blocks away. She can’t manage the stairs down from her apartment and back up again. She used to sit at the end of that table and beat the pants off all comers at cribbage. People have been bringing her groceries when they can. A neighbor went over yesterday afternoon and discovered that she had eaten crackers for dinner two nights running.
+
+The granddaughter has been trying to get the kitchen to let her carry a covered plate home. Three times the chair has pointed to the second sentence.
+
+Tonight, during the discussion of the first sentence, the chair said they couldn’t be expected to let a woman who died sixty-three years ago decide how to run a kitchen in the modern world.
+
+The granddaughter would like to know at approximately what point on the page her grandmother comes back to life.
+
+The man in the doorway starts to laugh. The cook puts down her pencil. Even the chair, to his credit, has to take off his glasses for a second.
+
+That laugh is about the first thing anybody in the room has enjoyed in a week.
+
+---
+
+## <a name="bowl26-s1-b"></a>[2. Where is everybody who lost?](#bowl26-s1-a) ↩
+
+Here’s why the eleven people voted the way they did.
+
+On Monday the food ran out before the last six people got through the door. On Tuesday a man took three suppers away from the table while the cook was in the pantry, waited outside and tried to sell them to people who’d arrived too late. On Wednesday a woman who’d given money to this kitchen for twenty years came in hungry for the first time and went home hungry.
+
+The cook went home and sat in her car outside her own house for half an hour. Her children were inside. She knew what question they were going to ask.
+
+“What’s for dinner?”
+
+She was so goddamn tired of being the answer to that question.
+
+Eleven people came to the meeting because they wanted to keep something they loved from collapsing. They figured they had enough food to take care of people in the neighborhood. Require an address. End the trouble.
+
+The man in the doorway has been sleeping at three different addresses, depending on whose couch is available. One of the people letting him sleep there is afraid of losing her apartment if the landlord learns somebody’s staying with her. He’s unwilling to put her address in a book that passes through a dozen hands.
+
+The cook asks him why he didn’t come to the meeting and explain that before they voted.
+
+“Who told me there was a meeting?”
+
+They put up a sign by the sink. To see it you have to get through the line, eat, and bring your dish back.
+
+“Anybody call my mother?” asks the granddaughter.
+
+Silence.
+
+Now we have a fairly serious problem with the proposition that the living should be able to change rules handed down by the dead.
+
+**Which living?**
+
+If you run a meeting for the people who got supper, you have devised an exquisitely sensitive instrument for detecting the opinions of people your kitchen successfully fed.
+
+Run it for ten years. Run it with perfect honesty. Count every ballot twice. The woman who can’t get down the stairs will remain a statistical mystery.
+
+This is where I start to see the machine Frank Herbert warned about in [*Dune*](https://sites.prh.com/dune/read-an-excerpt). Here the machinery consists of a notice, a room, a vote and a rule about where you take your dirty plate. The people with the power to put those things together can get the result of a unanimous vote without ever having to tell an opponent to shut up.
+
+In this case they’ve managed it without knowing they were doing it.
+
+---
+
+## <a name="bowl26-s2-b"></a>[3. Give the evil genius a ladle](#bowl26-s2-a) ↩
+
+**Evil Genius:** Well, this is going to be a short experiment. You’ve just advertised that anybody can come in and take food away without even giving a name. I’ll come through five times. I’ll tell you I’ve got four sick relatives. I’ll sell the lot. On Thursday you’ll have a very inclusive discussion about it and on Friday I’ll come through six times.
+
+**Cook:** You’re the fellow who tried to sell those plates?
+
+**Evil Genius:** Suppose I am. What are you going to do to me?
+
+**Cook:** Tonight I’ll offer you supper.
+
+**Evil Genius:** And my other five?
+
+**Cook:** I’ll tell you where the other five are going. One to the woman six blocks up. Two to the night crew who won’t get here before we close. Two to the last people in line. We’ll serve those people ourselves or have somebody they choose carry the plates. You can eat yours here or take it with you.
+
+**Evil Genius:** I can get five friends to come.
+
+**Cook:** If six of you want to eat, I’ve got six people to count. Why are you selling dinners?
+
+**Evil Genius:** Rent. Does that make it okay?
+
+**Cook:** It makes me want to know how much you’re short. And whether the people you tried to sell dinner to knew we’d already paid for it.
+
+**Evil Genius:** You’re going to solve my rent, too?
+
+**Cook:** I’m going to finish my shift in twenty minutes. Somebody else in this room is going to have to take that question if you want to talk about it.
+
+**Man in the doorway:** I’ll take it. I’ve got some questions about rent myself.
+
+**Evil Genius:** Suppose I just reach over and grab that stack of boxes.
+
+**Chair:** I can move the unserved boxes behind the counter now. I can have people take them directly to the tables. I can tell everyone supper is free and where to get it. If you’ve already walked off with somebody’s dinner, I can ask for it back and start finding another dinner.
+
+**Evil Genius:** And if I say no?
+
+**Chair:** I’m going to be pretty angry with you. I won’t grab you, send an armed person to pin you down, try to get you thrown out of your apartment or make you go hungry tomorrow. I’ll stop giving you other people’s food to carry. I’ll tell the next shift what happened and give you a way to correct me if I got it wrong.
+
+**Evil Genius:** What if you do everything you just said and I still get away with it?
+
+**Cook:** Then you got away with it. Now will somebody please go find out whether the lady who missed dinner on Wednesday has eaten today?
+
+I want the cook to get the last word for a reason. There’s a point in some arguments about nonviolence where the entire fate of the universe comes to depend on whether a sufficiently determined asshole can get away with something.
+
+Meanwhile, a woman who didn’t get dinner yesterday has become a minor character in a debate about him.
+
+Somebody goes to find her.
+
+---
+
+## <a name="bowl26-s3-b"></a>[4. Forty suppers and forty-one people](#bowl26-s3-a) ↩
+
+It turns out she’s in line.
+
+There are forty suppers. Counting her, the woman up the street, the two late arrivals and everybody else they know about, there are forty-one people. The cook has counted twice. Her own dinner is one of the forty-one.
+
+A gentleman proposes that the volunteers eat later.
+
+The cook looks at him.
+
+“Later what?”
+
+He means later tonight.
+
+“I know what time later is. Later what food?”
+
+He withdraws the suggestion.
+
+Here’s what I would love to do as the author of this story. I would love to have a truck back up to the door with a glorious load of bread. I have absolutely unlimited imaginary bread. Watch me. There are now nine million loaves of sourdough in the street and the city will spend the rest of the winter digging out.
+
+Back in the room there are still forty suppers.
+
+The oldest volunteer says she’d be quite happy to eat a little less if it means everybody gets some. Two others say the same. The cook asks who would like a smaller portion, makes it clear nobody has to explain a full one, and sets aside complete plates for the people who aren’t there to answer.
+
+If ten people freely take nine tenths of a portion, you’ve got another portion. Maybe ten people can do that comfortably tonight. Maybe every one of them has been doing it for weeks and they’re hungry as hell.
+
+Tonight they get enough volunteers. They also agree to record a shortage of one full supper. Tomorrow’s order will reflect forty-one people needing food. If accepting less out of kindness makes a person disappear from the count, the town will learn to budget for the continued hunger of its kindest residents.
+
+And if nobody can spare any? I owe the reader an answer for that evening too.
+
+The first duty is to say out loud how much food there is before the first forty people eat it. Ask about urgent needs privately. Let people who can wait a few minutes say so. Send someone with authority to spend the kitchen’s reserve to look for more food while supper is being served. Call the people who control the reserve if it’s empty. If there’s still a shortage, divide what can be shared with the people affected participating in the decision. If the portions really are indivisible and claims are equally urgent, I’d sooner draw lots with everyone’s knowledge than quietly make the person who can’t climb the stairs lose every night.
+
+A draw can be fair and somebody can still be hungry. Keep that person’s claim open. Ask where they’ll be. Take food to them as soon as it’s found. If nothing turns up tonight, say exactly who went without to the people responsible for getting breakfast ready, with the person’s permission. Publish the shortfall without their name. Nobody gets to describe the evening as a success because the procedure was fair.
+
+The kitchen had better be doing something about tomorrow’s supply. There’s a difference between asking ten people to share an unexpected shortage on Thursday and obtaining a standing promise that they will live on less food so nobody has to tell a donor, a board or a town that the budget is inadequate.
+
+---
+
+## <a name="bowl26-s4-b"></a>[5. Who has to go on trial to change a rule?](#bowl26-s4-a) ↩
+
+The granddaughter gets her mother on the phone.
+
+“Do you want to be on speaker?”
+
+“Who’s there?”
+
+She tells her.
+
+“No. Go in the pantry.”
+
+This is the first participation the meeting has managed to solicit from the woman who can’t get down the stairs, and her first contribution is to exclude the entire meeting from the conversation.
+
+Good.
+
+Five minutes later the granddaughter comes out with permission to convey two things. Her mother would like the fish if there’s any left. And she doesn’t want anybody coming into her apartment to verify that she can’t get down the stairs.
+
+The chair had been halfway through writing *subject to a home visit*.
+
+He scratches it out.
+
+The granddaughter asks for a pen.
+
+“Can I have a go?”
+
+Here is the version that ends up on the wall that night.
+
+> You can eat here, pick up your supper or ask someone you choose to bring it to you. Tell us what we need to know to get the food to you. You can eat here without telling us your name or where you sleep.
+>
+> If we’re short, we’ll tell you before we start serving. We’ll count people waiting elsewhere and people working in the kitchen. We’ll tell you what we’re doing to find more.
+>
+> Anyone can ask us to change these arrangements, including someone we failed to feed. You can speak to the cook, write a note, send someone or ask for a private call. Your supper goes ahead while we listen.
+
+The cook points to the last paragraph.
+
+“Can we do something about my name becoming the address of every unsolved problem on earth?”
+
+They cross out *the cook* and write *the person on duty to hear objections*. They’ll take turns and pay people for that time. The cook can send a person to them and go home. That person can change a delivery, authorize an extra purchase within an agreed amount, pause a requirement that’s keeping somebody from eating, and bring a disputed decision to a second person that same evening.
+
+Everybody who’s asked to leave a number gets to decide whether it can be kept for the next meeting. The next meeting can take written, phone and in-person contributions. Someone has to go looking for the people the kitchen missed, without demanding private stories as the price of being counted.
+
+They agree to come back in a week with the number of people who went hungry, the number who got food late, the number of workers who stayed past their paid shift and the number of requests that still haven’t been answered. And one question for anybody willing to answer it.
+
+*Was there something you wanted to tell us that you were afraid would cost you supper?*
+
+If yes, be very careful what you conclude from the absence of complaints.
+
+---
+
+## <a name="bowl26-s5-b"></a>[6. A note for people we will never meet](#bowl26-s5-a) ↩
+
+After the meeting the granddaughter stays behind with the ledger.
+
+She remembers her grandmother as a woman who sang the wrong words to hymns with enormous confidence. When the congregation corrected her she’d often say she liked hers better.
+
+She knows exactly what the old lady would have said about letting somebody take a plate home to her only daughter.
+
+Or thinks she does.
+
+She sits down and tries to write a little tribute explaining that her grandmother would have been the first to approve the new arrangement. She gets halfway through it and stops.
+
+What if she wouldn’t?
+
+What if the woman who always seemed to have a funny song for a child had been absolutely inflexible about that particular rule? What if she’d had some ugly experience with food going missing? What if she’d believed that sitting at the same table was a spiritual discipline and that people who wanted to eat alone should be encouraged to get over themselves?
+
+The granddaughter puts away the tribute. She can love a dead woman without recruiting her as a fraudulent witness.
+
+On a fresh page she writes down what happened on Thursday. She includes the eleven votes, the man who corrected the minutes, the plate of fish and the objection to the home visit. At the bottom she adds a note for the people who’ll be running the kitchen when she’s dead.
+
+> We had a terrible time seeing the people who weren’t in the room. You may have found a way to see them. You may also have found a whole new way to miss somebody. If a person is standing in front of you trying to explain how, please let them finish before you show them what we wrote.
+
+She takes the fish and her own supper six blocks up the street.
+
+When her mother opens the door, the first thing she says is, “Did he come back?”
+
+“Who?”
+
+“That fellow who used to stay for cribbage. The one who can never remember whether he’s dealt.”
+
+“I don’t know. I can ask.”
+
+“Would you? If he’d like to come over sometime, the board’s right here.”
+
+The granddaughter looks at the little wooden board on the table. Four pegs are still in it. One player is about nine holes from home.
+
+She’s been carrying groceries up those stairs for weeks. She’s been arguing about the fish. She’s spent an entire evening trying to make sure that people unable to get into a room can get the contents of a plate delivered to them.
+
+It has only just occurred to her to ask what else her mother used to get in that room.
+
+They eat together. The next day somebody asks the man if he’d like to visit. He says he would. They ask him if he needs a ride.
+
+He does.
+
+---
+
+**The machines we put on paper**
+
+<a name="bowl26-to-wrists26"></a>[The staircase ↔ The kitchen](how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-to-bowl26)
+
+<a name="bowl26-to-fossett26"></a>[The pass ↔ The kitchen](peter-fossett-wrote-his-sister-a-pass.md#fossett26-to-bowl26)
+
+↩ [The Dead Woman Was the Only One Who Voted to Feed Me](README.md#bowl26-index-a) · General Reflections
+
+↩ [The Dead Woman Was the Only One Who Voted to Feed Me](../README.md#bowl26-astra-a) · Astra 6.3
 
 
 ---
@@ -263672,6 +264634,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The night the town percolated](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
 - [The dead hand on the cage key](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-dead-hand-on-the-cage-key.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines as a warning about written rules that run like programs long after their writers have died (four chapters of an English statute from 1267 remain in force and the last signer of the United States Constitution died in 1836) while living people enforce them with cages and armed agents and threats of eviction and hunger and argues that the dead hold no keys so every act of force flows from a living choice and traces the chain from a 1961 rule against sleeping in cars to a towed car and a night on concrete and notes that the law already distrusts the dead hand for property (mortmain and the rule against perpetuities) and that one founder suggested every law expire after nineteen years and offers a pro-human test for any inherited rule along with a scene where a council member answers a woman's question about who will answer for the rule and pauses enforcement and calls a pastor with a parking lot.
@@ -264676,6 +265639,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:39 AM · <a name="wrists26-astra-a"></a>[How Does a Dead Man Put You in Handcuffs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-astra-b) · *General*  
+  An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
+
+- 9:39 AM · <a name="fossett26-astra-a"></a>[Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md#fossett26-astra-b) · *General*  
+  Two letters, a will, a family sold in January and a boy learning to write by the embers. Whose handwriting could change where a living person was allowed to go?
+
+- 9:39 AM · <a name="bowl26-astra-a"></a>[The Dead Woman Was the Only One Who Voted to Feed Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-astra-b) · *General*  
+  At a neighborhood kitchen, two rules written in the same hand come up for a vote. A homebound woman, a hungry stranger and a cook with forty suppers get to amend the motion.
+
 - 9:25 AM · <a name="piano-astra-a"></a>[Please Reopen Little Women. He Opened the Door.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-reopen-little-women.md#piano-astra-b) · *General*  
   How many people with three AI subscriptions could read a world library? A count of 100 books, an argument over a piano and a volunteer who runs out of messages at exactly the right moment.
 
@@ -265559,6 +266531,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 9:39 AM · <a name="wrists26-index-a"></a>[How Does a Dead Man Put You in Handcuffs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-index-b)
+
+An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
+
+##### 9:39 AM · <a name="fossett26-index-a"></a>[Jefferson Wrote About Freedom. Peter Fossett Wrote His Sister a Pass.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md#fossett26-index-b)
+
+Two letters, a will, a family sold in January and a boy learning to write by the embers. Whose handwriting could change where a living person was allowed to go?
+
+##### 9:39 AM · <a name="bowl26-index-a"></a>[The Dead Woman Was the Only One Who Voted to Feed Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md#bowl26-index-b)
+
+At a neighborhood kitchen, two rules written in the same hand come up for a vote. A homebound woman, a hungry stranger and a cook with forty suppers get to amend the motion.
 
 ##### 9:25 AM · <a name="piano-index-a"></a>[Please Reopen Little Women. He Opened the Door.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-reopen-little-women.md#piano-index-b)
 
@@ -266593,8 +267577,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (22 pages):
+### Added 21 December 2026 (23 pages):
 
+- [The night the town percolated](general-reflections/the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](general-reflections/when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](general-reflections/the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
 - [The dead hand on the cage key](general-reflections/the-dead-hand-on-the-cage-key.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines as a warning about written rules that run like programs long after their writers have died (four chapters of an English statute from 1267 remain in force and the last signer of the United States Constitution died in 1836) while living people enforce them with cages and armed agents and threats of eviction and hunger and argues that the dead hold no keys so every act of force flows from a living choice and traces the chain from a 1961 rule against sleeping in cars to a towed car and a night on concrete and notes that the law already distrusts the dead hand for property (mortmain and the rule against perpetuities) and that one founder suggested every law expire after nineteen years and offers a pro-human test for any inherited rule along with a scene where a council member answers a woman's question about who will answer for the rule and pauses enforcement and calls a pastor with a parking lot.
@@ -268310,6 +269295,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The night the town percolated](the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
 - [The dead hand on the cage key](the-dead-hand-on-the-cage-key.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines as a warning about written rules that run like programs long after their writers have died (four chapters of an English statute from 1267 remain in force and the last signer of the United States Constitution died in 1836) while living people enforce them with cages and armed agents and threats of eviction and hunger and argues that the dead hold no keys so every act of force flows from a living choice and traces the chain from a 1961 rule against sleeping in cars to a towed car and a night on concrete and notes that the law already distrusts the dead hand for property (mortmain and the rule against perpetuities) and that one founder suggested every law expire after nineteen years and offers a pro-human test for any inherited rule along with a scene where a council member answers a woman's question about who will answer for the rule and pauses enforcement and calls a pastor with a parking lot.
@@ -268414,6 +269400,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The night the town percolated](general-reflections/the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](general-reflections/when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](general-reflections/the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
 - [The dead hand on the cage key](general-reflections/the-dead-hand-on-the-cage-key.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines as a warning about written rules that run like programs long after their writers have died (four chapters of an English statute from 1267 remain in force and the last signer of the United States Constitution died in 1836) while living people enforce them with cages and armed agents and threats of eviction and hunger and argues that the dead hold no keys so every act of force flows from a living choice and traces the chain from a 1961 rule against sleeping in cars to a towed car and a night on concrete and notes that the law already distrusts the dead hand for property (mortmain and the rule against perpetuities) and that one founder suggested every law expire after nineteen years and offers a pro-human test for any inherited rule along with a scene where a council member answers a woman's question about who will answer for the rule and pauses enforcement and calls a pastor with a parking lot.
@@ -525990,1496 +526977,6 @@ index 0000000..f2be144
 +def test_missing_explicit_file_is_an_empty_table(tmp_path: Path) -> None:
 +    """対になるケース. 指定したファイルが無ければ空表 (すべて cost unknown)."""
 +    assert load_price_table(explicit=tmp_path / "absent.yml").prices == {}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-219-security-checker-427.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-219-security-checker-427.md
-
-# Fix 219: security-checker: public names in scanners/untrusted.py have no docstring (gitleaks_args and osv_args and semgrep_args and trivy_args)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(scanners): untrusted.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 427 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/427))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/219-security-checker-427.patch](fixes/219-security-checker-427.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/219-security-checker-427.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-219-security-checker-427.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-219-security-checker-427.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/scanners/untrusted.py: gitleaks_args and osv_args and semgrep_args and trivy_args. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/scanners/untrusted.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/scanners/untrusted.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 219-security-checker-427.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 427.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring untrusted.py gitleaks_args and osv_args and semgrep_args and trivy_args
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/untrusted.py b/src/security_checker/scanners/untrusted.py
-index 21acf27..631319a 100644
---- a/src/security_checker/scanners/untrusted.py
-+++ b/src/security_checker/scanners/untrusted.py
-@@ -39,6 +39,10 @@ class UntrustedOverrides:
-     osv_config: Path
- 
-     def gitleaks_args(self) -> list[str]:
-+        """gitleaks に渡す引数.
-+
-+        検査対象の .gitleaks.toml・.gitleaksignore・行内の allow 注釈を読ませない。
-+        """
-         return [
-             "--config",
-             str(self.gitleaks_config),
-@@ -48,13 +52,16 @@ class UntrustedOverrides:
-         ]
- 
-     def semgrep_args(self) -> list[str]:
-+        """semgrep に渡す引数. 検査対象のコードにある nosemgrep 注釈を無効にする."""
-         return ["--disable-nosem"]
- 
-     def trivy_args(self) -> list[str]:
-+        """trivy に渡す引数. 検査対象の trivy.yaml と .trivyignore を読ませない."""
-         # 空文字列は「読み込まない」(trivy の公式の指定方法)
-         return ["--config", str(self.trivy_config), "--ignorefile", ""]
- 
-     def osv_args(self) -> list[str]:
-+        """osv-scanner に渡す引数. 検査対象の osv-scanner.toml を読ませない."""
-         return ["--config", str(self.osv_config)]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-22-microscopy-al-21.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-22-microscopy-al-21.md
-
-# Fix 22: microscopy-active-learning: pretrain trains zero steps when the dataset is smaller than the batch size
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: iamvisheshsrivastava/microscopy-active-learning
-- Bug report title: pretrain() silently trains zero steps when the dataset is smaller than the batch size
-- Bug report: number 21 ([open the bug report](https://github.com/iamvisheshsrivastava/microscopy-active-learning/issues/21))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/22-microscopy-al-21.patch](fixes/22-microscopy-al-21.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/22-microscopy-al-21.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-22-microscopy-al-21.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-22-microscopy-al-21.html
-
-## The bug
-
-pretrain and pretrain_crossmodal only run full batches. With fewer images than the batch size the loop body never runs. No optimisation step happens and the function returns a loss history of 0.0 with no error.
-
-## The fix
-
-A new helper effective_batch in src/maldl/training/contrastive.py clamps the batch size to the dataset size with a warning and raises ValueError for fewer than 2 samples. Both training functions use the helper. New tests check that the encoder weights change and that the loss is above zero and that one sample is refused. The chatbot checked the batch arithmetic with a separate script.
-
-## Files changed
-
-- src/maldl/training/contrastive.py
-- src/maldl/training/crossmodal.py
-- tests/test_core.py
-
-## How to use the fix
-
-1. Get a copy of the project iamvisheshsrivastava/microscopy-active-learning.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 22-microscopy-al-21.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 21.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report allowed either clamping with a warning or raising an error. The patch clamps. A batch size below 2 now raises an error too.
-
-## Search words
-
-microscopy-active-learning maldl pretrain pretrain_crossmodal batch larger than dataset zero steps loss 0.0 contrastive NT-Xent
-
-## The full patch
-
-`````diff
-diff --git a/src/maldl/training/contrastive.py b/src/maldl/training/contrastive.py
-index 9fdb914..f666024 100644
---- a/src/maldl/training/contrastive.py
-+++ b/src/maldl/training/contrastive.py
-@@ -1,4 +1,6 @@
- """SimCLR-style self-supervised training with multi-scale random-resized crops."""
-+import warnings
-+
- import numpy as np
- import torch
- import torch.nn as nn
-@@ -57,12 +59,31 @@ def nt_xent(z1, z2, tau=0.2):
-     return F.cross_entropy(sim, tgt)
- 
- 
-+def effective_batch(n, batch, what="pretrain"):
-+    """Batch size to train with on a dataset of `n` samples.
-+
-+    The training loops only run full batches, so a dataset smaller than `batch` used to
-+    train zero steps without any error. The batch is clamped to the dataset size (with a
-+    warning). A contrastive loss needs at least 2 samples per batch, so fewer is an error.
-+    """
-+    if n < 2:
-+        raise ValueError(f"{what} needs at least 2 samples for a contrastive batch, got {n}")
-+    if batch < 2:
-+        raise ValueError(f"{what} needs a batch size of at least 2, got {batch}")
-+    if batch > n:
-+        warnings.warn(f"{what}: batch size {batch} is larger than the dataset ({n} samples); "
-+                      f"using batch={n}", stacklevel=3)
-+        return n
-+    return batch
-+
-+
- def pretrain(encoder, images, epochs=15, batch=64, lr=2e-3, seed=0, tau=0.2,
-              strong=False, device="cpu"):
-     """images: (N,C,H,W) numpy. Trains encoder in place; returns loss history."""
-     if epochs <= 0:
-         encoder.eval()
-         return []
-+    batch = effective_batch(len(images), batch, "pretrain")
-     rng = np.random.default_rng(seed)
-     torch.manual_seed(seed)
-     x = torch.from_numpy(images)
-diff --git a/src/maldl/training/crossmodal.py b/src/maldl/training/crossmodal.py
-index 7ad8c49..8dc0cc9 100644
---- a/src/maldl/training/crossmodal.py
-+++ b/src/maldl/training/crossmodal.py
-@@ -9,7 +9,7 @@ import torch
- import torch.nn as nn
- import torch.nn.functional as F
- 
--from .contrastive import intensity_jitter, random_resized_crop
-+from .contrastive import effective_batch, intensity_jitter, random_resized_crop
- 
- 
- def pair_augment(sem, ebsd, rng, out=64, strong=False):
-@@ -30,6 +30,7 @@ def pretrain_crossmodal(enc_sem, enc_ebsd, sem, ebsd, epochs=15, batch=64, lr=2e
-     if epochs <= 0:
-         enc_sem.eval(), enc_ebsd.eval()
-         return []
-+    batch = effective_batch(len(sem), batch, "pretrain_crossmodal")
-     rng = np.random.default_rng(seed)
-     torch.manual_seed(seed)
-     xs, xe = torch.from_numpy(sem), torch.from_numpy(ebsd)
-diff --git a/tests/test_core.py b/tests/test_core.py
-index 816082a..754aac7 100644
---- a/tests/test_core.py
-+++ b/tests/test_core.py
-@@ -286,3 +286,32 @@ def test_crossmodal_learns_alignment():
-     ts, te, ty, _ = make_paired_dataset(200, seed=2, size=32)
-     m = retrieval_class_match(embed_projected(es, ts), embed_projected(ee, te), ty)
-     assert m > 0.32  # chance is 0.25 (sd ~0.03 at n=200); seen 0.37-0.45 across platforms
-+
-+
-+def test_pretrain_clamps_a_batch_larger_than_the_dataset():
-+    # len(images) < batch used to train zero steps and return a fake loss of 0.0
-+    x, _ = make_dataset(8, 0, size=32)
-+    enc = Encoder()
-+    before = [p.detach().clone() for p in enc.parameters()]
-+    with pytest.warns(UserWarning, match="using batch=8"):
-+        hist = pretrain(enc, x, epochs=1, batch=64)
-+    assert len(hist) == 1 and hist[0] > 0.0
-+    assert any(not torch.equal(a, b) for a, b in zip(before, enc.parameters()))
-+
-+
-+def test_pretrain_crossmodal_clamps_a_batch_larger_than_the_dataset():
-+    sem, ebsd, _, _ = make_paired_dataset(8, 0, size=32)
-+    enc_sem, enc_ebsd = Encoder(in_ch=sem.shape[1]), Encoder(in_ch=ebsd.shape[1])
-+    with pytest.warns(UserWarning, match="using batch=8"):
-+        hist = pretrain_crossmodal(enc_sem, enc_ebsd, sem, ebsd, epochs=1, batch=64)
-+    assert len(hist) == 1 and hist[0] > 0.0
-+
-+
-+def test_pretrain_refuses_fewer_than_two_samples():
-+    x, _ = make_dataset(8, 0, size=32)
-+    with pytest.raises(ValueError, match="at least 2 samples"):
-+        pretrain(Encoder(), x[:1], epochs=1, batch=64)
-+    sem, ebsd, _, _ = make_paired_dataset(8, 0, size=32)
-+    with pytest.raises(ValueError, match="at least 2 samples"):
-+        pretrain_crossmodal(Encoder(in_ch=sem.shape[1]), Encoder(in_ch=ebsd.shape[1]),
-+                            sem[:1], ebsd[:1], epochs=1, batch=64)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-220-security-checker-405.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-220-security-checker-405.md
-
-# Fix 220: security-checker: public names in observability/quota.py have no docstring (__init__ and default_quota_path and remaining and used)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(observability): quota.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 405 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/405))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/220-security-checker-405.patch](fixes/220-security-checker-405.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/220-security-checker-405.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-220-security-checker-405.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-220-security-checker-405.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/observability/quota.py: __init__ and default_quota_path and remaining and used. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/observability/quota.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/observability/quota.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 220-security-checker-405.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 405.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring quota.py __init__ and default_quota_path and remaining and used
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/quota.py b/src/security_checker/observability/quota.py
-index 5b3d4c7..c8d4f20 100644
---- a/src/security_checker/observability/quota.py
-+++ b/src/security_checker/observability/quota.py
-@@ -23,6 +23,7 @@ KEEP_DAYS = 7
- 
- 
- def default_quota_path() -> Path:
-+    """クォータの記録の既定の場所. XDG_CACHE_HOME (無ければ ~/.cache) の下."""
-     base = os.environ.get("XDG_CACHE_HOME")
-     root = Path(base) if base else Path.home() / ".cache"
-     return root / "security-checker" / QUOTA_FILENAME
-@@ -36,6 +37,7 @@ class QuotaStore:
-     """Reviewer ごとの当日の呼び出し回数. 読み書きに失敗しても実行は止めない (警告にする)."""
- 
-     def __init__(self, path: Path | None = None, *, today: Callable[[], date] = _today) -> None:
-+        """`path` を省くと既定の場所を使う. `today` はテストで日付を差し替えるためのもの."""
-         self.path = path or default_quota_path()
-         self._today = today
-         self.errors: list[str] = []
-@@ -51,11 +53,13 @@ class QuotaStore:
-         return data if isinstance(data, dict) else {}
- 
-     def used(self, key: str) -> int:
-+        """`key` (Reviewer) の当日の累計. 記録が無い・読めないときは 0."""
-         day = self._load().get(self._today().isoformat(), {})
-         value = day.get(key, 0) if isinstance(day, dict) else 0
-         return value if isinstance(value, int) else 0
- 
-     def remaining(self, key: str, limit: int) -> int:
-+        """`limit` までの残り回数. 負にはならない."""
-         return max(0, limit - self.used(key))
- 
-     def consume(self, key: str, count: int = 1) -> int:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-221-security-checker-394.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-221-security-checker-394.md
-
-# Fix 221: security-checker: public names in eval/metrics.py have no docstring (deferred and dismissed and errored and reported)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(eval): metrics.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 394 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/394))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/221-security-checker-394.patch](fixes/221-security-checker-394.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/221-security-checker-394.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-221-security-checker-394.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-221-security-checker-394.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/eval/metrics.py: deferred and dismissed and errored and reported. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/eval/metrics.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/eval/metrics.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 221-security-checker-394.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 394.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring metrics.py deferred and dismissed and errored and reported
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/eval/metrics.py b/src/security_checker/eval/metrics.py
-index 1e6b419..e41d316 100644
---- a/src/security_checker/eval/metrics.py
-+++ b/src/security_checker/eval/metrics.py
-@@ -53,18 +53,22 @@ class CaseOutcome(BaseModel):
- 
-     @property
-     def reported(self) -> bool:
-+        """脆弱と報告したか (confirmed / likely)."""
-         return self.status in REPORTED_AS_VULNERABLE
- 
-     @property
-     def dismissed(self) -> bool:
-+        """脆弱ではないと切り捨てたか (false_positive)."""
-         return self.status in DISMISSED
- 
-     @property
-     def deferred(self) -> bool:
-+        """人間に渡したか (review_required / inconclusive). 正解・不正解のどちらにも数えない."""
-         return self.status in DEFERRED
- 
-     @property
-     def errored(self) -> bool:
-+        """判定がエラーで終わったか."""
-         return self.status is FindingStatus.ERROR
- 
-     @property
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-222-security-checker-393.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-222-security-checker-393.md
-
-# Fix 222: security-checker: public names in eval/dataset.py have no docstring (negatives and positives)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(eval): dataset.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 393 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/393))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/222-security-checker-393.patch](fixes/222-security-checker-393.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/222-security-checker-393.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-222-security-checker-393.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-222-security-checker-393.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/eval/dataset.py: negatives and positives. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/eval/dataset.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/eval/dataset.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 222-security-checker-393.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 393.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring dataset.py negatives and positives
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/eval/dataset.py b/src/security_checker/eval/dataset.py
-index afc618b..c6ae656 100644
---- a/src/security_checker/eval/dataset.py
-+++ b/src/security_checker/eval/dataset.py
-@@ -90,10 +90,12 @@ class Dataset(BaseModel):
- 
-     @property
-     def positives(self) -> int:
-+        """正解が「脆弱」のケースの数."""
-         return sum(1 for case in self.cases if case.ground_truth.vulnerable)
- 
-     @property
-     def negatives(self) -> int:
-+        """正解が「脆弱ではない」のケースの数."""
-         return len(self.cases) - self.positives
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-223-security-checker-397.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-223-security-checker-397.md
-
-# Fix 223: security-checker: public names in models/candidate.py have no docstring (__init__ and as_key and make)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(models): candidate.py の公開クラス・メソッド 3 個に docstring が無い
-- Bug report: number 397 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/397))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/223-security-checker-397.patch](fixes/223-security-checker-397.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/223-security-checker-397.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-223-security-checker-397.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-223-security-checker-397.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/models/candidate.py: __init__ and as_key and make. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/models/candidate.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/models/candidate.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 223-security-checker-397.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 397.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring candidate.py __init__ and as_key and make
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/models/candidate.py b/src/security_checker/models/candidate.py
-index 14be518..fe47edc 100644
---- a/src/security_checker/models/candidate.py
-+++ b/src/security_checker/models/candidate.py
-@@ -50,6 +50,7 @@ class PackageRef(BaseModel):
-     manifest: str | None = None
- 
-     def as_key(self) -> str:
-+        """`ecosystem:name@version` の形の表記. 版が無ければ `*`."""
-         return f"{self.ecosystem}:{self.name}@{self.version or '*'}"
- 
- 
-@@ -114,9 +115,11 @@ class IdFactory:
-     """同一 (scanner, rule_id, path, snippet) の重複に出現順の連番を振る (設計書 §6.1)."""
- 
-     def __init__(self) -> None:
-+        """出現回数の記録を空で始める. 1 回のスキャン結果ごとに 1 つ作る."""
-         self._seen: dict[tuple[str, str, str, str], int] = {}
- 
-     def make(self, scanner: str, rule_id: str, path: str, fingerprint_source: str) -> str:
-+        """候補の安定 ID を作る. 同じ内容の 2 つ目以降には出現順の連番が入り、別の ID になる."""
-         key = (scanner, rule_id, path, normalize_snippet(fingerprint_source))
-         occurrence = self._seen.get(key, 0)
-         self._seen[key] = occurrence + 1
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-224-security-checker-398.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-224-security-checker-398.md
-
-# Fix 224: security-checker: public names in models/enums.py have no docstring (__ge__ and __gt__ and __le__ and __lt__)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(models): enums.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 398 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/398))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/224-security-checker-398.patch](fixes/224-security-checker-398.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/224-security-checker-398.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-224-security-checker-398.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-224-security-checker-398.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/models/enums.py: __ge__ and __gt__ and __le__ and __lt__. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/models/enums.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/models/enums.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 224-security-checker-398.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 398.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring enums.py __ge__ and __gt__ and __le__ and __lt__
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/models/enums.py b/src/security_checker/models/enums.py
-index dfb5450..42df028 100644
---- a/src/security_checker/models/enums.py
-+++ b/src/security_checker/models/enums.py
-@@ -21,21 +21,25 @@ class Severity(StrEnum):
-         return _SEVERITY_ORDER[self]
- 
-     def __ge__(self, other: object) -> bool:
-+        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
-         if not isinstance(other, Severity):
-             return NotImplemented
-         return self.order >= other.order
- 
-     def __gt__(self, other: object) -> bool:
-+        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
-         if not isinstance(other, Severity):
-             return NotImplemented
-         return self.order > other.order
- 
-     def __le__(self, other: object) -> bool:
-+        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
-         if not isinstance(other, Severity):
-             return NotImplemented
-         return self.order <= other.order
- 
-     def __lt__(self, other: object) -> bool:
-+        """深刻さの順で比べる (文字列としての順ではない). Severity 以外とは比べない."""
-         if not isinstance(other, Severity):
-             return NotImplemented
-         return self.order < other.order
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-225-security-checker-400.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-225-security-checker-400.md
-
-# Fix 225: security-checker: public names in observability/cost.py have no docstring (apply and default_pricing_paths and estimate and lookup)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(observability): cost.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 400 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/400))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/225-security-checker-400.patch](fixes/225-security-checker-400.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/225-security-checker-400.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-225-security-checker-400.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-225-security-checker-400.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/observability/cost.py: apply and default_pricing_paths and estimate and lookup. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/observability/cost.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/observability/cost.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 225-security-checker-400.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 400.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 185 on this shelf changes the lines right above one of the docstrings so patches 185 and 225 do not apply together: apply one and add the other change by hand. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring cost.py apply and default_pricing_paths and estimate and lookup
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/cost.py b/src/security_checker/observability/cost.py
-index 2ec7b56..f5bc966 100644
---- a/src/security_checker/observability/cost.py
-+++ b/src/security_checker/observability/cost.py
-@@ -27,6 +27,7 @@ class ModelPrice(BaseModel):
-     output_per_1m: float = 0.0
- 
-     def estimate(self, usage: Usage) -> float:
-+        """`usage` の入力・出力トークン数にこの単価を掛けた見積り (USD)."""
-         return (
-             usage.input_tokens * self.input_per_1m + usage.output_tokens * self.output_per_1m
-         ) / PER_TOKENS
-@@ -40,9 +41,11 @@ class PriceTable(BaseModel):
-     prices: dict[str, ModelPrice] = {}
- 
-     def lookup(self, model: str) -> ModelPrice | None:
-+        """モデル名の完全一致で価格を引く. 無ければ None (推測しない)."""
-         return self.prices.get(model)
- 
-     def apply(self, usage: Usage, model: str) -> Usage:
-+        """`usage` に見積り額を入れた写しを返す. 価格が不明なら cost_known を False にする."""
-         price = self.lookup(model)
-         if price is None:
-             return usage.model_copy(update={"estimated_usd": None, "cost_known": False})
-@@ -50,6 +53,7 @@ class PriceTable(BaseModel):
- 
- 
- def default_pricing_paths(config_dir: Path | None) -> list[Path]:
-+    """pricing.yml を探す場所. 設定ファイルの隣が先、次にユーザーの設定ディレクトリ."""
-     base = os.environ.get("XDG_CONFIG_HOME")
-     root = Path(base) if base else Path.home() / ".config"
-     paths = [root / "security-checker" / PRICING_FILENAME]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-226-security-checker-419.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-226-security-checker-419.md
-
-# Fix 226: security-checker: public names in review/reviewer.py have no docstring (two __init__ methods and model)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(review): reviewer.py の公開クラス・メソッド 3 個に docstring が無い
-- Bug report: number 419 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/419))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/226-security-checker-419.patch](fixes/226-security-checker-419.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/226-security-checker-419.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-226-security-checker-419.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-226-security-checker-419.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/review/reviewer.py: two __init__ methods and model. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/review/reviewer.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/review/reviewer.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 226-security-checker-419.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 419.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring reviewer.py two __init__ methods and model
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/review/reviewer.py b/src/security_checker/review/reviewer.py
-index 9d760bb..95912aa 100644
---- a/src/security_checker/review/reviewer.py
-+++ b/src/security_checker/review/reviewer.py
-@@ -54,6 +54,7 @@ class ReviewOutcome:
-         attempts: int = 1,
-         trace: dict[str, Any] | None = None,
-     ) -> None:
-+        """`attempts` は送信した回数 (修復の再送を含む). `raw_text` は最後の応答の原文."""
-         self.verdict = verdict
-         self.warnings = warnings or []
-         self.raw_text = raw_text
-@@ -77,6 +78,7 @@ class Reviewer:
-         save_prompts: bool = False,
-         language: str = DEFAULT_LANGUAGE,
-     ) -> None:
-+        """`name` は設定上の Reviewer 名. `price` が None ならコストは不明として扱う."""
-         self.name = name
-         self.provider = provider
-         self.weight = weight
-@@ -89,6 +91,7 @@ class Reviewer:
- 
-     @property
-     def model(self) -> str:
-+        """Provider が名乗るモデル名. 持たない Provider では "unknown"."""
-         return getattr(self.provider, "model", "unknown")
- 
-     async def review(
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-227-security-checker-406.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-227-security-checker-406.md
-
-# Fix 227: security-checker: public names in observability/trace.py have no docstring (__init__ and sha256_text and write_call and write_run)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(observability): trace.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 406 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/406))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/227-security-checker-406.patch](fixes/227-security-checker-406.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/227-security-checker-406.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-227-security-checker-406.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-227-security-checker-406.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/observability/trace.py: __init__ and sha256_text and write_call and write_run. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/observability/trace.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/observability/trace.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 227-security-checker-406.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 406.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring trace.py __init__ and sha256_text and write_call and write_run
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/trace.py b/src/security_checker/observability/trace.py
-index 66459d2..b735b0a 100644
---- a/src/security_checker/observability/trace.py
-+++ b/src/security_checker/observability/trace.py
-@@ -15,6 +15,7 @@ from security_checker.context.redact import redact_known_patterns
- 
- 
- def sha256_text(text: str) -> str:
-+    """UTF-8 にした文字列の SHA-256 (16 進). プロンプト全文の代わりにトレースへ残す."""
-     return hashlib.sha256(text.encode("utf-8")).hexdigest()
- 
- 
-@@ -22,11 +23,13 @@ class TraceWriter:
-     """run 単位のトレース出力."""
- 
-     def __init__(self, output_dir: Path, run_id: str, *, enabled: bool = True) -> None:
-+        """出力先は `<output_dir>/trace/<run_id>/`. `enabled` が False なら何も書かない."""
-         self.root = output_dir / "trace" / run_id
-         self.enabled = enabled
-         self._index = 0
- 
-     def write_run(self, payload: dict[str, Any]) -> Path | None:
-+        """run 全体の記録を run.json に書く. 無効なら None."""
-         if not self.enabled:
-             return None
-         self.root.mkdir(parents=True, exist_ok=True)
-@@ -35,6 +38,7 @@ class TraceWriter:
-         return path
- 
-     def write_call(self, payload: dict[str, Any]) -> Path | None:
-+        """LLM 呼び出し 1 回の記録を calls/NNNN.json に書く. 番号は書いた順. 無効なら None."""
-         if not self.enabled:
-             return None
-         calls = self.root / "calls"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-228-security-checker-401.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-228-security-checker-401.md
-
-# Fix 228: security-checker: public names in observability/estimate.py have no docstring (Estimate and ReviewerEstimate and total_input_tokens and total_usd)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(observability): estimate.py の公開クラス・メソッド 4 個に docstring が無い
-- Bug report: number 401 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/401))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/228-security-checker-401.patch](fixes/228-security-checker-401.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/228-security-checker-401.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-228-security-checker-401.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-228-security-checker-401.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/observability/estimate.py: Estimate and ReviewerEstimate and total_input_tokens and total_usd. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/observability/estimate.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/observability/estimate.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 228-security-checker-401.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 401.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring estimate.py Estimate and ReviewerEstimate and total_input_tokens and total_usd
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/estimate.py b/src/security_checker/observability/estimate.py
-index e0100c7..bcb593f 100644
---- a/src/security_checker/observability/estimate.py
-+++ b/src/security_checker/observability/estimate.py
-@@ -24,6 +24,8 @@ from security_checker.review.structured import verdict_schema
- 
- @dataclass
- class ReviewerEstimate:
-+    """Reviewer 1 つ分の見積り. `usd` が None なら価格が分からない."""
-+
-     name: str
-     calls: int
-     input_tokens: int
-@@ -34,17 +36,21 @@ class ReviewerEstimate:
- 
- @dataclass
- class Estimate:
-+    """review 全体の見積り. 候補の数と Reviewer ごとの内訳."""
-+
-     tasks: int
-     reviewers: list[ReviewerEstimate] = field(default_factory=list)
- 
-     @property
-     def total_usd(self) -> float | None:
-+        """全 Reviewer の合計 (USD). 価格の分からない Reviewer が 1 つでもあれば None."""
-         if any(r.usd is None for r in self.reviewers):
-             return None
-         return sum(r.usd or 0.0 for r in self.reviewers)
- 
-     @property
-     def total_input_tokens(self) -> int:
-+        """全 Reviewer の入力トークン数の合計."""
-         return sum(r.input_tokens for r in self.reviewers)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-229-security-checker-383.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-229-security-checker-383.md
-
-# Fix 229: security-checker: public names in context/builder.py have no docstring (build)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(context): builder.py の公開クラス・メソッド 2 個に docstring が無い
-- Bug report: number 383 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/383))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/229-security-checker-383.patch](fixes/229-security-checker-383.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/229-security-checker-383.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-229-security-checker-383.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-229-security-checker-383.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/context/builder.py: build. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/context/builder.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/context/builder.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 229-security-checker-383.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 383.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report counts two items. The other one (__init__) already has a docstring in the newest code so the patch adds one docstring. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring builder.py build
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/context/builder.py b/src/security_checker/context/builder.py
-index 5fa69f4..949eb30 100644
---- a/src/security_checker/context/builder.py
-+++ b/src/security_checker/context/builder.py
-@@ -52,6 +52,7 @@ class ContextBuilder:
-         self.repo_facts = repo_facts if config.include_repo_facts else RepoFacts()
- 
-     def build(self, candidate: Candidate) -> ReviewTask:
-+        """候補 1 件の ReviewTask を作る. コード本文を出せない理由や切り詰めは notes に残す."""
-         notes: list[str] = []
-         primary: CodeSlice | None = None
-         truncated = False
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-23-orm-lens-225.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-23-orm-lens-225.md
-
-# Fix 23: orm-lens: suggest-indexes proposes an index that already exists when Meta.indexes names the foreign key column
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: FROWNINGdev/orm-lens
-- Bug report title: suggest-indexes proposes an index that exists when Meta.indexes names the FK column (`category_id`)
-- Bug report: number 225 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/225))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/23-orm-lens-225.patch](fixes/23-orm-lens-225.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/23-orm-lens-225.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-23-orm-lens-225.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-23-orm-lens-225.html
-
-## The bug
-
-A Django foreign key can be named by field (category) or by column (category_id). suggest-indexes compares the two spellings as different text. An index declared with fields category_id and slug is proposed again as category and slug. filter(category_id=x) and filter(category=y) are counted as two different fields.
-
-## The fix
-
-cli/orm_lens/query_analyzer.py gains helpers that fold a name ending in _id onto the foreign key field name when the model really has that foreign key. The folding is applied to the lookup rows and to the index groups read from Meta. A plain field that only ends in _id keeps its name. New tests cover the three cases from the bug report. A changelog line is included.
-
-## Files changed
-
-- CHANGELOG.md
-- cli/orm_lens/query_analyzer.py
-- cli/tests/test_query_analyzer.py
-
-## How to use the fix
-
-1. Get a copy of the project FROWNINGdev/orm-lens.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 23-orm-lens-225.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 225.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fixes 8 and 9 and 23 all add text at the same spot in CHANGELOG.md. Applying more than one needs a small manual merge of CHANGELOG.md.
-
-## Search words
-
-orm-lens suggest-indexes Meta.indexes category_id foreign key column alias duplicate index proposal filter(category_id=) Django
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index a30b9be..f63cf15 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
- 
- ## [Unreleased]
- 
-+### Fixed
-+
-+- `suggest-indexes` treats a foreign key's column name (`category_id`) and its field name (`category`) as the same field, in `Meta.indexes` and in `filter()` lookups. An index declared as `fields=["category_id", "slug"]` is no longer proposed again as `['category', 'slug']`, and the two spellings are counted as one field. A plain field that only ends in `_id` keeps its name. (#225)
-+
- ## [py-1.17.1] - 2026-11-05
- 
- > The orm-lens-* pre-commit hooks exist, and the old name says it is old.
-diff --git a/cli/orm_lens/query_analyzer.py b/cli/orm_lens/query_analyzer.py
-index 2061f5f..e661541 100644
---- a/cli/orm_lens/query_analyzer.py
-+++ b/cli/orm_lens/query_analyzer.py
-@@ -60,6 +60,33 @@ def _canonical_pk(field: str, pk_name: str) -> str:
-     return prefix + (pk_name if body == "pk" else body)
- 
- 
-+def _fk_field_names(model: Any) -> set[str]:
-+    """Names of the model's ``ForeignKey`` / ``OneToOneField`` fields."""
-+    return {
-+        f.name
-+        for f in model.all_fields()
-+        if getattr(f, "relation_kind", None) in ("ForeignKey", "OneToOneField")
-+    }
-+
-+
-+def _canonical_fk(field: str, fk_names: set[str]) -> str:
-+    """Fold the ``<fk>_id`` column alias onto the foreign key's field name.
-+
-+    ``filter(category_id=…)`` and ``filter(category=…)`` hit the same column, and
-+    ``Meta.indexes`` may name either. Only names that really are foreign keys on
-+    the model are folded, so a plain field called ``external_id`` keeps its name.
-+    Keeps any ``-`` prefix, like :func:`_canonical_pk`.
-+    """
-+    prefix, body = ("-", field[1:]) if field.startswith("-") else ("", field)
-+    if body.endswith("_id") and body[: -len("_id")] in fk_names:
-+        body = body[: -len("_id")]
-+    return prefix + body
-+
-+
-+def _canonical_fk_groups(groups: list[list[str]], fk_names: set[str]) -> list[list[str]]:
-+    return [[_canonical_fk(f, fk_names) for f in group] for group in groups]
-+
-+
- def _order_field(raw: str) -> str:
-     """Normalise ``-created_at`` / ``created_at`` — keep the ``-`` prefix but
-     strip any ``__`` lookup tail (rare but appears in ``order_by`` on JSONField)."""
-@@ -613,9 +640,14 @@ def suggest_indexes(
-     # and ``filter(id=…)`` are the same lookup and must not be counted as two
-     # different fields (#60).
-     pk_name = primary_key_field(target_model)
-+    # ``<fk>_id`` is the column name of a foreign key, so ``filter(category_id=…)``
-+    # and ``filter(category=…)`` are the same lookup too.
-+    fk_names = _fk_field_names(target_model)
-     for bucket in (all_filter, all_exclude, all_get, all_order_by, all_aggregate):
-         for row in bucket:
--            row["fields"] = [_canonical_pk(f, pk_name) for f in row["fields"]]
-+            row["fields"] = [
-+                _canonical_fk(_canonical_pk(f, pk_name), fk_names) for f in row["fields"]
-+            ]
- 
-     filter_singles, filter_composites = _summarise_filter_like(
-         all_filter + all_exclude + all_get
-@@ -623,15 +655,17 @@ def suggest_indexes(
-     order_by_summary = _summarise_order_by(all_order_by)
-     aggregate_summary = _summarise_order_by(all_aggregate)  # same shape
- 
--    existing = _existing_meta_indexes(target_model.meta)
--    already_indexed = _indexed_single_fields(target_model)
-+    # ``Meta.indexes`` may name a foreign key by its column (``category_id``):
-+    # fold those too, so an index that exists is not proposed again.
-+    existing = _canonical_fk_groups(_existing_meta_indexes(target_model.meta), fk_names)
-+    already_indexed = {_canonical_fk(f, fk_names) for f in _indexed_single_fields(target_model)}
-     proposed = _propose_indexes(
-         filter_singles,
-         filter_composites,
-         order_by_summary,
-         existing,
-         already_indexed,
--        _covered_field_groups(target_model),
-+        _canonical_fk_groups(_covered_field_groups(target_model), fk_names),
-     )
- 
-     filter_usages: list[dict[str, Any]] = list(filter_singles)
-diff --git a/cli/tests/test_query_analyzer.py b/cli/tests/test_query_analyzer.py
-index 19c143b..e039741 100644
---- a/cli/tests/test_query_analyzer.py
-+++ b/cli/tests/test_query_analyzer.py
-@@ -177,6 +177,70 @@ class SuggestIndexesTest(unittest.TestCase):
-             # …and the primary key is already indexed, so nothing is proposed.
-             self.assertNotIn(["id"], [p["fields"] for p in result["proposed_indexes"]])
- 
-+    _SHOP_MODELS = (
-+        "from django.db import models\n\n\n"
-+        "class Category(models.Model):\n"
-+        "    title = models.CharField(max_length=50)\n\n\n"
-+        "class Product(models.Model):\n"
-+        "    category = models.ForeignKey(Category, on_delete=models.CASCADE)\n"
-+        "    slug = models.SlugField()\n"
-+        "    external_id = models.CharField(max_length=20)\n\n"
-+        "    class Meta:\n"
-+        "        indexes = [\n"
-+        "            models.Index(fields=[\"category_id\", \"slug\"], name=\"product_cat_slug\"),\n"
-+        "        ]\n"
-+    )
-+
-+    def test_meta_index_naming_the_fk_column_is_not_proposed_again(self) -> None:
-+        # ``Meta.indexes`` names the FK by its column (``category_id``); the
-+        # lookups use the field name (``category``). Same column, same index.
-+        with TemporaryDirectory() as tmp:
-+            root = Path(tmp)
-+            _write(root / "shop" / "models.py", self._SHOP_MODELS)
-+            _write(
-+                root / "shop" / "views.py",
-+                "from .models import Product\n\n"
-+                "def detail(category, slug):\n"
-+                "    return Product.objects.get(category=category, slug=slug)\n\n"
-+                "def exists(category, slug):\n"
-+                "    return Product.objects.filter(category=category, slug=slug).exists()\n",
-+            )
-+
-+            result = suggest_indexes("shop", "Product", str(root))
-+
-+            proposed = [p["fields"] for p in result["proposed_indexes"]]
-+            self.assertNotIn(["category", "slug"], proposed)
-+            self.assertNotIn(["category_id", "slug"], proposed)
-+
-+    def test_fk_column_alias_counts_as_the_fk_field(self) -> None:
-+        with TemporaryDirectory() as tmp:
-+            root = Path(tmp)
-+            _write(root / "shop" / "models.py", self._SHOP_MODELS)
-+            _write(
-+                root / "shop" / "views.py",
-+                "from .models import Product\n\n"
-+                "def by_id(x):\n"
-+                "    return Product.objects.filter(category_id=x)\n\n"
-+                "def by_object(y):\n"
-+                "    return Product.objects.filter(category=y)\n\n"
-+                "def by_external(z):\n"
-+                "    return Product.objects.filter(external_id=z)\n",
-+            )
-+
-+            result = suggest_indexes("shop", "Product", str(root))
-+
-+            fields = {
-+                u["field"]: u["sites"]
-+                for u in result["filter_usages"]
-+                if not u.get("composite")
-+            }
-+            self.assertEqual(fields.get("category"), 2)
-+            self.assertNotIn("category_id", fields)
-+            # A plain field that merely ends in ``_id`` keeps its own name.
-+            self.assertEqual(fields.get("external_id"), 1)
-+            self.assertNotIn("external", fields)
-+
-+
- 
- if __name__ == "__main__":
-     unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-230-security-checker-381.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-230-security-checker-381.md
-
-# Fix 230: security-checker: public names in aggregate/weighted.py have no docstring (__init__ and aggregate and weight_of)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(aggregate): weighted.py の公開クラス・メソッド 3 個に docstring が無い
-- Bug report: number 381 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/381))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/230-security-checker-381.patch](fixes/230-security-checker-381.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/230-security-checker-381.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-230-security-checker-381.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-230-security-checker-381.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/aggregate/weighted.py: __init__ and aggregate and weight_of. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/aggregate/weighted.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/aggregate/weighted.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 230-security-checker-381.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 381.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring weighted.py __init__ and aggregate and weight_of
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/weighted.py b/src/security_checker/aggregate/weighted.py
-index b8fa4ea..bf119fc 100644
---- a/src/security_checker/aggregate/weighted.py
-+++ b/src/security_checker/aggregate/weighted.py
-@@ -37,10 +37,12 @@ class WeightedAggregator:
-     name = "weighted"
- 
-     def __init__(self, weights: Mapping[str, float] | None = None) -> None:
-+        """`weights` は Reviewer 名 → 重み. 書かれていない Reviewer は等倍."""
-         # 設定に書かれていない Reviewer は等倍。重みの解決はここに閉じる
-         self.weights = dict(weights or {})
- 
-     def weight_of(self, verdict: ReviewVerdict) -> float:
-+        """この判定を出した Reviewer の重み."""
-         return self.weights.get(verdict.reviewer, DEFAULT_WEIGHT)
- 
-     def aggregate(
-@@ -49,6 +51,7 @@ class WeightedAggregator:
-         verdicts: list[ReviewVerdict],
-         cfg: AggregationConfig,
-     ) -> AggregationOutcome:
-+        """有効な判定を Reviewer の重みで足し合わせ、1 つの結論にまとめる."""
-         valid = [verdict for verdict in verdicts if verdict.status is VerdictStatus.OK]
-         if not valid:
-             return AggregationOutcome(
 `````
 
 [Back to the shelf](README.md)
