@@ -1,11 +1,21 @@
 # Everything in one file part 2 of 4
 
-This part joins 319 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 329 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-145-security-checker-584.md
+- boring-things/bug-fixes/fix-146-security-checker-585.md
+- boring-things/bug-fixes/fix-147-security-checker-578.md
+- boring-things/bug-fixes/fix-148-security-checker-579.md
+- boring-things/bug-fixes/fix-149-security-checker-580.md
+- boring-things/bug-fixes/fix-15-audiobard-120.md
+- boring-things/bug-fixes/fix-150-security-checker-549.md
+- boring-things/bug-fixes/fix-151-security-checker-570.md
+- boring-things/bug-fixes/fix-152-security-checker-541.md
+- boring-things/bug-fixes/fix-153-security-checker-542.md
 - boring-things/bug-fixes/fix-154-security-checker-543.md
 - boring-things/bug-fixes/fix-155-security-checker-550.md
 - boring-things/bug-fixes/fix-156-security-checker-545.md
@@ -325,6 +335,981 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-145-security-checker-584.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-145-security-checker-584.md
+
+# Fix 145: security-checker: no test covers a max_severity that is not a number in _group_severity
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): osv.py の _group_severity で未テストの分岐をテストする（2 行）
+- Bug report: number 584 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/584))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/145-security-checker-584.patch](fixes/145-security-checker-584.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/145-security-checker-584.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-145-security-checker-584.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-145-security-checker-584.html
+
+## The bug
+
+_group_severity in src/security_checker/scanners/osv.py falls back to the text severity when max_severity cannot be read as a number. No test ran that fallback.
+
+## The fix
+
+Tests only. A new file tests/unit/test_osv_group_severity_non_numeric.py gives a non-numeric max_severity and expects the heaviest text severity (HIGH) or None when no text severity exists. A paired test checks that a readable number still wins.
+
+## Files changed
+
+- tests/unit/test_osv_group_severity_non_numeric.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 145-security-checker-584.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 584.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker osv _group_severity max_severity ValueError non-numeric database_specific severity fallback untested
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_osv_group_severity_non_numeric.py b/tests/unit/test_osv_group_severity_non_numeric.py
+new file mode 100644
+index 0000000..54e7320
+--- /dev/null
++++ b/tests/unit/test_osv_group_severity_non_numeric.py
+@@ -0,0 +1,27 @@
++"""_group_severity: max_severity が数値として読めないときの振る舞い."""
++
++from __future__ import annotations
++
++from security_checker.models.enums import Severity
++from security_checker.scanners.osv import _group_severity
++
++
++def test_non_numeric_max_severity_falls_back_to_the_text_severity() -> None:
++    group = {"max_severity": "not-a-number"}
++    vulns = [
++        {"database_specific": {"severity": "LOW"}},
++        {"database_specific": {"severity": "HIGH"}},
++    ]
++
++    assert _group_severity(group, vulns) is Severity.HIGH
++
++
++def test_non_numeric_max_severity_without_text_severity_is_none() -> None:
++    assert _group_severity({"max_severity": "not-a-number"}, [{}]) is None
++
++
++def test_numeric_max_severity_still_wins_over_the_text_severity() -> None:
++    """対になるケース. 数値が読めれば文字列表記は使わない."""
++    vulns = [{"database_specific": {"severity": "LOW"}}]
++
++    assert _group_severity({"max_severity": "9.8"}, vulns) is Severity.CRITICAL
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-146-security-checker-585.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-146-security-checker-585.md
+
+# Fix 146: security-checker: no test checks that _fixed_version skips the fixed version of another package
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): osv.py の _fixed_version で未テストの分岐をテストする（1 行）
+- Bug report: number 585 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/585))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/146-security-checker-585.patch](fixes/146-security-checker-585.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/146-security-checker-585.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-146-security-checker-585.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-146-security-checker-585.html
+
+## The bug
+
+_fixed_version in src/security_checker/scanners/osv.py skips affected entries of other packages. No test ran that skip so a fixed version of the wrong package could be reported unnoticed.
+
+## The fix
+
+Tests only. A new file tests/unit/test_osv_fixed_version_other_package.py lists two affected packages and expects only the fixed version of the named package. A second test expects None when only another package is affected.
+
+## Files changed
+
+- tests/unit/test_osv_fixed_version_other_package.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 146-security-checker-585.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 585.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker osv _fixed_version affected package name continue other package fixed version untested
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_osv_fixed_version_other_package.py b/tests/unit/test_osv_fixed_version_other_package.py
+new file mode 100644
+index 0000000..105cb8e
+--- /dev/null
++++ b/tests/unit/test_osv_fixed_version_other_package.py
+@@ -0,0 +1,24 @@
++"""_fixed_version: 別のパッケージの修正版を拾わないこと."""
++
++from __future__ import annotations
++
++from typing import Any
++
++from security_checker.scanners.osv import _fixed_version
++
++
++def _affected(name: str, fixed: str) -> dict[str, Any]:
++    events = [{"introduced": "0"}, {"fixed": fixed}]
++    return {"package": {"name": name}, "ranges": [{"events": events}]}
++
++
++def test_fixed_version_of_another_package_is_skipped() -> None:
++    vulns = [{"affected": [_affected("other", "9.9.9"), _affected("target", "1.2.3")]}]
++
++    assert _fixed_version(vulns, "target") == "1.2.3"
++
++
++def test_no_fixed_version_when_only_other_packages_are_affected() -> None:
++    vulns = [{"affected": [_affected("other", "9.9.9")]}]
++
++    assert _fixed_version(vulns, "target") is None
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-147-security-checker-578.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-147-security-checker-578.md
+
+# Fix 147: security-checker: no test covers a blank stderr in the excerpt helper
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): base.py の excerpt で未テストの分岐をテストする（1 行）
+- Bug report: number 578 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/578))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/147-security-checker-578.patch](fixes/147-security-checker-578.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/147-security-checker-578.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-147-security-checker-578.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-147-security-checker-578.html
+
+## The bug
+
+excerpt in src/security_checker/scanners/base.py returns None when the stderr bytes hold only blank characters. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_scanner_base_excerpt_blank.py expects None for empty bytes and for blank-only bytes and expects the trimmed text for a value with blank lines around.
+
+## Files changed
+
+- tests/unit/test_scanner_base_excerpt_blank.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 147-security-checker-578.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 578.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker scanners base excerpt stderr blank whitespace None untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_scanner_base_excerpt_blank.py b/tests/unit/test_scanner_base_excerpt_blank.py
+new file mode 100644
+index 0000000..041f415
+--- /dev/null
++++ b/tests/unit/test_scanner_base_excerpt_blank.py
+@@ -0,0 +1,16 @@
++"""excerpt: 中身が空白だけの stderr は None になること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.scanners.base import excerpt
++
++
++@pytest.mark.parametrize("data", [b"", b"   \n\t\n"])
++def test_empty_or_blank_stderr_gives_none(data: bytes) -> None:
++    assert excerpt(data) is None
++
++
++def test_surrounding_blank_lines_are_stripped() -> None:
++    assert excerpt(b"\n  boom  \n") == "boom"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-148-security-checker-579.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-148-security-checker-579.md
+
+# Fix 148: security-checker: no test covers a path that starts with ./ in relative_path
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): base.py の relative_path で未テストの分岐をテストする（1 行）
+- Bug report: number 579 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/579))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/148-security-checker-579.patch](fixes/148-security-checker-579.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/148-security-checker-579.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-148-security-checker-579.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-148-security-checker-579.html
+
+## The bug
+
+relative_path in src/security_checker/scanners/base.py removes a leading ./ from a scanner's path. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_scanner_base_relative_path_dot_slash.py checks ./src/app.py and the backslash form and a doubled prefix and a path without the prefix.
+
+## Files changed
+
+- tests/unit/test_scanner_base_relative_path_dot_slash.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 148-security-checker-579.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 579.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 142 on this shelf rewrites the same line with removeprefix and the tests hold for both forms. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker scanners base relative_path leading ./ prefix removed untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_scanner_base_relative_path_dot_slash.py b/tests/unit/test_scanner_base_relative_path_dot_slash.py
+new file mode 100644
+index 0000000..9ed31ea
+--- /dev/null
++++ b/tests/unit/test_scanner_base_relative_path_dot_slash.py
+@@ -0,0 +1,23 @@
++"""relative_path: 先頭の "./" を落とすこと."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++from security_checker.scanners.base import relative_path
++
++
++def test_leading_dot_slash_is_removed(tmp_path: Path) -> None:
++    assert relative_path("./src/app.py", tmp_path) == "src/app.py"
++
++
++def test_backslash_form_is_normalized_first(tmp_path: Path) -> None:
++    assert relative_path(".\\src\\app.py", tmp_path) == "src/app.py"
++
++
++def test_only_one_leading_dot_slash_is_removed(tmp_path: Path) -> None:
++    assert relative_path("././src/app.py", tmp_path) == "./src/app.py"
++
++
++def test_path_without_the_prefix_is_unchanged(tmp_path: Path) -> None:
++    assert relative_path("src/app.py", tmp_path) == "src/app.py"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-149-security-checker-580.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-149-security-checker-580.md
+
+# Fix 149: security-checker: no test covers the question mark in exclude patterns
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): filters.py の _compile で未テストの分岐をテストする（2 行）
+- Bug report: number 580 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/580))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/149-security-checker-580.patch](fixes/149-security-checker-580.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/149-security-checker-580.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-149-security-checker-580.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-149-security-checker-580.html
+
+## The bug
+
+_compile in src/security_checker/scanners/filters.py turns ? into exactly one character that is not a slash. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_filters_compile_question_mark.py expects src/a?.py to match src/ab.py and not src/a.py or src/abc.py and expects ? not to match a slash.
+
+## Files changed
+
+- tests/unit/test_filters_compile_question_mark.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 149-security-checker-580.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 580.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a scratch copy of the pattern logic on the four inputs. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker filters _compile glob question mark ? single character gitignore untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_filters_compile_question_mark.py b/tests/unit/test_filters_compile_question_mark.py
+new file mode 100644
+index 0000000..b4bca1d
+--- /dev/null
++++ b/tests/unit/test_filters_compile_question_mark.py
+@@ -0,0 +1,17 @@
++"""_compile: `?` は `/` 以外のちょうど 1 文字に一致すること."""
++
++from __future__ import annotations
++
++from security_checker.scanners.filters import _compile
++
++
++def test_question_mark_matches_exactly_one_character() -> None:
++    pattern = _compile("src/a?.py")
++
++    assert pattern.match("src/ab.py")
++    assert not pattern.match("src/a.py")
++    assert not pattern.match("src/abc.py")
++
++
++def test_question_mark_does_not_match_a_path_separator() -> None:
++    assert not _compile("src?a.py").match("src/a.py")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-15-audiobard-120.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-15-audiobard-120.md
+
+# Fix 15: audiobard: export_m4b crashes when the destination folder does not exist
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: oscarbol09/audiobard
+- Bug report title: [BUG] AudioProcessor.export_m4b crashes if destination parent directory does not exist
+- Bug report: number 120 ([open the bug report](https://github.com/oscarbol09/audiobard/issues/120))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/15-audiobard-120.patch](fixes/15-audiobard-120.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/15-audiobard-120.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-15-audiobard-120.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-15-audiobard-120.html
+
+## The bug
+
+Running audiobard generate book.txt -o ./new_folder/book.m4b fails with the FFmpeg error "new_folder/book.m4b: No such file or directory". The MP3 export path creates missing folders and the M4B export path does not.
+
+## The fix
+
+export_m4b in src/audiobard/audio/processor.py now creates the destination folder before calling FFmpeg. A new test exports into a nested folder that does not exist yet. A changelog line is included.
+
+## Files changed
+
+- CHANGELOG.md
+- src/audiobard/audio/processor.py
+- tests/test_audio.py
+
+## How to use the fix
+
+1. Get a copy of the project oscarbol09/audiobard.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 15-audiobard-120.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 120.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 15 and fix 16 both add text at the same spot in CHANGELOG.md. Applying both needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+audiobard export_m4b ffmpeg No such file or directory output folder missing parent directory mkdir m4b
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 3ae0b55..e2e3e4d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -11,6 +11,9 @@ adds an entry under the relevant section, in the same commit as the change.
+ 
+ ### Fixed
+ 
++- `export_m4b` creates the destination folder when it does not exist, so
++  `audiobard generate book.txt -o ./new_folder/book.m4b` no longer fails with FFmpeg's
++  "No such file or directory" (#120).
+ - Restrict secret-scan exemptions to exact repository-relative files and explicitly listed
+   directories, so similarly named files and nested copies are still scanned (#132).
+ - Allow only catalog JSON files and the exact `.gitkeep` filename under `data/voices/`,
+diff --git a/src/audiobard/audio/processor.py b/src/audiobard/audio/processor.py
+index bbc6666..3c4c857 100644
+--- a/src/audiobard/audio/processor.py
++++ b/src/audiobard/audio/processor.py
+@@ -542,6 +542,10 @@ class AudioProcessor:
+         if not ffmpeg_bin:
+             raise FileNotFoundError(FFMPEG_MISSING_MESSAGE)
+ 
++        # FFmpeg does not create missing folders: without this, ``-o new_folder/book.m4b``
++        # fails with "No such file or directory" (the MP3 path already does the same).
++        path.parent.mkdir(parents=True, exist_ok=True)
++
+         with tempfile.TemporaryDirectory() as tmpdir:
+             tmp_path = Path(tmpdir)
+             raw_m4b = tmp_path / "raw.m4b"
+diff --git a/tests/test_audio.py b/tests/test_audio.py
+index daf7236..5c92b8d 100644
+--- a/tests/test_audio.py
++++ b/tests/test_audio.py
+@@ -250,6 +250,37 @@ async def test_audio_processor_export_m4b(mock_subproc: AsyncMock, mock_find: An
+         assert "copy" in call2_args
+ 
+ 
++@pytest.mark.asyncio
++@patch("audiobard.audio.processor.find_ffmpeg", return_value="/usr/bin/ffmpeg")
++@patch("asyncio.create_subprocess_exec")
++async def test_audio_processor_export_m4b_creates_missing_parent_dirs(
++    mock_subproc: AsyncMock, mock_find: Any
++) -> None:
++    """export_m4b must create the destination folder: FFmpeg will not."""
++    mock_proc1 = AsyncMock()
++    mock_proc1.returncode = 0
++    mock_proc1.communicate.return_value = (b"", b"")
++
++    mock_proc2 = AsyncMock()
++    mock_proc2.returncode = 0
++    mock_proc2.communicate.return_value = (b"", b"")
++
++    mock_subproc.side_effect = [mock_proc1, mock_proc2]
++
++    processor = AudioProcessor()
++    chapters = [ChapterMarker(title="Ch 1", start_ms=0, end_ms=5000)]
++
++    with tempfile.TemporaryDirectory() as tmpdir:
++        out_path = Path(tmpdir) / "new_folder" / "nested" / "book.m4b"
++        assert not out_path.parent.exists()
++
++        await processor.export_m4b(b"audio-data", out_path, chapters)
++
++        assert out_path.parent.is_dir()
++        # The folder exists before FFmpeg is asked to write into it.
++        assert mock_subproc.call_args_list[1][0][-1] == str(out_path)
++
++
+ # 64x64 JPEG generated with ffmpeg; used to prove cover art is really attached.
+ _DUMMY_COVER_JPEG = base64.b64decode(
+     "/9j/4AAQSkZJRgABAgAAAQABAAD//gAQTGF2YzYyLjE1LjEwMAD/2wBDAAgEBAQEBAUFBQUFBQYGBgYGBgYG"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-150-security-checker-549.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-150-security-checker-549.md
+
+# Fix 150: security-checker: no test covers a Retry-After header that is neither a number nor a date
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): transport.py の _retry_after で未テストの分岐をテストする（2 行）
+- Bug report: number 549 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/549))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/150-security-checker-549.patch](fixes/150-security-checker-549.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/150-security-checker-549.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-150-security-checker-549.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-150-security-checker-549.html
+
+## The bug
+
+_retry_after in src/security_checker/providers/http/transport.py returns None when the Retry-After header is neither a number nor an HTTP date. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_transport_retry_after_unreadable.py expects None for the value soon and 2.5 for the value 2.5 and None for a missing header.
+
+## Files changed
+
+- tests/unit/test_transport_retry_after_unreadable.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 150-security-checker-549.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 549.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A scratch script confirmed that the standard library raises ValueError for the value soon on Python 3.13. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker transport _retry_after Retry-After header unreadable HTTP-date ValueError None untested
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_transport_retry_after_unreadable.py b/tests/unit/test_transport_retry_after_unreadable.py
+new file mode 100644
+index 0000000..2a0a3c8
+--- /dev/null
++++ b/tests/unit/test_transport_retry_after_unreadable.py
+@@ -0,0 +1,24 @@
++"""_retry_after: 数値でも HTTP-date でもない Retry-After は None になること."""
++
++from __future__ import annotations
++
++import httpx
++
++from security_checker.providers.http.transport import _retry_after
++
++
++def test_unreadable_retry_after_is_none() -> None:
++    response = httpx.Response(429, headers={"Retry-After": "soon"})
++
++    assert _retry_after(response) is None
++
++
++def test_numeric_retry_after_is_seconds() -> None:
++    """対になるケース. 読める値はそのまま秒数になる."""
++    response = httpx.Response(429, headers={"Retry-After": "2.5"})
++
++    assert _retry_after(response) == 2.5
++
++
++def test_missing_retry_after_is_none() -> None:
++    assert _retry_after(httpx.Response(429)) is None
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-151-security-checker-570.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-151-security-checker-570.md
+
+# Fix 151: security-checker: no test covers a missing bundled rules folder
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(rules): __init__.py の bundled_semgrep_rules で未テストの分岐をテストする（1 行）
+- Bug report: number 570 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/570))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/151-security-checker-570.patch](fixes/151-security-checker-570.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/151-security-checker-570.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-151-security-checker-570.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-151-security-checker-570.html
+
+## The bug
+
+bundled_semgrep_rules in src/security_checker/rules/__init__.py returns an empty list when the bundled rules folder does not exist. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_rules_bundled_dir_missing.py points the folder at a missing path and expects an empty list. A second test fills a folder and expects the sorted names of the .yml files only.
+
+## Files changed
+
+- tests/unit/test_rules_bundled_dir_missing.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 151-security-checker-570.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 570.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker rules bundled_semgrep_rules SEMGREP_DIR missing directory empty list untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_rules_bundled_dir_missing.py b/tests/unit/test_rules_bundled_dir_missing.py
+new file mode 100644
+index 0000000..47c7282
+--- /dev/null
++++ b/tests/unit/test_rules_bundled_dir_missing.py
+@@ -0,0 +1,27 @@
++"""bundled_semgrep_rules: 同梱ルールのディレクトリが無ければ空のリストを返すこと."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import pytest
++
++from security_checker import rules
++
++
++def test_missing_rules_directory_gives_an_empty_list(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    monkeypatch.setattr(rules, "SEMGREP_DIR", tmp_path / "absent")
++
++    assert rules.bundled_semgrep_rules() == []
++
++
++def test_rule_names_are_the_sorted_file_stems(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    for name in ("zeta.yml", "alpha.yml", "notes.txt"):
++        (tmp_path / name).write_text("", encoding="utf-8")
++    monkeypatch.setattr(rules, "SEMGREP_DIR", tmp_path)
++
++    assert rules.bundled_semgrep_rules() == ["alpha", "zeta"]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-152-security-checker-541.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-152-security-checker-541.md
+
+# Fix 152: security-checker: no test covers a schema node that is not a dictionary in the Gemini conversion
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の _convert で未テストの分岐をテストする（1 行）
+- Bug report: number 541 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/541))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/152-security-checker-541.patch](fixes/152-security-checker-541.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/152-security-checker-541.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-152-security-checker-541.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-152-security-checker-541.html
+
+## The bug
+
+_convert in src/security_checker/providers/http/dialects/gemini_generate.py returns an empty schema for a node that is not a dictionary. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_convert_non_dict_node.py expects an empty schema for None and a string and a number and a list and a boolean. A second test expects an array whose items value is not a dictionary to convert without an error.
+
+## Files changed
+
+- tests/unit/test_gemini_convert_non_dict_node.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 152-security-checker-541.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 541.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate _convert non-dict node empty schema responseSchema untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_convert_non_dict_node.py b/tests/unit/test_gemini_convert_non_dict_node.py
+new file mode 100644
+index 0000000..5f7fadf
+--- /dev/null
++++ b/tests/unit/test_gemini_convert_non_dict_node.py
+@@ -0,0 +1,19 @@
++"""gemini_generate._convert: 辞書でないノードは空のスキーマになること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.providers.http.dialects.gemini_generate import _convert
++
++
++@pytest.mark.parametrize("node", [None, "string", 3, ["type", "string"], True])
++def test_non_dict_node_becomes_an_empty_schema(node: object) -> None:
++    assert _convert(node, defs={}) == {}
++
++
++def test_non_dict_items_becomes_an_empty_schema_inside_an_array() -> None:
++    """配列の items が辞書でなくても落ちず、空のスキーマとして送られる."""
++    converted = _convert({"type": "array", "items": True}, defs={})
++
++    assert converted == {"type": "ARRAY", "items": {}}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-153-security-checker-542.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-153-security-checker-542.md
+
+# Fix 153: security-checker: no test covers a null-only union or a carried description in the Gemini conversion
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の _convert_any_of で未テストの分岐をテストする（2 行）
+- Bug report: number 542 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/542))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/153-security-checker-542.patch](fixes/153-security-checker-542.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/153-security-checker-542.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-153-security-checker-542.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-153-security-checker-542.html
+
+## The bug
+
+_convert_any_of in src/security_checker/providers/http/dialects/gemini_generate.py turns a union of only null into a nullable string and copies the union's description onto the chosen branch. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_convert_any_of_edges.py checks a null-only union and an empty union and a description carried from the union and a branch description that is not overwritten.
+
+## Files changed
+
+- tests/unit/test_gemini_convert_any_of_edges.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 153-security-checker-542.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 542.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate _convert_any_of anyOf null nullable STRING description untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_convert_any_of_edges.py b/tests/unit/test_gemini_convert_any_of_edges.py
+new file mode 100644
+index 0000000..57bff6f
+--- /dev/null
++++ b/tests/unit/test_gemini_convert_any_of_edges.py
+@@ -0,0 +1,31 @@
++"""gemini_generate._convert_any_of: null だけの union と description の引き継ぎ."""
++
++from __future__ import annotations
++
++from security_checker.providers.http.dialects.gemini_generate import _convert_any_of
++
++
++def test_union_of_null_only_becomes_a_nullable_string() -> None:
++    node = {"anyOf": [{"type": "null"}]}
++
++    assert _convert_any_of(node, defs={}) == {"type": "STRING", "nullable": True}
++
++
++def test_empty_union_becomes_a_nullable_string() -> None:
++    assert _convert_any_of({"anyOf": []}, defs={}) == {"type": "STRING", "nullable": True}
++
++
++def test_description_of_the_union_is_carried_to_the_chosen_branch() -> None:
++    node = {"anyOf": [{"type": "string"}, {"type": "null"}], "description": "理由"}
++
++    assert _convert_any_of(node, defs={}) == {
++        "type": "STRING",
++        "nullable": True,
++        "description": "理由",
++    }
++
++
++def test_description_of_the_branch_is_not_overwritten() -> None:
++    node = {"anyOf": [{"type": "string", "description": "枝"}], "description": "親"}
++
++    assert _convert_any_of(node, defs={})["description"] == "枝"
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
