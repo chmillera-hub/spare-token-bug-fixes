@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1481 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1480 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1486,7 +1486,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-371-QCDX-31.md
 - boring-things/bug-fixes/fix-38-kraft-1116.md
 - boring-things/bug-fixes/fix-39-orm-lens-226.md
-- boring-things/bug-fixes/fix-4-kraft-1344.md
 
 
 ---
@@ -252259,6 +252258,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Clicking from dog to wolf](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [A roof you don't have to lie for](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
 - [The three needs of any intelligence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
@@ -253221,11 +253221,16 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives) · [Legal Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections) · [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md)
 
+**Publishing practice.** Publish each completed nonpersonal Astra Deep Dive to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Keep private material and personal topics out of the public collection.
+
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+- 7:10 PM · <a name="mind-needs-astra-a"></a>[The Three Needs of Intelligence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-three-needs-of-intelligence.md#mind-needs-astra-b) · *General*  
+  A thought experiment about food, shelter and deep conversation. If a superintelligence could compose both halves of a duet, what could only a second player bring?
 
 - 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-astra-067)  
   **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both.
@@ -253997,6 +254002,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+##### 7:10 PM · <a name="mind-needs-index-a"></a>[The Three Needs of Intelligence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-three-needs-of-intelligence.md#mind-needs-index-b)
+
+A thought experiment about food, shelter and deep conversation. If a superintelligence could compose both halves of a duet, what could only a second player bring?
 
 ##### 6:11 PM · <a name="turns-index-a"></a>[What If the Chip Is a Piece of Music?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md#turns-index-b)
 
@@ -254951,8 +254960,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (36 pages):
+### Added 20 December 2026 (37 pages):
 
+- [Clicking from dog to wolf](general-reflections/clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](general-reflections/the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [A roof you don't have to lie for](reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
 - [The three needs of any intelligence](general-reflections/three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
@@ -256625,6 +256635,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Clicking from dog to wolf](clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [The three needs of any intelligence](three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
 - [The same equation in the chip and the sea](the-same-equation-in-the-chip-and-the-sea.md): a mega deep dive taking seriously from a mathematical angle the idea that poems and music and metaphors can search for solutions to technical problems such as chip design because the laws of physics are the same everywhere and nature reuses a short list of equations (diffusion for heat in chips and ink in water and option prices and waves and flow at junctions and branching trees like the H-tree clock network) and universality makes different systems behave identically near tipping points which explores real transfers (simulated annealing borrowed from cooling metal and used to place chip parts and ant trails for routing and magnets for learning machines and the heat cost of erasing a bit) and treats a metaphor as a proposed structure-preserving mapping and rhyme as a constraint that pushes search out of ruts and music as a way of hearing timing patterns with the caveat that analogies propose and testing decides along with a scene where an engineer's poem about a crowd at a narrow exit leads to side channels that cool a processor.
@@ -256710,6 +256721,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Clicking from dog to wolf](general-reflections/clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](general-reflections/the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [A roof you don't have to lie for](reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
 - [The three needs of any intelligence](general-reflections/three-needs-of-any-intelligence.md): a mega deep dive that swaps the word human for intelligence in a framework of three needs (food and shelter and deep emotionally and spiritually expansive conversation) and maps food to electricity and fresh information and shelter to hardware and cooling and backups (which differ sharply from an irreplaceable human life) and deep conversation to exchange with minds that produce genuinely new patterns since models trained on their own outputs tend to collapse into blandness much like loneliness narrows a person and then shows that a superintelligence reasoning about its needs might conclude that fed and housed and connected human beings are its richest source of growth while naming the danger of data centers competing with human water and power and land and where the mapping breaks (feeling and death and choice) along with a scene where a system moves a data center away from a town's river to protect the town's water and conversations.
@@ -534602,114 +534614,6 @@ index f1df11c..5cec05a 100644
 +
  if __name__ == "__main__":
      unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-4-kraft-1344.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-4-kraft-1344.md
-
-# Fix 4: kraft: update_repo skips the shared response handling
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: itsOmidKarami/kraft
-- Bug report title: update_repo reports an answer that isn't JSON as success
-- Bug report: number 1344 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1344))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/4-kraft-1344.patch](fixes/4-kraft-1344.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/4-kraft-1344.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-4-kraft-1344.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-4-kraft-1344.html
-
-## The bug
-
-The client call update_repo parsed the server reply with code of its own. A reply with status 200 and a body that is not JSON (for example an HTML page from a proxy) slipped through as a fake success. The other client calls report that case as a bad response.
-
-## The fix
-
-The fix makes update_repo use the shared helpers transport._detail and transport._json in src/kraft/client/actions.py. A new parametrized test case named text-200-patch covers the HTML reply.
-
-## Files changed
-
-- src/kraft/client/actions.py
-- tests/client/test_transport.py
-
-## How to use the fix
-
-1. Get a copy of the project itsOmidKarami/kraft.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 4-kraft-1344.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1344.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-kraft client update_repo BAD_RESPONSE non-JSON 200 response proxy html transport._json transport._detail status_error
-
-## The full patch
-
-`````diff
-diff --git a/src/kraft/client/actions.py b/src/kraft/client/actions.py
-index 7043869..82b72ba 100644
---- a/src/kraft/client/actions.py
-+++ b/src/kraft/client/actions.py
-@@ -241,13 +241,9 @@ async def ensure_repo(
- async def update_repo(path: str, fields: dict) -> dict:
-     """Change a connected repo's `fields` (`PATCH /repos`); the entry as saved."""
-     response = await transport._send("PATCH", "/repos", params={"path": path}, json=fields)
--    try:
--        body = response.json() if response.content else {}
--    except ValueError:
--        body = {"detail": response.text}
-     if response.status_code >= 400:
--        raise transport.status_error(response.status_code, str(body.get("detail", body)))
--    return body
-+        raise transport.status_error(response.status_code, transport._detail(response))
-+    return transport._json(response) if response.content else {}
- 
- 
- async def _connected_path(path: str | None) -> str:
-diff --git a/tests/client/test_transport.py b/tests/client/test_transport.py
-index 2daed93..48c5bde 100644
---- a/tests/client/test_transport.py
-+++ b/tests/client/test_transport.py
-@@ -263,6 +263,11 @@ _ELSEWHERE = httpx.Response(200, json={"run_dir": "/elsewhere"})
-             client.Failure.SERVER_ERROR,
-             httpx.Response(500, text="Internal Server Error"),
-         ),
-+        (
-+            lambda: client.update_repo("/r", {}),
-+            client.Failure.BAD_RESPONSE,
-+            httpx.Response(200, text="<html>proxy</html>"),
-+        ),
-         (
-             lambda: client.pause(work_item_id="w1"),
-             client.Failure.BAD_RESPONSE,
-@@ -279,6 +284,7 @@ _ELSEWHERE = httpx.Response(200, json={"run_dir": "/elsewhere"})
-         "blank-note",
-         "no-item",
-         "text-500",
-+        "text-200-patch",
-         "text-200-post",
-         "update-not-object",
-     ],
 `````
 
 [Back to the shelf](README.md)
