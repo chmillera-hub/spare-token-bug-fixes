@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 11:25 AM · <a name="doors21-astra-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](general-reflections/the-door-recognized-its-inventor.md#doors21-astra-b) · *General*  
+  An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
+
+- 11:25 AM · <a name="short21-astra-a"></a>[She Paid the Rent. The Shortage Moved Into Her Stomach.](general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-astra-b) · *General*  
+  A former treasurer has $810 left after a long illness. The rent book shows a perfect month. The cook has a different set of books.
+
+- 11:25 AM · <a name="again21-astra-a"></a>[Would You Use It Against Me Again Tomorrow?](general-reflections/would-you-use-it-against-me-again-tomorrow.md#again21-astra-b) · *General*  
+  Two former students turn a teacher’s favorite question on him. Halfway through dinner they run out of people to save and have to decide whether they like each other.
+
+- 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md#back-astra-034)  
+  **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is.
+
 - 10:42 AM · <a name="air52-astra-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](general-reflections/if-the-answer-was-already-in-the-data.md#air52-astra-b) · *General*  
   A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
 

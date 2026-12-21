@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](the-door-recognized-its-inventor.md#doors21-index-b)
+
+An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
+
+### 11:25 AM · <a name="short21-index-a"></a>[She Paid the Rent. The Shortage Moved Into Her Stomach.](she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-index-b)
+
+A former treasurer has $810 left after a long illness. The rent book shows a perfect month. The cook has a different set of books.
+
+### 11:25 AM · <a name="again21-index-a"></a>[Would You Use It Against Me Again Tomorrow?](would-you-use-it-against-me-again-tomorrow.md#again21-index-b)
+
+Two former students turn a teacher’s favorite question on him. Halfway through dinner they run out of people to save and have to decide whether they like each other.
+
 ### 10:42 AM · <a name="air52-index-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](if-the-answer-was-already-in-the-data.md#air52-index-b)
 
 A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
