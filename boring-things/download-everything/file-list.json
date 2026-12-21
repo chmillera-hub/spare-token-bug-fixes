@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4459,
- "total_bytes": 489095316,
+ "file_count": 4462,
+ "total_bytes": 489147654,
  "files": [
   {
    "path": ".gitignore",
@@ -4798,7 +4798,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 955583,
+   "bytes": 958235,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -4807,7 +4807,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 839774,
+   "bytes": 842060,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -8470,7 +8470,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 523234,
+   "bytes": 525520,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -9676,7 +9676,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 290318,
+   "bytes": 290545,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -10432,7 +10432,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19453658,
+   "bytes": 19462906,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -10846,7 +10846,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon:",
-   "bytes": 65429,
+   "bytes": 67640,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
@@ -11483,6 +11483,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-work-of-the-people.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-year-after-the-layoff.md",
+   "title": "The year after the layoff",
+   "bytes": 11194,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-year-after-the-layoff.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-year-after-the-layoff.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-years-nobody-paid-back.md",
    "title": "The years nobody paid back",
    "bytes": 12942,
@@ -11499,6 +11508,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-yes-that-could-not-say-no.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-yes-that-could-not-say-no.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-yes-the-asker-did-not-expect.md",
+   "title": "The yes the asker did not expect",
+   "bytes": 10300,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-yes-the-asker-did-not-expect.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-yes-the-asker-did-not-expect.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/transplant-shock.md",
@@ -11526,6 +11544,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-empty-cupboards.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-empty-cupboards.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-numbers-for-every-arrow.md",
+   "title": "Two numbers for every arrow",
+   "bytes": 11934,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-numbers-for-every-arrow.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-numbers-for-every-arrow.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-people-at-the-table-said-no.md",
