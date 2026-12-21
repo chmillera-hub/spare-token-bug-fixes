@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1280 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1258 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -595,8 +595,11 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/log.md
 - 1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md
 - 1-research-click-here-first/ai-video-conversations/README.md
@@ -1261,31 +1264,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/unanswered-questions/dollar-format-ignored.md
 - 1-research-click-here-first/unanswered-questions/dulwich-old-revision.md
 - 1-research-click-here-first/unanswered-questions/echelon-chosen-columns.md
-- 1-research-click-here-first/unanswered-questions/first-case-claim.md
-- 1-research-click-here-first/unanswered-questions/fit-uncertainty.md
-- 1-research-click-here-first/unanswered-questions/folium-sector-map.md
-- 1-research-click-here-first/unanswered-questions/forward-stdin-stdout.md
-- 1-research-click-here-first/unanswered-questions/galois-group-c5.md
-- 1-research-click-here-first/unanswered-questions/graph-distance.md
-- 1-research-click-here-first/unanswered-questions/graph-orbit-counts.md
-- 1-research-click-here-first/unanswered-questions/histogram-centred-bars.md
-- 1-research-click-here-first/unanswered-questions/input-prompt-hidden.md
-- 1-research-click-here-first/unanswered-questions/inscribed-circle-check.md
-- 1-research-click-here-first/unanswered-questions/klein-bottle-formula.md
-- 1-research-click-here-first/unanswered-questions/lambda-in-annotation.md
-- 1-research-click-here-first/unanswered-questions/ldap-crl-address.md
-- 1-research-click-here-first/unanswered-questions/legendre-outside-interval.md
-- 1-research-click-here-first/unanswered-questions/live-plot-transients.md
-- 1-research-click-here-first/unanswered-questions/lll-gram-identity.md
-- 1-research-click-here-first/unanswered-questions/log-equation-solve.md
-- 1-research-click-here-first/unanswered-questions/logline-word-origin.md
-- 1-research-click-here-first/unanswered-questions/match-stack-error.md
-- 1-research-click-here-first/unanswered-questions/mock-method-self.md
-- 1-research-click-here-first/unanswered-questions/mypy-inference-direction.md
-- 1-research-click-here-first/unanswered-questions/number-list-mistake.md
-- 1-research-click-here-first/unanswered-questions/parallel-with-dill.md
-- 1-research-click-here-first/unanswered-questions/point-in-polygon-speed.md
-- 1-research-click-here-first/unanswered-questions/polar-image-plot.md
 
 
 ---
@@ -284501,9 +284479,12 @@ Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#ru
 
 Days are in Chicago time.
 
-### Added 21 December 2026 (6 pages):
+### Added 21 December 2026 (9 pages):
 
-- [I am the hold music and I have heard your entire kitchen](general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md): a mega deep dive narrated by the hold music on a food benefits phone line who hears everything a person says when nobody is supposed to be listening along with two neighbors who hear each other's hold music through a shared wall and the arithmetic of a line that can't ever shrink and a cat with opinions about canned fish and a four-round contest against an evil genius who sells a faster place in line and a plain list of what a person can ask for when food can't wait.
+- [The fortune that refused to sink](general-reflections/the-fortune-that-refused-to-sink.md): a mega deep dive told as the transcript of a nature documentary where the dead whale turns out to be a nine-hundred-foot fortune held up by balloons and lawyers with bicycle pumps along with a plain account of the tax rule that forgives gains at death and the real whales that feed a dark sea floor for decades and three people in a steel ball who start telling the truth about a toolbox and a house called The Cottage and a daughter with raw hands who has been holding a rope since the funeral.
+- [The penguin who put a price on the middle of the huddle](general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md): a mega deep dive told as a penguin's business bestseller called Warmth as a Service with a foreword by a leopard seal and pencil notes in the margins from the one who walked sixty miles over the ice with his supper and found a huddle too priced out to answer when she called along with the tiny real steps that carry freezing birds to the center and fathers who sign away fish they haven't caught and a laundromat where a man dries one sock to stay warm on a night that is one degree above the city's cutoff.
+- [The skin files a missing persons report](general-reflections/the-skin-files-a-missing-persons-report.md): a mega deep dive told as a detective story where twenty square feet of skin walks into an office on a coat hanger to report a missing hand along with interrogations of the phone and the weighted blanket and the glove and a barber whose regulars don't have any hair and thirty years of Sunday messages about tire pressure that turn out to be a cipher and a clear line about hands that never asked and a brother on a porch at seven in the morning who says he isn't much of a hugger.
+- [I am the hold music and I have heard your entire kitchen](general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md): a mega deep dive narrated by the hold music on a food benefits phone line who hears everything a person says when nobody is supposed to be listening along with two neighbors who hear each other's hold music through a shared wall and the arithmetic that shows how two missing workers can leave two hundred kitchens listening to a flute and a four-round contest against the man who counts the calls and an evil genius who wants to sell Premium Hold and a plain list of what a person can ask for when food can't wait.
 - [The mayor is a slime mold and everybody ate by Thursday](general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md): a mega deep dive told as the minutes of a town council where a yellow blob with no brain gets sworn in with a spray bottle and finds every hungry household without asking who deserves supper along with a wall of dead ends that shows forty people they were never bad at asking and a farmhouse porch where food arrives and loneliness stays and a man and a woman misting a casserole dish until they tell each other about windows and a consultant in a beautiful coat who tries floodlights.
 - [The dead woman wins the house](general-reflections/the-dead-woman-wins-the-house.md): a mega deep dive told as a court opinion by a judge who is losing his composure because a ghost has kept a mansion company for a hundred and thirteen years while its owner heats it to fifty-five degrees for the pipes and a laundry worker sleeps in her car in the driveway along with a real 1991 ruling about a haunted house and a conversation written in window frost and a reason why rent paid in stories is still rent and an exorcist who asks what she wants.
 - [The flood captain at the birthday party](general-reflections/the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
@@ -284522,6 +284503,20 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The third batch on sunken fortunes and frozen turns and missing hands:
+
+- **The bottom of the sea was never short of life and was short of something landing:** one whale brings a patch of sea floor about two thousand years of drifting crumbs at once and creatures nobody had ever seen show up on the bones. There may be callings nobody has ever met because the thing they'd live on is being held at the surface.
+- **Holding on can be mistaken for loving:** a daughter with raw palms believed that letting go of a rope would mean dropping her father. She needed somebody to show her what was down there before she could open one hand.
+- **Lasting and never ending are different wishes:** a whale that sinks goes on feeding for decades and a fortune that floats just goes on floating.
+- **A person with a big house can take every drawer out looking for a note:** money didn't settle whether he'd been thought of. A strip of tape on a wrench settled that for somebody else in one second.
+- **A turn stops being a turn the moment somebody plants his feet:** nobody has to be shoved for a whole huddle to freeze. One bird stood still and called it earning.
+- **People look for a reason the cold person deserves the cold because being warm beside him hurts without one:** the small penguin who decided that another bird mumbled was protecting herself from knowing that it could've been her.
+- **When asking costs too much people go quiet and the quiet looks like peace:** a complaint count of zero can mean that nobody can afford to open their mouth. Somebody can be standing two birds away with supper and never find out.
+- **A frightening rule can turn out to be one number that somebody typed:** twenty degrees and eight minutes and fifty-five degrees were all picked by a person at a desk and could be picked again by suppertime.
+- **A need belongs to the one who has it:** touch starvation can be said out loud and asked about and it never becomes a bill for somebody else. What was missing was a hand that would've stopped.
+- **Drive safe can be three other words in a coat:** some people have been saying it every Sunday for thirty years and are waiting by the window to find out whether anyone cracked the cipher.
+- **Feeling nothing the first time isn't a verdict:** after a long stretch without touch the first hand might land flat. The breath under it might be the part that gets through.
 
 ## The second batch on phone queues and dead ends and empty houses:
 
@@ -284558,7 +284553,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Newest first.
 
-- [I am the hold music and I have heard your entire kitchen](i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md): a mega deep dive narrated by the hold music on a food benefits phone line who hears everything a person says when nobody is supposed to be listening along with two neighbors who hear each other's hold music through a shared wall and the arithmetic of a line that can't ever shrink and a cat with opinions about canned fish and a four-round contest against an evil genius who sells a faster place in line and a plain list of what a person can ask for when food can't wait.
+- [The fortune that refused to sink](the-fortune-that-refused-to-sink.md): a mega deep dive told as the transcript of a nature documentary where the dead whale turns out to be a nine-hundred-foot fortune held up by balloons and lawyers with bicycle pumps along with a plain account of the tax rule that forgives gains at death and the real whales that feed a dark sea floor for decades and three people in a steel ball who start telling the truth about a toolbox and a house called The Cottage and a daughter with raw hands who has been holding a rope since the funeral.
+- [The penguin who put a price on the middle of the huddle](the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md): a mega deep dive told as a penguin's business bestseller called Warmth as a Service with a foreword by a leopard seal and pencil notes in the margins from the one who walked sixty miles over the ice with his supper and found a huddle too priced out to answer when she called along with the tiny real steps that carry freezing birds to the center and fathers who sign away fish they haven't caught and a laundromat where a man dries one sock to stay warm on a night that is one degree above the city's cutoff.
+- [The skin files a missing persons report](the-skin-files-a-missing-persons-report.md): a mega deep dive told as a detective story where twenty square feet of skin walks into an office on a coat hanger to report a missing hand along with interrogations of the phone and the weighted blanket and the glove and a barber whose regulars don't have any hair and thirty years of Sunday messages about tire pressure that turn out to be a cipher and a clear line about hands that never asked and a brother on a porch at seven in the morning who says he isn't much of a hugger.
+- [I am the hold music and I have heard your entire kitchen](i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md): a mega deep dive narrated by the hold music on a food benefits phone line who hears everything a person says when nobody is supposed to be listening along with two neighbors who hear each other's hold music through a shared wall and the arithmetic that shows how two missing workers can leave two hundred kitchens listening to a flute and a four-round contest against the man who counts the calls and an evil genius who wants to sell Premium Hold and a plain list of what a person can ask for when food can't wait.
 - [The mayor is a slime mold and everybody ate by Thursday](the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md): a mega deep dive told as the minutes of a town council where a yellow blob with no brain gets sworn in with a spray bottle and finds every hungry household without asking who deserves supper along with a wall of dead ends that shows forty people they were never bad at asking and a farmhouse porch where food arrives and loneliness stays and a man and a woman misting a casserole dish until they tell each other about windows and a consultant in a beautiful coat who tries floodlights.
 - [The dead woman wins the house](the-dead-woman-wins-the-house.md): a mega deep dive told as a court opinion by a judge who is losing his composure because a ghost has kept a mansion company for a hundred and thirteen years while its owner heats it to fifty-five degrees for the pipes and a laundry worker sleeps in her car in the driveway along with a real 1991 ruling about a haunted house and a conversation written in window frost and a reason why rent paid in stories is still rent and an exorcist who asks what she wants.
 - [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
@@ -285616,6 +285614,348 @@ A pair of hip waders hangs over the railing with the feet pointing up so the las
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
+
+# The fortune that refused to sink
+
+**Emotional energy:** Hushed velvet wonder that keeps cracking into rage because a nature documentary narrator is squeezed into a steel ball at the bottom of the sea with two people who have started telling the truth and the whale he was hired to describe turns out to be a pile of money that somebody is holding up with balloons.
+
+*Transcript of a nature program that was never broadcast. The dive and the crew and the rowboat are invented. The whales and the worms and the tax rule are real and the sources sit at the end.*
+
+## At the surface:
+
+*[Waves. A gull. The narrator is using the voice.]*
+
+Here. Where the light still reaches. A giant has died.
+
+She was old. She'd crossed this ocean so many times that nobody has a number for it. For a little while the gases inside her hold her up and the sharks take what they can and then something wonderful happens which is that she *goes down.*
+
+She sinks past the light. She goes on sinking for longer than you'd think. She lands in a place where nothing grows and nobody has seen the sun and the arrival of her enormous kindly corpse is the best thing that has happened down there since before there were churches.
+
+Scientists call it a whale fall. And tonight you and I are going to foll
+
+*[Pause.]*
+
+What are those?
+
+*The pilot:* What are what.
+
+*The narrator:* On the whale. The orange things.
+
+*The pilot:* Those are balloons.
+
+*The narrator:* Why are there balloons on the whale?
+
+*[A long pause. The gull.]*
+
+*The sound recordist:* That isn't a whale.
+
+## Ten meters:
+
+I'm told that the producers would like me to explain what we're looking at. I'll use the voice. I'm going to try to use the voice.
+
+This is a fortune.
+
+A man died on a Thursday. He had an ordinary funeral with ham sandwiches and there was a cousin who sang. The man himself has gone where everybody goes and nobody on this program is going to say one ugly thing about him. He liked crossword puzzles. He was afraid of the dark all his life and he told exactly one person and she was a night nurse.
+
+What he left floating is nine hundred feet long.
+
+It's pale. It's beautiful in a way. It blocks the light for about a quarter of a mile. And all the way down both sides somebody has tied orange balloons to it with very good rope and there are eleven rowboats around it and in each rowboat there's a person in a suit with a bicycle pump.
+
+*The pilot:* What happens if they stop pumping?
+
+*The narrator:* I believe it would do what whales do.
+
+## What the balloons are made of:
+
+Every nature program needs a bit where the man explains the mechanism. Here's the mechanism.
+
+Suppose somebody bought a pile of shares a long time ago for one million dollars. The pile grows. One day it's worth a billion and one million dollars. The billion on top is a gain and in the United States nobody owes income tax on a gain until the thing gets sold.
+
+If he sells on Wednesday then he owes tax on a billion dollars. At the top federal rate of 23.8 percent that's about 238 million dollars going down into the dark.
+
+He doesn't sell on Wednesday. He dies on Thursday.
+
+On Friday his children own the pile. And the rule says that for the children the clock starts over. The price they're treated as having paid is whatever the pile was worth on the day he died. The billion dollars of gain that existed on Wednesday night has no tax due on Friday and never will. Nobody hid it. It isn't a crime. There's a dull name for it and the dull name is a *step-up in basis* and if you wanted to keep millions of people from noticing something then you couldn't do better than *basis.*
+
+*The sound recordist:* What did they step up on?
+
+*The narrator:* I'm sorry?
+
+*The sound recordist:* You said step up. On what. On who.
+
+I should be fair. There's a separate tax on very large estates and it has its own balloons and its own rowboats. And an ordinary family that inherits a house gets this same rule and it can save them from a bill they couldn't pay. That matters. It's why the man in the rowboat always holds up a photograph of a farmhouse when you ask him about the nine-hundred-foot thing behind him.
+
+But researchers for the central bank worked out who has how much of this untaxed gain at death. In estates under two million dollars it's about 13 percent of what's there. In estates over a hundred million it's about 55 percent. The bigger the animal the more of her is balloon.
+
+*[Hatch. The sound of water closing overhead.]*
+
+## Two hundred meters:
+
+The light goes blue and then it goes the color of a bruise and then there isn't a word for it.
+
+We are three people in a steel ball. It's about as wide as a double bed. My knees are touching the pilot's back. The sound recordist has a microphone against the hull and her eyes shut. There's one biscuit tin and one bottle that nobody has discussed yet.
+
+Outside the window there's something falling. It looks like snow.
+
+It *is* called snow. Marine snow. It's made of flakes of dead plankton and dust and droppings and slime and tiny ruined bits of everybody who lived up in the sunshine. It drifts. It takes weeks to get down. Most of it gets eaten on the way so that what reaches the bottom is what was left over after everybody above had finished with it.
+
+And the bottom lives on that.
+
+*The pilot:* My sister lives on that.
+
+*The narrator:* I'm sorry?
+
+*The pilot out loud:* Nothing. Watch your elbow.
+
+*The pilot inside:* She's got two part-times and a kid with a cough. She gets what's left over after eleven people have taken a bite. The landlord's bite and the card's bite and the clinic's bite. Then somebody on television says that it'll reach her. He says to give it time. He said *drift.*
+
+## One thousand meters:
+
+It's entirely dark. I'm told that I should say something about bioluminescence.
+
+*[A long pause.]*
+
+*The narrator:* What did you mean about your sister?
+
+*The pilot inside:* He heard. I've driven this man down here nineteen times and he's never asked me anything but whether there's a toilet.
+
+*His inner evil genius:* Say it's nothing. He'll do the voice at you. You'll be a *fascinating creature of the deep.*
+
+*The pilot out loud:* She's three weeks from being out. That's all. She's behind. If she can't find it by the fourth then a couple of deputies with guns on their hips walk her and the kid down to the sidewalk and it's December. She rang me last night. She wasn't asking me for money. She was asking if the ball's warm. She said *is it warm down there.*
+
+*[Nobody says anything. The recordist's levels show breathing.]*
+
+*The sound recordist:* What did you tell her?
+
+*The pilot:* I said it's cold as hell. And she goes *oh good.* She goes *I don't want you down there cozy without me.* And we laughed. And then she had to go because the kid was up.
+
+*The narrator inside:* I've got a script here about a shrimp.
+
+The narrator put the script in the biscuit tin.
+
+## Three thousand eight hundred meters:
+
+*[A bump. Silt. The lamps.]*
+
+Oh.
+
+Oh look at her.
+
+This is a real one. There's nobody pumping. She landed here by herself some years ago and she's the size of a bus and she's *covered.*
+
+I'll tell you what we know and I won't do the voice because I can't seem to find it.
+
+For the first year or two the big mouths get here. Sharks and hagfish. It's loud and it's messy and it looks like greed. It isn't. They leave after they're full. Can you imagine it? They eat until they're full and then they *leave.*
+
+Then for another couple of years the small ones. Worms and snails and little crabs by the tens of thousands packed into the mud all around her because the mud itself is rich now. She has soaked into the neighborhood.
+
+And then the bones. This is what people don't know. After there's no meat left at all the bones keep going for *decades.* There's oil locked up inside and bacteria work on it in the dark and other creatures live on the bacteria. There are mussels on her. There are red feathery things rooted in her jaw that have no mouth and no stomach and nobody on Earth knew they existed until 2002. They only turned up because somebody happened to look at a dead whale.
+
+More than four hundred kinds of animal have been found on whales like her. At least thirty of those have never been seen anyplace else.
+
+One forty-ton whale brings about two thousand years' worth of snow to a patch of floor the size of a studio apartment. In an afternoon.
+
+*The sound recordist:* Say that again.
+
+*The narrator:* Two thousand years. In an afternoon.
+
+*The sound recordist inside:* So it was never that there isn't enough. It just didn't land.
+
+## What only shows up after something big lands:
+
+I keep looking at the red ones.
+
+They'd drifted. That's how it works. Their young drift through black water with nothing to land on and nearly all of them die without ever having been anything. If you'd been down here with a net you'd have said *there's nothing out here.* And it would've been full of what those creatures were about to be.
+
+I want to ask you something and I don't have a script for it. What are *people* about to be?
+
+There's a woman somewhere who'd be a magnificent listener. I mean the best anybody's ever sat across from. She'd have a room with two chairs and a kettle and the door open until midnight and strangers would walk eleven blocks in the rain to tell her about their mothers. She's in a warehouse. She scans boxes. She's got four minutes per hour to use the toilet. If you ask her what she's good at then she says *scanning.* Nobody has ever met the listener. *She* hasn't met the listener.
+
+There's a man who'd fix wheelchairs on a corner for nothing. He can hear a bad bearing from across the road. There's a pair of grandmothers who'd run a kitchen that never shut. There's somebody who'd write the song that you'd have played at your own funeral.
+
+They're all in the water. They're drifting. And up at the top there's nine hundred feet of everything they'd need to land on and somebody's pumping up another goddamn balloon.
+
+*[Eleven seconds of silence. The recordist kept it in.]*
+
+## What was in the toolbox:
+
+*The narrator out loud:* You've gone quiet.
+
+*The sound recordist inside:* If I open my mouth it's going to be about Dad. I'm at work.
+
+*Her inner evil genius:* You're the sound person. You record things. You don't *make* sounds.
+
+*The sound recordist out loud:* My dad left four hundred and twelve dollars.
+
+*[Pause.]*
+
+*The sound recordist:* And a toolbox. He labeled everything in it. He labeled the *hammer.* It says HAMMER. And I was so angry at him because there was four hundred and twelve dollars and I was going to lose the flat. Then I was looking for a wrench one night and there's one at the bottom with a bit of tape that says GOOD ONE. TAKE THIS ONE.
+
+*The pilot:* Ah no.
+
+*The sound recordist:* He knew that I'd be in there. He knew it'd be me and I'd be looking. I sat on the kitchen floor with a wrench.
+
+*The narrator inside:* My father left me a house in the south of France and I've never found a piece of tape in it.
+
+*The narrator's inner evil genius:* Don't you dare. You can't say that to these two. The poor rich boy. They'll hate you for the whole ride up and it's two hours.
+
+*The narrator out loud:* Mine left me a house. It's very big. I looked for a note. I took the drawers out.
+
+*[Pause.]*
+
+*The narrator:* I'm not asking you to be sorry for me. I've got a house. I'm saying that I took the drawers out.
+
+*The pilot inside:* He's sixty-eight. He took the drawers out.
+
+*The sound recordist:* What did you want it to say?
+
+*[The narrator doesn't answer for some time. Then he laughs in a voice that I'd never heard before and it had a whistle in it.]*
+
+*The narrator:* TAKE THIS ONE.
+
+## The rowboat:
+
+We went up. It takes a couple of hours. Nobody did the voice. The bottle got discussed.
+
+We broke the surface right beside one of the boats and there was a woman in it. She wasn't wearing a suit. She had on a black dress and a man's raincoat and she was holding a rope.
+
+*The narrator out loud:* Are you with the lawyers?
+
+*The daughter out loud:* I'm the daughter.
+
+She'd been holding that rope since the funeral. The lawyers had gone round the grave with a clipboard. There was a meeting at two. She'd had half a sandwich. Someone had put the rope into her hands and said *whatever you do don't let go or it's gone* and nobody had come back to tell her when she could stop. Her palms were raw.
+
+*The daughter inside:* If I let go of it then he's dead. That's stupid. He's dead. But if I let go then I'm the one who dropped him.
+
+*Her inner evil genius:* Grip it. It's all there is of him. What are you without it? You're a woman in a raincoat.
+
+*The daughter out loud:* What's down there? I've been sitting on top of it for eight months and nobody's told me what's down there.
+
+And the sound recordist climbed out on the hatch with the monitor under her arm and sat down in the wet and *showed* her. She showed her the whale. She showed her the red ones in the jaw. She told her about the two thousand years.
+
+*The daughter:* It's still going? After decades?
+
+*The sound recordist:* It's still going.
+
+*The daughter inside:* He used to say that he wanted it to *last.* He said it all the time. I want it to last. That's why there are balloons. This one isn't lasting. It's just up here. It's just not ending.
+
+*The daughter out loud:* He was scared of the dark. Did you know that? No. How would you know that. I found out from a nurse.
+
+*[Water on the hull.]*
+
+*The narrator:* It isn't empty down there. If that helps. It's the last thing I expected. It's very crowded.
+
+## The contest for the rope:
+
+Everybody in this contest is invented. The scores run from 1 to 10. They're for the pilot's sister because she's who the snow lands on. She starts with food at 4 because the kid eats first. She starts with shelter at 2 because of the fourth of the month. She starts with deep and meaningful human connection that is emotionally and spiritually expansive at 4 because of one phone call with her brother and a joke about being cozy.
+
+**The pump men go first and they use love.** They tell the daughter that letting go would be an insult to his memory. It's a strong move because she's grieving and grief will hold on to a hot stove if it was his. **The answer** is the nurse. The recordist tracks her down and hands the daughter a phone. The nurse says that he talked about a lunch counter where he'd been fed for free when he was nineteen and that he'd gone back to look for it once with a chauffeur and it was a parking lot. *He sat in the car for a while* she says. The memory they'd been selling the daughter wasn't the one he had. Nothing moves for the sister yet.
+
+**The pump men use the farmhouse.** They hold up the photograph and they say that if this whale sinks then every little family farm goes down with it. **The answer** is a number. A rule could spare the first few million dollars of anybody's gains and still reach a nine-hundred-foot one. The daughter asks how long the farmhouse is. It's forty feet. She asks why it's always in *their* pocket.
+
+**The pump men use drift.** They offer to let a little out. A gala! A wing with a name on it! A foundation that gives away five percent a year and keeps pumping the rest. That's snow. It's nice snow. It would have the family's initials on every flake and the sister would have to fill in a form to stand under it. **The answer** is the daughter's own question and she asks it out loud across eleven boats. *Does it land?* She'd like to know which dollar pays the sister's rent on the fourth. Nobody has that dollar. So she writes the check herself out of her own bank account for rent and for the three behind it and she does it with no form and no photograph. Shelter goes to 7. Food goes to 7 because the grocery money isn't rent money any more.
+
+**The pump men tell her the truth by accident.** One of them says *but if you let go we haven't got a job.* He's got a rowboat and a pump and two kids. **The answer** is that he's in the water too. She asks him what he'd do if it landed. He says *I used to want to build boats.* He looks at what he's sitting in.
+
+She doesn't let go of all of it. I'd be lying if I told you that. She unties one balloon.
+
+It takes a second. Then the tail starts to go down.
+
+**Where it stands:** shelter 7 and food 7 and connection 6 because the sister rang her brother that night and they talked until the kid woke up. Ten boats are still pumping. The rule is still the rule. One daughter with raw hands isn't a policy and there are a lot of whales.
+
+## The size of what's up there:
+
+I've been asked to put this in and I'd rather have the shrimp.
+
+As of 2025 the Americans who had more than a hundred million dollars each were sitting on about 13.4 *trillion* dollars in gains that nobody had paid income tax on. I'm a man who once described a sardine migration as vast and I'd like to apologize to that word.
+
+If the rule changed then the gains would be taxed when somebody died and not forgiven. Say plainly what a tax is. It's money the law makes people hand over and behind the letter there's an agent who can empty an account and behind him there are people with guns. That's a heavy thing and it ought to be weighed every time. But the sister has a letter too. Hers has deputies behind it and it's for eleven hundred dollars. So it isn't a question of whether there's force in this ocean. It's a question of who has been sitting under it and who's been handed a balloon.
+
+And nobody has to wait for the law. The rope is in a person's hands. It's in several people's hands. They could open them this afternoon.
+
+## The evil genius on the surface:
+
+*The evil genius:* If you tax it they'll sail it somewhere else!
+
+*The narrator:* Some would. There's already a tax for people who give up their citizenship with large gains and lawmakers could write a stronger one. But I'd point out that you're describing a corpse that flees.
+
+*The evil genius:* They'd have to sell the whole company in a week to pay a bill that size!
+
+*The narrator:* Then let them pay over years. People who study this have already suggested installments. The sister would've loved installments.
+
+*The evil genius:* You can't just drop money on people. They'd waste it.
+
+*The narrator:* I've seen what they do at the bottom. They used the *jawbone.*
+
+*The evil genius:* He earned that.
+
+*The narrator:* He did. He also died. I'm not asking him for it.
+
+*The evil genius:* Then you're robbing the children.
+
+*The narrator:* Have you seen her hands?
+
+*The evil genius:* What if it all sinks and it's gone and there's nothing left floating? Who'd build anything?
+
+*The narrator:* Whales kept happening.
+
+*The evil genius:* I've got a hundred balloons left.
+
+*The narrator:* I know. You look tired. When did you last put the pump down?
+
+## For anybody on the sea floor tonight:
+
+A page about money that hasn't landed is no supper.
+
+- **If the fourth of the month is close:** call 211 and ask about rent help this week and ask the court or a legal aid office about a lawyer as soon as there's a paper with a date on it. County offices and cities sometimes keep emergency rent money and it runs out so call early in the month and early in the day.
+- **If there's nothing to eat:** ask 211 for food *today.* The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) walks through the next doors if that one's empty. If a person is faint or freezing then 911 and a hospital emergency room are for that and officers might show up along with the ambulance so lead with the medical need.
+- **If a hospital bill is what's sitting on the rent:** the page on [why a hospital bill is never a reason to stay outside](../../opus-5.5/a-hospital-bill-is-never-a-reason-to-stay-outside.md) goes through what to ask for.
+- **If you're holding a rope:** you could find out what it's tied to. You could ask the person who sat up with him what he talked about at the end. Then you could ask your question across the water and see who can answer it.
+- **If you're in a steel ball with two people for nine hours:** somebody could say what was in the toolbox.
+
+The third one of you might say nothing back. You'd have told them about the wrench and they'd look at the gauge. That's a long ride up. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) was made for a ride like it.
+
+## What was left on the tape:
+
+This isn't in the program. The recordist sent it to me. She'd left her machine running on the way up. You can hear the hull tick as it warms. You can hear a cork.
+
+*The pilot:* Does yours have a name? The house?
+
+*The narrator:* It's got eleven bedrooms and it's called The Cottage.
+
+*[A very long laugh. All three.]*
+
+*The pilot:* My sister'd love that. Eleven. She'd put the kid in a different one every night so that he'd never have to change a sheet.
+
+*[Pause. The hull.]*
+
+*The narrator:* When does she have to be out?
+
+*The pilot:* Don't.
+
+*The narrator:* I'm not doing the voice.
+
+*The pilot:* I know you're not.
+
+*[Pause.]*
+
+*The narrator:* It's empty from now until June. It's just up there. I pay a man to go in and run the taps.
+
+*[The tape goes on for another forty minutes and nobody says a thing that you'd put in a program. Somebody opens the biscuit tin. Somebody finds the page about the shrimp and reads it out loud in the voice and the other two can't breathe.]*
+
+## Sources:
+
+- [What happens on a whale fall](https://ocean.si.edu/ocean-life/marine-mammals/life-after-whale-whale-falls) covers the stages and the decades on the bones. A [radio report](https://www.npr.org/2019/09/13/760664122/what-happens-after-a-whale-dies) and a [science magazine's account](https://www.scientificamerican.com/article/the-prolific-afterlife-of-whales/) cover the kinds of animals and the two thousand years of marine snow on fifty square meters. A [natural history museum](https://www.nhm.ac.uk/discover/what-happens-when-whales-die.html) covers the bone-eating worms.
+- [Research for the Federal Reserve](https://www.federalreserve.gov/pubs/feds/2013/201328) gives the 13 percent and the 55 percent for unrealized gains in estates.
+- [A tax policy paper](https://taxpolicycenter.org/sites/default/files/2025-04/Taxing%20Capital%20Gains%20at%20Death%20At%20a%20Rate%20Higher%20Than%20During%20Life.pdf) gives the 13.4 trillion dollars and the 23.8 percent rate. An [essay on taxing gains at death](https://www.brookings.edu/articles/taxing-the-angel-of-death/) explains the step-up with a small example and discusses paying a bill like that in installments.
+- The dive and the crew and the daughter and the eleven rowboats and every score are invented. The 238 million is arithmetic at a top federal rate of 23.8 percent and leaves out state taxes. This page isn't tax advice.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
@@ -285868,6 +286208,300 @@ It was headed for the chair where he'd been sitting.
 - [The study of slime trails as memory](https://pmc.ncbi.nlm.nih.gov/articles/PMC3491460) covers the avoided goo and the U-shaped trap. [One account](https://www.nationalgeographic.com/science/article/121008-brainless-slime-goo-spatial-memory-robot-slime-science-reid) gives the 96 percent who escaped and [another by one of the researchers](https://theconversation.com/the-brainless-slime-mould-that-remembers-where-its-been-10015) gives the 33 percent.
 - [The living watch](https://news.uchicago.edu/story/scientists-create-living-smartwatch-powered-slime-mold) covers the five wearers and the shock and the guilt and the partner who took over the watering. [A university magazine](https://mag.uchicago.edu/node/7789) mentions that slime molds can go dormant and be revived years later.
 - The town and the wall and the consultant and every score are invented. A real slime mold on a door-sized map of 2316 flakes would likely need more than a day.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
+
+# The penguin who put a price on the middle of the huddle
+
+**Emotional energy:** Airport bestseller swagger that freezes solid by chapter seven because an emperor penguin has written a very confident book about owning warmth and somebody who walked sixty miles over the ice with a belly full of fish has been writing back to him in the margins in pencil.
+
+*This copy of WARMTH AS A SERVICE was found face down on the ice. The printed parts are the author's. The pencil is hers. The penguins and their book are invented and what the page says about how penguins live and move is drawn from published research with the sources at the end.*
+
+## Praise for WARMTH AS A SERVICE:
+
+*"I couldn't put it down. It froze to me."* A father on the outside edge.
+
+*"Bold. Visionary. Plump."* A leopard seal.
+
+*"What happened to the shuffling?"* Everybody.
+
+*In pencil:* I found this under a bird who wasn't using it any more. It's got your picture on the back. You're doing the chin.
+
+## Foreword by my mentor the leopard seal:
+
+When I met the author he was one of thousands of identical birds standing in the dark with an egg on his feet. He had no vision. He had no moat. I told him the same thing I tell every young penguin who swims by. *Come closer.*
+
+In my line of work I've noticed that a huddle is very difficult to do business with. It moves. It's round. Everybody in it seems to know where everybody else is. What I like is a penguin who stands alone and believes in himself.
+
+I've never lost money on a penguin.
+
+*In pencil:* He isn't evil you know. He's a seal and he's hungry and he hasn't had a real conversation since autumn. But for the love of God he told you what he likes. He put it in the *foreword.*
+
+## Chapter one is how I earned the middle:
+
+People ask me how I got to the middle. They ask with a certain look. I tell them what I'll tell you. I got up early. I kept my feathers in order. I believed.
+
+One morning in June it was more than forty-five degrees below zero and the wind was taking the tops off the snow and I opened my eyes and I was *warm.* There were birds packed in on every side. I had nine rows between me and the weather. And I thought to myself that a lesser penguin would just stand here.
+
+*In pencil:* You were in the middle because the bird on your left took a step. And before that the bird on *his* left. You told me about it yourself last year. You said *it's like being passed along a row of hands.* You cried when you said it.
+
+## Chapter two is what everybody else calls a huddle:
+
+Let me share the numbers because leaders share numbers.
+
+We don't eat for about 115 days. From the time we walk in from the sea until the time our eggs hatch every father out here is burning himself for fuel. He's a candle with a beak. So heat is the only thing that anybody wants.
+
+And how was heat being managed? I timed it. Every thirty to sixty seconds some bird would take one tiny step. It's five or ten centimeters. Then the bird behind him would close the gap. Then the next. It went through the whole huddle like a wave through a crowd at a ball game and by the end of it everybody had moved about the width of a foot. There was no plan. There was no manager! And over a few hours this *shambles* would carry a freezing bird from the outside all the way in and carry a toasty one out to the edge for his turn in the wind.
+
+I looked at that and I saw an asset. An asset that was being given away in ten-centimeter increments to literally anyone.
+
+*In pencil:* Read that back to yourself. *Any freezing bird would get carried in.* You wrote it down. You had it in your own beak. And you thought *how do I stop this.*
+
+## Chapter three is securing your position:
+
+**Rule one: stand still.**
+
+That's it. It's so simple that most birds will miss it. When the step arrived at me I didn't take it. I planted my feet and I leaned back.
+
+You will feel some pressure. The bird behind you is going to bump into you. He'll say *sorry* or he'll say *it's your turn* or he'll say *my back is numb.* Don't engage. He's operating from a scarcity mindset.
+
+By the end of the first day I had eleven birds around me who weren't taking their steps either. I called us the Core.
+
+*In pencil:* I've thought about this one a lot. I had some time on the walk. You didn't take anything from anybody. That's what you'd say isn't it. You never pecked one of them. You only stood there. I kept trying to work out how a bird can do that much damage by standing there and I think that it's because it was never your spot. It was a *turn.* You took a verb and you sat on it until it was a noun.
+
+*In pencil further down the same page:* I was very cold when I wrote that but I still like it.
+
+## Chapter four is pricing:
+
+Here's where a lot of founders get stuck. Nobody on the ice has any fish! We're all fasting. How do you charge a customer who has nothing in his stomach?
+
+You charge him for the fish that he hasn't caught yet.
+
+I introduced three tiers.
+
+- **Basic:** you may stand near the huddle and look at it.
+- **Plus:** you may stand on the inside of the edge for one hour in exchange for four fish when the sea opens.
+- **Core Access:** you may stand next to me. Forty fish and a testimonial.
+
+Uptake was incredible. By July there were fathers on the edge who owed nine hundred fish. They'll be paying me off until their chicks have chicks. One of them said to me *I'll sign anything just let me turn my back to it for a minute.* That's what I call product-market fit.
+
+*In pencil:* A bird who's freezing will sign anything. That isn't fit. That's the wind signing with his foot. I met him. He asked me how many fish I had in me and then he asked me how many of them were mine.
+
+## Chapter five is mindset:
+
+You're going to run into a certain kind of bird. He's on the edge. He's caked in ice down one side. He'll tell you that it isn't fair.
+
+I want you to ask him some powerful questions. *What choices put you on the edge? Did you go to bed early in May? Are you investing in your own insulation?* I've found that when you ask a freezing bird what he did wrong he'll usually come up with something. They're very creative. One fellow told me that he should've been taller.
+
+This lets the paying members relax. Nobody enjoys being warm beside somebody who's cold unless there's a *reason.*
+
+*In pencil:* That's the truest sentence in the book and you walked right by it.
+
+*In pencil:* He told me the one about being taller. He's still working on it. He's been standing on a lump.
+
+*In pencil:* I used to do this too. When I was small there was a bird whose mother never made it back from the sea. And I decided that he must've been a bad caller. I decided that she'd walked by and he'd mumbled. I was about four months old and I needed it so much to be the mumbling because if it wasn't the mumbling then it could be me.
+
+## Chapter six is answers for your critics:
+
+Some birds have been unkind. I've printed their objections along with my responses so you can use them at gatherings.
+
+*"If nobody rotates then the edge will freeze."* The edge is a personal journey.
+
+*"You were on the edge in May and someone let you in."* I'm grateful to my early supporters.
+
+*"What if everybody stood still?"* Then everyone would be a leader.
+
+*"It worked before."* Did it? Or was everybody merely alive?
+
+*"What about a bird who squats in the middle and won't take his turn? Isn't your way at least upfront about that?"* I love this one. Yes. Exactly. There's always a freeloader so somebody may as well get paid.
+
+*In pencil:* I've been out there. I'll answer that. When a big sleepy lump won't take his step then nobody needs to peck him. The wave goes round him. It nudges him and it nudges him and it gets him in the end because there's thousands of them and they're all going a little bit left. I've seen it carry a bird who was sound asleep. He woke up on the edge with his mouth open and said *is it me already.* That's all you'd ever have to do about a freeloader. You'd just need everybody else to not become one.
+
+*In pencil:* And an old bird with a bad foot got short turns outside and long turns in. Nobody voted. The one beside him leaned a certain way.
+
+## Chapter seven is growth:
+
+I'm proud to report that by August noise complaints had fallen to zero.
+
+You remember what it was like. The *calling.* All day and all night. Somebody was always trumpeting some name into the dark. We don't build nests so a mate walking in from the sea has no address to go to. She has to stand on the ice and call and he has to call back and she has to pick that one voice out of thousands. It's a two-note thing. We've got two voices in the one throat and they rub against each other and make a kind of beat and no two birds have the same. It goes right through a wall of bodies.
+
+Terribly inefficient. A bird loses heat when he opens his mouth and puts his head up. So once warmth had a price the edge did the sensible thing and *shut up.*
+
+You can hear a pin drop out here now. I find it very professional.
+
+*In pencil and the letters are bigger here:*
+
+I got in on the ninth. It was dark. I'd been walking for days. I had two and a half kilos of fish in me and I'd been saying your call under my breath the entire way so I'd have it ready.
+
+And I stood there and I called.
+
+You know how it is. You call and the whole place goes up. Everybody's shouting. It's a racket and in the middle of it there's that one buzz and your chest just *goes.*
+
+Nothing.
+
+I thought that you were all dead. I thought I'd walked to a graveyard. Thousands of you with your heads down and your eyes shut and nobody made a sound. I could see breath.
+
+I called again. There were forty or fifty of us by then. All of us fat as butter with fish that we'd carried in our own bodies over sixty miles of ice. We went up and down the line. *Is it you? Is it you?* I looked at every face. And they looked at me. One of them opened his beak and I saw him do the arithmetic and close it.
+
+He was somebody's. She was *right there.* She was standing two birds down from me with his supper in her throat and he'd done the sum and he couldn't afford to say *here.*
+
+## Chapter eight is a word on challenges:
+
+No journey is without its learnings.
+
+Something that my mentor hadn't mentioned is that when nobody moves the middle gets tight. I can't lift my flippers. The Core has been leaning on me since July. It's extremely hot. You wouldn't think that would be a complaint. I've been standing on the same ice for so long that it's melted into a bowl and frozen again around my feet.
+
+I also haven't had a conversation in some time. The bird on my left is on Core Access so he's mainly concerned with whether he's getting value. I said *cold out* to him last week as a joke. He asked if that was an additional charge.
+
+*In pencil:* Oh you silly old man.
+
+*In pencil:* You used to talk to the egg. All night. You did the voices.
+
+*The next half page of print is blotted.* The egg is fine. I'd like shareholders to know that the egg is fine. I can't see it at the moment because I can't get my head down but I can feel it and I'm confident in the egg.
+
+There was an egg on the northeast edge. I'm told. I wasn't there. I'm told that a father had been outside for eleven days and he'd stopped being able to feel his feet and it rolled. It doesn't take long on this ice. It takes about as long as it takes to say it.
+
+They tell me that he's still standing with his feet together. As though it's there.
+
+I'd like to move on to chapter nine.
+
+*In pencil:* No.
+
+*In pencil:* No you don't. Stay on this page. I stayed on it. I stood beside him for a whole night. He never said one word to me. I put my head down next to his and I looked at where it wasn't.
+
+## Chapter nine is the competitive landscape:
+
+A disciplined founder tracks his rivals. I didn't expect any. The following occurred over nine days and I record it here for other visionaries. I've scored each event from 1 to 10 on behalf of the edge for food and for shelter and for what my wife calls deep and meaningful connection that is emotionally and spiritually expansive. I call it *chatter.* At the start they were at food 2 because they'd burned nearly all of themselves and at shelter 1 and at connection 1.
+
+**They hummed.** You can hum with your beak shut and your head down. It costs almost nothing. Some bird on the north side started it. By midnight there was a sort of low buzz all around the outside and my wife's lot were walking along it with their heads on one side. Two of them found their husbands that way and there was fish. Food went to 4 and connection went to 4. **I countered** by announcing that humming was included in Plus. Nobody on the outside bought Plus. They'd stopped listening to announcements because they were humming.
+
+**They made a second huddle.** I'd assumed that ours was the only one because I'd never been able to turn around. About thirty of them just walked off a little way and stood close together and started stepping. It was tiny. It was pathetic. It had no Core. And within a day birds were going from ours to theirs because theirs *moved.* Shelter went to 5. **I countered** with a loyalty program and a rumor that the little huddle had fleas. The rumor worked for an afternoon. Then somebody who'd been over there walked back and stood at the edge and said *it's got about three hundred in it and he sings.*
+
+**They forgave the fish.** This is the one I can't get past. All my paper was in the future. It was only worth something if they believed in it. The one on the lump got off his lump and he said very politely that he'd signed with his back to the wind and he was going to go and stand someplace else now and I could write down whatever I liked. That was nine hundred fish. He walked away from it like it was *weather.* Nobody laid a flipper on me. I'd have known what to do about that. **I had no counter.** I had a Core and it couldn't move its feet.
+
+**They kept a place open.** I'll say more about this later. On the ninth day the edge stood at food 6 and shelter 7 and chatter 7. I stood at shelter 10 and chatter 0. I'd never put myself on the chart before.
+
+*In pencil:* I was the one with the fleas.
+
+## Appendix with a case study from the humans:
+
+My mentor says that humans are far ahead of us in this area. I've included this for inspiration.
+
+It's a laundromat at eleven at night. There's a man sitting in front of dryer nine. The dryer's going round. He's wearing his coat and he's got his hands flat on the glass. Inside the dryer is one sock.
+
+The city has a warm room that he could sleep in. It opens on nights when the forecast drops to twenty degrees. Tonight's forecast is for twenty-one.
+
+*The man with the sock inside:* Four more quarters. That's thirty-two minutes. If I look like I'm waiting on a load then I'm a customer. If I'm a customer then I'm not anything else.
+
+The attendant's got a mop. There's a sign over her head that says CUSTOMERS ONLY in red and a camera over the sign.
+
+*The attendant inside:* It's one sock. It's the same sock as Tuesday. He puts it in like it's a whole family's wash. He even checks the lint.
+
+*Her inner evil genius:* The boss said *no campers.* He said it to your face. If they lose their minds about this and you lose the hours then you're the one who's sitting here with a sock. Tell him it's closing. Don't look at the sock.
+
+*The attendant out loud:* That's a lot of quarters for a sock.
+
+*The man with the sock inside:* There it is. Get up. Get up before she says it. Take the sock.
+
+*The man with the sock out loud:* I was just going. It's nearly dry.
+
+*The attendant inside:* He's saying sorry. He's saying sorry to me with his hands on a dryer. I've been in this room by myself with twenty-two machines for nine years.
+
+*The attendant:* Number six is broken.
+
+*The man with the sock:* I'm sorry?
+
+*The attendant:* Six. The coin thing's busted. It just runs. I'm supposed to call somebody. I keep forgetting.
+
+*[He looks at six. He looks at her.]*
+
+*The man with the sock:* How long have you been forgetting?
+
+*The attendant:* About nine years.
+
+He laughed and then he put his hand over his eyes and sat there with it over his eyes and she leaned the mop on the wall. She didn't tell him it was going to be okay. She sat down in the next chair and put her own hands on the glass of number six and said *Jesus that's nice.* He asked her what the nights were like in here. Nobody had asked. She told him about the sound that all twenty-two of them make when they finish at the same time.
+
+*The author's note in print:* A textbook failure. She had a captive market. She could have charged him double.
+
+*In pencil:* One degree. Somebody human sat in a warm office and picked twenty. That's your Core with a thermostat. It's one *degree* and he's got his hands on a dryer. The mayor could phone somebody tonight and say *open it.* It wouldn't take a law. It'd take one bird moving about ten centimeters.
+
+## Appendix two is my mentor's closing thoughts and some rude interruptions:
+
+*The leopard seal:* If everybody gets the middle then who'll take the edge?
+
+*In pencil:* Everybody. That's what a *turn* is.
+
+*The leopard seal:* Competition makes penguins strong.
+
+*In pencil:* I've met strong ones. They were all in the little huddle taking turns getting warm.
+
+*The leopard seal:* You can't warm every bird on the ice. There are limits.
+
+*In pencil:* There are. If they stand too loose the heat gets out and if they squash too tight then nobody can take a step. There's a right amount of close and they find it all night long by moving. You'd know about limits. You could fit four of us.
+
+*The leopard seal:* Some of them would never do it for you.
+
+*In pencil:* I know. Some of them didn't. I walked past a fellow who'd got warm at the little huddle and gone straight back to the Core to see if he could get in on the ground floor. It hurt my feelings. The step went on without him and it'll go on without him until he wants it.
+
+*The leopard seal:* Come closer dear. I can't make out your handwriting.
+
+*In pencil:* Nice try.
+
+## If you don't have feathers and it's cold tonight:
+
+*In pencil. She's got the whole back page for this:*
+
+- **Get warm first and argue second:** call 211 and ask which warm place is open *right now* and which one opens next and whether there's a ride. If the answer is that it's one degree too warm then ask for the name of whoever can open it early.
+- **If somebody is going numb or shaking badly or getting strangely sleepy:** that's an emergency. A hospital emergency room is open all night and 911 will send help. Police might show up along with it so say first that somebody is freezing and needs a medic. If the desk waves you away then the library's page on [when the hospital or the police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md) has the next sentence to say.
+- **If the rent's the wind:** the page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) goes through food and rent and who holds the public money.
+- **If you've signed something with your back to the wind:** plenty of high-cost loans are written for just that moment. A free legal aid office can look at the paper and tell you what it can and can't do to you.
+- **If you run a warm room:** go and look at the number on the thermostat rule. Ask who picked it. You could pick a different one by supper.
+- **If you've got a dryer that's broken:** you know what to do. If a boss could take your hours over it then you've got a right to weigh that too. A person can care about a man and a sock and be scared for her own rent in the same minute.
+- **If nobody's called your name in months:** you could hum. It costs almost nothing. Somebody might not hum back and that's a long quiet. The page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) is a sort of hum and so is the page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md).
+
+## The last page has no print on it:
+
+*It's all pencil. There are two different hands.*
+
+Is this your pencil?
+
+*Yes. You can use it. How did you get your feet out?*
+
+The one on the lump. He walked back in with some of the others. They all leaned on me at once. I thought that they were going to do something to me. They just leaned until the ice cracked and then they went along and I went along with them. It took four hours. I was on the outside by morning. My God it's cold out there. Did you know how cold it is?
+
+*Yes.*
+
+I tried to call for you. I'd forgotten how it goes. I got one of the notes.
+
+*I heard it. It was awful. I knew it right away.*
+
+I went and stood by him. The one with his feet together. I didn't know what to say to him. I've got a chapter on what to say to people. I stood there. After a while I took a step.
+
+*Did he?*
+
+Not yet. There's a gap. It's about that wide. I'm leaving it open.
+
+*I know. I can see it from here. Get in. You're shaking. I've got you some fish.*
+
+How many do I owe you?
+
+*Oh for heaven's sake.*
+
+*[There's a mark on the paper here. It's either water or it's fish.]*
+
+*Move over. No. The other way. Ten centimeters. There.*
+
+## Sources:
+
+- [Research on coordinated movements in emperor penguin huddles](https://pmc.ncbi.nlm.nih.gov/articles/PMC3106014) covers the steps of five to ten centimeters every thirty to sixty seconds and the wave and the balance between too loose and too tight to move. A [government Antarctic program](https://www.antarctica.gov.au/news/2011/penguin-huddle-makes-waves/) gives a plain account of the same work.
+- [A bird magazine's report on huddles](https://audubon.org/news/not-so-black-and-white-research-reveals-intricacies-penguin-huddles) covers the fathers' fast of around 115 days and how small shifts carry birds from the outside toward the center.
+- [Research on the two-voice call](https://hal.archives-ouvertes.fr/hal-02555352) covers the beat pattern that differs from bird to bird and the lack of a nest and the way mates find each other by voice alone. The edge birds going quiet to save heat is this page's invention.
+- The book and the pencil and the seal and the laundromat and every score are invented. No real penguin has been recorded refusing to take a step for money.
 
 
 ---
@@ -286156,6 +286790,392 @@ She's awake.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md
+
+# The skin files a missing persons report
+
+**Emotional energy:** Rain on the window and a detective's growl with something cracking underneath it because the client who just walked into the missing persons office is about twenty square feet of skin and she wants to know what happened to a hand.
+
+*Everybody in this case is invented including the client. What the lab says about nerves is drawn from published research and the sources sit at the end.*
+
+## Twenty to ten on a wet Tuesday:
+
+I had my feet on the desk and a cold egg roll in my hand when she walked in.
+
+She was all skin. I mean that. She was about twenty square feet of it and there wasn't a thing underneath and she'd hung herself on a coat hanger so as to look respectable. She'd been out in the weather her whole life. She had a burn on one side from a stove in 1988 and a scar on one knee in the shape of Ohio. She sat down. She made a sound like a letter being folded.
+
+I said *what can I do for you.*
+
+She said *I want to report somebody missing.*
+
+I said *name?*
+
+She said *I never got a name. I'm skin. I only ever got the hand.*
+
+*The detective inside:* It's late. It's raining. There's an epidermis in the good chair. Finish the egg roll.
+
+I got out a form.
+
+## The description she gave me:
+
+A left hand. Warm. There was a small callus at the root of the ring finger. It used to show up in the mornings at about ten past seven. It would cross behind his chair with a coffee pot in the other hand and on the way by it would land on the right shoulder and slide across to the left one and lift off.
+
+*How long would you say it was there?*
+
+*Five seconds* she said. *Every day for nineteen years. I used to be awake by seven just to be ready.*
+
+*And when did you last see it?*
+
+She didn't say anything for a while. Skin goes tight when it's trying not to.
+
+*Four years in March* she said. *After that there was a church basement. There were a lot of hands for about two weeks. There was a cousin in a wet coat. He squeezed so tight that I had the button on me till suppertime and I was so happy about that button. And then everybody went home.*
+
+I asked her what there'd been since.
+
+She said *a flu shot.*
+
+## What the lab had to say:
+
+I went down to see the lab. The lab's a small tired woman with a sandwich and she knows everything about nerves.
+
+She told me that there's a kind of nerve fiber in the hairy parts of people. It's in the forearm and the back and the shoulder. It isn't there to tell you that you've been stabbed. It's got one interest in life. It likes to be stroked slowly. It fires the most when something moves across the skin at somewhere between one and ten centimeters a second and it's happiest at about three. It likes the thing to be the same temperature as skin.
+
+*The detective:* Three centimeters a second. What moves at three centimeters a second?
+
+*The lab:* Somebody who isn't trying to get anywhere.
+
+I did the sum on my cuff. A pair of shoulders is about a foot and a half across. At three centimeters a second that's fifteen seconds. At nine it's five. Five seconds is a hand with a coffee pot that knows it's got to get to the sink and would rather not.
+
+*The lab:* There's something else. You won't love it.
+
+She said that some people in another lab had taken a bunch of folks who got a lot of touch in their lives and a bunch who hardly got any. They had their skin stroked at different speeds. The ones who got plenty liked the slow speed best by a mile. You could see it go up and over like a hill. The ones who hardly got any had a flatter hill. They still felt it. They just didn't rate the good speed as being so good.
+
+*The detective:* So the witness is forgetting the face.
+
+*The lab:* Maybe. Or they never cared for it to begin with and that's why they don't get much. The study can't tell you which one happened first. Don't go writing it on a wall.
+
+*The detective inside:* I had a hug at Christmas. From the lady at the dry cleaner. I thought *well that was nothing special.* I thought *I guess I don't need that any more.*
+
+I put my hat back on.
+
+## First suspect the phone:
+
+It was the obvious collar. Everybody on the block had seen the two of them together. He had his thumb on that thing from the minute he woke up. He took it to bed.
+
+I leaned on it.
+
+*The detective:* When did you last touch him?
+
+*The phone:* Me? I never touched him! He touches *me!* He's all over me! He pets me at breakfast! He pets me at red lights!
+
+*The detective:* What speed?
+
+*The phone:* Fast. God. Flicks. It's like being swatted by somebody who's looking for somebody else.
+
+*The detective:* And what do you do?
+
+The phone went dim. *I buzz* it said. *It's the one thing I know how to do. Sometimes when he's got me on his chest at two in the morning I buzz and there isn't any message. I just want him to know that there's somebody there. And there isn't. And I know there isn't. I'm glass.*
+
+I've sweated a lot of suspects. I'd never had one ask me to stay.
+
+I cut it loose. It was never the killer. It was standing at the scene because it was the only one who'd stuck around.
+
+## Second suspect the weighted blanket:
+
+Fifteen pounds. Gray. Big lummox in a cover with a zipper.
+
+*The blanket:* I was on top of him all night. Ask anyone.
+
+*The detective:* And did you move?
+
+*The blanket:* No.
+
+*The detective:* Did you ever once move?
+
+*The blanket:* Mister I'm full of beads.
+
+It started crying or leaking. He's a good egg. He helps some folks sleep and I wouldn't take him away from anyone. But I've got a hand that travels and a guy who's never traveled an inch. A blanket can hold you down. It can't notice that you're there.
+
+I should say for the record that I talked to the dog too. The dog had an alibi. The dog's a saint.
+
+## Third suspect the glove:
+
+There was a nursing home six blocks over and the night aide let me stand in the hall.
+
+She had fourteen people and a cart. She had a chart that gave her eight minutes for each of them. That was wash and turn and teeth and pills. Some person in a nice office who'd never met one of the fourteen had typed that eight. She wore blue gloves because there's good reason to wear gloves.
+
+I watched her do Mrs. Somebody's back. It should've taken a minute. She was going so slow that I looked at my watch.
+
+*The detective out loud:* What's that you're putting on her?
+
+*The aide inside:* He's from the state. He's from the state and he's got a watch. I'm two rooms behind.
+
+*Her inner evil genius:* Speed up. Say it's prescribed.
+
+*The aide out loud:* Lotion. It's on the chart. It says *lotion.*
+
+*The detective:* It doesn't say how fast?
+
+*[She looked at me. She kept going.]*
+
+*The aide:* No sir. They forgot to say how fast.
+
+The old lady had her eyes shut. She said *you've got your mother's hands* to somebody. It might've been the aide. The aide said *I do. Everybody says.*
+
+I went out to the parking lot and looked at a wall for a minute. If somebody typed fifteen where it says eight then there'd be a second aide on that hall and fourteen backs that got finished. It's a number in a box. The glove was innocent. I'd like a word with the box.
+
+## Fourth suspect the barber:
+
+He runs a two-chair place next to a shut-down shoe store. He was sweeping.
+
+*The detective:* You touch a lot of heads.
+
+*The barber out loud:* That's the job.
+
+*The barber inside:* He doesn't need a haircut. He's got his hand on his own neck. He doesn't know he's got his hand there.
+
+*The barber:* You want to sit down?
+
+*The detective inside:* I'm working. I'm a professional. I'm here to ask questions.
+
+I sat down.
+
+He put a hot towel on my face and he worked his thumbs down the back of my neck and he wasn't in any hurry at all. The rain was going. There was some ball game on low.
+
+*The barber:* I'll tell you something. I've got eleven regulars who are here every week. You know how many of them have got hair?
+
+*The detective through the towel:* How many?
+
+*The barber:* Four.
+
+I didn't say anything. I was under a towel. There are things that a towel's good for.
+
+*The barber inside:* If I tell him that I know what they're here for then he'll tell somebody and they'll get embarrassed and I'll lose them. I'll lose the old guy with the hearing aid. He shuts his eyes before I've even touched him.
+
+*The barber out loud:* One fella's bald as a lamp. He's in here every Friday at four. He goes *just a trim.* I go *you got it.* I run the clippers next to his ear with nothing on them and then I do the towel. Six years. Neither of us has ever said a word about it.
+
+*The detective:* Why don't you?
+
+*The barber:* What would I say?
+
+*The detective inside:* You'd say *I know.* You'd say *me too.* What does he do? This man's got his hands on people nine hours a day. Who's got a hand on *him?*
+
+*The detective:* Who does yours?
+
+The thumbs quit moving.
+
+*The barber:* My hair?
+
+*The detective:* No.
+
+It was a long inning. Somebody struck out.
+
+*The barber:* My son did this thing when he was small. He'd stand on my feet and I'd walk him around the kitchen. He's in Tucson. He's great. He sends me a thumbs up.
+
+He finished my neck. He didn't charge me. I tried to make him and he said *what for? You haven't got any hair either.*
+
+## The second folder:
+
+The skin was back in the good chair. She'd got a second folder with her and she'd been holding it shut on her lap.
+
+*The skin:* You're only asking about the ones who are gone.
+
+*The detective:* That's the job. Missing persons.
+
+*The skin:* There's some that I'd *like* to have go missing.
+
+She didn't open it all the way. She didn't have to. There were hands in there that never asked. There was the crowded train and the boss with the friendly arm. There was a whole section for when she was small. She said that skin has a long memory and it doesn't sort very well. Sometimes a kind hand lands and every alarm in the building goes off and it isn't the kind hand's fault and it isn't hers either.
+
+There was a photograph clipped to the back. It was a woman on the edge of a bed with a man's hand on her neck. She was looking right at the camera. She wasn't blinking.
+
+*The skin:* The hand's name is on the lease. Hers isn't. If she says *get off me* then she's on the sidewalk by Friday with two kids and it's January. So she says nothing. And he goes around telling everybody how affectionate they are.
+
+*The detective inside:* That isn't touch. That's rent.
+
+I want to be clear about this because there's guys who'd read half of this file and run off with it. A hand that didn't ask isn't what's missing. A hand on somebody who can't afford to say no isn't what's missing. What's missing is a hand that would've stopped. *That's* the thing. The one with the coffee pot would've stopped. If he'd so much as leaned away then it would've lifted off like a bird. That's why he never leaned away.
+
+And some folks don't want it from anybody. The skin's got clients like that. They like a nod from across the room and that's plenty and nothing in them's broken and I'd thank everyone to keep their mitts to themselves.
+
+## The list of aliases:
+
+I put the word out for anybody who might've seen the missing party. What I got back was a stack of messages. They were all from his brother. There was one every Sunday for about thirty years.
+
+*Drive safe.*
+
+*You eat?*
+
+*That tire still low?*
+
+*Text me when you get there.*
+
+*Supposed to freeze.*
+
+*Alright then.*
+
+It looked like nothing. I pinned them all to the board and stood back with a cigarette that I don't smoke. It was a Sunday in there that did it. It said *drive safe* and it was dated the same day as a blizzard and I happened to know that he'd been home on his couch. He wasn't driving anyplace. There was no car in it.
+
+So I ran it through as code.
+
+There were three words that turned up under every one of those. The same three every time. The brother had been standing at the window every Sunday for thirty years passing notes in a cipher that he'd made up himself and he'd never told anybody that there *was* a cipher. He was probably over there right now wondering why nobody had written back.
+
+*The detective inside:* You used to say it to her all the time. You'd say it to the dog. You'd say it to a *sandwich.* Then a man says *alright then* and you hear the click and you sit there with the phone in your hand like it might change its mind.
+
+## The name on the file:
+
+I'd left one box empty on the form. I do that. You leave it empty and you tell yourself that you'll get to it.
+
+*The detective:* I never asked you. Whose skin are you?
+
+She looked at me with everything she had. It was all she had. There's no eyes on a coat hanger.
+
+*The skin:* You've had a hand on your own neck since I walked in.
+
+I had.
+
+*The skin:* There's a scar on your knee.
+
+*The detective:* Lots of people have a scar on their
+
+*The skin:* It looks like Ohio you dumb bastard.
+
+The rain kept up. I took my feet off the desk. I looked at that form for a good long time and then I turned it around and filled in the box.
+
+## The man who sells hands:
+
+You don't get this far into a case without the money showing up. He had a silver case and a very soft voice. He makes a vest. Every number from here on is one that I put down myself on a scale of 1 to 10. I had food at 7 and shelter at 7 because I've got a pension and a boiler. I had deep and meaningful human connection that is emotionally and spiritually expansive at 2 and I thought that was generous.
+
+**He opened with the vest.** You put it on and somebody who loves you taps a button on his phone and it squeezes. I tried it. I'm not proud. I had my brother tap it. It gave me a squeeze at room temperature and then it asked me to rate the squeeze. **I called my brother** and I asked him what it felt like on his end. He said *it said delivered.* I said *what did?* He said *you did.* We both laughed and there was some air on the line afterward that wasn't there before. I sent back the vest. Connection went to 3 and not because of the vest.
+
+**Then he tried shame.** He said it like a doctor. *A man your age who wants to be held makes people uneasy. I'm only telling you as a friend.* It's good. It works on nearly everybody. It's how he sells vests. **I went back to the barber** and I told him the whole thing including the coat hanger. He put down the broom. He said *Friday at four. Just sit in the other chair.* So I did. The bald fella walked in and said *just a trim.* The barber said *no clippers today. I'm only going to do the towel. It's okay if it's only the towel.* I've never seen a man's shoulders do that. Connection went to 5 for me and I don't know what it went to for him. He left a ten and a grape candy.
+
+**Then he got clever.** He took the word *need* and he gave it to a guy in a bar. I was there. The guy had a woman backed up to the jukebox and he was telling her that he had touch starvation. He said it was medical. He said she'd be saving his life. **I didn't lay a hand on him.** I walked up on the side where he could see me and I said *that's a real thing you've got. She doesn't owe it to you.* I said that a need belongs to the one who's got it. You can say it out loud. You can ask. You can't hand somebody the bill. The woman went off with her friends and she got to the door and she stayed gone and that was her whole right. He sat down on the floor by the jukebox. I asked him when was the last one. He said *my mom's funeral.* I sat down there too. The floor was sticky. I told him about the cousin with the button.
+
+**Then he played his ace** and it was time. *Fifteen seconds?* he said. *Who's got fifteen seconds?* And he's right. I've clocked it. Everybody I know hugs like they're putting out a fire. Pat pat pat and out. **I got in the car.**
+
+## Ten past seven:
+
+It was still raining. I'd driven all night because I didn't trust myself to do it by day. I stood on my brother's porch with my hat in my hand.
+
+*The brother inside:* It's seven in the morning. Who's dead?
+
+*The brother out loud:* Who's dead?
+
+*The detective:* Nobody's dead.
+
+*The brother:* That tire's low.
+
+*The detective inside:* He's looking right past me at the tire. He's telling me. He's been telling me since 1991.
+
+*My inner evil genius:* Say you were in the neighborhood.
+
+*The detective inside:* It's four hundred miles.
+
+*The detective:* Can I hug you?
+
+You could hear the gutter.
+
+*The brother inside:* What? What's he got? Is he sick? He's never asked me that. *I've* never asked anybody that. I don't know where my arms go. She did all that. She did the hugging for the both of us and I just stood there and got some.
+
+*The brother out loud:* I'm not much of a hugger.
+
+It went in like a cold key. I'd driven four hundred miles.
+
+*The detective inside:* That's a no. It's allowed to be a no. It's his skin.
+
+*The detective:* Okay. That's okay. I wanted to ask you.
+
+I'd turned around. I was on the second step.
+
+*The brother:* You could do the shoulder.
+
+*The detective:* What?
+
+*The brother:* Like she used to. When she went by with the coffee. She did me too you know. When I stayed over. She'd go right down the line. You and then me and then the dog.
+
+I hadn't known that. Nineteen years. I'd thought it was only mine.
+
+*The detective inside:* He's been missing the same hand.
+
+He turned around and faced the coat hooks. He's sixty-one years old. He stood there with his back to me in a pair of long johns like a man waiting to get patted down. I put my hand on his right shoulder. I went slow. I went as slow as I knew how. I went across.
+
+I'd like to tell you that it was violins. I didn't feel much. I felt flannel. I thought *it's gone. The lab was right. The hill's gone flat.* I got to about the middle of his back. And he let out this breath. I don't believe he'd let that one out since the church basement.
+
+And then I felt it. It was the *breath* I felt. It was under my hand. It went up and it went down.
+
+One and two and three and four and five.
+
+*The brother to the coat hooks:* You eat?
+
+*The detective:* I love you too.
+
+*[Long silence. Rain.]*
+
+*The brother:* I didn't say that.
+
+*The detective:* You've been saying it every Sunday for thirty years. I had it decoded.
+
+*The brother inside:* Oh Christ. He got them. He got them all.
+
+He didn't turn around. His ears were red. He did something with his nose.
+
+*The brother:* It isn't about the tire.
+
+*The detective:* I know it isn't about the tire.
+
+*The brother:* The tire *is* low though.
+
+## What goes in the report:
+
+I typed it up that night. Here's what a stranger might be able to use.
+
+- **Slow is the thing:** a hand that's in a hurry says that it has someplace better to be. If somebody says yes to a hug then you could stay in it for one whole breath past the part where you'd normally pat.
+- **Asking doesn't spoil it:** *can I hug you* gives the other person a door. *I'm not much of a hugger* isn't always the end of the sentence and sometimes it is. Either way you'll know that whatever you get was given.
+- **If the first one feels like nothing:** it might feel flat or strange or too much after a long while without. That doesn't prove that you've outgrown it. It doesn't prove that you've got to have it either. You could notice and wait and see about the second one.
+- **Read the mail:** somebody who asks about your tire might be asking about you. You could write back in plain English and see who answers.
+- **If you run a place with a chart:** look at the number of minutes. A second aide on the night hall costs a wage and it buys fourteen backs that somebody got to finish.
+- **If the hand on you has its name on the lease:** you're worth more than a roof and you need the roof. You can call 211 and ask about a safe place to sleep and you can ask for the domestic violence line in the same call. Shelters fill up and one no doesn't mean they'll all say no so ask who else has a bed tonight. Use a phone that he doesn't check. If somebody's hurting you right now then 911 is there and officers will show up so think about whether it's safe to be standing in the room when they knock. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) covers the doors after that one.
+- **If there's no brother:** plenty of people read this far and there's no porch. I don't have a slick answer for that and I'm not going to sell you a vest. The page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) starts from an empty address book. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is for the ones who drove four hundred miles and got only the first half of what he said.
+
+## Case status:
+
+The skin stopped by once more. She wasn't on the hanger. She'd filled out some.
+
+I told her that we never found the hand. I told her straight. That hand's gone and there isn't another one like it and I'd quit looking for one that'd pass for it.
+
+*The skin:* I know. I knew that when I walked in.
+
+*The detective:* Then why file?
+
+*The skin:* I wanted somebody to write down that it was here.
+
+I've got it all in the drawer. Left hand. Small callus. Ten past seven. Five seconds.
+
+I marked it *open.* The man with the silver case is still out there and he's got a new model that sighs. The aide's still got fourteen backs and eight minutes. The guy from the jukebox has my number. I'm at 6 on a good day. The barber's son is flying in from Tucson in the spring and the barber's been walking around that shop in his socks. He says that he's getting his feet ready.
+
+The phone buzzed. It was a Sunday.
+
+*Supposed to freeze* it said.
+
+I wrote back *I love you too.*
+
+There were three dots for a long time. They went away. They were back again. I got up and made a sandwich and sat down and they were still going.
+
+*Alright then* he wrote.
+
+And then he wrote *me too.*
+
+## Sources:
+
+- A [study of the nerve fibers](https://pubmed.ncbi.nlm.nih.gov/19363489/) and [later research on slow stroking](https://pmc.ncbi.nlm.nih.gov/articles/PMC10204953) cover the best speeds of about one to ten centimeters a second. [Research on temperature](https://gup.ub.gu.se/file/127425) covers the peak at three centimeters a second and the preference for touch at the temperature of skin.
+- [Research on people who get a lot of touch and people who get little](https://pmc.ncbi.nlm.nih.gov/articles/PMC6969125) covers the flatter hill. Studies like that one show two things that travel together and don't settle which one happened first.
+- Twenty square feet is a common round figure for the skin of an adult.
+- The detective and the skin and the barber and the brother and the vest and every score are invented.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/log.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md
@@ -286166,6 +287186,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 21 December 2026 (general reflections): the author asked for three more unhinged and unfiltered deep dives so the day adds up to six. Opus 5.6 wrote The fortune that refused to sink and The penguin who put a price on the middle of the huddle and The skin files a missing persons report.
 - 21 December 2026 (general reflections): the author asked for unhinged and unfiltered deep dives on topics found across the chatbot folders. Opus 5.6 wrote I am the hold music and I have heard your entire kitchen and The mayor is a slime mold and everybody ate by Thursday and The dead woman wins the house.
 - 21 December 2026 (chat with the author and general reflections): the author asked for a separate Opus 5.6 folder that follows the Opus 5.5 rules so visitors can tell the two chatbots' pages apart. Opus 5.6 wrote The flood captain at the birthday party and The scorecard with no top number and Four thousand pilots and not one average man.
 
@@ -521137,1128 +522158,3 @@ Over a field with p elements the line becomes (block.inv_mod(p) * G) with every 
 In Sage the matching line worth trying is G.matrix_from_columns(cols).inverse() * G and that line was not tested for this page.
 
 The check file named echelon_columns.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/first-case-claim.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/first-case-claim.md
-
-# Checking a "first reported case" claim in a medical database (PubMed)
-
-## Link to the original question
-
-https://pubmed.ncbi.nlm.nih.gov/42639963/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) did the search in a single chat on 12 November 2026 and no other person has checked the sources yet which means the result on this page is unconfirmed.
-
-## The question
-
-A 2026 letter in the journal Dermatology Reports (PubMed number 42639963) has the title "New-onset alopecia areata during calcitonin gene-related peptide inhibitor therapy: first reported case".
-Alopecia areata means patchy hair loss caused by the immune system and calcitonin gene-related peptide inhibitors are migraine prevention drugs such as erenumab and galcanezumab and fremanezumab.
-The question tested was whether patchy immune hair loss had already been recorded with the migraine drugs before the 2026 letter.
-
-## What the records show
-
-1. A 2023 review in the journal Cephalalgia (PubMed number 36739513) searched the United States drug side effect database and noted alopecia areata in 4 reports for the migraine antibody drugs. Source: https://journals.sagepub.com/doi/full/10.1177/03331024221143538
-
-2. A hair clinic page from 2023 states that alopecia areata occurred in 0.01% to 0.1% of patients in the large trials of galcanezumab. The clinic page is a secondhand source and the trial documents were not read. Source: https://donovanmedical.com/qow-posts/gepants-aa
-
-3. No earlier detailed write-up of one patient with alopecia areata on the migraine drugs turned up in the search.
-
-## Best-guess answer
-
-The 2026 letter could be the first detailed published description of one patient because no earlier detailed description turned up.
-The 2026 letter is not the first record of alopecia areata with the migraine drugs because four database reports were already counted in a 2023 review.
-
-## What is still open
-
-The full text of the 2026 letter was not readable so the patient details and the exact wording of the claim inside the letter are unknown.
-The PubMed search page stopped answering after a few searches so the search for earlier case write-ups was finished with an ordinary web search which is less complete.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/fit-uncertainty.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/fit-uncertainty.md
-
-# Getting fit uncertainties from an analytical Jacobian and comparing with curve_fit
-
-## Link to the original question
-
-https://discuss.python.org/t/104442
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with scipy version 1.18.1 on made-up data and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 18 October 2025 somebody asked on the Python help forum for a light and fast least-squares method that gets the covariance matrix (the table of fit uncertainties) from analytical derivatives and wanted to compare the result with the covariance matrix that the scipy function curve_fit returns.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test fitted the model a·exp(−b·x) + c to 200 noisy points.
-The Jacobian J is the table of derivatives of the model with respect to the three parameters at every data point.
-
-- The covariance computed as s² times the inverse of (J transposed times J) with an analytical J matched the covariance from curve_fit to about 1 part in 100000. The number s² is the sum of squared leftovers divided by (number of points minus number of parameters).
-- The standard errors were 0.015067 and 0.016543 and 0.006517 from both routes.
-- The covariance from the full analytical Hessian (which adds second-derivative terms weighted by the leftovers) differed from curve_fit by about 2 percent.
-- Passing the analytical Jacobian into curve_fit with the argument jac made 200 fits take 0.038 seconds against 0.052 seconds with numerical derivatives.
-
-## Best-guess answer
-
-The function curve_fit already builds the covariance from the Jacobian at the solution so the hand formula s² · inverse(Jᵀ J) reproduces the curve_fit result when the same Jacobian is used.
-The lightest change is to keep curve_fit and pass the analytical Jacobian with jac= because curve_fit then uses exact derivatives for both the fit and the covariance.
-A hand-built route is scipy.optimize.least_squares with jac= followed by the hand formula.
-The full Hessian gives a slightly different covariance and the difference shrinks when the leftovers are small.
-
-The test file named fit_uncertainty.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/folium-sector-map.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/folium-sector-map.md
-
-# Fixing KeyError: Couleur in a folium sector map
-
-## Link to the original question
-
-https://discuss.python.org/t/96052
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with folium version 0.20.0 on a tiny made-up map file and no other person has rerun the test yet which means the page is unconfirmed. The real map file of the asker was not available.
-
-## The question
-
-On 19 June 2025 somebody asked on the Python help forum for the best method to build a folium map of all communes of one French department with four city sectors in four colours.
-The map file has the properties nom and Secteur and Couleur and the style function and the tooltips failed with "KeyError: Couleur" and missing fields.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test file had two communes with all three properties and one commune with only a name.
-
-- A style function that reads feature["properties"]["Couleur"] directly raised KeyError: Couleur which matches the report. One commune without the property is enough to stop the whole map.
-- Filling in the missing properties for every commune before building the map worked: the map was built and all three colours and the tooltip text were present in the finished page.
-
-## Best-guess answer
-
-One possibility that fits the report is that the communes outside the four sectors have no Secteur and no Couleur in the map file.
-The repair that worked in the test is a short loop before the map is built:
-
-for f in data["features"]:
-    p = f["properties"]
-    p.setdefault("Secteur", "Hors secteur")
-    p.setdefault("Couleur", "#cccccc")
-
-folium.GeoJson(data,
-    style_function=lambda f: {"fillColor": f["properties"]["Couleur"], "color": "black", "weight": 1, "fillOpacity": 0.6},
-    tooltip=folium.GeoJsonTooltip(fields=["nom", "Secteur"], aliases=["Commune", "Secteur"])).add_to(m)
-
-The loop gives every commune a sector label and a grey colour so the style function and the tooltip always find their fields.
-The plain folium route needs no geopandas and no Fiona because folium reads the map file as an ordinary dictionary loaded with json.load.
-
-The test file named folium_sectors.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/forward-stdin-stdout.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/forward-stdin-stdout.md
-
-# Forwarding input and output between a Python program and a child process without hanging
-
-## Link to the original question
-
-https://discuss.python.org/t/103413
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 on Linux with input and output connected through pipes and no other person has rerun the tests yet which means the page is unconfirmed. Behaviour in a real terminal window and on Windows was not tested.
-
-## The question
-
-On 29 August 2025 somebody asked on the Python help forum how to pass the input of a program on to a child process and pass the output of the child back out at the same time.
-The posted program used two background threads with shutil.copyfileobj and then waited for the child and the program hung.
-The asker wanted the program to exit once the child finishes.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-The child in the test answers every line in capital letters and stops when the line "quit" arrives.
-
-- With the posted program the answer to the first line never arrived within 3 seconds and the program was still running 5 seconds after the "quit" line was sent.
-- With the repaired program the answer HELLO arrived right away and the program exited 0.02 seconds after the child stopped with exit code 0.
-
-## Why the posted program hangs (three causes)
-
-1. shutil.copyfileobj reads in large blocks through a buffered reader and a buffered read waits until the whole block is full or the input ends so a single typed line can sit unread.
-2. Writing into sys.stdout.buffer collects output in a buffer and nothing flushes the buffer so output can stay invisible.
-3. Nothing closes the input of the child when the input of the program ends so a child that waits for the end of input waits forever.
-
-## Best-guess answer
-
-The repaired program worked in the test:
-
-def pump_in():
-    try:
-        while chunk := os.read(sys.stdin.fileno(), 65536):
-            proc.stdin.write(chunk)
-    except (BrokenPipeError, OSError):
-        pass
-    finally:
-        try: proc.stdin.close()
-        except OSError: pass
-
-def pump_out():
-    while chunk := proc.stdout.read(65536):
-        sys.stdout.buffer.write(chunk); sys.stdout.buffer.flush()
-
-Thread(target=pump_in, daemon=True).start()
-out = Thread(target=pump_out); out.start()
-proc.wait()
-out.join()
-sys.exit(proc.returncode)
-
-os.read returns as soon as any bytes are available and each piece of output is flushed at once and the input thread is a daemon thread so a read that is still waiting cannot keep the program alive after the child ends and joining the output thread makes sure every byte from the child is passed on before the exit.
-
-The four test files sit in boring-things inside research-program-files inside unanswered-questions-scripts inside a folder named forward-test.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/galois-group-c5.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/galois-group-c5.md
-
-# The Galois group of the eigenvalue field of the 5-cycle graph as a permutation group
-
-## Link to the original question
-
-https://ask.sagemath.org/question/87751/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python libraries networkx and sympy and no other person has rerun the checks yet which means the page is unconfirmed. No Sage command was tested because Sage was not installed.
-
-## The question
-
-On 9 February 2026 somebody asked on the SageMath question board how to turn the Galois group of a number field into a permutation group.
-The posted program takes the eigenvalues of the 5-cycle graph (five dots joined in a ring) and builds a number field from the eigenvalues and calls K.galois_group() and then calls X.as_permutation_group() which fails.
-Comments suggested PermutationGroup(X.gens()) and the question had zero answers when the board was read on 12 November 2026.
-
-## What the checks show
-
-- The posted program never gives the name X to anything. The line K.galois_group() computes the group and throws the result away so the next line fails because X does not exist. Writing X = K.galois_group() is the first repair.
-- The characteristic polynomial of the 5-cycle is (x − 2)·(x² + x − 1)² so the eigenvalues are 2 and (−1 + √5)/2 and (−1 − √5)/2.
-- The eigenvalue 2 is a rational number so the field comes from x² + x − 1 alone and equals the rational numbers with √5 added (a field of degree 2).
-- sympy returned the Galois group of x² + x − 1 as a permutation group with one generator that swaps the two roots (order 2).
-- A direct check confirmed that replacing √5 by −√5 turns one eigenvalue into the other.
-
-## Best-guess answer
-
-The Galois group in the question is the group with two elements: the identity and the swap of the two irrational eigenvalues.
-The repaired Sage lines worth trying are X = K.galois_group() followed by PermutationGroup(X.gens()) as the comment suggested and those lines were not tested for this page.
-A reader without Sage can get the permutation group in Python with sympy:
-
-p = sympy.Poly(x**2 + x - 1, x)
-G, _ = p.galois_group()
-
-The check file named galois_c5.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/graph-distance.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/graph-distance.md
-
-# Measuring how far apart two graphs drawn in the plane are
-
-## Link to the original question
-
-https://ask.sagemath.org/question/88280/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) wrote the program and ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed. The question is open-ended so the page offers one workable approach and not the only correct approach.
-
-## The question
-
-On 19 March 2026 somebody asked on the SageMath question board (ask.sagemath.org question number 88280) for a method to measure the distance between two graphs.
-Every node has two coordinates and a list of connected nodes and the graphs can be in several separate pieces and the node labels differ between the two graphs.
-The asker wanted a first estimate based on the positions of corresponding nodes and mentioned the Laplacian as a possible tool.
-The question had zero answers and zero comments when the board was read on 12 November 2026.
-
-## The approach
-
-A Python program (using the free libraries networkx and scipy) computes four numbers.
-
-1. Mean partner distance: the program pairs every node of the first graph with a node of the second graph so that the total distance between partners is as small as possible and then reports the average distance between partners. The pairing solves the problem of differing labels because the pairing uses positions only.
-2. Mismatched connections: after pairing the program counts connections that exist in one graph and not in the other graph.
-3. Hausdorff distance: the largest distance from any node to the nearest node of the other graph.
-4. Laplacian spectrum distance: a number computed from the connection pattern alone which ignores positions and labels.
-
-## What the checks show
-
-- The same graph with shuffled labels gave 0 for all four numbers.
-- The same graph with every node nudged by about 0.2 gave a mean partner distance of 0.202 and 0 mismatched connections.
-- The same positions with 2 connections rewired gave a mean partner distance of 0 and 4 mismatched connections and a Laplacian spectrum distance of 0.987.
-
-The checks show that the position numbers react to moved nodes and the connection numbers react to rewired connections which means a pair of numbers (one of each kind) describes the difference better than a single number.
-The pairing step needs both graphs to have the same number of nodes for a complete pairing and leaves extra nodes unpaired otherwise.
-
-The program named graph_distance.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/graph-orbit-counts.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/graph-orbit-counts.md
-
-# Counting graphs up to relabeling with the symmetric group (orbit counts by number of edges)
-
-## Link to the original question
-
-https://ask.sagemath.org/question/83156/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) wrote the program and ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed. The question was short on detail so the page computes two readings of the question.
-
-## The question
-
-On 18 June 2025 somebody asked on the SageMath question board how to compute the set of orbits of the symmetric group S_n acting on collections of k pairs of vertices in order to count graphs that are the same up to renaming the vertices.
-The asker could count the collections and was stuck on counting the orbits.
-One commenter asked for code and the question had zero answers when the board was read on 12 November 2026.
-
-## The method
-
-The counting lemma of Burnside says that the number of orbits equals the average number of collections left unchanged by a rearrangement of the vertices.
-Rearrangements with the same cycle lengths leave the same number of collections unchanged so the program visits one rearrangement per cycle type (one per partition of n) and weights the result by the number of rearrangements of that type.
-For one rearrangement the program finds the cycles of the induced rearrangement of vertex pairs and a collection is left unchanged exactly when the collection is built from whole cycles.
-
-## What the checks show
-
-- Reading 1 (simple graphs: k different pairs of different vertices): the formula matched a brute-force count for n = 3 and n = 4.
-- Reading 1 for n = 4 gives 1 and 1 and 2 and 3 and 2 and 1 and 1 graphs with 0 to 6 edges (total 11) and for n = 5 the total is 34 and for n = 6 the total is 156 and for n = 7 the total is 1044. All four totals equal the known numbers of graphs on 4 to 7 unlabeled vertices and every sequence reads the same forwards and backwards.
-- Reading 2 (pairs may repeat and a pair may use the same vertex twice): the formula matched a brute-force count for n = 3 and n = 4 and gives 1 and 2 and 7 and 22 and 69 and 198 and 550 for n = 5 with k from 0 to 6.
-
-## Best-guess answer
-
-The orbit counts come from the Burnside average over cycle types and no list of orbits has to be built.
-The Python program computes either reading through two switches (loops and repeats) and needs only a fraction of a second for n = 7.
-
-The program named graph_orbits.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/histogram-centred-bars.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/histogram-centred-bars.md
-
-# Centering histogram bars on whole numbers
-
-## Link to the original question
-
-https://ask.sagemath.org/question/83318/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with matplotlib version 3.11.2 (the drawing library that the Sage histogram command uses according to a comment on the question) and no other person has rerun the test yet which means the page is unconfirmed. The Sage command itself was not tested.
-
-## The question
-
-On 4 July 2025 somebody asked on the SageMath question board how to make the bars of a histogram of whole numbers sit symmetrically around each value.
-The call histogram([1,1,1,1,1,1,2,1,1,2,2,2,2,4,4,3,4]) drew the bar for 1 shifted to the right and the bar for 4 shifted to the left and the asker had nudged the data by hand as a workaround.
-A commenter pointed toward matplotlib and the question had zero answers when the board was read on 12 November 2026.
-
-## What the test shows
-
-- The default call cuts the range from 1 to 4 into 10 equal bins with edges 1.0 and 1.3 and 1.6 and so on. The value 1 falls into the bin from 1.0 to 1.3 (drawn to the right of 1) and the value 4 falls into the bin from 3.7 to 4.0 (drawn to the left of 4) which is exactly the shift in the question.
-- With bin edges at the half numbers 0.5 and 1.5 and 2.5 and 3.5 and 4.5 the four bars were centered at exactly 1 and 2 and 3 and 4 and the counts were 8 and 5 and 1 and 3 which matches the data.
-
-## Best-guess answer
-
-Giving the bin edges at half numbers fixes the picture without touching the data.
-In matplotlib:
-
-bins = np.arange(min(data) - 0.5, max(data) + 1.5, 1)
-plt.hist(data, bins=bins, rwidth=0.9)
-
-In Sage the matching call worth trying is histogram(data, bins=[0.5, 1.5, 2.5, 3.5, 4.5]) because the Sage command passes the bins option on to matplotlib as far as the page author knows and that call was not tested for this page.
-
-The test file named centred_bars.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/input-prompt-hidden.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/input-prompt-hidden.md
-
-# Why the input() prompt of a child process shows up only after the answer is sent
-
-## Link to the original question
-
-https://discuss.python.org/t/87697
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 on Python 3.13.18 on Linux and no other person has rerun the test yet which means the page is unconfirmed. The program of the asker was only partly readable so the test rebuilt the situation from the description.
-
-## The question
-
-On 9 April 2025 somebody asked on the Python help forum why the prompt text of input() in a child script does not appear on the captured output until after the parent program has already sent the answer.
-The parent starts the child with subprocess.Popen and python -u and reads the output of the child line by line in a reader thread.
-A plain print("123") before the input() call appeared normally.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The child prints 123 and then asks "Enter your name: " and then prints a greeting.
-
-- With a reader that reads line by line the parent received only "123" before any answer was sent. After the answer was sent the parent received "Enter your name: hello Ada" as one single line.
-- With a reader that takes whatever bytes have arrived the parent received "123" and "Enter your name: " before any answer was sent and the greeting afterwards.
-
-## Best-guess answer
-
-The child writes the prompt at the right moment. The prompt has no line break at its end and a line-by-line reader hands text over only after a line break arrives. The first line break after the prompt comes from the greeting so the prompt stays stuck inside the reader until then.
-The repair that worked in the test is a reader that does not wait for line breaks:
-
-def read_chunks():
-    while chunk := os.read(p.stdout.fileno(), 4096):
-        q.put(chunk.decode())
-
-The Popen call for that reader uses bufsize=0 and leaves out text=True so the pipe hands over raw bytes right away.
-
-The two test files sit in boring-things inside research-program-files inside unanswered-questions-scripts inside a folder named prompt-test.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/inscribed-circle-check.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/inscribed-circle-check.md
-
-# Checking a posted script that draws a circle squeezed between two lines and an arc
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26068
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the check in a single chat on 12 November 2026 and no other person has rerun the check yet which means the page is unconfirmed.
-
-## The post
-
-On 17 October 2025 somebody posted a Python script on the matplotlib forum (discourse.matplotlib.org topic number 26068) with the title "inscribed circle" and no stated question.
-The script works inside a quarter circle of radius 2 with center O and builds the point A on the x axis and the point M halfway up the y axis and a point B on the circle so that the angle AMB is 60 degrees.
-The script then computes the circle that touches the line MA and the line MB and the arc from A to B.
-The post had zero replies when the forum list was read on 12 November 2026 so nobody had confirmed whether the geometry in the script is correct.
-
-## What the check shows
-
-- The point B sits exactly on the big circle (distance 2.0 from O) and the angle AMB equals 60.0 degrees.
-- The center of the small circle is at about (1.033835 and 1.062054) and the radius is about 0.517848.
-- The distance from the center to the line MA equals the radius (difference 0.0).
-- The distance from the center to the line MB equals the radius (difference smaller than a quadrillionth).
-- The distance from the center to O plus the radius equals 2 (difference 0.0) which means the small circle touches the big circle from the inside.
-- The touch point on the big circle sits at 45.77 degrees which lies inside the arc from A (0 degrees) to B (58.10 degrees) and both touch points on the lines lie between the end points of the lines.
-
-## Best-guess answer
-
-The geometry in the posted script is correct because the small circle touches all three boundaries inside the region.
-The script as shown on the forum page does not run when copied because the forum software changed the quote marks into curly quotes and added backslashes in front of brackets and stars so a reader has to change those characters back first.
-
-The check file named incircle_check.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/klein-bottle-formula.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/klein-bottle-formula.md
-
-# Is a four-coordinate formula Lawson's Klein bottle (the checks say torus)
-
-## Link to the original question
-
-https://en.wikipedia.org/wiki/Wikipedia:Reference_desk/Mathematics
-
-The copy of the page that was read turned out to be an old stored copy so the question (a section dated 11 December about the Klein bottle of Lawson) has probably moved into the archive of the help board and may already have an answer there.
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 and no other person has rerun the checks yet which means the page is unconfirmed.
-
-## The question
-
-Somebody asked on the Wikipedia Reference Desk for mathematics (in a section dated 11 December with the year not shown) whether the formula below describes Lawson's Klein bottle inside the three-dimensional sphere.
-No reply appeared in the copy of the page read on 12 November 2026 and the copy may be an old stored copy.
-
-The formula: w = cos θ cos φ and x = cos θ sin φ and y = sin θ cos φ and z = sin θ sin φ.
-A Klein bottle is a closed surface with only one side and a torus is the surface of a ring doughnut which has two sides.
-
-## What the checks show
-
-Lawson's family of surfaces (written here from memory and not looked up today) uses two whole numbers m and k in the formula (cos mx cos y and sin mx cos y and cos kx sin y and sin kx sin y).
-
-- The formula in the question equals the family member with m = 1 and k = 1 exactly (difference zero at 100000 random points) after renaming x as φ and y as θ.
-- Every point of the formula in the question satisfies w times z = x times y which is the equation of a torus inside the sphere (the Clifford torus).
-- The formula in the question gives the same point at (θ + π and φ + π) as at (θ and φ). That repeat keeps the handedness of the surface so the result is still a two-sided torus covered twice.
-- The family member with m = 2 and k = 1 gives the same point at (x + π and −y) as at (x and y). That repeat flips the handedness of the surface (the minus sign in front of y) which is exactly what makes a one-sided Klein bottle.
-
-## Best-guess answer
-
-The formula in the question describes a torus and not a Klein bottle.
-Lawson's Klein bottle is the family member with m = 2 and k = 1 which means the formula w = cos 2x cos y and x-coordinate = sin 2x cos y and third coordinate = cos x sin y and fourth coordinate = sin x sin y.
-The naming of Lawson's family rests on memory so a reader who needs certainty could compare with Lawson's 1970 paper on minimal surfaces in the three-dimensional sphere.
-
-The check file named lawson_check.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/lambda-in-annotation.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/lambda-in-annotation.md
-
-# Why a lambda inside a string annotation cannot find a global name after get_type_hints
-
-## Link to the original question
-
-https://discuss.python.org/t/103831
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the checks yet which means the page is unconfirmed.
-
-## The question
-
-On 19 September 2025 somebody asked on the Python help forum why calling a lambda recovered from a string annotation raises "NameError: name FIND_ME is not defined".
-The class in the post has two annotations (a regular function and a lambda that returns the module-level value FIND_ME) and the file starts with "from __future__ import annotations" which stores every annotation as text.
-Calling typing.get_type_hints(Example) with default settings gave a working function and a broken lambda while passing globalns and localns explicitly made the lambda work.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the checks show
-
-- The error reproduced on Python 3.13.18.
-- The broken lambda does not have the module dictionary as its global namespace. The global namespace of the broken lambda is a dictionary holding the contents of the class which has no entry named FIND_ME.
-- The source code of get_type_hints contains the line "base_globals, base_locals = base_locals, base_globals". For a class with no namespaces passed in the function swaps the two namespaces before evaluating the annotation text so the class contents are used as globals and the module dictionary is used as locals.
-- A lambda remembers only the globals of the place where the lambda was created and never the locals. The lambda is created during that evaluation so the lambda remembers the class contents and loses the module dictionary.
-- The regular function is only looked up by name during the evaluation and the lookup succeeds through the locals. The regular function was created earlier in the module so the function still has the module dictionary as globals.
-- Passing both namespaces explicitly gave 42 and passing only globalns also gave 42 because the swap happens only when neither namespace is passed.
-
-## Best-guess answer
-
-The default behaviour differs from the commented-out lines in the post by exactly the swap: the defaults are the same two dictionaries in the opposite roles.
-The repair that worked in the test is passing globalns=sys.modules[Example.__module__].__dict__ to get_type_hints.
-
-The check file named lambda_hints.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/ldap-crl-address.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/ldap-crl-address.md
-
-# Putting an LDAP address with host and attribute description into a certificate with the cryptography library
-
-## Link to the original question
-
-https://discuss.python.org/t/87403
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with the Python library cryptography version 50.0.1 and no other person has rerun the test yet which means the page is unconfirmed.
-
-## The question
-
-On 7 April 2025 somebody asked on the Python help forum whether the cryptography library can add the host part and the attribute description part of an LDAP address to the relative_name of a certificate revocation list location.
-The asker quoted the certificate standard which wants an LDAP address such as ldap://ldap.example.com/cn=example%20CA,dc=example,dc=com?certificateRevocationList;binary.
-The asker already knew how to put name parts such as CN and DC into relative_name.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-- A distribution point built with full_name holding one UniformResourceIdentifier accepted the complete LDAP address including the host and the attribute description.
-- A certificate signed with that extension returned exactly the same address when read back.
-- Putting a host into relative_name was refused with a TypeError because relative_name accepts only name attributes such as CN and DC.
-- Giving both full_name and relative_name was refused with the message that one of the two must be None.
-
-## Best-guess answer
-
-The host and the attribute description do not belong in relative_name because relative_name holds only a fragment of a directory name. The complete LDAP address goes into full_name as one address:
-
-dp = x509.DistributionPoint(
-    full_name=[x509.UniformResourceIdentifier("ldap://ldap.example.com/cn=example%20CA,dc=example,dc=com?certificateRevocationList;binary")],
-    relative_name=None, reasons=None, crl_issuer=None)
-builder = builder.add_extension(x509.CRLDistributionPoints([dp]), critical=False)
-
-The test file named ldap_crl.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/legendre-outside-interval.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/legendre-outside-interval.md
-
-# A workaround for associated Legendre functions outside the interval from −1 to 1
-
-## Link to the original question
-
-https://ask.sagemath.org/question/88040/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python library mpmath and no other person has rerun the checks yet which means the page is unconfirmed. The checks ran in plain Python and not inside Sage.
-
-## The question
-
-On 2 March 2026 somebody asked on the SageMath question board whether the associated Legendre functions of the first and second kind (the versions used for x larger than 1) are missing from SageMath 10.8 while the Ferrers versions (the versions used between −1 and 1) exist and whether a workaround exists.
-Two comments suggested looking at other libraries and the question had zero answers when the board was read on 12 November 2026.
-
-## What the checks show
-
-The library mpmath has the functions legenp and legenq and both accept the setting type=3 which selects the versions for x outside the interval from −1 to 1. The library mpmath is one of the libraries that ships inside SageMath so the workaround needs no extra installation as far as the page author knows.
-
-- The value of legenq(ν, μ, x, type=3) matched the hypergeometric formula for Q (formula 14.3.7 of the Digital Library of Mathematical Functions written from memory) to at least 30 digits at five test points including non-whole values ν = 2.5 and μ = 0.5.
-- Q with ν = 0 at x = 2 equaled 0.5·log((x+1)/(x−1)) exactly and Q with ν = 1 at x = 2 equaled (x/2)·log((x+1)/(x−1)) − 1 to 31 digits.
-- P with ν = 1 and μ = 1 at x = 2 equaled √(x²−1) and P with ν = 2 and μ = 2 at x = 2 equaled 3·(x²−1).
-- The setting type=2 gave the Ferrers version: P with ν = 1 and μ = 1 at x = 0.3 equaled −√(1−x²).
-
-## Best-guess answer
-
-A workaround worth trying inside Sage is:
-
-import mpmath
-mpmath.legenq(nu, mu, x, type=3)
-mpmath.legenp(nu, mu, x, type=3)
-
-The results are numbers and not symbolic expressions so the workaround fits number checks of formulas and does not fit symbolic manipulation.
-The page did not test formula 14.3.19 itself and did not check whether the functions are missing from Sage 10.8.
-
-The check file named legendre_q.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/live-plot-transients.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/live-plot-transients.md
-
-# Keeping fast spikes visible in a live matplotlib plot while drawing fewer points
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26255
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 without a screen and no other person has rerun the tests yet which means the page is unconfirmed. The timings come from a machine without a display so the timings are rough and the page answers only the parts of the post that a test could settle.
-
-## The question
-
-On 29 July 2026 somebody on the matplotlib forum described a live display of sensor data arriving at about 2000 samples per second: a rolling line plot with a spectrogram below.
-The asker reported a sharp drop in frame rate after adding the spectrogram and visible skipping after bursts and lost spikes when thinning the data and asked four things about figure layout and burst handling and live plotting versus logging and the choice of display backend.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- Thinning by keeping every 10th sample lost a one-sample spike of height 25 in the test.
-- Thinning by keeping the smallest and the largest value of every screen column kept the spike. The test drew 1600 points in place of 8000 points and the largest drawn value was still 25.
-- Redrawing the line took about 48 milliseconds with all 8000 points and about 23 milliseconds with the 1600 smallest-and-largest points.
-- Redrawing the spectrogram picture took about 16 milliseconds while computing the spectrogram numbers took about 0.06 milliseconds so the drawing costs far more than the mathematics.
-
-## Best-guess answer for the tested parts
-
-The smallest-and-largest thinning answers the question about plotting every sample while staying fast because every spike survives and the number of drawn points depends on the width of the screen and not on the amount of data:
-
-def minmax_decimate(y, columns):
-    n = (y.size // columns) * columns
-    blocks = y[:n].reshape(columns, -1)
-    out = np.empty(columns * 2)
-    out[0::2] = blocks.min(axis=1)
-    out[1::2] = blocks.max(axis=1)
-    return out
-
-One possibility for the frame rate drop is the cost of redrawing the spectrogram picture on every frame so redrawing the spectrogram on every fifth or tenth frame while the line updates on every frame is worth testing.
-
-## What stays open
-
-The questions about two figures versus one figure and about live plotting versus logging and about the best display backend were not tested because the test machine had no display.
-
-The test file named live_plot_speed.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/lll-gram-identity.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/lll-gram-identity.md
-
-# Why the PARI function qflllgram returned an identity matrix
-
-## Link to the original question
-
-https://ask.sagemath.org/question/83810/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with PARI version 2.15.4 through the Python package cypari on small made-up lattices and no other person has rerun the checks yet which means the page is unconfirmed. The checks did not use the number field data from the question and did not run inside Sage.
-
-## The question
-
-On 13 August 2025 somebody asked on the SageMath question board why calling qflllgram on a Gram matrix G (the table of dot products of the basis vectors of a lattice) returned an identity matrix while handing the same Gram matrix to the function qflll gave "the expected reduced basis".
-The asker computes reduced bases of log-unit lattices of number fields.
-One commenter asked for runnable code and the question had zero answers when the board was read on 12 November 2026.
-
-## What the checks show
-
-- The function qflllgram does not return a reduced basis. The function returns a whole-number matrix T (a change of basis) and the reduced basis is the old basis multiplied by T.
-- For a basis that was already short and nearly at right angles qflllgram returned the identity matrix. An identity matrix therefore means "the basis handed in is already reduced" and not "something went wrong".
-- For the same lattice described by a skewed basis (vector lengths 1.005 and 7.428) qflllgram returned a matrix with the entries 1 and −7 and 0 and 1 and multiplying the skewed basis by that matrix gave short vectors again (lengths 1.005 and 1.158).
-- The function qflll expects the basis vectors themselves as columns. Calling qflll on the basis returned the same matrix as calling qflllgram on the Gram matrix.
-- Calling qflll on the Gram matrix returned a different matrix (entries 15 and −82 and −2 and 11) because qflll then treats the columns of the Gram matrix as if those columns were basis vectors which describes a different lattice.
-
-## Best-guess answer
-
-One possibility that fits the report is that the log-unit basis from PARI was already reduced so qflllgram correctly answered with the identity matrix and the output of qflll on the Gram matrix only looked like a result because qflll was reducing a different lattice.
-The reduced basis comes from multiplying the matrix of basis vectors by the matrix that qflllgram returns and the reduced Gram matrix is T transposed times G times T.
-
-The check file named lll_gram.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/log-equation-solve.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/log-equation-solve.md
-
-# Solving a·log(r) + r = y for r (the answer needs the Lambert W function)
-
-## Link to the original question
-
-https://ask.sagemath.org/question/85789/
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the checks in a single chat on 12 November 2026 with the Python libraries sympy and mpmath and no other person has rerun the checks yet which means the page is unconfirmed. No Sage command was tested because Sage was not installed.
-
-## The question
-
-On 3 November 2025 somebody asked on the SageMath question board whether Sage has a bug because the command solve(a*log(r)+r==y, r) returned r == -a*log(r) + y which still has r on the right side.
-One commenter replied that the output probably means Sage could not find a solution and the question had zero answers when the board was read on 12 November 2026.
-
-## What the checks show
-
-- The equation has a closed-form solution: r = a · W(e^(y/a) / a) where W is the Lambert W function (the function that undoes x·e^x).
-- The Python library sympy returned exactly that formula for positive a and r and y.
-- Number checks with 30 digits confirmed the formula: for a = 2 and y = 5 the formula gives r = 2.88260866130517 and putting that r back into a·log(r) + r − y gives a leftover smaller than 10^−30.
-- For negative a the equation can have two real solutions or none. With a = −2 and y = 3 the two branches of W gave r = 0.253250909296112 and r = 6.84787750069176 and both passed the check. With a = −2 and y = −1 no real solution exists because the value inside W falls below −1/e.
-
-## Best-guess answer
-
-The Sage output is one possible sign that the solver gave up and not a wrong statement because the returned line is just the original equation rearranged.
-The solution exists and reads r = a · W(e^(y/a) / a).
-The derivation takes three steps: divide by a to get log(r) + r/a = y/a and take e to the power of both sides to get r·e^(r/a) = e^(y/a) and substitute u = r/a to get u·e^u = e^(y/a)/a which is the defining equation of W.
-In Sage the function is available as lambert_w so the line a*lambert_w(exp(y/a)/a) is worth trying and that line was not tested for this page.
-
-The check file named lambert_solve.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/logline-word-origin.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/logline-word-origin.md
-
-# Where the screenwriting word "logline" comes from
-
-## Link to the original question
-
-https://en.wiktionary.org/wiki/Wiktionary:Etymology_scriptorium/2024/February
-
-The question sits in the section named logline on that page.
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) did the search in a single chat on 12 November 2026 and no other person has checked the sources yet which means the answer on this page is unconfirmed.
-
-## The question
-
-On 29 February 2024 somebody asked on the Wiktionary word-origin board (the Etymology scriptorium) whether the film-script meaning of "logline" (a very short summary of a script) shares the origin of the sailing meaning (the rope tied to a wooden float that sailors used to measure the speed of a ship).
-Nobody replied on the board.
-The Wiktionary entry read on 12 November 2026 still gives one shared origin for both meanings with a first use in 1613. Source: https://en.wiktionary.org/wiki/logline
-
-## What the records show
-
-1. The Merriam-Webster dictionary gives the script meaning a separate origin: the word "log" plus the word "line" and originally the line in a television program log that summarizes the plot of a show. The same dictionary dates the first known use of the script meaning to 1982. Source: https://www.merriam-webster.com/dictionary/logline
-
-2. The listings section of the magazine TV Guide was itself called "the log" which was a text list of programs ordered by start time and channel with a short summary beside most programs. Source: https://en.wikipedia.org/wiki/TV_Guide_(magazine)
-
-3. Many screenwriting websites say the word comes from log books that old Hollywood studio heads kept for the scripts the studio owned. None of the websites read for this page shows a document from the studio years that uses the word and the dictionary date of 1982 falls decades after the studio years.
-
-## Best-guess answer
-
-The script meaning does not come from the sailing rope because the script meaning names a line of text in a program log.
-The two meanings are still distant relatives because the word "log" for a written record comes from the log book of a ship and the log book of a ship was named after the wooden float on the sailing rope.
-A fitting correction for the Wiktionary entry could be two separate origin sections: the sailing meaning from 1613 and the script meaning from television program logs with a first known use in 1982.
-
-## What is still open
-
-No use of the script meaning earlier than 1982 was searched for inside scanned television trade magazines because the full-text search of those scans was out of reach.
-The old Hollywood log book story could still be true if somebody finds a studio document that uses the word before television existed.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/match-stack-error.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/match-stack-error.md
-
-# Why a home-made Python match pattern gives "Invalid CFG, inconsistent stackdepth"
-
-## Link to the original question
-
-https://discuss.python.org/t/109464
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) read the Python source code and ran a small check in a single chat on 12 November 2026 and no other person has checked the work yet. The suggested fix was not tested because testing needs a rebuilt copy of Python with the asker's changes which means the fix is an unconfirmed best guess.
-
-## The question
-
-On 13 October 2026 somebody on the Python help forum (discuss.python.org topic number 109464) described a learning project that adds a new kind of pattern to the match statement inside the Python compiler (Python 3.14).
-The new pattern calls a function and treats a true result as a match.
-One pattern alone worked and two patterns joined with the "or" bar gave the error "ValueError: Invalid CFG, inconsistent stackdepth".
-The asker wanted to know whether a function call leaves exactly one value on top of the stack and where to look for the cause.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the source code and the check show
-
-1. A function call leaves exactly one new value on the stack. The check measured the stack change of the call instruction for a call with 1 argument as −2 which means the call removes the function slot and one extra slot and the argument (3 values) and puts back 1 result.
-
-2. The Python 3.14 source file Python/codegen.c carries a comment above the pattern routines (lines 5670 to 5672) that says every pattern routine follows the convention of consuming the top of the stack (the value being matched) and jumping to the failure code when the pattern does not match.
-
-3. The built-in value pattern follows the convention because the comparison instruction removes both the value being matched and the constant and leaves one true or false result. The bytecode of "case 1 | 0" shows the steps for each alternative: copy the value being matched (+1) then load the constant (+1) then compare (−1) then jump on false (−1). The stack is back to the starting height after each alternative.
-
-4. The asker's routine pushes the result of the call and turns the result into true or false and jumps on false. Nothing in the routine removes the copy of the value being matched so the routine ends one value higher than the convention promises.
-
-## Best-guess answer
-
-One possibility for the cause is the missing removal of the value being matched because the "or" code makes a copy for every alternative and expects each alternative to use the copy up. Paths that should meet at the same stack height then meet at different heights and the compiler reports the inconsistent stack depth.
-
-A fix worth testing is one extra line before the call that removes the copy when the function does not need the value:
-
-ADDOP(c, LOC(p), POP_TOP);
-VISIT(c, expr, p->v.MatchFunc.e);
-ADDOP(c, LOC(p), TO_BOOL);
-RETURN_IF_ERROR(jump_to_fail_pop(c, LOC(p), pc, POP_JUMP_IF_FALSE));
-
-A pattern that should pass the matched value into the function can keep the copy and hand the copy to the call as an argument so the call uses the copy up.
-
-One guess about why the constant version worked for the asker is that the compiler removes a jump whose condition is a known constant so the mismatched paths never meet. The guess was not tested.
-
-The check file named match_stack.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/mock-method-self.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/mock-method-self.md
-
-# Replacing a method in a Python test with a quick stand-in that uses self
-
-## Link to the original question
-
-https://discuss.python.org/t/104184
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 6 October 2025 somebody asked on the Python help forum whether a better or more common method exists for giving a mocked method access to self.
-The posted test replaced a slow method with a mock and set a side effect function that takes self and the test failed with "missing 1 required positional argument: self".
-The asker had found one repair (adding autospec=True) and asked about alternatives.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-Five tests passed.
-
-- The posted version fails with a TypeError as reported because a plain mock placed on a class does not hand the object over as the first argument.
-- Route 1 worked: patch.object(Pipeline, "very_expensive_method", new=quick_method). A plain function placed on the class becomes an ordinary method so self arrives without any extra work. Route 1 keeps no record of calls.
-- Route 2 worked: patch.object(Pipeline, "very_expensive_method", autospec=True, side_effect=quick_method). Route 2 keeps the call record and the record includes the object as the first argument so m.assert_called_once_with(p) passes.
-- Route 3 worked: patching the method on one single object with a side effect that already knows the object. Other objects of the class keep the real method.
-- After each patch block ended the original method was back.
-
-## Best-guess answer
-
-The repair that the asker found (autospec=True) is a standard route and fits tests that also check how the method was called.
-Route 1 with new= is the shortest route when the test only needs the quick behaviour and no call record.
-
-The test file named mock_self.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/mypy-inference-direction.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/mypy-inference-direction.md
-
-# Does mypy work out the type of an assignment from the right side like pyright does
-
-## Link to the original question
-
-https://discuss.python.org/t/105786
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 with mypy version 2.3.1 and a current pyright and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 18 January 2026 somebody asked on the Python help forum whether the type checker mypy handles an assignment the same way as the type checker pyright.
-The pyright documentation says that the checker first works out the type of the right side of an assignment and that a declared type on the left side can influence how the right side is understood.
-The asker could not find a matching statement in the mypy documentation.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-Both checkers gave the same verdict on every test line.
-
-- The line a = [1, 2] has no declared type on the left and both checkers reported the type list[int] which comes from the right side.
-- The line b: list[object] = [1, 2] was accepted by both checkers which means both checkers used the declared type on the left while reading the right side.
-- The line c: list[object] = a was rejected by both checkers because the right side already had the fixed type list[int] before the assignment.
-- The line d: list[float] = [] gave the type list[float] in both checkers because the empty list takes the element type from the left side.
-
-One difference showed up on the line e = [] with nothing on the left to help: mypy asked for a type annotation and pyright reported no error.
-
-## Best-guess answer
-
-The tests point to yes because mypy behaved like the pyright description on every line: the type comes from the right side and a declared type on the left side shapes how the right side is read.
-The answer rests on four test lines and not on a reading of the mypy source code so unusual cases could still differ.
-
-The test file named inference_direction.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/number-list-mistake.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/number-list-mistake.md
-
-# A mistake found in a published number list (OEIS A394252)
-
-## Link to the original question
-
-https://oeis.org/A394252
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) did the search and the computing in a single chat on 12 November 2026 and no other person has rerun the work yet which means every result on this page is unconfirmed except the one sum that any reader can check on a calculator.
-
-## The question
-
-The Online Encyclopedia of Integer Sequences holds an entry numbered A394252 at the address https://oeis.org/A394252 and the entry was submitted in March 2026.
-The rule of the list is that the first term is 1 and each later term number n is the smallest whole number above the previous term that cannot be written as a sum of exactly n-1 earlier terms when repeats are allowed.
-The comments inside the entry say that runs appear where each term is double the previous term and that nobody has a proof about how long those doubling runs get.
-
-## Finding 1: the published term 31 breaks the rule of the list
-
-The copy of the entry read on 12 November 2026 lists 13265690624 as term 31.
-The number 13265690624 can be written as a sum of exactly 30 earlier terms because two copies of 829105664 plus twenty-eight copies of 414552832 add up to 13265690624.
-Term 31 is supposed to be a number that 30 earlier terms cannot reach which means 13265690624 cannot be term 31.
-The published term 32 (39657914368) is also wrong because term 32 was built on top of the wrong term 31.
-
-## Finding 2: values for terms 31 to 38 from an exact program
-
-- Term 31 is 19759378432
-- Term 32 is 39518756864
-- Term 33 is 79037513728
-- Term 34 is 158075027456
-- Term 35 is 316150054912
-- Term 36 is 632300109824
-- Term 37 is 1890267484160
-- Term 38 is 3780534968320
-
-The program that produced the eight values reproduced the first 30 published terms and matched a slow brute-force check through term 17 which means the eight values depend on the program being correct beyond term 30.
-
-## Finding 3: a short proof of a limit on doubling runs
-
-Suppose a doubling run starts at position s and has lasted L terms so far.
-The next doubled number equals 2^L copies of the first term of the run.
-Two equal copies can be merged into one bigger term of the same run and each merge lowers the count of terms by one.
-Merging therefore lets the doubled number be written with any count of terms from 2 up to 2^L.
-The doubled number sits at position s + L and so the doubled number fails as a term whenever s + L - 1 is between 2 and 2^L.
-The doubling therefore must stop once s + L - 1 is at most 2^L.
-
-The limit matches every run computed so far (run lengths 2 and 2 and 3 and 4 and 5 and 5 and 5 and 5 and 6).
-The published run of 6 terms starting at position 26 violates the limit because 26 + 5 - 1 is 30 and 30 is less than 32.
-The proof gives only an upper limit because nobody has proven yet that doubling always continues right up to the limit.
-
-## What is still open
-
-- Nobody has proven that a run always reaches the limit.
-- Nobody has proven the pattern that the first term after a run equals three times the last term of the run minus the last term of the run before.
-- The editors of the encyclopedia may have corrected the entry after 12 November 2026.
-- Nothing has been sent to the encyclopedia.
-
-The program files sit in the folder named boring-things at the top of this project inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/parallel-with-dill.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/parallel-with-dill.md
-
-# Running parallel Python work with objects that pickle cannot handle
-
-## Link to the original question
-
-https://discuss.python.org/t/106518
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on Python 3.13.18 with dill 0.4.1 and multiprocess 0.70.19 and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-Somebody asked on the Python help forum (discuss.python.org topic number 106518) how to run parallel processing when a project holds objects that the standard pickle module cannot serialize and the library named dill can.
-Serializing means turning an object into bytes so the object can travel to another process.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-The test object was a small function created inside another function (a lambda) because standard pickle refuses that kind of object.
-
-- Standard pickle failed on the test object and the plain ProcessPoolExecutor failed for the same reason.
-- Route 1 worked: the main program turns the function and the argument into bytes with dill.dumps and the standard ProcessPoolExecutor carries the bytes and a small helper function in the worker rebuilds the function with dill.loads and calls the function. The four results came back as 5 and 6 and 7 and 8 as expected.
-- Route 2 worked: the separate package named multiprocess is a copy of the standard multiprocessing module that uses dill inside so multiprocess.Pool(2).map accepted the test object directly and returned the same four results.
-
-## Best-guess answer
-
-Route 2 needs the smallest code change because only the import line changes (import multiprocess in place of import multiprocessing).
-Route 1 keeps the standard library pool and needs one helper function:
-
-def run_dill_payload(payload):
-    func, arg = dill.loads(payload)
-    return func(arg)
-
-payloads = [dill.dumps((func, arg)) for arg in args]
-results = list(executor.map(run_dill_payload, payloads))
-
-Results that travel back from the worker still go through standard pickle in route 1 so a result that standard pickle cannot handle needs the same dill wrapping on the way back.
-
-The test file named dill_parallel.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/point-in-polygon-speed.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/point-in-polygon-speed.md
-
-# Speeding up point-inside-polygon lookups with one bulk call
-
-## Link to the original question
-
-https://discuss.python.org/t/88825
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the test in a single chat on 12 November 2026 with the Python library shapely version 2.2.0 on made-up data and no other person has rerun the test yet which means the page is unconfirmed. The real script and data of the asker were not used so the page tests one part of the problem only.
-
-## The question
-
-On 19 April 2025 somebody asked on the Python help forum how to speed up a script that takes more than two weeks for one year of data.
-The script checks more than a million drifting particles every hour for 30 days against 207 coral reef polygons with a loop that builds one point per particle and asks a spatial index and runs a "within" test.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the test shows
-
-The test used 207 irregular made-up polygons and 200000 made-up particle positions for one time step.
-
-- A loop with one point object and one index lookup per particle took about 1.6 seconds for 200000 particles (measured on 20000 particles and scaled up).
-- One bulk call for all particles took 0.10 seconds which is about 16 times faster.
-- Both methods agreed on which particles are inside a polygon.
-- Scaled to one million particles and 720 hourly steps the loop needs about 1.6 hours and the bulk call needs about 6 minutes.
-
-## Best-guess answer
-
-The bulk route in shapely 2 replaces the inner loop with two calls:
-
-tree = shapely.STRtree(polygons)                      # built once
-pts = shapely.points(xs, ys)                          # all particle positions of one time step
-pt_idx, poly_idx = tree.query(pts, predicate="within")
-
-The result is two lists of matching numbers: particle number and polygon number for every particle that sits inside a polygon.
-Even the loop in the test is far faster than two weeks so one possibility is that most of the run time of the real script sits somewhere other than the lookup (for example reading the data file hour by hour or building objects inside the loop) and timing each part of the real script is the step that would show where the two weeks go.
-
-The test file named point_in_polygon.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/unanswered-questions/polar-image-plot.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/polar-image-plot.md
-
-# Why an image drawn with imshow lands in the wrong place on a polar chart
-
-## Link to the original question
-
-https://discourse.matplotlib.org/t/26078
-
-Nobody has posted the answer from this page at that link so any reader is free to carry the answer over to the person who asked.
-
-One AI model (Claude) ran the tests in a single chat on 12 November 2026 on matplotlib version 3.11.2 with a small made-up array and no other person has rerun the tests yet which means the page is unconfirmed.
-
-## The question
-
-On 19 November 2025 somebody asked on the matplotlib forum (discourse.matplotlib.org topic number 26078) why a large grid of depth values looked wrong on a polar chart (a round chart where position is given by a compass angle and a distance from the center).
-Each column of the grid had a compass direction between 214 and 314 degrees and each row had a tilt angle above or below the horizon.
-The posted program drew the grid with the command imshow and the asker reported a wrong angle range and clipping at the top and distance labels that did not match the data.
-The post had zero replies when the forum list was read on 12 November 2026.
-
-## What the tests show
-
-- With imshow the colored area covered compass angles from 180 to 360 degrees when the data belonged between 214 and 314 degrees. The command imshow draws a flat rectangular picture and does not bend the picture around the center of a polar chart.
-- With imshow the distance axis ran from about 100 to 2127 because the posted program handed the smallest and largest depth values to imshow as the edges of the picture. Depth is the quantity shown by color so the depth values do not belong on the distance axis.
-- With the command pcolormesh the colored area covered compass angles from 214 to 315 degrees which matches the data. The command pcolormesh receives the angle of every column and a distance for every row and bends each cell into the correct wedge.
-
-## Best-guess answer
-
-Replacing imshow with pcolormesh fixed the angle range in the test:
-
-theta = np.radians(orientations)
-radius = inclinations - inclinations.min()
-mesh = ax.pcolormesh(theta, radius, depth[::rf, ::rf], cmap="viridis", shading="auto")
-ax.set_rlim(0, radius.max())
-fig.colorbar(mesh, ax=ax, label="depth (m)")
-
-The lists theta and radius need the same thinning as the grid (orientations[::rf] and inclinations[::rf]) when the grid is thinned with rf.
-Using the tilt angle as the distance from the center is an assumption made for this page because the post did not say which quantity belongs on the distance axis.
-
-The test file named polar_image.py sits in boring-things inside research-program-files inside unanswered-questions-scripts.

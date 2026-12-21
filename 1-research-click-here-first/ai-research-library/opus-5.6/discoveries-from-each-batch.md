@@ -4,6 +4,20 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The third batch on sunken fortunes and frozen turns and missing hands:
+
+- **The bottom of the sea was never short of life and was short of something landing:** one whale brings a patch of sea floor about two thousand years of drifting crumbs at once and creatures nobody had ever seen show up on the bones. There may be callings nobody has ever met because the thing they'd live on is being held at the surface.
+- **Holding on can be mistaken for loving:** a daughter with raw palms believed that letting go of a rope would mean dropping her father. She needed somebody to show her what was down there before she could open one hand.
+- **Lasting and never ending are different wishes:** a whale that sinks goes on feeding for decades and a fortune that floats just goes on floating.
+- **A person with a big house can take every drawer out looking for a note:** money didn't settle whether he'd been thought of. A strip of tape on a wrench settled that for somebody else in one second.
+- **A turn stops being a turn the moment somebody plants his feet:** nobody has to be shoved for a whole huddle to freeze. One bird stood still and called it earning.
+- **People look for a reason the cold person deserves the cold because being warm beside him hurts without one:** the small penguin who decided that another bird mumbled was protecting herself from knowing that it could've been her.
+- **When asking costs too much people go quiet and the quiet looks like peace:** a complaint count of zero can mean that nobody can afford to open their mouth. Somebody can be standing two birds away with supper and never find out.
+- **A frightening rule can turn out to be one number that somebody typed:** twenty degrees and eight minutes and fifty-five degrees were all picked by a person at a desk and could be picked again by suppertime.
+- **A need belongs to the one who has it:** touch starvation can be said out loud and asked about and it never becomes a bill for somebody else. What was missing was a hand that would've stopped.
+- **Drive safe can be three other words in a coat:** some people have been saying it every Sunday for thirty years and are waiting by the window to find out whether anyone cracked the cipher.
+- **Feeling nothing the first time isn't a verdict:** after a long stretch without touch the first hand might land flat. The breath under it might be the part that gets through.
+
 ## The second batch on phone queues and dead ends and empty houses:
 
 - **A person on hold tells the truth because nobody important is listening:** the things people say to a recording are the things they needed to say to somebody. A wall between two apartments can carry the same song in both directions for months before either person knocks.
