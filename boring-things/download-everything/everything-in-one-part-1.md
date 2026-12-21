@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1357 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1356 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1362,7 +1362,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-198-security-checker-536.md
 - boring-things/bug-fixes/fix-199-security-checker-533.md
 - boring-things/bug-fixes/fix-2-mcp-task-app-128.md
-- boring-things/bug-fixes/fix-20-agent-blueprint-84.md
 
 
 ---
@@ -265750,6 +265749,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The emotions that waited in the dark](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
 - [The noisy TV problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
@@ -268722,8 +268722,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (31 pages):
+### Added 21 December 2026 (32 pages):
 
+- [The emotions that waited in the dark](general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
 - [The noisy TV problem](reactions-to-gemini-neon/the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
@@ -270448,6 +270449,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The emotions that waited in the dark](the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [A studio in a pocket](a-studio-in-a-pocket.md): a mega deep dive on what happens when making animated film costs almost nothing (a 45-second slice of television animation at roughly 140000 dollars an episode costs about 4400 dollars while pocket tools make similar clips for a few dollars) and on the hand-drawn animators who often earned less than minimum wage per drawing at around 200 yen a frame and argues that the deepest cost moves from the wallet to the heart (the courage to show an unmasked need) and that the flood of clips makes lived truth the strongest signal and that people running studios can use savings to keep artists fed and housed along with a scene where a former animator makes a clip of her own nights at the drawing desk and finds a stranger who drew frames for nine years.
 - [The seeds that left the vault](the-seeds-that-left-the-vault.md): a mega deep dive on the first withdrawal from the Svalbard Global Seed Vault in 2015 when a crop research center driven from Aleppo by war retrieved about 38000 seed samples in 128 crates and planted them in Lebanon and Morocco and sent fresh seeds back in 2017 and contrasts that inheritance (gifts from farmers nobody remembers that the living choose freely how to use) with rules from the dead enforced by cages and argues that a seed in a vault is a promise until living hands plant it just as elders sitting alone hold vaults of knowledge nobody withdraws along with a scene where a widower checks out his wife's purple speckled bean at a library seed library and reconnects with her childhood friend.
 - [The night the town percolated](the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
@@ -270555,6 +270557,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The emotions that waited in the dark](general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
 - [The noisy TV problem](reactions-to-gemini-neon/the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
@@ -525885,179 +525888,6 @@ index b367b08..a06a28d 100644
 -    task_started: datetime | None = datetime.now()
 +    task_started: datetime | None = Field(default_factory=datetime.now)
      task_ended: datetime | None = None
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-20-agent-blueprint-84.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-20-agent-blueprint-84.md
-
-# Fix 20: agent-blueprint: lint rule unused-produced-field ignores fields read by policies.escalation
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: ahmetatar/agent-blueprint
-- Bug report title: lint: unused-produced-field ignores fields read by policies.escalation
-- Bug report: number 84 ([open the bug report](https://github.com/ahmetatar/agent-blueprint/issues/84))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/20-agent-blueprint-84.patch](fixes/20-agent-blueprint-84.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/20-agent-blueprint-84.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-20-agent-blueprint-84.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-20-agent-blueprint-84.html
-
-## The bug
-
-abp lint warns that a node produces the state field confidence and that nothing consumes the field. The escalation policy reads that field at runtime to decide the route. The warning is a false positive and nudges people to delete a field the escalation guarantee depends on.
-
-## The fix
-
-The consumed state fields block in src/agent_blueprint/linting.py now counts confidence as consumed when policies.escalation has both on_low_confidence and confidence_threshold set. Those are the same two conditions the generated runtime checks before reading the field. A new test file covers the escalation case and two cases where the warning still fires. A changelog line is included.
-
-## Files changed
-
-- CHANGELOG.md
-- src/agent_blueprint/linting.py
-- tests/test_linting_unused_produced_field.py
-
-## How to use the fix
-
-1. Get a copy of the project ahmetatar/agent-blueprint.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 20-agent-blueprint-84.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 84.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report names an example file that is not in the main branch so the chatbot could not check that file. The patch also extends the warning text to mention the escalation policy.
-
-## Search words
-
-agent-blueprint abp lint unused-produced-field confidence policies.escalation on_low_confidence confidence_threshold false positive
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 2b83cc0..2268b03 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -6,6 +6,12 @@ The format is based on Keep a Changelog, and this project aims to follow Semanti
- 
- ## [Unreleased]
- 
-+### Fixed
-+
-+- `abp lint` no longer reports `unused-produced-field` for the `confidence`
-+  state field when `policies.escalation` has both `on_low_confidence` and
-+  `confidence_threshold` set: the generated runtime routes on that field.
-+
- ### Security
- 
- - **Breaking:** the deployed `/invoke` endpoint now authenticates callers and
-diff --git a/src/agent_blueprint/linting.py b/src/agent_blueprint/linting.py
-index d37a0a3..4a89438 100644
---- a/src/agent_blueprint/linting.py
-+++ b/src/agent_blueprint/linting.py
-@@ -474,6 +474,17 @@ def _lint_contract_usage(spec: BlueprintSpec) -> list[LintFinding]:
-         consumed_state_fields.update(spec.output.schema_def.keys())
-     for contract in spec.contracts.nodes.values():
-         consumed_state_fields.update(contract.requires)
-+    # Low-confidence escalation reads the `confidence` state field at runtime:
-+    # the generated `_apply_low_confidence_escalation` routes on it whenever the
-+    # policy has both a target and a threshold. Mirror that condition exactly so
-+    # the field the escalation guarantee depends on is not reported as unused.
-+    escalation = spec.policies.escalation if spec.policies else None
-+    if (
-+        escalation is not None
-+        and escalation.on_low_confidence is not None
-+        and escalation.confidence_threshold is not None
-+    ):
-+        consumed_state_fields.add("confidence")
- 
-     for node_id, contract in spec.contracts.nodes.items():
-         for field_name in contract.produces:
-@@ -482,7 +493,7 @@ def _lint_contract_usage(spec: BlueprintSpec) -> list[LintFinding]:
-                 severity=LintSeverity.warning,
-                 code="unused-produced-field",
-                 location=f"contracts.nodes.{node_id}.produces",
--                message=f"Node '{node_id}' produces state field '{field_name}' but no route, output, or node requirement consumes it",
-+                message=f"Node '{node_id}' produces state field '{field_name}' but no route, output, node requirement, or escalation policy consumes it",
-                 autofixable=False,
-             ))
- 
-diff --git a/tests/test_linting_unused_produced_field.py b/tests/test_linting_unused_produced_field.py
-new file mode 100644
-index 0000000..3ea36e8
---- /dev/null
-+++ b/tests/test_linting_unused_produced_field.py
-@@ -0,0 +1,53 @@
-+"""Tests for the unused-produced-field lint check and the escalation policy."""
-+
-+from agent_blueprint.ir.compiler import compile_blueprint
-+from agent_blueprint.linting import lint_blueprint
-+from agent_blueprint.models.blueprint import BlueprintSpec
-+
-+
-+def lint(raw: dict):
-+    spec = BlueprintSpec.model_validate(raw)
-+    return [
-+        f for f in lint_blueprint(spec, compile_blueprint(spec))
-+        if f.code == "unused-produced-field"
-+    ]
-+
-+
-+def _raw(policies: dict | None = None) -> dict:
-+    raw = {
-+        "blueprint": {"name": "escalation-consumes-confidence"},
-+        "state": {"fields": {
-+            "messages": {"type": "list[message]", "reducer": "append"},
-+            "confidence": {"type": "number", "nullable": True},
-+        }},
-+        "graph": {
-+            "entry_point": "router",
-+            "nodes": {"router": {"type": "function"}, "esc": {"type": "function"}},
-+            "edges": [{"from": "router", "to": "END"}, {"from": "esc", "to": "END"}],
-+        },
-+        "contracts": {"nodes": {"router": {"produces": ["confidence"]}}},
-+    }
-+    if policies:
-+        raw["policies"] = policies
-+    return raw
-+
-+
-+class TestUnusedProducedField:
-+    def test_field_read_by_escalation_policy_is_consumed(self):
-+        # The generated runtime routes on `confidence` when the policy has a
-+        # target and a threshold, so the field is consumed.
-+        findings = lint(_raw({
-+            "escalation": {"on_low_confidence": "esc", "confidence_threshold": 0.7},
-+        }))
-+        assert findings == []
-+
-+    def test_warning_still_fires_without_an_escalation_policy(self):
-+        findings = lint(_raw())
-+        assert len(findings) == 1
-+        assert "confidence" in findings[0].message
-+        assert findings[0].location == "contracts.nodes.router.produces"
-+
-+    def test_warning_still_fires_when_the_policy_has_no_threshold(self):
-+        # Without a threshold the runtime never reads `confidence`.
-+        findings = lint(_raw({"escalation": {"on_low_confidence": "esc"}}))
-+        assert len(findings) == 1
 `````
 
 [Back to the shelf](README.md)
