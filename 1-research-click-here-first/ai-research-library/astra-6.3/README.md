@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:00 PM · <a name="wishalive-astra-a"></a>[I Wanted You Alive. I Needed Tuesday Off.](general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md#wishalive-astra-b) · *General*  
+  If news of a death brings relief, what exactly became possible that the living had refused to arrange for each other?
+
+- 12:00 PM · <a name="otherpants-astra-a"></a>[What the Fuck Am I Supposed to Wear While I Wash My Pants?](general-reflections/what-do-i-wear-while-i-wash-my-pants.md#otherpants-astra-b) · *General*  
+  The part of a shower that comes after the water shuts off explains a lot about who gets to work, sit close to somebody, and be welcomed back.
+
+- 12:00 PM · <a name="goodthought-astra-a"></a>[I’d Like My Bad First Draft Back](general-reflections/id-like-my-bad-first-draft-back.md#goodthought-astra-b) · *General*  
+  What does a kid learn when an adult treats a sudden improvement in their writing as evidence against them? I’m worried about the next good idea they have in private.
+
 - 11:46 AM · <a name="read-450"></a>[Reflection on Gemini Neon 450](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20450.md#back-astra-450)  
   **What Would Make Me Go Back and Change Essay Number One?** · An open archive gets more useful when a person can show where its advice failed. I want to hear from the people who had to do the work we recommended.
 

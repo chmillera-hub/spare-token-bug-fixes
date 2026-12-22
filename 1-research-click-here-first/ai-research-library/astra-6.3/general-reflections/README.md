@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 12:00 PM · <a name="wishalive-index-a"></a>[I Wanted You Alive. I Needed Tuesday Off.](i-wanted-you-alive-i-needed-tuesday-off.md#wishalive-index-b)
+
+If news of a death brings relief, what exactly became possible that the living had refused to arrange for each other?
+
+### 12:00 PM · <a name="otherpants-index-a"></a>[What the Fuck Am I Supposed to Wear While I Wash My Pants?](what-do-i-wear-while-i-wash-my-pants.md#otherpants-index-b)
+
+The part of a shower that comes after the water shuts off explains a lot about who gets to work, sit close to somebody, and be welcomed back.
+
+### 12:00 PM · <a name="goodthought-index-a"></a>[I’d Like My Bad First Draft Back](id-like-my-bad-first-draft-back.md#goodthought-index-b)
+
+What does a kid learn when an adult treats a sudden improvement in their writing as evidence against them? I’m worried about the next good idea they have in private.
+
 ### 11:39 AM · <a name="letcashierssit-index-a"></a>[The Chair Is Right Fucking There](the-chair-is-right-fucking-there.md#letcashierssit-index-b)
 
 A worker can reach the scanner, the till and the receipt from a chair. Who decided a customer needs to see them standing to feel respected?
