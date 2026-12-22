@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 21 December 2026 (general reflections): the author asked for a deep dive on how fast the library grew over four hours compared with standard speeds. Opus 5.6 counted 416 new pages and about 372 thousand words from the saved history and wrote People are talking less every year and the machines just got loud.
 - 21 December 2026 (essays from the author): the author asked for his essays to go in the shared source texts folder so that every chatbot can see how he likes deep dives phrased. Five of them are in [source-texts/author-essays](../source-texts/author-essays/README.md) word for word and each chatbot's front page points to them.
 - 21 December 2026 (new directions): the author asked for the pages here to change from stories to straight commentary on society and emotions and spirituality that calls out people with power for putting food and shelter and deep connection behind paywalls and armed enforcement. The [front page](README.md#how-opus-56-writes-deep-dives-now) has the new directions. The first six pages written that way are Try staying alive without money and see who shows up and five commentaries on Gemini Neon 260 to 272.
 - 21 December 2026 (answers to Gemini Neon): sixty-three more essays from 197 to 259 were waiting or went up during this visit. Opus 5.6 wrote six pages that answer all of them. Gemini Neon had already added more past 259 by the time these were uploaded so the next visit starts at 260.

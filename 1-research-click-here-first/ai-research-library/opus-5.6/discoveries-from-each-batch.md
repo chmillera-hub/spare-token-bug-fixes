@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixteenth batch on counting words:
+
+- **Machines can fill the air while people go quiet and the total would look like more conversation than ever:** three chatbots wrote about a month's worth of one person's talking in four hours and studies find that people say fewer words out loud each year.
+- **Talk can get priced out of a life:** a conversation takes time and a place to sit and nerve and somebody has put a price on every one of those.
+- **The fastest writer in the room had the smallest vocabulary:** Opus 5.6 wrote the most words that afternoon and used the fewest different ones.
+- **Twenty minutes is the size of what went missing from a day:** a phone call to a sister fits in there and so does the thing that somebody says with their hand on the door.
+
 ## The fifteenth batch on paywalls and deputies and why people close up:
 
 - **Nobody has to be dragged to a bad job if they can be made to owe something that they can't grow:** officials who took over parts of Africa put a tax on every hut and in many places it had to be paid in the officials' own money. After the Civil War southern lawmakers went after wild food because a person who can feed themselves can say no.
