@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 5:41 PM · <a name="raising-index-a"></a>[Who Was the Extra Time For?](who-was-the-extra-time-for.md#raising-index-b)
+
+A creature that skips practice lives longer. What happens when we count the young it can raise? I reran the nineteen rules, added partner choice and peaceful alternatives, and followed four generations in two sets of 4,000 worlds.
+
 ### 5:07 PM · <a name="nineteen-index-a"></a>[Could the Same 19 Emotions Keep a Creature Alive in Another Universe?](nineteen-emotions-in-another-universe.md#nineteen-index-b)
 
 Two creatures wake up with identical bodies. Eating first saves one and dooms the other. What can nineteen emotional logics figure out, and what would it take to learn from somebody else’s night? Includes a reproducible experiment.

@@ -1,0 +1,616 @@
+comparison,metric,A,B,difference,lo95,hi95
+uniform both both-ordinary,life,678.535300,685.674775,-7.139475,-11.202224,-3.076726
+uniform both both-ordinary,survival_pct,62.685000,63.505000,-0.820000,-1.408749,-0.231251
+uniform both both-ordinary,pair_pct,39.080000,39.540000,-0.460000,-0.872803,-0.047197
+uniform both both-ordinary,pair_if_eligible_pct,62.665865,62.781836,-0.115971,-0.369576,0.137635
+uniform both both-ordinary,parent_pct,39.040000,37.215000,1.825000,1.370146,2.279854
+uniform both both-ordinary,births_per_100,155.650000,157.235000,-1.585000,-3.238763,0.068763
+uniform both both-ordinary,independent_per_100,138.600000,81.220000,57.380000,55.375719,59.384281
+uniform both both-ordinary,independent_if_born_pct,89.045936,51.655166,37.390771,36.711315,38.070227
+uniform both both-ordinary,acts_per_100_offers,5.939024,36.787608,-30.848584,-31.026754,-30.670415
+uniform both both-ordinary,hungry_turn_pct,0.968850,0.941577,0.027273,-0.002427,0.056973
+uniform both both-ordinary,hurt_turn_pct,0.002596,0.002438,0.000158,-0.000227,0.000543
+uniform both both-ordinary,lessons_per_founder,4.192400,0.000000,4.192400,4.126800,4.258000
+uniform both both-ordinary,hit_per_1000,0.730738,4.523656,-3.792918,-3.814945,-3.770892
+uniform both both-ordinary,acts_per_1000,0.730738,4.523656,-3.792918,-3.814945,-3.770892
+uniform both both-study,life,678.535300,676.475025,2.060275,-1.756518,5.877068
+uniform both both-study,survival_pct,62.685000,62.522500,0.162500,-0.436136,0.761136
+uniform both both-study,pair_pct,39.080000,38.960000,0.120000,-0.293033,0.533033
+uniform both both-study,pair_if_eligible_pct,62.665865,62.576293,0.089572,-0.162886,0.342030
+uniform both both-study,parent_pct,39.040000,38.875000,0.165000,-0.250453,0.580453
+uniform both both-study,births_per_100,155.650000,155.050000,0.600000,-1.059518,2.259518
+uniform both both-study,independent_per_100,138.600000,137.515000,1.085000,-0.568918,2.738918
+uniform both both-study,independent_if_born_pct,89.045936,88.690745,0.355191,-0.088323,0.798706
+uniform both both-study,acts_per_100_offers,5.939024,36.933458,-30.994434,-31.175196,-30.813672
+uniform both both-study,hungry_turn_pct,0.968850,0.972454,-0.003603,-0.032106,0.024899
+uniform both both-study,hurt_turn_pct,0.002596,0.002659,-0.000063,-0.000419,0.000292
+uniform both both-study,lessons_per_founder,4.192400,4.182575,0.009825,-0.013700,0.033350
+uniform both both-study,hit_per_1000,0.730738,4.538909,-3.808171,-3.830542,-3.785801
+uniform both both-study,acts_per_1000,0.730738,4.538909,-3.808171,-3.830542,-3.785801
+uniform both both-peace,life,678.535300,683.472425,-4.937125,-8.886415,-0.987835
+uniform both both-peace,survival_pct,62.685000,63.030000,-0.345000,-0.942377,0.252377
+uniform both both-peace,pair_pct,39.080000,39.285000,-0.205000,-0.620204,0.210204
+uniform both both-peace,pair_if_eligible_pct,62.665865,62.675495,-0.009630,-0.274448,0.255189
+uniform both both-peace,parent_pct,39.040000,37.040000,2.000000,1.543637,2.456363
+uniform both both-peace,births_per_100,155.650000,156.545000,-0.895000,-2.559275,0.769275
+uniform both both-peace,independent_per_100,138.600000,81.205000,57.395000,55.417844,59.372156
+uniform both both-peace,independent_if_born_pct,89.045936,51.873263,37.172673,36.528380,37.816966
+uniform both both-peace,acts_per_100_offers,5.939024,5.899787,0.039237,-0.021873,0.100347
+uniform both both-peace,hungry_turn_pct,0.968850,0.948662,0.020188,-0.008826,0.049202
+uniform both both-peace,hurt_turn_pct,0.002596,0.002325,0.000271,-0.000080,0.000622
+uniform both both-peace,lessons_per_founder,4.192400,0.000000,4.192400,4.126800,4.258000
+uniform both both-peace,hit_per_1000,0.730738,0.725575,0.005163,-0.002366,0.012691
+uniform both both-peace,acts_per_1000,0.730738,0.725575,0.005163,-0.002366,0.012691
+uniform both study-ordinary,life,676.475025,685.674775,-9.199750,-13.232495,-5.167005
+uniform both study-ordinary,survival_pct,62.522500,63.505000,-0.982500,-1.574773,-0.390227
+uniform both study-ordinary,pair_pct,38.960000,39.540000,-0.580000,-0.998896,-0.161104
+uniform both study-ordinary,pair_if_eligible_pct,62.576293,62.781836,-0.205543,-0.457816,0.046731
+uniform both study-ordinary,parent_pct,38.875000,37.215000,1.660000,1.198983,2.121017
+uniform both study-ordinary,births_per_100,155.050000,157.235000,-2.185000,-3.863422,-0.506578
+uniform both study-ordinary,independent_per_100,137.515000,81.220000,56.295000,54.295268,58.294732
+uniform both study-ordinary,independent_if_born_pct,88.690745,51.655166,37.035579,36.373774,37.697384
+uniform both study-ordinary,acts_per_100_offers,36.933458,36.787608,0.145850,0.040727,0.250972
+uniform both study-ordinary,hungry_turn_pct,0.972454,0.941577,0.030876,0.001610,0.060142
+uniform both study-ordinary,hurt_turn_pct,0.002659,0.002438,0.000221,-0.000152,0.000595
+uniform both study-ordinary,lessons_per_founder,4.182575,0.000000,4.182575,4.116830,4.248320
+uniform both study-ordinary,hit_per_1000,4.538909,4.523656,0.015253,0.001334,0.029172
+uniform both study-ordinary,acts_per_1000,4.538909,4.523656,0.015253,0.001334,0.029172
+uniform both peace-ordinary,life,683.472425,685.674775,-2.202350,-5.865832,1.461132
+uniform both peace-ordinary,survival_pct,63.030000,63.505000,-0.475000,-1.049459,0.099459
+uniform both peace-ordinary,pair_pct,39.285000,39.540000,-0.255000,-0.671333,0.161333
+uniform both peace-ordinary,pair_if_eligible_pct,62.675495,62.781836,-0.106341,-0.369134,0.156452
+uniform both peace-ordinary,parent_pct,37.040000,37.215000,-0.175000,-0.629537,0.279537
+uniform both peace-ordinary,births_per_100,156.545000,157.235000,-0.690000,-2.359182,0.979182
+uniform both peace-ordinary,independent_per_100,81.205000,81.220000,-0.015000,-1.310654,1.280654
+uniform both peace-ordinary,independent_if_born_pct,51.873263,51.655166,0.218097,-0.412835,0.849030
+uniform both peace-ordinary,acts_per_100_offers,5.899787,36.787608,-30.887821,-31.065658,-30.709984
+uniform both peace-ordinary,hungry_turn_pct,0.948662,0.941577,0.007085,-0.020771,0.034941
+uniform both peace-ordinary,hurt_turn_pct,0.002325,0.002438,-0.000113,-0.000473,0.000248
+uniform both peace-ordinary,lessons_per_founder,0.000000,0.000000,0.000000,0.000000,0.000000
+uniform both peace-ordinary,hit_per_1000,0.725575,4.523656,-3.798081,-3.820015,-3.776147
+uniform both peace-ordinary,acts_per_1000,0.725575,4.523656,-3.798081,-3.820015,-3.776147
+mixed blind both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+mixed blind both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+mixed blind both-ordinary,pair_pct,39.330000,40.170000,-0.840000,-2.046393,0.366393
+mixed blind both-ordinary,pair_if_eligible_pct,62.998558,63.429654,-0.431096,-2.185746,1.323555
+mixed blind both-ordinary,parent_pct,38.920000,38.620000,0.300000,-0.907973,1.507973
+mixed blind both-ordinary,births_per_100,156.720000,160.030000,-3.310000,-8.120369,1.500369
+mixed blind both-ordinary,independent_per_100,119.340000,95.920000,23.420000,19.671918,27.168082
+mixed blind both-ordinary,independent_if_born_pct,76.148545,59.938761,16.209784,15.139673,17.279894
+mixed blind both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+mixed blind both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+mixed blind both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+mixed blind both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed blind both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+mixed blind both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099
+mixed blind both-study,life,679.697600,679.546300,0.151300,-6.722900,7.025500
+mixed blind both-study,survival_pct,62.780000,62.860000,-0.080000,-0.871598,0.711598
+mixed blind both-study,pair_pct,39.330000,38.500000,0.830000,-0.403433,2.063433
+mixed blind both-study,pair_if_eligible_pct,62.998558,61.501597,1.496961,-0.264752,3.258674
+mixed blind both-study,parent_pct,38.920000,38.160000,0.760000,-0.474343,1.994343
+mixed blind both-study,births_per_100,156.720000,153.370000,3.350000,-1.568039,8.268039
+mixed blind both-study,independent_per_100,119.340000,116.960000,2.380000,-1.627251,6.387251
+mixed blind both-study,independent_if_born_pct,76.148545,76.260025,-0.111480,-1.132858,0.909899
+mixed blind both-study,acts_per_100_offers,8.677137,27.283346,-18.606209,-18.972879,-18.239538
+mixed blind both-study,hungry_turn_pct,0.936340,0.930605,0.005735,-0.030227,0.041696
+mixed blind both-study,hurt_turn_pct,0.002838,0.002971,-0.000133,-0.000988,0.000722
+mixed blind both-study,lessons_per_founder,4.189000,4.172000,0.017000,-0.022749,0.056749
+mixed blind both-study,hit_per_1000,2.390956,2.035851,0.355105,0.306210,0.404001
+mixed blind both-study,acts_per_1000,1.066666,3.366758,-2.300091,-2.348619,-2.251563
+mixed blind both-peace,life,679.697600,685.542600,-5.845000,-11.542550,-0.147450
+mixed blind both-peace,survival_pct,62.780000,63.490000,-0.710000,-1.382502,-0.037498
+mixed blind both-peace,pair_pct,39.330000,39.560000,-0.230000,-1.424442,0.964442
+mixed blind both-peace,pair_if_eligible_pct,62.998558,62.674271,0.324287,-1.414693,2.063267
+mixed blind both-peace,parent_pct,38.920000,38.180000,0.740000,-0.454458,1.934458
+mixed blind both-peace,births_per_100,156.720000,157.700000,-0.980000,-5.746581,3.786581
+mixed blind both-peace,independent_per_100,119.340000,95.620000,23.720000,20.010806,27.429194
+mixed blind both-peace,independent_if_born_pct,76.148545,60.634115,15.514430,14.460555,16.568304
+mixed blind both-peace,acts_per_100_offers,8.677137,8.723528,-0.046391,-0.331017,0.238236
+mixed blind both-peace,hungry_turn_pct,0.936340,0.934463,0.001877,-0.028357,0.032111
+mixed blind both-peace,hurt_turn_pct,0.002838,0.002828,0.000010,-0.000713,0.000732
+mixed blind both-peace,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed blind both-peace,hit_per_1000,2.390956,2.378183,0.012773,-0.035317,0.060862
+mixed blind both-peace,acts_per_1000,1.066666,1.073186,-0.006519,-0.042086,0.029047
+mixed blind study-ordinary,life,679.546300,687.398600,-7.852300,-13.759731,-1.944869
+mixed blind study-ordinary,survival_pct,62.860000,63.690000,-0.830000,-1.526516,-0.133484
+mixed blind study-ordinary,pair_pct,38.500000,40.170000,-1.670000,-2.876574,-0.463426
+mixed blind study-ordinary,pair_if_eligible_pct,61.501597,63.429654,-1.928057,-3.676547,-0.179566
+mixed blind study-ordinary,parent_pct,38.160000,38.620000,-0.460000,-1.666220,0.746220
+mixed blind study-ordinary,births_per_100,153.370000,160.030000,-6.660000,-11.467894,-1.852106
+mixed blind study-ordinary,independent_per_100,116.960000,95.920000,21.040000,17.290717,24.789283
+mixed blind study-ordinary,independent_if_born_pct,76.260025,59.938761,16.321263,15.248269,17.394257
+mixed blind study-ordinary,acts_per_100_offers,27.283346,27.188029,0.095317,-0.339383,0.530017
+mixed blind study-ordinary,hungry_turn_pct,0.930605,0.912942,0.017664,-0.013607,0.048934
+mixed blind study-ordinary,hurt_turn_pct,0.002971,0.001876,0.001095,0.000270,0.001921
+mixed blind study-ordinary,lessons_per_founder,4.172000,0.000000,4.172000,4.102133,4.241867
+mixed blind study-ordinary,hit_per_1000,2.035851,2.044042,-0.008191,-0.055655,0.039272
+mixed blind study-ordinary,acts_per_1000,3.366758,3.339271,0.027487,-0.031500,0.086473
+mixed blind peace-ordinary,life,685.542600,687.398600,-1.856000,-8.554419,4.842419
+mixed blind peace-ordinary,survival_pct,63.490000,63.690000,-0.200000,-0.976379,0.576379
+mixed blind peace-ordinary,pair_pct,39.560000,40.170000,-0.610000,-1.828549,0.608549
+mixed blind peace-ordinary,pair_if_eligible_pct,62.674271,63.429654,-0.755383,-2.486934,0.976168
+mixed blind peace-ordinary,parent_pct,38.180000,38.620000,-0.440000,-1.651541,0.771541
+mixed blind peace-ordinary,births_per_100,157.700000,160.030000,-2.330000,-7.178465,2.518465
+mixed blind peace-ordinary,independent_per_100,95.620000,95.920000,-0.300000,-3.671098,3.071098
+mixed blind peace-ordinary,independent_if_born_pct,60.634115,59.938761,0.695354,-0.390977,1.781684
+mixed blind peace-ordinary,acts_per_100_offers,8.723528,27.188029,-18.464501,-18.843302,-18.085701
+mixed blind peace-ordinary,hungry_turn_pct,0.934463,0.912942,0.021522,-0.011569,0.054613
+mixed blind peace-ordinary,hurt_turn_pct,0.002828,0.001876,0.000953,0.000219,0.001686
+mixed blind peace-ordinary,lessons_per_founder,0.000000,0.000000,0.000000,0.000000,0.000000
+mixed blind peace-ordinary,hit_per_1000,2.378183,2.044042,0.334141,0.285502,0.382780
+mixed blind peace-ordinary,acts_per_1000,1.073186,3.339271,-2.266085,-2.315846,-2.216324
+mixed skill both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+mixed skill both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+mixed skill both-ordinary,pair_pct,59.880000,18.710000,41.170000,39.769154,42.570846
+mixed skill both-ordinary,pair_if_eligible_pct,95.915425,29.543660,66.371765,65.113140,67.630390
+mixed skill both-ordinary,parent_pct,59.630000,18.230000,41.400000,40.010487,42.789513
+mixed skill both-ordinary,births_per_100,238.800000,74.400000,164.400000,158.813692,169.986308
+mixed skill both-ordinary,independent_per_100,199.810000,46.380000,153.430000,148.612774,158.247226
+mixed skill both-ordinary,independent_if_born_pct,83.672529,62.338710,21.333820,20.101418,22.566221
+mixed skill both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+mixed skill both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+mixed skill both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+mixed skill both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed skill both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+mixed skill both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099
+mixed skill both-study,life,679.697600,679.546300,0.151300,-6.722900,7.025500
+mixed skill both-study,survival_pct,62.780000,62.860000,-0.080000,-0.871598,0.711598
+mixed skill both-study,pair_pct,59.880000,59.810000,0.070000,-0.781818,0.921818
+mixed skill both-study,pair_if_eligible_pct,95.915425,95.543131,0.372294,-0.320211,1.064800
+mixed skill both-study,parent_pct,59.630000,59.520000,0.110000,-0.748179,0.968179
+mixed skill both-study,births_per_100,238.800000,238.360000,0.440000,-2.946800,3.826800
+mixed skill both-study,independent_per_100,199.810000,199.820000,-0.010000,-3.247180,3.227180
+mixed skill both-study,independent_if_born_pct,83.672529,83.831180,-0.158650,-0.864020,0.546719
+mixed skill both-study,acts_per_100_offers,8.677137,27.283346,-18.606209,-18.972879,-18.239538
+mixed skill both-study,hungry_turn_pct,0.936340,0.930605,0.005735,-0.030227,0.041696
+mixed skill both-study,hurt_turn_pct,0.002838,0.002971,-0.000133,-0.000988,0.000722
+mixed skill both-study,lessons_per_founder,4.189000,4.172000,0.017000,-0.022749,0.056749
+mixed skill both-study,hit_per_1000,2.390956,2.035851,0.355105,0.306210,0.404001
+mixed skill both-study,acts_per_1000,1.066666,3.366758,-2.300091,-2.348619,-2.251563
+mixed skill both-peace,life,679.697600,685.542600,-5.845000,-11.542550,-0.147450
+mixed skill both-peace,survival_pct,62.780000,63.490000,-0.710000,-1.382502,-0.037498
+mixed skill both-peace,pair_pct,59.880000,19.160000,40.720000,39.322124,42.117876
+mixed skill both-peace,pair_if_eligible_pct,95.915425,30.354880,65.560546,64.296085,66.825006
+mixed skill both-peace,parent_pct,59.630000,18.700000,40.930000,39.534763,42.325237
+mixed skill both-peace,births_per_100,238.800000,76.180000,162.620000,157.039034,168.200966
+mixed skill both-peace,independent_per_100,199.810000,47.970000,151.840000,147.055481,156.624519
+mixed skill both-peace,independent_if_born_pct,83.672529,62.969283,20.703246,19.498090,21.908402
+mixed skill both-peace,acts_per_100_offers,8.677137,8.723528,-0.046391,-0.331017,0.238236
+mixed skill both-peace,hungry_turn_pct,0.936340,0.934463,0.001877,-0.028357,0.032111
+mixed skill both-peace,hurt_turn_pct,0.002838,0.002828,0.000010,-0.000713,0.000732
+mixed skill both-peace,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed skill both-peace,hit_per_1000,2.390956,2.378183,0.012773,-0.035317,0.060862
+mixed skill both-peace,acts_per_1000,1.066666,1.073186,-0.006519,-0.042086,0.029047
+mixed skill study-ordinary,life,679.546300,687.398600,-7.852300,-13.759731,-1.944869
+mixed skill study-ordinary,survival_pct,62.860000,63.690000,-0.830000,-1.526516,-0.133484
+mixed skill study-ordinary,pair_pct,59.810000,18.710000,41.100000,39.697060,42.502940
+mixed skill study-ordinary,pair_if_eligible_pct,95.543131,29.543660,65.999471,64.741062,67.257879
+mixed skill study-ordinary,parent_pct,59.520000,18.230000,41.290000,39.894332,42.685668
+mixed skill study-ordinary,births_per_100,238.360000,74.400000,163.960000,158.361997,169.558003
+mixed skill study-ordinary,independent_per_100,199.820000,46.380000,153.440000,148.580980,158.299020
+mixed skill study-ordinary,independent_if_born_pct,83.831180,62.338710,21.492470,20.273074,22.711866
+mixed skill study-ordinary,acts_per_100_offers,27.283346,27.188029,0.095317,-0.339383,0.530017
+mixed skill study-ordinary,hungry_turn_pct,0.930605,0.912942,0.017664,-0.013607,0.048934
+mixed skill study-ordinary,hurt_turn_pct,0.002971,0.001876,0.001095,0.000270,0.001921
+mixed skill study-ordinary,lessons_per_founder,4.172000,0.000000,4.172000,4.102133,4.241867
+mixed skill study-ordinary,hit_per_1000,2.035851,2.044042,-0.008191,-0.055655,0.039272
+mixed skill study-ordinary,acts_per_1000,3.366758,3.339271,0.027487,-0.031500,0.086473
+mixed skill peace-ordinary,life,685.542600,687.398600,-1.856000,-8.554419,4.842419
+mixed skill peace-ordinary,survival_pct,63.490000,63.690000,-0.200000,-0.976379,0.576379
+mixed skill peace-ordinary,pair_pct,19.160000,18.710000,0.450000,-0.651971,1.551971
+mixed skill peace-ordinary,pair_if_eligible_pct,30.354880,29.543660,0.811219,-0.847248,2.469686
+mixed skill peace-ordinary,parent_pct,18.700000,18.230000,0.470000,-0.615712,1.555712
+mixed skill peace-ordinary,births_per_100,76.180000,74.400000,1.780000,-2.598711,6.158711
+mixed skill peace-ordinary,independent_per_100,47.970000,46.380000,1.590000,-1.422235,4.602235
+mixed skill peace-ordinary,independent_if_born_pct,62.969283,62.338710,0.630574,-0.925884,2.187031
+mixed skill peace-ordinary,acts_per_100_offers,8.723528,27.188029,-18.464501,-18.843302,-18.085701
+mixed skill peace-ordinary,hungry_turn_pct,0.934463,0.912942,0.021522,-0.011569,0.054613
+mixed skill peace-ordinary,hurt_turn_pct,0.002828,0.001876,0.000953,0.000219,0.001686
+mixed skill peace-ordinary,lessons_per_founder,0.000000,0.000000,0.000000,0.000000,0.000000
+mixed skill peace-ordinary,hit_per_1000,2.378183,2.044042,0.334141,0.285502,0.382780
+mixed skill peace-ordinary,acts_per_1000,1.073186,3.339271,-2.266085,-2.315846,-2.216324
+mixed conduct both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+mixed conduct both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+mixed conduct both-ordinary,pair_pct,51.090000,27.820000,23.270000,22.008290,24.531710
+mixed conduct both-ordinary,pair_if_eligible_pct,81.835656,43.928628,37.907028,36.323014,39.491043
+mixed conduct both-ordinary,parent_pct,50.550000,26.460000,24.090000,22.827352,25.352648
+mixed conduct both-ordinary,births_per_100,203.680000,110.800000,92.880000,87.854881,97.905119
+mixed conduct both-ordinary,independent_per_100,154.180000,65.840000,88.340000,84.250122,92.429878
+mixed conduct both-ordinary,independent_if_born_pct,75.697172,59.422383,16.274789,15.080654,17.468925
+mixed conduct both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+mixed conduct both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+mixed conduct both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+mixed conduct both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed conduct both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+mixed conduct both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099
+mixed conduct both-study,life,679.697600,679.546300,0.151300,-6.722900,7.025500
+mixed conduct both-study,survival_pct,62.780000,62.860000,-0.080000,-0.871598,0.711598
+mixed conduct both-study,pair_pct,51.090000,26.970000,24.120000,22.832477,25.407523
+mixed conduct both-study,pair_if_eligible_pct,81.835656,43.083067,38.752589,37.163229,40.341948
+mixed conduct both-study,parent_pct,50.550000,26.680000,23.870000,22.582724,25.157276
+mixed conduct both-study,births_per_100,203.680000,107.360000,96.320000,91.190496,101.449504
+mixed conduct both-study,independent_per_100,154.180000,81.760000,72.420000,68.258061,76.581939
+mixed conduct both-study,independent_if_born_pct,75.697172,76.154993,-0.457821,-1.565959,0.650318
+mixed conduct both-study,acts_per_100_offers,8.677137,27.283346,-18.606209,-18.972879,-18.239538
+mixed conduct both-study,hungry_turn_pct,0.936340,0.930605,0.005735,-0.030227,0.041696
+mixed conduct both-study,hurt_turn_pct,0.002838,0.002971,-0.000133,-0.000988,0.000722
+mixed conduct both-study,lessons_per_founder,4.189000,4.172000,0.017000,-0.022749,0.056749
+mixed conduct both-study,hit_per_1000,2.390956,2.035851,0.355105,0.306210,0.404001
+mixed conduct both-study,acts_per_1000,1.066666,3.366758,-2.300091,-2.348619,-2.251563
+mixed conduct both-peace,life,679.697600,685.542600,-5.845000,-11.542550,-0.147450
+mixed conduct both-peace,survival_pct,62.780000,63.490000,-0.710000,-1.382502,-0.037498
+mixed conduct both-peace,pair_pct,51.090000,51.680000,-0.590000,-1.642955,0.462955
+mixed conduct both-peace,pair_if_eligible_pct,81.835656,81.875792,-0.040136,-1.455555,1.375282
+mixed conduct both-peace,parent_pct,50.550000,49.770000,0.780000,-0.291820,1.851820
+mixed conduct both-peace,births_per_100,203.680000,206.000000,-2.320000,-6.522319,1.882319
+mixed conduct both-peace,independent_per_100,154.180000,125.140000,29.040000,25.538440,32.541560
+mixed conduct both-peace,independent_if_born_pct,75.697172,60.747573,14.949599,14.016119,15.883079
+mixed conduct both-peace,acts_per_100_offers,8.677137,8.723528,-0.046391,-0.331017,0.238236
+mixed conduct both-peace,hungry_turn_pct,0.936340,0.934463,0.001877,-0.028357,0.032111
+mixed conduct both-peace,hurt_turn_pct,0.002838,0.002828,0.000010,-0.000713,0.000732
+mixed conduct both-peace,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed conduct both-peace,hit_per_1000,2.390956,2.378183,0.012773,-0.035317,0.060862
+mixed conduct both-peace,acts_per_1000,1.066666,1.073186,-0.006519,-0.042086,0.029047
+mixed conduct study-ordinary,life,679.546300,687.398600,-7.852300,-13.759731,-1.944869
+mixed conduct study-ordinary,survival_pct,62.860000,63.690000,-0.830000,-1.526516,-0.133484
+mixed conduct study-ordinary,pair_pct,26.970000,27.820000,-0.850000,-2.025584,0.325584
+mixed conduct study-ordinary,pair_if_eligible_pct,43.083067,43.928628,-0.845561,-2.603289,0.912167
+mixed conduct study-ordinary,parent_pct,26.680000,26.460000,0.220000,-0.942416,1.382416
+mixed conduct study-ordinary,births_per_100,107.360000,110.800000,-3.440000,-8.122514,1.242514
+mixed conduct study-ordinary,independent_per_100,81.760000,65.840000,15.920000,12.360767,19.479233
+mixed conduct study-ordinary,independent_if_born_pct,76.154993,59.422383,16.732610,15.414696,18.050524
+mixed conduct study-ordinary,acts_per_100_offers,27.283346,27.188029,0.095317,-0.339383,0.530017
+mixed conduct study-ordinary,hungry_turn_pct,0.930605,0.912942,0.017664,-0.013607,0.048934
+mixed conduct study-ordinary,hurt_turn_pct,0.002971,0.001876,0.001095,0.000270,0.001921
+mixed conduct study-ordinary,lessons_per_founder,4.172000,0.000000,4.172000,4.102133,4.241867
+mixed conduct study-ordinary,hit_per_1000,2.035851,2.044042,-0.008191,-0.055655,0.039272
+mixed conduct study-ordinary,acts_per_1000,3.366758,3.339271,0.027487,-0.031500,0.086473
+mixed conduct peace-ordinary,life,685.542600,687.398600,-1.856000,-8.554419,4.842419
+mixed conduct peace-ordinary,survival_pct,63.490000,63.690000,-0.200000,-0.976379,0.576379
+mixed conduct peace-ordinary,pair_pct,51.680000,27.820000,23.860000,22.597778,25.122222
+mixed conduct peace-ordinary,pair_if_eligible_pct,81.875792,43.928628,37.947164,36.392827,39.501502
+mixed conduct peace-ordinary,parent_pct,49.770000,26.460000,23.310000,22.047846,24.572154
+mixed conduct peace-ordinary,births_per_100,206.000000,110.800000,95.200000,90.169870,100.230130
+mixed conduct peace-ordinary,independent_per_100,125.140000,65.840000,59.300000,55.745228,62.854772
+mixed conduct peace-ordinary,independent_if_born_pct,60.747573,59.422383,1.325190,0.107149,2.543232
+mixed conduct peace-ordinary,acts_per_100_offers,8.723528,27.188029,-18.464501,-18.843302,-18.085701
+mixed conduct peace-ordinary,hungry_turn_pct,0.934463,0.912942,0.021522,-0.011569,0.054613
+mixed conduct peace-ordinary,hurt_turn_pct,0.002828,0.001876,0.000953,0.000219,0.001686
+mixed conduct peace-ordinary,lessons_per_founder,0.000000,0.000000,0.000000,0.000000,0.000000
+mixed conduct peace-ordinary,hit_per_1000,2.378183,2.044042,0.334141,0.285502,0.382780
+mixed conduct peace-ordinary,acts_per_1000,1.073186,3.339271,-2.266085,-2.315846,-2.216324
+mixed both both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+mixed both both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+mixed both both-ordinary,pair_pct,60.650000,13.620000,47.030000,45.564523,48.495477
+mixed both both-ordinary,pair_if_eligible_pct,97.148807,21.506395,75.642412,74.510915,76.773908
+mixed both both-ordinary,parent_pct,60.340000,13.090000,47.250000,45.790674,48.709326
+mixed both both-ordinary,births_per_100,241.870000,54.110000,187.760000,181.914271,193.605729
+mixed both both-ordinary,independent_per_100,204.610000,32.950000,171.660000,166.562913,176.757087
+mixed both both-ordinary,independent_if_born_pct,84.595030,60.894474,23.700556,22.149404,25.251709
+mixed both both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+mixed both both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+mixed both both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+mixed both both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed both both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+mixed both both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099
+mixed both both-study,life,679.697600,679.546300,0.151300,-6.722900,7.025500
+mixed both both-study,survival_pct,62.780000,62.860000,-0.080000,-0.871598,0.711598
+mixed both both-study,pair_pct,60.650000,53.810000,6.840000,5.900981,7.779019
+mixed both both-study,pair_if_eligible_pct,97.148807,85.958466,11.190340,10.256821,12.123860
+mixed both both-study,parent_pct,60.340000,53.500000,6.840000,5.897221,7.782779
+mixed both both-study,births_per_100,241.870000,214.500000,27.370000,23.634522,31.105478
+mixed both both-study,independent_per_100,204.610000,176.430000,28.180000,24.760500,31.599500
+mixed both both-study,independent_if_born_pct,84.595030,82.251748,2.343282,1.594261,3.092304
+mixed both both-study,acts_per_100_offers,8.677137,27.283346,-18.606209,-18.972879,-18.239538
+mixed both both-study,hungry_turn_pct,0.936340,0.930605,0.005735,-0.030227,0.041696
+mixed both both-study,hurt_turn_pct,0.002838,0.002971,-0.000133,-0.000988,0.000722
+mixed both both-study,lessons_per_founder,4.189000,4.172000,0.017000,-0.022749,0.056749
+mixed both both-study,hit_per_1000,2.390956,2.035851,0.355105,0.306210,0.404001
+mixed both both-study,acts_per_1000,1.066666,3.366758,-2.300091,-2.348619,-2.251563
+mixed both both-peace,life,679.697600,685.542600,-5.845000,-11.542550,-0.147450
+mixed both both-peace,survival_pct,62.780000,63.490000,-0.710000,-1.382502,-0.037498
+mixed both both-peace,pair_pct,60.650000,29.480000,31.170000,29.915121,32.424879
+mixed both both-peace,pair_if_eligible_pct,97.148807,46.704689,50.444117,49.185918,51.702316
+mixed both both-peace,parent_pct,60.340000,28.630000,31.710000,30.451014,32.968986
+mixed both both-peace,births_per_100,241.870000,117.300000,124.570000,119.558141,129.581859
+mixed both both-peace,independent_per_100,204.610000,73.910000,130.700000,126.157964,135.242036
+mixed both both-peace,independent_if_born_pct,84.595030,63.009378,21.585653,20.527300,22.644006
+mixed both both-peace,acts_per_100_offers,8.677137,8.723528,-0.046391,-0.331017,0.238236
+mixed both both-peace,hungry_turn_pct,0.936340,0.934463,0.001877,-0.028357,0.032111
+mixed both both-peace,hurt_turn_pct,0.002838,0.002828,0.000010,-0.000713,0.000732
+mixed both both-peace,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed both both-peace,hit_per_1000,2.390956,2.378183,0.012773,-0.035317,0.060862
+mixed both both-peace,acts_per_1000,1.066666,1.073186,-0.006519,-0.042086,0.029047
+mixed both study-ordinary,life,679.546300,687.398600,-7.852300,-13.759731,-1.944869
+mixed both study-ordinary,survival_pct,62.860000,63.690000,-0.830000,-1.526516,-0.133484
+mixed both study-ordinary,pair_pct,53.810000,13.620000,40.190000,38.753746,41.626254
+mixed both study-ordinary,pair_if_eligible_pct,85.958466,21.506395,64.452071,63.000507,65.903636
+mixed both study-ordinary,parent_pct,53.500000,13.090000,40.410000,38.981990,41.838010
+mixed both study-ordinary,births_per_100,214.500000,54.110000,160.390000,154.658631,166.121369
+mixed both study-ordinary,independent_per_100,176.430000,32.950000,143.480000,138.653237,148.306763
+mixed both study-ordinary,independent_if_born_pct,82.251748,60.894474,21.357274,19.871193,22.843355
+mixed both study-ordinary,acts_per_100_offers,27.283346,27.188029,0.095317,-0.339383,0.530017
+mixed both study-ordinary,hungry_turn_pct,0.930605,0.912942,0.017664,-0.013607,0.048934
+mixed both study-ordinary,hurt_turn_pct,0.002971,0.001876,0.001095,0.000270,0.001921
+mixed both study-ordinary,lessons_per_founder,4.172000,0.000000,4.172000,4.102133,4.241867
+mixed both study-ordinary,hit_per_1000,2.035851,2.044042,-0.008191,-0.055655,0.039272
+mixed both study-ordinary,acts_per_1000,3.366758,3.339271,0.027487,-0.031500,0.086473
+mixed both peace-ordinary,life,685.542600,687.398600,-1.856000,-8.554419,4.842419
+mixed both peace-ordinary,survival_pct,63.490000,63.690000,-0.200000,-0.976379,0.576379
+mixed both peace-ordinary,pair_pct,29.480000,13.620000,15.860000,14.727101,16.992899
+mixed both peace-ordinary,pair_if_eligible_pct,46.704689,21.506395,25.198294,23.603826,26.792763
+mixed both peace-ordinary,parent_pct,28.630000,13.090000,15.540000,14.426588,16.653412
+mixed both peace-ordinary,births_per_100,117.300000,54.110000,63.190000,58.682778,67.697222
+mixed both peace-ordinary,independent_per_100,73.910000,32.950000,40.960000,37.899571,44.020429
+mixed both peace-ordinary,independent_if_born_pct,63.009378,60.894474,2.114903,0.479932,3.749875
+mixed both peace-ordinary,acts_per_100_offers,8.723528,27.188029,-18.464501,-18.843302,-18.085701
+mixed both peace-ordinary,hungry_turn_pct,0.934463,0.912942,0.021522,-0.011569,0.054613
+mixed both peace-ordinary,hurt_turn_pct,0.002828,0.001876,0.000953,0.000219,0.001686
+mixed both peace-ordinary,lessons_per_founder,0.000000,0.000000,0.000000,0.000000,0.000000
+mixed both peace-ordinary,hit_per_1000,2.378183,2.044042,0.334141,0.285502,0.382780
+mixed both peace-ordinary,acts_per_1000,1.073186,3.339271,-2.266085,-2.315846,-2.216324
+mixed weak both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+mixed weak both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+mixed weak both-ordinary,pair_pct,53.340000,24.560000,28.780000,27.461853,30.098147
+mixed weak both-ordinary,pair_if_eligible_pct,85.439692,38.780988,46.658704,45.117833,48.199575
+mixed weak both-ordinary,parent_pct,52.940000,23.770000,29.170000,27.856361,30.483639
+mixed weak both-ordinary,births_per_100,212.720000,97.770000,114.950000,109.698836,120.201164
+mixed weak both-ordinary,independent_per_100,169.860000,60.660000,109.200000,104.745958,113.654042
+mixed weak both-ordinary,independent_if_born_pct,79.851448,62.043572,17.807876,16.620127,18.995625
+mixed weak both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+mixed weak both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+mixed weak both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+mixed weak both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed weak both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+mixed weak both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099
+mixed weak both-study,life,679.697600,679.546300,0.151300,-6.722900,7.025500
+mixed weak both-study,survival_pct,62.780000,62.860000,-0.080000,-0.871598,0.711598
+mixed weak both-study,pair_pct,53.340000,46.010000,7.330000,6.208443,8.451557
+mixed weak both-study,pair_if_eligible_pct,85.439692,73.498403,11.941290,10.515099,13.367480
+mixed weak both-study,parent_pct,52.940000,45.690000,7.250000,6.124888,8.375112
+mixed weak both-study,births_per_100,212.720000,183.290000,29.430000,24.958796,33.901204
+mixed weak both-study,independent_per_100,169.860000,147.240000,22.620000,18.693013,26.546987
+mixed weak both-study,independent_if_born_pct,79.851448,80.331715,-0.480267,-1.353569,0.393036
+mixed weak both-study,acts_per_100_offers,8.677137,27.283346,-18.606209,-18.972879,-18.239538
+mixed weak both-study,hungry_turn_pct,0.936340,0.930605,0.005735,-0.030227,0.041696
+mixed weak both-study,hurt_turn_pct,0.002838,0.002971,-0.000133,-0.000988,0.000722
+mixed weak both-study,lessons_per_founder,4.189000,4.172000,0.017000,-0.022749,0.056749
+mixed weak both-study,hit_per_1000,2.390956,2.035851,0.355105,0.306210,0.404001
+mixed weak both-study,acts_per_1000,1.066666,3.366758,-2.300091,-2.348619,-2.251563
+mixed weak both-peace,life,679.697600,685.542600,-5.845000,-11.542550,-0.147450
+mixed weak both-peace,survival_pct,62.780000,63.490000,-0.710000,-1.382502,-0.037498
+mixed weak both-peace,pair_pct,53.340000,33.650000,19.690000,18.470270,20.909730
+mixed weak both-peace,pair_if_eligible_pct,85.439692,53.311153,32.128539,30.575119,33.681959
+mixed weak both-peace,parent_pct,52.940000,32.700000,20.240000,19.014639,21.465361
+mixed weak both-peace,births_per_100,212.720000,134.000000,78.720000,73.848762,83.591238
+mixed weak both-peace,independent_per_100,169.860000,83.800000,86.060000,81.896958,90.223042
+mixed weak both-peace,independent_if_born_pct,79.851448,62.537313,17.314134,16.292102,18.336167
+mixed weak both-peace,acts_per_100_offers,8.677137,8.723528,-0.046391,-0.331017,0.238236
+mixed weak both-peace,hungry_turn_pct,0.936340,0.934463,0.001877,-0.028357,0.032111
+mixed weak both-peace,hurt_turn_pct,0.002838,0.002828,0.000010,-0.000713,0.000732
+mixed weak both-peace,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+mixed weak both-peace,hit_per_1000,2.390956,2.378183,0.012773,-0.035317,0.060862
+mixed weak both-peace,acts_per_1000,1.066666,1.073186,-0.006519,-0.042086,0.029047
+mixed weak study-ordinary,life,679.546300,687.398600,-7.852300,-13.759731,-1.944869
+mixed weak study-ordinary,survival_pct,62.860000,63.690000,-0.830000,-1.526516,-0.133484
+mixed weak study-ordinary,pair_pct,46.010000,24.560000,21.450000,20.152693,22.747307
+mixed weak study-ordinary,pair_if_eligible_pct,73.498403,38.780988,34.717414,33.017146,36.417682
+mixed weak study-ordinary,parent_pct,45.690000,23.770000,21.920000,20.627653,23.212347
+mixed weak study-ordinary,births_per_100,183.290000,97.770000,85.520000,80.346930,90.693070
+mixed weak study-ordinary,independent_per_100,147.240000,60.660000,86.580000,82.248360,90.911640
+mixed weak study-ordinary,independent_if_born_pct,80.331715,62.043572,18.288143,17.114661,19.461625
+mixed weak study-ordinary,acts_per_100_offers,27.283346,27.188029,0.095317,-0.339383,0.530017
+mixed weak study-ordinary,hungry_turn_pct,0.930605,0.912942,0.017664,-0.013607,0.048934
+mixed weak study-ordinary,hurt_turn_pct,0.002971,0.001876,0.001095,0.000270,0.001921
+mixed weak study-ordinary,lessons_per_founder,4.172000,0.000000,4.172000,4.102133,4.241867
+mixed weak study-ordinary,hit_per_1000,2.035851,2.044042,-0.008191,-0.055655,0.039272
+mixed weak study-ordinary,acts_per_1000,3.366758,3.339271,0.027487,-0.031500,0.086473
+mixed weak peace-ordinary,life,685.542600,687.398600,-1.856000,-8.554419,4.842419
+mixed weak peace-ordinary,survival_pct,63.490000,63.690000,-0.200000,-0.976379,0.576379
+mixed weak peace-ordinary,pair_pct,33.650000,24.560000,9.090000,7.855667,10.324333
+mixed weak peace-ordinary,pair_if_eligible_pct,53.311153,38.780988,14.530165,12.734474,16.325856
+mixed weak peace-ordinary,parent_pct,32.700000,23.770000,8.930000,7.710965,10.149035
+mixed weak peace-ordinary,births_per_100,134.000000,97.770000,36.230000,31.319489,41.140511
+mixed weak peace-ordinary,independent_per_100,83.800000,60.660000,23.140000,19.728936,26.551064
+mixed weak peace-ordinary,independent_if_born_pct,62.537313,62.043572,0.493742,-0.809805,1.797289
+mixed weak peace-ordinary,acts_per_100_offers,8.723528,27.188029,-18.464501,-18.843302,-18.085701
+mixed weak peace-ordinary,hungry_turn_pct,0.934463,0.912942,0.021522,-0.011569,0.054613
+mixed weak peace-ordinary,hurt_turn_pct,0.002828,0.001876,0.000953,0.000219,0.001686
+mixed weak peace-ordinary,lessons_per_founder,0.000000,0.000000,0.000000,0.000000,0.000000
+mixed weak peace-ordinary,hit_per_1000,2.378183,2.044042,0.334141,0.285502,0.382780
+mixed weak peace-ordinary,acts_per_1000,1.073186,3.339271,-2.266085,-2.315846,-2.216324
+uniform study-wander,life,676.475025,661.437825,15.037200,10.555375,19.519025
+uniform study-wander,survival_pct,62.522500,60.547500,1.975000,1.324713,2.625287
+uniform study-wander,pair_pct,38.960000,37.700000,1.260000,0.808917,1.711083
+uniform study-wander,pair_if_eligible_pct,62.576293,62.624585,-0.048292,-0.332952,0.236368
+uniform study-wander,parent_pct,38.875000,35.490000,3.385000,2.903799,3.866201
+uniform study-wander,births_per_100,155.050000,150.010000,5.040000,3.243246,6.836754
+uniform study-wander,independent_per_100,137.515000,77.195000,60.320000,58.298452,62.341548
+uniform study-wander,independent_if_born_pct,88.690745,51.459903,37.230842,36.553932,37.907753
+uniform study-wander,acts_per_100_offers,36.933458,37.031341,-0.097884,-0.214083,0.018315
+uniform study-wander,hungry_turn_pct,0.972454,0.966710,0.005744,-0.027288,0.038775
+uniform study-wander,hurt_turn_pct,0.002659,0.005270,-0.002610,-0.003253,-0.001967
+uniform study-wander,lessons_per_founder,4.182575,0.000000,4.182575,4.116830,4.248320
+uniform study-wander,hit_per_1000,4.538909,4.548031,-0.009122,-0.024581,0.006337
+uniform study-wander,acts_per_1000,4.538909,4.548031,-0.009122,-0.024581,0.006337
+regular-no_witness,life,683.046275,680.045875,3.000400,-0.479168,6.479968
+regular-no_witness,survival_pct,63.205000,62.852500,0.352500,-0.212497,0.917497
+regular-no_witness,pair_pct,39.390000,39.265000,0.125000,-0.276592,0.526592
+regular-no_witness,pair_if_eligible_pct,62.653094,62.733664,-0.080570,-0.327936,0.166797
+regular-no_witness,parent_pct,38.890000,38.840000,0.050000,-0.359543,0.459543
+regular-no_witness,births_per_100,156.945000,156.505000,0.440000,-1.170925,2.050925
+regular-no_witness,independent_per_100,121.975000,120.750000,1.225000,-0.256834,2.706834
+regular-no_witness,independent_if_born_pct,77.718309,77.154085,0.564224,0.075187,1.053262
+regular-no_witness,acts_per_100_offers,17.978784,23.994134,-6.015350,-6.133928,-5.896772
+regular-no_witness,hungry_turn_pct,0.928556,0.948074,-0.019518,-0.045676,0.006639
+regular-no_witness,hurt_turn_pct,0.002627,0.002638,-0.000012,-0.000362,0.000338
+regular-no_witness,lessons_per_founder,2.090250,2.088675,0.001575,-0.010569,0.013719
+regular-no_witness,hit_per_1000,2.212149,2.951709,-0.739560,-0.754305,-0.724815
+regular-no_witness,acts_per_1000,2.212149,2.951709,-0.739560,-0.754305,-0.724815
+regular-no_solution,life,683.046275,681.995150,1.051125,-2.528975,4.631225
+regular-no_solution,survival_pct,63.205000,63.385000,-0.180000,-0.753575,0.393575
+regular-no_solution,pair_pct,39.390000,39.625000,-0.235000,-0.632699,0.162699
+regular-no_solution,pair_if_eligible_pct,62.653094,62.799635,-0.146542,-0.402060,0.108977
+regular-no_solution,parent_pct,38.890000,39.215000,-0.325000,-0.731242,0.081242
+regular-no_solution,births_per_100,156.945000,157.795000,-0.850000,-2.442956,0.742956
+regular-no_solution,independent_per_100,121.975000,122.885000,-0.910000,-2.412107,0.592107
+regular-no_solution,independent_if_born_pct,77.718309,77.876359,-0.158050,-0.713157,0.397058
+regular-no_solution,acts_per_100_offers,17.978784,36.896708,-18.917924,-19.102786,-18.733062
+regular-no_solution,hungry_turn_pct,0.928556,0.935603,-0.007047,-0.033354,0.019260
+regular-no_solution,hurt_turn_pct,0.002627,0.002722,-0.000096,-0.000485,0.000294
+regular-no_solution,lessons_per_founder,2.090250,2.094450,-0.004200,-0.017269,0.008869
+regular-no_solution,hit_per_1000,2.212149,4.535806,-2.323657,-2.346616,-2.300698
+regular-no_solution,acts_per_1000,2.212149,4.535806,-2.323657,-2.346616,-2.300698
+regular-expensive,life,683.046275,669.930800,13.115475,9.322215,16.908735
+regular-expensive,survival_pct,63.205000,62.067500,1.137500,0.578073,1.696927
+regular-expensive,pair_pct,39.390000,38.780000,0.610000,0.211356,1.008644
+regular-expensive,pair_if_eligible_pct,62.653094,62.781285,-0.128192,-0.395331,0.138948
+regular-expensive,parent_pct,38.890000,38.345000,0.545000,0.141834,0.948166
+regular-expensive,births_per_100,156.945000,154.470000,2.475000,0.875215,4.074785
+regular-expensive,independent_per_100,121.975000,119.910000,2.065000,0.671972,3.458028
+regular-expensive,independent_if_born_pct,77.718309,77.626724,0.091585,-0.358762,0.541932
+regular-expensive,acts_per_100_offers,17.978784,18.297373,-0.318589,-0.420534,-0.216645
+regular-expensive,hungry_turn_pct,0.928556,1.007194,-0.078638,-0.106465,-0.050811
+regular-expensive,hurt_turn_pct,0.002627,0.003178,-0.000551,-0.000894,-0.000208
+regular-expensive,lessons_per_founder,2.090250,2.011825,0.078425,0.063555,0.093295
+regular-expensive,hit_per_1000,2.212149,2.246298,-0.034149,-0.046979,-0.021319
+regular-expensive,acts_per_1000,2.212149,2.246298,-0.034149,-0.046979,-0.021319
+regular-quiet,life,683.046275,680.698150,2.348125,-1.410064,6.106314
+regular-quiet,survival_pct,63.205000,62.907500,0.297500,-0.291909,0.886909
+regular-quiet,pair_pct,39.390000,39.290000,0.100000,-0.316742,0.516742
+regular-quiet,pair_if_eligible_pct,62.653094,62.773606,-0.120512,-0.387784,0.146760
+regular-quiet,parent_pct,38.890000,38.820000,0.070000,-0.354060,0.494060
+regular-quiet,births_per_100,156.945000,156.390000,0.555000,-1.110341,2.220341
+regular-quiet,independent_per_100,121.975000,123.155000,-1.180000,-2.735466,0.375466
+regular-quiet,independent_if_born_pct,77.718309,78.748641,-1.030332,-1.586401,-0.474264
+regular-quiet,hungry_turn_pct,0.928556,0.969292,-0.040736,-0.068721,-0.012752
+regular-quiet,hurt_turn_pct,0.002627,0.002434,0.000193,-0.000169,0.000555
+regular-quiet,lessons_per_founder,2.090250,2.092150,-0.001900,-0.015469,0.011669
+regular-quiet,hit_per_1000,2.212149,0.000000,2.212149,2.191596,2.232702
+regular-quiet,acts_per_1000,2.212149,0.000000,2.212149,2.191596,2.232702
+regular-backup,life,683.046275,683.815525,-0.769250,-2.505820,0.967320
+regular-backup,survival_pct,63.205000,63.442500,-0.237500,-0.574566,0.099566
+regular-backup,pair_pct,39.390000,39.555000,-0.165000,-0.399150,0.069150
+regular-backup,pair_if_eligible_pct,62.653094,62.594453,0.058640,-0.082011,0.199292
+regular-backup,parent_pct,38.890000,39.055000,-0.165000,-0.413481,0.083481
+regular-backup,births_per_100,156.945000,157.650000,-0.705000,-1.660910,0.250910
+regular-backup,independent_per_100,121.975000,122.150000,-0.175000,-1.151622,0.801622
+regular-backup,independent_if_born_pct,77.718309,77.481763,0.236546,-0.157849,0.630940
+regular-backup,acts_per_100_offers,17.978784,15.662758,2.316026,2.229376,2.402676
+regular-backup,hungry_turn_pct,0.928556,0.930270,-0.001714,-0.015728,0.012300
+regular-backup,hurt_turn_pct,0.002627,0.002434,0.000193,-0.000023,0.000409
+regular-backup,lessons_per_founder,2.090250,2.091375,-0.001125,-0.009736,0.007486
+regular-backup,hit_per_1000,2.212149,1.926445,0.285704,0.274944,0.296464
+regular-backup,acts_per_1000,2.212149,1.926445,0.285704,0.274944,0.296464
+skill-blind all,life,683.046275,683.046275,0.000000,0.000000,0.000000
+skill-blind all,survival_pct,63.205000,63.205000,0.000000,0.000000,0.000000
+skill-blind all,pair_pct,39.390000,39.390000,0.000000,0.000000,0.000000
+skill-blind all,pair_if_eligible_pct,62.653094,62.653094,0.000000,0.000000,0.000000
+skill-blind all,parent_pct,39.020000,38.470000,0.550000,0.419612,0.680388
+skill-blind all,births_per_100,156.935000,156.955000,-0.020000,-0.077147,0.037147
+skill-blind all,independent_per_100,123.495000,106.960000,16.535000,15.549651,17.520349
+skill-blind all,independent_if_born_pct,78.691815,68.146921,10.544894,9.966220,11.123567
+skill-blind all,acts_per_100_offers,17.978784,17.978784,0.000000,0.000000,0.000000
+skill-blind all,hungry_turn_pct,0.928556,0.928556,0.000000,0.000000,0.000000
+skill-blind all,hurt_turn_pct,0.002627,0.002627,0.000000,0.000000,0.000000
+skill-blind all,lessons_per_founder,2.090250,2.090250,0.000000,0.000000,0.000000
+skill-blind all,hit_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+skill-blind all,acts_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+conduct-blind all,life,683.046275,683.046275,0.000000,0.000000,0.000000
+conduct-blind all,survival_pct,63.205000,63.205000,0.000000,0.000000,0.000000
+conduct-blind all,pair_pct,39.390000,39.390000,0.000000,0.000000,0.000000
+conduct-blind all,pair_if_eligible_pct,62.653094,62.653094,0.000000,0.000000,0.000000
+conduct-blind all,parent_pct,38.365000,38.470000,-0.105000,-0.238990,0.028990
+conduct-blind all,births_per_100,156.960000,156.955000,0.005000,-0.042005,0.052005
+conduct-blind all,independent_per_100,106.730000,106.960000,-0.230000,-1.134981,0.674981
+conduct-blind all,independent_if_born_pct,67.998216,68.146921,-0.148705,-0.724981,0.427571
+conduct-blind all,acts_per_100_offers,17.978784,17.978784,0.000000,0.000000,0.000000
+conduct-blind all,hungry_turn_pct,0.928556,0.928556,0.000000,0.000000,0.000000
+conduct-blind all,hurt_turn_pct,0.002627,0.002627,0.000000,0.000000,0.000000
+conduct-blind all,lessons_per_founder,2.090250,2.090250,0.000000,0.000000,0.000000
+conduct-blind all,hit_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+conduct-blind all,acts_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+both-blind all,life,683.046275,683.046275,0.000000,0.000000,0.000000
+both-blind all,survival_pct,63.205000,63.205000,0.000000,0.000000,0.000000
+both-blind all,pair_pct,39.390000,39.390000,0.000000,0.000000,0.000000
+both-blind all,pair_if_eligible_pct,62.653094,62.653094,0.000000,0.000000,0.000000
+both-blind all,parent_pct,38.890000,38.470000,0.420000,0.279245,0.560755
+both-blind all,births_per_100,156.945000,156.955000,-0.010000,-0.063683,0.043683
+both-blind all,independent_per_100,121.975000,106.960000,15.015000,14.009693,16.020307
+both-blind all,independent_if_born_pct,77.718309,68.146921,9.571388,8.970499,10.172276
+both-blind all,acts_per_100_offers,17.978784,17.978784,0.000000,0.000000,0.000000
+both-blind all,hungry_turn_pct,0.928556,0.928556,0.000000,0.000000,0.000000
+both-blind all,hurt_turn_pct,0.002627,0.002627,0.000000,0.000000,0.000000
+both-blind all,lessons_per_founder,2.090250,2.090250,0.000000,0.000000,0.000000
+both-blind all,hit_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+both-blind all,acts_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+weak-blind all,life,683.046275,683.046275,0.000000,0.000000,0.000000
+weak-blind all,survival_pct,63.205000,63.205000,0.000000,0.000000,0.000000
+weak-blind all,pair_pct,39.390000,39.390000,0.000000,0.000000,0.000000
+weak-blind all,pair_if_eligible_pct,62.653094,62.653094,0.000000,0.000000,0.000000
+weak-blind all,parent_pct,38.775000,38.470000,0.305000,0.189833,0.420167
+weak-blind all,births_per_100,156.945000,156.955000,-0.010000,-0.053831,0.033831
+weak-blind all,independent_per_100,115.390000,106.960000,8.430000,7.625144,9.234856
+weak-blind all,independent_if_born_pct,73.522572,68.146921,5.375651,4.878637,5.872664
+weak-blind all,acts_per_100_offers,17.978784,17.978784,0.000000,0.000000,0.000000
+weak-blind all,hungry_turn_pct,0.928556,0.928556,0.000000,0.000000,0.000000
+weak-blind all,hurt_turn_pct,0.002627,0.002627,0.000000,0.000000,0.000000
+weak-blind all,lessons_per_founder,2.090250,2.090250,0.000000,0.000000,0.000000
+weak-blind all,hit_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+weak-blind all,acts_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+both transfer-on minus off,life,683.046275,683.046275,0.000000,0.000000,0.000000
+both transfer-on minus off,survival_pct,63.205000,63.205000,0.000000,0.000000,0.000000
+both transfer-on minus off,pair_pct,39.390000,39.390000,0.000000,0.000000,0.000000
+both transfer-on minus off,pair_if_eligible_pct,62.653094,62.653094,0.000000,0.000000,0.000000
+both transfer-on minus off,parent_pct,38.890000,37.050000,1.840000,1.650417,2.029583
+both transfer-on minus off,births_per_100,156.945000,156.945000,0.000000,0.000000,0.000000
+both transfer-on minus off,independent_per_100,121.975000,81.295000,40.680000,39.423631,41.936369
+both transfer-on minus off,independent_if_born_pct,77.718309,51.798401,25.919908,25.353590,26.486227
+both transfer-on minus off,acts_per_100_offers,17.978784,17.978784,0.000000,0.000000,0.000000
+both transfer-on minus off,hungry_turn_pct,0.928556,0.928556,0.000000,0.000000,0.000000
+both transfer-on minus off,hurt_turn_pct,0.002627,0.002627,0.000000,0.000000,0.000000
+both transfer-on minus off,lessons_per_founder,2.090250,2.090250,0.000000,0.000000,0.000000
+both transfer-on minus off,hit_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+both transfer-on minus off,acts_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+both no-transfer both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+both no-transfer both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+both no-transfer both-ordinary,pair_pct,60.650000,13.620000,47.030000,45.564523,48.495477
+both no-transfer both-ordinary,pair_if_eligible_pct,97.148807,21.506395,75.642412,74.510915,76.773908
+both no-transfer both-ordinary,parent_pct,57.100000,12.710000,44.390000,42.948590,45.831410
+both no-transfer both-ordinary,births_per_100,241.870000,54.110000,187.760000,181.914271,193.605729
+both no-transfer both-ordinary,independent_per_100,126.750000,27.730000,99.020000,95.454047,102.585953
+both no-transfer both-ordinary,independent_if_born_pct,52.404184,51.247459,1.156725,-0.402000,2.715450
+both no-transfer both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+both no-transfer both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+both no-transfer both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+both no-transfer both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+both no-transfer both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+both no-transfer both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099
+blind transfer-on minus off,life,683.046275,683.046275,0.000000,0.000000,0.000000
+blind transfer-on minus off,survival_pct,63.205000,63.205000,0.000000,0.000000,0.000000
+blind transfer-on minus off,pair_pct,39.390000,39.390000,0.000000,0.000000,0.000000
+blind transfer-on minus off,pair_if_eligible_pct,62.653094,62.653094,0.000000,0.000000,0.000000
+blind transfer-on minus off,parent_pct,38.470000,37.090000,1.380000,1.219261,1.540739
+blind transfer-on minus off,births_per_100,156.955000,156.955000,0.000000,0.000000,0.000000
+blind transfer-on minus off,independent_per_100,106.960000,81.015000,25.945000,25.026318,26.863682
+blind transfer-on minus off,independent_if_born_pct,68.146921,51.616705,16.530216,16.060410,17.000022
+blind transfer-on minus off,acts_per_100_offers,17.978784,17.978784,0.000000,0.000000,0.000000
+blind transfer-on minus off,hungry_turn_pct,0.928556,0.928556,0.000000,0.000000,0.000000
+blind transfer-on minus off,hurt_turn_pct,0.002627,0.002627,0.000000,0.000000,0.000000
+blind transfer-on minus off,lessons_per_founder,2.090250,2.090250,0.000000,0.000000,0.000000
+blind transfer-on minus off,hit_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+blind transfer-on minus off,acts_per_1000,2.212149,2.212149,0.000000,0.000000,0.000000
+blind no-transfer both-ordinary,life,679.697600,687.398600,-7.701000,-13.429401,-1.972599
+blind no-transfer both-ordinary,survival_pct,62.780000,63.690000,-0.910000,-1.587116,-0.232884
+blind no-transfer both-ordinary,pair_pct,39.330000,40.170000,-0.840000,-2.046393,0.366393
+blind no-transfer both-ordinary,pair_if_eligible_pct,62.998558,63.429654,-0.431096,-2.185746,1.323555
+blind no-transfer both-ordinary,parent_pct,37.080000,37.650000,-0.570000,-1.782653,0.642653
+blind no-transfer both-ordinary,births_per_100,156.720000,160.030000,-3.310000,-8.120369,1.500369
+blind no-transfer both-ordinary,independent_per_100,80.970000,82.240000,-1.270000,-4.245860,1.705860
+blind no-transfer both-ordinary,independent_if_born_pct,51.665391,51.390364,0.275026,-0.754201,1.304253
+blind no-transfer both-ordinary,acts_per_100_offers,8.677137,27.188029,-18.510892,-18.870397,-18.151387
+blind no-transfer both-ordinary,hungry_turn_pct,0.936340,0.912942,0.023399,-0.007381,0.054178
+blind no-transfer both-ordinary,hurt_turn_pct,0.002838,0.001876,0.000962,0.000222,0.001702
+blind no-transfer both-ordinary,lessons_per_founder,4.189000,0.000000,4.189000,4.119492,4.258508
+blind no-transfer both-ordinary,hit_per_1000,2.390956,2.044042,0.346914,0.297881,0.395947
+blind no-transfer both-ordinary,acts_per_1000,1.066666,3.339271,-2.272605,-2.320110,-2.225099

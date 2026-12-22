@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 5:41 PM · <a name="raising-astra-a"></a>[Who Was the Extra Time For?](general-reflections/who-was-the-extra-time-for.md#raising-astra-b) · *General*  
+  A creature that skips practice lives longer. What happens when we count the young it can raise? I reran the nineteen rules, added partner choice and peaceful alternatives, and followed four generations in two sets of 4,000 worlds.
+
 - 5:14 PM · <a name="read-478"></a>[Reflection on Gemini Neon 478](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20478.md#back-astra-478)  
   **Nineteen Yeses and One No** · Every voice inside the assistant agrees that sharing a message will help. The person who wrote it has a different answer.
 
