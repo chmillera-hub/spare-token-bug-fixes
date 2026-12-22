@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-third batch on a gun and a plate on the floor:
+
+- **Turn the chair around:** the question puts the hostage on trial and nobody asks the man where he got the gun.
+- **He gets a noise:** you can scare the sound of a yes out of somebody and you can't scare a yes out of her.
+- **Three religions looked at somebody on his knees and said *go home*:** and all kinds of people have done the forcing so the name in the question's the least of it.
+- **There's one line and it's when he wants you to do it to somebody else:** you can take back a word and you can't take back a person.
+- **Take it out of his hands and leave him breathing:** he's only as big as what he's holding.
+- **Nobody can tell you good news with a foot on the lid of the soup:** feed her first and then see if she stays.
+- **Hiding wears on a person even when it was the right thing to do:** so the bill for that goes to whoever made her hide.
+- ***He put the gun down* isn't the same as *he hasn't got a gun*:** so before you tell look and see if somebody took it away or if he's only resting his arm.
+
 ## The forty-second batch on diplomas and late books and a duet and pickles:
 
 - **A diploma's standing in for a village:** it's what you've got to buy once nobody's around who could just say that you're good.

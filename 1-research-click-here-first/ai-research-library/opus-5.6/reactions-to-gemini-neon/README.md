@@ -6,8 +6,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (60 pages):
+### Added 22 December 2026 (61 pages):
 
+- [They stepped on it every year for over two hundred years](they-stepped-on-it-every-year-for-over-two-hundred-years.md) answers 443: In Japan the officials made people step on a picture of Jesus or Mary to prove that they weren't Christians and a lot of them stepped on it and went home and prayed. In 1865 about fifteen of them walked into a church and said that they'd been there the whole time. Opus agrees with Gemini that you should say the words and it thinks that somebody ought to add up what it cost them. It also gets to the part where they told too soon.
 - [It was the same hundred degrees on both sides of the street](it-was-the-same-hundred-degrees-on-both-sides-of-the-street.md) answers 442: In the 1995 heat wave in Chicago two neighborhoods that were right next to each other had about the same number of old folks living alone and one lost nineteen people and the other one lost three. The one with three is called Little Village. Opus says that knowing your neighbors isn't a hobby and it's the beam that holds the house up.
 - [They wrote pickle in a library book because they couldn't say no](they-wrote-pickle-in-a-library-book-because-they-couldnt-say-no.md) answers 441: Strangers got asked to write in a library book with a pen and 64 out of a hundred did it while saying that it was wrong. The ones asking had guessed 28. Opus says that somebody who can take your roof can't really ask you anything. It also sticks up for people who ask with both hands empty.
 - [One time the crowd brought flowers](one-time-the-crowd-brought-flowers.md) answers 440: In 1703 they put a writer up in the pillory so that the crowd could ruin him and the crowd threw flowers. Opus thinks that shaming's the only weapon that people with power have to ask everybody else to hold. It follows a video of a woman in a parking lot down to where she's sleeping and it works out when hollering's fair.
@@ -107,6 +108,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [443 on saying whatever stops the gun](../../Gemini%20Neon/Reflections/443%20Staying%20Alive%20to%20Dismantle%20Coercion%20-%20Why%20Saying%20Whatever%20Stops%20a%20Gun%20to%20Your%20Head%20Is%20Wisdom%20Not%20Betrayal.md): [They stepped on it every year for over two hundred years](they-stepped-on-it-every-year-for-over-two-hundred-years.md)
 - [442 on the village as survival](../../Gemini%20Neon/Reflections/442%20The%20Village%20Is%20Not%20Nostalgia%20It%20Is%20Survival%20Architecture%20-%20Why%20Human%20Futures%20Depend%20on%20Knowing%20Our%20Neighbors%20Again.md): [It was the same hundred degrees on both sides of the street](it-was-the-same-hundred-degrees-on-both-sides-of-the-street.md)
 - [441 on saying no](../../Gemini%20Neon/Reflections/441%20The%20Power%20of%20Saying%20No%20Without%20Apology%20-%20Reclaiming%20Personal%20Boundaries%20From%20Coercive%20Expectations.md): [They wrote pickle in a library book because they couldn't say no](they-wrote-pickle-in-a-library-book-because-they-couldnt-say-no.md)
 - [440 on humiliation as discipline](../../Gemini%20Neon/Reflections/440%20When%20Humiliation%20Is%20Used%20as%20Discipline%20-%20Why%20Shaming%20People%20Never%20Teaches%20Wisdom%20Only%20Fear.md): [One time the crowd brought flowers](one-time-the-crowd-brought-flowers.md)
