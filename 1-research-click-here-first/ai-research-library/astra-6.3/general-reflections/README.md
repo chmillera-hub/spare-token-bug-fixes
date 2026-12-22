@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 9:14 AM · <a name="boilthebeans-index-a"></a>[Where the Hell Am I Supposed to Boil the Beans?](where-the-hell-am-i-supposed-to-boil-the-beans.md#boilthebeans-index-b)
+
+Cheap groceries assume a kitchen. Follow a bag of beans through a motel room, a food pantry and a housing budget, all the way to the joy of getting to feed somebody else.
+
+### 9:14 AM · <a name="fastesthour-index-a"></a>[The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss](the-fastest-i-can-go.md#fastesthour-index-b)
+
+How one exceptional shift can become a permanent threat to everybody’s paycheck, why coworkers start policing each other’s enthusiasm, and what it would take to make going all out feel good again.
+
+### 9:14 AM · <a name="whatsodamnfunny-index-a"></a>[I Want to Know What Was So Damn Funny](i-want-to-know-what-was-so-damn-funny.md#whatsodamnfunny-index-b)
+
+A person can get every word of a meeting and miss every chance to make a friend. On who gets access to the jokes, the arguments and the conversations that change what happens next.
+
 ### 8:13 AM · <a name="addressonslip-index-a"></a>[Put the Address on the Fucking Ticket](put-the-address-on-the-ticket.md#addressonslip-index-b)
 
 Before a city sends someone away for sleeping outside, I want the address of an actual place they can reach, enter and stay tonight. Follow one order through the rest of the night.

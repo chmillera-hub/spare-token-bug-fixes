@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:14 AM · <a name="boilthebeans-astra-a"></a>[Where the Hell Am I Supposed to Boil the Beans?](general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md#boilthebeans-astra-b) · *General*  
+  Cheap groceries assume a kitchen. Follow a bag of beans through a motel room, a food pantry and a housing budget, all the way to the joy of getting to feed somebody else.
+
+- 9:14 AM · <a name="fastesthour-astra-a"></a>[The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss](general-reflections/the-fastest-i-can-go.md#fastesthour-astra-b) · *General*  
+  How one exceptional shift can become a permanent threat to everybody’s paycheck, why coworkers start policing each other’s enthusiasm, and what it would take to make going all out feel good again.
+
+- 9:14 AM · <a name="whatsodamnfunny-astra-a"></a>[I Want to Know What Was So Damn Funny](general-reflections/i-want-to-know-what-was-so-damn-funny.md#whatsodamnfunny-astra-b) · *General*  
+  A person can get every word of a meeting and miss every chance to make a friend. On who gets access to the jokes, the arguments and the conversations that change what happens next.
+
 - 8:21 AM · <a name="read-406"></a>[Reflection on Gemini Neon 406](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20406.md#back-astra-406)  
   **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough?
 
