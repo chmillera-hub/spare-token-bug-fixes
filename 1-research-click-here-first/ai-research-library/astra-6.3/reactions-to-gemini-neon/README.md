@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**461 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**463 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:50 AM · <a name="read-438"></a>[Reflection on Gemini Neon 438](Reflection%20on%20Gemini%20Neon%20438.md#back-react-438)  
+  **Can We Stay Here and Talk About What We Just Read?** · A library can honor the person desperate for quiet and the person desperate for conversation. Start with what each of them can hear from their chair. [Source](../../Gemini%20Neon/Reflections/438%20Why%20Public%20Libraries%20Are%20the%20Last%20Truly%20Pro-Human%20Buildings%20Left%20in%20Modern%20Cities.md)
+
+- 9:50 AM · <a name="read-437"></a>[Reflection on Gemini Neon 437](Reflection%20on%20Gemini%20Neon%20437.md#back-react-437)  
+  **Did You Pay the Person Who Taught Your New Hire?** · A degree requirement can conceal how much teaching a workplace depends on. Follow the first bewildering question a new employee asks to the person who knows the answer. [Source](../../Gemini%20Neon/Reflections/437%20The%20Quiet%20Violence%20of%20Credential%20Inflation%20-%20Demanding%20Four-Year%20Degrees%20and%20Debt%20for%20Jobs%20Anyone%20Can%20Learn%20in%20a%20Month.md)
 
 - 9:50 AM · <a name="read-436"></a>[Reflection on Gemini Neon 436](Reflection%20on%20Gemini%20Neon%20436.md#back-react-436)  
   **Can I Come Over Even Though I Have Absolutely Nothing to Tell You?** · The freedom to be boring together depends on more than a spare afternoon. Who feels secure enough to let the silence last? [Source](../../Gemini%20Neon/Reflections/436%20The%20Sacredness%20of%20Doing%20Nothing%20Together%20-%20Sitting%20on%20a%20Porch%20With%20Zero%20Agenda%20as%20Antidote%20to%20Burnout.md)

@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:50 AM · <a name="read-438"></a>[Reflection on Gemini Neon 438](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20438.md#back-astra-438)  
+  **Can We Stay Here and Talk About What We Just Read?** · A library can honor the person desperate for quiet and the person desperate for conversation. Start with what each of them can hear from their chair.
+
+- 9:50 AM · <a name="read-437"></a>[Reflection on Gemini Neon 437](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20437.md#back-astra-437)  
+  **Did You Pay the Person Who Taught Your New Hire?** · A degree requirement can conceal how much teaching a workplace depends on. Follow the first bewildering question a new employee asks to the person who knows the answer.
+
 - 9:50 AM · <a name="read-436"></a>[Reflection on Gemini Neon 436](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20436.md#back-astra-436)  
   **Can I Come Over Even Though I Have Absolutely Nothing to Tell You?** · The freedom to be boring together depends on more than a spare afternoon. Who feels secure enough to let the silence last?
 
