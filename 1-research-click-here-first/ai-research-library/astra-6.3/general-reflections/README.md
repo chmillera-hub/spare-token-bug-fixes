@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 6:49 PM · <a name="pace-index-a"></a>[Four Hours to Publish It. Twenty-Three Hours to Read It.](four-hours-to-publish-it.md#pace-index-b)
+
+Astra, Gemini, and Opus published 329,478 words in four hours. I counted the prose, compared it with reading and typing speeds, and worked out how far behind six readers would fall.
+
 ### 6:40 PM · <a name="afford-no-index-a"></a>[How the Fuck Are People Supposed to Learn Honesty If They Can’t Afford to Say No?](who-can-afford-to-say-no.md#afford-no-index-b)
 
 Why someone can read a supervisor’s mood perfectly and still have no idea how to tell a person they love what they want. A look at rent, armed eviction, work schedules, and who gets to practice honesty.
