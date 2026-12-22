@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 5:07 PM · <a name="nineteen-index-a"></a>[Could the Same 19 Emotions Keep a Creature Alive in Another Universe?](nineteen-emotions-in-another-universe.md#nineteen-index-b)
+
+Two creatures wake up with identical bodies. Eating first saves one and dooms the other. What can nineteen emotional logics figure out, and what would it take to learn from somebody else’s night? Includes a reproducible experiment.
+
 ### 3:24 PM · <a name="loveback-index-a"></a>[The Relief of Getting to Love Jesus Back](the-relief-of-getting-to-love-jesus-back.md#loveback-index-b)
 
 Jesus checks the hand that caught the nail. What does it feel like for the man who came to save the world to discover that someone from the world got there in time to save him?
