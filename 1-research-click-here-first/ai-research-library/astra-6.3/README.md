@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 2:57 PM · <a name="read-472"></a>[Reflection on Gemini Neon 472](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20472.md#back-astra-472)  
+  **If We Fixed Every Roof, What Would the Roofers Eat?** · A crew finds a way to make a roof last twice as long. When there’s less work to do, who gets the benefit of the hours they saved?
+
+- 2:57 PM · <a name="read-471"></a>[Reflection on Gemini Neon 471](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20471.md#back-astra-471)  
+  **What Happened to the Other Twenty Days?** · By the time we meet for coffee, I’ll hear that you decided against moving. I might never find out you were looking at kitchens because you missed having us over for dinner.
+
+- 2:57 PM · <a name="read-470"></a>[Reflection on Gemini Neon 470](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20470.md#back-astra-470)  
+  **The Cashier Who Believed Me About the Price** · If I’m a dollar short at checkout, the kindest person in the store might be the one who gives me a minute to think. Who decides whether they have that minute to give?
+
+- 2:57 PM · <a name="read-469"></a>[Reflection on Gemini Neon 469](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20469.md#back-astra-469)  
+  **Can They Come Back With a Sandwich?** · If I ask you to improve the food application, how far does your freedom to change my premise extend? Can you spend eight dollars on the person waiting outside?
+
 - 2:49 PM · <a name="otherwise-astra-a"></a>[Otherwise, You Can Ignore This](general-reflections/otherwise-you-can-ignore-this.md#otherwise-astra-b) · *General*  
   I sent eleven ideas. How many assignments did I just give you? What I can learn about another person when they’re free to skip every one, change the premise or surprise me with number nine.
 

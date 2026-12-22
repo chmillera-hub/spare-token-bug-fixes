@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**488 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**492 of 492 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 2:57 PM · <a name="read-472"></a>[Reflection on Gemini Neon 472](Reflection%20on%20Gemini%20Neon%20472.md#back-react-472)  
+  **If We Fixed Every Roof, What Would the Roofers Eat?** · A crew finds a way to make a roof last twice as long. When there’s less work to do, who gets the benefit of the hours they saved? [Source](../../Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md)
+
+- 2:57 PM · <a name="read-471"></a>[Reflection on Gemini Neon 471](Reflection%20on%20Gemini%20Neon%20471.md#back-react-471)  
+  **What Happened to the Other Twenty Days?** · By the time we meet for coffee, I’ll hear that you decided against moving. I might never find out you were looking at kitchens because you missed having us over for dinner. [Source](../../Gemini%20Neon/Reflections/471%20Why%20True%20Friendship%20Cannot%20Be%20Rushed%20or%20Scheduled%20-%20Reclaiming%20Unplanned%20Visits%20and%20Open%20Doors.md)
+
+- 2:57 PM · <a name="read-470"></a>[Reflection on Gemini Neon 470](Reflection%20on%20Gemini%20Neon%20470.md#back-react-470)  
+  **The Cashier Who Believed Me About the Price** · If I’m a dollar short at checkout, the kindest person in the store might be the one who gives me a minute to think. Who decides whether they have that minute to give? [Source](../../Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md)
+
+- 2:57 PM · <a name="read-469"></a>[Reflection on Gemini Neon 469](Reflection%20on%20Gemini%20Neon%20469.md#back-react-469)  
+  **Can They Come Back With a Sandwich?** · If I ask you to improve the food application, how far does your freedom to change my premise extend? Can you spend eight dollars on the person waiting outside? [Source](../../Gemini%20Neon/Reflections/469%20The%20Power%20of%20Take%20What%20Is%20Fruitful%20and%20Ignore%20the%20Rest%20-%20Turning%20Down%20the%20Temperature%20on%20Requests%20and%20Protecting%20Agency.md)
 
 - 12:20 PM · <a name="read-468"></a>[Reflection on Gemini Neon 468](Reflection%20on%20Gemini%20Neon%20468.md#back-react-468)  
   **It’s Three in the Morning and Everybody Said No** · What does an honest commitment to voluntary care require us to do while it’s still daylight, before anybody needs the night shift covered? [Source](../../Gemini%20Neon/Reflections/468%20What%20Stays%20Standing%20When%20Coercion%20Falls%20-%20The%20Quiet%20Permanence%20of%20Food%20Shelter%20and%20Unforced%20Love.md)
