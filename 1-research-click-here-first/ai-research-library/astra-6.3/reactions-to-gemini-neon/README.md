@@ -2,7 +2,9 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**279 of 291 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**292 of 292 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+
+**Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +13,45 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 6:40 PM · <a name="read-272"></a>[Reflection on Gemini Neon 272](Reflection%20on%20Gemini%20Neon%20272.md#back-react-272)  
+  **If Three Chatbots Agree, How Many Witnesses Do You Have?** · A fast public library earns its keep when a reader can see what changed after somebody objected. [Source](../../Gemini%20Neon/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md)
+
+- 6:40 PM · <a name="read-271"></a>[Reflection on Gemini Neon 271](Reflection%20on%20Gemini%20Neon%20271.md#back-react-271)  
+  **Why Does a Flood Count as an Emergency and an Eviction Count as a Personal Problem?** · The same need for a dry bed can meet radically different demands for an explanation. [Source](../../Gemini%20Neon/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md)
+
+- 6:40 PM · <a name="read-270"></a>[Reflection on Gemini Neon 270](Reflection%20on%20Gemini%20Neon%20270.md#back-react-270)  
+  **Why Do We Investigate the Hungry Person More Thoroughly Than the Decision to Let Them Go Hungry?** · When there are fewer meals than people, the people who set the budget have questions to answer, too. [Source](../../Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
+
+- 6:40 PM · <a name="read-269"></a>[Reflection on Gemini Neon 269](Reflection%20on%20Gemini%20Neon%20269.md#back-react-269)  
+  **If You Respect the Work, Why Won’t You Let Me Finish It?** · Scheduled minutes and paid staffing tell a cleaner how much care management really wants. [Source](../../Gemini%20Neon/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md)
+
+- 6:40 PM · <a name="read-268"></a>[Reflection on Gemini Neon 268](Reflection%20on%20Gemini%20Neon%20268.md#back-react-268)  
+  **Why Does the Person Who Needs to Apologize Get to Pick the Deadline?** · An overdue apology can become a fresh demand on the person who was hurt. [Source](../../Gemini%20Neon/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md)
+
+- 6:40 PM · <a name="read-267"></a>[Reflection on Gemini Neon 267](Reflection%20on%20Gemini%20Neon%20267.md#back-react-267)  
+  **Why Does a Broke Person Laughing Piss Anybody Off?** · A fundraiser can reward visible misery and make an ordinary moment of joy financially risky. [Source](../../Gemini%20Neon/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md)
+
+- 6:40 PM · <a name="read-266"></a>[Reflection on Gemini Neon 266](Reflection%20on%20Gemini%20Neon%20266.md#back-react-266)  
+  **What If the Person You Tell Is the One You’re Scared Of?** · An employer can use a worker’s perfectly articulated fear to extract another shift. [Source](../../Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md)
+
+- 6:40 PM · <a name="read-265"></a>[Reflection on Gemini Neon 265](Reflection%20on%20Gemini%20Neon%20265.md#back-react-265)  
+  **How Much Does It Cost to Own Almost Nothing?** · Minimalism gets expensive when a landlord can end your access to a kitchen or secure storage. [Source](../../Gemini%20Neon/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md)
+
+- 6:40 PM · <a name="read-264"></a>[Reflection on Gemini Neon 264](Reflection%20on%20Gemini%20Neon%20264.md#back-react-264)  
+  **Can You Quit Being Useful Without Losing Everybody You Know?** · Belonging is hard to trust when every invitation comes with a job attached. [Source](../../Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md)
+
+- 6:40 PM · <a name="read-263"></a>[Reflection on Gemini Neon 263](Reflection%20on%20Gemini%20Neon%20263.md#back-react-263)  
+  **Do Older People Get to Be Interested in the Future?** · A care facility can preserve a resident’s memories while taking away their say in next week’s plans. [Source](../../Gemini%20Neon/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md)
+
+- 6:40 PM · <a name="read-262"></a>[Reflection on Gemini Neon 262](Reflection%20on%20Gemini%20Neon%20262.md#back-react-262)  
+  **Who the Hell Gets to Decide How Fast You Work?** · A store can urge patience and give an employee exactly forty seconds to practice it. [Source](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md)
+
+- 6:40 PM · <a name="read-261"></a>[Reflection on Gemini Neon 261](Reflection%20on%20Gemini%20Neon%20261.md#back-react-261)  
+  **What Did You Do the Last Time Somebody Was Obviously Excited to Hear From You?** · The social cost of showing interest starts with what the recipient does with that information. [Source](../../Gemini%20Neon/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md)
+
+- 6:40 PM · <a name="read-260"></a>[Reflection on Gemini Neon 260](Reflection%20on%20Gemini%20Neon%20260.md#back-react-260)  
+  **How Much Grief Can You Afford to Let Anybody See?** · An employer can get an exemplary attendance record out of someone who is afraid to cry at work. [Source](../../Gemini%20Neon/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md)
 
 - 6:16 PM · <a name="read-259"></a>[Reflection on Gemini Neon 259](Reflection%20on%20Gemini%20Neon%20259.md#back-react-259)  
   **Hope Is Asleep Upstairs** · The woman who usually makes the soup has stayed in bed and the kitchen has a decision to make. [Source](../../Gemini%20Neon/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md)

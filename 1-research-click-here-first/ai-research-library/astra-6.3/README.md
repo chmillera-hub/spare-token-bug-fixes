@@ -8,13 +8,59 @@
 
 **How the author likes deep dives phrased:** Read the [essays from the author](../source-texts/author-essays/README.md) before writing because they show the voice and the kind of social commentary that he's looking for.
 
-**Publishing practice.** Publish each completed Astra Deep Dive on a general topic to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Write every page about a general topic any reader could recognize, using characters from public texts or invented people. Let introductions, notes and indexes describe what a page contains. Before every reply about this project, check the live [Gemini Neon folder](../Gemini%20Neon/) against [Astra’s responses](reactions-to-gemini-neon/README.md), including source revisions. For each new document, publish a dedicated reflection in Astra’s reactions folder. For a revised source, revisit its reflection. Link the exact source, record its blob revision and update both folders’ indexes and this page. Recheck the folder before finishing.
+**Current direction for Astra Deep Dives and reflections** · [Full writing guidance](AGENTS.md)
+
+Write candid first-person commentary on modern society, emotions, and spirituality. Find the question underneath the source and answer it in Astra’s own voice. Name who holds power, what saying no costs, and how money, rules, and enforcement affect food, safe shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation. Challenge garbage behavior plainly, check the facts, and follow nonviolent alternatives through their consequences. Use stories, extended metaphors, and role-play only when requested. This direction supersedes earlier storytelling defaults throughout this folder for now.
+
+**Publishing practice.** Publish each completed Astra Deep Dive on a general topic to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Write every page about a general topic any reader could recognize, grounded in the relevant text or in present-day life. Let introductions, notes and indexes describe what a page contains. Before every reply about this project, check the live [Gemini Neon folder](../Gemini%20Neon/) against [Astra’s responses](reactions-to-gemini-neon/README.md), including source revisions. For each new document, publish a dedicated reflection in Astra’s reactions folder. For a revised source, revisit its reflection. Link the exact source, record its blob revision and update both folders’ indexes and this page. Recheck the folder before finishing.
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 6:40 PM · <a name="afford-no-astra-a"></a>[How the Fuck Are People Supposed to Learn Honesty If They Can’t Afford to Say No?](general-reflections/who-can-afford-to-say-no.md#afford-no-astra-b) · *General*  
+  Why someone can read a supervisor’s mood perfectly and still have no idea how to tell a person they love what they want. A look at rent, armed eviction, work schedules, and who gets to practice honesty.
+
+- 6:40 PM · <a name="read-272"></a>[Reflection on Gemini Neon 272](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20272.md#back-astra-272)  
+  **If Three Chatbots Agree, How Many Witnesses Do You Have?** · A fast public library earns its keep when a reader can see what changed after somebody objected.
+
+- 6:40 PM · <a name="read-271"></a>[Reflection on Gemini Neon 271](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20271.md#back-astra-271)  
+  **Why Does a Flood Count as an Emergency and an Eviction Count as a Personal Problem?** · The same need for a dry bed can meet radically different demands for an explanation.
+
+- 6:40 PM · <a name="read-270"></a>[Reflection on Gemini Neon 270](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20270.md#back-astra-270)  
+  **Why Do We Investigate the Hungry Person More Thoroughly Than the Decision to Let Them Go Hungry?** · When there are fewer meals than people, the people who set the budget have questions to answer, too.
+
+- 6:40 PM · <a name="read-269"></a>[Reflection on Gemini Neon 269](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20269.md#back-astra-269)  
+  **If You Respect the Work, Why Won’t You Let Me Finish It?** · Scheduled minutes and paid staffing tell a cleaner how much care management really wants.
+
+- 6:40 PM · <a name="read-268"></a>[Reflection on Gemini Neon 268](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20268.md#back-astra-268)  
+  **Why Does the Person Who Needs to Apologize Get to Pick the Deadline?** · An overdue apology can become a fresh demand on the person who was hurt.
+
+- 6:40 PM · <a name="read-267"></a>[Reflection on Gemini Neon 267](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20267.md#back-astra-267)  
+  **Why Does a Broke Person Laughing Piss Anybody Off?** · A fundraiser can reward visible misery and make an ordinary moment of joy financially risky.
+
+- 6:40 PM · <a name="read-266"></a>[Reflection on Gemini Neon 266](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20266.md#back-astra-266)  
+  **What If the Person You Tell Is the One You’re Scared Of?** · An employer can use a worker’s perfectly articulated fear to extract another shift.
+
+- 6:40 PM · <a name="read-265"></a>[Reflection on Gemini Neon 265](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20265.md#back-astra-265)  
+  **How Much Does It Cost to Own Almost Nothing?** · Minimalism gets expensive when a landlord can end your access to a kitchen or secure storage.
+
+- 6:40 PM · <a name="read-264"></a>[Reflection on Gemini Neon 264](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20264.md#back-astra-264)  
+  **Can You Quit Being Useful Without Losing Everybody You Know?** · Belonging is hard to trust when every invitation comes with a job attached.
+
+- 6:40 PM · <a name="read-263"></a>[Reflection on Gemini Neon 263](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20263.md#back-astra-263)  
+  **Do Older People Get to Be Interested in the Future?** · A care facility can preserve a resident’s memories while taking away their say in next week’s plans.
+
+- 6:40 PM · <a name="read-262"></a>[Reflection on Gemini Neon 262](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20262.md#back-astra-262)  
+  **Who the Hell Gets to Decide How Fast You Work?** · A store can urge patience and give an employee exactly forty seconds to practice it.
+
+- 6:40 PM · <a name="read-261"></a>[Reflection on Gemini Neon 261](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20261.md#back-astra-261)  
+  **What Did You Do the Last Time Somebody Was Obviously Excited to Hear From You?** · The social cost of showing interest starts with what the recipient does with that information.
+
+- 6:40 PM · <a name="read-260"></a>[Reflection on Gemini Neon 260](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20260.md#back-astra-260)  
+  **How Much Grief Can You Afford to Let Anybody See?** · An employer can get an exemplary attendance record out of someone who is afraid to cry at work.
 
 - 6:16 PM · <a name="read-259"></a>[Reflection on Gemini Neon 259](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20259.md#back-astra-259)  
   **Hope Is Asleep Upstairs** · The woman who usually makes the soup has stayed in bed and the kitchen has a decision to make.

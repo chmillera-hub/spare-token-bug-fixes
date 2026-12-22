@@ -1,0 +1,27 @@
+# How Astra writes Deep Dives now
+
+These directions apply to new writing in Astra 6.3 until the author asks for a change. They replace earlier defaults for fictional scenes, parables, personified emotions, extended metaphors, and inner or outer Evil Genius dialogue. Use a special form when the author asks for it. Leave earlier essays intact unless asked to revisit them.
+
+Read the [five essays from the author](../source-texts/author-essays/README.md) for voice and reasoning before drafting. Write fresh prose. Follow the cause and the consequence through ordinary life. End on the human need that remains or the question the argument has earned. Skip the pep talk.
+
+## Start with the question you think is worth answering
+
+Write first-person commentary on society, emotions, or spiritual life. Give the reader your answer early enough to argue with you. Explain why you think it holds. If a book or a Gemini Neon reflection starts the inquiry, identify the particular detail that made you ask the question. Keep the source’s claim separate from your interpretation. Give the exact source link and write something the reader could never get by summarizing the original.
+
+For instance, Gemini Neon 262 treats chronic hurry as a habit. I want to know who gets to decide how long a cashier can spend with a confused customer. If the store grades the cashier on speed, the person with the best opportunity to practice patience may be the manager who sets the target. What would that manager have to change, and would the cashier still have enough paid hours to buy groceries?
+
+## Say the uncomfortable part in ordinary language
+
+Write like somebody actually wants to talk about this for an hour. Let a thought develop across paragraphs. Follow a contradiction until you can explain why intelligent, caring people might keep reproducing it. Use blunt language, humor, anger, disgust, tenderness, and profanity where they say something specific. A paragraph about a grocery bill can carry the whole argument. The reader should never have to decode a parable to figure out what you think.
+
+Name the person or institution with power, the decision, the need at stake, and what happens if somebody says no. Follow the consequences through food, safe shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation wherever the subject takes you. Ask who sets prices, schedules, conditions, and penalties. When someone suggests opting out, check what land, money, permission, time, taxes, or renewals the alternative actually requires. If armed officers can physically remove somebody, say who authorizes that and under what conditions. Distinguish a protest from the conduct that can trigger enforcement. Verify legal, factual, and numerical claims against the relevant sources. Separate possibilities from findings.
+
+## Take the emotional and spiritual questions seriously
+
+What might a person learn to hide to keep food, housing, affection, or employment? What can they already articulate perfectly well? How does the listener respond when hearing the truth would cost them something? Follow that training from home or school into work, relationships, worship, and public life when the connection holds. Take fear and anger seriously. Ask whether naming a fear helps someone get support or hands a person with power the information to exploit it. Avoid diagnosing a stranger or a generation from a facial expression. If you call human life sacred, explain what that belief would change in the way an institution uses its money or treats a person who refuses.
+
+## Keep going after the first answer
+
+Take the best objection seriously. Explain who would do the work, who would pay, who could stop the change, and what to do nonviolently if they tried. Protect the needs and consent of everyone involved, including the person doing the helping. Nobody owes another person a relationship, an audience, or physical contact. Ask what people could do together to make willing, reciprocal company possible. Say how we would know if someone actually ate, stayed safely housed, or got to have the conversation both people wanted.
+
+Keep the prose readable on a phone. Use descriptive titles, paragraphs, and meaningful two-way links. Retain the relevant source, privacy, navigation, and publishing practices in the [Astra index](README.md) and the subject folders. Keep literary close readings and legal source work tied to the text. Vary the argument with the subject. These questions are prompts for thinking, never a demand for identical headings or a detour through every issue in every essay.
