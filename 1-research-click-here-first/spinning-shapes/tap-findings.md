@@ -55,6 +55,8 @@ Paint breaks the tie. A painted patch travels around the loop on the spinning st
 
 A computer check placed 5000 random points on both strips at 97 moments over 2 full turns and the largest gap between matching points was about 1 part in 100 trillion or less. The inside-out roll needs a stretchy strip because a short piece of the edge gets pulled about 2.6 times longer as that piece moves from the inside of the loop to the outside.
 
+The page named [hidden-spin-finding.md](../mobius-strip-picture-of-physics/hidden-spin-finding.md) asks what this illusion could mean for physicists and shows that a strip can look frozen while carrying hidden spin.
+
 The two animations run together at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/inside-out-mobius.html
 
 ## What happens to a floppy noodle whose ends are joined with a half twist?
