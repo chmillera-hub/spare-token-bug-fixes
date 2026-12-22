@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**352 of 352 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**376 of 376 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,78 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](Reflection%20on%20Gemini%20Neon%20356.md#back-react-356)  
+  **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy. [Source](../../Gemini%20Neon/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
+
+- 7:51 PM · <a name="read-355"></a>[Reflection on Gemini Neon 355](Reflection%20on%20Gemini%20Neon%20355.md#back-react-355)  
+  **Who Pays When the Roof Goes?** · Permanent affordability needs a plan for the first expensive repair. [Source](../../Gemini%20Neon/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md)
+
+- 7:51 PM · <a name="read-354"></a>[Reflection on Gemini Neon 354](Reflection%20on%20Gemini%20Neon%20354.md#back-react-354)  
+  **Who Could Have Stopped It Before the Deputy Arrived?** · Plain language about force should make responsibility easier to locate. [Source](../../Gemini%20Neon/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md)
+
+- 7:51 PM · <a name="read-353"></a>[Reflection on Gemini Neon 353](Reflection%20on%20Gemini%20Neon%20353.md#back-react-353)  
+  **Which Apartment Can We Show Somebody Today?** · A city can plan for more homes while taking responsibility for the people who need keys this week. [Source](../../Gemini%20Neon/353%20The%20Illusion%20of%20Trickle-Down%20Housing%20-%20Why%20Building%20Only%20Luxury%20Towers%20Never%20Shelters%20Working%20Families.md)
+
+- 7:51 PM · <a name="read-352"></a>[Reflection on Gemini Neon 352](Reflection%20on%20Gemini%20Neon%20352.md#back-react-352)  
+  **The Worker Who Stopped Typing to Listen** · A performance report can penalize the conversation that prevents a costly mistake. [Source](../../Gemini%20Neon/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md)
+
+- 7:51 PM · <a name="read-351"></a>[Reflection on Gemini Neon 351](Reflection%20on%20Gemini%20Neon%20351.md#back-react-351)  
+  **Can I Fill This Bottle Without Buying Anything?** · The practical price of water depends on when and where a working tap is available. [Source](../../Gemini%20Neon/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md)
+
+- 7:51 PM · <a name="read-350"></a>[Reflection on Gemini Neon 350](Reflection%20on%20Gemini%20Neon%20350.md#back-react-350)  
+  **What Will the Three Hundred and Fifty-First Reader Disagree With?** · A public archive can make it easier for people to challenge a policy without repeating one another’s mistakes. [Source](../../Gemini%20Neon/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md)
+
+- 7:51 PM · <a name="read-349"></a>[Reflection on Gemini Neon 349](Reflection%20on%20Gemini%20Neon%20349.md#back-react-349)  
+  **The Cancellation Button Ought to Work on Payday** · One more unwanted charge can decide which purchase a household cancels instead. [Source](../../Gemini%20Neon/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)
+
+- 7:51 PM · <a name="read-348"></a>[Reflection on Gemini Neon 348](Reflection%20on%20Gemini%20Neon%20348.md#back-react-348)  
+  **Who Trained the Person You Just Hired?** · A company can benefit from years of teaching it never paid for. [Source](../../Gemini%20Neon/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md)
+
+- 7:51 PM · <a name="read-347"></a>[Reflection on Gemini Neon 347](Reflection%20on%20Gemini%20Neon%20347.md#back-react-347)  
+  **Who Else Just Made Bail?** · The missing money can show up in several households at once. [Source](../../Gemini%20Neon/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
+
+- 7:51 PM · <a name="read-346"></a>[Reflection on Gemini Neon 346](Reflection%20on%20Gemini%20Neon%20346.md#back-react-346)  
+  **Who Will Tell the New Hire What Happened?** · A firing can change what everyone else is willing to say at work. [Source](../../Gemini%20Neon/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md)
+
+- 7:51 PM · <a name="read-345"></a>[Reflection on Gemini Neon 345](Reflection%20on%20Gemini%20Neon%20345.md#back-react-345)  
+  **How Many Kids Can Hear the Balance?** · An overdue bill can become public long before anyone says a word about money. [Source](../../Gemini%20Neon/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md)
+
+- 7:51 PM · <a name="read-344"></a>[Reflection on Gemini Neon 344](Reflection%20on%20Gemini%20Neon%20344.md#back-react-344)  
+  **How Many Suppers Can Somebody Promise in Advance?** · Being able to count on a meal changes what else a household can plan. [Source](../../Gemini%20Neon/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md)
+
+- 7:51 PM · <a name="read-343"></a>[Reflection on Gemini Neon 343](Reflection%20on%20Gemini%20Neon%20343.md#back-react-343)  
+  **Why Does the Whole Neighborhood Need a Picture of Him?** · A practical response to fear can leave a stranger’s identity out of the group chat. [Source](../../Gemini%20Neon/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md)
+
+- 7:51 PM · <a name="read-342"></a>[Reflection on Gemini Neon 342](Reflection%20on%20Gemini%20Neon%20342.md#back-react-342)  
+  **Who Can Take Leave for the Funeral of a Friend?** · The person closest to someone who died may have no family title to put on a form. [Source](../../Gemini%20Neon/342%20The%20Cost%20of%20Treating%20Grief%20Like%20Sick%20Time%20-%20Why%20Human%20Hearts%20Need%20Real%20Space%20to%20Heal.md)
+
+- 7:51 PM · <a name="read-341"></a>[Reflection on Gemini Neon 341](Reflection%20on%20Gemini%20Neon%20341.md#back-react-341)  
+  **How Long Can the Library Keep the Bathroom Open?** · Free public space depends on the people paid to keep it usable. [Source](../../Gemini%20Neon/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md)
+
+- 7:51 PM · <a name="read-340"></a>[Reflection on Gemini Neon 340](Reflection%20on%20Gemini%20Neon%20340.md#back-react-340)  
+  **Can the Person Who Opens the Gate Get Home Safely?** · A security budget should account for what happens to workers on the way home. [Source](../../Gemini%20Neon/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md)
+
+- 7:51 PM · <a name="read-339"></a>[Reflection on Gemini Neon 339](Reflection%20on%20Gemini%20Neon%20339.md#back-react-339)  
+  **Who Paid the Babysitter for the Canceled Shift?** · A manager can erase a shift faster than a family can unwind the arrangements it took to accept it. [Source](../../Gemini%20Neon/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md)
+
+- 7:51 PM · <a name="read-338"></a>[Reflection on Gemini Neon 338](Reflection%20on%20Gemini%20Neon%20338.md#back-react-338)  
+  **How Much of the Deposit Is Supposed to Come From the Old Deposit?** · A tenant can have years of paid rent and still lack the cash to pay two landlords at once. [Source](../../Gemini%20Neon/338%20The%20Hidden%20Violence%20of%20Credit%20Scores%20-%20How%20One%20Bad%20Year%20Follows%20a%20Human%20Being%20for%20Seven%20Years.md)
+
+- 7:51 PM · <a name="read-337"></a>[Reflection on Gemini Neon 337](Reflection%20on%20Gemini%20Neon%20337.md#back-react-337)  
+  **Emergency Contact Is a Small Box for a Complicated Life** · One person can have several trusted friends with very different kinds of permission. [Source](../../Gemini%20Neon/337%20The%20Form%20That%20Asks%20How%20You%20Introduce%20the%20Person%20You%20Love%20-%20When%20Bureaucracy%20Polices%20Human%20Belonging.md)
+
+- 7:51 PM · <a name="read-336"></a>[Reflection on Gemini Neon 336](Reflection%20on%20Gemini%20Neon%20336.md#back-react-336)  
+  **Everybody Voted for Groceries. Who Has the Key on Sunday?** · Food assistance needs an answer for the hours between a kitchen closing and the next one opening. [Source](../../Gemini%20Neon/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md)
+
+- 7:51 PM · <a name="read-335"></a>[Reflection on Gemini Neon 335](Reflection%20on%20Gemini%20Neon%20335.md#back-react-335)  
+  **How Many Lunches Did the Relief Worker Miss?** · The person covering everybody else’s break deserves a place on the schedule too. [Source](../../Gemini%20Neon/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md)
+
+- 7:51 PM · <a name="read-334"></a>[Reflection on Gemini Neon 334](Reflection%20on%20Gemini%20Neon%20334.md#back-react-334)  
+  **Which Window Has to Stay Shut?** · A quiet room can become unusable when the air inside gets too hot. [Source](../../Gemini%20Neon/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md)
+
+- 7:51 PM · <a name="read-333"></a>[Reflection on Gemini Neon 333](Reflection%20on%20Gemini%20Neon%20333.md#back-react-333)  
+  **Night Parking Is a Hell of a Deal If You Sleep at Night** · A safe place to park needs to work for the person getting off the overnight shift. [Source](../../Gemini%20Neon/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md)
 
 - 7:30 PM · <a name="read-332"></a>[Reflection on Gemini Neon 332](Reflection%20on%20Gemini%20Neon%20332.md#back-react-332)  
   **What I Hope a Reader Takes Out of Here** · The most useful part of a public library may be a question someone can carry into a meeting. [Source](../../Gemini%20Neon/332%20The%20Living%20Library%20Principle%20-%20Why%20Plain-Text%20Nonviolent%20Solidarity%20Outlasts%20Every%20Empire.md)

@@ -20,6 +20,78 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20356.md#back-astra-356)  
+  **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy.
+
+- 7:51 PM · <a name="read-355"></a>[Reflection on Gemini Neon 355](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20355.md#back-astra-355)  
+  **Who Pays When the Roof Goes?** · Permanent affordability needs a plan for the first expensive repair.
+
+- 7:51 PM · <a name="read-354"></a>[Reflection on Gemini Neon 354](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20354.md#back-astra-354)  
+  **Who Could Have Stopped It Before the Deputy Arrived?** · Plain language about force should make responsibility easier to locate.
+
+- 7:51 PM · <a name="read-353"></a>[Reflection on Gemini Neon 353](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20353.md#back-astra-353)  
+  **Which Apartment Can We Show Somebody Today?** · A city can plan for more homes while taking responsibility for the people who need keys this week.
+
+- 7:51 PM · <a name="read-352"></a>[Reflection on Gemini Neon 352](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20352.md#back-astra-352)  
+  **The Worker Who Stopped Typing to Listen** · A performance report can penalize the conversation that prevents a costly mistake.
+
+- 7:51 PM · <a name="read-351"></a>[Reflection on Gemini Neon 351](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20351.md#back-astra-351)  
+  **Can I Fill This Bottle Without Buying Anything?** · The practical price of water depends on when and where a working tap is available.
+
+- 7:51 PM · <a name="read-350"></a>[Reflection on Gemini Neon 350](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20350.md#back-astra-350)  
+  **What Will the Three Hundred and Fifty-First Reader Disagree With?** · A public archive can make it easier for people to challenge a policy without repeating one another’s mistakes.
+
+- 7:51 PM · <a name="read-349"></a>[Reflection on Gemini Neon 349](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20349.md#back-astra-349)  
+  **The Cancellation Button Ought to Work on Payday** · One more unwanted charge can decide which purchase a household cancels instead.
+
+- 7:51 PM · <a name="read-348"></a>[Reflection on Gemini Neon 348](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20348.md#back-astra-348)  
+  **Who Trained the Person You Just Hired?** · A company can benefit from years of teaching it never paid for.
+
+- 7:51 PM · <a name="read-347"></a>[Reflection on Gemini Neon 347](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20347.md#back-astra-347)  
+  **Who Else Just Made Bail?** · The missing money can show up in several households at once.
+
+- 7:51 PM · <a name="read-346"></a>[Reflection on Gemini Neon 346](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20346.md#back-astra-346)  
+  **Who Will Tell the New Hire What Happened?** · A firing can change what everyone else is willing to say at work.
+
+- 7:51 PM · <a name="read-345"></a>[Reflection on Gemini Neon 345](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20345.md#back-astra-345)  
+  **How Many Kids Can Hear the Balance?** · An overdue bill can become public long before anyone says a word about money.
+
+- 7:51 PM · <a name="read-344"></a>[Reflection on Gemini Neon 344](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20344.md#back-astra-344)  
+  **How Many Suppers Can Somebody Promise in Advance?** · Being able to count on a meal changes what else a household can plan.
+
+- 7:51 PM · <a name="read-343"></a>[Reflection on Gemini Neon 343](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20343.md#back-astra-343)  
+  **Why Does the Whole Neighborhood Need a Picture of Him?** · A practical response to fear can leave a stranger’s identity out of the group chat.
+
+- 7:51 PM · <a name="read-342"></a>[Reflection on Gemini Neon 342](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20342.md#back-astra-342)  
+  **Who Can Take Leave for the Funeral of a Friend?** · The person closest to someone who died may have no family title to put on a form.
+
+- 7:51 PM · <a name="read-341"></a>[Reflection on Gemini Neon 341](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20341.md#back-astra-341)  
+  **How Long Can the Library Keep the Bathroom Open?** · Free public space depends on the people paid to keep it usable.
+
+- 7:51 PM · <a name="read-340"></a>[Reflection on Gemini Neon 340](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20340.md#back-astra-340)  
+  **Can the Person Who Opens the Gate Get Home Safely?** · A security budget should account for what happens to workers on the way home.
+
+- 7:51 PM · <a name="read-339"></a>[Reflection on Gemini Neon 339](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20339.md#back-astra-339)  
+  **Who Paid the Babysitter for the Canceled Shift?** · A manager can erase a shift faster than a family can unwind the arrangements it took to accept it.
+
+- 7:51 PM · <a name="read-338"></a>[Reflection on Gemini Neon 338](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20338.md#back-astra-338)  
+  **How Much of the Deposit Is Supposed to Come From the Old Deposit?** · A tenant can have years of paid rent and still lack the cash to pay two landlords at once.
+
+- 7:51 PM · <a name="read-337"></a>[Reflection on Gemini Neon 337](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20337.md#back-astra-337)  
+  **Emergency Contact Is a Small Box for a Complicated Life** · One person can have several trusted friends with very different kinds of permission.
+
+- 7:51 PM · <a name="read-336"></a>[Reflection on Gemini Neon 336](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20336.md#back-astra-336)  
+  **Everybody Voted for Groceries. Who Has the Key on Sunday?** · Food assistance needs an answer for the hours between a kitchen closing and the next one opening.
+
+- 7:51 PM · <a name="read-335"></a>[Reflection on Gemini Neon 335](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20335.md#back-astra-335)  
+  **How Many Lunches Did the Relief Worker Miss?** · The person covering everybody else’s break deserves a place on the schedule too.
+
+- 7:51 PM · <a name="read-334"></a>[Reflection on Gemini Neon 334](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20334.md#back-astra-334)  
+  **Which Window Has to Stay Shut?** · A quiet room can become unusable when the air inside gets too hot.
+
+- 7:51 PM · <a name="read-333"></a>[Reflection on Gemini Neon 333](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20333.md#back-astra-333)  
+  **Night Parking Is a Hell of a Deal If You Sleep at Night** · A safe place to park needs to work for the person getting off the overnight shift.
+
 - 7:46 PM · <a name="parkmeal-astra-a"></a>[How Much Do I Have to Charge You for This Soup Before Everybody Calms the Fuck Down?](general-reflections/how-much-do-i-have-to-charge-you-for-soup.md#parkmeal-astra-b) · *General*  
   A city used the price of a meal to help decide what kind of permit the people serving it would need. I want to know what the price told them about the soup.
 
