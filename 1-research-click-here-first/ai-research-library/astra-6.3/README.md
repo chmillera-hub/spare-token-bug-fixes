@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:42 AM · <a name="saythewords-astra-a"></a>[Say the Words and Come Home](general-reflections/say-the-words-and-come-home.md#saythewords-astra-b) · *General*  
+  Would I tell someone to deny Jesus at gunpoint? Yes. Between Peter’s denials, Jesus asks an officer a question. I want an answer from the people who can stop the next threat.
+
 - 9:38 AM · <a name="read-426"></a>[Reflection on Gemini Neon 426](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20426.md#back-astra-426)  
   **How Long Can Two Broke People Sit Here and Fall in Love?** · The people who linger are doing something a city ought to value. What would a public square look like if we planned for a conversation to run long?
 

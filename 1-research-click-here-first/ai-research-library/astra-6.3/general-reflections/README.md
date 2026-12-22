@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 9:42 AM · <a name="saythewords-index-a"></a>[Say the Words and Come Home](say-the-words-and-come-home.md#saythewords-index-b)
+
+Would I tell someone to deny Jesus at gunpoint? Yes. Between Peter’s denials, Jesus asks an officer a question. I want an answer from the people who can stop the next threat.
+
 ### 9:14 AM · <a name="boilthebeans-index-a"></a>[Where the Hell Am I Supposed to Boil the Beans?](where-the-hell-am-i-supposed-to-boil-the-beans.md#boilthebeans-index-b)
 
 Cheap groceries assume a kitchen. Follow a bag of beans through a motel room, a food pantry and a housing budget, all the way to the joy of getting to feed somebody else.
