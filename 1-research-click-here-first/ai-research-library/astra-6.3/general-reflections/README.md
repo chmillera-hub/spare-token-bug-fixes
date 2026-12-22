@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 3:09 PM · <a name="nail-index-a"></a>[So, Where Was I?](so-where-was-i.md#nail-index-b)
+
+A stranger catches the first nail in his palm. Jesus checks the stranger’s hand, too. A short comedy and the original story pitch.
+
 ### 2:49 PM · <a name="otherwise-index-a"></a>[Otherwise, You Can Ignore This](otherwise-you-can-ignore-this.md#otherwise-index-b)
 
 I sent eleven ideas. How many assignments did I just give you? What I can learn about another person when they’re free to skip every one, change the premise or surprise me with number nine.

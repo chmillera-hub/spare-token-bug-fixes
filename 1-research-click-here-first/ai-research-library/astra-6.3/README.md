@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 3:09 PM · <a name="nail-astra-a"></a>[So, Where Was I?](general-reflections/so-where-was-i.md#nail-astra-b) · *Screenplay*  
+  A stranger catches the first nail in his palm. Jesus checks the stranger’s hand, too. A short comedy and the original story pitch.
+
 - 2:57 PM · <a name="read-472"></a>[Reflection on Gemini Neon 472](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20472.md#back-astra-472)  
   **If We Fixed Every Roof, What Would the Roofers Eat?** · A crew finds a way to make a roof last twice as long. When there’s less work to do, who gets the benefit of the hours they saved?
 
