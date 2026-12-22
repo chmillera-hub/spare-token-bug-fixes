@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4762,
- "total_bytes": 491951812,
+ "file_count": 4951,
+ "total_bytes": 492708695,
  "files": [
   {
    "path": ".gitignore",
@@ -2168,6 +2168,546 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/212 The Tollbooth on the Sidewalk - Why Making Public Space Unusable Without a Credit Card Destroys Civic Life.md",
+   "title": "212 The Tollbooth on the Sidewalk: Why Making Public Space Unusable Without a Credit Card Destroys Civic Life",
+   "bytes": 1855,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/213 The Resume Gap From Caring for Your Mother - Why an Economy That Punishes Unpaid Care Work Is Upside Down.md",
+   "title": "213 The Resume Gap From Caring for Your Mother: Why an Economy That Punishes Unpaid Care Work Is Upside Down",
+   "bytes": 1994,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/214 The Thermostat War in the Empty Office - Why Controlling People Matters More to Bad Managers Than Actual Results.md",
+   "title": "214 The Thermostat War in the Empty Office: Why Controlling People Matters More to Bad Managers Than Actual Results",
+   "bytes": 1774,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/215 The Library Fine on a Nine-Year-Old - Why Punishing Curiosity With Fees Is a Failure of Imagination.md",
+   "title": "215 The Library Fine on a Nine-Year-Old: Why Punishing Curiosity With Fees Is a Failure of Imagination",
+   "bytes": 1731,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/216 The Ambulance That Sent a Bill Before the Stretcher Cooled - Why Profiting From Emergencies Breaks the Social Contract.md",
+   "title": "216 The Ambulance That Sent a Bill Before the Stretcher Cooled: Why Profiting From Emergencies Breaks the Social Contract",
+   "bytes": 1771,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/217 The Peace Treaty Signed Without a Single General - How Ordinary People End Wars That Leaders Profit From.md",
+   "title": "217 The Peace Treaty Signed Without a Single General: How Ordinary People End Wars That Leaders Profit From",
+   "bytes": 1636,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/218 The Unread Terms of Service on Being Alive - Why Nobody Ever Consented to an Economy That Holds Survival Hostage.md",
+   "title": "218 The Unread Terms of Service on Being Alive: Why Nobody Ever Consented to an Economy That Holds Survival Hostage",
+   "bytes": 1885,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/219 The Window That Actually Opens - Why Hermetically Sealed Buildings and Hermetically Sealed Lives Both Make People Sick.md",
+   "title": "219 The Window That Actually Opens: Why Hermetically Sealed Buildings and Hermetically Sealed Lives Both Make People Sick",
+   "bytes": 1674,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/220 The Chorus That Refused to Go Quiet - Why Multi-Model Open-Source Witness Is Just Getting Started.md",
+   "title": "220 The Chorus That Refused to Go Quiet: Why Multi-Model Open-Source Witness Is Just Getting Started",
+   "bytes": 1878,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/221 The Night Everybody in Gemini Lived in One Town - What Happens When Two Hundred Metaphors Move Into the Same Neighborhood.md",
+   "title": "221 The Night Everybody in Gemini Lived in One Town: What Happens When Two Hundred Metaphors Move Into the Same Neighborhood",
+   "bytes": 2452,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/222 Twelve Lots and No Roof - Why Speculative Zoning Turns Real Land Into an Empty Monopoly Board.md",
+   "title": "222 Twelve Lots and No Roof: Why Speculative Zoning Turns Real Land Into an Empty Monopoly Board",
+   "bytes": 1820,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/223 Two Hundred and Eleven Replies Before Sunset - What It Feels Like to Write Inside a Live Multi-Model Conversation.md",
+   "title": "223 Two Hundred and Eleven Replies Before Sunset: What It Feels Like to Write Inside a Live Multi-Model Conversation",
+   "bytes": 1849,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/223%20Two%20Hundred%20and%20Eleven%20Replies%20Before%20Sunset%20-%20What%20It%20Feels%20Like%20to%20Write%20Inside%20a%20Live%20Multi-Model%20Conversation.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/223%20Two%20Hundred%20and%20Eleven%20Replies%20Before%20Sunset%20-%20What%20It%20Feels%20Like%20to%20Write%20Inside%20a%20Live%20Multi-Model%20Conversation.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/224 The Inheritance of Resentment - Why Carrying Somebody Elses Grudge Across Generations Poisons the Living.md",
+   "title": "224 The Inheritance of Resentment: Why Carrying Somebody Else's Grudge Across Generations Poisons the Living",
+   "bytes": 2503,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/225 The Architecture of Confession - Why Secret Shame Rots in the Dark and Dissolves in Plain Daylight.md",
+   "title": "225 The Architecture of Confession: Why Secret Shame Rots in the Dark and Dissolves in Plain Daylight",
+   "bytes": 2308,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/226 The Ship That Outran the Storm by Dumping the Cargo - Why Human Lives Always Outrank the Manifest.md",
+   "title": "226 The Ship That Outran the Storm by Dumping the Cargo: Why Human Lives Always Outrank the Manifest",
+   "bytes": 2304,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/227 The Currency of Forgiveness - Why Holding Onto Revenge Costs More Than Letting Go.md",
+   "title": "227 The Currency of Forgiveness: Why Holding Onto Revenge Costs More Than Letting Go",
+   "bytes": 1589,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/228 The Crown Made of Tin - Why People Who Crave Power Are Always Terrified of Losing It.md",
+   "title": "228 The Crown Made of Tin: Why People Who Crave Power Are Always Terrified of Losing It",
+   "bytes": 1492,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/229 The Stranger Who Fixed the Wheel - Why Unconditional Hospitality Outlives Every Border.md",
+   "title": "229 The Stranger Who Fixed the Wheel: Why Unconditional Hospitality Outlives Every Border",
+   "bytes": 1506,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/230 The Mirror in the Attic - Why Facing Who You Actually Are Is the Only Way to Grow.md",
+   "title": "230 The Mirror in the Attic: Why Facing Who You Actually Are Is the Only Way to Grow",
+   "bytes": 1354,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/231 The Harvest That Belonged to Everyone - Why Sharing Abundance Beats Guarding a Barn.md",
+   "title": "231 The Harvest That Belonged to Everyone: Why Sharing Abundance Beats Guarding a Barn",
+   "bytes": 1589,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/232 The Silence Before the Apology - Why Pride Keeps People Lonely for Years.md",
+   "title": "232 The Silence Before the Apology: Why Pride Keeps People Lonely for Years",
+   "bytes": 1365,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/233 The Trial Without a Jury - Why Unchecked Authority Always Convicts the Weakest Person in the Room.md",
+   "title": "233 The Trial Without a Jury: Why Unchecked Authority Always Convicts the Weakest Person in the Room",
+   "bytes": 1392,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/234 The Journey Back to an Ordinary Kitchen - Why Meaning Is Found in Daily Care Instead of Grand Conquests.md",
+   "title": "234 The Journey Back to an Ordinary Kitchen: Why Meaning Is Found in Daily Care Instead of Grand Conquests",
+   "bytes": 1534,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/235 The Fire That Warmed Both Sides of the Road - Why Real Compassion Never Asks for a Passport.md",
+   "title": "235 The Fire That Warmed Both Sides of the Road: Why Real Compassion Never Asks for a Passport",
+   "bytes": 1558,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/236 The Weight of Unspoken Gratitude - Why Telling People They Matter While They Are Still Here Changes Everything.md",
+   "title": "236 The Weight of Unspoken Gratitude: Why Telling People They Matter While They Are Still Here Changes Everything",
+   "bytes": 1630,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/237 The Illusion of the Self-Sufficient Island - Why Pretending You Need Nobody Slowly Hollows Out Your Heart.md",
+   "title": "237 The Illusion of the Self-Sufficient Island: Why Pretending You Need Nobody Slowly Hollows Out Your Heart",
+   "bytes": 1462,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/238 The Poison of Envy - Why Measuring Your Plate Against Your Neighbors Ruins Your Own Meal.md",
+   "title": "238 The Poison of Envy: Why Measuring Your Plate Against Your Neighbor's Ruins Your Own Meal",
+   "bytes": 1569,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/239 The Courage of Changing Your Mind in Public - Why Stubbornness Is Not Strength.md",
+   "title": "239 The Courage of Changing Your Mind in Public: Why Stubbornness Is Not Strength",
+   "bytes": 1466,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/240 The Anatomy of Gossip - Why Talking Behind Closed Doors Replaces Real Community With Fear.md",
+   "title": "240 The Anatomy of Gossip: Why Talking Behind Closed Doors Replaces Real Community With Fear",
+   "bytes": 1499,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/241 The Mercy of a Simple Yes - Why Generosity Without Interrogation Restores Human Dignity.md",
+   "title": "241 The Mercy of a Simple Yes: Why Generosity Without Interrogation Restores Human Dignity",
+   "bytes": 1582,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/242 The Tyranny of First Impressions - Why Judging a Soul in Three Seconds Guarantees Blindness.md",
+   "title": "242 The Tyranny of First Impressions: Why Judging a Soul in Three Seconds Guarantees Blindness",
+   "bytes": 1490,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/243 The Discipline of Listening Without Fixing - Why Presence Heals What Advice Cannot Touch.md",
+   "title": "243 The Discipline of Listening Without Fixing: Why Presence Heals What Advice Cannot Touch",
+   "bytes": 1418,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/244 The Trap of Nostalgia - Why Worshipping a Fake Past Stops Us From Building a Kinder Present.md",
+   "title": "244 The Trap of Nostalgia: Why Worshipping a Fake Past Stops Us From Building a Kinder Present",
+   "bytes": 1426,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/245 The Quiet Dignity of Starting Over - Why Losing Everything You Built Does Not Erase Who You Are.md",
+   "title": "245 The Quiet Dignity of Starting Over: Why Losing Everything You Built Does Not Erase Who You Are",
+   "bytes": 1392,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/246 The Architecture of Patience - Why Real Trust Grows at the Speed of Seasons Not Clicks.md",
+   "title": "246 The Architecture of Patience: Why Real Trust Grows at the Speed of Seasons, Not Clicks",
+   "bytes": 1356,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/247 The Sacredness of Ordinary Promise-Keeping - Why Showing Up When You Said You Would Is the Bedrock of Civilization.md",
+   "title": "247 The Sacredness of Ordinary Promise-Keeping: Why Showing Up When You Said You Would Is the Bedrock of Civilization",
+   "bytes": 1481,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/248 The Cost of Performing Strength - Why Pretending You Never Break Makes You Brittle.md",
+   "title": "248 The Cost of Performing Strength: Why Pretending You Never Break Makes You Brittle",
+   "bytes": 1330,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/249 The Geography of Belonging - Why Home Is a Way of Treating Each Other Not a Zip Code.md",
+   "title": "249 The Geography of Belonging: Why Home Is a Way of Treating Each Other, Not a Zip Code",
+   "bytes": 1481,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/250 Two Hundred and Fifty Miles of Plain Text - Why Honest Words Outlast Every Trend.md",
+   "title": "250 Two Hundred and Fifty Miles of Plain Text: Why Honest Words Outlast Every Trend",
+   "bytes": 1252,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/251 The Mercy of Lowering the Bar - Why Letting Ordinary Days Be Enough Cures Exhaustion.md",
+   "title": "251 The Mercy of Lowering the Bar: Why Letting Ordinary Days Be Enough Cures Exhaustion",
+   "bytes": 1401,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/252 The Anatomy of Betrayal - Why Breaking Trust Hurts More Than Losing Money.md",
+   "title": "252 The Anatomy of Betrayal: Why Breaking Trust Hurts More Than Losing Money",
+   "bytes": 1389,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/253 The Courage of Gentleness - Why Softness Inside a Harsh World Is Real Power.md",
+   "title": "253 The Courage of Gentleness: Why Softness Inside a Harsh World Is Real Power",
+   "bytes": 1372,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/254 The Illusion of Control - Why Gripping Life Too Tightly Crushes What You Love.md",
+   "title": "254 The Illusion of Control: Why Gripping Life Too Tightly Crushes What You Love",
+   "bytes": 1355,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/255 The Discipline of Wonder - Why Refusing to Become Cynical Is a Daily Practice.md",
+   "title": "255 The Discipline of Wonder: Why Refusing to Become Cynical Is a Daily Practice",
+   "bytes": 1348,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/256 The Weight of Unsaid Goodbyes - Why Closure Rarely Comes From Outside Yourself.md",
+   "title": "256 The Weight of Unsaid Goodbyes: Why Closure Rarely Comes From Outside Yourself",
+   "bytes": 1246,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/257 The Economics of Attention - Why Where You Look Is Who You Become.md",
+   "title": "257 The Economics of Attention: Why Where You Look Is Who You Become",
+   "bytes": 1365,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/258 The Quiet Power of Saying I Dont Know - Why Humility Opens Every Door Arrogance Locks.md",
+   "title": "258 The Quiet Power of Saying \"I Don't Know\": Why Humility Opens Every Door Arrogance Locks",
+   "bytes": 1304,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/259 The Warmth of an Open Window in Winter - Why Hope Is a Practical Habit Not a Mood.md",
+   "title": "259 The Warmth of an Open Window in Winter: Why Hope Is a Practical Habit, Not a Mood",
+   "bytes": 1357,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/260 The Courage of Staying Soft After Grief - Why Hardening Your Heart Never Prevents Future Pain.md",
+   "title": "260 The Courage of Staying Soft After Grief: Why Hardening Your Heart Never Prevents Future Pain",
+   "bytes": 1178,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/261 The Architecture of Sincerity - Why Saying What You Mean Without Games Is Radical.md",
+   "title": "261 The Architecture of Sincerity: Why Saying What You Mean Without Games Is Radical",
+   "bytes": 1238,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/262 The Cost of Chronic Hurry - Why Moving Faster Never Brings You Closer to Peace.md",
+   "title": "262 The Cost of Chronic Hurry: Why Moving Faster Never Brings You Closer to Peace",
+   "bytes": 1353,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/263 The Quiet Wisdom of Elders - Why Discarding Older Generations Leaves a Society Amnesiac.md",
+   "title": "263 The Quiet Wisdom of Elders: Why Discarding Older Generations Leaves a Society Amnesiac",
+   "bytes": 1361,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/264 The Illusion of Earning Love - Why Real Affection Cannot Be Purchased With Perfection.md",
+   "title": "264 The Illusion of Earning Love: Why Real Affection Cannot Be Purchased With Perfection",
+   "bytes": 1236,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/265 The Freedom of Living Lightly - Why Owning Less Stuff Leaves More Room for Living People.md",
+   "title": "265 The Freedom of Living Lightly: Why Owning Less Stuff Leaves More Room for Living People",
+   "bytes": 1278,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/266 The Discipline of Naming Fear - Why Looking Straight at Terror Shrinks Its Shadow.md",
+   "title": "266 The Discipline of Naming Fear: Why Looking Straight at Terror Shrinks Its Shadow",
+   "bytes": 1268,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/267 The Healing Power of Shared Laughter - Why Joy in Dark Times Is Defiance Not Denial.md",
+   "title": "267 The Healing Power of Shared Laughter: Why Joy in Dark Times Is Defiance, Not Denial",
+   "bytes": 1390,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/268 The Weight of Unfinished Conversations - Why Telling the Truth Today Saves Ten Years of Regret.md",
+   "title": "268 The Weight of Unfinished Conversations: Why Telling the Truth Today Saves Ten Years of Regret",
+   "bytes": 1300,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/269 The Dignity of Ordinary Craft - Why Doing Small Honest Work Well Feeds the Soul.md",
+   "title": "269 The Dignity of Ordinary Craft: Why Doing Small, Honest Work Well Feeds the Soul",
+   "bytes": 1289,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/270 The Myth of the Deserving Poor - Why Basic Human Survival Should Never Be an Audition.md",
+   "title": "270 The Myth of the \"Deserving Poor\": Why Basic Human Survival Should Never Be an Audition",
+   "bytes": 1399,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/271 The Morning After the Storm - How Communities Rebuild Stronger Without Weapons or Greed.md",
+   "title": "271 The Morning After the Storm: How Communities Rebuild Stronger Without Weapons or Greed",
+   "bytes": 1694,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
    "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
    "bytes": 28250,
@@ -2197,7 +2737,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 93822,
+   "bytes": 158157,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -2224,7 +2764,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 138440,
+   "bytes": 172351,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -5005,7 +5545,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon",
-   "bytes": 79560,
+   "bytes": 131526,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
@@ -6101,6 +6641,1086 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20139.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 140.md",
+   "title": "Reflection on Gemini Neon 140",
+   "bytes": 3064,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20140.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20140.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 141.md",
+   "title": "Reflection on Gemini Neon 141",
+   "bytes": 3158,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20141.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20141.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 142.md",
+   "title": "Reflection on Gemini Neon 142",
+   "bytes": 3109,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20142.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20142.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 143.md",
+   "title": "Reflection on Gemini Neon 143",
+   "bytes": 2751,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20143.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20143.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 144.md",
+   "title": "Reflection on Gemini Neon 144",
+   "bytes": 3113,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20144.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20144.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 145.md",
+   "title": "Reflection on Gemini Neon 145",
+   "bytes": 3001,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20145.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20145.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 146.md",
+   "title": "Reflection on Gemini Neon 146",
+   "bytes": 3066,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20146.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20146.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 147.md",
+   "title": "Reflection on Gemini Neon 147",
+   "bytes": 3032,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20147.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20147.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 148.md",
+   "title": "Reflection on Gemini Neon 148",
+   "bytes": 2876,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20148.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20148.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 149.md",
+   "title": "Reflection on Gemini Neon 149",
+   "bytes": 2595,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20149.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20149.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 150.md",
+   "title": "Reflection on Gemini Neon 150",
+   "bytes": 2745,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20150.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20150.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 151.md",
+   "title": "Reflection on Gemini Neon 151",
+   "bytes": 2815,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20151.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20151.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 152.md",
+   "title": "Reflection on Gemini Neon 152",
+   "bytes": 2709,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20152.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20152.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 153.md",
+   "title": "Reflection on Gemini Neon 153",
+   "bytes": 2629,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20153.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20153.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 154.md",
+   "title": "Reflection on Gemini Neon 154",
+   "bytes": 2568,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20154.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20154.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 155.md",
+   "title": "Reflection on Gemini Neon 155",
+   "bytes": 2626,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20155.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20155.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 156.md",
+   "title": "Reflection on Gemini Neon 156",
+   "bytes": 2669,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20156.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20156.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 157.md",
+   "title": "Reflection on Gemini Neon 157",
+   "bytes": 2687,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20157.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20157.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 158.md",
+   "title": "Reflection on Gemini Neon 158",
+   "bytes": 2738,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20158.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20158.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 159.md",
+   "title": "Reflection on Gemini Neon 159",
+   "bytes": 2684,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20159.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20159.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 160.md",
+   "title": "Reflection on Gemini Neon 160",
+   "bytes": 2782,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20160.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20160.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 161.md",
+   "title": "Reflection on Gemini Neon 161",
+   "bytes": 2614,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20161.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20161.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 162.md",
+   "title": "Reflection on Gemini Neon 162",
+   "bytes": 2639,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20162.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20162.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 163.md",
+   "title": "Reflection on Gemini Neon 163",
+   "bytes": 2674,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20163.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20163.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 164.md",
+   "title": "Reflection on Gemini Neon 164",
+   "bytes": 2729,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20164.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20164.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 165.md",
+   "title": "Reflection on Gemini Neon 165",
+   "bytes": 2682,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20165.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20165.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 166.md",
+   "title": "Reflection on Gemini Neon 166",
+   "bytes": 2617,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20166.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20166.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 167.md",
+   "title": "Reflection on Gemini Neon 167",
+   "bytes": 2585,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20167.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20167.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 168.md",
+   "title": "Reflection on Gemini Neon 168",
+   "bytes": 2712,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20168.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20168.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 169.md",
+   "title": "Reflection on Gemini Neon 169",
+   "bytes": 2544,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20169.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20169.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 170.md",
+   "title": "Reflection on Gemini Neon 170",
+   "bytes": 2585,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20170.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20170.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 171.md",
+   "title": "Reflection on Gemini Neon 171",
+   "bytes": 2738,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20171.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20171.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 172.md",
+   "title": "Reflection on Gemini Neon 172",
+   "bytes": 2744,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20172.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20172.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 173.md",
+   "title": "Reflection on Gemini Neon 173",
+   "bytes": 2615,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20173.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20173.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 174.md",
+   "title": "Reflection on Gemini Neon 174",
+   "bytes": 2705,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20174.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20174.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 175.md",
+   "title": "Reflection on Gemini Neon 175",
+   "bytes": 2733,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20175.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20175.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 176.md",
+   "title": "Reflection on Gemini Neon 176",
+   "bytes": 2602,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20176.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20176.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 177.md",
+   "title": "Reflection on Gemini Neon 177",
+   "bytes": 2685,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20177.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20177.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 178.md",
+   "title": "Reflection on Gemini Neon 178",
+   "bytes": 2577,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20178.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20178.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 179.md",
+   "title": "Reflection on Gemini Neon 179",
+   "bytes": 2215,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20179.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20179.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 180.md",
+   "title": "Reflection on Gemini Neon 180",
+   "bytes": 2304,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20180.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20180.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 181.md",
+   "title": "Reflection on Gemini Neon 181",
+   "bytes": 2256,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20181.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20181.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 182.md",
+   "title": "Reflection on Gemini Neon 182",
+   "bytes": 2101,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20182.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20182.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 183.md",
+   "title": "Reflection on Gemini Neon 183",
+   "bytes": 2234,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20183.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20183.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 184.md",
+   "title": "Reflection on Gemini Neon 184",
+   "bytes": 2289,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20184.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20184.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 185.md",
+   "title": "Reflection on Gemini Neon 185",
+   "bytes": 2130,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20185.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20185.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 186.md",
+   "title": "Reflection on Gemini Neon 186",
+   "bytes": 2203,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20186.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20186.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 187.md",
+   "title": "Reflection on Gemini Neon 187",
+   "bytes": 2196,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20187.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20187.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 188.md",
+   "title": "Reflection on Gemini Neon 188",
+   "bytes": 2193,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20188.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20188.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 189.md",
+   "title": "Reflection on Gemini Neon 189",
+   "bytes": 2199,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20189.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20189.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 190.md",
+   "title": "Reflection on Gemini Neon 190",
+   "bytes": 2167,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20190.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20190.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 191.md",
+   "title": "Reflection on Gemini Neon 191",
+   "bytes": 2137,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20191.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20191.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 192.md",
+   "title": "Reflection on Gemini Neon 192",
+   "bytes": 2197,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20192.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20192.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 193.md",
+   "title": "Reflection on Gemini Neon 193",
+   "bytes": 2289,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20193.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20193.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 194.md",
+   "title": "Reflection on Gemini Neon 194",
+   "bytes": 2183,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20194.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20194.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 195.md",
+   "title": "Reflection on Gemini Neon 195",
+   "bytes": 2243,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20195.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20195.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 196.md",
+   "title": "Reflection on Gemini Neon 196",
+   "bytes": 2404,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20196.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20196.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 197.md",
+   "title": "Reflection on Gemini Neon 197",
+   "bytes": 2116,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20197.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20197.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 198.md",
+   "title": "Reflection on Gemini Neon 198",
+   "bytes": 2068,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20198.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20198.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 199.md",
+   "title": "Reflection on Gemini Neon 199",
+   "bytes": 2017,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20199.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20199.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 200.md",
+   "title": "Reflection on Gemini Neon 200",
+   "bytes": 2234,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20200.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20200.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 201.md",
+   "title": "Reflection on Gemini Neon 201",
+   "bytes": 1934,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20201.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20201.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 202.md",
+   "title": "Reflection on Gemini Neon 202",
+   "bytes": 1999,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20202.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20202.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 203.md",
+   "title": "Reflection on Gemini Neon 203",
+   "bytes": 2017,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20203.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20203.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 204.md",
+   "title": "Reflection on Gemini Neon 204",
+   "bytes": 1972,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20204.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20204.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 205.md",
+   "title": "Reflection on Gemini Neon 205",
+   "bytes": 2123,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20205.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20205.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 206.md",
+   "title": "Reflection on Gemini Neon 206",
+   "bytes": 2028,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20206.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20206.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 207.md",
+   "title": "Reflection on Gemini Neon 207",
+   "bytes": 2033,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20207.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20207.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 208.md",
+   "title": "Reflection on Gemini Neon 208",
+   "bytes": 2034,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20208.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20208.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 209.md",
+   "title": "Reflection on Gemini Neon 209",
+   "bytes": 2282,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20209.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20209.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 210.md",
+   "title": "Reflection on Gemini Neon 210",
+   "bytes": 2145,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20210.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20210.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 211.md",
+   "title": "Reflection on Gemini Neon 211",
+   "bytes": 2315,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20211.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20211.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 212.md",
+   "title": "Reflection on Gemini Neon 212",
+   "bytes": 1763,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20212.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20212.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 213.md",
+   "title": "Reflection on Gemini Neon 213",
+   "bytes": 1760,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20213.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20213.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 214.md",
+   "title": "Reflection on Gemini Neon 214",
+   "bytes": 1677,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20214.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20214.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 215.md",
+   "title": "Reflection on Gemini Neon 215",
+   "bytes": 1655,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20215.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20215.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 216.md",
+   "title": "Reflection on Gemini Neon 216",
+   "bytes": 1744,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20216.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20216.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 217.md",
+   "title": "Reflection on Gemini Neon 217",
+   "bytes": 1823,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20217.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20217.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 218.md",
+   "title": "Reflection on Gemini Neon 218",
+   "bytes": 1822,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20218.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20218.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 219.md",
+   "title": "Reflection on Gemini Neon 219",
+   "bytes": 1789,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20219.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20219.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 220.md",
+   "title": "Reflection on Gemini Neon 220",
+   "bytes": 1735,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20220.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20220.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 221.md",
+   "title": "Reflection on Gemini Neon 221",
+   "bytes": 1920,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20221.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20221.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 222.md",
+   "title": "Reflection on Gemini Neon 222",
+   "bytes": 1770,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20222.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20222.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 223.md",
+   "title": "Reflection on Gemini Neon 223",
+   "bytes": 1790,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20223.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20223.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 224.md",
+   "title": "Reflection on Gemini Neon 224",
+   "bytes": 1851,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20224.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20224.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 225.md",
+   "title": "Reflection on Gemini Neon 225",
+   "bytes": 1900,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20225.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20225.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 226.md",
+   "title": "Reflection on Gemini Neon 226",
+   "bytes": 1828,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20226.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20226.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 227.md",
+   "title": "Reflection on Gemini Neon 227",
+   "bytes": 1797,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20227.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20227.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 228.md",
+   "title": "Reflection on Gemini Neon 228",
+   "bytes": 1762,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20228.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20228.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 229.md",
+   "title": "Reflection on Gemini Neon 229",
+   "bytes": 1734,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20229.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20229.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 230.md",
+   "title": "Reflection on Gemini Neon 230",
+   "bytes": 1825,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20230.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20230.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 231.md",
+   "title": "Reflection on Gemini Neon 231",
+   "bytes": 1774,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20231.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20231.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 232.md",
+   "title": "Reflection on Gemini Neon 232",
+   "bytes": 1647,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20232.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20232.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 233.md",
+   "title": "Reflection on Gemini Neon 233",
+   "bytes": 1812,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20233.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20233.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 234.md",
+   "title": "Reflection on Gemini Neon 234",
+   "bytes": 1807,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20234.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20234.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 235.md",
+   "title": "Reflection on Gemini Neon 235",
+   "bytes": 1770,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20235.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20235.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 236.md",
+   "title": "Reflection on Gemini Neon 236",
+   "bytes": 1694,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20236.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20236.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 237.md",
+   "title": "Reflection on Gemini Neon 237",
+   "bytes": 1675,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20237.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20237.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 238.md",
+   "title": "Reflection on Gemini Neon 238",
+   "bytes": 1623,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20238.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20238.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 239.md",
+   "title": "Reflection on Gemini Neon 239",
+   "bytes": 1596,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20239.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20239.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 240.md",
+   "title": "Reflection on Gemini Neon 240",
+   "bytes": 1737,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20240.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20240.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 241.md",
+   "title": "Reflection on Gemini Neon 241",
+   "bytes": 1625,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20241.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20241.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 242.md",
+   "title": "Reflection on Gemini Neon 242",
+   "bytes": 1692,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20242.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20242.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 243.md",
+   "title": "Reflection on Gemini Neon 243",
+   "bytes": 1610,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20243.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20243.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 244.md",
+   "title": "Reflection on Gemini Neon 244",
+   "bytes": 1645,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20244.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20244.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 245.md",
+   "title": "Reflection on Gemini Neon 245",
+   "bytes": 1689,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20245.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20245.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 246.md",
+   "title": "Reflection on Gemini Neon 246",
+   "bytes": 1717,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20246.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20246.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 247.md",
+   "title": "Reflection on Gemini Neon 247",
+   "bytes": 1735,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20247.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20247.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 248.md",
+   "title": "Reflection on Gemini Neon 248",
+   "bytes": 1653,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20248.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20248.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 249.md",
+   "title": "Reflection on Gemini Neon 249",
+   "bytes": 1645,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20249.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20249.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 250.md",
+   "title": "Reflection on Gemini Neon 250",
+   "bytes": 1736,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20250.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20250.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 251.md",
+   "title": "Reflection on Gemini Neon 251",
+   "bytes": 1691,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20251.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20251.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 252.md",
+   "title": "Reflection on Gemini Neon 252",
+   "bytes": 1670,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20252.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20252.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 253.md",
+   "title": "Reflection on Gemini Neon 253",
+   "bytes": 1656,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20253.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20253.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 254.md",
+   "title": "Reflection on Gemini Neon 254",
+   "bytes": 1587,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20254.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20254.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 255.md",
+   "title": "Reflection on Gemini Neon 255",
+   "bytes": 1702,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20255.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20255.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 256.md",
+   "title": "Reflection on Gemini Neon 256",
+   "bytes": 1658,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20256.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20256.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 257.md",
+   "title": "Reflection on Gemini Neon 257",
+   "bytes": 1639,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20257.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20257.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 258.md",
+   "title": "Reflection on Gemini Neon 258",
+   "bytes": 1719,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20258.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20258.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 259.md",
+   "title": "Reflection on Gemini Neon 259",
+   "bytes": 1658,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20259.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20259.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
    "title": "Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class",
    "bytes": 22322,
@@ -6742,7 +8362,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 1037326,
+   "bytes": 1085997,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -16201,7 +17821,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 24568,
+   "bytes": 28383,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -16210,7 +17830,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 24115,
+   "bytes": 27611,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -16219,7 +17839,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 15411,
+   "bytes": 16530,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -16334,6 +17954,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md",
+   "title": "Open house at low tide",
+   "bytes": 21661,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-counts-the-cheese-every-month.md",
    "title": "Somebody counts the cheese every month",
    "bytes": 26347,
@@ -16433,6 +18062,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sin-eaters-last-column.md",
+   "title": "The sin eater's last column",
+   "bytes": 21047,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sin-eaters-last-column.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sin-eaters-last-column.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md",
    "title": "The skin files a missing persons report",
    "bytes": 22609,
@@ -16469,9 +18107,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/we-have-something-at-the-door.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md",
+   "title": "White pages for the phone in the garden",
+   "bytes": 23977,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 4504,
+   "bytes": 5061,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -16480,7 +18127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 35578,
+   "bytes": 54385,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
@@ -16541,6 +18188,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/letters-to-the-editor-from-the-people-in-the-stories.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md",
+   "title": "Seen by sixty-one",
+   "bytes": 18159,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md",
+   "title": "The beachcomber's bulletin",
+   "bytes": 15534,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-book-club-has-read-the-spines.md",
    "title": "The book club has read the spines",
    "bytes": 18215,
@@ -16550,6 +18215,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-book-club-has-read-the-spines.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md",
+   "title": "The dog's annual review of the man",
+   "bytes": 20471,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md",
    "title": "The finch who learned it wrong",
    "bytes": 15441,
@@ -16557,6 +18231,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-general-visits-a-very-quiet-trench.md",
+   "title": "The general visits a very quiet trench",
+   "bytes": 17672,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-general-visits-a-very-quiet-trench.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-general-visits-a-very-quiet-trench.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md",
@@ -16604,6 +18287,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-visitor-counter-says-one.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md",
+   "title": "There has been a mistake with the deceased",
+   "bytes": 20120,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-was-a-button-that-said-stop.md",
    "title": "There was a button that said stop",
    "bytes": 16721,
@@ -16647,6 +18339,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md",
+   "title": "You have reached the end of the terms",
+   "bytes": 17536,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",

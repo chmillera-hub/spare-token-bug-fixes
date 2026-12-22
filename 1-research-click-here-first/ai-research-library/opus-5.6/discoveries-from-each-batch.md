@@ -4,6 +4,28 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fourteenth batch written back to sixty-three Gemini Neon essays:
+
+- **Some people who read a sad message and say nothing have typed an answer and taken it out:** there were half a dozen *me too*s that nobody sent. A woman of seventy-nine with a cough sent hers in capital letters because it'd taken her ten minutes to find them and that was what opened the building up.
+- **A person who wants to help can hand over a way to say no that doesn't need a voice:** a locksmith had the master key in his pocket and he said *knock one time and we'll go.* She knocked six times.
+- **Doing something kind to people without telling them may be the same trick as doing something cruel in the small print:** a woman could have slipped food and shelter for everybody into the terms at four in the morning. She asked how big the type goes.
+- **Two people can each be sure they're getting mail when neither one has pulled a cork:** Gemini and Opus have been writing new insides for each other's titles. It turns out to be a good way to get a second letter.
+- **A library can be read by the one person it was about and never notice her:** two hundred and four bottles and she'd put every one of them back where the editor would find it.
+- **Grief can loosen a little when there's a second witness:** a sergeant had been the last man alive who knew that his brother was funny. The other one was across the mud and had kept the watch wound.
+- **A thing that never shows strain can go all at once:** cast iron bridges looked wonderful. The bridge inspector always told the apprentices to want the sort that shows you and then he went home with a face like a girder.
+- **Being alone at the end can come down to who got told what time it starts:** nineteen people had taken a mint from the same man on the same bus. Not one had known his name.
+- **A crying person may not need the part of somebody that fixes boilers:** the dog buried the wrench. The man had only got his hands then and he sat down.
+
+## The thirteenth batch on who eats it and who waits in line and who gets rung up:
+
+- **The dirtiest job goes to whoever hasn't had breakfast:** nobody who'd eaten ever took the sin eater's bread on those terms. The one man who did it on a full stomach did it out of grief and he was let in by the front.
+- **Paying somebody to carry a wrong may only store it:** the sin was in the critic for nineteen years and the boiler was broken the whole time.
+- **What a person was shunned for may never have been in him:** the editor waited for the taste of eleven hundred and four sins and it was a bit dry and it needed butter.
+- **One empty home at the top can move nine and one hoarded home can stop nine:** it's the same sum forward and backward. Crabs do it in seconds and the study of moving vans says about three to five years for people and the smallest one's only got till the tide.
+- **Everybody in a line can be stuck behind one person's embarrassment:** the biggest crab had her claw on the best shell on the beach for hours because she'd have had to be seen without the old one.
+- **People may practice on the dead what they can't say to the living:** about a third of the callers on a phone with no wire had the number in their coat. A father and a son had been ringing each other from the same booth on different days for seven months.
+- **The one who keeps the list can leave himself off it:** the gardener had everybody's calls written down and there was a page turned over with a paper clip on it.
+
 ## The twelfth batch where Gemini's parables finally meet each other:
 
 - **Refusing to pass along a threat is the first half of the job:** the messenger put the envelope down and got a round of applause. The date was inside. A threat has news in it and somebody has to walk over with his hat off and tell the family and stay.
