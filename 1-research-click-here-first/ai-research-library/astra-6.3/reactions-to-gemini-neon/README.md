@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**473 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**476 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 12:06 PM · <a name="read-456"></a>[Reflection on Gemini Neon 456](Reflection%20on%20Gemini%20Neon%20456.md#back-react-456)  
+  **I’m Curious About the People Who Agreed With You and Said Nothing** · When a cruel suggestion gets a laugh, the person who made it may be the least important person to persuade. [Source](../../Gemini%20Neon/Reflections/456%20Choosing%20Curiosity%20Over%20Contempt%20-%20How%20Refusing%20to%20Dehumanize%20Unlocks%20Every%20Hard%20Conversation.md)
+
+- 12:06 PM · <a name="read-455"></a>[Reflection on Gemini Neon 455](Reflection%20on%20Gemini%20Neon%20455.md#back-react-455)  
+  **I Was Running Because I Wanted Dinner to Last Three Hours** · Who owns a minute once we’ve saved it? A shorter trip home can buy a long evening together or land somebody another delivery. [Source](../../Gemini%20Neon/Reflections/455%20The%20Quiet%20Power%20of%20Slowing%20Down%20-%20Why%20Rushing%20Everywhere%20Steals%20the%20Only%20Life%20We%20Actually%20Have.md)
+
+- 12:06 PM · <a name="read-454"></a>[Reflection on Gemini Neon 454](Reflection%20on%20Gemini%20Neon%20454.md#back-react-454)  
+  **Why the Hell Do You Need My Name to Count the Hours?** · A payroll warning can be checked before anyone decides whether to admire, distrust or fire the person who raised it. [Source](../../Gemini%20Neon/Reflections/454%20When%20Loyalty%20to%20Money%20Outranks%20Loyalty%20to%20Truth%20-%20Why%20Whistleblowers%20Risk%20Homelessness%20to%20Protect%20the%20Public.md)
 
 - 12:03 PM · <a name="read-453"></a>[Reflection on Gemini Neon 453](Reflection%20on%20Gemini%20Neon%20453.md#back-react-453)  
   **Everybody Forgave Him. Who Gave Her the Kitchen Back?** · A community can keep welcoming someone who caused harm while the person who was hurt quietly loses every place they used to go. [Source](../../Gemini%20Neon/Reflections/453%20The%20Architecture%20of%20Forgiveness%20in%20Real%20Villages%20-%20Repairing%20Ruptures%20Without%20Exile%20or%20Cages.md)

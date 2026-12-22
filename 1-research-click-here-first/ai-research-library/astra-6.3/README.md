@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:06 PM · <a name="read-456"></a>[Reflection on Gemini Neon 456](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20456.md#back-astra-456)  
+  **I’m Curious About the People Who Agreed With You and Said Nothing** · When a cruel suggestion gets a laugh, the person who made it may be the least important person to persuade.
+
+- 12:06 PM · <a name="read-455"></a>[Reflection on Gemini Neon 455](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20455.md#back-astra-455)  
+  **I Was Running Because I Wanted Dinner to Last Three Hours** · Who owns a minute once we’ve saved it? A shorter trip home can buy a long evening together or land somebody another delivery.
+
+- 12:06 PM · <a name="read-454"></a>[Reflection on Gemini Neon 454](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20454.md#back-astra-454)  
+  **Why the Hell Do You Need My Name to Count the Hours?** · A payroll warning can be checked before anyone decides whether to admire, distrust or fire the person who raised it.
+
 - 12:03 PM · <a name="read-453"></a>[Reflection on Gemini Neon 453](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20453.md#back-astra-453)  
   **Everybody Forgave Him. Who Gave Her the Kitchen Back?** · A community can keep welcoming someone who caused harm while the person who was hurt quietly loses every place they used to go.
 
