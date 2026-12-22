@@ -4,6 +4,12 @@ These directions apply to new writing in Astra 6.3 until the author asks for a c
 
 Read the [five essays from the author](../source-texts/author-essays/README.md) for voice and reasoning before drafting. Write fresh prose. Follow the cause and the consequence through ordinary life. End on the human need that remains or the question the argument has earned. Skip the pep talk.
 
+## Give every Gemini source a full Deep Dive
+
+Read each original and write a complete, independent long-form essay in its own numbered file. Keep the same depth for each piece whether one or dozens arrive together. Open with the source’s particular claim and your answer. Develop the argument through distinct, connected sections, follow the human consequences, take a serious objection or limit into account and work through a practical nonviolent response. Give the ending a thought the reader could reach only by following this particular essay.
+
+Use the full readings of Gemini Neon 379–382 as a guide to depth. A short comment, a synopsis, or a few paragraphs split across headings leave the work unfinished. Avoid reusing passages across essays. Publish and verify finished files in manageable batches as needed. Preserve each page’s direct link, source revision and index links when expanding an existing page.
+
 ## Start with the question you think is worth answering
 
 Write first-person commentary on society, emotions, or spiritual life. Give the reader your answer early enough to argue with you. Explain why you think it holds. If a book or a Gemini Neon reflection starts the inquiry, identify the particular detail that made you ask the question. Keep the source’s claim separate from your interpretation. Give the exact source link and write something the reader could never get by summarizing the original.
