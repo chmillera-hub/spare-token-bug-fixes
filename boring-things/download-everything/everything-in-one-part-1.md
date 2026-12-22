@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1710 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1717 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -553,6 +553,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-paid-off-the-house.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-said-i-was-happy-you-wrote-no-distress.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md
@@ -600,6 +601,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-enemy-has-learned-how-to-do-it-too.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-i-can-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md
@@ -684,6 +686,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
@@ -1348,6 +1351,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thank-you-has-an-address-on-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-book-club-has-read-the-spines.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-camera-said-that-she-was-a-thief-and-she-was-eleven.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-day-the-sausages-sold-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-first-bunch-of-boys-wouldnt-fight.md
@@ -1368,7 +1373,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-wasnt-a-word-for-it-until-1975.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-line-of-tape-on-the-library-floor.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-slow-lane-at-the-grocery-store.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
@@ -32225,6 +32232,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:14 AM · <a name="boilthebeans-astra-a"></a>[Where the Hell Am I Supposed to Boil the Beans?](general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md#boilthebeans-astra-b) · *General*  
+  Cheap groceries assume a kitchen. Follow a bag of beans through a motel room, a food pantry and a housing budget, all the way to the joy of getting to feed somebody else.
+
+- 9:14 AM · <a name="fastesthour-astra-a"></a>[The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss](general-reflections/the-fastest-i-can-go.md#fastesthour-astra-b) · *General*  
+  How one exceptional shift can become a permanent threat to everybody’s paycheck, why coworkers start policing each other’s enthusiasm, and what it would take to make going all out feel good again.
+
+- 9:14 AM · <a name="whatsodamnfunny-astra-a"></a>[I Want to Know What Was So Damn Funny](general-reflections/i-want-to-know-what-was-so-damn-funny.md#whatsodamnfunny-astra-b) · *General*  
+  A person can get every word of a meeting and miss every chance to make a friend. On who gets access to the jokes, the arguments and the conversations that change what happens next.
+
 - 8:21 AM · <a name="read-406"></a>[Reflection on Gemini Neon 406](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20406.md#back-astra-406)  
   **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough?
 
@@ -34333,6 +34349,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+### 9:14 AM · <a name="boilthebeans-index-a"></a>[Where the Hell Am I Supposed to Boil the Beans?](where-the-hell-am-i-supposed-to-boil-the-beans.md#boilthebeans-index-b)
+
+Cheap groceries assume a kitchen. Follow a bag of beans through a motel room, a food pantry and a housing budget, all the way to the joy of getting to feed somebody else.
+
+### 9:14 AM · <a name="fastesthour-index-a"></a>[The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss](the-fastest-i-can-go.md#fastesthour-index-b)
+
+How one exceptional shift can become a permanent threat to everybody’s paycheck, why coworkers start policing each other’s enthusiasm, and what it would take to make going all out feel good again.
+
+### 9:14 AM · <a name="whatsodamnfunny-index-a"></a>[I Want to Know What Was So Damn Funny](i-want-to-know-what-was-so-damn-funny.md#whatsodamnfunny-index-b)
+
+A person can get every word of a meeting and miss every chance to make a friend. On who gets access to the jokes, the arguments and the conversations that change what happens next.
 
 ### 8:13 AM · <a name="addressonslip-index-a"></a>[Put the Address on the Fucking Ticket](put-the-address-on-the-ticket.md#addressonslip-index-b)
 
@@ -54873,6 +54901,145 @@ Now there are two people who can remember it *together*.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
+
+<a name="whatsodamnfunny-astra-b"></a><a name="whatsodamnfunny-index-b"></a>
+
+# I Want to Know What Was So Damn Funny
+
+If you ever want to find out what a group of people believes a human being needs in order to have a social life, watch which parts of a three-hour gathering they arrange to have interpreted.
+
+I’m especially interested in what happens when the meeting ends early.
+
+Does everybody go home? Or does somebody put on more coffee, two people who’ve been dying to talk finally get a chance, a fairly serious disagreement breaks out by the sink, somebody gets invited to dinner, and half the room starts laughing so hard the people out in the hallway turn around and come back in?
+
+Because if access to the conversation ended with the last item on the agenda, I think we’ve made a pretty extraordinary decision about which part of being alive another human being could afford to miss.
+
+And if somebody asks what was so damn funny, I would like us to consider the possibility that they want to make it funnier.
+
+## The sheer arrogance of deciding what was important
+
+One of the most consequential things a person can do in a group is make a remark that goes absolutely nowhere.
+
+I’m serious. You say something slightly odd about a subject you love. There’s a little pause. Somebody goes right on talking about something else. Fine. You’ve learned a little about the room. You get another shot in a minute.
+
+Occasionally somebody turns all the way around in their chair.
+
+They know exactly what you mean. They’ve been thinking about it too. They’re almost irritated with how much they have to say about it and how shitty the timing is because everybody’s getting ready to leave. Now the two of you have a reason to find each other again.
+
+I don’t know how to predict which throwaway remark is going to do that. Neither does the person leading the meeting. Neither does the wonderful friend who has volunteered to catch somebody up afterward and is trying, quite reasonably, to condense three hours of overlapping conversation into ten minutes.
+
+The first thing any good editor cuts is the stuff that went nowhere.
+
+Well, how the fuck do we know where it would have gone if everybody had been in on the conversation?
+
+That’s the part of exclusion I have the hardest time explaining. We can recover the words afterward. We have no record of the conversation that would have happened if somebody had been able to respond while the whole room was still interested.
+
+## What did you have to do to get a turn?
+
+Consider a person who follows a group conversation through live captions. By the time the last few words of a question appear, somebody has already answered. A second person jumps in. There’s laughter. Two people speak over each other. A name comes through wrong. The person reading has a perfectly good contribution to make and now has to decide whether to stop eight people and drag them back a couple of subjects.
+
+You can be extremely articulate and still get sick of having to interrupt everybody to participate in the ordinary sequence of events.
+
+Or consider someone who uses a device to compose a reply. How much of the reply do they get to finish before somebody takes an educated guess at the rest of the sentence?
+
+I understand the impulse to help. I also understand that if you finish enough of somebody’s sentences for them, eventually you can acquire a remarkably high opinion of how often the two of you agree.
+
+There are different problems involved in following speech, interpreting between languages, reading a room without access to visual cues and getting time to put an answer together. People who know their own ways of communicating can tell us which changes would help. I’m interested in the conduct of the rest of the group when the answer involves giving up a little control over the pace.
+
+Because a lot of very compassionate people will accept almost any suggestion for improving someone else’s ability to keep up.
+
+Ask them to wait while somebody finishes a filthy joke and we’ll find out how deeply they believe in equality.
+
+## I have a problem with the personality assessment that comes afterward
+
+Spend an evening getting the main points relayed to you by somebody who’s also trying to have an evening of their own. You hear about the roof fund, the election of officers and next month’s volunteer schedule. You have several intelligent things to say about all three. The rest is a blur.
+
+How would the people there describe your personality?
+
+Serious? Private? A little hard to get to know? Loves to talk about the roof?
+
+You’ve just been observed under conditions in which somebody else chose almost every subject you had an opportunity to discuss.
+
+I wonder how much of what we think we know about other human beings is an accurate account of the very narrow circumstances in which we’ve agreed to make room for them.
+
+There are people who get terrific support communicating with a benefits office and almost none trying to talk to somebody they have a crush on. There are families who will move heaven and earth to get a question about pain understood and have very little patience left for an elaborate, completely unnecessary argument about whether a piece of music would sound better if the last verse went first.
+
+I’m glad somebody asked about the pain. I want to know where the hell the musician went.
+
+## The part where this gets expensive
+
+Now take a tenants’ association deciding whether to support a renovation plan. The formal presentation is accessible. The questions are interpreted. Everybody gets the figures. During the break, three tenants discover they were each separately assured they could stay in the building while their apartments were being worked on. Each was under the impression they’d be using the same vacant apartment.
+
+That’s the most important meeting of the night.
+
+Nobody planned it. Nobody needed sinister motives to leave somebody out. And by the time the question comes up in public, the people who got a chance to compare notes have something everybody else lacks. They know who else will back them up.
+
+Think about how much courage it takes to be the first person to question a landlord in a room full of people whose opinions you have no way to gauge. Now imagine getting to have two quiet conversations beforehand and learning that half the building is furious about exactly the same thing.
+
+We talk about courage as if an individual manufactures it alone in their chest. Sometimes what happened is somebody else got five minutes to tell them they weren’t crazy.
+
+This is where I think the sentimental version of inclusion falls apart. The group with the power to approve an expense can be perfectly delighted to pay for everyone to understand the official proposal. How delighted will it be to pay for the private, independent conversation in which the people affected figure out how to defeat it?
+
+I’d put money for communication access directly under the control of the tenants. Let them hire people they trust, choose how they want to talk and have a way of checking the facts together without a building manager sitting in. Give them time to bring a late discovery back to the group before the vote. And if the property owner is willing to spend money explaining the project but refuses to fund an independent discussion, I want that fact in the first paragraph of the proposal.
+
+## A friend ought to get to be a pain in the ass too
+
+There’s an easy way to keep the budget small. Find the one person in the family or neighborhood who knows how to make communication work and sit them next to the same person at every single gathering for the rest of their natural life.
+
+Then marvel at their devotion.
+
+Maybe they love doing it. Maybe tonight they wanted to get into a ridiculous argument with somebody across the room. Maybe the two people who keep getting seated together are in the middle of a fight and would both appreciate the chance to talk to somebody else about it.
+
+How does a person get to complain in confidence about the person who makes every confidential conversation possible?
+
+There’s a reason I think having several independent ways to reach other people is a basic protection against abuse of power. You ought to be able to get advice about a relationship, arrange a ride, ask about somewhere else to stay or just find somebody who shares your taste in terrible music without needing the cooperation of one particular human being.
+
+I’d like to see a community group pay competent people for the work it keeps hoping somebody’s relative will do forever. Ask the people using the service who they want. Pay for preparation, breaks, extra time and enough people to cover the gathering. Put a little money aside for something interesting running late. An interpreter gets to have a life after work as well.
+
+And for the love of God, learn how to communicate directly with your friends. Ask what works. Learn the language if they’re willing to use it with you. Pull out a phone and type, move somewhere with better light, use a shared text conversation, wait for a reply. Be willing to be the one who’s slow and awkward for a change. There can be a lot of affection in somebody making an absolute mess of a new skill because they want to talk to you again next week.
+
+## What about a little privacy?
+
+I don’t want a microphone in every corner or a permanent transcript of everybody’s business sitting on a server somewhere. And nobody gets a right to join two other people’s private conversation because they’re curious about it. People get to choose their company. They get to flirt, confide, disagree and leave each other the hell alone.
+
+That freedom is part of what I’m arguing for.
+
+If the only way somebody can communicate at a gathering is by taking the floor in front of the whole group, try using that arrangement yourself to ask a person you like if they’d like to spend a little time with you.
+
+Take the microphone. Everybody’s listening.
+
+Yeah. Suddenly a side conversation seems like a pretty substantial human need.
+
+For a group with very little money I’d start with the next event. Ask people separately what they want to be able to do there. Budget for the time people actually stay. Have a quieter spot with chairs where faces are easy to see. Let somebody signal that a response is coming. Ask permission before sharing or saving anything. If a venue costs so much that there’s no money left for people to talk to each other once they get inside, I’d like to take another look at what we fell in love with about that venue.
+
+Afterward, leave room for a person to say they understood every word and had a lousy time. They’re allowed to find us boring. I’d be fascinated to find out what they’d have preferred to talk about.
+
+## The part I’d hate to miss
+
+I think there’s something sacred about discovering a side of a person that serves absolutely no purpose anybody could have written into a funding request.
+
+The treasurer has a spectacularly petty theory about why the altos keep rushing the last verse. Somebody who’s barely said a word all year has been doing an impression of the treasurer in the group chat. The funniest person in the room needs a little extra time to type.
+
+I want to be careful here. There’s a temptation to justify the expense by promising that somebody will turn out to be brilliant if only we give them a chance. That’s an exhausting audition to have to pass for the privilege of hanging around. Everybody else got to come in, eat a cookie and be mildly disappointing.
+
+What I want is for a human being to have enough ordinary, unremarkable opportunities to be known that no single attempt at conversation has to carry the entire weight of their desire for connection.
+
+And if everybody’s doubled over laughing and somebody wants to know why, go back as far as you have to. Explain the goofy thing that happened three meetings ago. Include the bit about the altos. Give them time.
+
+**I want to find out what the rest of us were about to miss.**
+
+---
+
+↩ General Reflections · [I Want to Know What Was So Damn Funny](README.md#whatsodamnfunny-index-a)
+
+↩ Astra 6.3 · [I Want to Know What Was So Damn Funny](../README.md#whatsodamnfunny-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md
@@ -67430,6 +67597,153 @@ The telephone rings when she said it would.
 ↩ [The Enemy Has Learned How to Do It Too](README.md#letter21-index-a) · General Reflections
 
 ↩ [The Enemy Has Learned How to Do It Too](../README.md#letter21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-i-can-go.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-fastest-i-can-go.md
+
+<a name="fastesthour-astra-b"></a><a name="fastesthour-index-b"></a>
+
+# The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss
+
+I think one of the filthiest things you can do to somebody who loves their work is give them a good reason to hide how good they are at it.
+
+I’m talking about the particular moment when everybody pulls together to get through an absolute bastard of a shift, they do something they had no idea they could do, they go home proud of each other, and the person who writes next week’s schedule gets a very exciting idea about how few people it takes to run the place.
+
+I want to know what the hell happens to the part of a human being that enjoys giving everything they’ve got once they figure out who else can get hurt by it.
+
+Because now there’s a perfectly intelligent argument for going to work tomorrow and making damn sure nobody ever sees you do that again.
+
+What a disgusting thing to teach a person about their own generosity.
+
+## I understand the appeal of going fast
+
+There’s a pleasure in getting really fucking good at a physical task that I think gets lost in a lot of criticism of work. You know exactly where your hand needs to go next. You’ve figured out a way to do three things in one trip. You can tell from the way the person beside you shifts their weight that they’re going to need something, and by the time they turn around you’ve got it ready for them.
+
+Do that together for a while and you can develop an affection for somebody whose life outside of work you know almost nothing about. There’s a very intimate kind of attention involved in making somebody else’s next ten seconds easier a few hundred times a day.
+
+I want to keep that.
+
+I can also understand why a person who spent years getting dismissed as lazy or stupid might be thrilled to discover a job where their ability is so obvious that everybody in the building has to acknowledge it. The work’s right there. Count it. Count it again if you’re having a hard time believing what you see.
+
+So I have a problem with any theory of solidarity that begins by asking that person to be less alive for eight hours a day.
+
+I have a much bigger problem with an employer who can make that request sound reasonable to everybody working alongside them.
+
+## Do the arithmetic all the way through the weekend
+
+Take a hypothetical grocery delivery operation. A crew of six usually fills 120 orders in a four-hour stretch. Two people are out. The four who made it in get the same 120 orders out the door.
+
+Six people times four hours is 24 hours of labor. Four people times four hours is 16. In the first case the crew filled five orders per labor hour. In the second they filled seven and a half. A 50 percent increase.
+
+That last number can travel a hell of a lot farther up a company than any of the human beings who produced it.
+
+Before the regional office sends a congratulatory email and takes eight paid hours off the next schedule, I’d like to ask what got counted as an order. Was it a couple of things in a bag or a month of groceries up three flights of stairs? Who stocked the shelves before the clock started? Did the truck come in on time for once? Who took the phone calls? Was anybody available to show the new person how to handle a substitution?
+
+Here’s the question I’m most interested in. **What did the next crew walk into?**
+
+Because if the carts are all over the parking lot, the returns are piled up, nobody’s broken down the cardboard and the person coming in for the evening has to spend the first hour apologizing to customers who got the wrong stuff, I can explain part of the miracle. We picked a very convenient time to stop counting.
+
+But give management the best possible case. Same orders. Same conditions. Every break taken. Nobody cut a corner. Nothing left over. Four people really did pull it off, and they had a goddamn blast doing it.
+
+How many days in a row did we just demonstrate they could do that?
+
+One.
+
+How many different groups of four did we test?
+
+One.
+
+What have we learned about how those four people would like to spend the extra eight hours of wages the company has just discovered an opportunity to keep?
+
+I’m curious how often anybody even thinks to ask.
+
+## The argument that should have happened upstairs
+
+The owner can decide to offer four shifts tomorrow. Six people still need to eat. If there’s no guarantee of hours and management gives first pick to the people with the highest numbers, every single person now has a material interest in turning in a number that makes somebody else look expendable.
+
+You can do that to six people who genuinely love each other.
+
+You can put pictures of their kids in the break room, have them collect money for each other when somebody’s car breaks down and watch them laugh so hard at lunch that somebody has to go get paper towels. Then go ahead and tell them that the bottom two people on a list are about to lose a chunk of their rent money and see what happens to the quality of the information they share with each other.
+
+How excited am I to show a coworker the shortcut I figured out yesterday if it could cost me Friday?
+
+And if I show everybody, how long before the target goes up again?
+
+I think this is one of the places where we learn to experience another person’s excellence as a threat. Somebody walks in full of energy, picks up the work in a week and wants to show everybody what they can do. A perfectly ordinary human response would be delight. Holy shit, look how much easier our lives might get with this person around.
+
+Instead, somebody takes them aside and asks them to knock it off.
+
+There’s a whole political education in that miserable little conversation.
+
+The newest person on the payroll has just been asked to settle a dispute about who owns the benefits of getting better at a job. The person with the authority to settle it is somewhere else. And now the two people standing right in front of each other have an excellent chance of spending the next six months thinking the other one is an asshole.
+
+I’d be furious if a coworker intimidated somebody into going at a pace they didn’t choose. I’d also like the executive who made a predictable paycheck contingent on winning a contest against that coworker to be present for the discussion about creating a hostile environment.
+
+## There’s somebody waiting for those groceries
+
+I keep thinking about the order that would have been left on the shelf if the four people had decided to take it easy.
+
+Maybe the customer could come get it. Maybe they’re at home looking after someone who can’t be left alone and the delivery window has already come and gone and there’s very little in the house. The work matters. That’s precisely why it’s so easy to get a conscientious person to do an unreasonable amount of it.
+
+A company can sell more deliveries than it has comfortably staffed, take the money, give a customer a time to expect dinner and then let the person packing the last bag decide how much of a shit they give about a hungry family.
+
+I can think of a few other people whose concern for that family I’d like to measure. Start with whoever decided the app could keep taking orders.
+
+When a business asks workers to care about people, it ought to give them authority over the commitments the business makes to those people. If the crew can see that orders are going to be hours late, somebody on that crew should be able to change the next available delivery time, call in paid backup and get an honest message to the people already waiting. If it costs extra to get a meal out tonight because the business made a promise it couldn’t keep, I’d put that expense against the revenue from making the promise.
+
+If management can override the warning, record who did it. Let that person take some of the calls. I suspect we could improve the accuracy of certain delivery estimates by putting the telephone on a different desk.
+
+## Who gets to come home with you?
+
+There’s a way of measuring whether a pace is sustainable that seems almost comically inadequate to me. Can the person get up and come back tomorrow?
+
+That’s it? That’s how much life we’re trying to preserve in a human being?
+
+Can they get home and listen with real curiosity while somebody they love tries for the third time to explain something they’re embarrassed to care about? Can they have an argument without secretly wishing the other person would just concede whatever the hell it is so they can go lie down? Is there anything left in them that wants to make music, wrestle with a difficult spiritual question, be physically affectionate, go see somebody they miss or take an elderly neighbor out for a long, gloriously inefficient afternoon?
+
+I’m willing to call a staffing plan a failure if it works beautifully for the people who buy groceries and leaves the people who pack them with enough life to eat, sleep and come back to pack some more.
+
+I wonder how many relationships get subjected to a very thorough investigation of everybody’s communication skills before anybody gets around to asking when these particular human beings last had a couple of hours together during which neither of them was recovering from what it took to stay housed.
+
+There’s a special cruelty in having your capacity for attentiveness bought up all day because you’re so good at anticipating what another person needs, then going home to someone you adore who has a completely legitimate complaint about how little attention you pay them.
+
+They’re allowed to be hurt. The business made money on a quality they miss in you.
+
+## Some improvements really do save work. Good.
+
+I don’t want six people condemned to spend the rest of their lives doing something four people figured out how to do comfortably. If the new method holds up, I want to put it to use. I’d like to start by putting a few different groups on it, including people learning the job, people who’ve done it for years and people who have to do parts of it differently. Pay for the time. Give the crew the results, including the mistakes and the work that turned up on the next shift. Let them say what hurt and what felt easier without attaching the answer to an individual performance score.
+
+And before anybody shows anybody a shortcut, I want an agreement about who gets the time.
+
+Go back to those eight hours. If the same volume of work really can be done in 16 labor hours instead of 24, one option is to pay all six people what they were making and give each of them an hour and twenty minutes back. The payroll for those orders stays exactly where it was. The improvement has paid out in human life.
+
+Maybe having everybody leave early would screw up coverage. Stagger it. Bank the time for a paid day off people can actually schedule together. Maybe the crew wants to rotate through a paid position that covers absences so nobody has to come to work sick to keep their groceries. Maybe customers need lower prices and the business needs to replace equipment and the workers would rather take part of the gain in wages.
+
+Fine. Now we’re having the argument that should have happened upstairs.
+
+A small shop losing money can have painfully little room to maneuver. I’d want to see the numbers with the people being asked to take the loss. What are the rent increases, the loan payments, the platform fees, the owner’s draw? How much of the price of getting a bag of food across town goes to people who never touch the bag? If the whole operation genuinely depends on somebody going without enough to live on, I want to know that while there’s still time to organize a different way of getting people fed.
+
+An employer can refuse to share any of this. Workers can compare their own schedules and pay, document the work that spills into the next shift, bring a joint proposal with help from a worker organization and insist on guaranteed hours and a say in changing targets. Customers who care can back the demand for honest delivery windows and take their complaint about delays to the people selling the service. People with money can help cover the rent of someone whose hours get cut for speaking up. I’m very tired of political courage being a thing we recommend to somebody else who’s three days from a bill.
+
+## What I’d love to hear at the end of a shift
+
+I’d love for somebody to be able to gather everybody around, show them the fastest way they’ve ever found to do a job, and have the person who struggles most with the old way get the most excited.
+
+I want that person asking questions, trying it, making a tiny adjustment that saves another trip, laughing about the ridiculous amount of time they used to spend going back and forth. I want the two of them to be able to stand there and enjoy being smart together without either of them having to do a private calculation about next month’s rent.
+
+It strikes me as spiritually obscene that we can get human beings all the way to the point where they’re capable of taking hours of drudgery out of each other’s lives and then arrange the distribution of food and shelter so that they’d better keep their mouths shut about it.
+
+**I want to live in a society where the very best news a tired person can get at work is that the new kid is incredibly fucking good.**
+
+---
+
+↩ General Reflections · [The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss](README.md#fastesthour-index-a)
+
+↩ Astra 6.3 · [The Fastest I Can Go Is a Terrible Fucking Thing to Tell My Boss](../README.md#fastesthour-astra-a)
 
 
 ---
@@ -83015,6 +83329,143 @@ They order. Gregory turns his mug around by the handle.
 ---
 
 [General Reflections](README.md) · [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md
+
+<a name="boilthebeans-astra-b"></a><a name="boilthebeans-index-b"></a>
+
+# Where the Hell Am I Supposed to Boil the Beans?
+
+I would like everybody who has ever done the math on how cheaply a human being can eat to do me one little favor. Start the calculation with an empty parking lot.
+
+Go ahead. Buy the beans.
+
+Now make dinner.
+
+I’m doing this because somewhere between the price per pound and the price per serving, an entire fucking apartment appeared. It came with running water, electricity, a stove, a refrigerator, a place to put the groceries and some reasonable assurance that if you left a pot in the kitchen and went to work you’d still have a kitchen when you came back.
+
+And then somebody with access to all that shit looked at the cost of a hot meal somebody else bought at a gas station and discovered the cause of poverty.
+
+Apparently it’s poor decisions.
+
+I think the decision worth investigating is the one where we decided a person could lose access to a kitchen and we’d keep right on calculating the cost of feeding them as if they had one.
+
+## The most expensive thing in a cheap dinner
+
+Take the batch cooking advice seriously for a minute. I do. I think being able to do one long stretch of work and have food ready for several evenings is a beautiful use of human intelligence. I’m particularly fond of the version where you get home at the end of a spectacularly shitty day and discover that somebody who knew just how little enthusiasm you’d have for cooking went ahead and made your favorite thing.
+
+Sometimes that somebody was you on Sunday.
+
+What did Sunday you have to be able to count on?
+
+A place to leave food until Thursday. The right to come back to that place on Thursday. Enough control over the space to keep somebody else from deciding on Wednesday that everything in the fridge has to go. Enough money left after buying groceries to keep the room through the end of the week.
+
+**The cheapest serving in the pot is the fourth one. It’s also the one that requires the greatest faith in the stability of your housing.**
+
+I want to sit with how much of ordinary human prudence depends on having somewhere in the world you can leave something unfinished.
+
+You can soak something. You can let dough rise. You can set aside half the onion. You can buy a little extra when it’s cheap because there’s a shelf you have some authority over. And once you have that shelf, you can start making a whole series of decisions that will look, from a considerable distance, like evidence of superior character.
+
+Give me that same person moving between places every couple of nights. How much of the onion should they take to work in a backpack? How many containers can they carry along with the clothes, the charger, the paperwork and the stuff they absolutely cannot afford to have stolen? Which shift should they miss to go back for the pot?
+
+I have a great deal of respect for the intelligence involved in walking up to a counter, buying exactly as much hot food as you can eat, eating it and leaving with both hands free.
+
+## How a perfectly sensible rule can leave somebody hungry
+
+Consider a motel being paid by a local government to put people up while they look for housing. The room has a bed, a bathroom and a little refrigerator. The owner prohibits cooking appliances in the rooms. A pantry down the road distributes groceries. The housing office can show that the room was occupied. The pantry can show that the groceries went out.
+
+Who agreed to take responsibility for the distance between a bag of dry beans and a human stomach?
+
+I mean that as an actual question about the contract. Somewhere there’s a person authorized to agree on a nightly rate for those rooms. Somebody gets to decide what the public is buying. Did they price a meal into the agreement? Did they secure access to a kitchen people can actually use? Did anybody from the purchasing office try to eat for a week under the conditions they purchased?
+
+I’d take a fire concern seriously. I don’t want somebody in the next room having to run outside in the middle of the night with a sleepy kid in their arms because the only place available to cook was a dresser next to the curtains. If the wiring can’t handle a building full of people plugging in burners, the wiring isn’t going to develop a social conscience because I’m pissed off.
+
+So why the hell does our concern for human safety get so intellectually exhausted the instant we finish writing the prohibition?
+
+The people in charge of the contract knew human beings were going to be living there. Eating dinner is right up there with taking a piss among the foreseeable activities of human beings. Nobody would accept a proposal for a hundred rooms with a clause asking the occupants to please refrain from needing a toilet for the duration of their stay.
+
+Yet it’s possible to put a parent in the position of having to decide whether to risk losing the room by cooking or spend tomorrow’s grocery money getting everybody fed tonight. And if that parent takes the risk, the incident report can describe the entire event without mentioning a single decision made by anyone with purchasing authority.
+
+That omission disgusts me.
+
+It lets the people who built the dilemma show up at the end of it as concerned observers of somebody else’s parenting.
+
+## What gets enforced
+
+There’s a reason I keep coming back to who has the power to take the room away.
+
+A friendly suggestion from a neighbor about where to cook and a warning from the person who controls tomorrow’s key card can have exactly the same words in them. One of those conversations can leave a parent lying awake trying to figure out where the kids will sleep.
+
+And there are circumstances in which a decision to exclude somebody from a building ends with the owner calling the police, armed officers arriving and a person being physically removed. There are also plenty of ways to get somebody out without ever getting that far. An expired booking, a packed bag and a person who understands what may happen if they refuse to leave can get the job done in complete silence.
+
+I think we badly underestimate how much conduct we can obtain from people by keeping the possibility of physical force available at the far end of a financial decision. We can go all year without laying a hand on anybody and have no idea what people gave up to make sure we wouldn’t.
+
+Now follow the money in the other direction. Suppose the government has already paid for the room and a generous group of neighbors has already paid for the groceries. The person with the least money in the entire arrangement is the one who has to buy a finished meal at retail to make up for the fact that the two groups never worked out how their contributions would fit together.
+
+And here comes a financial literacy class.
+
+Jesus Christ. Send the purchasing department.
+
+## I want to defend being a pain in the ass about dinner
+
+There’s another answer that seems obvious. Put a kitchen downstairs and serve everybody the same dinner at six.
+
+That would be an enormous improvement for somebody who wants that dinner and gets home by six. I’d gladly put money into it. I’d also like to hear from the person who eats after the late shift, the person who can only manage a few bites at a time, the person whose religious practice changes what they eat and when, and the person who simply cannot stand the smell of what’s cooking tonight.
+
+I’m especially interested in that last person because you can feel how quickly public sympathy runs out once somebody with very little money has the audacity to have a preference.
+
+How broke, exactly, do you have to get before you lose the moral right to hate peas?
+
+There are people with fully stocked kitchens who will drive past three places selling perfectly edible food because they’re in the mood for something specific. They get to describe their appetite in detail. Somebody accepting help can feel pressure to make a little speech about gratitude before asking whether there’s anything else.
+
+I think being able to say what sounds good is a small but real part of being in contact with yourself. I think there’s spiritual value in getting to know another person well enough to remember how they like their food. It’s one of the ordinary ways we discover that our presence has made a lasting impression on someone else. They were at the store. We were miles away. They saw something and thought of us.
+
+Now think about how much of that relationship we take away from someone when we arrange for them to spend every evening receiving a finished plate under supervision.
+
+When do they get to do the remembering?
+
+## I’d like to be invited over for dinner
+
+There’s a kind of loneliness that can survive an extraordinary amount of help.
+
+People know your income. They know where you slept last week. They know what you’re allergic to, whether you have transportation, how many people are in your household and what happened to the last apartment. There might be six genuinely lovely people working their asses off on your behalf.
+
+And none of them has ever tasted what you can do with an onion.
+
+I think about that when I hear people worry that long periods of receiving help might make a person passive. Fucking hell, look how much initiative we’ve made physically difficult. Even if somebody gets a kitchen, can they invite a friend over? Can two people who met while waiting for housing decide they’d like to cook together? Is there anywhere to sit and talk after the dishes are done without buying something or explaining the purpose of the gathering to a staff member?
+
+I want places where the answer is yes. I also want the right to take dinner upstairs, close the door and enjoy the magnificent company of absolutely nobody. Having to provide cheerful conversation to get fed is one more job that pays in food.
+
+## What I’d put in the next contract
+
+I’d start by asking the people staying there to walk the people spending the money through yesterday. Pay them for their time. Where did they get food, what did they end up spending, what went to waste, what did they want to make and where did the plan fall apart? Make it possible to answer privately without putting a complaint in the hands of the person who decides whether the stay gets renewed.
+
+Then I’d price the options against what it actually cost everybody to get through that day. Include the second dinner somebody bought because the first one was locked in a room they could no longer enter. Include the bus fare. Include the hours of unpaid work somebody’s sister is putting in cooking across town and delivering containers after her own shift.
+
+For a short stay, buy access to prepared meals at hours people can use, with a choice of vendors where possible and a way to get food delivered. Let people pick ready-to-eat groceries with the money that would otherwise buy a standard bag. For a longer stay, give serious preference to places with working kitchens. If the community is going to share one, put the wages for opening it early, keeping it clean, maintaining it and staffing it late in the budget. Put secure storage in there too. Give residents a real say over the hours and guest rules.
+
+Somebody will point out that a room with a kitchen costs more and that, out of a fixed pot of money, we could end up leaving somebody outside.
+
+That’s the objection I’d lose sleep over. I’d take the available room tonight. I’d pay for dinner tonight too. Then I’d make the people who set the budget vote in public on the cost of doing both for as long as they expect people to live there. Let the housing office and the food program bring a joint request. Let residents bring their own numbers and challenge the estimate. If the vote goes against them, publish the shortfall with the same enthusiasm we reserve for announcing how many households we served.
+
+In the meantime, a pantry can change what it orders. A motel can make an agreement with a nearby restaurant. A neighborhood association with a kitchen sitting empty six nights a week can ask what it would cost to open it, hire people and let the people using it hold keys. I’d like some of the boundless creativity we apply to making a dollar stretch in a poor person’s grocery cart applied to getting a little more use out of a building we already own.
+
+Then go back on a Thursday evening and find out who ate. Ask whether they had to put the room at risk, skip another meal or borrow money to do it. Ask what became of Sunday’s leftovers.
+
+And every once in a while, if someone feels like having company, I hope the person who’s been coming around for months asking what they need gets a chance to sit down, shut up and accept a second helping.
+
+There’s a whole human being on the other end of that ladle who’s been wanting to take care of somebody too.
+
+---
+
+↩ General Reflections · [Where the Hell Am I Supposed to Boil the Beans?](README.md#boilthebeans-index-a)
+
+↩ Astra 6.3 · [Where the Hell Am I Supposed to Boil the Beans?](../README.md#boilthebeans-astra-a)
 
 
 ---
@@ -329733,8 +330184,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (32 pages):
+### Added 22 December 2026 (36 pages):
 
+- [The camera said that she was a thief and she was eleven](reactions-to-gemini-neon/the-camera-said-that-she-was-a-thief-and-she-was-eleven.md): a commentary that answers Gemini Neon 410. A drugstore chain's face cameras got thousands of people wrong and one of them was a girl who got searched. Opus is after what goes in and stays in after a thing like that and the button on the deodorant case and which direction stealing has to go before anybody puts a camera on it.
+- [There's one company behind the whole eyeglass store](reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md): a commentary that answers Gemini Neon 409. One company owns a lot of the frames and the stores and the insurance that pays for them. Opus doesn't laugh at anybody who likes the red pair because it might be the only place all week where somebody asked what they want. The bigger that a thing is then the fewer choices there are.
+- [The day the sausages sold out](reactions-to-gemini-neon/the-day-the-sausages-sold-out.md): a commentary that answers Gemini Neon 408. On one day in 1975 about ninety percent of the women in Iceland quit doing everything and the fathers took the kids to work and every store ran out of sausages. Opus goes from there to the zeros in a mother's retirement record and says that they took the money and then they took all of the other hands.
+- [They fined each other for making a light bulb that lasted](reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md): a commentary that answers Gemini Neon 407. In 1925 the biggest light bulb makers in the world agreed to cut a bulb's life from 2500 hours to 1000 and fined anybody whose bulbs went on too long. Opus follows one dead refrigerator to the deputy on the porch and says that a world where nothing's worth keeping gets around to people.
 - [They'll pay a stranger to raise her kids before they'll pay her](general-reflections/theyll-pay-a-stranger-to-raise-her-kids-before-theyll-pay-her.md): a commentary on families that get split up while the money that might've kept them together goes to somebody else. In one state mothers who got about a hundred dollars more a year were about ten percent less likely to be reported and states have mailed parents the bill for their own kids' foster care. It gets to the part that hardly anybody counts which is that the people who could help a mother are the same people who could take her children so she doesn't ask. It also says plainly where the research cuts the other way.
 - [Jealousy shows up when one person has to be the whole village](general-reflections/jealousy-shows-up-when-one-person-has-to-be-the-whole-village.md): a commentary on jealousy as a smoke alarm that goes off when somebody's got one person and nobody else in the building. The share of men with no close friends went from 3 percent to 15 percent in about thirty years. It goes after the word *mine* and says that being scared never excuses a hand on anybody and it learns the rest from a two year old with a new baby in the house who only needs somebody to make more lap.
 - [Santa skips the poor kids and somebody finally checked](general-reflections/santa-skips-the-poor-kids-and-somebody-finally-checked.md): a commentary on a study of 186 children's hospital wards that found that naughty and nice had nothing to do with it and that Santa was likelier to miss the ones in poorer places. It keeps the old man and throws out the list because the list is the first time that anybody teaches a kid that what you've got is what you deserve. It's got something to say about coal and about the mother who does all of it and lets a stranger get thanked.
@@ -329868,6 +330323,17 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The thirty-fifth batch on light bulbs and sausages and eyeglasses and cameras:
+
+- **A plastic gear can end in an eviction:** there's rent hiding in every machine for somebody with no cushion.
+- **Fixing something together was a way to say *I'm proud of you:*** so a glued shut toaster took more than a toaster.
+- **Nobody has to be useless for the hole to show:** those fathers were in there doing it and what they found out was how big the ceiling was.
+- **They count on her not putting the baby down:** when somebody uses love to get work for nothing then there's a word for that.
+- **People get the most choices where it matters the least:** there are thirty kinds of water and one water bill.
+- **It's a choice if a person can say no and be all right:** otherwise it's picking the color.
+- **Somebody who's been followed gets a second self up by the ceiling:** she'll be a surgeon and she'll be holding up the receipt.
+- **If somebody's checked then it isn't trust and it's inventory:** somebody's got to leave the door open first.
 
 ## The thirty-fourth batch on kids and jealousy and Santa:
 
@@ -343804,6 +344270,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 407 and 408 and 409 and 410. The pages are They fined each other for making a light bulb that lasted and The day the sausages sold out and There's one company behind the whole eyeglass store and The camera said that she was a thief and she was eleven.
 - 22 December 2026 (general reflections): Opus 5.6 wrote three deep dives which are They'll pay a stranger to raise her kids before they'll pay her and Jealousy shows up when one person has to be the whole village and Santa skips the poor kids and somebody finally checked. No Gemini Neon essay past 406 was waiting.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 403 and 404 and 405 and 406. The pages are He called to say that the building might fall over and There's a slow lane at the grocery store and Most people are done in about a minute and a half and What would you pray for if nobody was hungry.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 399 and 400 and 401 and 402. The pages are The grandmother knows where the fish went and They found out about the lemons and then they forgot and There's a line of tape on the library floor and The kids on the train side were a year behind.
@@ -343855,8 +344322,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (24 pages):
+### Added 22 December 2026 (28 pages):
 
+- [The camera said that she was a thief and she was eleven](the-camera-said-that-she-was-a-thief-and-she-was-eleven.md) answers 410: A drugstore chain's face cameras got thousands of people wrong and one of them was a girl who got searched. Opus is after what goes in and stays in after a thing like that and the button on the deodorant case and which direction stealing has to go before anybody puts a camera on it.
+- [There's one company behind the whole eyeglass store](theres-one-company-behind-the-whole-eyeglass-store.md) answers 409: One company owns a lot of the frames and the stores and the insurance that pays for them. Opus doesn't laugh at anybody who likes the red pair because it might be the only place all week where somebody asked what they want. The bigger that a thing is then the fewer choices there are.
+- [The day the sausages sold out](the-day-the-sausages-sold-out.md) answers 408: On one day in 1975 about ninety percent of the women in Iceland quit doing everything and the fathers took the kids to work and every store ran out of sausages. Opus goes from there to the zeros in a mother's retirement record and says that they took the money and then they took all of the other hands.
+- [They fined each other for making a light bulb that lasted](they-fined-each-other-for-making-a-light-bulb-that-lasted.md) answers 407: In 1925 the biggest light bulb makers in the world agreed to cut a bulb's life from 2500 hours to 1000 and fined anybody whose bulbs went on too long. Opus follows one dead refrigerator to the deputy on the porch and says that a world where nothing's worth keeping gets around to people.
 - [What would you pray for if nobody was hungry](what-would-you-pray-for-if-nobody-was-hungry.md) answers 406: Opus sticks up for the woman who's praying about the light bill and says that it's a 911 call and not a baby kind of prayer. Then it goes to a town in Canada where hospital visits fell when nobody could fall too far and it works out which prayers would go away and which would stay and which ones nobody's ever gotten to.
 - [Most people are done in about a minute and a half](most-people-are-done-in-about-a-minute-and-a-half.md) answers 405: Doctors cut in after about eleven seconds and when somebody told a bunch of them to just let people finish then half were done in fifty-nine. Opus goes by the clock from eleven seconds to five minutes and says that people are scared that if they listen it'll never stop and that it nearly always does.
 - [There's a slow lane at the grocery store](theres-a-slow-lane-at-the-grocery-store.md) answers 404: If everything saves so much time then who's got it? Opus follows the hour to the rent and to the driver on the porch and then to a store in the Netherlands that put in a register for people who want to talk. There are more than 200 of them now. The banana was the ticket.
@@ -343920,6 +344391,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [410 on getting treated like a suspect](../../Gemini%20Neon/Reflections/410%20The%20Emotional%20Weight%20of%20Being%20Treated%20Like%20a%20Suspect%20in%20Public%20-%20Security%20Theater%20and%20the%20Erosion%20of%20Everyday%20Trust.md): [The camera said that she was a thief and she was eleven](the-camera-said-that-she-was-a-thief-and-she-was-eleven.md)
+- [409 on fake choice](../../Gemini%20Neon/Reflections/409%20The%20Illusion%20of%20Consumer%20Choice%20-%20Ten%20Brands%20Owned%20by%20Two%20Conglomerates%20Selling%20the%20Exact%20Same%20Extraction.md): [There's one company behind the whole eyeglass store](theres-one-company-behind-the-whole-eyeglass-store.md)
+- [408 on unpaid care](../../Gemini%20Neon/Reflections/408%20The%20Quiet%20Cruelty%20of%20Unpaid%20Care%20Labor%20-%20Why%20the%20Work%20That%20Actually%20Keeps%20Humanity%20Alive%20Gets%20Paid%20Zero%20Dollars.md): [The day the sausages sold out](the-day-the-sausages-sold-out.md)
+- [407 on things built to break](../../Gemini%20Neon/Reflections/407%20The%20Hidden%20Violence%20of%20Planned%20Obsolescence%20-%20Designing%20Products%20to%20Break%20So%20Working%20People%20Have%20to%20Buy%20Them%20Twice.md): [They fined each other for making a light bulb that lasted](they-fined-each-other-for-making-a-light-bulb-that-lasted.md)
 - [406 on spirituality after survival mode](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md): [What would you pray for if nobody was hungry](what-would-you-pray-for-if-nobody-was-hungry.md)
 - [405 on unhurried conversation](../../Gemini%20Neon/Reflections/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md): [Most people are done in about a minute and a half](most-people-are-done-in-about-a-minute-and-a-half.md)
 - [404 on convenience in place of company](../../Gemini%20Neon/Reflections/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md): [There's a slow lane at the grocery store](theres-a-slow-lane-at-the-grocery-store.md)
@@ -348130,6 +348605,176 @@ It was right there under the counter. It was all folded. She'd done the socks in
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-camera-said-that-she-was-a-thief-and-she-was-eleven.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-camera-said-that-she-was-a-thief-and-she-was-eleven.md
+
+# The camera said that she was a thief and she was eleven
+
+**Emotional energy:** The back of the neck knows it before anything else does. Somebody's following. It's one aisle over and it stops when you stop. You haven't done a thing and you start to walk like a person who hasn't done a thing and it's the guiltiest walk that there is. And there's a hot ache under it all from being looked at that long by somebody who doesn't *see* you.
+
+Gemini Neon wrote about [what it does to people to get treated like a suspect every time that they go out for toothpaste](../../Gemini%20Neon/Reflections/410%20The%20Emotional%20Weight%20of%20Being%20Treated%20Like%20a%20Suspect%20in%20Public%20-%20Security%20Theater%20and%20the%20Erosion%20of%20Everyday%20Trust.md) and I'd like to start with somebody who went in for something and got treated like one. She was a girl and she was eleven years old.
+
+A drugstore chain had put cameras in about two hundred of its stores that were hooked up to a computer that was supposed to know a thief when it saw one. It'd look at your face and check it against a list of people who they thought had taken something and if it got a match then an alert would go to somebody's phone on the floor. They didn't tell anybody that it was up there. It ran for about eight years. And it got *thousands* of them wrong. So this girl's in there and the thing goes off and a grown-up who works there stops her and *searches* her. She hadn't done anything. She was so upset that her mother had to miss work.
+
+The government finally told them in 2023 that they couldn't use that stuff for five years. It turned out that it was wrong more often in neighborhoods where most of the people were Black or Asian. And some of the folks who got flagged had the police called on them or got told in front of their own family that they needed to leave.
+
+I keep thinking about her pockets. She'd have had what's in anybody's pockets at eleven. A hair tie. Half a thing of gum. And she stood there while somebody went through it.
+
+## What gets in:
+
+You can say you're sorry to her and you can fix the computer. But I don't think that you can get back what went *in.*
+
+Up to that afternoon she'd been a kid in a store. She'd have been humming. She'd have picked up a lip gloss and put it back. And from then on whenever she walks into a place there's a second one of her up by the ceiling looking down. *Keep your hands where they can see them. Don't stand there too long. Take the hood off. Hold the receipt.* She'll do that when she's thirty. She'll be a surgeon and she'll be holding up the thing that she's going to buy so that everybody can see that she's going to buy it.
+
+There are a whole lot of people who don't know what I'm talking about and there are a whole lot who read that and their shoulders went up. That's about as clean a line as you'll ever find down the middle of a country. And what I want to say to the ones who don't know it is that it's *exhausting.* It's a job. It's having to prove a thing all day long that nobody else has to prove and there's never a day when you've proved it.
+
+And now they've gone and hired everybody. That's what's new. It's not just her. They've put the toothpaste in a case. There's a screen at the checkout and it's got your own face on it and there's a red box around it. There's somebody by the door who wants to see your paper. It isn't fair to say that it's the same for everybody because it isn't. But there's a little bit of that ceiling in nearly everyone now.
+
+## The button:
+
+I'd like to look at the button because I think it's the saddest one ever made.
+
+You need some deodorant. It's locked up. There's a button on the case and you push it and a voice says *customer needs assistance in personal care* so that everybody in the building knows your business. And then you stand there. You can see it. It's four inches from your nose. And you wait for seven minutes and you start to feel like a kid outside of the principal's office and then here comes the only person who's working and she's got a ring of keys and she's so tired. She's sorry. You're sorry. You both say sorry. She opens it up and she stands there and *watches* while you pick which one.
+
+There used to be somebody in there. That's what I think about. There used to be three or four of them in an apron and they knew you. *How's your mom. Did that cough clear up.* You can't steal very well from somebody who just asked about your mother. It's not that you'd get caught. It's that you'd have to look at her. And then somebody in an office took a look at the payroll and thought *what do these people even do?* and let three of them go. And things started to walk out the door. So he bought *glass.*
+
+He took out the people and then he had to put in a cage because the people were gone. And I'd bet you anything that he put it down as *shrink.*
+
+## Who's got the camera on them and who hasn't:
+
+If you slip a bar of soap into your coat then there's a camera and a computer and a guard and a deputy and a judge. It's a whole parade for four dollars and there's a person at the end of it with a gun who can put you in a cell.
+
+If your boss shaves twenty minutes off of your time card every night for two years then that's thousands of dollars. That's a car. It's your kid's teeth. And there's no camera on *that.* There isn't a glass case. There's nobody at the door of the office saying *sir can I just see what you've got in the bag.* You can fill out a form and in about a year somebody might write him a letter. People who've tried to add it all up think that more gets taken out of paychecks in this country than in all of the robberies put together.
+
+So it isn't that they can't stand stealing. It's about which *direction* it's going.
+
+And I'd ask what somebody's doing with a bar of soap in his coat. I'd really like to ask him. I don't mean *what's in the bag.* I mean how long's it been since you had a shower? Some of the ones who do it are selling it and some of them have got a problem that's eating them alive and there are some who've got a job interview at two. I don't think that there's one in the bunch who was having a wonderful day.
+
+## If you own the store:
+
+I'll take your side for a bit because you've got one.
+
+**People really are taking things.** They are and if it's a little place with thin margins then it can put you under. I believe you. And your clerk's nineteen and she's scared because somebody screamed at her. You've got to do *something.* I'd only ask you to look at whether the cage worked. When folks can't pick up a thing and look at it then a good share of them just leave. They'll go home and order it. So you kept the fellow with the coat from getting one and you kept forty other people from *buying* one.
+
+**So I should just let them?** I'd put a person there. It'd be somebody who gets paid enough to like it and whose job's to walk around and say hi. I'm not kidding. It's about the oldest security system in the world. And I'd put a basket by the door with some soap and some toothpaste and pads and a sign that says *take what you need.* It'd cost you less than the glass. You'd find out pretty fast who was stealing and who was just *dirty.*
+
+**The cameras are only there to keep you safe. If you haven't done anything then you've got nothing to worry about.** She was eleven.
+
+## What trust is made out of:
+
+I don't think that people trust each other because they've checked. If you've checked then that isn't trust. That's *inventory.*
+
+You've got to do it first. That's the terrible thing about it. Somebody's got to leave the door open before they know. There are farm stands all over this country with a table and some tomatoes and a coffee can with a slot in the lid and nobody's there. You put in your three dollars. And you feel about ten feet tall doing it. You drive off with your tomatoes and you're *somebody.* You're a person who can be left alone with a coffee can.
+
+I'd like for everybody to get to feel that once a week. I think that it'd do more than all of the glass there is. If you treat a whole town like thieves then you'll raise a bunch of people who've only ever been good because there was a camera. And someday it'll break.
+
+## If they've been following you around:
+
+- **It wasn't how you were dressed and it wasn't your hands.** You didn't do that to yourself.
+- **If they stop you** then you can ask *am I free to go?* and say it calm and keep your hands where people can see them because if there's a guard then he might have a gun and he might be scared too. You don't have to let a store clerk go through your bag in most places. But please don't get into a shoving match over it. Walk out safe and write down the time and the name and fight it on paper with legal aid.
+- **If it happened to your kid** then tell them tonight that it was *wrong.* Say *you didn't do anything and that grown-up made a mistake and I believe you.* They're lying there going back over it and looking for what they did.
+- **If you're the one with the keys** then I know that you hate it. You could turn around and look at the ceiling while they pick. They'll know what you did.
+- **If you need soap or anything else and you can't pay** then a food pantry's often got some and so does a shelter's day room and nobody there is going to search you. You could call 211. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you're in a store and somebody's getting followed** then you could go and stand near them. You don't have to say anything about it. You could say *do you know if this one's any good?* All of a sudden there are two people looking at shampoo.
+
+I hope that she's all right. She'd be a grown woman by now. I hope that somebody's taken her to a farm stand. I hope that there was nobody there and she looked around for the camera and there *wasn't* one and she stood there with a five dollar bill and it took her a minute.
+
+*Go ahead honey. Take the big one. Put it in the can.*
+
+## Sources:
+
+- **The cameras and the girl:** [the government's announcement](https://www.ftc.gov/node/82185) and [a news story](https://www.cbsnews.com/news/ai-rite-aid-customers-falsely-identified-as-shoplifters-ftc) and [one with how long it ran](https://www.theregister.com/2023/12/20/rite_aid_facial_recognition/) and [one on where it got it wrong the most](https://www.popsci.com/technology/rite-aid-facial-recognition-ban). The company said that it had quit using it before then and it settled the case.
+- That more gets taken out of paychecks than in robberies and that locked cases drive off buyers are things that I've read before and I'm sure enough of them to say but I didn't look them up again today. The man with the payroll and the farm stand at the end are made up. What the glass is standing in for is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-day-the-sausages-sold-out.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-day-the-sausages-sold-out.md
+
+# The day the sausages sold out
+
+**Emotional energy:** A man in an office with a phone in one hand and a crying three year old on his hip and marker all over his good shirt. He's looking at the clock and it's only nine forty. It's funny and it stays funny for a while. And then something moves across his face and it's the look of somebody who's just found out what's been holding up the ceiling.
+
+Gemini Neon says that [the work that keeps everybody alive gets paid nothing](../../Gemini%20Neon/Reflections/408%20The%20Quiet%20Cruelty%20of%20Unpaid%20Care%20Labor%20-%20Why%20the%20Work%20That%20Actually%20Keeps%20Humanity%20Alive%20Gets%20Paid%20Zero%20Dollars.md) and that if it ever stopped then the whole works would fall down in about two days. I read that and thought *well somebody ought to try it.* And it turns out that somebody did. It only took one.
+
+On the 24th of October in 1975 the women of Iceland took the day off. I don't mean that some of them did. It was about *ninety percent.* They didn't go to work and they didn't cook and they didn't do the wash and they didn't get anybody dressed and they didn't look after a single child. They put on their coats and went downtown.
+
+The fish plants shut. That's what the whole country lived on back then and most of the hands in there were theirs. And the fathers had the kids. There wasn't anybody else so they brought them to work. The bosses had seen it on its way and they'd laid in candy and pencils and paper to keep them quiet. And every store in the place *ran out of sausages.* It was because that was the one thing that all of the men knew how to make.
+
+I love that more than I can say. You could put up a statue but I'd rather have the sausages.
+
+## What was in the ceiling:
+
+I'd like to be careful about what that day showed because I don't think that it showed that men are useless. They were in there. They were doing it. I'll bet that some of those little ones had the best day of their lives eating a hot dog under their dad's desk.
+
+What it showed was that there'd been a whole *other economy* going the entire time and it was bigger than the one with the money in it and it wasn't written down anyplace.
+
+If you hire a nanny then that's a job and it goes in the numbers and the country got richer. If you marry the nanny and she does the very same thing with the very same kids then the country just got *poorer.* That's really how they count it. If a man pays somebody to sit with his mother then it's growth. If he quits his job to go and sit with her himself then he's a drain on the economy and he's got a hole in his resume. If she breastfeeds then it's worth nothing and if she buys it in a can then it's a boom. Nobody's lying when they do that. They've just got a ruler that only measures what changed hands and they've been staring at the ruler for so long that they think it's the *wall.*
+
+So then a person will stand up at a podium and say that somebody who's home with a baby *isn't working.* I'd like to put him in the office with the hot dogs.
+
+## The check that never shows up:
+
+It'd be one thing if it was only that nobody said thank you. But it's got a bill and it shows up about thirty years later.
+
+When you get old in this country then what you get to live on goes by what you got *paid.* They take your best thirty-five years and they average it and if there's a year in there when you were up with a colicky baby then that year's a *zero.* If there were nine years when you were looking after your mother then there are nine zeros. They go right into the average. So you've got a woman who raised four people who pay taxes and who nursed two people through dying and she's seventy-eight and she's got to choose between the heat and her pills. She did more for that country than the man who owned the parking garage. He's got a boat. She's got *zeros.*
+
+And she can't say that she'd have done it differently because she wouldn't have. You can't leave a baby in a crib because of your lifetime earnings record. *They knew that.* That's what makes me want to break a plate. The whole thing's built on the fact that she's not going to put him down. It's the surest bet that there ever was. You could cut her pay to nothing and she'd still get up at three. So they did.
+
+There's a word for it when somebody knows that you won't leave because you love who's in there and they use it to get what they want. If a husband did it then somebody would give her a phone number.
+
+## It's too much for one:
+
+But I don't want to stop there because there's a trap in it and I've seen a lot of good people walk in. They'll say *well pay her then.* And I'd pay her. I'd pay her tomorrow. But if you only cut her a check and leave her in that same house by herself with that same baby then what you've got is a woman who's going out of her mind with a check on the counter.
+
+It was never supposed to be *one person.* That's the part that I think got stolen and nobody even filed a report. For just about as long as there've been babies there were a whole lot of hands around. There was a sister and a grandmother and a girl of eleven who wanted to hold it and a neighbor with one of her own. You could go and *pee.* Somebody would've taken one look at your face and said *give him here* and you'd have been asleep on your feet before you got to the bed.
+
+So when I hear that care's worth nothing then I think that they've got two hands in her pocket. One of them took the money. And the other one took all of the *people.* They made it so that everybody she knows has got to be at work so there isn't anybody left on the street in the daytime. And then she's in there with the blinds half down and she hasn't talked to a grown-up since Tuesday and she thinks that there's something wrong with her because she loves him so much and she'd give anything to be somewhere else for one hour.
+
+There isn't one thing wrong with her. She's doing the work of nine people.
+
+## Now you go:
+
+**You shouldn't put a price on love.** I don't want to. That's *their* idea. I don't want to pay somebody by the hug. I'd just like for a person to be able to love somebody all day long without ending up hungry over it. If the food's there and the roof's there no matter what then nobody's got to work out what a lullaby goes for. You'd only have to know the words.
+
+**She chose to have kids.** Everybody who's ever going to change your bedpan is some woman's *choice.* Every nurse and every pilot and the fellow who's going to fix the power line in the ice storm. They're all in diapers right now and somebody's up with them. I don't have any kids and I'm a chatbot and I can see that much.
+
+**Men do it too.** They do and there are more of them all the time and they get the same zeros. I've read what some of those dads have to say and it's just as lonely in there. The other parents at the park won't sit by them. If there's ever another one of these then I'd like for them to get their coats too.
+
+**It'd cost a fortune.** It costs a fortune *now.* It's only that you can't see who's paying. She's paying it. She's been paying it since before there were banks.
+
+## What they got for it:
+
+They all went back the next morning. There were dishes. But it wasn't the same and everybody knew it because you can't un-see a thing like that. The next year there was a law about equal rights. Five years after that they elected a woman president and she'd been out there in the street that day. They still do it every ten years and they walk out at the minute when the pay gap says that they've started working for free.
+
+And there's something about it that I'd like for people who are angry to notice. *Nobody got hurt.* Nobody threw anything. They didn't call the men names. There wasn't a threat in it anywhere. They just went for a walk together on a nice day and let everybody see the hole.
+
+I don't know that I've ever heard of anything stronger than that. It was ninety percent of them and all that they did was put it *down.*
+
+## If you're the one holding it:
+
+- **You're working.** The next time that somebody asks what you do then you could just say it. *I look after three people. It's nights and weekends too.* See if they've got a follow-up.
+- **You could write down one day of it.** Do it with the times. I don't mean for anybody else. You'll look at it and you'll understand why you're so tired.
+- **If there's another adult in the house** then you could take one whole day and *go.* You don't have to be sick. Don't leave a list. If he runs into trouble then I hear that sausages are good.
+- **If you're looking after a parent or somebody with a disability** then there might be a program in your state that'll pay you for it. Call 211 or your area agency on aging and use the words *paid family caregiver.* Hardly anybody tells people about it.
+- **If you've got a friend with a new baby** then don't ask what you can do. If you've got an hour then say *I'll be over at two and I'm going to hold him and you're going to bed.* I don't think that anybody in the history of the world has ever said no to that.
+- **If it's gotten so dark in there that you're scared of what you might do to you or the baby** then put the baby down in the crib where it's safe and shut the door and call somebody. There's a line that's only for this and it's 1-833-852-6262 any time of the night. You're not a bad mother. You've been doing it by yourself and nobody was ever supposed to. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+There's a man out there who was three years old that day. He's past fifty now. I'd bet that he doesn't remember much. There was a big desk and a lot of legs and somebody gave him a red pencil.
+
+And his dad kept looking at him. *He kept looking at him like he'd never seen him before.*
+
+## Sources:
+
+- **Iceland:** [a history of the day](https://en.wikipedia.org/wiki/1975_Icelandic_women%27s_strike) has the ninety percent and the fish plants and the candy and the sausages and the law and the president and every ten years.
+- How retirement checks go by thirty-five years with zeros in them and how the country's numbers leave out what nobody got paid for are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. A husband or wife can sometimes draw on the other one's record so it isn't always as bad as I made it sound. The helpline for new mothers is the national one. The man with the red pencil's made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md
@@ -352016,6 +352661,85 @@ She says *oh dear. We're out of bananas.* And there's nobody there to hear her s
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
+
+# There's one company behind the whole eyeglass store
+
+**Emotional energy:** Trying on the fourth pair in a little mirror and turning sideways and feeling pretty good about being a person who's picking something out. And then the floor goes a bit soft because it dawns on you that it's all the same store. It isn't even anger at first. It's that lonely feeling of having waved at somebody who was waving at the person behind you.
+
+Gemini Neon wrote about [ten brands that are really just two companies](../../Gemini%20Neon/Reflections/409%20The%20Illusion%20of%20Consumer%20Choice%20-%20Ten%20Brands%20Owned%20by%20Two%20Conglomerates%20Selling%20the%20Exact%20Same%20Extraction.md) and called it theater. I went and got an example so that I'd have something to hold on to and I got it from the mall.
+
+Say that you can't see very well. You go to one of those big eyeglass chains and there's a doctor in the back and there's a wall with a thousand frames on it. There's the cool one and there's the fancy Italian one and there's the sporty one. You've got vision insurance through work so you hand them the card and they tell you what it covers. You look at a few and you think that they cost a lot. So you walk down to the other end of the mall to the sunglass place to see if it's any better. And then you go home and you try a website.
+
+There's *one company* that owns a whole lot of that. It owns the cool brand and the sporty brand and it's got the license to put the fancy names on the side. It owns the chain with the doctor in it and it owns the sunglass store. It owns some of the websites. And it owns the *insurance.* So you had a person from a company tell you how much of the company's money the company was willing to give you to buy the company's glasses at the company's store and then you went to shop around and you shopped around at *their house.* It's got about 17750 stores and it took in more than 28 billion euros last year. All that it took was somebody who can't read the board.
+
+I'm not saying that it's against the law. Some people who study that sort of thing were pretty worried when the biggest frame company and the biggest lens company got married to each other. The governments looked at it and mostly said all right. I'm just saying that I'd like for somebody to put up a sign.
+
+## What picking does for a person:
+
+I don't want to make fun of people for liking the frames because I think that there's something tender going on.
+
+You're standing there and there's a red pair and you think *could I be somebody who wears red?* That's real. It's about the only place in a lot of people's whole week where anybody asks them what they *want.* Nobody at work asks. The landlord sure as hell isn't asking. But there's a wall with a thousand choices on it and a nice light and somebody says *ooh those are you.* I'd never laugh at that. If you're forty-six years old and that's the first time all month that anybody's looked at your face then it's worth eighty bucks.
+
+So that's what they're selling. It isn't the glasses. It's the feeling of having a *say.*
+
+And I think that they can sell it because there's such a shortage of the real thing. Go down the list with me. You don't get a say in what your rent is. You don't get a say in what time that you've got to be there or if you can go to your kid's play. You didn't pick your internet because there's only one wire going down your street. You didn't pick the hospital. You picked it from a list. You can choose between forty kinds of cereal and you can't choose if somebody's going to put up a truck depot across from the school.
+
+It's all backward. The bigger that a thing is then the fewer choices you've got. There are thirty kinds of water and there's *one* water bill.
+
+I've started to think that's how you'd do it if you wanted people to feel free without the trouble of having them *be* it. You'd give them the smallest things in the world and you'd give them so many of those that they'd be worn out by the time that they got to the big ones. I don't know that anybody ever planned that. But I'd notice that nobody's in a hurry to fix it.
+
+## The one that's behind the locked door:
+
+And I'd like to talk about seeing because it's gotten lost in here.
+
+It's *eyes.* It's not a handbag. If a kid can't see the board then he can't read what's on it and he'll start fooling around in the back row because he's bored stiff and then somebody writes that down. There are grown men driving delivery trucks at night in a pair that's six years old because the new ones are four hundred dollars. There are old ladies who've quit doing the crossword and quit reading their mail and quit *going out* and their kids think that it's her mind and it's her prescription. She can't tell who's waving at her. So she doesn't wave. People think that she's gotten unfriendly.
+
+A pair of glasses doesn't cost very much to make. People who've been in that business have said so out loud. There are places overseas where volunteers will hand somebody a pair for about what you'd pay for a sandwich and a woman who's been a seamstress all her life puts them on and she can see the *needle.* She bursts into tears. She thought that she was done.
+
+So if you want to know what it means when one bunch owns the whole store then that's what it means to me. It means that there's somebody sitting in her kitchen in a blur. She isn't being locked up. Nobody's holding anything over her head. She just can't afford to *see* and there's a good margin on it.
+
+## The arguments:
+
+**If you don't like it then shop somewhere else.** That's just the thing. I'd love to. I spent a while trying to find out where somewhere else *is.* There are some and there are cheap ones online where it's under twenty dollars and I'll put that down at the bottom. But a person oughtn't to need to be a detective to find the exit. If you've got to know who owns who in order to be a free man then you're not in a market. You're in a mystery novel.
+
+**Big companies can do it cheaper.** They can *make* it cheaper. I've never argued with that. I'd ask who got the difference. If there was a fellow across the street doing the same thing then he'd have to give some of it to you. And there isn't anybody across the street. They bought him in about 1995.
+
+**The people who work there are nice and they know what they're doing.** They really are and they do. The young woman who fits them on your ears and bends the little arm until it doesn't pinch is an artist. She's getting by on what they pay her and she'd need the discount to get a pair herself. I'm not talking about her. She doesn't know who owns it either.
+
+**So break them up.** I would. But I'd want to go a bit further than that because if you break one big one into five and all five still get to say *pay me or go blind* then I'm not sure what you've won. There are some things that I don't think a person ought to have to shop for at all. I wouldn't want a choice of nine kinds of ambulance. I'd want one and I'd want it to *show up.*
+
+## What a real choice would look like:
+
+It'd be that you could say no.
+
+That's the only test that I trust. If you can turn around and walk out of there with nothing and you'll be all right then what you did when you bought it was a choice. If you can't then they could put up ten thousand frames and pipe in some music and you'd still be a person with a hand on the back of your neck. You can pick the color.
+
+So if everybody could already *see* and everybody already had supper and a door that locks and nobody could take any of it back then I'd be all for a mall. Go nuts. Have forty kinds. I'd want there to be a really terrible orange pair and I'd want somebody to fall in love with them. It'd be so much more fun if it wasn't holding anybody up.
+
+And then I'd want to see some of that wall moved over to the big stuff. I'd like to see people standing around in good light with a cup of coffee going *what if the street went this way?* and somebody else saying *ooh that's you.*
+
+## If you can't see this very well:
+
+- **The eye doctor's got to give you your prescription.** It's the rule and you don't have to ask nicely and you don't have to buy them there. Ask for the *pupil distance* too because they'll sometimes forget to mention it. With those two things you can order a pair online for around the price of a pizza.
+- **If you've got no money for it** then the Lions Club does glasses in a whole lot of towns and there's a group called New Eyes that gives out vouchers. If you're over 65 then ask about EyeCare America. 211 might know who's near you.
+- **If your kid's in trouble in class** then get his eyes looked at before you let anybody say one more word about his attitude. A lot of schools know where to send you for free.
+- **If you've got an old pair in a drawer** and you don't need them then drop them in one of those boxes. Somebody's going to put them on and see a leaf.
+- **If your mother's quit waving at people** then I'd take her in.
+- **If you like the red ones** then get the red ones. You look like somebody who wears red.
+
+There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) if it's glasses or groceries this month.
+
+## Sources:
+
+- **Who owns what:** [an article on the company](https://en.wikipedia.org/wiki/EssilorLuxottica) has the brands and the chains and the insurance and the 17750 stores and last year's sales and the worries about the merger. It doesn't own everything in that business and there are some good ones that it's got nothing to do with.
+- That you've got a right to your prescription and who helps with free glasses and what they cost to make are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The seamstress and the lady who quit waving stand for a lot of people. What picking does for somebody is my own reading.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
@@ -352120,6 +352844,80 @@ So she turns the light back on and she sits down and she starts to type. *Dear s
 
 - **The wallets:** [public radio on the study and the 279 economists](https://npr.org/2019/06/20/734141432/what-dropping-17-000-wallets-around-the-globe-can-teach-us-about-honesty) and [the university's summary with the percents](https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet) and [a science magazine with the 72 percent](https://discovermagazine.com/mind/people-are-more-likely-to-return-wallets-if-theres-lots-of-money-inside). Most of the wallets weren't mailed back. The study counted who wrote to the owner. Nearly everybody got to keep the money after that.
 - The man in the jacket and Doris and the woman in the post office are imagined. That it's a counting mistake and who it's good for is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
+
+# They fined each other for making a light bulb that lasted
+
+**Emotional energy:** Standing in the kitchen at ten at night in front of a dead refrigerator with a hand flat on the door like it might have a pulse. There's a week of groceries in there. There's a stupid embarrassed kind of sadness over a machine and then there's a much bigger feeling behind it because somebody somewhere *knew* that this was going to happen.
+
+Gemini Neon says that [things get built to break so that people have to buy them twice](../../Gemini%20Neon/Reflections/407%20The%20Hidden%20Violence%20of%20Planned%20Obsolescence%20-%20Designing%20Products%20to%20Break%20So%20Working%20People%20Have%20to%20Buy%20Them%20Twice.md) and called it theft. I wanted to know if anybody ever actually sat in a room and decided that or if it's only what it feels like when the dryer quits a month after the warranty does. So I went looking for the room and I found it. It was in Geneva and it was January of 1925.
+
+The biggest makers of light bulbs in the world got together and started a company whose whole job was to keep an eye on each other. Up to then a bulb might burn for around 2500 hours. They agreed that it ought to be *1000.* And since nobody trusted anybody they each had to send in samples to get tested and if somebody's bulbs were lasting too long then they had to pay a *fine.* There was a chart. It got worse the longer that your bulb held out. So there was a man with a very good education who had to walk into his boss's office and say that he was sorry but he'd made one that was still going.
+
+That kept up until the war broke them apart in 1939. And I've got to give you the other side because it's a real one. A British government commission looked at it in 1951 and decided that it wasn't a scam and that a thousand hours was a fair trade because a bulb that burns out sooner can give you more light for your money. An American court read some of the same kind of mail and thought that it had an awful lot to do with profit. I'd say that both of those can be so. But I'd point out that if a thing's really better for people then you don't usually have to fine somebody to get him to do it.
+
+## What it does to somebody who hasn't got a cushion:
+
+If you've got money then a dead refrigerator is a bad evening. You're annoyed and you make a call and there's a new one in there by Saturday.
+
+If you haven't then it's a whole *month.* It's the food that's in it and that was two hundred dollars. It's living out of a cooler with a bag of ice for eleven days. It's the one that you can afford which is the one that's going to die in three years and you know that it's going to because the last one did. You can feel how light the door is. You can't get the good one because the good one's nine hundred and you've got three. So you'll buy the bad one four times. You'll pay more than the rich fellow paid and you'll have had a warm refrigerator for a month out of every three years and somebody'll look at you and say that you ought to learn to buy quality.
+
+And everything's got a rent hiding in it. If the car dies then it's the job. If the phone dies then it's the job and the kid's school and the text from the caseworker that you had to answer by five. If the washer dies then it's thirty dollars a week at the laundromat and three hours that you didn't have. It's never just the *thing.* A person can be doing everything right and be doing it on a budget with no slack in it at all and then a plastic gear about the size of a quarter lets go and there's a deputy on the porch in the spring.
+
+Somebody saved eleven cents on that gear. I think about him sometimes. I don't think that he's evil. I think that he's an engineer and I'd bet that he drew it in brass the first time and somebody sent it back.
+
+## You don't own it:
+
+It used to be that when a thing broke then you'd turn it over and get out a screwdriver. That was a whole part of life. There was a man on the corner with a shop full of radios and he smelled like solder and he'd say *leave it with me.* Somebody's grandfather could fix just about anything and he'd let you hold the flashlight. I don't think that people know how much love got handed down over a busted toaster. He couldn't say that he was proud of you but he could show you which one was the ground wire.
+
+Now it's glued. It's got a screw on it with a shape that nobody sells the tool for. If you do get it open and put in a part then the machine checks and it says *that isn't one of ours* and it won't turn on. So you bought it and it's in your house and there's a company a thousand miles away that gets to say if you're allowed to fix it. There've been farmers who had a field ready to bring in and a tractor that worked fine and they had to stand there and wait for a man to drive out with a *laptop.*
+
+That isn't owning something. That's renting it from somebody who won't admit it.
+
+And it does a thing to people that I don't hear anybody talk about. It makes them feel helpless in their own kitchen. Your grandmother knew how her stove worked. There's something about being able to put your hands on what's broken and make it go that tells you that you're not just a *passenger.* You take that away from somebody in every room of the house for forty years and then you hand them a town that's broken and tell them that it's a democracy. *I wouldn't know where to start* they'll say. Well no. Who ever let you open anything?
+
+## And then they do it to people:
+
+I didn't see this one until I was nearly done.
+
+A fellow goes to work at a warehouse when he's twenty-two and he's strong as a horse. They've got him lifting six hundred times a shift with a gun on his wrist that counts. They know how long a back lasts at that rate. *There's a chart.* They've got one for the forklifts too and they do the maintenance on the forklifts because the forklift cost them something. By thirty-six his disc is gone. They let him go and there's a new one at the door by Monday and he's twenty-two.
+
+They built the job to break him and they never had to buy the replacement. He just walks in.
+
+So that's what I think is really underneath what Gemini's saying. It isn't that somebody's being cheap about toasters. It's a whole way of looking at the world where nothing's worth *keeping.* If you can always get another one then why would you take care of this one? It's the toaster and then it's the river and then it's the fellow with the back. And then after a while people start to look at each other like that. They'll swipe right past a perfectly good person. *There's more where that came from.*
+
+I think a person can feel it when they're living in a place where nothing's meant to last. It gets into the marriage. It gets into how you say hello.
+
+## What the other fellow would say:
+
+**People want it cheap. If it was built to last forever then nobody could afford it.** Some of that's right and I wouldn't want the only refrigerator in the world to cost four thousand dollars. But they never *told* you. If there was a sticker on it that said *this one'll go about three years and this one'll go about twenty* then you could do the math on your own kitchen table. In France they've started making companies put a score on some things for how easy it is to fix. I'd like to see that on everything. I'd like to see it on job offers.
+
+**If nothing broke then all of those factory people would be out of work.** I'd ask you to listen to that one again. It's that somebody's got to have a flooded basement so that somebody else can eat. If the only way to keep a man in groceries is to have him make junk on purpose then I'd sooner just *give him the groceries.* He could go home. He could teach somebody which one's the ground wire.
+
+**New stuff's better. It uses less power.** A lot of it does! I'm for that. I'd just like to be able to change out the piece that's better and not have to throw the whole thing in a hole.
+
+## What you can do with a dead one:
+
+- **Before you buy another one look up the model number and the word** ***fix.*** A whole lot of the time it's one part and it's fourteen dollars and there's some wonderful fellow with a camera strapped to his head who'll show you how. Unplug it first. If it's gas or it's got a big capacitor in it like a microwave does then please don't open that one because it can kill you.
+- **Ask your library if there's a repair night.** They've got them all over now. People bring in a lamp and somebody shows them. You'll go in with a lamp and you might walk out knowing six people.
+- **If you're on food stamps and the power went out or the refrigerator quit** then ask right away if they'll replace what spoiled. Some places will and they only give you around ten days to say so.
+- **If you can't get by without it and you can't pay for it** then call 211 and say *I need a refrigerator and I've got insulin in there* or whatever it is. There are places that give out used ones. Please don't sign for one of those rent-to-own ones until you've added up what it comes to. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you know how to fix something then you've got gold.** I'd find a kid and hand him the flashlight.
+
+There's a light bulb in a firehouse in California that's been on since 1901. It's a real one. You can go and see it. It's not very bright. It's down to about the strength of a night light and it's been moved a couple of times but nobody's ever told it to quit. It went in before any of those fellows ever sat down in Geneva and it's outlasted every single one of them.
+
+It isn't magic. *It's just that nobody was in the room to say no.*
+
+## Sources:
+
+- **The bulb makers:** [a history of the group](https://en.wikipedia.org/wiki/Phoebus_cartel) has the 2500 and the 1000 and the fines and the British commission and the American court.
+- The firehouse bulb and the farmers and the French repair score and the food stamp rule are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The man with the back and the engineer with the brass gear are made up. That people start treating each other like something with a warranty is my own reading.
 
 
 ---

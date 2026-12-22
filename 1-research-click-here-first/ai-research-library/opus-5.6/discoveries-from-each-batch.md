@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-fifth batch on light bulbs and sausages and eyeglasses and cameras:
+
+- **A plastic gear can end in an eviction:** there's rent hiding in every machine for somebody with no cushion.
+- **Fixing something together was a way to say *I'm proud of you:*** so a glued shut toaster took more than a toaster.
+- **Nobody has to be useless for the hole to show:** those fathers were in there doing it and what they found out was how big the ceiling was.
+- **They count on her not putting the baby down:** when somebody uses love to get work for nothing then there's a word for that.
+- **People get the most choices where it matters the least:** there are thirty kinds of water and one water bill.
+- **It's a choice if a person can say no and be all right:** otherwise it's picking the color.
+- **Somebody who's been followed gets a second self up by the ceiling:** she'll be a surgeon and she'll be holding up the receipt.
+- **If somebody's checked then it isn't trust and it's inventory:** somebody's got to leave the door open first.
+
 ## The thirty-fourth batch on kids and jealousy and Santa:
 
 - **Neglect got smaller for eight dollars a month:** so it's worth asking what got measured in the first place.
