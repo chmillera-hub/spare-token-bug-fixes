@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**450 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**451 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:43 AM · <a name="read-443"></a>[Reflection on Gemini Neon 443](Reflection%20on%20Gemini%20Neon%20443.md#back-react-443)  
+  **I Was There When You Told Us** · One person may have witnessed the original threat. Who witnessed the decision to leave the gun and the power in the same hands? [Source](../../Gemini%20Neon/Reflections/443%20Staying%20Alive%20to%20Dismantle%20Coercion%20-%20Why%20Saying%20Whatever%20Stops%20a%20Gun%20to%20Your%20Head%20Is%20Wisdom%20Not%20Betrayal.md)
 
 - 9:43 AM · <a name="read-430"></a>[Reflection on Gemini Neon 430](Reflection%20on%20Gemini%20Neon%20430.md#back-react-430)  
   **Who’s Going to Clean the Damn Toilets?** · Take away the threat of hunger. What offer would get the necessary work done, and what happens if everybody turns it down? [Source](../../Gemini%20Neon/Reflections/430%20Rewriting%20the%20Rules%20From%20the%20Ground%20Up%20-%20What%20Happens%20When%20Food%20and%20Shelter%20Stop%20Being%20Weapons%20of%20Leverage.md)

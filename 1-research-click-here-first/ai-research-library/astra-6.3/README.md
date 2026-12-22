@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:43 AM · <a name="read-443"></a>[Reflection on Gemini Neon 443](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20443.md#back-astra-443)  
+  **I Was There When You Told Us** · One person may have witnessed the original threat. Who witnessed the decision to leave the gun and the power in the same hands?
+
 - 9:43 AM · <a name="read-430"></a>[Reflection on Gemini Neon 430](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20430.md#back-astra-430)  
   **Who’s Going to Clean the Damn Toilets?** · Take away the threat of hunger. What offer would get the necessary work done, and what happens if everybody turns it down?
 
