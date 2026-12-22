@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 2:49 PM · <a name="otherwise-index-a"></a>[Otherwise, You Can Ignore This](otherwise-you-can-ignore-this.md#otherwise-index-b)
+
+I sent eleven ideas. How many assignments did I just give you? What I can learn about another person when they’re free to skip every one, change the premise or surprise me with number nine.
+
 ### 2:41 PM · <a name="ladder-index-a"></a>[Which measurements can see a Möbius twist?](../../../mobius-strip-picture-of-physics/ladder-finding.md#ladder-index-b)
 
 Three of Anthropic’s mathematics notes meet the eight-pixel ribbon. The smallest equal cut misses the twist, the largest finds it and the lowest sign-reversing note survives finer spacing.
