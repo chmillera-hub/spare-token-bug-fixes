@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1016"><title>Spin Lab · Zero-gravity simulator</title>
+<style>
+:root{color-scheme:dark;--base:#0b0e13;--card:#141921;--edge:#2a303b;--dim:#a1abba;--white:#f4f6fa;--mint:#59e3cf;--gold:#ff9856;--back:#0e1219}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);font:16px/1.43 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--white);font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit;accent-color:var(--gold)}
+button,select{cursor:pointer;border:1px solid var(--edge);border-radius:9px;background:#1d2330;font-size:.89rem;font-weight:550;min-height:38px;padding:0 13px;display:inline-flex;gap:9px;align-items:center;justify-content:center;white-space:nowrap;transition:background .15s,color .15s}
+button:hover:not(:disabled),select:hover{background:#303847}
+button:active:not(:disabled){transform:scale(.98)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+button:disabled{opacity:.3;cursor:default}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header{border-bottom:1px solid #232832;background:#101319}
+.head,main{max-width:1500px;margin:auto;padding:0 clamp(16px,3.4vw,60px)}
+.head,.row,.bar,.title,.legend,.buttons,.keys{display:flex;align-items:center}
+.head{height:76px;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;font-size:1.46rem;letter-spacing:-.065rem;font-weight:700}
+.logo{width:39px;height:39px;stroke:var(--gold);stroke-width:2}
+.sub{border-left:1px solid #38404b;padding-left:16px;color:#b7bfca;font-size:.94rem}
+.head button{margin-left:auto;background:transparent;border-color:#363d49}
+main{display:grid;gap:20px;grid-template-columns:minmax(0,1fr) 388px;padding-block:24px 36px}
+.left{display:flex;flex-direction:column;gap:16px;min-width:0}
+.box,dialog{background:var(--card);border:1px solid var(--edge);border-radius:18px;overflow:hidden}
+.lab{flex:auto;display:flex;flex-direction:column}
+#stage{position:relative;isolation:isolate;overflow:hidden;min-height:440px;height:clamp(440px,55vh,720px);flex:1 0 auto;background:radial-gradient(ellipse at 48% 49%,#202b38 0%,#111a28 42%,#080d16 83%)}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#stage canvas:active{cursor:grabbing}
+#stage .heading{position:absolute;top:21px;left:24px;pointer-events:none}
+h1,h2,h3,p{margin:0}
+h1{font-size:1.65rem;letter-spacing:-.05rem;line-height:1.2;font-weight:625}
+.live{display:flex;gap:8px;align-items:center;color:var(--dim);font-size:.85rem;margin-top:7px}
+.lamp{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px #59e3cf65}
+#time{font-family:ui-monospace,monospace;color:#c0cad5}
+#home{position:absolute;top:22px;right:22px;background:#111a25aa;color:#c0cada;border-color:#384250}
+.square{width:40px;padding:0;height:40px}
+.legend{position:absolute;bottom:18px;left:23px;right:23px;gap:16px;pointer-events:none;color:#c2ccd9;font-size:.84rem}
+.legend label,.keys label{display:flex;align-items:center;gap:7px;cursor:pointer;pointer-events:auto}
+input[type=checkbox]{appearance:none;display:grid;place-content:center;margin:0;width:15px;height:15px;background:#18202c;border:1px solid #677380;border-radius:4px;cursor:pointer;color:var(--mint)}
+input[type=checkbox]:checked{border-color:currentColor;background:currentColor}
+input[type=checkbox]:checked:after{content:"";width:7px;height:4px;transform:rotate(-45deg);border:solid #0c131a;border-width:0 0 2px 2px;margin-top:-2px}
+#trace{color:#ffa567}
+#ang{color:#bea8ff}
+.drag{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:.8rem;color:var(--dim)}
+.drag svg{width:16px}
+.bar{padding:14px 20px;gap:10px;border-top:1px solid var(--edge);background:#161c25}
+#play{background:#ecf1f6;color:#10151d;border:none;border-radius:50%;width:44px;height:44px}
+#play:hover{background:#cfdbe7}
+#reset{background:none;border-color:transparent;color:#c7d0dd}
+select{appearance:none;background:#202733 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20' fill='none' stroke='%23b7bfca' stroke-width='1.8'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 9px center;padding-right:32px}
+select:hover{background-color:#303847}
+#tap{margin-left:auto;background:var(--gold);border-color:transparent;color:#241204;height:44px;padding-inline:22px;font-size:.95rem;font-weight:675}
+#tap:hover{background:#ffaf77}
+h2{font-size:1.07rem;letter-spacing:-.02rem;font-weight:620}
+h3,.row{font-size:.92rem;font-weight:545}
+.row,.title{justify-content:space-between;gap:10px}
+aside{align-self:start}
+section{padding:20px 22px}
+section+section{border-top:1px solid var(--edge)}
+.title svg{color:var(--dim)}
+#choices{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:16px 0 0}
+#choices button{padding:6px 0 8px;display:flex;flex-direction:column;gap:4px;background:var(--back);font-size:.81rem;color:#bac3cf;min-width:0}
+#choices canvas{width:100%;max-width:64px;height:auto}
+#choices button[aria-pressed=true]{color:#ffb079;background:#32231e;border-color:var(--gold)}
+#choices button:hover,.buttons button:hover:not(:disabled){background:#252d3b}
+.buttons{background:var(--back);padding:4px;gap:3px;border:1px solid var(--edge);border-radius:10px;margin:11px 0}
+.buttons button{flex:1;padding:0 6px;min-height:33px;background:transparent;border:none;color:#a9b3c2;border-radius:6px;font-size:.875rem}
+.buttons button[aria-pressed=true]{background:#303949;color:white;box-shadow:0 2px 5px #0002}
+.small{font-size:.86rem;line-height:1.5;color:var(--dim)}
+#axisHelp{min-height:41px}
+.slider{margin-top:17px}
+output{font-family:ui-monospace,SFMono-Regular,monospace;color:#ffab73;font-size:.9rem}
+input[type=range]{width:100%;margin:7px 0 0;height:20px;appearance:none;cursor:pointer;background:transparent;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:5px;background:linear-gradient(to right,var(--gold) var(--fill),#333c4a var(--fill));border-radius:4px}
+input[type=range]::-webkit-slider-thumb{appearance:none;background:#fff;width:15px;height:15px;border-radius:50%;margin-top:-5px;box-shadow:0 1px 3px #0007}
+input[type=range]::-moz-range-track{height:5px;background:#303745}
+input[type=range]::-moz-range-progress{height:5px;background:var(--gold)}
+input[type=range]::-moz-range-thumb{background:white;border:0}
+#things{display:flex;flex-direction:column;gap:8px}
+#trials{width:100%;text-align:left;min-height:41px;font-weight:500}
+#chartBox{padding:16px 22px 12px}
+#chart{width:100%;height:104px;display:block;margin-top:6px}
+.metrics{display:flex;gap:20px;font-size:.85rem;color:var(--dim)}
+b{font-weight:610;color:#fff}
+#now{color:var(--mint);font-size:1.12rem}
+.metrics b{margin-left:5px}
+.chartTitle{display:flex;gap:12px;align-items:center}
+details{background:#10151d;border-top:1px solid var(--edge)}
+summary{font-size:.91rem;padding:13px 22px;cursor:pointer;color:#c1cbd9}
+#vectors{padding:0 22px 16px}
+#vectors .row{font-size:.83rem;color:var(--dim);padding:5px 0}
+dialog{color:inherit;width:min(580px,95vw);max-height:87dvh;overflow:auto;padding:24px}
+dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+dialog h2{font-size:1.38rem}
+dialog h3{font-size:1.05rem;color:#ffad79;margin-top:22px}
+dialog p{margin:8px 0 12px;color:#ccd3de;line-height:1.58}
+dialog .row{gap:15px;padding:9px 0;border-bottom:1px solid var(--edge)}
+dialog button{color:#e7edfa}
+#notice{position:absolute;left:50%;bottom:55px;transform:translateX(-50%);padding:7px 12px;background:#141923e6;border:1px solid #3c4659;border-radius:8px;color:white;opacity:0;font-size:.85rem;white-space:nowrap;pointer-events:none;transition:opacity .25s}
+@media(min-width:1500px){main{grid-template-columns:minmax(0,1fr) 420px}}
+@media(max-width:1110px){.drag{display:none}main{grid-template-columns:minmax(0,1fr) 350px;gap:14px;padding-inline:18px}section{padding:18px}#chartBox{padding-inline:16px}.metrics{gap:10px}}
+@media(max-width:940px){main{display:flex;flex-direction:column;max-width:780px}.left{display:contents}.lab{order:0}aside{order:1;width:100%}#chartBox{order:2}#stage{min-height:360px;height:52vh}.head{height:64px}.sub{font-size:.87rem}#choices button{flex-direction:row;gap:0;justify-content:space-evenly}#choices canvas{max-width:48px}#axisHelp{min-height:0}}
+@media(max-width:610px){.head{height:58px;gap:9px}.brand{font-size:1.25rem;gap:7px}.logo{width:32px}.sub{display:none}.head button{font-size:.84rem;border:none;padding:0 4px;gap:7px}.head button svg{width:17px}main{padding:8px 9px 20px;gap:10px}#stage{min-height:325px;height:45svh;max-height:490px}.box{border-radius:13px}#stage .heading{top:14px;left:15px}h1{font-size:1.24rem}.live{font-size:.78rem;margin-top:4px}#home{top:13px;right:13px;width:34px;height:34px;min-height:34px}.legend{font-size:.78rem;bottom:12px;left:15px;right:10px;gap:13px}.legend label{gap:5px}.bar{padding:10px 12px;gap:4px}#tap{padding-inline:13px;font-size:.875rem;height:41px}#reset{width:35px}#play{width:40px;height:40px}#speed{font-size:.83rem;padding-left:9px;padding-right:25px;background-position:right 6px center}section{padding:15px 16px}#choices{margin-top:10px;gap:5px}#choices button{flex-direction:column;gap:0}#choices canvas{max-width:54px}.metrics{font-size:.78rem}.metrics b{margin-left:2px}.chartTitle{gap:6px}h2{font-size:1rem}#chartBox .title{flex-wrap:wrap;gap:4px}#chartBox{padding:13px 14px}dialog{padding:16px}#notice{font-size:.78rem}#tap svg{width:17px}}
+
+#polar{width:100%;height:290px;display:block;margin-top:6px}
+#chart[hidden],#polar[hidden]{display:none}
+#plotMode{min-height:30px;font-size:.8rem;padding:2px 9px;background:#222c39}
+#plotMode:hover{background:#303949}
+@media(max-width:1090px){#chartBox .title{flex-wrap:wrap}.metrics{gap:13px}.chartTitle{gap:9px}}
+@media(max-width:480px){.metrics{width:100%}.chartTitle{width:100%}#plotMode{margin-left:auto}}
+@media(max-width:360px){.head{padding:0 12px;gap:5px}.brand{white-space:nowrap;font-size:1.12rem}.head button{font-size:.8rem;gap:5px}.head button svg{display:none}.bar{padding:9px 8px}#play{flex-shrink:0}#tap{padding-inline:10px;gap:6px}#choices button{font-size:.75rem}.legend{gap:10px;font-size:.75rem}.buttons button{padding-inline:3px;font-size:.81rem}}
+</style></head><body>
+<header><div class="head">
+<div class="brand"><svg class="logo" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="18" ry="8" transform="rotate(-32 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="8" transform="rotate(32 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor" stroke="none"/></svg>Spin Lab</div>
+<span class="sub">Zero-gravity simulator</span>
+<button id="open"><svg viewBox="0 0 24 24"><path d="M12 5c-4-2-7-2-10-1v15c3-1 6-1 10 1 4-2 7-2 10-1V4c-3-1-6-1-10 1v15"/></svg>Experiment notes</button>
+</div></header>
+<main>
+<div class="left">
+<div class="lab box">
+<div id="stage">
+<canvas id="view" aria-label="3D rigid body. Drag to change the viewing angle. Use the arrow keys for keyboard rotation." tabindex="0"></canvas>
+<div class="heading"><h1 id="name">Möbius strip</h1><div class="live"><span class="lamp" id="lamp"></span><span id="state">Running</span> · <span id="time">0.00 s</span></div></div>
+<button class="square" id="home" title="Reset camera" aria-label="Reset camera"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/><circle cx="12" cy="12" r="4"/></svg></button>
+<div class="legend">
+<label><input type="checkbox" id="show" checked>Body axis</label>
+<label><input type="checkbox" id="trace" checked>Trail</label>
+<label><input type="checkbox" id="ang">Momentum</label>
+<span class="drag"><svg viewBox="0 0 24 24"><path d="M5 15C-3 9 8 5 18 8l-2-3m2 3-4 1M19 9c8 6-3 10-13 7l2 3m-2-3 4-1"/></svg>Drag to orbit</span></div>
+<div id="notice" role="status"></div>
+</div>
+<div class="bar">
+<button id="play" class="square" title="Pause" aria-label="Pause"></button>
+<button id="reset" class="square" title="Restart launch" aria-label="Restart launch"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2.5 8M3 4v6h6"/></svg></button>
+<select id="speed" aria-label="Playback speed"><option value="0.0625">1/16×</option><option value="0.125">0.125×</option><option value="0.25" selected>0.25×</option><option value="0.5">0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+<button id="tap"><svg viewBox="0 0 24 24"><path d="M13.5 2 4 14h7l-1 8L20 9h-7.5z"/></svg>Apply tap</button>
+</div></div>
+<div class="box" id="chartBox">
+<div class="title"><div class="chartTitle"><h2>Axis tilt</h2><b id="now">0.0°</b><button id="plotMode">Show path</button></div><div class="metrics"><span>Peak <b id="peak">0°</b></span><span>Reversals <b id="flips">0</b></span></div></div>
+<canvas id="polar" hidden aria-label="Direction of the body axis mapped around its original direction, from the last twelve seconds"></canvas><canvas id="chart" aria-label="Angle of the marked axis from its launch direction versus simulated time"></canvas>
+</div></div>
+<aside class="box">
+<section><div class="title"><h2>Object</h2><span class="small">Rigid · 1 kg</span></div><div id="choices"></div></section>
+<section>
+<div class="title"><h2>Launch axis</h2><span class="small" id="axisLabel"></span></div>
+<div id="axes" class="buttons"><button data-v="face">Face</button><button data-v="0">Min</button><button data-v="1">Middle</button><button data-v="2">Max</button></div>
+<p class="small" id="axisHelp"></p>
+<div class="slider"><label for="rpm" class="row">Spin speed <output id="rOut"></output></label><input id="rpm" type="range" min="10" max="360" step="10" value="120"></div>
+<div class="slider"><label for="skew" class="row">Initial misalignment <output id="sOut"></output></label><input id="skew" type="range" min="0" max="15" step=".1" value="0"></div>
+</section>
+<section>
+<h2>Tap direction</h2>
+<div class="buttons" id="kinds"><button data-v="lift">Lift edge</button><button data-v="center">Inward</button><button data-v="tangent">Tangential</button></div>
+<div class="slider"><label for="force" class="row">Impulse <output id="fOut"></output></label><input type="range" id="force" min=".1" max="6" step=".1" value="2"></div>
+</section>
+<section id="things"><label for="trials"><h2>Try an experiment</h2></label>
+<select id="trials"><option value="custom">Custom setup</option><option value="wobble" selected>Möbius · Natural wobble</option><option value="true">Möbius · Balanced spin</option><option value="donut">Donut · Lift the edge</option><option value="neutral">Donut · Push inward</option><option value="flower">T · Rosette after a tap</option><option value="flip">T · Repeating flips</option><option value="exact">T · Perfect alignment</option><option value="twist">Möbius · Slow flips</option><option value="paint">Round noodle · Painted twist</option><option value="egg">Oval noodle · Slow flips</option></select></section>
+<details><summary>Live measurements</summary><div id="vectors"></div></details>
+</aside></main>
+<dialog id="notes"><div class="title"><h2>Experiment notes</h2><button class="square" id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12m-12 0L6 18"/></svg></button></div>
+<p>Drag to orbit the body. Follow the cyan axis and the orange trail left by a point on the rim. Select Show path to plot where the cyan tip points. The purple arrow shows angular momentum about the center of mass. It stays fixed in space between taps.</p>
+<h3>Run the comparisons</h3>
+<div class="row">Lift a spinning donut’s edge<button data-run="donut">Run</button></div>
+<p>At 120 rpm a 2 N·s lift makes the axis circle angular momentum at a constant 10.61°. It reaches 21.22° from its starting direction. Try an inward push for zero extra rotation.</p>
+<div class="row">Draw a rosette with the T<button data-run="flower">Run</button></div>
+<p>Look under Axis tilt. The map looks down the original axis, with distance from the center showing tilt. After an edge lift, the T’s axis sweeps overlapping loops. Compare it with the donut using Show path.</p>
+<div class="row">Tip the T by just 1°<button data-run="flip">Run</button></div>
+<p>Watch the cyan tip. Near the middle principal axis, even a small launch error grows. The T reaches 150° in 0.82 s. Select perfect alignment to compare.</p>
+<div class="row">Find the Möbius balance axis<button data-run="true">Run</button></div>
+<p>With the spin perpendicular to the center circle, our strip wanders 10.47°. Its maximum-inertia axis sits 5.23° away. Launch on that axis and the cyan pole holds still, even as the strip looks like it’s rocking.</p>
+<div class="row">Try the oval noodle<button data-run="egg">Run</button></div>
+<p>The round noodle has the same uniform mass distribution as the donut. Its light stripe reveals the half-turn. An oval section moves mass around. It can reverse near its middle axis, with a first reversal at 7.83 s in this preset.</p>
+<h3>Reading the experiment</h3>
+<p>Face is perpendicular to the original loop plane or the flat T. Every spin passes through the center of mass. Min, Middle and Max are the axes of least, intermediate and greatest rotational inertia. The two round bodies have two equal moments, so they have no distinct middle axis.</p>
+<p>Tilt measures movement of the selected body axis from its original direction. A reversal counts when it reaches 150°, then returns to within 30°, counting each crossing in turn. A painted diameter can also drift around a round donut. A reversal alone does not prove instability.</p>
+<p>Each tap acts at the marked point. Lift pushes perpendicular to the reference face, inward aims at the center of mass, and tangential pushes sideways in the face plane. The camera follows the moving center. Live measurements show its drift. Repeated taps add impulses.</p>
+<p>Changing a launch setting restarts the spin. Playback changes viewing speed only. Restart repeats the selected launch, including any preset tap. Use slow playback to resolve fast spins.</p>
+<h3>What the model leaves out</h3>
+<p>Each body is rigid with uniform density. No gravity, drag, flexibility, internal friction or residual twist stress. The solver integrates Euler’s equations and a rotation quaternion using fourth-order Runge–Kutta. The results describe these particular dimensions and initial conditions.</p>
+</dialog>
+<script id="physics">
+// Spin Lab. SI units. Vectors use the principal frame unless explicitly marked.
+// A rotation quaternion q maps principal-frame vectors into inertial space.
+const pi=Math.PI, rad=pi/180, tau=2*pi;
+const add=(a,b)=>a.map((x,i)=>x+b[i]), mul=(a,s)=>a.map(x=>x*s),
+  sub=(a,b)=>add(a,mul(b,-1)), dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+  cross=([x,y,z],[u,v,w])=>[y*w-z*v,z*u-x*w,x*v-y*u],
+  norm=a=>Math.hypot(...a), unit=a=>mul(a,1/(norm(a)||1)),
+  angle=(a,b)=>Math.atan2(norm(cross(a,b)),dot(a,b))/rad,
+  rot=([w,x,y,z],a)=>{let u=[x,y,z],v=mul(cross(u,a),2);return add(a,add(mul(v,w),cross(u,v)))};
+const E=[[1,0,0],[0,1,0],[0,0,1]];
+function makeShape(id){
+  let I,B=E,cm=[0,0,0],a=.22,b=.22,tip,tilt=0;
+  if(id==='tee'){
+    // Two non-overlapping rectangular prisms. The bar is centered at the origin.
+    const W=3,H=.46,D=.38,S=1.3,f=W/(W+S),y=-(H+S)/2;
+    cm[1]=(1-f)*y;
+    const xx=(f*W*W+(1-f)*H*H)/12,
+      yy=(f*H*H+(1-f)*S*S)/12+f*(1-f)*y*y, zz=D*D/12;
+    I=[yy+zz,xx+zz,xx+yy];tip=[W/2,0,0];
+  }else{
+    if(id==='strip'){a=.54;b=.032}
+    if(id==='oval'){a=.44;b=.11}
+    // Unit major radius. Exact volume moments, including the sweep Jacobian.
+    let k=id==='strip'?3:4, A=a*a/k,C=b*b/k,d=(A-C)/2,p=A+C;
+    cm[0]=d/2;tip=[1+a,0,0];
+    let X=.5+1.25*p,Y=X-d*d/4,Z=1+1.5*p-d*d/4;
+    if(d===0) I=[X,X,Z];
+    else{
+      tilt=Math.atan2(2*d,Z-Y)/2;
+      const c=Math.cos(tilt),s=Math.sin(tilt),v=Math.hypot(Z-Y,2*d)/2;
+      B=[[0,-c,-s],[1,0,0],[0,-s,c]];
+      I=[(Y+Z)/2-v,X,(Y+Z)/2+v];
+    }
+  }
+  const toP=v=>B.map(e=>dot(e,v)), fromP=v=>B.reduce((r,e,i)=>add(r,mul(e,v[i])),[0,0,0]);
+  return {id,I,B,a,b,cm,tilt,tip,arm:sub(tip,cm),toP,fromP};
+}
+const ids=['ring','tee','strip','round','oval'];
+const shapes=Object.fromEntries(ids.map(id=>[id,makeShape(id)]));
+function launch(id,axis='face',error=0,rpm=120){
+  const shape=shapes[id],I=shape.I;
+  const n=axis==='face'?shape.toP(E[2]):E[Number(axis)],
+    side=axis==='face'?shape.toP(E[0]):axis==='2'?E[0]:E[2],
+    w=mul(add(mul(n,Math.cos(error*rad)),mul(side,Math.sin(error*rad))),rpm*tau/60);
+  const s={shape,I,n,y:[1,0,0,0,...w],t:0,pos:[0,0,0],vel:[0,0,0],flips:0,sign:1,first:null};
+  s.L0=momentum(s);s.K0=energy(s);return s;
+}
+function momentum(s){return rot(s.y,s.I.map((v,i)=>v*s.y[i+4]))}
+function energy(s){return s.I.reduce((v,x,i)=>v+.5*x*s.y[i+4]**2,0)}
+function pole(s){return rot(s.y,s.n)}
+function deviation(s){return angle(pole(s),s.n)}
+function tap(s,kind,J){
+  // At the marked tip, apply an impulse specified in the rotating material frame.
+  const {arm,toP}=s.shape;
+  const dir=kind==='lift'?E[2]:kind==='tangent'?unit(cross(E[2],arm)):mul(unit(arm),-1);
+  const impulse=mul(toP(dir),J),r=toP(arm);
+  const dl=kind==='center'?[0,0,0]:cross(r,impulse);
+  s.vel=add(s.vel,rot(s.y,impulse));s.I.forEach((v,i)=>s.y[4+i]+=dl[i]/v);
+  s.L0=momentum(s);s.K0=energy(s);
+}
+function derivative([q,a,b,c,x,y,z],[A,B,C]){
+  return [-(a*x+b*y+c*z)/2,(q*x+b*z-c*y)/2,(q*y+c*x-a*z)/2,(q*z+a*y-b*x)/2,
+    (B-C)*y*z/A,(C-A)*z*x/B,(A-B)*x*y/C];
+}
+function step(s,h){
+  const v=s.y,I=s.I,k=derivative(v,I),l=derivative(add(v,mul(k,h/2)),I),
+    m=derivative(add(v,mul(l,h/2)),I),p=derivative(add(v,mul(m,h)),I);
+  for(let i=0;i<7;i++)v[i]+=h*(k[i]+2*l[i]+2*m[i]+p[i])/6;
+  const r=Math.hypot(v[0],v[1],v[2],v[3]);for(let i=0;i<4;i++)v[i]/=r;
+  s.t+=h;for(let i=0;i<3;i++)s.pos[i]+=h*s.vel[i];
+  if(dot(pole(s),s.n)*s.sign<=-Math.sqrt(.75)){
+    s.flips++;s.sign*=-1;if(s.first===null)s.first=s.t;
+  }
+}
+</script><script>
+// Standalone orthographic renderer. Procedural meshes, per-vertex studio lighting
+// and a depth buffer keep the two sides of the half twist in the right order.
+const $=id=>document.getElementById(id);
+function mesh(sh){
+  const vert=[],tri=[];
+  function grid(n,m,surf,color=()=>0){
+    let base=vert.length;
+    for(let i=0;i<=n;i++)for(let j=0;j<=m;j++){
+      const [p,h]=surf(i/n,j/m);
+      vert.push([...sub(p,sh.cm),...unit(h)]);
+      if(i&&j){
+        let l=base+i*(m+1)+j,mat=color((i-.5)/n,(j-.5)/m,i,j);
+        tri.push([l-m-2,l-1,l,mat],[l-m-2,l,l-m-1,mat]);
+      }
+    }
+  }
+  if(sh.id==='tee'){
+    function block(origin,dims){
+      for(let k=0;k<3;k++)for(let side of [-1,1]){
+        let a=(k+1)%3,b=(k+2)%3;
+        grid(22,22,(u,v)=>{
+          const edge=(t,l)=>t===0?-l/2:t===1?l/2:(t*22-11)/10*(l/2-.038);
+          const p=[0,0,0],normal=[0,0,0];
+          p[k]=side*dims[k]/2;p[a]=edge(u,dims[a]);p[b]=edge(v,dims[b]);
+          normal[k]=side;normal[a]=u===0?-1:u===1?1:0;normal[b]=v===0?-1:v===1?1:0;
+          return [add(p,origin),normal]
+        },(u,v,i,j)=>((a===0&&dims[0]>2&&i===20)||(b===0&&dims[0]>2&&j===20))?2:0)
+      }
+    }
+    block([0,0,0],[3,.46,.38]);block([0,-.88,0],[.46,1.3,.38]);
+  }else{
+    let ribbon=sh.id==='strip',twist=sh.id==='ring'?0:.5;
+    function surf(t,u,v,du,dv){
+      const co=Math.cos(t),si=Math.sin(t),c=Math.cos(twist*t),s=Math.sin(twist*t);
+      const r=1+c*u-s*v,z=s*u+c*v,dr=-twist*z,dz=twist*(r-1);
+      const ru=c*du-s*dv,zu=s*du+c*dv;
+      return [[r*co,r*si,z],cross([dr*co-r*si,dr*si+r*co,dz],[ru*co,ru*si,zu])];
+    }
+    if(ribbon){
+      for(const sign of [-1,1]){
+        grid(192,32,(t,h)=>surf(t*tau,sh.a*(2*h-1),sign*sh.b,sign,0),
+         (t,h,i,j)=>j===2||j===31?1:j===1||j===32?3:j%5===0?4:0);
+        grid(192,2,(t,h)=>surf(t*tau,sign*sh.a,sh.b*(2*h-1),0,sign),()=>3)
+      }
+    }else{
+      grid(160,56,(t,h)=>surf(t*tau,sh.a*Math.cos(tau*h),sh.b*Math.sin(tau*h),
+           -sh.a*Math.sin(tau*h),sh.b*Math.cos(tau*h)),(t,h,i,j)=>{
+        if(sh.id!=='ring'&&(j%28===0||j%28===1))return 2;
+        if(sh.id==='ring'&&(i===5||i===6||i===9))return 2;
+        return j%7===0?4:0;
+      })
+    }
+  }
+  return {vert,tri,span:Math.max(...vert.map(v=>Math.hypot(v[0],v[1],v[2]))),points:vert.map(()=>new Float32Array(6))};
+}
+const meshes=Object.fromEntries(ids.map(i=>[i,mesh(shapes[i])]));
+const surfCanvas=document.createElement('canvas'),surface=surfCanvas.getContext('2d');
+let zbuf,buffer;
+function solid(ctx,model,basis,cx,cy,scale,cap=940){
+  const dest=Math.ceil(2*model.span*scale+4), size=Math.min(cap,Math.ceil(dest*(window.devicePixelRatio>1.3?1.65:1.25)));
+  if(surfCanvas.width!==size){
+    surfCanvas.width=surfCanvas.height=size;
+    zbuf=new Float32Array(size*size);buffer=surface.createImageData(size,size)
+  }
+  zbuf.fill(-999);buffer.data.fill(0);
+  let factor=scale*size/dest,px=buffer.data,half=size/2;
+  const [u,v,w]=basis, pts=model.points;
+  for(let i=0;i<pts.length;i++){
+    let [x,y,z,a,b,c]=model.vert[i],p=pts[i];
+    p[0]=half+factor*(u[0]*x+v[0]*y+w[0]*z);
+    p[1]=half+factor*(u[1]*x+v[1]*y+w[1]*z);
+    p[2]=u[2]*x+v[2]*y+w[2]*z;
+    let X=u[0]*a+v[0]*b+w[0]*c,Y=u[1]*a+v[1]*b+w[1]*c,Z=u[2]*a+v[2]*b+w[2]*c;
+    if(Z<0){X=-X;Y=-Y;Z=-Z}
+    // Softbox reflections in brushed copper, plus a cool grazing light.
+    let f=Math.max(0,-.34*X-.79*Y+.505*Z);
+    let rim=Math.pow(1-Z,3);
+    let hot=Math.pow(Math.max(0,-.24*X-.49*Y+.838*Z),20);
+    let edge=Math.pow(Math.max(0,.86*X+.19*Y+.472*Z),10);
+    let under=Math.pow(Math.max(0,.15*X+.88*Y+.45*Z),7);
+    let band=Math.exp(-((Y+.24)**2)*45)*.8;
+    let light=.17+.85*f+.4*edge+.2*under+.19*Z;
+    let glint=hot+.48*edge+.42*under+.48*band;
+    p[3]=32+207*light+101*glint+128*rim;
+    p[4]=10+96*light+101*glint+103*rim;
+    p[5]=8+38*light+105*glint+108*rim;
+  }
+  for(let ti=0;ti<model.tri.length;ti++){
+    let [a,b,c,mat]=model.tri[ti],A=pts[a],B=pts[b],C=pts[c];
+    let x0=A[0],y0=A[1],dx=B[0]-x0,dy=B[1]-y0,ex=C[0]-x0,ey=C[1]-y0;
+    let det=dx*ey-dy*ex;if(Math.abs(det)<1e-7)continue;
+    let x1=Math.ceil(Math.min(x0,B[0],C[0])),x2=Math.floor(Math.max(x0,B[0],C[0])),
+      y1=Math.ceil(Math.min(y0,B[1],C[1])),y2=Math.floor(Math.max(y0,B[1],C[1]));
+    let gain=mat===1?.57:mat===3?1.19:mat===4?.958:1;
+    const du=ey/det,dv=-dy/det;
+    for(let y=y1;y<=y2;y++){
+      let m=(x1-x0)*du-(y-y0)*ex/det,n=(x1-x0)*dv+(y-y0)*dx/det;
+      for(let x=x1;x<=x2;x++,m+=du,n+=dv){
+        if(m<-.00001||n<-.00001||m+n>1.00001)continue;
+        const l=1-m-n,z=A[2]*l+B[2]*m+C[2]*n,index=y*size+x;
+        if(z<=zbuf[index])continue;
+        zbuf[index]=z;
+        const d=index*4,r=A[3]*l+B[3]*m+C[3]*n;
+        if(mat===2){px[d]=r*1.03+22;px[d+1]=r+20;px[d+2]=r*.94+25}
+        else{px[d]=gain*r;px[d+1]=gain*(A[4]*l+B[4]*m+C[4]*n);px[d+2]=gain*(A[5]*l+B[5]*m+C[5]*n)}
+        px[d+3]=255
+      }
+    }
+  }
+  surface.putImageData(buffer,0,0);
+  ctx.drawImage(surfCanvas,cx-dest/2,cy-dest/2,dest,dest)
+}
+function camera(yaw,elev){
+  let a=Math.cos(yaw),b=Math.sin(yaw),c=Math.cos(elev),d=Math.sin(elev);
+  return ([x,y,z])=>[a*x+b*y,d*(b*x-a*y)-c*z,c*(b*x-a*y)+d*z]
+}
+function fit(canvas){
+  let w=canvas.clientWidth,h=canvas.clientHeight,k=Math.min(2,devicePixelRatio||1);
+  if(canvas.width!==Math.round(w*k)||canvas.height!==Math.round(h*k)){
+    canvas.width=Math.round(w*k);canvas.height=Math.round(h*k)
+  }
+  const ctx=canvas.getContext('2d');ctx.setTransform(k,0,0,k,0,0);ctx.clearRect(0,0,w,h);
+  return [ctx,w,h]
+}
+let seed=41;function rnd(){return (seed=seed*16807%2147483647)/2147483647}
+const stars=Array.from({length:1000},()=>[rnd(),rnd(),.22+rnd()**3*.94,.1+rnd()*.57]);
+function line(c,a,b,color,width=1,dash=[]){
+  c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);
+  c.setLineDash(dash);c.strokeStyle=color;c.lineWidth=width;c.stroke();c.setLineDash([])
+}
+function disk(c,x,y,r,color){
+  c.beginPath();c.arc(x,y,r,0,tau);c.fillStyle=color;c.fill()
+}
+function draw(){
+  const [c,w,h]=fit($('view')),cx=w/2,cy=h/2+8,mid=[cx,cy],sh=sim.shape,model=meshes[sh.id];
+  const length=Math.min(h*(w<570?.362:.392),w*.376),scale=length/model.span;
+  const cam=camera(yaw,elev),world=v=>sh.fromP(v),body=v=>world(rot(sim.y,sh.toP(v))),
+   proj=v=>{const [x,y,z]=cam(v);return [cx+x*scale,cy+y*scale,z]};
+  for(let i=0;i<Math.min(stars.length,w*h/600);i++){
+    let [x,y,r,a]=stars[i];c.globalAlpha=a;disk(c,x*w,y*h,r,'#c4d9f5')
+  }
+  c.globalAlpha=1;
+  // Inertial reference circle in the plane perpendicular to the launch pole.
+  const n=unit(world(sim.n)),u=unit(cross(n,Math.abs(n[0])<.8?E[0]:E[1])),v=cross(n,u);
+  let point=(a,f)=>proj(add(mul(u,f*model.span*Math.cos(a)),mul(v,f*model.span*Math.sin(a))));
+  for(let i=0;i<144;i++){
+    let a=tau*i/144;
+    line(c,point(a,1.125),point(a,i%12?1.143:1.185),i%12?'#a1bcdb44':'#b3cce480',1);
+    line(c,point(a,1.1),point(a+tau/144,1.1),'#8ca9cb44',.9);
+    if(!(i%2))line(c,point(a,1.28),point(a+tau/144,1.28),'#8ca9cb33',.9);
+  }
+  if($('trace').checked){
+    c.lineCap='round';
+    for(let i=1;i<path.length;i++){
+      const prev=path[i-1],cur=path[i],opacity=1-(sim.t-cur.t)/trailLife;
+      if(opacity<=0)continue;
+      c.globalAlpha=opacity*.95;let a=proj(prev.pt),b=proj(cur.pt);
+      line(c,a,b,'#ff965c36',5);line(c,a,b,'#ffb472',1.7)
+    }
+    c.globalAlpha=1;c.lineCap='butt'
+  }
+  const tip=proj(body(sh.arm)),axis=world(pole(sim)),extent=model.span*1.15;
+  if($('show').checked)line(c,proj(mul(axis,-extent)),mid,'#67edd590',1.55,[5,5]);
+  solid(c,model,E.map(e=>cam(body(e))),cx,cy,scale);
+  function arrow(vec,color,len,dashed){
+    let p=proj(mul(vec,len)),dx=p[0]-cx,dy=p[1]-cy,ang=Math.atan2(dy,dx);
+    line(c,mid,p,'#07121a66',4);line(c,mid,p,color,2,dashed?[5,4]:[]);
+    if(dashed){
+      c.save();c.translate(p[0],p[1]);c.rotate(ang);
+      c.beginPath();c.moveTo(3,0);c.lineTo(-8,4.5);c.lineTo(-8,-4.5);c.closePath();c.fillStyle=color;c.fill();c.restore()
+    }else{
+      disk(c,p[0],p[1],8,'#4eedce33');disk(c,p[0],p[1],4,'#76ffde');disk(c,p[0],p[1],2,'white')
+    }
+    disk(c,cx,cy,3.2,'#f3fffd')
+  }
+  if($('ang').checked&&norm(sim.L0)>1e-9)arrow(world(unit(sim.L0)),'#c0a7ff',extent*1.06,true);
+  if($('show').checked)arrow(axis,'#65f2d8',extent,false);
+  c.save();c.shadowBlur=10;c.shadowColor='#ff8a40';disk(c,tip[0],tip[1],5,'#ff7b30');disk(c,tip[0],tip[1],3,'white');c.restore();
+  if(tapAge<.7){
+    c.globalAlpha=1-tapAge/.7;c.strokeStyle='#ffbf86';c.lineWidth=2;c.beginPath();
+    c.arc(tip[0],tip[1],10+tapAge*36,0,tau);c.stroke();c.globalAlpha=1
+  }
+}
+// Azimuthal equidistant map about the original body pole. Use the last 12 s.
+function polarView(){
+  const [c,w,h]=fit($('polar'));
+  const R=Math.min((h-42)/2,(w-20)/2),cx=w/2,cy=R+9;
+  const s=sim.shape,n=s.fromP(sim.n),v=unit(cross(n,Math.abs(n[0])<.9?E[0]:E[1])),u=cross(v,n);
+  const max=peak<=40?40:peak<=80?80:180;
+  for(let i=1;i<=4;i++){
+    c.strokeStyle='#394352';c.beginPath();c.arc(cx,cy,R*i/4,0,tau);c.stroke()
+  }
+  line(c,[cx-R,cy],[cx+R,cy],'#394352');line(c,[cx,cy-R],[cx,cy+R],'#394352');
+  let last,prev;
+  c.beginPath();
+  for(let [t,d,pt] of historyData){
+    let a=dot(u,pt),b=dot(v,pt),f=R*d/max/(Math.hypot(a,b)||1);
+    last=[cx+f*a,cy-f*b];
+    if(!prev||Math.hypot(last[0]-prev[0],last[1]-prev[1])>R*.65)c.moveTo(...last);
+    else c.lineTo(...last);
+    prev=last
+  }
+  c.strokeStyle='#64ebd3';c.lineWidth=1.5;c.stroke();
+  disk(c,cx,cy,3,'white');if(last)disk(c,last[0],last[1],4,'#ff9856');
+  c.font='13px system-ui';c.textAlign='center';c.fillStyle='#b4c4d6';
+  c.fillText('Last 12 s   ·   '+(max/4)+'° per ring   ·   Orange is now',cx,h-9)
+}
+const names=['Donut','T-shaped bar','Möbius strip','Round noodle','Oval noodle'];
+let id='strip',axis='face',kind='lift',running=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+let sim,yaw=-.47,elev=.65,path=[],historyData=[],marks=[],peak=0,carry=0,tapAge=1,trailLife=1,lastT=0,lastSample=0,dirty=true;
+let currentPreset='wobble',noticeTimer;
+const presets={
+  wobble:['strip','face',0,.25],true:['strip','2',0,.25],
+  donut:['ring','face',0,.125,'lift'],neutral:['ring','face',0,.125,'center'],
+  flower:['tee','face',0,.5,'lift'],flip:['tee','1',1,.25],exact:['tee','1',0,.25],twist:['strip','1',1,1],
+  paint:['round','face',0,.25],egg:['oval','1',1,1]
+};
+function setupChoices(){
+  ids.forEach((key,i)=>{
+    let btn=document.createElement('button'),thumb=document.createElement('canvas');
+    thumb.width=156;thumb.height=116;
+    const m=meshes[key];
+    solid(thumb.getContext('2d'),m,E.map(camera(key==='tee'?.28:-.74,key==='tee'?1.04:.64)),78,55,63/m.span,300);
+    btn.append(thumb,['Donut','T-bar','Möbius','Round','Oval'][i]);btn.title=names[i];
+    btn.setAttribute('aria-label',names[i]);btn.dataset.v=key;
+    $('choices').append(btn)
+  });
+  for(let group of ['choices','axes','kinds'])for(let el of $(group).querySelectorAll('button')){
+    el.onclick=()=>{
+      let value=el.dataset.v;
+      if(group==='kinds'){kind=value;sync();return}
+      if(group==='choices'){id=value;if(shapes[id].I[0]===shapes[id].I[1]&&axis==='1')axis='0'}
+      else axis=value;
+      custom()
+    }
+  }
+}
+function sync(){
+  for(let [group,v] of [['choices',id],['axes',axis],['kinds',kind]])
+    for(let el of $(group).querySelectorAll('button'))el.setAttribute('aria-pressed',String(v===el.dataset.v));
+  const sh=shapes[id],equal=sh.I[0]===sh.I[1];
+  $('axes').children[2].disabled=equal;
+  $('name').textContent=names[ids.indexOf(id)];
+  $('axisLabel').textContent=axis==='face'?'Geometric':sh.I[+axis].toFixed(4)+' kg·m²';
+  const desc={
+    face:sh.tilt?'Through the opening, '+(sh.tilt/rad).toFixed(2)+'° from the maximum-inertia axis.':
+      id==='tee'?'Perpendicular to the flat T. This is also its maximum-inertia axis.':'Through the hole. Both diameters have equal inertia, so there’s no middle axis.',
+    '0':equal?'Across a diameter. A launch error can make this marked diameter drift.':
+      id==='tee'?'Along the crossbar. Small errors stay bounded near this axis.':'The least-inertia axis lies slightly out of the loop plane.',
+    '1':(id==='tee'?'Along the stem. ':'Across the wide end of the loop. ')+
+       (+$('skew').value?'Watch the cyan tip reverse direction.':'Try 1° of misalignment to trigger flips.'),
+    '2':'The greatest-inertia axis. Launch at 0° error to keep the cyan pole fixed.'
+  };
+  $('axisHelp').textContent=desc[axis];
+  for(let [k,out,unitText,n] of [['rpm','rOut',' rpm',0],['skew','sOut','°',1],['force','fOut',' N·s',1]]){
+    const input=$(k);$(out).textContent=(+input.value).toFixed(n)+unitText;
+    input.style.setProperty('--fill',100*(input.value-input.min)/(input.max-input.min)+'%')
+  }
+  $('state').textContent=running?'Running':'Paused';$('lamp').style.background=running?'var(--mint)':'#8993a5';
+  const label=running?'Pause':'Play';
+  $('play').title=label;$('play').setAttribute('aria-label',label);
+  $('play').innerHTML='<svg viewBox="0 0 24 24" style="stroke:none;fill:currentColor">'+
+    (running?'<path d="M5 4h5v16H5zM14 4h5v16h-5z"/>':'<path d="M6 3l15 9-15 9z"/>')+'</svg>';
+  dirty=true
+}
+function record(){
+  historyData.push([sim.t,deviation(sim),sim.shape.fromP(pole(sim))]);
+  path.push({t:sim.t,pt:sim.shape.fromP(rot(sim.y,sim.shape.toP(sim.shape.arm)))});
+  while(historyData.length>1&&historyData[1][0]<sim.t-12)historyData.shift();
+  while(path.length>1&&path[1].t<sim.t-trailLife)path.shift();
+  lastSample=sim.t
+}
+function restart(){
+  sim=launch(id,axis,+$('skew').value,+$('rpm').value);historyData=[];path=[];marks=[];
+  peak=carry=0;tapAge=1;lastT=0;trailLife=Math.min(3,1.45*60/+$('rpm').value);
+  record();sync();$('notice').style.opacity=0;
+  if(presets[currentPreset]?.[4])impact(presets[currentPreset][4],2)
+}
+function custom(){currentPreset=$('trials').value='custom';restart()}
+function preset(v){
+  currentPreset=$('trials').value=v;
+  if(v==='custom'){restart();return}
+  let [key,a,sk,speed,t]=presets[v];
+  id=key;axis=a;$('rpm').value=120;$('skew').value=sk;$('force').value=2;kind=t||'lift';$('speed').value=speed;
+  running=true;$('show').checked=true;$('ang').checked=!!t||a==='1';home();restart();switchPlot(v==='flower');
+  if(innerWidth<=940)$('stage').scrollIntoView({block:'start'})
+}
+function notify(message){
+  clearTimeout(noticeTimer);$('notice').textContent=message;$('notice').style.opacity=1;
+  noticeTimer=setTimeout(()=>$('notice').style.opacity=0,1950)
+}
+function impact(type,J){
+  tap(sim,type,J);marks.push(sim.t);tapAge=0;dirty=true;
+  notify(({center:'Inward push',lift:'Edge lift',tangent:'Tangential push'})[type]+' · '+J.toFixed(1)+' N·s'+(running?'':' · Paused'))
+}
+function plot(){
+  if(!$('polar').hidden){polarView();return}
+  let [c,w,h]=fit($('chart')),high=[5,15,30,60,90,180].find(x=>peak<=x)||180;
+  let left=39,right=w-20,bot=h-23,top=10,start=Math.max(0,sim.t-8);
+  const x=t=>left+(t-start)*(right-left)/8,y=d=>bot-(bot-top)*d/high;
+  c.font='12px system-ui';c.textAlign='right';c.textBaseline='middle';c.fillStyle='#9da9ba';
+  for(let i=0;i<=2;i++){
+    let n=i*high/2;line(c,[left,y(n)],[right,y(n)],'#333b48',1,i===1?[3,4]:[]);c.fillText(n+'°',left-7,y(n))
+  }
+  c.textAlign='center';
+  for(let i=Math.ceil(start/2)*2;i<=start+8;i+=2)c.fillText(i+'s',x(i),h-8);
+  while(marks.length&&marks[0]<start)marks.shift();
+  marks.forEach(t=>line(c,[x(t),top],[x(t),bot],'#ff9856',1.5,[3,3]));
+  let list=historyData.filter(p=>p[0]>=start);list.push([sim.t,deviation(sim)]);
+  c.beginPath();for(let a of list)c.lineTo(x(a[0]),y(a[1]));
+  c.lineJoin='round';c.strokeStyle='#59e3cf';c.lineWidth=2;c.stroke();
+  c.lineTo(x(sim.t),bot);c.lineTo(x(list[0][0]),bot);c.closePath();
+  let grad=c.createLinearGradient(0,top,0,bot);grad.addColorStop(0,'#53e7cc42');grad.addColorStop(1,'#53e7cc02');c.fillStyle=grad;c.fill();
+  disk(c,x(sim.t),y(deviation(sim)),3,'#9effef')
+}
+function readout(){
+  $('time').textContent=sim.t.toFixed(2)+' s';
+  $('now').textContent=deviation(sim).toFixed(1)+'°';$('peak').textContent=peak.toFixed(1)+'°';
+  $('flips').textContent=sim.flips;
+  if(document.querySelector('details').open){
+    const L=momentum(sim);
+    $('vectors').innerHTML=[
+      ['Angular speed',(norm(sim.y.slice(4))*60/tau).toFixed(2)+' rpm'],
+      ['Angular momentum',norm(L).toFixed(3)+' N·m·s'],
+      ['Axis to momentum',norm(L)>1e-9?angle(pole(sim),L).toFixed(2)+'°':'—'],
+      ['Rotational energy',energy(sim).toFixed(3)+' J'],
+      ['Drift speed',norm(sim.vel).toFixed(2)+' m/s'],
+      ['Distance from start',norm(sim.pos).toFixed(2)+' m'],
+      ['First 150° crossing',sim.first===null?'—':sim.first.toFixed(3)+' s'],
+      ['Moments (kg·m²)',sim.I.map(v=>v.toFixed(4)).join(' / ')],
+      ['Relative energy drift',sim.K0?(Math.abs(energy(sim)/sim.K0-1)).toExponential(1):'—']
+    ].map(([k,v])=>'<div class="row">'+k+'<b>'+v+'</b></div>').join('')
+  }
+}
+function frame(t){
+  const dt=lastT?Math.min(.12,(t-lastT)/1000):0;lastT=t;
+  if(running){
+    carry+=dt*Number($('speed').value);
+    let h=1/Math.max(960,Math.ceil(norm(sim.y.slice(4))*55));
+    while(carry>=h){
+      step(sim,h);carry-=h;peak=Math.max(peak,deviation(sim));
+      if(sim.t-lastSample>=1/180)record()
+    }
+  }
+  if(running||dirty||tapAge<.7){draw();plot();readout();dirty=false;tapAge+=dt}
+  requestAnimationFrame(frame)
+}
+function home(){yaw=-.47;elev=.65;dirty=true}
+function orbit(a,b){yaw+=a;elev=Math.min(1.56,Math.max(-1.56,elev+b));dirty=true}
+let pointer;
+$('view').onpointerdown=e=>{pointer=e.pointerId;$('view').setPointerCapture(pointer)};
+$('view').onpointermove=e=>{if(pointer===e.pointerId)orbit(-e.movementX*.009,e.movementY*.009)};
+$('view').onlostpointercapture=()=>pointer=null;
+$('view').onkeydown=e=>{
+  const delta={ArrowUp:[0,.1],ArrowDown:[0,-.1],ArrowLeft:[-.1,0],ArrowRight:[.1,0]}[e.key];
+  if(delta){orbit(...delta);e.preventDefault()}
+};
+$('home').onclick=home;$('reset').onclick=restart;
+$('rpm').oninput=$('skew').oninput=custom;$('force').oninput=sync;
+$('tap').onclick=()=>impact(kind,+$('force').value);
+$('play').onclick=()=>{running=!running;lastT=0;sync()};
+$('trials').onchange=e=>preset(e.target.value);
+$('open').onclick=()=>$('notes').showModal();$('close').onclick=()=>$('notes').close();
+for(let b of document.querySelectorAll('button[data-run]'))b.onclick=()=>{$('notes').close();preset(b.dataset.run)};
+for(let e of document.querySelectorAll('input[type=checkbox],details'))e.onchange=e.ontoggle=()=>dirty=true;
+window.addEventListener('resize',()=>dirty=true);
+document.addEventListener('visibilitychange',()=>lastT=0);
+function switchPlot(showPath){
+  $('chart').hidden=showPath;$('polar').hidden=!showPath;
+  $('plotMode').textContent=showPath?'Show time':'Show path';dirty=true
+}
+$('plotMode').onclick=()=>switchPlot($('polar').hidden);
+setupChoices();
+const atStart=location.hash.slice(1);
+if(Object.hasOwn(presets,atStart))preset(atStart);else restart();
+requestAnimationFrame(frame);
+</script></body></html>

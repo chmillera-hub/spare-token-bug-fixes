@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 1:01 PM · <a name="spinlab-index-a"></a>[Give a spinning donut a tap. What flips?](spin-lab/README.md#spinlab-index-b)
+
+A donut traces a loop, a T draws a rosette, and a one-degree launch error sends three shapes tumbling at different rates. Includes the interactive 3D simulator, 52 trials and two independent physics checks.
+
 ### 12:00 PM · <a name="wishalive-index-a"></a>[I Wanted You Alive. I Needed Tuesday Off.](i-wanted-you-alive-i-needed-tuesday-off.md#wishalive-index-b)
 
 If news of a death brings relief, what exactly became possible that the living had refused to arrange for each other?
