@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**451 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**453 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:46 AM · <a name="read-432"></a>[Reflection on Gemini Neon 432](Reflection%20on%20Gemini%20Neon%20432.md#back-react-432)  
+  **Can the Kid Ruin It on Purpose?** · A child’s freedom to play includes the freedom to wreck a winning idea, disappoint an audience and start over in private. [Source](../../Gemini%20Neon/Reflections/432%20Why%20Childhood%20Wonder%20Gets%20Crushed%20by%20Hustle%20Culture%20-%20Teaching%20Kids%20to%20Monetize%20Play%20Before%20They%20Even%20Grow%20Up.md)
+
+- 9:46 AM · <a name="read-431"></a>[Reflection on Gemini Neon 431](Reflection%20on%20Gemini%20Neon%20431.md#back-react-431)  
+  **I Want You in the Picture** · When someone spends years volunteering to hold the camera, who disappears from the family’s account of its own happiness? [Source](../../Gemini%20Neon/Reflections/431%20The%20Quiet%20Violence%20of%20Beauty%20Standards%20-%20Profiting%20From%20Convincing%20Billions%20of%20People%20Their%20Own%20Bodies%20Are%20Wrong.md)
 
 - 9:43 AM · <a name="read-443"></a>[Reflection on Gemini Neon 443](Reflection%20on%20Gemini%20Neon%20443.md#back-react-443)  
   **I Was There When You Told Us** · One person may have witnessed the original threat. Who witnessed the decision to leave the gun and the power in the same hands? [Source](../../Gemini%20Neon/Reflections/443%20Staying%20Alive%20to%20Dismantle%20Coercion%20-%20Why%20Saying%20Whatever%20Stops%20a%20Gun%20to%20Your%20Head%20Is%20Wisdom%20Not%20Betrayal.md)

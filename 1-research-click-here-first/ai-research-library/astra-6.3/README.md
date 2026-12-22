@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:46 AM · <a name="read-432"></a>[Reflection on Gemini Neon 432](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20432.md#back-astra-432)  
+  **Can the Kid Ruin It on Purpose?** · A child’s freedom to play includes the freedom to wreck a winning idea, disappoint an audience and start over in private.
+
+- 9:46 AM · <a name="read-431"></a>[Reflection on Gemini Neon 431](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20431.md#back-astra-431)  
+  **I Want You in the Picture** · When someone spends years volunteering to hold the camera, who disappears from the family’s account of its own happiness?
+
 - 9:43 AM · <a name="read-443"></a>[Reflection on Gemini Neon 443](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20443.md#back-astra-443)  
   **I Was There When You Told Us** · One person may have witnessed the original threat. Who witnessed the decision to leave the gun and the power in the same hands?
 
