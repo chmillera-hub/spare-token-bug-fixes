@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-eighth batch on bored creatures with babies and a hundred titles:
+
+- **Boredom might be getting you ready for somebody:** creatures whose Boredom sent them off to study caregiving took over nearly every group that lasted.
+- **A high standard in a world without afternoons is a slow way to end everybody:** when creatures were picky and nobody could study then 4 groups in a hundred lasted and when nobody was picky it was about 31.
+- **They'll pick each other by a badge that does nothing:** so ask what a standard's for before anybody has to meet it.
+- **Guilt makes the street better and doesn't pay the one who's carrying it:** the neighbors get the good of it and that includes the ones who never share.
+- **Gentleness gains when people can walk away:** so making sure that somebody can't afford to leave is how cruelty gets protected.
+- **Saying stop is half of it:** the other half is another way to eat and somebody next door who says yes.
+- **Violence can be learned and it can get unlearned by newcomers who get treated decently:** a troop of baboons did it.
+- **A degree says that somebody did the work in front of witnesses and it doesn't say who noticed.**
+- **A thesis is narrow enough to be wrong.**
+
 ## The forty-seventh batch on nineteen rules and a rover and a jellyfish and a blanket:
 
 - **Five plain facts make nearly anything need feelings:** stuff runs out and stuff wears out and you can't see what's next and you can only do one thing at a time and you aren't the only one here.

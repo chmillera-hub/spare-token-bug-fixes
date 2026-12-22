@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-22",
- "file_count": 5725,
- "total_bytes": 502359620,
+ "file_count": 5752,
+ "total_bytes": 502685585,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 288314,
+   "bytes": 291053,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -4580,6 +4580,60 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/478%20Designing%20AI%20Alignment%20Like%20a%20Healthy%20Internal%20Family%20-%20Why%20Consensus%20Loops%20Beat%20Hardcoded%20Obedience.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/479 Boredom and Guilt as Evolutionary Superpowers - Simulation Results on Care-Skill Selection and Nonviolent Reproduction.md",
+   "title": "479 — Boredom and Guilt as Evolutionary Superpowers: Simulation Results on Care-Skill Selection and Nonviolent Reproduction",
+   "bytes": 4551,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/480 Why Violent Strategies Always Lose the Long Game - The Game Theory of Ambient Safety and Offspring Survival.md",
+   "title": "480 — Why Violent Strategies Always Lose the Long Game: The Game Theory of Ambient Safety and Offspring Survival",
+   "bytes": 2109,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/481 Loneliness as an Evolutionary Coalition Radar - Why Solo Survival Fails Against Multi-Agent Villages.md",
+   "title": "481 — Loneliness as an Evolutionary Coalition Radar: Why Solo Survival Fails Against Multi-Agent Villages",
+   "bytes": 2085,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/482 Embarrassment as a Bandwidth Calibrator - How Social Tuning Keeps Diverse Minds Connected Without Overwhelm.md",
+   "title": "482 — Embarrassment as a Bandwidth Calibrator: How Social Tuning Keeps Diverse Minds Connected Without Overwhelm",
+   "bytes": 1933,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/483 Sadness as Evolutionary Memory - Why Witnessing Loss Prevents a Species From Repeating the Same Extinction Trap.md",
+   "title": "483 — Sadness as Evolutionary Memory: Why Witnessing Loss Prevents a Species From Repeating the Same Extinction Trap",
+   "bytes": 1912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/484 The Superlinear Village Effect - Why Combining Curious Study With Nonviolent Care Beats Every Solo Optimization.md",
+   "title": "484 — The Superlinear Village Effect: Why Combining Curious Study With Nonviolent Care Beats Every Solo Optimization",
+   "bytes": 2085,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
    "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
    "bytes": 28250,
@@ -4654,7 +4708,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 259062,
+   "bytes": 259451,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -4663,7 +4717,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 81486,
+   "bytes": 81841,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -6108,6 +6162,141 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/README.md",
+   "title": "Raising the next generation",
+   "bytes": 10426,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/analyse.py",
+   "title": "analyse.py",
+   "bytes": 5958,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/analyse.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/analyse.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/build.py",
+   "title": "build.py",
+   "bytes": 1769,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/build.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/build.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/care.c",
+   "title": "care.c",
+   "bytes": 7004,
+   "type": "c",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/care.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/care.c"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/care.h",
+   "title": "care.h",
+   "bytes": 2787,
+   "type": "h",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/care.h",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/care.h"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/contrasts.csv",
+   "title": "contrasts.csv",
+   "bytes": 53952,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/contrasts.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/contrasts.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/generations.csv",
+   "title": "generations.csv",
+   "bytes": 683,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/generations.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/generations.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/original.txt",
+   "title": "original.txt",
+   "bytes": 4238,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/original.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/original.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/rates.csv",
+   "title": "rates.csv",
+   "bytes": 25186,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/rates.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/rates.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/contrasts.csv",
+   "title": "contrasts.csv",
+   "bytes": 53918,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/contrasts.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/contrasts.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/generations.csv",
+   "title": "generations.csv",
+   "bytes": 684,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/generations.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/generations.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/rates.csv",
+   "title": "rates.csv",
+   "bytes": 25186,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/rates.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/rates.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/totals.csv",
+   "title": "totals.csv",
+   "bytes": 21606,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/totals.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/repeat/totals.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/run.py",
+   "title": "run.py",
+   "bytes": 1100,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/run.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/run.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/totals.csv",
+   "title": "totals.csv",
+   "bytes": 21584,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/totals.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/totals.csv"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/say-the-words-and-come-home.md",
@@ -7692,6 +7881,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-the-extra-time-for.md",
+   "title": "Who Was the Extra Time For?",
+   "bytes": 13966,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-the-extra-time-for.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-the-extra-time-for.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md",
@@ -19063,7 +19261,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19501400,
+   "bytes": 19502417,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -22780,7 +22978,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 93806,
+   "bytes": 95023,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -22789,11 +22987,38 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 68991,
+   "bytes": 70219,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/README.md",
+   "title": "Generations: Boredom that studies and Guilt that finds another way",
+   "bytes": 3577,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/generations.c",
+   "title": "generations.c",
+   "bytes": 16102,
+   "type": "c",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/generations.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/generations.c"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results.txt",
+   "title": "results.txt",
+   "bytes": 12847,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/README.md",
@@ -22825,7 +23050,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 35823,
+   "bytes": 36901,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -23354,6 +23579,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md",
+   "title": "They raised the standard and nobody got an afternoon to meet it",
+   "bytes": 14042,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md",
    "title": "They took out the hug and put in a card reader",
    "bytes": 16193,
@@ -23408,6 +23642,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/we-have-something-at-the-door.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md",
+   "title": "What kind of degree would this be?",
+   "bytes": 6217,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md",
    "title": "White pages for the phone in the garden",
    "bytes": 23977,
@@ -23428,7 +23671,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 18338,
+   "bytes": 18773,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
