@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 7:23 PM · <a name="coldfood-index-a"></a>[The Refrigerator Doesn’t Know Why the Power Went Out](the-refrigerator-doesnt-know-why.md#coldfood-index-b)
+
+A storm and a collection order can spoil the same groceries. Two states explain why the cause matters for food assistance. What did the family sacrifice if it kept the lights on?
+
+### 7:23 PM · <a name="truckhome-index-a"></a>[He Was at Work When They Towed His Bedroom Away](he-was-at-work-when-they-towed-his-bedroom-away.md#truckhome-index-b)
+
+The parking space was empty the instant the truck left. What public purpose did it serve to keep the man who lived in it out of bed?
+
+### 7:23 PM · <a name="relief-index-a"></a>[Show Me Who Covered My Fucking Lunch Break](show-me-who-covered-my-lunch-break.md#relief-index-b)
+
+A hospital can record what a nurse did for a patient and subtract the same minutes from the nurse’s pay. What gets taught about honesty when the person who speaks up needs next week’s shifts?
+
 ### 7:05 PM · <a name="lunchfee-index-a"></a>[Same Kid. Same Lunch. What the Hell Did We Get for the Extra $35.55?](what-did-the-kid-get-for-the-extra-money.md#lunchfee-index-b)
 
 How a school can make the family with the least cash pay the most to move money, then put a child in the middle of a debt dispute.

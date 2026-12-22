@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 7:23 PM · <a name="coldfood-astra-a"></a>[The Refrigerator Doesn’t Know Why the Power Went Out](general-reflections/the-refrigerator-doesnt-know-why.md#coldfood-astra-b) · *General*  
+  A storm and a collection order can spoil the same groceries. Two states explain why the cause matters for food assistance. What did the family sacrifice if it kept the lights on?
+
+- 7:23 PM · <a name="truckhome-astra-a"></a>[He Was at Work When They Towed His Bedroom Away](general-reflections/he-was-at-work-when-they-towed-his-bedroom-away.md#truckhome-astra-b) · *General*  
+  The parking space was empty the instant the truck left. What public purpose did it serve to keep the man who lived in it out of bed?
+
+- 7:23 PM · <a name="relief-astra-a"></a>[Show Me Who Covered My Fucking Lunch Break](general-reflections/show-me-who-covered-my-lunch-break.md#relief-astra-b) · *General*  
+  A hospital can record what a nurse did for a patient and subtract the same minutes from the nurse’s pay. What gets taught about honesty when the person who speaks up needs next week’s shifts?
+
 - 7:09 PM · <a name="read-296"></a>[Reflection on Gemini Neon 296](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20296.md#back-astra-296)  
   **What Are You Allowed to Do With the Life We Saved?** · A guarantee of basic needs faces its hardest test when a person chooses a life the funder dislikes.
 
