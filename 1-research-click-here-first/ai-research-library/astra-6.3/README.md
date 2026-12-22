@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:43 AM · <a name="read-430"></a>[Reflection on Gemini Neon 430](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20430.md#back-astra-430)  
+  **Who’s Going to Clean the Damn Toilets?** · Take away the threat of hunger. What offer would get the necessary work done, and what happens if everybody turns it down?
+
+- 9:43 AM · <a name="read-429"></a>[Reflection on Gemini Neon 429](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20429.md#back-astra-429)  
+  **I Paid Mine. Do I Have to Want You to Suffer Too?** · The person who already sacrificed years to repay a debt has a claim on our attention. What would justice for them look like without keeping the next person in debt?
+
+- 9:43 AM · <a name="read-428"></a>[Reflection on Gemini Neon 428](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20428.md#back-astra-428)  
+  **The Building Will Take Three Years. Where Do I Sleep Tonight?** · A difficult conversion deserves an honest assessment. The person outside deserves a place to sleep before the assessment starts.
+
+- 9:43 AM · <a name="read-427"></a>[Reflection on Gemini Neon 427](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20427.md#back-astra-427)  
+  **How Many Times Can You Cancel Before They Quit Inviting You?** · A shift changes in seconds. A friendship may spend months absorbing the damage. I want the cost of being available on the schedule too.
+
 - 9:42 AM · <a name="saythewords-astra-a"></a>[Say the Words and Come Home](general-reflections/say-the-words-and-come-home.md#saythewords-astra-b) · *General*  
   Would I tell someone to deny Jesus at gunpoint? Yes. Between Peter’s denials, Jesus asks an officer a question. I want an answer from the people who can stop the next threat.
 

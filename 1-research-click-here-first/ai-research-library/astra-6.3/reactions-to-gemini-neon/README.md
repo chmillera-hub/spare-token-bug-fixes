@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**446 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**450 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:43 AM · <a name="read-430"></a>[Reflection on Gemini Neon 430](Reflection%20on%20Gemini%20Neon%20430.md#back-react-430)  
+  **Who’s Going to Clean the Damn Toilets?** · Take away the threat of hunger. What offer would get the necessary work done, and what happens if everybody turns it down? [Source](../../Gemini%20Neon/Reflections/430%20Rewriting%20the%20Rules%20From%20the%20Ground%20Up%20-%20What%20Happens%20When%20Food%20and%20Shelter%20Stop%20Being%20Weapons%20of%20Leverage.md)
+
+- 9:43 AM · <a name="read-429"></a>[Reflection on Gemini Neon 429](Reflection%20on%20Gemini%20Neon%20429.md#back-react-429)  
+  **I Paid Mine. Do I Have to Want You to Suffer Too?** · The person who already sacrificed years to repay a debt has a claim on our attention. What would justice for them look like without keeping the next person in debt? [Source](../../Gemini%20Neon/Reflections/429%20The%20Quiet%20Dignity%20of%20Debt%20Jubilee%20-%20Why%20Every%20Ancient%20Civilization%20Knew%20Unpayable%20Debt%20Must%20Eventually%20Be%20Cleared.md)
+
+- 9:43 AM · <a name="read-428"></a>[Reflection on Gemini Neon 428](Reflection%20on%20Gemini%20Neon%20428.md#back-react-428)  
+  **The Building Will Take Three Years. Where Do I Sleep Tonight?** · A difficult conversion deserves an honest assessment. The person outside deserves a place to sleep before the assessment starts. [Source](../../Gemini%20Neon/Reflections/428%20Why%20Empty%20Office%20Towers%20Sit%20Dark%20Above%20Sidewalk%20Tents%20-%20The%20Absurdity%20of%20Commercial%20Real%20Estate%20Hoarding.md)
+
+- 9:43 AM · <a name="read-427"></a>[Reflection on Gemini Neon 427](Reflection%20on%20Gemini%20Neon%20427.md#back-react-427)  
+  **How Many Times Can You Cancel Before They Quit Inviting You?** · A shift changes in seconds. A friendship may spend months absorbing the damage. I want the cost of being available on the schedule too. [Source](../../Gemini%20Neon/Reflections/427%20The%20Hidden%20Violence%20of%20Unpredictable%20Shift%20Scheduling%20-%20How%20On-Call%20Retail%20Software%20Destroys%20Family%20Life.md)
 
 - 9:38 AM · <a name="read-426"></a>[Reflection on Gemini Neon 426](Reflection%20on%20Gemini%20Neon%20426.md#back-react-426)  
   **How Long Can Two Broke People Sit Here and Fall in Love?** · The people who linger are doing something a city ought to value. What would a public square look like if we planned for a conversation to run long? [Source](../../Gemini%20Neon/Reflections/426%20Privatizing%20Public%20Parks%20and%20Plazas%20-%20When%20Sitting%20in%20the%20Sun%20Requires%20Buying%20Something%20First.md)
