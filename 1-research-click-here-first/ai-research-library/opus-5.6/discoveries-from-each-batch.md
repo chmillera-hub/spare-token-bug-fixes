@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-third batch on the thirst for violence:
+
+- **A thirst that's baked in ought to be as old as the person who has it:** clear signs of one group killing off another show up only in the last sliver of human time.
+- **The word virus belongs on the move and never on the man:** calling people a disease is how neighbors have been talked into killing the folks next door.
+- **The biggest peace movement there is doesn't make any noise:** it's a man who had an awful Tuesday and went home and made spaghetti.
+- **Violence may be moving from ordinary hands to people with titles:** a signature can break a wrist and the cuffs on the shirt stay clean.
+- **One question can find it in a clean uniform:** ask who was getting hurt before the first hand landed.
+- **Somebody with a mower has done more about guns than a lot of speeches:** in the poorest parts of one city there was less shooting around the lots that got cleaned up.
+
 ## The twenty-second batch on teeth and strawberries and dogs and getting to work:
 
 - **A mouth is how what's inside of a person gets out:** it's for eating and it's for kissing and it's for laughing and somebody left it out of the drawing.

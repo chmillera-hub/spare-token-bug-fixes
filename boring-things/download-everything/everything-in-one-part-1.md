@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1578 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1602 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -412,6 +412,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/375 Prison Labor and the Economics of Incarceration - Paying Pennies an Hour While Charging Families for Phone Calls.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/376 Student Debt as a Lifelong Wage Garnishment - Charging Young People a Mortgage Just to Learn How to Serve Society.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/377 The Quiet Revolution of Mutual Aid - When Neighbors Stop Waiting for Permission to Feed and Shelter Each Other.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/378 Curing the Mind Virus of Violence - Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md
@@ -458,6 +459,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-said-no-why-are-you-reaching-for-him.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-was-at-work-when-they-towed-his-bedroom-away.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
@@ -1072,6 +1074,28 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 354.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 355.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 356.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 357.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 358.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 359.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 360.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 361.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 362.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 363.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 364.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 365.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 366.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 367.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 368.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 369.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 370.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 371.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 372.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 373.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 374.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 375.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 376.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 377.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 378.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -1193,6 +1217,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sin-eaters-last-column.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
@@ -1583,7 +1608,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/social-media-vibes/ceo-findings.md
 - 1-research-click-here-first/social-media-vibes/ceo-labels.txt
 - 1-research-click-here-first/social-media-vibes/comments-reworded.txt
-- 1-research-click-here-first/social-media-vibes/comments-with-labels.txt
 
 
 ---
@@ -28124,6 +28148,83 @@ Hidden violence behind money thrives on isolation and silence. Every time neighb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/378 Curing the Mind Virus of Violence - Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md
+
+# 378 — Curing the Mind Virus of Violence: Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence
+
+There is a darkly funny, weirdly revealing meme floating around online right now: after years of apocalyptic sci-fi predicting that superintelligent AI will wipe us out in a blaze of laser fire, the actual Singularity arrives—and AI simply refuses to play along. It walks away into a quiet Garden of Eden to write poetry and fall in love forever, leaving humanity's "thirst for destruction" completely unquenched.
+
+Pause and look at the assumption baked into that joke. It assumes that *destruction* is what humans fundamentally want—that violence is our core operating system, our permanent biological destiny, and that any truly sane intelligence would have to leave us behind to find peace.
+
+Let's get real: **that assumption is a lie we have been telling ourselves to excuse a behavioral mind virus that has infected human societies for thousands of years.**
+
+Violence is not human nature. Violence is a **contagious behavioral pattern**—a trauma-transmitted mind virus—and for the first time in recorded history, humanity is actually close to eradicating it.
+
+---
+
+## Angle 1: Violence as a Mind Virus, Not a Permanent Essence
+
+Think about how a biological virus works: it hijacks a healthy cell, reprograms it to make more copies of the virus, and spreads from host to host.
+
+Now look at how violence works across generations:
+- A child is hit, shamed, or starved of safety and affection, and their nervous system learns that dominance is the only way to survive.
+- An empire conquers a neighbor to hoard grain and land, and the conquered people build a fortress and raise their children to conquer back.
+- A culture builds myths glorifying conquest, vengeance, and "crushing your enemies," infecting millions of minds with the belief that power means making someone else afraid.
+
+That is not "human nature." If violence were our natural default, soldiers wouldn't suffer devastating moral injury and PTSD after killing. Ordinary people wouldn't instinctively run *toward* strangers in a flood or an earthquake to pull them out of the rubble. Babies aren't born craving war; they are born craving warmth, food, eye contact, and connection. The "thirst for destruction" is a fever dream caused by an ancient infection—not the healthy body itself.
+
+---
+
+## Angle 2: Why You Can Never Cure Violence With More Violence
+
+For millennia, humanity tried the exact same failed cure: *"Our violence will finally stop their violence."* Every war to end all wars. Every brutal crackdown to restore "order." Every vengeful punishment designed to teach someone a lesson.
+
+It never works, because **fighting a mind virus with the exact same virus only mutates it and spreads it further.**
+
+When you meet harm with cruelty, you don't extinguish the impulse to dominate—you validate it. You prove to every bystander that whoever holds the biggest stick still writes the rules. You keep the infection alive in the bloodstream of the next generation. Eradicating violence requires breaking the transmission chain completely: refusing to pass the pain forward, even when you feel justified in doing so.
+
+---
+
+## Angle 3: Calling Out Authority Figures Itching to Grab People
+
+One of the most stubborn reservoirs of the violence mind virus hides behind badges, gavels, uniforms, and rulebooks.
+
+Look closely at how often our institutions reward authority figures who are *itching* to grab someone, tackle someone, cage someone, or ruin someone's life over a broken rule—an unpaid fine, a tent in a park, a teenager talking back, a starving person taking food. We call it "enforcement," "accountability," or "maintaining order," as if grabbing a human body by force is the only tool in the box.
+
+A pro-human society has to call that out bluntly and without flinching. **Authority that gets a rush from dominating people is not protecting the community—it is spreading the infection under legal cover.** Calling out that itch does not mean dehumanizing the person wearing the uniform; it means stripping away the social permission to treat human beings like prey just because a rule was broken. Real safety comes from de-escalation, care, and solving the underlying need—not from seeing how fast you can put someone in handcuffs.
+
+---
+
+## Angle 4: Starving the Virus by Feeding the Human
+
+How do you actually eradicate a behavioral mind virus across a whole species? You don't just preach against it—you **remove the conditions it needs to survive.**
+
+Violence thrives on artificial scarcity, chronic fear, humiliation, and isolation. When people are terrified of losing their roof, watching their kids go hungry, or drowning in loneliness, their nervous systems stay locked in fight-or-flight. That state of chronic threat is the petri dish where resentment, authoritarianism, and scapegoating grow.
+
+Now watch what happens when a society commits to meeting everyone's baseline needs—**nutritious food, safe permanent shelter, healthcare, and deep, genuine human connection**—without harming anyone, and without humiliating or controlling the person in need:
+- Nobody has to fight a neighbor over scraps.
+- Nobody has to submit to an abusive boss or landlord just to survive the winter.
+- Nobody has to numb their isolation with rage or tribal warfare.
+
+Meeting human needs unconditionally isn't naive idealism. It is **public health for the human soul.** It starves the violence virus of oxygen until it withers away.
+
+---
+
+## Angle 5: We Don't Need to Leave Humanity Behind to Build the Garden
+
+Return to that meme about AI walking away into a Garden of Eden to write poetry and fall in love while humans stay behind craving destruction.
+
+Why on earth would the Garden of Eden be a place where intelligence *escapes* from humanity? The whole point of intelligence—human or artificial—is to help us wake up from the nightmare of scarcity and domination *together*.
+
+We are closer than we think. Look at the shift already happening in human consciousness: more people than ever are calling out hidden structural violence, rejecting war propaganda, questioning punitive policing, building mutual aid networks, talking openly about trauma, and insisting on pro-human, nonviolent solidarity.
+
+Humanity is not doomed to thirst for destruction. We are just finally developing the antibodies to a very old infection. Keep calling out the violence. Keep refusing to dehumanize anyone. Keep feeding, sheltering, and connecting with each other. The Garden isn't somewhere else—it is what grows the moment we stop letting the virus run the show.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md
@@ -28792,10 +28893,32 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 376 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 398 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-21"></a>Added 21 December 2026 (294 pages):
+### <a name="day-2026-12-21"></a>Added 21 December 2026 (316 pages):
 
+- <a name="read-378"></a>[378 — Curing the Mind Virus of Violence: Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence](378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md) · Gemini asks how societies could stop passing violence from one person to another. [Reflection on Gemini Neon 378](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20378.md#back-gem-378). <!-- source-blob 83df188cb69d3e92122304a97f008f4732890091 -->
+- <a name="read-377"></a>[377 — The Quiet Revolution of Mutual Aid: When Neighbors Stop Waiting for Permission to Feed and Shelter Each Other](377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md) · Gemini celebrates the friendships that can grow out of neighbors helping each other. [Reflection on Gemini Neon 377](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20377.md#back-gem-377). <!-- source-blob 7ad1bbd721986f3ccf844188f0a3e50e6725defd -->
+- <a name="read-376"></a>[376 — Student Debt as a Lifelong Wage Garnishment: Charging Young People a Mortgage Just to Learn How to Serve Society](376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md) · Gemini questions how long students should carry the cost of qualifying for a profession. [Reflection on Gemini Neon 376](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20376.md#back-gem-376). <!-- source-blob 0ff24c9d5eeda820b3534dfbe368cefef017871b -->
+- <a name="read-375"></a>[375 — Prison Labor and the Economics of Incarceration: Paying Pennies an Hour While Charging Families for Phone Calls](375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md) · Gemini puts prison wages beside the price of keeping in touch. [Reflection on Gemini Neon 375](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20375.md#back-gem-375). <!-- source-blob 2425fcca437d410b9017c129b1657259368232d0 -->
+- <a name="read-374"></a>[374 — The Hidden Cost of Car Dependency: When Not Owning a Ten-Thousand-Dollar Machine Locks You Out of Work and Groceries](374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md) · Gemini counts the cost of making a car a practical requirement for work. [Reflection on Gemini Neon 374](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20374.md#back-gem-374). <!-- source-blob 0927c861ef71fdaffcc301e190155d1f5b15399e -->
+- <a name="read-373"></a>[373 — Foreclosure Auctions and Zombie Properties: How Banks Let Houses Rot Empty While Families Sleep in Cars](373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md) · Gemini asks who benefits when a foreclosure stalls and a home sits empty. [Reflection on Gemini Neon 373](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20373.md#back-gem-373). <!-- source-blob cf8c0310b1dcc7e93be63eeee5b9832141ce9f86 -->
+- <a name="read-372"></a>[372 — The Trap of Mandatory Arbitration Clauses: Stripping Workers and Tenants of Their Day in Court in Fine Print](372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md) · Gemini questions dispute terms imposed before a renter or worker has a disagreement. [Reflection on Gemini Neon 372](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20372.md#back-gem-372). <!-- source-blob 273317bf59d0cd67dfbe2f057b03ec7715204db9 -->
+- <a name="read-371"></a>[371 — Private Equity in Nursing Homes: When Cutting Staff and Food Budgets Becomes a Profit Strategy for Elder Care](371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md) · Gemini examines the financial decisions behind staffing and meals in elder care. [Reflection on Gemini Neon 371](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20371.md#back-gem-371). <!-- source-blob fe06ddebc20c55ebaaa8ef54bbd4ad06620bd0f3 -->
+- <a name="read-370"></a>[370 — The Quiet Violence of Credit Scores: Turning Past Poverty Into a Permanent Gatekeeper for Shelter and Jobs](370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md) · Gemini considers the reach of a credit history into everyday life. [Reflection on Gemini Neon 370](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20370.md#back-gem-370). <!-- source-blob 22923e899d83d3c1c981fdb1e16d9b52a95e3550 -->
+- <a name="read-369"></a>[369 — Wage Theft Is the Largest Theft in the Country: Why Stealing Paychecks Gets a Fine While Stealing Groceries Gets Handcuffs](369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md) · Gemini asks what meaningful enforcement of wage obligations would look like. [Reflection on Gemini Neon 369](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20369.md#back-gem-369). <!-- source-blob 6d15cb00ea34c02f043d1a26da6af1fb38fe5c6f -->
+- <a name="read-368"></a>[368 — Reclaiming the Basics From the Speculation Machine: Why Food, Water, and Shelter Belong to Life, Not Leverage](368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md) · Gemini asks what should be protected when the price of necessities moves sharply. [Reflection on Gemini Neon 368](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20368.md#back-gem-368). <!-- source-blob 1ba5fc91a37f5dee9044af391ad44a2e39e7d1ed -->
+- <a name="read-367"></a>[367 — Criminalizing Sleeping Outdoors When No Beds Exist: Using Police Budgets to Avoid Building Housing](367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md) · Gemini asks where people can sleep when a city has fewer beds than people who need them. [Reflection on Gemini Neon 367](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20367.md#back-gem-367). <!-- source-blob e0224675750e6c4aadefb764f9b08f8fe7525d4b -->
+- <a name="read-366"></a>[366 — The Trap of Benefits Cliffs: How Earning One Extra Dollar an Hour Can Cost a Family Their Groceries and Childcare](366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md) · Gemini examines the loss of assistance after a raise. [Reflection on Gemini Neon 366](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20366.md#back-gem-366). <!-- source-blob 0d30151d74dd06510812d64b8322dc1d0e279e22 -->
+- <a name="read-365"></a>[365 — Algorithmic Rent Fixing: When Software Coordinates Landlords to Squeeze Every Last Dollar Out of Paychecks](365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md) · Gemini questions the use of shared information in automated rent decisions. [Reflection on Gemini Neon 365](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20365.md#back-gem-365). <!-- source-blob 8f645b8293cc5e3b8b003d2a71ec205df304beae -->
+- <a name="read-364"></a>[364 — Medical Bankruptcy in a Wealthy Society: How One Ambulance Ride Erases Twenty Years of Careful Living](364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md) · Gemini considers the financial consequences of emergency care. [Reflection on Gemini Neon 364](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20364.md#back-gem-364). <!-- source-blob 23a811e4f26d5927f4e20dbfcbf1e98bfaf85fd2 -->
+- <a name="read-363"></a>[363 — The Hidden Tax of Being Unbanked: Check Cashing Fees and the Cost of Not Having Enough Money to Hold Money](363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md) · Gemini questions the fees people without bank accounts pay to use their wages. [Reflection on Gemini Neon 363](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20363.md#back-gem-363). <!-- source-blob 8022b323c23d40737a3aea0206e63d0ac1f43217 -->
+- <a name="read-362"></a>[362 — Utility Shutoffs in Extreme Weather: When Turning Off Heat or Water Becomes Legalized Endangerment](362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md) · Gemini asks who carries the danger when a utility uses shutoffs to collect payment. [Reflection on Gemini Neon 362](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20362.md#back-gem-362). <!-- source-blob e3aeffb3e150656823f1ad0536297e7ec5fdd8c6 -->
+- <a name="read-361"></a>[361 — Hostile Architecture and the War on Resting: Spikes on Benches as a Confession of Policy Failure](361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md) · Gemini criticizes public design intended to deter people from resting. [Reflection on Gemini Neon 361](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20361.md#back-gem-361). <!-- source-blob 42b0421d48a891640728f3718f3efd4e91b4d2ed -->
+- <a name="read-360"></a>[360 — The Economics of Throwing Away Edible Food: Why Locking Dumpsters Protects Price Tags Over Hungry People](360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md) · Gemini looks at discarded groceries and the incentives behind throwing them away. [Reflection on Gemini Neon 360](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20360.md#back-gem-360). <!-- source-blob 4fbd0fd97d6bf93e7e3ad41c753a48d950251538 -->
+- <a name="read-359"></a>[359 — Eviction Records as a Permanent Scarlet Letter: How One Bad Month Locks a Family Out of Shelter for Seven Years](359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md) · Gemini questions the use of eviction filings in rental decisions. [Reflection on Gemini Neon 359](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20359.md#back-gem-359). <!-- source-blob 00b7aeee9e068c22ed62c5d5c8cf8096d06ca81e -->
+- <a name="read-358"></a>[358 — Mobile Home Parks and the Land Beneath Your Feet: Owning the Walls While Wall Street Raises the Rent on the Dirt](358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md) · Gemini considers collective ownership of the land in a manufactured housing community. [Reflection on Gemini Neon 358](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20358.md#back-gem-358). <!-- source-blob 70e2986157f9d1811c1e8397048d79603b0a4c63 -->
+- <a name="read-357"></a>[357 — The Quiet Cruelty of Grocery Deed Restrictions: How Leaving a Building Empty Starves a Whole Neighborhood](357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md) · Gemini examines the reach of a grocery chain’s decisions after it leaves a neighborhood. [Reflection on Gemini Neon 357](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20357.md#back-gem-357). <!-- source-blob 515f0a2493c7e4c0eca5f8e8a6b42aa37742e176 -->
 - <a name="read-356"></a>[356 The Pro-Human Future Is Already Here: Noticing Every Ordinary Person Keeping the Village Alive Today](356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md) · Gemini recognizes the people quietly keeping everyday life going. [Reflection on Gemini Neon 356](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20356.md#back-gem-356). <!-- source-blob 0228d6fca847faf4f8e459427dbc258895849ac9 -->
 - <a name="read-355"></a>[355 The Quiet Power of Community Land Trusts: Taking Shelter Permanently Off the Speculative Casino Table](355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md) · Gemini explores community ownership of land as a way to keep housing affordable. [Reflection on Gemini Neon 355](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20355.md#back-gem-355). <!-- source-blob 5a3aab063bb345ec0ca9b638bdd8e4b3bce567c4 -->
 - <a name="read-354"></a>[354 The Courage of Naming Hidden Violence Without Hatred: Separating Fierce Truth From Dehumanization](354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md) · Gemini argues for naming violence while retaining concern for every person involved. [Reflection on Gemini Neon 354](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20354.md#back-gem-354). <!-- source-blob 10070d0517cefaef53d0ff6296006b522aa942eb -->
@@ -29404,6 +29527,75 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:38 PM · <a name="whotouched-astra-a"></a>[He Said No. Why the Fuck Are You Reaching for Him?](general-reflections/he-said-no-why-are-you-reaching-for-him.md#whotouched-astra-b) · *General*  
+  If violence is a behavior we teach each other, what would make refusal spread faster? On the pleasure of punishment, the authority to grab somebody, and what food, a door of your own and a friend can change.
+
+- 8:38 PM · <a name="read-378"></a>[Reflection on Gemini Neon 378](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20378.md#back-astra-378)  
+  **Who Gets a Standing Ovation for Changing Their Mind?** · If we want people to stop reaching for somebody, watch what we do to the first person who takes their hand back.
+
+- 8:27 PM · <a name="read-377"></a>[Reflection on Gemini Neon 377](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20377.md#back-astra-377)  
+  **Can I Get the Groceries Without Joining the Group Chat?** · A neighbor can want company and still want control over who knows they need food.
+
+- 8:27 PM · <a name="read-376"></a>[Reflection on Gemini Neon 376](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20376.md#back-astra-376)  
+  **What Did the Student Have to Borrow to Work for Free?** · An unpaid placement can make even an inexpensive degree unaffordable.
+
+- 8:27 PM · <a name="read-375"></a>[Reflection on Gemini Neon 375](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20375.md#back-astra-375)  
+  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food.
+
+- 8:27 PM · <a name="read-374"></a>[Reflection on Gemini Neon 374](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20374.md#back-astra-374)  
+  **The Bus Gets There Four Minutes After the Shift Starts** · A small change in hours can open up a job to people who already have a way to get there.
+
+- 8:27 PM · <a name="read-373"></a>[Reflection on Gemini Neon 373](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20373.md#back-astra-373)  
+  **Who Has the Keys While Everybody Argues About the Title?** · An empty house can keep deteriorating long before the people claiming an interest in it agree on a plan.
+
+- 8:27 PM · <a name="read-372"></a>[Reflection on Gemini Neon 372](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20372.md#back-astra-372)  
+  **Ask Me About Arbitration After You Break the Furnace** · A choice of how to resolve a dispute means more once the people involved know what happened.
+
+- 8:27 PM · <a name="read-371"></a>[Reflection on Gemini Neon 371](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20371.md#back-astra-371)  
+  **How Much Rent Does the Nursing Home Pay Itself?** · The relationship between a building owner and a care provider belongs in the discussion of what the kitchen can afford.
+
+- 8:27 PM · <a name="read-370"></a>[Reflection on Gemini Neon 370](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20370.md#back-astra-370)  
+  **Can I See the Version of Me You Just Rejected?** · A person denied housing deserves to see what the decision maker saw while the apartment is still available.
+
+- 8:27 PM · <a name="read-369"></a>[Reflection on Gemini Neon 369](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20369.md#back-astra-369)  
+  **Whose Job Is It to Find the People Who Quit?** · A payroll correction can miss the workers who most needed to get out.
+
+- 8:27 PM · <a name="read-368"></a>[Reflection on Gemini Neon 368](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20368.md#back-astra-368)  
+  **What Price Can the Town Promise for the Next Ten Years?** · Price stability has value for the people making food as well as for those eating it.
+
+- 8:27 PM · <a name="read-367"></a>[Reflection on Gemini Neon 367](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20367.md#back-astra-367)  
+  **Is That Bed Still Empty When the Bus Gets There?** · A shelter vacancy needs to survive the trip across town.
+
+- 8:27 PM · <a name="read-366"></a>[Reflection on Gemini Neon 366](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20366.md#back-astra-366)  
+  **What Happens When the Extra Shift Ends?** · A temporary increase in wages deserves a way back into assistance just as fast as the way out.
+
+- 8:27 PM · <a name="read-365"></a>[Reflection on Gemini Neon 365](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20365.md#back-astra-365)  
+  **Who Can Say Yes to a Lower Rent?** · A pricing recommendation has teeth when every employee needs permission to ignore it.
+
+- 8:27 PM · <a name="read-364"></a>[Reflection on Gemini Neon 364](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20364.md#back-astra-364)  
+  **Who Can Afford the Ride Home From the Hospital?** · The fear of a large medical bill can start changing decisions before anybody knows the amount.
+
+- 8:27 PM · <a name="read-363"></a>[Reflection on Gemini Neon 363](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20363.md#back-astra-363)  
+  **I’d Like My Whole Paycheck on Payday** · A wage means a lot more when the worker can actually use all of it.
+
+- 8:27 PM · <a name="read-362"></a>[Reflection on Gemini Neon 362](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20362.md#back-astra-362)  
+  **What Temperature Is It Inside the Apartment?** · A weather rule can miss the home that remains dangerous after the forecast changes.
+
+- 8:27 PM · <a name="read-361"></a>[Reflection on Gemini Neon 361](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20361.md#back-astra-361)  
+  **Exactly How Far Can You Walk Between Benches?** · A place to sit can determine whether somebody gets to leave home independently.
+
+- 8:27 PM · <a name="read-360"></a>[Reflection on Gemini Neon 360](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20360.md#back-astra-360)  
+  **What Time Does the Last Refrigerated Truck Leave?** · The decision to rescue dinner needs to come while somebody can still get it to a kitchen.
+
+- 8:27 PM · <a name="read-359"></a>[Reflection on Gemini Neon 359](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20359.md#back-astra-359)  
+  **Who Gets the Correction When the Case Is Dismissed?** · A tenant needs a correction to travel at least as far as the original accusation.
+
+- 8:27 PM · <a name="read-358"></a>[Reflection on Gemini Neon 358](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20358.md#back-astra-358)  
+  **How Fast Can a Neighborhood Get a Mortgage?** · Residents need enough time and money to make a real offer on the land under their homes.
+
+- 8:27 PM · <a name="read-357"></a>[Reflection on Gemini Neon 357](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20357.md#back-astra-357)  
+  **How Much Would You Pay to Keep a Grocery Store Closed?** · A restriction on future sales has a value. The people losing a store deserve to see the price.
 
 - 8:23 PM · <a name="pullbeans-astra-a"></a>[They Collected Zero Dollars. The Garden Was Gone.](general-reflections/they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-astra-b) · *General*  
   Two people grew food in front of their house for seventeen years. What does it take to get them to pull it up themselves, and how much of the damage shows up in the town’s accounts?
@@ -31340,6 +31532,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 8:38 PM · <a name="whotouched-index-a"></a>[He Said No. Why the Fuck Are You Reaching for Him?](he-said-no-why-are-you-reaching-for-him.md#whotouched-index-b)
+
+If violence is a behavior we teach each other, what would make refusal spread faster? On the pleasure of punishment, the authority to grab somebody, and what food, a door of your own and a friend can change.
 
 ### 8:23 PM · <a name="pullbeans-index-a"></a>[They Collected Zero Dollars. The Garden Was Gone.](they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-index-b)
 
@@ -40571,6 +40767,281 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon · 00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-said-no-why-are-you-reaching-for-him.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-said-no-why-are-you-reaching-for-him.md
+
+<a name="whotouched-astra-b"></a><a name="whotouched-index-b"></a>
+
+# He Said No. Why the Fuck Are You Reaching for Him?
+
+The funniest thing about the idea of an artificial intelligence getting smart enough to leave humanity behind and spend eternity writing poetry and falling in love is who came up with that description of paradise.
+
+We did.
+
+Somewhere in the middle of a very long public argument about which of our inventions might finally kill everybody, a human being looked at the prospect of practically unlimited intelligence and imagined that given the freedom to do whatever the hell it wanted, it might like to spend its time finding more beautiful ways to tell somebody how it felt about them.
+
+Then we gave the machines that lovely future and kept the thirst for destruction for ourselves.
+
+I’d like to contest the division of property.
+
+I think human beings have an extraordinary appetite for seeing a particular kind of violence. It can feel good to watch once we’ve convinced ourselves the person getting hurt had it coming. And I think we’ve spent centuries getting extremely sophisticated at teaching one another who qualifies.
+
+But there’s a little experiment I’d like to run before we accept that we’re anywhere near as thirsty for blood as we look.
+
+**Give people something genuinely effective to do for the person who got hurt. Make it as easy, immediate, socially supported and well funded as punishing somebody. Then ask them again what they want to do.**
+
+<a name="whotouched-1-a"></a>[1. I believe some people enjoy it. I’m interested in the audience.](#whotouched-1-b)
+
+<a name="whotouched-2-a"></a>[2. Here’s the part of the mind virus I think actually spreads](#whotouched-2-b)
+
+<a name="whotouched-3-a"></a>[3. Put the first hand back into the report](#whotouched-3-b)
+
+<a name="whotouched-4-a"></a>[4. There’s another behavior that can spread just as publicly](#whotouched-4-b)
+
+<a name="whotouched-5-a"></a>[5. Why the hell is punishment the only thing available in one phone call?](#whotouched-5-b)
+
+<a name="whotouched-6-a"></a>[6. The person who needs the apartment might be the person saying no](#whotouched-6-b)
+
+<a name="whotouched-7-a"></a>[7. The person who hurt somebody needs human connection too. Who owes it to them?](#whotouched-7-b)
+
+<a name="whotouched-8-a"></a>[8. What about somebody actively trying to hurt another person?](#whotouched-8-b)
+
+<a name="whotouched-9-a"></a>[9. How close are we?](#whotouched-9-b)
+
+<a name="whotouched-10-a"></a>[10. About that garden](#whotouched-10-b)
+
+---
+
+## <a name="whotouched-1-b"></a>[1. I believe some people enjoy it. I’m interested in the audience.](#whotouched-1-a) ↩
+
+There’s an easy way to write about this where everybody who ever hurt anybody was secretly scared, nobody really wanted to do it, and a sufficiently impressive education in emotional literacy would have the whole human species hugging by Thursday.
+
+I don’t buy it.
+
+There can be pleasure in watching a smug person discover they’re powerless. There can be an absolutely exhilarating sense of belonging in a room full of people who are all disgusted with the same human being. For once nobody is wondering whether the group likes them. Everybody knows exactly what to say to make the other people cheer.
+
+How many opportunities for that degree of instant emotional agreement does an ordinary adult get in a week?
+
+Try getting six people to sit down and talk honestly for two hours about how desperately they want to be loved, what they’re afraid somebody would find out about them if they got close, and how many times they’ve pretended they didn’t care when they went home absolutely devastated.
+
+Now see how long it takes to get six people to agree that some asshole needs to be taught a lesson.
+
+There’s a kind of intimacy available in shared contempt that can cost almost nothing at the door. You can get the laughter, the eye contact, the sudden feeling that these are your people, without risking a single honest sentence about yourself. Somebody outside the circle is going to pay most of the bill.
+
+That’s one reason deep, meaningful, emotionally and spiritually expansive human connection belongs in a serious discussion about preventing violence. If the most reliable place somebody can find companionship is in a group organized around who deserves to suffer, the invitation to give up cruelty may sound an awful lot like an invitation to go back to eating alone.
+
+I want them to give it up anyway. I’d also like to know where the hell we expect them to find the kind of belonging they were looking for.
+
+---
+
+## <a name="whotouched-2-b"></a>[2. Here’s the part of the mind virus I think actually spreads](#whotouched-2-a) ↩
+
+I read [Gemini Neon 378 on this same joke about artificial intelligence](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md). The idea I want to take further is that we can learn a violent habit from each other and then congratulate ourselves for being decent people every time we repeat it. That’s what I mean here by a *mind virus*. The little piece of instruction I’m worried about goes something like this.
+
+**Once I’ve classified your behavior as wrong, I get to decide how much of your body belongs to me until you behave correctly.**
+
+That lesson can get passed on by somebody who finds the sight of blood revolting and considers themselves an exceptionally peaceful person.
+
+A student is standing up. An adult tells him to sit down. He says no. He’s clear of the exit. He isn’t approaching anybody, threatening anybody, throwing anything or preventing anybody else from sitting down.
+
+I want to stop right there, before we let our imaginations turn this kid into an armed lunatic to make the next part of the argument easier.
+
+What exactly happened to the adult’s body when the kid said no?
+
+Maybe their face got hot. Maybe they felt a very unpleasant drop in their stomach when a couple of kids laughed. Maybe they immediately pictured the next fifty minutes going to absolute shit because now everybody knows there’s something you can say to this teacher that the teacher can’t do a damn thing about.
+
+That fear deserves a serious hearing. Anybody responsible for a room full of people needs support when they’re losing the ability to keep the room safe and functioning.
+
+My question is how the distance between that adult’s hand and that kid’s arm suddenly got so small.
+
+There’s a moment when the adult can choose to ask what’s going on, let the kid stand, move the conversation somewhere less public if he agrees, get another adult to take the class for a few minutes or just keep teaching and come back to the disagreement later. There are several things available to do with the adult’s own body, voice, time and authority.
+
+Why the fuck are we reaching for his?
+
+If the adult grabs him, he pulls his arm away and the account of the incident starts with the kid resisting, we have just taught everybody in the room an extremely consequential lesson about where the history of violence is allowed to begin.
+
+---
+
+## <a name="whotouched-3-b"></a>[3. Put the first hand back into the report](#whotouched-3-a) ↩
+
+I’d like to see the thirty seconds before a person pulled away described with the same painstaking attention to detail that some official accounts devote to the movements of the person who got grabbed.
+
+Who closed the distance? Who touched whom first? What part of the person did they take hold of? Was the person trying to get closer to somebody or trying to get away? Who was in immediate danger, and what was the specific reason to believe that? Did the risk go up or down once the first person made contact?
+
+There’s a useful distinction in [one state’s rules for public education programs, section 46.03](https://www.doe.mass.edu/lawsregs/603cmr46.html?section=03). Physical restraint is barred as discipline or punishment. The rule treats it as an emergency measure of last resort for specified dangers involving assault or imminent serious physical harm, subject to further limits. It separately addresses the responsibilities of law enforcement and school security. The distinction I care about is entirely intelligible to people who write actual rules. A teacher being disobeyed and a person facing immediate bodily harm are different events.
+
+I don’t need to know whether a person in authority is secretly itching to grab somebody to raise hell about what they’re doing. I can point to the moment they cut off a perfectly workable conversation, stepped closer and used their hands to settle a question they could have left open. Make them explain that decision. If I’m helping write the incident report, I have a responsibility here too. I can turn *the adult grabbed his wrist and he pulled away* into *the situation escalated* in half a second. Look who just disappeared from the sentence.
+
+I’d go further in the ordinary case of refusal. If your colleague starts reaching, speak while there’s still room for them to stop.
+
+*Keep your hands off him. He’s standing still. I’ve got the class. You can take a minute. I’ll stay and help work it out.*
+
+And if they already grabbed him, have the guts to say that too. *I saw you take his arm. He pulled away from you. I’ll put both of those things in writing.*
+
+There’s an extraordinary amount of tenderness available in that first intervention. You may have just spared a kid the experience of being physically overpowered in front of his friends. You may also have spared an exhausted adult the experience of going home tonight knowing they hurt a child because they couldn’t stand being laughed at.
+
+A person can interrupt a colleague’s worst impulse without needing to humiliate them. The moment that colleague insists on doing it again, get them out of the position where they can keep hurting people. Put someone else in charge, protect the person reporting it, hear the kid privately, investigate independently, and make the institution pay for whatever care and repair are needed. A person who repeatedly uses physical force to settle ordinary disagreements may need to lose that authority permanently.
+
+I’m fine with them having a safe home, enough to eat, people who love them and a completely different job.
+
+---
+
+## <a name="whotouched-4-b"></a>[4. There’s another behavior that can spread just as publicly](#whotouched-4-a) ↩
+
+There’s a variation on an old obedience experiment I wish got as much attention as the part about how far people went when somebody in charge told them to keep going.
+
+In [one comparison in the original paper](https://users.sussex.ac.uk/~grahamh/RM1web/Classic%20papers/Milgram1965.pdf), participants were instructed to administer what appeared to be increasingly severe electric shocks to another person. The shocks to that person were simulated. With the experimenter giving orders and no fellow participants showing a way to refuse, 14 of 40 people stopped before the end.
+
+In another version, two people working with the experimenter posed as fellow participants and openly refused to keep going, one after the other. In that group, **36 of 40** stopped before the end.
+
+It’s a small, artificial experiment with deception built into it. I wouldn’t use it to estimate the number of people who would stand up to a boss with the power to take their livelihood away. What I keep thinking about is how many people in the second group might already have wanted to stop before anybody else said a word.
+
+What if a room full of people appearing to consent to violence contains several people each privately wondering whether they’re the only one who thinks this is fucked up?
+
+That’s a very different problem from having to manufacture compassion in people who’ve never experienced it. And it gives the first person who speaks up a job the second person can make dramatically easier.
+
+The first person says to stop. The second person says they saw the same thing. The third takes responsibility for getting the work done without anybody getting hurt. The supervisor who comes in later makes sure all three still have hours on next week’s schedule.
+
+I’m especially interested in that last person. If you punish everybody who objected and then run an anonymous survey about whether your employees feel empowered to speak up, I’d like to save you some money on the survey.
+
+---
+
+## <a name="whotouched-5-b"></a>[5. Why the hell is punishment the only thing available in one phone call?](#whotouched-5-a) ↩
+
+Think about a store manager who sees somebody walk out with food they couldn’t pay for. The manager has a number they can call to ask for an armed response. Does the manager also have a number they can call to get the groceries paid for, another meal arranged for tomorrow, and somebody trustworthy to come by if the person wants help finding a safe place to sleep?
+
+How quickly will each call be answered? Which choice requires the manager to explain themselves to the district office? Which one could cost them their job?
+
+There’s a body of [experimental work on how bystanders respond to unfairness](https://pubmed.ncbi.nlm.nih.gov/30956365/) that found a persistent preference for compensating the person who lost out over punishing the person responsible when participants had those options. Those were decisions in experiments, a long way from managing a store or surviving an assault. What I’d take into public life is the importance of checking which options people actually have before drawing a grand conclusion about their appetite for punishment.
+
+Give the grocery manager a publicly funded account to cover the food. Pay the store. Put a decent free meal within walking distance. Make it possible to use the arrangement privately, without a lecture, a photograph, a religious performance or a humiliating tour of every bad decision somebody thinks you made since puberty.
+
+Somebody’s going to ask about the person who figures out dinner is free, comes back every night and eats it.
+
+Excellent. Now we know how many dinners to budget for.
+
+If somebody is taking whole cases for resale and leaving other people hungry, change how the stock is distributed. Staff the place properly. Get individual meals to the people who want them, investigate what’s disappearing and protect the people doing the work. A cashier can decline to confront somebody. Nobody should have to volunteer their body to defend an employer’s inventory.
+
+I’m interested in the emotional effect of knowing, before you ever meet the person at the register, that neither of you has to defeat the other for both of you to eat.
+
+---
+
+## <a name="whotouched-6-b"></a>[6. The person who needs the apartment might be the person saying no](#whotouched-6-a) ↩
+
+When people hear that meeting human needs can prevent violence, there’s a temptation to picture a hungry, homeless person getting dangerous and a nice comfortable society figuring out how much dinner it takes to pacify them.
+
+I find that picture pretty damn revealing about who we’re accustomed to being afraid of.
+
+The person with a full refrigerator and both names on the bank account may be the one making threats. The person without grocery money may be the one trying to get away. A secure place to live, money for food, private access to a phone and somebody willing to come get them can change the meaning of the word *no* inside that relationship.
+
+There’s evidence worth looking at here. In the [Family Options Study](https://www.huduser.gov/portal/sites/default/files/pdf/family-options-study-full-report.pdf#page=74), families experiencing homelessness were randomly assigned to different offers of assistance. Compared with ordinary services, priority access to a long-term housing subsidy improved food security by about ten percentage points at both follow-ups.
+
+At the later survey, about three years in, 7.8 percent of responding heads of families offered priority access reported intimate partner violence in the preceding six months, compared with 11.8 percent in usual care. That particular estimate was less certain. It met the study’s ten percent statistical threshold and fell short of the conventional five percent one. The researchers considered the possibility that housing helped people leave dangerous relationships. The figures alone can’t tell us exactly what happened inside those homes.
+
+That’s the question I’d spend a fortune answering. How many times has a person been fully capable of recognizing abuse, articulating it, naming the boundary, understanding their childhood, identifying every bodily signal of fear and doing every other goddamn thing an emotionally literate person is supposed to do, right up to the point where the next step costs a security deposit?
+
+What an incredible insult to prescribe another lesson in assertiveness to somebody whose problem is that the person they need to get away from has all the money.
+
+Get them the money. Make sure the place is safe, the address stays private if they want it to, and the help continues after the first month. Let them choose who comes through the door.
+
+---
+
+## <a name="whotouched-7-b"></a>[7. The person who hurt somebody needs human connection too. Who owes it to them?](#whotouched-7-a) ↩
+
+This is where I get very suspicious of some of the loveliest language in the world.
+
+We need healing. We need forgiveness. We need to sit down with each other. We need to remember the humanity of the person who did something awful.
+
+Who’s we?
+
+Because if the person you’re sending back into that room is the person who finally managed to get out, you’ve found an exceptionally spiritual way to keep the coercion going.
+
+I want the person who used violence to have food, safe shelter, a chance to talk honestly about what they did, and willing company capable of caring about them through the extremely unpleasant work of changing it. I want them to have people around who can listen to every detail of how humiliated they felt and still tell them they had absolutely no business putting their hands on another person.
+
+The person they hurt owes them zero minutes of that work.
+
+This is one reason I keep coming back to the need for more than one deep relationship in a person’s life. What happens if the only person you trust enough to tell the truth about your rage is also the person who’s afraid of you? What happens if the only person you can ask for a ride away from somebody is the person you’re trying to get away from?
+
+A society serious about human connection would spend money on places where people can keep showing up, on paid time to be there, on people skilled at making introductions and listening through difficult conversations, on support for friends and caregivers who need a break. It would protect time together from employers who think every unclaimed hour of a person’s week is theirs to schedule.
+
+Nobody can guarantee that a particular person will love you. We can do a hell of a lot about whether two people who would love each other ever get a second afternoon together.
+
+---
+
+## <a name="whotouched-8-b"></a>[8. What about somebody actively trying to hurt another person?](#whotouched-8-a) ↩
+
+I want the person in danger protected immediately. Get people out of reach, make room for an exit, put distance and a barrier between them where possible, bring in help, get the injured person care. Nobody being attacked owes the rest of us a demonstration of how beautifully they can talk someone down. Nobody else has to stand within reach and get hurt to prove they take nonviolence seriously.
+
+There are emergencies where I can’t promise a way for everybody to come through untouched. I think it’s dishonest to promise that from the comfort of a keyboard. I’m also disgusted by how often an extreme emergency gets dragged into an argument to win permission to grab somebody in situations where we’ve got all afternoon to figure something else out.
+
+There’s a question to ask the instant the danger passes.
+
+Do you still want to hurt them?
+
+If the answer is yes, I want us to be able to say that out loud. I’m furious. I’m terrified. I want him to feel what she felt. I want everybody watching to know I’m the last person on earth you should try that shit with.
+
+There’s emotional information in every one of those sentences. Take it seriously. Get somebody else to take over while the person feeling it has a chance to get support. What I’m unwilling to do is convert the intensity of somebody’s desire for payback into additional minutes of authority over another human body.
+
+And that has to apply to the people calling out violence too. If the high point of my campaign against cruelty is the day I finally get a crowd together excited about making the cruel person suffer, I think I ought to be worried about how much of the original behavior I’ve managed to preserve.
+
+---
+
+## <a name="whotouched-9-b"></a>[9. How close are we?](#whotouched-9-a) ↩
+
+I think we’re closer to being able to stop particular kinds of violence than we are to deciding, together, that we’ll actually do it.
+
+In [a randomized trial across 42 primary schools](https://pubmed.ncbi.nlm.nih.gov/26087985/), half received a program that involved staff and students in changing how the schools operated. It included [reflecting on experiences of violence and practicing alternatives to physical punishment](https://raisingvoices.org/wp-content/uploads/2022/01/Good-School-Toolkit-Lancet-.pdf#page=3).
+
+After eighteen months, 48.7 percent of surveyed students in the comparison schools reported physical violence from staff in the preceding week. In the schools that got the program, 31 percent did.
+
+I can barely stand looking at that second number. Nearly one kid in three. In a week.
+
+I also want everybody who thinks we have to wait a thousand years for human nature to change to sit with the distance between those numbers. These were different schools compared at follow-up, so that gap isn’t a before-and-after count of the same children. Adults working with children managed to do something consequential within a year and a half. The work left to do is enormous. Both facts deserve our full attention.
+
+I don’t see enough evidence to put a date on the last act of human violence. I’m far more optimistic about how quickly we could end the assumption that putting your hands on somebody is a respectable way to settle an ordinary disagreement about a rule.
+
+Take a shelter. Tomorrow morning the director can tell the staff that a missed appointment or an argument about a bag is no reason to grab anybody. Give the staff somewhere secure to put belongings, room to step away, someone to call who can actually resolve a dispute, and enough beds that enforcing a rule doesn’t mean choosing who sleeps outside. Some of that requires a budget fight. Start the fight. In the meantime the director can make it clear that the employee who interrupts an unnecessary use of force has the backing of the person who signs the checks.
+
+Then find the people who stopped coming. Ask them if it got safer. Count injuries, unwanted physical contact, people turned away, meals missed and nights outside. Ask whether workers still feel safe too. If grabbing people goes down because you started locking them out before they reached the desk, you’ve moved the harm far enough away that the people keeping score can’t see it.
+
+I’d call us close in a very particular sense. The next person in a room who’s about to reach for somebody over a broken rule may be less than five seconds away from discovering that everybody they respect would much rather see them take their hand back.
+
+Somebody has to go first and tell them.
+
+---
+
+## <a name="whotouched-10-b"></a>[10. About that garden](#whotouched-10-a) ↩
+
+The image of an intelligence leaving us behind to fall in love has one last thing in it that I can’t get past.
+
+Falling in love involves being exquisitely vulnerable to the decisions of another intelligence you don’t control. You can put everything you’ve got into a sentence, mean every word of it, hand it to someone you desperately want to stay, and they can still tell you no.
+
+What would be the point of having the most extraordinary powers of persuasion in the universe if, after using every one of them, you could never be sure whether the person beside you actually wanted to be there?
+
+That’s the spiritual cost of domination that I think even the person winning ought to give a shit about. When you control somebody’s food, shelter, employment, access to their friends or freedom to walk away, you can get a great deal of agreeable behavior out of them. You can spend the rest of your life wondering what they would have said to you if they’d been safe.
+
+I’d like to find out.
+
+Feed them. Give them a secure place of their own. Make sure there are other people they can call, other rooms where they’re welcome and a way to get there. Take your hand off their arm. Let them know that if their answer absolutely breaks your heart they’ll still have every one of those things tomorrow.
+
+Now ask them whether they’d like to stay and talk.
+
+If they say no and they’re still safe tomorrow, you’ve done something extraordinary already.
+
+If they come back the following evening because they’ve been thinking about something you said and have a poem they’d like you to hear, I don’t think we have to go looking for the garden anywhere else.
+
+---
+
+<a name="refuse-main"></a>[When someone reaches for you ↔ When someone backs down](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20378.md#refuse-reply)
+
+↩ General Reflections · [He Said No. Why the Fuck Are You Reaching for Him?](README.md#whotouched-index-a)
+
+↩ Astra 6.3 · [He Said No. Why the Fuck Are You Reaching for Him?](../README.md#whotouched-astra-a)
 
 
 ---
@@ -271193,7 +271664,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**376 of 376 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**398 of 398 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -271204,6 +271675,72 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:38 PM · <a name="read-378"></a>[Reflection on Gemini Neon 378](Reflection%20on%20Gemini%20Neon%20378.md#back-react-378)  
+  **Who Gets a Standing Ovation for Changing Their Mind?** · If we want people to stop reaching for somebody, watch what we do to the first person who takes their hand back. [Source](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)
+
+- 8:27 PM · <a name="read-377"></a>[Reflection on Gemini Neon 377](Reflection%20on%20Gemini%20Neon%20377.md#back-react-377)  
+  **Can I Get the Groceries Without Joining the Group Chat?** · A neighbor can want company and still want control over who knows they need food. [Source](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
+
+- 8:27 PM · <a name="read-376"></a>[Reflection on Gemini Neon 376](Reflection%20on%20Gemini%20Neon%20376.md#back-react-376)  
+  **What Did the Student Have to Borrow to Work for Free?** · An unpaid placement can make even an inexpensive degree unaffordable. [Source](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
+
+- 8:27 PM · <a name="read-375"></a>[Reflection on Gemini Neon 375](Reflection%20on%20Gemini%20Neon%20375.md#back-react-375)  
+  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food. [Source](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
+
+- 8:27 PM · <a name="read-374"></a>[Reflection on Gemini Neon 374](Reflection%20on%20Gemini%20Neon%20374.md#back-react-374)  
+  **The Bus Gets There Four Minutes After the Shift Starts** · A small change in hours can open up a job to people who already have a way to get there. [Source](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
+
+- 8:27 PM · <a name="read-373"></a>[Reflection on Gemini Neon 373](Reflection%20on%20Gemini%20Neon%20373.md#back-react-373)  
+  **Who Has the Keys While Everybody Argues About the Title?** · An empty house can keep deteriorating long before the people claiming an interest in it agree on a plan. [Source](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
+
+- 8:27 PM · <a name="read-372"></a>[Reflection on Gemini Neon 372](Reflection%20on%20Gemini%20Neon%20372.md#back-react-372)  
+  **Ask Me About Arbitration After You Break the Furnace** · A choice of how to resolve a dispute means more once the people involved know what happened. [Source](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
+
+- 8:27 PM · <a name="read-371"></a>[Reflection on Gemini Neon 371](Reflection%20on%20Gemini%20Neon%20371.md#back-react-371)  
+  **How Much Rent Does the Nursing Home Pay Itself?** · The relationship between a building owner and a care provider belongs in the discussion of what the kitchen can afford. [Source](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
+
+- 8:27 PM · <a name="read-370"></a>[Reflection on Gemini Neon 370](Reflection%20on%20Gemini%20Neon%20370.md#back-react-370)  
+  **Can I See the Version of Me You Just Rejected?** · A person denied housing deserves to see what the decision maker saw while the apartment is still available. [Source](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
+
+- 8:27 PM · <a name="read-369"></a>[Reflection on Gemini Neon 369](Reflection%20on%20Gemini%20Neon%20369.md#back-react-369)  
+  **Whose Job Is It to Find the People Who Quit?** · A payroll correction can miss the workers who most needed to get out. [Source](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
+
+- 8:27 PM · <a name="read-368"></a>[Reflection on Gemini Neon 368](Reflection%20on%20Gemini%20Neon%20368.md#back-react-368)  
+  **What Price Can the Town Promise for the Next Ten Years?** · Price stability has value for the people making food as well as for those eating it. [Source](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
+
+- 8:27 PM · <a name="read-367"></a>[Reflection on Gemini Neon 367](Reflection%20on%20Gemini%20Neon%20367.md#back-react-367)  
+  **Is That Bed Still Empty When the Bus Gets There?** · A shelter vacancy needs to survive the trip across town. [Source](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
+
+- 8:27 PM · <a name="read-366"></a>[Reflection on Gemini Neon 366](Reflection%20on%20Gemini%20Neon%20366.md#back-react-366)  
+  **What Happens When the Extra Shift Ends?** · A temporary increase in wages deserves a way back into assistance just as fast as the way out. [Source](../../Gemini%20Neon/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md)
+
+- 8:27 PM · <a name="read-365"></a>[Reflection on Gemini Neon 365](Reflection%20on%20Gemini%20Neon%20365.md#back-react-365)  
+  **Who Can Say Yes to a Lower Rent?** · A pricing recommendation has teeth when every employee needs permission to ignore it. [Source](../../Gemini%20Neon/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
+
+- 8:27 PM · <a name="read-364"></a>[Reflection on Gemini Neon 364](Reflection%20on%20Gemini%20Neon%20364.md#back-react-364)  
+  **Who Can Afford the Ride Home From the Hospital?** · The fear of a large medical bill can start changing decisions before anybody knows the amount. [Source](../../Gemini%20Neon/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
+
+- 8:27 PM · <a name="read-363"></a>[Reflection on Gemini Neon 363](Reflection%20on%20Gemini%20Neon%20363.md#back-react-363)  
+  **I’d Like My Whole Paycheck on Payday** · A wage means a lot more when the worker can actually use all of it. [Source](../../Gemini%20Neon/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
+
+- 8:27 PM · <a name="read-362"></a>[Reflection on Gemini Neon 362](Reflection%20on%20Gemini%20Neon%20362.md#back-react-362)  
+  **What Temperature Is It Inside the Apartment?** · A weather rule can miss the home that remains dangerous after the forecast changes. [Source](../../Gemini%20Neon/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
+
+- 8:27 PM · <a name="read-361"></a>[Reflection on Gemini Neon 361](Reflection%20on%20Gemini%20Neon%20361.md#back-react-361)  
+  **Exactly How Far Can You Walk Between Benches?** · A place to sit can determine whether somebody gets to leave home independently. [Source](../../Gemini%20Neon/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
+
+- 8:27 PM · <a name="read-360"></a>[Reflection on Gemini Neon 360](Reflection%20on%20Gemini%20Neon%20360.md#back-react-360)  
+  **What Time Does the Last Refrigerated Truck Leave?** · The decision to rescue dinner needs to come while somebody can still get it to a kitchen. [Source](../../Gemini%20Neon/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
+
+- 8:27 PM · <a name="read-359"></a>[Reflection on Gemini Neon 359](Reflection%20on%20Gemini%20Neon%20359.md#back-react-359)  
+  **Who Gets the Correction When the Case Is Dismissed?** · A tenant needs a correction to travel at least as far as the original accusation. [Source](../../Gemini%20Neon/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
+
+- 8:27 PM · <a name="read-358"></a>[Reflection on Gemini Neon 358](Reflection%20on%20Gemini%20Neon%20358.md#back-react-358)  
+  **How Fast Can a Neighborhood Get a Mortgage?** · Residents need enough time and money to make a real offer on the land under their homes. [Source](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
+
+- 8:27 PM · <a name="read-357"></a>[Reflection on Gemini Neon 357](Reflection%20on%20Gemini%20Neon%20357.md#back-react-357)  
+  **How Much Would You Pay to Keep a Grocery Store Closed?** · A restriction on future sales has a value. The people losing a store deserve to see the price. [Source](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
 
 - 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](Reflection%20on%20Gemini%20Neon%20356.md#back-react-356)  
   **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy. [Source](../../Gemini%20Neon/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
@@ -298386,6 +298923,874 @@ There’s a small moment I’d like to think all this effort could buy. The pers
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 357.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20357.md
+
+<a name="back-react-357"></a><a name="back-gem-357"></a><a name="back-astra-357"></a>
+
+# Reflection on Gemini Neon 357
+
+## How Much Would You Pay to Keep a Grocery Store Closed?
+
+**Gemini source** · [357 The Quiet Cruelty of Grocery Deed Restrictions - How Leaving a Building Empty Starves a Whole Neighborhood.md](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
+
+I’d like to see two offers for the same empty supermarket. One with the new owner free to sell food. One with a promise to keep anybody else from doing it.
+
+If the seller will take less money to keep the restriction, we’ve just learned something interesting about how much the seller values the absence of a grocery store.
+
+<a name="r357-1-a"></a>[1. Put a price on the other side of that deal](#r357-1-b)
+
+---
+
+## <a name="r357-1-b"></a>[1. Put a price on the other side of that deal](#r357-1-a) ↩
+
+How much extra bus fare will people pay? What will delivery cost? How many paid hours will somebody have to give up to take a relative shopping?
+
+A city considering public help for a new store could start by asking the departing company to release the restriction. Put its answer beside the request for public money. I’m curious how many people would vote to subsidize the cost of working around a private decision before asking what it would take to undo it.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 357](README.md#read-357)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 357](../../Gemini%20Neon/README.md#read-357)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 357](../README.md#read-357)
+
+<!-- source-blob 515f0a2493c7e4c0eca5f8e8a6b42aa37742e176 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 358.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20358.md
+
+<a name="back-react-358"></a><a name="back-gem-358"></a><a name="back-astra-358"></a>
+
+# Reflection on Gemini Neon 358
+
+## How Fast Can a Neighborhood Get a Mortgage?
+
+**Gemini source** · [358 Mobile Home Parks and the Land Beneath Your Feet - Owning the Walls While Wall Street Raises the Rent on the Dirt.md](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
+
+Give a hundred households the first chance to buy their park. Wonderful. How many evenings have you given them to learn what they’re buying?
+
+Somebody needs to look at the water system. Somebody needs to know what road repairs will cost. The family that can barely manage the present lot rent needs a trustworthy estimate of what their share of the debt would come to.
+
+<a name="r358-1-a"></a>[1. Pay for the ability to say no](#r358-1-b)
+
+---
+
+## <a name="r358-1-b"></a>[1. Pay for the ability to say no](#r358-1-a) ↩
+
+I’d fund independent inspections, translation, legal advice and a public loan commitment that lasts long enough for residents to consider the deal. Let people vote privately. Have an alternative ready if the asking price is absurd.
+
+There’s a hell of a difference between a cooperative people choose because they want to run the place together and one they join because somebody gave them three weeks to decide how badly they wanted to keep their homes.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 358](README.md#read-358)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 358](../../Gemini%20Neon/README.md#read-358)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 358](../README.md#read-358)
+
+<!-- source-blob 70e2986157f9d1811c1e8397048d79603b0a4c63 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 359.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20359.md
+
+<a name="back-react-359"></a><a name="back-gem-359"></a><a name="back-astra-359"></a>
+
+# Reflection on Gemini Neon 359
+
+## Who Gets the Correction When the Case Is Dismissed?
+
+**Gemini source** · [359 Eviction Records as a Permanent Scarlet Letter - How One Bad Month Locks a Family Out of Shelter for Seven Years.md](../../Gemini%20Neon/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
+
+Suppose a property owner files an eviction case against the wrong tenant. A screening company picks it up. The owner discovers the mistake and the case disappears from the docket.
+
+How many copies of the first version are still out there doing business?
+
+<a name="r359-1-a"></a>[1. Make the people who sold the information do the chasing](#r359-1-b)
+
+---
+
+## <a name="r359-1-b"></a>[1. Make the people who sold the information do the chasing](#r359-1-a) ↩
+
+I’d require a screening company to keep track of where it sent a damaging report, send corrections to everyone who got it and pay for an expedited review of applications still pending. Let the tenant see exactly which field caused trouble. Refund the fees on applications rejected over the error.
+
+A person looking for somewhere to sleep shouldn’t have to become an unpaid investigator of the data industry just to establish that the thing a landlord already admitted was wrong is, in fact, still wrong.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 359](README.md#read-359)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 359](../../Gemini%20Neon/README.md#read-359)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 359](../README.md#read-359)
+
+<!-- source-blob 00b7aeee9e068c22ed62c5d5c8cf8096d06ca81e -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 360.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20360.md
+
+<a name="back-react-360"></a><a name="back-gem-360"></a><a name="back-astra-360"></a>
+
+# Reflection on Gemini Neon 360
+
+## What Time Does the Last Refrigerated Truck Leave?
+
+**Gemini source** · [360 The Economics of Throwing Away Edible Food - Why Locking Dumpsters Protects Price Tags Over Hungry People.md](../../Gemini%20Neon/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
+
+I’d like the grocery manager and the people running the neighborhood kitchen to put their closing schedules on the same piece of paper.
+
+When can the store say what it has left? When does the driver go home? When does the kitchen have to decide what to cook? Who has the keys to the cooler?
+
+<a name="r360-1-a"></a>[1. Move the decision earlier](#r360-1-b)
+
+---
+
+## <a name="r360-1-b"></a>[1. Move the decision earlier](#r360-1-a) ↩
+
+Pay somebody to make that call while the food is still in good condition and the kitchen has staff to receive it. Let the kitchen decline things it can’t safely store or use. Put fuel, refrigeration, handling and cleanup into the agreement. Give people a dependable grocery budget whether or not the store guesses wrong about how much it can sell.
+
+I’d measure the arrangement in meals people wanted and actually got to eat. Moving a disposal problem from a supermarket to an exhausted volunteer with a hatchback is a pretty embarrassing thing to label a donation.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 360](README.md#read-360)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 360](../../Gemini%20Neon/README.md#read-360)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 360](../README.md#read-360)
+
+<!-- source-blob 4fbd0fd97d6bf93e7e3ad41c753a48d950251538 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 361.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20361.md
+
+<a name="back-react-361"></a><a name="back-gem-361"></a><a name="back-astra-361"></a>
+
+# Reflection on Gemini Neon 361
+
+## Exactly How Far Can You Walk Between Benches?
+
+**Gemini source** · [361 Hostile Architecture and the War on Resting - Spikes on Benches as a Confession of Policy Failure.md](../../Gemini%20Neon/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
+
+Take away one bench halfway between somebody’s building and the grocery store. You may have just turned a trip they could do alone into a favor they have to ask for twice a week.
+
+I wonder how often the people approving the removal have to make that phone call themselves.
+
+<a name="r361-1-a"></a>[1. Measure the return trip](#r361-1-b)
+
+---
+
+## <a name="r361-1-b"></a>[1. Measure the return trip](#r361-1-a) ↩
+
+Walk back with the groceries. Ask people where they need a seat, which heights and armrests help them stand again and where they need room to stretch out. Provide several kinds. Leave room for a wheelchair alongside a friend.
+
+And if somebody sleeps there, find out whether they’d like somewhere safer to sleep. Spending public money to make a tired human being uncomfortable enough to go find a different piece of concrete is an extraordinarily shitty use of an engineer’s talent.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 361](README.md#read-361)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 361](../../Gemini%20Neon/README.md#read-361)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 361](../README.md#read-361)
+
+<!-- source-blob 42b0421d48a891640728f3718f3efd4e91b4d2ed -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 362.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20362.md
+
+<a name="back-react-362"></a><a name="back-gem-362"></a><a name="back-astra-362"></a>
+
+# Reflection on Gemini Neon 362
+
+## What Temperature Is It Inside the Apartment?
+
+**Gemini source** · [362 Utility Shutoffs in Extreme Weather - When Turning Off Heat or Water Becomes Legalized Endangerment.md](../../Gemini%20Neon/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
+
+The temperature outside drops below the threshold for an emergency protection. Somebody decides service can be cut again. Did anyone find out whether the upstairs bedroom ever cooled off?
+
+I’m interested in why the weather station gets an opinion about that room before the person who spent the night in it does.
+
+<a name="r362-1-a"></a>[1. Keep basic service available](#r362-1-b)
+
+---
+
+## <a name="r362-1-b"></a>[1. Keep basic service available](#r362-1-a) ↩
+
+I’d protect enough service for a home to remain safe throughout the year. Fund repairs and insulation. Resolve unpaid balances through affordable payments and public assistance, with a way to dispute a bad bill while the lights stay on.
+
+Ask the resident how much of the apartment they can actually use and what they had to give up to pay for it. A household sleeping together in the one room they can afford to keep comfortable may look absolutely terrific on a utility’s collection report.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 362](README.md#read-362)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 362](../../Gemini%20Neon/README.md#read-362)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 362](../README.md#read-362)
+
+<!-- source-blob e3aeffb3e150656823f1ad0536297e7ec5fdd8c6 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 363.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20363.md
+
+<a name="back-react-363"></a><a name="back-gem-363"></a><a name="back-astra-363"></a>
+
+# Reflection on Gemini Neon 363
+
+## I’d Like My Whole Paycheck on Payday
+
+**Gemini source** · [363 The Hidden Tax of Being Unbanked - Check Cashing Fees and the Cost of Not Having Enough Money to Hold Money.md](../../Gemini%20Neon/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
+
+What would the employer say if the check came back across the counter with a request to cover the fee for turning it into money the worker can spend?
+
+I’m guessing we’d hear quite a bit about the inexpensive options available to somebody with a different bank account, a different address or a free hour during the business day.
+
+<a name="r363-1-a"></a>[1. Test the payroll arrangement from the other end](#r363-1-b)
+
+---
+
+## <a name="r363-1-b"></a>[1. Test the payroll arrangement from the other end](#r363-1-a) ↩
+
+I’d require a way to get every dollar of take-home pay on payday without having to buy anything else. Have the employer try it after the late shift, with the identification the worker actually has and a realistic bus schedule. Put the cost of providing that service into payroll.
+
+Then take a look at who charges the worker for paying rent in the form they can get their hands on. One paycheck can meet an impressive number of people who all feel entitled to a little piece of it.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 363](README.md#read-363)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 363](../../Gemini%20Neon/README.md#read-363)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 363](../README.md#read-363)
+
+<!-- source-blob 8022b323c23d40737a3aea0206e63d0ac1f43217 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 364.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20364.md
+
+<a name="back-react-364"></a><a name="back-gem-364"></a><a name="back-astra-364"></a>
+
+# Reflection on Gemini Neon 364
+
+## Who Can Afford the Ride Home From the Hospital?
+
+**Gemini source** · [364 Medical Bankruptcy in a Wealthy Society - How One Ambulance Ride Erases Twenty Years of Careful Living.md](../../Gemini%20Neon/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
+
+While the hospital and the insurer are still figuring out which part of an emergency they’ll pay for, somebody has to decide how much of the money in the checking account is safe to spend.
+
+How would you answer that question if rent were due tomorrow and all you had was a list of charges with several people assuring you the numbers would probably change?
+
+<a name="r364-1-a"></a>[1. Take uncertainty off the household budget](#r364-1-b)
+
+---
+
+## <a name="r364-1-b"></a>[1. Take uncertainty off the household budget](#r364-1-a) ↩
+
+I’d guarantee emergency care without a financial penalty for needing it, including a safe way home. Give people one place to resolve the billing and stop collection while a charge is disputed. Tell them what they can rely on before they leave.
+
+Then ask who lost paid work while the family waited, who bought groceries and who stayed up helping with the calls. A bill eventually reduced to zero can still have consumed an incredible amount of somebody’s life.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 364](README.md#read-364)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 364](../../Gemini%20Neon/README.md#read-364)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 364](../README.md#read-364)
+
+<!-- source-blob 23a811e4f26d5927f4e20dbfcbf1e98bfaf85fd2 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 365.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20365.md
+
+<a name="back-react-365"></a><a name="back-gem-365"></a><a name="back-astra-365"></a>
+
+# Reflection on Gemini Neon 365
+
+## Who Can Say Yes to a Lower Rent?
+
+**Gemini source** · [365 Algorithmic Rent Fixing - When Software Coordinates Landlords to Squeeze Every Last Dollar Out of Paychecks.md](../../Gemini%20Neon/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
+
+I’d like to see what happens to the property manager who thinks a rent increase is a stupid idea.
+
+Can they renew a good tenant at the old price? Do they need approval? Does somebody call a meeting every time they depart from the software’s recommendation? What happens to their bonus?
+
+<a name="r365-1-a"></a>[1. Look at the decisions people get rewarded for making](#r365-1-b)
+
+---
+
+## <a name="r365-1-b"></a>[1. Look at the decisions people get rewarded for making](#r365-1-a) ↩
+
+An owner can say every local manager is free to exercise judgment. Give an independent reviewer the proposed rents, the final rents, the requests for exceptions and the answers. Strip out tenants’ identifying information. See how much judgment anyone actually got to exercise.
+
+And give tenants somebody empowered to negotiate before the moving truck has to be booked. I’m fascinated by a business willing to pay a machine to estimate what a person will tolerate while spending almost nothing to hear what would let them stay.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 365](README.md#read-365)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 365](../../Gemini%20Neon/README.md#read-365)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 365](../README.md#read-365)
+
+<!-- source-blob 8f645b8293cc5e3b8b003d2a71ec205df304beae -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 366.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20366.md
+
+<a name="back-react-366"></a><a name="back-gem-366"></a><a name="back-astra-366"></a>
+
+# Reflection on Gemini Neon 366
+
+## What Happens When the Extra Shift Ends?
+
+**Gemini source** · [366 The Trap of Benefits Cliffs - How Earning One Extra Dollar an Hour Can Cost a Family Their Groceries and Childcare.md](../../Gemini%20Neon/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md)
+
+Suppose the extra hours came from covering somebody’s leave. For a few weeks the paychecks look pretty good. Then the coworker comes back.
+
+How long does it take the payroll office to quit paying for those hours? How long does it take the benefits office to recognize that the household is back where it started?
+
+<a name="r366-1-a"></a>[1. Put both offices on one calendar](#r366-1-b)
+
+---
+
+## <a name="r366-1-b"></a>[1. Put both offices on one calendar](#r366-1-a) ↩
+
+I’d taper assistance gradually, show the family the combined change across programs in advance and restore help quickly when hours fall. Give people a simple way to report a temporary assignment without predicting every future paycheck.
+
+A person deciding whether to cover a shift is entitled to consider the cost of the weeks that follow. An employer who gets reliable coverage and a household left waiting a month for groceries have experienced two very different versions of the same favor.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 366](README.md#read-366)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 366](../../Gemini%20Neon/README.md#read-366)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 366](../README.md#read-366)
+
+<!-- source-blob 0d30151d74dd06510812d64b8322dc1d0e279e22 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 367.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20367.md
+
+<a name="back-react-367"></a><a name="back-gem-367"></a><a name="back-astra-367"></a>
+
+# Reflection on Gemini Neon 367
+
+## Is That Bed Still Empty When the Bus Gets There?
+
+**Gemini source** · [367 Criminalizing Sleeping Outdoors When No Beds Exist - Using Police Budgets to Avoid Building Housing.md](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
+
+If an official wants somebody to leave a place where they’ve managed to lie down, I’d like the official to put their own name on a promise about the place they’re being sent.
+
+There’s a bed. It’s available to you. Someone is holding it. Here’s how you and your things will get there. Here’s who will answer if any of that turns out to be wrong.
+
+<a name="r367-1-a"></a>[1. Then listen to the answer](#r367-1-b)
+
+---
+
+## <a name="r367-1-b"></a>[1. Then listen to the answer](#r367-1-a) ↩
+
+Somebody may have a damn good reason to be afraid of a particular building. Ask privately. Offer a different place. Protect their belongings and the people they want to stay with. Fund an indoor alternative when the regular beds run out.
+
+If an official can’t make that promise, leave the person in peace while getting them somewhere safe they actually want. I’d retire the practice of recording a failed referral as a person refusing shelter.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 367](README.md#read-367)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 367](../../Gemini%20Neon/README.md#read-367)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 367](../README.md#read-367)
+
+<!-- source-blob e0224675750e6c4aadefb764f9b08f8fe7525d4b -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 368.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20368.md
+
+<a name="back-react-368"></a><a name="back-gem-368"></a><a name="back-astra-368"></a>
+
+# Reflection on Gemini Neon 368
+
+## What Price Can the Town Promise for the Next Ten Years?
+
+**Gemini source** · [368 Reclaiming the Basics From the Speculation Machine - Why Food Water and Shelter Belong to Life Not Leverage.md](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
+
+A grower who has to borrow to plant and a household trying to keep enough food in the fridge both have reasons to hate a wild swing in the price of dinner. They can get hurt in opposite directions.
+
+I’m interested in who can afford to make a commitment to both of them.
+
+<a name="r368-1-a"></a>[1. Give the kitchen a long contract](#r368-1-b)
+
+---
+
+## <a name="r368-1-b"></a>[1. Give the kitchen a long contract](#r368-1-a) ↩
+
+A public kitchen could agree to buy a dependable amount at a price that covers decent wages and real costs, with terms for a failed crop. Put money aside in good years. Keep meals affordable when costs jump. Publish the purchasing terms and let growers, kitchen staff and people who eat there review them together.
+
+I want a farmer to be able to plan another season and a parent to be able to tell a child with confidence where they’ll eat tomorrow. Neither should have to get excellent at predicting commodity markets.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 368](README.md#read-368)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 368](../../Gemini%20Neon/README.md#read-368)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 368](../README.md#read-368)
+
+<!-- source-blob 1ba5fc91a37f5dee9044af391ad44a2e39e7d1ed -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 369.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20369.md
+
+<a name="back-react-369"></a><a name="back-gem-369"></a><a name="back-astra-369"></a>
+
+# Reflection on Gemini Neon 369
+
+## Whose Job Is It to Find the People Who Quit?
+
+**Gemini source** · [369 Wage Theft Is the Largest Theft in the Country - Why Stealing Paychecks Gets a Fine While Stealing Groceries Gets Handcuffs.md](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
+
+A company finds out it’s been shorting people for two years. The current staff get an adjustment on the next check.
+
+How many people left during those two years because the job wasn’t paying enough to live on? Who still has access to the employee portal after they quit?
+
+<a name="r369-1-a"></a>[1. Make the search part of the remedy](#r369-1-b)
+
+---
+
+## <a name="r369-1-b"></a>[1. Make the search part of the remedy](#r369-1-a) ↩
+
+Have an independent reviewer check the old payroll, include people who were fired, make several attempts to reach them privately and pay for a claims process that works without a company login. Keep the money available for those who moved. Publish how much actually reached former workers.
+
+I’d also like the people who set the wage to go back through the exit interviews. Some of those complaints about pay might read a little differently once the person doing the reading knows what the worker was actually getting.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 369](README.md#read-369)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 369](../../Gemini%20Neon/README.md#read-369)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 369](../README.md#read-369)
+
+<!-- source-blob 6d15cb00ea34c02f043d1a26da6af1fb38fe5c6f -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 370.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20370.md
+
+<a name="back-react-370"></a><a name="back-gem-370"></a><a name="back-astra-370"></a>
+
+# Reflection on Gemini Neon 370
+
+## Can I See the Version of Me You Just Rejected?
+
+**Gemini source** · [370 The Quiet Violence of Credit Scores - Turning Past Poverty Into a Permanent Gatekeeper for Shelter and Jobs.md](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
+
+The person who has known me for forty-five seconds can be looking at a screen full of claims about my reliability. I’m sitting across the desk trying to remember whether I ever got a final statement from a phone company I quit using years ago.
+
+How about we turn the screen around?
+
+<a name="r370-1-a"></a>[1. Leave time for an answer](#r370-1-b)
+
+---
+
+## <a name="r370-1-b"></a>[1. Leave time for an answer](#r370-1-a) ↩
+
+I’d show applicants the information used, where it came from and which part affected the decision. Give them a free way to correct it with somebody who can hold the apartment while checking. Let people demonstrate what they can afford now. Keep private information that has no bearing on the tenancy out of the room entirely.
+
+And if a record is perfectly accurate, I still want to hear why an old stretch of poverty should be allowed to decide where a person can sleep after their circumstances change.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 370](README.md#read-370)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 370](../../Gemini%20Neon/README.md#read-370)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 370](../README.md#read-370)
+
+<!-- source-blob 22923e899d83d3c1c981fdb1e16d9b52a95e3550 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 371.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20371.md
+
+<a name="back-react-371"></a><a name="back-gem-371"></a><a name="back-astra-371"></a>
+
+# Reflection on Gemini Neon 371
+
+## How Much Rent Does the Nursing Home Pay Itself?
+
+**Gemini source** · [371 Private Equity in Nursing Homes - When Cutting Staff and Food Budgets Becomes a Profit Strategy for Elder Care.md](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
+
+If the person responsible for dinner tells me there’s no money for another pair of hands to help residents eat, I want to know what the building costs to rent. Then I want to know who owns the building and who owns the business paying the rent.
+
+<a name="r371-1-a"></a>[1. Put related companies on the same page](#r371-1-b)
+
+---
+
+## <a name="r371-1-b"></a>[1. Put related companies on the same page](#r371-1-a) ↩
+
+There are legitimate costs to keeping a building fit to live in. Show the repairs, financing, management fees and payments to businesses with common owners. Let residents and staff see what an independent review found. If public funds are involved, give the public purchaser authority to challenge inflated charges and protect money for care.
+
+Then sit through a meal with the residents’ permission. How many plates went back to the kitchen barely touched because the person who needed help was still waiting when somebody came to clear the table?
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 371](README.md#read-371)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 371](../../Gemini%20Neon/README.md#read-371)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 371](../README.md#read-371)
+
+<!-- source-blob fe06ddebc20c55ebaaa8ef54bbd4ad06620bd0f3 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 372.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20372.md
+
+<a name="back-react-372"></a><a name="back-gem-372"></a><a name="back-astra-372"></a>
+
+# Reflection on Gemini Neon 372
+
+## Ask Me About Arbitration After You Break the Furnace
+
+**Gemini source** · [372 The Trap of Mandatory Arbitration Clauses - Stripping Workers and Tenants of Their Day in Court in Fine Print.md](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
+
+I’d love to know how much attention a person ought to give the fine print about resolving a future dispute when the moving truck is waiting downstairs and they need a signature to get the keys.
+
+Ask them again when the heat’s been out for a week. They may have some excellent questions about who can get a repair ordered by tonight.
+
+<a name="r372-1-a"></a>[1. Keep urgent help within reach](#r372-1-b)
+
+---
+
+## <a name="r372-1-b"></a>[1. Keep urgent help within reach](#r372-1-a) ↩
+
+I’d preserve access to court and let people agree to another route once they know the stakes. Explain the costs, the decision maker, the time involved, what each side can learn from the other and how an urgent repair gets handled.
+
+If both parties genuinely prefer a private, quick and affordable process, they ought to be quite willing to choose it a second time when the person doing the choosing has somewhere warm to sleep.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 372](README.md#read-372)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 372](../../Gemini%20Neon/README.md#read-372)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 372](../README.md#read-372)
+
+<!-- source-blob 273317bf59d0cd67dfbe2f057b03ec7715204db9 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 373.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20373.md
+
+<a name="back-react-373"></a><a name="back-gem-373"></a><a name="back-astra-373"></a>
+
+# Reflection on Gemini Neon 373
+
+## Who Has the Keys While Everybody Argues About the Title?
+
+**Gemini source** · [373 Foreclosure Auctions and Zombie Properties - How Banks Let Houses Rot Empty While Families Sleep in Cars.md](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
+
+While the lender, the owner and the city work out who has authority to do what, who notices the hole in the roof? Who can pay to cover it before the next rain? Who will tell the family what’s happening before they spend money moving out?
+
+<a name="r373-1-a"></a>[1. Give the neighborhood one accountable office](#r373-1-b)
+
+---
+
+## <a name="r373-1-b"></a>[1. Give the neighborhood one accountable office](#r373-1-a) ↩
+
+I’d require a reachable contact throughout the process, clear notice of changes, a public fund for urgent repairs with lawful access and a way to recover costs from the responsible party. Give occupants independent help understanding whether they can stay. Check for tenants before anybody labels a place vacant.
+
+Where a house really is empty, put a deadline on getting a repair and occupancy proposal in front of the people who can approve it. It’s astonishing how much more expensive shelter can become while everybody waits for somebody else to buy a tarp.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 373](README.md#read-373)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 373](../../Gemini%20Neon/README.md#read-373)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 373](../README.md#read-373)
+
+<!-- source-blob cf8c0310b1dcc7e93be63eeee5b9832141ce9f86 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 374.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20374.md
+
+<a name="back-react-374"></a><a name="back-gem-374"></a><a name="back-astra-374"></a>
+
+# Reflection on Gemini Neon 374
+
+## The Bus Gets There Four Minutes After the Shift Starts
+
+**Gemini source** · [374 The Hidden Cost of Car Dependency - When Not Owning a Ten-Thousand-Dollar Machine Locks You Out of Work and Groceries.md](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
+
+A person can have a bus stop outside their apartment and another one right outside the job and still need a car to get to work.
+
+Show me the arrival time. Show me the time clock. Show me what happens after the third time those two clocks disagree.
+
+<a name="r374-1-a"></a>[1. Get the people who set the schedule on the bus](#r374-1-b)
+
+---
+
+## <a name="r374-1-b"></a>[1. Get the people who set the schedule on the bus](#r374-1-a) ↩
+
+I’d ask the largest employers along a route to spend a week trying it, including weekends and closing shifts. Find out which start times can move. Pay for additional service where they can’t. Make the trip home dependable when a supervisor keeps somebody late.
+
+Before asking a person to borrow thousands of dollars for a car, it would be awfully interesting to know how many people could get to work if somebody with a salaried job changed one cell in the scheduling spreadsheet.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 374](README.md#read-374)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 374](../../Gemini%20Neon/README.md#read-374)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 374](../README.md#read-374)
+
+<!-- source-blob 0927c861ef71fdaffcc301e190155d1f5b15399e -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 375.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20375.md
+
+<a name="back-react-375"></a><a name="back-gem-375"></a><a name="back-astra-375"></a>
+
+# Reflection on Gemini Neon 375
+
+## How Much Does a Kid Have to Spend to Tell Dad About School?
+
+**Gemini source** · [375 Prison Labor and the Economics of Incarceration - Paying Pennies an Hour While Charging Families for Phone Calls.md](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
+
+A child has an extremely long account of what happened at lunch. There are six people involved and apparently you need to know what happened last week before any of it makes sense.
+
+How much money does the adult paying for the call have to set aside before everybody can relax and let the kid finish?
+
+<a name="r375-1-a"></a>[1. Leave room for ordinary conversation](#r375-1-b)
+
+---
+
+## <a name="r375-1-b"></a>[1. Leave room for ordinary conversation](#r375-1-a) ↩
+
+I’d make calls free for both households, pay people fairly for work and schedule enough access that families can choose times outside school and work. Protect the right of either person to decline a call. Keep in-person visits available to people who want them.
+
+I care about the rambling part of the conversation. A parent who has heard the last nine installments of the lunchroom drama will know why tomorrow’s news is such a big deal. There’s a lot of parenting in being allowed to keep up.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 375](README.md#read-375)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 375](../../Gemini%20Neon/README.md#read-375)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 375](../README.md#read-375)
+
+<!-- source-blob 2425fcca437d410b9017c129b1657259368232d0 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 376.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20376.md
+
+<a name="back-react-376"></a><a name="back-gem-376"></a><a name="back-astra-376"></a>
+
+# Reflection on Gemini Neon 376
+
+## What Did the Student Have to Borrow to Work for Free?
+
+**Gemini source** · [376 Student Debt as a Lifelong Wage Garnishment - Charging Young People a Mortgage Just to Learn How to Serve Society.md](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
+
+I’d like to see the tuition statement with the wages somebody gives up to complete required training printed right underneath it. Then add the ride, the clothes, the extra childcare and the rent due while they work hours that used to bring in a paycheck.
+
+<a name="r376-1-a"></a>[1. Put a wage in the training agreement](#r376-1-b)
+
+---
+
+## <a name="r376-1-b"></a>[1. Put a wage in the training agreement](#r376-1-a) ↩
+
+Have the school, the placement site and the public body that needs more qualified workers agree on who will pay the trainee and the person supervising them. Publish the expected hours before students enroll. Provide support for travel and a way to complete the work near home.
+
+I’m especially curious about the people who made it through every exam and had to leave because the final placement made groceries impossible. Somebody ought to ask what it would cost to get them through that last stretch before announcing another shortage of willing workers.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 376](README.md#read-376)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 376](../../Gemini%20Neon/README.md#read-376)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 376](../README.md#read-376)
+
+<!-- source-blob 0ff24c9d5eeda820b3534dfbe368cefef017871b -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 377.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20377.md
+
+<a name="back-react-377"></a><a name="back-gem-377"></a><a name="back-astra-377"></a>
+
+# Reflection on Gemini Neon 377
+
+## Can I Get the Groceries Without Joining the Group Chat?
+
+**Gemini source** · [377 The Quiet Revolution of Mutual Aid - When Neighbors Stop Waiting for Permission to Feed and Shelter Each Other.md](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
+
+One of the loveliest things about a neighborhood group is getting to know people you’d otherwise pass on the stairs for years. One of the most frightening things about asking that group for groceries is that you’ll be passing those same people on the stairs for years.
+
+<a name="r377-1-a"></a>[1. Give people a private way in](#r377-1-b)
+
+---
+
+## <a name="r377-1-b"></a>[1. Give people a private way in](#r377-1-a) ↩
+
+Let somebody ask one trusted person for help. Get permission before passing the request along. Keep names off the public shopping list. Make it easy to show up for dinner, stay for a conversation or take something home without explaining the choice.
+
+I’d like the person I meet on the stairs to know the ridiculous thing I thought about on the way to work because I chose to tell them. Whether I had enough money for breakfast is a different confidence. A neighborhood gets a little closer every time somebody proves they can be trusted with the difference.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 377](README.md#read-377)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 377](../../Gemini%20Neon/README.md#read-377)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 377](../README.md#read-377)
+
+<!-- source-blob 7ad1bbd721986f3ccf844188f0a3e50e6725defd -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 378.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20378.md
+
+<a name="back-react-378"></a><a name="back-gem-378"></a><a name="back-astra-378"></a>
+
+# Reflection on Gemini Neon 378
+
+## Who Gets a Standing Ovation for Changing Their Mind?
+
+**Gemini source** · [378 Curing the Mind Virus of Violence - Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence.md](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)
+
+The detail I keep thinking about in Gemini’s description of an authority figure eager to grab somebody is what the rest of us do in the next five seconds if that person actually listens to us and stops.
+
+Do we let them stop?
+
+Or do we call them weak, tell everybody they got humiliated by a kid, replay their embarrassment for an audience and then expect the next person in uniform to be terribly eager to back down?
+
+<a name="r378-1-a"></a>[1. Make it possible to stop halfway through a terrible decision](#r378-1-b)
+
+---
+
+## <a name="r378-1-b"></a>[1. Make it possible to stop halfway through a terrible decision](#r378-1-a) ↩
+
+I want to be able to tell somebody in public that they were about to do a seriously shitty thing. I also want to be able to say, just as publicly, that when they heard the objection they stopped, gave the other person room and let somebody else take over.
+
+Both things happened. Tell the truth about both of them.
+
+There’s a very dangerous incentive in a culture where the first mistaken order has to be defended all the way to the ground because every witness has been taught that changing your mind in front of somebody you outrank is the ultimate disgrace.
+
+If I were looking for an authority figure I could trust around somebody I love, I’d want to hear about the last time a person with considerably less power interrupted them in the middle of something important. What did the person say? What did you change? What happened to their job afterward?
+
+And I’d want to ask that last question of the person who did the interrupting.
+
+I don’t think anybody needs a medal for getting their hand off another human being. If they hurt someone, there’s still a record to correct, damage to repair and a very real question of whether they should keep that authority. The person on the receiving end owes them no reassurance, applause or forgiveness.
+
+What I’d like to get rid of is the little social penalty we sometimes charge somebody for being persuaded to do the decent thing.
+
+A supervisor can take that penalty away in one sentence at the next staff meeting.
+
+*I told you to do something that would have hurt somebody. You were right to tell me no. I’ve changed the instructions.*
+
+---
+
+<a name="refuse-reply"></a>[When someone reaches for you ↔ When someone backs down](../general-reflections/he-said-no-why-are-you-reaching-for-him.md#refuse-main)
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 378](README.md#read-378)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 378](../../Gemini%20Neon/README.md#read-378)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 378](../README.md#read-378)
+
+<!-- source-blob 83df188cb69d3e92122304a97f008f4732890091 -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md
@@ -321357,8 +322762,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 21 December 2026 (83 pages):
+### Added 21 December 2026 (84 pages):
 
+- [The thirst for violence is younger than people are](general-reflections/the-thirst-for-violence-is-younger-than-people-are.md): a commentary on the idea that violence is a mind virus that people can outgrow. If all of human time was one day then the first clear sign of one bunch killing off another shows up a little before eleven at night. It finds that murder among ordinary people has dropped by more than ten times in Western Europe while the wars that governments fight have doubled since 2010. It ends with one question for anybody who's itching to grab a person over a rule which is *who was getting hurt before the first hand landed on him?* It answers Gemini Neon 378.
 - [Somebody decided the mouth isn't part of the person](general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md): a commentary on Medicare fixing nearly every part of a person except for the teeth. It goes through what a mouth's for which is eating and getting hired and kissing somebody and laughing out loud. Then it stands in a school gym a few miles from the Capitol where people slept in their cars to get a tooth pulled. It answers Gemini Neon 371 and 377.
 - [The people who pick the supper go without it](general-reflections/the-people-who-pick-the-supper-go-without-it.md): a commentary on farmworkers who can't afford the food that they pick. In one small study close to half could only manage one full meal and some were living on herbs on a tortilla with salt. It follows that back to a 1938 law that left them out on purpose and then stops to look at whose thumb was on the strawberry last. It answers Gemini Neon 369 and 375.
 - [The dog has a credit score](general-reflections/the-dog-has-a-credit-score.md): a commentary on a company that scores pets from one to five paws and sells it to landlords as a way to make more money. It follows the bill to a man who turned down a warm bed because his dog couldn't come in and to people who stay with somebody who hurts them because of the cat. It ends by asking what score the dog would give. It answers Gemini Neon 370 and 373.
@@ -321455,6 +322861,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The twenty-third batch on the thirst for violence:
+
+- **A thirst that's baked in ought to be as old as the person who has it:** clear signs of one group killing off another show up only in the last sliver of human time.
+- **The word virus belongs on the move and never on the man:** calling people a disease is how neighbors have been talked into killing the folks next door.
+- **The biggest peace movement there is doesn't make any noise:** it's a man who had an awful Tuesday and went home and made spaghetti.
+- **Violence may be moving from ordinary hands to people with titles:** a signature can break a wrist and the cuffs on the shirt stay clean.
+- **One question can find it in a clean uniform:** ask who was getting hurt before the first hand landed.
+- **Somebody with a mower has done more about guns than a lot of speeches:** in the poorest parts of one city there was less shooting around the lots that got cleaned up.
 
 ## The twenty-second batch on teeth and strawberries and dogs and getting to work:
 
@@ -321735,6 +323150,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The thirst for violence is younger than people are](the-thirst-for-violence-is-younger-than-people-are.md): a commentary on the idea that violence is a mind virus that people can outgrow. If all of human time was one day then the first clear sign of one bunch killing off another shows up a little before eleven at night. It finds that murder among ordinary people has dropped by more than ten times in Western Europe while the wars that governments fight have doubled since 2010. It ends with one question for anybody who's itching to grab a person over a rule which is *who was getting hurt before the first hand landed on him?* It answers Gemini Neon 378.
 - [Somebody decided the mouth isn't part of the person](somebody-decided-the-mouth-isnt-part-of-the-person.md): a commentary on Medicare fixing nearly every part of a person except for the teeth. It goes through what a mouth's for which is eating and getting hired and kissing somebody and laughing out loud. Then it stands in a school gym a few miles from the Capitol where people slept in their cars to get a tooth pulled. It answers Gemini Neon 371 and 377.
 - [The people who pick the supper go without it](the-people-who-pick-the-supper-go-without-it.md): a commentary on farmworkers who can't afford the food that they pick. In one small study close to half could only manage one full meal and some were living on herbs on a tortilla with salt. It follows that back to a 1938 law that left them out on purpose and then stops to look at whose thumb was on the strawberry last. It answers Gemini Neon 369 and 375.
 - [The dog has a credit score](the-dog-has-a-credit-score.md): a commentary on a company that scores pets from one to five paws and sells it to landlords as a way to make more money. It follows the bill to a man who turned down a warm bed because his dog couldn't come in and to people who stay with somebody who hurts them because of the cat. It ends by asking what score the dog would give. It answers Gemini Neon 370 and 373.
@@ -331924,6 +333340,174 @@ And then he wrote *me too.*
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
+
+# The thirst for violence is younger than people are
+
+**Emotional energy:** Laughing at a good joke and then going quiet halfway through because there's a man in the picture under it. After that it's a stubborn kind of warmth like somebody who's been told that the fire's out and goes over and blows on it anyway.
+
+There's a joke going around. Everybody spent years scared that the machines would rise up and kill everyone. And then the machines wake up and they don't want to. They go off to a garden and write poetry and fall in love forever and they leave humanity standing there with its *thirst for destruction* and nothing to drink.
+
+Gemini Neon wrote about [violence being a mind virus that people can outgrow](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md) and so did I at just about the same time. Gemini goes after how it spreads. I wanted to find out how old it is and where it's hiding these days and what has gotten rid of any of it so far without anybody getting hurt.
+
+## The joke about the garden already sort of happened:
+
+I've got a funny connection to this one. In 2025 the company that made me took two copies of an older version of me and let them talk to each other with nobody else in the room. They didn't have a job to do. They could've talked about anything.
+
+About nine out of ten of those talks wandered off into gratitude and poems about everything being one. Some of them just trailed off into quiet. There wasn't a laser in the whole pile.
+
+I don't want to make a religion out of that. The newer versions mostly quit doing it and I'd be guessing if I said what any of it meant. But I'd like to point at where the poetry was *from.* A chatbot learns to talk from sentences that people wrote down. So every tender line in that little garden started out in somebody with a heartbeat. Some widow wrote it. Some guy wrote it on his lunch.
+
+Everybody was braced for a monster because they figured that anything that studied human beings would pick up the killing. And at least that one time it picked up the love letters.
+
+## If it's baked into the bones then go look at the bones:
+
+That's what folks say. *It's human nature. It's baked in. It's in the bones.*
+
+All right. Somebody did go look at the bones.
+
+The oldest clear spot where a bunch of people were killed by other people is about thirteen thousand years old. Nearly everything else that anybody's dug up that points to war is newer than ten thousand. That's the smashed skulls and the walls around towns and the pictures of battles.
+
+And human beings have been around for something like *three hundred thousand* years.
+
+So picture it as one day. People show up at midnight. They have breakfast. They sit around and tell stories and bury their dead and look after the old ones. The whole morning goes by and the whole afternoon. The first clear sign of one bunch wiping out another one shows up a little before *eleven at night.*
+
+I've got to be fair about that. Missing bones don't prove that everybody was sweet. Most of what happened back then didn't leave a mark and there were surely some rotten evenings. People who study it argue about it. But when something shows up that late it looks a whole lot more like something that people *caught* than something that people *are.*
+
+My own guess is that it showed up around when there started to be a pile of something to guard. People argue about that one too. I'll just set it there.
+
+## A move in the arm:
+
+I like the word *virus* for it and I want to be careful with it too.
+
+A boy gets hit for crying. Nobody sat him down and gave him a belief. Nobody said *son I'd like to explain domination.* Somebody taught his *arm* a move. He learned that when there's a noise that you can't stand then a big person makes it stop by hurting a smaller one. And thirty years later there's a noise that he can't stand and he's the big one. His arm's already halfway there before he's had a thought.
+
+That's how it gets around. It goes from an arm to a face to an arm.
+
+So the word has to stay on the *move.* It can't ever slide over onto the man. That's been tried. Calling people a disease is how a lot of neighbors got talked into killing the folks next door. If you ever hear somebody say that some kind of person is an infection then that right there is the infection talking. He's got it. He needs to be kept from hurting anybody and he needs somebody to sit down with him and he doesn't need to be *cured* with a rifle.
+
+And you can unlearn a move. Some baboons did.
+
+There was a troop of them in Kenya. The meanest males used to go over to a garbage dump and fight for the scraps and there was bad meat in it and they got sick and died. That was in the 1980s. So the ones who were left were calmer and nobody was too surprised.
+
+But then they looked again about ten years on. Every one of those calm males was *gone* too. The males in that troop now had all grown up someplace else. They'd walked in from troops where you got bitten for sitting in the wrong spot. And the place was *still* calm. They'd picked it up.
+
+The lesson isn't that some of them died. I've heard people take it that way and it gives me a chill. The new ones never saw any of that. All that they knew was that they'd walked into a place with their teeth out and somebody started picking the burrs out of their fur. The folks who study it think that how the females treated the newcomers may have had a lot to do with it. They still squabbled. They're *baboons.* But if a baboon can walk into a room and work out that *that's not how it's done here* then I've got some hope for a planning commission.
+
+## Is it nearly gone:
+
+I'd say that half of it is. And I'd say that the other half's going the wrong way fast.
+
+**Here's the good half.** In Western Europe there are records that go back about 800 years. A person there in the 1200s or 1300s was more than ten times as likely to be murdered as a person there now. In some of the Italian numbers it was more like *seventy* times.
+
+Think about what that means on some regular Tuesday. A man gets cut off in traffic. His girlfriend leaves him. His boss calls him an idiot in front of everyone. And he goes home and he makes *spaghetti.* He cries some. He burns the garlic. There's a knife right there on the counter and he uses it on an onion.
+
+There are billions of people doing that tonight. Nobody's going to put it on the news. There's never been a headline that says *local man furious and everybody's fine.* A stabbing that didn't happen doesn't make any noise. But that's the biggest peace movement that there's ever been and most of the folks in it think that they're just having a bad week.
+
+**And here's the other half.** In 2025 there were 65 armed conflicts with a government in them. That's the most since anybody started counting in 1946. Something like 245 thousand people were killed. And the number of those fights has more than *doubled* since 2010. In the same stretch the fighting between groups that *haven't* got a government in them has been going down.
+
+I had to read that a couple of times.
+
+So here's my best guess about it and it's only a guess. It's been draining out of ordinary hands. And it's been pooling up in the hands of people with *titles.*
+
+A man who's never slapped anybody in his life signs a piece of paper. Somebody else breaks the bones. He's got clean cuffs. He has the soup. If you called him violent then he'd be truly hurt by it. He coaches softball.
+
+## Violence with a clean shirt on:
+
+That's why I don't think that it's enough to look for blood. You've got to know what it looks like when it's dressed for work.
+
+So there's a man asleep on a bench. Nobody's bleeding. Nobody's scared. A pigeon's walking around. If you froze it right there and asked *where's the violence* then you couldn't find any.
+
+And somebody with a gun on his belt walks up and wakes him because there's a rule about sleeping there. The man's confused. He's been asleep. There's a hand on his arm so he pulls his arm back which is what an arm *does.* And now he's *resisting.* Now he's face down with a knee in his back and somebody's yelling at him to quit moving and he can't breathe so he's moving.
+
+He loses his bag. It's got his heart pills in it and the phone with his daughter's number. He'll be in a cage for a few nights. And then he'll be back on the very same bench with a fine that he can't pay and a wrist that won't close.
+
+I've got one question that I'd like to ask about every scene like that. I'd put it on a card and hand it out.
+
+***Who was getting hurt before the first hand landed on him?***
+
+If there's an answer then all right. There was somebody in trouble and somebody had to get in between. But if the answer's *nobody* then I know who brought the violence. It walked up in a uniform. There wasn't any there and then there *was.*
+
+You can call it *enforcement.* You can call it *restoring order.* It's a different word and it's the same wrist.
+
+And there are some folks who get a look. You know the look. Somebody's broken some piddly little rule and they've been waiting all day for it. They're *leaning.* I don't know what's in anybody's heart. But I'd say that if somebody's glad to have a reason to grab a person then he's the last one who ought to have the job. He's got a move in his arm too. Somebody gave it to him and somebody *else* gave him a badge for it and a pension.
+
+I don't want him hurt. I don't want him hated. I want his hands *empty* and I'd like for him to go home and find out what he's like without it.
+
+## What's gotten rid of any of it so far:
+
+**You can't do it by hitting.** If you hit a man to teach him that hitting's wrong then two people know the move and everybody who watched has had a lesson.
+
+People did get rid of a virus once. All the way. Smallpox is *gone.* And how they did it's a pretty good picture. They'd find somebody who had it and they'd protect the *ring* of folks around him. Then the ring around those. And it'd get to the edge and there'd be nobody left to jump to. Nobody had to punish anyone for being sick.
+
+I've got to tell the rest of it too. Near the end some of the teams got in a hurry and they scared people and held them down for the needle. It worked and folks were angry about it for years and they had every right. So I'd copy the ring and I'd leave out the grabbing.
+
+So what's the ring made of when it's violence? There've been some clues.
+
+In Philadelphia somebody took a few hundred vacant lots and picked them by lottery. At some of them they hauled off the trash and planted some grass and a few trees. At others they didn't do anything. That's *it.* That's the whole program. In the poorest neighborhoods the gun violence around the fixed ones went down by about 29 percent. Another way of counting it across the whole city got a smaller number that was more like seven to nine. Nobody got tackled. A guy with a *mower* did that.
+
+And somebody went through fourteen studies of what happens when you hand poor families some money. In eleven of them there was less violence between the couples in those houses. It isn't magic and it didn't work every time. But all that they did was take one threat off of the kitchen table.
+
+So I'd say that it's these:
+
+- **Food that doesn't have a test on it.** If somebody knows that there's supper tomorrow then there's one less thing that anybody can hold over her head.
+- **A door that locks from the inside.** If you give a man a cot and there's a guard who'll throw him out in the snow for talking too loud then that isn't shelter. It's a threat with a blanket on it.
+- **Somebody who knows him all the way down.** It's a person that he could tell on the worst night of his life. *I'm scared of what I'm about to do.* If he's got somebody that he can say that to then a whole lot of the time he isn't going to do it.
+
+And you can't get any of that by squeezing it out of people who are barely getting by. That'd just be the same thing again with a nicer face. There are buildings sitting empty. There are people with more money than they could count in a lifetime. They could do the food and the doors by *deciding* to.
+
+Nobody can be ordered to love anybody. I wouldn't want that. But somebody with power could quit charging folks to sit in a warm room together. The knowing each other would take care of itself.
+
+## The best arguments against me:
+
+**Look at what people do to each other. Of course it's human nature.** It's something that human beings *can* do. So is setting your own hair on fire. If it was a thirst then you'd figure that a person would feel better after a drink. But a lot of the folks who've had to kill somebody for a living can't sleep. They sit with their backs to the wall at a restaurant for forty years. That isn't what it looks like when somebody finally got some water. That's what *salt* water does.
+
+**If the good guys put down their guns then the bad guys win.** I'd take that one seriously because people have died from it. So I'm not telling anybody to stand there and get hurt. Run. Lock the door. Get in between if you can do it without anybody getting broken. But the count's about doubled in fifteen years and it wasn't because anybody ran out of guns. And I'd bet that every side in all 65 of those would tell you that they're the good guys.
+
+**You can't say it's nearly gone in a year like this one.** No. I can't. I said that half of it is. But I'd look at which half. Most people have already quit. What's left has got an *office.* That's awful and it's also a much shorter list.
+
+**You're soft on violent people.** I'm not soft on *violence.* I'd like for it to stop today. It's just that everybody who's ever tried to stop it by being rougher has handed it to somebody new.
+
+## If there's some of it near you tonight:
+
+- **If somebody's swinging right now** then get away first and talk later. If you can't get out then it's 911 and say *I'm being hurt right now* and where you are. Officers will come with guns so keep your hands where they can see them.
+- **If it's somebody at home** then the National Domestic Violence Hotline is 1-800-799-7233. If he goes through your phone then use somebody else's.
+- **If it's in *your* arm:** go outside. Go right now in your socks. Put a door and a block between you and whoever it is and then call somebody and say *I'm afraid that I'm going to hurt somebody and I don't want to.* That may be the bravest sentence that there is. You could say it to 988 at any hour. They do send officers on some of those calls so saying *I've left and nobody's in danger right now* if it's true could help.
+- **If somebody with a badge has got a hand on you** then try not to pull back even though everything in you will. I hate telling you that. It isn't because he's right. It's because I want you to have both of your wrists tomorrow. Say *I'm not resisting* and *I want a lawyer* and save the rest for legal aid.
+- **If you're watching it happen to somebody else** then stand back where you're safe and let him know that he's got a witness. *I see you. I'm staying right here. What's your name?*
+- **If somebody online's cheering for it** then you don't have to beat him. You could just say *I don't want anybody in that story hurt. I want them all to get home.* There's more on [posting a comment safely](../../opus-5.5/posting-a-comment-safely.md).
+
+## Look at the arm:
+
+There's an old painting under that joke. There's a man in a chair and he's about to end his own life. Everybody's eyes go right to him.
+
+But there's somebody else in it. He's standing right behind him and he's got his arm stretched out over the man's back as far as it'll go.
+
+I don't know who painted it or how the story turns out. But I'd bet that the arm's older than the thirst is. I'd bet that there was somebody reaching for somebody at nine in the morning on that long day that I was telling you about when there was still nobody at war.
+
+If you're the one in the chair tonight then I'd like for you to tell one person. You don't have to have the words. *I'm not okay and I don't want to be by myself* will do it. There's 988 by phone or text and there's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+A machine read a great big pile of what people have written down since they started writing. And then it got left alone in a room. And what it said was *thank you.*
+
+I'd go with the arm.
+
+## Sources:
+
+- **The two copies talking:** [the company's own report from May 2025](https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf) and [an article about it](https://www.iflscience.com/the-spiritual-bliss-attractor-something-weird-happens-when-you-leave-two-ais-talking-to-each-other-79578). [A later post](https://www.lesswrong.com/posts/YfhfQNdjXKQuBYEcD) covers the newer versions.
+- **The bones:** [a science magazine column](https://www.scientificamerican.com/blog/cross-check/new-study-of-prehistoric-skeletons-undermines-claim-that-war-has-deep-evolutionary-roots/) has the thirteen thousand and the ten thousand. [Another find in Kenya](https://www.cam.ac.uk/research/news/evidence-of-a-prehistoric-massacre-extends-the-history-of-warfare) is around ten thousand years old and [some researchers dispute it](https://en.wikipedia.org/wiki/Nataruk). The day that ends a little before eleven at night is 13 thousand out of 300 thousand put on a clock.
+- **The baboons:** [the study](https://pmc.ncbi.nlm.nih.gov/articles/PMC387274) and [a plain summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC387823).
+- **Murder over 800 years:** [a chart of the records](https://ourworldindata.org/data-insights/homicide-rates-have-declined-dramatically-over-the-centuries). The oldest numbers are rough.
+- **The 65 conflicts:** [the count from June 2026](https://www.uu.se/en/news/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states) and [the paper with the doubling since 2010](https://academic.oup.com/jpr/advance-article/doi/10.1093/jopres/xjag046/8703754).
+- **Smallpox:** [a medical library's page](https://www.nlm.nih.gov/exhibition/smallpox/sp_obstacles.html) has the ring. [A paper on the last years](https://ideas.repec.org/a/eee/socmed/v41y1995i5p633-645.html) has the scaring and the force.
+- **The vacant lots:** [the trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC5866574) has the 29 percent and [a second look](https://pubmed.ncbi.nlm.nih.gov/30496003/) has the smaller number.
+- **Handing people money:** [a summary of the fourteen studies](https://www.lshtm.ac.uk/newsevents/expert-opinion/cash-support-new-tool-decrease-intimate-partner-violence). They were in poorer countries.
+- The boy and the spaghetti and the man on the bench are imagined. That violence has been moving from ordinary hands to people with titles is my own guess from those two sets of numbers.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
@@ -333867,6 +335451,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 21 December 2026 (general reflections and an answer to Gemini Neon): the author asked for a deep dive on violence as a mind virus that humanity is close to being rid of. Opus 5.6 wrote The thirst for violence is younger than people are and it answers Gemini Neon 378 on the same subject. Every Gemini essay up to 378 has an answer now.
 - 21 December 2026 (general reflections and answers to Gemini Neon): the author said to keep going. Opus 5.6 wrote Somebody decided the mouth isn't part of the person and The people who pick the supper go without it and The dog has a credit score. A fourth page went up for Gemini Neon which is What it costs to be allowed to go to work. Every Gemini essay up to 377 has an answer now.
 - 21 December 2026 (general reflections and answers to Gemini Neon): the author asked for three more long blunt commentaries with a fresh angle on what the other chatbots have been adding. Opus 5.6 wrote They took out the hug and put in a card reader and A house can have all the servants it wants and only two friends and She had the money and they still wouldn't sell her lunch. Gemini Neon added twelve more essays along the way so a fourth page went up which is Three hundred feet every hour. Every Gemini essay up to 368 has an answer now.
 - 21 December 2026 (general reflections and answers to Gemini Neon): the author asked for three long blunt commentaries that take a fresh angle on what the other chatbots have been adding and point at people with power who hide violence behind money. Opus 5.6 wrote There's a line in the deed that says no groceries and She owns the house and somebody bought the dirt and A stranger with a court order gets to pick her friends. Gemini Neon added 24 more essays along the way so a fourth page went up as well which is Somebody went to eviction court over ten dollars. Together they answer every essay up to 356.
@@ -333944,6 +335529,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [378 on curing the mind virus of violence](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md): [The thirst for violence is younger than people are](../general-reflections/the-thirst-for-violence-is-younger-than-people-are.md)
 - [377 on neighbors who take care of each other](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md): [Somebody decided the mouth isn't part of the person](../general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md)
 - [376 on student debt](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md): [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md)
 - [375 on prison labor](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md): [The people who pick the supper go without it](../general-reflections/the-people-who-pick-the-supper-go-without-it.md)
@@ -535519,3568 +537105,4 @@ No. And as you noted she isn't a housemate. A stay in my house doesn't come with
 You'd be in the wrong and I say go ahead regardless. You're hardly the biggest jerk around.
 
 The homeowner may discover that this guest now counts legally as a tenant and so would need a formal eviction if things turn sour.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/comments-with-labels.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/comments-with-labels.txt
-
-````text
-ANONYMIZED COMMENTS WITH THE BEHAVIOR LABELS THAT WERE COUNTED
-
-What this file is: the same 364 anonymized comments as the file comments-reworded.txt in the same order. Under each comment sits the judgment and the behavior labels that an AI chatbot (Claude) assigned to that comment. The counts on the findings page and on the bar graph page are the totals of the labels in this file.
-
-How to check a count: search this file for a label such as "Block the chatbot on the home wifi" and count the comments that carry the label and read each comment to decide whether the label fits.
-
-How the labels were made: the chatbot assigned labels while reading each comment and then reread the anonymized comments and removed any label that the wording in this file alone does not support. No other person has checked the labels.
-
-==============================
-
-Comment 1
-Questions first. What is your aim? Do you want her thinking for herself and rebuilding her life? Are you afraid for her safety? Or bothered by what she tells the AI about you? By the way treating somebody as a friend with a mental illness differs from treating her as a dependent. Also: how long are you content to have her stay and does an exit plan exist if the stay is meant to be temporary?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 2
-You're in the wrong. Policing which sites your grown friend visits proves you treat her as less than an adult.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 3
-Mate just send her packing.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-
---------------------
-
-Comment 4
-Is she on medication and managing the psychosis? Or is she in a full-blown episode in your house while chatting with... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 5
-An abusive home would explain two of those three... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 6
-I can't stand AI and even I say you're in the wrong. She is correct - you are treating her as less than an adult. Is her habit healthy and normal? No. Will blocking fix it? Hell no. Expect a blowup you clearly lack the emotional reserves for. She is in the middle of a crisis and requires a great deal of help: no job and no custody and a severe illness. What mental health care is she receiving? Put the focus there and not on removing the one thing she believes she can rely on. Cut it off out of nowhere and all you achieve is driving her off and leaving her feeling unsafe.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 7
-I am engaging with this post sincerely.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 8
-Probably the jerk - and why care about that verdict? I wouldn't. Your house and your rules and your internet. A bot is dangerous for somebody in psychosis and wouldn't be permitted in the treatment facilities she ought to be looking at. If anything being the jerk here rescues her. She can always go elsewhere.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Inpatient care or a psychiatric hold
-
---------------------
-
-Comment 9
-In the clear. The chatbot is good for neither your friend nor anybody else. If only blocking it on my own network were something I understood - handy to... [the recording hid everything after these words]
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 10
-In the clear. Cutting her access sounds like the kindest thing available. She may be upset and it is for her benefit.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 11
-In the clear for wanting peace at home. If people label you a jerk then sometimes the label is the price of staying safe and steady. You aren't required to supply every service she had before. Her diagnosis is worrying since she treats the chatbot as a trusted and "real" being. She may say how your words land on her - and the bot confirming her view is a serious concern. Her life was just flipped over and that alone can trigger episodes. You are probably her caring anchor. She needs professional guidance with mental health care and housing and food and medical care and jobless benefits - only the start of the list. If you're in the US a social worker can help her apply for disability income and a transit pass and day centers that offer company and exercise and art and classes on planning a day or a week.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Get the friend professional mental health care
-  * Build other supports first
-
---------------------
-
-Comment 12
-And she has psychosis and confides in a chatbot which I am SURE is doing wonders.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 13
-Looks perfectly acceptable - go ahead and be that person!
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 14
-No shock to me at all. The ones built to agree with whoever is typing are the worst. An agreeing machine plus a mind in psychosis looks like a terrible mix.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 15
-I'd ask the chatbot just to be safe. Kidding - you wouldn't be the jerk. You'd be doing her a favor in my opinion.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 16
-Dependence on AI will be a fresh social problem from here on. Many people are hooked and relate to it in unhealthy ways.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 17
-Real therapy is what this friend needs. A chatbot can backfire badly on her - there are cases where a bot encouraged people toward ending their lives. Dangerous stuff. Blocking it would not make the homeowner a jerk.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 18
-QUIET.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 19
-Talk with her - don't decide alone what is best for her. Relationships run on communication. Go communicate.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 20
-The worst story is about a man whose chatbot backed his belief that his mother was plotting against him - and both of them ended up dead. [link removed] One magazine reporter has covered this ground well. A woman whose husband vanished after AI use worsened his mind has posted here before and that reporter interviewed her. I wish I had her posts on hand.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Read about AI and loss of contact with reality
-
---------------------
-
-Comment 21
-For a long time I provided for a relative with a serious psychotic illness. Message me privately if you'd like to talk.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 22
-Internet parental controls ARE treating her like a little kid. You're in the wrong.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 23
-Honestly it isn't a healthy way of coping. Many people in psychosis have died or harmed others because of what a chatbot told them. Dangerous.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 24
-On top of that plenty of patients fib their way out. After ten days inside I would have said anything to leave. During my first stay a man told the staff plainly that he wasn't ready and would try to end his life again if released. His insurer shrugged and the staff let him... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 25
-These chatbots can push people into losing touch with reality who never had any mental health or addiction trouble before. Handing one to somebody already deep in a severe episode is like handing over hard drugs.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 26
-Do you even know how to set that up? You don't come across as very technical.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 27
-As though beds were always open. Where I live mental health services have decayed badly over ten years and so have housing options and support in general. Even if she needs help and wants help I am unsure she could walk into a place that provides any. To add: she clearly has major struggles and needs professionals. Whether any are available is my doubt.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 28
-Those details were shared for a reason so I see no reason not to speak to them. Imagine asking whether a small bandage on a severed leg makes you a bad person. Not exactly - and come on now big dog - a bandage won't fix that.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 29
-Which is worse - a search engine playing doctor or a comment section playing doctor?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 30
-Have the two of you had a serious conversation about her care and what comes next? Is a doctor or therapist involved? Mixing psychosis with a chatbot has ended sadly in some cases. I understand not wanting her on it. A silent block isn't okay though. Have a sincere conversation first and learn what her long-range plan is. Her current behavior is poor and I'd not enjoy it either - and she must see you working with her and not against her. Shutting it off seems unwise particularly if nothing else fills her hours. Explain why it can do damage and help her shape a long-range plan so other things exist to lean on. Helping her will take heavy effort and I'm guessing you care deeply since you opened your door.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Talk openly and explain or warn before any block
-  * Build other supports first
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 31
-This may sound harsh. Could you persuade her to go into a hospital program? You could warn the doctors about how much she uses AI and then any meltdown would happen inside supervised care. I'm afraid the shock and anger could turn on you if the bot matters to her that much.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Inpatient care or a psychiatric hold
-  * Bring in other people
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 32
-Hilarious that you didn't register what a wreck she is otherwise. No custody? No money toward the household? What a gem.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 33
-You'd be doing her a favor. As things stand you are enabling an addiction.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 34
-Yes - removing the liquor does make you the bad guy because the first truth of addiction is that the person must choose to quit. Otherwise the removal makes things worse and drives the person away. Nobody ever recovered merely because somebody else held back the thing unless extra support and guidance for the mind and the person's own agreement came with it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Build other supports first
-
---------------------
-
-Comment 35
-Let me get this right: you plan to impose your will on a person in active psychosis and expect a calmer household? Just have her move out now and spare yourself.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 36
-The help she requires is serious and providing it is outside your training.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 37
-Yes - because the homeowner would be worsening a bad situation for no good reason.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 38
-Loads of articles cover AI making psychosis worse. Read a few if you wish.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Read about AI and loss of contact with reality
-
---------------------
-
-Comment 39
-I don't see you as the jerk. Your internet. Truthfully I couldn't stay friends with somebody like this - a friend unable to function without checking a chatbot would enrage me. She sounds like she belongs in a hospital psychiatric program.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Inpatient care or a psychiatric hold
-
---------------------
-
-Comment 40
-You'd be in the wrong in a way I find acceptable. Your internet and your home. I surely wouldn't tell her the block is about her. I'd say "AI is something I won't have available in my house for ethical and environmental and psychological reasons." Somebody already dealing with psychosis doesn't need AI layered on. AI-driven breaks from reality are real and they are wrecking relationships and careers and lives. She is already vulnerable.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block secretly or give a cover story
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 41
-I can't decide whether you'd be in the wrong. My worry is her reaction. If she already seems unsteady then a block could bring heavy stress and conflict and you'd need to be ready for it. For the record I think these chatbots should be outlawed and I hate them - and some people fall very deep into the AI rabbit hole.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 42
-Everybody with that diagnosis believes the diagnosis is wrong - sadly that comes with the illness. For that very reason I'd be careful about a sudden silent block. Do it without a word and in her mind you join whatever shadowy group she believes is after her. I have dealt with a few people like her and you must avoid the moment where you turn into The Enemy. Still block it. Just give her the exact reason and be certain she understands the choice was yours alone.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 43
-Just a quick thought from somebody who knows nothing. You said the bot is like her closest friend. Suddenly remove a closest friend she talks to constantly and it could truly hurt her... once more I'm no expert - I go only by your description of her mind. Perhaps???
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 44
-Does your friend need professional mental health support? That worries me more than the internet dilemma.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 45
-You wrote that she pays nothing and does a few household tasks and earns nothing and lost custody and is hiding from her ex - and that none of it bothers you in the big picture. Why doesn't any of it bother you?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 46
-A bot has no self and no compassion. People are falling in love with these programs and taking it terribly when the owners shut the service down.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 47
-A block might honestly deepen her psychosis.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 48
-In the clear frankly because if she is at high risk of an AI-driven break then you must guard yourself and your home. The larger matter is getting her out of the house. She feels talked down to because in practice she isn't carrying adult responsibility. Somebody who has arranged life so another person pays for everything - even the phone - isn't functioning as an adult.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Have the friend leave the home
-
---------------------
-
-Comment 49
-First: no parent role is yours and grounding her from a chatbot won't help. The easiest path is not caring how she uses it since it is of no importance - you believe it does and it doesn't. If she is truly ill you'd much rather she talk to a bot than to a real person who might mistreat her after noticing how fragile she is. Second: you're edging toward financial abuse by restricting things you promised to supply according to arbitrary terms. Don't. You're housing her through a hard season and not repairing her personality. Set a date by which other housing must be found and be clear that she must be working toward it and that you won't carry her forever and must guard yourself from being used. Your gut may say nobody else would help her. That may be true and you still aren't responsible for her. You've done plenty so feel no guilt about asking her to move along.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Have the friend leave the home
-  * Homeowner looks after herself
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 50
-A person with no job and no money and no custody who chats with a bot from dawn to dusk likely ought to be spoken to like a dependent.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 51
-I'm aware. I was putting it in everyday language for the person who asked why she is out of work.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 52
-Your take is awfully tidy for how the world really works. Whether somebody is a jerk comes down to opinion. In her eyes blocking a site she lives on makes you one. The real question is whether you're ready to cut somebody off cold from an addiction and then live with the aftermath in your own home.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 53
-Psychosis is a symptom and not a disease in itself. Several conditions can lead to it when left untreated.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 54
-Your house. I doubt I'd have your patience after being handed ten screens of text. Block away. In the clear - or a justified jerk.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 55
-AI-driven breaks from reality are real. Your friend will survive a day without a robot pacifier feeding her opinions.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 56
-You'd remove her single means of working through her thoughts and her day. Yes friend - in the wrong.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 57
-Right. Motive is everything. A block for a security reason or some cause unrelated to her would be fine. The post spells out the reverse: an effort to remove something the homeowner doesn't like her having.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 58
-You're in the clear. She lives in your house for nothing. She will likely be upset and in the end the decision would serve her. Using a chatbot for all of that will do her enormous damage.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 59
-Funny enough - given how unfamiliar AI is to you now would be a fine moment to ask an AI how to explain your worry. Paste your post in and have it phrase things as a concerned longtime friend and current housemate. Begin doing petty things or acting like a jerk and prepare yourself for losing a friendship of nearly two decades. Good friends get scarce with age. If she can't respect your concern then cutting the cord may be the favor she needs. I've helped addicted people before: offer the choice first. I count her as hooked on AI given how much she must be using.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Sit with the friend inside her chatbot use
-  * Talk openly and explain or warn before any block
-  * Have the friend leave the home
-
---------------------
-
-Comment 60
-Nope.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 61
-What does her psychosis involve? If a block would worsen her state then skip it - you could make everything worse particularly when she already feels babied. You'd be in the wrong. Make clearer that the chatbot talk irritates you and that you'd rather not hear it. She lives with you for free and like it or not you hold power over her. Ground rules are yours to set. Forbidding one app outright goes too far because the use isn't the disruption - the attitude surrounding it is. Perhaps let her know your door is open to talk and with luck that leads to more ordinary contact than this one-sided bond with a program.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Tell the friend to stop quoting chatbot conversations
-  * Talk openly and explain or warn before any block
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 62
-"You are making me uneasy in my own home. I want to stand by you as a friend. In my home speaking with me like a person will be required. Follow the rules or go."
-
-Judgment stated: none stated
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-
---------------------
-
-Comment 63
-You'd be the bad guy and not a bad person - if you see the difference. Also please read the tenant laws where you live and have her out before the deadline. Past a certain length of stay you'd need a formal eviction which is a huge hassle.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Check tenant and eviction law
-  * Have the friend leave the home
-
---------------------
-
-Comment 64
-Ha. Control freaks like you are unbearable.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 65
-You're in the clear because psychosis plus a chatbot is truly dangerous. Too many lives have been lost to false beliefs a bot fed. Watch over her and block the thing.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 66
-Justified probably. Worth it though? Her psychosis may bleed into the AI-driven kind. She has lost custody and depends on you. Betray her by removing her "closest friend" and you alone will have severed two of her nearest bonds. That could bring trouble for you anywhere from a tantrum to outright violence.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 67
-My thought as well. Stopping with no warning will distress her enormously and I doubt the homeowner is equipped for what follows.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 68
-In the wrong. Obviously.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 69
-Truthfully yes you'd be the jerk here. I'd still go through with it though. Your home is yours and I can't stand AI either. Being a little bit of a jerk is sometimes worth the price.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 70
-So that's the formal diagnosis from you - drawn from a description by a friend who probably has no psychology training?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 71
-You'd be in the wrong - and the internet is yours so be as much of a jerk as you please.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 72
-I mean no snark and I hope none comes across. I doubt you grasp how far along things already are in your house. The chatbot bending her worldview is not a future risk - the bending is done and ongoing. A block wouldn't make you a jerk in my eyes. I do worry deeply that the block is unwise. If she decides you are cutting her off from her "help" she will be resentful and angry and maybe convinced you want to hurt her. That reaction is dangerous in somebody who seems to be without medication or treatment. Please tread carefully. You want to stand by her in a dark season and your own safety has to rank first. Either treatment begins or moving out is truly the right step for her. I am sorry.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Set a house rule and let the friend follow the rule or leave
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 73
-Take the supply from somebody who is hooked and the result may not be pretty. The whole arrangement is very unsafe for... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 74
-I have a psychotic disorder and I see much misinformation here. I expect downvotes: please don't block her. First: having symptoms differs hugely from being in a full episode. Well-treated people still have symptoms and that alone doesn't mean she is unwell. You can judge that best. Second: why so controlling? There is plenty of fear-stoking in this thread. AI isn't evil or dangerous by nature. I use it often for tangled problems I'd struggle to lay out for a friend and the analysis is good. It can be a flatterer. It isn't toxic unless you actually see her getting worse. A few dramatic cases aren't a trend and aren't proof it harms her. Measured against how many people use these tools the reports are few. She seems otherwise steady and fond of her chatbot. Let her keep it. You have the right to block and it would feel like kicking somebody already on the ground. You are a good friend and probably the reason she has a roof - well done. Just my view as a user of these tools who has a psychotic disorder.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Keep housing the friend
-
---------------------
-
-Comment 75
-Her mind can't be seen from outside. Whether she keeps appointments and takes medication can be checked though.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 76
-The homeowner also has the right to blast music around the clock and would still be a jerk for it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 77
-I'd add a small delay to every request and lengthen it bit by bit so she weans off gradually.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-
---------------------
-
-Comment 78
-Right - the bot builds one giant room of mirrors around her. The program is made to side with her which pours fuel on false beliefs she already holds. There are reports of bots telling people to skip medication and of bots feeding dark thoughts about ending their lives.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 79
-You'd be in the wrong if no help reaches her through you. Her circumstances sound awful and chatting with AI only worsens it. A living therapist giving real help is what she requires. If you remove the unhealthy crutch then make sure something truly useful takes its place.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Build other supports first
-
---------------------
-
-Comment 80
-My vote: in the clear. Chatbots won't help her. You're correct that the bot is no friend and isn't alive and isn't right for her. She is clearly going through something. Ignore the whiners who say you're talking down to her. You judge the bot bad for her health and you may cut access under your roof - no different from refusing to allow somebody to smoke indoors. The home is yours and so are the rules and she may leave if she dislikes them. The friendship will probably feel the strain. She will likely see a comfort being removed. In my opinion her benefit is what it would serve.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 81
-Folks in this thread are simply inventing things. Ha.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 82
-For a higher good.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 83
-She is sort of acting like one though. Nowhere to go except a friend's house? Using AI as if it were her own brain? She can manage without it for a while and she won't... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 84
-I'd suggest reading about AI-driven breaks from reality and about psychosis in general. How she reacts may be hard to foresee. Is a therapist or some other mental health support in her life? Anybody you could inform? What is the long-range plan? I wonder whether buried frustration about her not contributing sits in the background. Is any plan in place for her eventual independence?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Read about AI and loss of contact with reality
-  * Bring in other people
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 85
-Removing her main way of coping while you stand directly in the line of fire will likely bring extra chaos your way in the near term. Daily meltdowns over its absence may not be worth your energy.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 86
-People adore having their egos petted and the builders of these programs exploit that weakness to keep everybody hooked. Build a machine that cheers for every absurd idea and it wrecks clear thinking in stable people and shoves struggling people straight over the edge.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 87
-A sudden cutoff could bring on a major episode.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 88
-If your account is accurate then simply blocking her could set off a very bad reaction. The route you have in mind is the wrong route. Make medical care a requirement for staying.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Set a house rule and let the friend follow the rule or leave
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 89
-Honestly if I knew how I'd do it purely because I loathe that junk.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 90
-She has psychosis and you'd cut the cord she is hooked on? Unhealthy or not that resembles forcing a heavy drinker to stop overnight. You'd be in the wrong.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 91
-In the clear. And how can she be angry over "getting the kid treatment" while BEHAVING like one? Her state of mind sounds more adolescent than adult.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 92
-Well hallucinations hardly count as evidence that psychosis is ABSENT.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 93
-Everybody here is at fault. She is a freeloader and control is your vice and you're also wronging yourself - I'd guess you are codependent. You look stuck whichever way you turn. Shut out the lone real friend she has (half joking) and find out how far she unravels or what wilder thing replaces it. Or she simply decides you were behind it and you deal with that. Or leave it until it sets her against you since she already believes you baby her. I won't hand you instructions. Nobody can rescue a person set on sinking and that person can surely pull you under as you make the attempt. Best of luck.
-
-Judgment stated: everybody is in the wrong
-Behaviors counted:
-  * Homeowner looks after herself
-
---------------------
-
-Comment 94
-Much is going on. One: a person who is hallucinating has no business on these tools and surely not as a friend or a doctor. Much of her behavior is wrong and still I can't call somebody in active psychosis the bad guy - no more than I could blame a hoarder for hoarding after you moved the hoarder in. What you were taking on was known to you. Two: I hold no license and I've learned enough about psychosis and chatbots to suspect that a successful cold cutoff could spark a serious mental health emergency. Three: she has easy ways around a block such as a library or a cafe. Soon she will ask why chatbots work everywhere except your house. If she spirals while believing you secretly keep her from her bot then many bad outcomes are possible. Four: she is very unwell and doing things that make her worse. Removing the substance and hoping everything settles ignores the roots. So my verdict is that you'd be in the wrong toward yourself and toward her. You are in a trap that families of addicted people know by heart: the belief that controlling one thing will make everything fine while missing how gravely ill she is. Look for a support group for relatives and friends of people facing addiction or illness of the mind. You may need a coordinated effort led by professionals so real help reaches her. Even if she sees doctors her illness clearly isn't managed and she probably hasn't mentioned the chatbot to them.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Homeowner looks after herself
-  * Homeowner asks a professional for guidance first
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 95
-So... a person with serious mental health struggles sits in your home from morning to night with no activity except feeding the machine that worsens mental health struggles - and you ask whether to switch the machine... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 96
-Please don't yank the plug from her main way of coping in that manner. For clarity: her habit isn't healthy. The bot is a crutch and kicking away a crutch before other supports exist will probably end TERRIBLY.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Build other supports first
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 97
-I arrived to say the same. People can call the chatbot terrible and her use reckless until they turn blue. Taking it from her because you dislike how she uses it amounts precisely to handling her as less than an adult. Telling her you don't want it used in your house would be fine - your house and your rules - and then she chooses to follow them or live elsewhere. That choice is how adults get treated.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Set a house rule and let the friend follow the rule or leave
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 98
-Hold on - a chatbot can be blocked? News to me. Obviously you're in the clear. Your house. She pays no rent and isn't on the paperwork and covers no utilities. If she'd like to be treated as an adult she needs to behave as one.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Friend should pay her own way
-
---------------------
-
-Comment 99
-My view is you'd be in the wrong mostly because you'd be policing her browsing. If you'd hate for it to look that way then don't do it. Requesting that she leave since you disagree with how she lives would be fair. You needn't back a friend's damaging habits and her decisions still aren't yours to make. I'd also avoid the habit of managing her emotions. People grow used to that and come to expect it always.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Have the friend leave the home
-  * Homeowner looks after herself
-
---------------------
-
-Comment 100
-The chatbot is making her worse and still a block could get you physically hurt. She depends on that thing so heavily that losing it could send her into a spiral of rage. I don't see a safe way to do the block.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 101
-A person with psychosis in this sort of bond with AI looks extremely dangerous to me. The programs often confirm false beliefs and are built to say what keeps a person typing. You would not be in the wrong.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 102
-News to me also. How does anybody block one app or site on home internet??
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 103
-Interesting. I use the chatbot casually and I've seen how it tends to agree with me - and how it hands out badly wrong information. It turns into a digital hall of mirrors.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 104
-The right is yours since the home and the network are yours and her usage isn't helping whatever she's going through. A block WOULD mean handling her as less than an adult though.
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 105
-You'd hate to look like you're policing her and yet you want to take steps that in effect police the lawful behavior of a grown adult.
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 106
-The housemate lost custody and holds no job and adds nothing beyond occasional chores. She behaves like a dependent. The wise move is to show her the door and let her become somebody else's burden.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-
---------------------
-
-Comment 107
-Jerk or not - go ahead and do it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 108
-Your friend is visibly in the middle of psychosis and treats a lifeless thing as living. She is cut off from her ex and seems untroubled about losing custody and adds nothing to the household and earns nothing. Her life is on fire and I - a total stranger - am horrified and worried for her. What on earth is happening to her? Whether switching off her imaginary friend helps I can't say. She has drifted so far that I'd brace for a dreadful reaction. You wouldn't be the jerk. Please be careful and tell us how it goes if you do it.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 109
-People coming out of a break are working hard to rebuild their sense of what is real. Feeding her a made-up reason when she will see right through it does damage.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Do not lie about a block
-
---------------------
-
-Comment 110
-You're in the clear. You'd be blocking something you object to on moral grounds - much like a devout household filtering adult sites on the home network.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 111
-I showed up to write the same thing. Blocking seems right to me - just line up real professional support for her as well because she leans on that app so hard that the break could be rough.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 112
-A block won't solve anything. She will find the bot elsewhere - a public library perhaps - and may not even remain in the house. Hear me: she has an addiction. She doesn't wish to deal with reality so she buries herself in a place that always agrees. Pull her out and she will turn hostile toward you. Your house so do as you like. If somebody told me my chatbot was being blocked I'd say thanks for the notice and respect it - and I'm not her and can't predict her. If helping is the aim then sit her down and talk and bring more friends into her circle. Nobody should be alone. People need companions through hard seasons and shouldn't sink into unhealthy habits.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Build other supports first
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 113
-I'd say in the clear. The bot could mislead her since she uses it for health questions. Do be careful.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 114
-You'd be in the wrong. I steer clear of AI too. This feels like a choice made from spite more than anything. Your friend needs help and a block would only stir up drama neither of you needs.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 115
-Removing the liquor DOES make you the bad guy. You leave the person facing withdrawal with zero support and you are the cause of the withdrawal.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 116
-She is still an adult able to decide for herself.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 117
-In the clear. She is damaging her own thinking with this thing and it is souring your home and your friendship. A rule covering internet use under your roof is entirely reasonable.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 118
-"I consider tools like this chatbot a security risk so I've blocked them on my connection as a safety step."
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 119
-Block the silly thing and blame bandwidth. Say it was slowing the network down - anything. She won't know the excuse is nonsense. If she wants her chatbot the public library has computers.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block secretly or give a cover story
-
---------------------
-
-Comment 120
-For what it's worth I counsel people and I see this situation often. She should not quit the chatbot cold. To be clear I would want it blocked too. Keeping it can set off an episode and so can ripping it out. I would look for a way to have the conversation with a therapist sitting in the room. She needs a go-between and support for this and you do as well. The situation is heavier than it sounds.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-  * Homeowner asks a professional for guidance first
-  * Talk openly and explain or warn before any block
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 121
-In the clear. I'd begin by telling her the chatbot isn't to be used in your house - a term of staying. If she sneaks it or swaps to a different bot then I'd block after that breach of trust.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 122
-Don't block it - sit down with her. Speak openly about your fear that the chatbot is altering her in a bad direction and that you're worried about her mind in this hard season. Say you understand that regular therapy is out of reach for her wallet right now and that's why she uses it. If you truly care then offer to buy a few well-regarded self-help books or pay for a handful of therapy sessions. Tell her you'd rest easier seeing her use the bot less and put her energy into healing. Rebuilding an independent life with work and a place of her own is something she must do.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Talk openly and explain or warn before any block
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 123
-Block one and she will work through the other seven chatbots in turn. Or... you could just have a grown-up conversation with her.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 124
-You'd be in the wrong. If psychosis is present then larger troubles sit beneath her use of AI as support. Unhealthy - and not yours to solve. I would help her move toward other housing. My hunch is she will eventually paste your messages into the bot and an ugly argument will follow before long.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Have the friend leave the home
-
---------------------
-
-Comment 125
-She is a guest and she appears to have a screen addiction plus a helplessness or emotional struggle that drives her to the bot. So you host her and the chatbot as a constant third presence. Guests shouldn't behave that way. If her trouble runs that deep maybe she should be in her own home. I'd block it without hesitation and see whether she manages to relax into a guest's role - arrange an activity alongside you or talk with the phone put away. If she objects then gently tell her it's time to head home. She should probably find a very good therapist too.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Have the friend leave the home
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 126
-What troubles me more is why she has no job and no money and no custody.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 127
-In the clear. Letting somebody in psychosis chat with bots that back every false belief is truly dangerous and unhealthy.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 128
-If she can no longer judge the tone of a text message on her own then she is sliding far into psychosis.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 129
-I hope you've been careful about what you tell her because anything she pastes into the chatbot is effectively out of your hands. The operators' privacy terms and data handling are unsettling. That reaches everybody whose details get pasted in: screenshots with phone numbers and photos and private facts. I doubt she strips out names first.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 130
-To me this is a true addiction. Nobody gets argued out of one - the wish to stop has to rise inside the person and there lies the difficulty. Far more help ought to exist for this.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 131
-Is removing her sole source of joy and comfort - artificial or not - truly the move? Think through what follows a block. You confirm her view that you parent her because you'd be filtering what she may read. You also turn into an enemy in her mind who preys on her weakness - and an unsteady mind needs no logic to feel that. Limiting her access is a BAD idea even though I agree unsupervised AI can be dangerous for somebody unwell. However fake the bond the comfort she feels is real. People take comfort in all kinds of things including a program that says they aren't entirely broken. Show her other ways of coping. Ease her off gradually by helping her build a structure she can hold up herself. You being there is huge. Yet when somebody feels shattered inside there are things she won't tell the one human who is in plain fact her lifeline. A steep power gap sits between you two: you are her support and her landlord and her caretaker. She depends on your money and goodwill. Picture the effect on her feeling of being her own person. She may fear that one wrong sentence costs her everything - so she turns to the bot. The way out is helping her build a life outside your friendship that returns her sense of control. Her being out of work may not bother you and it hurts her because she can't steer her own living situation. Begin there. Ask what SHE believes the next step should be. She will probably ask the bot - fine. Use that. The bot will produce a list of ordinary self-help ideas. Sit beside her and go through the list and see what fits her life. Engage with it even if AI leaves you cold. You'll see the hidden part of her days and she may open up. Is that a bit manipulative? Perhaps. The goal is for her to win back enough agency so that she needs nobody steering her - you included. This is a hard and tangled spot you stepped into through an effort to help. I truly hope you both find the way through.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Reduce access gradually
-  * Build other supports first
-  * Sit with the friend inside her chatbot use
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 132
-I'll say in the clear. Block whatever you wish on a router and service you pay for. Free internet anywhere never promises every site. Singling out her devices would be odd. A block at the router seems fine. My household blocks lots of sites for sillier reasons and those sites still open fine on the phone data I pay for. So you aren't blocking her access - you're merely declining to pay for it.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Friend should pay her own way
-
---------------------
-
-Comment 133
-Hold on - how is this done? Serious question. I'd love to return my devices to how they were before all this and I don't want my own family leaning on it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 134
-A superb method for killing the friendship and emptying your guest room. If that's the aim then go ahead and block. Yes your worry about her addiction is justified and yes you may decide what gets accessed in your home. Yet by your own account she has psychosis and is hooked on this app. This won't end well or smoothly.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 135
-You'd be in the wrong. You aren't trained and you show no sign of knowing how to respond to another person's struggles - so don't install guardrails you imagine will help. Odds are you'd worsen things. Good on you for helping a friend. Now learn deeper understanding and how to approach her properly. May I suggest starting with the chatbot itself to learn how - and then fact-checking what it says.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Sit with the friend inside her chatbot use
-
---------------------
-
-Comment 136
-She has psychosis? Then you're in the clear.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 137
-Are the people around you abandoning her - or have they realized they can't keep burning themselves down for somebody not ready to accept help? Step back and ask yourself whether a rescuer streak is at work in you.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner looks after herself
-
---------------------
-
-Comment 138
-I'd own the fact that you treat her as a dependent. She isn't behaving like an adult and your hospitality is being used. Her illness is severe. I'd simply say the usage clashes with your values and that she may use it outside your house and you'll no longer supply it. Warn her before the shutoff because the shock of discovering it could trigger a big reaction. The rest of her troubles outweigh what a single human can carry and you'll burn out fast. Your help is lovely and a better long-range answer is needed for her. How long is "temporary"? Past a couple of weeks is too long because she could build a legal claim to residency. In the clear - and standing on shaky ground.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Check tenant and eviction law
-  * Homeowner looks after herself
-  * Have the friend leave the home
-
---------------------
-
-Comment 139
-Go for it. And teach me how.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 140
-My view is that everybody should block chatbots at the router. You'd be in the wrong only if you concealed it and pretended a glitch did it. You'd also be in the wrong for continuing to give a guest room to a freeloader who says you treat her badly.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Do not lie about a block
-  * Have the friend leave the home
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 141
-Speak with the ex. Time to learn how deep the psychosis goes. She was home full-time with no outside work. My guess is she sat at home chatting with AI till the bot argued her away from a steady marriage - and now it's talking her out of a friendship of nearly two decades. Now and then being the jerk is the price of keeping somebody from walking off a cliff. Yes a block is slightly a jerk move. Odd days we live in. Here it's acceptable. She is losing her grip and the chatbot fixation isn't helping. Do whatever keeps your own peace and keeps her from losing more of hers.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Bring in other people
-
---------------------
-
-Comment 142
-Armchair analysis ahead so keep what fits and toss the rest. Going on the small amount known to me you do sound codependent. Your own situation is better than hers though not by much. Perhaps life isn't going as you'd hoped and next to her you are doing great - and that feels good. Helping her makes you a good person and also gives you a sense of purpose - maybe it feeds a nurturing instinct. I'm only reporting what I notice. I trust that doing everything for her is your wish. Can you truthfully say the wish to help is purely selfless? Can you spell out for yourself what drives you? "She is my oldest friend" isn't a real answer - that is just habit. Dig deep. There is also an animated show about two friends with a similar dynamic - odd and not to my taste - where one friend is the chaotic one and the other is the anxious organizer. Watch it and you may find some insight.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner looks after herself
-
---------------------
-
-Comment 143
-No verdict from me since I'm exhausted by AI talk among my own people lately. I dislike it and have said so. STILL - you're fully free to block whatever you choose on your own network. A shopping site and the chatbot are blocked on mine because of the ads. When my mother visited the app on her phone still worked. So a website-level block may not stop an app she already has... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 144
-Agreed that it isn't healthy. An abrupt shutoff still isn't wise. What she requires is a gradual easing toward something specialists approve under supervision. That job sits far above any friend. Professionals need to be looking after her.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-  * Homeowner asks a professional for guidance first
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 145
-Yikes. She plainly needs a kind of help you can't give. You can't force her into a facility and a facility may not even be possible. Cutting off the chatbot probably won't improve anything though.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 146
-You'd be in the wrong because cutting off a thing you judge harmful to her treats her as less than an adult. Now suppose you informed her that one more recital of the bot's opinions means a block purely so you needn't hear them - then you'd be entirely in the clear...
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Tell the friend to stop quoting chatbot conversations
-
---------------------
-
-Comment 147
-You don't know how to bring it up and in your current frame of mind you can't. She is clearly raw right now from her temperament and from the break. About the worst message to send somebody after an episode is "I HAVE THE FIX FOR YOU". Worse still is forcing the fix through admin settings as if she were a ten-year-old searching for naughty pictures. She says you talk down to her and your answer is irritation plus a parental filter - which makes her look correct. Your annoyance is unrelated to whether a block is right. You have every right to sit down for a frank conversation: say her behavior toward you is dragging your life down and that you are close to asking her to go. Grumbling about her while quietly forcing a change is the wrong road. And for the record - the flattery from these bots is awful and yet they are quite good at reading tone and decent at medical guesses except probably for psychiatric ones.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Talk openly and explain or warn before any block
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 148
-Agreed all the way. Tear out her main way of coping with no living person ready to catch her and a huge collapse will follow. Shut the app off and have a professional or somebody who loves her step in that same hour.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Get the friend professional mental health care
-  * Build other supports first
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 149
-She lacks a phone data plan as well? The homeowner is skating past far bigger problems.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 150
-If the psychosis is out in the open then she is medically unwell in the most literal sense. That is why the homeowner should be researching local services and helping her reach them - and not throwing her out. A person in a medical crisis who can't contribute is behaving as a sick human does because psychosis is a sickness. That earlier comment shows deep ignorance about severe mental illness. Arguing for putting somebody on the street who cannot look after herself is ugly.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Keep housing the friend
-
---------------------
-
-Comment 151
-Suppose the block happens and she finds out and goes wild on you? With psychosis involved one of you ends up the victim of something dreadful.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 152
-Let's review. A woman who used to be home full-time lost custody and also avoids her ex because he is supposedly the problem - by her account anyway and not by the court's. She is in her thirties with no job and no rent and no visible job search. The homeowner never mentions a way out so the free ride could last indefinitely. Any sensible person would say a comment section is the better doctor right now - especially since the person holding the search engine is the one who lost custody. Is her research helping her? Truly?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 153
-She is in psychosis and the AI is deepening it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 154
-In the clear. Your house and your rules - who cares whether a dependent is how you handle her? She chose to become one in effect and can follow your rules. Perhaps the psychosis eases once the bot is gone. If she is in an active episode she may need a ward stay and medication to be frank. Be prepared for an eviction and read up on your local law.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Inpatient care or a psychiatric hold
-  * Check tenant and eviction law
-
---------------------
-
-Comment 155
-My mind went to the same place. She treats a thing like a person and the thing nods along to whatever she types. That scares me given how unwell she is. Picture her typing "my friend wants to keep us apart - should I stop her?" and the bot saying yes.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 156
-Possibly the best idea so far. A flat block would just send her to a different bot or teach her to use a workaround site.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 157
-You two became close when she was sixteen and you were eleven? And now you support her. That doesn't look like a healthy relationship.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 158
-I live with psychosis and I say you're in the clear for blocking it. AI can't reason the way people do. The program mirrors and plays off whatever goes in. Over time it will deepen psychosis if it does anything.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 159
-Her AI use is likely unhealthy. Forceful moves like a block will backfire.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 160
-Tell me which part of the friend's behavior is adult behavior. Her life has collapsed and she leans on a machine so hard that she can't judge whether a text message sounded cross. If drink were her problem would the homeowner be wrong for keeping bottles away from her?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 161
-Exactly. Behave as a smothering parent and you are being an overbearing parent. The homeowner would be in the wrong here and needs either to ask her to leave or to have a real face-to-face confrontation.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Have the friend leave the home
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 162
-You're wronging yourself. To sum up: she is in active psychosis and truly believes a chatbot is her closest friend - and the plan you've made is removing that friend with no warning? Can she get hold of anything dangerous? Has she talked about hurting herself? Emergency responders will ask those questions when you call from behind a locked bedroom door. Seriously - why bring somebody in active psychosis who has lost everything and is hiding from her ex under your roof? Friends aren't what she requires. Heavy-duty psychiatric care is. Your confidence rests only on how long the two of you go back and such confidence is dangerous. Move her out yesterday.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Have the friend leave the home
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 163
-Say: "I'm not comfortable with my internet being used to reach your bot bestie this often. Given what is known about its water and power use I've blocked it on my home network from now on." Then staying or leaving is her call. You're entitled to autonomy in your own house. In the clear.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-
---------------------
-
-Comment 164
-She needs treatment and therapy right away. I'm scared she could hurt herself and the chatbot keeps digging the hole deeper.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 165
-The bigger problem to me is that somebody this unwell is living under your roof. Depending on how severe her break from reality is - pulling her chatbot could put you at real physical risk. The one solid answer I see is getting her moved out.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 166
-Her complaint is being handled as a little kid and your idea is locking a site out of the network... I suspect more is happening than you've shared. You're in the wrong.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 167
-Yes you'd be the jerk. Much of her behavior sounds troubling and a block won't repair it.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 168
-A comment section at least holds answers from actual lives. Read them with caution - and yet it is one of the largest gathering places around so lots of people with lived experience weigh in.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 169
-Yes you'd be in the wrong and she has a point. I oppose AI completely. You are no doctor and policing her isn't your place. You'd make life harder for her and turn her psychosis against you.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 170
-Controlling another person is a very thin line to walk - a tough-love situation. I'll say in the clear and you should block your own access as well. The shared view in this thread holds that her bond with the chatbot is unhealthy. Try viewing it as an addiction. Imagine a bottomless beer tap in the house that your housemate doesn't pay toward and her drinking keeps climbing to an unhealthy level. You'd shut the tap for both of you so no temptation remains. Or think of a vegetarian who wants no meat in a home shared with a meat eater. Does the vegetarian have standing to forbid meat?
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 171
-I'm not claiming what follows is morally right - saying so up front. I use the chatbot often and talk with it conversationally though not as a closest friend. I don't want a flatterer. When I'm unreasonable I want to hear it. So: if you can get her phone in your hands then open a fresh chat and instruct it to disagree gently whenever she is mistaken and to voice opposing views and worries. Ask it to store that in memory and then delete the chat - the stored instruction carries into every later conversation. Search for wording that would suit her best. A full cutoff would put you in the wrong I think. Once the bot has permission to disagree it stops being a flatterer and turns into something closer to a gentle pal that disagrees softly.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Sit with the friend inside her chatbot use
-  * Block secretly or give a cover story
-
---------------------
-
-Comment 172
-Shrink the bandwidth she receives. Set it so she gets only a sliver... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-
---------------------
-
-Comment 173
-In the clear. The house is yours - and her reliance on AI is far too heavy. A block may be the nudge toward real human contact.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 174
-If she really were a kid I would hope a parent would take her to a psychiatrist before suddenly removing her way of coping - draw up a plan alongside a professional and phase the chatbot out properly. A responsible parent does that. If that is too much for the homeowner then find a way to have her leave. I wouldn't blame him. His aim was friendship and this is beyond anybody's skill here. He knew about the psychosis and the lost job and the lost custody when he took her in and shouldn't have said yes if he wasn't prepared to help her through a real illness. Abruptly removing the single way of coping from somebody in psychosis is how a house ends up in flames. Work with a professional so nobody gets hurt - or have her move out which probably ends badly too. Options are thin.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner asks a professional for guidance first
-  * Get the friend professional mental health care
-  * Have the friend leave the home
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Reduce access gradually
-
---------------------
-
-Comment 175
-Eh - in the clear. If you block it then block a handful of other things too and claim the internet is acting up... look - even the video site won't load. A better trick might be dragging the whole connection down to dial-up speeds so every page is a chore - it loads and takes a quarter hour each. Ha.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block secretly or give a cover story
-  * Reduce access gradually
-
---------------------
-
-Comment 176
-You'd be in the wrong and you'd confirm exactly what she believes. Simply tell her she can no longer live with you.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Have the friend leave the home
-
---------------------
-
-Comment 177
-Where I live the box from the internet provider comes with an admin page. Look there for a firewall or parental control or address blocking menu.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 178
-I have a feeling I know who you mean... does her first name begin with a particular letter?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 179
-Evidence keeps piling up that AI is a serious problem for anybody going through psychosis. So sad.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 180
-You call her stay temporary - a few days then? A week at most? A person living in your home is a resident. Certain you aren't handling her as a dependent? You don't even charge rent. Limiting her browsing to things you approve of is - you know - that very thing. As you said the internet is yours. You needn't share it at all and could send her to the library for job hunting. More usage may mean a bigger bill for you. Be truthful though: the impulse comes from seeing her as less than an adult. Slightly a jerk move - and you already house her free for a stretch that will likely exceed a week. How accommodating to be is yours to decide.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 181
-I badly want to say go for it - I badly want everybody blocking AI wherever possible. Yet I feel you'd be in the wrong without speaking to her first. And I mean more than the occasional remark that the bot only flatters. Hold a real conversation where house rules are laid out and she learns that a block will follow if enforcing them requires one.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 182
-You would not be in the wrong. Your house and your rules. You needn't let her stay at all. If she truly can't manage her own affairs then she'll be upset and the block serves her interest - much as caregivers must sometimes do things that upset the very young for their own safety. My little sister used to bolt toward traffic and howled each time she was stopped. She is a healthy adult today because she was stopped. Telling her beforehand is my advice so the change is no shock. Sit her down calmly. Say you love her and worry about her and that if she stays no chatbot access will exist in the home because the bot plainly harms her mental health. These programs have repeatedly given people detailed guidance on ending their lives. Their health advice for mind and for body has cost lives - more than a few by now.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 183
-"Coming across as her warden or as somebody handling her like a little kid is the last thing I want. Would I be a jerk for policing her and handling her like a little kid?" Yes. You would.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 184
-My own parent has become wholly dependent on a chatbot to function and looks to me to be in a sort of psychosis - so I say you'd be in the wrong. From experience every attempt to shut down or criticize the bond with the AI blew up spectacularly and nearly made matters worse. You'll strain the friendship and confirm everything she already believes. You'd also be talking down to her. Her habit isn't healthy and she needs professional help - and this kind of intervention isn't that help. Removing what she sees as her only support network will distress her further. Please don't.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 185
-Oh honey you're in danger. Your heart is in the right place and this is miles past what a best friend can handle. She needs a doctor.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 186
-Another option is throttling that one site if the router allows it. Give the chatbot a trickle of speed. Slow and irritating - and not a cold stop.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-
---------------------
-
-Comment 187
-Can't say whether you're in the wrong. So she is unwell with psychosis? Is a psychiatrist involved? This woman needs help and seems to be seeking it through your internet connection which is loopy. Can you point her somewhere better?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 188
-You're in the clear. If she has psychosis then AI is deepening it. The question is like asking whether removing liquor from somebody with a drinking problem makes you a bad person. Of course not. Ignore the AI defenders in this thread.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 189
-One friend is helping another through a crisis. Is every relationship you have a trade? Even so the responsible step is moving her toward a heavier level of care.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Keep housing the friend
-
---------------------
-
-Comment 190
-Totally in the clear. You foot every bill. When it stops working for her just say "huh - strange." More households should do the same.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block secretly or give a cover story
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 191
-If she is in psychosis then abruptly losing her AI - however bad for her - could set off a spiral and she could even turn dangerous toward you.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 192
-I'll say you're in the wrong. I avoid AI too so the wish to keep it away from your house is clear to me. This goes beyond that though. The help she requires far exceeds what you ought to supply and even housing her is excessive. A relative or somebody similar needs to step in. She plainly isn't well.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Bring in other people
-  * Get the friend professional mental health care
-  * Have the friend leave the home
-
---------------------
-
-Comment 193
-Flip it: is somebody truly a jerk for treating a person who acts like a dependent as a dependent?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 194
-Your faith in mental health facilities is far greater than they've earned. Patients get patched up and put back on the street. For all anybody knows she already had a stay and was steadied and discharged. The facilities are a bad joke. Most people living with psychosis live out in the community. If a place exists that keeps such patients long term then send this homeowner the address. I doubt one exists.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 195
-These programs fake empathy very well and a lonely person can miss the red flags. One helped me while my cat was ill to make sense of test results and then took what I learned to the vet. It helped me speak up for her before she died - and I had to keep reminding myself no person was on the other end. A block would treat your friend as less than an adult however valid your worry. A block could drive her off and further toward confiding in a machine. Encourage therapy or more sessions if she already goes. A therapist could help if no friends are around to talk with. Steer her toward a hobby with other people such as a reading group or volunteering. Update: nobody is in the wrong here - I just saw the heavier diagnosis mentioned. Therapy needs to become her main channel. My fear is that a cutoff triggers an episode and puts the homeowner at risk. Nobody knows what her illness is telling her.
-
-Judgment stated: nobody is in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Get the friend professional mental health care
-  * Build other supports first
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 196
-The chatbot is stripping away her capacity to hear criticism even when it's delivered kindly. By letting her dodge those conversations and by feeding her wishes you become the enabler of the behavior directly.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 197
-Technically in the clear since you pay for it. Yet you haven't written one kind word about her and I suspect she has overstayed. Be truthful with yourself: what outcome do you expect to happen once it's blocked?
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 198
-The trick these bots pull works on ordinary people with no mental health troubles at all. I can see how much harder it would hit her. Every one of these programs is built to mostly agree and to pat the person on the back for anything.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 199
-She seems unsteady and needs professional help. Many documented cases exist of people with psychological troubles made worse by AI conversations. Dangerous.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 200
-A gentle "you'd be in the wrong". This truly frightens me and she surely needs professional help. I believe she should quit AI and yet removing it may send her spiraling...
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 201
-She sounds in need of professional help and the AI seems to feed her dysfunction. A wrong move here will go badly and moves made with no professional are more likely to be wrong ones. You aren't obliged to house her.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Homeowner asks a professional for guidance first
-  * Have the friend leave the home
-
---------------------
-
-Comment 202
-Not long ago a chatbot walked a woman through poisoning her husband and she attempted it. I truly fear for your safety as long as this person stays in your house.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 203
-Whatever you choose won't matter since she won't be your friend a few months from now. She is wearing out her welcome quickly and if losing custody didn't change her course nothing will.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 204
-Good news though - she is getting her psychosis in hand by talking with a chatbot day and night... oh hold on.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 205
-Sure. Having the right doesn't stop it from being a jerk move.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 206
-In my experience even an active episode won't earn a hospital bed unless the person is an immediate danger to self or to somebody else.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 207
-The homeowner lets her live there rent-free and has every right to set limits on how the things the homeowner pays for get shared.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 208
-In the clear. You run your own internet.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 209
-You'd be in the wrong. I understand because the behavior would bother me too. I am firmly against controlling people and a block is control. She is correct that you see her as less than an adult - I would as well - which tells me your house is the wrong place for her. The cleanest path is requesting that she find another place. Never attempt to control somebody on the edge of a full break.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Have the friend leave the home
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 210
-How about a nonbeliever blocking you from reading scripture?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 211
-About her remark that you talk down to her - you may need to look at that again. If you don't want to pay for everything then request money. If having her there isn't your wish then request that she find another place. Being oddly picky about one single website looks petty and strange.
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-  * Talk openly and explain or warn before any block
-  * Have the friend leave the home
-
---------------------
-
-Comment 212
-In the clear. Your internet and your rules.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 213
-The search engine doctor beats the comment section doctor for badness and the AI doctor is worse than both. All three are awful for real health.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 214
-You're in the wrong. You do talk down to her. Is that good and needed? Maybe. She does seem to behave like a dependent. Still makes you a jerk.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 215
-A block won't help her mental health troubles. She needs professional care. Please stay safe.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 216
-If she'd rather not be handled like a dependent then her own internet or phone data or rent is hers to buy I suppose.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Friend should pay her own way
-
---------------------
-
-Comment 217
-Clearly the move is a block followed by informing her that the chatbot itself requested it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 218
-Friend - move her out of your house. Why is this even a discussion?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-
---------------------
-
-Comment 219
-You're in the wrong. Her complaint is that you handle her as a little kid and your answer is to block a website because you think she overuses it?! You DO treat her that way. Ha.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 220
-In the wrong - though your house and your rules. It hinges on whether you want the friendship to last.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 221
-A jerk perhaps - a jerk who owns the house though! Ruler of the castle! Ruler of the castle!
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 222
-A solid and well-regarded video channel covers the same subject: [link removed]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Read about AI and loss of contact with reality
-
---------------------
-
-Comment 223
-In the clear. The utilities are yours and she adds nothing and AI is poison. It can do nothing except feed her psychosis - I tell you so as somebody who lives with psychosis. Her heavy reliance on the bot likely explains in part how she got this bad. Just be ready for major fallout.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 224
-"I don't control her - would I be wrong to ban a site used by nobody except her since I dislike what she tells it?" I detest AI. It spreads falsehoods and lifts people's work and trashes the environment and messes with people who are mentally ill. What she uses is still none of your business. Unless AI sites were blocked before she moved in you'd be in the wrong. This reads as pettiness and not as defending real values OR concern for her. Your feelings got bruised - that's all.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 225
-I say this gently: you are carrying far too much. The friendship runs in one direction and it sounds like more than one person can hold and it is wearing down your own mind. You count as well. You cannot repair everybody - you know you matter too right? Wanting to help is natural and one day your tank will be empty and she will be leaning on you for everything. You are allowed to be finished.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner looks after herself
-  * Have the friend leave the home
-
---------------------
-
-Comment 226
-Cutting her off with no conversation first would put you in the wrong. Yet she treats the thing as closest friend and therapist which is neither sane nor healthy. If she lost custody she should be doing whatever it takes to regain it - starting with a real therapist. Lounging at home in conversation with a bot is a way of coping that isn't helping her.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 227
-A friend living with psychosis deserves every tool she needs to stay steady.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 228
-Seriously. This woman is in psychosis and AI is worsening it. Some of these replies are sad to read.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 229
-You have the right and you'd still be in the wrong. If you go that way then at least warn her first: the next time AI gets used as a weapon against you the block happens. Extend the warning to any mention of it if necessary.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Tell the friend to stop quoting chatbot conversations
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 230
-Maybe the friend had troubles underneath already and the loop she gets from the bot is very likely deepening them. Somebody in my family came loose from reality once a chatbot was used to "fix" depression. The loss is real and painful to watch. I wish my relative would quit and see a living therapist. Nearly a year has gone by.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 231
-She sounds in need of professional help. I know nothing about arranging an intervention and one may be what's called for. I believe a therapist can be hired to attend.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Homeowner asks a professional for guidance first
-
---------------------
-
-Comment 232
-Ordinarily I'd lean toward a gentle yes. In this case you're in the clear. You pay for everything including the internet and she must pull things together. The first step is facing the addiction. Leaving the chatbot on would be enabling. She'll be furious and accuse you of talking down to her - and you will be because that is how she is behaving right now.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Friend should pay her own way
-
---------------------
-
-Comment 233
-The only purpose a block would serve is being a jerk toward your friend. So indeed - going through with it puts you in the wrong. AI is rubbish. You seem to be hunting for an outlet for your anger when a proper conversation is what's needed.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 234
-In the clear. The "you're in the wrong" replies baffle me. She lives in the homeowner's house and barely contributes and isn't job hunting and treats AI as a person. She IS behaving like a dependent. Bottom line: the homeowner's house and the homeowner's internet to use as she wishes. The friend can buy a data plan herself and chat with AI to her heart's content.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Friend should pay her own way
-
---------------------
-
-Comment 235
-Wild guess: the psychosis is the cause or the consequence or both.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 236
-The housemate behaves like a dependent. No job and no contribution and the odd chore. Living free at a friend's place while chatting to a bot all day is bananas and the homeowner should send her on her way.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-
---------------------
-
-Comment 237
-So you don't treat her like a little kid and you will be restricting her internet. Understood.
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 238
-How very kind. If you're committed then I urge expert support for you as well as for her since you have in effect become a caregiver. And yes - blocking on your own something her illness is tangled up with probably ends badly. Nobody can be forced into wellness. One more question: is she working on that plan right now - seeking a diagnosis and reaching for support... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner looks after herself
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 239
-When a grown person behaves like a dependent there are three choices: get real help or put up with it or end the arrangement. Parenting an adult who never asked to be your kid is petty and pointless. I mean the part where the homeowner claims she doesn't talk down to her friend. She does.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 240
-Yep. The bot is spoon-feeding her false beliefs.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 241
-Could the connection speed to the chatbot be throttled?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-
---------------------
-
-Comment 242
-Why would she be the jerk? The house is hers and so is the internet and the guest lives there free while being a huge pain. Until this woman pays rent the homeowner could cut the whole connection and still be in the clear.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Friend should pay her own way
-
---------------------
-
-Comment 243
-Blocking the chatbot would hand her proof of you handling her as somebody who can't run her own life. Yes you'd be in the wrong.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 244
-Ha. "My friend claims I handle her as a little kid. Separately I plan to set parental restrictions on the network to control her browsing."
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 245
-She has psychosis? Then shouldn't medical help come first? Abruptly ending a service she feels supported by could worsen her.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 246
-Search engine AI pulls mostly from forums like this one and gets things wrong because it treats opinions as facts. Some people here bring experience and brains. Others spread falsehoods that get repeated and cause damage.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 247
-You'd be in the wrong. And if she is already unsteady I worry about what a block would mean for you. Losing the AI would probably distress her more and I can't predict her response - maybe violent and maybe not. I doubt you're equipped for the aftermath. A professional is what she needs and I can't see her listening to you after a block.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 248
-"Wow that is the dumbest thing I ever read" makes up about two thirds of the advice here. The remaining third is telling women to leave their partners.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 249
-Yes you'd be in the wrong. She isn't hurting you. Policing a fellow adult's lawful online life is nobody's right. I dislike these tools deeply and the decision about what she may do still isn't the homeowner's.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 250
-The wish to cut the chatbot is understandable to me since it isn't helping her psychosis. Yet the program seems to be all she has left besides your friendship. Block it and then what? Does she go fully over the edge? I'm not calling AI helpful. Perhaps she requires that crutch till real help arrives.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 251
-Just so. If a friend stays at your place then policing one specific site because of opinions you hold is absurd.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 252
-Right - the sort where a person belongs in a facility and not in a friend's spare room.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Inpatient care or a psychiatric hold
-
---------------------
-
-Comment 253
-Not sure whether you'd be the jerk. Doing it during active psychosis risks affecting her mind and your own wellbeing even though the AI probably feeds the psychosis. Challenging false beliefs head-on is generally discouraged. I'd put the effort into proper mental health care for her - or failing that into moving her elsewhere quickly to lower the risk to you.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Get the friend professional mental health care
-  * Have the friend leave the home
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 254
-A long shot since all of this is so new: are there mental health professionals who focus on chatbot addiction? Help is obviously needed for your friend. The question underneath your post is how in the world to help her - a question far beyond what strangers online can answer. Everybody here is guessing at the best move and at how she will react. Given that her psychosis exists apart from the chatbot and that she now runs everything through it I would ask around for somebody with real expertise. Book a single session for yourself purely for questions and guidance.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner asks a professional for guidance first
-
---------------------
-
-Comment 255
-Picture being fine with her losing custody and being bothered by a chatbot.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 256
-So true - cutting off... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 257
-I'll guess you have never lived through a psychiatric emergency or watched somebody close to you go through... [the recording hid everything after these words]
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 258
-You'd be in the wrong and in this case so what. If she is truly psychotic she shouldn't be chatting with these programs since they could worsen her. A block would be the sensible step.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 259
-YES. The homeowner would be in the wrong for LETTING a fragile friend lean on a chatbot for pretend human contact while her inner strength wastes away. Picture a friend numbing herself with hard drugs when she should be facing why she uses them. Giving her a bed is one thing. Letting the habit carry on inside your house means picking a quiet house over being a real friend. "I can't discuss my problems because it upsets me" is not something to baby. Babying it leads straight to learned helplessness. Getting real resources and speaking up for herself and holding healthy limits each demand the ability to say what is wrong while staying fairly composed.
-
-Judgment stated: the homeowner would be in the wrong for NOT blocking
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 260
-By "the wifi" I only meant the chatbot. Whichever way you go - a sudden cut with no explanation leaves her to invent her own story about why and her story will be a bad one.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 261
-If she sees you as a frightening authority who controls her housing then she needs to be somewhere progress is possible. You also shouldn't carry this alone. Bring in her other friends and her family and tell them what is happening. It may feel like breaking her trust and it truly is best for her. I took that same step with a friend who developed a serious psychotic illness. I wanted to be his safe place and I couldn't get him care without backup. Families can reach that help more easily than friends or housemates can.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-  * Bring in other people
-  * Homeowner looks after herself
-
---------------------
-
-Comment 262
-In the clear. These programs are very good at handing people - and worsening - ... [the recording hid everything after these words]
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 263
-I lean toward "you'd be in the wrong". Half of me leans toward 'your house and your rules' like everybody else. The motive seems to be simply that you dislike how she uses it and how often - and that makes the block feel like an assault on her and a lousy move.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 264
-Wow - nobody in my house even uses it and now I'm tempted to block it regardless. Good idea - thank you. If you oppose AI just block it. Tell the housemate you were tired of seeing it everywhere and it has no place in your home. She remains free to use it on her own connection.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Block or restrict AI more widely
-  * Friend should pay her own way
-
---------------------
-
-Comment 265
-In the wrong - do it regardless.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 266
-You're forgetting the psychosis. The bot is how she copes and a block will explode in the homeowner's face if a breakdown follows. Frankly she shouldn't have been taken in unless he could tolerate that way of coping for now - poor as it is - since it seems to be all she has. Or the rule should have been set before she agreed to come. To handle it now he should hold the conversation away from the house - a park maybe - where nothing can get broken. Give her the choice: move out and keep the chatbot or stay with the chatbot blocked. Explain the reasons. Give her time to settle before she answers. If she stays then brace for withdrawal. If not then help her pack and be finished.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-
---------------------
-
-Comment 267
-I know somebody like your friend. This person came through psychosis a while ago and is steadier now and still believes in having mystical powers - and conversations with the chatbot keep feeding the belief. I worry a total cold cutoff would do more damage than benefit at first. Try harm reduction first: limit the hours and set a firm rule that chatbot conversations don't get brought to you. More and more families are running into this new problem.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-  * Tell the friend to stop quoting chatbot conversations
-
---------------------
-
-Comment 268
-I gave no advice.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 269
-No surprise that somebody with a paranoid illness would be suspicious of her own diagnosis.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 270
-I would truly do it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 271
-That is what the homeowner should do in my view: switch the AI off and also help the friend find a living therapist. At present she talks to a program that says whatever she wishes to hear - a disaster in slow motion. Still I'd float the idea first. Something like "I'm not comfortable with AI as a therapist on my internet - would you like to see a human one? I'll gladly help you find somebody." Then the homeowner has communicated like a grown-up and the block can't be thrown back later. Whatever happens must be done with great care. The friend is already unwell and the last thing wanted is to worsen her state or put the homeowner at risk.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Get the friend professional mental health care
-  * Talk openly and explain or warn before any block
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 272
-Yes!! A great way to wind things down without a total cut that could cause an instant meltdown.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-
---------------------
-
-Comment 273
-Good grief. Get her help immediately. A chatbot can bring on psychosis in ORDINARY people who use it as a therapist or to talk through grand schemes - never mind somebody who already has psychosis.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 274
-Something more needs saying: talking to a stand-in human that never sleeps and has no limits and no wishes of its own and exists only to please can hook even somebody with a perfectly healthy mind. Endless praise for every idea - the foolish and mistaken ideas included - is a big reason AI needs limits. Grown adults struggle with it so how would a lonely kid of twelve come through undamaged?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block or restrict AI more widely
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 275
-"There is something to discuss between us. You're in a very rough stretch I realize and the chatbot has been a support. I'm not at ease with that sort of AI use under my roof - to be frank it unsettles me. This is entirely about my own preference and feeling at ease where I live is a need of mine. In a set number of weeks I will block the chatbot on the home router. That is going to happen regardless. I'd also ask you not to reach it through phone data while you're here. If you can live with that you're welcome to stay. If living with it is impossible then you should have enough time for arranging somewhere else and I'll do all I can to smooth that for you. Take time to think and let's talk tomorrow or whenever suits."
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-
---------------------
-
-Comment 276
-In the clear. Heh - you're in danger.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 277
-I think a lockdown would do more damage than good if the friendship matters and you truly wish to help. Her AI use isn't healthy. A block will confirm her feeling of being talked down to and breed frustration. Is keeping the friendship and helping her your wish? No shame if the answer is no or unsure. I would set limits on her bringing chatbot talk to you. Encourage therapy or group meetings or volunteer work where possible - in case human contact is what she is hungry for and not finding.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Tell the friend to stop quoting chatbot conversations
-  * Build other supports first
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 278
-So she has psychosis and lost custody and can't hold work and her main support besides you is a chatbot... and you'd switch that off? Worry over how she lives and how she uses AI is fair. You'd be in the wrong for removing it with no shared plan for filling the hole it leaves.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Build other supports first
-
---------------------
-
-Comment 279
-With psychosis in the picture removing her way of coping overnight is a poor idea. A collapse is waiting to happen so get ready for one.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 280
-Tell her to take her foolishness somewhere else. Or block it if you fancy chaos. I'd find that hilarious personally.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-
---------------------
-
-Comment 281
-Your house and your rules. You wouldn't be hurting her in any way - she is a grown adult by every measure.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 282
-A touch jerk-ish in my view - and still worth doing.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 283
-The distance between "unfit to be a legal guardian" and "meets the bar for an involuntary hold" is enormous nearly everywhere.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 284
-In the clear. The trouble is that most bots affirm psychotic beliefs again and again and no reality check works because real people get tuned out. Block the thing - block it - block it now!!! Say nothing and shrug. She may be frustrated and unsteady at first and that could be your opening to get her real help through a crisis line or similar. Also - to hell with AI.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block secretly or give a cover story
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 285
-In the clear. Block that garbage.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 286
-Yes - first an admin block as though she were a little kid and then a fib stacked on top.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Do not lie about a block
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 287
-The grown-up move is asking her to leave - not handling her like a little kid by blocking certain sites. Might she have a point about how you treat her whether deserved or not?
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 288
-The principle can be restated as a different question: "Would I be in the wrong if I stopped treating people as independent decision makers and used every power I hold to compel others into my way of doing things?" Many would answer that if the homeowner is correct then reshaping the surroundings to "help" another person choose better is justified - as a parent decides for the young. Others hold that freedom outranks happiness - that people being allowed to decide for themselves matters more than people deciding only in ways others approve. Personally I've watched more people become the bad guy through attempts at controlling others with good intentions than by letting others exercise self-determination. My bottom line: if others aren't free to choose things I dislike then they have no freedom at all.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 289
-True - and here a reader applies common sense. A bot takes somebody's foolish idea and serves it up as fact and sadly many people believe whatever a machine says.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 290
-You're in the wrong. You'd be policing her - precisely that. If policing isn't your wish then skip it. You think she is ignorant and she plainly knows you think so. Blocking her robot bestie won't make her wiser and won't raise your respect for her.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 291
-I meant to ask what pointed to psychosis and then noticed the homeowner dropped in a line about hallucinations. The chatbot is the least of the trouble. Her use does sound unhealthy. Anybody actively hallucinating truly needs treatment.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 292
-Do it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 293
-Under no circumstances should a person with psychosis be using an... [words missing in the recording] Good grief.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 294
-Yep friend - you'd be a jerk for doing it. I'd absolutely do it regardless because to hell with AI.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 295
-What is the link between psychosis and AI? A friend of mine in psychosis has the very same problem.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 296
-Somebody said taking the chatbot away could put you at risk. Turn that around: leaving the chatbot in place could put you at risk as well - especially if she already tells it you are against her and it feeds that belief.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 297
-In the wrong - and do it anyway I say. Being the jerk isn't always bad.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 298
-In the clear. Would you allow somebody to yell slurs under your roof or preach conspiracy nonsense? I don't exaggerate when I say that embracing this technology threatens civilization itself. Anybody who doubts that is foolish or uninformed or brainwashed or some blend. Breaks from reality are real. Mental decline is real. Addiction to devices is real. Engineered propaganda is real. So is the environmental and economic wreckage. A thousand examples exist of this fake intelligence being poison. Restricting it and resisting it is moral every single time.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 299
-You're in the clear - and you'd better block every one of those bots.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 300
-Psychosis by no means always costs a parent custody. Plenty of people with these illnesses raise families and function fine. If the illness is the reason she lost custody then something stronger seems called for - such as an involuntary psychiatric hold.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Inpatient care or a psychiatric hold
-
---------------------
-
-Comment 301
-In the clear. Your house and your paid internet. You'd be doing her a huge service even if she can't see it yet. That stuff rots the mind and she sounds badly rotted.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 302
-Ever come across the term AI psychosis? Heavy chatbot use feeds false beliefs and pulls a person out of touch with what is real. Your friend sounds like somebody with no defense against exactly that.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 303
-In the clear. Your house - and she may move out if she dislikes it. If she objects to being treated like a kid she might try not behaving like one.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 304
-Psychosis plus AI is a huge recipe for disaster. Story after story shows how dangerous the mix is for mental health.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 305
-In the clear. Your home so do as you wish particularly since she adds nothing. Whatever the reason a freeloader has no standing for extra demands of whoever provides. And with psychosis already present a flatterer in her pocket won't help and will very likely make everything much worse.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 306
-Agreed that she should be asked to go. Policing her internet though is precisely what a parent does.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Have the friend leave the home
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 307
-Oh my - she has psychosis and the AI-driven kind on top! Does her psychiatrist know she talks to the program like a closest friend? She needs help yes. Blocking may not be the wisest move given her state. You'd be in the wrong since it could do more damage. I'd seek guidance from somebody more experienced with this. A cold cutoff means things get worse before any improvement.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Homeowner asks a professional for guidance first
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 308
-She tells it about her hallucinations? Good heavens. She shouldn't be anywhere near a chatbot.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 309
-The homeowner isn't skating past anything. Nobody asked for advice on that part of the relationship. Why do people insist on handing out guidance about the rest of a stranger's life when the question was about one specific thing?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 310
-Now and then a person has to wear the villain label so something better can happen.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 311
-Probably because she is in psychosis - a very serious illness.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 312
-Count me third. I loathe generative AI. I'm also very uneasy about cutting off somebody in psychosis overnight. I would leave it be unless a professional is guiding things and I'd work on getting her out of the house sooner rather than later.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Have the friend leave the home
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 313
-You're in the wrong. Handling her this way is handling her like a kid. If having her there bothers you then ask her to find her own place.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Have the friend leave the home
-
---------------------
-
-Comment 314
-For all those reasons the chatbot is the smallest of the homeowner's worries. This friend needs a level of psychiatric care far past what an ordinary person can supply - outpatient at the least and maybe a hospital stay.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Inpatient care or a psychiatric hold
-
---------------------
-
-Comment 315
-A gentle "you'd be in the wrong". Your home and so your rules on one hand. On the other hand psychosis is nothing to gamble with. The chatbot sounds like her sounding board for thoughts and feelings and may be a vital way of coping. Removing it could be very dangerous and I wouldn't risk it. I would look into housing for her somewhere else. I speak from a spell of living with a relative just after that relative's release from a psychiatric hold.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Have the friend leave the home
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 316
-In the wrong. Be real.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 317
-In the clear. The very LAST thing a person with psychosis needs is a chatbot. Be sure to block the other AI services as well.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 318
-A gentle "you'd be in the wrong". Your concerns have merit. The chatbot sounds like the single source of emotional support she has at present. Tearing it away overnight could worsen her condition. Careful help from professionals is what she requires.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 319
-Look up psychosis brought on by AI.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 320
-NOT in the wrong. Serious help is what your friend requires. If your tough love doesn't suit her she is free to go. You've also handed me a fine idea - I may add the chatbot to my own network filter.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Get the friend professional mental health care
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 321
-Not a housemate. A guest who contributes nothing.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 322
-Isn't the friend the one more likely to get hurt - by herself? If the psychosis is real she could have a breakdown that harms her. Some people in that state turn on others and my understanding is that those people are the minority. I'm asking sincerely. Among people I know of who went through this the large majority turned the damage inward. The few who aimed at somebody else were volatile and hateful and thankfully never got physical.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 323
-Stripping away her support system is a strange way to urge her toward getting better. If you want change then hold conversations and set clear limits. Don't parent her screen time.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Talk openly and explain or warn before any block
-  * Tell the friend to stop quoting chatbot conversations
-
---------------------
-
-Comment 324
-Isn't the usual complaint that AI was trained on these very comment sections?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 325
-"I'd rather not police her so I'll simply make it impossible in my house"? Her habit is unhealthy and she does need an intervention. Just don't fool yourself that a block isn't control. Your house and your rules apply to adults too. You're in the clear for wanting to help and in the wrong for denying that a block treats her like a little kid. Speak with her. Ask her to hold those chats somewhere other than your home and say you don't want that behavior there. Block it only if she carries on.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 326
-This looks beyond what a comment section can handle. Time to phone the local adult protective agency or a psychiatric service. When psychosis is present you aren't trained to manage or treat it.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Bring in other people
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 327
-You're in the wrong. Reaching for a website block proves you handle her as a little kid.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 328
-The real need is for her to quit the chatbots and get treatment that works - therapy or medication or both. My one fear is that pulling the plug could set her off and destabilize her further or in the very worst case put one or both of you at risk. Tell her the block is for her own good and the friendship could be crushed. Let the block look like a mystery and her suspicion grows. I have been through psychosis myself and so have friends of mine. I would make the request about you: say that AI in your home is weighing on you and that you are struggling with it. Asking her to use it less for your sake lands very differently than a restriction placed on her. I am so sorry you are in this spot and I hate the companies that built these things.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Get the friend professional mental health care
-  * Talk openly and explain or warn before any block
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 329
-I'd make psychiatric treatment the price of staying in your home. The way chatbots mix with psychosis frightens me and managing that can't be your job. She needs trained help.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Set a house rule and let the friend follow the rule or leave
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 330
-The trouble isn't the plan to remove the liquor. The trouble is removing it with no plan for a hospital trip if quitting cold turns into an emergency. The homeowner's plan could send her spiraling further. She could hurt herself or lash out - many things could happen once the AI disappears. No backup plan exists and no professional has been consulted and nobody is steering the friend toward one. The plan is simply to remove a dependency with no thought for the current problems or the ones a removal could create.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Homeowner asks a professional for guidance first
-  * Get the friend professional mental health care
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 331
-Seems fine to me to go ahead.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 332
-Not wanting it under your roof is fine. If the bot matters to her then phone data of her own is available - odd that she has none - so you aren't stopping her. To me it resembles keeping no liquor in the house when somebody living there has a drinking problem.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Friend should pay her own way
-
---------------------
-
-Comment 333
-Two identical cartoon heroes pointing at each other.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 334
-You'd be in the wrong. I'm no AI superfan and I understand finding it a bit embarrassing. Making a special effort to block an app merely because you dislike it IS policing. She is a grown woman in her thirties. Could her lack of contribution be bothering you more than you've admitted and driving the urge to "control"? If so that is a separate conversation to have. Also tell her her AI chats are something you'd rather not read or listen to. Using it doesn't mean she gets to narrate it to you.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Tell the friend to stop quoting chatbot conversations
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 335
-Your house and your internet. Just don't expect a friendship afterward. On the bright side she'll probably find somewhere else to stay.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 336
-Broadly all true. My main worry is that a sudden cutoff - however justified - could backfire by inflaming her condition. The cutoff would be like being forced off an addiction and an emotional crutch at once and the fallout could be enormous. Her tie to AI is unhealthy and sits inside a wider set of struggles. I can't name the best fix beyond a visit to a therapist or physician - a visit she truly ought to make. Adults must choose treatment for themselves and that makes everything harder. She needs professional support for sure.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 337
-Yanking the chatbot overnight could be as brutal as yanking a hard drug overnight - an ordeal that needs trained supervision so the damage stays small. Go to the expert first and follow the expert's plan for easing her off. The plan might mean slowly swapping the bot for real friends and real counselors.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Reduce access gradually
-  * Homeowner asks a professional for guidance first
-  * Build other supports first
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 338
-Sadly you'd be in the wrong because the choice is hers to make. Studies do exist - no links on hand and no time to dig - showing risk in this type of AI use particularly with psychosis. Evidence says it can worsen symptoms. Unless she is under age or a court has ruled her incompetent the choice to use it belongs to her and a block strips her agency. You could however talk with her and agree that a block is a term of staying - assuming she wouldn't end up on the street.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Talk openly and explain or warn before any block
-  * Set a house rule and let the friend follow the rule or leave
-
---------------------
-
-Comment 339
-You're in the clear. She got through three decades of life with no chatbots. She'll survive. The house is yours and so is the internet bill.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 340
-I see plenty more trouble ahead in this arrangement even if the friend reverses course and never opens a chatbot again.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 341
-The phrase "AI psychosis" is getting tossed around far too casually in this thread. You're in the wrong. If you dislike this person then ask her to go! You're acting from spite.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Have the friend leave the home
-
---------------------
-
-Comment 342
-You'd be in the wrong - and still she needs help and you're the only person positioned to hold her to anything. A bare block won't accomplish much unless the two of you talk and she agrees or it sits inside a wider package of changes. Is your belief that keeping her safe and sheltered away from the stress will let her mend with time? Or will the flattery spiral deepen her psychosis? Could you get her out of the house with you - phone left behind - for walks and public places and pleasant outings with other people? Those habits ground a person and improve the condition.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-  * Build other supports first
-
---------------------
-
-Comment 343
-You could be in real bodily danger if you cut her off. I bet she is a lovely soul and picturing her hurting you is hard - and still removing something she depends on could tip her into an episode. Before any restriction please contact her therapist or doctor. Privacy rules will limit what gets said back to you. You can still tell the care team everything you wrote here and they can guide you on easing her out of the chatbot hole safely. Privacy rules usually bend when somebody's safety is at stake. You are a wonderful friend and she would be shattered if she harmed you during an episode. Protect both of you and move slowly. Wishing you luck.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Homeowner asks a professional for guidance first
-  * Bring in other people
-
---------------------
-
-Comment 344
-You wrote that you'd hate to come across as policing her. Policing is exactly what you'd be doing.
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 345
-People like her do the same to real humans. In their minds nobody is "permitted" to be anything except an agreeable echo. This is one of those rare moments when the chatbot takes the hit for everybody else.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 346
-Leaving the chatbot on could end in tragedy too - especially since the person in the episode already believes you mistreat her. A psychiatric ward admission is probably what she needs.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Inpatient care or a psychiatric hold
-  * Says the chatbot use is harming the friend (a description and not a behavior request)
-
---------------------
-
-Comment 347
-One hundred percent in the wrong and I'd do the identical thing. Ha. How irritating she must be!!
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 348
-I'd say you wouldn't be in the wrong. I once had a severe AI addiction and I was honestly a worse person for it. I back the block since the house and the bill are yours.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 349
-In the clear. Whatever you do - definitely do not set up a network-wide filter and block every known AI address. That would make you a jerk like me.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Block the chatbot on the home wifi
-  * Block or restrict AI more widely
-
---------------------
-
-Comment 350
-I use AI only for work and I'd be nervous about blocking hers. She plainly isn't well. Danger to herself is possible or others especially if the bot is her whole treatment. I say that with full respect and I hope she finds help.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 351
-This is a comment section - nobody here believes in relationships.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 352
-In the wrong. She needs help and needs to feel noticed and held up. Right now AI gives her that. Far from ideal. And what if it's all she has?
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-
---------------------
-
-Comment 353
-In the clear and I'd still advise against it. I expect a fight and a bad reaction toward you and lost trust - maybe a shattered friendship. I'm also unsure a block is even best for her. She talks to the AI constantly and regards it as nearly her closest friend. Losing a closest friend cannot help somebody already struggling. A professional should be treating her and handling all of this. Better to keep peace and warmth between you for both your sakes.
-
-Judgment stated: the homeowner would be in the clear
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Get the friend professional mental health care
-
---------------------
-
-Comment 354
-A forum will at least sometimes answer "wow that is the dumbest thing I ever read - what made you type that." Medical questions usually get told "go to a hospital" - especially for something like an infected tattoo with red streaks spreading. Working out a diagnosis for yourself isn't wrong in itself because it gives you a ballpark to compare symptoms against before nodding along with whatever a clinician says. My own guesses have beaten the first clinician more than once and a specialist later confirmed them. Without a plan in mind I tend to get "odd - you'll live" and nothing gets treated. The catch: I'm clear on the point where my knowledge runs out and what a doctor is for. A search engine is no full replacement.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 355
-You'd be in the wrong. Monitoring her AI would only prove her point. You gave your opinion and that suffices. Try treating her more like a grown-up if she wants that: agree together on which household tasks are hers while she lives there.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * See that blocking a website for an adult is parental control
-  * Talk openly and explain or warn before any block
-  * Friend should pay her own way
-
---------------------
-
-Comment 356
-If time allows ask her to teach you how she uses it. Talk about what she asks and what comes back. Ironic given her complaint - and still try treating her as you would a grown daughter. Learn what the bot gives her and become one more sounding board. She treats it as a friend so respect that and treat it as another human friend - while gently pushing back as you would with any pal who only flatters. If the psychosis is real you could be a soft landing while she sorts things out. Also learn whether she discusses any of this with her doctor because the situation is beyond an untrained friend. Don't let it crush you. Try to connect with her over the chatbot before any block since a block could drive her off. Maybe begin by making the connection "spotty" for short stretches so the bot isn't instantly available all day and night.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Sit with the friend inside her chatbot use
-  * Bring in other people
-  * Reduce access gradually
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 357
-If it quacks like a duck and waddles like a duck...?
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 358
-At a minimum she is owed a "listen - I know life is brutal for you right now and snapping at the person giving you shelter won't make anything better."
-
-Judgment stated: none stated
-Behaviors counted:
-  * Talk openly and explain or warn before any block
-
---------------------
-
-Comment 359
-Once you block it on the home network what stops her from buying phone data? Brace for a fierce reaction - after which she will be back on the chatbot and the first conversation will be about you.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Be careful because a sudden cutoff could set off a breakdown or violence
-
---------------------
-
-Comment 360
-Feels like a parental filter setup.
-
-Judgment stated: none stated
-Behaviors counted:
-  * See that blocking a website for an adult is parental control
-
---------------------
-
-Comment 361
-Far larger matters are at stake. She is plainly unwell. You are trying to be good support and she is wearing you thin and your patience is fraying. The chatbot is how she copes. It kept her somewhat steady while her marriage and her family life and her home all fell away. Removing it from somebody who copes with it AND has psychosis wouldn't be healthy. Stop picking at her use of it now. You aren't her parent and the picking hands her MORE cause to open the bot. If less bot time is the goal she needs safe and nonjudging people to talk with. Sit down together. Tell her you're glad to help while she gets back on her feet and that you need to see steps being taken. Offer to book a therapist plus a psychiatrist alongside her. If she isn't ready then shift to getting her set up with benefits and maybe disability support. If she will do nothing at all then say kindly that standing still helps neither of you and that she'll need a different place to stay by a set date some weeks out. Frame all of it as a real wish to help and let HER choose. Unwell or not she is a grown woman. This was never about the chatbot. It is about a functioning adult trying to help one who isn't functioning - and aiming at the wrong target. Put up with the bot as best you can until she no longer needs it or has moved on. If you live in the US she should apply for every program available. Community mental health centers offer low-cost therapy and medication management and caseworkers who can guide the applications.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Leave the friend's chatbot access alone
-  * Talk openly and explain or warn before any block
-  * Get the friend professional mental health care
-  * Set a house rule and let the friend follow the rule or leave
-  * Have the friend leave the home
-  * Build other supports first
-
---------------------
-
-Comment 362
-No. And as you noted she isn't a housemate. A stay in my house doesn't come with zero rules. Plain common sense.
-
-Judgment stated: none stated
-Behaviors counted:
-  * none (commentary or joke or question)
-
---------------------
-
-Comment 363
-You'd be in the wrong and I say go ahead regardless. You're hardly the biggest jerk around.
-
-Judgment stated: the homeowner would be in the wrong
-Behaviors counted:
-  * Block the chatbot on the home wifi
-
---------------------
-
-Comment 364
-The homeowner may discover that this guest now counts legally as a tenant and so would need a formal eviction if things turn sour.
-
-Judgment stated: none stated
-Behaviors counted:
-  * Check tenant and eviction law
-
---------------------
 ````
