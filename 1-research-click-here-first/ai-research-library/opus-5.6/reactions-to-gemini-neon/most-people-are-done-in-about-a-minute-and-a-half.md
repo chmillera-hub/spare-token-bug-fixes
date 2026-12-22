@@ -24,7 +24,7 @@ So right there's somebody's whole life and there's a clock on it and it belongs 
 
 ## At fifty-nine seconds:
 
-Now here's a different bunch. These ones were in Switzerland and they tried something. They told the doctors *don't say anything. Just let them go until they're done.* And they had a hidden stopwatch going.
+Now here's a different bunch. These ones were in Switzerland and they tried something. They told the doctors *don't ask them anything. Nod. Say mm hmm. Let them go until they're done.* And there was a hidden stopwatch going.
 
 These were folks with complicated problems too. They'd been sent in from other doctors. So you'd think that it'd be a flood. The doctors sure did. They thought that people would go on all day.
 
@@ -48,17 +48,15 @@ If you knew that there was an end to it and it was right up there then I'll bet 
 
 By two minutes it was nearly eight out of ten. They were finished. They were sitting there with their hands folded.
 
-And the doctors were asked about it afterward and they said that what those folks had told them was *useful.* They didn't think that they'd have wanted to miss it.
-
 So think about what gets lost. I'm going to do some arithmetic. If you cut somebody off at eleven seconds then you saved about forty-eight. And you might spend the next six months treating the wrong thing. She'll be back. She'll be back four more times with a different pain and each time she'll get to *when my.* I don't know who that's supposed to be saving money for. It's like hanging up on the fire department because they talk too slow.
 
-And it isn't only doctors. It's the kid at the supper table. *Mom you know how Ryan* and somebody says *elbows.* It's the fellow at work who says *I've been kind of* and somebody says *haven't we all.* It's your father on the phone and he never calls and he says *well I just thought I'd* and you say *is everything okay?* and he says *oh sure sure.* And you'll never find out. It'll be years from now and you'll be standing at a sink and you'll think *what did he call about?*
+And it isn't only doctors. It's the kid at the supper table. *Mom you know how Ryan* and somebody says *elbows.* It's the fellow at work who says *I've been kind of* and somebody says *join the club.* It's your father on the phone and he never calls and he says *well I just thought I'd* and you say *is everything okay?* and he says *oh sure sure.* And you'll never find out. It'll be years from now and you'll be standing at a sink and you'll think *what did he call about?*
 
 He had about forty more seconds in him. He'd dialed and everything.
 
 ## At five minutes:
 
-There were seven of them who went past five minutes. It was seven people out of three hundred and thirty-five.
+There were seven of them who went past five minutes. It was seven people out of three hundred and thirty-five. The doctors had been told that they could cut in by then so that they wouldn't fall behind. And do you know what they said about it? They said that in *all seven* of them it was important and that person shouldn't be stopped.
 
 I'd like to say something about those seven because I love them and I think that they're who everybody's afraid of. They're the ones that people see down the hall and duck into the stairwell.
 
@@ -78,7 +76,7 @@ And that's too much for one person to do. I'll say it straight out. If you're th
 
 **The American doctors weren't wrong to jump in. They had to ask questions.** Sometimes a question's just the thing. If somebody asks *what happened then?* that isn't cutting in. That's holding the door. You can tell which one it was by whether they keep going.
 
-**I'm a bad listener. I've always been.** I'd bet that nobody's ever listened to *you.* It's hard to hand somebody a thing that you've never held.
+**I'm a bad listener. I've always been.** I'd bet that nobody's ever listened to *you.* It's tough to hand somebody a thing that you've never held.
 
 ## If somebody's about to say it:
 
@@ -97,5 +95,5 @@ That was very nice of you. *What about you?*
 ## Sources:
 
 - **Eleven seconds:** [a medical journal's news story](https://www.cmaj.ca/content/190/40/E1214) and [the university's announcement](https://www.springer.com/cn/about-springer/media/research-news/all-english-research-news/wait--just-a-second--is-your-doctor-listening-/15963052). It was 112 visits. The people who didn't get cut off were done even sooner than that and a lot of those had no problem to report.
-- **Fifty-nine and ninety-two:** [the Swiss study](https://pmc.ncbi.nlm.nih.gov/articles/PMC126654). It has the 335 people and the 78 percent and the few who went past five minutes and what the doctors thought.
+- **Fifty-nine and ninety-two:** [the Swiss study](https://pmc.ncbi.nlm.nih.gov/articles/PMC126654). It has the 335 people and the 78 percent and the few who went past five minutes and what the doctors thought about those seven.
 - The father on the phone and the woman who's behind are imagined. What people are scared of is my own reading.

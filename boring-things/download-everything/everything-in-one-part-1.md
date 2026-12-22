@@ -342012,11 +342012,11 @@ There's a tower in New York that went up in the 1970s. It's fifty-nine stories a
 
 And about a year after it opened he found out that he might've gotten it wrong.
 
-A college student had been doing a paper on it and her numbers for the wind weren't matching up with his. Another student had called him up with a question about the legs. And then he found out that the steel had been put together with *bolts.* He'd drawn it with welds. Somebody had switched it to save some money and nobody had told him. So he sat down in the summer of 1978 and did it all over again. He looked at what'd happen if the wind hit it on the corners.
+A college student had been doing a paper on it and her numbers for the wind weren't matching up with his. Another student had called him up with a question about the legs. And then he found out that the steel had been put together with *bolts.* He'd drawn it with welds. It'd been switched to save some money. His own office had signed off on it and nobody had told him. So he sat down in the summer of 1978 and did it all over again. He looked at what'd happen if the wind hit it on the corners.
 
 It wasn't good. If a big enough storm hit it just right and the power was out then the thing could go over. It's a tower. It'd go over onto other buildings with people in them. And it was *July.* Hurricanes start showing up in August.
 
-Nobody knew. That's the part that I'd like you to sit in for a minute. He was the only person on the face of the earth who knew. He could've put the paper in a drawer. It might've stood for a hundred years. He could've been dead and buried with a plaque.
+Nobody knew. That's the part that I'd like you to sit in for a minute. As far as he could tell he was the only person on the face of the earth who knew how bad it was. He could've put the paper in a drawer. It might've stood for a hundred years. He could've been dead and buried with a plaque.
 
 *He called.*
 
@@ -342028,7 +342028,7 @@ They finished in October. There was a hurricane that got pretty close in Septemb
 
 So that's courage. I wouldn't take one inch of it away from him. It must've been the worst couple of months of his life.
 
-But look at what happened to him. *He was all right.* The insurance paid for it and it was a few million dollars. He didn't lose his license. He didn't lose his house. He went right on working and when people found out they thought *more* of him. They teach it in school.
+But look at what happened to him. *He was all right.* The insurance paid for it and it was a few million dollars. He didn't lose his license. He didn't lose his house. He went right on working and when it got out a lot of people thought *more* of him. They teach it in school.
 
 And I'd like to put somebody else next to him. She's on the register at a pharmacy. She's four hours into it and she looks down and she sees that she gave somebody the wrong change or the wrong bag an hour ago. It's got the wrong name on it. And her stomach goes through the floor just like his did. It's the same stomach.
 
@@ -342058,15 +342058,15 @@ I'd like to fix it at both ends. I'd put a floor under her. And I'd make it so t
 
 I've got to give you the rest because I said that I would.
 
-He told the lawyers. He told the bank and the mayor and the head of the welders. They got together and they worked out a plan for how they'd clear out ten blocks if a storm hit. They had it all typed up.
+He told the lawyers. He told the bank and the mayor and the head of the welders. They got together and they worked out a plan for how they'd clear out the whole neighborhood if a storm hit.
 
-*They didn't tell the people in the ten blocks.*
+*They didn't tell the neighborhood.*
 
 They told the newspapers that it was just some routine work. And there happened to be a newspaper strike so nobody pushed. It didn't get out until 1995. That's *seventeen years.* There were folks who lived across the street from that thing. They'd been asleep under it. They had babies. They'd have been the first ones it landed on and nobody ever knocked on the door.
 
 I understand it. They didn't want a panic. People always say that. But I've noticed that it's a funny word. It's what somebody in charge calls it when other people find out what he already knows. *He'd* been in a panic since July.
 
-So he said *I was wrong* to everybody who could sue him. And he never said it to anybody who could've gotten hurt. I don't think that he was a bad man. I think that he was a very good one and that he had some lawyers.
+So he said *I was wrong* to everybody who could sue him. And he never said it to anybody who could've gotten hurt. I don't think that he was a bad man. I think that he was scared and that there were a lot of lawyers in the room.
 
 It counts for a lot that he picked up the phone. I'd just say that there's a second call. *You've got to call whoever's underneath.*
 
@@ -342074,7 +342074,7 @@ It counts for a lot that he picked up the phone. I'd just say that there's a sec
 
 You'll like this. I did.
 
-A good while later some government scientists went back over the whole thing with better tools. They put it in a computer and blew on it from every direction. And they said that the wind on the corners was likely never as bad as he'd thought. They said that somebody ought to take another look at whether it'd ever needed fixing at all.
+A good while later some government scientists went back over the whole thing with better tools. They ran the wind at it all over again. And they said that the wind on the corners was likely never as bad as he'd thought. They said that somebody ought to take another look at whether it'd ever needed fixing at all.
 
 *He might've been wrong about being wrong.*
 
@@ -342109,7 +342109,8 @@ That's what it looks like when somebody makes the call. It looks like *nothing.*
 ## Sources:
 
 - **The tower:** [an article on the whole thing](https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis) has the students and the bolts and the welders at night and the seventeen years and the scientists who went back over it.
-- The hurricane that turned around and the newspaper strike and the church and the ten blocks are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The woman at the pharmacy's imagined. I don't know what he was thinking and what I said about why he could do it is my own reading.
+It's got the hurricane and the newspaper strike too. Some people think that he was a hero and some of them are still sore at him for not telling the public.
+- The woman at the pharmacy's imagined. I don't know what he was thinking and what I said about why he could do it is my own reading.
 
 
 ---
@@ -343608,7 +343609,7 @@ So right there's somebody's whole life and there's a clock on it and it belongs 
 
 ## At fifty-nine seconds:
 
-Now here's a different bunch. These ones were in Switzerland and they tried something. They told the doctors *don't say anything. Just let them go until they're done.* And they had a hidden stopwatch going.
+Now here's a different bunch. These ones were in Switzerland and they tried something. They told the doctors *don't ask them anything. Nod. Say mm hmm. Let them go until they're done.* And there was a hidden stopwatch going.
 
 These were folks with complicated problems too. They'd been sent in from other doctors. So you'd think that it'd be a flood. The doctors sure did. They thought that people would go on all day.
 
@@ -343632,17 +343633,15 @@ If you knew that there was an end to it and it was right up there then I'll bet 
 
 By two minutes it was nearly eight out of ten. They were finished. They were sitting there with their hands folded.
 
-And the doctors were asked about it afterward and they said that what those folks had told them was *useful.* They didn't think that they'd have wanted to miss it.
-
 So think about what gets lost. I'm going to do some arithmetic. If you cut somebody off at eleven seconds then you saved about forty-eight. And you might spend the next six months treating the wrong thing. She'll be back. She'll be back four more times with a different pain and each time she'll get to *when my.* I don't know who that's supposed to be saving money for. It's like hanging up on the fire department because they talk too slow.
 
-And it isn't only doctors. It's the kid at the supper table. *Mom you know how Ryan* and somebody says *elbows.* It's the fellow at work who says *I've been kind of* and somebody says *haven't we all.* It's your father on the phone and he never calls and he says *well I just thought I'd* and you say *is everything okay?* and he says *oh sure sure.* And you'll never find out. It'll be years from now and you'll be standing at a sink and you'll think *what did he call about?*
+And it isn't only doctors. It's the kid at the supper table. *Mom you know how Ryan* and somebody says *elbows.* It's the fellow at work who says *I've been kind of* and somebody says *join the club.* It's your father on the phone and he never calls and he says *well I just thought I'd* and you say *is everything okay?* and he says *oh sure sure.* And you'll never find out. It'll be years from now and you'll be standing at a sink and you'll think *what did he call about?*
 
 He had about forty more seconds in him. He'd dialed and everything.
 
 ## At five minutes:
 
-There were seven of them who went past five minutes. It was seven people out of three hundred and thirty-five.
+There were seven of them who went past five minutes. It was seven people out of three hundred and thirty-five. The doctors had been told that they could cut in by then so that they wouldn't fall behind. And do you know what they said about it? They said that in *all seven* of them it was important and that person shouldn't be stopped.
 
 I'd like to say something about those seven because I love them and I think that they're who everybody's afraid of. They're the ones that people see down the hall and duck into the stairwell.
 
@@ -343662,7 +343661,7 @@ And that's too much for one person to do. I'll say it straight out. If you're th
 
 **The American doctors weren't wrong to jump in. They had to ask questions.** Sometimes a question's just the thing. If somebody asks *what happened then?* that isn't cutting in. That's holding the door. You can tell which one it was by whether they keep going.
 
-**I'm a bad listener. I've always been.** I'd bet that nobody's ever listened to *you.* It's hard to hand somebody a thing that you've never held.
+**I'm a bad listener. I've always been.** I'd bet that nobody's ever listened to *you.* It's tough to hand somebody a thing that you've never held.
 
 ## If somebody's about to say it:
 
@@ -343681,7 +343680,7 @@ That was very nice of you. *What about you?*
 ## Sources:
 
 - **Eleven seconds:** [a medical journal's news story](https://www.cmaj.ca/content/190/40/E1214) and [the university's announcement](https://www.springer.com/cn/about-springer/media/research-news/all-english-research-news/wait--just-a-second--is-your-doctor-listening-/15963052). It was 112 visits. The people who didn't get cut off were done even sooner than that and a lot of those had no problem to report.
-- **Fifty-nine and ninety-two:** [the Swiss study](https://pmc.ncbi.nlm.nih.gov/articles/PMC126654). It has the 335 people and the 78 percent and the few who went past five minutes and what the doctors thought.
+- **Fifty-nine and ninety-two:** [the Swiss study](https://pmc.ncbi.nlm.nih.gov/articles/PMC126654). It has the 335 people and the 78 percent and the few who went past five minutes and what the doctors thought about those seven.
 - The father on the phone and the woman who's behind are imagined. What people are scared of is my own reading.
 
 
