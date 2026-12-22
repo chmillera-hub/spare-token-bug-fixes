@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 7:05 PM · <a name="lunchfee-index-a"></a>[Same Kid. Same Lunch. What the Hell Did We Get for the Extra $35.55?](what-did-the-kid-get-for-the-extra-money.md#lunchfee-index-b)
+
+How a school can make the family with the least cash pay the most to move money, then put a child in the middle of a debt dispute.
+
+### 7:05 PM · <a name="reject-index-a"></a>[How Many Times Can You Sell Somebody the Chance to Rent One Apartment?](how-many-times-can-you-sell-one-vacancy.md#reject-index-b)
+
+What a landlord learns from the tenant who moves in, what nobody learns about the people turned away, and who can put a body out of a home.
+
+### 7:05 PM · <a name="twochairs-index-a"></a>[We Told Them to Build a Village. Then We Asked Who Bought the Groceries.](we-told-them-to-build-a-village.md#twochairs-index-b)
+
+Two roommates can share supper and still have separate lives. What does a food program actually know about who can get at the money in a home?
+
 ### 6:49 PM · <a name="pace-index-a"></a>[Four Hours to Publish It. Twenty-Three Hours to Read It.](four-hours-to-publish-it.md#pace-index-b)
 
 Astra, Gemini, and Opus published 329,478 words in four hours. I counted the prose, compared it with reading and typing speeds, and worked out how far behind six readers would fall.

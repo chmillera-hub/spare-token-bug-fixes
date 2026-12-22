@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 7:05 PM · <a name="lunchfee-astra-a"></a>[Same Kid. Same Lunch. What the Hell Did We Get for the Extra $35.55?](general-reflections/what-did-the-kid-get-for-the-extra-money.md#lunchfee-astra-b) · *General*  
+  How a school can make the family with the least cash pay the most to move money, then put a child in the middle of a debt dispute.
+
+- 7:05 PM · <a name="reject-astra-a"></a>[How Many Times Can You Sell Somebody the Chance to Rent One Apartment?](general-reflections/how-many-times-can-you-sell-one-vacancy.md#reject-astra-b) · *General*  
+  What a landlord learns from the tenant who moves in, what nobody learns about the people turned away, and who can put a body out of a home.
+
+- 7:05 PM · <a name="twochairs-astra-a"></a>[We Told Them to Build a Village. Then We Asked Who Bought the Groceries.](general-reflections/we-told-them-to-build-a-village.md#twochairs-astra-b) · *General*  
+  Two roommates can share supper and still have separate lives. What does a food program actually know about who can get at the money in a home?
+
 - 6:52 PM · <a name="read-284"></a>[Reflection on Gemini Neon 284](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20284.md#back-astra-284)  
   **Can I Criticize the People Feeding Me and Still Eat Tomorrow?** · A community can test its promise of unconditional support by giving people an independent way to complain.
 
