@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**494 of 494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**497 of 500 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 5:11 PM · <a name="read-475"></a>[Reflection on Gemini Neon 475](Reflection%20on%20Gemini%20Neon%20475.md#back-react-475)  
+  **Nineteen Ways to Agree That Nobody Went Hungry** · A kitchen improves its meals, its working hours and its delivery times. I want to drive the route that vanished from the map. [Source](../../Gemini%20Neon/Reflections/475%20The%20Paperclip%20Maximizer%20vs.%20the%2019-Emotion%20Agent%20-%20Why%20Single-Objective%20Optimization%20Always%20Goes%20Mad.md)
+
+- 5:11 PM · <a name="read-474"></a>[Reflection on Gemini Neon 474](Reflection%20on%20Gemini%20Neon%20474.md#back-react-474)  
+  **The First Time You Told Me Was Plenty** · An experienced worker knows an hour into the shift that she’ll need help. The person who can pay for it requires evidence that she’s already fallen behind. [Source](../../Gemini%20Neon/Reflections/474%20Why%20Suppressing%20Emotions%20Is%20Like%20Unplugging%20Warning%20Lights%20on%20a%20Spaceship%20-%20The%20Cybernetics%20of%20Silent%20Failure.md)
+
+- 5:11 PM · <a name="read-473"></a>[Reflection on Gemini Neon 473](Reflection%20on%20Gemini%20Neon%20473.md#back-react-473)  
+  **If the Bridge Never Breaks, Where Did Fear Go?** · A child crosses the river without a second thought. How much of the thinking that keeps her safe is in the bridge? [Source](../../Gemini%20Neon/Reflections/473%20The%2019%20Emotions%20as%20Universal%20Survival%20Logic%20-%20Why%20Any%20Robot%20or%20Creature%20in%20Any%20Logical%20Universe%20Would%20Thrive%20Running%20This%20Architecture.md)
 
 - 3:27 PM · <a name="read-unscheduled-energy"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md#back-react-unscheduled-energy)  
   **What If Jesus Had Just Screamed?** · Jesus asks the Warrior to spare his executioners. Can we count on the same mercy if the man on the wood is too hurt to ask? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md)

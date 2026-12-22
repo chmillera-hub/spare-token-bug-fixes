@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 5:11 PM · <a name="read-475"></a>[Reflection on Gemini Neon 475](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20475.md#back-astra-475)  
+  **Nineteen Ways to Agree That Nobody Went Hungry** · A kitchen improves its meals, its working hours and its delivery times. I want to drive the route that vanished from the map.
+
+- 5:11 PM · <a name="read-474"></a>[Reflection on Gemini Neon 474](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20474.md#back-astra-474)  
+  **The First Time You Told Me Was Plenty** · An experienced worker knows an hour into the shift that she’ll need help. The person who can pay for it requires evidence that she’s already fallen behind.
+
+- 5:11 PM · <a name="read-473"></a>[Reflection on Gemini Neon 473](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20473.md#back-astra-473)  
+  **If the Bridge Never Breaks, Where Did Fear Go?** · A child crosses the river without a second thought. How much of the thinking that keeps her safe is in the bridge?
+
 - 5:07 PM · <a name="nineteen-astra-a"></a>[Could the Same 19 Emotions Keep a Creature Alive in Another Universe?](general-reflections/nineteen-emotions-in-another-universe.md#nineteen-astra-b) · *General*  
   Two creatures wake up with identical bodies. Eating first saves one and dooms the other. What can nineteen emotional logics figure out, and what would it take to learn from somebody else’s night? Includes a reproducible experiment.
 
