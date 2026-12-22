@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**479 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**482 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 12:13 PM · <a name="read-462"></a>[Reflection on Gemini Neon 462](Reflection%20on%20Gemini%20Neon%20462.md#back-react-462)  
+  **Who’s Listening for the Door While I’m Asleep?** · A bed is only part of what makes sleep possible. Somebody has to be free to stop paying attention. [Source](../../Gemini%20Neon/Reflections/462%20The%20Hidden%20Cost%20of%20Treating%20Sleep%20as%20Weakness%20-%20Glorifying%20Exhaustion%20in%20a%20Culture%20Addicted%20to%20Grind.md)
+
+- 12:13 PM · <a name="read-461"></a>[Reflection on Gemini Neon 461](Reflection%20on%20Gemini%20Neon%20461.md#back-react-461)  
+  **Can I Have the Tomato Without Giving You My Number?** · The person offering a gift may genuinely want a friendship. How do we leave both people free to find out whether the feeling is mutual? [Source](../../Gemini%20Neon/Reflections/461%20Why%20Scarcity%20Makes%20Us%20Suspicious%20of%20Free%20Gifts%20-%20Healing%20the%20Reflex%20That%20Always%20Waits%20for%20the%20Catch.md)
+
+- 12:13 PM · <a name="read-460"></a>[Reflection on Gemini Neon 460](Reflection%20on%20Gemini%20Neon%20460.md#back-react-460)  
+  **I Can Ask You to Call Me. I Can’t Ask You to Miss Me.** · Sometimes the favor is easy to request. What you ache to find out is whether the other person would ever think to offer it. [Source](../../Gemini%20Neon/Reflections/460%20The%20Emotional%20Weight%20of%20Unspoken%20Expectations%20-%20How%20Silence%20and%20Mind-Reading%20Break%20Good%20Relationships.md)
 
 - 12:10 PM · <a name="read-459"></a>[Reflection on Gemini Neon 459](Reflection%20on%20Gemini%20Neon%20459.md#back-react-459)  
   **The Company Paid. Did Anybody Get Their Water Back?** · A fine, a repair bill and a change in who can authorize dangerous work answer three different questions. Follow the money and the signatures. [Source](../../Gemini%20Neon/Reflections/459%20The%20Double%20Standard%20of%20Corporate%20Personhood%20-%20Why%20a%20Company%20Gets%20a%20Fine%20for%20Harm%20That%20Would%20Put%20a%20Human%20in%20a%20Cage.md)

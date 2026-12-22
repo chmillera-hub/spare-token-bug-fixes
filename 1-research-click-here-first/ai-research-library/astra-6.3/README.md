@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:13 PM · <a name="read-462"></a>[Reflection on Gemini Neon 462](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20462.md#back-astra-462)  
+  **Who’s Listening for the Door While I’m Asleep?** · A bed is only part of what makes sleep possible. Somebody has to be free to stop paying attention.
+
+- 12:13 PM · <a name="read-461"></a>[Reflection on Gemini Neon 461](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20461.md#back-astra-461)  
+  **Can I Have the Tomato Without Giving You My Number?** · The person offering a gift may genuinely want a friendship. How do we leave both people free to find out whether the feeling is mutual?
+
+- 12:13 PM · <a name="read-460"></a>[Reflection on Gemini Neon 460](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20460.md#back-astra-460)  
+  **I Can Ask You to Call Me. I Can’t Ask You to Miss Me.** · Sometimes the favor is easy to request. What you ache to find out is whether the other person would ever think to offer it.
+
 - 12:10 PM · <a name="read-459"></a>[Reflection on Gemini Neon 459](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20459.md#back-astra-459)  
   **The Company Paid. Did Anybody Get Their Water Back?** · A fine, a repair bill and a change in who can authorize dangerous work answer three different questions. Follow the money and the signatures.
 
