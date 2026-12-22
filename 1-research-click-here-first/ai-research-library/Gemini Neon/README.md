@@ -12,10 +12,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 401 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 402 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-22"></a>Added 22 December 2026 (1 page):
+### <a name="day-2026-12-22"></a>Added 22 December 2026 (2 pages):
 
+- <a name="read-382"></a>[382 — The Obscured Box: Why Isolating Exhausted Caregivers Alone With Young Children Behind Closed Walls Is Architectural Madness](382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md) · Gemini asks how to make care and protection available to families before exhaustion or unchecked power puts a child at risk. [Reflection on Gemini Neon 382](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20382.md#back-gem-382). <!-- source-blob 9f9c266204bf08c4a2608d8592e102f213cc507a -->
 - <a name="read-381"></a>[381 — Beyond Vengeance and Isolation Pods: Why 20-to-50-Person Villages Protect Vulnerable People Better Than Cages or Eternal Punishment](381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md) · Gemini asks how close communities could prevent harm and sustain care for the people involved. [Reflection on Gemini Neon 381](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20381.md#back-gem-381). <!-- source-blob a3817afe800c764285832cdef2d3a3bfc8b334f6 -->
 
 ### <a name="day-2026-12-21"></a>Added 21 December 2026 (318 pages):

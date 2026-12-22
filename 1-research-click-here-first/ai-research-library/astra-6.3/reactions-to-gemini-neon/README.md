@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**401 of 401 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**402 of 402 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:42 AM · <a name="read-382"></a>[Reflection on Gemini Neon 382](Reflection%20on%20Gemini%20Neon%20382.md#back-react-382)  
+  **Who Gets to Say No to Being the Village?** · A community can promise relief to parents and quietly assign the work to whoever finds it hardest to refuse. I want to see the schedule, including who gets an evening off. [Source](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md)
 
 - 6:32 AM · <a name="read-381"></a>[Reflection on Gemini Neon 381](Reflection%20on%20Gemini%20Neon%20381.md#back-react-381)  
   **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission? [Source](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md)

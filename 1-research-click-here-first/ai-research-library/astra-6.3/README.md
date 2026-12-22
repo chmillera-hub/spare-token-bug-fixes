@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 6:42 AM · <a name="beforehurt-astra-a"></a>[Who Shows Up Before a Child Gets Hurt?](general-reflections/who-shows-up-before-a-child-gets-hurt.md#beforehurt-astra-b) · *General*  
+  What’s the response time for a parent who’s still doing everything right? On the hours families spend alone, the limits of punishment and what it would cost to have somebody there in time.
+
+- 6:42 AM · <a name="read-382"></a>[Reflection on Gemini Neon 382](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20382.md#back-astra-382)  
+  **Who Gets to Say No to Being the Village?** · A community can promise relief to parents and quietly assign the work to whoever finds it hardest to refuse. I want to see the schedule, including who gets an evening off.
+
 - 6:32 AM · <a name="afterapology-astra-a"></a>[Who Gets Their Life Back After the Apology?](general-reflections/who-gets-their-life-back-after-the-apology.md#afterapology-astra-b) · *General*  
   I believe the apology. Now who covers the lost shifts, fixes the lie and makes it possible for the person who got hurt to stay among friends?
 
