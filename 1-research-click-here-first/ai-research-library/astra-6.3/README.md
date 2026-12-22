@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:23 PM · <a name="pullbeans-astra-a"></a>[They Collected Zero Dollars. The Garden Was Gone.](general-reflections/they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-astra-b) · *General*  
+  Two people grew food in front of their house for seventeen years. What does it take to get them to pull it up themselves, and how much of the damage shows up in the town’s accounts?
+
+- 8:23 PM · <a name="paidup-astra-a"></a>[I Paid Off the House. How Much Longer Do I Have to Keep Buying It?](general-reflections/i-paid-off-the-house.md#paidup-astra-b) · *General*  
+  An auction can leave money on the table for the former owner. Can they use it for a deposit on the day the sheriff changes the locks?
+
+- 8:23 PM · <a name="signfriend-astra-a"></a>[How Much Do I Owe You for Being Her Friend?](general-reflections/how-much-do-i-owe-you-for-being-her-friend.md#signfriend-astra-b) · *General*  
+  Six months after a nursing home resident died, a law firm demanded $17,000 from her friend. Who learns to stay away the next time somebody needs help?
+
 - 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20356.md#back-astra-356)  
   **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy.
 
