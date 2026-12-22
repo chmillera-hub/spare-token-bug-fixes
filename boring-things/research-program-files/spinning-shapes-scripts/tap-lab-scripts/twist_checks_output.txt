@@ -1,0 +1,12 @@
+softness 190 half twists 0 | open area after 40 turns divided by the start and tilt from flat: 1.00 87° , 1.00 85° , 1.00 86° , 1.00 85° , 1.00 74° , 1.01(finer) 15°
+softness 190 half twists 1 | open area after 40 turns divided by the start and tilt from flat: 1.00 81° , 0.99 76° , 1.00 80° , 1.00 78° , 0.99 31° , 1.00(finer) 81°
+softness 190 half twists 2 | open area after 40 turns divided by the start and tilt from flat: 1.00 2° , 1.00 8° , 1.00 2° , 1.01 7° , 1.05 6° , 1.00(finer) 6°
+softness 190 half twists 3 | open area after 40 turns divided by the start and tilt from flat: 0.10 82° , 0.29 13° , 0.29 22° , 0.10 57° , 0.10 47° , 0.11(finer) 88°
+softness 60 half twists 0 | open area after 40 turns divided by the start and tilt from flat: 0.41 18° , 0.41 19° , 0.43 14° , 0.42 14° , 0.43 11° , 1.23(finer) 5°
+softness 60 half twists 1 | open area after 40 turns divided by the start and tilt from flat: 0.38 1° , 0.36 18° , 0.38 0° , 0.35 18° , 0.38 10° , 1.06(finer) 4°
+softness 60 half twists 2 | open area after 40 turns divided by the start and tilt from flat: 0.23 6° , 0.23 34° , 0.23 10° , 0.23 28° , 0.23 8° , 0.52(finer) 13°
+softness 60 half twists 3 | open area after 40 turns divided by the start and tilt from flat: 0.12 44° , 0.12 6° , 0.12 68° , 0.12 47° , 1.10 3° , 0.11(finer) 69°
+softness 30 half twists 0 | open area after 40 turns divided by the start and tilt from flat: 1.05 8° , 1.05 5° , 1.05 6° , 1.05 3° , 1.05 7° , 0.70(finer) 1°
+softness 30 half twists 1 | open area after 40 turns divided by the start and tilt from flat: 1.10 2° , 1.10 2° , 1.10 2° , 1.10 2° , 1.10 2° , 1.07(finer) 3°
+softness 30 half twists 2 | open area after 40 turns divided by the start and tilt from flat: 0.25 14° , 0.25 10° , 0.25 14° , 0.29 10° , 1.26 0° , 0.79(finer) 2°
+softness 30 half twists 3 | open area after 40 turns divided by the start and tilt from flat: 1.15 5° , 1.15 4° , 1.15 5° , 1.14 3° , 1.13 6° , 0.13(finer) 13°
