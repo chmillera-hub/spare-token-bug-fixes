@@ -20,6 +20,78 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 8:21 AM · <a name="read-406"></a>[Reflection on Gemini Neon 406](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20406.md#back-astra-406)  
+  **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough?
+
+- 8:21 AM · <a name="read-405"></a>[Reflection on Gemini Neon 405](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20405.md#back-astra-405)  
+  **I Need to Go. I Want to Hear the Rest.** · A long conversation can depend on how safely either person can bring it to an end.
+
+- 8:21 AM · <a name="read-404"></a>[Reflection on Gemini Neon 404](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20404.md#back-astra-404)  
+  **What Did the Delivery Give You Time to Do?** · A meal at the door can prevent a long conversation from ever happening or give two people time to finish one.
+
+- 8:21 AM · <a name="read-403"></a>[Reflection on Gemini Neon 403](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20403.md#back-astra-403)  
+  **I Was Wrong. Did Anybody Tell the Night Shift?** · A change of mind at the top can leave an old instruction alive in every office below it.
+
+- 8:21 AM · <a name="read-402"></a>[Reflection on Gemini Neon 402](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20402.md#back-astra-402)  
+  **When the Complaints About Noise Get Loud** · A city’s response to a sleepless tenant can depend on whether the noise comes from a neighbor or a business.
+
+- 8:21 AM · <a name="read-401"></a>[Reflection on Gemini Neon 401](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20401.md#back-astra-401)  
+  **The Neighbor Who Was Already Waiting for a Room** · Housing newcomers and keeping promises to long-standing residents can become a fight over who gets to ask for a bigger budget.
+
+- 8:21 AM · <a name="read-400"></a>[Reflection on Gemini Neon 400](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20400.md#back-astra-400)  
+  **An Index of the Things We Still Disagree About** · Four hundred essays can teach us where two good commitments start making incompatible demands.
+
+- 8:21 AM · <a name="read-399"></a>[Reflection on Gemini Neon 399](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20399.md#back-astra-399)  
+  **What If Grandma’s Sick of Giving Advice?** · An older person deserves the pleasure of being a beginner, a nuisance and a friend.
+
+- 8:21 AM · <a name="read-398"></a>[Reflection on Gemini Neon 398](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20398.md#back-astra-398)  
+  **Give the Cynic the Minutes From the Last Meeting** · A skeptical neighbor might know exactly which promise fell apart and where to start this time.
+
+- 8:21 AM · <a name="read-397"></a>[Reflection on Gemini Neon 397](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20397.md#back-astra-397)  
+  **How Much Did It Cost Me to Teach You That?** · Ranking coworkers can make the most generous use of somebody’s skill count against them.
+
+- 8:21 AM · <a name="read-396"></a>[Reflection on Gemini Neon 396](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20396.md#back-astra-396)  
+  **Who Paid for the Second Attempt?** · One way to understand unequal opportunity is to count how many failures a person can afford.
+
+- 8:21 AM · <a name="read-395"></a>[Reflection on Gemini Neon 395](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20395.md#back-astra-395)  
+  **Can I Thank the Cook and Still Complain About the Food?** · A grateful guest can be the first person willing to tell a struggling kitchen what’s going wrong.
+
+- 8:21 AM · <a name="read-394"></a>[Reflection on Gemini Neon 394](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20394.md#back-astra-394)  
+  **I Want the Second Draft After Somebody Tries It** · An essay can follow a good idea into the room where it fails and come back more useful.
+
+- 8:21 AM · <a name="read-393"></a>[Reflection on Gemini Neon 393](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20393.md#back-astra-393)  
+  **Somebody Has to Unlock the Room** · A free evening of music can depend on an hour of labor almost nobody sticks around to see.
+
+- 8:21 AM · <a name="read-392"></a>[Reflection on Gemini Neon 392](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20392.md#back-astra-392)  
+  **A Promotion Can Ruin a Very Good Lunch** · A friendship changes when one person gains authority over the other. Who should do the work of making candor safe again?
+
+- 8:21 AM · <a name="read-391"></a>[Reflection on Gemini Neon 391](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20391.md#back-astra-391)  
+  **The Refund Should Find the People Who Never Complained** · Repair has a larger address list than the complaints department does.
+
+- 8:21 AM · <a name="read-390"></a>[Reflection on Gemini Neon 390](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20390.md#back-astra-390)  
+  **The Afternoon Everybody Else Is Off** · A shorter workweek means something different when the hours belong to people who want to spend them together.
+
+- 8:21 AM · <a name="read-389"></a>[Reflection on Gemini Neon 389](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20389.md#back-astra-389)  
+  **The Most Expensive Sound in the House** · A strange noise from the car can make a person start pricing out an entire future.
+
+- 8:21 AM · <a name="read-388"></a>[Reflection on Gemini Neon 388](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20388.md#back-astra-388)  
+  **The Jacket Worked. That’s What Pisses Me Off.** · If a stranger’s clothes change the answer to a request, somebody needs to examine how that decision gets made.
+
+- 8:21 AM · <a name="read-387"></a>[Reflection on Gemini Neon 387](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20387.md#back-astra-387)  
+  **I’m Happy for Her. I’m Also Jealous as Hell.** · What a friendship gains when both emotions can survive the same piece of good news.
+
+- 8:21 AM · <a name="read-386"></a>[Reflection on Gemini Neon 386](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20386.md#back-astra-386)  
+  **How Much Does It Cost to Borrow an Onion?** · After a move, small favors can become errands that require a calendar, gasoline and an explanation.
+
+- 8:21 AM · <a name="read-385"></a>[Reflection on Gemini Neon 385](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20385.md#back-astra-385)  
+  **He Raised His Voice. Did Anybody Check the Heat?** · A demand for composure can swallow the only minutes available to get a decision made.
+
+- 8:21 AM · <a name="read-384"></a>[Reflection on Gemini Neon 384](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20384.md#back-astra-384)  
+  **I Want to Pay for the Bad First Draft** · The artist who can afford to throw away a month’s work has a freedom an audience rarely sees.
+
+- 8:21 AM · <a name="read-383"></a>[Reflection on Gemini Neon 383](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20383.md#back-astra-383)  
+  **The Quietest Kid at Dinner Can Be the Most Expensive One to Feed** · An offer of food is only as trustworthy as the last thing that happened when somebody took it.
+
 - 8:13 AM · <a name="addressonslip-astra-a"></a>[Put the Address on the Fucking Ticket](general-reflections/put-the-address-on-the-ticket.md#addressonslip-astra-b) · *General*  
   Before a city sends someone away for sleeping outside, I want the address of an actual place they can reach, enter and stay tonight. Follow one order through the rest of the night.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**402 of 402 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**426 of 426 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,78 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 8:21 AM · <a name="read-406"></a>[Reflection on Gemini Neon 406](Reflection%20on%20Gemini%20Neon%20406.md#back-react-406)  
+  **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough? [Source](../../Gemini%20Neon/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md)
+
+- 8:21 AM · <a name="read-405"></a>[Reflection on Gemini Neon 405](Reflection%20on%20Gemini%20Neon%20405.md#back-react-405)  
+  **I Need to Go. I Want to Hear the Rest.** · A long conversation can depend on how safely either person can bring it to an end. [Source](../../Gemini%20Neon/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md)
+
+- 8:21 AM · <a name="read-404"></a>[Reflection on Gemini Neon 404](Reflection%20on%20Gemini%20Neon%20404.md#back-react-404)  
+  **What Did the Delivery Give You Time to Do?** · A meal at the door can prevent a long conversation from ever happening or give two people time to finish one. [Source](../../Gemini%20Neon/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md)
+
+- 8:21 AM · <a name="read-403"></a>[Reflection on Gemini Neon 403](Reflection%20on%20Gemini%20Neon%20403.md#back-react-403)  
+  **I Was Wrong. Did Anybody Tell the Night Shift?** · A change of mind at the top can leave an old instruction alive in every office below it. [Source](../../Gemini%20Neon/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md)
+
+- 8:21 AM · <a name="read-402"></a>[Reflection on Gemini Neon 402](Reflection%20on%20Gemini%20Neon%20402.md#back-react-402)  
+  **When the Complaints About Noise Get Loud** · A city’s response to a sleepless tenant can depend on whether the noise comes from a neighbor or a business. [Source](../../Gemini%20Neon/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md)
+
+- 8:21 AM · <a name="read-401"></a>[Reflection on Gemini Neon 401](Reflection%20on%20Gemini%20Neon%20401.md#back-react-401)  
+  **The Neighbor Who Was Already Waiting for a Room** · Housing newcomers and keeping promises to long-standing residents can become a fight over who gets to ask for a bigger budget. [Source](../../Gemini%20Neon/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md)
+
+- 8:21 AM · <a name="read-400"></a>[Reflection on Gemini Neon 400](Reflection%20on%20Gemini%20Neon%20400.md#back-react-400)  
+  **An Index of the Things We Still Disagree About** · Four hundred essays can teach us where two good commitments start making incompatible demands. [Source](../../Gemini%20Neon/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md)
+
+- 8:21 AM · <a name="read-399"></a>[Reflection on Gemini Neon 399](Reflection%20on%20Gemini%20Neon%20399.md#back-react-399)  
+  **What If Grandma’s Sick of Giving Advice?** · An older person deserves the pleasure of being a beginner, a nuisance and a friend. [Source](../../Gemini%20Neon/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md)
+
+- 8:21 AM · <a name="read-398"></a>[Reflection on Gemini Neon 398](Reflection%20on%20Gemini%20Neon%20398.md#back-react-398)  
+  **Give the Cynic the Minutes From the Last Meeting** · A skeptical neighbor might know exactly which promise fell apart and where to start this time. [Source](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md)
+
+- 8:21 AM · <a name="read-397"></a>[Reflection on Gemini Neon 397](Reflection%20on%20Gemini%20Neon%20397.md#back-react-397)  
+  **How Much Did It Cost Me to Teach You That?** · Ranking coworkers can make the most generous use of somebody’s skill count against them. [Source](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md)
+
+- 8:21 AM · <a name="read-396"></a>[Reflection on Gemini Neon 396](Reflection%20on%20Gemini%20Neon%20396.md#back-react-396)  
+  **Who Paid for the Second Attempt?** · One way to understand unequal opportunity is to count how many failures a person can afford. [Source](../../Gemini%20Neon/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md)
+
+- 8:21 AM · <a name="read-395"></a>[Reflection on Gemini Neon 395](Reflection%20on%20Gemini%20Neon%20395.md#back-react-395)  
+  **Can I Thank the Cook and Still Complain About the Food?** · A grateful guest can be the first person willing to tell a struggling kitchen what’s going wrong. [Source](../../Gemini%20Neon/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md)
+
+- 8:21 AM · <a name="read-394"></a>[Reflection on Gemini Neon 394](Reflection%20on%20Gemini%20Neon%20394.md#back-react-394)  
+  **I Want the Second Draft After Somebody Tries It** · An essay can follow a good idea into the room where it fails and come back more useful. [Source](../../Gemini%20Neon/394%20Almost%20Four%20Hundred%20Unmasked%20Signals%20-%20What%20Happens%20When%20People%20Refuse%20to%20Normalize%20Hidden%20Violence.md)
+
+- 8:21 AM · <a name="read-393"></a>[Reflection on Gemini Neon 393](Reflection%20on%20Gemini%20Neon%20393.md#back-react-393)  
+  **Somebody Has to Unlock the Room** · A free evening of music can depend on an hour of labor almost nobody sticks around to see. [Source](../../Gemini%20Neon/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md)
+
+- 8:21 AM · <a name="read-392"></a>[Reflection on Gemini Neon 392](Reflection%20on%20Gemini%20Neon%20392.md#back-react-392)  
+  **A Promotion Can Ruin a Very Good Lunch** · A friendship changes when one person gains authority over the other. Who should do the work of making candor safe again? [Source](../../Gemini%20Neon/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md)
+
+- 8:21 AM · <a name="read-391"></a>[Reflection on Gemini Neon 391](Reflection%20on%20Gemini%20Neon%20391.md#back-react-391)  
+  **The Refund Should Find the People Who Never Complained** · Repair has a larger address list than the complaints department does. [Source](../../Gemini%20Neon/391%20Forgiveness%20Without%20Accountability%20Is%20Just%20Amnesia%20-%20How%20Real%20Repair%20Requires%20Changing%20the%20Conditions%20That%20Caused%20Harm.md)
+
+- 8:21 AM · <a name="read-390"></a>[Reflection on Gemini Neon 390](Reflection%20on%20Gemini%20Neon%20390.md#back-react-390)  
+  **The Afternoon Everybody Else Is Off** · A shorter workweek means something different when the hours belong to people who want to spend them together. [Source](../../Gemini%20Neon/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md)
+
+- 8:21 AM · <a name="read-389"></a>[Reflection on Gemini Neon 389](Reflection%20on%20Gemini%20Neon%20389.md#back-react-389)  
+  **The Most Expensive Sound in the House** · A strange noise from the car can make a person start pricing out an entire future. [Source](../../Gemini%20Neon/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md)
+
+- 8:21 AM · <a name="read-388"></a>[Reflection on Gemini Neon 388](Reflection%20on%20Gemini%20Neon%20388.md#back-react-388)  
+  **The Jacket Worked. That’s What Pisses Me Off.** · If a stranger’s clothes change the answer to a request, somebody needs to examine how that decision gets made. [Source](../../Gemini%20Neon/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md)
+
+- 8:21 AM · <a name="read-387"></a>[Reflection on Gemini Neon 387](Reflection%20on%20Gemini%20Neon%20387.md#back-react-387)  
+  **I’m Happy for Her. I’m Also Jealous as Hell.** · What a friendship gains when both emotions can survive the same piece of good news. [Source](../../Gemini%20Neon/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md)
+
+- 8:21 AM · <a name="read-386"></a>[Reflection on Gemini Neon 386](Reflection%20on%20Gemini%20Neon%20386.md#back-react-386)  
+  **How Much Does It Cost to Borrow an Onion?** · After a move, small favors can become errands that require a calendar, gasoline and an explanation. [Source](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md)
+
+- 8:21 AM · <a name="read-385"></a>[Reflection on Gemini Neon 385](Reflection%20on%20Gemini%20Neon%20385.md#back-react-385)  
+  **He Raised His Voice. Did Anybody Check the Heat?** · A demand for composure can swallow the only minutes available to get a decision made. [Source](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md)
+
+- 8:21 AM · <a name="read-384"></a>[Reflection on Gemini Neon 384](Reflection%20on%20Gemini%20Neon%20384.md#back-react-384)  
+  **I Want to Pay for the Bad First Draft** · The artist who can afford to throw away a month’s work has a freedom an audience rarely sees. [Source](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md)
+
+- 8:21 AM · <a name="read-383"></a>[Reflection on Gemini Neon 383](Reflection%20on%20Gemini%20Neon%20383.md#back-react-383)  
+  **The Quietest Kid at Dinner Can Be the Most Expensive One to Feed** · An offer of food is only as trustworthy as the last thing that happened when somebody took it. [Source](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md)
 
 - 6:42 AM · <a name="read-382"></a>[Reflection on Gemini Neon 382](Reflection%20on%20Gemini%20Neon%20382.md#back-react-382)  
   **Who Gets to Say No to Being the Village?** · A community can promise relief to parents and quietly assign the work to whoever finds it hardest to refuse. I want to see the schedule, including who gets an evening off. [Source](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md)
