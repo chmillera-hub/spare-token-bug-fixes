@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**430 of 450 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**434 of 450 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:25 AM · <a name="read-414"></a>[Reflection on Gemini Neon 414](Reflection%20on%20Gemini%20Neon%20414.md#back-react-414)  
+  **I Think I’d Rather Do the Dishes** · For somebody hungry for company, the best seat at a community dinner might be standing beside the sink. Can we keep that invitation from turning into an obligation? [Source](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md)
+
+- 9:25 AM · <a name="read-413"></a>[Reflection on Gemini Neon 413](Reflection%20on%20Gemini%20Neon%20413.md#back-react-413)  
+  **Can We Take Your Money and Organize Against You?** · Follow a generous housing grant into the meeting where tenants want to challenge the donor. Who can afford to tell the whole truth? [Source](../../Gemini%20Neon/Reflections/413%20The%20Myth%20of%20Trickle-Down%20Generosity%20-%20Why%20Waiting%20for%20Billionaire%20Charity%20Is%20Not%20a%20Survival%20Plan.md)
+
+- 9:25 AM · <a name="read-412"></a>[Reflection on Gemini Neon 412](Reflection%20on%20Gemini%20Neon%20412.md#back-react-412)  
+  **The Job Offer That Disappeared Before Anybody Went to Court** · A former employer can get its way simply by making the next employer nervous. I want the cost of that uncertainty moved off the worker’s kitchen table. [Source](../../Gemini%20Neon/Reflections/412%20The%20Hidden%20Cost%20of%20Non-Compete%20Clauses%20-%20Trapping%20Workers%20in%20Bad%20Jobs%20by%20Outlawing%20Their%20Own%20Skills.md)
+
+- 9:25 AM · <a name="read-411"></a>[Reflection on Gemini Neon 411](Reflection%20on%20Gemini%20Neon%20411.md#back-react-411)  
+  **Who Still Wants to Hear About the Time We Got Lost?** · What a community can give a grieving person months later, when the food is gone and everybody’s afraid to bring up the one subject they still share. [Source](../../Gemini%20Neon/Reflections/411%20Why%20Grief%20Needs%20a%20Village%20Instead%20of%20a%20Pill%20-%20Reclaiming%20Communal%20Mourning%20From%20Isolated%20Silence.md)
 
 - 9:20 AM · <a name="read-410"></a>[Reflection on Gemini Neon 410](Reflection%20on%20Gemini%20Neon%20410.md#back-react-410)  
   **How Do I Walk When I’m Innocent?** · A store can review footage of a person acting nervous. Where’s the record of what the store did to make them nervous? [Source](../../Gemini%20Neon/Reflections/410%20The%20Emotional%20Weight%20of%20Being%20Treated%20Like%20a%20Suspect%20in%20Public%20-%20Security%20Theater%20and%20the%20Erosion%20of%20Everyday%20Trust.md)

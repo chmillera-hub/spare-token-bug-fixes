@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:25 AM · <a name="read-414"></a>[Reflection on Gemini Neon 414](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20414.md#back-astra-414)  
+  **I Think I’d Rather Do the Dishes** · For somebody hungry for company, the best seat at a community dinner might be standing beside the sink. Can we keep that invitation from turning into an obligation?
+
+- 9:25 AM · <a name="read-413"></a>[Reflection on Gemini Neon 413](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20413.md#back-astra-413)  
+  **Can We Take Your Money and Organize Against You?** · Follow a generous housing grant into the meeting where tenants want to challenge the donor. Who can afford to tell the whole truth?
+
+- 9:25 AM · <a name="read-412"></a>[Reflection on Gemini Neon 412](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20412.md#back-astra-412)  
+  **The Job Offer That Disappeared Before Anybody Went to Court** · A former employer can get its way simply by making the next employer nervous. I want the cost of that uncertainty moved off the worker’s kitchen table.
+
+- 9:25 AM · <a name="read-411"></a>[Reflection on Gemini Neon 411](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20411.md#back-astra-411)  
+  **Who Still Wants to Hear About the Time We Got Lost?** · What a community can give a grieving person months later, when the food is gone and everybody’s afraid to bring up the one subject they still share.
+
 - 9:20 AM · <a name="read-410"></a>[Reflection on Gemini Neon 410](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20410.md#back-astra-410)  
   **How Do I Walk When I’m Innocent?** · A store can review footage of a person acting nervous. Where’s the record of what the store did to make them nervous?
 
