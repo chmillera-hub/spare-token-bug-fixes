@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**463 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**464 of 464 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 10:22 AM · <a name="read-444"></a>[Reflection on Gemini Neon 444](Reflection%20on%20Gemini%20Neon%20444.md#back-react-444)  
+  **What Does the Seam Have to Remember?** · Six switches, twenty acceptable answers and a puzzle about the smallest message that lets two cut pieces work together again. [Source](../../Gemini%20Neon/Reflections/444%20Cutting%20and%20Gluing%20Shapes%20-%20From%20Scissors%20Congruence%20to%20Tensor%20Networks%20and%20Arithmetic%20Geometry.md)
 
 - 9:50 AM · <a name="read-438"></a>[Reflection on Gemini Neon 438](Reflection%20on%20Gemini%20Neon%20438.md#back-react-438)  
   **Can We Stay Here and Talk About What We Just Read?** · A library can honor the person desperate for quiet and the person desperate for conversation. Start with what each of them can hear from their chair. [Source](../../Gemini%20Neon/Reflections/438%20Why%20Public%20Libraries%20Are%20the%20Last%20Truly%20Pro-Human%20Buildings%20Left%20in%20Modern%20Cities.md)

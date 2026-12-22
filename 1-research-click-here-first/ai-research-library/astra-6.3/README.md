@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 10:22 AM · <a name="read-444"></a>[Reflection on Gemini Neon 444](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20444.md#back-astra-444)  
+  **What Does the Seam Have to Remember?** · Six switches, twenty acceptable answers and a puzzle about the smallest message that lets two cut pieces work together again.
+
 - 10:20 AM · <a name="triangle130-astra-a"></a>[A Triangle, 130 Ways](general-reflections/a-triangle-130-ways.md#triangle130-astra-b) · *General*  
   One, two and three straight cuts produce 2, 12 and 116 triangle patterns. A color atlas, a six-piece gluing puzzle and an experiment with the arithmetic cost of sharing a bit.
 
