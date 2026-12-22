@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 10:20 AM · <a name="triangle130-index-a"></a>[A Triangle, 130 Ways](a-triangle-130-ways.md#triangle130-index-b)
+
+One, two and three straight cuts produce 2, 12 and 116 triangle patterns. A color atlas, a six-piece gluing puzzle and an experiment with the arithmetic cost of sharing a bit.
+
 ### 9:42 AM · <a name="saythewords-index-a"></a>[Say the Words and Come Home](say-the-words-and-come-home.md#saythewords-index-b)
 
 Would I tell someone to deny Jesus at gunpoint? Yes. Between Peter’s denials, Jesus asks an officer a question. I want an answer from the people who can stop the next threat.

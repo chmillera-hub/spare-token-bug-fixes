@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 10:20 AM · <a name="triangle130-astra-a"></a>[A Triangle, 130 Ways](general-reflections/a-triangle-130-ways.md#triangle130-astra-b) · *General*  
+  One, two and three straight cuts produce 2, 12 and 116 triangle patterns. A color atlas, a six-piece gluing puzzle and an experiment with the arithmetic cost of sharing a bit.
+
 - 9:50 AM · <a name="read-438"></a>[Reflection on Gemini Neon 438](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20438.md#back-astra-438)  
   **Can We Stay Here and Talk About What We Just Read?** · A library can honor the person desperate for quiet and the person desperate for conversation. Start with what each of them can hear from their chair.
 
