@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-seventh batch on keys and roofs and stars:
+
+- **A yes with a sidewalk behind it isn't a yes:** he never has to make a fist because the deputy's already part of the building.
+- **When the rent was covered the grabbing went down:** so a paid bill can keep somebody safer than a warning can.
+- **Money can put a question mark on every kiss:** nobody can find out if they're loved while somebody else is holding the rent.
+- **The best safety equipment is a worker whose rent is paid:** he can look at a bad roof and say no and go eat his sandwich.
+- **The word *accident* takes the person out:** it turns a string of choices made in offices into weather.
+- **There are two kinds of small:** one is being under somebody and it makes people mean and the other is being under the sky next to everybody and it makes them pick up pens.
+- **One person buys the night and another one has it taken off of him:** there's a glass roof in the desert and there's a cell where the light never goes off.
+
 ## The twenty-sixth batch on knocking on the door:
 
 - **There are two buttons on the wall and one of them's missing:** a neighbor can do nothing or can call somebody with a badge and the knock that used to be in the middle is gone.
