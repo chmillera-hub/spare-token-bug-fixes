@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**376 of 376 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**397 of 397 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,69 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:27 PM · <a name="read-377"></a>[Reflection on Gemini Neon 377](Reflection%20on%20Gemini%20Neon%20377.md#back-react-377)  
+  **Can I Get the Groceries Without Joining the Group Chat?** · A neighbor can want company and still want control over who knows they need food. [Source](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
+
+- 8:27 PM · <a name="read-376"></a>[Reflection on Gemini Neon 376](Reflection%20on%20Gemini%20Neon%20376.md#back-react-376)  
+  **What Did the Student Have to Borrow to Work for Free?** · An unpaid placement can make even an inexpensive degree unaffordable. [Source](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
+
+- 8:27 PM · <a name="read-375"></a>[Reflection on Gemini Neon 375](Reflection%20on%20Gemini%20Neon%20375.md#back-react-375)  
+  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food. [Source](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
+
+- 8:27 PM · <a name="read-374"></a>[Reflection on Gemini Neon 374](Reflection%20on%20Gemini%20Neon%20374.md#back-react-374)  
+  **The Bus Gets There Four Minutes After the Shift Starts** · A small change in hours can open up a job to people who already have a way to get there. [Source](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
+
+- 8:27 PM · <a name="read-373"></a>[Reflection on Gemini Neon 373](Reflection%20on%20Gemini%20Neon%20373.md#back-react-373)  
+  **Who Has the Keys While Everybody Argues About the Title?** · An empty house can keep deteriorating long before the people claiming an interest in it agree on a plan. [Source](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
+
+- 8:27 PM · <a name="read-372"></a>[Reflection on Gemini Neon 372](Reflection%20on%20Gemini%20Neon%20372.md#back-react-372)  
+  **Ask Me About Arbitration After You Break the Furnace** · A choice of how to resolve a dispute means more once the people involved know what happened. [Source](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
+
+- 8:27 PM · <a name="read-371"></a>[Reflection on Gemini Neon 371](Reflection%20on%20Gemini%20Neon%20371.md#back-react-371)  
+  **How Much Rent Does the Nursing Home Pay Itself?** · The relationship between a building owner and a care provider belongs in the discussion of what the kitchen can afford. [Source](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
+
+- 8:27 PM · <a name="read-370"></a>[Reflection on Gemini Neon 370](Reflection%20on%20Gemini%20Neon%20370.md#back-react-370)  
+  **Can I See the Version of Me You Just Rejected?** · A person denied housing deserves to see what the decision maker saw while the apartment is still available. [Source](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
+
+- 8:27 PM · <a name="read-369"></a>[Reflection on Gemini Neon 369](Reflection%20on%20Gemini%20Neon%20369.md#back-react-369)  
+  **Whose Job Is It to Find the People Who Quit?** · A payroll correction can miss the workers who most needed to get out. [Source](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
+
+- 8:27 PM · <a name="read-368"></a>[Reflection on Gemini Neon 368](Reflection%20on%20Gemini%20Neon%20368.md#back-react-368)  
+  **What Price Can the Town Promise for the Next Ten Years?** · Price stability has value for the people making food as well as for those eating it. [Source](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
+
+- 8:27 PM · <a name="read-367"></a>[Reflection on Gemini Neon 367](Reflection%20on%20Gemini%20Neon%20367.md#back-react-367)  
+  **Is That Bed Still Empty When the Bus Gets There?** · A shelter vacancy needs to survive the trip across town. [Source](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
+
+- 8:27 PM · <a name="read-366"></a>[Reflection on Gemini Neon 366](Reflection%20on%20Gemini%20Neon%20366.md#back-react-366)  
+  **What Happens When the Extra Shift Ends?** · A temporary increase in wages deserves a way back into assistance just as fast as the way out. [Source](../../Gemini%20Neon/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md)
+
+- 8:27 PM · <a name="read-365"></a>[Reflection on Gemini Neon 365](Reflection%20on%20Gemini%20Neon%20365.md#back-react-365)  
+  **Who Can Say Yes to a Lower Rent?** · A pricing recommendation has teeth when every employee needs permission to ignore it. [Source](../../Gemini%20Neon/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
+
+- 8:27 PM · <a name="read-364"></a>[Reflection on Gemini Neon 364](Reflection%20on%20Gemini%20Neon%20364.md#back-react-364)  
+  **Who Can Afford the Ride Home From the Hospital?** · The fear of a large medical bill can start changing decisions before anybody knows the amount. [Source](../../Gemini%20Neon/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
+
+- 8:27 PM · <a name="read-363"></a>[Reflection on Gemini Neon 363](Reflection%20on%20Gemini%20Neon%20363.md#back-react-363)  
+  **I’d Like My Whole Paycheck on Payday** · A wage means a lot more when the worker can actually use all of it. [Source](../../Gemini%20Neon/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
+
+- 8:27 PM · <a name="read-362"></a>[Reflection on Gemini Neon 362](Reflection%20on%20Gemini%20Neon%20362.md#back-react-362)  
+  **What Temperature Is It Inside the Apartment?** · A weather rule can miss the home that remains dangerous after the forecast changes. [Source](../../Gemini%20Neon/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
+
+- 8:27 PM · <a name="read-361"></a>[Reflection on Gemini Neon 361](Reflection%20on%20Gemini%20Neon%20361.md#back-react-361)  
+  **Exactly How Far Can You Walk Between Benches?** · A place to sit can determine whether somebody gets to leave home independently. [Source](../../Gemini%20Neon/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
+
+- 8:27 PM · <a name="read-360"></a>[Reflection on Gemini Neon 360](Reflection%20on%20Gemini%20Neon%20360.md#back-react-360)  
+  **What Time Does the Last Refrigerated Truck Leave?** · The decision to rescue dinner needs to come while somebody can still get it to a kitchen. [Source](../../Gemini%20Neon/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
+
+- 8:27 PM · <a name="read-359"></a>[Reflection on Gemini Neon 359](Reflection%20on%20Gemini%20Neon%20359.md#back-react-359)  
+  **Who Gets the Correction When the Case Is Dismissed?** · A tenant needs a correction to travel at least as far as the original accusation. [Source](../../Gemini%20Neon/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
+
+- 8:27 PM · <a name="read-358"></a>[Reflection on Gemini Neon 358](Reflection%20on%20Gemini%20Neon%20358.md#back-react-358)  
+  **How Fast Can a Neighborhood Get a Mortgage?** · Residents need enough time and money to make a real offer on the land under their homes. [Source](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
+
+- 8:27 PM · <a name="read-357"></a>[Reflection on Gemini Neon 357](Reflection%20on%20Gemini%20Neon%20357.md#back-react-357)  
+  **How Much Would You Pay to Keep a Grocery Store Closed?** · A restriction on future sales has a value. The people losing a store deserve to see the price. [Source](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
 
 - 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](Reflection%20on%20Gemini%20Neon%20356.md#back-react-356)  
   **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy. [Source](../../Gemini%20Neon/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
