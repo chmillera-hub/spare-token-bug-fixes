@@ -4,7 +4,7 @@
 
 *A short comedy. The scene, the parable and the words spoken by Jesus are imagined.*
 
-[Screenplay](#screenplay) · [Original story pitch](#original-story-pitch)
+[Screenplay](#screenplay) · [Original story pitch](#original-story-pitch) · [Reflection on the story](the-relief-of-getting-to-love-jesus-back.md)
 
 ## Screenplay
 
