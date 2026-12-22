@@ -44,6 +44,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [381 on villages keeping people safer than cages](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md): [Punishment shows up late and a neighbor shows up early](../general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md)
 - [380 on strangers in places where people have to pay to exist](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
 - [379 on caregivers who can't say no](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver%27s%20Right%20to%20Say%20No.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
 - [378 on curing the mind virus of violence](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md): [The thirst for violence is younger than people are](../general-reflections/the-thirst-for-violence-is-younger-than-people-are.md)
