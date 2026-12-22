@@ -1,0 +1,12 @@
+triangle with 1 cuts: 2 codes listed by the rules and 2 drawn with real straight lines
+triangle with 2 cuts: 8 codes listed by the rules and 8 drawn with real straight lines
+triangle with 3 cuts: 36 codes listed by the rules and 36 drawn with real straight lines
+triangle with 4 cuts: 144 codes listed by the rules and 144 drawn with real straight lines
+square with 1 cuts: 4 codes listed by the rules and 4 drawn with real straight lines
+square with 2 cuts: 17 codes listed by the rules and 17 drawn with real straight lines
+square with 3 cuts: 66 codes listed by the rules and 66 drawn with real straight lines
+square with 4 cuts: 263 codes listed by the rules and 263 drawn with real straight lines
+circle with 1 cuts: 1 codes listed by the rules and 1 drawn with real straight lines
+circle with 2 cuts: 3 codes listed by the rules and 3 drawn with real straight lines
+circle with 3 cuts: 14 codes listed by the rules and 14 drawn with real straight lines
+circle with 4 cuts: 66 codes listed by the rules and 66 drawn with real straight lines

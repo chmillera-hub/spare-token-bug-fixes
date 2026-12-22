@@ -14,6 +14,8 @@ The guess was close to exact because a triangle has 2 different ways to take one
 
 The circle grows slowest because a circle has no corners and no separate sides so moving a cut around the rim changes nothing. The square grows fastest because a square has more corners and more sides where a cut can begin or end.
 
+A simpler count that groups results by the number of sides of each piece is on the page [unique-codes.md](unique-codes.md) in this folder and gives 2 then 8 then 36 then 144 codes for the triangle.
+
 ## The picture of every triangle
 
 Each color shows how many sides a piece has so yellow is 3 sides and blue is 4 sides and orange is 5 sides and purple is 6 sides.

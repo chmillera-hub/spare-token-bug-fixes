@@ -72,6 +72,7 @@ def drawn_count(k, rounds=8):         # each round uses five fresh random spots 
                     c = tuple(sorted((a, b, tuple(sorted((p, float(q)))))))
                     if len(set(c)) == 3: add(c)
         history.append(sum(map(len, found.values())))
+    drawn_count.examples = [c for v in found.values() for _, c in v]
     return history, total
 if __name__ == "__main__":
     for k in (1, 2, 3):
