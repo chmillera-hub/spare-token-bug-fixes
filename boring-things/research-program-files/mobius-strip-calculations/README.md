@@ -16,3 +16,7 @@ These twelve small Python programs produced the computer checks mentioned in the
 - two_three_strips.py checks the numbers on the page powers-finding.md such as the sixth powers and the loops left after cutting a Mobius strip into equal lengthwise strips and the edge pieces of twisted bands and the loops formed by curves on a donut that wind a power of 2 times one way and a power of 3 times the other.
 
 The folder named shadow-test holds the programs behind the page named shadow-finding.md which counted the different shadows of a Mobius strip and six other shapes and traced the light that passes through the middle of a Mobius strip. The page named README.md inside the shadow-test folder says what each program does.
+
+The program twist_notes_checks.py checks the page named stirring-finding.md such as the edges of twisted bands read as braids and the stirring of curves on a donut shape and one lap of sliding on a Mobius strip and a plain ring and twist_notes_checks_output.txt holds the printed results.
+
+The folder named catalyst-scripts holds the programs behind the page named catalyst-finding.md which fired bendy flat strips at a Mobius strip and at a plain ring and counted the new loops.

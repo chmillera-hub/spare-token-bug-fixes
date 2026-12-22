@@ -1,0 +1,6 @@
+after 1 lap the front end sits 0.20 from the back end with the Mobius strip in between; facing directions agree: -1.00 
+
+the original                                                   half twists 1.00 | sides one (a Mobius strip) | linked through the original NaN
+1 lap then around the first edge                               half twists 1.00 | sides one (a Mobius strip) | linked through the original 1.00
+1 lap then around the other edge                               half twists 1.00 | sides one (a Mobius strip) | linked through the original -0.00
+2 laps then straight onto its own tail                         half twists 4.00 | sides two | linked through the original 1.00

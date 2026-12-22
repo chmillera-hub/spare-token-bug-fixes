@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bendy strip lab</title>
+<meta name="claude:search" content="A 3D physics lab where a bendy flat strip flies in a straight line and hits a Mobius strip and skids along the curve. A person picks the spot and the angle and the suction and watches the strip bounce away or curl or pinch off into a new Mobius strip. Two strips can also meet and join into a longer strip. Dark plum background with a teal original strip and gold flat strips. Also known as a ribbon collision simulator or a Mobius catalyst experiment.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1c1127;--deep:#140b1d;--card:#2a1b38;--line:#4a3560;--ink:#fbf3ea;--soft:#cdbdd6;--glaze:#ff8db4;--gold:#ffc93c}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,button{font-family:Gabarito,Figtree,system-ui,sans-serif}
+h1{font-size:clamp(23px,6vw,32px);line-height:1.05;margin:0;padding:10px 16px}h2{font-size:clamp(25px,6vw,34px);line-height:1.1;margin:0 0 12px}h3{font-size:19px;margin:0 0 6px;line-height:1.25}
+p{margin:0 0 12px;max-width:68ch}
+button{font-size:16px;font-weight:500;line-height:1.2;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;min-height:48px;padding:8px 10px;cursor:pointer;touch-action:manipulation}
+button[aria-pressed=true]{background:var(--ink);color:#1c1127;border-color:var(--ink)}
+button:focus-visible{outline:3px solid #9be3ff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{position:relative;height:clamp(330px,52svh,660px);background:radial-gradient(120% 90% at 50% 45%,#33204a 0,var(--deep) 78%);touch-action:none;overflow:hidden;cursor:grab}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#read{position:absolute;left:14px;right:14px;top:10px;display:flex;justify-content:space-between;gap:10px;pointer-events:none;font-weight:600;font-size:15px;line-height:1.25;text-shadow:0 1px 6px #140b1d}
+#read b{font-family:Gabarito,sans-serif;font-size:22px}
+#msg{position:absolute;left:14px;right:14px;bottom:10px;text-align:center;pointer-events:none;font-size:16px;font-weight:600;line-height:1.3;text-shadow:0 1px 6px #140b1d}
+#panel{padding:12px 16px 26px;display:grid;gap:14px;max-width:820px;margin:auto}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.g3 button{min-height:54px;font-size:18px;font-weight:700}
+#play{background:var(--glaze);border-color:var(--glaze);color:#35101f}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lab{font-weight:600;font-size:15px;color:var(--soft);margin:0 0 6px;line-height:1.25}
+.step{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;align-items:center;text-align:center}.step button{font-size:26px;line-height:1;padding:0}.step output{font-family:Gabarito,sans-serif;font-size:17px;line-height:1.1}
+#say{background:var(--card);border-radius:16px;padding:14px 16px;margin:0;max-width:none}
+section{padding:clamp(28px,5vw,56px) max(16px,5vw)}section>div{max-width:820px;margin:auto}
+#found{background:#ffc93c;color:#2a1305}#geo{background:#0f7f74;color:#fff}#how{background:#5b1f45}
+.bar{display:grid;grid-template-columns:minmax(0,1fr);margin:0 0 12px;font-size:15px;line-height:1.35}.bar span{display:block;height:22px;border-radius:5px;margin-top:4px;min-width:3px}.bar .m{background:#a3134f}.bar .r{background:#8a6a1c}
+@media(min-width:700px){#more{grid-template-columns:repeat(4,minmax(0,1fr))}#show{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<main>
+<h1>Bendy strip lab</h1>
+<div id="stage"><canvas id="gl" aria-label="A gold flat strip flying toward a teal Mobius strip"></canvas>
+<div id="read"><span><b id="laps">0</b> laps</span><span style="text-align:right"><b id="made">0</b> new loops</span></div><div id="msg" aria-live="polite"></div></div>
+<div id="panel">
+<div class="g3"><button id="play">Pause</button><button id="reset">Again</button><button id="rand">Random</button></div>
+<div><p class="lab">Show me a launch that worked:</p><div class="g2" id="show"></div></div>
+<div><p class="lab">Or aim your own strip:</p><div class="g2" id="more"></div></div>
+<p id="say"></p>
+</div>
+<section id="found"><div>
+<h2>A Mobius strip can bend a flat strip into a new Mobius strip but rarely:</h2>
+<p>The computer fired 1200 flat strips at random spots and angles with four levels of suction. 12 launches made a new loop with exactly one half twist which means a new Mobius strip. Every one of those 12 launches needed strong or very strong suction and weak suction made none.</p>
+<p>A new loop counted only when the tip met its own strip head on with the edges lined up within 45 degrees and no part of the flat strip passed through the original. 9 of the 12 new Mobius strips formed again when the computer reran the launch with steps half as long. 3 of those 9 came out linked through the original like two links of a chain.</p>
+<h3>New Mobius strips made by 1200 launches:</h3>
+<div class="bar">12 when the original was a Mobius strip<span class="m" style="width:18%"></span></div>
+<div class="bar">65 when the original was a plain untwisted ring of the same size<span class="r" style="width:100%"></span></div>
+<p>The plain ring made more new Mobius strips because a strip circling a plain ring stays on one face and meets its own tail easily. The ring made 576 loops and 65 of those loops had one half twist. The Mobius strip made 46 loops and 12 of those loops had one half twist. So the Mobius strip gave a bigger share of twisted loops and far fewer loops overall.</p>
+</div></section>
+<section id="geo"><div>
+<h2>Why a perfect hug does not copy the strip:</h2>
+<p>A strip that hugs the surface for 1 lap arrives on the opposite face. The original sits between the tip and the tail so the two ends cannot touch. The tip has to slip around an edge or enter from the side before a loop can close.</p>
+<p>A strip that keeps hugging for 2 laps meets its own tail. That loop is twice as long and has 4 half twists and is linked through the original. Doubling the length by hugging therefore does not make a double size Mobius strip.</p>
+<p>Two flat strips that meet tip to tip become one strip twice as long as the original and that strip folds freely. 10 of 120 meetings in empty space made a loop with one half twist and 3 of those loops used most of the double length.</p>
+</div></section>
+<section id="how"><div>
+<h2>Rules the lab follows:</h2>
+<p>A flat strip flies along its own length and keeps pushing forward. A loop pinches off when a tip touches flat strip material running the same way and the leftover piece flies on. A finished loop never joins anything again.</p>
+<p>Strips that skidded along the curve were turned a median of 14 degrees with tiny suction and about 90 degrees with strong suction. More than half of the strips that left had a corkscrew bend.</p>
+<p>Medium suction pulls with the same strength needed to hold the strip on a circle of radius 1. The original Mobius strip stays fixed in place. Everything here is everyday physics for bendy strips and nobody has tested whether space is made of strips.</p>
+<p>An AI model (Claude) wrote this page and ran the launches in December 2026.</p>
+</div></section>
+</main>
+<noscript>This lab needs JavaScript because the physics runs in the browser.</noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* A bendy strip flies in a straight line and meets a fixed Mobius strip.
+   Units: launch speed 1 and strip mass per unit length 1. The Mobius strip is 6.05 long and 0.70 wide. */
+const V={add:(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],sub:(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],mul:(a,s)=>[a[0]*s,a[1]*s,a[2]*s],
+ dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],cross:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],len:a=>Math.hypot(a[0],a[1],a[2]),unit:a=>{const l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]}};
+class Mold{                                      /* the Mobius strip that gets hit */
+ constructor(data,half=.35,twisted=true){const N=data.length,S=8,M=N*S;this.M=M;this.half=half;this.c=new Float64Array(3*M);this.w=new Float64Array(3*M);
+  const at=i=>{const f=data[(i+N)%N];return twisted&&(i<0||i>=N)?[f[0],f[1],f[2],-f[3],-f[4],-f[5]]:f};
+  for(let i=0;i<N;i++)for(let s=0;s<S;s++){const t=s/S,t2=t*t,t3=t2*t,p=[at(i-1),at(i),at(i+1),at(i+2)],o=[];for(let k=0;k<6;k++)o[k]=.5*(2*p[1][k]+(p[2][k]-p[0][k])*t+(2*p[0][k]-5*p[1][k]+4*p[2][k]-p[3][k])*t2+(3*p[1][k]-p[0][k]-3*p[2][k]+p[3][k])*t3);
+   const w=V.unit(o.slice(3)),j=3*(i*S+s);for(let k=0;k<3;k++){this.c[j+k]=o[k];this.w[j+k]=w[k]}}
+  this.lo=[9,9,9];const hi=[-9,-9,-9];for(let i=0;i<M;i++)for(let k=0;k<3;k++){const a=Math.abs(this.w[3*i+k])*half;this.lo[k]=Math.min(this.lo[k],this.c[3*i+k]-a);hi[k]=Math.max(hi[k],this.c[3*i+k]+a)}
+  this.h=.025;this.lo=this.lo.map(v=>v-.4);this.n=hi.map((v,k)=>Math.ceil((v+.4-this.lo[k])/this.h)+1);this.g=new Float32Array(this.n[0]*this.n[1]*this.n[2]).fill(NaN);
+  this.len=0;for(let i=0;i<M;i++)this.len+=V.len(V.sub(this.C(i+1),this.C(i)))}
+ C(i){i=3*(((i%this.M)+this.M)%this.M);return[this.c[i],this.c[i+1],this.c[i+2]]}
+ frame(u){const i=((Math.round(u/(2*Math.PI)*this.M)%this.M)+this.M)%this.M,t=V.unit(V.sub(this.C(i+1),this.C(i-1))),j=3*i;let w=[this.w[j],this.w[j+1],this.w[j+2]];w=V.unit(V.sub(w,V.mul(t,V.dot(w,t))));return{c:this.C(i),t,w,n:V.cross(t,w)}}
+ near(x,y,z){const{c,w,M,half}=this;let bd=1e9,bi=0,b2=1e9,bj=0;const f=i=>{const j=3*i,a=x-c[j],b=y-c[j+1],d=z-c[j+2];let v=a*w[j]+b*w[j+1]+d*w[j+2];v=v>half?half:v<-half?-half:v;const p=a-v*w[j],q=b-v*w[j+1],r=d-v*w[j+2];this.v=v;return p*p+q*q+r*r};
+  for(let i=0;i<M;i+=8){const d=f(i);if(d<bd){if(Math.min(Math.abs(i-bi),M-Math.abs(i-bi))>40){b2=bd;bj=bi}bd=d;bi=i}else if(d<b2&&Math.min(Math.abs(i-bi),M-Math.abs(i-bi))>40){b2=d;bj=i}}
+  let best=1e9,at=0;for(const m of[bi,bj])for(let k=-8;k<=8;k++){const i=(m+k+M)%M,d=f(i);if(d<best){best=d;at=i}}this.i=at;f(at);return Math.sqrt(best)}
+ /* distance to the Mobius strip and the direction away from it, read from a grid that fills itself in when first needed */
+ field(x,y,z,o){const{lo,h,n,g}=this,X=(x-lo[0])/h,Y=(y-lo[1])/h,Z=(z-lo[2])/h,i=Math.floor(X),j=Math.floor(Y),k=Math.floor(Z);if(i<0||j<0||k<0||i>=n[0]-1||j>=n[1]-1||k>=n[2]-1){o[0]=9;return 9}
+  const a=X-i,b=Y-j,c=Z-k,B=(i*n[1]+j)*n[2]+k,sy=n[2],sx=n[1]*n[2],q=this.q||(this.q=new Float64Array(8));
+  for(let m=0;m<8;m++){const e=m>>2,f2=(m>>1)&1,l=m&1,I=B+e*sx+f2*sy+l;let d=g[I];if(d!==d)d=g[I]=this.near(lo[0]+(i+e)*h,lo[1]+(j+f2)*h,lo[2]+(k+l)*h);q[m]=d}
+  const c00=q[0]+(q[1]-q[0])*c,c01=q[2]+(q[3]-q[2])*c,c10=q[4]+(q[5]-q[4])*c,c11=q[6]+(q[7]-q[6])*c,c0=c00+(c01-c00)*b,c1=c10+(c11-c10)*b;
+  o[1]=(c1-c0)/h;o[2]=((c01-c00)*(1-a)+(c11-c10)*a)/h;o[3]=(((q[1]-q[0])*(1-b)+(q[3]-q[2])*b)*(1-a)+((q[5]-q[4])*(1-b)+(q[7]-q[6])*b)*a)/h;return o[0]=c0+(c1-c0)*a}
+}
+const D0=.07,DC=.25;                             /* strips rest 0.07 apart and the suction reaches out to 0.25 */
+/* a plain untwisted ring of the same length and width for comparison */
+const ringData=(N=96,L=6.05)=>Array.from({length:N},(_,i)=>{const a=i/N*2*Math.PI,r=L/2/Math.PI;return[r*Math.cos(a),r*Math.sin(a),0,0,0,1]});
+/* linking number of two closed curves by the exact solid angle sum */
+function link(A,B){let s=0;const n=A.length,m=B.length;for(let i=0;i<n;i++)for(let j=0;j<m;j++){const a=V.sub(B[j],A[i]),b=V.sub(B[(j+1)%m],A[i]),c=V.sub(B[(j+1)%m],A[(i+1)%n]),d=V.sub(B[j],A[(i+1)%n]);
+  const tri=(p,q,r)=>{const P=V.len(p),Q=V.len(q),R=V.len(r);return 2*Math.atan2(V.dot(p,V.cross(q,r)),P*Q*R+V.dot(p,q)*R+V.dot(q,r)*P+V.dot(r,p)*Q)};s+=tri(a,b,c)+tri(a,c,d)}return s/(4*Math.PI)}
+/* Many strips under the author's rules:
+   a flat strip's tip that touches flat strip material joins there and the leftover piece breaks away
+   a finished loop never joins anything again
+   two tips that meet make one longer strip */
+
+class World{
+ constructor(mold,o){this.m=mold;Object.assign(this,{width:.36,suction:1,push:1,EA:40,set:0,join:.17,minLoop:1.2},o);this.ds=.12;this.h=.06;this.mass=this.ds/6;this.k0=this.EA/(6*this.ds);this.dt=.0035;this.t=0;this.n=0;this.log=[];this.loops=[];this.o=[0,0,0,0];
+  this.off=[];for(const a of[-1,0,1])for(const l of[-1,1])this.off.push([a*this.width/2,l*this.h/2]);this.X=[];this.U=[];this.next=[];this.prev=[];this.dir=[];this.loop=[];this.first=null;this.heads=[];this.rest={};this.flips={};this.low=9;this.match=45;this.maxKink=60;this.touches=[]}
+ /* a straight strip that will reach the chosen spot; back=true stores it tail first so a strip flying the other way can join tip to tip */
+ add({length=7,where=0,side=1,yaw=0,pitch=10,roll=0,start=1,back=false,at=null}){const r=Math.PI/180,n=Math.round(length/this.ds)+1;let c,t,w,nn;if(at)({c,t,w,n:nn}=at);else({c,t,w,n:nn}=this.m.frame(where));
+  const N=V.mul(nn,side),a=yaw*r,b=pitch*r,flat=V.add(V.mul(t,Math.cos(a)),V.mul(w,Math.sin(a))),D=V.unit(V.sub(V.mul(flat,Math.cos(b)),V.mul(N,Math.sin(b))));
+  let W=V.unit(V.sub(V.mul(w,Math.cos(a)),V.mul(t,Math.sin(a)))),Z=V.cross(D,W);const q=roll*r;W=V.add(V.mul(W,Math.cos(q)),V.mul(Z,Math.sin(q)));Z=V.cross(D,W);const P=V.add(c,V.mul(N,at?0:D0+this.h/2+.01));let clear=true;
+  if(this.m)for(let s=.45;s<start+length;s+=.05)for(const e of[-1,0,1]){const p=V.add(V.sub(P,V.mul(D,s)),V.mul(W,e*this.width/2*(s<start?0:1)));if(this.m.near(...p)<D0+(s<start?.02:.03)){clear=false;break}}
+  const base=this.n;for(let i=0;i<n;i++){const s=start+(back?i:n-1-i)*this.ds,q0=V.sub(P,V.mul(D,s));for(const[p,z]of this.off)for(let e=0;e<3;e++){this.X.push(q0[e]+W[e]*p+Z[e]*z);this.U.push(D[e])}this.next.push(i<n-1?base+i+1:-1);this.prev.push(i?base+i-1:-1);this.dir.push(back?-1:1);this.loop.push(0)}
+  this.n+=n;this.heads.push({i:back?base:base+n-1,prog:0,max:0,u:null,D});return clear}
+ build(){const B=6*this.n;this.B=B;this.x=Float64Array.from(this.X);this.v=Float64Array.from(this.U);this.f=new Float64Array(3*B);this.c=new Float64Array(3*this.n);this.G=new Map();
+  for(let i=0;i<this.n;i++){const L=[];for(let a=0;a<6;a++)for(let b=a+1;b<6;b++){if((b>>1)-(a>>1)===2&&(a&1)!==(b&1))continue;L.push([6*i+a,6*i+b,Math.hypot(this.off[a][0]-this.off[b][0],this.off[a][1]-this.off[b][1]),1])}this.G.set('s'+i,L)}
+  for(let i=0;i<this.n;i++)if(this.next[i]>=0)this.G.set('b'+i,this.bond(i,this.next[i],false));this.pack();return this}
+ bond(i,j,flip){const L=[],map=k=>flip?[4,5,2,3,0,1][k]^1:k;for(let a=0;a<6;a++)for(let b=0;b<6;b++){const A=a>>1,C=b>>1,same=(a&1)===(b&1);if(Math.abs(A-C)>1||(!same&&A!==C))continue;L.push([6*i+a,6*j+map(b),Math.hypot(this.ds,this.off[a][0]-this.off[b][0],this.off[a][1]-this.off[b][1]),a===b?1:.3])}return L}
+ pack(){if(this.sl){let k=0;for(const L of this.order)for(const s of L)s[4]=this.sl[k++]}this.order=[...this.G.values()];const S=this.order.flat();this.nS=S.length;this.sa=Int32Array.from(S,s=>3*s[0]);this.sb=Int32Array.from(S,s=>3*s[1]);this.sr=Float64Array.from(S,s=>s[2]);this.sl=Float64Array.from(S,s=>s[4]??s[2]);this.sk=Float64Array.from(S,s=>s[3]*this.k0);
+  /* which strip each slice belongs to and how far along */
+  const id=this.id=new Int32Array(this.n).fill(-1),pos=this.pos=new Int32Array(this.n);this.chains=[];const walk=(s,closed)=>{const c=[];let i=s;do{id[i]=this.chains.length;pos[i]=c.length;c.push(i);i=this.next[i]}while(i>=0&&i!==s);this.chains.push({list:c,closed})};
+  for(let i=0;i<this.n;i++)if(this.prev[i]<0)walk(i,false);for(let i=0;i<this.n;i++)if(id[i]<0)walk(i,true)}
+ mid(i){const j=18*i,x=this.x;let a=0,b=0,c=0;for(let k=0;k<18;k+=3){a+=x[j+k];b+=x[j+k+1];c+=x[j+k+2]}return[a/6,b/6,c/6]}
+ wide(i){const j=18*i,x=this.x;return V.unit([0,1,2].map(k=>x[j+12+k]+x[j+15+k]-x[j+k]-x[j+3+k]))}
+ tan(i){const a=this.prev[i]>=0?this.prev[i]:i,b=this.next[i]>=0?this.next[i]:i;return V.unit(V.sub(this.mid(b),this.mid(a)))}
+ step(){const{x,v,f,sa,sb,sl,sk,sr,nS,mass,n,o,dt,suction,c,next,prev,dir,loop,id,pos,m}=this;f.fill(0);const ck=.0045,creep=this.set?dt/this.set:0;
+  for(let s=0;s<nS;s++){const a=sa[s],b=sb[s],dx=x[b]-x[a],dy=x[b+1]-x[a+1],dz=x[b+2]-x[a+2],d=Math.sqrt(dx*dx+dy*dy+dz*dz),rv=((v[b]-v[a])*dx+(v[b+1]-v[a+1])*dy+(v[b+2]-v[a+2])*dz)/d,g=sk[s]*(d-sl[s]+ck*rv)/d;
+   if(creep){const e=d/sr[s];sl[s]+=((e<.8?.8:e>1.25?1.25:e)*sr[s]-sl[s])*creep}
+   f[a]+=g*dx;f[a+1]+=g*dy;f[a+2]+=g*dz;f[b]-=g*dx;f[b+1]-=g*dy;f[b+2]-=g*dz}
+  let touch=0;if(m){const A0=.1,A1=.28,w=Math.PI/(A1-A0),wt=mass*.6;
+   for(let i=0;i<n;i++)for(let half=0;half<2;half++){const q=half?next[i]:i;if(q<0)continue;const fl=half&&this.flips[i]?1:0,I=18*i,J=18*q;
+    for(let e=0;e<5;e++){const z=e/2,c0=z<1?0:1,g=z-c0,k0=6*c0,k1=k0+6,l0=fl?12-6*c0:k0,l1=fl?l0-6:k1;/* columns to the left and right of this point */
+     let X=0,Y=0,Z=0,vx=0,vy=0,vz=0;const add=(b,W)=>{X+=W*(x[b]+x[b+3]);Y+=W*(x[b+1]+x[b+4]);Z+=W*(x[b+2]+x[b+5]);vx+=W*(v[b]+v[b+3]);vy+=W*(v[b+1]+v[b+4]);vz+=W*(v[b+2]+v[b+5])},H=half?.25:.5;add(I+k0,H*(1-g));add(I+k1,H*g);if(half){add(J+l0,H*(1-g));add(J+l1,H*g)}
+     const d=m.field(X,Y,Z,o);if(d>=A1)continue;touch++;if(d<this.low)this.low=d;let a=d<A0?3200*(A0-d)+(d<.065?45000*(.065-d):0):-suction*Math.sin(w*(d-A0));/* the second part is a stiff wall so the edge of the original cannot cut through */a-=5*(vx*o[1]+vy*o[2]+vz*o[3])*(1-d/A1)*(suction>0?1:.4);a*=wt;
+     const put=(b,W)=>{const p=a*W*o[1],r=a*W*o[2],t=a*W*o[3];f[b]+=p;f[b+3]+=p;f[b+1]+=r;f[b+4]+=r;f[b+2]+=t;f[b+5]+=t};put(I+k0,H*(1-g));put(I+k1,H*g);if(half){put(J+l0,H*(1-g));put(J+l1,H*g)}}}}this.touch=touch;
+  for(let i=0;i<n;i++){const j=18*i;let p=0,q=0,r=0;for(let k=0;k<18;k+=3){p+=x[j+k];q+=x[j+k+1];r+=x[j+k+2]}c[3*i]=p/6;c[3*i+1]=q/6;c[3*i+2]=r/6}
+  if(this.push)for(let i=0;i<n;i++){if(loop[i]||!dir[i])continue;const a=3*(prev[i]>=0?prev[i]:i),b=3*(next[i]>=0?next[i]:i);let p=c[b]-c[a],q=c[b+1]-c[a+1],r=c[b+2]-c[a+2];const l=dir[i]/(Math.sqrt(p*p+q*q+r*r)||1);p*=l;q*=l;r*=l;const j=18*i;for(let k=0;k<18;k+=3){const s=this.push*(1-(v[j+k]*p+v[j+k+1]*q+v[j+k+2]*r))*mass;f[j+k]+=s*p;f[j+k+1]+=s*q;f[j+k+2]+=s*r}}
+  const R=.12,far=this.width+R;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const dx=c[3*j]-c[3*i];if(dx>far||dx<-far)continue;const dy=c[3*j+1]-c[3*i+1];if(dy>far||dy<-far)continue;const dz=c[3*j+2]-c[3*i+2];if(dx*dx+dy*dy+dz*dz>far*far)continue;
+   if(id[i]===id[j]){const C=this.chains[id[i]],s=Math.abs(pos[i]-pos[j]);if(s<5||(C.closed&&C.list.length-s<6))continue}
+   for(let a=0;a<18;a+=6)for(let b=0;b<18;b+=6){const p=18*i+a,q=18*j+b,X=(x[q]+x[q+3]-x[p]-x[p+3])/2,Y=(x[q+1]+x[q+4]-x[p+1]-x[p+4])/2,Z=(x[q+2]+x[q+5]-x[p+2]-x[p+5])/2,d=Math.sqrt(X*X+Y*Y+Z*Z);if(d<R&&d>1e-6){const g=1500*(R-d)/d*mass;for(const k of[0,3]){f[p+k]-=g*X;f[p+k+1]-=g*Y;f[p+k+2]-=g*Z;f[q+k]+=g*X;f[q+k+1]+=g*Y;f[q+k+2]+=g*Z}}}}
+  const e=dt/mass;for(let j=0;j<x.length;j++){v[j]+=f[j]*e;x[j]+=v[j]*dt}this.t+=dt}
+ gapOf(i,j){const x=this.x;let g=9;for(let a=0;a<18;a+=6)for(let b=0;b<18;b+=6){const p=18*i+a,q=18*j+b,d=Math.hypot(x[p]+x[p+3]-x[q]-x[q+3],x[p+1]+x[p+4]-x[q+1]-x[q+4],x[p+2]+x[p+5]-x[q+2]-x[q+5])/2;if(d<g)g=d}return g}
+ walled(a,b){if(!this.m)return false;for(let s=.15;s<.9;s+=.1)if(this.m.near(...V.add(V.mul(a,1-s),V.mul(b,s)))<.045)return true;return false}
+ watch(){const H=this.heads[0];if(this.m&&!this.loop[H.i]){const h=this.mid(H.i),d=this.m.near(...h),u=this.m.i/this.m.M;if(d<DC+.03){if(H.u===null){H.u=u;this.first=this.t}else{let k=u-H.u;k-=Math.round(k);if(Math.abs(k)<.2){H.prog+=k;H.u=u;if(Math.abs(H.prog)>Math.abs(H.max))H.max=H.prog}}}}
+  const skip=Math.round(this.minLoop/this.ds);
+  for(const C of this.chains){if(C.closed)continue;for(const end of[1,0]){const L=C.list,tip=end?L[L.length-1]:L[0],p=this.mid(tip),t=this.tan(tip);if((this.rest[tip]||0)>this.t)continue;let best=this.join,at=-1;
+    for(const E of this.chains){if(E.closed)continue;for(const j of E.list){if(E===C&&Math.abs(this.pos[j]-this.pos[tip])<skip)continue;const q=this.mid(j);if(V.len(V.sub(p,q))>this.width+this.join)continue;const d=this.gapOf(tip,j);if(d<best){const kink=Math.acos(Math.max(-1,Math.min(1,V.dot(t,this.tan(j)))))*57.2958,tilt=Math.acos(Math.min(1,Math.abs(V.dot(this.wide(tip),this.wide(j)))))*57.2958;if(E===C&&!this.touches.length)this.touches.push({t:+this.t.toFixed(2),tilt:Math.round(tilt),kink:Math.round(kink),loop:+(Math.abs(this.pos[j]-this.pos[tip])*this.ds).toFixed(2),laps:+Math.abs(H?H.max:0).toFixed(2)});if(E===C&&kink<90&&!this.fwd)this.fwd={t:+this.t.toFixed(2),tilt:Math.round(tilt),kink:Math.round(kink),loop:+(Math.abs(this.pos[j]-this.pos[tip])*this.ds).toFixed(2),wall:this.walled(p,q)};if(tilt>this.match||kink>this.maxKink)continue;if(this.walled(p,q)){this.sandwich=(this.sandwich||0)+1;continue}
+      /* the new neighbour must lie ahead of the tip or beside it, never behind */if((end?1:-1)*V.dot(V.sub(q,p),t)<-.13)continue;best=d;at=j}}}
+    if(at>=0){this.splice(tip,at,end);return}}}}
+ splice(tip,j,end){const same=this.id[tip]===this.id[j],a=end?tip:j,b=end?j:tip;/* a leads into b */let cut=-1;
+  if(end){cut=this.prev[j];if(cut>=0){this.next[cut]=-1;this.G.delete('b'+cut)}}else{cut=this.next[j];if(cut>=0){this.prev[cut]=-1;this.G.delete('b'+j)}}
+  if(cut>=0)this.rest[cut]=this.t+1.5;/* a fresh cut end needs a moment to drift clear before it can join anything */
+  const flip=V.dot(this.wide(a),this.wide(b))<0,ta=this.tan(a),tb=this.tan(b);this.next[a]=b;this.prev[b]=a;this.G.set('b'+a,this.bond(a,b,flip));this.flips[a]=flip;const old=this.sl;this.pack();
+  const C=this.chains[this.id[a]],ev={t:+this.t.toFixed(2),kind:same?'loop':'join',length:+(C.list.length*this.ds).toFixed(2),cut:cut>=0,/* how well the ends line up when they join: 0 means a perfect match */tilt:Math.round(Math.acos(Math.min(1,Math.abs(V.dot(this.wide(a),this.wide(b)))))*180/Math.PI),kink:Math.round(Math.acos(Math.max(-1,Math.min(1,V.dot(ta,tb))))*180/Math.PI)};
+  if(same){for(const i of C.list)this.loop[i]=1;ev.slices=C.list.slice();Object.assign(ev,this.knot(C.list));this.loops.push(ev)}else for(const i of C.list)this.dir[i]=0;this.log.push(ev)}
+ knot(S){const L=S.map(i=>this.mid(i)),Wd=S.map(i=>this.wide(i));for(let k=1;k<S.length;k++)if(V.dot(Wd[k],Wd[k-1])<0)for(let q=k;q<S.length;q++)Wd[q]=V.mul(Wd[q],-1);const flip=V.dot(Wd[0],Wd[S.length-1])<0,e=(k,s)=>V.add(L[k],V.mul(Wd[k],.03*s)),E=L.map((_,k)=>e(k,1));if(flip)L.forEach((_,k)=>E.push(e(k,-1)));
+  const o={half:Math.round((flip?1:2)*link(L,E)),chained:0};if(this.m)o.chained=Math.round(link(L,Array.from({length:192},(_,i)=>this.m.C(i*this.m.M/192))));return o}
+ run(T,each=12){let k=Math.round(this.t/this.dt);while(this.t<T){this.step();if(++k%each===0){this.watch();if(!isFinite(this.x[0])){this.bad=true;break}if(this.first!==null&&this.touch===0&&!this.keep){this.quiet=(this.quiet||0)+1;if(this.quiet>60)break}else this.quiet=0}}return this}
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),TAU=2*Math.PI,T3=window.THREE,unused=0;
+const TEMPLATE=[[0.698,0.0034,0,1,0.0049,0],[0.6981,-0.0158,-0.0525,0.9948,0.0958,-0.034],[0.698,-0.0347,-0.1052,0.9803,0.1857,-0.0666],[0.6977,-0.0527,-0.1585,0.957,0.2736,-0.0968],[0.697,-0.0695,-0.2124,0.9253,0.3586,-0.1233],[0.6954,-0.0847,-0.2671,0.8863,0.4398,-0.1452],[0.6927,-0.0979,-0.3228,0.8409,0.5165,-0.1617],[0.6883,-0.1088,-0.3793,0.7905,0.5878,-0.172],[0.6818,-0.1171,-0.4367,0.7364,0.6533,-0.1759],[0.6726,-0.1227,-0.4946,0.68,0.7124,-0.1732],[0.6603,-0.1254,-0.5527,0.6229,0.7649,-0.1641],[0.6444,-0.1251,-0.6106,0.5664,0.8106,-0.1489],[0.6244,-0.1219,-0.6678,0.5119,0.8494,-0.1282],[0.6,-0.1159,-0.7237,0.4605,0.8817,-0.1028],[0.571,-0.1073,-0.7776,0.4132,0.9077,-0.0737],[0.5372,-0.0963,-0.8289,0.3707,0.9278,-0.0419],[0.4986,-0.0833,-0.8768,0.3335,0.9427,-0.0085],[0.4554,-0.0686,-0.9207,0.3019,0.953,0.0254],[0.4078,-0.0526,-0.9599,0.2758,0.9594,0.0589],[0.3562,-0.0359,-0.9941,0.255,0.9626,0.0911],[0.3011,-0.0188,-1.0227,0.2391,0.9634,0.1211],[0.2431,-0.0016,-1.0453,0.2276,0.9623,0.1485],[0.1826,0.0151,-1.0619,0.2199,0.9601,0.1729],[0.1204,0.0311,-1.0722,0.2152,0.9571,0.1939],[0.0571,0.046,-1.0763,0.213,0.9539,0.2114],[-0.0067,0.0597,-1.0742,0.2124,0.9508,0.2254],[-0.0704,0.072,-1.0661,0.2128,0.9481,0.2362],[-0.1335,0.0826,-1.0523,0.2137,0.946,0.2438],[-0.1954,0.0916,-1.0331,0.2146,0.9446,0.2485],[-0.2558,0.0988,-1.0087,0.2151,0.9439,0.2507],[-0.3141,0.1043,-0.9795,0.2147,0.944,0.2507],[-0.3702,0.1081,-0.9458,0.2133,0.9448,0.2488],[-0.4237,0.1102,-0.9081,0.2106,0.9463,0.2453],[-0.4744,0.1107,-0.8667,0.2065,0.9484,0.2407],[-0.5221,0.1097,-0.8219,0.2008,0.951,0.2351],[-0.5667,0.1072,-0.7741,0.1937,0.954,0.2289],[-0.608,0.1035,-0.7236,0.185,0.9573,0.2223],[-0.6462,0.0985,-0.6707,0.1749,0.9607,0.2156],[-0.6809,0.0925,-0.6158,0.1633,0.9642,0.2089],[-0.7124,0.0855,-0.559,0.1504,0.9677,0.2024],[-0.7404,0.0776,-0.5005,0.1363,0.971,0.1962],[-0.7651,0.069,-0.4408,0.1211,0.9742,0.1906],[-0.7865,0.0597,-0.3798,0.1049,0.977,0.1855],[-0.8045,0.0499,-0.3179,0.0879,0.9795,0.181],[-0.8192,0.0396,-0.2553,0.0702,0.9816,0.1773],[-0.8306,0.0289,-0.192,0.052,0.9833,0.1743],[-0.8387,0.018,-0.1282,0.0333,0.9845,0.1722],[-0.8436,0.007,-0.0642,0.0143,0.9852,0.1709],[-0.8451,-0.0042,0,-0.0048,0.9853,0.1705],[-0.8435,-0.0153,0.0642,-0.024,0.985,0.1709],[-0.8385,-0.0263,0.1282,-0.0429,0.9841,0.1722],[-0.8303,-0.0371,0.192,-0.0616,0.9828,0.1743],[-0.8188,-0.0476,0.2553,-0.0799,0.9809,0.1773],[-0.804,-0.0578,0.318,-0.0976,0.9786,0.181],[-0.7858,-0.0674,0.3799,-0.1145,0.976,0.1855],[-0.7644,-0.0765,0.4408,-0.1307,0.9729,0.1906],[-0.7396,-0.0849,0.5006,-0.1459,0.9696,0.1962],[-0.7115,-0.0925,0.559,-0.1599,0.9662,0.2024],[-0.68,-0.0992,0.6158,-0.1728,0.9626,0.2089],[-0.6451,-0.1049,0.6707,-0.1843,0.9589,0.2156],[-0.607,-0.1095,0.7236,-0.1944,0.9554,0.2223],[-0.5656,-0.1128,0.7741,-0.203,0.952,0.2289],[-0.521,-0.1148,0.8219,-0.2102,0.949,0.2351],[-0.4732,-0.1153,0.8667,-0.2158,0.9463,0.2407],[-0.4226,-0.1143,0.9081,-0.2199,0.9442,0.2453],[-0.3691,-0.1117,0.9458,-0.2226,0.9426,0.2488],[-0.3131,-0.1074,0.9795,-0.224,0.9418,0.2507],[-0.2548,-0.1013,1.0087,-0.2244,0.9417,0.2507],[-0.1945,-0.0935,1.0331,-0.2239,0.9424,0.2485],[-0.1327,-0.0839,1.0523,-0.223,0.9438,0.2438],[-0.0697,-0.0726,1.0661,-0.2221,0.946,0.2362],[-0.0061,-0.0598,1.0742,-0.2217,0.9487,0.2254],[0.0576,-0.0455,1.0763,-0.2223,0.9518,0.2114],[0.1207,-0.0299,1.0722,-0.2246,0.955,0.1939],[0.1828,-0.0133,1.0619,-0.2293,0.9579,0.1729],[0.243,0.004,1.0453,-0.2371,0.9601,0.1486],[0.3009,0.0217,1.0226,-0.2486,0.961,0.1211],[0.3559,0.0394,0.9941,-0.2644,0.9601,0.0911],[0.4073,0.0566,0.9599,-0.2852,0.9567,0.0589],[0.4547,0.073,0.9207,-0.3112,0.95,0.0254],[0.4978,0.0882,0.8768,-0.3428,0.9394,-0.0085],[0.5362,0.1016,0.8289,-0.3798,0.9241,-0.0419],[0.5699,0.1129,0.7776,-0.4221,0.9036,-0.0737],[0.5989,0.1218,0.7237,-0.4691,0.8771,-0.1028],[0.6232,0.1281,0.6678,-0.5202,0.8444,-0.1282],[0.6431,0.1314,0.6106,-0.5744,0.8049,-0.1489],[0.6591,0.1319,0.5527,-0.6304,0.7587,-0.1641],[0.6714,0.1293,0.4946,-0.687,0.7057,-0.1732],[0.6806,0.1238,0.4367,-0.7428,0.646,-0.1759],[0.6872,0.1155,0.3793,-0.7962,0.58,-0.172],[0.6917,0.1047,0.3228,-0.846,0.5082,-0.1617],[0.6946,0.0915,0.2671,-0.8906,0.4311,-0.1452],[0.6963,0.0764,0.2124,-0.9288,0.3495,-0.1233],[0.6972,0.0596,0.1585,-0.9596,0.2642,-0.0968],[0.6977,0.0416,0.1052,-0.9821,0.1761,-0.0666],[0.6979,0.0227,0.0525,-0.9957,0.086,-0.0339]],SHOW=[{"name": "Strong suction makes a new Mobius strip", "suction": 2, "strips": [{"length": 8, "where": 0.474, "side": -1, "pitch": 43, "yaw": -1.2, "roll": 10.4}], "note": "The strip enters from inside the loop and the curved wall carries the strip almost twice around. The tip then meets its own strip head on and a new Mobius strip 6.5 long pinches off. The original is 6.05 long. This launch gave the same result when the computer reran it with steps half as long."}, {"name": "A mirror image Mobius strip", "suction": 4, "strips": [{"length": 10, "where": 4.827, "side": 1, "pitch": 13.6, "yaw": -22.9, "roll": 23}], "note": "Very strong suction holds the strip on the outer face for about 1 lap. The new loop has one half twist turned the opposite way from the original twist which makes the new loop a mirror image Mobius strip 8.4 long."}, {"name": "Linked like two chain links", "suction": 4, "strips": [{"length": 10, "where": 2.892, "side": 1, "pitch": 35.8, "yaw": -28.3, "roll": -53.9}], "note": "This new Mobius strip pinches off while wrapped through the hole of the original. The two loops end up linked like two links of a chain so the new strip cannot fly away from the original."}, {"name": "Skids along and leaves curled", "suction": 1, "strips": [{"length": 8, "where": 3, "side": 1, "pitch": 5, "yaw": 0}], "note": "This is what usually happens. The strip skids along the curve for about a quarter lap and leaves turned 49 degrees from the first direction with a bent and twisting shape. The bend fades later because this strip is springy."}, {"name": "No suction bounces away", "suction": 0, "strips": [{"length": 8, "where": 3, "side": 1, "pitch": 15, "yaw": 0}], "note": "With no suction the strip touches the original for a moment and leaves almost straight. The flight direction changed by about 3 degrees."}, {"name": "Two strips join at double length", "suction": 0, "space": true, "strips": [{"length": 6.05, "pitch": 0}, {"length": 6.05, "yaw": 180, "pitch": 39.3, "roll": 31.3, "miss": 0.064, "back": true}], "note": "Two flat strips meet tip to tip in empty space and become one strip twice as long as the original Mobius strip. The joined strip folds and the tip meets the strip again and a double size mirror image Mobius strip 10.8 long pinches off. 3 of 120 meetings in empty space made a double size Mobius strip."}];
+const mold=new Mold(TEMPLATE);
+const OPT={where:Array.from({length:16},(_,i)=>i),side:[1,-1],pitch:[5,10,15,20,25,30,40,50,60],yaw:[-30,-20,-10,0,10,20,30],suction:[0,.25,.5,1,2,4],speed:[.25,.5,1,2,3]};
+const NAME={where:i=>'spot '+(i+1)+' of 16',side:v=>v>0?'front':'back',pitch:v=>v+'° dive',yaw:v=>v?Math.abs(v)+'° '+(v<0?'left':'right'):'straight',suction:v=>({0:'none',.25:'tiny',.5:'small',1:'medium',2:'strong',4:'very strong'})[v],speed:v=>({.25:'quarter',.5:'half',1:'normal',2:'double',3:'triple'})[v]};
+const LAB=[['where','Where it lands'],['side','Which face'],['pitch','How steep'],['yaw','Sideways aim'],['suction','Suction'],['speed','Watching speed']];
+const cfg={where:1,side:1,pitch:5,yaw:4,suction:4,speed:2};/* positions in the lists above */
+let skid=0,count=0,debt=0,base=null,world,job=null,play=!matchMedia('(prefers-reduced-motion:reduce)').matches,R,scene,cam,rib,view={az:.7,el:.55,zoom:1},dirty=true,seen=0,over=0;
+const tone=h=>new T3.Color(h).convertSRGBToLinear();
+
+/* ---------- strips are drawn slice by slice so a cut or a join shows up at once ---------- */
+const PROF=[[1,.5],[.96,1],[.5,1],[0,1],[-.5,1],[-.96,1],[-1,.5],[-1,-.5],[-.96,-1],[-.5,-1],[0,-1],[.5,-1],[.96,-1],[1,-.5]],P=PROF.length,NOR=PROF.map(([a,b])=>Math.abs(a)>.95?[Math.sign(a)*.9,b*.44]:[0,Math.sign(b)]),SUB=3;
+function ribbonMesh(n,mat){const g=new T3.BufferGeometry(),K=n*(SUB+1)*P;for(const[k,s]of[['position',3],['normal',3],['color',3]])g.setAttribute(k,new T3.BufferAttribute(new Float32Array(K*s),s).setUsage(T3.DynamicDrawUsage));const ix=[];
+ for(let i=0;i<n;i++){const b=i*(SUB+1)*P;for(let s=0;s<SUB;s++)for(let k=0;k<P;k++){const p=b+s*P+k,q=b+s*P+(k+1)%P;ix.push(p,q,p+P,q,q+P,p+P)}for(let k=1;k<P-1;k++){ix.push(b,b+k+1,b+k);const e=b+SUB*P;ix.push(e,e+k,e+k+1)}}g.setIndex(ix);const m=new T3.Mesh(g,mat);m.frustumCulled=false;return m}
+const skin=()=>new T3.MeshPhysicalMaterial({vertexColors:true,side:T3.DoubleSide,roughness:.42,clearcoat:.4,envMapIntensity:.62});
+let FLAT,TIP,KIND;
+function slice(w,i){const x=w.x,j=18*i,a=[0,0,0],W=[0,0,0],H=[0,0,0];for(let e=0;e<3;e++){for(let k=0;k<6;k++)a[e]+=x[j+3*k+e]/6;W[e]=(x[j+12+e]+x[j+15+e]-x[j+e]-x[j+3+e])/4;H[e]=(x[j+3+e]+x[j+9+e]+x[j+15+e]-x[j+e]-x[j+6+e]-x[j+12+e])/6}return[a,W,H]}
+function drawRibbon(){const w=world,g=rib.geometry,Q=g.attributes.position.array,N=g.attributes.normal.array,C=g.attributes.color.array,F=[];for(let i=0;i<w.n;i++)F.push(slice(w,i));
+ for(let i=0;i<w.n;i++){let o=i*(SUB+1)*P*3;const j=w.next[i];if(j<0){for(let k=0;k<(SUB+1)*P*3;k++)Q[o+k]=F[i][0][k%3];continue}
+  const p=w.prev[i],q=w.next[j],A=F[i],B=F[j],z=V.dot(A[1],B[1])<0?-1:1,c0=p>=0?F[p][0]:V.sub(V.mul(A[0],2),B[0]),c3=q>=0?F[q][0]:V.sub(V.mul(B[0],2),A[0]),L=w.loop[i]?w.loops.find(l=>l.slices.includes(i)):null,ends=!L&&(p<0||q<0),col=L?KIND(L):ends?TIP:FLAT;
+  for(let s=0;s<=SUB;s++){const t=s/SUB,t2=t*t,t3=t2*t,c=[0,1,2].map(e=>.5*(2*A[0][e]+(B[0][e]-c0[e])*t+(2*c0[e]-5*A[0][e]+4*B[0][e]-c3[e])*t2+(3*A[0][e]-c0[e]-3*B[0][e]+c3[e])*t3)),W=[0,1,2].map(e=>A[1][e]*(1-t)+z*B[1][e]*t),H=[0,1,2].map(e=>A[2][e]*(1-t)+z*B[2][e]*t),wu=V.unit(W),hu=V.unit(H);
+   for(let k=0;k<P;k++){const[a,b]=PROF[k],[na,nb]=NOR[k];for(let e=0;e<3;e++){Q[o]=c[e]+a*W[e]*1.02+b*H[e]*.8;N[o]=na*wu[e]+nb*hu[e];o++}C[o-3]=col.r;C[o-2]=col.g;C[o-1]=col.b}}}
+ for(const k of['position','normal','color'])g.attributes[k].needsUpdate=true}
+function build(){R=new T3.WebGLRenderer({canvas:$('gl'),antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=T3.sRGBEncoding;R.toneMapping=T3.ACESFilmicToneMapping;R.toneMappingExposure=.82;
+ FLAT=tone('#ffc02e');TIP=tone('#fff4dd');const MOB=tone('#ff5f97'),MIR=tone('#a78bff'),RING=tone('#6fb7ff');KIND=l=>Math.abs(l.half)===1?(l.half===1?MOB:MIR):RING;
+ scene=new T3.Scene();const room=new T3.Scene(),box=(w,h,d,x,y,z,c,i)=>{const m=new T3.Mesh(new T3.BoxGeometry(w,h,d),new T3.MeshBasicMaterial({color:tone(c).multiplyScalar(i)}));m.position.set(x,y,z);room.add(m)};
+ room.add(new T3.Mesh(new T3.SphereGeometry(30,24,16),new T3.MeshBasicMaterial({color:tone('#4a3463'),side:T3.BackSide})));box(14,1,14,0,14,2,'#fff4e6',7);box(1,12,8,-15,3,4,'#ffd0e0',4);box(1,10,8,15,1,-4,'#bfe9ff',4);box(10,6,1,0,2,16,'#fff4e6',1.6);
+ const pm=new T3.PMREMGenerator(R);scene.environment=pm.fromScene(room,.03).texture;const sun=new T3.DirectionalLight(0xfff1df,1.5);sun.position.set(-3,6,4);scene.add(sun,new T3.HemisphereLight(0xffffff,0xd9c8ff,.35));cam=new T3.PerspectiveCamera(32,1,.1,90);
+ /* the original Mobius strip never moves */
+ base=ribbonStatic(192);scene.add(base)}
+function ribbonStatic(S){const g=new T3.BufferGeometry(),pos=[],col=[],ix=[],face=tone('#22a99a'),edge=tone('#ff5f97'),half=.35,th=.02,R2=[];for(let k=0;k<=12;k++)R2.push([1-2*k/12,1]);for(let k=0;k<=12;k++)R2.push([-1+2*k/12,-1]);const K=R2.length;
+ for(let i=0;i<S;i++){const f=mold.frame(i/S*TAU);R2.forEach(([a,b])=>{pos.push(...V.add(f.c,V.add(V.mul(f.w,a*half),V.mul(f.n,b*th))));(Math.abs(a)>.9?edge:face).toArray(col,col.length)})}
+ for(let i=0;i<S;i++)for(let k=0;k<K;k++){const j=(i+1)%S,w=i===S-1?K/2:0,a=i*K+k,b=i*K+(k+1)%K,c=j*K+(k+w)%K,d=j*K+(k+1+w)%K;ix.push(a,c,b,b,c,d)}
+ g.setAttribute('position',new T3.Float32BufferAttribute(pos,3));g.setAttribute('color',new T3.Float32BufferAttribute(col,3));g.setIndex(ix);g.computeVertexNormals();return new T3.Mesh(g,skin())}
+function draw(){if(!R)return;drawRibbon();const D=2.55/Math.sin(16*Math.PI/180)/Math.min(1,cam.aspect*1.1)/view.zoom*.82,e=view.el;cam.position.set(Math.sin(view.az)*Math.cos(e)*D,Math.sin(e)*D,Math.cos(view.az)*Math.cos(e)*D);cam.lookAt(0,0,0);R.render(scene,cam)}
+
+/* ---------- launching ---------- */
+const pick=k=>OPT[k][cfg[k]];
+function mine(){return{suction:pick('suction'),strips:[{length:8,where:pick('where')/16*TAU,side:pick('side'),pitch:pick('pitch'),yaw:pick('yaw')}]}}
+const FREE={t:[1,0,0],w:[0,1,0],n:[0,0,1]};
+function launch(j){job=j;world=new World(j.space?null:mold,{suction:j.suction,push:1});let clear=true;for(const s of j.strips)clear=world.add(j.space?{...s,at:{...FREE,c:[0,s.miss||0,0]}}:s)&&clear;if(base)base.visible=!j.space;count=0;debt=0;skid=0;world.keep=true;world.build();world.clear=clear;seen=0;over=0;
+ if(R){if(rib){scene.remove(rib);rib.geometry.dispose();rib.material.dispose()}rib=ribbonMesh(world.n,skin());scene.add(rib)}
+ $('msg').textContent=clear?(j.say||'The strip is flying in a straight line.'):'The original strip blocks this path so pick another spot or angle.';if(!clear)world.dead=true;if(j.az!==undefined){view.az=j.az;view.el=j.el}read();dirty=true}
+const kind=l=>{const h=Math.abs(l.half),c=l.chained?' The new loop is linked through the original like two links of a chain.':' The new loop is not linked to the original.';return(h===1?(l.half===1?'A new Mobius strip pinched off with one half twist.':'A mirror image Mobius strip pinched off with one half twist the other way.'):h===0?'A plain loop with no twist pinched off.':'A loop with '+h+' half twists pinched off.')+c};
+function read(){const h=world.heads[0];if(!skid&&world.touch>0&&!world.log.length&&!world.dead){skid=1;$('msg').textContent='The strip touched the Mobius strip and is skidding along the curve.'}$('laps').textContent=Math.abs(h.max).toFixed(1);$('made').textContent=world.loops.length;while(seen<world.log.length){const e=world.log[seen++];$('msg').textContent=e.kind==='loop'?kind(e):'Two tips met and became one strip '+(e.length/6.05).toFixed(1)+' times as long as the original.'}
+ if(!world.loops.length&&!job.space&&world.first!==null&&!world.touch&&over===0&&world.t>world.first+1.5){over=1;$('msg').textContent='The strip left the Mobius strip without making a loop.'}}
+function paint(){$('play').textContent=play?'Pause':'Play';$('show').innerHTML=SHOW.map((s,i)=>`<button data-i="${i}" aria-pressed="${job===s}">${s.name}</button>`).join('');
+ $('more').innerHTML=LAB.map(([k,l])=>`<div><p class="lab">${l}:</p><div class="step"><button data-k="${k}" data-d="-1" aria-label="${l} down">−</button><output>${NAME[k](pick(k))}</output><button data-k="${k}" data-d="1" aria-label="${l} up">+</button></div></div>`).join('');$('say').textContent=job&&job.note||'Your own launch uses a strip 8 units long and the original Mobius strip is 6 units around. A loop pinches off the moment the tip touches its own strip.'}
+const on=(i,f)=>$(i).addEventListener('click',f);
+on('play',()=>{play=!play;paint()});on('reset',()=>{launch(job);play=true;paint()});
+on('rand',()=>{for(let t=0;t<60;t++){for(const k of['where','side','pitch','yaw'])cfg[k]=Math.floor(Math.random()*OPT[k].length);const w=new World(mold,{suction:1});if(w.add(mine().strips[0]))break}launch(mine());play=true;paint()});
+on('show',e=>{const b=e.target.closest('button');if(b){launch(SHOW[+b.dataset.i]);play=true;paint()}});
+on('more',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,n=OPT[k].length;cfg[k]=k==='where'?(cfg[k]+ +b.dataset.d+n)%n:Math.max(0,Math.min(n-1,cfg[k]+ +b.dataset.d));if(k!=='speed'){launch(mine());play=true}paint();const f=$('more').querySelector(`[data-k=${k}][data-d="${b.dataset.d}"]`);f&&f.focus({preventScroll:true})});
+const st=$('stage'),fin=new Map();let pinch=0;
+st.addEventListener('pointerdown',e=>{try{st.setPointerCapture(e.pointerId)}catch{}fin.set(e.pointerId,[e.clientX,e.clientY]);pinch=0});
+st.addEventListener('pointermove',e=>{const p=fin.get(e.pointerId);if(!p)return;const dx=e.clientX-p[0],dy=e.clientY-p[1];fin.set(e.pointerId,[e.clientX,e.clientY]);dirty=true;if(fin.size===2){const[m,n]=[...fin.values()],d=Math.hypot(m[0]-n[0],m[1]-n[1]);if(pinch)view.zoom=Math.max(.5,Math.min(2.2,view.zoom*d/pinch));pinch=d;return}view.az-=dx*.008;view.el=Math.max(-1.45,Math.min(1.45,view.el+dy*.008))});
+for(const t of['pointerup','pointercancel'])st.addEventListener(t,e=>{fin.delete(e.pointerId);pinch=0});
+st.addEventListener('wheel',e=>{e.preventDefault();view.zoom=Math.max(.5,Math.min(2.2,view.zoom*Math.exp(-e.deltaY*.001)));dirty=true},{passive:false});
+function fit(){if(R){const r=st.getBoundingClientRect();R.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix()}dirty=true}
+function go(T){debt+=T;while(debt>=world.dt){world.step();debt-=world.dt;if(++count%12===0){world.watch();if(!isFinite(world.x[0])){launch(job);return}}}read()}
+let last=0;function tick(t){const dt=Math.min(.04,(t-last)/1000||0);last=t;if(!window.HOLD){if(play&&!world.dead&&world.t<34){go(dt*pick('speed'));dirty=true}if(dirty){dirty=false;draw()}}requestAnimationFrame(tick)}
+if(T3)try{build()}catch(e){R=null}
+launch(SHOW[0]);if(!R)$('msg').textContent='The 3D picture could not load on this device.';paint();fit();draw();const ro=new ResizeObserver(fit);ro.observe(st);requestAnimationFrame(tick);
+window.SKID={cfg,view,launch,go,draw,SHOW,mine,get world(){return world}};
+}
+</script>
+</body>
+</html>
