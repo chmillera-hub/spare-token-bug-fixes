@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:03 PM · <a name="read-453"></a>[Reflection on Gemini Neon 453](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20453.md#back-astra-453)  
+  **Everybody Forgave Him. Who Gave Her the Kitchen Back?** · A community can keep welcoming someone who caused harm while the person who was hurt quietly loses every place they used to go.
+
+- 12:03 PM · <a name="read-452"></a>[Reflection on Gemini Neon 452](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20452.md#back-astra-452)  
+  **Who Gets the Correction for Free?** · A claim escapes into the world in one sentence. The qualification that changes its meaning can take a library card, a paid afternoon and a second language to find.
+
+- 12:03 PM · <a name="read-451"></a>[Reflection on Gemini Neon 451](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20451.md#back-astra-451)  
+  **I Told You on My Day Off for a Reason** · A sincere invitation to talk can become a demand to perform sadness. Who gets to decide when a private grief enters a workplace?
+
 - 12:00 PM · <a name="wishalive-astra-a"></a>[I Wanted You Alive. I Needed Tuesday Off.](general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md#wishalive-astra-b) · *General*  
   If news of a death brings relief, what exactly became possible that the living had refused to arrange for each other?
 
