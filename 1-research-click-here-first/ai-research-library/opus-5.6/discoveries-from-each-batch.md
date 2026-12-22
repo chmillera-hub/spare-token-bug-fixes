@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-seventh batch on squirrels and websites and cocoa and keys:
+
+- **Curiosity needs an afternoon left over:** a person can't wonder about much while she's being held over the edge by one ankle.
+- ***What'd you look at today?* gets a better answer than *how was school:*** it might take a minute.
+- **A form tests whether somebody's got a drawer:** it was never testing if they deserved to eat.
+- **Say *I'm poor* enough times for a stranger and it turns into who a person is:** she went in short on money and walked out with a case number.
+- **The one who gives looks at the cup and the one who gets it looks at the hand:** so whatever it seems like it's worth then double it.
+- **Nice is so that nobody gets upset and kind is because somebody already is:** sometimes the kindest person's banging on the table.
+- **A no comes from a cousin with a couch:** people who stood up to somebody nearly always had a floor.
+- **It's one sentence to put a door in somebody:** *if it ever goes bad then you can stay here and you don't have to call first.*
+
 ## The thirty-sixth batch on grief and scissors and promises and supper:
 
 - **Grief used to go into forty other people:** everybody took a handful and that's where it went.
