@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-eighth batch on hogs and board games and smiles and buses:
+
+- **Nobody can write *juice this hog* about somebody he's looking at:** money that size turns people into something small and far away.
+- **The fee is always too small to fight on purpose:** it's a tax on having had a long day.
+- **Kids have been playing the warning as if it was the instructions:** somebody took out the half where everybody roots for whoever's in last place.
+- **A person can fix up her own street so well that she can't live there any more:** somebody with weeds behind a fence gets paid for it.
+- **There's one drawer:** the smile for table nine and the smile for her daughter are in the same place and some nights it's empty by the time she gets home.
+- **Money between two people robs both of them:** he'll never find out if she liked him.
+- **When there isn't any money it's down the hall in a different drawer:** so look at what they found it for.
+- **There's no village if nobody can get there:** an hourly bus decides who gets to know who.
+
 ## The thirty-seventh batch on squirrels and websites and cocoa and keys:
 
 - **Curiosity needs an afternoon left over:** a person can't wonder about much while she's being held over the edge by one ankle.
