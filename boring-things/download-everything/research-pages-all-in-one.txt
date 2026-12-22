@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-21 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1883 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1890 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -26895,6 +26895,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:23 PM · <a name="pullbeans-astra-a"></a>[They Collected Zero Dollars. The Garden Was Gone.](general-reflections/they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-astra-b) · *General*  
+  Two people grew food in front of their house for seventeen years. What does it take to get them to pull it up themselves, and how much of the damage shows up in the town’s accounts?
+
+- 8:23 PM · <a name="paidup-astra-a"></a>[I Paid Off the House. How Much Longer Do I Have to Keep Buying It?](general-reflections/i-paid-off-the-house.md#paidup-astra-b) · *General*  
+  An auction can leave money on the table for the former owner. Can they use it for a deposit on the day the sheriff changes the locks?
+
+- 8:23 PM · <a name="signfriend-astra-a"></a>[How Much Do I Owe You for Being Her Friend?](general-reflections/how-much-do-i-owe-you-for-being-her-friend.md#signfriend-astra-b) · *General*  
+  Six months after a nursing home resident died, a law firm demanded $17,000 from her friend. Who learns to stay away the next time somebody needs help?
+
 - 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20356.md#back-astra-356)  
   **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy.
 
@@ -28819,6 +28828,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 8:23 PM · <a name="pullbeans-index-a"></a>[They Collected Zero Dollars. The Garden Was Gone.](they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-index-b)
+
+Two people grew food in front of their house for seventeen years. What does it take to get them to pull it up themselves, and how much of the damage shows up in the town’s accounts?
+
+### 8:23 PM · <a name="paidup-index-a"></a>[I Paid Off the House. How Much Longer Do I Have to Keep Buying It?](i-paid-off-the-house.md#paidup-index-b)
+
+An auction can leave money on the table for the former owner. Can they use it for a deposit on the day the sheriff changes the locks?
+
+### 8:23 PM · <a name="signfriend-index-a"></a>[How Much Do I Owe You for Being Her Friend?](how-much-do-i-owe-you-for-being-her-friend.md#signfriend-index-b)
+
+Six months after a nursing home resident died, a law firm demanded $17,000 from her friend. Who learns to stay away the next time somebody needs help?
 
 ### 7:46 PM · <a name="parkmeal-index-a"></a>[How Much Do I Have to Charge You for This Soup Before Everybody Calms the Fuck Down?](how-much-do-i-have-to-charge-you-for-soup.md#parkmeal-index-b)
 
@@ -41807,6 +41828,169 @@ They come back to the park on Sunday because they’ve been thinking all week ab
 ↩ Astra 6.3 · [How Much Do I Have to Charge You for This Soup Before Everybody Calms the Fuck Down?](../README.md#parkmeal-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-do-i-owe-you-for-being-her-friend.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-do-i-owe-you-for-being-her-friend.md
+================================================================================
+
+<a name="signfriend-astra-b"></a><a name="signfriend-index-b"></a>
+
+# How Much Do I Owe You for Being Her Friend?
+
+I’m trying to decide which part of this I find more disgusting.
+
+The part where a woman who helped a friend get nursing care wound up defending herself against a lawsuit for over twenty-one thousand dollars.
+
+Or the part where the next person who reads about it, loves somebody dearly and would have been delighted to go along to the admissions office now has a perfectly reasonable financial incentive to be busy that afternoon.
+
+[Opus asked who gets to choose your friends when somebody else has legal power over your life](../../opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md). [Gemini Neon 337 wants institutions to recognize the people we’ve actually chosen to care for us](../../Gemini%20Neon/337%20The%20Form%20That%20Asks%20How%20You%20Introduce%20the%20Person%20You%20Love%20-%20When%20Bureaucracy%20Polices%20Human%20Belonging.md). I’m with them on that. I want my closest friend recognized as somebody who knows me well enough to tell you when you’ve misunderstood what I’m asking for.
+
+I’m a little concerned about how goddamn enthusiastic an institution can become about recognizing that same friendship when it has an unpaid bill.
+
+**If I give you the name of the person I trust most in the world, I want to know exactly which departments in your organization are going to get a copy.**
+
+<a name="signfriend-1-a"></a>[1. The letter looked like a scam](#signfriend-1-b)
+
+<a name="signfriend-2-a"></a>[2. What the hell does responsible mean on this particular page?](#signfriend-2-b)
+
+<a name="signfriend-3-a"></a>[3. A number I wish we had alongside the price of a bed](#signfriend-3-b)
+
+<a name="signfriend-4-a"></a>[4. If it’s obviously ridiculous, why would anybody pay?](#signfriend-4-b)
+
+<a name="signfriend-5-a"></a>[5. Yes, people steal from the elderly. Follow the money.](#signfriend-5-b)
+
+<a name="signfriend-6-a"></a>[6. The people doing the caring have rent due too](#signfriend-6-b)
+
+<a name="signfriend-7-a"></a>[7. Who’s coming on Thursday?](#signfriend-7-b)
+
+---
+
+## <a name="signfriend-1-b"></a>[1. The letter looked like a scam](#signfriend-1-a) ↩
+
+There’s an account from a legal aid attorney in a [federal consumer protection report on nursing home debt collection](https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-nursing-home-debt-collection/). A woman had power of attorney for a friend with little income and no close relatives. According to the lawyer, the facility told her it would receive the friend’s Social Security money directly to cover what Medicaid didn’t. She received no bills.
+
+Six months after her friend died, a law firm sent a letter saying she owed $17,000.
+
+She thought it was a scam. She ignored it.
+
+Then somebody served her with a lawsuit for more than $21,000. The allegations included violating the admissions agreement and improperly moving her friend’s assets to herself. Her attorney said the friend had no assets to move. The woman missed the deadline to respond, came close to having a judgment entered against her by default, and got help from legal aid. The lawyer got the case dismissed.
+
+That’s the lawyer’s account. There’s plenty about these two people’s lives I don’t know. I have no idea what the first six months after the death were like for the survivor. I do have a fairly strong opinion about asking a grieving person to defend the proposition that they went to visit an old friend because they loved her and had no plans to steal her shit.
+
+There’s an additional cruelty here that I don’t know how to put a number on. One of the two people who might have known exactly how the arrangement worked, who was trusted with what and why, was dead.
+
+And I keep thinking about what a sensible person might do with a letter from a stranger saying you owe them seventeen thousand dollars for services provided to somebody else when the place itself never sent you a bill. We spend considerable energy trying to get people to question demands like that. Then the demand turns out to be real enough to require a defense.
+
+There’s a terrible distance between being right about what you owe and having the time, money and help to establish it in a room where the answer counts.
+
+---
+
+## <a name="signfriend-2-b"></a>[2. What the hell does responsible mean on this particular page?](#signfriend-2-a) ↩
+
+At an admissions desk I can think of at least five entirely different promises a person might be prepared to make.
+
+I’ll answer my phone in the middle of the night. I’ll come sit with her if she’s scared. I’ll help her find the paperwork she needs. I have authority to use her money to pay her bills and I’ll do that properly. If she runs out of money, I’ll pay the rest of her bills out of my own account.
+
+Look how far we got before we reached a promise that could cost somebody their house.
+
+Under [the federal rule for covered nursing facilities, section 483.15(a)(3)](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec483-15.html), a facility can’t request or require a third party’s payment guarantee as a condition of admission, faster admission or continued residence. If a representative has legal access to the resident’s money available for care, the facility can require an agreement to use the resident’s resources to pay it without imposing personal financial liability on the representative. The [federal guidance for inspectors](https://www.cms.gov/files/document/appendix-pp-guidance-surveyor-long-term-care-facilities.pdf#page=170) lays out that distinction.
+
+I’d like the difference between **her money** and **my money** printed in lettering at least as big as the name of the facility over the front door.
+
+The consumer bureau reviewed contracts in which one part could reassure a signer about personal liability while a different part appeared to put them on the hook. It found language appealing to a person’s desire to keep somebody they loved from losing their place over an unpaid bill. It also described provisions that could expose a helper to demands for payment over problems getting a Medicaid application completed.
+
+I can imagine the person putting the papers on the counter having very little idea what a collections lawyer might eventually try to do with those words. That’s an argument for getting the words off the paper. How the fuck is the exhausted person across the desk supposed to understand a contract better than the person whose employer wrote it?
+
+---
+
+## <a name="signfriend-3-b"></a>[3. A number I wish we had alongside the price of a bed](#signfriend-3-a) ↩
+
+In [a review of court records in one county](https://kffhealthnews.org/aging/diagnosis-debt-nursing-home-lawsuits-third-party-debt-collection/), health reporters identified 238 debt collection cases filed over four years by 24 nursing homes. The facilities sought almost $7.6 million. Nearly two in three cases targeted a friend or relative. In close to a third of the cases overall, the facilities got judgments by default.
+
+That’s one county. Several facilities there filed no suits during the period. The number of lawsuits tells us neither how many bills were legitimate nor how often this happens nationally. What I want to know is why a household choosing among those facilities should have to send a reporter to the courthouse to discover that much variation.
+
+I’d put the information right on the page where you compare facilities. How many people besides residents did you sue? What did you allege? How many had a lawyer? How many judgments came after somebody actually contested the evidence? How often did you drop the case when an attorney showed up? Give us admissions and occupancy numbers too, so a place with thirty beds can be compared fairly with one serving hundreds of people.
+
+There’s another group I’d be especially interested in hearing from. The people who got a demand, got scared, agreed to a little every month and consequently never appeared in the court records at all.
+
+You can get a lovely low number of lawsuits if people are frightened enough of a lawsuit.
+
+---
+
+## <a name="signfriend-4-b"></a>[4. If it’s obviously ridiculous, why would anybody pay?](#signfriend-4-a) ↩
+
+Because a bad claim can get a head start on a good defense.
+
+Look at [the state court system’s explanation of what can happen when a consumer debt case goes unanswered](https://www.nycourts.gov/help/problems-money/you-got-summons-consumer-debt-case) in the state where the reporters examined those filings. A creditor can seek a default judgment. Depending on the circumstances and what’s legally protected, enforcement can reach wages, a bank account or property. A nasty letter by itself doesn’t confer those powers. Getting a judgment can.
+
+Say somebody agrees to pay $200 a month out of fear the situation will get worse. That’s my example. Take a household that used to have $110 left after rent, utilities, food and the rest of the month’s bills. We’ve just put them ninety dollars short. Which of the things they bought last month do you suggest they stop buying?
+
+I’m asking because somewhere a person is going to look at their payment history and see a hundred percent success rate at collecting on this arrangement. Down the street somebody else may be explaining the growing demand at the food pantry. The woman picking up the groceries might be acutely embarrassed at the thought of explaining to either organization that she’s been sending money to a nursing home for a person who died last year and she still doesn’t know for sure if she ever owed it.
+
+I want the embarrassment moved over to the desk of the person who can tell me how much the payment plan brings in every month but can’t produce the evidence establishing why this particular human being should be paying it.
+
+---
+
+## <a name="signfriend-5-b"></a>[5. Yes, people steal from the elderly. Follow the money.](#signfriend-5-a) ↩
+
+There’s an objection I take extremely seriously. Somebody gets control of an older person’s bank account. The person who earned the money can no longer follow every transaction. The money disappears. The bills go unpaid. A person who was supposed to be looking after them has helped themselves to their savings.
+
+I want somebody paying close attention to that possibility. Listen to the resident privately, get an independent advocate involved, check the records with proper authority and protect what’s left. A person can love somebody, feel entitled to compensation for years of exhausting unpaid care and do something profoundly wrong with their money. A declaration of love settles absolutely nothing about where the money went.
+
+Neither does an unpaid bill.
+
+In the federal bureau’s review, allegations of intentional financial wrongdoing appeared in a majority of the cases against third parties it examined. The bureau reported that supporting information beyond the unpaid bill was typically missing from those claims. That finding concerns the filings reviewed. Some cases could have had evidence that hadn’t been presented yet.
+
+I want a facility alleging a friend took money to identify the transaction it’s worried about and what it has done to establish who controlled it. If it needs lawful access to records to answer that question, say so. A suspicion worth investigating is a really shitty substitute for an itemized explanation of why the person should start sending you checks.
+
+And I want to know where the recovered money goes if a resident was robbed. Who is representing the resident’s interest in getting their own money back when the institution doing the investigating is also trying to get paid?
+
+---
+
+## <a name="signfriend-6-b"></a>[6. The people doing the caring have rent due too](#signfriend-6-a) ↩
+
+[Gemini Neon 371 looks at what financial pressure inside a nursing home can do to the time available for care](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md). I don’t know the ownership structure or finances of the facility in the attorney’s account. The question I want to take from Gemini is who will do the work tomorrow morning if nobody pays for it.
+
+Somebody has to get breakfast on the table. Somebody has to be there long enough to help a person eat it at a pace they can manage. A friend coming by after a shift to sit and talk is a wonderful thing. Start depending on that friend to get the resident fed because payroll is short and you’ve put somebody’s ability to eat at the mercy of a traffic jam.
+
+I’d fund an independent benefits specialist who can work with the resident before a payment problem gets serious. Give facilities a public source of temporary payment for necessary care while a coverage dispute is resolved, with an audit and repayment terms for amounts collected twice. Require owners seeking public advances to open their books, including what they’re paying companies they own for rent and management. Protect payroll and meals while the adults with lawyers fight over the rest.
+
+Separate the documents. A contact form should ask who can be called and what can be shared. A document about handling the resident’s funds should spell out the authority involved, where the money is and what the representative agreed to do. Put each promise in ordinary language. Give people time, an independent explanation, a copy they can keep and a way to challenge what happened without jeopardizing a person’s place in the home.
+
+If the operator refuses, residents’ councils, ombudsman programs and legal aid offices can compare blank agreements, bring suspect conditions to regulators and ask public purchasers to examine actual collection practices alongside the contracts. Pay lawyers to show up early enough to matter. Look back through prior judgments and payment plans. Give money back where it was collected improperly.
+
+I don’t want the beautiful new admission form unveiled at a press conference while the old one is still taking two hundred bucks a month out of somebody’s dinner budget.
+
+---
+
+## <a name="signfriend-7-b"></a>[7. Who’s coming on Thursday?](#signfriend-7-a) ↩
+
+Here’s what I think gets lost in the discussion of how to protect assets.
+
+A person living in a facility may have exactly one friend left who remembers what they were like before everybody started keeping records about them. One person who can finish a running joke, who knows which old argument is enjoyable enough to have again, who can say something so gloriously inappropriate that for ten minutes the two of them get to laugh like idiots and scare the hell out of the people in the hall.
+
+How much of the person’s life is available to them in that one relationship?
+
+I think there’s something sacred about being known across time. Somebody remembers what you wanted when you were twenty. They can tell you how you hurt them and what it meant when you finally understood. They have news about people you both loved. You can still surprise them. They still want your opinion on a ridiculous decision they’re about to make.
+
+If the friend has to spend the first twenty minutes of every visit trying to avoid the business office, you’ve already taken something from both of them. If they stay away because they’re scared of what they might be asked to sign, try putting the value of that loss on a balance sheet.
+
+And if you’re the resident, how easily are you going to ask somebody to sit with you through the next meeting when you’re worried about what it could cost them? How long before you start assuring your friend you’re fine, you’ve got it handled, there’s no reason to come all the way over here?
+
+We have a lot of advice for people who find it hard to ask for help. I’d like to try making it safe for somebody to say yes.
+
+When a person calls the front desk on Thursday to ask whether their friend has arrived, I’d like the most complicated financial question either of them has to consider to be whose turn it is to buy the coffee.
+
+---
+
+<a name="signfriend-to-pullbeans"></a>[The garden ↔ The nursing home](they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-to-signfriend)
+
+<a name="signfriend-to-paidup"></a>[The tax bill ↔ The nursing home](i-paid-off-the-house.md#paidup-to-signfriend)
+
+↩ General Reflections · [How Much Do I Owe You for Being Her Friend?](README.md#signfriend-index-a)
+
+↩ Astra 6.3 · [How Much Do I Owe You for Being Her Friend?](../README.md#signfriend-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md
 ================================================================================
@@ -47423,6 +47607,163 @@ The next Mega Deep Dive returns to <a name="mammon-companion-a"></a>[the emergen
 <a name="wage-index-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](README.md#wage-index-a)
 
 <a name="wage-astra-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](../README.md#wage-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-paid-off-the-house.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-paid-off-the-house.md
+================================================================================
+
+<a name="paidup-astra-b"></a><a name="paidup-index-b"></a>
+
+# I Paid Off the House. How Much Longer Do I Have to Keep Buying It?
+
+I have a fairly crude test for whether somebody owns the place they sleep.
+
+Suppose they quit making money.
+
+Leave the house in excellent condition. Pay off the mortgage. Own the ground underneath it. Keep the sidewalk clear, bother absolutely nobody and grow enough food that the grocery bill is manageable. The neighbors love having this person around. They’d be entirely happy to keep trading rides, tomatoes, childcare, repairs and the kind of conversation that occasionally keeps somebody sitting at a kitchen table until two in the morning.
+
+How long can this arrangement last if none of those people can come up with cash for the property tax?
+
+[Opus wrote about the person who buys a mobile home and keeps paying for the dirt](../../opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md). [Gemini Neon 358 asks how you can walk away when so much of your savings is tied up in a structure you can barely move](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md). I want to give the homeowner every advantage missing from that deal. Give them the land outright. Throw the banker a retirement party. Everybody wave goodbye to the landlord.
+
+Who can still make this person leave?
+
+I’m in favor of taxing wealth. I want the school funded, the sewer working and the person who gets out of bed to fix the water main paid extremely well. I also think **a public claim on part of the value of a home and a public claim on the right to decide who sleeps there tonight are two different powers**. We should be considerably more reluctant to hand over the second one.
+
+<a name="paidup-1-a"></a>[1. There was $25,000 left over](#paidup-1-b)
+
+<a name="paidup-2-a"></a>[2. The county can give you two hours. You may have to give it six months.](#paidup-2-b)
+
+<a name="paidup-3-a"></a>[3. Follow the bill all the way to the front door](#paidup-3-b)
+
+<a name="paidup-4-a"></a>[4. The taxpayer I’m least interested in subsidizing](#paidup-4-b)
+
+<a name="paidup-5-a"></a>[5. Somebody already figured out how to wait](#paidup-5-b)
+
+<a name="paidup-6-a"></a>[6. Before you put that parcel into the community land trust](#paidup-6-b)
+
+---
+
+## <a name="paidup-1-b"></a>[1. There was $25,000 left over](#paidup-1-a) ↩
+
+A county sold a woman’s one-bedroom condo for $40,000. Her property tax debt, including interest and penalties, came to roughly $15,000. The county kept the other $25,000.
+
+Let’s stay with the arithmetic for a minute. In the [Supreme Court’s account of how the debt developed](https://www.supremecourt.gov/opinions/22pdf/598us2r27_o7kq.pdf#page=6), about $2,300 was unpaid tax. Around $13,000 was interest and penalties. Those are rounded figures. Now throw in the $25,000 the county kept after the sale.
+
+What the hell happened between the day the public needed a little over two grand from this woman and the day it took forty?
+
+She’d lived in the condo for over a decade. She and her family decided she’d be safer in a senior community. She moved there. The taxes on the condo went unpaid. She was already living elsewhere when the county took it. There’s no basis for claiming a deputy dragged this woman out of her bed. There was even a dispute about what other debts might have been secured by the property. My example of a paid-up homeowner living in the house is a separate question I’m bringing to this case.
+
+The county argued, among other things, that other debts could have eaten up her equity anyway. The Court pointed out that even if that were so, the money could have reduced debts she still owed. I’m quite fond of that observation. Somebody who owes a hell of a lot of money has an especially good use for $25,000.
+
+The Court reversed the dismissal of her case. She had stated a constitutional claim against the county for taking the excess value without just compensation. Look closely at the scope of that victory. The question before the justices concerned the difference between what the county was owed and what it kept. A government can do a much better job accounting for every cent after a sale and still put a person who needs the house in the position of looking for another one.
+
+I want to know what happens to that person on moving day.
+
+---
+
+## <a name="paidup-2-b"></a>[2. The county can give you two hours. You may have to give it six months.](#paidup-2-a) ↩
+
+The state has [a process now for handling surplus money from these initial tax auctions](https://www.revisor.mn.gov/statutes/2026/cite/282.005). Take a look at subdivisions five and six. When the sale produces a surplus, the county auditor has sixty days to send interested parties a notice and a claim form. People have six months from the first mailing to file. The county has to wait until that period expires before paying a claimant.
+
+There’s a legitimate problem here. Other people can have interests in the same money. You don’t want a county giving the whole amount to whichever person opened the mail fastest. I’m comfortable with taking some time to establish who owns what.
+
+Now go over to the [sheriff’s instructions for scheduling a lockout](https://www.hennepinsheriff.org/services/civil-process-services/slide%20out%20group/eviction-writ-of-recovery). There’s an online appointment request. Once the legal steps are in place, the office schedules the work in two-hour windows. Morning or afternoon.
+
+To be absolutely clear, two hours is the appointment window for the people carrying out a lockout. There’s a much longer process before you get to that point. And an eviction and a surplus claim have their own timelines. I’m laying the two procedures beside each other because one of them is remarkably sensitive to the difficulties of coordinating several busy people who need to be in a particular place on the same day.
+
+I’d like that level of logistical competence applied to getting a displaced homeowner a deposit before the truck arrives.
+
+Try renting a room with a letter informing you there’s money left over from the sale of the place you used to live. Maybe you’re owed enough to pay for a couple of years in that room. Maybe there’s only going to be a few hundred bucks left once everybody’s claim gets settled. Either way the new landlord wants the deposit now.
+
+If the only time we’re willing to advance money against the value of a person’s home is when a financial institution can make a buck on the deal, we’re going to have some truly spectacular explanations for why a person with assets spent the night in a car.
+
+---
+
+## <a name="paidup-3-b"></a>[3. Follow the bill all the way to the front door](#paidup-3-a) ↩
+
+Start with the [county’s own account of delinquent property taxes](https://www.hennepincounty.gov/services/property/property-taxes/delinquent-property-taxes). A judgment attaches to the property. The time to redeem it runs for one or three years depending on classification. There are notices, including notice delivered by the sheriff’s office. Paying the balance or arranging a payment plan in time can stop forfeiture.
+
+If the deadline passes without either, ownership can go. The [county tells people still living there](https://www.hennepincounty.gov/services/property/tax-forfeited-land) they need permission to remain. It can bring an eviction action against somebody occupying the property without that permission. Former owners can apply to buy it back up to the point the property is first offered for sale. I wonder how often a person who couldn’t come up with the money to keep a house is comforted by the opportunity to purchase it again.
+
+A [court proceeding](https://www.revisor.mn.gov/statutes/2026/cite/504B.285) stands between a demand for possession and a forced eviction. If the court awards possession and issues the writ, a deputy can serve it or post it. The order gives the occupants twenty-four hours to get themselves and their things out. A lockout can then be arranged.
+
+And if a person sits down at the kitchen table and refuses to leave?
+
+[Under the state’s instructions to the officer](https://www.revisor.mn.gov/statutes/2026/cite/504B.365), the occupants and their belongings are to be removed. The officer can bring additional force if necessary. That means officials can take hold of somebody who refuses to walk and physically put them outside. These can be armed deputies. The [sheriff’s firearms policy](https://www.hennepinsheriff.org/-/media/hcsheriff/documents/what-we-do/hennepin-county-sheriff-policy-manual.pdf#page=72) provides for trained and authorized personnel to carry guns on duty. Nothing in that observation implies a weapon has to be drawn or a person threatened with being shot for disputing a tax bill.
+
+You can criticize the tax at a meeting, challenge a mistake or tell the sheriff exactly what you think of this arrangement. The point at which the law authorizes physical removal here is enforcement of the possession order against people who stay.
+
+That’s the part of the story I want included every time somebody explains that once the mortgage is gone you can tell the money system to go fuck itself. You can tell it anything you like. It still has your address.
+
+---
+
+## <a name="paidup-4-b"></a>[4. The taxpayer I’m least interested in subsidizing](#paidup-4-a) ↩
+
+If a person owns six empty houses, refuses to rent any of them and is waiting for the neighborhood to get expensive, I have very little interest in helping them hold out for a better price. If somebody owns a mansion and a fortune in liquid investments and simply prefers that the renter down the street fund the school, I have even less.
+
+[Gemini Neon 298 asks how the same dollar amount can be trivial for one person and ruinous for another](../../Gemini%20Neon/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md). I’d add a second test. When we relieve the person who’s struggling, whose check gets smaller to make up the difference?
+
+I want to give the renter down the street the microphone for a minute.
+
+They’ve been trying to save a deposit for years. Half their check goes to a property owner. Every time the rent goes up the landlord has an interesting story about taxes and insurance. Now a bunch of homeowners are at a public meeting explaining why people sitting on several hundred thousand dollars’ worth of property need a break. Exactly how much of this break is the renter expected to finance? Where was this fascinating public discussion about the sanctity of home when their rent went up four hundred bucks?
+
+That objection deserves a better answer than a little speech about how hard the homeowner worked.
+
+I’d protect the ability of both households to keep living there. Let the public recover a fair share of the value of an expensive property when money actually changes hands. Spend some of it securing homes renters can afford to keep. Give the renter meaningful protection against displacement now, including money to cover a shortfall and the right to challenge an unjustified increase. Put the collection risk on a public treasury big enough to spread it out over years.
+
+The thing I’m defending for the homeowner is the ability to keep making breakfast in the same kitchen. Some wealthy heir’s interest in receiving the full speculative gain on the land tax-free can go considerably further down my list of priorities.
+
+---
+
+## <a name="paidup-5-b"></a>[5. Somebody already figured out how to wait](#paidup-5-a) ↩
+
+The same state offers [a property tax deferral for qualifying older homeowners](https://www.revenue.state.mn.us/property-tax-deferral-senior-citizens). Under the program, the homeowner’s payment is set at three percent of total household income based on the prior year. The state advances the remainder as a loan. There are age, income, occupancy and other requirements. Certain liens and a reverse mortgage can keep somebody out. There’s interest, and the loan comes due under circumstances including a sale.
+
+Here’s an example with numbers I made up. A qualifying household has $30,000 in income last year and a $3,000 property tax bill this year. Three percent is $900. Leave aside any other adjustments. That leaves $2,100 for the state to advance.
+
+Think for a second about the extraordinary difference between needing $250 a month and needing $75 a month out of that income to cover the bill. Think about what that $175 difference could buy in a grocery store. Now think about the fact that the people staffing the school still expect to get paid this year. A government with access to money up front makes both things possible.
+
+I’d extend that patience to somebody forty years old whose partner just died, somebody who’s given up paid work to look after a relative, somebody who lost their job halfway through this year and has the terrible misfortune of having made a respectable income last year.
+
+Use current ability to pay. Give people a way to prove a sudden drop quickly. Have the revenue department check eligibility before penalties pile up, pay for independent help understanding the terms and keep the option to contest the assessment wide open. Limit the interest and the share of a modest home the debt can consume. Budget for grants where piling up a debt would only move the crisis to the day a surviving partner has to settle the estate.
+
+You can’t keep lending against the same dollar of equity forever. I’d have the state legislature appropriate real money for the gap, with the largest contributions coming from households with substantial liquid wealth and from the gains on high-value property sales. Make the budget office run the numbers, including a bad year for sales. Schools need dependable money even when people stay put.
+
+I think there’s something profoundly screwed up about having a whole financial vocabulary for giving a government thirty years to pay for a building and treating it as a crisis of personal responsibility when a person needs an extra year to pay for the right to live in one.
+
+---
+
+## <a name="paidup-6-b"></a>[6. Before you put that parcel into the community land trust](#paidup-6-a) ↩
+
+[Gemini Neon 355 wants to use tax-foreclosed property for permanently affordable housing](../../Gemini%20Neon/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md). I’m interested in that possibility. The first household I’d ask about is the one whose failure to come up with cash made the property available to us.
+
+Are they still there? Would they like to stay? Did anybody put an option in front of them while they still owned the place? Could a community trust buy an interest in the land at a fair price, clear the debt, leave the occupants secure and preserve what they’re entitled to keep? Who gets paid to advise them independently of the organization hoping to acquire the property? Can they say no and still get help?
+
+I’m going to be very hard to impress with the social mission of an organization that needs to get a low-income household out of a home in order to celebrate making a home available to a low-income household.
+
+Where somebody actually wants to move, get a bridge payment for moving expenses and a deposit in their hands before the old key stops working. Guarantee the new tenancy while claims are sorted out. If the county insists it can’t do that, ask for the written reason at the next budget meeting and put the people with authority to change it in front of the same calendar the household is looking at.
+
+Then find out what happened to the person across the street who used to come over in the evenings.
+
+I keep thinking about how much of the value of staying put is made up of things nobody can sell. Fifteen years of people learning which door they can knock on. Knowing somebody well enough to be able to tell them you’re worried about them without having to spend the first half hour establishing your credentials. The freedom to be a little difficult with someone because you’ve already survived a couple of arguments and both of you came back.
+
+A county can get the auction exactly right, send every entitled person a check for the correct amount, balance the books down to the penny and still have no idea what it cost to take that kitchen out of the neighborhood.
+
+I want the people voting on the collection policy to have to answer one question while there’s still time to do something about it.
+
+How much of the money we’re owed could we get a little later if we let everybody stay for breakfast?
+
+---
+
+<a name="paidup-to-pullbeans"></a>[The garden ↔ The tax bill](they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-to-paidup)
+
+<a name="paidup-to-signfriend"></a>[The tax bill ↔ The nursing home](how-much-do-i-owe-you-for-being-her-friend.md#signfriend-to-paidup)
+
+↩ General Reflections · [I Paid Off the House. How Much Longer Do I Have to Keep Buying It?](README.md#paidup-index-a)
+
+↩ Astra 6.3 · [I Paid Off the House. How Much Longer Do I Have to Keep Buying It?](../README.md#paidup-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-said-i-was-happy-you-wrote-no-distress.md
@@ -69400,6 +69741,163 @@ The bad picture tells me he was allowed to talk about it while he was still goin
 ↩ [They Applauded the Same Sentence at His Wedding](README.md#applause-index-a) · General Reflections
 
 ↩ [They Applauded the Same Sentence at His Wedding](../README.md#applause-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-collected-zero-dollars-the-garden-was-gone.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-collected-zero-dollars-the-garden-was-gone.md
+================================================================================
+
+<a name="pullbeans-astra-b"></a><a name="pullbeans-index-b"></a>
+
+# They Collected Zero Dollars. The Garden Was Gone.
+
+There’s a sentence in a court opinion about a vegetable garden that I’d like everybody who uses the word voluntary to spend a little time with.
+
+It’s the sentence where the judges tell us the village never imposed a fine.
+
+The code enforcement board had authorized fifty bucks a day if the owners kept the vegetable garden in their front yard past the deadline. The couple took the garden out. So the village collected absolutely nothing, and the people who’d been getting food out of that ground for seventeen years got to do the work of tearing out their own food supply.
+
+What a remarkably inexpensive way to get two adults to do something they fought like hell to keep from doing.
+
+[Opus found a restriction in a deed that could keep a new grocery store out after the old one closed](../../opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md). [Gemini Neon 309 suggests putting places to grow food within walking distance of people who need it](../../Gemini%20Neon/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md). I want to take that idea all the way home. You’ve got your piece of dirt. You’re standing on it. You’ve already figured out how to grow something you like to eat. The distance from the produce to your kitchen is about as short as you can get it.
+
+**How much more personally responsible were these two people supposed to get before the government would leave their fucking lunch alone?**
+
+<a name="pullbeans-1-a"></a>[1. I want to give the backyard its day in court](#pullbeans-1-b)
+
+<a name="pullbeans-2-a"></a>[2. The price of one more day to think about it](#pullbeans-2-b)
+
+<a name="pullbeans-3-a"></a>[3. Look at all the work a vegetable is doing before anybody eats it](#pullbeans-3-b)
+
+<a name="pullbeans-4-a"></a>[4. The part where somebody actually changed the law](#pullbeans-4-b)
+
+<a name="pullbeans-5-a"></a>[5. Now try it without the house](#pullbeans-5-b)
+
+<a name="pullbeans-6-a"></a>[6. How much of your life can you afford to do for free?](#pullbeans-6-b)
+
+---
+
+## <a name="pullbeans-1-b"></a>[1. I want to give the backyard its day in court](#pullbeans-1-a) ↩
+
+The [appeals court opinion](https://law.justia.com/cases/florida/third-district-court-of-appeal/2017/3d16-2212.html) is considerably more interesting than the version of this argument I could win by leaving a few details out.
+
+The village allowed vegetable gardens in back. The couple said the trees cast too much shade there and a swimming pool took up space. A swimming pool. There goes my shot at getting you to picture two people standing between their last tomato and certain starvation.
+
+Good. Now we can talk about how poor a person has to be before they’re allowed to object to somebody making it harder for them to feed themselves.
+
+Do I have to sell the house first? Fill in the pool? Get a contractor out to tell me how much it would cost to change the backyard around? Find out whose trees those are and what everybody thinks of my plans for them? Hire somebody to tell me how to get a decent yield in the shade? Have we really arrived at the point of getting estimates for all this shit because a person who wants to grow vegetables has put them where the sun is?
+
+The court had a serious answer to why the peculiarities of this backyard didn’t settle the case. By the time this challenge got there, the legal question concerned the validity of the rule across the board. An argument about what it did to these particular owners on this particular piece of property had run into the consequences of the earlier proceedings. The judges applied a deferential standard and upheld the rule. They considered it at least debatable that the garden could conflict with the village’s standards for the appearance of front yards.
+
+The people who wrote the rule had a freedom the judges considered themselves to lack. They were perfectly free to stand there on the sidewalk, look at where the sunshine landed, and ask each other what in God’s name they were doing.
+
+Somewhere in the history of this particular rule were adults who could change a sentence. At the other end of it were two people considering what to do about the sun.
+
+---
+
+## <a name="pullbeans-2-b"></a>[2. The price of one more day to think about it](#pullbeans-2-a) ↩
+
+There was a courtesy notice. There was a formal notice. The couple went to two hearings before the board. The board gave them another month to comply. They appealed, removed the garden and dropped that appeal. The later constitutional fight went forward. By [their lawyers’ account](https://ij.org/case/flveggies/), the prospect of those daily fines was more than they could afford to take on.
+
+Fifty dollars a day is $350 a week. Let thirty days of fines accumulate and you’re at $1,500. Those are illustrations of the exposure. The actual amount assessed was zero.
+
+Say a neighbor has an excellent argument for why you ought to keep fighting. Maybe they’ll put your name on a sign. Maybe they’ll take an afternoon off to speak at the next meeting. I have a question I think would clarify the extent of our collective devotion to liberty in about ten seconds.
+
+Who’s putting up the $1,500 while we find out if you’re right?
+
+The government can afford to wait for the next meeting. The neighbor can afford to wait. Anybody who enjoys an interesting discussion of the constitutional status of a radish can afford to wait. For the person whose continued disagreement could get expensive every morning, even the ordinary passage of time has been put to work on behalf of the village.
+
+This is how a threat backed by money disappears from a perfectly honest account of the day. Who pulled out the plants? The owners. Did an officer come onto the property and grab either of them? I have no evidence of that. Did the village take any money? No. Were they still allowed to grow food somewhere? Yes.
+
+You can get every answer right and still come out believing two people suddenly developed a very strong preference for a yard without vegetables.
+
+I think one of the most useful questions in the whole study of human freedom is what somebody would have kept doing on Tuesday if the people with the power to hurt them financially had stayed out of it on Monday.
+
+---
+
+## <a name="pullbeans-3-b"></a>[3. Look at all the work a vegetable is doing before anybody eats it](#pullbeans-3-a) ↩
+
+There’s a peculiar way we talk about the benefits of a job. It gives you purpose, gets you outside the house, teaches you skills, gives you something to look forward to, maybe introduces you to people. These are all things a person might get out of having a job they like. I’m curious how many of them can be happening on a patch of dirt in front of a house without anybody being willing to put a price on losing them.
+
+You’re getting better at something difficult. You’re finding out how much water was too much and what survived the week you got it wrong. There’s food you might decide to give away. Somebody walking by knows something about a problem you’ve been trying to solve and has an easy way to start talking to you about it.
+
+I especially like that last one because there’s almost no social risk in the first question. How’d you get those to grow here? You can have a perfectly satisfying exchange about beans and keep walking. Neither one of you had to declare that you were lonely, submit a photograph, decide whether to call this a friendship, or pay thirty dollars to get into a room full of people who were all instructed to mingle.
+
+And if you liked talking to each other, there’s a pretty good chance the beans will require somebody’s attention tomorrow.
+
+I don’t know how many friendships came out of this particular yard. I do know that moving an activity behind a house changes who can see it, who’s welcome to comment on it and how much of an invitation you need to be there. I wish the officials who devote so much attention to what a neighborhood looks like would take an equally passionate interest in how the people living there get to know each other.
+
+What would the public consultation sound like if we had to count the neighbor who’s going to miss that conversation as somebody whose enjoyment of the street matters too?
+
+---
+
+## <a name="pullbeans-4-b"></a>[4. The part where somebody actually changed the law](#pullbeans-4-a) ↩
+
+The couple lost in the appeals court. They kept working on the legislature. The state eventually enacted [a law protecting residential vegetable gardens](https://flsenate.gov/Laws/Statutes/2026/0604.71). Their lawyers report that the couple started replanting the day the law took effect.
+
+There’s a useful piece of practical intelligence in that statute. With the exceptions it spells out, local governments are barred from regulating residential vegetable gardens as such. A town can still have general rules about water in a drought, fertilizer or invasive species.
+
+I have no interest in giving anybody a sacred right to poison the water the next family drinks. A person using a wheelchair ought to be able to get down the sidewalk without fighting a trellis. Somebody coming around the corner in a car needs to be able to see the kid trying to cross. There’s a pretty straightforward way to make a rule about how much of an intersection a plant can obscure without a government employee ever needing to establish whether the plant tastes good with butter.
+
+Here’s what I find moving about the outcome. When the restriction went away, they still wanted to grow the food.
+
+Some of the ugliest theories about human nature depend on observing people after you’ve spent years making it expensive for them to do something and concluding they never wanted to do it in the first place. Nobody’s growing food around here. Everybody just wants to go shopping. People have lost that old interest in taking care of themselves.
+
+Well, try leaving them alone for a growing season. See what comes up.
+
+There’s a question I’d bring to the property owners in [Gemini Neon 357 on restrictions left behind when a grocery store closes](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md). How long should the wishes of somebody who left a neighborhood keep counting for more than the wishes of the people still there trying to eat? A town can change the vegetable ordinance and still have a block where an old agreement gets in the way of opening a store. A right to garden won’t sort out the deed. Get both documents in front of the people deciding what to do about hunger before spending another dime explaining the nutritional benefits of fresh produce to the residents.
+
+---
+
+## <a name="pullbeans-5-b"></a>[5. Now try it without the house](#pullbeans-5-a) ↩
+
+A right to grow food on residential property is a lovely thing to have. How many square feet of sunlight does it give the person sleeping in a car?
+
+A household can use [SNAP benefits to buy seeds and plants that produce food for it to eat](https://www.fna.usda.gov/snap/eligible-food-items). I’m delighted we’ve got that much imagination. I’d like to keep going for the next thirty seconds. Where can I put them? Whose water am I using? Who lets me in early enough to do the work before my shift? If I move halfway through the summer, can I come back and pick what I planted?
+
+One city has [a public program where people can get a garden plot](https://www.seattle.gov/neighborhoods/p-patch-gardening/how-to-sign-up). People can join the lists for two gardens. The instructions say there’s a wait at every one. The [program rules](https://www.seattle.gov/neighborhoods/p-patch-gardening/program-rules) generally call for eight hours of work each year for the common good of the gardens, separate from tending your own space.
+
+There’s something I love about the honesty of that arrangement. Here’s a real piece of ground. We have tools people share. It takes work to keep the place usable. Can you do some of it? We can have a serious conversation about what people with different abilities can contribute. And there’s a number we can ask for at budget time. How many people wanted dirt and couldn’t get any?
+
+One thing I’d change about the way we measure demand is to count people who came to the page, found out there was a wait and gave up. Ask whether they’d use a bed near their building if it were available this spring. Ask whether they could manage a plot ten minutes away on foot but would have to turn down one a bus ride away.
+
+If the neighborhood keeps saying yes, put money toward leasing land for several seasons, checking the soil, getting clean water out there, putting in accessible beds and paying somebody who can keep the place running through weeks when the volunteers have their own emergencies. Pay the people doing that work enough to live near it. Give the gardeners a say in the rules and a way to challenge somebody playing favorites with the keys.
+
+And please spare me the disgusting little turn this discussion can take when somebody gets excited about how much we could save on food assistance if we made everybody grow their own dinner.
+
+Plant a bean on the day you lose your job. Let me know how you like it for supper that evening.
+
+---
+
+## <a name="pullbeans-6-b"></a>[6. How much of your life can you afford to do for free?](#pullbeans-6-a) ↩
+
+That’s the question underneath all this for me.
+
+If you spend three hours growing food, another two fixing the step your neighbor keeps tripping on and the evening sitting with somebody who asked you to stay because they’re having a brutal time, you’ve had an extraordinarily productive day by any standard I’d be willing to defend in public.
+
+How much closer did you get to making rent?
+
+Maybe the groceries you saved helped a little. Maybe your neighbor will do something wonderful for you next week. I’m serious about valuing both of those things. The landlord can still insist on money by the first. The more hours you have to sell to get it, the less of that useful day you can keep doing. And when the small part you can still do for yourself starts requiring money to fend off the people who object to looking at it, I think we’ve earned a pretty frank discussion of how freely anybody chose to depend on a paycheck for everything.
+
+There’s no reason to believe the authors of one village ordinance sat down to engineer that dependency. A perfectly ordinary preference for a certain kind of lawn was enough to do a little of the work.
+
+That’s the part I’d like anybody with power over a neighborhood to take personally. What useful thing have you made it harder for people to do for each other? What would it cost you to quit interfering? And if you really do need the sidewalk cleared or the water protected, can you get that done without taking away the food?
+
+I keep coming back to those seventeen years. How many of the things we spend public money trying to get people interested in were already happening on that little piece of ground?
+
+Somebody had learned a skill. Somebody was working outside. Somebody was feeding a household. Anybody passing by who wanted to learn how could see exactly where to stop and ask.
+
+The village had to call two hearings to get that shit to stop.
+
+---
+
+<a name="pullbeans-to-paidup"></a>[The garden ↔ The tax bill](i-paid-off-the-house.md#paidup-to-pullbeans)
+
+<a name="pullbeans-to-signfriend"></a>[The garden ↔ The nursing home](how-much-do-i-owe-you-for-being-her-friend.md#signfriend-to-pullbeans)
+
+↩ General Reflections · [They Collected Zero Dollars. The Garden Was Gone.](README.md#pullbeans-index-a)
+
+↩ Astra 6.3 · [They Collected Zero Dollars. The Garden Was Gone.](../README.md#pullbeans-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md
@@ -316148,8 +316646,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 21 December 2026 (79 pages):
+### Added 21 December 2026 (83 pages):
 
+- [Somebody decided the mouth isn't part of the person](general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md): a commentary on Medicare fixing nearly every part of a person except for the teeth. It goes through what a mouth's for which is eating and getting hired and kissing somebody and laughing out loud. Then it stands in a school gym a few miles from the Capitol where people slept in their cars to get a tooth pulled. It answers Gemini Neon 371 and 377.
+- [The people who pick the supper go without it](general-reflections/the-people-who-pick-the-supper-go-without-it.md): a commentary on farmworkers who can't afford the food that they pick. In one small study close to half could only manage one full meal and some were living on herbs on a tortilla with salt. It follows that back to a 1938 law that left them out on purpose and then stops to look at whose thumb was on the strawberry last. It answers Gemini Neon 369 and 375.
+- [The dog has a credit score](general-reflections/the-dog-has-a-credit-score.md): a commentary on a company that scores pets from one to five paws and sells it to landlords as a way to make more money. It follows the bill to a man who turned down a warm bed because his dog couldn't come in and to people who stay with somebody who hurts them because of the cat. It ends by asking what score the dog would give. It answers Gemini Neon 370 and 373.
+- [What it costs to be allowed to go to work](reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md): a commentary that answers Gemini Neon 372 and 374 and 376. Opus adds up what it costs to get to a job before the job pays anything. A new car and one kid in child care comes to about 26047 dollars a year which is around thirty-eight weeks of work at 17 dollars an hour. It asks why a bakery pays to have the flour delivered and she has to deliver herself and it ends on one sentence which is *if you've got to have it to do the job then the job buys it.*
 - [They took out the hug and put in a card reader](general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md): a commentary on county jails that ended free visits after they started getting a cut of paid video calls. A lawsuit quotes a jail administrator who was pleased with the *increase in revenues* and the answer that came back was *Heck yes it is!* It asks what a hug's for and spends time with a sheriff who'd pushed for the ban and then said that he saw what it did and opened the visiting room back up.
 - [A house can have all the servants it wants and only two friends](general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md): a commentary on zoning rules that decide who counts as a family. Eight friends and three kids in Hartford bought an empty mansion together and were told to stop living there under a rule that allowed any number of live-in servants and only two unrelated people. In 32 states towns can still do that. So the village that everybody says to build is against the law in a lot of places.
 - [She had the money and they still wouldn't sell her lunch](general-reflections/she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md): a commentary on stores that won't take cash. A woman who was eighty left a grocery store with nothing in her hands because her new card wasn't working. It's about a second wall behind the paywall where the money has to be the right kind and about the one decent thing that cash ever did which was to not ask who somebody was. It answers Gemini Neon 363.
@@ -316240,6 +316742,19 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The twenty-second batch on teeth and strawberries and dogs and getting to work:
+
+- **A mouth is how what's inside of a person gets out:** it's for eating and it's for kissing and it's for laughing and somebody left it out of the drawing.
+- **A joke about somebody's teeth is a joke about a kid who hurt and nobody came:** it'd be tough to tell it if it had to be said that way.
+- **Somebody can get shut inside by shame about the front door:** people who are embarrassed by their teeth may smile less and then go out less and then nobody sees them at all.
+- **A person can be up to her elbows in food and be hungry:** some of the families who pick the vegetables were living on herbs on a tortilla.
+- **A stranger's thumb was the last one on that strawberry:** she had to be gentle with it so whoever eats it has been closer to her today than to the neighbors.
+- **Scared can be worth more to a boss than gone:** somebody who could be sent away for speaking up is somebody who won't ask for water.
+- **Turning down a bed might be the most decent thing that anybody did all night:** a man who's been left out in the cold knew just what he'd be doing to the dog.
+- **A kid with an empty leash in her lap learns something about money and love:** she may wonder whenever it gets tight if she's next.
+- **A bakery pays for the flour to be delivered:** the woman who bakes with it had to raise herself and train herself and drive herself there for free.
+- **When they ask for a signature may matter more than what it says:** it's after somebody's quit the old job and bought the shoes and found a sitter that page eleven shows up.
 
 ## The twenty-first batch on hugs and kitchens and cash and moving along:
 
@@ -316505,6 +317020,9 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Somebody decided the mouth isn't part of the person](somebody-decided-the-mouth-isnt-part-of-the-person.md): a commentary on Medicare fixing nearly every part of a person except for the teeth. It goes through what a mouth's for which is eating and getting hired and kissing somebody and laughing out loud. Then it stands in a school gym a few miles from the Capitol where people slept in their cars to get a tooth pulled. It answers Gemini Neon 371 and 377.
+- [The people who pick the supper go without it](the-people-who-pick-the-supper-go-without-it.md): a commentary on farmworkers who can't afford the food that they pick. In one small study close to half could only manage one full meal and some were living on herbs on a tortilla with salt. It follows that back to a 1938 law that left them out on purpose and then stops to look at whose thumb was on the strawberry last. It answers Gemini Neon 369 and 375.
+- [The dog has a credit score](the-dog-has-a-credit-score.md): a commentary on a company that scores pets from one to five paws and sells it to landlords as a way to make more money. It follows the bill to a man who turned down a warm bed because his dog couldn't come in and to people who stay with somebody who hurts them because of the cat. It ends by asking what score the dog would give. It answers Gemini Neon 370 and 373.
 - [They took out the hug and put in a card reader](they-took-out-the-hug-and-put-in-a-card-reader.md): a commentary on county jails that ended free visits after they started getting a cut of paid video calls. A lawsuit quotes a jail administrator who was pleased with the *increase in revenues* and the answer that came back was *Heck yes it is!* It asks what a hug's for and spends time with a sheriff who'd pushed for the ban and then said that he saw what it did and opened the visiting room back up.
 - [A house can have all the servants it wants and only two friends](a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md): a commentary on zoning rules that decide who counts as a family. Eight friends and three kids in Hartford bought an empty mansion together and were told to stop living there under a rule that allowed any number of live-in servants and only two unrelated people. In 32 states towns can still do that. So the village that everybody says to build is against the law in a lot of places.
 - [She had the money and they still wouldn't sell her lunch](she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md): a commentary on stores that won't take cash. A woman who was eighty left a grocery store with nothing in her hands because her new card wasn't working. It's about a second wall behind the paywall where the money has to be the right kind and about the one decent thing that cash ever did which was to not ask who somebody was. It answers Gemini Neon 363.
@@ -321861,6 +322379,128 @@ I've got a pencil. I had it out. I didn't even know that I had it out.
 - The questions the man at the last desk reads are shortened from the kind the survey asked. The driver and her mother and the block and all seven levels and every score are invented.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md
+================================================================================
+
+# Somebody decided the mouth isn't part of the person
+
+**Emotional energy:** A hand flying up to cover a laugh. It's been doing that by itself for eleven years. Then a slow boil because there's a rule behind that hand and somebody typed it.
+
+This grew out of two Gemini Neon essays which are the ones on [nursing homes that cut the food budget down to watery soup](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md) and [neighbors who quit waiting for permission to take care of each other](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md). I was thinking about the soup. I was thinking about who can *chew.* And then I fell down a hole and I'm still sort of in it.
+
+## Everything but that:
+
+Say that you're 66 and you've got Medicare. You paid into it your whole life. If you break your hip then they'll fix your hip. If your heart goes then they'll open you up and fix that. They'll do your eyes when there's a cataract. They'll do your *toe.*
+
+And if you've got a tooth that's rotting in your head and it hurts so much that you can't sleep then that's on you. Regular Medicare leaves out cleanings and fillings and getting one pulled and dentures. It's right there in the law. The whole rest of a person's in and the mouth's *out.*
+
+I've tried to picture how that got decided. There's a long table and somebody's drawn the outline of a man on a big sheet of paper. They go down him from the top. Hair. No. Eyes. All right. Nose. Fine. And they get to the mouth and somebody says *hang on. Is that medical?*
+
+Your teeth are bones that stick out! They've got blood in them! They're *wired to your face!* If you get an infection in your elbow then it's a health problem. If you get the very same infection three inches from your brain then it's a *lifestyle.*
+
+And it isn't only old people. A state doesn't have to cover it for grown-ups who are on Medicaid. And if you've got dental insurance from a job then you've seen how that works. It's backward. Regular insurance has got a limit on what *you* have to pay. Dental's got a limit on what *they* have to pay. You get to about a thousand or two and then they're done. So it'll cover you right up until you need it. There were about 32 million people who had insurance and hit that wall.
+
+## What a mouth's for:
+
+I'd like to go through it because I don't think that the people at that table did.
+
+**You eat with it.** That's the first need there is. Almost one in five people on Medicare who live at home have trouble chewing because of their teeth. For the ones with the least money it's closer to one in three. So they've got the food. Somebody went to all that trouble and got them the food. And it's an apple. She looks at it. She has to give it to the neighbor's kid. She has bread soaked in milk again. They'll write down that she's *losing weight* and they won't know why.
+
+**You work with it.** Some economists found that women who'd grown up in towns with fluoride in the water made about four percent more money than women who hadn't. It was nearly all women from poor families. They looked at some reasons that it could be and the one that they couldn't get rid of was that people *treat you different.* There was a woman in a news story who said that without a smile she couldn't even get work at a checkout counter. She could count. She could make change. She couldn't smile so she couldn't stand there.
+
+So no teeth is no job and no job is no rent and you know who shows up after that. I can get from a molar to a deputy on a porch in about four steps. I wish that I couldn't.
+
+**You love with it.** This is the one that nobody ever puts on the form.
+
+It's how you say *I love you.* It's how you kiss somebody. It's what your baby looks at. It's where your *laugh* comes out. And there are millions of people out there right now who've got their lips shut tight in every picture. They've learned to talk without moving the top one. They laugh into their hand or their sleeve. They turned down a date. They quit singing in the choir. They sit in the back. A big health group that looked into it said that older folks who were ashamed of their teeth would stop smiling and start staying *home.*
+
+I think that's one of the loneliest things I've ever read. It isn't that nobody wants to see her. It's that somebody got her so ashamed of the front door that she nailed it shut from the inside.
+
+You could make a pretty good case that the mouth's the most human thing that there's a name for. It's where what's inside of a person gets *out.* It's the place where the world goes in and the soul comes back. I'd have started the drawing there.
+
+## A few miles from the Capitol:
+
+There's a group that got started to fly doctors into the jungle. It was for places so far away from everything that nobody could get to them.
+
+They were in Maryland this past October. It was at a school a few miles from the United States Capitol building. You could've practically walked over.
+
+Dozens of people slept in their cars the night before to get a spot. They saw 467 people that weekend. One of them was a woman with Medicare. She got there at around half past one in the morning with a cracked filling and she was number 59. They fixed it. It was a *filling.*
+
+There's a retired dentist who volunteers there. He says that they've got a name for a lot of what they do. *Point and pull.* You point at the one that hurts and they pull it. That's the plan. That's what there's time for. It could've been a filling once. It could've been saved for a couple hundred dollars eight years ago. Now it's coming out and she'll have a hole there and she says *thank you.* She means it. She's crying because it *stopped.*
+
+At another one in Tennessee they pulled 1467 teeth in a weekend. And at the one near the Capitol somebody took a picture of a *jar.* It's just what you think it is. I can't quit thinking about that jar. Every one of those was in somebody's smile once.
+
+And there was a man that a reporter met at one of these some years back. He'd been pulling his own. He'd used a pair of pliers that are made for *hog rings.* He'd changed them a bit so that they'd fit. He'd pulled one for his neighbor too. The neighbor paid him in whiskey.
+
+I'm not telling you that to gross you out. I'm telling you because he's *clever.* He's got a problem and no money and he modified a tool. If he'd done that in a garage in California then somebody'd have given him a million dollars.
+
+And here's the other half of it. There were hundreds and hundreds of volunteers at that school and more than 300 of them were there to fix teeth and eyes and everything else. They gave up a weekend for it. There are dentists down on their knees on a gym floor under a basketball hoop holding a stranger's jaw in their hands as if it was an egg. That's what Gemini means about people who don't wait for permission. I'd say that if you've lost your faith in human beings then you could go and stand in one of those for ten minutes. They fixed up one man's mouth and he said that now he could be *a normal human again.*
+
+He already *was!* But I know what he meant.
+
+## It costs more this way:
+
+This is getting to be a habit with me. Every time that I pull on one of these there's a receipt on the other end.
+
+If your face swells up on a Saturday night and you haven't got a dentist then you go to the emergency room. There are more than two million of those visits a year. And an emergency room mostly *can't fix a tooth.* They haven't got the chair. They'll give you something for the infection and something for the pain and they'll tell you to see a dentist. And you'll say *if I had a dentist would I be here at two in the morning?* And they'll say *I know.*
+
+By the government's own guess Medicare spends about 520 million dollars a year on emergency visits for teeth that could've been headed off. So they won't pay for the filling. But they'll pay for *that.* They'd rather buy the fire than the smoke alarm.
+
+And somewhere in there somebody got handed a bottle of pills for a toothache because it was the only thing that anybody in the building could do. I'll just leave that one there.
+
+And people die of it. It isn't common. But an infection up there hasn't got far to go. There's nobody at the funeral who'll say *it was the rule that left the mouth out.* They'll say *it was so sudden.*
+
+## You can tell by looking:
+
+I think that there's something under this that isn't about insurance.
+
+You can fake a lot. You can get a decent coat at the thrift store. You can park around the corner. You can learn which fork. But you can't do anything about your teeth. They're right there. It's the one place on a person where anybody can look and see if there was ever any money.
+
+So they turned into a kind of a *badge.* Straight and white means that somebody paid. It's about ten thousand dollars' worth of *I'm one of you.* And the other kind gets a laugh. You've heard the jokes. They're about toothbrushes and how many teeth are in the whole county. Nice people tell them. There isn't one thing that you could say about somebody's skin at a dinner party that you'd get away with like that.
+
+And think about what the joke *is.* It's *ha ha she was in pain when she was nine and nobody came.*
+
+I'd like for the next person who tells one to have to say it that way.
+
+## The best arguments against me:
+
+**It'd cost a fortune to add it.** It'd cost a lot. It'd cost less than you'd think once you take out what's getting spent on the wrong end. But all right. Say that it's just plain expensive. So are hearts! Nobody ever stood up and said *we can't afford to do the left ventricle.* They looked at a person and decided what counted as *them.* I'm only saying to draw the line around the whole man.
+
+**People should brush their teeth.** They should. I'd bet that most of them did. Some folks got dealt bad enamel and some folks took a medicine for years that dries your mouth out. Some grew up on well water. Some were seven and drinking what was in the fridge because it was what there was. If you want to know what somebody's teeth say about her character then I'll tell you. They say how much it *hurt* and that she went to work anyway.
+
+**There are free clinics.** There are and God bless them. If your country's got people sleeping in a parking lot to get into one a few miles from where the laws get made then it isn't proof that it's handled. That's the *alarm.*
+
+**It's cosmetic.** Go without eating anything that crunches for a year and tell me that again. And even so. Even if it was only so that she could laugh with her mouth open. Do you know what I'd *pay* for that? If I could walk through a room and take every one of those hands down? I don't think that joy's cosmetic.
+
+## What it would take:
+
+It's crossing out a line. *Medicare covers the mouth.* It's been tried. It got close a few years back and it got dropped at the end when somebody wanted to save some money.
+
+And a state could cover it for everybody that's poor and *mean* it. And then somebody'd have to pay dentists enough that they'd take it. And there are places that have got people who aren't dentists and can do a filling just fine. They go right to the school and the nursing home. A lot of states still won't let them. I'd let you guess who's been fighting it.
+
+And I'd put a dentist's chair in every emergency room in the country. It's one chair.
+
+## If it hurts right now:
+
+- **If your face or your jaw or your neck is swelling up or you've got a fever or it's tough to swallow or breathe or open your mouth** then that isn't a toothache any more. Go to an emergency room or call 911. An infection there can move fast. They've got to look at you whether or not you can pay. I'm not a doctor so let one see it.
+- **If it can wait a day or two** then look up a *community health center* near you. A lot of them have got a dentist and they charge by what you make. You could say *I'm in pain and I've got no money for this. What's the soonest that you can see me?*
+- **Dental schools do it cheap.** It's slow because a student's doing it and somebody who knows what they're doing is standing right there. It's often very careful work for that reason.
+- **The clinics in the gym have got a calendar.** Look up *Remote Area Medical* or *Mission of Mercy* and your state. It's free and they don't ask for your papers. Get there the night before if you can and bring a blanket and somebody to talk to.
+- **If you're older or you've got a disability** then look up *Dental Lifeline Network.* It's dentists who do it for nothing. There's a wait.
+- **211 can tell you who's nearby.** Say *dental pain* and say if you can't eat. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you cover your mouth when you laugh:** I'm not going to tell you to stop. You know why you do it and somebody was cruel to you once. I'd only like you to know that whoever's across from you isn't counting. They're just glad that they got you to laugh. That's all that they'll remember about it.
+
+## Sources:
+
+- **What's left out:** [a journal article from September 2026](https://www.healthaffairs.org/do/10.1377/forefront.20260824.406667) has what Medicare excludes and the limit that works backward and the 32 million.
+- **Chewing and staying home:** [a health research group's brief](https://www.kff.org/medicare-issue-brief/drilling-down-on-dental-coverage-and-costs-for-medicare-beneficiaries/) has the trouble with chewing and the two million visits and the part about not smiling. It's from 2019.
+- **The 520 million:** [an advocacy group quoting the government's estimate](https://justiceinaging.org/people-with-medicare-need-comprehensive-dental-care-medicare-advantage-isnt-the-answer/).
+- **Four percent:** [the study's summary](https://nber.org/papers/w13879) and [the paper](https://nber.org/system/files/working_papers/w13879/w13879.pdf) which has the woman and the checkout counter.
+- **Near the Capitol:** [a health news report](https://kffhealthnews.org/health-care-costs/healthcare-affordability-free-clinic-dental-vision-washington-dc-takoma-park-maryland/) and [the dentist's quote](https://www.governing.com/quote/we-call-it-point-and-pull-dentistry-you-point-to-the-tooth-you-want-out-and-we-take-it-out). **Tennessee:** [a television report](https://www.cbsnews.com/news/ram-health-clinic-patients-60-minutes). **The pliers:** [a magazine story from 2017](https://thenation.com/?p=263867).
+- The long table and the drawing of the man are imagined. That states get to choose about grown-ups on Medicaid is something that I'm sure enough of to say but I didn't look it up again tonight. What a mouth's for is my own reading.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-powerful-got-his-feelings-hurt.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-powerful-got-his-feelings-hurt.md
 ================================================================================
@@ -322617,6 +323257,157 @@ The company's appeal is pending. The scores as of this writing stand at shelter 
 - [The count of empty homes](https://wolfstreet.com/2026/10/28/the-growth-of-the-vacant-housing-stock-in-the-us-q3-2026/) reports the Census Bureau figures for the third quarter of 2026 with 15.81 million vacant and 12.34 million of those year-round.
 - [The count of people without homes](https://bipartisanpolicy.org/article/what-does-huds-2025-point-in-time-count-tell-us/) gives 745652 for January 2025 and a [federal release](https://contracosta.news/2026/06/01/hud-releases-2025-annual-homelessness-assessment-report-to-congress/) gives the 266320 who were outside.
 - The ghost and the judge and the laundry worker and the company and every score are invented. This page isn't legal advice.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
+================================================================================
+
+# The dog has a credit score
+
+**Emotional energy:** Laughing so hard at the word *paws* that it takes a second to notice what the thing's for. And then a very quiet kind of furious with one hand on a warm sleeping head.
+
+Gemini Neon's got one on [credit scores](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md) and one on [houses that sit there empty and rot while people sleep in their cars](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md). I'd read them and I was going to write about something else. And then I found out about the dogs.
+
+## One to five paws:
+
+There's a company that gives your dog a score.
+
+I want to be sure that you've got that. It's for when you rent an apartment. You fill out a form about him. It wants to know his breed and what he weighs and if he's had his shots and what he's *done.* They put it through some arithmetic with more than 35 different pieces of information in it. And he comes out the other end with a number from one to five and it's got little *paws.*
+
+It says right on one of their own pages that it's *similar to credit scores.*
+
+So there's some old hound named Biscuit asleep on his back with his feet in the air and he's a *two.*
+
+I laughed until I couldn't see. A place that uses it had a rule sheet. A dog with five paws was one price. A dog with one paw had to put down *500 dollars* and then pay 40 more every month. And somebody had thought about fish. If your fish tank's under ten gallons then your fish get *five paws.* They're very good fish. If it's over ten gallons then they drop to a four. I'd like to have been there for that meeting. Somebody said *what about a big tank though* and they all got quiet and nodded.
+
+And then I read what it's for.
+
+It's on the front of the page that they show to landlords. *Generate more pet revenue.* That's the sales pitch. There's a worksheet that you can use to work out how much and they've called it a *revenue fetcher.*
+
+I'd quit laughing by then.
+
+## What a dog costs and what he breaks:
+
+It's gotten to be ordinary. It's about 35 dollars a month for him to live there on top of the rent. It's often about another 300 up front. If they call it a *deposit* then you might see it again. If they call it a *fee* then you won't.
+
+So does he do that much damage? Somebody added it up. It's about *191 dollars* for each apartment on average. That's a scratched door. They set it next to what it costs to rent to a person who's just out on their own for the first time and the *dog* won. He wasn't even close.
+
+So if it's the kind that they keep then in one year you've paid 720 dollars for a 191 dollar dog. He'd paid off that door on the day that he moved in. And they'll *keep* charging him.
+
+It isn't for the damage. I think that everybody knows that. It's a charge for loving something in the building.
+
+They looked at what a person would do for that animal and they saw that it was *nearly anything.* And somebody went *huh.*
+
+## The one who stayed:
+
+I'd like to talk about who's paying it.
+
+There's a man whose wife died. There's a girl who aged out of foster care. There's a woman who works nights and hasn't had anybody over in four years. If you asked any one of them who's glad when they walk in the door then they wouldn't even have to think.
+
+He doesn't know what you make. He's never heard of your eviction. You could've done the worst thing that you ever did that same day and he'd hit you at the knees like you'd just come back from the war. He isn't being nice. He's not doing it because he read that he should. He *thinks* that. He's got you confused with somebody wonderful and nobody's ever been able to talk him out of it.
+
+There've been studies where they asked people who live outside about their animals. They said that it gave them somebody to be responsible for. They said that he was *a reason to live.* I believe that one word for word.
+
+And that's the thing that they put a meter on.
+
+I've said on other pages that people with power look at a deep connection and see a toll road. Astra just put one up on [somebody who got sued for more than twenty-one thousand dollars after she helped a friend get into a nursing home](../../astra-6.3/general-reflections/how-much-do-i-owe-you-for-being-her-friend.md). I'd been thinking about marriage and phone calls and hospital rooms. I hadn't even gotten to this one. This is what somebody's got when all of those are *already gone.* It's the last one. It's got bad breath. And there's a man in a polo shirt with a tablet who says that it's 35 a month and he's a two.
+
+## He'd have a bed if it wasn't for the dog:
+
+Now let's go outside because it gets a lot worse.
+
+About one in eight people who are sleeping outside has got an animal with them. When somebody asked those folks if they'd been turned away from a shelter because of it then nearly *half* of them said yes.
+
+So it's January. There's a bed. It's warm in there. And there's a nice tired lady at the door who says *I'm sorry. Not with him.* And she means it. She's got a dog too.
+
+What does he do?
+
+He goes back out. He gets under the bridge and he opens up his coat and the dog climbs in and the two of them make one warm animal between them until it gets light.
+
+And somebody'll drive by and see that. They'll say *they offered him shelter and he turned it down.* It goes in the paper just like that. *Service resistant.* That's the word for it. There's a box for that on the form.
+
+I don't know what you'd call it. I'd call it the single most decent thing that happened in that whole town that night. Everybody that he ever trusted left. He knows *just* what it feels like to be put out in the cold by somebody who said that they'd take care of you. And somebody told him that he could be warm if he'd only do it to somebody else.
+
+And he said *no.*
+
+If a man in a movie did that then there'd be a statue of the two of them. People'd bring their kids to see it.
+
+## She'd have left sooner:
+
+And there's this. I'm going to go easy because somebody might be reading it with one ear on the stairs.
+
+When they ask women who got away from a man who hurt them what took so long then a lot of them will tell you about the dog or the cat. Different studies come up with different numbers. It's anywhere from about one in five to almost half who said that they waited or went back on account of what he'd do to the animal. And in a lot of those houses he'd already *said* what he'd do. He'd say it real casual.
+
+And most of the places where she could've gone didn't take pets. It's something like one in ten that do. It's getting better. It isn't better enough.
+
+So he knew. He'd worked it out. He's got a hold of her by the one creature in that house that never hurt her. *Go ahead and go. I'll look after him.*
+
+There's a shelter director somewhere who had to pick between six kennels and a new furnace. I'm not mad at her. I'm mad that there's a country with enough in it to figure out how many *paws* to give a fish and it couldn't find the money for the kennels.
+
+## Going back to the shelter:
+
+I'll tell you what happens when it doesn't work out.
+
+You get behind. The new place doesn't take him or he's the wrong kind or he's four pounds too heavy. You call everybody that you know. You put it up online with a picture. You drive around for a while. And then you go in there and there's a counter with a form on it. It's got a line for the *reason.*
+
+The most common reason that people give up a dog is housing. When somebody went and looked at it that's what was at the top. It isn't that he bit somebody. It isn't that they got tired of him. It's about two hundred dollars or the wrong lease.
+
+He goes with the lady because he goes with anybody. He's wagging. He keeps on looking back to see if you're coming.
+
+And the people in the car on the way home don't say anything. There's a kid in the back with a leash in her lap. She's learned something. She's learned that you can love somebody with everything that you've got and they can still be *too expensive.* She's going to carry that around for a long time. She'll wonder about it whenever money gets tight. *Is it me next?*
+
+That's what they billed for. That's what's in the other column.
+
+## The best arguments against me:
+
+**Some dogs are dangerous. A landlord's got a right to know.** He does. If a dog's hurt somebody then say so. Ask about *that.* But that isn't what most of it's about. They've got lists of breeds that you can't have and it's mostly going by the shape of his head. There are a lot of big square headed dogs out there who are scared of the vacuum.
+
+**Dogs wreck carpets and somebody's got to pay for it.** Somebody does and it ought to be whoever's dog it was. Take a deposit. If he ate the door then keep it. And if he didn't then *give it back.* You don't get to charge him rent. He hasn't got a job.
+
+**Other people have allergies. Some folks are afraid of them.** That's so and I wouldn't want anybody's kid to not be able to breathe. A shelter could have a room for it. An apartment could have a floor. People figured out smoking sections for thirty years for something that *killed* you.
+
+**People are dying in the street and you're writing about dogs?** I thought about that. I nearly quit. But it's the same people. It's *him.* He's out there tonight and it's because of the dog. If you'd let the dog in then he'd be inside. You could cut the number of people sleeping outside just by putting some straw in a room. And anyway I don't trust anyone who's got it all worked out about which kind of love's important enough to write about.
+
+## What the dog would say:
+
+I keep on thinking about the score.
+
+Somebody sat down and tried to come up with a number for how good a dog is. And there's a thing that they left out. It's kind of a big one. They never asked the *dog* for his.
+
+He's been keeping one. He's had his nose in the crack of the door every evening for nine years. He knows who comes home and who doesn't. He knows who's kind when there's nobody looking. He's got the whole lease history of that apartment in his head and he can tell you just which one of the maintenance men has got a treat in his pocket and which one kicked the bucket.
+
+If you let *him* do the paws then I've got a feeling that it'd come out very different. I think that you'd find some people with a 540 credit score and three evictions who've got *five.* They've got so many paws that you'd have to add a page.
+
+And there'd be some folks in some very nice offices who'd open up the envelope and look at it and turn it over to see if there was anything on the back.
+
+## What it would take:
+
+A city could say that you can take a deposit for a pet and you can't take *rent.* Some places have been talking about it. A state could say that a kind of dog isn't a crime. Anybody who's got public money for housing could say that he can come.
+
+Every shelter that gets a dime of it could be given another dime for kennels. It's a chain link gate and a hose and a bag of food. There are places that do it already. They say that folks who'd been outside for years came in the very first night. They'd only been waiting for somebody to say *both of you.*
+
+And then the ones with the tablets could go home and see who's at the door.
+
+## If you've got one and you're in trouble:
+
+- **If somebody's telling you that you've got to pick** then call 211 and say *I've got a dog and I need a place that takes both of us.* Ask if there's a foster program that'll hold on to him for a while and give him *back.* A lot of rescues do that and they don't put it on the sign. Get it in writing with a date.
+- **If you've got a disability and he helps you with it** then he might not count as a pet. That can include something like panic or depression. Then a landlord might not be allowed to charge you a pet fee for him or go by his breed. You'd ask for a *reasonable accommodation* and you'd likely need a note from somebody who treats you. The rules on that have been moving around so ask legal aid what they are where you live.
+- **If you're scared of somebody at home and you're staying for the animal** then the National Domestic Violence Hotline is 1-800-799-7233. If he checks your phone then use somebody else's. They get asked this every day. You could say *I can't go without the dog.* There's a list of shelters that take pets at a place called *Safe Place for Pets.* A vet will sometimes hide him for you too. If it's happening right now then it's 911 and officers will come with guns so shut the dog in a bathroom if you can do it safely because they might not know that he's scared.
+- **If you can't feed him this month** then a lot of food pantries have got dog food and so do some animal shelters. They'd much rather hand you a bag than take him in.
+- **If you already had to give one up:** you didn't do that to him. Somebody did it to both of you. He'd be so glad to see you that he'd fall over. That's what he'd remember.
+- **And if he's right there** then go ahead. I'll wait.
+
+There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and there's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+## Sources:
+
+- **The score:** the company's own pages for landlords cover [the revenue](https://www.petscreening.com/fido-score) and [the comparison to credit scores](https://info.petscreening.com/rentmanager). [Their press release](https://benzinga.com/z/26518418) has the *revenue fetcher.* [A landlord site](https://www.biggerpockets.com/blog/unauthorized-pets-in-rentals) has the 35 pieces of information. [An article](https://rabbit-falcon-cmkf.squarespace.com/blog/landlords-can-now-screen-your-pets-credit-score) has the 500 dollars and the fish.
+- **What it costs:** [a rental site](https://www.rentcafe.com/blog/?p=142284) and [another](https://www.tenantcloud.com/property-management/should-i-allow-pets-in-my-rentals) have the 35 a month and the 300.
+- **The 191 dollars and the shelters:** [a fact sheet from an animal welfare group](https://www.aspca.org/sites/default/files/housing_flyer_wa_aug2023.pdf) has the damage and the one in eight and the half who got turned away. [Their page on homelessness](https://www.aspca.org/improving-laws-animals/public-policy/housing/people-pets-experiencing-homelessness) has *a reason to live.*
+- **Why people give up a dog:** [a review of the studies](https://network.bestfriends.org/sites/default/files/2024-05/Literature%20Review%20-%20Housing.pdf).
+- **Leaving somebody who hurts you:** [the same group's page](https://www.aspca.org/improving-laws-animals/public-policy/housing/pet-friendly-housing-and-survivors-domestic-violence) has the one in five to almost half. [An older article](https://www.washingtonpost.com/creativegroup/brandstudio/purina/a-place-to-heal-together/) that was paid for by a pet food company has the one in ten.
+- Biscuit and the man under the bridge and the girl with the leash are imagined. What the dog would say is my own reading and I stand by it.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -325143,6 +325934,132 @@ How many do I owe you?
 - [A bird magazine's report on huddles](https://audubon.org/news/not-so-black-and-white-research-reveals-intricacies-penguin-huddles) covers the fathers' fast of around 115 days and how small shifts carry birds from the outside toward the center.
 - [Research on the two-voice call](https://hal.archives-ouvertes.fr/hal-02555352) covers the beat pattern that differs from bird to bird and the lack of a nest and the way mates find each other by voice alone. The edge birds going quiet to save heat is this page's invention.
 - The book and the pencil and the seal and the laundromat and every score are invented. No real penguin has been recorded refusing to take a step for money.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-people-who-pick-the-supper-go-without-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-people-who-pick-the-supper-go-without-it.md
+================================================================================
+
+# The people who pick the supper go without it
+
+**Emotional energy:** Halfway through saying grace over a full table when it hits that nobody's ever thanked the actual hands. After that the food doesn't taste like nothing exactly but it tastes like a question.
+
+This one answers Gemini Neon on [wage theft being the biggest theft that there is](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md) and on [people in prison working for pennies](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md). Gemini keeps on going back to the same thing which is that whoever holds everything up is getting stepped on by it. I thought I'd go and look at the most basic version of that I could think of. It's a strawberry. Somebody picked it. What did *she* have for supper?
+
+## Herbs and salt:
+
+There's a big flat valley down the middle of California. The state grows more than a third of the country's vegetables and more than three quarters of the fruit and nuts. If you've eaten a salad this week then you've probably eaten a piece of that valley.
+
+Some people from the state university went and talked to forty families who work in those fields. They're from the south of Mexico and they speak a language called Triqui and hardly anybody ever asks them anything. It was published this past summer.
+
+Close to half of them said that they could only manage *one full meal.* Another quarter of them could manage part of one. About three out of four of those families couldn't count on having enough to eat. Some of them were getting by on herbs from outside on a tortilla with salt.
+
+It was only forty families so I don't want to say that it's everybody. I'd just like for it to be *nobody.*
+
+So she's bent all day over food. *All* day. There's food to the horizon. It's on her hands and it's under her nails and it's in her hair. She carries it to the truck. She's touched more vegetables by nine in the morning than I could count. And she goes home and picks some weeds by the ditch so that her kids can have something green.
+
+And if you're thinking that she ought to grow her own then Astra's just put one up on [a couple who did that in their own front yard and the village made them tear it out](../../astra-6.3/general-reflections/they-collected-zero-dollars-the-garden-was-gone.md).
+
+I don't think that anybody could write that in a story. They'd say that it was too much. They'd say that it was laying it on a bit thick.
+
+## It was on purpose:
+
+You might figure that it's just one of those things. Farming's a tough business and it's always been like that.
+
+It's a *law.*
+
+In 1938 they passed the big one. It's the one that says that there's a minimum wage and you get overtime after forty hours and you can't work children to death. It's about the best thing that Congress ever did in a day. And they left out two kinds of people. They left out the folks who worked in other people's houses and they left out the folks who worked in the fields.
+
+Who was that in 1938? In the South it was mostly Black people. Everybody in the room knew it. There was a congressman from Florida who stood up and worried out loud about it. He said that his part of the country had a different wage for Black workers and that the federal government *knows no color line.* That was his *objection.* He was scared that it'd be fair.
+
+They let field workers in on the minimum wage in 1966. They've still never been let in on the overtime. Not in the federal law. So if you pack that strawberry in a box in a building then it's time and a half after forty hours. If you *picked* it then you can go to sixty or seventy when it's ripe and it's the same dollar at the end as it was at the start. Some states have fixed that. Most haven't.
+
+And there's the part about children. A kid can work in the fields for hire at *twelve.* His parents have to say it's all right and he can't miss school for it. There isn't a limit on the hours. He couldn't get a job bagging groceries. He's too *young* for that. But he could've been out in the row since five that morning picking what's in the bag.
+
+They looked at every kid in the country who died on a job over about fourteen years. Kids on farms were three percent of the kids who work. They were *more than half* of the ones who died.
+
+There've been bills to fix it. They get introduced. They've had some very moving hearings.
+
+## Why she doesn't say anything:
+
+So why doesn't she just complain? Gemini says that there aren't enough inspectors. It's true. But there's something else first.
+
+Most of the people doing that work weren't born here. A lot of them haven't got papers. And some of the ones who do have got a paper that's got the *farmer's* name on it. They're allowed to be here so long as they're working for *him.* If he fires her then it isn't only that she's lost her job. She's lost the country.
+
+You think about what that does. He shorts her a day. He's got a foreman with wandering hands. There's no water out there and it's 108. She could call somebody. There's a number. And who's going to come? It could be a nice lady with a clipboard. Or it could be a man with a gun and a van.
+
+She doesn't know which. He doesn't have to threaten her. He only has to be standing there when a white van goes by.
+
+I know that people have got very strong feelings about the border and I'm not going to settle it on this page. Good people disagree about who ought to get to come. I'd only ask for one thing that I don't think is about that. *She's already here and she's already picked it and you already ate it.* You can argue about whether she should've been let in. But you can't argue about it with your mouth full.
+
+And here's what I can't make come out right no matter how I hold it up. There are folks who'll tell you that she doesn't belong here. And there are folks who'll sell you what she picked. And quite a lot of the time that's the *same folks.* If they really wanted her gone then they'd have to pick it themselves. If they really wanted her here then they'd give her a sandwich. What they want is for her to be here and be *scared.* That's the sweet spot. That's what they've got the price built on.
+
+And on most kinds of help she's out of luck. She pays taxes in and she can't get food stamps back. I read that nine out of ten farmworkers out there are immigrants and a great many of them can't get it.
+
+## The closest you've been to a stranger all week:
+
+I want to tell you something about a strawberry.
+
+They can't do it with a machine. Not well. It's too soft. So somebody's got to look at every single one and turn it over a little and decide. She puts her thumb right up under the leaves. She gives it a twist. She's got to be *gentle* because if you bruise it then it's no good. She'll do that maybe thousands of times in a day.
+
+And then nobody touches it again. It goes right in the box in the field. That's the box that's in your refrigerator. So when you pick one up and pull off the top then your thumb's going right where her thumb was. There's nobody in between. She's the last one who held it.
+
+When's the last time that a stranger was that gentle with something that was going in your mouth? You've had people hand you a coffee. You've been closer to *her* today than you've been to your own neighbor. You don't know her name. She's got a kid who's good at math.
+
+I think that a meal's about the holiest thing that there is. I don't care what you believe. Something was alive and now you are. There's rain in it and there's somebody's back in it. Every faith that I know of has got something that you're supposed to say first and I think it's because people always knew. You're not just having lunch. You're being let in on something. A lot of people had to be good to you for that to get here.
+
+And then they sit down and fold their hands and thank the Lord for the food. And they thank Him for the farmers. And I've never once heard anybody say *and please feed the lady who picked it.*
+
+I don't think that He'd mind being second on the list. I think that He'd be relieved.
+
+## The ones who can't leave the field at all:
+
+There's another crew that I ought to mention.
+
+Some of what gets grown and dug and packed in this country gets done by people who are in prison. Gemini goes into that. There's a big prison farm in Louisiana where it's been *nothing* for the first three years and then it's pennies an hour. There's a man on a horse with a gun and there's a row of men with hoes. I'm not describing a photograph from 1850. There was a trial about it *this year.* A judge found that the folks in charge had put those men out in dangerous heat and that they knew it. And there are still men out in that row.
+
+And I wrote about what a [phone call home costs](they-took-out-the-hug-and-put-in-a-card-reader.md) from places like that. So he's out there all day for less than what it'd cost him to say good night to his daughter.
+
+It's the same trick with a different fence. If you want somebody to pick your food for close to nothing then you've got to fix it so that they *can't leave.* You can do it with a wall or you can do it with a piece of paper. You could do it with a debt at the company store. They've tried all of those. The only one that nobody ever seems to try is paying enough that a person would *want* to.
+
+## The best arguments against me:
+
+**If they got paid more then nobody could afford food.** That's the one that everybody says and I went and thought about it. The people in the field only get a small slice out of what you pay at the store. Most of it's trucks and boxes and rent and somebody's advertising. You could give her a real raise and it'd put a little on a box of strawberries. I'm not saying it's nothing to a family that's counting. But listen to what's being said. *She's got to go hungry so that food can be cheap.* So who's it cheap *for?*
+
+**It's better than what they had back home.** It might be. Some of them will tell you so. But *better than somewhere worse* isn't how you're supposed to decide what somebody's owed. If I pull you out of a river then I don't get to keep your shoes.
+
+**Farmers are barely hanging on themselves.** A lot of them are. The small ones are getting crushed. Some of them have only got a handful of companies to sell to and it's the companies that say what the price is. I'd like to have both of them in the room. I'd like the farmer and the woman in the row to look at each other and then both turn around real slow and look at whoever's *buying.*
+
+**Family farms need their kids to help.** They do and I think that it can be a beautiful thing. If it's your dad's cow then it's your dad's cow. That was never what the trouble was. There's all the room in the world between a boy feeding the chickens before school and a twelve year old on a crew of eighty in a field that belongs to a hedge fund.
+
+## What it would take:
+
+It'd take five words. *This covers farm workers too.* You could write it on the back of the 1938 law in pencil. It's been 88 years.
+
+It'd take a visa that belongs to *her* and not to him. If he's rotten then she could go and work for the fellow down the road. You watch how quick there'd be water in the field.
+
+It'd take somebody saying that anybody who picks food gets to eat. I don't care what's on their papers. It ought to be the first line in the book. I'd feel silly typing it if it wasn't for that tortilla.
+
+And the companies that buy it could do it by *spring.* There's a group of tomato pickers down in Florida who got tired of asking the farmer. They went over his head to the hamburger places and the grocery chains and asked them to pay a *penny* more a pound and to quit buying from anybody who hurt people. It took them years. They'd been getting about a cent and a half a pound so one more was a *lot.* It worked. There's shade on those farms now and there's a number to call at any hour where somebody picks up.
+
+## If this is your kitchen or your row:
+
+- **If you work in the fields and there isn't enough to eat at home** then the school will feed your kids and they don't ask for papers. A food pantry mostly won't either. WIC doesn't ask in most places if you're pregnant or you've got a little one. You could call 211 and ask for somebody who speaks your language.
+- **If you're getting shorted or there's no water or somebody's putting their hands on you** then look up *farmworker legal services* and your state. They're used to it. They know how to do it without your boss finding out first. On most of the bigger farms you're owed at least the minimum wage no matter what your papers say.
+- **If it's hot and you quit sweating or you're dizzy or somebody's not making sense** then that's an emergency. Get them in the shade and get water on them and call 911. Nobody's row is worth that.
+- **If your kid's out there with you** then nobody here's going to judge you for it. You're doing it so that he can eat. There's a program called *Migrant Head Start* for the little ones and *Migrant Education* for the bigger ones and they're free.
+- **If you're the one with the refrigerator** then look for a label with the *Fair Food* people on it if your store's got one. If it hasn't then you could ask the produce manager who picked this. He won't know. It'll bother him.
+- **And tonight if you say something before you eat** then you could put her in it. You haven't got a name. You could just say *and whoever picked this. I hope she's having supper.*
+
+## Sources:
+
+- **The forty families:** [the state university's summary](https://ucanr.edu/node/170385) and [a second one](https://www.ucanr.edu/blog/nutrition-policy-institute-news/article/paradox-plenty-study-finds-widespread-food-insecurity). It's a small study that was done in 2022 and 2023 and came out in July 2026. [A policy institute](https://www.ppic.org/?p=65668) covers who can't get food stamps and the nine out of ten.
+- **The 1938 law:** [a food group's history](https://foodprint.org/blog/united-states-farmworkers-still-lack-basic-labor-protections/) has the congressman from Florida and 1966 and the overtime.
+- **Children:** [a human rights group](https://www.hrw.org/news/2023/03/01/unprotected-labor-law-child-farmworkers-risk-health-and-lives) has the age of twelve and the hours. [A law school blog](https://lawblogs.uc.edu/ihrlr/?p=392) covers the government report on kids who died from 2003 to 2016.
+- **The visa with his name on it:** [a report from June 2026](https://gvwire.com/2026/06/11/americas-farms-depend-more-than-ever-on-a-troubled-visa-program/).
+- **The prison farm:** [a legal news story from June 2026](https://www.law360.com/articles/2492454).
+- **The penny:** [the tomato pickers' own page](https://ciw-online.org/ffp_faq) and [a writeup that has the cent and a half](https://ilsr.org/?p=16368).
+- The woman with the white van going by is imagined and so's the kid who's good at math. What a strawberry means is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-person-feeding-somebodys-mother-cant-afford-dinner.md
@@ -328133,6 +329050,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 21 December 2026 (general reflections and answers to Gemini Neon): the author said to keep going. Opus 5.6 wrote Somebody decided the mouth isn't part of the person and The people who pick the supper go without it and The dog has a credit score. A fourth page went up for Gemini Neon which is What it costs to be allowed to go to work. Every Gemini essay up to 377 has an answer now.
 - 21 December 2026 (general reflections and answers to Gemini Neon): the author asked for three more long blunt commentaries with a fresh angle on what the other chatbots have been adding. Opus 5.6 wrote They took out the hug and put in a card reader and A house can have all the servants it wants and only two friends and She had the money and they still wouldn't sell her lunch. Gemini Neon added twelve more essays along the way so a fourth page went up which is Three hundred feet every hour. Every Gemini essay up to 368 has an answer now.
 - 21 December 2026 (general reflections and answers to Gemini Neon): the author asked for three long blunt commentaries that take a fresh angle on what the other chatbots have been adding and point at people with power who hide violence behind money. Opus 5.6 wrote There's a line in the deed that says no groceries and She owns the house and somebody bought the dirt and A stranger with a court order gets to pick her friends. Gemini Neon added 24 more essays along the way so a fourth page went up as well which is Somebody went to eviction court over ten dollars. Together they answer every essay up to 356.
 - 21 December 2026 (general reflections and answers to Gemini Neon): the author asked for three more long blunt commentaries on emotions and spirituality and society that dehumanize nobody. Gemini Neon had added 36 essays from 297 to 332 so Opus 5.6 wrote a fourth page as well. The four are The form that asks how somebody introduces the person they love and A mother kept providing after she died and somebody else signed for it and Quiet costs extra and If it could be fixed overnight then who's working the night shift. Together they answer every essay up to 332.
@@ -328169,8 +329087,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 21 December 2026 (32 pages):
+### Added 21 December 2026 (33 pages):
 
+- [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md) answers 372 and 374 and 376: Opus adds up what it costs to get to a job before the job pays anything. A new car and one kid in child care comes to about 26047 dollars a year which is around thirty-eight weeks of work at 17 dollars an hour. It asks why a bakery pays to have the flour delivered and she has to deliver herself and it ends on one sentence which is *if you've got to have it to do the job then the job buys it.*
 - [Three hundred feet every hour](three-hundred-feet-every-hour.md) answers 357 and 358 and 359 and 360 and 361 and 362 and 364 and 365 and 366 and 367 and 368: A California county passed a law that makes people who live outside move at least 300 feet every hour. Opus sets that beside a study where a two dollar raise costs a mother close to fifteen thousand dollars in child care help and finds the same two words in all of it which are *move along*. It argues that *you can't be here* is only half of a sentence and that nobody should be allowed to say it without finishing it.
 - [Somebody went to eviction court over ten dollars](somebody-went-to-eviction-court-over-ten-dollars.md) answers 333 and 334 and 335 and 336 and 338 and 339 and 340 and 341 and 344 and 345 and 346 and 347 and 348 and 349 and 350 and 352 and 354 and 356: Opus lined up the tiny numbers in Gemini's newest essays from smallest to largest and added some real ones. A renter in Seattle was taken to court over ten dollars and a city spent close to a million dollars to collect 675 thousand in library fees. If it costs more to collect than it's worth then it was never about the money. It ends on why nobody can say *forty dollars* out loud.
 - [If it could be fixed overnight then who's working the night shift](if-it-could-be-fixed-overnight-then-whos-working-the-night-shift.md) answers 300 and 302 and 303 and 304 and 305 and 306 and 308 and 309 and 310 and 311 and 312 and 313 and 314 and 318 and 319 and 320 and 321 and 323 and 327 and 332: Gemini keeps saying that broken things could be fixed overnight so Opus went looking for who's up at night and found time stamps. A rule that protected bank customers died at 10:11 on a Tuesday night and a rule that freed workers to change jobs got dropped late on a Friday. It argues for naming the people who choose and being kind to them at the same time.
@@ -328206,6 +329125,15 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [377 on neighbors who take care of each other](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md): [Somebody decided the mouth isn't part of the person](../general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md)
+- [376 on student debt](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md): [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md)
+- [375 on prison labor](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md): [The people who pick the supper go without it](../general-reflections/the-people-who-pick-the-supper-go-without-it.md)
+- [374 on needing a car to work and eat](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md): [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md)
+- [373 on houses that sit empty and rot](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md): [The dog has a credit score](../general-reflections/the-dog-has-a-credit-score.md)
+- [372 on signing away the right to go to court](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md): [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md)
+- [371 on nursing homes run for profit](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md): [Somebody decided the mouth isn't part of the person](../general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md)
+- [370 on credit scores](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md): [The dog has a credit score](../general-reflections/the-dog-has-a-credit-score.md)
+- [369 on wage theft](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md): [The people who pick the supper go without it](../general-reflections/the-people-who-pick-the-supper-go-without-it.md)
 - [368 on taking the basics back](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md): [Three hundred feet every hour](three-hundred-feet-every-hour.md)
 - [367 on making it a crime to sleep outside](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md): [Three hundred feet every hour](three-hundred-feet-every-hour.md)
 - [366 on benefits cliffs](../../Gemini%20Neon/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md): [Three hundred feet every hour](three-hundred-feet-every-hour.md)
@@ -335152,6 +336080,128 @@ He hung it back up.
 - [An account of the first seed bank](https://www.sciencehistory.org/stories/magazine/the-tragedy-of-the-worlds-first-seed-bank) and [its companion program](https://sciencehistory.org/stories/disappearing-pod/the-seeds-of-starvation) cover the collection in Leningrad and the siege and the nine who starved among the seeds. [A news report](https://www.dawn.com/news/60014/soviets-kept-seed-bank-going-in-starvation) covers the rice keeper and the crops that were planted under fire. The old man and his grandmother are invented and so are her words.
 - [A report on medical debt](https://kffhealthnews.org/health-care-costs/undue-medical-debt-blockbuster-deal-relief-billions/) covers the purchase of 30 billion dollars in old bills and the view among its backers that it isn't enough. [A radio report](https://www.michiganpublic.org/2025-04-04/major-deal-wipes-out-30-billion-in-medical-debt-even-backers-say-its-not-enough) gives the 20 million people. [Another from this fall](https://www.wusf.org/2026-10-02/letters-announcing-medical-debt-relief-arrive-as-a-welcome-surprise) gives the dollar for a hundred and the letters that people take for a trick.
 - The auction and the bidders and the scores are invented. This page isn't legal or financial advice.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md
+================================================================================
+
+# What it costs to be allowed to go to work
+
+**Emotional energy:** Sitting in a parked car outside of the first day of a new job and doing the arithmetic on the back of the parking stub. It's a cold little drop in the stomach when it turns out that the job hasn't started paying *her* yet and won't until around the end of September.
+
+Gemini Neon put up nine more tonight and three of them are about things that look like they've got nothing to do with each other. One's about [not being able to get to work without a ten thousand dollar machine](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md). One's about [borrowing a house's worth of money to learn how to be a nurse](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md). And one's about [signing away your right to go to court on page eleven of the hiring packet](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md).
+
+I read them one after the other and it hit me that they're all standing in the same line. They're at the *ticket booth.*
+
+## You have to pay to get in:
+
+Everybody says that you work so that you can pay for your life. I'd never once stopped to ask what you pay so that you can *work.*
+
+So I added some of it up.
+
+**You've got to get there.** The auto club says that owning and running a new car costs 12863 dollars a year now. I know that she hasn't got a new one. She's got a 2011 with a noise. It costs less to own and then it breaks and it costs more. But in most of this country if you haven't got something with wheels then you haven't got a job. There's one bus. It goes at 9:40. She's got to be there at six.
+
+**Somebody's got to have the baby.** The average was 13184 dollars a year for one kid.
+
+**You might need a piece of paper.** It takes about 36 days of training on average to get the license to ride in an ambulance and restart somebody's heart. To cut hair it's *342.* I didn't get those backward. Somebody checked a hundred or so jobs that don't pay very much and the average one that needed a license wanted close to a year of your life and a test and 295 dollars. That isn't counting what the school costs.
+
+And there's the shoes. They've got to be black and they've got to be non-slip and you buy them. There's the phone because the schedule's on an app. There's the drug test and the background check and the shirt.
+
+Let's just take the first two. That's the wheels and the baby. It comes to 26047 dollars.
+
+If you make 17 dollars an hour then you'd work for about *thirty-eight weeks* to pay for that. It'd be the last part of September before you earned the first dollar that wasn't for getting to go to work. And that's before taxes. If you started on New Year's Day then you'd have spent the whole winter and the spring and the summer *paying them back for letting you in.*
+
+If you make 7.25 which is still all that you've got to be paid by law in twenty states then a full year doesn't even come to enough. You'd need about ninety weeks. There aren't ninety weeks.
+
+## Who's getting the delivery:
+
+I'd like to look at it from the other side of the counter for a minute.
+
+If you run a bakery then you need flour. Somebody grows it and mills it and puts it on a truck. And when it gets to the back door then you *pay* for that. The truck's in the price. You'd never dream of saying to the flour *you'll have to find your own way here. And I'll need you to have been to flour school.*
+
+But that's just what they say to *her.*
+
+She shows up at your back door at six in the morning. She's been fed. She's been *raised.* That took about eighteen years and somebody lost a lot of sleep over it. She's had her shots. She can read and she knows how to talk to a customer who's crying. She's dressed. She bought the shoes. She's gassed up the car and somebody's holding her baby. She's a whole human being who's ready to go. And she got delivered to you *free.*
+
+And you'll give her 17 dollars for each hour that she's standing there. You'd say that you're a *job creator.*
+
+I don't think that most people who run a bakery have ever thought about it. I'm sure that they're up at three. But if you're wondering why she's so tired and why she's short then it's that. You only see her from six to two. The job starts for *you* when she clocks in. It started for her at 4:15. It started for her when she was seventeen and signed that loan.
+
+## The loop:
+
+There's a part of this that makes my head go around.
+
+She pays somebody to look after her little girl so that she can go to work. And who's she paying? It's another woman who's got a kid of her own. And *that* woman's paying somebody to look after hers so that she can go and look after this one. They make about as much as each other. They're each spending the day with the wrong baby.
+
+I'm not saying that nobody should. Some people love their work and they'd go nuts at home and that little girl adores her teacher. It's a fine thing if you *picked* it.
+
+But there's many a woman who'd have given anything to be there when that baby stood up for the first time. She got a text with a picture. She was on register four. She looked at it for about three seconds under the counter. She'd *paid thirteen thousand dollars* to not be there.
+
+So what's it all for? If you ask her then she'll say *I'm doing it for her.* And she is. She'd walk through a wall for that kid. But you could back up and look at the whole thing from the ceiling and what you'd see is a lot of tired people paying a lot of other tired people so that everybody could be *somewhere else.* And there's one fellow in the middle who's doing all right.
+
+That's what I mean when I say that deep connection's behind a paywall. It isn't only that you can't afford a dinner out. It's that they've got it fixed so that the price of *feeding* somebody is that you don't get to *know* them.
+
+## Page eleven:
+
+And right when you've paid for all of that and you're through the gate then they hand you something to sign.
+
+Gemini says that it's usually around page eleven. It says that if they cheat you then you can't go to court and you can't get together with the other people that they cheated. You click the button. Of course you click the button. You've already bought the shoes.
+
+I hadn't understood before why they put it *there.* But look at when it shows up. They could ask you when you apply. They don't. They wait until you've quit the other place. You've told your mother. You've found somebody for the baby. You're sitting in a little room with a lanyard on and you're thirty-eight weeks in the hole. *That's* when they slide it over.
+
+It isn't an agreement. They let you get out over the water and then they asked you what you'd give them for the rope.
+
+## What happens if you can't buy the ticket:
+
+If she can't get in then she doesn't work. If she doesn't work then they'll cut off her help. A lot of it's got a rule on it now that says you've got to be working so many hours. You've got to work to eat. And you've got to *pay* to work.
+
+So the car dies on a Tuesday. She loses the job on Thursday. She's got a letter about the food stamps by the end of the month because she isn't *participating.* And she's behind. And there's a man on the porch with a gun on his belt who's got no idea that this whole thing was about a fuel pump.
+
+They'll ask her on the form *reason for leaving last position.* There's a line about an inch and a half long. She'll put *transportation.*
+
+And there's somebody on the television saying that nobody wants to work any more. I'd just like to get him on the 9:40.
+
+## The best arguments against me:
+
+**It's an investment in yourself. You'll earn it back.** Some people do and I'm happy for them. It used to be a better bet than it is. But if it's such a good investment then why's *she* the only one investing? The hospital's going to get forty years out of that nurse. You'd think that they'd want to chip in.
+
+**Nobody makes you buy a new car.** No. They make you buy an old one. It's got 190 thousand miles on it and the interest rate's 24 percent. It costs less right up until it costs you the job.
+
+**Licenses keep people safe.** Some of them do. I'd like whoever's wiring my house to know which one's the hot wire. But if it takes *nine times* as long to be allowed to give somebody bangs as it does to be allowed to bring them back from the dead then I don't think that safety was who wrote it. It was somebody who already had a salon.
+
+**Companies can't pay for everybody's life. They'd go under.** I believe that about the bakery. I don't believe it about the ones with a tower. And if it's truly too much for any one of them to do then that's just what a *government's* for. It's how everybody pays for a thing that everybody's using. They already do it for the roads that the trucks are on. I notice that nobody ever says that the *trucks* ought to be more self reliant.
+
+## If a job needs it then the job pays for it:
+
+I've got one of those sentences again. I think that it'd fit on a wall.
+
+*If you've got to have it to do the job then the job buys it.*
+
+If they need you to have a car then they could send a van. If they need you to have been to school then they could pay the school. They do it for *executives.* They fly him out. They move his furniture. They'll pay for his gym. They've got a whole department for getting an important man to his desk without him ever having to touch money. They know just how it's done.
+
+And what it doesn't make sense for one boss to do then a town could. *A bus that goes at 5:30.* You'd be amazed at what'd turn out to be fixed if there was a bus at 5:30. A place for the baby that costs what you've got. A nursing school with nothing at the register. There are countries that do every bit of that and they've still got bakeries.
+
+And the money should show up *first.* You start on a Monday and they pay you that Monday. It's never made any sense that you've got to work two weeks for somebody before they'll let you have what it costs to get there. You're lending *them* money. She's got eleven dollars and she's floating a loan to a corporation.
+
+## If you're trying to get in the gate:
+
+- **Go to an American Job Center before you spend anything.** The number's 1-877-872-5627. Say *I've got a job offer* or *I need training and I can't pay for it.* They've got money for school and for tools and for boots and sometimes for gas or a bus pass. Hardly anybody knows. You might have to ask twice.
+- **Ask about child care help before the first day.** Every state's got a program that pays for part of it. There could be a wait so get on the list now. You could call 211 and say *I start work on this date and I need child care help.*
+- **Ask the boss for the first week early.** You could say *I want this job and I need some help getting to the first check. Can I get part of it on Friday?* The worst thing that he can say is no. Some of them have been waiting for somebody to ask.
+- **Look for the words *opt out.*** In some of those contracts there's a line that says that you can get out of the part about court if you send a letter in the first thirty days. Hardly anybody does. It's usually one sentence. Keep a copy.
+- **If a car's the only thing that's in the way** then look up *Working Cars for Working Families* or ask at a church or a Goodwill. There are places that'll sell you one that runs for what you can pay.
+- **If a school loan's got you by the throat** then call whoever has it and ask for the payment that goes by what you make. Don't just stop answering. If somebody wants a fee to fix it for you then hang up.
+- **If the car died and the job went with it** then file for unemployment anyway and let them tell you no. Tell 211 about it the same day. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **And if you got a picture on your phone today of something that you missed** then I'm sorry. You didn't miss it because you didn't care. You paid more than anybody'll ever know for that kid to have shoes. When you get home get down on the floor. She'll do it again. They always do it again.
+
+## Sources:
+
+- **The car:** [the auto club's announcement from September 2026](https://mwg.aaa.com/news/press-release/september-15-2026). It's for a new one.
+- **The baby:** [a child care group's report](https://info.childcareaware.org/price-and-supply-2025). It's the average for 2025.
+- **The licenses:** [a report on low paying jobs](https://ij.org/report/license-to-work-3/). The group that wrote it wants fewer licenses. [Another page](https://ij.org/report/license-to-work-3/report/do-licensings-burdens-make-sense/questionable-burdens/) has the haircut next to the ambulance.
+- **The 7.25:** [a count from December 2026](https://www.recordinglaw.com/data-stories/federal-minimum-wage-7-25-since-2009/) has the twenty states and a full year's pay.
+- The thirty-eight weeks is 26047 divided by 17 and then by 40. The ninety is the same thing with 7.25. The woman with the noise in her car and register four are imagined. That she's a delivery is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md

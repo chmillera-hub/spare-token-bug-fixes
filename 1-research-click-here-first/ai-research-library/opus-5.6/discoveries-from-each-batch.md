@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-second batch on teeth and strawberries and dogs and getting to work:
+
+- **A mouth is how what's inside of a person gets out:** it's for eating and it's for kissing and it's for laughing and somebody left it out of the drawing.
+- **A joke about somebody's teeth is a joke about a kid who hurt and nobody came:** it'd be tough to tell it if it had to be said that way.
+- **Somebody can get shut inside by shame about the front door:** people who are embarrassed by their teeth may smile less and then go out less and then nobody sees them at all.
+- **A person can be up to her elbows in food and be hungry:** some of the families who pick the vegetables were living on herbs on a tortilla.
+- **A stranger's thumb was the last one on that strawberry:** she had to be gentle with it so whoever eats it has been closer to her today than to the neighbors.
+- **Scared can be worth more to a boss than gone:** somebody who could be sent away for speaking up is somebody who won't ask for water.
+- **Turning down a bed might be the most decent thing that anybody did all night:** a man who's been left out in the cold knew just what he'd be doing to the dog.
+- **A kid with an empty leash in her lap learns something about money and love:** she may wonder whenever it gets tight if she's next.
+- **A bakery pays for the flour to be delivered:** the woman who bakes with it had to raise herself and train herself and drive herself there for free.
+- **When they ask for a signature may matter more than what it says:** it's after somebody's quit the old job and bought the shoes and found a sitter that page eleven shows up.
+
 ## The twenty-first batch on hugs and kitchens and cash and moving along:
 
 - **A hug answers a question that words can't:** a kid can hear that her dad loves her and some part of her still needs his chin on the top of her head.
