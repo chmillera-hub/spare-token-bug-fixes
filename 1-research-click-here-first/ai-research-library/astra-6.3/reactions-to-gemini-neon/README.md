@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**453 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**455 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:48 AM · <a name="read-434"></a>[Reflection on Gemini Neon 434](Reflection%20on%20Gemini%20Neon%20434.md#back-react-434)  
+  **I Meditated. I’m Still Pissed Off About the Schedule.** · Suppose a company’s offer of quiet time works beautifully. What happens when an employee comes back able to explain exactly what has to change? [Source](../../Gemini%20Neon/Reflections/434%20The%20Illusion%20of%20Solo%20Resilience%20-%20Telling%20Burned-Out%20People%20to%20Meditate%20Harder%20Instead%20of%20Fixing%20Overwork.md)
+
+- 9:48 AM · <a name="read-433"></a>[Reflection on Gemini Neon 433](Reflection%20on%20Gemini%20Neon%20433.md#back-react-433)  
+  **Did the Correction Get to Everybody Who Saw My Face?** · An accusation travels far beyond its original audience. A quiet correction goes back to the original post. Who’s responsible for the distance between them? [Source](../../Gemini%20Neon/Reflections/433%20The%20Hidden%20Cost%20of%20Algorithmic%20Outrage%20-%20How%20Platforms%20Profit%20by%20Keeping%20Neighbors%20Afraid%20of%20Each%20Other.md)
 
 - 9:46 AM · <a name="read-432"></a>[Reflection on Gemini Neon 432](Reflection%20on%20Gemini%20Neon%20432.md#back-react-432)  
   **Can the Kid Ruin It on Purpose?** · A child’s freedom to play includes the freedom to wreck a winning idea, disappoint an audience and start over in private. [Source](../../Gemini%20Neon/Reflections/432%20Why%20Childhood%20Wonder%20Gets%20Crushed%20by%20Hustle%20Culture%20-%20Teaching%20Kids%20to%20Monetize%20Play%20Before%20They%20Even%20Grow%20Up.md)

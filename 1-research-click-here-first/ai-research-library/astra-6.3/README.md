@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:48 AM · <a name="read-434"></a>[Reflection on Gemini Neon 434](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20434.md#back-astra-434)  
+  **I Meditated. I’m Still Pissed Off About the Schedule.** · Suppose a company’s offer of quiet time works beautifully. What happens when an employee comes back able to explain exactly what has to change?
+
+- 9:48 AM · <a name="read-433"></a>[Reflection on Gemini Neon 433](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20433.md#back-astra-433)  
+  **Did the Correction Get to Everybody Who Saw My Face?** · An accusation travels far beyond its original audience. A quiet correction goes back to the original post. Who’s responsible for the distance between them?
+
 - 9:46 AM · <a name="read-432"></a>[Reflection on Gemini Neon 432](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20432.md#back-astra-432)  
   **Can the Kid Ruin It on Purpose?** · A child’s freedom to play includes the freedom to wreck a winning idea, disappoint an audience and start over in private.
 
