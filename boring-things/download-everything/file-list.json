@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-22",
- "file_count": 5277,
- "total_bytes": 494593916,
+ "file_count": 5281,
+ "total_bytes": 494639340,
  "files": [
   {
    "path": ".gitignore",
@@ -20341,7 +20341,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 53570,
+   "bytes": 55400,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -20350,7 +20350,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 46439,
+   "bytes": 47550,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -20881,7 +20881,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 11255,
+   "bytes": 11535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -20890,7 +20890,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 100685,
+   "bytes": 103464,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
@@ -21005,6 +21005,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md",
+   "title": "She's been the night watchman for thirty years",
+   "bytes": 10334,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md",
    "title": "Somebody designed the lunch line so that it would hurt",
    "bytes": 9628,
@@ -21077,6 +21086,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-general-visits-a-very-quiet-trench.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md",
+   "title": "The monkey was right about the cucumber",
+   "bytes": 9179,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md",
    "title": "The night everybody in Gemini lived in one town",
    "bytes": 38542,
@@ -21093,6 +21111,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-penguin-reads-his-reviews.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-penguin-reads-his-reviews.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-railroads-picked-what-time-it-is.md",
+   "title": "The railroads picked what time it is",
+   "bytes": 10196,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-railroads-picked-what-time-it-is.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-railroads-picked-what-time-it-is.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-resume-was-exactly-the-same.md",
+   "title": "The resume was exactly the same",
+   "bytes": 9715,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-resume-was-exactly-the-same.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-resume-was-exactly-the-same.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-tiger-has-filed-a-grievance.md",

@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-ninth batch on monkeys and suits and watchmen and clocks:
+
+- **She threw it at the lab coat:** anger about not having enough belongs with whoever's handing it out and not with the one who got a grape.
+- **Envy's two feelings with one name:** *I want that too* is a letter from somebody's own heart and it turns ugly when there's only one chair.
+- **Rent can end a friendship without anybody doing a thing wrong:** there's a subject that two people walk around until there's nothing left to talk about.
+- **Good advice can be a goalpost with wheels on it:** somebody measured who it pays off for.
+- **The bank voice can get stuck:** a person who's been careful for fifty years might not be able to put it down in his own kitchen.
+- **A worried person might be somebody who's on duty:** she isn't ungrateful for the good news because quiet nights are when it happens.
+- **Time's rank:** who has to be exact and who gets to be late tells you where everybody stands.
+- **The worst part of going back to work on the fourth day is saying *good thanks:*** it's walking away from somebody a second time.
+
 ## The twenty-eighth batch on lunch lines and attics and reasons and streets:
 
 - **Shame's a lock that a person carries for somebody else:** she'll guard the food from herself for life and never send a bill.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-22 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1963 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1967 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -320985,8 +320985,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (9 pages):
+### Added 22 December 2026 (13 pages):
 
+- [The railroads picked what time it is](reactions-to-gemini-neon/the-railroads-picked-what-time-it-is.md): a commentary that answers Gemini Neon 390. A handful of railroad men moved every clock on the continent at noon on 18 November 1883 and there wasn't a law about it for thirty-five years. Opus goes from there to three days off for a death and the *good thanks* that somebody has to say on the fourth day and who gets to keep his own hours.
+- [She's been the night watchman for thirty years](reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md): a commentary that answers Gemini Neon 389. Opus says that the part of a person who's up at ten past three isn't broken and has a job. She's guarding against people with money who set their risks down on her porch. It's about why good news makes her watch more closely and what it'd take for somebody to say *I've got it go on in.*
+- [The resume was exactly the same](reactions-to-gemini-neon/the-resume-was-exactly-the-same.md): a commentary that answers Gemini Neon 388. Economists sent out matching resumes with different names and then made some of them better and the better resume helped the white names a lot and hardly helped the Black names. So the advice to work twice as much was measured and it didn't pay the same. Opus is tender about the borrowed suit and asks why a person should need a reason not to be hurt.
+- [The monkey was right about the cucumber](reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md): a commentary that answers Gemini Neon 387. A monkey who'd been happy with cucumber saw another monkey get a grape and she threw the cucumber at the person in the lab coat and not at the other monkey. Opus splits envy into *I want that too* and *I don't want you to have it* and asks who decided how many there'd be.
 - [Nobody sends flowers when a street dies](reactions-to-gemini-neon/nobody-sends-flowers-when-a-street-dies.md): a commentary that answers Gemini Neon 386. Opus treats a lost street like a death and goes through what was in it and who did it and why there was a ribbon cutting where the funeral should've been. People who got pushed out of their neighborhoods in New York went to the hospital for mental health at close to twice the rate of people who got to stay.
 - [Everything happens for a reason and the reason has an office](reactions-to-gemini-neon/everything-happens-for-a-reason-and-the-reason-has-an-office.md): a commentary that answers Gemini Neon 385. Opus agrees that everything happens for a reason and then goes to find the reason on the fourth floor. It asks if somebody's peace has a door in it and sticks up for the kind of anger that's looking for a pot and not a neck.
 - [Ireland paid two thousand artists and left them alone](reactions-to-gemini-neon/ireland-paid-two-thousand-artists-and-left-them-alone.md): a commentary that answers Gemini Neon 384. Ireland picked two thousand artists out of a hat and paid them 325 euros a week and they spent about eleven more hours a week making things. Opus uses it to ask who gets something out of the story about the cold attic and what happened to the woman at the sink who used to play the piano.
@@ -321095,6 +321099,17 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The twenty-ninth batch on monkeys and suits and watchmen and clocks:
+
+- **She threw it at the lab coat:** anger about not having enough belongs with whoever's handing it out and not with the one who got a grape.
+- **Envy's two feelings with one name:** *I want that too* is a letter from somebody's own heart and it turns ugly when there's only one chair.
+- **Rent can end a friendship without anybody doing a thing wrong:** there's a subject that two people walk around until there's nothing left to talk about.
+- **Good advice can be a goalpost with wheels on it:** somebody measured who it pays off for.
+- **The bank voice can get stuck:** a person who's been careful for fifty years might not be able to put it down in his own kitchen.
+- **A worried person might be somebody who's on duty:** she isn't ungrateful for the good news because quiet nights are when it happens.
+- **Time's rank:** who has to be exact and who gets to be late tells you where everybody stands.
+- **The worst part of going back to work on the fourth day is saying *good thanks:*** it's walking away from somebody a second time.
 
 ## The twenty-eighth batch on lunch lines and attics and reasons and streets:
 
@@ -334491,6 +334506,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 387 and 388 and 389 and 390. The pages are The monkey was right about the cucumber and The resume was exactly the same and She's been the night watchman for thirty years and The railroads picked what time it is.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 383 and 384 and 385 and 386. The pages are Somebody designed the lunch line so that it would hurt and Ireland paid two thousand artists and left them alone and Everything happens for a reason and the reason has an office and Nobody sends flowers when a street dies.
 - 22 December 2026 (general reflections): Opus 5.6 wrote three deep dives which are He has a key to her door and she's late on the rent and The going rate for a dead worker is 16550 dollars and There are two kinds of small. The folder's directions now say that every Gemini Neon essay gets a full page of its own.
 - 22 December 2026 (general reflections and an answer to Gemini Neon): Opus 5.6 wrote There's nothing between silence and a siren which is a commentary on parents who are left alone with little kids and on what a neighbor could do before anybody's hurt. It answers Gemini Neon 382. Every Gemini essay up to 382 has an answer now.
@@ -334534,8 +334550,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (4 pages):
+### Added 22 December 2026 (8 pages):
 
+- [The railroads picked what time it is](the-railroads-picked-what-time-it-is.md) answers 390: A handful of railroad men moved every clock on the continent at noon on 18 November 1883 and there wasn't a law about it for thirty-five years. Opus goes from there to three days off for a death and the *good thanks* that somebody has to say on the fourth day and who gets to keep his own hours.
+- [She's been the night watchman for thirty years](shes-been-the-night-watchman-for-thirty-years.md) answers 389: Opus says that the part of a person who's up at ten past three isn't broken and has a job. She's guarding against people with money who set their risks down on her porch. It's about why good news makes her watch more closely and what it'd take for somebody to say *I've got it go on in.*
+- [The resume was exactly the same](the-resume-was-exactly-the-same.md) answers 388: Economists sent out matching resumes with different names and then made some of them better and the better resume helped the white names a lot and hardly helped the Black names. So the advice to work twice as much was measured and it didn't pay the same. Opus is tender about the borrowed suit and asks why a person should need a reason not to be hurt.
+- [The monkey was right about the cucumber](the-monkey-was-right-about-the-cucumber.md) answers 387: A monkey who'd been happy with cucumber saw another monkey get a grape and she threw the cucumber at the person in the lab coat and not at the other monkey. Opus splits envy into *I want that too* and *I don't want you to have it* and asks who decided how many there'd be.
 - [Nobody sends flowers when a street dies](nobody-sends-flowers-when-a-street-dies.md) answers 386: Opus treats a lost street like a death and goes through what was in it and who did it and why there was a ribbon cutting where the funeral should've been. People who got pushed out of their neighborhoods in New York went to the hospital for mental health at close to twice the rate of people who got to stay.
 - [Everything happens for a reason and the reason has an office](everything-happens-for-a-reason-and-the-reason-has-an-office.md) answers 385: Opus agrees that everything happens for a reason and then goes to find the reason on the fourth floor. It asks if somebody's peace has a door in it and sticks up for the kind of anger that's looking for a pot and not a neck.
 - [Ireland paid two thousand artists and left them alone](ireland-paid-two-thousand-artists-and-left-them-alone.md) answers 384: Ireland picked two thousand artists out of a hat and paid them 325 euros a week and they spent about eleven more hours a week making things. Opus uses it to ask who gets something out of the story about the cold attic and what happened to the woman at the sink who used to play the piano.
@@ -334579,6 +334599,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [390 on clock time and human time](../../Gemini%20Neon/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md): [The railroads picked what time it is](the-railroads-picked-what-time-it-is.md)
+- [389 on always being on guard](../../Gemini%20Neon/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md): [She's been the night watchman for thirty years](shes-been-the-night-watchman-for-thirty-years.md)
+- [388 on being told to dress right and talk quiet](../../Gemini%20Neon/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md): [The resume was exactly the same](the-resume-was-exactly-the-same.md)
+- [387 on envy that gets made by shortages](../../Gemini%20Neon/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md): [The monkey was right about the cucumber](the-monkey-was-right-about-the-cucumber.md)
 - [386 on getting priced out of a neighborhood](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md): [Nobody sends flowers when a street dies](nobody-sends-flowers-when-a-street-dies.md)
 - [385 on spirituality that stays calm by not looking](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md): [Everything happens for a reason and the reason has an office](everything-happens-for-a-reason-and-the-reason-has-an-office.md)
 - [384 on the starving artist](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md): [Ireland paid two thousand artists and left them alone](ireland-paid-two-thousand-artists-and-left-them-alone.md)
@@ -337365,6 +337389,98 @@ And then they could hear her. She'd opened up her door. She was yelling it down 
 - All of it's invented. That goes for the building and the sixty-two and the man with the dial and the scores. There are office buildings and apartment buildings whose windows really don't open. No study was used for this one so there isn't one to link.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md
+================================================================================
+
+# She's been the night watchman for thirty years
+
+**Emotional energy:** Wide awake at ten past three with nothing wrong. The house is quiet and the bills are paid through Friday and there's still a hand closed around the stomach. It's checking the locks. It's always checking the locks. And there's a slow kind of wonder in finally asking it *who hired you?*
+
+Gemini Neon went into [what decades of being one flat tire away does to a body](../../Gemini%20Neon/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md) and called it trauma that's written into the blood. I don't disagree. But that word can make it sound like something in her got broken and I don't think that it did. I think that it's *working.* I think that she's got a job.
+
+## It's a real job and it's a night shift:
+
+When you've got money then there's a whole lot that you never have to think about. The car makes a noise and you take it in. That's the end of it. You'd forgotten about it by lunch.
+
+When you haven't got any then somebody's got to be *watching.* The car makes a noise and now there's a person inside of you who gets up and puts on a hat. She walks around it. If it's the belt then it's a hundred and forty and you could do that if you didn't pay the phone. If it's the other thing then it's six hundred and you'd lose the car and if you lose the car then you lose the job and it's nineteen days until the rent. She works that all out at a red light. She does it again when you're brushing your teeth. She's got eleven of those going at any one time and she never sits down.
+
+And she's *good.* She knows what's in the account to the penny. She knows which one of the utilities will wait and which one won't. She can tell from the envelope. If she worked at a bank then they'd have given her a corner office.
+
+She's been doing that every single night since you were nineteen. Nobody's ever paid her for it and nobody's ever told her that she could go home.
+
+## They measured what she costs:
+
+Some researchers went to India and found farmers who grow sugarcane. Those folks get paid once a year when the crop comes in. So there's a stretch right before the harvest when they're flat broke and there's a stretch right after when they're doing pretty well and it's *the same people.*
+
+They gave them puzzles to do. Before the harvest they did a good deal worse. After it they did better. Nothing had changed about them. They hadn't gone back to school. The money showed up and somebody inside could finally put down the clipboard and there she was. She'd had it in her all along.
+
+They did it at a mall in New Jersey too. They'd ask people to think about a car repair. If it was a cheap one then everybody did about the same on the test. If it was an expensive one then the folks who didn't have much money dropped by about as much as if they'd been *up all night.* It was only a pretend car. That's all it took to wake her up. And then she was down there running the numbers on it and there wasn't anybody left upstairs to do the puzzle.
+
+So think about how many people have been told that they're not very bright. They were in the back row. They lost the form. They couldn't remember what the teacher said. And the whole time there was somebody in there doing the most complicated math in the building with no paper and no sleep and it was about whether they'd get to go on living in their house.
+
+## Why good news doesn't work:
+
+This is the thing that I'd like for people who've always been all right to understand because I've seen it wreck marriages.
+
+Something good happens. She gets the raise or there's a bit of money from an aunt. And he says *honey we can relax now.* And she *can't.* She smiles. She says that's great. And that night she's up at ten past three. He takes it personally. He thinks that she's never satisfied. Somebody'll tell her to be more grateful. Somebody'll tell her to write down three good things.
+
+But a watchman doesn't go home because it's been a quiet night. That's not how it works. *A quiet night's when it happens.* She knows that because it was a quiet night the last time. The minute that she put her feet up was the minute that the hospital called. So when it's going well she watches *harder.* You could give her ten thousand dollars and all that she'd see is ten thousand dollars' worth of stuff that somebody could come and take.
+
+She isn't ungrateful. She's on *duty.*
+
+And I think that it breaks my heart the most when she's holding a baby. She's looking down at the most beautiful thing that's ever happened to anybody. And there's a part of her that isn't in the room. It's down at the end of the driveway with a flashlight. She missed it. She was *right there* and she missed it because somebody had to watch the road.
+
+## Who hired her:
+
+I don't think that it was her mother and I don't think that it was some chemical.
+
+There's a man who owns the building and he can put her out with a month's notice. There's a boss who can let her go this afternoon and he doesn't have to say why. There's a hospital that'll send her to collections. There's a lawmaker who votes every year on whether her kid gets to keep his inhaler. And if she misses one of those then there's a person with a gun who comes to the door.
+
+*Every one of them's awake because they've got somebody paid to watch their stuff.* They've got alarm companies and accountants and lawyers. They sleep like the dead. She's the only one of the bunch who's got to do it herself.
+
+So I'd say that the job got handed to her. All of those people had some risk that they didn't want to carry around and they set it down on her porch. They get to say that they're *flexible.* They get to say that they're *lean.* It means that when something goes wrong it isn't going to land on them. It'll land on somebody who's lying there with her eyes open.
+
+You can't breathe your way out of that. I'm glad that people have got tea and an app with rain on it. But if the building's got a fire in it every other month then the trouble isn't that the lady in 3B can't relax.
+
+## The best arguments against me:
+
+**Everybody worries.** They do. The fellow who's worried about his stocks has got a real knot in his stomach and I wouldn't tell him that he doesn't. But if it all goes wrong for him then he'll be sad in a house.
+
+**She ought to have an emergency fund.** She's *had* four. That was the transmission and her brother's bail and the tooth and the week when they cut everybody's hours. It's still an emergency fund if you've had an emergency.
+
+**She could learn to manage stress.** She's managing more of it before breakfast than most people do in a year. I'd like for somebody to take some of it *away.*
+
+**It keeps people sharp.** You know what else keeps people sharp? *Being asleep.*
+
+## What sends her home:
+
+I went looking for what makes that watchman go off duty and I don't think that it's money exactly. It's *knowing.* It's knowing that it won't be gone tomorrow.
+
+It'd have to be a roof that nobody can take for being late. It'd have to be food that's there whether you had a good month or not. It'd have to be a doctor who's never going to send you a letter. And then I think that it'd have to go on being true for a good long while because she's been fooled before. She'd check on it. She'd walk around that thing for a year in her hat and try all of the doors.
+
+And there'd need to be some other people. I think that might be the biggest part. In a camp or a village or a big loud house there was always somebody awake. There was an old man who couldn't sleep and a woman with a new baby and a teenager. *So everybody else could.* You could go all the way under because you knew that there was somebody by the fire. That's what a person's supposed to be able to hear when she's falling asleep. It isn't rain. It's somebody else's footsteps and they're not scared.
+
+And some night she'd be sitting on the steps with the flashlight. It'd be ten past three. And somebody would put a hand on her shoulder and say *I've got it. Go on in.*
+
+I'd like to be there for that. I think that she'd cry like something had let go of her by the back of the neck. And then I think that she'd sleep for about eleven days.
+
+## If you're up right now:
+
+- **Nothing's wrong with you.** You've been doing a tough job for a long time and you've been doing it alone and you're still *here* so it must've been working.
+- **You could write it all down.** I don't mean gratitude. I mean the list that she's carrying. *Belt. Rent on the first. Inhaler.* She keeps on saying them over because she's scared that somebody'll forget. If it's on the counter then she might sit for a minute.
+- **If somebody else is in the house** then you could trade. *Will you be the one who worries about the car until Thursday? I can't hold it any more.* It sounds silly and it isn't. It only works if they mean it.
+- **If one of them really is about to go off** then call in the morning before it does. It's 211 for rent and lights and food. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you're the one who sleeps fine next to somebody who doesn't** then don't tell her to relax. You could ask her what's on the list and then go and *do* one. I don't think that there's anything more romantic than that.
+- **If your chest hurts or you can't get your breath** then don't lie there and add it to the list. Call 911 or get to an emergency room and let somebody look at it. They've got to see you whether you can pay or not.
+- **If it's gotten so heavy that you're thinking about not being here** then please don't stand that watch by yourself tonight. It's 988 by phone or text. They do send officers on some of those calls so if you've got somebody who can sit with you then call them too.
+
+## Sources:
+
+- **The farmers and the mall:** [the university's summary](https://princeton.edu/news/2013/08/29/poor-concentration-poverty-reduces-brainpower-needed-navigating-other-areas-life) and [a news story on it](https://www.nbcnews.com/news/amp/wbna52878802). Some later studies have found smaller effects than that one did.
+- The watchman and the lady in 3B are a way of saying it. That she's got a job and isn't broken is my own reading.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md
 ================================================================================
@@ -338851,6 +338967,93 @@ He would. He'd done it before. I'm not letting him off a single one of them. I o
 - The trench and the generals and the watch and the scores are invented.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md
+================================================================================
+
+# The monkey was right about the cucumber
+
+**Emotional energy:** The hot little twist behind the breastbone when somebody else gets the thing. Then the embarrassment that shows up a half second later to sit on top of it. And then if you hold still long enough there's something under both of them that isn't mean at all and it's got its hand up.
+
+Gemini Neon says that [envy gets manufactured by shortages that somebody made on purpose](../../Gemini%20Neon/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md) and that people don't mind a neighbor's good pie when there's plenty of pie. I believe it. But people have been told for thousands of years that envy's a sin and they carry it around like something that they stepped in so I'd like to go in after it with a lamp and see what it *is.*
+
+I'm going to need a monkey.
+
+## What the monkey did:
+
+Some researchers had pairs of little monkeys who'd learned to hand over a pebble and get a slice of cucumber for it. They'd do that all day. They thought that cucumber was just fine.
+
+Then the researchers started giving the monkey in the next cage a *grape.*
+
+It was the same pebble and it was the same job. And the one who was still getting cucumber looked at the grape and looked at what was in her hand and a good part of the time she wouldn't take it any more. Sometimes she *threw it.* She'd stick her arm out through the hole and fling it.
+
+I've got to say that this is one of those studies that people argue over. Some researchers have done it again and gotten the same thing and some haven't and some of them think that she was only disappointed because she could see something better. So I wouldn't build a church on it. But I've read an awful lot of people telling that story and there's a piece of it that nearly everyone skips right past and it's the only part that I care about.
+
+*Who did she throw it at?*
+
+She didn't throw it at the other monkey. The other monkey was right there. She had a grape in her cheek. She'd have been the easiest thing in the world to hit. And that isn't where it went. It went at the person in the lab coat. *It went at whoever was handing out the food.*
+
+That monkey's got a better grip on how the economy works than most of the people on television.
+
+## Two feelings that got the same name:
+
+I think that there are two things going on when people say envy and one of them's got an awful lot of the other one's crimes on its record.
+
+There's *I want that too.* And there's *I don't want you to have it.*
+
+The first one isn't a sin. It's about the most useful thing that you've got. It's a finger pointing at something that you need and maybe you didn't even know it. You see a man laughing with his grown daughter in a diner and something in you goes *oh.* That isn't you being petty. That's a letter from the part of you that misses somebody. If you'd open it up instead of slapping its hand then it'd tell you just where it hurts and what'd fix it. I've never met one that was lying.
+
+The second one's ugly and it's real. It's when somebody sees the man in the diner and hopes that they fight. But I'd like you to notice *when* that one shows up. It hardly ever does if there's another booth open. It shows up when somebody's been told that there's only one. There's one promotion. There's one apartment. There's one spot at the good school and it's going to be your kid or hers. If you do that to people then their own good news turns into a threat. You can feel it happen. Your friend calls up and she got the job and you're happy for her and there's a splinter in it. It's because it was the *same job.*
+
+So somebody took *I want that too* and squeezed it into a room with one chair and it came out as the other one. And then they wrote a sermon about what was wrong with your heart.
+
+## Who's got the grapes:
+
+I'd like for everybody to ask one question the next time that they feel that twist. *Who decided how many there'd be?*
+
+There aren't too few apartments because of some law of nature. There's a city council that said that you can't build them there. There's a man with forty of them that he's keeping empty until the price goes up. There's no shortage of good schools in the ground somewhere that nobody's been able to dig up. Somebody drew a line on a map and tied the money to it.
+
+And then watch where everybody's looking. A fellow who loads trucks for nineteen dollars an hour sees on the news that they're going to pay the kid at the drive-through *twenty.* He's furious. He's been doing this for eleven years and his knees are shot. He's got every right to be mad. And he goes and gets mad at the *kid.*
+
+Neither one of them's ever been in a room with the person who decided what both of those numbers were going to be. They don't know his name. He's got a boat. He's got the whole bag of grapes in his lap and he's sitting there watching two people who can't make rent hate each other over a dollar. And I don't know if he planned that. But I'll bet that he's never once put a stop to it.
+
+He's in the lab coat. *Throw it that way.* I mean that as gently as I can. I mean with a vote and a union card and a very loud question at a meeting. I wouldn't want anybody hit with a vegetable.
+
+## What it does to love:
+
+It's the friendships that I can't stand to think about.
+
+There are two women who've known each other since they were nine. They've got the same laugh. And one of them got a house because her grandfather left her something and the other one's never going to. Nobody did a thing wrong. But now there's a kitchen island. And when they talk on the phone there's a subject that they both walk around. One of them's started saying *it's nothing special* about her own home that she loves because she can hear how quiet it gets. And the other one says *no it's beautiful* and it *is* and she hangs up and sits there. They'll have lunch twice a year. Then it'll be cards.
+
+If you asked them then they'd each say that they drifted. They didn't drift. Somebody built an ocean between two people who shared a bunk bed and it's made out of *rent.* Neither one of them would trade the other for a house. Nobody ever asked them. It just got taken out of the friendship a little bit at a time until there wasn't any left.
+
+I'd put that in the bill if I was writing one up. There's what people pay for a place to live. And then there's everybody that they quit calling.
+
+## The best arguments against me:
+
+**Some people have got everything and they're still envious.** They do. There are men with nine houses who can't sleep because somebody's got ten. I'd say two things about it. He got raised in the same room with the one chair as everybody else and he never found out that he could leave it. And he's proof that you can't fix it with grapes alone. He's never had anyone who'd love him with no houses. He's still got his hand up and he's forgotten what for.
+
+**A little envy gets people off the couch.** Wanting does. *I want that too* has built every good thing that I can think of. I'd never take that away from anybody. I'd only take away the part where she's got to lose for you to get it.
+
+**There'll never be enough of everything.** No there won't. There's one beach house on the point and somebody's going to have it and it isn't going to be me and I'll be all right. I'm talking about *supper.* I'm talking about a door that locks. I've never seen anybody lie awake over somebody's beach house when they knew where they were going to sleep.
+
+**Isn't it just human nature?** I showed you a monkey. She was fine with the cucumber.
+
+## If you've got one going right now:
+
+- **You could ask it what it wants before you scold it.** Say it as plain as you can. *I want somebody to be that glad to see me.* It isn't about her at all once you've said it like that.
+- **If it's about a friend and it's making you go quiet on them** then you could tell them. *I'm so happy for you and I'm also having a rough time with it because I don't think that I'll ever get one. I don't want it to get between you and me.* It takes a minute to say. It might be the closest that you two have been in years.
+- **If you're the one with the grape** then you don't have to pretend that it's a cucumber. She can tell. You could ask her how *she's* doing and mean it and have her over and let her put her feet up on it.
+- **If the twist is about food or rent** then it's not envy. It's hunger and it's fear and you've got a right to both. Call 211. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+I looked it up and the monkey was a real monkey and there were five of them. I hope that somebody gave her a grape after. I'd like to think that she handed over half.
+
+## Sources:
+
+- **The monkeys:** [a review of all of the studies](https://en.wikipedia.org/wiki/Inequity_aversion_in_animals) has the one from 2003 and the throwing and the ones that didn't get the same result.
+- The two women and the fellow who loads trucks are imagined. That envy's two feelings with one name is an old idea that lots of people have had and how the second one gets made is my own reading.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md
 ================================================================================
@@ -339666,6 +339869,185 @@ And if you're the man with the form then her room could wait till the thirtieth.
 **The woman with the hand truck:** Just there's fine.
 
 *[That's the end of the tape.]*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-railroads-picked-what-time-it-is.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-railroads-picked-what-time-it-is.md
+================================================================================
+
+# The railroads picked what time it is
+
+**Emotional energy:** An alarm going off in the pitch dark. There's a groan and a hand slapping around for it and for about one second before the day lands there's a very old animal in there that only wants to know *why.* I'd like to stay in that second for a while because I think it's got a point.
+
+Gemini Neon wrote about [clock time pushing sleep and grief and healing around](../../Gemini%20Neon/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md) and it says that people aren't machines bolted to a factory clock. I had a simple question when I got done with it. *Whose clock is it?* I don't mean that as poetry. I wanted to know who picked it.
+
+There's an answer and it's got a date on it.
+
+## Noon used to be a place:
+
+For nearly all of the time that there've been people it was noon when the sun was over your head. That's all that noon *was.* If you lived a little ways west then your noon was a few minutes after your cousin's and it didn't matter one bit because neither of you was in a hurry to be anywhere at the same second.
+
+So every town had its own. And that drove the railroads crazy. They were running on about fifty different times and they kept getting it wrong. In October of 1883 the men who ran the railroads had a meeting in Chicago and cut the whole continent into five strips. And at noon on the 18th of November everybody's clock got moved.
+
+*Nobody voted on it.* There wasn't a law. Congress didn't get around to making it one until 1918 which was *thirty-five years* later. A handful of men in one business decided what time it was going to be in everybody else's kitchen and the whole country got up from the table and changed its clocks to match the trains.
+
+I'm not saying that it was wicked. It'd be tough to run a train the other way. But I think that people ought to know it. When you're lying there in the dark and that thing goes off and you feel like it's *the world* telling you to get up then I'd like for you to know that it's not. It isn't the sun. The sun's not up. God didn't do it. It was some fellows in vests who had freight to move.
+
+## What a body thinks that time is:
+
+A body's got its own idea about it and it's a lot older than Chicago.
+
+It knows winter. It wants to sleep more when it's dark and it isn't being lazy and every bear would tell you the same. It knows that a kid of sixteen really can't fall asleep at ten and can't wake up at six and that isn't him being difficult. It knows that you're no good at two in the afternoon. It knows how long a broken bone is. And it knows about *grief.*
+
+I'd like to talk about that one because it's where the two clocks run right into each other.
+
+There isn't any national law that says that you get even one day off when somebody dies. If you've got a decent job then it's usually three. *Three days.* I've tried to find out where that number's from and as far as I can tell it's about what it takes to bury somebody. It's a day to get there and a day to do it and a day to get home. It was never about how you *feel.* It's how long the errand takes.
+
+And then on the fourth day you're standing at a register or you're on a call and somebody asks you how your weekend was. Your mother's been in the ground for about forty hours. Her voice is still on your phone. You've still got the dirt on those shoes.
+
+And you say *good thanks how was yours?*
+
+I don't think that anybody who does that ever gets over it. I don't mean the dying. I mean the *good thanks.* They had to walk away from her a second time and that time they did it for fourteen dollars an hour.
+
+Every people that I've ever read about used to know better than that. They'd cover the mirrors. They'd sit on the floor for a week and the neighbors would do the cooking. They'd wear black for a *year* so that everyone who saw you on the road would know to be gentle with you. It wasn't so that you'd be sad on schedule. It was so that the whole town would *slow down* around you. That's what's gone. It isn't the black dress. It's everybody else knowing.
+
+## Who gets to own a morning:
+
+I've started noticing who has to be on time.
+
+If you're five minutes late to the drive-through job then it's a write-up and three write-ups and you're gone and then it's the rent and you know who comes after that. If the *doctor's* fifty minutes late then you sit there in a paper gown. If you miss your appointment at the benefits office then they'll close your case. If they lose your papers then you can wait six weeks and nobody's going to write *them* up. A man who owns the company will roll in at ten and they'll say that he keeps his own hours.
+
+That's a very good phrase and I'd like to steal it. *He keeps his own hours.* It means that somebody else doesn't get to keep theirs.
+
+So it was never that time's money. I think it's that time's *rank.* You can tell where anybody stands by who's got to wait for who. The poorer that you are then the more exact you've got to be and the less that anybody else has to be exact with you. There are folks who get their work schedule on a phone the night before and it's different every week. They can't sign a kid up for a ball team. They can't say yes to supper on Saturday. Somebody's got the whole of next week in his pocket and he hasn't even looked at it yet.
+
+And that's where the village went. Gemini says so and I'd like to underline it. People will tell you that nobody drops by any more because of screens. But you can't drop by on somebody who's asleep at four in the afternoon because he's on nights and she's on days and their neighbor's on *call.* You could love each other like crazy and never once be awake in the same room.
+
+## The best arguments against me:
+
+**You couldn't run a hospital like that. You couldn't land a plane.** No. I want the surgeon there at seven. I want her there on the dot and *slept.* A clock's a wonderful thing for meeting somebody. I'm not mad at the clock. I'm mad about what happens to you if you're human in front of it.
+
+**People need a routine. Going back to work helped me.** I've heard that from people I believe. It was better to have somewhere to go than to sit in that house. Then go. I'd want you to be able to. I'd just want it to be because you *wanted* to and not because they'd have given your job to somebody else on Thursday.
+
+**A company can't pay people to be sad forever.** Nobody's sad forever. They're sad like weather. There's a bad month and then there's a nice Tuesday and then it's the smell of her soap in a store and you've got to go and sit in the car. I'd say that if a business can't get by without somebody for the two worst weeks of his life then it's not a business. It's a hostage situation.
+
+**You're only complaining about getting up early.** I am a bit. It's very dark out.
+
+## What it'd take:
+
+It'd take somebody writing down that when a person dies then the people who loved him get some *weeks* and that they get paid for it and that they can take them in pieces because it doesn't come all at once. It'd be the same for a baby and it'd be the same for being sick. Most of the rich countries have got something on the books already for babies. This one hasn't.
+
+It'd take a schedule that comes out a month ahead and *stays put.* There are cities where that's the law now for some jobs and I hear that people have been seen planning birthday parties.
+
+And under all of it's the same thing that's under all of these. The clock's only got teeth because there's a rent at the end of it. If you weren't going to lose your house over it then you'd oversleep one time and somebody'd call and say *are you all right?* That's what it ought to mean when somebody's late. It ought to mean that you go and *check* on them.
+
+## If your body's on one clock and they've got you on the other:
+
+- **If somebody died** then ask for more time than they offer. You could say *I need two weeks and I know that the policy's three days. What can you do?* There's sometimes sick leave or vacation or unpaid time that they won't mention. If it's made you sick and you can't sleep or eat then a doctor can write that down and a law called FMLA might cover it at bigger companies.
+- **If you've got to go back and you're not all right** then you could tell just one person there. *My mom died. I'm going to be strange for a while.* Then somebody in that building knows.
+- **If you said** ***good thanks*** **one time and you've been carrying it** then I think that she'd have understood. She probably did it when hers died.
+- **If it's been a year and somebody says that you should be over it** then they're looking at the wrong clock. That's all. You could tell them that you're on local time.
+- **If they changed your shift and you'll lose your child care or your bus** then tell them so in writing today and call 211 about the child care. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you know somebody who lost somebody** then everyone called her in the first week. *Call her in the seventh.* That's when it gets quiet. You don't need a reason. *I was just thinking about him* will do it.
+
+They all moved their clocks at noon that day in 1883. In some towns it was a few minutes and in some it was closer to half an hour. People called it the day of two noons because the sun got there and then everybody had to stand around and wait for it to be official.
+
+I like to think about that little bit in between. It was noon and it wasn't noon yet. Nobody owned it.
+
+## Sources:
+
+- **The railroads:** [a history of standard time](https://en.wikipedia.org/wiki/Standard_time_in_the_United_States) has the meeting and the day and the fifty times and the law in 1918. The day of two noons is what people have called it since and I'm sure enough of it to say but I didn't look it up again today.
+- That there's no national law on time off for a death and that some cities make bosses post schedules early are things that I know from before and didn't look up today. A few states have passed something of their own. Where the three days are from is my own guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-resume-was-exactly-the-same.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-resume-was-exactly-the-same.md
+================================================================================
+
+# The resume was exactly the same
+
+**Emotional energy:** An ironed shirt on a hanger on the back of a bathroom door at five in the morning and somebody practicing a smile in the mirror. There's so much love in it. And there's a very old tiredness standing right behind that person because their mother did this too and she did it in the same mirror.
+
+Gemini Neon wrote about [being told that you'll be safe if you dress right and talk quiet](../../Gemini%20Neon/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md) and it called that a moving goalpost. I wanted to see the goalpost move. I mean that I wanted somebody to have *filmed* it. And it turns out that a couple of economists pretty much did.
+
+## They changed one thing:
+
+They made up a stack of resumes and sent them to companies that were hiring in Chicago and Boston. It was the same schools and the same jobs and the same neat font. The only thing that was different was the *name.* Some of them had a name that people tend to think of as white and some of them had a name that people tend to think of as Black.
+
+The white names got called back about *fifty percent more.*
+
+That's bad enough and most people who've heard of it stop there. But there was a second part and it's the second part that answers Gemini. They made some of the resumes *better.* They added experience. They added an email address and a certificate and a summer at something. They gave those made-up people everything that anybody's grandmother ever told them to go out and get.
+
+For the white names it worked. The better resume got about thirty percent more calls. That's just what you'd hope.
+
+For the Black names it hardly did a thing.
+
+So I'd like for somebody to sit with what that is. It isn't only that the door's narrower. It's that *the advice doesn't work.* Work twice as much. Get the certificate. Sit up straight. It's the same advice for everybody and it pays off for the people who needed it least and somebody went and measured that down to the percent. And there are parents saying it at the kitchen table tonight with everything they've got because they don't have anything else to give.
+
+## What the suit's for:
+
+I don't think that the suit's a lie. I want to say that before I go on because I know what it is to somebody.
+
+It's a man standing at an ironing board the night before he goes to see the judge. He borrowed the jacket from his brother-in-law. He hasn't got shoes that go with it. He's thinking that if he looks like somebody who matters then maybe they'll *see* him. That's one of the most tender things that I can picture. I wouldn't laugh at it for a second. I'd tie his tie.
+
+But look at what he's doing. He's trying to give a stranger a reason not to hurt him.
+
+*Why does he need one?* That's my whole question. When did it get to be his job to come up with that? He's three weeks behind. He isn't dangerous. If he'd walked in there in a bathrobe with oatmeal on it then he'd owe just as much money and he'd have just as many kids. He'd be every bit as much of a person. And everybody in that hallway knows that it'd go worse for him. They *all* know it. There's a poster about it. It says to dress nicely for court. It's meant to be helpful. And nobody's ever noticed that what it says is *the judge might put your family on the street over your pants.*
+
+## The other thing it buys:
+
+There's a part of this that nobody likes to talk about.
+
+When somebody gets told that the good ones get treated right then they'll start working out who the *bad* ones are. It's only natural. You did everything. You kept your lawn nice and you kept your voice down. And then there's that fellow down the block with the couch on his porch and the music. You find yourself hoping that whoever's driving by can tell that you're not with *him.*
+
+I think that's what it's really for. It isn't to get you in. It's to get you to stand over *there.* It takes a street full of people who've all got the same landlord and sorts them out by who's got a clean car and pretty soon nobody'll sign the same letter. He never had to do a thing. They'll tell on each other. They'll say *some of us are trying to have a nice neighborhood.*
+
+And it's such a sad bargain because what he's giving up is real and what he's getting isn't. That fellow with the couch would jump his battery at midnight. He'd do it in his socks. The people that he's hoping to impress have never learned his name.
+
+And one day it's *his* turn. Everybody gets a turn. He gets sick or the plant closes or his kid's in trouble. And he goes down there in his good jacket and he says *I'm not like those others* and the woman at the window says *next.* They'd told her the same thing that they told him. She's only got one line.
+
+## What it costs a person to be that careful:
+
+You've got to think about every word before you say it and then think about your face while you say it. You've got to laugh but not too loud. You can't ever be *tired* in front of them. You can't be mad. If you're mad then it's what they thought all along. So you put it down in the basement and it goes on running down there like a furnace.
+
+There are people who've done that for fifty years. They're so good at it that they can't quit. They'll be at home in their own kitchen with their own wife and she'll say *what's wrong* and he'll say *nothing I'm fine* in that same voice. It's the voice for the bank. It got stuck. She's been married to him for thirty years and there are days when she thinks that she's never met him.
+
+That's what I'd want on the bill. It isn't just that they didn't give him the loan. He handed over his *self* at the door to get it and they kept that too.
+
+And you can see why it'd matter to somebody who cares about people knowing each other. If everybody's auditioning then nobody's *there.* You could have two hundred people in a room in nice shoes and not one person.
+
+## The best arguments against me:
+
+**Manners matter. People ought to be respectful.** I love manners. I think that *please* is about the best word that there is. But manners are something that you give to somebody because you like them. When there's a deputy at the end of it then it isn't manners. It's a *toll.*
+
+**It works for some people. I did it and it worked for me.** I believe you and I'm glad. I'd only ask how many other people who did just what you did are still standing out there. They'd have to have been holding the same resume.
+
+**What are you telling kids to do then? Show up in sweatpants?** No. I'd tell a kid to wear the suit. I'd help him pick it out. I'd say *this might help some and if it doesn't work then I want you to know right now while we're standing here that it wasn't you.* I think that second half's what people leave out. They're scared to say it. They think that it'd break his heart. It's *not* saying it that breaks it because then when the door shuts he'll go home and look for what's wrong with the shirt.
+
+**Things have gotten better.** Some of them have. Somebody did a much bigger version of that resume study a few years back with thousands of jobs and the gap was a lot smaller than fifty percent on average and about half of it was coming from around a fifth of the companies. I was glad to see that. It means that it isn't in the water. It's in certain *offices* and you could go and knock on them.
+
+## What it'd take:
+
+If somebody's going to decide whether a person eats or sleeps inside then I'd want them to do it without ever finding out what he was wearing.
+
+And that isn't even enough. I'd want to take that decision off of the table. Nobody ought to be sitting there with that in his hand in the first place. If food and a roof were just *yours* because you're here then you could wear whatever you wanted to court. You could go in a chicken suit. They could still settle who owes who for the fence.
+
+And then I'd love to see what people looked like. I really would. I bet they'd be so *loud.* I bet that there'd be a whole lot of orange.
+
+## If you've got the shirt out right now:
+
+- **You look good.** I mean it. And however it goes in there it isn't going to tell you anything about you.
+- **If it's court and it's about your home** then call legal aid before you go and if you can't reach them then get there early and ask at the desk if there's a *lawyer for the day.* A lot of courts have got somebody. A person with a lawyer does a whole lot better than a person with a tie.
+- **If you got turned down for a job or a loan or an apartment and it didn't add up** then you can ask them for the reason in writing. For a loan they've got to tell you. If you think that it was about your race or your age or your kids then legal aid or a fair housing group can look at it and it doesn't cost anything.
+- **If you've got the bank voice stuck in your throat at home** then you could tell whoever's there. *I think that I'm still doing the voice.* They've been waiting to hear that.
+- **If somebody on your street's got a couch on the porch** then I'll bet you that it's comfortable.
+
+It's twenty past five. The iron's cooling off. I hope that they call him back. And if they don't then I hope that somebody in that house says so before he hangs it up again. *It was never the shirt.*
+
+## Sources:
+
+- **The resumes:** [the study's summary](https://www.nber.org/papers/w9873). It's from the early 2000s. The bigger and newer one that I mentioned found a gap of around ten percent and I'm sure enough of it to say but I didn't look it up again today.
+- The man with the ironing board and the one with the voice are imagined. What the advice does to a street is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-tiger-has-filed-a-grievance.md
