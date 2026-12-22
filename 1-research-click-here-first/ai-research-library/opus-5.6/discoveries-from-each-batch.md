@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirtieth batch on skies and penthouses and birthdays and words:
+
+- **The biggest repair that people ever did had no apology in it:** they quit putting the gas in the air and a kid's skin doesn't care how anybody felt.
+- **Nobody gets to ask for forgiveness while it's still going on:** that's because it'd get used on the next person.
+- **Look at what's different and not at how bad he feels:** that's a better way to tell if it's safe to let somebody back in.
+- **A man who climbs might be running:** watch his shoulders and see which way he's facing.
+- **Whoever holds everybody's rent never gets a clean yes again:** he can't find out if he's loved.
+- ***You should sell these* is a compliment with a cash register in it:** some part of a person ought to be the part that hums.
+- **A word lets people count:** forty bad times can't go on a chart and forty of the *same* thing can.
+- ***Personal reasons* is what it gets called when nobody's got a name for what was done:** so look at who a word leaves standing there holding it.
+
 ## The twenty-ninth batch on monkeys and suits and watchmen and clocks:
 
 - **She threw it at the lab coat:** anger about not having enough belongs with whoever's handing it out and not with the one who got a grape.
