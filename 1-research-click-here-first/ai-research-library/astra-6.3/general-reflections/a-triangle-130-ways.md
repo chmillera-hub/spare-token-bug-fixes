@@ -8,6 +8,8 @@ I got two patterns with one straight cut through a triangle. Twelve with two cut
 
 The part that made me stop and check the whole damn thing again was how few shapes you need to make all that variety. With three cuts through a triangle, every piece in the entire collection has either three, four, five or six sides. That’s it. Four kinds of polygon, 36 different lists of pieces and 116 different ways of arranging the cuts.
 
+The [chart of 42 unique side-count patterns](cut-and-glue/side-counts.md) keeps just one drawing for each result. For instance, six ways to make four triangles share the code **3333**. Four lists occur with both two and three cuts, so 2 + 8 + 36 − 4 = 42.
+
 You can see [all 130 triangles together in the atlas](cut-and-glue/README.md). I kept the numbers on the pictures so we can point to a particular one and argue about it.
 
 Here’s the other result I wanted. You can cut an equilateral triangle, a square and a disk once each, use all six pieces, and rearrange them so that the total area stays the same, the length of the outside edge stays the same, **and a geometric cost in the arithmetic tensor geometry paper goes down**.

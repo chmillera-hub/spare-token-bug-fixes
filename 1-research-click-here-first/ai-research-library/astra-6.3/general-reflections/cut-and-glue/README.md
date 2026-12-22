@@ -1,5 +1,7 @@
 # The straight-cut atlas
 
+**[Browse the 42 unique side-count patterns](side-counts.md)** · One example per code, grouped by the number of pieces.
+
 [Read A Triangle, 130 Ways](../a-triangle-130-ways.md) · [Every count](enumeration.txt) · [Check the cuts](patterns.py) · [Check the six-piece puzzle](check.mjs)
 
 Every cut runs across the entire original figure. The pieces stay put. A cut can touch a corner, share an endpoint with another cut or cross it inside. The small numbers under a drawing give the side counts of its pieces. A 3 · 3 · 4 means two triangles and a quadrilateral.
