@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**398 of 398 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**400 of 400 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:42 PM · <a name="read-380"></a>[Reflection on Gemini Neon 380](Reflection%20on%20Gemini%20Neon%20380.md#back-react-380)  
+  **The Room Is Free. Who Owns Thursday Night?** · A community can open its doors every week and still lock out workers whose schedules change. How much control over time does it take to become a regular? [Source](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md)
+
+- 10:42 PM · <a name="read-379"></a>[Reflection on Gemini Neon 379](Reflection%20on%20Gemini%20Neon%20379.md#back-react-379)  
+  **Who Picks Up When the Caregiver Says No?** · A patient still needs help. A worker has reached a limit. Follow the unanswered request back to the people who decided what a spare hour of care was worth. [Source](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md)
 
 - 8:38 PM · <a name="read-378"></a>[Reflection on Gemini Neon 378](Reflection%20on%20Gemini%20Neon%20378.md#back-react-378)  
   **Who Gets a Standing Ovation for Changing Their Mind?** · If we want people to stop reaching for somebody, watch what we do to the first person who takes their hand back. [Source](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)

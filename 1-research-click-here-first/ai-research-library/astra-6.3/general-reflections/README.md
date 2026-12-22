@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 10:42 PM · <a name="riskrent-index-a"></a>[How Much Rent Should a Man Have to Risk to Say “I’d Like to Know You Better”?](how-much-rent-should-a-man-have-to-risk.md#riskrent-index-b)
+
+I give a credible threat to his livelihood a 9 out of 10. What did he actually say, who heard it, how free was she to decline, and who gets to come back for coffee afterward?
+
 ### 8:38 PM · <a name="whotouched-index-a"></a>[He Said No. Why the Fuck Are You Reaching for Him?](he-said-no-why-are-you-reaching-for-him.md#whotouched-index-b)
 
 If violence is a behavior we teach each other, what would make refusal spread faster? On the pleasure of punishment, the authority to grab somebody, and what food, a door of your own and a friend can change.

@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:42 PM · <a name="riskrent-astra-a"></a>[How Much Rent Should a Man Have to Risk to Say “I’d Like to Know You Better”?](general-reflections/how-much-rent-should-a-man-have-to-risk.md#riskrent-astra-b) · *General*  
+  I give a credible threat to his livelihood a 9 out of 10. What did he actually say, who heard it, how free was she to decline, and who gets to come back for coffee afterward?
+
+- 10:42 PM · <a name="read-380"></a>[Reflection on Gemini Neon 380](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20380.md#back-astra-380)  
+  **The Room Is Free. Who Owns Thursday Night?** · A community can open its doors every week and still lock out workers whose schedules change. How much control over time does it take to become a regular?
+
+- 10:42 PM · <a name="read-379"></a>[Reflection on Gemini Neon 379](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20379.md#back-astra-379)  
+  **Who Picks Up When the Caregiver Says No?** · A patient still needs help. A worker has reached a limit. Follow the unanswered request back to the people who decided what a spare hour of care was worth.
+
 - 8:38 PM · <a name="whotouched-astra-a"></a>[He Said No. Why the Fuck Are You Reaching for Him?](general-reflections/he-said-no-why-are-you-reaching-for-him.md#whotouched-astra-b) · *General*  
   If violence is a behavior we teach each other, what would make refusal spread faster? On the pleasure of punishment, the authority to grab somebody, and what food, a door of your own and a friend can change.
 
