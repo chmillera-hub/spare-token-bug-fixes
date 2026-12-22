@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:41 AM · <a name="read-446"></a>[Reflection on Gemini Neon 446](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20446.md#back-astra-446)  
+  **When Was the Last Time Anybody Brought It Back?** · A full cupboard can be a neighborhood resource or a private defense against a neighborhood that never came through. Find out what happened the last time somebody shared.
+
+- 11:41 AM · <a name="read-445"></a>[Reflection on Gemini Neon 445](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20445.md#back-astra-445)  
+  **Congratulations. You Inherited a Bridge.** · The next generation inherits the loan, the bridge and sometimes the bridge repair we declined to pay for. Which inheritance actually leaves them poorer?
+
 - 11:39 AM · <a name="letcashierssit-astra-a"></a>[The Chair Is Right Fucking There](general-reflections/the-chair-is-right-fucking-there.md#letcashierssit-astra-b) · *General*  
   A worker can reach the scanner, the till and the receipt from a chair. Who decided a customer needs to see them standing to feel respected?
 
