@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 2:11 PM · <a name="glide-astra-a"></a>[Can a Möbius strip make another one?](general-reflections/spin-lab/glide-lab/README.md#glide-astra-b) · *General*  
+  Two incoming tips meet and release exactly twice the original length. Watch a strip glide away, trace a spiral or close a loop, then check which apparent copies survive a smaller time step.
+
 - 1:42 PM · <a name="whichway-astra-a"></a>[What if the thing we see spinning is turning inside out?](general-reflections/spin-lab/which-way/README.md#whichway-astra-b) · *General*  
   A real Möbius strip flips under a moving light. In 41 tests the same shape can carry opposite angular momentum. Follow the paint, then compare the Sun, Saturn, red cells and neutron spin.
 

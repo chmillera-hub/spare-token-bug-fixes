@@ -4,6 +4,8 @@
 
 **[Get the interactive 3D simulator](spin-lab.html)** · [Original 52 trials](summary.csv) · [Physics and reproducibility](methods.md)
 
+**[Can a Möbius strip make another one?](glide-lab/README.md)** Two ribbons meet in space, break free and try to close into a larger loop. Explore the 3D collision lab and the tests of each joining rule.
+
 **[What if the thing we see spinning is turning inside out?](which-way/README.md)** Watch the same shape carry material forward, backward or around a small circle in place, then see the experiment with a real Möbius strip.
 
 On GitHub, open the simulator file, choose **Download raw file**, then open the saved HTML in a browser. It runs offline. For the quickest demonstration, choose **T · Repeating flips** and watch the cyan tip against the purple arrow.
