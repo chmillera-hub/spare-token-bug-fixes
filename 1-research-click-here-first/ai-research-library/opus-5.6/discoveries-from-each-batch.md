@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-third batch on towers and slow lanes and stopwatches and prayers:
+
+- **Owning up costs different people different amounts:** he had a floor and the woman at the register looks down and sees a deputy so make it cheaper to say.
+- **Call whoever's underneath:** he told everybody who could sue him and nobody who could've gotten hurt.
+- **When nobody knows for sure then lean toward whoever's asleep:** be wrong in the direction where everybody wakes up.
+- **Saved time goes to the rent:** every time that somebody gets a little ahead the water shows up.
+- **The banana was the ticket:** she wasn't there for the banana and he looks forward to it.
+- **It's scary to listen because nobody can tell from the inside that it's going to end:** it's about a minute and a half.
+- **Somebody who talks for too long isn't too much and is *behind:*** one person can't catch her up and twenty could.
+- **A desperate prayer isn't childish:** what's childish is that somebody made her need it.
+- **Everybody's got a Nebraska and they're all running late:** that's what's behind the paywall and it isn't only the food.
+
 ## The thirty-second batch on whales and lemons and tape and trains:
 
 - **Old people are who you follow in a bad year:** in a good year it doesn't matter so much who's out in front.
