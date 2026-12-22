@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventeenth batch on wills and cages and angels:
+
+- **A person can be made to feel like a monster for doing arithmetic that somebody else forced on them:** a daughter hears a number before the kindness when her mother needs help at home because her one chance at a roof has got her mother in it.
+- ***I don't want to be a burden* may be what somebody says after they've been shown their own price tag:** she keeps the heat at 61 so that there's something left for a grandson's bedroom.
+- **Expensive housing hands a leash to anybody with a spare house and a grudge:** an adult will sit through thirty years of being sneered at on Sundays if the will is the one shot at a home.
+- **The money for a bed was there the whole time:** somebody who couldn't afford a room got one with a steel door on it. It only took officials deciding to spend it as a punishment and not as a help.
+- **Clean words can hide more than ugly ones:** *pay-to-stay* sounds like there's an ice machine.
+- **A cruel rule can live inside of a four second pause:** the line about billing people for jail gets read out loud once a year and somebody says *any questions?*
+- **No machine ever signed an invoice:** if nine people around a table picked the number then five of them could stop it.
+- **Calling a job holy can be how people with power get a discount on it:** nobody tells the owner of the building that shelter's a sacred calling.
+- **Care can be pulled out of one family and piped into another one by payroll:** an aide's own mother is by herself with the television on because her daughter's across town looking after somebody else's.
+- **The quickest test of whether everybody's in the circle is to look around a funeral and see who isn't there:** somebody knew how he took his coffee.
+
 ## The sixteenth batch on counting words:
 
 - **Machines can fill the air while people go quiet and the total would look like more conversation than ever:** three chatbots wrote about a month's worth of one person's talking in four hours and studies find that people say fewer words out loud each year.
