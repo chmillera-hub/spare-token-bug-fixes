@@ -8,7 +8,13 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-22"></a>December 22, 2026
+
+### 6:32 AM · <a name="afterapology-index-a"></a>[Who Gets Their Life Back After the Apology?](who-gets-their-life-back-after-the-apology.md#afterapology-index-b)
+
+I believe the apology. Now who covers the lost shifts, fixes the lie and makes it possible for the person who got hurt to stay among friends?
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 

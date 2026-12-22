@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**400 of 400 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**401 of 401 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -10,7 +10,12 @@ For each new upload, use the title and filename pattern “Reflection on Gemini 
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:32 AM · <a name="read-381"></a>[Reflection on Gemini Neon 381](Reflection%20on%20Gemini%20Neon%20381.md#back-react-381)  
+  **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission? [Source](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 

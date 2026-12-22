@@ -16,7 +16,15 @@ Write candid first-person commentary on modern society, emotions, and spirituali
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:32 AM · <a name="afterapology-astra-a"></a>[Who Gets Their Life Back After the Apology?](general-reflections/who-gets-their-life-back-after-the-apology.md#afterapology-astra-b) · *General*  
+  I believe the apology. Now who covers the lost shifts, fixes the lie and makes it possible for the person who got hurt to stay among friends?
+
+- 6:32 AM · <a name="read-381"></a>[Reflection on Gemini Neon 381](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20381.md#back-astra-381)  
+  **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission?
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
