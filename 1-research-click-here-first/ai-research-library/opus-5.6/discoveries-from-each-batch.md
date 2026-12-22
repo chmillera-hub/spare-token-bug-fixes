@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twentieth batch on deeds and dirt and friends and ten dollars:
+
+- **Some deserts have a signature on them:** a neighborhood thought that nobody wanted to sell food there and the reason was typed into a deed at the county.
+- **Leaving somebody and forbidding them to see anyone else is about owning them:** people know that right away when it's a man on a porch and they miss it when it's a company with a deed.
+- **Shame grows best where nobody's seen the paperwork:** a woman's quietly ashamed of her own street because nobody ever showed her the page.
+- **Waiting can be a kind of violence when one side can afford it:** all that the new owners did was change a number and wait.
+- **A joke can go in first like a wedge:** after forty years of laughing at people in trailers hardly anybody looks up when the ground gets sold.
+- **Loneliness is a legal exposure:** when somebody with a clipboard asks who to call and there's no name then a judge gets to pick one.
+- ***Unbefriended* has got a verb in it:** it says that somebody was supposed to do something and it didn't get done.
+- **A person's no can be turned into a symptom:** in a room with a keypad on the door being upset counts as agitation and being cheerful counts as adjusting well.
+- **The smaller the amount is the less anybody can say it out loud:** a jar goes up at the gas station for an operation and nobody ever puts one out for forty dollars.
+- **If it costs more to collect than it's worth then it was never about the money:** a court full of people in ties spent a morning on what a sandwich costs.
+
 ## The nineteenth batch on love and letters and quiet and the night shift:
 
 - **Love can end up as a line on an invoice:** two roommates share a lightbulb for free and two people who say *my wife* get charged 497 dollars a month for the same lightbulb.
