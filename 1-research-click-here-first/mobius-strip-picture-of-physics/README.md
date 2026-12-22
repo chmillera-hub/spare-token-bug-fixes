@@ -4,7 +4,7 @@ November 11 2026 and updated November 15 2026 and November 16 2026 and November 
 
 ## Pages in this folder
 
-This page is the main document and the folder also holds nineteen shorter pages and two animations and two copies of the main document for downloading.
+This page is the main document and the folder also holds twenty shorter pages and two animations and two copies of the main document for downloading.
 
 - [dividing-animation.html](dividing-animation.html) is an animation where a Mobius strip stretches and wobbles and pinches in two and then both loops divide again with buttons for how much of the strip the half twist is spread over.
 - [division-finding.md](division-finding.md) shows what happens to the half twist when a Mobius strip pinches in two like a bacterium (the half twist travels whole into one new loop and the other loop turns into a plain ring) and what happens when the twist is spread out and when two Mobius strips join into one (two same-handed strips make one full twist and a left-handed and a right-handed strip cancel into a plain ring).
@@ -15,6 +15,7 @@ This page is the main document and the folder also holds nineteen shorter pages 
 - [hilbert-space-reflection.md](hilbert-space-reflection.md) is a reflection on how Hilbert space could be expressed in the ribbon picture such as the arrow of a state as the whole ripple pattern on a ribbon and a measurement as a shadow and the two-lap rule as the sign flip and a list of the whole-number labels and the sliding quantities a Mobius strip holds and the page names where the ribbon picture falls short for many particles.
 - [joining-animation.html](joining-animation.html) is an animation where two plain rings get a half twist each and then join into one ring with rainbow paint that shows one side or two sides and with buttons for the handedness of each twist and a drag on the picture that turns the view.
 - [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
+- [ladder-finding.md](ladder-finding.md) connects three mathematics notes from Anthropic to the ribbon picture, checks which cuts reveal the half twist and shows why the lowest sign-reversing wave can survive without a smallest pixel.
 - [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
 - [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
 - [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.

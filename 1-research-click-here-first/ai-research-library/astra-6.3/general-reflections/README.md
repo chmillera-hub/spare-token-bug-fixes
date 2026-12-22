@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 2:41 PM · <a name="ladder-index-a"></a>[Which measurements can see a Möbius twist?](../../../mobius-strip-picture-of-physics/ladder-finding.md#ladder-index-b)
+
+Three of Anthropic’s mathematics notes meet the eight-pixel ribbon. The smallest equal cut misses the twist, the largest finds it and the lowest sign-reversing note survives finer spacing.
+
 ### 2:28 PM · <a name="release-index-a"></a>[Can a half twist bring the ends together?](spin-lab/glide-lab/release/README.md#release-index-b)
 
 A double-length ribbon picks up a twist and flies free. Follow the ends through impact, a prepared wrap and a nearly circular closure that buckles after the seam locks.
