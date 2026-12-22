@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 1:42 PM · <a name="whichway-astra-a"></a>[What if the thing we see spinning is turning inside out?](general-reflections/spin-lab/which-way/README.md#whichway-astra-b) · *General*  
+  A real Möbius strip flips under a moving light. In 41 tests the same shape can carry opposite angular momentum. Follow the paint, then compare the Sun, Saturn, red cells and neutron spin.
+
 - 1:01 PM · <a name="spinlab-astra-a"></a>[Give a spinning donut a tap. What flips?](general-reflections/spin-lab/README.md#spinlab-astra-b) · *General*  
   A donut traces a loop, a T draws a rosette, and a one-degree launch error sends three shapes tumbling at different rates. Includes the interactive 3D simulator, 52 trials and [11 follow-up tests of the space station twist](general-reflections/spin-lab/space-twist.md).
 

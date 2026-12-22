@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10171e">
+<title>Which way is it going? · Spin Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#10171e;--ink:#f3f5ed;--quiet:#adc0cd;--line:#354450;--sun:#ffce66;--aqua:#6de0ce}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:26px clamp(14px,4vw,44px) 40px}
+header{display:flex;gap:10px;align-items:center;color:var(--aqua);text-transform:uppercase;font-size:.76rem;letter-spacing:.16em;font-weight:700}
+header:before{content:"";width:27px;height:2px;background:currentColor}
+h1{font:normal clamp(2.2rem,5vw,3.8rem)/1.1 Georgia,serif;margin:12px 0 10px;letter-spacing:-.035em}
+p{margin:6px 0 14px;color:var(--quiet);max-width:51em}
+strong{color:var(--ink)}.sun{color:var(--sun)}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+article{background:#19242e;border:1px solid var(--line);border-radius:15px;padding:14px;min-width:0}
+h2{font-size:1.15rem;margin:0;font-weight:600}article p{font-size:.9rem;margin:5px 0;min-height:3em}
+figure{margin:0;display:grid;grid-template-columns:1fr;align-items:center}
+svg{display:block;width:100%;overflow:visible}
+.inset{display:flex;align-items:center;justify-content:center;gap:13px;border-top:1px solid var(--line);padding-top:9px}
+.inset svg{width:70px}
+.small{color:var(--quiet);font-size:.84rem}
+output{font-variant-numeric:tabular-nums}
+.read{font-size:1.1rem;font-weight:600;display:block}
+.controls{display:flex;align-items:center;margin:16px 0 10px;gap:8px;flex-wrap:wrap}
+button{border:1px solid #485c6a;border-radius:9px;font:inherit;font-weight:600;font-size:.92rem;background:transparent;color:var(--ink);padding:10px 16px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--ink)}button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+#play{color:#0e2023;background:var(--aqua);border-color:transparent;min-width:93px}
+.range{display:flex;align-items:center;gap:18px}
+.range label{flex-shrink:0;font-size:.9rem}input[type=range]{width:100%;height:30px;accent-color:var(--aqua);margin:0}
+#angle{min-width:50px;text-align:right}
+#lab{padding:12px 0;border-top:1px solid var(--line);margin-top:8px}
+#lab .range{max-width:570px}
+#lab output{min-width:48px;text-align:right;color:var(--sun)}
+details{border-top:1px solid var(--line);padding:14px 0 8px;color:var(--quiet);font-size:.95rem}
+summary{cursor:pointer;color:var(--ink);font-weight:600}
+a{color:var(--aqua)}
+.hidden .paint{visibility:hidden}
+@media(max-width:720px){
+main{padding-top:14px}h1{margin:8px 0}body{font-size:15px}
+section{grid-template-columns:1fr;gap:7px}article{display:grid;grid-template-columns:36% 64%;align-items:center;padding:8px 10px}h2{font-size:1rem}article p{font-size:.81rem;min-height:0}
+figure{grid-template-columns:58% 42%}.inset{display:block;text-align:center;border-top:none;padding:0}.inset svg{margin:auto;width:min(75%,62px)}.inset .small{font-size:.7rem}
+.read{font-size:.9rem}.controls{gap:6px;margin:10px 0 6px}button{padding:8px 10px;font-size:.84rem}#play{min-width:72px}.range{gap:10px}#lab{padding-top:7px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>Spin Lab &nbsp; / &nbsp; Möbius strip</header>
+<h1>Which way is it going?</h1>
+<p>Look straight down. The narrow part of every ribbon goes counterclockwise. Follow the <strong>white center dot</strong> around the ring, then watch the <strong class="sun">gold edge</strong> roll in the little side view.</p>
+<section id="views" aria-label="Three motions with the same visible shape"></section>
+<div class="controls">
+<button id="play">Pause</button><button id="step">+¼ lap</button><button id="reset">Reset</button><button id="hide" aria-pressed="false">Hide paint</button>
+</div>
+<div class="range"><label for="time">Shape angle</label><input type="range" id="time" min="0" max="720" step="1" value="0"><output id="angle" for="time">0°</output></div>
+<div id="lab">
+<div class="range"><label for="rate">Third ring · material speed</label><input type="range" id="rate" min="-1" max="1" value="-1" step=".05"><output id="k" for="rate">−1.00</output></div>
+<p id="hint" class="small"></p>
+</div>
+<details><summary>What do the dots measure?</summary>
+<p>Both dots are painted on the same cross section. The top view shows that section moving around the ring. The small view follows it, looking along the ring, with radially outward to the right and height upward. The angle counts local roll from the start. A full turn is 360°. After two shape laps the first two marked strips have returned to their starting poses. Intermediate speeds may take longer. Playback keeps going beyond two laps.</p>
+<p>Hide paint to compare the bare shapes. A white dot alone tells you which way the material circles. The gold dot also distinguishes which end of the slice is out. At a quarter lap in the backwards case the two dots overlap from above because the edge is directly below the center.</p>
+<p>The third slider changes the entire trial from the start, preserving the current shape angle. Its value is the ratio k of orbital rate to pattern rate. A slice starting at the right moves through k × shape angle and rolls by (k − 1) × shape angle / 2. The narrowest part always stays half a turn from the widest part.</p>
+<p>These are prescribed motions of a thin ribbon. The readout compares angular momentum about the ring axis using equal mass per material coordinate interval. The model omits the actuators and forces needed to drive the motions.</p>
+</details>
+<a href="https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/README.md">Read the physics and the lab evidence ↗</a>
+</main>
+<script>
+const $=id=>document.getElementById(id),rad=Math.PI/180,R=75,W=R*.46/1.05;
+function ribbon(){
+  // At phase zero the radial half-width in projection is W * abs(cos(phi/2)).
+  const pts=[];
+  for(const sign of [1,-1])for(let j=0;j<=256;j++){
+    const p=sign*Math.PI*(j/128-1),r=R+sign*W*Math.cos(p/2);
+    pts.push([r*Math.cos(p),r*Math.sin(p)].map(n=>n.toFixed(3)).join(','));
+  }
+  return 'M'+pts.join('L')+'Z';
+}
+const rows=[['Rigid spin','The whole strip goes around together.'],['Roll in place','Each slice stays at its station and turns over.'],['Backwards','The material orbits against the moving twist.']];
+$('views').innerHTML=rows.map(([title,desc],i)=>`
+<article><div><h2 id="label${i}">${title}</h2><p id="desc${i}">${desc}</p></div>
+<figure><svg viewBox="-120 -120 240 240" role="img" aria-label="Top view of ring ${i+1}">
+<defs><linearGradient id="g${i}"><stop stop-color="#236b75"/><stop offset=".55" stop-color="#369c9d"/><stop offset="1" stop-color="#6ce0c9"/></linearGradient></defs>
+<g id="shape${i}"><path d="${ribbon()}" fill="url(#g${i})" stroke="#8eeddd" stroke-linejoin="round" stroke-width="1.6"/></g>
+<circle r="75" fill="none" stroke="#e9ffff" stroke-width="1.3" opacity=".42" stroke-dasharray="2 5"/>
+<path d="M-5 0H5M0-5V5" fill="none" stroke="#8594a2" stroke-width="1.5"/>
+<g class="paint" id="orbit${i}"><path id="line${i}" stroke="#ffce66" stroke-width="5" stroke-linecap="round"/>
+<circle id="tip${i}" r="8" fill="#ffce66" stroke="#32280e" stroke-width="1.6"/>
+<circle cx="75" r="5.1" fill="white" stroke="#101820" stroke-width="1.8"/></g></svg>
+<div class="inset paint"><svg viewBox="-44 -44 88 88" role="img" aria-label="Local cross section ${i+1}">
+<circle r="34" stroke="#667887" fill="none" stroke-dasharray="3 4"/><path d="M-39 0H39 M0-39V39" stroke="#465665"/>
+<g id="flip${i}"><path d="M-34 0H34" stroke="#72d8cc" stroke-width="5" stroke-linecap="round"/>
+<circle r="4.4" fill="white" stroke="#101820" stroke-width="1.5"/><circle cx="34" r="6.3" fill="#ffce66" stroke="#32280e" stroke-width="1"/></g>
+</svg><div><span class="small">Local roll</span><output class="read" id="value${i}"></output></div></div></figure>
+</article>`).join('');
+let angle=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,prev=0;
+const signed=x=>(x<0?'−':x>0?'+':'')+Math.abs(x).toFixed(2);
+function draw(){
+  const k=Number($('rate').value);
+  $('k').value=signed(k);
+  $('hint').textContent='Axial angular momentum of the third ring is '+signed(k)+' times that of the rigid spin. Adjusting the slider replays the same instant with a different motion.';
+  $('label2').textContent=k<0?'Backwards':k>0?'Forwards':'Roll in place';
+  $('desc2').textContent=k<0?rows[2][1]:k===0?rows[1][1]:k===1?rows[0][1]:'The twist overtakes the material.';
+  $('time').max=Math.max(+$('time').max||720,Math.ceil(angle/720)*720);
+  $('time').value=Math.round(angle);$('angle').value=Math.round(angle)+'°';
+  [1,0,k].forEach((rate,i)=>{
+    const roll=(rate-1)*angle/2,d=W*Math.cos(rad*roll);
+    $('shape'+i).setAttribute('transform','rotate('+(-angle)+')');
+    $('orbit'+i).setAttribute('transform','rotate('+(-rate*angle)+')');
+    $('tip'+i).setAttribute('cx',R+d);
+    $('line'+i).setAttribute('d','M'+R+' 0H'+(R+d));
+    $('flip'+i).setAttribute('transform','rotate('+(-roll)+')');
+    $('value'+i).value=Math.round(roll)+'°';
+  });
+}
+function play(p){playing=p;$('play').textContent=p?'Pause':'Play';prev=0}
+$('play').onclick=()=>play(!playing);
+$('reset').onclick=()=>{play(false);angle=0;$('time').max=720;$('rate').value=-1;paint(true);draw()};
+$('time').oninput=()=>{play(false);angle=+$('time').value;draw()};
+$('step').onclick=()=>{play(false);angle=(Math.floor(angle/90)+1)*90;draw()};
+$('rate').oninput=()=>{play(false);draw()};
+function paint(on){
+  document.body.classList.toggle('hidden',!on);
+  $('hide').textContent=on?'Hide paint':'Show paint';
+  $('hide').setAttribute('aria-pressed',String(!on));
+}
+$('hide').onclick=()=>paint(document.body.classList.contains('hidden'));
+function frame(t){
+  if(playing){
+    if(prev)angle+=Math.min(90,t-prev)*.05;
+    draw();prev=t;
+  }
+  requestAnimationFrame(frame);
+}
+play(playing);draw();requestAnimationFrame(frame);
+</script>
+</body>
+</html>

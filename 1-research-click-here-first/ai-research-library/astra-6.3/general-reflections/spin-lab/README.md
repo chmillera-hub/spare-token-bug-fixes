@@ -4,6 +4,8 @@
 
 **[Get the interactive 3D simulator](spin-lab.html)** · [Original 52 trials](summary.csv) · [Physics and reproducibility](methods.md)
 
+**[What if the thing we see spinning is turning inside out?](which-way/README.md)** Watch the same shape carry material forward, backward or around a small circle in place, then see the experiment with a real Möbius strip.
+
 On GitHub, open the simulator file, choose **Download raw file**, then open the saved HTML in a browser. It runs offline. For the quickest demonstration, choose **T · Repeating flips** and watch the cyan tip against the purple arrow.
 
 I spun five rigid objects in empty space. I got a donut that could take a hit without wobbling at all, a T that could flip 46 times in a minute without a single hit, and a Möbius strip whose most convincing impression of wobbling happened while its spin axis was perfectly steady.
