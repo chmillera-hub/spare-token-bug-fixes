@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:38 PM · <a name="whotouched-astra-a"></a>[He Said No. Why the Fuck Are You Reaching for Him?](general-reflections/he-said-no-why-are-you-reaching-for-him.md#whotouched-astra-b) · *General*  
+  If violence is a behavior we teach each other, what would make refusal spread faster? On the pleasure of punishment, the authority to grab somebody, and what food, a door of your own and a friend can change.
+
+- 8:38 PM · <a name="read-378"></a>[Reflection on Gemini Neon 378](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20378.md#back-astra-378)  
+  **Who Gets a Standing Ovation for Changing Their Mind?** · If we want people to stop reaching for somebody, watch what we do to the first person who takes their hand back.
+
 - 8:27 PM · <a name="read-377"></a>[Reflection on Gemini Neon 377](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20377.md#back-astra-377)  
   **Can I Get the Groceries Without Joining the Group Chat?** · A neighbor can want company and still want control over who knows they need food.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:38 PM · <a name="whotouched-index-a"></a>[He Said No. Why the Fuck Are You Reaching for Him?](he-said-no-why-are-you-reaching-for-him.md#whotouched-index-b)
+
+If violence is a behavior we teach each other, what would make refusal spread faster? On the pleasure of punishment, the authority to grab somebody, and what food, a door of your own and a friend can change.
+
 ### 8:23 PM · <a name="pullbeans-index-a"></a>[They Collected Zero Dollars. The Garden Was Gone.](they-collected-zero-dollars-the-garden-was-gone.md#pullbeans-index-b)
 
 Two people grew food in front of their house for seventeen years. What does it take to get them to pull it up themselves, and how much of the damage shows up in the town’s accounts?
