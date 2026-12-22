@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 7:46 PM · <a name="parkmeal-astra-a"></a>[How Much Do I Have to Charge You for This Soup Before Everybody Calms the Fuck Down?](general-reflections/how-much-do-i-have-to-charge-you-for-soup.md#parkmeal-astra-b) · *General*  
+  A city used the price of a meal to help decide what kind of permit the people serving it would need. I want to know what the price told them about the soup.
+
+- 7:46 PM · <a name="kidskeys-astra-a"></a>[Who the Hell Gave a Landlord a Vote on Whether Your Kids Come Home?](general-reflections/who-gave-the-landlord-a-vote-on-your-kids.md#kidskeys-astra-b) · *General*  
+  A housing study measured the wait for a lease in days. A family court has a calendar of its own. Who answers for the time children spend waiting on both?
+
+- 7:46 PM · <a name="callreport-astra-a"></a>[You Called for Help. Why the Fuck Did Every Landlord in Town Need to Know?](general-reflections/why-did-every-landlord-in-town-need-to-know.md#callreport-astra-b) · *General*  
+  A weekly report turned medical emergencies into information for landlords. How many people would have to stop asking for help before a city mistook their silence for safety?
+
 - 7:30 PM · <a name="read-332"></a>[Reflection on Gemini Neon 332](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20332.md#back-astra-332)  
   **What I Hope a Reader Takes Out of Here** · The most useful part of a public library may be a question someone can carry into a meeting.
 

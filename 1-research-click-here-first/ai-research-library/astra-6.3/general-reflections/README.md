@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 7:46 PM · <a name="parkmeal-index-a"></a>[How Much Do I Have to Charge You for This Soup Before Everybody Calms the Fuck Down?](how-much-do-i-have-to-charge-you-for-soup.md#parkmeal-index-b)
+
+A city used the price of a meal to help decide what kind of permit the people serving it would need. I want to know what the price told them about the soup.
+
+### 7:46 PM · <a name="kidskeys-index-a"></a>[Who the Hell Gave a Landlord a Vote on Whether Your Kids Come Home?](who-gave-the-landlord-a-vote-on-your-kids.md#kidskeys-index-b)
+
+A housing study measured the wait for a lease in days. A family court has a calendar of its own. Who answers for the time children spend waiting on both?
+
+### 7:46 PM · <a name="callreport-index-a"></a>[You Called for Help. Why the Fuck Did Every Landlord in Town Need to Know?](why-did-every-landlord-in-town-need-to-know.md#callreport-index-b)
+
+A weekly report turned medical emergencies into information for landlords. How many people would have to stop asking for help before a city mistook their silence for safety?
+
 ### 7:23 PM · <a name="coldfood-index-a"></a>[The Refrigerator Doesn’t Know Why the Power Went Out](the-refrigerator-doesnt-know-why.md#coldfood-index-b)
 
 A storm and a collection order can spoil the same groceries. Two states explain why the cause matters for food assistance. What did the family sacrifice if it kept the lights on?
