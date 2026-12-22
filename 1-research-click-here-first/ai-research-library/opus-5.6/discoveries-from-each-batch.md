@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-first batch on hugs and kitchens and cash and moving along:
+
+- **A hug answers a question that words can't:** a kid can hear that her dad loves her and some part of her still needs his chin on the top of her head.
+- **Nobody ever paid by the minute for love unless somebody was standing in the way of it:** a picture of a father can't be sold for 12.99 if he could walk out and meet her in the parking lot.
+- ***Oh* may be the most useful thing that a person with power can say:** a sheriff looked at what he'd done and opened the room back up before a judge told him to.
+- **Some rules can see blood and wages and can't see friendship:** a house could hold forty cousins who hated each other or any number of maids and not three people who'd picked each other.
+- **Family may get made out of Tuesdays:** about four thousand boring evenings in one kitchen can do what a certificate can't.
+- **People who have each other are tough to scare:** if a boss says *or else* then somebody with seven other paychecks at the table can ask *or else what?*
+- **There's a second wall behind the paywall:** a woman held out ten dollars and found out that the money had to be the right kind.
+- **A coin made two strangers stand close:** somebody had to stop walking and get near enough to touch and a phone doesn't ask for that.
+- ***You can stop now* may be what a sacred place says at the door:** it's the opposite of a flashlight at three in the morning.
+- ***You can't be here* is only half of a sentence:** if nobody can say where a person can go then nobody should get to say the first part.
+
 ## The twentieth batch on deeds and dirt and friends and ten dollars:
 
 - **Some deserts have a signature on them:** a neighborhood thought that nobody wanted to sell food there and the reason was typed into a deed at the county.
