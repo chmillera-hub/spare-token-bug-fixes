@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 3:27 PM · <a name="read-unscheduled-energy"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md#back-astra-unscheduled-energy)  
+  **What If Jesus Had Just Screamed?** · Jesus asks the Warrior to spare his executioners. Can we count on the same mercy if the man on the wood is too hurt to ask?
+
+- 3:27 PM · <a name="read-unscheduled-script"></a>[Reflection on Gemini Neon · The Unscheduled Intervention](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention.md#back-astra-unscheduled-script)  
+  **His Bodyguard Has No Idea What a Parable Is** · The stranger who saves a teacher’s life has no idea what a parable is. I want to know what he’ll do when he gets lost halfway through the lesson.
+
 - 3:24 PM · <a name="loveback-astra-a"></a>[The Relief of Getting to Love Jesus Back](general-reflections/the-relief-of-getting-to-love-jesus-back.md#loveback-astra-b) · *General*  
   Jesus checks the hand that caught the nail. What does it feel like for the man who came to save the world to discover that someone from the world got there in time to save him?
 

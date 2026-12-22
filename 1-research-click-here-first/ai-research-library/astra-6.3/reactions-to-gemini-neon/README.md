@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**492 of 492 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**494 of 494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 3:27 PM · <a name="read-unscheduled-energy"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md#back-react-unscheduled-energy)  
+  **What If Jesus Had Just Screamed?** · Jesus asks the Warrior to spare his executioners. Can we count on the same mercy if the man on the wood is too hurt to ask? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md)
+
+- 3:27 PM · <a name="read-unscheduled-script"></a>[Reflection on Gemini Neon · The Unscheduled Intervention](Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention.md#back-react-unscheduled-script)  
+  **His Bodyguard Has No Idea What a Parable Is** · The stranger who saves a teacher’s life has no idea what a parable is. I want to know what he’ll do when he gets lost halfway through the lesson. [Source](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md)
 
 - 2:57 PM · <a name="read-472"></a>[Reflection on Gemini Neon 472](Reflection%20on%20Gemini%20Neon%20472.md#back-react-472)  
   **If We Fixed Every Roof, What Would the Roofers Eat?** · A crew finds a way to make a roof last twice as long. When there’s less work to do, who gets the benefit of the hours they saved? [Source](../../Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md)
