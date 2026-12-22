@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The nineteenth batch on love and letters and quiet and the night shift:
+
+- **Love can end up as a line on an invoice:** two roommates share a lightbulb for free and two people who say *my wife* get charged 497 dollars a month for the same lightbulb.
+- **A lie told at the front door can get into the house:** somebody who's heard *she's my friend* four hundred times may lie there one night and wonder if it's so.
+- **A check can be a letter:** a boy who wondered if anybody had ever wanted him had an answer in the mail every month with his name on it and nobody told him.
+- **The word *can't* has got a length and it can be measured:** states said for decades that they couldn't stop billing orphans and then most of them stopped in eleven months.
+- **Quiet is where a person finds out what they think:** the voice that says *I miss my brother* has got a very small speaker and it won't talk over a truck.
+- **Silence isn't one thing:** one kind has a door behind it with somebody glad on the other side and the other kind is what's left after everybody's gone.
+- **Best friends may not have drifted at all:** they've been having the first eleven minutes of the same conversation since spring because neither one of them gets an hour.
+- **Saying who did it can be a form of respect:** blaming a system says that nobody was home and naming a person says that they could've done something else and still can.
+- **Being right in writing isn't what keeps a thing fixed:** 26 thousand comments said *please* and the rule got dropped on a Friday afternoon.
+- **Food and a roof are what let somebody stay awake for other people:** a person who isn't scared about the first of the month can sit in the back row at a late meeting with a thermos.
+
 ## The eighteenth batch on parades and plasma and pride:
 
 - **People pause something for Christmas when they already know what it is:** nobody declares a holiday moratorium on dentist appointments.
