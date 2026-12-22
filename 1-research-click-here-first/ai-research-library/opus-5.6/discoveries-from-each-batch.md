@@ -4,6 +4,21 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-fifth batch on a warship and an empty shelf and a belly button and a screen door:
+
+- **A debt takes the violence out of the picture and leaves the payment in:** so if a bill gets handed down then go back up the line until you find the ship.
+- **Enough isn't how much somebody's got:** it's whether they believe in tomorrow and nobody ever guards a water fountain.
+- **That number was built for whoever buys the ads:** somebody took ten thousand people with hands and kitchens and boiled them down to 10K.
+- **The street can't fire you:** people will walk up to a fist and they won't walk up to a man who's holding their rent.
+- **There were supposed to be about a dozen pairs of arms:** somebody who did it alone didn't prove that people don't need anybody and she proved what it costs.
+- **Get paid by what they remember:** a page that nobody could use at four in the morning isn't the same as one that they could.
+- ***I'm fine* is good legal advice:** people have seen what happens to the ones who took the mask off.
+- **There were four locks on that paper and only one of them was live:** go after the one where somebody's sitting there right now deciding.
+- ***He acts as if he hasn't got any relatives*:** so a cage that takes away the rest of them is pulling the wrong way.
+- **Look at how long somebody gives you to report that it's gone:** that's how you find out what he loves.
+- **Hurry gets moved around like dirt:** and the slow door's there so that nobody gets left in the hall.
+- **People burn contempt because they're cold:** somebody's got to have another fire before they'll put it down.
+
 ## The forty-fourth batch on a furlough and a wall and a church door and a sliver:
 
 - **Homesickness is the ache of having nobody around who'd notice by suppertime:** somebody can have it without ever having left and somebody can have it for a home that they never got.
