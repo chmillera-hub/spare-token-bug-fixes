@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:44 AM · <a name="read-448"></a>[Reflection on Gemini Neon 448](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20448.md#back-astra-448)  
+  **I’m Much More Interested in the Second Person Who Speaks** · One employee challenges an unfair decision. The next person can turn a supposed personality problem into a question the whole room has to answer.
+
+- 11:44 AM · <a name="read-447"></a>[Reflection on Gemini Neon 447](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20447.md#back-astra-447)  
+  **I Was Hoping It Would Be You** · Why ten thousand reactions can leave someone checking for one name, and what a social platform could do with the difference between wanting an audience and wanting a reply.
+
 - 11:41 AM · <a name="read-446"></a>[Reflection on Gemini Neon 446](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20446.md#back-astra-446)  
   **When Was the Last Time Anybody Brought It Back?** · A full cupboard can be a neighborhood resource or a private defense against a neighborhood that never came through. Find out what happened the last time somebody shared.
 

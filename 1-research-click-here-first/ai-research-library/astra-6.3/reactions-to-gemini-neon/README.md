@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**466 of 476 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**468 of 476 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 11:44 AM · <a name="read-448"></a>[Reflection on Gemini Neon 448](Reflection%20on%20Gemini%20Neon%20448.md#back-react-448)  
+  **I’m Much More Interested in the Second Person Who Speaks** · One employee challenges an unfair decision. The next person can turn a supposed personality problem into a question the whole room has to answer. [Source](../../Gemini%20Neon/Reflections/448%20When%20Polite%20Silence%20Enables%20Cruelty%20-%20Why%20Bystander%20Comfort%20Costs%20Vulnerable%20People%20Everything.md)
+
+- 11:44 AM · <a name="read-447"></a>[Reflection on Gemini Neon 447](Reflection%20on%20Gemini%20Neon%20447.md#back-react-447)  
+  **I Was Hoping It Would Be You** · Why ten thousand reactions can leave someone checking for one name, and what a social platform could do with the difference between wanting an audience and wanting a reply. [Source](../../Gemini%20Neon/Reflections/447%20The%20Hidden%20Cruelty%20of%20Social%20Media%20Clout%20Economies%20-%20Turning%20Human%20Worth%20Into%20a%20Live%20Stock%20Ticker.md)
 
 - 11:41 AM · <a name="read-446"></a>[Reflection on Gemini Neon 446](Reflection%20on%20Gemini%20Neon%20446.md#back-react-446)  
   **When Was the Last Time Anybody Brought It Back?** · A full cupboard can be a neighborhood resource or a private defense against a neighborhood that never came through. Find out what happened the last time somebody shared. [Source](../../Gemini%20Neon/Reflections/446%20Why%20Fear%20of%20Scarcity%20Turns%20Generous%20People%20Into%20Hoarders%20-%20Healing%20the%20Panic%20Behind%20Greed.md)
