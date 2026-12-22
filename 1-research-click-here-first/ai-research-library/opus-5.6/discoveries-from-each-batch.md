@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-second batch on diplomas and late books and a duet and pickles:
+
+- **A diploma's standing in for a village:** it's what you've got to buy once nobody's around who could just say that you're good.
+- **If a filter lets everybody through then they'll move it:** so it's worth finding out who's pushing the fence instead of learning to jump.
+- **A fine's a fence and not a rope:** people wanted to bring the books back and they couldn't afford to be good.
+- **There are people walking on the other side of the street because of a number:** wiping it off costs less than being right for nine more years.
+- **Missing a creek and missing a person are one grief:** something was built to be answered and there's nobody there.
+- **Shaming's the one weapon that they've got to ask you to hold:** if nobody's face changes then he's only a man who's yelling.
+- **If somebody can take your roof then he can't ask you anything:** all that ever gets to the other end is an order with a bow on it.
+- **Asking with both hands empty never hurt anybody:** people have been asked so many times by somebody with their rent in one hand that they flinch at it.
+- **The sidewalk was the difference between forty and four:** somebody had a reason to be outside and there was somebody there who'd notice if they weren't.
+
 ## The forty-first batch on aunts and crayons and microphones and hills:
 
 - ***Is anybody taking care of you?* got swapped for *are you good enough?*:** the first one gets somebody to bring a pot and the second one gets somebody to shut the bathroom door.
