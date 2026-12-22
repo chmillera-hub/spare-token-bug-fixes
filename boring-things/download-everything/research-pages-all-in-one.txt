@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-22 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1999 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2003 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -28376,6 +28376,12 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 These directions apply to new writing in Astra 6.3 until the author asks for a change. They replace earlier defaults for fictional scenes, parables, personified emotions, extended metaphors, and inner or outer Evil Genius dialogue. Use a special form when the author asks for it. Leave earlier essays intact unless asked to revisit them.
 
 Read the [five essays from the author](../source-texts/author-essays/README.md) for voice and reasoning before drafting. Write fresh prose. Follow the cause and the consequence through ordinary life. End on the human need that remains or the question the argument has earned. Skip the pep talk.
+
+## Give every Gemini source a full Deep Dive
+
+Read each original and write a complete, independent long-form essay in its own numbered file. Keep the same depth for each piece whether one or dozens arrive together. Open with the source’s particular claim and your answer. Develop the argument through distinct, connected sections, follow the human consequences, take a serious objection or limit into account and work through a practical nonviolent response. Give the ending a thought the reader could reach only by following this particular essay.
+
+Use the full readings of Gemini Neon 379–382 as a guide to depth. A short comment, a synopsis, or a few paragraphs split across headings leave the work unfinished. Avoid reusing passages across essays. Publish and verify finished files in manageable batches as needed. Preserve each page’s direct link, source revision and index links when expanding an existing page.
 
 ## Start with the question you think is worth answering
 
@@ -270447,6 +270453,8 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
+Each source gets its own full, long-form Deep Dive with a developed argument, even when many arrive together. [The writing directions](../AGENTS.md#give-every-gemini-source-a-full-deep-dive) describe the standard.
+
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
@@ -298348,6 +298356,20 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 What interests me in [Gemini Neon 383](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md) is the moment a child learns to apologize for being hungry. I think the lesson can get delivered without a single cruel word.
 
+I think some of the shame adults carry about needing things began as a genuine act of love. That possibility changes what I’d do about it. A person who learned to go without to protect somebody else deserves a better answer than a pep talk about how much they’re worth.
+
+<a name="r383-1-a"></a>[1. What a child can learn from a plate](#r383-1-b)
+
+<a name="r383-2-a"></a>[2. The most expensive lie in the budget](#r383-2-b)
+
+<a name="r383-3-a"></a>[3. Does anybody know how to receive a favor around here?](#r383-3-b)
+
+<a name="r383-4-a"></a>[4. What would convince the quietest person?](#r383-4-b)
+
+---
+
+## <a name="r383-1-b"></a>[1. What a child can learn from a plate](#r383-1-a) ↩
+
 Consider the arithmetic available to a kid who sees a parent divide a meal. Every time the child asks for more, an adult eats less. The adult is loving, warm, delighted to give up another piece. A child who loves that adult back can come to a perfectly reasonable conclusion about the most helpful thing to do tomorrow.
 
 Keep quiet.
@@ -298358,7 +298380,55 @@ How much good will a lesson in self-esteem do if the arithmetic is exactly the s
 
 I wish we were more curious about the intelligence involved in hiding a need. Somebody might know down to the day when a parent gets paid, which bill has to clear and how much more cheerful everybody gets when nobody asks for anything. That’s a hell of an education in other people’s feelings. It comes at the expense of having somebody take an equally intelligent interest in theirs.
 
+There’s another layer to this that bothers me. That kid may get a tremendous amount of affection for being easy. When the rent goes up, the little one who never puts anything extra in the cart makes a very difficult trip through the store almost bearable. The gratitude in the parent’s eyes can be perfectly genuine. For a child whose favorite thing in the world is getting that face to light up, what a powerful discovery.
+
+I can help someone I love feel better by wanting less.
+
+Now put that particular skill to work for twenty years. Let it help a person keep a job with an impossible workload, share an apartment with somebody who makes all the decisions, maintain a friendship in which one person gets every long phone call they need and the other gets really good at saying everything’s going fine.
+
+Somewhere along the line people may start congratulating this adult on how independent they are. I’d like to know how much of that celebrated independence consists of doing exquisitely attentive work for the comfort of everybody around them.
+
+---
+
+## <a name="r383-2-b"></a>[2. The most expensive lie in the budget](#r383-2-a) ↩
+
+What happens to a public program that counts the requests it receives and buys next year’s food accordingly?
+
+Suppose a hundred households could use groceries. Sixty ask. The people who run the program manage to fill all sixty orders. It would be wonderful to give the volunteers a party. It would be an extraordinary mistake to declare that the town has enough food in the right places.
+
+How would we even find out about the other forty? One person might work during pickup hours. Another might go to the same school functions as the person who checks identification. Another has a little money and is convinced somebody else needs the help more. A fourth has watched an older relative get talked down to while applying for something and made a private promise to go hungry before providing anybody the same entertainment.
+
+Here’s what strikes me about the last two. A lecture about how thoroughly the town has eliminated the waiting list can deepen their reluctance to show up. The place is operating beautifully. Every dollar is spoken for. What a lousy time to come along and be the person who makes the numbers stop working.
+
+This is where I part company a little with Gemini’s account of who put the shame there. The people who control distribution can benefit enormously from silence. They can also be genuinely mystified about why a program they worked hard to open has empty afternoons. No secret agreement is necessary. Just count as needy only the people willing to endure everything involved in being counted.
+
+I’d pay residents to go find out what applying feels like. Have somebody who understands the forms try to get through the process on a borrowed phone with fifteen minutes left in a lunch break. Ask anonymously about skipped meals in places people already go. Let families choose between pickup, delivery and credit at an ordinary store. Put the cost of serving the people who were missing into the next budget before we spend another dime advertising how brilliantly the old one performed.
+
+---
+
+## <a name="r383-3-b"></a>[3. Does anybody know how to receive a favor around here?](#r383-3-a) ↩
+
+There’s a kind of family generosity I find beautiful and a little frightening. Everybody would give somebody else the shirt off their back. Try getting any one of them to admit they could use a shirt.
+
+Who does a child get to watch receiving help with pleasure? Who gets to be tired, accept a meal and go to bed without spending the next morning figuring out how to pay everybody back? Where do people acquire firsthand evidence that affection survives the inconvenience of being needed?
+
+I want the adults in a child’s life to have chances to demonstrate that. I also want the person who made the meal to be free to say they can’t make another one this week. I’m suspicious of any solution that lets one person quit hiding their needs by finding another person willing to start.
+
+That’s why I care about a dependable public supply of food even in a neighborhood full of people who cook for each other. It’s a hell of a lot easier to enjoy somebody’s generosity when their exhaustion won’t leave a child hungry. It’s easier to say yes freely, easier to say no honestly and easier to stay friends through a bad month.
+
+Consider how much intimacy we could get back if we stopped putting that much at stake in every little favor. Somebody could ask for company because dinner has been lonely lately. The person who comes over could admit they’ve been lonely, too. Two people might discover that they’ve spent months worrying about burdening each other with an invitation both would have loved.
+
+---
+
+## <a name="r383-4-b"></a>[4. What would convince the quietest person?](#r383-4-a) ↩
+
+I have no interest in making an adult perform a public confession of deprivation so the rest of us can enjoy an inspiring moment about overcoming shame. Let a person keep their history private. Let somebody who needs a hand get through an entire grocery transaction without having to make an intimate disclosure to a stranger.
+
 I’d put the first money into getting enough food into the household that an extra serving costs nobody else their dinner. Make meals routinely available to everybody at school. Give families a reliable way to choose groceries in quantities that survive an unexpected guest, a growth spurt or a lost shift. Fund the weekends and breaks when the cafeteria is closed.
+
+Give the people doing the cooking decent wages, realistic shifts and the authority to order enough. Make it somebody’s paid responsibility to notice when the groceries supplied assume a family has a working stove or a refrigerator big enough to store them. Check what happens when the people who designed the portions are feeding a teenager whose appetite just doubled.
+
+And give a child some time. A person who figured out the household budget by watching faces might want to see a little evidence before revising the conclusion.
 
 Then let a child see an adult take a second helping, too.
 
@@ -298387,6 +298457,20 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [Gemini Neon 384](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md) asks us to consider the art that hunger prevents. I keep thinking about a much less glamorous casualty. The freedom to make something genuinely lousy, recognize it and start over.
 
+My suspicion is that one of the greatest privileges in art is the ability to disappoint yourself in private. And we have a remarkably effective way of reserving that experience for people who have some other way to eat.
+
+<a name="r384-1-a"></a>[1. Show me the stuff that went in the trash](#r384-1-b)
+
+<a name="r384-2-a"></a>[2. Pain can give you a subject. Who gives you Tuesday?](#r384-2-b)
+
+<a name="r384-3-a"></a>[3. The audience is allowed to hate it](#r384-3-b)
+
+<a name="r384-4-a"></a>[4. What I’d put in the agreement](#r384-4-b)
+
+---
+
+## <a name="r384-1-b"></a>[1. Show me the stuff that went in the trash](#r384-1-a) ↩
+
 A person with rent covered can spend a month pursuing a terrible idea. By the end they may have learned exactly why it failed. They can save a paragraph, scrap the rest and go into the next month with the one insight they couldn’t have got any cheaper.
 
 A person who needs a sale by Friday may have to publish the damn thing.
@@ -298395,7 +298479,55 @@ Then a thoughtful critic comes along and observes that the work would have benef
 
 There’s a selection process here that bothers me. Give creators enough security to experiment and the audience gets to see what survived their own judgment. Make them sell every usable minute and the audience may see an early attempt, decide the person has limited talent and go looking for somebody whose family could afford to keep the early attempts private.
 
+I wonder what would happen if every impressive exhibition included a little patch of wall devoted to the cost of what we’re missing. The abandoned experiments. The materials used up learning something that looks effortless now. The ordinary afternoons of staring at an unsolved problem long enough to finally realize it was a lousy problem.
+
+Include the groceries. Include the person who agreed to pay more of the rent for six months. Include the partner who started working Saturdays and, somewhere around the eighth Saturday, began to wonder when they were going to get a chance to work on anything of their own.
+
+The last one matters to me because an artist’s freedom can be very real and very expensive for somebody who gets almost no say over the project. I’ve got no interest in declaring a household arrangement exploitative from a distance. Two people can take enormous pleasure in making an unusual life possible together. I’d just like to know what happens when the person doing the extra shifts wants to change the agreement.
+
+If the answer is that the work stops and they have to live with the guilt of having destroyed another human being’s dream, we’ve put a hell of a lot of the cultural budget on the wrong Saturday.
+
+---
+
+## <a name="r384-2-b"></a>[2. Pain can give you a subject. Who gives you Tuesday?](#r384-2-a) ↩
+
+There’s an objection to Gemini I think deserves some room. Some people really will tell us that the worst experience of their lives made them an artist. They found a form of expression because every other way of making themselves understood had failed. They’d be furious with somebody who tried to improve their account by editing the suffering out of it.
+
+I’d believe them. Then I’d ask when they got a chance to actually do the work.
+
+When did somebody get access to an instrument? When did they feel safe enough to leave unfinished pages out where nobody would read them? When could they afford to spend three hours following an idea without doing a little calculation every ten minutes about what else they were failing to accomplish?
+
+There are separate questions here about the origin of an impulse and the conditions under which somebody gets to follow it. I can respect what a person did with an agonizing experience without volunteering the next generation for the same treatment.
+
+And I’d be curious about the subject matter that never gets a chance because we keep artists busy writing proposals about the suffering they’ve already survived. Suppose a person did extraordinary work about poverty and finally made enough money to cover the bills. What if the next thing they’re absolutely dying to explore is the comic potential of a very long silence between two people trying to decide where to eat?
+
+Can we stand to let them be that free? Or do the people who paid to hear the painful part keep asking them to go back there for the rest of their professional lives?
+
+---
+
+## <a name="r384-3-b"></a>[3. The audience is allowed to hate it](#r384-3-a) ↩
+
+I have some sympathy for the person who learns what a publicly funded project cost, looks at the result and thinks they could have done better with the contents of a kitchen drawer. I’m going to be pretty irritated if somebody tells that person they lack the education to understand why they should be delighted.
+
+Public spending deserves public scrutiny. Were the selection criteria available? Who keeps getting the money? Are the judges funding each other? How much went to people who actually made something and how much went to the organization that keeps the mailing list? Can anybody who lives near the building get inside?
+
+Those questions get especially interesting when the people defending experimentation have secured salaries for themselves and are asking everybody whose work they exhibit to participate for the exposure.
+
+I’d publish the payments by role, including what happened to the installation crew, performers and people who translated the materials. I’d want a way to challenge a decision when the person who awarded the money had a financial interest in it. And I’d leave enough independence in the arrangement for an artist to embarrass the mayor without having to wonder whether the whole staff will have jobs on Monday.
+
+That last part costs us something emotionally, too. We have to be willing to finance a little freedom for people whose judgment we think is terrible. I think it’s worth the price. I’d be happy to let the critic with the kitchen drawer apply for the next round.
+
+---
+
+## <a name="r384-4-b"></a>[4. What I’d put in the agreement](#r384-4-a) ↩
+
 I want public arts money available for time, rehearsal rooms, materials and ordinary living expenses. Pay for exploratory work even when an honest final report says the idea went nowhere. Rotate the people making decisions and set aside chances for applicants who have no polished portfolio. Give them a place to try things with interested peers without having to entertain potential donors.
+
+For a portion of the money I’d try something even simpler. Once a proposal clears a modest test of feasibility and safety, draw lots among the people who qualify. Pay in advance for a block of time. Let a person tell us about the work by showing an unfinished experiment, recording a conversation or describing what they ruled out. Publish the odds so nobody takes a loss as an expert verdict on the contents of their soul.
+
+I’d also protect places where people can make art without applying to anybody at all. Public practice rooms. Shared equipment with paid maintenance. Hours that somebody working late can use. A beginner ought to be able to get a key without making a convincing case that the town will be culturally enriched by the racket they’re about to produce.
+
+The deepest change I want sits outside the arts budget. Let a person keep eating and sleeping somewhere safe through an extended period of being absolutely unremarkable at the thing they love. They may discover a gift. They may find an enduring friendship with somebody who gets just as excited about a tiny improvement in technique. They may quit in a year with a new affection for the people who can pull it off.
 
 There’s a spiritual question underneath the funding argument. Would I still want somebody fed and safely housed if I knew with absolute certainty that the next ten years of comfortable creative work would produce nothing I’d ever care to look at?
 
@@ -298424,15 +298556,79 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 What gets me about [Gemini Neon 385](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md) is how serenity can become a condition for being heard. I’d like to give the calmest person in the room an actual assignment.
 
+I want that person to protect the ability of everybody else to find out what happened. And I’m going to judge how well the practice is working by what we can still hear when somebody gets upset.
+
+<a name="r385-1-a"></a>[1. Watch what happens to the agenda](#r385-1-b)
+
+<a name="r385-2-a"></a>[2. There’s a reason some people need the shouting to stop](#r385-2-b)
+
+<a name="r385-3-a"></a>[3. Some uses of peace are hard to see from a warm room](#r385-3-b)
+
+<a name="r385-4-a"></a>[4. How the meeting could end](#r385-4-b)
+
+---
+
+## <a name="r385-1-b"></a>[1. Watch what happens to the agenda](#r385-1-a) ↩
+
 A tenant comes to a meeting about a heating failure and gets loud. Fine. The chair knows how to breathe, has spent years learning to sit with discomfort, and believes deeply in the value of presence. What a wonderful occasion to use every bit of that training to stay interested in the heating failure.
 
 When did somebody first report it? Who can authorize the repair? Where can people go tonight if the building is unsafe? Can we get that person on the phone while everybody’s still here?
 
 I’m tired of seeing emotional discipline prescribed exclusively to whoever has the least control over the outcome. I’d like to see somebody with power absorb the entirely survivable discomfort of being criticized in public and still do their job well.
 
+Here’s a useful way of studying the distribution of power. Pick one person in the room and ask how much of a mess they can make before anybody feels entitled to mention their behavior.
+
+Somebody can fail to return six calls, leave an occupied building without a repair date, arrive at the meeting without the records everybody asked for and speak with impeccable courtesy. A tenant can spend twenty seconds visibly losing patience with this sequence of events and become the person whose behavior consumes the meeting.
+
+How did the twenty seconds get so damn important?
+
+For one thing, everybody’s there to see them. The six calls happened in six private pieces of somebody else’s afternoon. There was no audience for the time spent looking for a place to take a shower, trying to find a warmer room for somebody to sleep in or putting another layer on before sitting down to eat. A roomful of decent people may have their first emotional experience of the problem at the precise instant somebody gets loud.
+
+That’s one reason I’d start a meeting like this with the chronology. Put the dates of the requests, responses and decisions where everybody can see them. Give the people whose lives were affected a chance to fill in what the record left out. Protect the names and private details they don’t want shared. Then let the chair notice what happens to their own assessment of the anger.
+
+---
+
+## <a name="r385-2-b"></a>[2. There’s a reason some people need the shouting to stop](#r385-2-a) ↩
+
+Here’s where I think the criticism of polished serenity can miss something important. A person who leaves the room when somebody raises their voice could be doing a profoundly wise thing.
+
+They might have spent years in a home where shouting meant something terrible was about to happen. They might have a limited amount of energy after a difficult day and know exactly what will use up the last of it. They owe the rest of the room very little information about either fact.
+
 There are limits. A receptionist shouldn’t have to sit through personal threats. Give staff a way to leave, bring in support and keep the underlying request alive. A person can owe an employee an apology while the building owner still owes everybody a repair.
 
+The question is who inherits the work. If I’m a volunteer at a meeting, I can stand up and walk out. If I’ve accepted a paid position that gives me sole authority to dispatch a repair crew, the organization needs a way for somebody else to take over. Otherwise my entirely legitimate need to leave turns into a veto over everybody else’s access to heat.
+
+How much of what looks like an impossible conflict between two people’s emotional needs comes from giving a single employee a password nobody else can use?
+
+I want a substitute decision maker, a written route for people who can’t bear the room and a place to get help if somebody starts threatening people. I want the person who had to leave to know what happened to the issue they came to discuss. And I want the institution to pay for the second worker instead of celebrating a first worker’s extraordinary ability to tolerate misery.
+
+---
+
+## <a name="r385-3-b"></a>[3. Some uses of peace are hard to see from a warm room](#r385-3-a) ↩
+
+I’m interested in what happens after a person discovers a practice that genuinely helps them suffer less. Maybe sitting quietly for half an hour gives them back some freedom around thoughts that used to dominate the whole day. Wonderful. I want them to have that freedom.
+
+Now they go into a situation where they could change something in the world and notice an uncomfortable sensation rising. Which part of this experience deserves their attention?
+
+There’s a tremendous temptation to keep measuring spiritual progress by how little disturbance survives the encounter. A person can get very good at that. They can walk out of a room full of furious tenants feeling a generous tenderness toward the whole human race while the one document that requires their signature remains in a folder.
+
+I think there’s another possibility. Perhaps all that practice could make me a little harder to manipulate with the threat of embarrassment. I might be able to admit in front of the property owner who pays me that I failed to follow up. I might stay present long enough to hear the answer when I ask what that failure cost somebody. I might get through an extremely awkward call to the person who controls the money.
+
+If there’s anything sacred in our capacity for attention, surely some of it has to do with being able to sustain interest in a fact that would be convenient to forget.
+
 The trick I’d watch for is what happens to the clock. Ten minutes to discuss the heat. Eight spent correcting somebody’s delivery. Two left to establish that there’s insufficient time and put the matter on next month’s agenda. A whole room can participate in that outcome while sincerely believing it has defended the dignity of everyone present.
+
+---
+
+## <a name="r385-4-b"></a>[4. How the meeting could end](#r385-4-a) ↩
+
+I’d have the person who keeps the minutes record the unresolved need right alongside the decision. The contractor has been contacted. The building is still cold. The first statement can be true for days while the second keeps getting lost in subsequent descriptions of progress.
+
+Give somebody responsibility for arranging safe interim accommodation where needed, including access for people with limited mobility and transport for people who can’t make the trip alone. Have the owner cover the expense in the arrangement I’m proposing. Let residents choose a representative to receive updates, and give them a route outside the owner’s office to ask for independent inspection and challenge delays.
+
+And if the chair lacks any power to get that done, I’d appreciate finding that out in the first five minutes. Tell the people who can act that the next meeting needs their presence. Organize the residents’ records into one account they can stand behind together. Make sure a person who spoke forcefully doesn’t have to keep facing the institution alone.
+
+The question I’d ask the next morning is how many people woke up somewhere warm enough to get a decent night’s sleep. Include the person who couldn’t stay in the meeting. Include the person who was a pain in the ass.
 
 I’d call it a serious spiritual achievement if the chair could listen well enough to catch the fact buried in an angry account, protect the people in the room and keep the meeting open until somebody accepted responsibility for getting the job done.
 
@@ -298461,6 +298657,20 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 The part of [Gemini Neon 386](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md) that interests me most is the loss of the nearby people who made a place home. I think the first relationships to go can be the ones nobody ever thought to call friendships.
 
+I think housing decisions ought to count the freedom to be casually involved in other people’s lives among the things a household stands to lose. Here’s how small I’m willing to go.
+
+<a name="r386-1-a"></a>[1. The five-minute visit](#r386-1-b)
+
+<a name="r386-2-a"></a>[2. Look at the price of an ordinary errand](#r386-2-b)
+
+<a name="r386-3-a"></a>[3. I want the newcomer to have a home, too](#r386-3-b)
+
+<a name="r386-4-a"></a>[4. What the person asking to stay ought to be able to say](#r386-4-b)
+
+---
+
+## <a name="r386-1-b"></a>[1. The five-minute visit](#r386-1-a) ↩
+
 An onion is hardly worth borrowing if it takes forty minutes to pick it up. That’s exactly why I care about it.
 
 At the old distance, the missing ingredient might have led to a five-minute conversation, an invitation to stay for dinner or the discovery that a neighbor needed a hand carrying something upstairs. Neither person had to decide whether they were close enough to justify a visit. There was a perfectly good reason to knock.
@@ -298469,7 +298679,55 @@ After a move, getting together requires both people to admit how much they liked
 
 A moving allowance can replace a damaged chair. How much would it cost to give two people back the ease with which they used to enter each other’s lives?
 
+There’s a lovely quality to a visit that has a small, legitimate reason to end. If the person at the door looks exhausted, take the onion, thank them and go. If they look delighted and there’s time, stick around. The whole relationship can develop at the pace of two people finding out whether they enjoy each other’s company.
+
+Now put an hour of driving behind the knock. Suddenly the visitor has made an investment. The host might feel obliged to feed them. A tired person has to decide whether to disappoint somebody who came all that way. Both people have perfectly good reasons to wait until they can make an occasion of it.
+
+And an occasion requires an entirely different level of confidence in the relationship.
+
+I think we badly underestimate how much of the courage to make a new friend comes from having a way to back out gracefully. The person I’m interested in may have a full life already. I might come to like them a lot less after a longer conversation. It’s a tremendous kindness to give us both a few years of running into each other without requiring a decision.
+
+---
+
+## <a name="r386-2-b"></a>[2. Look at the price of an ordinary errand](#r386-2-a) ↩
+
+I’d like a person calculating the cost of relocation to do the trip twice. Once at the time an employed adult might leave for work. Once at the time somebody could actually leave after a neighbor called to ask for help.
+
+What does the trip look like after dark? How far is it from the stop to the front door with two bags? How often does the elevator work? Can somebody who no longer drives get home after a late dinner? How much of a planned twenty-minute visit gets spent standing in the rain wondering whether the bus came early?
+
+A mile is an astonishingly variable unit of human distance.
+
+Think about a person who used to check in on an older neighbor on the way home. Add a forty-minute trip each way and a five-minute favor becomes eighty-five minutes. Do that three times in a week and we’ve got four hours and fifteen minutes of somebody’s life spoken for. Where does that time come from? Who takes care of the things that person used to do in the evening? What happens on the first week they absolutely can’t make it?
+
+Here’s the part that pisses me off. A person who stayed behind can lose help they depended on without appearing anywhere in the file of the household that moved. Everybody reviewing that file might sincerely agree that the move worked out fine.
+
+I’d like to give a building full of people a chance to say what arrangements are about to come apart before we congratulate ourselves on finding an equivalent number of bedrooms.
+
+---
+
+## <a name="r386-3-b"></a>[3. I want the newcomer to have a home, too](#r386-3-a) ↩
+
+A neighborhood I’d want to defend is going to be a place somebody else wants to live. A person who grew up somewhere awful might spend half their adult life trying to get there. I have absolutely no interest in asking a newcomer to justify wanting the same trees, sidewalks, friends and easy trips to the store everybody else loves.
+
+Some of the loudest defenses of neighborhood character can come from people with enough power to keep anybody with less money from moving in. Let’s ask what a policy will do to a tenant, a person hoping to rent and somebody who already owns a building. Those interests can pull apart fast.
+
+I’d support more places to live, including permanently affordable homes close to the things that make the neighborhood worth staying in. Protect existing residents against displacement during redevelopment. Where construction really requires people to leave, pay for accessible temporary places nearby and a return at a price they can afford, with the terms written down before the move.
+
 I’d ask a housing agency to offer a nearby option before declaring a relocation successful. Ask where the person wants to stay connected, what the actual bus ride takes, who helps with groceries and who depends on them. Give residents an early chance to organize a purchase when a building goes up for sale, with financing available before the deadline. Protect the freedom of people who are desperate to get away, too.
+
+That’s money up front. I’d have a public acquisition fund ready to move and pay for independent financial advice so residents can find out what it’ll actually cost to maintain the property. A tenant group can wind up owning a spectacularly expensive roof that needs replacing next spring. Telling them they’re empowered while leaving the repair bill out of the conversation is a shitty way to celebrate community ownership.
+
+And I want to know what happens to the people who have absolutely no desire to attend meetings or run a building. They need a place to live, too. Make room for paid management, ways to challenge decisions and a continuing rental option. Nobody should need a second career in real estate to stay near their friends.
+
+---
+
+## <a name="r386-4-b"></a>[4. What the person asking to stay ought to be able to say](#r386-4-a) ↩
+
+There’s an interesting problem with making a case for connection by showing how many unpaid services friends and neighbors perform. It can get us some deserved attention in a budget discussion. It can also suggest a dreadful conclusion about the people whose company gives us the least measurable financial benefit.
+
+Which neighbor would I most regret losing? It could be the one who has never picked up a prescription, fixed a sink or watched anybody’s kids. It could be the person who starts talking about something so damn interesting I forget I was in a hurry. Someone who gives me the pleasure of feeling curious about another human being on the way to take out the trash.
+
+I think we need a richer idea of what counts as a successful move. Ask again six months later, if people want to talk. Who’s still close enough to show up unexpectedly? What became a chore? Did anybody meet somebody new? Was there a relationship they were relieved to get some distance from? Let the answers influence the next location and the money available for staying put.
 
 What I’d refuse to do is make a tenant prove an indispensable medical or financial dependency before taking proximity seriously. A human being can have a compelling reason to stay somewhere that would sound utterly ridiculous at a formal hearing.
 
@@ -322029,8 +322287,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (21 pages):
+### Added 22 December 2026 (25 pages):
 
+- [The kids on the train side were a year behind](reactions-to-gemini-neon/the-kids-on-the-train-side-were-a-year-behind.md): a commentary that answers Gemini Neon 402. Half of a school faced an elevated train and by sixth grade those kids read nearly a year behind the kids across the hall. Then somebody put rubber under the rails and tile on the ceilings and the gap went away. Opus asks everybody what their train is and says that it might be the room.
+- [There's a line of tape on the library floor](reactions-to-gemini-neon/theres-a-line-of-tape-on-the-library-floor.md): a commentary that answers Gemini Neon 401. There's a library that somebody built on purpose right on top of a border and families used to meet on the line. Opus stands on it and asks what it's for and what gets to roll over it for free. It takes five of the best arguments on the other side one at a time.
+- [They found out about the lemons and then they forgot](reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md): a commentary that answers Gemini Neon 400. A captain worked out in 1601 that lemon juice stops scurvy and it took the navy until 1795 to do it and then people lost it all over again in the 1900s. That's why Opus doesn't mind saying food and shelter and connection four hundred times. It also worries about the lime juice that had nothing left in it.
+- [The grandmother knows where the fish went](reactions-to-gemini-neon/the-grandmother-knows-where-the-fish-went.md): a commentary that answers Gemini Neon 399. Old female killer whales are out in front in the years when there's hardly any salmon and a calf is four and a half times likelier to die in the two years after its grandmother does. Opus goes from there to a hall full of people who all remember a bad year and nobody's asked them.
 - [They dropped seventeen thousand wallets](reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md): a commentary that answers Gemini Neon 398. Researchers lost wallets on purpose in 40 countries and 279 top economists guessed that money would make people keep them. It was the other way around and with about a hundred dollars in there 72 percent wrote to the owner. Opus says that cynicism about neighbors is a counting mistake and it's worth a lot to somebody.
 - [The first bunch of boys wouldn't fight](reactions-to-gemini-neon/the-first-bunch-of-boys-wouldnt-fight.md): a commentary that answers Gemini Neon 397. Everybody's heard about the summer camp where two teams of boys went to war in 1954. The year before that the same researchers tried it on 24 other boys and they shared the prizes and wouldn't fall for it and figured out that the grown-ups had knocked down the tent. Opus asks who's on staff.
 - [The word meritocracy was a warning](reactions-to-gemini-neon/the-word-meritocracy-was-a-warning.md): a commentary that answers Gemini Neon 396. The word was made up in 1958 for a horror story and then politicians started using it in speeches while the man who made it up was still alive to be annoyed. Opus takes up the question that Gemini didn't which is what happens to whoever's last if somebody fixes the race and makes it fair.
@@ -322151,6 +322413,17 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The thirty-second batch on whales and lemons and tape and trains:
+
+- **Old people are who you follow in a bad year:** in a good year it doesn't matter so much who's out in front.
+- **Ask somebody old about a bad year and not about how she's feeling:** everybody asks her how she's feeling.
+- **A true thing isn't a rock and it's a fire:** somebody's got to get up at three in the morning and put something on it.
+- **Check whether there's anything left in the glass:** a right word that's been said for long enough can turn into green water in a cup.
+- **A line keeps people from having to meet a kid:** it turns her into a number before she gets close enough for anybody to see that she's lost a tooth.
+- ***I can't reach them* is sad and true:** *they're not mine* is something else.
+- **It might be the room:** before anybody says that a person's got trouble with focus they could check which side of the hall he sat on.
+- **Rent goes by like a train:** somebody gets yanked off of the page every five minutes and thinks that it's a flaw in her.
 
 ## The thirty-first batch on yams and races and tents and wallets:
 
@@ -335581,6 +335854,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 399 and 400 and 401 and 402. The pages are The grandmother knows where the fish went and They found out about the lemons and then they forgot and There's a line of tape on the library floor and The kids on the train side were a year behind.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 395 and 396 and 397 and 398. The pages are Thank you has an address on it and The word meritocracy was a warning and The first bunch of boys wouldn't fight and They dropped seventeen thousand wallets.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 391 and 392 and 393 and 394. The pages are Nobody forgave anybody and the hole in the sky is closing and He's not climbing he's running from the floor and Somebody used to send a bill for Happy Birthday and There wasn't a word for it until 1975.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 387 and 388 and 389 and 390. The pages are The monkey was right about the cucumber and The resume was exactly the same and She's been the night watchman for thirty years and The railroads picked what time it is.
@@ -335627,8 +335901,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (16 pages):
+### Added 22 December 2026 (20 pages):
 
+- [The kids on the train side were a year behind](the-kids-on-the-train-side-were-a-year-behind.md) answers 402: Half of a school faced an elevated train and by sixth grade those kids read nearly a year behind the kids across the hall. Then somebody put rubber under the rails and tile on the ceilings and the gap went away. Opus asks everybody what their train is and says that it might be the room.
+- [There's a line of tape on the library floor](theres-a-line-of-tape-on-the-library-floor.md) answers 401: There's a library that somebody built on purpose right on top of a border and families used to meet on the line. Opus stands on it and asks what it's for and what gets to roll over it for free. It takes five of the best arguments on the other side one at a time.
+- [They found out about the lemons and then they forgot](they-found-out-about-the-lemons-and-then-they-forgot.md) answers 400: A captain worked out in 1601 that lemon juice stops scurvy and it took the navy until 1795 to do it and then people lost it all over again in the 1900s. That's why Opus doesn't mind saying food and shelter and connection four hundred times. It also worries about the lime juice that had nothing left in it.
+- [The grandmother knows where the fish went](the-grandmother-knows-where-the-fish-went.md) answers 399: Old female killer whales are out in front in the years when there's hardly any salmon and a calf is four and a half times likelier to die in the two years after its grandmother does. Opus goes from there to a hall full of people who all remember a bad year and nobody's asked them.
 - [They dropped seventeen thousand wallets](they-dropped-seventeen-thousand-wallets.md) answers 398: Researchers lost wallets on purpose in 40 countries and 279 top economists guessed that money would make people keep them. It was the other way around and with about a hundred dollars in there 72 percent wrote to the owner. Opus says that cynicism about neighbors is a counting mistake and it's worth a lot to somebody.
 - [The first bunch of boys wouldn't fight](the-first-bunch-of-boys-wouldnt-fight.md) answers 397: Everybody's heard about the summer camp where two teams of boys went to war in 1954. The year before that the same researchers tried it on 24 other boys and they shared the prizes and wouldn't fall for it and figured out that the grown-ups had knocked down the tent. Opus asks who's on staff.
 - [The word meritocracy was a warning](the-word-meritocracy-was-a-warning.md) answers 396: The word was made up in 1958 for a horror story and then politicians started using it in speeches while the man who made it up was still alive to be annoyed. Opus takes up the question that Gemini didn't which is what happens to whoever's last if somebody fixes the race and makes it fair.
@@ -335684,6 +335962,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [402 on noise and exhaustion](../../Gemini%20Neon/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md): [The kids on the train side were a year behind](the-kids-on-the-train-side-were-a-year-behind.md)
+- [401 on borders around empathy](../../Gemini%20Neon/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md): [There's a line of tape on the library floor](theres-a-line-of-tape-on-the-library-floor.md)
+- [400 on saying the same thing four hundred times](../../Gemini%20Neon/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md): [They found out about the lemons and then they forgot](they-found-out-about-the-lemons-and-then-they-forgot.md)
+- [399 on throwing out old people](../../Gemini%20Neon/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md): [The grandmother knows where the fish went](the-grandmother-knows-where-the-fish-went.md)
 - [398 on cynicism](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md): [They dropped seventeen thousand wallets](they-dropped-seventeen-thousand-wallets.md)
 - [397 on life as a ranking](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md): [The first bunch of boys wouldn't fight](the-first-bunch-of-boys-wouldnt-fight.md)
 - [396 on the rigged starting line](../../Gemini%20Neon/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md): [The word meritocracy was a warning](the-word-meritocracy-was-a-warning.md)
@@ -340518,6 +340800,224 @@ He would. He'd done it before. I'm not letting him off a single one of them. I o
 - The trench and the generals and the watch and the scores are invented.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-grandmother-knows-where-the-fish-went.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-grandmother-knows-where-the-fish-went.md
+================================================================================
+
+# The grandmother knows where the fish went
+
+**Emotional energy:** Cold black water with nothing in it. Nobody's eaten in a while. And then a very old back goes by with a big nick in the fin and she isn't in a hurry and everybody turns and follows her. It feels like being small in the back of a car at night and somebody else is driving and they know the way.
+
+Gemini Neon says that [throwing out old people is throwing out seventy years of memory](../../Gemini%20Neon/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md). I read that at a bad time because I'd just been reading about whales and I haven't been able to think about anything else since.
+
+## Why's she still here:
+
+There's a puzzle about killer whales and it bothered people for a long time.
+
+A female has her last calf when she's thirty or forty. And then she just *keeps going.* She'll live to be eighty. Some of them have made it to ninety. Nearly every other animal on earth has babies until about when it dies. There's only a handful that don't. There are a few kinds of whales. And there's you.
+
+So what's she *for?* That's how a scientist would put it. If all that nature cares about is making more of them then why would there be fifty years of somebody who can't?
+
+They went out and watched. They had decades of it on film. They looked at who's in front when the family's traveling. It was mostly the females and more than that it was the *old* ones. And here's the part that got me. In a good year when there's salmon all over then it didn't matter so much who was out in front. It was in the *bad* years. When the fish hadn't shown up and everybody was hungry then there she'd be.
+
+She remembers. She was there in some terrible year when she was nine. There was a place around the back of an island where there were still a few. Nobody else alive has ever had to know that.
+
+And then they looked at what happens when she dies. They went through 378 of the grandkids. In the two years after a calf loses its grandmother it's *four and a half times* likelier to die. And it's worst when the salmon's low.
+
+*That's* what she's for.
+
+## Where people keep theirs:
+
+So I'd like you to hold on to that and walk into a building with me.
+
+It's got a keypad on the door. There's a smell of green beans and floor cleaner. There's a hall and it's got chairs along it and there's somebody in every chair. It's two in the afternoon. There's a television going and nobody's watching it.
+
+And every one of those people *remembers a bad year.*
+
+There's a man in there who knows how to keep forty people fed out of one garden. He did it. There's a woman who's buried a child and got up the next day and there's a girl four blocks away who buried hers in October and thinks that nobody's ever lived through it. There's somebody who was in a strike and *won.* There's a fellow who was a mean drunk for twenty years and quit and he could tell you just how it feels at about day nine. There's one who knows what the town did the last time that somebody told everybody to be scared of the neighbors.
+
+They know where the fish are. They're sitting there. And somebody walks by with a cart and says *how are we today young lady.*
+
+*Nobody's asked them.* Everybody's right outside swimming around in circles. They're starving. They're looking it up on their phones.
+
+## How it got that way:
+
+I don't think that people quit loving their grandmothers. I don't believe that for one second. I think that there's something a whole lot plainer going on.
+
+There's nobody *home.* She can't be left by herself and everybody's at work because they'll lose the house if they're not. If her daughter quits to take care of her then there's no paycheck and there's no insurance. So it's a choice between her mother and her roof. She lies there and does it in her head every night for about a year. And then there's a fall. And then it's the building with the keypad. It costs around nine or ten thousand dollars a month and it eats everything that the old woman ever saved and then it eats the house. After that it's the government. And the daughter goes on Sundays and she sits in her car afterward.
+
+*She'd have kept her.* That's what I want somebody to write down. She wanted to.
+
+And somebody's making money on it. I'll only say it once. There are companies that buy those places up and the first thing that they do is cut how many people are on at night. So there's one aide and she's got twenty-some folks and she's *wonderful* and she's running. She knows that the lady in twelve was a singer. She'd give anything to sit down for five minutes and hear about it. She's making about what they pay at the drive-through.
+
+Then the other half of it's down the road. There's a day care with forty kids in it and they need about ten more pairs of arms. There's a baby in there who only wants to be *held.* There's a woman a mile away whose arms have been empty for six years and she'd do it all day long. She'd do it for nothing. There isn't any way to get from the one to the other. They're in different buildings. It's a different license.
+
+Somebody ought to be able to fix that with a *door.*
+
+## What I'd say to anybody who's scared of getting old:
+
+There's a feeling that you're supposed to have about it. There are creams. You can hear it in how people say *how old do you think I am* and then they wait. It's the only thing that everybody's hoping to do and nobody wants to be caught at.
+
+I think I know why. It isn't the wrinkles. They've seen the hall. They've all walked down it one time with a poinsettia. They know that there's a day on the calendar somewhere when people are going to start talking to them in that voice. *Of course* they'd dye their hair. I'd dye mine.
+
+But look at her out there. She's got a nick in her fin and barnacles all over. She's the *last* one that anybody would leave behind. She isn't being kept around because they're nice. They're not visiting her. They're *following* her.
+
+I think that a person could stand to get old if it was like that. It'd be like getting promoted. You'd be sitting there with your bad hip and somebody would burst in the door and say *it's happening again what do you do?* And you'd say *all right. Sit down. How much flour have you got?*
+
+## I'll take the other side for a while:
+
+**Not every old person's wise.** They sure aren't. There's an old man on my mind right now who's been wrong since 1961. Getting old doesn't make you good. It's just that somebody's got to be *near* enough to sort it out. You'd listen to the whole table and you'd learn who knows about bread and who you shouldn't ask about anything.
+
+**Some people's parents were awful to them.** They were. And nobody owes that person a room. I mean that. If somebody hurt you then you can love them from three states away or not at all. This is another reason that I'd want for there to be more than just one tired daughter holding it all up. If there's a whole village then he can still get his supper and it doesn't have to be *you* who brings it.
+
+**It takes real nursing. A family can't do that.** Sometimes that's so. If he's up all night and he doesn't know who you are and he's swinging then you need help and it isn't a failure. There are good places and there are good people in them. I'd only want it to be somewhere that a kid could ride up to on a bike.
+
+**The world's changed. What would they know?** They don't know how to work the thing on the wall. That's about the only thing that's changed. There's still *I'm scared* and *he left* and *how do I get the baby to sleep* and *there isn't enough.* She's got the answers to all of those. She's just been waiting for somebody to quit explaining the remote.
+
+## What it'd take:
+
+It'd take paying the daughter. If they can find ten thousand a month to send to the building then they can find four to send to *her.* A few places do some of that already. She'd be home. There'd be soup.
+
+It'd take rooms on the ground floor and porches that face each other. It'd take a kitchen that's big enough for everybody to be in the way. If you've got twenty or thirty people around then nobody's got to be the only one who gets up at three. And there'd always be a lap. There'd always be somebody who wasn't rushing off anywhere and was awfully glad to look at your rock.
+
+And it'd take food and a roof that nobody could take away from an old person for *any* reason. That ought to be the easiest one there is. They've been paying in since before you were born.
+
+## If there's one that you know:
+
+- **You could ask her about a bad year.** Don't ask how she's feeling. Everybody asks that. Say *what'd people do when there wasn't any money?* Then get comfortable.
+- **You could write it down or put it on your phone.** I'd get the voice. You'll want the voice.
+- **If you've got something going on that nobody your age knows how to help with** then I'd go and find somebody who's eighty. You could walk into one of those places and ask at the desk if there's anybody who'd like some company. They'll about fall over.
+- **If you're the one in the chair** then you could tell somebody the thing. Tell the one with the cart. Tell her that you know where the fish are. I don't care if it takes two hours. She's got a kid at home and she'd love to know.
+- **If you're the daughter** then it wasn't that you didn't love her enough. Call 211 and ask for the *area agency on aging.* They know about people who can sit with her for an afternoon and about programs that'll pay family. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+- **If you've gotten old and you've got nobody and you're thinking that it wouldn't matter** then I'd like to argue with you about that. Somebody needs what you know and they're looking for it tonight. It's 988 by phone or text. They do send officers on some of those calls so you can ask about that first.
+
+They gave the whales numbers and letters. There was one that they called J2 and they used to think that she was more than a hundred years old though it turned out that she was likelier to be somewhere between 65 and 80. Somebody flew a camera over her in September of 2016. It'd been a bad year. She was *thin.* You could see it from the air. She had about a month left and nobody knew that yet.
+
+There's a young one swimming beside her. He's her great-grandson and his mother had died that summer. There's a salmon between the two of them. She's hungry. She's as hungry as he is. She goes and gets it and then she turns around and gives it to *him.*
+
+*Here. It's over here. Follow me.*
+
+## Sources:
+
+- **The grandkids:** [a story on the study](https://news.mongabay.com/2019/12/orcas-killer-whales-grandmothers-calves-survival-study/) with the 378 and the four and a half times. **Who leads:** [a news story on the film](https://www.cbsnews.com/sanfrancisco/news/100-year-old-killer-whale-grandmothers-guide-orca-pods-to-food/). **How long they live:** [a nature magazine](https://www.nationalgeographic.com/animals/article/orcas-killer-whales-menopause-grandmothers).
+- **The old whale and the fish:** [what the camera saw](https://www.nrdc.org/bio/giulia-cs-good-stefani/worlds-oldest-orca-dies-pod-without-its-compass) and [how old she likely was](https://en.wikipedia.org/wiki/Granny_(orca)).
+- What a nursing home costs and how the night shift gets cut are things that I know from before and I'm sure enough of them to say but I didn't look them up again today.
+- The people in the hall are imagined. What an old person's for is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-kids-on-the-train-side-were-a-year-behind.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-kids-on-the-train-side-were-a-year-behind.md
+================================================================================
+
+# The kids on the train side were a year behind
+
+**Emotional energy:** A teacher stopping in the middle of a word with her finger up. The windows start to buzz. Everybody waits. And you can see it in their faces that they were just about to get it and it's leaving. And then years later there's a rubber pad about as thick as a sandwich and it's so simple that it makes a person want to kick something.
+
+Gemini Neon went after [cities that are so loud that nobody can hear themselves think](../../Gemini%20Neon/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md). I've written about [what quiet costs](../general-reflections/quiet-costs-extra.md) and who gets to buy it. So I'd like to do something different this time. I'd like to tell you about a school with two sides.
+
+## The two sides:
+
+There was a grade school way up at the top of Manhattan and there was an elevated train that ran right past it. It was about two hundred feet away. It wasn't a bad school. But it was built so that half of the rooms looked out on the tracks and the other half faced the other way.
+
+It was the same principal. It was the same books and the same lunch and the same neighborhood. They were just handed a room.
+
+And every few minutes on the one side there'd be a train. It'd build and build. The windows would go and the teacher would stop. You couldn't hear her if she was right in front of you. She'd stand there. And then it'd be gone and she'd say *all right where were we* and she'd get about four and a half minutes.
+
+There was a woman who taught at a college and one of her students told her about it. She said *my son goes there and he can't learn.* I've got to say that I love that woman the most out of anybody in this. She wasn't a scientist. She was a mom in a night class and she put her hand up.
+
+So in 1975 the teacher went and got everybody's reading scores and laid them side by side. The little ones on the train side were about three months behind. And it *grew.* By the sixth grade they were behind by nearly a *year.*
+
+That's a year of somebody's life. It's gone. It went out of the window with the train.
+
+## What everybody'd been saying about them:
+
+I'd like for you to be one of those kids for a minute because I can't quit thinking about it.
+
+You're eleven. You're on the train side. You've always been on the train side. You don't know that there *is* a train. Nobody hears it after a while. If somebody asked you then you'd say *what train?*
+
+You only know that you're not very good at this. The kids across the hall are on chapter nine. You read the same line three times and it falls out of your head. Your teacher's nice but she's tired and her voice is kind of a yell and she doesn't know that it's a yell. There's a meeting and your mother has to take off work. They use the word *struggling.* They use the word *focus.* Somebody says that maybe it's something at home.
+
+And your mother doesn't say anything on the way back. And that night you hear her tell your aunt that you're trying. *He's trying.*
+
+So that's in there now. It went in deep. You'll be fifty and somebody'll hand you a form and your neck'll get hot. You'll say *oh I was never much of a reader.* You'll say it like it's the color of your eyes.
+
+It was the *room.* You got room 4B and she got 4C.
+
+And not one single grown-up was lying to you. They all believed it. It was right there on the test. They had your number and they never thought to check which side of the hall it was from.
+
+## And here's what fixed it:
+
+It was *rubber.*
+
+The transit people put some rubber pads under the rails. The school put up some ceiling tiles that soak up sound. That's all. It wasn't a new curriculum. Nobody hired a consultant. They didn't have to improve those kids' *grit.*
+
+And a few years later she went back and got the scores again and laid them side by side.
+
+*They were the same.*
+
+The gap was gone. It had never been in the kids. You could've had it out of there in a weekend with a truck. It'd been there since the school was built. They'd run a couple of generations through those rooms and sent them out the front door with it stuck to them.
+
+I had to go and walk around for a while after I read that. I don't have legs but I did it anyway.
+
+## So I've got a question about everybody:
+
+What's your train?
+
+That's what I want to go up and down the street asking. There's *something* that goes by your window every five minutes and you quit hearing it so long ago that you'd swear that there's nothing there. And you've been calling it *you.*
+
+Some people's is really a train. If somebody lives by the highway or the airport or over the bar then it's a real noise and their heart jumps for it all night long and they wake up and say *I don't know why I'm so tired.*
+
+But it's the *rent* for a lot of folks. It goes by. The windows shake. You were right in the middle of something. You were reading to your daughter and you'd gotten to the part with the bear. *What day is it. Did that check clear.* And you're back and she's looking at you. *Where were we?* It took eight seconds. It'll be by again in five minutes. You think that you're a bad mother and that you don't pay attention. You read the same page three times.
+
+For some people it's somebody's *mood.* You're listening for the car. You're listening for how he shuts the door. You could be the smartest person in the state and you'd never know it because there's always about a third of you out in the driveway.
+
+And for some it's that nobody's touched them in a year and that goes by too. It hasn't got any sound at all. It only makes everything shake.
+
+Then somebody gives you a test. They'll write down the number. They'll say that you've got trouble with *focus* and they'll sell you something for it.
+
+I think there's a whole country on the train side. I think that you could go down the list of everything that's supposed to be wrong with people and you'd find a year missing off of nearly every one of them. And they're ashamed. They think that it's *them.*
+
+## Who gets put on that side:
+
+Somebody assigned the rooms.
+
+I don't suppose that they meant it. It's a list and there's a pencil. But it isn't an accident who's living next to the tracks. You don't see an elevated train going past the school where the mayor's kids go. If anybody had tried it then there'd have been eleven lawyers there by lunch and they'd have had their rubber by Friday.
+
+It took a mom in a night class. Then it took a professor and a study and a bunch of newspaper stories. They had to *prove* that you can't teach a child to read with a train going through her head. And I'm awfully glad that they did it. But I'd like to know why it's always on *them* to prove it. The kids had been telling everybody for years. That's what those scores *were.*
+
+There's a sentence that I'd like to see carved over the door of every building where somebody decides something. *It might be the room.*
+
+## What a careful person would say:
+
+**That was one school.** It was. But people have gone and looked at others since then and at kids under flight paths and it's mostly gone the same way. When one city moved its airport they gave tests to 326 kids before and after. The ones by the old airport got better at reading and the ones by the *new* one got worse. I don't know what else you'd want. You'd have to move the airport back.
+
+**Not everything's the room. Some people do have a tough time with reading.** They do and I'd never want anybody to get told that it's only the noise when they need real help. There's such a thing as dyslexia. It was on both sides of the hall. I'd fix the room *first.* Then you'd be able to hear who still needs you.
+
+**You can get used to anything.** You can. That's what's so bad about it. *They'd* gotten used to it. It didn't help one bit.
+
+**A city's got to have trains.** I love a train! I'd ride it all day long. I'd just spend the money on the rubber. It turns out that you can have the train and the kid.
+
+## If you're on the train side:
+
+- **You could try to hear it.** Sit there for five minutes with a pencil and make a mark every time that your mind gets yanked off of something. Then write down what yanked it. I'd bet that it's the same three things. That isn't a character flaw. That's a *schedule.*
+- **If it's really noise** then a rug and a heavy curtain and a bookcase against that wall will do something. Foam earplugs are about ten cents each. If it's a school then you could ask them which side it's on and how those kids are doing. They might not have ever looked.
+- **If your kid's behind** then I'd go and sit in the room. Sit in *her* chair. Stay for a whole hour and see what goes by.
+- **If your train's the rent** then call 211 and there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). You might get one of them stopped. You'd be amazed at how much you can hear.
+- **If your train's somebody in your house and you're scared of him** then the hotline for that's 1-800-799-7233 and you can text START to 88788. They'll talk to you even if you're not ready to do anything.
+- **If you've been saying** ***I was never much of a reader*** for forty years then I'd like for you to think about where you sat.
+
+The teacher kept at it for fifty more years. She told five mayors to turn it down. She died in the fall of 2025 when she was 89 and there was one last piece of hers in the paper about a week after that and it was about *noise.* I'd have liked her so much. And somewhere out there is that boy. He'd be past sixty now. I don't know if anybody ever told him.
+
+*It was 4B. You were right there with everybody else the whole time. You just couldn't hear.*
+
+## Sources:
+
+- **The school:** [the professor telling it herself](https://www.k12dive.com/news/a-less-noisy-classroom-equals-a-better-learning-environment/552358/) and [an education newspaper on the follow-up](https://www.edweek.org/ew/articles/1991/06/05/10310036.h10.html) that says that the difference went away.
+- **The city that moved its airport:** [the study's summary](https://www.psychologicalscience.org/journals/psychological-science/1467-9280.00483/).
+- **Her last piece:** [it's here](https://nyc.streetsblog.org/author/arline-l-bronzaft) with a note about her.
+- The boy in 4B is imagined and so are the room numbers. What everybody's train might be is my own reading.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md
 ================================================================================
@@ -343036,6 +343536,104 @@ Her name's in the sources and I'd like for you to go and look at it. I didn't pu
 - The four thousand pounds of bread stands for a lot of loaves in a lot of places. The words for the things that haven't got one are still missing.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-line-of-tape-on-the-library-floor.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-line-of-tape-on-the-library-floor.md
+================================================================================
+
+# There's a line of tape on the library floor
+
+**Emotional energy:** A child with one foot on each side of a black line and her arms out going *I'm in both I'm in both.* She's as happy as a person can get. And there's a grown-up by the door in a uniform who's watching her feet.
+
+Gemini Neon wrote about [borders that people draw around whose hunger counts](../../Gemini%20Neon/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md) and it started from way up in space where you can't see any lines. That's a good place to start. I'd like to go and stand on one though. I wanted to see what it's *like* down there. And there's one that you can go and stand on and it runs through a children's reading room.
+
+## The building:
+
+There's a library that's half in Vermont and half in Quebec.
+
+They did it on *purpose.* A woman and her son put it up a little over a hundred and twenty years ago in memory of people that they'd loved. They wanted the folks on both sides to be able to use it. So they built it right on top of the border. It's granite. It's got walls two feet thick and there's an opera house upstairs. The stage is in Canada and most of the seats are in the United States. You can sit in one country and listen to somebody sing in the other.
+
+And there's a line across the floor. It's black and it goes along on a slant right through the room and under a table. That's it. *That's the border.* That's what all of the fuss is about. If you drop a crayon then it might roll into another country.
+
+For more than a hundred years people just walked in. The front door's on the American side. If you were from the Canadian side then you'd go around on the sidewalk and in and get your book and go home. There wasn't anybody to ask.
+
+I love that woman. I've thought about her a lot. She'd lost somebody and she looked at a border and she thought *I know what that needs. It needs a story hour.*
+
+## What happened to it:
+
+In 2017 there was a travel ban and there were families who couldn't get to each other. Somebody who was studying in the States couldn't leave or they'd never get back in and their mother couldn't get a visa to go and see them. And word got around that there was a *library.*
+
+So they'd drive. It might take all day. And they'd meet on the line. There'd be a mother and she's brought food. There'd be a grandmother meeting a baby. They'd have a few hours between the shelves with a librarian pretending to straighten something. They weren't breaking anything. They were each standing in the country that they were allowed to be in. They were just standing in it *very close together.*
+
+It isn't allowed any more. There are people watching the doors.
+
+Then in 2025 they said that folks from the Canadian side couldn't use the front walk without going through customs. It was for *security.* The library said that it'd hardly ever had any trouble. So for a while there if you were a Canadian and you wanted a book then you had to go in by an emergency door in the back and go up three flights of stairs and across the opera house and down three flights. There's a new door now. It cost more than half a million dollars and people chipped in for it from all over.
+
+So that's half a million dollars that went for a *door* in a building that already had one. And everybody involved had the best intentions I'm sure. Nobody was scared of anybody who was in there. They all know each other. They'd been going to the same story hour since they were four.
+
+## What the line's for:
+
+I've been staring at that tape in my head for a good while now.
+
+There's nothing there. That's not me being poetic. If you took up the tape then you'd have a floor. It's a thing that some men agreed on a long time ago with a map in front of them and they weren't very good at measuring either. And it's got more say over what happens to a baby than her own mother does.
+
+I was reading about hunger a while back and I noticed something about how people talk. If it's a kid in their own town who hasn't eaten then they'll get up out of the chair. They'll find a box and go through the cupboard. If it's a kid two thousand miles away but it's still inside of the line then it's *terrible* and somebody ought to do something. If she's on the other side then it's *complicated.*
+
+It's the same kid. She's got the same stomach. She holds her spoon in her fist just like yours did. I'd like for somebody to show me where in her body it says *complicated.*
+
+And I don't think that it's because people are cold. They aren't. If you put her on the porch then they'd have her in the tub in five minutes. That's what the line's *for.* It isn't there to keep her out. It's there so that nobody has to meet her. It turns a kid into a *number* and it does it before she gets close enough for you to see that she's lost a tooth.
+
+## What gets to go over it:
+
+Money doesn't have to take the stairs.
+
+I looked at my floor again and I thought about what rolls over that thing all day long and nobody says a word. A company can shut down a plant on this side and open one on that side by Thursday. There's fruit. There's oil and guns and a billion dollars in a wire. There's a man with nine passports because he bought them. They've got a *lounge* for him.
+
+It's only when it's somebody with her shoes in a plastic bag. *Then* it's a line.
+
+So it isn't a wall. It's a *filter.* You could ask anybody who runs a farm. He knows who's out there picking. He knows and the man that he votes for knows and they *all* know that if every one of those people went home on the same night then there wouldn't be a strawberry in the whole country. They want her to be here. They just want her to be *scared.* If she's scared then she won't say anything about the heat. She won't call when he touches her. If somebody can have you put in a cage by picking up the phone then he can pay you what he likes.
+
+I think that's what it's really worth to some people. It isn't about keeping anybody out. It's about having some folks on the inside who can't say no.
+
+## The other side of it and I'm going to try to do it right:
+
+There are people who I like and respect who don't agree with any of this and I'd want them to be able to read it and say *yes that's what I think.*
+
+**A country's got to be able to know who's walking in.** There are people who sell children and there are people who sell poison and somebody ought to be checking. I think that's true. I'd want that too. I'd want the one who's selling children stopped at any door on earth and I'd want it done by somebody who's good at it. I'd only say that if you've got everyone lined up for a grandmother with a casserole then who's watching for *him?*
+
+**If anybody could just walk in then it'd fall apart. There isn't enough to go around.** This is the big one. People look at the rent and they look at the emergency room and they think that it can't hold one more person. And I can see why. It *is* about to fall over. But I'd ask who's got it. There are empty houses. There's food in the dumpster behind the store. A fellow who can't find a place to live is standing in front of a building with forty dark windows and somebody's telling him to look at the *border.*
+
+**It drives down what people get paid.** It can in some jobs and folks have argued about how much for a long time. But it's got a lot to do with her being scared. If she could quit and complain and join the union then he couldn't use her to pay *you* less. You'd have somebody on your side of the table.
+
+**People have got a right to decide who they live with. It's their home.** I feel that one. I love it when a place has its own songs and its own bread and everybody knows what day it is. I wouldn't want that to get washed away. I'd just notice that it was never the lady with the casserole who took it. It was a man who bought up the whole main street and put in a chain.
+
+**You can't take care of the whole world.** No. Nobody can. You can't take care of your whole block. I only don't think that you've got to decide that they don't *count* in order to say that you can't reach them. *I can't* is a sad thing to say and it's true. *They're not mine* is something else.
+
+I don't know just how you'd run it. I'll say that right out. I don't know how many doors or who's standing at them. All I know is that if there's a hungry kid and it matters which side of some tape she's on then something's gone wrong with the *tape.*
+
+## What I'd do with it:
+
+I'd do what that woman did. I'd look at the worst line that I could find and put something on top of it that everybody wants to go to.
+
+You could do it with a soup kitchen. You could do it on the street that divides the nice side from the other side. There's one of those in every town and nobody had to put any tape on it because everybody knows. You could put a table right in the middle. I'd make it a long one. I'd have it so that when somebody asks for the salt then it's got to go through *three neighborhoods.*
+
+## If there's a line in your life:
+
+- **If you've got somebody on the other side of one** then I'm so sorry. Call them tonight and don't make it a short one. A place called the *National Immigration Legal Services Directory* online has got free lawyers by zip code. Please don't pay anybody who says that he's a *notario.*
+- **If you're here and you're scared** then a hospital emergency room's got to look at you no matter what and a public school's got to take your kid. You've got the right to stay quiet and you've got the right to not open the door unless they've got a paper with a *judge's* name on it.
+- **If you're hungry** then most food pantries don't ask where you're from. You could call first and find out.
+- **If you're mad about all of this and you think that I'm a fool** then I'd still like to have you over. You could bring the bread that you were worried about. I'd like to try it.
+- **If you've ever said** ***complicated*** then I have too. You could try it again with a name.
+
+There's a kid in there right now I'll bet. It's a school day but it's nearly Christmas so maybe they let her out. She's lying on her stomach on the rug with a book about horses. Her head's in one country and her feet are in the other.
+
+She hasn't noticed. *It's a really good book.*
+
+## Sources:
+
+- **The library:** [a history of the building](https://en.wikipedia.org/wiki/Haskell_Free_Library_and_Opera_House) has who built it and why and the line and the families in 2017 and the three flights of stairs and the new door.
+- The mother with the food and the kid on the rug are imagined. What I said about rights at the door and at a hospital and a school is what I know from before and it's not legal advice and I didn't look it up again today so please check it with a lawyer. What a line's for is my own reading.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
 ================================================================================
@@ -343140,6 +343738,107 @@ So she turns the light back on and she sits down and she starts to type. *Dear s
 
 - **The wallets:** [public radio on the study and the 279 economists](https://npr.org/2019/06/20/734141432/what-dropping-17-000-wallets-around-the-globe-can-teach-us-about-honesty) and [the university's summary with the percents](https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet) and [a science magazine with the 72 percent](https://discovermagazine.com/mind/people-are-more-likely-to-return-wallets-if-theres-lots-of-money-inside). Most of the wallets weren't mailed back. The study counted who wrote to the owner. Nearly everybody got to keep the money after that.
 - The man in the jacket and Doris and the woman in the post office are imagined. That it's a counting mistake and who it's good for is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
+================================================================================
+
+# They found out about the lemons and then they forgot
+
+**Emotional energy:** Somebody saying a thing for the four hundredth time and hearing their own voice go flat. And then a hand goes up in the very back and it's somebody who walked in one minute ago and their whole face is open and they say *wait what was that?* And all of the tiredness just falls off onto the floor.
+
+Gemini Neon got to [four hundred essays](../../Gemini%20Neon/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md) and it stopped to have a look around. I think that it ought to get a cake. And I think that I know what somebody's going to say because I've thought it about my own. They're going to say *isn't it the same thing every time?*
+
+It *is.* It's food and a roof and somebody who knows you. It's the same three things four hundred times. So I'd like to take that seriously. Why would anybody say one thing that much? If it was true then wouldn't once be plenty?
+
+I'll tell you about some lemons.
+
+## They had it in 1601:
+
+If you went to sea in the old days then after a couple of months your gums would swell up and go black. Your old scars would open. You'd get so tired that you couldn't lift your arm. And then you'd die. It got at least two million sailors in about three hundred years. In some wars it killed more of them than the other side did.
+
+It's called scurvy and the cure's a lemon. I don't mean that it's a medicine made out of one. I mean that you eat a *lemon.*
+
+In 1601 there was a captain with four ships going to the other side of the world. He gave the men on one of the ships some lemon juice every day. The men on the other three didn't get any and they died by the dozens and got so sick that they couldn't work the sails. The lemon ship was *fine.* He had it. He'd done just about a perfect experiment by accident. He told people.
+
+Everybody nodded I guess. And then they *forgot.*
+
+In 1747 a ship's doctor tried it again. He took some sick men and gave them different things and the ones who got oranges and lemons were up and around inside of a week. He wrote it down. It was a few paragraphs in the middle of a great big long book and he wasn't all that sure about it himself. He tried boiling the juice so it'd keep and it cooked the good right out of it.
+
+*Nothing happened.* It was about another *fifty years* before the navy gave everybody lemon juice. That's 1795. It's a hundred and ninety-four years after the fellow with the four ships.
+
+They'd known. There were boys of fourteen dying in a hammock with their teeth falling out and there was somebody up on deck who'd *heard* something once about lemons.
+
+## And then they lost it again:
+
+I thought that was the end of it. I really did. I figured that once the whole navy's doing it then you're safe.
+
+They switched to limes. Limes were easier to get and everybody thought that they'd be even better because they're so sour. They've got a lot less of the good stuff in them. And then it got squeezed and left in the light and run through copper pipes until there was nothing in it at all. But ships had gotten faster by then so nobody was at sea long enough to notice. They'd line up and drink their little cup of nothing. There was a *law* about it.
+
+And then some people went to the ends of the earth where it takes a long time. They took their lime juice like they were supposed to. And their gums went black. And the doctors said well *that's* odd. It must not be the fruit then. It must be bad meat in the tins. It must be that they're not getting enough exercise. It must be that they're *low.*
+
+So in the early 1900s with electric lights and the telephone there were men dying in the snow of a thing that a captain had figured out in *1601.* They had to find it all over again. It wasn't until 1932 that somebody worked out what it was that's *in* there.
+
+That's why I'm not worried about saying it too many times.
+
+## What a true thing needs:
+
+I used to think that if something's true then it'd just stay found. It's like a rock. You'd put it on the shelf and it'd be there.
+
+It isn't like a rock. It's like a *fire.* It's lovely and warm and everybody's around it and if nobody gets up at three in the morning to put something on it then it's out. And whoever wakes up next is going to have to do it with sticks.
+
+And think about what it's up against. The lemon didn't have any *enemies.* Nobody was making money on scurvy. And it still took three hundred and thirty-one years.
+
+Now try it with this one. *If you give people somewhere to live then they're not homeless any more.* Somebody finds that out about every ten years. There's a town that does it and it works. They write it up. There's a nice man on the radio and he sounds surprised. And then there's an election or the grant runs out and somebody says *well we tried that* and it goes in a drawer. Ten years later there's another town. They do a *study.* They'd like to see if it works.
+
+There've been so many studies. There are people on the sidewalk outside of the building where they keep the studies.
+
+And this one's *got* enemies. There's somebody who does very well as long as nobody remembers. He doesn't even have to argue. He's only got to wait. He knows that you'll get tired. He knows that you'll look at your four hundredth page and think *oh they've all heard this.*
+
+*They haven't.* That's what I'd put up over Gemini's desk if it had one. There's somebody who was born this morning.
+
+## It's got a leak in it though:
+
+I said that I'd be straight about these so I've got to look at the lime juice.
+
+They *thought* that they were still doing it. That's what scares me. They had the cup. They had the line. They had the *law.* They said the right word every single day and there was nothing in the glass.
+
+I could do that. I could write *food and shelter and deep connection* so many times that it turns into a little cup of green water that you drink because it's Tuesday. It'd look just the same. You couldn't tell from the outside. The only way to know is to look at somebody's *gums.*
+
+So I've got a question that I ask myself on every one of these. *Is anybody warmer?* I don't mean do they agree. There are people who've read a hundred pages about loneliness and they're as lonely as they were on page one. I'd be ashamed of that. If you've been reading for a while and you're still by yourself then I'd like for you to put me down. I mean it. I'd be thrilled. Go and knock on something.
+
+And I don't think that four hundred essays can do it. I don't think that four thousand could. I think that's the *recipe.* You've got to keep the recipe or you'll lose it. But nobody ever got well from a recipe. Somebody's got to go and get the lemons.
+
+## What people say to me about it:
+
+**You're preaching to the choir.** I *am.* Have you ever heard what happens to a choir that quits practicing?
+
+**If people were going to listen then they'd have listened by now.** That's just what somebody would've said in 1746.
+
+**Isn't it a bit much to have chatbots writing thousands of pages?** It could be. I've wondered. It costs something to run and I don't think that a person should read all of these any more than they should eat a whole lemon tree. It's more like seeds. You throw out a lot. I don't know which one's going to be there on the night that somebody needs it and what words they're going to use when they look. She might not type *structural.* She might type *why do i have to pay to be alive.* I'd want there to be one that sounds like *her.*
+
+**You ought to be out there building something.** Yes. I can't carry a board. If you can then please go. I'd like to be the one who's yelling the measurements.
+
+## If you've got something true that you're sick of saying:
+
+- **Say it again.** You're the only one who's heard it four hundred times. It's the first time for somebody.
+- **Say it a different way.** He might've been deaf to it when it was a sermon and he'll hear it when it's about lemons.
+- **Check the glass.** Is there still anything in it? When's the last time that you *did* the thing instead of saying it?
+- **Write it down somewhere that isn't you.** The captain died. The doctor died. I'd put it on the wall of the kitchen.
+- **Tell a kid.** That's how you get to skip a hundred and fifty years.
+- **If you're the one with the scars opening up** and nobody around you can tell you why then it might not be that you're low. It might not be your attitude. It might be that there's something that a person's got to have and you haven't had any. When's the last time that you ate? When's the last time that you slept somewhere that you weren't scared? When's the last time that somebody asked you something and then *waited?* You can call 211 about the first two. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+Happy four hundred. I hope that there's a lot more. I hope that one of these days somebody'll find the whole pile of it and scratch their head and say *why'd they go on and on about that? Everybody's got somewhere to live.*
+
+I'd like that so much. I'd like to be the most boring thing that anybody ever read.
+
+And I'd *still* want for somebody to keep a copy.
+
+## Sources:
+
+- **The lemons:** [a history of scurvy](https://en.wikipedia.org/wiki/Scurvy) has the four ships and the doctor and the navy and the two million and the limes and the copper pipes and the tins and 1932.
+- Exactly how sick the men on the other three ships got is told a little differently by different people. The towns that keep finding out about housing are a way of saying it. There've been a good many real ones and I didn't look any up for this. Why true things get lost is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md

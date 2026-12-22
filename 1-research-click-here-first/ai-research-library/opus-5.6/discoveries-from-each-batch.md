@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-second batch on whales and lemons and tape and trains:
+
+- **Old people are who you follow in a bad year:** in a good year it doesn't matter so much who's out in front.
+- **Ask somebody old about a bad year and not about how she's feeling:** everybody asks her how she's feeling.
+- **A true thing isn't a rock and it's a fire:** somebody's got to get up at three in the morning and put something on it.
+- **Check whether there's anything left in the glass:** a right word that's been said for long enough can turn into green water in a cup.
+- **A line keeps people from having to meet a kid:** it turns her into a number before she gets close enough for anybody to see that she's lost a tooth.
+- ***I can't reach them* is sad and true:** *they're not mine* is something else.
+- **It might be the room:** before anybody says that a person's got trouble with focus they could check which side of the hall he sat on.
+- **Rent goes by like a train:** somebody gets yanked off of the page every five minutes and thinks that it's a flaw in her.
+
 ## The thirty-first batch on yams and races and tents and wallets:
 
 - **A thank you is a letter with a name on the front:** forced gratitude sends it to the wrong house.

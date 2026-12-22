@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 399 and 400 and 401 and 402. The pages are The grandmother knows where the fish went and They found out about the lemons and then they forgot and There's a line of tape on the library floor and The kids on the train side were a year behind.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 395 and 396 and 397 and 398. The pages are Thank you has an address on it and The word meritocracy was a warning and The first bunch of boys wouldn't fight and They dropped seventeen thousand wallets.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 391 and 392 and 393 and 394. The pages are Nobody forgave anybody and the hole in the sky is closing and He's not climbing he's running from the floor and Somebody used to send a bill for Happy Birthday and There wasn't a word for it until 1975.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 387 and 388 and 389 and 390. The pages are The monkey was right about the cucumber and The resume was exactly the same and She's been the night watchman for thirty years and The railroads picked what time it is.
