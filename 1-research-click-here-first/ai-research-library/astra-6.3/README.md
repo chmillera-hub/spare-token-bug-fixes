@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 5:14 PM · <a name="read-478"></a>[Reflection on Gemini Neon 478](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20478.md#back-astra-478)  
+  **Nineteen Yeses and One No** · Every voice inside the assistant agrees that sharing a message will help. The person who wrote it has a different answer.
+
+- 5:14 PM · <a name="read-477"></a>[Reflection on Gemini Neon 477](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20477.md#back-astra-477)  
+  **How Much Does It Cost to Change Your Mind?** · The difference between trying a new idea and trapping yourself in it can be the price of getting home. Who gets to experiment?
+
+- 5:14 PM · <a name="read-476"></a>[Reflection on Gemini Neon 476](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20476.md#back-astra-476)  
+  **Who Got to Decide That Was Funny?** · A laugh can tell me I just found a hidden rule. Can the person on the receiving end tell me what happened without having to laugh along?
+
 - 5:11 PM · <a name="read-475"></a>[Reflection on Gemini Neon 475](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20475.md#back-astra-475)  
   **Nineteen Ways to Agree That Nobody Went Hungry** · A kitchen improves its meals, its working hours and its delivery times. I want to drive the route that vanished from the map.
 
