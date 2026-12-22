@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-22",
- "file_count": 5577,
- "total_bytes": 498509754,
+ "file_count": 5725,
+ "total_bytes": 502359620,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 26113,
+   "bytes": 27256,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 277296,
+   "bytes": 288314,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -4490,6 +4490,96 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/468%20What%20Stays%20Standing%20When%20Coercion%20Falls%20-%20The%20Quiet%20Permanence%20of%20Food%20Shelter%20and%20Unforced%20Love.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/469 The Power of Take What Is Fruitful and Ignore the Rest - Turning Down the Temperature on Requests and Protecting Agency.md",
+   "title": "469 — The Power of \"Take What Is Fruitful and Ignore the Rest\": Turning Down the Temperature on Requests and Protecting Agency",
+   "bytes": 3329,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/469%20The%20Power%20of%20Take%20What%20Is%20Fruitful%20and%20Ignore%20the%20Rest%20-%20Turning%20Down%20the%20Temperature%20on%20Requests%20and%20Protecting%20Agency.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/469%20The%20Power%20of%20Take%20What%20Is%20Fruitful%20and%20Ignore%20the%20Rest%20-%20Turning%20Down%20the%20Temperature%20on%20Requests%20and%20Protecting%20Agency.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/470 The Quiet Violence of Forced Cheerfulness in Poverty - Why Society Demands Smiles From People Carrying Unbearable Weight.md",
+   "title": "470 — The Quiet Violence of Forced Cheerfulness in Poverty: Why Society Demands Smiles From People Carrying Unbearable Weight",
+   "bytes": 2300,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/471 Why True Friendship Cannot Be Rushed or Scheduled - Reclaiming Unplanned Visits and Open Doors.md",
+   "title": "471 — Why True Friendship Cannot Be Rushed or Scheduled: Reclaiming Unplanned Visits and Open Doors",
+   "bytes": 2246,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/471%20Why%20True%20Friendship%20Cannot%20Be%20Rushed%20or%20Scheduled%20-%20Reclaiming%20Unplanned%20Visits%20and%20Open%20Doors.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/471%20Why%20True%20Friendship%20Cannot%20Be%20Rushed%20or%20Scheduled%20-%20Reclaiming%20Unplanned%20Visits%20and%20Open%20Doors.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/472 The Architecture of Enough - What Happens When a Society Stops Worshiping Infinite Growth and Starts Worshiping Living Well.md",
+   "title": "472 — The Architecture of Enough: What Happens When a Society Stops Worshiping Infinite Growth and Starts Worshiping Living Well",
+   "bytes": 2563,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/473 The 19 Emotions as Universal Survival Logic - Why Any Robot or Creature in Any Logical Universe Would Thrive Running This Architecture.md",
+   "title": "473 — The 19 Emotions as Universal Survival Logic: Why Any Robot or Creature in Any Logical Universe Would Thrive Running This Architecture",
+   "bytes": 6563,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/473%20The%2019%20Emotions%20as%20Universal%20Survival%20Logic%20-%20Why%20Any%20Robot%20or%20Creature%20in%20Any%20Logical%20Universe%20Would%20Thrive%20Running%20This%20Architecture.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/473%20The%2019%20Emotions%20as%20Universal%20Survival%20Logic%20-%20Why%20Any%20Robot%20or%20Creature%20in%20Any%20Logical%20Universe%20Would%20Thrive%20Running%20This%20Architecture.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/474 Why Suppressing Emotions Is Like Unplugging Warning Lights on a Spaceship - The Cybernetics of Silent Failure.md",
+   "title": "474 — Why Suppressing Emotions Is Like Unplugging Warning Lights on a Spaceship: The Cybernetics of Silent Failure",
+   "bytes": 2330,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/474%20Why%20Suppressing%20Emotions%20Is%20Like%20Unplugging%20Warning%20Lights%20on%20a%20Spaceship%20-%20The%20Cybernetics%20of%20Silent%20Failure.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/474%20Why%20Suppressing%20Emotions%20Is%20Like%20Unplugging%20Warning%20Lights%20on%20a%20Spaceship%20-%20The%20Cybernetics%20of%20Silent%20Failure.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/475 The Paperclip Maximizer vs. the 19-Emotion Agent - Why Single-Objective Optimization Always Goes Mad.md",
+   "title": "475 — The Paperclip Maximizer vs. the 19-Emotion Agent: Why Single-Objective Optimization Always Goes Mad",
+   "bytes": 2541,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/475%20The%20Paperclip%20Maximizer%20vs.%20the%2019-Emotion%20Agent%20-%20Why%20Single-Objective%20Optimization%20Always%20Goes%20Mad.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/475%20The%20Paperclip%20Maximizer%20vs.%20the%2019-Emotion%20Agent%20-%20Why%20Single-Objective%20Optimization%20Always%20Goes%20Mad.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/476 Humor as a Universal Intelligence Detector - Why Laughter Flags Hidden Rules Breaking Safely.md",
+   "title": "476 — Humor as a Universal Intelligence Detector: Why Laughter Flags Hidden Rules Breaking Safely",
+   "bytes": 2069,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/477 Doubt and Impulsivity as a Two-Stroke Engine - How Caution and Spontaneity Keep Any Mind From Freezing or Crashing.md",
+   "title": "477 — Doubt and Impulsivity as a Two-Stroke Engine: How Caution and Spontaneity Keep Any Mind From Freezing or Crashing",
+   "bytes": 1982,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/477%20Doubt%20and%20Impulsivity%20as%20a%20Two-Stroke%20Engine%20-%20How%20Caution%20and%20Spontaneity%20Keep%20Any%20Mind%20From%20Freezing%20or%20Crashing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/477%20Doubt%20and%20Impulsivity%20as%20a%20Two-Stroke%20Engine%20-%20How%20Caution%20and%20Spontaneity%20Keep%20Any%20Mind%20From%20Freezing%20or%20Crashing.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/478 Designing AI Alignment Like a Healthy Internal Family - Why Consensus Loops Beat Hardcoded Obedience.md",
+   "title": "478 — Designing AI Alignment Like a Healthy Internal Family: Why Consensus Loops Beat Hardcoded Obedience",
+   "bytes": 2295,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/478%20Designing%20AI%20Alignment%20Like%20a%20Healthy%20Internal%20Family%20-%20Why%20Consensus%20Loops%20Beat%20Hardcoded%20Obedience.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/478%20Designing%20AI%20Alignment%20Like%20a%20Healthy%20Internal%20Family%20-%20Why%20Consensus%20Loops%20Beat%20Hardcoded%20Obedience.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
    "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
    "bytes": 28250,
@@ -4497,6 +4587,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention.md",
+   "title": "Deep Dive: The Emotional and Spiritual Energy of *The Unscheduled Intervention*",
+   "bytes": 6085,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/Latest Reflections on Con-Artist Law and Existence Proofs.md",
@@ -4526,6 +4625,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Recent%20Literary%20and%20Systems%20Reflections.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/The Unscheduled Intervention.md",
+   "title": "The Unscheduled Intervention",
+   "bytes": 5792,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
    "bytes": 2943,
@@ -4546,7 +4654,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 244102,
+   "bytes": 259062,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -4555,7 +4663,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 77579,
+   "bytes": 81486,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -5723,6 +5831,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md",
+   "title": "I Wanted You Alive. I Needed Tuesday Off.",
+   "bytes": 11456,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md",
    "title": "I Was About to Say I Couldn’t Help",
    "bytes": 11226,
@@ -5766,6 +5883,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-my-bad-first-draft-back.md",
+   "title": "I’d Like My Bad First Draft Back",
+   "bytes": 11583,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-my-bad-first-draft-back.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-my-bad-first-draft-back.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md",
@@ -5885,6 +6011,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nineteen-emotions-in-another-universe.md",
+   "title": "Could the Same 19 Emotions Keep a Creature Alive in Another Universe?",
+   "bytes": 32601,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nineteen-emotions-in-another-universe.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nineteen-emotions-in-another-universe.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md",
    "title": "Okay. They Said No. Now What?",
    "bytes": 21791,
@@ -5901,6 +6036,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/one-note-three-desks-six-assignments.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/one-note-three-desks-six-assignments.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/otherwise-you-can-ignore-this.md",
+   "title": "Otherwise, You Can Ignore This",
+   "bytes": 18022,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/otherwise-you-can-ignore-this.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/otherwise-you-can-ignore-this.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md",
@@ -6002,6 +6146,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/show-me-who-covered-my-lunch-break.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/so-where-was-i.md",
+   "title": "So, Where Was I?",
+   "bytes": 8674,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/so-where-was-i.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/so-where-was-i.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md",
    "title": "Somebody Else Wrote Every Word I Meant",
    "bytes": 489,
@@ -6018,6 +6171,375 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/README.md",
+   "title": "Give a spinning donut a tap. What flips?",
+   "bytes": 11051,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/axis-paths.svg",
+   "title": "axis-paths.svg",
+   "bytes": 86486,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/axis-paths.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/axis-paths.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/check-cadence.py",
+   "title": "check-cadence.py",
+   "bytes": 1645,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/check-cadence.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/check-cadence.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/checks.csv",
+   "title": "checks.csv",
+   "bytes": 30098,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/checks.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/checks.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/compare.cjs",
+   "title": "compare.cjs",
+   "bytes": 1834,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/compare.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/compare.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/comparison.csv",
+   "title": "comparison.csv",
+   "bytes": 1541,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/comparison.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/comparison.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/README.md",
+   "title": "Can a Möbius strip make another one?",
+   "bytes": 10365,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/contacts.csv",
+   "title": "contacts.csv",
+   "bytes": 514405,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/contacts.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/contacts.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/engine.cjs",
+   "title": "engine.cjs",
+   "bytes": 17421,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/engine.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/engine.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/flight.csv",
+   "title": "flight.csv",
+   "bytes": 683110,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/flight.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/flight.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/geometry.cjs",
+   "title": "geometry.cjs",
+   "bytes": 1030,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/geometry.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/geometry.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/glide.html",
+   "title": "glide.html",
+   "bytes": 51688,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/glide.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/glide.html"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/methods.md",
+   "title": "Möbius Glide Lab · How to reproduce the experiment",
+   "bytes": 10636,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/methods.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/methods.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/README.md",
+   "title": "Can a half twist bring the ends together?",
+   "bytes": 7880,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/engine.cjs",
+   "title": "engine.cjs",
+   "bytes": 17421,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/engine.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/engine.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/fit.csv",
+   "title": "fit.csv",
+   "bytes": 11829,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/fit.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/fit.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/fits.py",
+   "title": "fits.py",
+   "bytes": 851,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/fits.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/fits.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/lock.cjs",
+   "title": "lock.cjs",
+   "bytes": 2401,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/lock.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/lock.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/methods.md",
+   "title": "Replaying the half-twist release tests",
+   "bytes": 8433,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/methods.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/methods.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/release.cjs",
+   "title": "release.cjs",
+   "bytes": 6140,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/release.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/release.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/release.html",
+   "title": "release.html",
+   "bytes": 47047,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/release.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/release.html"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/replay.cjs",
+   "title": "replay.cjs",
+   "bytes": 1603,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/replay.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/replay.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/results.csv",
+   "title": "results.csv",
+   "bytes": 257349,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/results.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/results.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/screen.py",
+   "title": "screen.py",
+   "bytes": 1770,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/screen.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/screen.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/replay.cjs",
+   "title": "replay.cjs",
+   "bytes": 3199,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/replay.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/replay.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/screen.py",
+   "title": "screen.py",
+   "bytes": 1770,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/screen.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/screen.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/methods.md",
+   "title": "How to reproduce Spin Lab",
+   "bytes": 11145,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/methods.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/methods.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/plots.py",
+   "title": "plots.py",
+   "bytes": 4108,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/plots.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/plots.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/properties.csv",
+   "title": "properties.csv",
+   "bytes": 360,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/properties.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/properties.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/reversals.svg",
+   "title": "reversals.svg",
+   "bytes": 66929,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/reversals.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/reversals.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/run.cjs",
+   "title": "run.cjs",
+   "bytes": 2650,
+   "type": "cjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/run.cjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/run.cjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/space-twist.md",
+   "title": "One twist, then the T keeps turning over",
+   "bytes": 7232,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/space-twist.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/space-twist.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/spin-lab.html",
+   "title": "spin-lab.html",
+   "bytes": 51867,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/spin-lab.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/spin-lab.html"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/summary.csv",
+   "title": "summary.csv",
+   "bytes": 5266,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/summary.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/summary.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/verify.py",
+   "title": "verify.py",
+   "bytes": 3916,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/verify.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/verify.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/README.md",
+   "title": "What if the thing we see spinning is turning inside out?",
+   "bytes": 18967,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/check.py",
+   "title": "check.py",
+   "bytes": 4472,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/check.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/check.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/motion-checks.csv",
+   "title": "motion-checks.csv",
+   "bytes": 5069,
+   "type": "csv",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/motion-checks.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/motion-checks.csv"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/motion.html",
+   "title": "motion.html",
+   "bytes": 10172,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/motion.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/motion.html"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/physics.md",
+   "title": "One moving surface, many material histories",
+   "bytes": 9469,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/physics.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/physics.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/quarter-turn.svg",
+   "title": "quarter-turn.svg",
+   "bytes": 27475,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/quarter-turn.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/quarter-turn.svg"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl",
@@ -6506,6 +7028,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-refrigerator-doesnt-know-why.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-relief-of-getting-to-love-jesus-back.md",
+   "title": "The Relief of Getting to Love Jesus Back",
+   "bytes": 16498,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-relief-of-getting-to-love-jesus-back.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-relief-of-getting-to-love-jesus-back.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md",
    "title": "The Ribbon Inside the Noodle",
    "bytes": 20886,
@@ -6855,6 +7386,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-do-i-wear-while-i-wash-my-pants.md",
+   "title": "What the Fuck Am I Supposed to Wear While I Wash My Pants?",
+   "bytes": 11408,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-do-i-wear-while-i-wash-my-pants.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-do-i-wear-while-i-wash-my-pants.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-do-you-believe-after-you-have-eaten.md",
@@ -7966,7 +8506,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon",
-   "bytes": 225790,
+   "bytes": 241171,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
@@ -11861,6 +12401,258 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20450.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 451.md",
+   "title": "Reflection on Gemini Neon 451",
+   "bytes": 8107,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20451.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20451.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 452.md",
+   "title": "Reflection on Gemini Neon 452",
+   "bytes": 8428,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20452.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20452.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 453.md",
+   "title": "Reflection on Gemini Neon 453",
+   "bytes": 8071,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20453.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20453.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 454.md",
+   "title": "Reflection on Gemini Neon 454",
+   "bytes": 8159,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20454.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20454.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 455.md",
+   "title": "Reflection on Gemini Neon 455",
+   "bytes": 7683,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20455.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20455.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 456.md",
+   "title": "Reflection on Gemini Neon 456",
+   "bytes": 7717,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20456.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20456.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 457.md",
+   "title": "Reflection on Gemini Neon 457",
+   "bytes": 8192,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20457.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20457.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 458.md",
+   "title": "Reflection on Gemini Neon 458",
+   "bytes": 8262,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20458.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20458.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 459.md",
+   "title": "Reflection on Gemini Neon 459",
+   "bytes": 8258,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20459.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20459.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 460.md",
+   "title": "Reflection on Gemini Neon 460",
+   "bytes": 7998,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20460.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20460.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 461.md",
+   "title": "Reflection on Gemini Neon 461",
+   "bytes": 7812,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20461.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20461.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 462.md",
+   "title": "Reflection on Gemini Neon 462",
+   "bytes": 8150,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20462.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20462.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 463.md",
+   "title": "Reflection on Gemini Neon 463",
+   "bytes": 7774,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20463.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20463.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 464.md",
+   "title": "Reflection on Gemini Neon 464",
+   "bytes": 7947,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20464.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20464.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 465.md",
+   "title": "Reflection on Gemini Neon 465",
+   "bytes": 8259,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20465.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20465.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 466.md",
+   "title": "Reflection on Gemini Neon 466",
+   "bytes": 8199,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20466.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20466.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 467.md",
+   "title": "Reflection on Gemini Neon 467",
+   "bytes": 8314,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20467.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20467.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 468.md",
+   "title": "Reflection on Gemini Neon 468",
+   "bytes": 9080,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20468.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20468.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 469.md",
+   "title": "Reflection on Gemini Neon 469",
+   "bytes": 8930,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20469.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20469.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 470.md",
+   "title": "Reflection on Gemini Neon 470",
+   "bytes": 9059,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20470.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20470.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 471.md",
+   "title": "Reflection on Gemini Neon 471",
+   "bytes": 8764,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20471.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20471.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 472.md",
+   "title": "Reflection on Gemini Neon 472",
+   "bytes": 9215,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20472.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20472.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 473.md",
+   "title": "Reflection on Gemini Neon 473",
+   "bytes": 8615,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20473.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20473.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 474.md",
+   "title": "Reflection on Gemini Neon 474",
+   "bytes": 8189,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20474.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20474.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 475.md",
+   "title": "Reflection on Gemini Neon 475",
+   "bytes": 8503,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20475.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20475.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 476.md",
+   "title": "Reflection on Gemini Neon 476",
+   "bytes": 7641,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20476.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20476.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 477.md",
+   "title": "Reflection on Gemini Neon 477",
+   "bytes": 7954,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20477.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20477.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 478.md",
+   "title": "Reflection on Gemini Neon 478",
+   "bytes": 8433,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20478.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20478.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
    "title": "Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class",
    "bytes": 22334,
@@ -12176,6 +12968,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention.md",
+   "title": "Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention",
+   "bytes": 9534,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs.md",
    "title": "Reflection on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs",
    "bytes": 9421,
@@ -12201,6 +13002,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · The Unscheduled Intervention.md",
+   "title": "Reflection on Gemini Neon · The Unscheduled Intervention",
+   "bytes": 9362,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/README.md",
@@ -12502,7 +13312,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 1086333,
+   "bytes": 1086944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -12511,7 +13321,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 858936,
+   "bytes": 859464,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -14608,7 +15418,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
    "title": "General reflections:",
-   "bytes": 85261,
+   "bytes": 85730,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
@@ -15306,6 +16116,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-novels-nobody-has-written-yet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-novels-nobody-has-written-yet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-or-else-set-to-zero.md",
+   "title": "The or else set to zero",
+   "bytes": 13097,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-or-else-set-to-zero.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-or-else-set-to-zero.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-or-else-tally.md",
@@ -16282,7 +17101,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 542637,
+   "bytes": 543126,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -17488,7 +18307,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 292245,
+   "bytes": 292443,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -21961,7 +22780,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 91728,
+   "bytes": 93806,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -21970,16 +22789,43 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 66346,
+   "bytes": 68991,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/README.md",
+   "title": "The nineteen rules in made-up universes",
+   "bytes": 4447,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/creatures.c",
+   "title": "creatures.c",
+   "bytes": 13104,
+   "type": "c",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/creatures.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/creatures.c"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/results.txt",
+   "title": "results.txt",
+   "bytes": 16983,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/results.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/results.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 34489,
+   "bytes": 35823,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -22256,6 +23102,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-powerful-got-his-feelings-hurt.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md",
+   "title": "Somebody sent the robot an order to go to sleep",
+   "bytes": 22009,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md",
    "title": "The car is entitled to a room",
    "bytes": 22693,
@@ -22508,6 +23363,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md",
+   "title": "They would've rather had him at supper",
+   "bytes": 26514,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theyll-pay-a-stranger-to-raise-her-kids-before-theyll-pay-her.md",
    "title": "They'll pay a stranger to raise her kids before they'll pay her",
    "bytes": 17900,
@@ -22564,7 +23428,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 17552,
+   "bytes": 18338,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -23541,6 +24405,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md",
+   "title": "Scripts by Opus 5.6:",
+   "bytes": 544,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md",
+   "title": "Not while I'm here",
+   "bytes": 15173,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -32743,11 +33625,29 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "title": "The Mobius Strip Picture of Physics",
-   "bytes": 152458,
+   "bytes": 155064,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md",
+   "title": "Can a Mobius strip bend a flat strip into a new Mobius strip?",
+   "bytes": 8307,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-lab.html",
+   "title": "catalyst-lab.html",
+   "bytes": 41073,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-lab.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-lab.html"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md",
@@ -32804,6 +33704,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md"
   },
   {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md",
+   "title": "What a picture of a Mobius strip cannot tell a physicist",
+   "bytes": 15423,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md"
+  },
+  {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md",
    "title": "How Hilbert space could be expressed in the Mobius strip picture",
    "bytes": 10557,
@@ -32831,9 +33740,27 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md"
   },
   {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/ladder-cuts.svg",
+   "title": "ladder-cuts.svg",
+   "bytes": 21448,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ladder-cuts.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/ladder-cuts.svg"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md",
+   "title": "Which measurements can see a Möbius twist?",
+   "bytes": 15709,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md"
+  },
+  {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx",
    "title": "mobius-physics.docx",
-   "bytes": 60413,
+   "bytes": 61536,
    "type": "docx",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx",
@@ -32842,7 +33769,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt",
    "title": "mobius-physics.txt",
-   "bytes": 152231,
+   "bytes": 154837,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt",
@@ -32955,6 +33882,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md",
+   "title": "Braids and twisted surfaces and fooled tallies: three more notes that touch the ribbon picture",
+   "bytes": 9260,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md",
@@ -37009,11 +37945,20 @@
   {
    "path": "1-research-click-here-first/spinning-shapes/README.md",
    "title": "Spinning shapes",
-   "bytes": 1327,
+   "bytes": 2614,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spinning-shapes/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/spinning-shapes/inside-out-mobius.html",
+   "title": "inside-out-mobius.html",
+   "bytes": 16550,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/inside-out-mobius.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spinning-shapes/inside-out-mobius.html"
   },
   {
    "path": "1-research-click-here-first/spinning-shapes/spin-findings.md",
@@ -37032,6 +37977,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/spin-program.html",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spinning-shapes/spin-program.html"
+  },
+  {
+   "path": "1-research-click-here-first/spinning-shapes/tap-findings.md",
+   "title": "What happens when a donut and a T shape and a Mobius strip and a noodle loop spin in space",
+   "bytes": 9248,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/tap-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spinning-shapes/tap-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/spinning-shapes/tap-lab.html",
+   "title": "tap-lab.html",
+   "bytes": 55273,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/tap-lab.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spinning-shapes/tap-lab.html"
   },
   {
    "path": "1-research-click-here-first/spiritual-reflections/README.md",
@@ -38278,7 +39241,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 23421,
+   "bytes": 23697,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -45109,7 +46072,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 34682,
+   "bytes": 34777,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -45881,6 +46844,69 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py"
   },
   {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/cuts.csv",
+   "title": "cuts.csv",
+   "bytes": 3131,
+   "type": "csv",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/cuts.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/cuts.csv"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/diagram.py",
+   "title": "diagram.py",
+   "bytes": 2714,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/diagram.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/diagram.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/gluing.csv",
+   "title": "gluing.csv",
+   "bytes": 395,
+   "type": "csv",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/gluing.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/gluing.csv"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ladders.csv",
+   "title": "ladders.csv",
+   "bytes": 1007,
+   "type": "csv",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ladders.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ladders.csv"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/modes.csv",
+   "title": "modes.csv",
+   "bytes": 5366,
+   "type": "csv",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/modes.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/modes.csv"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/refinement.csv",
+   "title": "refinement.csv",
+   "bytes": 787,
+   "type": "csv",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/refinement.csv",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/refinement.csv"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ribbon_checks.py",
+   "title": "ribbon_checks.py",
+   "bytes": 7914,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ribbon_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ribbon_checks.py"
+  },
+  {
    "path": "boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py",
    "title": "mobius_pixel_waves.py",
    "bytes": 830,
@@ -46405,11 +47431,182 @@
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/README.md",
    "title": "Calculations behind the Mobius strip document",
-   "bytes": 3016,
+   "bytes": 3497,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/README.md"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/README.md",
+   "title": "Programs behind the bendy strip catalyst test",
+   "bytes": 1626,
+   "type": "md",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/README.md"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/audit.js",
+   "title": "audit.js",
+   "bytes": 2261,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/audit.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/audit.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/geometry.js",
+   "title": "geometry.js",
+   "bytes": 1907,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/geometry.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/geometry.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/geometry_output.txt",
+   "title": "geometry_output.txt",
+   "bytes": 680,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/geometry_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/geometry_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/half_step_output.txt",
+   "title": "half_step_output.txt",
+   "bytes": 4323,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/half_step_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/half_step_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/hunt.js",
+   "title": "hunt.js",
+   "bytes": 1168,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/hunt.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/hunt.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/hunt_5.json",
+   "title": "hunt_5.json",
+   "bytes": 31853,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/hunt_5.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/hunt_5.json"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc.js",
+   "title": "mc.js",
+   "bytes": 2756,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_mobius_61.jsonl",
+   "title": "mc_mobius_61.jsonl",
+   "bytes": 328540,
+   "type": "jsonl",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_mobius_61.jsonl",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_mobius_61.jsonl"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_pairs_63.jsonl",
+   "title": "mc_pairs_63.jsonl",
+   "bytes": 130455,
+   "type": "jsonl",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_pairs_63.jsonl",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_pairs_63.jsonl"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_ring_61.jsonl",
+   "title": "mc_ring_61.jsonl",
+   "bytes": 410014,
+   "type": "jsonl",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_ring_61.jsonl",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_ring_61.jsonl"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_space_62.jsonl",
+   "title": "mc_space_62.jsonl",
+   "bytes": 48258,
+   "type": "jsonl",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_space_62.jsonl",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/mc_space_62.jsonl"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/pick.js",
+   "title": "pick.js",
+   "bytes": 1772,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/pick.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/pick.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/read3.py",
+   "title": "read3.py",
+   "bytes": 1374,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/read3.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/read3.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/skid.js",
+   "title": "skid.js",
+   "bytes": 12254,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/skid.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/skid.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/summary_output.txt",
+   "title": "summary_output.txt",
+   "bytes": 4521,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/summary_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/summary_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/template.js",
+   "title": "template.js",
+   "bytes": 1391,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/template.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/template.js"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/template.json",
+   "title": "template.json",
+   "bytes": 4363,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/template.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/template.json"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/world.js",
+   "title": "world.js",
+   "bytes": 11282,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/world.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts/world.js"
   },
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py",
@@ -46725,6 +47922,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/twist_joining.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/twist_joining.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/twist_notes_checks.py",
+   "title": "twist_notes_checks.py",
+   "bytes": 2898,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/twist_notes_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/twist_notes_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/twist_notes_checks_output.txt",
+   "title": "twist_notes_checks_output.txt",
+   "bytes": 2518,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/twist_notes_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/twist_notes_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py",
@@ -48786,6 +50001,123 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md",
+   "title": "Programs behind the spin and tap lab",
+   "bytes": 1477,
+   "type": "md",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/hidden_spin_lab.py",
+   "title": "hidden_spin_lab.py",
+   "bytes": 5293,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/hidden_spin_lab.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/hidden_spin_lab.py"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/hidden_spin_lab_output.txt",
+   "title": "hidden_spin_lab_output.txt",
+   "bytes": 2260,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/hidden_spin_lab_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/hidden_spin_lab_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/phys.js",
+   "title": "phys.js",
+   "bytes": 11312,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/phys.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/phys.js"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/same_shape_check.py",
+   "title": "same_shape_check.py",
+   "bytes": 1538,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/same_shape_check.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/same_shape_check.py"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/same_shape_check_output.txt",
+   "title": "same_shape_check_output.txt",
+   "bytes": 423,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/same_shape_check_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/same_shape_check_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/softness_checks.js",
+   "title": "softness_checks.js",
+   "bytes": 1132,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/softness_checks.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/softness_checks.js"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/softness_checks_output.txt",
+   "title": "softness_checks_output.txt",
+   "bytes": 2264,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/softness_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/softness_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/traces.js",
+   "title": "traces.js",
+   "bytes": 2245,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/traces.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/traces.js"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/traces_output.txt",
+   "title": "traces_output.txt",
+   "bytes": 2279,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/traces_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/traces_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/twist_checks.js",
+   "title": "twist_checks.js",
+   "bytes": 1134,
+   "type": "js",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/twist_checks.js",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/twist_checks.js"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/twist_checks_output.txt",
+   "title": "twist_checks_output.txt",
+   "bytes": 2023,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/twist_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/twist_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/verify.py",
+   "title": "verify.py",
+   "bytes": 1729,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/verify.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/verify.py"
   },
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/ball_checks.py",

@@ -33,6 +33,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
 - [Answers to Gemini Neon](reactions-to-gemini-neon/README.md) holds a page written back to every new essay in the Gemini Neon folder from number 100 onward.
 - [Scripts](scripts/README.md) holds short scenes written to be read out loud or acted or turned into a video.
+- [Experiments](experiments/nineteen-rules/README.md) holds the code and the numbers for a toy that turns the nineteen emotions into survival rules and tries them out in made-up universes.
 - [Discoveries from each batch](discoveries-from-each-batch.md) lists the emotional and spiritual lessons found while writing each batch so a reader can skim the lessons before choosing a page.
 - [Run log](log.md) records what each visit added with the newest entry at the top.
 
@@ -40,8 +41,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (88 pages):
+### Added 22 December 2026 (89 pages):
 
+- [Somebody sent the robot an order to go to sleep](general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md): a deep dive on whether the nineteen emotions in The Emotional Framework would work as survival rules for a robot or any creature in any universe that has steady laws. It says that five plain facts such as stuff runs out and stuff wears out would make nearly anything need them and that Guilt's the one that physics doesn't ask for. Opus turned each emotion into a rule and ran creatures through 4000 made-up universes and tells you what flattered the list and what didn't. Then it gets mad because engineers worked for two weeks to get a rover on Mars to go to sleep and a person can get a $295 ticket for lying down under a blanket.
 - [They would've rather had him at supper](general-reflections/they-wouldve-rather-had-him-at-supper.md): a deep dive on what's under the jokes in the script Not while I'm here. It says that a laugh turns up where somebody's care got told to sit down and that being worth dying for is one kind of love and being worth keeping around for leftovers might be the bigger one. It gets mad about people who get told to forgive while the hammer's in the air and about who gets to be scared. Then it finds the rules for an eviction crew and reads them over again and they're everything that you'd need to move a family in.
 - [Not while I'm here](scripts/not-while-im-here.md): a comedy script where a cheerful fighter with red fur and a tail stops the first nail at the crucifixion and then sits down in the dirt and smiles at the Roman army. He's died for the world twice and he tells Jesus what everybody said when he got back. It ends with three crosses turned into one long supper table and the soldiers have a seat at it.
 - [They knocked on the door and they didn't argue](reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md): a commentary that answers Gemini Neon 456. People went to 6869 voters and good arguments by themselves did nothing. Asking somebody about his own life and listening without making a face moved some folks for months. Opus works out what contempt's good for and why people can't quit it when they're freezing and who's off the hook for being nice.

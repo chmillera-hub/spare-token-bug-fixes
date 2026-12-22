@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-seventh batch on nineteen rules and a rover and a jellyfish and a blanket:
+
+- **Five plain facts make nearly anything need feelings:** stuff runs out and stuff wears out and you can't see what's next and you can only do one thing at a time and you aren't the only one here.
+- **A creature that can't notice enough works itself to pieces in the middle of plenty:** so Happiness is a stop sign and it does a job.
+- **A feeling's a bet that yesterday says something about tomorrow:** it pays off anywhere that has steady laws and it's nearly worthless in a place that doesn't have any.
+- **Taking the plan around to the whole family beat letting the loudest need win:** creatures with the same nineteen rules lasted 60 turns longer and part of that was from looking one step ahead.
+- **Guilt's the one that physics doesn't ask for:** the others are about how to stay and that one asks who isn't going to be here and whether you had something to do with it.
+- **An animal with no brain has something like Tiredness:** so it's a strange thing to call lazy.
+- **When a machine couldn't sleep the engineers went looking for what was keeping it up:** when a person can't then somebody writes her up.
+- **The gauge is fine:** ask what it'd cost to listen to it and then ask who set the price.
+
 ## The forty-sixth batch on a nail and a cough and a moving truck and a supper table:
 
 - **A laugh shows up where somebody's care got told to sit down:** so if you want to know where the love in a building's getting held under then listen to what people joke about at lunch.
