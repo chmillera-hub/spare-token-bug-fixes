@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090e19">
+<title>Half-twist release</title>
+<style>
+:root{color-scheme:dark;--paper:#090e19;--panel:#111a29;--line:#28364b;--soft:#acbbcd;--text:#eef3fb;--hot:#ffbf74;--mint:#83eed3;--ice:#87caff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.48 system-ui,-apple-system,Arial,sans-serif;color:var(--text)}
+main{width:min(1400px,100%);margin:auto;padding:20px clamp(12px,3vw,44px) 42px}
+header,.bar,.row,nav,.tools,.set,.playbar,.numbers{display:flex;align-items:center;gap:10px}
+header{margin-bottom:18px;gap:14px}
+h1{font-weight:580;font-size:clamp(1.55rem,3vw,2.05rem);line-height:1.2;letter-spacing:-.05em;margin:0}
+header svg{width:49px;flex:none}header .note{margin-left:auto;text-align:right}
+button,select,input{font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid var(--line);border-radius:9px;background:#172336;padding:9px 13px;font-size:.91rem;font-weight:570;min-height:40px}
+button:hover,select:hover{border-color:#6185ad}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+select{appearance:none;padding-right:27px;background:#172336 url("data:image/svg+xml,%3Csvg width='12' height='8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23b2cada' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center}
+button[hidden],[hidden]{display:none!important}button:disabled{opacity:.6;cursor:wait}
+button svg{vertical-align:middle;width:19px;height:19px;fill:currentColor}
+nav{margin-bottom:15px;gap:7px;flex-wrap:wrap}
+nav button{border-radius:22px;color:#c1cdde;background:#0d1522;padding:8px 15px}
+nav button[aria-pressed=true]{background:#1b3550;color:#bce2ff;border-color:#49779e}
+.note,.sub,details p{font-size:.91rem;color:var(--soft)}a{color:var(--ice)}
+body,input,button,output{font-variant-numeric:tabular-nums}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 331px;gap:16px;align-items:start}
+.monitor,aside,.result,details{border-radius:16px;border:1px solid var(--line);background:var(--panel);overflow:hidden}
+.field{position:relative;background:radial-gradient(ellipse at 52% 51%,#112740 0%,#0d1a2a 48%,#080f1b 100%)}
+#stage{width:100%;height:clamp(390px,50vh,660px);display:block;touch-action:none;cursor:grab}
+#stage:active{cursor:grabbing}
+.bar{position:absolute;top:14px;left:16px;right:16px;justify-content:space-between;pointer-events:none}
+#phase{font-size:.93rem;font-weight:600;background:#0b1321d9;color:var(--hot);border-radius:7px;padding:6px 10px}
+.tools{pointer-events:auto;gap:5px}.tools>*{background-color:#0d1829dd}
+.tools button{min-width:39px;padding:5px}
+#busy{position:absolute;inset:0;display:grid;place-content:center;background:#09111fc9;z-index:5}
+#busy span{background:#21334a;padding:12px 16px;border-radius:12px;color:white}
+.legend{position:absolute;bottom:10px;left:14px;right:14px;font-size:.84rem;display:flex;align-items:center;gap:13px;flex-wrap:wrap;pointer-events:none;color:#d7dfeb;text-shadow:0 1px 4px #061023}
+.legend label{pointer-events:auto;margin-left:auto;cursor:pointer;display:flex;align-items:center}
+.key:before{content:"";width:11px;height:4px;background:var(--color);border-radius:2px;display:inline-block;vertical-align:middle;margin-right:5px}
+.playbar{padding:13px 14px;border-top:1px solid var(--line);gap:9px}
+.playbar select{padding-left:9px}.playbar button{padding:7px 9px}
+.action{background:var(--hot);border-color:var(--hot);color:#131823}
+.action:hover{background:#ffd194}
+input{accent-color:var(--hot);min-width:0}
+input[type=range]{width:100%;height:23px;margin:0}
+input[type=checkbox]{width:16px;height:16px;margin-right:7px}
+#stamp{font-size:.88rem;white-space:nowrap;color:#e3eef9}
+.numbers{border-top:1px solid var(--line);padding:13px 0;align-items:stretch;gap:0}
+.numbers div{flex:1;min-width:0;padding:0 15px;border-right:1px solid var(--line)}
+.numbers div:last-child{border:0}.numbers span{display:block;font-size:.86rem;color:var(--soft)}
+.numbers strong{font-size:1.3rem;font-weight:550;display:block;margin-top:2px}
+.result{margin-top:14px;padding:16px 19px;background:#101d2b}
+h2{margin:0;font-size:1.15rem;font-weight:590;letter-spacing:-.02em}
+.result p{margin:7px 0;color:#c7d3e2;font-size:.97rem}
+#jumps{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+#jumps button{background:#172a3e;color:#bee0fa}
+aside{padding:18px}
+.row,.set{justify-content:space-between}
+.row{margin-bottom:13px}
+.set{font-size:.91rem;font-weight:510;margin:7px 0 0}
+aside output{color:var(--hot)}
+#mode{width:100%;margin:3px 0 6px}
+#sliders>div{padding:1px 0}
+#launch{width:100%;margin-top:13px;padding:11px}
+#advanced{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+#advanced label{color:var(--soft);font-size:.87rem}
+#advanced select{width:100%;margin-top:4px;padding-left:8px}
+#reset{padding:5px 12px;min-height:34px;background:transparent;color:var(--soft)}
+details{margin:15px 0;padding:14px 19px;overflow:visible}
+summary{cursor:pointer;font-weight:550}
+details p{max-width:78ch;font-size:1rem}details strong{color:var(--text)}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+#dirty{color:var(--hot);font-size:.88rem;margin-top:6px}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr) 282px}aside{padding:13px}.numbers div{padding:0 10px}#stage{height:420px}}
+@media(max-width:800px){.layout{display:flex;flex-direction:column;gap:12px}.layout>*{width:100%}#stage{height:clamp(290px,43vh,470px)}#sliders{display:grid;grid-template-columns:1fr 1fr;gap:6px 19px}header{margin:0 0 14px}main{padding-top:13px}header .note{font-size:.8rem;max-width:130px}header svg{width:36px}nav{gap:5px}nav button{font-size:.86rem;padding:7px 10px;min-height:36px}.legend{gap:8px;font-size:.77rem;left:10px;right:10px}.numbers span{font-size:.78rem}.numbers strong{font-size:1.06rem}.bar{left:8px;right:8px;top:8px}.tools button{min-width:34px}.tools select{max-width:120px}.playbar{gap:6px;padding:10px 8px}.playbar button{padding:7px 10px}.playbar select{font-size:.85rem;padding-right:20px;background-position:right 5px center}#stamp{font-size:.78rem}.result{margin-top:10px;padding:12px 14px}#phase{font-size:.82rem;padding:6px}.tools{gap:4px}.tools>*{min-height:34px;font-size:.87rem}.set{font-size:.86rem}.result p{font-size:.92rem}}
+@media(max-width:460px){header .note{display:none}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button{padding:6px 2px}#stamp{max-width:49px;overflow:hidden}.set{font-size:.83rem}#sliders{gap:4px 12px}.numbers div{padding:0 8px}.legend label{font-size:.8rem}}
+.strap{color:#bed2e6;margin:-4px 0 14px;font-size:1rem}.row select{max-width:100%}.switch{display:flex;align-items:center;margin-top:10px;font-size:.92rem}.sub{margin:12px 0}#story{max-width:80ch}#story strong{color:var(--hot)}.result p{font-variant-numeric:tabular-nums}.sub em{font-style:normal;color:var(--mint)}#phase{white-space:nowrap}#key2{--color:#81ffcd!important}@media(max-width:460px){.strap{font-size:.9rem}nav button{font-size:.8rem}.legend{font-size:.75rem}#phase{font-size:.75rem}.tools select{max-width:106px}#legend{font-size:.8rem}}</style>
+</head>
+<body><main>
+<header><svg viewBox="0 0 64 49" aria-hidden="true"><path d="M6 30 C6 1 24 3 32 22 S56 46 58 18" stroke="#76c4fb" stroke-width="9" fill="none"/><path d="M6 30 C6 45 23 45 32 22 S57 1 58 18" stroke="#ffbb6b" stroke-width="7" fill="none"/></svg>
+<h1>Half-twist release</h1><div class="note">Möbius Glide Lab<br>Double-length ribbon</div></header>
+<div class="strap">Can a half turn bring the ends together?</div><nav id="presets" aria-label="Experiments"></nav>
+<div class="layout"><div>
+<section class="monitor" aria-label="Simulation">
+<div class="field">
+<canvas id="stage" aria-label="Drag the three-dimensional scene to orbit around the moving ribbon and blue guide"></canvas>
+<div class="bar"><span id="phase">Approach</span><div class="tools">
+<select id="camera" aria-label="Camera"><option value="auto">Fit ribbon</option><option value="guide">Guide</option><option value="follow">Follow</option><option value="wide">Full length</option></select>
+<button id="smaller" aria-label="Zoom out">−</button><button id="larger" aria-label="Zoom in">+</button></div></div>
+<div class="legend"><span class="key" style="--color:#ffbc64" id="key">End A</span><span class="key" id="key2" style="--color:#fff">End B</span><label id="pathLabel"><input id="paths" type="checkbox" checked>Width markers</label></div>
+<div id="busy"><span id="msg">Simulating elastic motion…</span></div>
+</div>
+<div class="playbar">
+<button id="play" class="action" aria-label="Pause"></button><button id="rewind" aria-label="Return to launch"><svg viewBox="0 0 20 20"><path d="M4 5V1L0 6l4 5V7a6 6 0 1 1-.6 6H1A8.4 8.4 0 1 0 4 5"/></svg></button>
+<input id="time" type="range" min="0" max="10" step=".001" value="0" aria-label="Scrub time"><output id="stamp">0.00</output>
+<select id="speed" aria-label="Playback rate"><option value=".05">1/20×</option><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
+<div class="numbers" id="numbers"><div><span></span><strong></strong></div><div><span></span><strong></strong></div><div><span></span><strong></strong></div></div></section>
+<section class="result" aria-live="polite"><h2 id="headline">Flight report</h2><p id="story"></p><div id="jumps"></div></section>
+</div>
+
+<aside><div class="row"><h2>Release settings</h2><button id="reset">Restore</button></div>
+<select id="mode" aria-label="Initial conditions"><option value="guide">Strike the guide</option><option value="lap">Start wrapped once</option><option value="free">Set the release shape</option></select>
+<div id="sliders"></div><div id="advanced">
+<label id="sidelabel">Approach side<select id="side"><option value="1">A</option><option value="-1">B</option></select></label>
+<label>Stiffness<select id="B"><option value=".0006">Soft</option><option value="0.004">Medium</option><option value="0.025">Firm</option></select></label>
+<label>Resolution<select id="dt"><option value="base">Standard</option><option value="half">Half step</option><option value="fine">Fine mesh</option></select></label></div>
+<label id="sw1" class="switch"><input id="passive" type="checkbox">Keep attraction on</label>
+<label id="sw2" class="switch"><input id="lock" type="checkbox">Lock ends on contact</label>
+<p class="sub" id="explain"></p><button id="launch" class="action">Run experiment</button><div id="dirty" hidden>Settings changed. Run to apply.</div>
+</aside></div>
+<details><summary>What counts as a new Möbius strip?</summary>
+<p>Start with one open ribbon of length 4πR, twice the guide’s circumference. The target is a curved loop of radius about 2R with the two long edges exchanged at the join. Both ends must meet to keep the full length. A smaller fold would cut off some material under the original joining rule.</p>
+<p><strong>Impact.</strong> A straight ribbon flies at the fixed blue guide. Its attraction switches off the first time measured twist comes within 5° of ±180°. The surface can still push the ribbon away. Leave attraction on to try passive release. Time is measured in guide radii divided by incoming speed.</p>
+<p><strong>One lap.</strong> The middle of the ribbon already follows one circuit at a small offset. The excess length extends along the two tangents. This assumes the guide managed to wrap the ribbon. Attraction is off.</p>
+<p><strong>Prepared release.</strong> Set the total bend of a circular arc, the twist about its centerline and the initial rate of bending. A rate of zero means release from rest. A nonzero rate gives the strip initial velocities, then it moves freely. There is no continued steering. Bank rotates the initial width at the midpoint. The 330° preset starts almost closed.</p>
+<p><strong>Measuring twist.</strong> The little bars show the direction across the ribbon, enlarged for visibility. The pink dot marks one edge. The angle measures material rotation along the strip, subtracting the effect of its bending. A 180° reading alone cannot establish a loop.</p>
+<p><strong>Contact.</strong> The model watches the first time a tip touches a nonadjacent part. No cut is made in this version. For prepared releases the optional lock joins the two free ends permanently if they touch first. It uses the closer corner pairing even when the seam has a kink. A mint dot tracks the weld. A separate alignment check requires the end centers within 0.14R, both reversed corners within 0.15R and the tangent and width errors within 25°. The lock can close a loop that fails that check.</p>
+<p><strong>Resolution.</strong> Standard uses 148 intervals with a time step of 0.0025. Half step divides it by two. Fine mesh also increases the interval count to 196. Changing the resolution can change a collision. The model uses elastic rails and simplified contact. It tests hypothetical ribbon mechanics.</p>
+</details><div class="foot"><button id="export">Save trial data</button><span class="note"><a href="../glide.html">Return to Möbius Glide Lab</a></span></div>
+</main>
+<script id="physics" type="text/plain">// Two-rail elastic strip, nondimensional R = 1 and incident speed = 1.
+// Stations run from leading to trailing end, with alternating left/right rails.
+'use strict';
+const pi=Math.PI, tau=2*pi, deg=pi/180, W=.12, H=.031, range=.105, gw=.44;
+const add=(a,b)=>a.map((x,j)=>x+b[j]),sub=(a,b)=>a.map((x,j)=>x-b[j]),mul=(a,k)=>a.map(x=>x*k),
+ dot=(a,b)=>a.reduce((v,x,j)=>v+x*b[j],0),len=a=>Math.sqrt(dot(a,a)),unit=a=>mul(a,1/(len(a)||1)),
+ cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x],clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),
+ angle=(a,b)=>Math.acos(clamp(dot(unit(a),unit(b)),-1,1))/deg,
+ wrap=a=>Math.atan2(Math.sin(a),Math.cos(a));
+let roundWall=false;
+function guide(u,w){
+ if(roundWall){let c=Math.cos(u),s=Math.sin(u);return {p:[c,s,w],t:[-s,c,0],d:[0,0,1]}}
+ let c=Math.cos(u),s=Math.sin(u),C=Math.cos(u/2),S=Math.sin(u/2),r=1+w*C;
+ return {p:[r*c,r*s,w*S],t:unit([-r*s-w*S*c/2,r*c-w*S*s/2,w*C/2]),d:[c*C,s*C,S]};
+}
+// Closest point on the finite, two-sided guide. The angle estimate starts
+// from the polar angle, then minimizes over width and angle alternately.
+function near(x,y,z,out){
+ if(roundWall){
+  const r0=Math.hypot(x,y)||1e-12,wx=(r0-1)*x/r0,wy=(r0-1)*y/r0,wz=z-clamp(z,-gw,gw),nd=Math.sqrt(wx*wx+wy*wy+wz*wz)||1e-12;
+  out[0]=wx/nd;out[1]=wy/nd;out[2]=wz/nd;out[3]=Math.atan2(y,x);return nd;
+ }
+ if(Math.abs(z)>.59)return 1;
+ const r=Math.sqrt(x*x+y*y);
+ if(r<.4||r>1.6||(r-1)**2+z*z>.59**2)return 1;
+ let u=Math.atan2(y,x),dx,dy,dz;
+ for(let it=0;it<6;it++){
+  let c=Math.cos(u),s=Math.sin(u),C=Math.cos(u*.5),S=Math.sin(u*.5);
+  let a=x*c+y*s-1,b=y*c-x*s,w=clamp(a*C+z*S,-gw,gw),rho=1+w*C;
+  let e=a-w*C,h=z-w*S;
+  let du=(b*rho+.5*w*(h*C-e*S))/(rho*rho+.25*w*w);
+  if(Math.abs(du)<2e-8||it===5){
+   dx=x-rho*c;dy=y-rho*s;dz=h;break;
+  }
+  u+=du;
+ }
+ let dist=Math.sqrt(dx*dx+dy*dy+dz*dz)||1e-12;
+ out[0]=dx/dist;out[1]=dy/dist;out[2]=dz/dist;out[3]=u;
+ return dist;
+}
+function launch(config){
+ const c={u:170,v:0,inc:10,yaw:0,side:1,L:2.4,A:.3,B:.004,ds:.085,dt:.0025,mu:.025,rest:115,free:false,...config};
+ let {p,t,d}=guide(c.u*deg,c.v),n=mul(cross(t,d),c.side),y=c.yaw*deg,a=c.inc*deg;
+ let f=add(mul(t,Math.cos(y)),mul(d,Math.sin(y))),across=add(mul(d,Math.cos(y)),mul(t,-Math.sin(y)));
+ let V=sub(mul(f,Math.cos(a)),mul(n,Math.sin(a))),temp=[0,0,0,0];
+ // Include every earlier encounter on this line. The target is an aim point.
+ let lead=.45;
+ if(!c.free)for(let q=3.2;q>0;q-=.025){
+  let b=sub(p,mul(V,q));
+  if([-W/2,0,W/2].some(w=>near(...add(b,mul(across,w)),temp)<H+range+.015)){lead=q+.38;break}
+ }
+ lead+=c.delay||0;
+ let m=Math.round(c.L/c.ds),h=c.L/m,N=6*(m+1),P=new Float64Array(N),U=new Float64Array(N),F=new Float64Array(N);
+ let edges=[],nodes=[];
+ for(let i=0;i<=m;i++){
+  let j=i*6;
+  for(let l=0;l<2;l++){
+   P.set(add(sub(p,mul(V,lead+h*i)),mul(across,(l-.5)*W)),j+3*l);U.set(V,j+3*l);
+  }
+  edges.push(j,j+3,W,1);
+  if(i){
+   edges.push(j,j-6,h,1,j+3,j-3,h,1,j,j-3,Math.hypot(h,W),.50,j+3,j-6,Math.hypot(h,W),.50);
+  }
+ }
+ let links=Float64Array.from(edges);
+ const dt=c.dt,k=64/(h*h),damp=.38*Math.sqrt(k),kb=c.B/(h**4),bd=.12*Math.sqrt(kb);
+ if(!(dt>0))throw Error("Time step must be positive");
+ const cp=new Float64Array(m+1).fill(1);
+ let closest=1,penetration=0,maxStrain=0;
+ // Short-range attraction and compliant, damped contact. The central
+ // sample shares its impulse between rails. Integrated weights sum to one.
+ function interact(j,g,w){
+  let l=1-g,x=l*P[j]+g*P[j+3],y=l*P[j+1]+g*P[j+4],z=l*P[j+2]+g*P[j+5];
+  let d=near(x,y,z,temp),gap=d-H;
+  if(gap<cp[j/6])cp[j/6]=gap;
+  if(gap>=range)return;
+  let nx=temp[0],ny=temp[1],nz=temp[2],vx=l*U[j]+g*U[j+3],vy=l*U[j+1]+g*U[j+4],vz=l*U[j+2]+g*U[j+5];
+  let vn=nx*vx+ny*vy+nz*vz;
+  let push=gap<0?Math.max(0,-24500*gap-c.rest*vn):0;
+  let acc=push-c.A*(1-clamp(gap/range,0,1));
+  let friction=c.mu*push/Math.sqrt(.01+(vx-nx*vn)**2+(vy-ny*vn)**2+(vz-nz*vn)**2);
+  let fx=w*(acc*nx-friction*(vx-nx*vn)),fy=w*(acc*ny-friction*(vy-ny*vn)),fz=w*(acc*nz-friction*(vz-nz*vn));
+  F[j]+=l*fx;F[j+1]+=l*fy;F[j+2]+=l*fz;F[j+3]+=g*fx;F[j+4]+=g*fy;F[j+5]+=g*fz;
+  penetration=Math.max(penetration,-gap);
+ }
+ // Nonlocal samples on the two rails repel. This is a soft excluded
+ // volume approximation, not a certified triangle-intersection test.
+ function self(){
+  for(let i=0;i<N;i+=3){
+   let x=P[i],y=P[i+1],z=P[i+2];
+   for(let j=i-i%6+18;j<N;j+=3){
+    let dx=x-P[j];if(Math.abs(dx)>.104)continue;
+    let dy=y-P[j+1],dz=z-P[j+2],q=dx*dx+dy*dy+dz*dz;if(q>=.104**2)continue;
+    let r=Math.sqrt(q)||1e-10,s=((U[i]-U[j])*dx+(U[i+1]-U[j+1])*dy+(U[i+2]-U[j+2])*dz)/r;
+    let a=Math.max(0,(.104-r)*6200-52*s)/r;
+    F[i]+=a*dx;F[j]-=a*dx;F[i+1]+=a*dy;F[j+1]-=a*dy;F[i+2]+=a*dz;F[j+2]-=a*dz;
+   }
+  }
+ }
+ function step(){forces();advance()}
+ function forces(){
+  F.fill(0);
+  for(let a=0;a<links.length;a+=4){
+   let i=links[a]|0,j=links[a+1]|0,L=links[a+2],w=links[a+3];
+   let x=P[i]-P[j],y=P[i+1]-P[j+1],z=P[i+2]-P[j+2],r=Math.sqrt(x*x+y*y+z*z)||1e-10;
+   let v=(x*(U[i]-U[j])+y*(U[i+1]-U[j+1])+z*(U[i+2]-U[j+2]))/r;
+   let impulse=(k*(L-r)-damp*v)*w/r;
+   F[i]+=x*impulse;F[j]-=x*impulse;F[i+1]+=y*impulse;F[j+1]-=y*impulse;F[i+2]+=z*impulse;F[j+2]-=z*impulse;
+   maxStrain=Math.max(maxStrain,Math.abs(r-L)/L);
+  }
+  // Gradient of a squared second-difference bending energy on both rails.
+  for(let i=6;i<N-6;i++){
+   let q=kb*(P[i-6]-2*P[i]+P[i+6])+bd*(U[i-6]-2*U[i]+U[i+6]);
+   F[i-6]-=q;F[i]+=2*q;F[i+6]-=q;
+  }
+  self();cp.fill(1);
+  if(!c.free)for(let i=0;i<N;i+=6){
+   interact(i,0,.65);interact(i,.5,.70);interact(i,1,.65);
+  }
+ }
+ function advance(){
+  for(let i=0;i<N;i++){U[i]+=dt*F[i];P[i]+=dt*U[i]}
+ }
+ const mid=i=>[0,1,2].map(j=>(P[6*i+j]+P[6*i+3+j])*.5),
+ rail=(i,g)=>[0,1,2].map(j=>P[6*i+3*g+j]),
+ avg=Q=>{let r=[0,0,0];for(let i=0;i<N;i++)r[i%3]+=Q[i];return mul(r,3/N)};
+ return {step,forces,advance,F,mid,rail,avg,c,m,h,P,U,cp,V,p,lead,stats:()=>({penetration,maxStrain})};
+}
+function useCylinder(active){roundWall=!!active}
+// Optional continuation. At full-length end contact only, identify the two
+// end crossbars and continue with periodic springs and bending across the seam.
+function lock(s,rev){
+ const sub=(a,b)=>a.map((x,i)=>x-b[i]),add=(a,b)=>a.map((x,i)=>x+b[i]),mul=(a,v)=>a.map(x=>x*v),unit=a=>mul(a,1/(Math.hypot(...a)||1));
+ const n=s.m,N=6*n,h=s.h,dt=s.c.dt;
+ const P=s.P.slice(0,N),V=s.U.slice(0,N),F=new Float64Array(N);
+ function index(i,g){return (((i+n)%n)*6+3*((rev&&(i<0||i>=n))?1-g:g))}
+ const d=unit(add(sub(s.rail(0,1),s.rail(0,0)),mul(sub(s.rail(n,1),s.rail(n,0)),rev?-1:1)));
+ const middle=mul(add(s.mid(0),s.mid(n)),.5);
+ for(let g=0;g<2;g++)for(let j=0;j<3;j++){
+  let a=3*g+j,b=N+3*(rev?1-g:g)+j,target=middle[j]+(g-.5)*.12*d[j];
+  P[a]=target;V[a]=(s.U[a]+s.U[b])*.5;
+  for(let i=1;i<8;i++){
+   P[a+6*i]+=(target-s.P[a])*(1-i/8);P[b-6*i]+=(target-s.P[b])*(1-i/8);
+  }
+ }
+ const links=[],bends=[],k=64/(h*h),damp=.38*Math.sqrt(k),kb=s.c.B/h**4,bd=.12*Math.sqrt(kb);
+ for(let j=0;j<n;j++){
+  links.push(index(j,0),index(j,1),.12,1);
+  for(let g=0;g<2;g++){
+   let i=index(j,g),a=index(j-1,g),b=index(j+1,g);
+   links.push(i,b,h,1,i,index(j+1,1-g),Math.hypot(h,.12),.5);
+   bends.push(a,i,b);
+  }
+ }
+ let maxStrain=0;
+ function step(){
+  F.fill(0);
+  for(let a=0;a<links.length;a+=4){
+   let i=links[a],j=links[a+1],rest=links[a+2],w=links[a+3];
+   let x=P[i]-P[j],y=P[i+1]-P[j+1],z=P[i+2]-P[j+2],r=Math.sqrt(x*x+y*y+z*z)||1e-10;
+   let v=(x*(V[i]-V[j])+y*(V[i+1]-V[j+1])+z*(V[i+2]-V[j+2]))/r;
+   let f=(k*(rest-r)-damp*v)*w/r;
+   F[i]+=x*f;F[j]-=x*f;F[i+1]+=y*f;F[j+1]-=y*f;F[i+2]+=z*f;F[j+2]-=z*f;
+   maxStrain=Math.max(maxStrain,Math.abs(r-rest)/rest);
+  }
+  for(let e=0;e<bends.length;e+=3)for(let c=0;c<3;c++){
+   let a=bends[e]+c,i=bends[e+1]+c,b=bends[e+2]+c;
+   let v=kb*(P[a]-2*P[i]+P[b])+bd*(V[a]-2*V[i]+V[b]);F[i]+=2*v;F[a]-=v;F[b]-=v
+  }
+  for(let i=0;i<N;i+=3)for(let j=i-i%6+18;j<N&&j<i-i%6+N-12;j+=3){
+   let x=P[i]-P[j];if(Math.abs(x)>.104)continue;
+   let y=P[i+1]-P[j+1],z=P[i+2]-P[j+2],q=x*x+y*y+z*z;if(q>=.104**2)continue;
+   let r=Math.sqrt(q)||1e-10,v=(x*(V[i]-V[j])+y*(V[i+1]-V[j+1])+z*(V[i+2]-V[j+2]))/r;
+   let f=Math.max(0,(.104-r)*6200-52*v)/r;
+   F[i]+=x*f;F[j]-=x*f;F[i+1]+=y*f;F[j+1]-=y*f;F[i+2]+=z*f;F[j+2]-=z*f;
+  }
+  for(let i=0;i<N;i++){V[i]+=dt*F[i];P[i]+=dt*V[i]}
+ }
+ return {step,P,rev,max:()=>maxStrain}
+}
+if(typeof module!=='undefined')module.exports=lock;
+
+function calculate(o){
+const L=4*Math.PI,D=Math.PI/180;
+const add=(a,b)=>a.map((v,i)=>v+b[i]),sub=(a,b)=>a.map((v,i)=>v-b[i]),mul=(a,x)=>a.map(v=>v*x),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],norm=a=>Math.sqrt(dot(a,a)),unit=a=>mul(a,1/(norm(a)||1)),cross=([a,b,c],[d,e,f])=>[b*f-c*e,c*d-a*f,a*e-b*d],angle=(a,b)=>Math.acos(Math.min(1,Math.max(-1,dot(unit(a),unit(b)))))/D;
+// Compare material widths after parallel transport between successive tangents.
+function stripTwist(S){
+ let oldT,oldW,tw=0,peak=0;
+ for(let j=0;j<=S.m;j++){
+  let t=unit(sub(S.mid(Math.min(j+1,S.m)),S.mid(Math.max(j-1,0)))),w=sub(S.rail(j,1),S.rail(j,0));
+  w=unit(sub(w,mul(t,dot(w,t))));
+  if(oldT){
+   let c=dot(oldT,t),v=cross(oldT,t);
+   let carried=add(add(oldW,cross(v,oldW)),mul(cross(v,cross(v,oldW)),1/Math.max(1+c,1e-10)));
+   let phi=Math.atan2(dot(t,cross(carried,w)),dot(carried,w))/D;
+   tw+=phi;peak=Math.max(peak,Math.abs(phi));
+  }oldT=t;oldW=w;
+ }
+ return {tw,peak};
+}
+function ends(s){
+ let p=s.mid(0),q=s.mid(s.m),a=s.rail(0,0),b=s.rail(0,1),c=s.rail(s.m,0),d=s.rail(s.m,1);
+ let gap=norm(sub(p,q)),corners=Math.max(norm(sub(a,d)),norm(sub(b,c)));
+ let rev=angle(sub(b,a),sub(c,d)),kink=angle(sub(s.mid(2),p),sub(q,s.mid(s.m-2)));
+ return {gap,corners,rev,kink,score:Math.max(gap/.14,corners/.15,rev/25,kink/25)};
+}
+function firstContact(s){
+ let p=s.P,k=s.m*6,r2=.104**2;
+ for(let j of [0,k])for(let i=0;i<=k;i+=6){
+  if(Math.abs(i-j)*s.h<6*.23||Math.abs(i-j)<18||Math.abs(p[j]-p[i])>.4)continue;
+  for(let g=j;g<=j+3;g+=3)for(let h=i;h<=i+3;h+=3){
+   if((p[g]-p[h])**2+(p[g+1]-p[h+1])**2+(p[g+2]-p[h+2])**2<=r2)return {index:Math.abs(i-j)/6,from:j===0?0:1}
+  }
+ }return null;
+}
+function initial(s,o){
+ const arc=o.arc*D,phase=(o.phase||0)*D,twist=(o.twist??180)*D,rate=o.rate||0;
+ function point(u,g,a){
+  let t=a*u,p=phase+twist*u,e=.12*(g-.5);
+  let x=a?L*Math.sin(t)/a:L*u,y=a?2*L*Math.sin(t/2)**2/a:0;
+  return [x-e*Math.cos(p)*Math.sin(t),y+e*Math.cos(p)*Math.cos(t),e*Math.sin(p)]
+ }
+ for(let j=0;j<=s.m;j++)for(let g=0;g<2;g++){
+  let u=j/s.m-.5,i=j*6+3*g;
+  s.P.set(point(u,g,arc),i);
+  s.U.set(mul(sub(point(u,g,arc+1e-5),point(u,g,arc-1e-5)),rate/2e-5),i);
+ }
+ let vel=s.avg(s.U),pos=s.avg(s.P);
+ for(let i=0;i<s.U.length;i++){s.U[i]-=vel[i%3];s.P[i]-=pos[i%3]}
+}
+function wrapGuide(s,o){
+ // Trace one side at fixed normal offset, then continue the two tangent lines.
+ let phi=o.u*D,h=o.offset||.075;
+ function contact(u){
+  let c=Math.cos(u),r=Math.sin(u),v=Math.sin(u/2),w=Math.cos(u/2);
+  return [(1+h*v)*c,(1+h*v)*r,-h*w]
+ }
+ function base(u){
+  let t=unit(sub(contact(u+1e-5),contact(u-1e-5)));
+  let a=[Math.cos(u)*Math.cos(u/2),Math.sin(u)*Math.cos(u/2),Math.sin(u/2)];
+  return [t,unit(sub(a,mul(t,dot(a,t))))];
+ }
+ let table=[0],end=2048,u=i=>phi+i*Math.PI*2/end;
+ for(let i=1;i<=end;i++)table[i]=table[i-1]+norm(sub(contact(u(i)),contact(u(i-1))));
+ let lead=(L-table[end])*(o.split??.5),ix=0;
+ for(let j=0;j<=s.m;j++){
+  let ar=j*s.h-lead;
+  while(ix<end-1&&table[ix+1]<ar)ix++;
+  let a=u(ix+Math.min(1,Math.max(0,(ar-table[ix])/(table[ix+1]-table[ix]))));
+  let [t,d]=base(a),x=add(contact(a),mul(t,ar<0?ar:Math.max(0,ar-table[end])));
+  for(let g=0;g<2;g++){
+   let k=j*6+3*g;
+   s.P.set(add(x,mul(d,(g-.5)*.12)),k);s.U.set(mul(t,o.speed),k)
+  }
+ }
+}
+
+function simulate(o,frames=null){
+ const ideal=o.arc!=null,trigger=!ideal&&!o.passive;
+ useCylinder(o.wall);
+ const s=launch({...o,L,ds:L/(o.n||148),free:ideal});
+ if(ideal)initial(s,o);
+ if(o.lap)wrapGuide(s,o);
+ const dt=s.c.dt,stop=o.stop??(ideal?20:32),stride=Math.round(.025/dt);
+ let a={initialTw:stripTwist(s).tw,first:null,transfer:null,cutA:null,clear:null,firstContact:null},best=null,min=null,last=-1,freeT=null,framesTw=0,maxTw=0;
+ let peakLocal=0,preMin=Infinity;
+ for(let k=0;k<=Math.round(stop/dt);k++){
+  const t=k*dt;
+  if(k)s.step();
+  let near=false,touch=false;
+  if(!ideal)for(let x of s.cp){if(x<.105)near=true;if(x<0)touch=true}
+  if(touch&&a.first===null)a.first=t;
+  if(near){last=t;freeT=null;best=min=null}
+  if(k%stride===0){
+   const u=stripTwist(s);framesTw=u.tw;
+   peakLocal=Math.max(peakLocal,u.peak);maxTw=Math.max(maxTw,Math.abs(u.tw));
+   if((ideal||o.lap||a.first!==null)&&Math.abs(Math.abs(u.tw)-180)<=5&&a.transfer===null){
+    a.transfer=t;a.transferTw=u.tw;a.local=u.peak;
+    if(trigger){a.cutA=t;s.c.A=0}
+   }
+   if(frames)frames.push({t,tw:u.tw,near,P:Array.from(s.P,x=>+x.toFixed(5))})
+  }
+  if(a.firstContact===null){
+   const z=firstContact(s);
+   if(z){a.firstContact=t;a.firstIndex=z.index;a.firstEnd=z.from;a.atTouch=ends(s);a.atTouch.tw=stripTwist(s).tw;a.atTouch.near=near;
+   if(o.mesh)fs.writeFileSync('mesh/'+o.mesh+'.json',JSON.stringify({points:Array.from(s.P),rev:a.atTouch.rev<90,free:ideal}));
+   if(o.capture)a.contactMesh=Array.from(s.P)
+   if(o.lock&&ideal&&z.index===s.m){
+    let loop=lock(s,a.atTouch.rev<90);
+    a.lockRev=loop.rev;a.lockAt=t;
+    for(let j=k;j<=Math.round(stop/dt);j++){
+     if(j>k)loop.step();
+     if(j%stride===0&&frames){
+      let P=Array.from(loop.P);
+      P.push(...(loop.rev?[...P.slice(3,6),...P.slice(0,3)]:P.slice(0,6)));
+      let frame={t:j*dt,P,locked:true};
+      if(frames.at(-1)?.t===frame.t)frames.pop();frames.push(frame)
+     }
+     if(o.mesh&&j%Math.round(1/dt)===0)
+      fs.writeFileSync('mesh/'+o.mesh+'_'+Math.round(j*dt)+'.json',JSON.stringify({points:Array.from(loop.P),rev:loop.rev,free:true}));
+    }
+    a.lockStrain=loop.max();a.clear=0;
+    return {...a,...s.stats()}
+   }}
+  }
+  if(!ideal&&!o.lap&&a.first===null)continue;
+  const e=ends(s);
+  preMin=Math.min(preMin,e.gap);
+  if(near)continue;
+  if(freeT===null){freeT=t;a.exitTw=stripTwist(s).tw;a.exitGap=e.gap}
+  if(!min||e.gap<min.gap)min={t,...e};
+  if(!best||e.score<best.score)best={t,...e};
+ }
+ a.maxTw=maxTw;a.peakLocal=peakLocal;a.minAny=preMin;a.endTw=framesTw;
+ if(freeT!==null&&stop-freeT>=.5){
+  a.clear=freeT;a.min=min;a.best=best;
+ }else {delete a.exitTw;delete a.exitGap}
+ a.endGap=ends(s).gap;
+ return {...a,...s.stats()};
+}
+
+ let frames=[],stat=simulate(o,frames);
+ const m=o.n||148;
+ for(let f of frames){
+  let p=f.P;f.cm=[0,0,0];for(let j=0;j<p.length;j++)f.cm[j%3]+=p[j]/(p.length/3);
+  f.head=[0,1,2].map(i=>(p[i]+p[i+3])/2);
+  f.tail=[0,1,2].map(i=>(p[p.length-6+i]+p[p.length-3+i])/2);
+  f.gap=norm(sub(f.head,f.tail));f.P=Float32Array.from(p);
+ }
+ return {c:{...o,L,free:o.arc!=null},frames,stat,m};
+}
+onmessage=e=>{try{postMessage(calculate(e.data))}catch(err){postMessage({error:err.message})}}
+</script>
+<script>// Two-rail elastic strip, nondimensional R = 1 and incident speed = 1.
+// Stations run from leading to trailing end, with alternating left/right rails.
+'use strict';
+const pi=Math.PI, tau=2*pi, deg=pi/180, W=.12, H=.031, range=.105, gw=.44;
+const add=(a,b)=>a.map((x,j)=>x+b[j]),sub=(a,b)=>a.map((x,j)=>x-b[j]),mul=(a,k)=>a.map(x=>x*k),
+ dot=(a,b)=>a.reduce((v,x,j)=>v+x*b[j],0),len=a=>Math.sqrt(dot(a,a)),unit=a=>mul(a,1/(len(a)||1)),
+ cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x],clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),
+ angle=(a,b)=>Math.acos(clamp(dot(unit(a),unit(b)),-1,1))/deg,
+ wrap=a=>Math.atan2(Math.sin(a),Math.cos(a));
+let roundWall=false;
+function guide(u,w){
+ if(roundWall){let c=Math.cos(u),s=Math.sin(u);return {p:[c,s,w],t:[-s,c,0],d:[0,0,1]}}
+ let c=Math.cos(u),s=Math.sin(u),C=Math.cos(u/2),S=Math.sin(u/2),r=1+w*C;
+ return {p:[r*c,r*s,w*S],t:unit([-r*s-w*S*c/2,r*c-w*S*s/2,w*C/2]),d:[c*C,s*C,S]};
+}
+// Closest point on the finite, two-sided guide. The angle estimate starts
+// from the polar angle, then minimizes over width and angle alternately.
+function near(x,y,z,out){
+ if(roundWall){
+  const r0=Math.hypot(x,y)||1e-12,wx=(r0-1)*x/r0,wy=(r0-1)*y/r0,wz=z-clamp(z,-gw,gw),nd=Math.sqrt(wx*wx+wy*wy+wz*wz)||1e-12;
+  out[0]=wx/nd;out[1]=wy/nd;out[2]=wz/nd;out[3]=Math.atan2(y,x);return nd;
+ }
+ if(Math.abs(z)>.59)return 1;
+ const r=Math.sqrt(x*x+y*y);
+ if(r<.4||r>1.6||(r-1)**2+z*z>.59**2)return 1;
+ let u=Math.atan2(y,x),dx,dy,dz;
+ for(let it=0;it<6;it++){
+  let c=Math.cos(u),s=Math.sin(u),C=Math.cos(u*.5),S=Math.sin(u*.5);
+  let a=x*c+y*s-1,b=y*c-x*s,w=clamp(a*C+z*S,-gw,gw),rho=1+w*C;
+  let e=a-w*C,h=z-w*S;
+  let du=(b*rho+.5*w*(h*C-e*S))/(rho*rho+.25*w*w);
+  if(Math.abs(du)<2e-8||it===5){
+   dx=x-rho*c;dy=y-rho*s;dz=h;break;
+  }
+  u+=du;
+ }
+ let dist=Math.sqrt(dx*dx+dy*dy+dz*dz)||1e-12;
+ out[0]=dx/dist;out[1]=dy/dist;out[2]=dz/dist;out[3]=u;
+ return dist;
+}
+const $=s=>document.getElementById(s), view=$('stage'),off=document.createElement('canvas'),gc=off.getContext('2d');
+let pixels,depth,mesh=[],guideNodes=[],ribbonFaces=[],smooth=null;
+let seed=991;function rnd(){return (seed=seed*16807%2147483647)/2147483647}
+const stars=Array.from({length:720},()=>[rnd(),rnd(),rnd()**4,rnd()]);
+const segments=192,cols=13;
+function setGuide(cyl){roundWall=!!cyl;guideNodes=[];mesh=[];for(let i=0;i<=segments;i++)for(let j=0;j<cols;j++){
+ const u=i*tau/segments,v=(j/6-1)*gw,{p,t,d}=guide(u,v);
+ guideNodes.push([...p,...cross(t,d)]);
+ if(i&&j){let r=i*cols+j;mesh.push([r-cols-1,r-cols,r,j,i],[r-cols-1,r,r-1,j,i])}
+}
+}
+function basis(a,b){
+ let l=[Math.cos(a),Math.sin(a),0],n=[Math.sin(a)*Math.cos(b),-Math.cos(a)*Math.cos(b),Math.sin(b)],up=cross(n,l);
+ return [l,mul(up,-1),n]
+}
+function dots(c,x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,tau);c.fill()}
+function draw(){
+ if(!trial)return;
+ let frames=trial.frames,idx=Math.min(frames.length-1,Math.floor(clock/.025+1e-6)),f=frames[idx],g=frames[Math.min(idx+1,frames.length-1)],frac=clamp((clock-f.t)/.025,0,1),P=Float64Array.from(f.P,(x,i)=>x+(g.P[i]-x)*frac);
+ if(clock>=frames.at(-1).t-1e-7){idx=frames.length-1;f=g=frames[idx];P=f.P;frac=0}
+ else if(g.P.length!==f.P.length){g=f;frac=0;P=f.P}
+ let loop=idx===frames.length-1?trial.loop:null;
+ let w=view.clientWidth,h=view.clientHeight,ratio=Math.min(window.devicePixelRatio||1,1.8,1050/w,960/h),nx=Math.floor(w*ratio),ny=Math.floor(h*ratio);
+ if(!w||!h)return;
+ if(nx!==off.width||ny!==off.height){view.width=off.width=nx;view.height=off.height=ny;pixels=gc.createImageData(nx,ny);depth=new Float32Array(nx*ny)}
+ let ctx=view.getContext('2d'),buf=pixels.data;ctx.clearRect(0,0,nx,ny);
+ for(let i=0;i<w*h/780&&i<stars.length;i++){let [x,y,r,o]=stars[i];ctx.globalAlpha=.10+.45*o;dots(ctx,x*nx,y*ny,.42+1.04*r,'#c4dfef')}
+ ctx.globalAlpha=1;depth.fill(-1e6);buf.fill(0);
+ let [X,Y,Z]=basis(az,el);
+ let center=[0,0,0],fit=1,cm=add(f.cm,mul(sub(g.cm,f.cm),frac)),tip=add(f.head,mul(sub(g.head,f.head),frac));
+ if(f.other){cm=trial.aim;center=trial.aim}
+ if(camMode==='follow'){center=cm;fit=clamp(2.65/trial.c.L,.5,1.5)}
+ if(camMode==='auto'){
+  center=cm;let mx=0;
+  for(let k=0;k<P.length;k+=3){
+   let dx=P[k]-cm[0],dy=P[k+1]-cm[1],dz=P[k+2]-cm[2];
+   mx=Math.max(mx,dx*dx+dy*dy+dz*dz);
+  }
+  fit=1.12/Math.max(1.2,Math.sqrt(mx))
+ }
+ if(false){
+  let d=len(cm),factor=clamp((d-.6)/1.9,0,1);center=mul(cm,Math.min(.9,factor)*.92);
+  fit=1/(1+Math.min(1.0,trial.c.L/8)*.72+factor*.23)
+ }
+ if(camMode==='axis'){center=cm;fit=clamp(2.15/trial.c.L,.5,1.9)}
+ if(camMode==='wide'){center=f.other?trial.aim:cm;fit=clamp(2.55/(f.other?15:trial.c.L),.16,1.3)}
+ if(false){center=f.other?trial.aim:cm;fit=.28}
+ if(camMode==='loop'){
+   const D=trial.loop.piece;
+   center=[0,0,0];for(let i=0;i<D.length;i++)center[i%3]+=D[i]*3/D.length;
+   let maxd=0;for(let i=0;i<D.length;i+=3)maxd=Math.max(maxd,len(sub(Array.from(D.slice(i,i+3)),center)));
+   fit=1.03/maxd;
+ }
+ let sc=Math.min(nx,ny)*.35*fit*zoom,dx=nx*.5-dot(X,center)*sc,dy=ny*.5-dot(Y,center)*sc+ny*.01;
+ const proj=p=>[dx+sc*dot(p,X),dy+sc*dot(p,Y),dot(p,Z)];
+ function segment(A,B,color,width=1,dash=[]){
+   ctx.beginPath();ctx.moveTo(A[0],A[1]);ctx.lineTo(B[0],B[1]);ctx.setLineDash(dash);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();ctx.setLineDash([])
+ }
+ let origin=proj([0,0,0]);
+ if(camMode!=='axis'&&!trial.c.free&&camMode!=='loop'){
+  for(let i=0;i<120;i++){
+   const p=(a,r)=>proj([r*Math.cos(a),r*Math.sin(a),0]),u=i*tau/120;
+   segment(p(u,1.57),p(u+tau/120,1.57),'#68a6c52c',1);
+   segment(p(u,1.57),p(u,(i%10?1.59:1.64)),i%10?'#5782a042':'#88bbc572',1);
+  }
+  segment([origin[0]-5,origin[1]],[origin[0]+5,origin[1]],'#ccddeb66');segment([origin[0],origin[1]-5],[origin[0],origin[1]+5],'#ccddeb66')
+ }
+ function tri(a,b,c,material=0,edge=false){
+  let x0=a[0],y0=a[1],u=b[0]-x0,v=b[1]-y0,s=c[0]-x0,t=c[1]-y0,det=u*t-v*s;
+  if(Math.abs(det)<1e-8)return;
+  let x1=Math.max(0,Math.ceil(Math.min(x0,b[0],c[0]))),x2=Math.min(nx-1,Math.floor(Math.max(x0,b[0],c[0]))),
+   y1=Math.max(0,Math.ceil(Math.min(y0,b[1],c[1]))),y2=Math.min(ny-1,Math.floor(Math.max(y0,b[1],c[1])));
+  let da=t/det,db=-v/det;
+  for(let y=y1;y<=y2;y++){
+   let q=((x1-x0)*t-(y-y0)*s)/det,r=((y-y0)*u-(x1-x0)*v)/det;
+   for(let x=x1;x<=x2;x++,q+=da,r+=db){
+    if(q<-.0001||r<-.0001||q+r>1.0001)continue;
+    let l=1-q-r,z=l*a[2]+q*b[2]+r*c[2],i=y*nx+x;if(z<depth[i])continue;depth[i]=z;
+    let d=i*4;
+    if(material){buf[d]=material[0];buf[d+1]=material[1];buf[d+2]=material[2]}
+    else{
+     let S=l*a[3]+q*b[3]+r*c[3],width=l*a[4]+q*b[4]+r*c[4],arc=l*a[5]+q*b[5]+r*c[5];
+     let grid=(Math.abs(width-Math.round(width))<.035||Math.abs(arc-Math.round(arc))<.019)?.84:1;
+     let bevel=Math.min(width,12-width)<.19;
+     buf[d]=grid*(22+37*S+37*S**3)+(bevel?78:0);
+     buf[d+1]=grid*(59+100*S+31*S**3)+(bevel?75:0);
+     buf[d+2]=grid*(108+102*S+18*S**3)+(bevel?68:0)
+    }
+    buf[d+3]=255
+   }
+  }
+ }
+ let pts=guideNodes.map((q,i)=>{
+   let n=q.slice(3),a=dot(X,n),b=dot(Y,n),d=dot(Z,n);
+   if(d<0){a=-a;b=-b;d=-d}
+   let l=Math.max(0,-.46*a-.71*b+.52*d),gloss=Math.pow(Math.max(0,-.27*a-.42*b+.864*d),24);
+   let shade=.04+.65*l+.14*d+.39*gloss+.27*(1-d)**3+.21*Math.max(0,.8*a+.47*b+.37*d);
+   return [...proj(q.slice(0,3)),shade,i%cols,Math.floor(i/cols)/6]
+ });
+ if(!trial.c.free&&camMode!=='loop'&&camMode!=='axis')for(let [a,b,c] of mesh)tri(pts[a],pts[b],pts[c]);
+ function strip(P,other=false,offcut=false,sewn=false){
+ let rails=[],m=P.length/6-1;
+ for(let i=0;i<=m;i++){
+  let p=Array.from(P.slice(i*6,i*6+3)),q=Array.from(P.slice(i*6+3,i*6+6)),dif=sub(q,p);
+  rails.push([0,.19,.82,1].map(v=>proj(add(p,mul(dif,v)))));
+  if(!i)continue;
+  let A=rails[i-1],B=rails[i],l=Math.abs(unit(cross(sub(A[3],A[0]),sub(B[0],A[0])))[2]);
+  for(let j=0;j<3;j++){
+   let color=i===1?[255,251,192]:i===m?[255,195,99]:j===0?[255,236,170]:j===2?[255,120,128]:[255,148+Math.round(32*l),66];
+   if(other||trial.c.mode==='pair'&&!f.other&&i>m/2&&!sewn)color=j===0?[245,229,255]:j===2?[171,143,255]:[189,134,242];
+   if(offcut)color=[82,92,118];
+   if(sewn)color=j===0?[255,235,150]:j===2?[255,128,112]:[245,157,60];
+   tri(A[j],A[j+1],B[j],color);tri(B[j],A[j+1],B[j+1],color)
+  }
+ }
+ if(sewn){
+   let A=rails.at(-1),B=trial.loop.rev?[...rails[0]].reverse():rails[0];
+   for(let j=0;j<3;j++){let l=[116,255,199];tri(A[j],A[j+1],B[j],l);tri(B[j],A[j+1],B[j+1],l)}
+ }
+ }
+ if(loop){if(camMode!=='loop')strip(loop.tail,false,true);strip(loop.piece,false,false,true)}
+ else{strip(P);if(f.other)strip(f.other.P,true)}
+ gc.putImageData(pixels,0,0);ctx.drawImage(off,0,0);
+
+ let tipB=sub(g.tail,f.tail);tipB=add(f.tail,mul(tipB,frac));
+ if($('paths').checked){
+  for(let j=0;j<P.length;j+=Math.round(trial.m/12)*6){
+   let a=Array.from(P.slice(j,j+3)),b=Array.from(P.slice(j+3,j+6)),d=sub(b,a),factor=clamp(10*ratio/(sc*.12),1,4.8);
+   let l=proj(add(a,mul(d,.5-.5*factor))),r=proj(add(a,mul(d,.5+.5*factor)));
+   segment(l,r,'#ffe9cfbf',1.2*ratio);dots(ctx,r[0],r[1],1.9*ratio,'#ff92a7')
+  }
+ }
+ function pointMark(p,color){let [x,y]=proj(p);dots(ctx,x,y,9*ratio,color+'26');dots(ctx,x,y,5*ratio,'#0e1725');dots(ctx,x,y,3.8*ratio,color)}
+ if(!f.locked)pointMark(tip,'#ffbc64');
+ pointMark(tipB,'#81ffcd');
+ hud(f)
+}
+const presets=[
+ ['Guide impact',{mode:'guide',u:135,side:1,inc:28,yaw:18,A:8}],
+ ['Weak pull',{mode:'guide',u:135,side:1,inc:14,yaw:0,A:.12}],
+ ['One lap',{mode:'lap',u:335,speedIn:.5,split:.75}],
+ ['Twist only',{mode:'free',arc:0,rate:0}],
+ ['Bend in flight',{mode:'free',arc:0,rate:1,lock:true}],
+ ['Almost closed',{mode:'free',arc:330,rate:1,lock:true}]
+];
+let trial=null,clock=0,playing=false,camMode='auto',zoom=1,az=.9,el=.69,current=0,changed=true,worker=null,end=0,prev=0;
+const fields=[
+ ['u','Position',0,359,1,'°','guide lap'],['inc','Incidence',0,80,1,'°','guide'],['yaw','Steering',-70,70,1,'°','guide'],['A','Attraction',0,8,.01,'','guide'],
+ ['speedIn','Speed',-1.5,1.5,.05,'','lap'],['split','Tail share',.1,.9,.05,'','lap'],
+ ['arc','Starting bend',0,350,5,'°','free'],['twist','Twist',-180,180,5,'°','free'],['phase','Bank',-90,90,5,'°','free'],['rate','Bend rate',0,2,.05,' rad/t','free']
+];
+$('sliders').innerHTML=fields.map(([id,name,a,b,step])=>'<div id="box'+id+'"><label class="set" for="'+id+'">'+name+' <output id="'+id+'out"></output></label><input type="range" id="'+id+'" min="'+a+'" max="'+b+'" step="'+step+'"></div>').join('');
+function update(dirty=true){
+ let mode=$('mode').value;
+ $('u').min=mode==='lap'?335:0;$('u').max=mode==='lap'?355:359;
+ for(const [id,name,a,b,step,suffix,show] of fields){
+   $('box'+id).hidden=!show.includes(mode);$(id+'out').value=(+$(id).value).toFixed(step<1?2:0)+suffix;
+ }
+ $('sidelabel').hidden=$('sw1').hidden=mode!=='guide';$('sw2').hidden=mode!=='free';
+ $('explain').innerHTML=mode==='guide'?($('passive').checked?'Attraction stays active while the ribbon is in range.':'Attraction switches off near <em>±180°</em> of twist. The blue guide remains solid.'):mode==='lap'?'One circuit of the guide is already wrapped. Both tails and the wrap are released together.':'This control starts without a guide. Bend rate sets the initial motion. No force keeps pulling the ends together.';
+ $('dirty').hidden=!dirty
+}
+for(let id of [...fields.map(f=>f[0]),'mode','dt','B','side','passive','lock'])$(id).oninput=()=>update();
+presets.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>pick(i);$('presets').appendChild(b)});
+function pick(i,initial=false){
+ current=i;let o={arc:0,phase:0,twist:180,rate:0,dt:'base',B:.004,inc:14,side:1,yaw:0,u:135,A:.12,split:.5,speedIn:1,...presets[i][1]};
+ $('mode').value=o.mode;update(false);for(let [key,v] of Object.entries(o))if(key!=='lock')$(key).value=v;
+ $('lock').checked=!!o.lock;$('passive').checked=false;$('speed').value=i===5?'.05':i===4?'1':'2';
+ [...$('presets').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ update(false);start(initial)
+}
+function start(initial=false){
+ const mode=$('mode').value,value=id=>+$(id).value;
+ let o={B:value('B'),dt:$('dt').value==='base'?.0025:.00125,n:$('dt').value==='fine'?196:148};
+ if(mode==='free')Object.assign(o,{arc:value('arc'),phase:value('phase'),twist:value('twist'),rate:value('rate'),stop:18,lock:$('lock').checked});
+ else if(mode==='lap')Object.assign(o,{lap:true,u:value('u'),A:0,speed:value('speedIn'),offset:.06,split:value('split'),stop:26});
+ else Object.assign(o,{u:value('u'),inc:value('inc'),side:value('side'),A:value('A'),yaw:value('yaw'),passive:$('passive').checked});
+ if(!$('dirty').hidden)[...$('presets').children].forEach(b=>b.setAttribute('aria-pressed','false'));
+ play(false);update(false);$('busy').hidden=false;$('msg').textContent='Simulating elastic motion…';
+ if(worker){worker.terminate();URL.revokeObjectURL(worker.url)}
+ let url=URL.createObjectURL(new Blob([$('physics').textContent],{type:'text/javascript'}));
+ worker=new Worker(url);worker.url=url;
+ function stop(){worker.terminate();worker=null;URL.revokeObjectURL(url)}
+ function error(){stop();$('msg').textContent='Calculation failed. Try Restore.'}
+ worker.onerror=error;
+ worker.onmessage=e=>{
+  let z=e.data;if(z.error){error();return}stop();setGuide(false);trial=z;end=z.frames.at(-1).t;clock=initial?5.9:0;
+  $('time').max=end;$('busy').hidden=true;camMode=$('camera').value='auto';zoom=1;
+  az=mode==='free'?.14:mode==='lap'?.35:1.21;el=mode==='free'?1.13:.84;
+  report();play(!matchMedia('(prefers-reduced-motion: reduce)').matches);changed=true
+ }
+ worker.postMessage(o)
+}
+function cameraMode(mode){camMode=mode;$('camera').value=mode;zoom=1;changed=true}
+function report(){
+ const {stat:s,c}=trial;let title='',txt='';
+ $('jumps').replaceChildren();
+ const jumpTo=t=>{cameraMode('auto');seek(t)};
+ if(c.free){
+  title=s.firstContact==null?'The ends stayed apart':s.lockAt!=null?(s.lockRev?'Locked · One boundary':'Locked · Two boundaries'):'Contact without a lock';
+  txt='Prepared release with '+c.twist+'° of twist, '+c.arc+'° of bend and '+fmt(c.rate)+' rad/t of initial bending motion. ';
+  if(s.lockAt!=null)txt+='The permanent seam was applied at t = '+fmt(s.lockAt,3)+'. ';
+ }else{
+  title=c.lap?'One circuit prepared':s.transfer==null?'No half turn measured':'Half turn measured';
+  if(c.lap)txt='The middle starts wrapped once with both tails free. ';
+  else if(s.transfer!=null){
+   txt='Twist reached '+fmt(s.transferTw,1)+'° at t = '+fmt(s.transfer)+'. '+(c.passive?'Attraction stayed active in range. ':c.A>0?'Attraction switched off. ':'Attraction was zero throughout. ');
+   jump('Half turn',()=>jumpTo(s.transfer));
+  }
+  if(s.clear!=null){
+   txt+='At final release, twist was '+fmt(s.exitTw,1)+'°. ';
+   jump('Release',()=>jumpTo(s.clear))
+  }else txt+='No sustained final clearance was measured. ';
+ }
+ if(s.min){
+  txt+='The smallest free end gap was '+fmt(s.min.gap,3)+' R. ';
+  jump('Closest ends',()=>jumpTo(s.min.t));
+ }
+ if(s.firstContact!=null){
+  let h=s.atTouch;
+  if(s.firstIndex===trial.m){
+   txt+='The ends touched with a '+fmt(h.kink,1)+'° tangent mismatch. '+(h.score<=1?'They passed the alignment test.':'They failed the alignment test.');
+   if(!c.free&&h.near)txt+=' This happened near the guide.';
+  }else txt+='A tip touched the body first. Cutting there would shorten the loop.';
+  jump('First touch',()=>jumpTo(Math.max(0,Math.floor(s.firstContact/.025)*.025)));
+ }
+ if(s.lockAt!=null){
+  jump('After lock',()=>{jumpTo(s.lockAt+.035);$('speed').value='1';play(true)});
+ }
+ jump('Replay',()=>{jumpTo(0);play(true)});
+ $('headline').textContent=title;$('story').textContent=txt;
+}
+function hud(f){
+ $('time').value=clock;$('stamp').value=fmt(clock);
+ $('phase').textContent=f.locked?'Seam locked':trial.c.free?'Free motion':f.near?'Near guide':clock<(trial.stat.first??0)&&!trial.c.lap?'Approach':'Free motion';
+ $('key').hidden=!!f.locked;$('key2').textContent=f.locked?'Seam':'End B';
+ let center=f.cm,rad=0;
+ for(let i=0;i<f.P.length-6;i+=6)for(let j=0;j<3;j++)rad+=((f.P[i+j]+f.P[i+j+3])*.5-center[j])**2;
+ const vals=[[f.locked?'Boundaries':'Twist',f.locked?(trial.stat.lockRev?'1':'2'):fmt(f.tw,1)+'°'],['End gap',fmt(f.gap,2)+' R'],['RMS radius',fmt(Math.sqrt(rad/trial.m))+' R']];
+ [...$('numbers').children].forEach((x,i)=>{x.children[0].textContent=vals[i][0];x.children[1].textContent=vals[i][1]})
+}
+function play(p){
+ playing=p;prev=0;
+ $('play').setAttribute('aria-label',p?'Pause':'Play');
+ $('play').innerHTML='<svg viewBox="0 0 20 20"><path d="'+(p?'M4 3h4v14H4z M12 3h4v14h-4z':'M5 2L18 10 5 18Z')+'"/></svg>'
+}
+function seek(t){
+ if(!trial)return;
+ play(false);clock=clamp(t,0,end);
+ if(camMode==='loop'&&clock<end){camMode='auto';$('camera').value='auto';zoom=1}
+ changed=true
+}
+function jump(label,fn){
+ let b=document.createElement('button');b.textContent=label;b.onclick=fn;$('jumps').appendChild(b)
+}
+const fmt=(x,n=2)=>Number(x).toFixed(n);
+$('play').onclick=()=>{if(!trial)return;if(clock>=end)seek(0);play(!playing)};
+$('rewind').onclick=()=>seek(0);$('time').oninput=e=>seek(+e.target.value);
+$('launch').onclick=()=>start();$('reset').onclick=()=>pick(current);
+$('paths').onchange=()=>changed=true;$('camera').onchange=e=>cameraMode(e.target.value);
+function magnify(k){zoom=clamp(zoom*k,.24,4);changed=true}
+$('larger').onclick=()=>magnify(1.25);$('smaller').onclick=()=>magnify(.8);
+view.onwheel=e=>{e.preventDefault();magnify(Math.exp(-.001*e.deltaY))};
+let fingers=new Map();
+view.onpointerdown=e=>{view.setPointerCapture(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY])};
+view.onpointermove=e=>{
+ if(!fingers.has(e.pointerId))return;
+ let a=fingers.get(e.pointerId),p=[e.clientX,e.clientY];
+ if(fingers.size===1){az-=(p[0]-a[0])*.009;el=clamp(el+(p[1]-a[1])*.009,-pi/2,pi/2)}
+ else{let q=[...fingers.entries()].find(([i])=>i!==e.pointerId)[1];magnify(len(sub(p,q))/Math.max(1,len(sub(a,q))))}
+ fingers.set(e.pointerId,p);changed=true
+};
+view.onpointercancel=view.onpointerup=e=>fingers.delete(e.pointerId);
+$('export').onclick=()=>{
+ if(!trial)return;
+ let blob=new Blob([JSON.stringify({units:'R = 1, time in reference flight units',...trial,frames:trial.frames.map(f=>({...f,P:[...f.P],cp:undefined,other:f.other?{...f.other,P:[...f.other.P]}:undefined}))})],{type:'application/json'});
+ let l=document.createElement('a');l.href=URL.createObjectURL(blob);l.download='release-trial.json';l.click();setTimeout(()=>URL.revokeObjectURL(l.href),5000)
+};
+new ResizeObserver(()=>changed=true).observe(view);
+function animate(now){
+ if(playing&&trial){
+  if(prev)clock=Math.min(end,clock+.001*Math.min(90,now-prev)*Number($('speed').value));prev=now;
+  if(clock>=end)play(false);changed=true
+ }
+ if(changed&&trial){draw();changed=false}requestAnimationFrame(animate)
+}
+pick(0,true);requestAnimationFrame(animate);
+</script></body></html>

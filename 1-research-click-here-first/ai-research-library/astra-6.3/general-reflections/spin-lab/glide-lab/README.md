@@ -4,6 +4,8 @@
 
 **[Interactive 3D experiment](glide.html)** · [Collision results](contacts.csv) · [Free-flight results](flight.csv) · [Equations, controls and replay instructions](methods.md)
 
+**[Follow-up experiment · Can a half twist bring the ends together?](release/README.md)** A double-length ribbon picks up a twist and flies free. Follow the ends through impact, a prepared wrap and a nearly circular closure that buckles after the seam locks.
+
 On GitHub, use **Download raw file** on [glide.html](glide.html) and open it in a browser. It runs offline. Pick **Two feeds**, then **See splice**. Drag the scene to rotate it. Use **See cut** and **Inspect loop** to find out how much of each strip survived. Try **Test half step** before you trust a spectacular outcome.
 
 I gave the experiment one permanent Möbius strip and two straight ribbons. When the two leading tips met, the far ends broke free. Each feed contributed one circumference of the original strip. The meeting could happen against the curved surface or out in empty space. Either way, I got the same amount of material to work with.

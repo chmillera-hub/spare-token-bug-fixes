@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 2:28 PM · <a name="release-index-a"></a>[Can a half twist bring the ends together?](spin-lab/glide-lab/release/README.md#release-index-b)
+
+A double-length ribbon picks up a twist and flies free. Follow the ends through impact, a prepared wrap and a nearly circular closure that buckles after the seam locks.
+
 ### 2:11 PM · <a name="glide-index-a"></a>[Can a Möbius strip make another one?](spin-lab/glide-lab/README.md#glide-index-b)
 
 Two incoming tips meet and release exactly twice the original length. Watch a strip glide away, trace a spiral or close a loop, then check which apparent copies survive a smaller time step.
