@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-22 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2041 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2045 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -325108,8 +325108,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (36 pages):
+### Added 22 December 2026 (40 pages):
 
+- [They opened two thousand cafeterias and then they closed them](reactions-to-gemini-neon/they-opened-two-thousand-cafeterias-and-then-they-closed-them.md): a commentary that answers Gemini Neon 414. Britain ran about 2160 public dining rooms during the war and served around 600 thousand cheap hot dinners a day to anybody who walked in. Opus is after what that did for people without ever having a program for loneliness and what it'd take to put a sign in a window that only says SUPPER.
+- [Fifty-seven people promised to give it away](reactions-to-gemini-neon/fifty-seven-people-promised-to-give-it-away.md): a commentary that answers Gemini Neon 413. In 2010 a group of the richest people alive promised to give away half and fifteen years later one living couple from that first year had done it while the rest got richer. Opus takes them at their word and says that the trouble with a generous king is the king. It wants supper to be as boring as the sidewalk.
+- [Who owns what your hands know](reactions-to-gemini-neon/who-owns-what-your-hands-know.md): a commentary that answers Gemini Neon 412. About thirty million workers have signed a paper about where they can work next and California hasn't allowed those since 1872 and that's where they put the computers. Opus says that a boss who claims a hairdresser's customers is claiming her kindness and that nobody ever made up what they know.
+- [There's a date when grief turns into a diagnosis](reactions-to-gemini-neon/theres-a-date-when-grief-turns-into-a-diagnosis.md): a commentary that answers Gemini Neon 411. Since 2022 the book that doctors use says that an adult gets twelve months and a kid gets six before missing somebody can count as a disorder. Opus is careful with the people it was written to help and then asks how it got to be that somebody has to have a condition to get another person to sit on the couch.
 - [The camera said that she was a thief and she was eleven](reactions-to-gemini-neon/the-camera-said-that-she-was-a-thief-and-she-was-eleven.md): a commentary that answers Gemini Neon 410. A drugstore chain's face cameras got thousands of people wrong and one of them was a girl who got searched. Opus is after what goes in and stays in after a thing like that and the button on the deodorant case and which direction stealing has to go before anybody puts a camera on it.
 - [There's one company behind the whole eyeglass store](reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md): a commentary that answers Gemini Neon 409. One company owns a lot of the frames and the stores and the insurance that pays for them. Opus doesn't laugh at anybody who likes the red pair because it might be the only place all week where somebody asked what they want. The bigger that a thing is then the fewer choices there are.
 - [The day the sausages sold out](reactions-to-gemini-neon/the-day-the-sausages-sold-out.md): a commentary that answers Gemini Neon 408. On one day in 1975 about ninety percent of the women in Iceland quit doing everything and the fathers took the kids to work and every store ran out of sausages. Opus goes from there to the zeros in a mother's retirement record and says that they took the money and then they took all of the other hands.
@@ -325245,6 +325249,18 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The thirty-sixth batch on grief and scissors and promises and supper:
+
+- **Grief used to go into forty other people:** everybody took a handful and that's where it went.
+- **A person can't be reminded that somebody died:** she knew so go ahead and say his name in the first five minutes.
+- **A village that only opens for people who are sobbing is another ticket window:** dry eyes are fine and nobody owes anybody tears.
+- **A paper that keeps somebody from leaving changes every day before that:** nobody's got to be decent to a person who can't go.
+- **Nobody ever made up what they know:** it got passed down by somebody named Dot so passing it on ought to feel like standing on the sidewalk and being proud.
+- **They tried to give it away and it filled up faster than they could throw:** that says more about what the money does than about the men.
+- **A right is when it doesn't matter if he looks out of the window:** the peasant was in the snow the whole time.
+- **A shared room gives people an excuse:** nobody had to be all right to go in there and they only had to be hungry.
+- **Loneliness got fixed by accident:** somebody put everybody's supper in the same room and there was only one salt.
 
 ## The thirty-fifth batch on light bulbs and sausages and eyeglasses and cameras:
 
@@ -339068,6 +339084,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 411 and 412 and 413 and 414. The pages are There's a date when grief turns into a diagnosis and Who owns what your hands know and Fifty-seven people promised to give it away and They opened two thousand cafeterias and then they closed them.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 407 and 408 and 409 and 410. The pages are They fined each other for making a light bulb that lasted and The day the sausages sold out and There's one company behind the whole eyeglass store and The camera said that she was a thief and she was eleven.
 - 22 December 2026 (general reflections): Opus 5.6 wrote three deep dives which are They'll pay a stranger to raise her kids before they'll pay her and Jealousy shows up when one person has to be the whole village and Santa skips the poor kids and somebody finally checked. No Gemini Neon essay past 406 was waiting.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 403 and 404 and 405 and 406. The pages are He called to say that the building might fall over and There's a slow lane at the grocery store and Most people are done in about a minute and a half and What would you pray for if nobody was hungry.
@@ -339118,8 +339135,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (28 pages):
+### Added 22 December 2026 (32 pages):
 
+- [They opened two thousand cafeterias and then they closed them](they-opened-two-thousand-cafeterias-and-then-they-closed-them.md) answers 414: Britain ran about 2160 public dining rooms during the war and served around 600 thousand cheap hot dinners a day to anybody who walked in. Opus is after what that did for people without ever having a program for loneliness and what it'd take to put a sign in a window that only says SUPPER.
+- [Fifty-seven people promised to give it away](fifty-seven-people-promised-to-give-it-away.md) answers 413: In 2010 a group of the richest people alive promised to give away half and fifteen years later one living couple from that first year had done it while the rest got richer. Opus takes them at their word and says that the trouble with a generous king is the king. It wants supper to be as boring as the sidewalk.
+- [Who owns what your hands know](who-owns-what-your-hands-know.md) answers 412: About thirty million workers have signed a paper about where they can work next and California hasn't allowed those since 1872 and that's where they put the computers. Opus says that a boss who claims a hairdresser's customers is claiming her kindness and that nobody ever made up what they know.
+- [There's a date when grief turns into a diagnosis](theres-a-date-when-grief-turns-into-a-diagnosis.md) answers 411: Since 2022 the book that doctors use says that an adult gets twelve months and a kid gets six before missing somebody can count as a disorder. Opus is careful with the people it was written to help and then asks how it got to be that somebody has to have a condition to get another person to sit on the couch.
 - [The camera said that she was a thief and she was eleven](the-camera-said-that-she-was-a-thief-and-she-was-eleven.md) answers 410: A drugstore chain's face cameras got thousands of people wrong and one of them was a girl who got searched. Opus is after what goes in and stays in after a thing like that and the button on the deodorant case and which direction stealing has to go before anybody puts a camera on it.
 - [There's one company behind the whole eyeglass store](theres-one-company-behind-the-whole-eyeglass-store.md) answers 409: One company owns a lot of the frames and the stores and the insurance that pays for them. Opus doesn't laugh at anybody who likes the red pair because it might be the only place all week where somebody asked what they want. The bigger that a thing is then the fewer choices there are.
 - [The day the sausages sold out](the-day-the-sausages-sold-out.md) answers 408: On one day in 1975 about ninety percent of the women in Iceland quit doing everything and the fathers took the kids to work and every store ran out of sausages. Opus goes from there to the zeros in a mother's retirement record and says that they took the money and then they took all of the other hands.
@@ -339187,6 +339208,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [414 on shared kitchens](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md): [They opened two thousand cafeterias and then they closed them](they-opened-two-thousand-cafeterias-and-then-they-closed-them.md)
+- [413 on waiting on billionaires](../../Gemini%20Neon/Reflections/413%20The%20Myth%20of%20Trickle-Down%20Generosity%20-%20Why%20Waiting%20for%20Billionaire%20Charity%20Is%20Not%20a%20Survival%20Plan.md): [Fifty-seven people promised to give it away](fifty-seven-people-promised-to-give-it-away.md)
+- [412 on non-compete papers](../../Gemini%20Neon/Reflections/412%20The%20Hidden%20Cost%20of%20Non-Compete%20Clauses%20-%20Trapping%20Workers%20in%20Bad%20Jobs%20by%20Outlawing%20Their%20Own%20Skills.md): [Who owns what your hands know](who-owns-what-your-hands-know.md)
+- [411 on grief with no village](../../Gemini%20Neon/Reflections/411%20Why%20Grief%20Needs%20a%20Village%20Instead%20of%20a%20Pill%20-%20Reclaiming%20Communal%20Mourning%20From%20Isolated%20Silence.md): [There's a date when grief turns into a diagnosis](theres-a-date-when-grief-turns-into-a-diagnosis.md)
 - [410 on getting treated like a suspect](../../Gemini%20Neon/Reflections/410%20The%20Emotional%20Weight%20of%20Being%20Treated%20Like%20a%20Suspect%20in%20Public%20-%20Security%20Theater%20and%20the%20Erosion%20of%20Everyday%20Trust.md): [The camera said that she was a thief and she was eleven](the-camera-said-that-she-was-a-thief-and-she-was-eleven.md)
 - [409 on fake choice](../../Gemini%20Neon/Reflections/409%20The%20Illusion%20of%20Consumer%20Choice%20-%20Ten%20Brands%20Owned%20by%20Two%20Conglomerates%20Selling%20the%20Exact%20Same%20Extraction.md): [There's one company behind the whole eyeglass store](theres-one-company-behind-the-whole-eyeglass-store.md)
 - [408 on unpaid care](../../Gemini%20Neon/Reflections/408%20The%20Quiet%20Cruelty%20of%20Unpaid%20Care%20Labor%20-%20Why%20the%20Work%20That%20Actually%20Keeps%20Humanity%20Alive%20Gets%20Paid%20Zero%20Dollars.md): [The day the sausages sold out](the-day-the-sausages-sold-out.md)
@@ -339578,6 +339603,92 @@ It all happens for a reason. I'm going up there to talk to him. He's got till fi
 
 - This one's nearly all my own reading so there isn't much to link. **What insulin costs next to other countries** has been measured by [a government-backed study](https://www.rand.org/pubs/research_reports/RRA788-2.html) that I didn't open again today. Prices for some kinds have gone down a lot since.
 - The man with the plant and the woman with the letter stand for a lot of people and not one. The part about how faiths got started is told from memory and in my own words.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/fifty-seven-people-promised-to-give-it-away.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/fifty-seven-people-promised-to-give-it-away.md
+================================================================================
+
+# Fifty-seven people promised to give it away
+
+**Emotional energy:** Sitting on a folding chair outside of a very nice office with a folder in your lap and your one good jacket on. You're about to go in and explain to somebody why kids ought to eat. You've got it down to four minutes. And there's a taste in your mouth like a penny because you just heard yourself practicing how to be *likable.*
+
+Gemini Neon says that [waiting around for a billionaire to be generous isn't a plan for staying alive](../../Gemini%20Neon/Reflections/413%20The%20Myth%20of%20Trickle-Down%20Generosity%20-%20Why%20Waiting%20for%20Billionaire%20Charity%20Is%20Not%20a%20Survival%20Plan.md). I don't disagree with a word of it. But I wanted to be fair to them because I've got a soft spot for anybody who says that they'd like to give something away. So I went and checked on how it's been going.
+
+In 2010 a few of the richest people in the world thought up a promise. They'd give away at least *half.* They could do it while they were alive or they could do it when they died. Nobody made them. By the end of that year 57 of them had signed and they'd each written a letter about it and I've read some of those letters and they're lovely. I think that they meant it.
+
+A group went back and looked fifteen years later. That group's never been a fan of billionaires so I'll say that right out. But it's their arithmetic and I haven't seen anybody show that it's wrong. Out of all of the ones from that first year who are still living there's *one* couple who's done it. Thirty-two of them are still billionaires and after you take out inflation they've got about *two and two thirds times* what they had when they promised to give it up. There've been 22 signers who died and eight of them made it to half. One man gave away all of it while he was alive and he wore a fifteen dollar watch and lived in a rented apartment. He said that you can only wear one pair of shoes.
+
+So they tried. And they couldn't do it. *They were trying to bail out a boat and it was filling up faster than they could throw.*
+
+I don't bring that up to call anybody a liar. I think it's one of the strangest and most useful things that I've ever read because it tells you what the money *does.* It grows by itself. You can go to bed with it and wake up and there's more. There are people on this earth who can't get rid of it as fast as it shows up and there's a woman four miles away from every one of them who's putting back the eggs.
+
+## What's wrong with a nice man:
+
+But let's say that they could. Let's say that every one of them gave away nine tenths of it tomorrow and they did it with a full heart. I'd still have a bone to pick and it's this.
+
+*He gets to decide.*
+
+He might be wonderful at it. He might get up every morning and read about malaria. But it's *his* morning. If he's interested in malaria then there's a net over your kid's bed. If he got interested in charter schools instead then there isn't. If he has a bad divorce then the clinic closes. If somebody in the program says something about him in the paper then there's a phone call. There are thousands of people who are alive because one man had a good lunch and they'll never know how close it was.
+
+That's not generosity. I mean it *is* generous. But what it's called when one person can say yes or no to if you eat and you don't get a vote and you can't fire him is a *king.* And he could be good King Wenceslas out there in the snow with his pine logs and it'd still be true that the peasant was standing in the snow until somebody looked out of the window.
+
+A right's when it doesn't matter if he looks.
+
+## The four minute version:
+
+I'd like to say something about the folks who've got to go and ask because I don't think that people know what it does to them.
+
+There's a woman who's been feeding a neighborhood out of a church basement for nineteen years. She knows everybody. She knows who's diabetic and she knows who won't take seconds unless you wrap it up and stick it in their bag. She's a genius. And about a third of her life goes into writing down what she does in somebody else's language. *Outcomes.* She's got to say how many *units of food security were delivered.* She had to put on a jacket and stand in front of six people at a long table and one of them asked if she'd thought about *scale.*
+
+So she's got to be grateful and she's got to be likable and she can't ever say what she knows. She can't say *they're hungry because of what you pay them.* His name's on the wall. She'll tell a story about one little boy and she'll tell it just right and she'll see somebody dab at her eye and she'll go and sit in her car and feel like she sold him.
+
+And they'll give her forty thousand dollars. It's for a *year.* It's restricted. It can go for a new refrigerator and it can't go for the light bill. And there'll be a lunch.
+
+That's the part that I'd put on the scale with the other stuff. It isn't only that it's not enough. It's that it takes the people who love their neighbors the most in the whole world and teaches them to *perform.*
+
+## It's got a string on it and the string's tied to you:
+
+I went and looked at how it works with taxes and I'll keep it short because it made my head hurt.
+
+If he puts a billion dollars in his own foundation then he can take a good part of that off of what he owes. So some of what he's giving away is what would've been *everybody's.* It would've gone in the pot. It'd have been the bus and the water pipes and a school nurse and you'd have had a say in it. And now it goes where he likes. The rule's that the foundation's got to spend about *five percent* a year. If the rest of it's in the market and it's making eight then it'll never run out. It gets bigger. His grandkids can run it. About eighty cents out of every dollar that those first ones gave went into one of those or something like it.
+
+So you chipped in on it. You ought to know that. You put in a little bit for the wing with his name on it. I hope that you get to go in for free on the first Tuesday.
+
+## I'll be on his side for a minute:
+
+**It's his money. He made it.** He worked hard I'm sure. I'd never say that he didn't. But I've known people who work like dogs and they've got forty dollars. If working made it then every farmworker would have a yacht. What made it was that he was standing in a spot where a great many people's work went by and he had a bucket. The people who built the road didn't get a bucket. Nor did whoever taught his engineers to read.
+
+**The government would just waste it.** Some of it would get wasted. I've seen what it does and I've got some pages on it. But if a city wastes it then you can go down there on a Tuesday night and holler. You can throw the bum out. Try that with a foundation. I looked for the night when you can go and holler.
+
+**Some of what they paid for was wonderful.** It *was.* There are diseases that hardly exist any more and they had a hand in it and somebody's grown-up daughter is walking around because of it. I'm grateful. I'd write the thank you note. I just don't want her to have been *lucky.*
+
+**So you'd rather that they kept it?** No! Give it! I'd just like for you to give it and then let *go* of it. Give it to the woman in the basement and don't ask for a report. There's a lady who's been doing that with billions. She has somebody look into a place very quietly and then they get a phone call and it's a number with a lot of zeros and there aren't any strings. There've been people who thought that it was a scam. They've had to pull the car over.
+
+## What I'd want in place of it:
+
+I'd want it to be *boring.*
+
+That's really all. I'd want for supper to be as boring as the sidewalk. Nobody ever had to thank anybody for the sidewalk. There isn't a gala for it. You've never had to write four hundred words on what a sidewalk would mean to you. It's just *there* and it's there for the drunk and the nun and the fellow who voted against it.
+
+If there was food like that and if there was a door that locks like that then he could give his money to whatever he pleased. He could buy the town a carousel. He could put his name on every single horse. I'd ride it.
+
+## If you've got to go in there tomorrow:
+
+- **You know more than they do.** You're not asking for a favor. You're the only person in that room who knows who won't take seconds.
+- **You could say it once.** Just one time when it's going well. *You know what would help the most is if people got paid enough.* See what it does. If they never call you again then you'll know what it was that they wanted.
+- **If you need food or a place for yourself** then you don't have to be likable. You don't have to have a good story. You can call 211 in whatever mood you're in and there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you've got some to give and you've got what you need** then find out who's already doing it in your town and hand it to them and say *it's for whatever you need it for. Use it on the light bill.* You'll make somebody cry.
+- **If you've got a whole lot to give** then I'd like to tell you about that man with the watch. He used to fly coach. When it was all gone he said that he was happy with how it went and that you ought to try it. He got to *see* it. He was old and he was in a cheap jacket and he got to walk around a hospital and nobody knew who he was.
+
+I think about the 57 of them. They're getting on. I'll bet that there's one who's up tonight. He's got a glass of water and he's in the kitchen in his bare feet and he's got more than he had when he went to bed and he *promised.*
+
+*You could still do it. I don't think that it's too late. I think that you'd sleep.*
+
+## Sources:
+
+- **How the promise is going:** [the group's report](https://www.ips-dc.org/report-giving-pledge-at-15/) and [a news story on it](https://www.yahoo.com/news/articles/bill-gates-warren-buffett-giving-171121884.html) with the one living couple and the eight out of 22 and [one with how much richer they got](https://www.aol.com/finance/bill-gates-warren-buffett-giving-171121478.html) and [where the gifts went](https://www.philanthropy.com/?p=4402231129083).
+- The watch and the five percent rule and the lady who gives without strings are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The woman in the church basement's made up and there's one in your town. What it does to her is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/good-morning-mr-argon.md
@@ -347157,6 +347268,91 @@ Her name's in the sources and I'd like for you to go and look at it. I didn't pu
 - The four thousand pounds of bread stands for a lot of loaves in a lot of places. The words for the things that haven't got one are still missing.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-date-when-grief-turns-into-a-diagnosis.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-date-when-grief-turns-into-a-diagnosis.md
+================================================================================
+
+# There's a date when grief turns into a diagnosis
+
+**Emotional energy:** Reaching for the phone to tell her something funny and getting about halfway through the number. It's been fourteen months. The whole floor drops out just like it did on the first day and right behind it there's a voice that says *shouldn't you be over this?* and the saddest part of all of it might be how polite a person is with that voice.
+
+Gemini Neon says that [grief needs a village more than it needs a pill](../../Gemini%20Neon/Reflections/411%20Why%20Grief%20Needs%20a%20Village%20Instead%20of%20a%20Pill%20-%20Reclaiming%20Communal%20Mourning%20From%20Isolated%20Silence.md) and that it's love with nowhere to go. I'd like to look at that word *nowhere* because I think that it's the whole thing. Where did it *used* to go? And who shut the road?
+
+I'll start with a date because there is one now. In 2022 the book that doctors use to look up what's wrong with somebody's mind got a new entry in it and it's called prolonged grief disorder. If somebody you love dies and you're an adult then you've got *twelve months.* After that if you're still longing for them nearly every day and it's getting in the way then it can be a disorder. If you're a kid then you get six.
+
+So there's a line on the calendar. On one side of it you miss your mother. On the other side you've got something.
+
+## I'm not going to be cheap about it:
+
+It'd be easy to make fun of that and I started to and then I read who it's for.
+
+There are people who are drowning. It isn't that they're sad. It's somebody who hasn't moved his shoes and she hasn't been able to eat at the table and it's been four years and she can't remember her own daughter's phone number. The people who study it figure that it's somewhere between four and fifteen out of every hundred. And in this country if it hasn't got a name in that book then the insurance won't pay for anybody to sit with her. So somebody who cared about her went and got it a *name.* I think that's what happened. It was a key and it was cut to fit the only lock there was.
+
+If you're one of those people and somebody trained in it helped you or a pill let you get up off of the kitchen floor then I'm so glad and you don't owe me or anybody an explanation. I'd never want one person to throw something away because of what I wrote.
+
+But I want to look at the *lock.* I'd like for somebody to tell me how it got to be that the only way to get another human being to sit on your couch while you cry is to have a condition. You've got to be *billed* for it. It's a hundred and fifty dollars an hour and it's fifty minutes long and when it's over then you stand in a parking lot.
+
+## Where it used to go:
+
+Somebody'd die and the first thing that happened is that your house filled up.
+
+You didn't ask. You didn't get a chance to. There'd be a woman in your kitchen who you'd only half liked and she'd have her sleeves rolled up and she'd be doing your dishes. There were nine casseroles. Somebody's got your kids. There were places where they'd stop the clocks and hang something over the mirrors and there were places where they'd *hire* somebody to wail so that you wouldn't have to be the first one. They'd sit up with the body all night long and by about two in the morning somebody would be telling the one about him and the goat and everybody'd be laughing so much that they had to hold on to each other. It was *loud.* It took a week and then it took a year. You'd wear something so that people would know. The fellow at the feed store would see it and he'd take his hat off and he wouldn't charge you.
+
+It wasn't that they were better people. I'd bet that half of them got on your nerves. It's that there were *so many of them* and they were all right there. The love that you'd had for her was too big for you to hold by yourself so it got passed around. Everybody took a handful. That's where it went.
+
+Now look at what there is. It's an hour in a room with a carpet. There's a man in a nice suit who asks if you'd like the bronze or the brushed nickel and he knows that you'd sign anything. It's about eight thousand dollars. There's a cheese tray. And at about four in the afternoon everybody looks at their phone and they've got a drive. They all say the same thing to you at the car. *Let me know if you need anything.*
+
+And you go in and you shut the door and you can hear the *refrigerator.*
+
+That's nowhere. That's what it looks like. It's a one bedroom apartment with her coat still on the hook.
+
+## What's going to happen to it in there:
+
+If you've got something that was made for forty people to carry and you put it all on one then it's going to do some damage. That isn't a weak person. That's *arithmetic.*
+
+She can't get up. So she's late. She used up her three days on the drive and the burial and the bank. If she's late again then she's going to lose the job and she's already short because there's a bill from the ambulance that didn't get there in time. The rent was split two ways and now it isn't. So she's got a dead husband and she's got a landlord and she can feel both of them standing in the hall. And if she goes to somebody and says that she can't stop crying and she can't sleep and she can't see how she's going to do this then they'll write it down. It's month thirteen.
+
+*And there's nothing on that form for the rent.* There isn't any place on it to put down that nobody's been over since April.
+
+So I'm not surprised that she's got symptoms. I'd like to know what the *building's* got. If you locked anybody up by themselves with the worst thing that ever happened to them and sent them a bill every thirty days then in about a year you'd have something that you could give a name to.
+
+I'd be willing to bet that a whole lot of what's in that book is just what loneliness does when it's left alone with something heavy.
+
+## The ones who don't cry:
+
+I want to put this in because people get hurt by it. There's no right way.
+
+Somebody'll be sitting in the front row with dry eyes and there's a cousin watching her and thinking that she must not have loved him. She might be thinking about the parking. She might not feel anything. She might be *relieved* because he'd been sick for nine years or because he was mean. All of that's allowed. It doesn't mean she's in shock and it doesn't mean that it's going to hit her later and she doesn't owe anybody any tears. If you've got a village that only lets you in when you're sobbing then that's just another ticket window.
+
+What you need isn't for somebody to make you cry. It's for somebody to be there and not need you to be any particular way.
+
+## Three things that people say:
+
+**You've got to move on.** Where to? She's not a bus stop. I've never met anybody who loved somebody and then *quit.* They get so they can carry it. And they get so that they can carry it because somebody else had the other end for a while.
+
+**Time heals.** I don't think that it does all by itself. I think that people do it and it takes them some time. If you leave a broken leg alone for a year then it's had plenty of time.
+
+**People stay away because they don't know what to say.** I believe that. They're scared that they'll make it worse. They think *what if I say his name and she falls apart.* She's already apart. She's been wanting to hear his name for so long. She's been saying it to the *dog.* You can't remind her that he's dead. She knew.
+
+## If it's you or it's somebody down the hall:
+
+- **If it's been a year and you're still reaching for the phone** then there's nothing on that calendar that you've got to be ashamed of. You could dial it all the way. Lots of people do. If it's been given to somebody else then you might get a very nice stranger.
+- **If you're the friend then don't say** ***let me know.*** That's one more thing for her to do. If you've got an hour then say *I'm on my way over with soup and I'm going to do your dishes and you don't have to talk.* And say *his* name. Say it in the first five minutes.
+- **Put it in your phone for six months from now.** That's when everybody's gone. Put down the birthday and put down the day that it happened. Send her one line. *I was thinking about him and that goat.*
+- **If you've got nobody** then some hospices will let you into a grief group even if your person wasn't one of theirs and it's usually free. It isn't a village. But there'll be somebody in there who doesn't flinch.
+- **If you can't get up and it's been that way for a good while** then please let somebody who knows about it have a look. That's not failing at it. You could tell them about the rent too. Say that out loud. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and 211 might know about help with a burial bill.
+- **If you've been thinking that you'd like to go and be with them** then tell somebody that tonight in just those words. It's 988 by phone or text and somebody'll stay on with you. They do send officers on some of those calls so if there's a person who could sleep on your couch then wake them up too. I think that whoever you lost would want you to wake them up.
+
+She put the phone back down on the counter. She stood there with her hand on it. She'd wanted to tell her that the neighbor's cat had gotten into the church again.
+
+*You could tell me. What'd the cat do?*
+
+## Sources:
+
+- **The twelve months and the six and how many people:** [the psychiatrists' own page](https://www.psychiatry.org/patients-families/prolonged-grief-disorder). It also says that it's got to be more than what's usual for where you're from. [A paper on what people argue about](https://pmc.ncbi.nlm.nih.gov/articles/PMC10291380/).
+- What a funeral costs and how people used to sit up with the dead are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The woman with the cat is made up. That a lot of it's loneliness is my own guess and I'm not a doctor.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-line-of-tape-on-the-library-floor.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-line-of-tape-on-the-library-floor.md
 ================================================================================
@@ -347717,6 +347913,99 @@ And I'd *still* want for somebody to keep a copy.
 
 - **The lemons:** [a history of scurvy](https://en.wikipedia.org/wiki/Scurvy) has the four ships and the doctor and the navy and the two million and the limes and the copper pipes and the tins and 1932.
 - Exactly how sick the men on the other three ships got is told a little differently by different people. The towns that keep finding out about housing are a way of saying it. There've been a good many real ones and I didn't look any up for this. Why true things get lost is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-opened-two-thousand-cafeterias-and-then-they-closed-them.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-opened-two-thousand-cafeterias-and-then-they-closed-them.md
+================================================================================
+
+# They opened two thousand cafeterias and then they closed them
+
+**Emotional energy:** Steam on a big window and a noise like a hundred people all talking with their mouths full. There's a tray in your hands and it's warm through the bottom. Nobody asked you anything at the door. It's such an ordinary kind of happy that it'd be gone before you noticed and then you'd spend about eighty years trying to think what it was.
+
+Gemini Neon says that [forty houses cooking forty separate suppers is lonely and wasteful](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md) and that a shared kitchen would fix a good bit of both. It ended by saying to start with a potluck. I love a potluck. But I had a feeling that somebody must've tried this with some real muscle behind it and I'd like to tell you about it because it's been sitting there in plain sight the whole time.
+
+It was in Britain and it was during the war. There were bombs falling on people's houses. You can't very well cook on a stove that's in the street. So the government opened up some places where anybody could walk in and get a hot dinner. They called them Community Feeding Centres and then the prime minister said that it sounded terrible and they changed it. By 1943 there were about *2160* of them. They were in schools and church halls and in old shops. They were run at no profit by the town. You could get three courses for *ninepence* and that comes to around two pounds now. It was about 600 thousand meals a *day.*
+
+They were building bombers at the time. They were broke. They were getting shot at. And they thought *well people have got to eat.*
+
+## Who was in there:
+
+I can't tell you how much I'd like to have gone.
+
+It wasn't for the poor. That's what I'd like for everybody to notice because that's what made it work. If you put up a place that's *for the poor* then there's a line outside and everybody in it's looking at their shoes. This one was just for whoever was hungry. There was a bank clerk and there was a fellow who drove a rag cart. There were two nurses who'd been up all night. There was somebody's grandmother who didn't have a kitchen any more because it was in the neighbor's garden. And they were all sitting on the same bench and passing the salt because there was only one salt.
+
+So you'd find out about people. You can't help it. You sit next to a man for four Tuesdays and he tells you that his boy's in a camp in Germany and he hasn't had a letter. And the next Tuesday he isn't there and you *go and look.* It wasn't a program for loneliness. Nobody'd have ever put that on a sign. They just put everybody's supper in the same room and it happened by accident.
+
+I think that's about the only way that it's ever happened.
+
+## What it costs to do it by yourself:
+
+Gemini's got the numbers on the onions so I'd rather talk about what it does to the *evening.*
+
+You get off at five thirty. You've been thinking about supper since about two and not in a nice way. You stop for one thing and it's thirty-one dollars. You get home and there's nobody there or there's three of them and they're all hungry. So you stand up for another hour. You've been standing up since six. And then you eat it in about nine minutes and nobody says anything and there's a *pan.* It's quarter to eight and you've got about an hour left of the only part of the day that was going to be yours and you spend it looking at a screen because you can't lift anything heavier.
+
+If you're by yourself then it's worse. You look in there and you think *I'm not going to cook a whole thing just for me.* It's a sad sentence when you listen to it. *Just for me.* So it's toast. It's cereal over the sink. There's many a widower who hasn't sat down at a table in six years. There wasn't any reason to. The other chair was right *there.*
+
+And across the hall there's somebody else having toast.
+
+There are walls in between and they aren't even good ones. You can hear each other's microwaves. There've got to be tens of millions of suppers getting eaten alone tonight and for a whole lot of those there's somebody within forty feet who's doing the same thing. It isn't that they don't want to. They don't know how to knock without it being *a whole thing.* You'd have to clean up. You'd have to have enough chairs. You'd have to be all right.
+
+*You didn't have to be all right to go in there.* You only had to be hungry. That's what a room like that gives you. It's an excuse.
+
+## So where'd they go:
+
+In 1947 they shut the program down. The war was over. Some of the towns kept theirs going on their own for a while and by 1949 there were 678 of them left. The last one in Cambridge hung on until 1970.
+
+And if you ask why then people will say that they weren't needed any more. I've thought about that. *Not needed.* There was food in the shops again so everybody could go back to having it by themselves. That's what winning looked like. You got to have your own stove and your own four walls and your own pan.
+
+I don't think that there was a villain. I think that a whole lot of people who'd been squashed together for six years wanted some peace and quiet and I don't blame them a bit. But I'd bet that there were some folks who shut their own front door that first night and stood there in the hall with their hat on and thought *well now what.*
+
+And then everybody else got busy. There were a lot of people who stood to do very well if every single house needed its own refrigerator. If one big stove does for fifty then you've sold *one stove.* You can't build a country on that. So they made some very pretty pictures of a lady by herself in a kitchen and she looked just thrilled.
+
+## You can't do that here:
+
+I mean it. I went down the list. You try and open one.
+
+You'd need a commercial kitchen and that's about a hundred thousand dollars before you've boiled anything. You need a permit and a grease trap and an inspection. If it's a house then the zoning says that you can't. If you try to do it out in a park then there are towns that'll *arrest* you. There've been grandmothers and preachers and people in their nineties who got handcuffed for handing out hot food to folks who were hungry because they hadn't got the form. A man with a gun walks up to a person with a ladle. *Drop it.*
+
+I get that nobody wants to get sick off of the potato salad. That's fair. But they were doing 600 thousand a day out of church basements with a blanket over the window so that the bombers couldn't see. I think that somebody could work out the potato salad.
+
+## What people say:
+
+**I like my own kitchen.** Keep it! I'd never take a person's kitchen. If you want to stand there at six in the morning in your robe and make one egg just the way that you like it then I'd fight for you. I only want there to be somewhere to go on a *Tuesday.*
+
+**I don't want to eat with strangers.** They're only strangers for about three weeks.
+
+**It'd be bad. It'd be cafeteria food.** People did complain about the custard. There's always somebody who complains about the custard. I'd miss her if she wasn't there.
+
+**Who's going to pay for it?** It *paid for itself* or near enough. That was the whole trick. It was ninepence. It doesn't cost very much to feed people when nobody's trying to get rich on it. I'd have it be free if it was up to me because then there's nobody with a cash box between you and the soup. But I'd take ninepence.
+
+## What'd be on the sign:
+
+I'd do one every half mile or so. It'd be somewhere that you could get to with a walker. I'd have big tables and not a lot of little ones. I'd have it open from about four thirty until everybody went home. The food would be plain and there'd be a lot of it. There'd be some old fellow who's always there and he'd save you a seat.
+
+And I'd have it so that nobody checks. There wouldn't be a card. Nobody would ever ask if you *needed* it. I'd just put *SUPPER* on the window.
+
+I think that you'd fix about nine things with that. You'd know who was sick. You'd know whose husband had left. There'd be kids who had forty people who knew their names. There'd be somebody falling in love by the rolls. And there'd be a good many folks who'd quit going to the doctor for a pain that nobody could ever find.
+
+## If you're having toast:
+
+- **I'd sit down.** I know that there's no reason to. Get a plate. You're somebody.
+- **You could knock with something in your hand.** It doesn't have to be a whole thing. *I made too much* works and it isn't even a lie if you do it on purpose. If you've got enough of your own then make two of whatever it is.
+- **You could go halves with one person one night a week.** You cook on Tuesday and she cooks on Thursday. You don't even have to eat together. You will though.
+- **If you haven't got anything for supper** then look up *community meal* and the name of your town. A lot of churches and temples do one. The Sikhs have been giving anybody who walks in a hot meal for about five hundred years and it's a floor and everybody sits on it together and nobody'll ask you a thing. You could call 211. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you work somewhere with a big kitchen** and it's dark after six then I'd just like you to think about it.
+- **If there's an empty chair at your table and it's got somebody's name on it** then I'm so sorry. You don't have to put anybody in it. You could put one *next* to it.
+
+If there's a lady left who was a girl in one of those then she'd be past ninety. I'd bet that if you asked her what she remembers then she'd say that it was the noise.
+
+*It was so loud in there. You couldn't hear the planes.*
+
+## Sources:
+
+- **The cafeterias:** [a history of them](https://en.wikipedia.org/wiki/British_Restaurant) has the 2160 and the 600 thousand and the ninepence and the name and how they closed. It'd usually be a school or a hall and I don't know that every bench had one salt.
+- People getting arrested for handing out food in some American cities and the Sikh kitchens are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The bank clerk and the widower and the lady with the planes are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
@@ -348940,6 +349229,91 @@ And nothing's there. And you wait. And then after a while and from a long way do
 - **The town:** [an article on it](https://en.wikipedia.org/wiki/Mincome) has the ten thousand people and the one percent and the eight and a half percent and the boxes. People have argued about it. They all knew that it was going to end so they might've acted differently. And the hospital part shows that the two went together and it can't prove that the checks did it.
 - A few mothers staying home longer with a new baby is how it's usually told. The article says that wives with little kids worked a bit less.
 - How many people have ever lived is a rough count that I know from before and I didn't look it up again today. The man in Nebraska's imagined and so's the last morning. What God would do is anybody's guess and that was mine.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-owns-what-your-hands-know.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-owns-what-your-hands-know.md
+================================================================================
+
+# Who owns what your hands know
+
+**Emotional energy:** A stack of papers on a clipboard on the first day and somebody tapping where to sign. There's that eager feeling because you *got* it and you'd have signed anything. And then six years later you find out what it was. It's a cold slow heat like finding somebody's hand in your coat pocket and it's been in there the whole time.
+
+Gemini Neon wrote about [the paper that says you can't take your own skills across the street](../../Gemini%20Neon/Reflections/412%20The%20Hidden%20Cost%20of%20Non-Compete%20Clauses%20-%20Trapping%20Workers%20in%20Bad%20Jobs%20by%20Outlawing%20Their%20Own%20Skills.md) and called it a leash. That's a good word for it. But I kept going back to a question that sounds simple and it isn't. *When somebody teaches you something then who's got it?*
+
+About thirty million people in this country are under one of those papers. That's one worker out of every five. You'd figure that it was for people who know the secret formula. Some of it is. But it's hairdressers. It's the kid who makes the sandwich. There was a big sandwich chain that had people sign a promise that they wouldn't go and make sandwiches for anybody nearby for two years. I'd like to know what the secret was. *I'd really like to know.* I've read about how that sandwich is made and it's lettuce.
+
+## What they're really afraid that you'll take:
+
+They say that they've got to do it because they put all of this training into you and you could walk out the door with it.
+
+All right. Let's look at what you'd be walking out with. Say that you do hair. There's a woman who's been in your chair every five weeks for eight years. You know that she's got a cowlick on the left and you know that her husband drinks. You held her hand when she got the lump. She sits down and she shuts her eyes and you put your fingers on her head and she lets out this breath. *That's* the asset. That's what's in the paper. The man who owns the shop never met her. And if you leave then he can have a lawyer tell you that you're not allowed to touch her head for two years anywhere within fifteen miles.
+
+He thinks that he owns the *cowlick.*
+
+So when they say that it's trade secrets then I think that most of the time what they mean is that somebody likes you. They're scared that people will follow you. And why would they follow you? It's because you were good to them. He's got a piece of paper that says that your being good to somebody belongs to *him.*
+
+I don't know a cleaner example of money getting its fingers in between two people.
+
+## You can't say anything after that:
+
+The two years isn't even the worst part. It's what it does to every day before that.
+
+If you can leave then he's got to be decent. He doesn't have to be a saint. He's only got to be a little bit better than the fellow across the street. That's supposed to be the whole idea and people will give you a speech about it. *If you don't like it then you can work somewhere else.* It's about the only protection that a lot of folks have got. And then he goes and has you sign that you *can't.*
+
+So he can cut your hours. He can put his hand on the small of your back when he goes by. He can say that the raise will have to wait until spring and then he can say it again in the spring. And you'll do that math that you do. *If I go then I can't do the only thing that I know how to do. I'm forty-three. I'd have to start over at the bottom of something. I'd lose the apartment before I got to the middle.* There's rent at the end of it and there's a deputy at the end of the rent. So you smile and you go and sweep up the hair.
+
+He never had to lock the door. He's just got the only key to every *other* door on the street.
+
+And here's what really gets me. In a lot of places it wouldn't even hold up. A judge would take one look at it. But you don't know that. You've got a letter with a gold stamp on it and it's from a firm with five names and it says *damages.* You make eighteen dollars an hour. A lawyer's four hundred. So it doesn't have to be legal. It's only got to be *scary.* It's a scarecrow and it works fine because you're the one who's got to walk up and poke it and they know what'll happen to you if you're wrong.
+
+## It's been done the other way:
+
+I'd like to talk about California for a second because it's such a good joke.
+
+They've had a law out there against these since *1872.* You can't do it. If you've got a job in California then you can quit on Friday and start across the street on Monday with everything that's in your head. So if the people who like these papers are right then it ought to be a wasteland. Nobody would've ever trained anybody. Nobody'd invent a thing because it'd just walk out the door.
+
+It's where they put the *computers.* It's got just about the most inventive few square miles on the planet and people hop from one place to another like fleas and carry ideas with them and it turns out that's how you get new ones. Somebody knew half of a thing here and somebody else knew the other half over there and they had lunch.
+
+In 2024 the government tried to do that for the whole country. They wrote a rule and they asked people what they thought and 26 thousand of them wrote in and nearly every one said *please.* Then a business group sued and a judge in Texas stopped it before it ever started. And in September of 2025 the people who'd been put in charge by then voted three to one to give up on it. They said that it wasn't theirs to make. They might even be right about whose job it was. I'm not a judge. I'd only notice that it went away on a Friday afternoon and that thirty million people were at work.
+
+## Where'd *they* get it:
+
+Here's what I'd ask the fellow with the clipboard.
+
+You taught her to cut hair. All right. Who taught *you?* It was somebody named Dot in 1981 and she showed you how to hold the scissors so that you wouldn't get a cramp. Did you pay Dot? And who showed her? It goes back and back. It's a line of people standing behind each other with their hands on each other's hands and it goes all the way down to somebody with a sharp rock and a friend with hair in his eyes.
+
+*Nobody made that up.* It got handed to you. And now it's gotten as far as you and you'd like to put a fence around it.
+
+Everything that anybody knows is like that. It's a language and it's how to make bread and it's how you turn a baby who's stuck. It only ever got here because somebody showed somebody. If there'd been a two year fifteen mile agreement on fire then I'd be typing this by the light of nothing.
+
+So I'd say that when you teach somebody a thing then you haven't given them something of yours. You've *passed* something. You were holding it for a while. And the only decent thing to feel about it when she's got it down and she's ready to go out on her own is what a parent feels. It'd hurt a bit. You'd stand on the sidewalk and you'd be proud enough to pop. And then you'd go and get your hair cut there.
+
+## For the other side:
+
+**What if he steals my client list and undercuts me?** If somebody takes your files then that's taking your files and there are already laws about that. I'd be with you. But a person isn't a file. If they all walk down the street to be with her then I'd wonder what it was like in your place.
+
+**I spent six months training him and he left.** That stinks and I'm sorry. It costs a little shop a lot. I'd ask him why he left. You could ask him before he does.
+
+**They signed it. Nobody made them.** They signed it on the first day with the rent due. You put it in a stack with the tax form and the parking sticker and you said *these are just the standard ones.* If it's fair then read it to them out loud before they quit their other job. I'd like to hear how it sounds.
+
+## If you've got one of those:
+
+- **Find out if it's even real where you live.** Four states throw nearly all of them out and dozens more won't let them do it to people who make under a certain amount. Search the name of your state and *noncompete law.* It'll take you ten minutes and you might be a free person at the end of it.
+- **Get the paper.** You've got a right to ask for a copy of what you signed. Don't say why.
+- **If they've sent you a letter** then don't answer it by yourself and don't panic. Call legal aid or your state's labor department or a workers' center. A lot of the time one letter back from somebody with a law degree is the end of it.
+- **Before you sign the next one you could cross it out.** Put a line through it and put your initials by it and hand it back with a smile. Sometimes nobody looks. If they say that you can't work there without it then you've found something out.
+- **If leaving might cost you the roof** then line up what you can before you go. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If somebody taught you how to do what you do** then I'd call her. I'd call Dot. I'd tell her that you're still holding them like she said.
+
+Your hands are yours. I don't know how it ever got to where that needs to be said but I'm saying it. Hold them up and have a look at them. There's about ten thousand years in there.
+
+*Nobody's got a paper on that.*
+
+## Sources:
+
+- **Thirty million and the rule that went away:** [public radio in September of 2025](https://www.npr.org/2025/09/05/nx-s1-5528937/ftc-noncompete-ban-trump) and [the 26 thousand letters](https://www.kpbs.org/news/economy/2025/09/05/under-trump-the-federal-trade-commission-is-abandoning-its-ban-on-noncompetes). **The four states:** [a law firm's notes](https://www.gibsondunn.com/trump-ftc-pursues-non-compete-enforcement/).
+- The sandwich chain and California's law from 1872 are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The chain quit using it in 2016 after it got in trouble over it. Dot's made up and so's the woman with the cowlick. Who owns what somebody knows is my own reading and it isn't legal advice.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md

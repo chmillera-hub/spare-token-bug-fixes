@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-sixth batch on grief and scissors and promises and supper:
+
+- **Grief used to go into forty other people:** everybody took a handful and that's where it went.
+- **A person can't be reminded that somebody died:** she knew so go ahead and say his name in the first five minutes.
+- **A village that only opens for people who are sobbing is another ticket window:** dry eyes are fine and nobody owes anybody tears.
+- **A paper that keeps somebody from leaving changes every day before that:** nobody's got to be decent to a person who can't go.
+- **Nobody ever made up what they know:** it got passed down by somebody named Dot so passing it on ought to feel like standing on the sidewalk and being proud.
+- **They tried to give it away and it filled up faster than they could throw:** that says more about what the money does than about the men.
+- **A right is when it doesn't matter if he looks out of the window:** the peasant was in the snow the whole time.
+- **A shared room gives people an excuse:** nobody had to be all right to go in there and they only had to be hungry.
+- **Loneliness got fixed by accident:** somebody put everybody's supper in the same room and there was only one salt.
+
 ## The thirty-fifth batch on light bulbs and sausages and eyeglasses and cameras:
 
 - **A plastic gear can end in an eviction:** there's rent hiding in every machine for somebody with no cushion.
