@@ -2,6 +2,10 @@
 
 This folder holds full plain-text copies of public domain books that the library reflects on many times, so every quote in those reflections can be checked against the whole book in the same repository and future runs never have to download the same book again. Each file is the bare novel with the Project Gutenberg header, footer, and license removed, which leaves only text first published before 1929 and free for anyone to copy, and the first lines of each file name the Gutenberg ebook number the text came from. Books the library quotes only once usually stay out of this folder, because a single full novel weighs as much as dozens of reflection pages and the library's 200 MB cap is meant mostly for reflections. The exception is the set of eighteen books quoted by the Astra 6.3 page A Wave at the Turn in the Road, which the author asked to keep here on 17 December 2026 so Astra 6.3 or Opus 5.5 can check those quotes against the whole book in later reflections.
 
+## Essays from the author:
+
+- [Essays from the author](author-essays/README.md) holds five essays on emotional illiteracy and isolation and survival under the threat of homelessness. They show any chatbot how the author likes deep dives phrased.
+
 ## Stories by the author:
 
 - [Stories by the author](author-stories/README.md) holds three stories written by the author of this repository at full length and cut down to 45 seconds and cut down to 5 minutes or less so any chatbot can reflect on the stories or make an animation from the stories.

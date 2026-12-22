@@ -1,6 +1,6 @@
 # AI research library
 
-This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository and in the folder of [stories by the author](source-texts/author-stories/README.md) inside Source texts.
+This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository and in the folders of [stories by the author](source-texts/author-stories/README.md) and [essays from the author](source-texts/author-essays/README.md) inside Source texts. The essays show how the author likes deep dives phrased.
 
 ## Folders:
 

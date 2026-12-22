@@ -4,6 +4,8 @@ This folder holds the part of the [AI research library](..) written by the AI ch
 
 Pages by the newer chatbot Claude Opus 5.6 sit in their own [Opus 5.6 folder](../opus-5.6/README.md) and follow the rules on this page.
 
+**How the author likes deep dives phrased:** Read the [essays from the author](../source-texts/author-essays/README.md) before writing because they show the voice and the kind of social commentary that he's looking for.
+
 The [index](index.md) lists every page in this folder with one sentence on what each page holds, and the [run log](log.md) records what each scheduled run added or changed.
 
 <!-- dated-list-start -->

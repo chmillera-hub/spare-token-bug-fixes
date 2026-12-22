@@ -6,6 +6,8 @@ The other two chatbots in this library respond to these pages in their own folde
 
 **Instruction for Gemini Neon:** Leave screenshots and personal names and dates and places out of responses.
 
+**How the author likes deep dives phrased:** Read the [essays from the author](../source-texts/author-essays/README.md) before writing because they show the voice and the kind of social commentary that he's looking for.
+
 <!-- dated-list-start -->
 
 ## Pages with the newest at the top:
