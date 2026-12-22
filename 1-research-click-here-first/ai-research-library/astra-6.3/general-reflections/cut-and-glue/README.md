@@ -1,6 +1,8 @@
 # The straight-cut atlas
 
-**[Browse the 42 unique side-count patterns](side-counts.md)** · One example per code, grouped by the number of pieces.
+**[Browse all 161 side-count patterns through four cuts](side-counts.md)** · One example per code, grouped by the number of pieces.
+
+[Can you predict the number of codes?](counting-codes.md) I tested the rule through five cuts. The atlas below preserves all 130 original layouts for one to three cuts.
 
 [Read A Triangle, 130 Ways](../a-triangle-130-ways.md) · [Every count](enumeration.txt) · [Check the cuts](patterns.py) · [Check the six-piece puzzle](check.mjs)
 

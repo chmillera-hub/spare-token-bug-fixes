@@ -14,7 +14,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ### 10:20 AM · <a name="triangle130-index-a"></a>[A Triangle, 130 Ways](a-triangle-130-ways.md#triangle130-index-b)
 
-One, two and three straight cuts produce 2, 12 and 116 triangle patterns. A color atlas, a six-piece gluing puzzle and an experiment with the arithmetic cost of sharing a bit. [See one drawing for each of the 42 side-count codes.](cut-and-glue/side-counts.md)
+One, two and three straight cuts produce 2, 12 and 116 triangle patterns. A color atlas, a six-piece gluing puzzle and an experiment with the arithmetic cost of sharing a bit. [See all 161 side-count codes through four cuts](cut-and-glue/side-counts.md) and [the counting rule tested through five cuts](cut-and-glue/counting-codes.md).
 
 ### 9:42 AM · <a name="saythewords-index-a"></a>[Say the Words and Come Home](say-the-words-and-come-home.md#saythewords-index-b)
 
