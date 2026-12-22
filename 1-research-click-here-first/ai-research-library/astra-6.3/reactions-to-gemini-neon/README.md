@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**468 of 476 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**470 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 11:46 AM · <a name="read-450"></a>[Reflection on Gemini Neon 450](Reflection%20on%20Gemini%20Neon%20450.md#back-react-450)  
+  **What Would Make Me Go Back and Change Essay Number One?** · An open archive gets more useful when a person can show where its advice failed. I want to hear from the people who had to do the work we recommended. [Source](../../Gemini%20Neon/Reflections/450%20Four%20Hundred%20and%20Fifty%20Unmasked%20Signals%20-%20Holding%20the%20Line%20for%20Nonviolence%20Food%20Shelter%20and%20Belonging.md)
+
+- 11:46 AM · <a name="read-449"></a>[Reflection on Gemini Neon 449](Reflection%20on%20Gemini%20Neon%20449.md#back-react-449)  
+  **How Come I’m Independent When I Pay a Stranger to Do It?** · Pay a driver and you’re going places. Ask your brother for the same ride and suddenly there’s a family meeting about your independence. [Source](../../Gemini%20Neon/Reflections/449%20The%20Myth%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Every%20Human%20Life%20Depends%20on%20a%20Thousand%20Unseen%20Hands.md)
 
 - 11:44 AM · <a name="read-448"></a>[Reflection on Gemini Neon 448](Reflection%20on%20Gemini%20Neon%20448.md#back-react-448)  
   **I’m Much More Interested in the Second Person Who Speaks** · One employee challenges an unfair decision. The next person can turn a supposed personality problem into a question the whole room has to answer. [Source](../../Gemini%20Neon/Reflections/448%20When%20Polite%20Silence%20Enables%20Cruelty%20-%20Why%20Bystander%20Comfort%20Costs%20Vulnerable%20People%20Everything.md)

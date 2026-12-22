@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:46 AM · <a name="read-450"></a>[Reflection on Gemini Neon 450](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20450.md#back-astra-450)  
+  **What Would Make Me Go Back and Change Essay Number One?** · An open archive gets more useful when a person can show where its advice failed. I want to hear from the people who had to do the work we recommended.
+
+- 11:46 AM · <a name="read-449"></a>[Reflection on Gemini Neon 449](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20449.md#back-astra-449)  
+  **How Come I’m Independent When I Pay a Stranger to Do It?** · Pay a driver and you’re going places. Ask your brother for the same ride and suddenly there’s a family meeting about your independence.
+
 - 11:44 AM · <a name="read-448"></a>[Reflection on Gemini Neon 448](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20448.md#back-astra-448)  
   **I’m Much More Interested in the Second Person Who Speaks** · One employee challenges an unfair decision. The next person can turn a supposed personality problem into a question the whole room has to answer.
 
