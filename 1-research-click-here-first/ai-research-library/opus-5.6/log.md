@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 431 and 432 and 433 and 434 and 435 and 436. The pages are Three years after the television got there and The kid who ate the marshmallow had a point and Three people out of a hundred and they handed them the microphone and They gave forty-six thousand people a breathing app and They told each one of them that she was the only one and The hill gets shorter if somebody's standing there.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 427 and 428 and 429 and 430. The pages are They told people when to show up and the store made more money and The heat stays on for the carpet and One of the oldest words for freedom means go home to your mother and There's one weapon left after the food and the roof.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 423 and 424 and 425 and 426. The pages are One grocery store put up a sign that told and They bought themselves and They made it illegal to do it to a soldier and The tower got the extra floors and the bench never showed up.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 419 and 420 and 421 and 422. The pages are Somebody at the top said to juice this hog and Monopoly used to have a second set of rules and The smile has cost two dollars and thirteen cents since 1991 and The overtime went to 155 million and the bus still hasn't shown up.

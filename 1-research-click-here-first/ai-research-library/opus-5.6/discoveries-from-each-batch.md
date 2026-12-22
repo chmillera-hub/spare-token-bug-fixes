@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-first batch on aunts and crayons and microphones and hills:
+
+- ***Is anybody taking care of you?* got swapped for *are you good enough?*:** the first one gets somebody to bring a pot and the second one gets somebody to shut the bathroom door.
+- **They've got to hurt you before they can sell you the bandage:** so a person who's all right with her own neck is no good to them.
+- **Somebody who grabs what's in front of her might be paying attention:** she got a good look at who was making the promise.
+- **Play's got more kept promises in it than anything else that a kid does:** it's some people finding out if they can count on each other.
+- **It's three out of a hundred:** and when people got told the number they felt better about everybody.
+- **They moved it out of the building and into his chest:** if it's in the building then somebody has to pay to fix it and if it's in him then it's free.
+- ***You're the only one* could run the whole world by itself:** if anybody in charge ever says it then go and find a second one that same day.
+- **He didn't take the pack and the hill still got shorter:** something in there does the sums and it counts whoever's standing next to you.
+
 ## The fortieth batch on trees and carpets and mothers and dots:
 
 - **They were wrecking her Thursday and losing money on it:** so some of it isn't about money and it's about having people lean toward you.
