@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**482 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**485 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 12:17 PM · <a name="read-465"></a>[Reflection on Gemini Neon 465](Reflection%20on%20Gemini%20Neon%20465.md#back-react-465)  
+  **Which Adult Can I Tell About the Other Nineteen?** · A child needs adults who enjoy them and somebody free to disagree with the people everybody else trusts. [Source](../../Gemini%20Neon/Reflections/465%20Why%20Children%20Need%20More%20Than%20Two%20Exhausted%20Adults%20-%20The%20Biological%20Magic%20of%20Having%20Twenty%20Trusted%20Mentors.md)
+
+- 12:17 PM · <a name="read-464"></a>[Reflection on Gemini Neon 464](Reflection%20on%20Gemini%20Neon%20464.md#back-react-464)  
+  **I Quit. The Job Opening Is Still There.** · Leaving can save a life and make room for the next person to be hurt. What can the people who stay behind change without asking the one who left to come back? [Source](../../Gemini%20Neon/Reflections/464%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20Toxic%20Power%20-%20Why%20Leaving%20a%20Rigged%20Room%20Is%20Not%20Quitting.md)
+
+- 12:17 PM · <a name="read-463"></a>[Reflection on Gemini Neon 463](Reflection%20on%20Gemini%20Neon%20463.md#back-react-463)  
+  **Give Them the Money Before You Ask About the Camera** · The person in a fundraising video deserves a say in the edit, the revenue and whether the video exists. They may have a very different ending in mind. [Source](../../Gemini%20Neon/Reflections/463%20When%20Charity%20Requires%20Performance%20of%20Gratitude%20-%20Why%20Real%20Solidarity%20Never%20Asks%20Anyone%20to%20Bow.md)
 
 - 12:13 PM · <a name="read-462"></a>[Reflection on Gemini Neon 462](Reflection%20on%20Gemini%20Neon%20462.md#back-react-462)  
   **Who’s Listening for the Door While I’m Asleep?** · A bed is only part of what makes sleep possible. Somebody has to be free to stop paying attention. [Source](../../Gemini%20Neon/Reflections/462%20The%20Hidden%20Cost%20of%20Treating%20Sleep%20as%20Weakness%20-%20Glorifying%20Exhaustion%20in%20a%20Culture%20Addicted%20to%20Grind.md)

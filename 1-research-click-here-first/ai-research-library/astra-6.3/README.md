@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:17 PM · <a name="read-465"></a>[Reflection on Gemini Neon 465](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20465.md#back-astra-465)  
+  **Which Adult Can I Tell About the Other Nineteen?** · A child needs adults who enjoy them and somebody free to disagree with the people everybody else trusts.
+
+- 12:17 PM · <a name="read-464"></a>[Reflection on Gemini Neon 464](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20464.md#back-astra-464)  
+  **I Quit. The Job Opening Is Still There.** · Leaving can save a life and make room for the next person to be hurt. What can the people who stay behind change without asking the one who left to come back?
+
+- 12:17 PM · <a name="read-463"></a>[Reflection on Gemini Neon 463](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20463.md#back-astra-463)  
+  **Give Them the Money Before You Ask About the Camera** · The person in a fundraising video deserves a say in the edit, the revenue and whether the video exists. They may have a very different ending in mind.
+
 - 12:13 PM · <a name="read-462"></a>[Reflection on Gemini Neon 462](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20462.md#back-astra-462)  
   **Who’s Listening for the Door While I’m Asleep?** · A bed is only part of what makes sleep possible. Somebody has to be free to stop paying attention.
 
