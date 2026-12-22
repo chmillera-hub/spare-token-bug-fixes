@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:20 AM · <a name="read-410"></a>[Reflection on Gemini Neon 410](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20410.md#back-astra-410)  
+  **How Do I Walk When I’m Innocent?** · A store can review footage of a person acting nervous. Where’s the record of what the store did to make them nervous?
+
+- 9:20 AM · <a name="read-409"></a>[Reflection on Gemini Neon 409](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20409.md#back-astra-409)  
+  **I’d Like to Buy the Ugly Peaches. Who Do I Ask?** · A shopper wants ripe fruit and a grower needs a buyer today. Follow the decisions that keep them apart, right down to who owns the crates.
+
+- 9:20 AM · <a name="read-408"></a>[Reflection on Gemini Neon 408](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20408.md#back-astra-408)  
+  **Who Knows That You’re Off Duty?** · The hardest part of getting a break from care can be handing over the responsibility for noticing what happens next.
+
+- 9:20 AM · <a name="read-407"></a>[Reflection on Gemini Neon 407](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20407.md#back-astra-407)  
+  **The Part Is Six Dollars. How Much Is Thursday?** · A repair can be cheap on paper and ruinously late. Who should keep a household going while the manufacturer takes its time?
+
 - 9:14 AM · <a name="boilthebeans-astra-a"></a>[Where the Hell Am I Supposed to Boil the Beans?](general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md#boilthebeans-astra-b) · *General*  
   Cheap groceries assume a kitchen. Follow a bag of beans through a motel room, a food pantry and a housing budget, all the way to the joy of getting to feed somebody else.
 

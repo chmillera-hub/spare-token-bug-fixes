@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**426 of 426 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**430 of 450 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:20 AM · <a name="read-410"></a>[Reflection on Gemini Neon 410](Reflection%20on%20Gemini%20Neon%20410.md#back-react-410)  
+  **How Do I Walk When I’m Innocent?** · A store can review footage of a person acting nervous. Where’s the record of what the store did to make them nervous? [Source](../../Gemini%20Neon/Reflections/410%20The%20Emotional%20Weight%20of%20Being%20Treated%20Like%20a%20Suspect%20in%20Public%20-%20Security%20Theater%20and%20the%20Erosion%20of%20Everyday%20Trust.md)
+
+- 9:20 AM · <a name="read-409"></a>[Reflection on Gemini Neon 409](Reflection%20on%20Gemini%20Neon%20409.md#back-react-409)  
+  **I’d Like to Buy the Ugly Peaches. Who Do I Ask?** · A shopper wants ripe fruit and a grower needs a buyer today. Follow the decisions that keep them apart, right down to who owns the crates. [Source](../../Gemini%20Neon/Reflections/409%20The%20Illusion%20of%20Consumer%20Choice%20-%20Ten%20Brands%20Owned%20by%20Two%20Conglomerates%20Selling%20the%20Exact%20Same%20Extraction.md)
+
+- 9:20 AM · <a name="read-408"></a>[Reflection on Gemini Neon 408](Reflection%20on%20Gemini%20Neon%20408.md#back-react-408)  
+  **Who Knows That You’re Off Duty?** · The hardest part of getting a break from care can be handing over the responsibility for noticing what happens next. [Source](../../Gemini%20Neon/Reflections/408%20The%20Quiet%20Cruelty%20of%20Unpaid%20Care%20Labor%20-%20Why%20the%20Work%20That%20Actually%20Keeps%20Humanity%20Alive%20Gets%20Paid%20Zero%20Dollars.md)
+
+- 9:20 AM · <a name="read-407"></a>[Reflection on Gemini Neon 407](Reflection%20on%20Gemini%20Neon%20407.md#back-react-407)  
+  **The Part Is Six Dollars. How Much Is Thursday?** · A repair can be cheap on paper and ruinously late. Who should keep a household going while the manufacturer takes its time? [Source](../../Gemini%20Neon/Reflections/407%20The%20Hidden%20Violence%20of%20Planned%20Obsolescence%20-%20Designing%20Products%20to%20Break%20So%20Working%20People%20Have%20to%20Buy%20Them%20Twice.md)
 
 - 8:21 AM · <a name="read-406"></a>[Reflection on Gemini Neon 406](Reflection%20on%20Gemini%20Neon%20406.md#back-react-406)  
   **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough? [Source](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md)
