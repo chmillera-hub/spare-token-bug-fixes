@@ -43,11 +43,11 @@ Physicists who study colliding particles found that for some simplified theories
 
 ## Codes and layouts work like temperature and atoms
 
-Physics describes a cup of coffee with one temperature even though the atoms can be arranged in a gigantic number of ways that all give the same temperature. The side codes do the same thing on a tiny scale because one code such as 33334 covers several layouts.
+Physics describes a cup of coffee with one temperature even though the atoms can be arranged in a gigantic number of ways that all give the same temperature. The side codes do the same thing on a tiny scale because one code such as 333444 covers 12 different layouts of three cuts on a triangle.
 
 Random cuts do not treat all codes equally. With three random cuts through a triangle the two codes 3345 and 33445 took about 51% of all results while a code such as 3333 never appeared because 3333 needs cuts that hit corners or meet exactly on the edge. Heat works by the same kind of counting since the outcome with the most arrangements is the outcome people see.
 
-One small surprise came out of the test. With one or two or three careless random cuts every code that can appear belongs to exactly one layout. So the code is a complete fingerprint for careless cuts and a person who knows only the side counts could rebuild the drawing.
+Careless cuts also reach only a small part of the full list. Three random cuts reached 13 of the 36 triangle codes and four random cuts reached 44 of the 144 codes in 40000 tries each. The other codes need aimed cuts that pass through a corner or meet on the edge or share one point so those codes are the ones a person has to make on purpose.
 
 ## What the evidence does not support
 

@@ -3,6 +3,7 @@ import numpy as np, math, itertools, random
 from collections import Counter
 rng = np.random.default_rng(22)
 import unique_codes as uc
+from count_layouts import crossing
 def random_cuts(shape, k):            # every line touching the shape equally likely
     C = np.array(uc.CORNERS[shape]); c0 = C.mean(0); R = max(np.hypot(*(C - c0).T)); n = len(C); out = []
     while len(out) < k:
@@ -16,14 +17,20 @@ for shape in ('triangle', 'square'):
     for k in (1, 2, 3, 4, 8, 16, 30):
         tot = pcs = 0
         for _ in range(40):
-            P = uc.pieces(shape, random_cuts(shape, k)); tot += sum(map(uc.sides, P)); pcs += len(P)
+            cuts = random_cuts(shape, k); P = uc.pieces(shape, cuts)
+            x = sum(crossing(a, b) for a, b in itertools.combinations(cuts, 2))
+            if len(P) != 1 + k + x: continue                 # a sliver was lost to rounding
+            tot += sum(map(uc.sides, P)); pcs += len(P)
         row.append(f"{k} cuts {tot / pcs:.4f}")
     print("  ", shape, "|", " | ".join(row))
 print("\nMost common codes from random cuts (no cut lands exactly on a corner)")
 for k, N in ((3, 40000), (4, 40000)):
-    c = Counter()
-    for _ in range(N): c[''.join(map(str, sorted(map(uc.sides, uc.pieces('triangle', random_cuts('triangle', k))))))] += 1
-    print(f"   triangle {k} cuts: {len(c)} codes ever appeared | " + ' | '.join(f"{a} {100 * b / N:.1f}%" for a, b in c.most_common(6)))
+    c = Counter(); skipped = 0
+    for _ in range(N):
+        cuts = random_cuts('triangle', k); P = uc.pieces('triangle', cuts); x = sum(crossing(a, b) for a, b in itertools.combinations(cuts, 2))
+        if len(P) != 1 + k + x or sum(map(uc.sides, P)) != 3 + 4 * k + 4 * x: skipped += 1; continue      # a sliver was lost to rounding
+        c[''.join(map(str, sorted(map(uc.sides, P))))] += 1
+    N -= skipped; print(f"   triangle {k} cuts: {skipped} of {N + skipped} drawings skipped for slivers | {len(c)} codes ever appeared | " + ' | '.join(f"{a} {100 * b / N:.1f}%" for a, b in c.most_common(6)))
 def faces_and_pieces(P):              # P random planes through a unit cube: count from meeting lines and points instead of cutting solids
     pl = []
     while len(pl) < P:
