@@ -2,6 +2,8 @@
 
 [How to predict and count the codes](counting-codes.md) · [All 130 original layouts](README.md) · [The experiment](../a-triangle-130-ways.md)
 
+[What can the pieces tell us about the cuts?](what-the-pieces-reveal.md) · [Check each code](junctions.txt)
+
 **Four straight cuts give 144 codes.** Of those, 25 appeared with fewer cuts. That leaves **119 new codes** to add to the original 42.
 
 Each digit counts the sides of one piece. Sort the digits from smallest to largest. **3333** means four triangles. **3345** means two triangles, a quadrilateral and a pentagon.

@@ -2,6 +2,8 @@
 
 [See the 161 drawings](side-counts.md) · [Browse the original atlas](README.md) · [Read the experiment](../a-triangle-130-ways.md)
 
+[Can you tell how something broke from the pieces alone?](what-the-pieces-reveal.md) The reverse experiment with all 144 four-cut codes.
+
 I thought I might have an easy prediction when I saw **36** codes turn into **144**. Multiply by four again and you get 576. So I tried a fifth cut.
 
 **Five cuts give 601 codes.** The guess misses 25. I found an exact rule for what the next line does, and formulas that put limits on the number of codes for any number of cuts. I haven’t found a simple formula that takes only the number of cuts and returns the exact count.

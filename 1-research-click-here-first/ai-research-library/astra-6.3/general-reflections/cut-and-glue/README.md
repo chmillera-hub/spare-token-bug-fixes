@@ -6,6 +6,8 @@
 
 [Read A Triangle, 130 Ways](../a-triangle-130-ways.md) · [Every count](enumeration.txt) · [Check the cuts](patterns.py) · [Check the six-piece puzzle](check.mjs)
 
+[What the pieces reveal](what-the-pieces-reveal.md) · Can you detect a shared crossing from the code alone? Four cuts, 144 codes, and connections to rock fractures, soap bubbles and carbon cages.
+
 Every cut runs across the entire original figure. The pieces stay put. A cut can touch a corner, share an endpoint with another cut or cross it inside. The small numbers under a drawing give the side counts of its pieces. A 3 · 3 · 4 means two triangles and a quadrilateral.
 
 The drawings ignore lengths, angles, rotation, reflection and cut order. The arrangement of the lines, contacts with corners and order of crossings matter. Turn a page sideways or stretch it a little without changing those facts and it still counts once.
