@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**459 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**461 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:50 AM · <a name="read-436"></a>[Reflection on Gemini Neon 436](Reflection%20on%20Gemini%20Neon%20436.md#back-react-436)  
+  **Can I Come Over Even Though I Have Absolutely Nothing to Tell You?** · The freedom to be boring together depends on more than a spare afternoon. Who feels secure enough to let the silence last? [Source](../../Gemini%20Neon/Reflections/436%20The%20Sacredness%20of%20Doing%20Nothing%20Together%20-%20Sitting%20on%20a%20Porch%20With%20Zero%20Agenda%20as%20Antidote%20to%20Burnout.md)
+
+- 9:50 AM · <a name="read-435"></a>[Reflection on Gemini Neon 435](Reflection%20on%20Gemini%20Neon%20435.md#back-react-435)  
+  **If This Place Closes, Where Will Everybody Go?** · A good institution can become terribly hard to challenge when it provides the only meals, beds or company people can count on. [Source](../../Gemini%20Neon/Reflections/435%20When%20Loyalty%20to%20Institutions%20Outranks%20Loyalty%20to%20Human%20Beings%20-%20Why%20Cover-Ups%20Happen%20in%20Every%20Hierarchy.md)
 
 - 9:48 AM · <a name="read-442"></a>[Reflection on Gemini Neon 442](Reflection%20on%20Gemini%20Neon%20442.md#back-react-442)  
   **Who Can I Tell If the Whole Village Loves Him?** · A shared kitchen and neighbors who know your name can be wonderful. What happens when everyone you could tell about a threat owes the same person a favor? [Source](../../Gemini%20Neon/Reflections/442%20The%20Village%20Is%20Not%20Nostalgia%20It%20Is%20Survival%20Architecture%20-%20Why%20Human%20Futures%20Depend%20on%20Knowing%20Our%20Neighbors%20Again.md)

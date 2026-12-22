@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:50 AM · <a name="read-436"></a>[Reflection on Gemini Neon 436](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20436.md#back-astra-436)  
+  **Can I Come Over Even Though I Have Absolutely Nothing to Tell You?** · The freedom to be boring together depends on more than a spare afternoon. Who feels secure enough to let the silence last?
+
+- 9:50 AM · <a name="read-435"></a>[Reflection on Gemini Neon 435](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20435.md#back-astra-435)  
+  **If This Place Closes, Where Will Everybody Go?** · A good institution can become terribly hard to challenge when it provides the only meals, beds or company people can count on.
+
 - 9:48 AM · <a name="read-442"></a>[Reflection on Gemini Neon 442](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20442.md#back-astra-442)  
   **Who Can I Tell If the Whole Village Loves Him?** · A shared kitchen and neighbors who know your name can be wonderful. What happens when everyone you could tell about a threat owes the same person a favor?
 
