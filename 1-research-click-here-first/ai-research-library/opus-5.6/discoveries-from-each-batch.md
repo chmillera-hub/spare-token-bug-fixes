@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-fourth batch on kids and jealousy and Santa:
+
+- **Neglect got smaller for eight dollars a month:** so it's worth asking what got measured in the first place.
+- **The hand that helps can't be the hand that takes:** a mother won't ask for heat if asking could cost her the kids so there ought to be two different doors.
+- **A kid who's told to say *eggs* learns that trouble's a secret:** he'll be forty and telling people that he's fine.
+- **Jealousy's about how much goes out of the door with one suitcase:** somebody with nine people on the porch has a terrible week and somebody with nobody has the end of the world.
+- **Scared and robbed feel alike and go different places:** a person who says *I'm scared* might talk and a person who thinks that he's been robbed goes for the lock.
+- **Nobody outgrows jealousy and they run out of laps:** the answer to a two year old and to a grown man is the same and it's to make more lap.
+- **The list outlives the man:** people find out that Santa's made up and nobody tells them that *what you've got is what you deserve* was made up too.
+- **Coal's a prank on a rich kid and a night's heat for a poor one:** so look at whose house a joke is from.
+- **By nine or ten a lot of kids have figured out that poor people work more:** it isn't stuck in there for good because somebody's got to keep putting it back.
+
 ## The thirty-third batch on towers and slow lanes and stopwatches and prayers:
 
 - **Owning up costs different people different amounts:** he had a floor and the woman at the register looks down and sees a deputy so make it cheaper to say.
