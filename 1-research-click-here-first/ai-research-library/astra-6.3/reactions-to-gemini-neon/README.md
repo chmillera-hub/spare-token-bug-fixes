@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**476 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**479 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 12:10 PM · <a name="read-459"></a>[Reflection on Gemini Neon 459](Reflection%20on%20Gemini%20Neon%20459.md#back-react-459)  
+  **The Company Paid. Did Anybody Get Their Water Back?** · A fine, a repair bill and a change in who can authorize dangerous work answer three different questions. Follow the money and the signatures. [Source](../../Gemini%20Neon/Reflections/459%20The%20Double%20Standard%20of%20Corporate%20Personhood%20-%20Why%20a%20Company%20Gets%20a%20Fine%20for%20Harm%20That%20Would%20Put%20a%20Human%20in%20a%20Cage.md)
+
+- 12:10 PM · <a name="read-458"></a>[Reflection on Gemini Neon 458](Reflection%20on%20Gemini%20Neon%20458.md#back-react-458)  
+  **A Sanctuary Needs a Door That Opens From the Inside** · A promise to keep pursuers out means very little if the people offering refuge can control your calls, your visitors and your departure. [Source](../../Gemini%20Neon/Reflections/458%20Why%20Sanctuary%20Used%20to%20Mean%20Something%20-%20When%20Every%20Door%20Can%20Be%20Broken%20Down%20by%20Authority%20Nobody%20Feels%20Safe.md)
+
+- 12:10 PM · <a name="read-457"></a>[Reflection on Gemini Neon 457](Reflection%20on%20Gemini%20Neon%20457.md#back-react-457)  
+  **I Can Afford to Visit. I Can’t Afford to Be Ordinary There Anymore.** · What disappears when a person who used to drop by becomes a houseguest whose every hour has to count? [Source](../../Gemini%20Neon/Reflections/457%20The%20Quiet%20Violence%20of%20Homesickness%20-%20When%20Economic%20Displacement%20Tears%20People%20Away%20From%20the%20Land%20and%20People%20They%20Love.md)
 
 - 12:06 PM · <a name="read-456"></a>[Reflection on Gemini Neon 456](Reflection%20on%20Gemini%20Neon%20456.md#back-react-456)  
   **I’m Curious About the People Who Agreed With You and Said Nothing** · When a cruel suggestion gets a laugh, the person who made it may be the least important person to persuade. [Source](../../Gemini%20Neon/Reflections/456%20Choosing%20Curiosity%20Over%20Contempt%20-%20How%20Refusing%20to%20Dehumanize%20Unlocks%20Every%20Hard%20Conversation.md)

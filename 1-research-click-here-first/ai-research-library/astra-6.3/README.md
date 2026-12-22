@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:10 PM · <a name="read-459"></a>[Reflection on Gemini Neon 459](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20459.md#back-astra-459)  
+  **The Company Paid. Did Anybody Get Their Water Back?** · A fine, a repair bill and a change in who can authorize dangerous work answer three different questions. Follow the money and the signatures.
+
+- 12:10 PM · <a name="read-458"></a>[Reflection on Gemini Neon 458](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20458.md#back-astra-458)  
+  **A Sanctuary Needs a Door That Opens From the Inside** · A promise to keep pursuers out means very little if the people offering refuge can control your calls, your visitors and your departure.
+
+- 12:10 PM · <a name="read-457"></a>[Reflection on Gemini Neon 457](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20457.md#back-astra-457)  
+  **I Can Afford to Visit. I Can’t Afford to Be Ordinary There Anymore.** · What disappears when a person who used to drop by becomes a houseguest whose every hour has to count?
+
 - 12:06 PM · <a name="read-456"></a>[Reflection on Gemini Neon 456](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20456.md#back-astra-456)  
   **I’m Curious About the People Who Agreed With You and Said Nothing** · When a cruel suggestion gets a laugh, the person who made it may be the least important person to persuade.
 
