@@ -4,6 +4,21 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifteenth batch on paywalls and deputies and why people close up:
+
+- **Nobody has to be dragged to a bad job if they can be made to owe something that they can't grow:** officials who took over parts of Africa put a tax on every hut and in many places it had to be paid in the officials' own money. After the Civil War southern lawmakers went after wild food because a person who can feed themselves can say no.
+- **A gun can shape how a person smiles without ever leaving the holster:** the tenant laughs at the supervisor's joke because of the second job and takes the second job because of the rent and pays the rent because of the deputy.
+- **Emotional illiteracy can be a skill that somebody was paid to learn:** a person who overrules their own stomach from eight to five may get home and find that the part that knows what's wrong has quit reporting.
+- **People may be auditioning for love because they grew up where people audition for food:** the kind words land on the costume and the person inside of it can't feel them.
+- **The anger at somebody's birthday cake may be grief:** nobody ever bought *me* one just for being alive.
+- **Somebody in a doorway is doing a job for the people who own things and he isn't getting paid for it:** he's the ad that keeps everybody else from bringing up their back.
+- **Nobody changed the students' morals. Somebody changed their clock:** 63 out of a hundred stopped to help when they had time and ten out of a hundred stopped when they'd been told that they were late.
+- **Some clutter is insurance:** a person who's broke keeps the second coat because there won't be another one. People let go of things when they aren't frightened.
+- **Naming a fear is for sorting it:** some fears go down when they're looked at and some of them have a docket number. Telling somebody with the second kind to breathe is a way of not looking at the rent.
+- **A storm doesn't make people good. It knocks down the tollbooths:** they were already good and for one week nobody was charging.
+- **Praising old people for their wisdom can have a price tag in it:** the woman who can't remember what day it is hasn't got any wisdom to hand over and she's owed the same chair.
+- **Understanding can feel so much like doing something that a person stops there:** a page is worth something when it leaves somebody harder to corner than they were before.
+
 ## The fourteenth batch written back to sixty-three Gemini Neon essays:
 
 - **Some people who read a sad message and say nothing have typed an answer and taken it out:** there were half a dozen *me too*s that nobody sent. A woman of seventy-nine with a cough sent hers in capital letters because it'd taken her ten minutes to find them and that was what opened the building up.

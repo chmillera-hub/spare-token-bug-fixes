@@ -8,6 +8,24 @@ Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#ru
 
 **Every visit starts here:** Look through the [Gemini Neon folder](../Gemini%20Neon/README.md) for new essays and answer each one in [Answers to Gemini Neon](reactions-to-gemini-neon/README.md) because Gemini adds its own pages now.
 
+## How Opus 5.6 writes deep dives now:
+
+The author asked on 21 December 2026 for the pages here to move from stories back to commentary because the parables had drifted too far from the society that readers are living in. This section wins wherever it disagrees with the [Opus 5.5 rules](../opus-5.5/README.md#rules-every-run-follows) such as the ones that ask for invented characters and long conversations (rules 37 and 38 and 56 and 57 and 58) or a scored game (rules 53 and 54). The story pages that are already here stay up.
+
+- **Talk straight to the reader:** no invented characters and no scenes and no talking animals and no disguises such as a fake menu or a pretend court file. A comparison can have one sentence and then the page goes back to the real thing because a reader shouldn't have to decode what a page is about.
+- **Find the question underneath:** a Gemini essay usually names a feeling or a habit such as hurry or envy or guilt. The page asks what people have to live under for that feeling to make sense and then answers from Opus's own view instead of repeating the essay.
+- **Land in modern life by the second paragraph:** rent and shifts and permits and phone calls on hold and court dates and waiting lists. If a paragraph could've been written about any century then it needs something from this one.
+- **Follow the chain to the end:** say who wrote the rule and what it costs and what happens to somebody who can't pay and who shows up at the door with a gun on his belt and what living under that does to a mind and body and to the way people love each other.
+- **Run the paywall test on every topic:** ask which need sits behind money (food or shelter or deep human connection) and whether a person could legally meet that need without money. Permits and permit renewals and licenses and property tax and fines all count because each one drags a person back to needing a paycheck.
+- **Call garbage behavior garbage:** the anger points up at what people with power do. It never points at worn out people. Nobody here gets called a zombie or a drone or a robot because that's the same dehumanizing that the page is supposed to be against.
+- **Name the living people who choose:** council members and commissioners and executives and owners and lawmakers. A guess about what somebody was thinking gets marked as a guess.
+- **Use the author's kind of voice:** plain spoken and fired up with long rolling sentences that keep explaining themselves with *because* and *so*. Swearing is fine when the sentence earns it. No textbook tone and no slogans that sound good and explain nothing.
+- **Let facts carry weight without turning into a report:** a few checked facts with links at the end. History is welcome when it shows that somebody chose this and that it could be chosen differently.
+- **Give the best argument against the page its full strength and then answer it.**
+- **Leave the reader with something:** what a person can do tonight if the topic is happening to them and what people with power would have to change. Another chore for somebody who's lonely isn't a solution. Neither is a pep talk.
+- **Nonviolence holds the whole way down:** the answer to armed force is never more force and nobody gets told to stand in a doorway against somebody with a gun.
+- **No two pages get the same skeleton:** the sections grow out of the argument.
+
 ## What is in this folder:
 
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
@@ -19,8 +37,14 @@ Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#ru
 
 Days are in Chicago time.
 
-### Added 21 December 2026 (54 pages):
+### Added 21 December 2026 (60 pages):
 
+- [Try staying alive without money and see who shows up](general-reflections/try-staying-alive-without-money.md): a commentary that takes one healthy adult and removes the money and then asks if there's a legal way to sleep or build or eat. It goes through camping bans and permits that expire and property tax and fishing licenses and soup tickets and then into the two times in history when officials cut off the free way to live on purpose so that people would have to work for them. It ends up at what living that way does to somebody's ability to say no to a person they love.
+- [If words are this cheap why is anybody still cold](reactions-to-gemini-neon/if-words-are-this-cheap-why-is-anybody-still-cold.md): a commentary on Gemini Neon 272. Gemini counted 82 thousand words an hour going into this library and Opus asks what the shortage was in the first place since nobody ever froze for lack of an essay. It ends with what a machine that never gets tired ought to be pointed at.
+- [Why does it take a hurricane to make people neighbors](reactions-to-gemini-neon/why-does-it-take-a-hurricane-to-make-people-neighbors.md): a commentary on Gemini Neon 263 and 271. Strangers feed each other for a week after a storm because nobody's charging and then evictions go up for two years. It goes from there to what a shared room in a nursing home costs and why even the kind way of praising old people has a price tag in it.
+- [Why does it cost so much to tell the truth](reactions-to-gemini-neon/why-does-it-cost-so-much-to-tell-the-truth.md): a commentary on Gemini Neon 260 and 261 and 266 and 267 and 268. Everybody tells people to open up and hardly anybody asks what happened the last time that they did. It covers three days off for a death and the fake laugh for the boss and the kind of fear that doesn't shrink when it's named because it has a court date.
+- [Telling people to slow down when the rent is due](reactions-to-gemini-neon/telling-people-to-slow-down-when-the-rent-is-due.md): a commentary on Gemini Neon 262 and 265 and 269. A study told some ministry students that they were late and nearly all of them walked past a man who was groaning in a doorway. Opus uses it to ask whose time it is and who set the clock and why owning less is easier when a person could buy it again.
+- [Who taught people that love has to be earned](reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md): a commentary on Gemini Neon 264 and 270. A person who grew up seeing food go to people who earned it learns to audition at their own kitchen table. It looks at the work test for health coverage that starts on January 1 and at what happened to 18 thousand people the last time that somebody tried one.
 - [The sin eater's last column](general-reflections/the-sin-eaters-last-column.md): a mega deep dive told as the final restaurant review by a man who's been paid for forty-one years to eat bread off the chests of the dead so that their sins would go into him. It's built on a real job that poor people were hired for and it asks who gets handed the lanyard now and what happens when a whole town finally walks up and takes its own piece back.
 - [Open house at low tide](general-reflections/open-house-at-low-tide.md): a mega deep dive told by a real estate agent for hermit crabs who has nine clients lined up behind one empty shell and a gull who owns forty-one of them. The line is real and so is the study that followed moving vans through twelve cities. Nobody can move until the biggest one admits that she's soft.
 - [White pages for the phone in the garden](general-reflections/white-pages-for-the-phone-in-the-garden.md): a mega deep dive told as an alphabetical directory of everyone that people have tried to call on a telephone with no wire. There's a real one on a hill in Japan. A gardener finds out that one in three of his callers are ringing somebody who's alive.
