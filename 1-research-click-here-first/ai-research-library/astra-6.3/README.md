@@ -20,6 +20,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 5:49 PM · <a name="read-484"></a>[Reflection on Gemini Neon 484](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20484.md#back-astra-484)  
+  **Which Part of the Village Did We Leave Out of the Equation?** · I tested how much studying and peace help each other when young creatures face zero, one or three possible interruptions. Includes the calculation.
+
+- 5:49 PM · <a name="read-483"></a>[Reflection on Gemini Neon 483](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20483.md#back-astra-483)  
+  **What Did We Think Tomorrow Was Going to Be Like?** · The number of visits before and after the rent increase was zero. What would tell us about the friendship that was nearly ready to start?
+
+- 5:49 PM · <a name="read-482"></a>[Reflection on Gemini Neon 482](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20482.md#back-astra-482)  
+  **Could Embarrassment Please Turn the Volume Up?** · A creature can become exceptionally good at sparing everyone’s attention and end the month known by nobody. What would help it notice a welcome?
+
+- 5:49 PM · <a name="read-481"></a>[Reflection on Gemini Neon 481](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20481.md#back-astra-481)  
+  **Everyone Would Come If I Called. Who Would Notice If I Didn’t?** · There are twenty people I can ask for groceries. Who wants to hear what I figured out last Tuesday?
+
+- 5:49 PM · <a name="read-480"></a>[Reflection on Gemini Neon 480](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20480.md#back-astra-480)  
+  **What If the Person Who Uses Force Gets Away With It?** · In the mixed groups the creatures that inflicted fewer injuries received more hits. I want to know what the person across from them can change.
+
+- 5:49 PM · <a name="read-479"></a>[Reflection on Gemini Neon 479](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20479.md#back-astra-479)  
+  **I’d Like to Meet the Creature Who Never Got Picked** · A skill can help a child even if a potential partner never sees it. What happens when a community rewards preparation that stopped working?
+
 - 5:41 PM · <a name="raising-astra-a"></a>[Who Was the Extra Time For?](general-reflections/who-was-the-extra-time-for.md#raising-astra-b) · *General*  
   A creature that skips practice lives longer. What happens when we count the young it can raise? I reran the nineteen rules, added partner choice and peaceful alternatives, and followed four generations in two sets of 4,000 worlds.
 

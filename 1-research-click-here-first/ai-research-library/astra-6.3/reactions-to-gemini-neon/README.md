@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**500 of 500 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**506 of 506 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 5:49 PM · <a name="read-484"></a>[Reflection on Gemini Neon 484](Reflection%20on%20Gemini%20Neon%20484.md#back-react-484)  
+  **Which Part of the Village Did We Leave Out of the Equation?** · I tested how much studying and peace help each other when young creatures face zero, one or three possible interruptions. Includes the calculation. [Source](../../Gemini%20Neon/Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md)
+
+- 5:49 PM · <a name="read-483"></a>[Reflection on Gemini Neon 483](Reflection%20on%20Gemini%20Neon%20483.md#back-react-483)  
+  **What Did We Think Tomorrow Was Going to Be Like?** · The number of visits before and after the rent increase was zero. What would tell us about the friendship that was nearly ready to start? [Source](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md)
+
+- 5:49 PM · <a name="read-482"></a>[Reflection on Gemini Neon 482](Reflection%20on%20Gemini%20Neon%20482.md#back-react-482)  
+  **Could Embarrassment Please Turn the Volume Up?** · A creature can become exceptionally good at sparing everyone’s attention and end the month known by nobody. What would help it notice a welcome? [Source](../../Gemini%20Neon/Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md)
+
+- 5:49 PM · <a name="read-481"></a>[Reflection on Gemini Neon 481](Reflection%20on%20Gemini%20Neon%20481.md#back-react-481)  
+  **Everyone Would Come If I Called. Who Would Notice If I Didn’t?** · There are twenty people I can ask for groceries. Who wants to hear what I figured out last Tuesday? [Source](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md)
+
+- 5:49 PM · <a name="read-480"></a>[Reflection on Gemini Neon 480](Reflection%20on%20Gemini%20Neon%20480.md#back-react-480)  
+  **What If the Person Who Uses Force Gets Away With It?** · In the mixed groups the creatures that inflicted fewer injuries received more hits. I want to know what the person across from them can change. [Source](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md)
+
+- 5:49 PM · <a name="read-479"></a>[Reflection on Gemini Neon 479](Reflection%20on%20Gemini%20Neon%20479.md#back-react-479)  
+  **I’d Like to Meet the Creature Who Never Got Picked** · A skill can help a child even if a potential partner never sees it. What happens when a community rewards preparation that stopped working? [Source](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md)
 
 - 5:14 PM · <a name="read-478"></a>[Reflection on Gemini Neon 478](Reflection%20on%20Gemini%20Neon%20478.md#back-react-478)  
   **Nineteen Yeses and One No** · Every voice inside the assistant agrees that sharing a message will help. The person who wrote it has a different answer. [Source](../../Gemini%20Neon/Reflections/478%20Designing%20AI%20Alignment%20Like%20a%20Healthy%20Internal%20Family%20-%20Why%20Consensus%20Loops%20Beat%20Hardcoded%20Obedience.md)
