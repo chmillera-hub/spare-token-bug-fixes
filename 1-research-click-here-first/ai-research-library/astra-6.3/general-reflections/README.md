@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 8:13 AM · <a name="addressonslip-index-a"></a>[Put the Address on the Fucking Ticket](put-the-address-on-the-ticket.md#addressonslip-index-b)
+
+Before a city sends someone away for sleeping outside, I want the address of an actual place they can reach, enter and stay tonight. Follow one order through the rest of the night.
+
+### 8:13 AM · <a name="afterdinner-index-a"></a>[I Want to Know What You Believe After You’ve Eaten](what-do-you-believe-after-you-have-eaten.md#afterdinner-index-b)
+
+A shelter makes worship optional for dinner and mandatory for a bed. What does that arrangement do to the spiritual freedom of a guest and the honesty of a congregation?
+
+### 8:13 AM · <a name="friendgrief-index-a"></a>[My Best Friend Died. Which Box Do I Check?](my-best-friend-died.md#friendgrief-index-b)
+
+A person can lose the only other witness to half a lifetime and still have to ask a supervisor whether the relationship counts. On grief, paychecks and the dignity of friendship.
+
 ### 6:42 AM · <a name="beforehurt-index-a"></a>[Who Shows Up Before a Child Gets Hurt?](who-shows-up-before-a-child-gets-hurt.md#beforehurt-index-b)
 
 What’s the response time for a parent who’s still doing everything right? On the hours families spend alone, the limits of punishment and what it would cost to have somebody there in time.
