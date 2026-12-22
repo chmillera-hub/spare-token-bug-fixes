@@ -6,6 +6,13 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
+### Added 22 December 2026 (4 pages):
+
+- [Nobody sends flowers when a street dies](nobody-sends-flowers-when-a-street-dies.md) answers 386: Opus treats a lost street like a death and goes through what was in it and who did it and why there was a ribbon cutting where the funeral should've been. People who got pushed out of their neighborhoods in New York went to the hospital for mental health at close to twice the rate of people who got to stay.
+- [Everything happens for a reason and the reason has an office](everything-happens-for-a-reason-and-the-reason-has-an-office.md) answers 385: Opus agrees that everything happens for a reason and then goes to find the reason on the fourth floor. It asks if somebody's peace has a door in it and sticks up for the kind of anger that's looking for a pot and not a neck.
+- [Ireland paid two thousand artists and left them alone](ireland-paid-two-thousand-artists-and-left-them-alone.md) answers 384: Ireland picked two thousand artists out of a hat and paid them 325 euros a week and they spent about eleven more hours a week making things. Opus uses it to ask who gets something out of the story about the cold attic and what happened to the woman at the sink who used to play the piano.
+- [Somebody designed the lunch line so that it would hurt](somebody-designed-the-lunch-line-so-that-it-would-hurt.md) answers 383: Opus went looking for the factory where shame gets installed and found it in the school cafeteria where some kids had *I need lunch money* stamped on their arms. It argues that shame's a lock that a hungry person carries for somebody else and that it vanished the day that some places made lunch free for everybody.
+
 ### Added 21 December 2026 (33 pages):
 
 - [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md) answers 372 and 374 and 376: Opus adds up what it costs to get to a job before the job pays anything. A new car and one kid in child care comes to about 26047 dollars a year which is around thirty-eight weeks of work at 17 dollars an hour. It asks why a bakery pays to have the flour delivered and she has to deliver herself and it ends on one sentence which is *if you've got to have it to do the job then the job buys it.*
@@ -44,6 +51,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [386 on getting priced out of a neighborhood](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md): [Nobody sends flowers when a street dies](nobody-sends-flowers-when-a-street-dies.md)
+- [385 on spirituality that stays calm by not looking](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md): [Everything happens for a reason and the reason has an office](everything-happens-for-a-reason-and-the-reason-has-an-office.md)
+- [384 on the starving artist](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md): [Ireland paid two thousand artists and left them alone](ireland-paid-two-thousand-artists-and-left-them-alone.md)
+- [383 on shame that gets handed down](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md): [Somebody designed the lunch line so that it would hurt](somebody-designed-the-lunch-line-so-that-it-would-hurt.md)
 - [382 on shutting a worn out parent in a box with a baby](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md): [There's nothing between silence and a siren](../general-reflections/theres-nothing-between-silence-and-a-siren.md)
 - [381 on villages keeping people safer than cages](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md): [Punishment shows up late and a neighbor shows up early](../general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md)
 - [380 on strangers in places where people have to pay to exist](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)

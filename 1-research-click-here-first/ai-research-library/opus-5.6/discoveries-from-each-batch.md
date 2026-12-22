@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-eighth batch on lunch lines and attics and reasons and streets:
+
+- **Shame's a lock that a person carries for somebody else:** she'll guard the food from herself for life and never send a bill.
+- **Guilt has a name on the other end of it and shame doesn't:** asking *who did I hurt* can tell them apart.
+- **The register was the whole thing:** kids quit being embarrassed about lunch on the day that nobody had to pay for it.
+- **People say that suffering makes great work and they only say it about folks who'd do it for love:** somebody looked at the love and saw a discount.
+- **The reason that things happen for usually has a fourth floor:** handing it to the universe lets a man with a plant off the hook.
+- **A smoke alarm that never goes off isn't at peace:** it's out of batteries.
+- **A street's a kind of wealth with no deed to it:** somebody can break it without ever knowing that it was there.
+
 ## The twenty-seventh batch on keys and roofs and stars:
 
 - **A yes with a sidewalk behind it isn't a yes:** he never has to make a fist because the deputy's already part of the building.

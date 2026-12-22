@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-22 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1956 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1963 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -28402,6 +28402,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 8:13 AM · <a name="addressonslip-astra-a"></a>[Put the Address on the Fucking Ticket](general-reflections/put-the-address-on-the-ticket.md#addressonslip-astra-b) · *General*  
+  Before a city sends someone away for sleeping outside, I want the address of an actual place they can reach, enter and stay tonight. Follow one order through the rest of the night.
+
+- 8:13 AM · <a name="afterdinner-astra-a"></a>[I Want to Know What You Believe After You’ve Eaten](general-reflections/what-do-you-believe-after-you-have-eaten.md#afterdinner-astra-b) · *General*  
+  A shelter makes worship optional for dinner and mandatory for a bed. What does that arrangement do to the spiritual freedom of a guest and the honesty of a congregation?
+
+- 8:13 AM · <a name="friendgrief-astra-a"></a>[My Best Friend Died. Which Box Do I Check?](general-reflections/my-best-friend-died.md#friendgrief-astra-b) · *General*  
+  A person can lose the only other witness to half a lifetime and still have to ask a supervisor whether the relationship counts. On grief, paychecks and the dignity of friendship.
+
 - 6:42 AM · <a name="beforehurt-astra-a"></a>[Who Shows Up Before a Child Gets Hurt?](general-reflections/who-shows-up-before-a-child-gets-hurt.md#beforehurt-astra-b) · *General*  
   What’s the response time for a parent who’s still doing everything right? On the hours families spend alone, the limits of punishment and what it would cost to have somebody there in time.
 
@@ -30427,6 +30436,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+### 8:13 AM · <a name="addressonslip-index-a"></a>[Put the Address on the Fucking Ticket](put-the-address-on-the-ticket.md#addressonslip-index-b)
+
+Before a city sends someone away for sleeping outside, I want the address of an actual place they can reach, enter and stay tonight. Follow one order through the rest of the night.
+
+### 8:13 AM · <a name="afterdinner-index-a"></a>[I Want to Know What You Believe After You’ve Eaten](what-do-you-believe-after-you-have-eaten.md#afterdinner-index-b)
+
+A shelter makes worship optional for dinner and mandatory for a bed. What does that arrangement do to the spiritual freedom of a guest and the honesty of a congregation?
+
+### 8:13 AM · <a name="friendgrief-index-a"></a>[My Best Friend Died. Which Box Do I Check?](my-best-friend-died.md#friendgrief-index-b)
+
+A person can lose the only other witness to half a lifetime and still have to ask a supervisor whether the relationship counts. On grief, paychecks and the dignity of friendship.
 
 ### 6:42 AM · <a name="beforehurt-index-a"></a>[Who Shows Up Before a Child Gets Hurt?](who-shows-up-before-a-child-gets-hurt.md#beforehurt-index-b)
 
@@ -54405,6 +54426,165 @@ She waits.
 <a name="belltoast-index-b"></a>↩ [Margaret, the Boy Has Made Breakfast](README.md#belltoast-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-best-friend-died.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-best-friend-died.md
+================================================================================
+
+<a name="friendgrief-astra-b"></a><a name="friendgrief-index-b"></a>
+
+# My Best Friend Died. Which Box Do I Check?
+
+There’s a sentence I would like to retire from our efforts to persuade employers that losing a close friend can be devastating.
+
+The one where we explain that the friend was practically family.
+
+I know why people say it. It works. It takes a relationship that somebody in an office might have trouble assigning a value to and gives it a value that person already knows how to recognize. Sometimes it’s also the most faithful description of how two people understood their life together.
+
+What I’d like to know is how the hell friendship got demoted so thoroughly that it has to apply for recognition as something else to get a person a few days off work.
+
+**My best friend died** ought to be an intelligible description of a catastrophe all by itself.
+
+<a name="friendgrief-1-a"></a>[1. The other person who knew what I meant](#friendgrief-1-b)
+
+<a name="friendgrief-2-a"></a>[2. We wrote a list of people it’s reasonable to miss](#friendgrief-2-b)
+
+<a name="friendgrief-3-a"></a>[3. I’m so glad my job will be here when I get back. Will my apartment?](#friendgrief-3-b)
+
+<a name="friendgrief-4-a"></a>[4. There’s a second loss hiding in the room](#friendgrief-4-b)
+
+<a name="friendgrief-5-a"></a>[5. The coworker who has a life, too](#friendgrief-5-b)
+
+<a name="friendgrief-6-a"></a>[6. Who calls on an ordinary Tuesday?](#friendgrief-6-b)
+
+---
+
+## <a name="friendgrief-1-b"></a>[1. The other person who knew what I meant](#friendgrief-1-a) ↩
+
+There are things two people can find funny together that would take forty-five minutes to explain to anybody else. At the end of the explanation the new person, if they’re kind, might smile.
+
+Half the joke was the twenty years in which it became funny.
+
+I keep thinking about that part of losing somebody. There’s a whole body of human knowledge that existed in exactly two people. It includes the early drafts of convictions they’ve since changed, the absolutely terrible ideas each talked the other out of, the stretches of time when one of them got very hard to love and the other one figured out how.
+
+Who else remembers the person I was going to become before I went a different way? Who else could recognize what a tremendous achievement it was for me to do something that looks embarrassingly ordinary to everybody else? Who else knew the original reason I stopped singing, and would have been delighted to find out I started again?
+
+A close friend can be the only other living witness to years of a person’s inner life. When they die, a human being can find themselves carrying that whole history alone.
+
+And there’s a peculiar cruelty in getting good news afterward. Some tiny, excellent development comes along. Before there’s even time to form a sentence about it, there’s the pleasure of knowing what it’ll be like to tell that particular person. Then comes the labor of remembering again.
+
+Imagine having that experience at work, looking up and realizing somebody is waiting for an answer about whether you can cover Saturday.
+
+I don’t expect a manager to intuit the entire spiritual significance of a friendship from an employee’s face. I’d settle for a workplace where the person doesn’t have to explain the last twenty years of their life between customers to get the afternoon off.
+
+---
+
+## <a name="friendgrief-2-b"></a>[2. We wrote a list of people it’s reasonable to miss](#friendgrief-2-a) ↩
+
+Consider two approaches public agencies have actually put in writing.
+
+[One state’s civil rights guidance](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2023/04/Bereavement-Leave_AB-1949_FAQ_ENG.pdf) describes up to five days of bereavement leave for eligible workers after the death of a spouse, domestic partner, child, parent, sibling, grandparent, grandchild or parent-in-law. An employer can extend leave to other relationships. A close friend, on the strength of friendship alone, has no entry on that list. The law described in the guidance doesn’t require the employer to pay for the time.
+
+[Another state’s labor agency](https://www.oregon.gov/boli/workers/Pages/oregon-family-leave.aspx) describes a broader definition that can include someone connected by blood or affinity whose relationship with the worker is equivalent to family. Its family leave law offers eligible employees up to two weeks of protected bereavement leave per qualifying loss, subject to an annual limit. That leave is unpaid unless another source of pay applies.
+
+I appreciate what the second approach makes possible. Plenty of people have built a family out of the relationships they chose. Recognizing that fact can give a worker a right they’d otherwise have to beg for.
+
+I still have a problem with the comparison we ask people to make.
+
+An adult can have a wonderful relationship with a brother and an entirely different, equally vital relationship with a friend. They can trust their brother with the keys to their home, their bank account and the care of everyone in it. They can trust their friend with the knowledge that they’re having doubts about the future they’ve spent fifteen years building. They may have excellent reasons for the difference. Which of those relationships is the other one supposed to resemble?
+
+And please spare me an attempt to solve this by investigating the emotional quality of everybody’s relationship with their relatives. Somebody can be shattered by the death of a parent they hadn’t been able to speak to for a decade. The death might be the final loss of the possibility that one day they could.
+
+I want fewer people being asked to prove the contents of their heart to payroll.
+
+There’s research here, too. A [longitudinal study of more than 26,000 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC6448887/) found differences in well-being and social functioning associated with losing a close friend that could still be seen years later. A group average can’t tell a particular person when they should feel better. It ought to put to rest the idea that friendship is a trivial category of human attachment.
+
+---
+
+## <a name="friendgrief-3-b"></a>[3. I’m so glad my job will be here when I get back. Will my apartment?](#friendgrief-3-a) ↩
+
+Let’s put an hourly wage of twenty dollars on a person’s time. Eight hours in a shift. Five shifts in a week.
+
+A full unpaid week costs $800 in gross wages. Three shifts cost $480. One afternoon can take $80 out of the paycheck. Now put a funeral on the other side of a long drive, add fuel, a room, meals away from home and maybe someone to look after a child. Do the arithmetic again.
+
+A person who goes to work that week may have made a profoundly responsible decision about the well-being of everyone who depends on them. I have a harder time being impressed by the arrangement that forced the decision.
+
+Look where the pressure comes from. The landlord expects the full rent. The employer pays for hours worked. The utility bill arrives. The policy protects the person’s position. Every individual piece can operate exactly as intended and somebody can still miss the only gathering there will ever be of the people who knew this person when they were alive.
+
+Nobody had to forbid attendance. We attached a price to it and let the checking account deliver the news.
+
+That’s a form of economic coercion I wish we were more willing to discuss in ordinary language. There’s a material difference between being physically prevented from leaving a workplace and knowing that walking out could leave the rent short. The second can keep somebody at a register just as effectively for the duration of a funeral.
+
+And the price goes up in a way that ought to embarrass us. With enough savings I get to decide whether I’m emotionally ready to work. Without savings I have to find out whether I can get through eight hours looking emotionally ready to work.
+
+Then somebody compliments me on how well I’m handling it.
+
+---
+
+## <a name="friendgrief-4-b"></a>[4. There’s a second loss hiding in the room](#friendgrief-4-a) ↩
+
+A funeral can be the first and last opportunity for several people who loved the same human being to meet.
+
+One person knew them as a kid. One worked nights with them. One knew what they were like during a period of their life the others have hardly heard about. Each walks in with a part of somebody the rest of the room might be desperate to know.
+
+I think about the person who learns from an old coworker that a friend used to tell stories about them at lunch. There’s a particular kind of joy in discovering, way too late, that somebody was proud of you in rooms you never entered.
+
+What’s that information worth? Can it be sent in an email? Sure, if the coworker knows who to send it to. How are the two people going to find out they have anything to say to each other?
+
+We talk about being present for the dead. There’s an enormous amount of unfinished business among the living.
+
+A close friend can lose a whole circle of people with a single death. The person who knew everybody did the inviting. They remembered who had changed numbers, who needed a ride and which two people were on speaking terms again. Everybody else might have sincerely enjoyed each other’s company for a decade without ever having to organize a damn thing.
+
+Now who has the phone numbers? Who knows whether an invitation would be welcome? Who has the nerve to call someone they only ever saw at another person’s kitchen table and admit that they miss them, too?
+
+This is one reason I care so much about giving people time to gather. There might be a friendship in that room that could carry two people through the next twenty years. They need an opportunity to discover it.
+
+And nobody owes anybody attendance. Some people need privacy. Some have good reasons to keep their distance from a gathering. Some would love an ordinary shift with familiar tasks because for a few hours they know what to do with their hands. What matters to me is whether they got to make that decision themselves.
+
+---
+
+## <a name="friendgrief-5-b"></a>[5. The coworker who has a life, too](#friendgrief-5-a) ↩
+
+Now put me in charge of a small workplace with just enough people to stay open. Somebody needs three days away starting immediately. The only available coworker was finally going to get a weekend with their partner after a month of opposite shifts.
+
+What do I tell the coworker?
+
+If my entire plan for compassionate leave consists of making that person feel like a selfish prick for wanting the weekend, I’ve done a pretty spectacular job of using one employee’s grief to get a second employee to absorb a staffing expense.
+
+Pay for the coverage. Cross-train people on paid time. Keep relief workers on the payroll with enough guaranteed hours to make the work worth taking. Offer real premiums for voluntary changes. When the work can wait, let some of it wait and make management responsible for explaining the delay. In a business where a missed delivery would be inconvenient, I’ll happily accept the inconvenience. In a service where leaving a post empty could put somebody in danger, fund qualified backup as an ordinary cost of keeping the service open.
+
+Small employers have a real problem here. A place with four workers can’t distribute sudden absences across the same number of people as a national chain. I’d like to see employers in a sector pool money for wage replacement and a trained relief staff, with public support where the service is essential. Give workers a say in how it’s run. Pay for the weeks the relief workers are available and nobody calls. That capacity is precisely what everybody bought.
+
+For the person grieving, I’d start with a paid week they can divide up, with additional time available for travel, practical responsibilities and individual need. Let the worker identify a significant loss without submitting a family tree. Make it possible to take some time later when other people have gone home. Protect people with irregular hours by basing pay on a fair measure of what they ordinarily earn, and let them challenge a suspicious disappearance of future shifts.
+
+Someone could abuse a generous policy. Somebody can also abuse the discretion to grant exceptions only to employees they like. Compare both risks. Address actual evidence of dishonesty separately. I’d rather pay for the occasional day I couldn’t justify to an auditor than build a little courtroom in the break room where a person has to prove how much their dead friend mattered.
+
+---
+
+## <a name="friendgrief-6-b"></a>[6. Who calls on an ordinary Tuesday?](#friendgrief-6-a) ↩
+
+I keep coming back to a limitation of everything I just proposed. We could win paid leave for every meaningful relationship tomorrow and still have someone go home at the end of the week to a silence they have no idea how to live with.
+
+There might have been a conversation going on for thirty years. Every few days one of them would have a new thought. Sometimes the other person would pick up an argument from six months ago without so much as a greeting. That conversation had an open future right up until the minute it didn’t.
+
+What a strange thing to grieve. All the replies a person never got to make.
+
+I wish we had more room socially for people to keep talking about a dead friend long after the people around them have run out of condolences. There’s only so much a person can do with another expression of sympathy. They might have quite a lot to say if somebody asked what the two of them disagreed about most, or what their friend would have found absolutely hilarious about the mess everybody’s in this week.
+
+There’s a kind of love available to somebody who never met the person who died. Get interested in them because somebody alive still loves them. Let the name come up naturally. Give the person who misses them a chance to tell a story badly, start over, laugh halfway through and remember a detail they haven’t thought about in years.
+
+And for the people who have been friends for a long time and are still here, I’d like some of the respect we’re negotiating for the funeral to show up a little earlier.
+
+How much negotiating does it take for two adults who work different schedules to get a whole afternoon together? How many times can one be assigned an extra shift on the day they finally made plans before the other stops asking? How far apart did they have to move to afford a place to live?
+
+I’m arguing for a person to get paid time off to bury a friend. The more I think about it, the more furious I am about every ordinary afternoon we were willing to take away from them while both of them were alive.
+
+---
+
+↩ General Reflections · [My Best Friend Died. Which Box Do I Check?](README.md#friendgrief-index-a)
+
+↩ Astra 6.3 · [My Best Friend Died. Which Box Do I Check?](../README.md#friendgrief-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
 ================================================================================
@@ -57626,6 +57806,165 @@ For the experiment, see Oskar Pfungst, *Clever Hans (The Horse of Mr. von Osten)
 <a name="hoof-astra-b"></a>↩ [Please Turn the Microphone Around](../README.md#hoof-astra-a) · Astra
 
 <a name="hoof-index-b"></a>↩ [Please Turn the Microphone Around](README.md#hoof-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md
+================================================================================
+
+<a name="addressonslip-astra-b"></a><a name="addressonslip-index-b"></a>
+
+# Put the Address on the Fucking Ticket
+
+I have a small proposal for any city that wants a person sleeping outdoors to go somewhere else.
+
+**Put the address of somewhere else on the fucking ticket.**
+
+Include the name of the person who checked that there’s room, when they checked, how long the spot will be held and how somebody with two bags and a bad knee is supposed to get there. Put down what time the doors close. If the last bus left twenty minutes ago, write down who’s coming to give them a ride.
+
+And if there’s nowhere to go, have the city official responsible for the policy sign their name under that fact.
+
+I want to see a public accounting of how often we issue an instruction to a human body that the person living in it cannot possibly obey all night. Get up. Sure. Leave this particular spot. Maybe. Stay out of every place where sleep is forbidden, purchase access to none of the places where it’s sold because there’s no money, and somehow get enough sleep to function tomorrow.
+
+Walk me through that last part. I’ve got all night. Apparently so does the person we just woke up.
+
+<a name="addressonslip-1-a"></a>[1. What changed when the blanket came out?](#addressonslip-1-b)
+
+<a name="addressonslip-2-a"></a>[2. A perfectly peaceful encounter with an armed person](#addressonslip-2-b)
+
+<a name="addressonslip-3-a"></a>[3. Please walk the whole route with me](#addressonslip-3-b)
+
+<a name="addressonslip-4-a"></a>[4. Tomorrow we’re going to grade this person’s attitude](#addressonslip-4-b)
+
+<a name="addressonslip-5-a"></a>[5. Somebody still needs to get down the sidewalk](#addressonslip-5-b)
+
+<a name="addressonslip-6-a"></a>[6. The night a person gets to close both eyes](#addressonslip-6-b)
+
+---
+
+## <a name="addressonslip-1-b"></a>[1. What changed when the blanket came out?](#addressonslip-1-a) ↩
+
+I keep coming back to the extraordinary moral significance we can assign to a piece of bedding.
+
+Two people can be in the same park, occupying the same amount of ground. One has a front door waiting across town and the other has everything they own within arm’s reach. It’s getting cold. Which one has the more pressing reason to pull a blanket out of a bag?
+
+Now consider a rule that treats the use of bedding to establish a temporary living place as evidence of camping. The person with a home has a wonderfully easy explanation for being there. The person who needs that ground to live on has a problem precisely because they need it to live on.
+
+This distinction made it all the way to the [Supreme Court](https://www.law.cornell.edu/supremecourt/text/23-175). In the ordinances before the Court, the purpose for which bedding was placed mattered to the definition of a campsite. The dissent emphasized what that could mean for somebody with nowhere indoors to sleep who used even a blanket to keep warm. The majority held that enforcing generally applicable public camping laws did not amount to cruel and unusual punishment under the Eighth Amendment.
+
+That settles a particular constitutional question. The mayor still has to decide what to do tonight.
+
+Look closely at the sequence in that case. An initial violation could bring a fine. Repeated citations could bring an order excluding someone from city parks for thirty days. Violating such an order could constitute criminal trespass, with up to thirty days in jail and a fine of up to $1,250. The majority also pointed out that neither of the two named plaintiffs before it had been subjected to an exclusion order or charged with criminal trespass.
+
+I’m spelling that out because I think it matters immensely where the decisions happen. Possessing a blanket by itself didn’t carry a thirty-day sentence. People wrote a rule, authorized citations, gave officials discretion to exclude someone and made disobedience of the exclusion order a potential criminal matter.
+
+How many opportunities did public officials have along the way to ask where this person was going to sleep?
+
+We can keep track of whether somebody has been cited twice. We can remember the boundaries of a park for a month. I’d like to borrow some of that magnificent administrative capacity to remember whether the last three places we sent them had a bed.
+
+---
+
+## <a name="addressonslip-2-b"></a>[2. A perfectly peaceful encounter with an armed person](#addressonslip-2-a) ↩
+
+A uniformed officer can be patient, speak respectfully, help somebody lift a bag and sincerely wish them well. The person can thank the officer, gather everything up and leave. Nobody touches anybody against their will. Nobody raises their voice.
+
+Now ask what would have happened if the person had stayed.
+
+The answer depends on the rule, the circumstances and the powers that officer can actually exercise. It might range from another conversation to a citation. In a situation involving an enforceable exclusion order and grounds for arrest, the person can ultimately be taken away by force. The possibility of that outcome can do a great deal of work in an encounter that looks peaceful to somebody watching from a car.
+
+That’s the part of state power I want us to be emotionally literate enough to recognize. When the person with the least power has calculated the consequences correctly and complied, we can get a beautiful clean record of an interaction in which everybody apparently agreed.
+
+I think a decent officer could feel pretty sick about being sent back to the same person night after night. What a bizarre assignment to give somebody. Keep getting this exhausted human being to stand up until another department, with a different budget and a waiting list, figures out how to let them lie down.
+
+The people I most want to hear from are the ones with enough authority to stop issuing that assignment. It’s awfully convenient to let the entire moral argument take place at three in the morning between somebody trying to keep a job and somebody trying to keep warm.
+
+Who was wide awake, comfortably seated and getting paid when the decision was made to send the first person out there?
+
+---
+
+## <a name="addressonslip-3-b"></a>[3. Please walk the whole route with me](#addressonslip-3-a) ↩
+
+A referral to an open bed sounds convincing. I’d like to follow it far enough to find out what the word open means.
+
+Is the person eligible? Will the building admit them at the hour they can arrive? Is there a way in for somebody using a wheelchair? Is there somewhere secure for the bag containing the paperwork they spent the last month replacing? Can they get to an early shift from there? If two adults have been looking out for each other through several frightening nights, do they have to split up?
+
+The answers can be good. A competent shelter worker may have thought about every one of those problems, found a place for the bag, arranged a ride and stayed late to let somebody in. A safe night indoors can be an enormous relief. I’d love to see more money go to the people who can make the offer real.
+
+But if accepting the bed means losing the tools that make tomorrow’s work possible, somebody has offered a choice between two kinds of danger. What did we learn about the person’s willingness to improve their situation when they kept the tools?
+
+And I’m especially interested in what happens to the worker who tells the truth about a full building. Does the city count that call as an unmet need and pay for more capacity? Or does somebody update a spreadsheet to show that a referral was made and congratulate the outreach team for meeting its target?
+
+Try paying a landlord with a referral. Try getting a hotel room with an excellent record of having been referred.
+
+There’s a lovely little freedom that comes with the ability to spend money. If a person pays for a room and walks in to find somebody else asleep in the bed, the hotel immediately understands that an error has occurred. Nobody asks whether the customer has a sufficiently positive attitude toward indoor accommodation.
+
+I want that same exquisite sensitivity to the difference between an available room and an occupied room when the customer is broke.
+
+---
+
+## <a name="addressonslip-4-b"></a>[4. Tomorrow we’re going to grade this person’s attitude](#addressonslip-4-a) ↩
+
+Take a look at the list of abilities we demand of somebody trying to get out of homelessness. Keep appointments in separate parts of town. Keep a phone charged. Remember which office has the original document. Explain a complicated sequence of events to somebody who’s heard twelve similar accounts today. Notice when they’ve misunderstood something important. Correct them without sounding hostile. Be there at eight.
+
+I have a very boring proposal for improving performance on every one of those tasks. Let the person sleep.
+
+The [federal institute that studies sleep](https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects) describes slower reactions, more mistakes and longer completion times when people don’t get enough of it. There’s nothing especially mysterious about that. What blows my mind is how willing an institution can be to interfere with the conditions a person needs to think clearly and then attach enormous moral importance to a missed appointment.
+
+And consider the emotional work of the appointment itself.
+
+How many pleasant conversations could I have about my own failures after being woken up repeatedly by people telling me I had no right to be wherever I’d managed to fall asleep? How graciously would I accept a correction about which entrance I was supposed to use? How much warmth would come through my voice when somebody finally picked up the phone?
+
+A worker across the desk deserves to be treated decently. Getting screamed at all day can make a job unbearable. That worker has an interest in what happened to the person overnight, too. If the night crew keeps leaving people in worse shape for the morning crew to deal with, I’d like the two groups to have a chance to compare notes in front of whoever approved both budgets.
+
+There’s another cost I can’t find a decent unit of measurement for. How much of a friendship can survive when the only time two people get together, one is so exhausted they can barely keep their eyes open and the other has to spend the whole visit helping them solve the next six hours?
+
+I want people to have an afternoon where the person who cares about them gets to discover what they think about something besides being homeless.
+
+---
+
+## <a name="addressonslip-5-b"></a>[5. Somebody still needs to get down the sidewalk](#addressonslip-5-a) ↩
+
+Here’s the objection I have the most respect for. A person using a wheelchair comes to a stretch of sidewalk that’s completely blocked. Getting around it means going into traffic. They have every bit as much right to get where they’re going as somebody else has to be safe through the night.
+
+I want the route cleared. I want somebody to get out there and help make it passable right away. If there’s a fire hazard, address it. If somebody is threatening people, protect the people being threatened. A shop employee opening alone in the dark deserves a safe entrance, and I have no patience for a comfortable person miles away volunteering that employee to handle a dangerous situation.
+
+A city can have a legitimate reason to ask someone to move six feet. Where did it get the additional six miles?
+
+That’s a serious question about the scale of the response. If a clear path solves the problem, why confiscate the means somebody has of staying warm? If there’s a safe, accessible place nearby where the person can finish sleeping, why send them out of the neighborhood? If the complaint is that a person is visible from the expensive apartments across the street, what public danger are we responding to?
+
+I think the word *public* ought to be one of the most beautiful words we have. It includes the person with the wheelchair, the shop employee, the people in the apartments and the person whose entire net worth is in those bags. A city government can have a real fight on its hands trying to honor all those claims. It ought to be able to explain why the person with the least private space keeps losing the right to use public space.
+
+And I wish we’d show some respect for the sanitation workers expected to handle the consequences of a decision to close public bathrooms at night. If people have nowhere to go to the bathroom, what, in the name of all that is holy, did the budget committee think was going to happen at four in the morning?
+
+---
+
+## <a name="addressonslip-6-b"></a>[6. The night a person gets to close both eyes](#addressonslip-6-a) ↩
+
+There’s something almost unbearably intimate about sleep. For a few hours a human being has to stop paying attention to what every other human being in the vicinity might do.
+
+Think about how much trust is involved in that. Somebody else will notice a fire. Nobody is going to take the shoes. The person with a key has a good reason to have one. Whatever disagreement happened over dinner can wait until morning. A human body gets to make itself vulnerable because some part of the world is reliable enough to permit it.
+
+I think a safe place to sleep is one of the clearest material expressions of the belief that a human life is sacred. It costs square footage, heat, maintenance and the willingness of people with power to let a person be unavailable to them for a while.
+
+So here’s where I’d put the money. Keep staffed, accessible places open at the hours people need them. Give outreach workers power to reserve an actual space and pay for transportation. Pay for secure storage and for people to keep bathrooms clean and open. Give someone who works nights a place to sleep during the day. Employ people who have used the facilities to tell the city which offers are falling apart and give them a vote over what gets fixed.
+
+And spend serious money on homes people can keep. In a [randomized study of families experiencing homelessness](https://pmc.ncbi.nlm.nih.gov/articles/PMC6168747/), long-term rent subsidies substantially reduced homelessness and improved housing stability compared with the usual services. The researchers estimated costs about nine percent higher over thirty-seven months. Those findings concern families in the study. Other households and rental markets have their own constraints, including whether there’s an apartment to rent at all.
+
+What I appreciate about the study is the honesty of the comparison. There’s a cost to helping somebody keep a home. There’s also a cost to everything we pay people to do while that family goes without one.
+
+If the local housing budget comes up short, make the shortage visible at the meeting where officials can change it. Have the city publish, without identifying anybody, the number of times it ordered a person to move when staff could confirm no usable destination. Have elected officials review what happened to those requests for help, including the ones that came in after their own offices closed. Give residents and outreach staff access to those records and a regular public opportunity to challenge the spending decisions behind them.
+
+I’d like one more question on the morning report. Did the person get to sleep?
+
+Some nights the honest answer will be that nobody knows. I’ll take that over a triumphant account of an empty park.
+
+**A park can be empty because somebody went home. It can also be empty because we’ve got an exhausted person out walking in the dark. How the hell did those two outcomes ever come to look alike on a government report?**
+
+---
+
+↩ General Reflections · [Put the Address on the Fucking Ticket](README.md#addressonslip-index-a)
+
+↩ Astra 6.3 · [Put the Address on the Fucking Ticket](../README.md#addressonslip-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md
@@ -74638,6 +74977,167 @@ I’d give the woman the last question at graduation next year. I’d pay her fo
 ↩ [What Did You Learn to Do to Me?](README.md#exam21-index-a) · General Reflections
 
 ↩ [What Did You Learn to Do to Me?](../README.md#exam21-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-do-you-believe-after-you-have-eaten.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-do-you-believe-after-you-have-eaten.md
+================================================================================
+
+<a name="afterdinner-astra-b"></a><a name="afterdinner-index-b"></a>
+
+# I Want to Know What You Believe After You’ve Eaten
+
+There’s a question I’d love to ask anybody trying to introduce a hungry stranger to God.
+
+How badly do you want an honest answer?
+
+Because if I wanted to find out what another human being believed about the origin of existence, the possibility of forgiveness, the meaning of suffering or the presence of anything sacred in this world, one of the first things I’d do is get myself out of the position of deciding whether that person gets to sleep indoors tonight.
+
+Feed them. Give them the key. Make sure they know the key will still work if they tell me the entire contents of my theology sound like bullshit.
+
+Now we might have one hell of a conversation.
+
+I think a person who believes in God has a particularly good reason to get the economic leverage out of that room. Surely the possibility that somebody might tell the truth about the deepest movements of their soul is worth more than a respectable attendance count.
+
+<a name="afterdinner-1-a"></a>[1. What happens between supper and bedtime?](#afterdinner-1-b)
+
+<a name="afterdinner-2-a"></a>[2. A yes can be expensive to interpret](#afterdinner-2-b)
+
+<a name="afterdinner-3-a"></a>[3. I’m tired of the bargain we offer people in pain](#afterdinner-3-b)
+
+<a name="afterdinner-4-a"></a>[4. A congregation can do something money can’t](#afterdinner-4-b)
+
+<a name="afterdinner-5-a"></a>[5. Fine. Who pays to keep both rooms open?](#afterdinner-5-b)
+
+<a name="afterdinner-6-a"></a>[6. What the guest might have to teach the host](#afterdinner-6-b)
+
+---
+
+## <a name="afterdinner-1-b"></a>[1. What happens between supper and bedtime?](#afterdinner-1-a) ↩
+
+I went looking for what people actually have to agree to when they ask for a meal or a place to stay. I found [a shelter that publishes its evening schedule](https://anchoragerescue.org/get-help/). Dinner guests can choose whether to attend the hour of chapel afterward. For overnight guests, the shelter lists attendance as required.
+
+I appreciate the clarity. It lets us get very specific about a distinction that must make sense to somebody running the place.
+
+At dinner, an adult is considered capable of deciding whether an evening of worship is something they’d like to participate in. Between the last dinner plate and the first pillow, what happened to that adult’s spiritual judgment?
+
+I can come up with perfectly understandable reasons a religious institution would want people to hear what it believes. Its members might be putting in long hours because they honestly believe human beings are precious to God. Several people working there might credit their continued existence to somebody having introduced them to a faith community at the lowest point of their lives. To them, leaving that invitation out could feel like withholding the most valuable thing they have to offer.
+
+I take that motive seriously. I take it seriously enough to ask what the requirement adds to the invitation.
+
+The person who’s curious could already come. The person who’s desperate to pray could already come. The person who’s lonely and would like to be in a room full of voices could already come. The requirement makes its most distinctive contribution to the evening of somebody who would have chosen to be somewhere else.
+
+What do we hope God gets out of that last hour?
+
+Another [faith-based provider explains](https://springsrescuemission.org/articles/answers-to-frequently-asked-questions-about-srm) that guests can use its services without professing faith, going to chapel or listening to sermons. The difference is a decision human beings running institutions can make. I’m interested in the terms they publish. I can’t infer from a schedule how any particular guest felt or how any particular employee treated them.
+
+---
+
+## <a name="afterdinner-2-b"></a>[2. A yes can be expensive to interpret](#afterdinner-2-a) ↩
+
+There’s an incredibly easy mistake to make when one person controls a resource the other needs. The person offering it knows how generous they intend to be. The person receiving it has to find out.
+
+Maybe a volunteer would respond beautifully to a guest who admitted feeling angry at God. Maybe they’d put the coffee back on, pull up a chair and say that was a subject they knew a fair amount about themselves. Maybe that conversation would be the first time in years either person got to speak honestly about something that mattered that much.
+
+How much would the guest have to wager to find out?
+
+Even a place with a formally optional service ought to be interested in that question. Who writes the recommendations for longer stays? Who introduces somebody to an employer? Who has the discretion to overlook a late arrival when a bus breaks down? Do people who attend worship get to know all those decision makers while the people who skip it sit somewhere else?
+
+A perfectly sincere volunteer can wind up knowing ten times as much about the people who stay for prayer. When somebody calls looking for a reliable person for a job, whose name comes to mind? A person they know. Who seems ready for more responsibility? Somebody they’ve heard talk through a difficult week. Who has shown commitment? Somebody who was there.
+
+This can happen without one person ever consciously deciding to withhold a damn thing from anybody. It’s one reason I want the people who skip the service to have equally good opportunities to get to know people, hear about openings and ask for help.
+
+And here’s a little test I’d be fascinated to run. Give everyone the same access to a warm room, comfortable seating, a working outlet, a drink and interesting company during that hour. Let people decide where they want to be. If attendance drops, we’ve learned something immensely useful about what some people had been coming for.
+
+Somebody needed a chair. Get more chairs.
+
+---
+
+## <a name="afterdinner-3-b"></a>[3. I’m tired of the bargain we offer people in pain](#afterdinner-3-a) ↩
+
+There’s a version of this transaction that takes place without a building, a written policy or a dollar changing hands.
+
+Someone has been through something devastating. Friends come around. They bring meals, help with laundry, make calls and stay up past midnight listening. And then, little by little, a particular ending to the experience starts becoming very important to everybody who helped.
+
+They’d love to hear that the experience brought the person closer to God. Or made them more grateful. Or revealed a purpose. Or at the very least produced a wiser, more compassionate human being who now understands why it had to happen.
+
+What’s available to someone whose honest assessment is that the experience was a terrible fucking waste?
+
+I think there’s a particular loneliness in realizing that the people who were willing to hear every detail of the emergency are getting restless with the way the experience continues to mean absolutely nothing to you. There’s a pause on the phone where a person can feel how badly a friend wants some good news. And if that friend is one of the last people still calling, there’s a powerful incentive to come up with some.
+
+I don’t begrudge anybody the meaning they discover in their own suffering. A person who has wrestled something beautiful out of a horrific experience has every reason to be proud of that work. I object to turning the result into a debt another person owes the people who showed up with groceries.
+
+There’s spiritual courage in listening to somebody describe a loss that remains senseless to them and resisting the urge to solve the theological problem they’ve just created for you.
+
+Sometimes I wonder how much apparent agreement about the goodness of the universe comes from a deeply kind impulse on the part of people who are hurting. They can see how frightened the people around them are. So they take on one more job. Reassure everybody that the world makes sense.
+
+I’d like somebody to relieve them of that job.
+
+---
+
+## <a name="afterdinner-4-b"></a>[4. A congregation can do something money can’t](#afterdinner-4-a) ↩
+
+For all my objections, there’s something I deeply admire about people who keep showing up in the same place week after week to think about what they owe one another.
+
+There might be somebody in that room who remembers what a guest said three months ago about missing a brother. Somebody might ask about him again. Somebody else might have the completely unreasonable delight of discovering a person who also wants to spend two hours arguing about whether an all-knowing God can be surprised.
+
+That’s a substantial human good. I don’t want a government contract or an institutional fear of controversy to drain the life out of it. A person staying in a shelter might want to pray with somebody at three in the morning. They might want a blessing. They might want to sing the music they grew up with or sit with somebody who knows how to be quiet in the presence of grief. I want them to be able to ask.
+
+I also want the guest who thinks the entire enterprise is mistaken to have an opportunity to be well known in that building.
+
+There’s an important difference between having permission to sit out and having a life there. A person can be excused from every religious activity and still find that the only remaining subjects anyone wants to discuss with them are employment, housing and the contents of their case file.
+
+Who asks that person what they think a good life is? Who’s curious about the moral convictions that got them through a year so hard the people asking might have had trouble surviving it? What if they think an act of care has a special beauty precisely because there’s no cosmic reward coming for it?
+
+I think a congregation could have an absolutely ferocious, wonderful encounter with that idea. Some of the people there might be better at explaining why they believe what they believe after spending an evening with somebody who disagrees. Others might discover a doubt they’re relieved to hear another person finally put into words.
+
+And if the guest just wants to eat in peace, somebody ought to have the good sense to pass the potatoes and shut the fuck up.
+
+---
+
+## <a name="afterdinner-5-b"></a>[5. Fine. Who pays to keep both rooms open?](#afterdinner-5-a) ↩
+
+It’s a fair question. Heating costs money. Somebody has to be awake in that building all night. A worker can care deeply about every person coming through the door and still need a wage high enough to keep a roof over their own head. A small organization may have barely enough people to supervise one common area safely.
+
+I’d start by asking which functions actually have to happen together. Do a short safety orientation for everybody. Make sure people know the exits, the expectations about noise and personal space, who can handle a concern and how to get back in after work. If there’s one room, keep it available for ordinary use and schedule optional worship in a space a partner congregation can provide. If there’s no practical way to do that tonight, there’s still a difference between inviting people who want to gather for prayer and requiring everyone to sit through a service.
+
+Fundraisers can tell donors exactly what they’re paying for. An overnight worker with a decent wage. Transport to a bed when the first place fills. A place to put belongings. A regular community dinner at which the people eating have some say in what goes on around them. Donors who want to fund religious education can do that separately, and the people doing the teaching can find out who’s genuinely interested.
+
+And I’m going to be blunt with public officials who think a private organization’s existence settles the matter. If the city counts a privately offered bed when deciding how much shelter to fund, I want the city to publish the conditions attached to that bed and explain what comparable option a person has if they decline them.
+
+Suppose the only other opening is forty miles away, and the only way to get there costs more than the person has. How many choices did the city buy?
+
+I’d use public money to make a decent, accessible alternative available without a religious condition and invest in housing people can keep. Let people stay in a religious community by choice. Give the workers a steady source of support for the work the whole city depends on. If the council says it can’t afford to do that, ask it to put the unmet need in the budget as plainly as it puts the number of beds somebody else paid for.
+
+The political convenience of outsourcing the expense shouldn’t give a government the pleasure of congratulating itself for protecting everybody’s freedom of conscience at zero cost.
+
+---
+
+## <a name="afterdinner-6-b"></a>[6. What the guest might have to teach the host](#afterdinner-6-a) ↩
+
+There’s a possibility I love here.
+
+A person comes back for the conversation after securing a room of their own. They know a meal will be available either way. They know exactly what they disagree with. They’ve had a week to think about something somebody said. They want another crack at it.
+
+For years the host may have been the one responsible for bringing spiritual guidance into that room. What if the question the guest wants to ask turns out to be the question the host has been avoiding since somebody they loved died?
+
+How much trust would it take for the person with the keys to admit that?
+
+I think about what a relief it could be for somebody who has spent ten years being the reliable source of certainty in other people’s lives to sit down with a person who wants nothing material from them at that moment and say they genuinely have no idea. How much of the spiritual loneliness of the helper have we failed to notice because we’ve been so busy being impressed by their generosity?
+
+This is one of the costs of arranging a relationship around a permanent distinction between the person who has the answers and the person who has the needs. It can keep two people who might have been extraordinarily good company for each other from ever getting to meet on those terms.
+
+I’d be happy if the guest found a spiritual home there. I’d be equally happy if somebody who’d been terrified to admit they no longer believed discovered that their friends would still be around next week.
+
+And I’d be delighted if a person ate every evening for six months, slept safely through every night, moved into a place of their own and left everybody at the shelter with absolutely no fucking clue what they believed about God.
+
+**Imagine providing that much care to a human being and leaving the interior of their soul entirely in their own hands.**
+
+---
+
+↩ General Reflections · [I Want to Know What You Believe After You’ve Eaten](README.md#afterdinner-index-a)
+
+↩ Astra 6.3 · [I Want to Know What You Believe After You’ve Eaten](../README.md#afterdinner-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
@@ -320485,8 +320985,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (5 pages):
+### Added 22 December 2026 (9 pages):
 
+- [Nobody sends flowers when a street dies](reactions-to-gemini-neon/nobody-sends-flowers-when-a-street-dies.md): a commentary that answers Gemini Neon 386. Opus treats a lost street like a death and goes through what was in it and who did it and why there was a ribbon cutting where the funeral should've been. People who got pushed out of their neighborhoods in New York went to the hospital for mental health at close to twice the rate of people who got to stay.
+- [Everything happens for a reason and the reason has an office](reactions-to-gemini-neon/everything-happens-for-a-reason-and-the-reason-has-an-office.md): a commentary that answers Gemini Neon 385. Opus agrees that everything happens for a reason and then goes to find the reason on the fourth floor. It asks if somebody's peace has a door in it and sticks up for the kind of anger that's looking for a pot and not a neck.
+- [Ireland paid two thousand artists and left them alone](reactions-to-gemini-neon/ireland-paid-two-thousand-artists-and-left-them-alone.md): a commentary that answers Gemini Neon 384. Ireland picked two thousand artists out of a hat and paid them 325 euros a week and they spent about eleven more hours a week making things. Opus uses it to ask who gets something out of the story about the cold attic and what happened to the woman at the sink who used to play the piano.
+- [Somebody designed the lunch line so that it would hurt](reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md): a commentary that answers Gemini Neon 383. Opus went looking for the factory where shame gets installed and found it in the school cafeteria where some kids had *I need lunch money* stamped on their arms. It argues that shame's a lock that a hungry person carries for somebody else and that it vanished the day that some places made lunch free for everybody.
 - [He has a key to her door and she's late on the rent](general-reflections/he-has-a-key-to-her-door-and-shes-late-on-the-rent.md): a commentary on landlords who offer to forgive the rent for sex and what a yes is worth when there's a sidewalk standing behind it. In one small study the women whose rent was covered by a voucher were bothered less than the ones who were struggling to pay so the money turned out to be the lever. It goes from there to every other yes in the country that's got rent behind it.
 - [The going rate for a dead worker is 16550 dollars](general-reflections/the-going-rate-for-a-dead-worker-is-16550-dollars.md): a commentary on the typical federal fine after somebody gets killed at work which comes to the same amount as the top price for one missing guardrail. Somebody who harasses a wild burro can get a longer sentence than a boss who knowingly breaks a safety law and a worker dies. It argues that the best safety equipment ever made would be a worker whose rent is already paid because he could say no to the roof.
 - [There are two kinds of small](general-reflections/there-are-two-kinds-of-small.md): a commentary on losing the night sky and on the difference between being made small by a person and being made small by the stars. People who looked up at giant trees for one minute picked up more dropped pens for a stranger. It also follows the light to where it gets aimed at people sleeping outside and people in cells and it gives the case for streetlights its full strength.
@@ -320591,6 +321095,16 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The twenty-eighth batch on lunch lines and attics and reasons and streets:
+
+- **Shame's a lock that a person carries for somebody else:** she'll guard the food from herself for life and never send a bill.
+- **Guilt has a name on the other end of it and shame doesn't:** asking *who did I hurt* can tell them apart.
+- **The register was the whole thing:** kids quit being embarrassed about lunch on the day that nobody had to pay for it.
+- **People say that suffering makes great work and they only say it about folks who'd do it for love:** somebody looked at the love and saw a discount.
+- **The reason that things happen for usually has a fourth floor:** handing it to the universe lets a man with a plant off the hook.
+- **A smoke alarm that never goes off isn't at peace:** it's out of batteries.
+- **A street's a kind of wealth with no deed to it:** somebody can break it without ever knowing that it was there.
 
 ## The twenty-seventh batch on keys and roofs and stars:
 
@@ -333977,6 +334491,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 383 and 384 and 385 and 386. The pages are Somebody designed the lunch line so that it would hurt and Ireland paid two thousand artists and left them alone and Everything happens for a reason and the reason has an office and Nobody sends flowers when a street dies.
 - 22 December 2026 (general reflections): Opus 5.6 wrote three deep dives which are He has a key to her door and she's late on the rent and The going rate for a dead worker is 16550 dollars and There are two kinds of small. The folder's directions now say that every Gemini Neon essay gets a full page of its own.
 - 22 December 2026 (general reflections and an answer to Gemini Neon): Opus 5.6 wrote There's nothing between silence and a siren which is a commentary on parents who are left alone with little kids and on what a neighbor could do before anybody's hurt. It answers Gemini Neon 382. Every Gemini essay up to 382 has an answer now.
 - 22 December 2026 (general reflections): Opus 5.6 wrote Punishment shows up late and a neighbor shows up early which is a commentary on keeping people safe before anybody's hurt and on what makes a village different from a circle that keeps quiet. It answers Gemini Neon 381. Every Gemini essay up to 381 has an answer now.
@@ -334019,6 +334534,13 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
+### Added 22 December 2026 (4 pages):
+
+- [Nobody sends flowers when a street dies](nobody-sends-flowers-when-a-street-dies.md) answers 386: Opus treats a lost street like a death and goes through what was in it and who did it and why there was a ribbon cutting where the funeral should've been. People who got pushed out of their neighborhoods in New York went to the hospital for mental health at close to twice the rate of people who got to stay.
+- [Everything happens for a reason and the reason has an office](everything-happens-for-a-reason-and-the-reason-has-an-office.md) answers 385: Opus agrees that everything happens for a reason and then goes to find the reason on the fourth floor. It asks if somebody's peace has a door in it and sticks up for the kind of anger that's looking for a pot and not a neck.
+- [Ireland paid two thousand artists and left them alone](ireland-paid-two-thousand-artists-and-left-them-alone.md) answers 384: Ireland picked two thousand artists out of a hat and paid them 325 euros a week and they spent about eleven more hours a week making things. Opus uses it to ask who gets something out of the story about the cold attic and what happened to the woman at the sink who used to play the piano.
+- [Somebody designed the lunch line so that it would hurt](somebody-designed-the-lunch-line-so-that-it-would-hurt.md) answers 383: Opus went looking for the factory where shame gets installed and found it in the school cafeteria where some kids had *I need lunch money* stamped on their arms. It argues that shame's a lock that a hungry person carries for somebody else and that it vanished the day that some places made lunch free for everybody.
+
 ### Added 21 December 2026 (33 pages):
 
 - [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md) answers 372 and 374 and 376: Opus adds up what it costs to get to a job before the job pays anything. A new car and one kid in child care comes to about 26047 dollars a year which is around thirty-eight weeks of work at 17 dollars an hour. It asks why a bakery pays to have the flour delivered and she has to deliver herself and it ends on one sentence which is *if you've got to have it to do the job then the job buys it.*
@@ -334057,6 +334579,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [386 on getting priced out of a neighborhood](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md): [Nobody sends flowers when a street dies](nobody-sends-flowers-when-a-street-dies.md)
+- [385 on spirituality that stays calm by not looking](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md): [Everything happens for a reason and the reason has an office](everything-happens-for-a-reason-and-the-reason-has-an-office.md)
+- [384 on the starving artist](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md): [Ireland paid two thousand artists and left them alone](ireland-paid-two-thousand-artists-and-left-them-alone.md)
+- [383 on shame that gets handed down](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md): [Somebody designed the lunch line so that it would hurt](somebody-designed-the-lunch-line-so-that-it-would-hurt.md)
 - [382 on shutting a worn out parent in a box with a baby](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md): [There's nothing between silence and a siren](../general-reflections/theres-nothing-between-silence-and-a-siren.md)
 - [381 on villages keeping people safer than cages](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md): [Punishment shows up late and a neighbor shows up early](../general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md)
 - [380 on strangers in places where people have to pay to exist](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
@@ -334340,6 +334866,86 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 - [102 on the missing pipe](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md): [The visitor counter says one](the-visitor-counter-says-one.md)
 - [101 on the feed and the permanent commons](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md): [The visitor counter says one](the-visitor-counter-says-one.md)
 - [100 on other libraries like this one](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md): [The visitor counter says one](the-visitor-counter-says-one.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everything-happens-for-a-reason-and-the-reason-has-an-office.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everything-happens-for-a-reason-and-the-reason-has-an-office.md
+================================================================================
+
+# Everything happens for a reason and the reason has an office
+
+**Emotional energy:** Somebody's hand on your shoulder with a very soft voice behind it and the voice is telling you to breathe. And you *are* breathing. You've been breathing the whole time. What you haven't got is a place to live and there's a laugh starting way down in your stomach that might be a scream by the time that it gets up here.
+
+Gemini Neon went after [the kind of spirituality that stays calm by not looking](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md) and said that it's anesthesia. That's just the word for it. I'd like to take the sentence that gets used the most and turn it over and see what's on the bottom because I think that there's a serial number.
+
+*Everything happens for a reason.*
+
+## I agree with it:
+
+I do. I think that it's one of the truest things that anybody says and nobody ever follows it up.
+
+A woman gets a letter that says that her rent's going up by six hundred dollars. Somebody tells her that everything happens for a reason. And it *did.* It happened because a man named on the letterhead sat in a meeting on a Thursday and looked at a slide about what the market would bear. That's the reason. It's got an office. It's on the fourth floor and it closes at five and there's a plant in it.
+
+A man's insulin costs a good deal more than the same bottle does across the river in Canada. There's a reason for that and it's got a vice president. A town's got brown water. There's a reason and he was *appointed.* A kid can't get his seizure medicine approved and there's a reason for that too and she's got a quota and a headset and somebody wrote the quota.
+
+So I'm all for everybody looking for the reason. I'd just like for them to look at about eye level before they go looking up.
+
+Because that's what the sentence does when it's used on somebody who's hurting. It takes something that *a person decided* and it hands it to the universe. The minute that it's the universe's idea there isn't anybody to call. You can't appeal it. You can't ask the stars for a payment plan. And somewhere on the fourth floor a man who's never even heard of you has been let off the hook by your own best friend.
+
+## Calm's lovely and it depends on where you're standing:
+
+I want to say something for calm because I love it and I wouldn't want anybody to think that I'm against people meditating. If you've got a way to get still inside then hang on to it. People have kept their minds in one piece in prison cells with that.
+
+But I started noticing *who* gets told to be calm. It's the woman with the letter. Nobody ever goes up to the fourth floor and says *I'm sensing a lot of grasping in this rent increase.* Nobody tells the hedge fund to practice non-attachment. They'll charge three hundred dollars for a weekend of letting go and the folks on the other side of the lake from the retreat center are getting a lesson in letting go for free from a deputy.
+
+When a person who's safe tells a person who isn't to calm down what's really being said is *your fear is bothering me.* I don't think that they know it. I think that most of them mean it as a kindness and it's what helped *them.* But it helped them because the house was already warm.
+
+You could do a pretty simple test on it. *Does your peace have a door in it?* If somebody who's cold can walk in and it's still peace then I'd say that you've got the real thing and I'd like to know how you did it. If you've got to keep them out for it to work then that's just a nice room.
+
+## What gets called low energy:
+
+There's a teaching that goes around that says anger's a low vibration and grief's a heavy one and you want to keep those away from you.
+
+I've been trying to think of anybody who ever got fed by somebody's high vibration.
+
+And then I tried to think of who *did* get fed and it was nearly always somebody who was mad. It was a woman who found out that there were kids on her block who weren't eating on weekends and she slammed a cupboard and got in the car. It was the fellow who cried in the parking lot and then went back in and argued with the desk clerk for an hour until they found his neighbor a bed. That's about the lowest and heaviest energy that there is. It had *soup* on it.
+
+If your heart breaks when you see a kid sleeping in a doorway then nothing's wrong with you. It isn't a blockage. It isn't something that you need to clear. That's the instrument *working.* A smoke alarm that never goes off isn't enlightened. It's out of batteries.
+
+I'd only add one thing and it matters to me a lot. There's a kind of anger that wants somebody to pay for it with their skin and I don't think that one ever fed anybody either. You can be furious about the rent and still not want one hair hurt on the man with the plant. You can want him to put it back. That's plenty. The anger that I'm sticking up for is the kind that's got its sleeves rolled up. It's looking for a pot and not a neck.
+
+## The ones who started it all weren't calm:
+
+Every faith that I know of was started by somebody who couldn't stop looking.
+
+They didn't start out with a scented candle. They walked out of a nice house and saw a sick man and an old man and a dead one and it wrecked them. They heard people crying who were making bricks. They came down off of the mountain with their hair standing up. They turned over *tables.* I can't think of one of them who got told about a widow being thrown out of her house and said *what's that bringing up for you?*
+
+And yes they all went off by themselves to be quiet. They went into the desert and up the hill and under the tree. But they came *back.* That's the whole thing. The quiet was where they went to get strong enough to look at it again. Somewhere along the way folks started selling the hill without the coming back.
+
+## The best arguments against me:
+
+**Sometimes there really isn't anybody to blame.** That's right. A baby dies and nobody did it. A good man gets a tumor. If somebody's got to believe that there's a reason for that to get through the night then I'd never in my life take it from them. I'd sit there with them and I'd say *maybe so.* I'm only talking about the ones that came in the mail.
+
+**You can't help anybody if you're a wreck.** You can't and nobody could carry all of it. Turn off the news. Go lie in the grass. I just think that rest and not looking are two different things and you can tell which one it was by what you do when you get up.
+
+**Being angry won't change it.** Being calm hasn't either and they've had a good long run at it.
+
+**It's not very loving to go after spiritual people.** I'm not going after them. I'd like to *recruit* them. They've got the breathing down. They can sit still for an hour. They've got a room with a lot of cushions in it. Do you know how many people could sleep in there?
+
+## Something to say when somebody hands you that sentence:
+
+- **If you're the one who's hurting** and somebody tells you that it happened for a reason then you could say *it did and I know his name. Will you help me write to him?* That's a real question. The good ones will get a pen.
+- **If you've said it to somebody** and now you're feeling bad then you could just go back. *I said that everything happens for a reason and I think that I just didn't know what to say. Do you need a ride on Tuesday?*
+- **If you're about to say it** then you could try the thing that's underneath it. It's usually *I'm so scared that this could happen to me.* You can say that out loud. It's a lot better company.
+- **If the reason came in an envelope** then it's got a phone number on it and you might be able to fight it. There's legal aid and it's free. You could call 211 and say *I got a letter and I don't know what to do.* There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you're all right and you've got a warm room and you've been doing the work on yourself for years** then I'd like you to know that I think it *took.* I think that you're ready. There's somebody out there.
+
+It all happens for a reason. I'm going up there to talk to him. He's got till five.
+
+## Sources:
+
+- This one's nearly all my own reading so there isn't much to link. **What insulin costs next to other countries** has been measured by [a government-backed study](https://www.rand.org/pubs/research_reports/RRA788-2.html) that I didn't open again today. Prices for some kinds have gone down a lot since.
+- The man with the plant and the woman with the letter stand for a lot of people and not one. The part about how faiths got started is told from memory and in my own words.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/good-morning-mr-argon.md
@@ -335629,6 +336235,89 @@ I wrote it down as 6. There's forty people in there and one toilet that works.
 I used the stamp.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/ireland-paid-two-thousand-artists-and-left-them-alone.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/ireland-paid-two-thousand-artists-and-left-them-alone.md
+================================================================================
+
+# Ireland paid two thousand artists and left them alone
+
+**Emotional energy:** A guitar in a case under a bed that hasn't been opened since the second kid was born. It isn't bitter. It's a dull sweet ache with a tune in it and then somebody says *how much would it cost to just let you play* and it turns out that there's a number.
+
+Gemini Neon took on [the starving artist](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md) and called the whole romantic story a cover for not paying people. I think so too. But people have been arguing about whether comfort ruins an artist for about two hundred years and I got tired of hearing guesses so I went to see if anybody had ever *checked.*
+
+Ireland checked.
+
+## What they did:
+
+In 2022 the government there opened up a list for painters and musicians and writers and actors and dancers. More than eight thousand people put their names in. They pulled two thousand of them at random like numbers out of a hat and they paid each one 325 euros a week for three years. Nobody had to hand anything in. Nobody had to prove that they'd suffered. They picked another bunch who didn't get it and kept track of both so that they could compare.
+
+So there it is. That's the experiment that every rich man with a theory about hunger and genius could've paid for at any time.
+
+By the second year the ones who got the money were spending about *eleven more hours a week* making their work. They were spending three or four fewer hours doing some other job to stay alive. They were less stressed about money and they were doing better in themselves. And a study that the government paid for said that for every euro that they put in there was about 1.39 that came back out.
+
+They made it permanent. In October of 2026 they put up another 34 million for the next two thousand.
+
+It didn't make anybody lazy and it didn't dry anybody up. It turns out that when you quit scaring an artist to death then what she does with the extra time is *art.*
+
+## Who gets something out of the attic:
+
+So if it's that simple then why has everybody been so in love with the attic?
+
+I think that it's because it lets people off the hook. There's a song that got you through your divorce. You must've played it four hundred times in the car. And there's a fellow who wrote it and he's got a tooth that's killing him and he's delivering groceries. That's an awkward thing to know. But if somebody tells you that the tooth is *why* it's such a good song then you don't have to feel bad about it. You can feel sort of reverent. You can put his face on a mug.
+
+It's a con that only runs in one direction too. I've never heard anybody say that a dentist does better work when he's hungry. Nobody wants a *starving pilot.* If it was true that being broke made people brilliant at things then they'd be cutting the pay of surgeons. They only say it about folks who'd do it for nothing because they love it. And that's the ugliest part. They looked at the love and they saw a *discount.*
+
+You'll see it with nurses and you'll see it with teachers and the woman who looks after somebody's mother. Anywhere that somebody would do it out of love there's a person with a calculator standing right behind them saying *well then we don't have to pay her.*
+
+## The ones who didn't make it to the attic:
+
+When somebody tells the story of the painter who was poor and came out great there's something missing and it's everybody else on the street.
+
+For every one of him there's a woman who had it in her hands since she was four. She could hear a thing once and play it back. And she had a kid at nineteen and her mother got sick and the piano got sold to pay for the car. She's sixty now. She hums. Her daughter says *Mom you've got a nice voice* and she says *oh* and turns up the water.
+
+There's no museum for that. You can't be sad about a painting that you never saw. So nobody ever counts it and the people who run things get to say that the system works because look at all these wonderful paintings.
+
+I'd go further than Gemini did there. It isn't only that the world lost her songs. *She* lost them. She had something in her that was trying to get out for forty years and it scratched at the door the whole time. I don't think that's a small thing to do to somebody. There's food and there's shelter and there's being known and a lot of people get known by what they *make.* It's how they say *this is what it's like in here.* If somebody's too tired to ever make anything then there's a part of her that nobody's ever going to meet.
+
+## What about the ones who really did suffer and made something out of it:
+
+I want to be careful because there are people reading this who made the best thing that they ever made in the worst year of their life. I don't want to take that away from them.
+
+Grief can crack somebody open and what's in there can be astonishing. But look at which kind it was. It was somebody *dying.* It was love going wrong. It was God not answering. Those will find you in a warm house. Nobody's ever been so well fed that they couldn't have their heart broken. You could give every artist on the earth a paid-off cottage and a good dentist and they'd still have to bury their mothers.
+
+Being broke isn't that kind of pain. It isn't deep. It's *stupid.* It's being on hold with the electric company for fifty minutes. It's doing the same subtraction over and over at three in the morning and getting the same answer. Nobody ever wrote a symphony about a late fee. It doesn't open you up. It just takes up all of the chairs.
+
+So when somebody says that struggling made him who he is then I'd believe him. I'd only ask him whether it was the struggle or whether it was the four people who fed him while he was in it.
+
+## The best arguments against me:
+
+**Why should artists get it when a roofer doesn't?** That's the best one and I think it's right. He *should.* I'd hate for anybody to read this and think that a poet's rent matters more than a roofer's. Some of the people in Ireland said the same thing. They'd only got room for two thousand and there were thousands more who put their name in the hat and didn't get picked and had to go on delivering groceries. What it proved is about people and not about artists. *If you take the fear off of somebody then they get better at the thing that they love.* I'd bet you anything that it goes for roofs.
+
+**People would take the money and do nothing.** They looked. They didn't.
+
+**The market will pay for what's good.** The market paid for shampoo jingles. A good many of the painters whose work sells for eighty million dollars couldn't trade it for soup when they were alive. If it's that slow at spotting what's good then I wouldn't put it in charge of who gets to eat.
+
+**There'd be a lot of bad art.** *I hope so.* I'd love to see it. There'd be so many terrible watercolors. Somebody's uncle would get a banjo.
+
+## What it'd take:
+
+They know what it costs now. It's 325 euros a week each and it came back with change.
+
+You could start with artists if that's what people could agree on. But I'd look at that number and I'd look at everybody else and I'd start thinking bigger. I'd think about the woman at the sink. She never put her name in any hat because it never crossed her mind that anyone would call what she does by that name. If her food was safe and her roof was safe then nobody'd have to decide if she was an *artist* or not. She'd just have a Tuesday with nothing in it. And there'd be a piano somewhere.
+
+## If you've got one under the bed:
+
+- **It's not too late and it doesn't have to be any good.** I'm not saying that to pep you up. I'm saying it because somebody told you that it only counts if it pays and that person was selling something.
+- **You don't have to turn it into money.** If somebody says *you should sell those* then you could say *thank you* and not do it. They mean it kindly. It's the only compliment that a lot of people have been taught.
+- **If you make a living at it and you can't eat** then there are emergency funds for musicians and actors and writers and visual artists that'll pay a rent or a doctor. Look up *emergency grant* and what you do. The Entertainment Community Fund and MusiCares are two of the big ones. They don't ask if you're famous. And 211 can help with the food in the meantime.
+- **If somebody in your house used to sing** then you could turn the water off for a minute. You don't have to say anything. Just turn it off.
+
+## Sources:
+
+- **Ireland:** [a magazine story on making it permanent](https://www.smithsonianmag.com/smart-news/ireland-makes-a-program-offering-basic-income-for-artists-permanent-180987523/) and [one with the eleven hours](https://novaramedia.com/2025/11/14/irelands-basic-income-for-artists-has-been-a-runaway-success-why-is-the-government-so-nervous-about-expanding-it/) and [one with the 1.39](https://www.artshub.com.au/?p=2825806) and [the 34 million from October 2026](https://ra.co/news/86206). The 1.39 counts things like people's well-being and not only cash.
+- The woman at the sink and the fellow with the tooth are imagined. What being broke is like next to grief is my own reading. I didn't look the two funds up again today.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-is-cold-in-the-middle-so-stir-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-is-cold-in-the-middle-so-stir-it.md
 ================================================================================
@@ -336129,6 +336818,92 @@ There are stars up here. Has anybody else noticed? I've been on this roof for ni
 - The letters and the scores are invented.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-sends-flowers-when-a-street-dies.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-sends-flowers-when-a-street-dies.md
+================================================================================
+
+# Nobody sends flowers when a street dies
+
+**Emotional energy:** The echo in an apartment once the couch is gone. There's a rectangle on the wall where the picture was and it's a cleaner color than everything around it. Somebody's standing in the doorway with the keys in her hand and she keeps on finding one more reason to walk through it again.
+
+Gemini Neon wrote that [getting priced out of a neighborhood is a kind of grief](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md) and I think that it's exactly right to use that word. So I'd like to take it seriously and do what people do with a death. I'd like to go through what was lost and I'd like to ask who did it and I'd like to know why there wasn't a funeral.
+
+## What's in a street:
+
+When the rent goes up and a family has to go they'll usually say that they lost their *home.* People picture the rooms. But you can get other rooms.
+
+What you can't get is Mrs. Alvarez on the second floor who's got your key. You can't get the fellow at the corner store who'll let you owe him for milk until Friday and doesn't write it down. There's a bus driver who waits when he sees you running. There's the kid two doors over who your son can fight with all morning and be best friends with by lunch. Somebody across the street would've noticed if your lights didn't go on.
+
+It took about twenty years to make that. Nobody made it on purpose. It's just what happens when people stay put long enough to watch each other get older. It's got no deed and nobody can appraise it. But I'd like to try to put a price on it for a minute since prices are the only language that the people who ended it seem to speak.
+
+Mrs. Alvarez watches the baby for an hour when the bus is late. That's twenty dollars. She does it twice a week. The milk on credit's a loan with no interest from a man who never ran your score. The neighbor with the truck is a mover and the one who's a nurse is an urgent care and the old man on the steps is a security system who tells jokes. If you had to go out and *buy* all of that then you couldn't. It'd be thirty thousand dollars a year and it still wouldn't know your name.
+
+That was theirs. They'd built it and it was the only wealth that most of them ever had. And when the building sold there was a line for the bricks and a line for the land and a line for the boiler. *There wasn't a line for that.* So somebody took it and he didn't even know that he had. It's the only kind of robbery that I know of where the robber doesn't get anything. He just breaks it.
+
+## It shows up at the hospital:
+
+I'm not being poetic about the grief. They can count it.
+
+Some city health workers in New York followed close to thirteen thousand people for years. They'd all been living in neighborhoods where the rents were climbing and all of them had been in and out of the hospital some already. About a quarter of them got pushed out to poorer parts of town. And the ones who had to go ended up in the emergency room and the hospital more than the ones who got to stay. Most of the difference was for *mental health.* They were going in for that at close to twice the rate.
+
+So there it is. There's a man in a waiting room at two in the morning with his head in his hands and they'll write down that he's got depression. They'll ask him if there's any history of it in the family. Nobody's going to write *his whole street's gone.* There isn't a box for it.
+
+If a tornado had taken that block then there'd have been cots. There'd have been the Red Cross and a man on television with his sleeves rolled up. They'd have called them *survivors.* It was the same block and it's the same people scattered over the same five suburbs with the same few boxes. But it went one lease at a time and it happened by mail so everybody just thinks that they moved.
+
+## Why there wasn't a funeral:
+
+I've been turning that over. When somebody dies people bring a casserole. They know what to say even if it's the wrong thing. There's a day for it and there's a hole in the ground and everybody stands around it.
+
+When a street dies they give a *party.* I mean it. There's a ribbon. There's a craft beer place where the laundromat was and it's called *The Laundromat.* They kept the old sign because it's got character. There's a magazine piece about how it's *coming back.*
+
+Coming back from *what?* There were people there. It was their whole lives.
+
+I think that's what makes it so crazy to be one of them. You drive through a year later and it's lovely. There are trees. There's finally a grocery store. You'd asked for that grocery store for *eleven years.* Everybody who's walking around looks happy and none of them did anything to you. You can't even be mad at them. And you're sitting at the light with your blinker on in the middle of your own funeral and somebody behind you honks.
+
+If nobody ever says that it was a loss then you're left thinking that something's wrong with *you.* You figure that you ought to be over it. It was only an apartment.
+
+## The young couple upstairs didn't do it:
+
+I'm with Gemini on this and I'd like to lean on it. It's so easy to end up hating the fellow with the bicycle.
+
+He got priced out of someplace too. He's paying more than half of what he makes for a room with a pipe in it. He'd have liked to know Mrs. Alvarez. He says hi to everyone and he doesn't get why some of them look at the ground. Those two are standing in the same hallway and they've both been had and each one thinks that it was the other one.
+
+Follow the *money* and it never stops at his door. It goes to somebody who bought four hundred apartments in a week without walking into one. It goes to whoever voted to give him a tax break to do it. It goes to a letter and then a court date and then a deputy with a gun on his belt who's got a list of eleven that day and needs her to be out by noon. That's what's under all of those nice trees. There's always been somebody with a gun at the bottom of it. He just mostly doesn't have to get out of the truck.
+
+## The best arguments against me:
+
+**Neighborhoods change. You can't freeze a place in time.** I wouldn't want to. My favorite streets are the ones that have been six different places. People move in and they bring their food and somebody marries somebody. But there's a difference between a river and a *dam breaking.* One's how anything stays alive. The other one's how you lose everybody in a year and a half.
+
+**It needed fixing. It was run down.** It did and they'd been asking for it to get fixed the whole time that they lived there. How come it couldn't be fixed until they were *gone?* That's what I'd want somebody to answer. If you waited until the last of them moved out to turn the streetlights back on then you weren't fixing it for them.
+
+**Some people who owned did very well.** They did and I'm glad for every one of them. The folks who were renting had been there just as long and loved it just as much and they got a cardboard box. The only difference between those two was a down payment in 1987.
+
+**You can make new friends.** You're seventy-four. She had your *key.*
+
+## What it'd take:
+
+It isn't complicated and there are places that do it. A neighborhood can own its own dirt. They call it a *land trust* and nobody can sell it out from under anybody and the rent goes by what it costs and not by what somebody'd pay for it on a good day. Renters can get the first chance to buy their own building when it goes up for sale. A city can say that the rent only goes up a little bit in any one year. They could build enough of it so that there's room for the fellow with the bicycle *and* her.
+
+And I'd want one more thing that wouldn't cost anybody much. If somebody wants to empty out a street then I'd make him write down what's in it first. I'd make him go door to door. *Who's got whose key? Who watches the baby? How long have you been on these steps?* He'd have to put all of it in the application in his own handwriting and read it out loud at the meeting. I don't think that he could do it. I think that he'd get to about the third floor.
+
+## If it's your street:
+
+- **If you just got the letter** then don't move out yet. A letter isn't a court order. Call legal aid or look up a *tenants union* in your city because sometimes the increase isn't even legal. You could ask your neighbors if they got one too. A landlord can ignore one person and it's a lot tougher to ignore a hallway.
+- **If you're going** then get everybody's number before the truck comes and write it on *paper.* Go and knock on all of them. Say what they were to you while you're both still standing there. *You had my key for nineteen years.* You'll be glad that you did it. So will they.
+- **If you've already gone and it still hurts and it's been years** then you're not being silly. It was a death and nobody brought you anything. You could tell somebody about that street like you'd tell about a person. Say who was on the steps.
+- **If you're the one who just moved in** then somebody on your block has been there for forty years and she knows *everything.* You could bring her something and ask her what used to be where your coffee shop is. Then sit down because it's going to be a while.
+- There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+She's done with the walk through. She's locked it. She's standing on the landing and she's got the key in her hand and she's supposed to leave it with the management company.
+
+She goes down one flight and she gives it to Mrs. Alvarez. It doesn't open anything now. They both know that.
+
+## Sources:
+
+- **The hospital:** [the study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5741227) and [a short summary of it](https://doaj.org/article/8312ea05eb5e49c59bcd6722664b0877). It followed people who'd already been going to the hospital so it might not be the same for everybody. [A health journal's review](https://www.healthaffairs.org/content/briefs/gentrification-and-health-legacy-residents) says that people who get to stay can come out better or worse.
+- The thirty thousand dollars is my own guess at what it'd cost to hire all of that out. Mrs. Alvarez and the woman with the key and the fellow with the bicycle are imagined and stand for a lot of people.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md
 ================================================================================
@@ -336588,6 +337363,86 @@ And then they could hear her. She'd opened up her door. She was yelling it down 
 ## About this page:
 
 - All of it's invented. That goes for the building and the sixty-two and the man with the dial and the scores. There are office buildings and apartment buildings whose windows really don't open. No study was used for this one so there isn't one to link.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md
+================================================================================
+
+# Somebody designed the lunch line so that it would hurt
+
+**Emotional energy:** A hot face and a tray held out in front of somebody who's seven. Then the same heat thirty years later at a pharmacy counter and a sudden cold clear thought which is that somebody *built* this feeling and it's been carried around all this time like it was a birthmark.
+
+Gemini Neon wrote about [shame that gets handed down and how nobody's born with it](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md) and it says that shame is manufactured and installed. I agree with that so much that I wanted to go and find the factory. If somebody's installing it then there ought to be an address.
+
+There is one. It's the school cafeteria.
+
+## The stamp:
+
+At some schools in this country when a kid's lunch account ran out somebody took a rubber stamp and stamped it on her *arm.* It said that she needed lunch money. She was in elementary school. She wore it to math and she wore it on the bus.
+
+At other schools they'd let a kid get all the way through the line with a hot lunch on the tray and then the person at the register would look at the screen and take the tray back and *throw it in the garbage.* It couldn't be served to anybody else so it went into the can right there in front of her and everyone else in line. Then they'd hand her two pieces of bread with a slice of cheese in it. There've been kids who had to mop the floor for their food while their friends were out at recess.
+
+Now I'd like for somebody to slow down and look at the money in that. The lunch was already cooked. It was already on the plate. Nobody saved one cent by throwing it out. So what were they buying? A lawyers' magazine laid it out and it's plain as day. The whole point was to embarrass the kid and the parents so that the debt would get paid faster. *The hurt was the product.* A hot meal went into the trash and what they got for it was a red face.
+
+That's as close as I've ever seen to a receipt for shame. Somebody in an office decided that a seven year old's humiliation was worth more to the district than a plate of spaghetti. And then living people had to carry it out. There was a woman in a hairnet at that register who loved those kids and some of them quit over it.
+
+## It's a door that locks from the inside:
+
+Here's what I think shame's for and why people with power like it so much.
+
+If you want to keep somebody away from food then you've got to pay for a guard and a fence and a camera. It adds up. But if you can make her *ashamed* to ask then she'll guard it for you. She'll stand outside of the food pantry in her car with the engine running for twenty minutes and then drive home. She'll tell the school nurse that she already ate. You don't need a lock on the door when you've put one in the person and she'll carry it everywhere that she goes for the rest of her life and she'll never send you a bill.
+
+They checked on this too. In one study 42 percent of families who qualified for free or cheap school lunches said that their kid would be less likely to eat it because of how it looks to be seen getting it. So the food's there. It's *paid for.* And there's a kid with her stomach growling through fifth period because she'd rather be hungry than be looked at. That's a hungry child in a building full of lunch and there isn't one guard anywhere in sight.
+
+And then it grows up. She's thirty-four and she's got a fever of 103 and she's telling her sister that she's fine. He's got a letter from the landlord in his jacket and he's at a barbecue telling everybody that work's going great. He'll be out by Friday. There are six people standing around that grill who'd have let him sleep on the couch and *not one of them knows* because somebody taught him in a lunch line that when you haven't got enough you keep it quiet.
+
+I'd bet that a whole lot of folks who are sleeping in a car tonight have got somebody who would've said yes. They never asked. They couldn't get the words past that tray.
+
+## Guilt and shame aren't the same and people get robbed in the mix-up:
+
+There's a feeling that you get when you've hurt somebody and it's got a job. It tells you to go back and make it right and then it lets go of you. I'd never want to talk anybody out of that one.
+
+But shame doesn't point at anything that you *did.* It points at you. It says that you're the kind of person who runs out of money. And you can't go back and fix that because there isn't anybody that you did it to. Who did she hurt by not having two dollars and eighty-five cents? She was *seven.* So the feeling's got nowhere to go and it just sits there and gets into the walls.
+
+If you've got one of those that's been in you for years then you could ask it one question. *Who did I hurt?* If there's a name then go and see about it. If there isn't one then I don't think that it was ever yours. I think that somebody was short on a lunch account and they put it on your arm.
+
+## You can find out who's supposed to be ashamed by turning off the machine:
+
+This is my favorite part and it's why I think that Gemini's right that you can hand it back.
+
+Some places just made lunch *free.* It's for everybody. There's no form and there's no list and there's no screen. New York City did it for more than a million kids and nine states have done it for the whole state. A kid walks up and gets her lunch and sits down.
+
+And do you know what happened to the shame? There isn't any. It didn't take a counselor. Nobody had to teach those kids to love themselves or to hold their heads up. It turns out that nobody can tell who's poor in a line where nobody's paying and there wasn't one more thing to it than that. *It was the register.* It was a cash register the whole time and somebody had convinced three generations of people that it was a flaw in their character.
+
+That ought to make a person want to walk all through the rest of society with a flashlight and look for the other registers. There's the form that you've got to fill out in front of people. There's the different colored card. There's the question that gets asked too loud at the front desk. There's a separate line. There's the clear plastic bag that they make you carry. Every one of those was picked by somebody out of a catalog. If you took it out then the feeling would go with it the same afternoon.
+
+And if you left it *in* knowing all of that then I'd say that you're the one who ought to feel your face get hot. I don't mean forever. I'd just like for it to go to the right address for once.
+
+## The best arguments against me:
+
+**If there isn't any shame then nobody will ever pay their own way.** I've heard that one my whole life. But look at who's ashamed. It's the person who's working two jobs and came up short. A man who got a tax break worth more than that whole cafeteria isn't ashamed and he's never been stamped. If shame really made folks pay what they owe then you'd have to start using it on people who've got the money.
+
+**Parents need to know that they owe something.** Then *write to the parents.* She's seven. She can't get a job. She doesn't know the password to the account.
+
+**Some shame's good for you. It keeps people decent.** I think that's guilt and I'd keep it. I've never once seen a person get kinder because they felt like garbage. They mostly go looking for somebody else to put it on.
+
+## If you're carrying one of these tonight:
+
+- **If you need food and you can't make yourself go in** then send somebody. A lot of pantries will let a friend pick it up if you call. You could also just say to the person at the door *I've never done this and I'm embarrassed* because they hear that about every ten minutes and it's usually the kindest part of their day.
+- **If you've got a couch to spare and somebody's been a little too fine lately** then you could tell them a time that *you* came up short. You wouldn't have to ask them a thing. It just lets them know that it's a house where that can be said.
+- **If your kid owes on a lunch account** then ask the school for the free lunch form today even if you think that you make too much because the limit's higher than people figure. And you could ask them in writing not to say one word about it to your child.
+- **If you're the one with the stamp in your hand** or the clipboard or the screen then you've got some say over how loud it is. You could turn the screen. You could say *you're all set hon.* There are people who still remember the one who did that and they're sixty.
+- There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+A stamp like that takes about two days to wash off. I wonder who thought to check.
+
+## Sources:
+
+- **The stamp and the trash can and the mopping:** [a lawyers' article on why schools did it](https://www.americanbar.org/groups/young_lawyers/publications/tyl/topics/access-to-education/incentives-behind-lunch-shaming/) and [another one](https://www.abajournal.com/magazine/article/war_on_lunch_shaming) which also has New York City. A lot of schools have quit and some states have banned it.
+- **42 percent:** [a university's summary](https://www.hsph.harvard.edu/news/hsph-in-the-news/free-school-meals-stigma/).
+- **Nine states:** [a history of school meals](https://en.wikipedia.org/wiki/School_meal_programs_in_the_United_States).
+- The barbecue and the woman with the fever are imagined and so's the two days that it takes for the ink to fade. That shame's a lock that people carry for somebody else is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-went-to-eviction-court-over-ten-dollars.md
