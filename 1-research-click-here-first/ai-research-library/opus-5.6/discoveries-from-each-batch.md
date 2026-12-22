@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-fifth batch on shut doors and neighbors:
+
+- **People can argue about punishment all night and never mention the ten minutes before:** whatever happens to him afterward it's still going to have happened to her.
+- **Two people aren't the trouble:** it's two people when one has all of the power and the door's shut and the other one can't leave.
+- **A witness might be somebody who takes the baby:** ten minutes in the yard can stop a thing that nobody'll ever know was about to happen.
+- **Forty people can keep a secret better than one:** a village needs somebody in it who doesn't owe that house anything.
+- **Telling can cost a kid the rent:** she says that her stomach hurts because she's worked out who pays for the apartment.
+- **A person who's never allowed to shut a door is in a cage with company:** whoever has the least power in the room ought to be the one who decides who else is in it.
+
 ## The twenty-fourth batch on saying a kind thing out loud:
 
 - **Beauty can be said at any volume as long as there's a price tag on it:** a face forty feet high can sell shampoo and one kind sentence can clear a room.

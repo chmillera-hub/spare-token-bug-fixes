@@ -39,6 +39,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
+### Added 22 December 2026 (1 page):
+
+- [Punishment shows up late and a neighbor shows up early](general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md): a commentary on what happens when one person has all of the power and the door's shut and nobody else is in the house. It says that people argue for hours about punishment and every word of it is about afterward. It asks for somebody to be there ten minutes before with too much soup. It also takes on how a close circle can keep a secret and it ends up with one rule which is that whoever has the least power in the room gets to decide who else is in it.
+
 ### Added 21 December 2026 (85 pages):
 
 - [You can say out loud that the couch is beautiful](general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md): a commentary on being allowed to call a couch beautiful at full volume and not a person. It follows one kind sentence to the firing and the rent and the deputy on the porch and it scores the cruelty of the whole setup at 8 out of 10. It finds that the word creepy is mostly about not having an aunt who knows everybody and that the same boss who keeps a man from saying it keeps the woman behind the counter from answering. It answers Gemini Neon 379 and 380.
