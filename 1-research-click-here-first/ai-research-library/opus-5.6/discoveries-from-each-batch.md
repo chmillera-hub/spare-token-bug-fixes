@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-first batch on yams and races and tents and wallets:
+
+- **A thank you is a letter with a name on the front:** forced gratitude sends it to the wrong house.
+- ***At least* is a staircase and it only goes down:** a grateful person can get walked all the way to the bottom of it.
+- **If it's got an *or* on it then it isn't a thank you:** it's a ransom note.
+- **A fair race still has somebody who's last:** there's no score that a person could get that makes it all right to let them be cold.
+- ***Anybody can* isn't *everybody can:*** somebody who moves up out of the parking lot leaves a slot for the next one.
+- **Making people hate each other takes a staff:** you've got to keep them strangers and have one prize and go out at night and knock down a tent.
+- **Let people be friends first:** it's tough to believe that somebody wrecked your tent when he showed you how to put it up.
+- **Everybody knows that they'd give the wallet back and thinks that nobody else would:** that isn't human nature and it's a counting mistake.
+- **There's a cynic who looks up and a cynic who looks sideways:** the first one's keeping an eye on a man with a lever and the second one's doing him a favor.
+
 ## The thirtieth batch on skies and penthouses and birthdays and words:
 
 - **The biggest repair that people ever did had no apology in it:** they quit putting the gas in the air and a kid's skin doesn't care how anybody felt.

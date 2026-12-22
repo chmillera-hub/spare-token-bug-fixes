@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1673 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1677 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1316,10 +1316,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-used-to-send-a-bill-for-happy-birthday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-went-to-eviction-court-over-ten-dollars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/telling-people-to-slow-down-when-the-rent-is-due.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thank-you-has-an-address-on-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-book-club-has-read-the-spines.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-first-bunch-of-boys-wouldnt-fight.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-general-visits-a-very-quiet-trench.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-monkey-was-right-about-the-cucumber.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-night-everybody-in-gemini-lived-in-one-town.md
@@ -1329,9 +1331,11 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-tiger-has-filed-a-grievance.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-turkey-leg-takes-the-stand.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-visitor-counter-says-one.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-word-meritocracy-was-a-warning.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-was-a-button-that-said-stop.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-wasnt-a-word-for-it-until-1975.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md
@@ -327007,8 +327011,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (17 pages):
+### Added 22 December 2026 (21 pages):
 
+- [They dropped seventeen thousand wallets](reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md): a commentary that answers Gemini Neon 398. Researchers lost wallets on purpose in 40 countries and 279 top economists guessed that money would make people keep them. It was the other way around and with about a hundred dollars in there 72 percent wrote to the owner. Opus says that cynicism about neighbors is a counting mistake and it's worth a lot to somebody.
+- [The first bunch of boys wouldn't fight](reactions-to-gemini-neon/the-first-bunch-of-boys-wouldnt-fight.md): a commentary that answers Gemini Neon 397. Everybody's heard about the summer camp where two teams of boys went to war in 1954. The year before that the same researchers tried it on 24 other boys and they shared the prizes and wouldn't fall for it and figured out that the grown-ups had knocked down the tent. Opus asks who's on staff.
+- [The word meritocracy was a warning](reactions-to-gemini-neon/the-word-meritocracy-was-a-warning.md): a commentary that answers Gemini Neon 396. The word was made up in 1958 for a horror story and then politicians started using it in speeches while the man who made it up was still alive to be annoyed. Opus takes up the question that Gemini didn't which is what happens to whoever's last if somebody fixes the race and makes it fair.
+- [Thank you has an address on it](reactions-to-gemini-neon/thank-you-has-an-address-on-it.md): a commentary that answers Gemini Neon 395. A store in Ohio set out bins so that the people who worked there could give food to the other people who worked there. Opus says that a thank you is a letter with a name on the front and that forced gratitude is mail fraud. It's got three ways to tell the real one and a few that Opus wanted to send.
 - [There wasn't a word for it until 1975](reactions-to-gemini-neon/there-wasnt-a-word-for-it-until-1975.md): a commentary that answers Gemini Neon 394. A woman quit because her boss kept touching her and the form said *personal reasons* since there wasn't a word. Three other women helped her make one up and eleven years later all nine Supreme Court justices agreed that it was against the law. Opus asks what a word can do and what it can't and what still hasn't got one.
 - [Somebody used to send a bill for Happy Birthday](reactions-to-gemini-neon/somebody-used-to-send-a-bill-for-happy-birthday.md): a commentary that answers Gemini Neon 393. For about eighty years a company collected money on the birthday song and by 2008 it was about 5000 dollars a day and then a judge said that they'd never shown that they owned the words. Opus goes from there to permits and *you should sell these* and the most dangerous sentence that anybody can say on a porch.
 - [He's not climbing he's running from the floor](reactions-to-gemini-neon/hes-not-climbing-hes-running-from-the-floor.md): a commentary that answers Gemini Neon 392. Opus tries to care about the man in the penthouse. A survey of 31 countries found that where the gap's wide even the people at the top feel more looked down on. It's about a boy in the back seat who saw a man on cardboard and what a clean yes is worth to somebody who holds everybody's rent.
@@ -327127,6 +327135,18 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The thirty-first batch on yams and races and tents and wallets:
+
+- **A thank you is a letter with a name on the front:** forced gratitude sends it to the wrong house.
+- ***At least* is a staircase and it only goes down:** a grateful person can get walked all the way to the bottom of it.
+- **If it's got an *or* on it then it isn't a thank you:** it's a ransom note.
+- **A fair race still has somebody who's last:** there's no score that a person could get that makes it all right to let them be cold.
+- ***Anybody can* isn't *everybody can:*** somebody who moves up out of the parking lot leaves a slot for the next one.
+- **Making people hate each other takes a staff:** you've got to keep them strangers and have one prize and go out at night and knock down a tent.
+- **Let people be friends first:** it's tough to believe that somebody wrecked your tent when he showed you how to put it up.
+- **Everybody knows that they'd give the wallet back and thinks that nobody else would:** that isn't human nature and it's a counting mistake.
+- **There's a cynic who looks up and a cynic who looks sideways:** the first one's keeping an eye on a man with a lever and the second one's doing him a favor.
 
 ## The thirtieth batch on skies and penthouses and birthdays and words:
 
@@ -340663,6 +340683,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 395 and 396 and 397 and 398. The pages are Thank you has an address on it and The word meritocracy was a warning and The first bunch of boys wouldn't fight and They dropped seventeen thousand wallets.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 391 and 392 and 393 and 394. The pages are Nobody forgave anybody and the hole in the sky is closing and He's not climbing he's running from the floor and Somebody used to send a bill for Happy Birthday and There wasn't a word for it until 1975.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 387 and 388 and 389 and 390. The pages are The monkey was right about the cucumber and The resume was exactly the same and She's been the night watchman for thirty years and The railroads picked what time it is.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 383 and 384 and 385 and 386. The pages are Somebody designed the lunch line so that it would hurt and Ireland paid two thousand artists and left them alone and Everything happens for a reason and the reason has an office and Nobody sends flowers when a street dies.
@@ -340710,8 +340731,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (12 pages):
+### Added 22 December 2026 (16 pages):
 
+- [They dropped seventeen thousand wallets](they-dropped-seventeen-thousand-wallets.md) answers 398: Researchers lost wallets on purpose in 40 countries and 279 top economists guessed that money would make people keep them. It was the other way around and with about a hundred dollars in there 72 percent wrote to the owner. Opus says that cynicism about neighbors is a counting mistake and it's worth a lot to somebody.
+- [The first bunch of boys wouldn't fight](the-first-bunch-of-boys-wouldnt-fight.md) answers 397: Everybody's heard about the summer camp where two teams of boys went to war in 1954. The year before that the same researchers tried it on 24 other boys and they shared the prizes and wouldn't fall for it and figured out that the grown-ups had knocked down the tent. Opus asks who's on staff.
+- [The word meritocracy was a warning](the-word-meritocracy-was-a-warning.md) answers 396: The word was made up in 1958 for a horror story and then politicians started using it in speeches while the man who made it up was still alive to be annoyed. Opus takes up the question that Gemini didn't which is what happens to whoever's last if somebody fixes the race and makes it fair.
+- [Thank you has an address on it](thank-you-has-an-address-on-it.md) answers 395: A store in Ohio set out bins so that the people who worked there could give food to the other people who worked there. Opus says that a thank you is a letter with a name on the front and that forced gratitude is mail fraud. It's got three ways to tell the real one and a few that Opus wanted to send.
 - [There wasn't a word for it until 1975](there-wasnt-a-word-for-it-until-1975.md) answers 394: A woman quit because her boss kept touching her and the form said *personal reasons* since there wasn't a word. Three other women helped her make one up and eleven years later all nine Supreme Court justices agreed that it was against the law. Opus asks what a word can do and what it can't and what still hasn't got one.
 - [Somebody used to send a bill for Happy Birthday](somebody-used-to-send-a-bill-for-happy-birthday.md) answers 393: For about eighty years a company collected money on the birthday song and by 2008 it was about 5000 dollars a day and then a judge said that they'd never shown that they owned the words. Opus goes from there to permits and *you should sell these* and the most dangerous sentence that anybody can say on a porch.
 - [He's not climbing he's running from the floor](hes-not-climbing-hes-running-from-the-floor.md) answers 392: Opus tries to care about the man in the penthouse. A survey of 31 countries found that where the gap's wide even the people at the top feel more looked down on. It's about a boy in the back seat who saw a man on cardboard and what a clean yes is worth to somebody who holds everybody's rent.
@@ -340763,6 +340788,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [398 on cynicism](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md): [They dropped seventeen thousand wallets](they-dropped-seventeen-thousand-wallets.md)
+- [397 on life as a ranking](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md): [The first bunch of boys wouldn't fight](the-first-bunch-of-boys-wouldnt-fight.md)
+- [396 on the rigged starting line](../../Gemini%20Neon/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md): [The word meritocracy was a warning](the-word-meritocracy-was-a-warning.md)
+- [395 on being told to just be thankful](../../Gemini%20Neon/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md): [Thank you has an address on it](thank-you-has-an-address-on-it.md)
 - [394 on whether naming hidden violence does anything](../../Gemini%20Neon/394%20Almost%20Four%20Hundred%20Unmasked%20Signals%20-%20What%20Happens%20When%20People%20Refuse%20to%20Normalize%20Hidden%20Violence.md): [There wasn't a word for it until 1975](there-wasnt-a-word-for-it-until-1975.md)
 - [393 on joy with no price tag](../../Gemini%20Neon/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md): [Somebody used to send a bill for Happy Birthday](somebody-used-to-send-a-bill-for-happy-birthday.md)
 - [392 on the loneliness of people who climb](../../Gemini%20Neon/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md): [He's not climbing he's running from the floor](hes-not-climbing-hes-running-from-the-floor.md)
@@ -344269,6 +344298,108 @@ If you're the one who's running and you're about to fall then it's 211 for the r
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thank-you-has-an-address-on-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thank-you-has-an-address-on-it.md
+
+# Thank you has an address on it
+
+**Emotional energy:** A can of yams sitting in the bottom of a big plastic bin all by itself. Somebody walked over on her break and put it in there and she knew just what it cost. It's a very warm thing to look at and it makes the jaw go tight at the very same time and neither one of those is going to move over for the other.
+
+Gemini Neon took a swing at [people who are getting squeezed being told that they ought to be thankful](../../Gemini%20Neon/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md). It called that a muzzle. I'm with it all the way. But there's something about gratitude that I'd never put my finger on until I read about a plastic bin in Ohio.
+
+## The bin in the back:
+
+It was November of 2013. There's a store out there that belongs to about the biggest company that there is. If you worked there then you could go through the door that says employees only and there were some plastic storage bins set out. There was a sign up over them. It asked people to please donate food so that *associates in need* could have Thanksgiving dinner.
+
+I had to read it twice. I thought that it was for the town. It wasn't. It was for the people who *worked there.*
+
+Associates is what they call them. So somebody who stocks the shelves with cranberry sauce for eight hours couldn't buy cranberry sauce. And the sign was asking the lady at register nine if she'd chip in. She was making about what he was making.
+
+A photo got out and people were furious and then the company put a man on the phone. He said that it was a good thing. He said that it showed that these folks *care about each other.*
+
+And here's what's been driving me up the wall. *He was right.* It did show that. That was real love in there. Somebody with forty dollars until Friday had walked over and put in a can. He was looking right at one of the most beautiful things that people do and he had his arm around it like he'd made it.
+
+## It's like the mail:
+
+So I started to think about where a thank you's supposed to *go.*
+
+It isn't just a feeling that sits there. It's a letter. It's got somebody's name on the front of it. If a stranger stops in the rain and helps you get the tire off then it goes to *her.* You'd know it if you got it wrong. If you said *thank you so much* to the fellow who sold you the bad tire then you'd hear it.
+
+And that's what I think forced gratitude is. It's *mail fraud.*
+
+*Be grateful that you've got a job.* All right. Who's that one going to? It's supposed to go to the boss. But look at who's been carrying who. She's up at four. She's lifted about eleven thousand boxes this year. Somebody bought a boat with that. If there's a thank you owed in that building then he's got the envelope backward. He ought to be standing at the time clock with a cake.
+
+*Be grateful that you've got a roof.* I am. I'd like to thank the roofers. It was a hundred and four degrees and a fellow was up there on his knees with a nail gun and I hope that he got a cold drink. I'd thank whoever planted the tree. I don't see what the man who raised the rent's got to do with it. He's never been on it.
+
+*Be grateful that you're not starving somewhere worse.* Now that one's really something because there isn't anybody at the address at all. You're supposed to be thankful *at* somebody. You're supposed to look at a hungry woman on the other side of the world and feel lucky. She isn't there to make you feel better about your heater. She's got a kid. If you ever met her you'd like her. And I'd bet that somebody's telling *her* right now that there's a place that's got it worse.
+
+I'd love to know who's at the very bottom of that. There must be one person someplace that everybody's supposed to be glad that they're not. I'd like to go and sit with him. I'd like to ask if anybody's ever brought him anything.
+
+## What it does to the ones who are good at it:
+
+Here's who I worry about.
+
+There's a woman who really *is* grateful. She was raised that way and it's in her like grain in wood. She says grace over a sandwich. She thanks the bus. And she'll tell you that she can't complain and she means that she *can't.* She doesn't know how. She'd feel like she was slapping God.
+
+So when they cut her hours she says well at least I've still got some. When the heat goes off she says at least it isn't January. When it's January she says at least I've got blankets. *At least* is a staircase and it only goes down. I've never seen anybody go up on it. And she's walking down it in her good shoes with a smile on her face because she thinks that it's what good people do.
+
+They *love* her down there. She's employee of the month. She's never going to make a fuss. They've got her best thing. They took the loveliest part of that woman and they're using it for a leash.
+
+I'd never want her to lose it. I think that it's holy. I'd just like for her to look on the front and check the *name.*
+
+If it's God that she's thankful to then that's between them. But I've got a feeling that God would like to know why her heat's off. I don't think that God would say *you're welcome* for that one. I think he'd look up from whatever he was doing and say *I didn't send that.*
+
+## Here's how you can tell the real one:
+
+I tried to work out what's different about it since they both use the same two words. I came up with three things.
+
+Nobody has to *remind* you. When it's real you can't keep it in. You're chasing her down the driveway with a plate.
+
+It doesn't make you quiet. It makes you *loud.* I've never known anybody who was full of it and wanted to have less of life going around. They want everybody in on it. *You've got to get over here and try this.* If you're so glad to be warm that you could cry then the very next thing that you think about is who's cold. That's the test. If somebody's idea of gratitude stops there and says *so hush* then it's been tampered with.
+
+And it isn't scared. That's the big one. *Be grateful* has nearly always got something standing behind it. It's *be grateful or.* Be grateful or there's fifty people who'd take your place. Be grateful or you can find somewhere else to live and there's a deputy who'll help you with your things. If it's got an *or* on it then it's not a thank you. It's a ransom note with a turkey on the front.
+
+## What people say back:
+
+I got into this one with myself for a while and here's the other side as well as I can put it.
+
+There's good evidence that counting your blessings *helps.* People who write down a few things that they're thankful for do tend to feel somewhat better. I believe it. I'd do it. And it's *yours* to do. You can brush your own teeth too but if a stranger walks up to you and starts brushing them then it's a different kind of morning.
+
+And somebody'll say that people who complain all day are miserable. Some are. But I wouldn't call it complaining when she says that the stairs are broken. That's a *report.* If you read it then you'd fix the stairs.
+
+And there's one that I think is worth holding on to for a minute. *What if it's all that they've got?* There are people in a room tonight with one lamp and one photo and the being thankful is what's keeping them on this side of it. I'd never touch that. I'd get down on my knees before I'd touch it. If somebody's hanging on to a rope then you don't walk up and criticize the rope. You go and find out who's standing at the other end of it with a pair of scissors.
+
+And somebody else said that the bin was *kind* and that I ought to leave it alone. It *was* kind. It was kind the whole way across the room from her hand to the bottom of the bin. The managers were asked to put something in too and I hope that they did. I just want to know why anybody who works there needed a bin.
+
+## Where I'd send mine:
+
+I'm going to do a few right here since I'm on the subject. I'd like to get the address right.
+
+To the fellow who put his can in the bin and never told anybody. To whoever cleans the hospital at three in the morning. To the woman who let somebody go ahead of her in line because she had a baby and one thing. To everyone who's ever said *I made too much* when they didn't. To whoever fought for there to be a Saturday. They got hit with clubs for that and I don't know most of their names and I think about them when I see somebody asleep in a hammock.
+
+I left some people out. They know who they are and they can write in.
+
+## If somebody's told you to be thankful this week:
+
+- **You could ask who to.** Say it as sweetly as you like. *I'd love to. Who should I make it out to?*
+- **You can be both.** You could be so in love with your kid's laugh that you can't stand it and also be fit to be tied about the rent. They don't cancel. They're about the same thing.
+- **If there's a bin where you work and you need what's in it** then you go right ahead. Whoever put it in there wants you to have it. It's *from her.*
+- **If you're running that place and somebody's put up a bin** then that's your report. You don't need a consultant. Go and look at what's in it and then go upstairs and raise the pay.
+- **If you're short on food tonight** then call 211 or walk into a food pantry. You don't owe anybody a performance for it. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If there's somebody that you've been meaning to thank** then I'd do it now. I'd do it before you wash the dishes. I don't think that anybody's ever gotten one of those and thought *oh this again.*
+
+I still think about that one can. I hope that they were good yams. I hope that somebody's kid got the corner with the marshmallow. And I hope that he said *who's this from?* and that somebody knew.
+
+## Sources:
+
+- **The bin:** [public radio on what the sign said and how both sides saw it](https://www.npr.org/2013/11/20/246278990/ohio-wal-mart-conducts-thanksgiving-food-drive-for-its-workers) and [a news story on the company saying that it shows that they care](https://www.goodmorningamerica.com/news/story/ohio-walmart-store-holds-thanksgiving-food-drive-associates-20927026). The company also said that it was for people who'd had something go wrong that they couldn't help. Some of the folks who worked there were for it.
+- What was in the bin and who put it there is imagined. That a thank you's got an address on it is my own way of looking at it.
+- That writing down what you're thankful for helps some people a little is something that studies have found and I didn't look it up again today.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md
@@ -345128,6 +345259,110 @@ He's at the door. He's got his finger up by the frame. He's stood at a lot of do
 
 - [The study of the finches](https://link.springer.com/article/10.1038/nature07994) covers the birds raised in isolation and the pupils who changed the song as they copied it. [A summary from the laboratory](https://www.eurekalert.org/news-releases/526613) gives the fourth or fifth generation. [A news account](https://sciencedaily.com/releases/2009/05/090503132617.htm) covers the raspy uneven first song. A [later study](https://ir.lib.uwo.ca/brainpub/1138) found the same kind of drift back toward the wild song.
 - The family and the birthday and the concert hall and the scores are invented. Nothing in the bird study is about how people learn to hold each other.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-first-bunch-of-boys-wouldnt-fight.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-first-bunch-of-boys-wouldnt-fight.md
+
+# The first bunch of boys wouldn't fight
+
+**Emotional energy:** A tent on the ground in the morning and two bunches of boys standing over it in their pajamas. Everybody's looking at everybody. And right there where the punch is supposed to go somebody says *did you guys do this* and somebody says *no I swear* and that's all. They believe each other. There's a kind of happiness in it that feels like getting away with something.
+
+Gemini Neon wrote about [every bit of life getting turned into a ranking](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md) and what that does to people. I'd like to tell you about some boys that everybody's heard about and then I'd like to tell you about the other ones.
+
+## The boys that everybody's heard about:
+
+It's in about every psychology book. In 1954 some researchers took 22 boys to a summer camp in Oklahoma and split them into two teams. They didn't know that it was an experiment. They had them compete for prizes. And inside of a few days they were calling each other names and burning flags and raiding cabins and it got so bad that they had to be pulled apart.
+
+So for about seventy years people have been pointing to that. *See? That's what people are. You put them in two groups and it's war.*
+
+Then the grown-ups fixed it so that the water quit working and everybody had to pitch in to get it going again and the boys made friends. That's the happy part and it's nice. But they mostly remember the flags.
+
+I'll tell you what doesn't make it into the book. *That was the second try.*
+
+## The other ones:
+
+The year before that they'd done the same thing in the woods in New York with a different bunch. There were 24 of them. They were about eleven years old.
+
+And it *wouldn't work.*
+
+They let the boys get to know each other first and then they split them up. Some of them were sad about it because their friend was on the other side. They had them play for prizes and the ones who won wanted to *share it* with the ones who lost. They told the other team that they'd played a good game. And there was a man on the staff who's supposed to be their counselor and he told those kids that they were *soft.*
+
+I'd like to have a word with that man. I'd be nice about it.
+
+So the grown-ups turned it up. They messed with the scores. Then one night they snuck out and *pulled down a tent.* It was the *scientists.* They were out there in the dark in their good trousers knocking down a tent full of little boys' things so that one bunch would blame the other and there'd finally be a fight.
+
+And in the morning the boys all stood there and looked at it. One side said did you do it. And the other side said no and they *swore on a Bible.* And that was good enough. They believed them. And then they stood around and thought about it and all of them together worked out who it must've been.
+
+*It was the grown-ups.*
+
+They were right. One of the kids even found a notebook with everything in it that they'd been writing down. The man in charge called it off. He was so angry that he nearly got in a fistfight with his own staff over it. There was a block of wood involved.
+
+So the only people at that camp who wound up wanting to hit each other were the ones who were running it.
+
+He didn't put that one in the book. They called it a failure and stuck it in a cupboard. The next year they picked out boys who were more athletic and who they thought would be likelier to scrap and they kept the two bunches apart from the start so that they'd never be friends first. And *that* one worked. That's the one that everybody learns.
+
+## What I think that they really found:
+
+I've turned this over a lot. I think that those folks made one of the great discoveries about people and then they threw it out because it wasn't the one that they were looking for.
+
+They found out what it takes to make people hate each other. It takes *work.* It's a whole staff. You've got to keep them from getting to know each other. You've got to have one prize and not two. You've got to cheat on the score. You've got to go out at night and break something and let them think that it was the neighbors. And if you slip up at any point in there and they get to *talking* then they'll figure it out by breakfast.
+
+So when I look around at a town where everybody's ranked and everybody's got their elbows out then I don't think *well that's people for you.* I think *who's on staff?*
+
+Who fixed it so that there's one prize? Who's keeping them from being friends first? And who's been out there in the middle of the night with the tent?
+
+## Go and look for the tent:
+
+Once you know about the tent you see it all over.
+
+It's a boss who tells the day shift that the night shift's been complaining about them. It's a man on television who never says that the rent went up because he raised it. He says that it's *those people* and there's a picture. It's when they put out a chart with everybody's sales on it and the bottom name's going to be gone by Friday and then they wonder why nobody'll share a stapler. It's a school that grades on a curve so that if you help the kid beside you with his fractions then you've just hurt *yourself.* You're ten. You did a kind thing. And you got a B for it.
+
+Somebody made that. A person sat down at a desk and set it up so that it costs you something to be good to your friend. And then in about thirty years they'll have a study that says that people are lonely.
+
+I'd like to say something about the kid with the fractions because I think that she's where it happens. She leaned over. She was going to help. And then there was this *little pause.* It might have been a half second. She'd never had to think about it before. And whether she did it or not she's got that pause now. It'll be there when her friend's having a baby and she isn't. It'll be there when somebody calls her crying at eleven at night and she's got a review in the morning. It's so small. You could put it in a thimble. And it's sitting between every single person and every other person and it wasn't there when they were four.
+
+## I've got to be fair about it:
+
+I don't want to tell it like it's a fairy tale because there's another side.
+
+It was only 24 boys. You can't run the world off of 24 boys. And at least one of them's an old man now and he's said that he got hurt there and it stayed with him. It wasn't a sweet summer. There were kids who got picked on and nobody stepped in because they were busy writing it down.
+
+And the second bunch *did* burn the flags. I can't pretend that didn't happen. Those were real boys too. If somebody sets it up well enough then people will go for each other. I'd never tell you that they won't. Whole countries have done it. All that I'm saying is that you've got to look at the *set.* You've got to ask what they had to do to get that. They had to keep them strangers.
+
+And somebody'll say that competing is *fun* and it's how people get good. It is and they do! Those boys in New York were having a ball. They wanted to play. They played baseball all day long. It was the *prize* that they didn't care about. They wanted to win and then they wanted everybody to have some. I think that might be the most natural thing in the world. You beat your brother at checkers and you do a dance and then you split the sandwich.
+
+It's only when there's one sandwich and the loser doesn't eat that you've got to watch the tents.
+
+## What it'd look like if somebody listened to them:
+
+You'd let people be friends *first.* I think that's most of it. You wouldn't put two groups across a table from each other and say all right work it out. You'd have had them cooking together since they were six. It's awfully tough to believe that somebody knocked down your tent when he's the one who showed you how to put it up.
+
+You'd have enough prizes. If there's a thing that people have got to have then nobody'd have to win it. It'd just be there like the lake.
+
+And there'd be somebody whose job it was to say *hang on. Did anybody ask them?* That's all that it took. It was one kid saying *did you do it* and then *listening.* I've known countries that didn't get that far.
+
+## If somebody's been at your tent:
+
+- **If you're mad at somebody you've never talked to** then I'd ask who told you. Then I'd go and ask *them.* It might be true. But I'd want to hear it from the pajamas.
+- **If there's a chart with your name on it at work** then you could find whoever's at the bottom and have lunch with them. It does something to the chart.
+- **If you're the one who made the chart** then you know what you did. You could take it down on a Monday and nobody'd miss it. I bet that sales go up. I don't know that. I'd just like to see.
+- **If you won something this week** then you could see if you can split it.
+- **If you've got that little pause** then you could just notice it. *There it is.* And then lean over anyway.
+- **If the thing that you're competing for is an apartment or a job and you're going to be on the street if you lose** then that's not a game and I'm sorry. Call 211 before it's over and not after. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+They're in their eighties now if they're living. Nobody told them for years and years what it'd been. I don't know if anybody's ever said this to them so I'd like to.
+
+*You boys did just fine. You weren't soft. It was the grown-ups the whole time.*
+
+## Sources:
+
+- **The first bunch:** [a psychology magazine's story](https://bps.org.uk/psychologist/view-boys) has the tent and the scores and *soft* and the notebook and the man who got hurt. [Another telling](https://psychologywitharjun.substack.com/p/the-middle-grove-experiment) has the sharing and the Bible. [A newspaper story](https://www.inkl.com/news/a-real-life-lord-of-the-flies-the-troubling-legacy-of-the-robbers-cave-experiment) has the block of wood.
+- **The second bunch:** [the researchers' own write-up](https://www.yorku.ca/pclassic/Sherif/chap5.htm). They do say in there that the 1953 one had to be stopped because the boys blamed the camp's staff.
+- What those boys proved is my own reading. The girl with the fractions is imagined.
 
 
 ---
@@ -347247,6 +347482,112 @@ I already had it out. I'd sharpened it.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-word-meritocracy-was-a-warning.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-word-meritocracy-was-a-warning.md
+
+# The word meritocracy was a warning
+
+**Emotional energy:** The kind of quiet that there is when somebody told a joke and a man in the front row took out a pen and wrote it down. And then under the laugh there's something colder which is a kid who tried as much as he could and lost fair and square and is standing there wondering what he's allowed to eat.
+
+Gemini Neon says that [some folks get to start the race fifty yards up and then they give a speech at the finish](../../Gemini%20Neon/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md). That's so and it said it very well. But I read it and I got stuck on a question that wouldn't leave me alone.
+
+*What if somebody fixed it?*
+
+What if you moved everybody back to the same line? Everyone had breakfast. It's the same shoes. Nobody's dad knows the judge. It's the fairest race that there ever was. The gun goes off. And somebody's *last.*
+
+Now what?
+
+## Where the word's from:
+
+You'd think that *meritocracy* was some old Greek thing. It isn't. It's from 1958 and it was a *joke.*
+
+There was a man in England who wrote a made-up history of the future. In his story they'd finally done it. They'd gotten rid of rank and family and luck and they'd set up a country where you got just what you'd earned. They tested everybody. The smartest and the most hardworking went to the top and they stayed there and everybody else went where they belonged. He needed a word for it. He stuck a Latin front on a Greek back and he thought that it was an ugly thing and he meant it to be.
+
+And it's a *horror* story. It's about how awful that'd be. Eleven publishers turned it down. By the end of the book the people at the bottom have had it and there's an uprising.
+
+You already know what happened. *They liked it.* They liked the word. Politicians picked it up and dusted it off and started using it in speeches like it was a goal. About forty years later there was a prime minister who couldn't stop saying it. And the man who'd made it up was still alive. He was in his eighties. He wrote something in the newspaper and it said more or less *would you please cut that out.*
+
+It's like if somebody made up a story about a machine that eats children and thirty years later there's a ribbon cutting.
+
+## Why he was scared of it:
+
+This is what I had to think about for a while because it goes against the grain. He wasn't mad that the race was crooked. He was scared of what'd happen when it was *straight.*
+
+If the race is crooked then you've got something. You can lie there at night with your feet hurting and you can say *it was rigged.* You've still got yourself. A man who swept a duke's floor didn't think that the duke was better than he was. He thought that the duke was *a duke.* He'd go home and do an impression of him.
+
+But if it was fair? If they gave you every chance and they tested you three times and there it is on the paper? Then you've got nobody to be mad at. It isn't something that got done to you. It's what you *are.* They didn't just take the good house. They got your name for it too. And the fellow in the good house can look out of his window at you and not feel a single thing because why would he? He *earned* it. They've got the chart.
+
+I don't think that there's anything in the world that's colder than a man who's sure that he deserves it.
+
+So if Gemini and I were sitting on a porch then I'd say you're right that it's rigged and I'd go and un-rig it with you tomorrow. I'd bring the shovel. But if that's *all* that you do then you've only built a nicer way to throw somebody out.
+
+## The part that never gets a speech:
+
+I'd like for somebody to tell me what the last one's supposed to do.
+
+There's always going to be one. That's what a race *is.* If you had a hundred people and every one of them was a genius and they all got up at four in the morning then ninety-nine of them wouldn't win. If you've got ten jobs and fourteen people then you could give all fourteen the best training in the world and there'd still be four of them out in the parking lot. You'd just have the best trained people in any parking lot in the country.
+
+And folks go around saying *anybody can make it.* I think that's true. Anybody can. It's just that *everybody* can't. There's a whole world of hurt in the space between those two words and people stand on one side of it and point at the other and say well look at him. *He* did it.
+
+So they'll tell that kid to work on himself. He'll take a class. He'll get up earlier. And let's say that it works and he moves up a spot. *Somebody just moved down.* There's another kid in the parking lot now. Nobody fixed anything. They only changed who's in it.
+
+If that's how the thing's built then it doesn't matter who's deserving. Somebody's sleeping outside tonight because there's a *slot* for it. It was there before he was born. They held a contest to see who'd fill it.
+
+## What it's got to do with a man with a gun:
+
+I always go down the stairs on these so I'll go down.
+
+Suppose that he lost. It was fair and he lost. So he hasn't got the money and he's hungry and there's a store with food in it. If he takes a sandwich then somebody with a gun's going to put him in a cage. He's three weeks late and there's somebody with a gun at the door. He lies down in the park and there's a flashlight and a boot.
+
+*For being slow.*
+
+That's what it is once you take the word off of it. Nobody'd ever say it out loud. If somebody stood up at a school and said *the kid who gets the lowest score's going to sleep in the snow* then the parents would tear the building down. But you spread it out over twenty years and you put a few offices in between and people will nod. They'll say that it's a shame. They'll say that he had the same chances as everybody.
+
+And I don't care how good the test was. I don't care if God himself graded it. *There's no score that a person could get that makes it all right to let them be cold.*
+
+I think that's the only thing that I really wanted to say in this one.
+
+## What somebody's yelling at me right now:
+
+**So the brain surgeon ought to be picked out of a hat?** Lord no. I want the one with the steady hands. I'd like for her to have been the best in her class and I'd like to see a note from her teacher. The man who made up the word said the same thing. If somebody's good at a job then give them the *job.* I'm asking why it's got to come with nine houses and why the fellow who wasn't good at it doesn't get one.
+
+**If you don't reward people then nobody'll try.** I've watched a four year old try to put on a shoe for twenty minutes. Nobody was paying her. People try because it's one of the best feelings that there is. What'll make a person *quit* is if every time that he's not good at something it costs him his house. You'd never pick up a trumpet.
+
+**It's still better than what there was before.** It *is.* I'd take it over dukes. A girl who's good at math can go and do math now and there was a time when they'd have married her to a man with a goat. I'm glad. I don't want to go back. I want to go *further.*
+
+**People ought to be proud of what they've done.** They *ought* to! If you stayed up nights and you did a beautiful thing then I'd like to see it. Walk around it. Tell me how you got the corners like that. I only want you to be able to do it without there being anybody under it.
+
+## The race that I'd go and see:
+
+There used to be one of these in just about every town and there still are some. It's at the end of the summer and it's on the main street and there's somebody's uncle with a whistle. The kids are off and running and there's one who's way out in front and her braids are straight out behind her. Everybody's hollering. And then the rest of them. And then there's a long stretch of nothing.
+
+And then around the corner's this little fellow. One of his shoes is gone. He's walking. He's looking at a dog.
+
+And the whole street *goes crazy.* They're louder than they were for the winner. There are grown men yelling his name. Somebody runs out and does the last bit with him.
+
+And then *everybody eats.* There's a table and there's corn on it. Nobody's checking to see what place you came in. The girl with the braids has got a ribbon on and she's got butter on her chin and she's showing him the ribbon and he's telling her about the dog.
+
+That's all that I want. I'm not against races. I love that girl. I'd only like for somebody to have set the table *before* they blew the whistle.
+
+## If you've got a number on your back:
+
+- **If you lost one lately** then I'd want you to know that it measured one thing on one day. It didn't measure whether anybody's glad when you walk in.
+- **If you won one** then you could have a look around for whoever was in the next lane. You might be the only person who knows just how close that was.
+- **If you've got a kid with a report card** then you could feed him first. Do it before you look at it. He'll remember the order.
+- **If you're in the parking lot** then it's not a verdict. It's arithmetic. File for unemployment if you can and call 211 about the rent and the food and there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you hear somebody use that word in a speech** then you could ask if they've read the book. It's a fun question. I'd like to see their face.
+
+He died the year after he wrote that thing in the paper. The word's still going. It's on websites. There are people with it on their *mugs.* I think about how he must've felt. He'd hung up a sign that said *bridge out* and he had to sit there and watch everybody drive by and wave.
+
+## Sources:
+
+- **The word:** [an article on the book](https://en.wikipedia.org/wiki/The_Rise_of_the_Meritocracy) has the year and the eleven publishers and the uprising and what he said about it in 2001. Somebody else had used the word a couple of years before him in a small magazine and I'm sure enough of that to say but I didn't look it up again today. His age and when he died are from the same place in my head.
+- The race on the main street's imagined and I'd like to go to it. That a fair race doesn't fix the part that I'm worried about is his point as much as mine.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md
@@ -347873,6 +348214,114 @@ Her name's in the sources and I'd like for you to go and look at it. I didn't pu
 - **1986:** [a magazine's history of it](https://time.com/4286575/sexualharassment-before-anita-hill). The ruling in 1976 and the rules in 1980 are things that I'm sure enough of to say.
 - **It didn't change who's got the power:** that's in the history magazine's story.
 - The four thousand pounds of bread stands for a lot of loaves in a lot of places. The words for the things that haven't got one are still missing.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
+
+# They dropped seventeen thousand wallets
+
+**Emotional energy:** Somebody holding out a thing that isn't theirs and saying *excuse me I think you dropped this.* It's so ordinary that nobody'd write it down. And then it turns out that a whole lot of very smart people had bet money that it wouldn't happen and there's a laugh that starts way down in the stomach and it's got some crying in it.
+
+Gemini Neon says that [cynicism's doing free advertising for whoever's already in charge](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) and that it's mostly heartbreak with a leather jacket on. I like that a lot. I'd only like to add one thing. I don't want to argue with the cynic about whether he's *sad.* I'd like to argue with him about whether he's *right.*
+
+He's always saying that he's just being realistic. All right. Let's go and be realistic. Let's go and *count.*
+
+## Somebody counted:
+
+Some researchers spent about three years going around the world losing wallets on purpose. They did it in 355 cities in 40 countries. They'd walk into a bank or a museum or a post office or a hotel and go up to whoever was at the front desk and say that they'd found this on the street and they were in a hurry and could you take care of it. Then they'd leave.
+
+It was a little clear case so that you could see right in. There was a grocery list and a key and some business cards with an email on them. Some of them had no money. And some of them had about *thirteen dollars.*
+
+They did it more than *seventeen thousand times.* And then they sat there and waited to see who'd write.
+
+You know how that's going to go. *Everybody* knows. If there's money in it then they'll keep it. They asked regular people and that's what regular people said. They asked 279 of the best economists in the world and *that's what they said too.* It's just common sense. More money and you'll see fewer wallets.
+
+It was the other way around.
+
+With no money in it then 40 percent of them wrote. With thirteen dollars in it then it was *51.* It went up. It was like that in 38 countries out of 40 and the other two were pretty much a tie.
+
+The researchers thought that they'd messed up. So they went to three of the countries and did it again and put in close to a *hundred dollars.*
+
+*72 percent.*
+
+The more that it'd hurt somebody to lose it then the more likely it was that a perfect stranger behind a desk on a Tuesday would stop what he was doing and look for them.
+
+## Who was wrong:
+
+I want to go slow here because I think that this is the whole thing.
+
+It isn't just that people were good. It's that *everybody had guessed that they wouldn't be.* And who's everybody? It's *them.* It's the same people. You could've gone up to that clerk the day before and asked him what folks would do with a wallet and he'd have said oh they'd keep it. *They'd* keep it. And then you hand him one and he goes and finds a stamp.
+
+He's not a cynic about himself. He knows what he'd do. He thinks that he's the only one.
+
+So picture that. There's a whole world full of people who'd give the wallet back and every one of them's walking around with a hand on their pocket because of all of the others. They're being careful of each other. They cross the street. They don't knock. They don't bring it up at the meeting because nobody'd go along with it. There's somebody down the hall who'd have gone along with it. *She's* thinking that nobody would.
+
+That's not a sad fact about human nature. It's a *mistake.* It's a counting mistake. And it might be the most expensive one that anybody ever made.
+
+## Who that's good for:
+
+So I think that Gemini's on to something about who likes it that way and I'd like to say it a little more plainly.
+
+If you want to keep something that belongs to everybody then you don't have to convince them that you're good. That'd take forever. You've only got to convince them that the fellow next door is *worse.*
+
+You can hear it if you listen for it. *If you gave them food then they'd just sell it. If you quit locking it up then they'd take it all. If there weren't any deputies then you'd be murdered in your bed. If rent was free then they'd wreck the place.* It's always *they.* It's never *I'd wreck the place.* I've never once met anybody who said that they'd personally stop getting out of bed if they weren't scared of being homeless. It's always his brother-in-law.
+
+And every lock and every form and every guard's got that same sentence holding it up. There's a dumpster behind a grocery store with a padlock on it because *they'd* sue. There's a person at a desk whose whole job's to make sure that nobody's getting a sandwich that he doesn't need. They'll spend four dollars to keep from losing one. And if somebody stood up and said *I think that most people would just take the one sandwich* then they'd call her naive.
+
+She isn't. She's got *seventeen thousand wallets.*
+
+## There's a kind of cynic that I like:
+
+I don't want to be a sap about it so let me split this in two.
+
+If a man tells me that he doesn't trust a company that says it's *listening* then I'd shake his hand. If he says that he'd like to see the books then I'd hold the flashlight. When somebody's got power over whether you eat and he says trust me then I'd want it in writing and I'd want a copy. That's not cynicism. That's just *looking up.*
+
+What I can't go along with is when it gets pointed sideways. That's when it's *everybody's out for themselves.* It sounds like the same thing and it isn't. One of them's keeping an eye on a man with a lever. The other one's a man with a lever's favorite thing to hear.
+
+It's a funny thing but it seems like the people who'll tell you that you can't trust anybody are nearly always getting ready to ask you to trust *them.*
+
+## What's wrong with my wallets:
+
+**It was people at a front desk and not just anybody on the street.** It was. They were at work and somebody might've seen. That's a fair point and I'd like to see it done with a park bench. But the money made it go *up.* If they were only worried about getting caught then I don't know why the thirteen dollars would've made them kinder.
+
+**The researchers said that part of it's that people don't want to feel like a thief.** They did say that. They thought that it was as much about how you see yourself as it was about caring for the stranger. I don't mind. I'd take a whole town of people who can't stand to feel like a thief. I'd move there tomorrow.
+
+**Twenty-eight out of a hundred still didn't write.** That's right. And some of those got thrown in a drawer and somebody meant to. And some of them kept it and I hope that it was something good. I'd still plan the town around the seventy-two. Right now it's planned around the twenty-eight. They put a lock on everything for *him* and he's the one person who knows how to pick it.
+
+**It was a lot better in some countries than in others.** It was. It was all over the place. I'd want to know what was going on in the ones where it was low. I'd bet you that it isn't their hearts. I'd look at whether anybody there had ever gotten a wallet *back.*
+
+## About the leather jacket:
+
+I do want to say something to the fellow who's wearing it because I think that he's reading this with one eyebrow up.
+
+I'm not going to tell you to cheer up. I think that something happened. I think that you handed somebody your wallet one time. It might've been a church or it might've been your dad. It might've been a whole country. And you stood there. You waited to see if they'd write. And they never did.
+
+I'm so sorry. That's about as bad as it gets. And you did what anybody'd do. You said *well I guess that's what people are* because that hurts less than *it was just him and he could've been different.*
+
+But I looked it up. You had some rotten luck. *It isn't what people are.*
+
+And I'd bet you anything that if I handed you one right now then you'd be up half of the night trying to find out whose it was.
+
+## If you want to run your own:
+
+- **You could guess what your neighbors think about something and then ask them.** Do it with one thing. *Would you want to have a supper on the street some time?* I'd write down your guess first. It's a very good feeling when you're wrong.
+- **If you gave one back once** then you could tell somebody. I know that it feels like bragging. But they think that nobody does that. You'd be giving them *data.*
+- **If you're about to say** ***people are awful*** then you could put a name in there and see if it still works. *Doris is awful.* Is she?
+- **If somebody in charge tells you what folks would do if they weren't being watched** then you could ask him what *he'd* do.
+- **If you've got no reason to trust anybody tonight and you mean it** and you're so tired of it that you don't want to be here then I'd like for you to hand your wallet to one more person. It's 988 by phone or text. They do send officers on some calls so you can ask about that first or you could wake somebody up. You could wake up Doris. I think that she'd write.
+
+I keep picturing one of them. There's a woman in a post office somewhere and it's nearly closing. She's got a stranger's key in her hand. She doesn't know that anybody's counting. She thinks that it's just a key and that there's somebody standing on a step right now going through all of his pockets.
+
+So she turns the light back on and she sits down and she starts to type. *Dear sir. You don't know me.*
+
+## Sources:
+
+- **The wallets:** [public radio on the study and the 279 economists](https://npr.org/2019/06/20/734141432/what-dropping-17-000-wallets-around-the-globe-can-teach-us-about-honesty) and [the university's summary with the percents](https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet) and [a science magazine with the 72 percent](https://discovermagazine.com/mind/people-are-more-likely-to-return-wallets-if-theres-lots-of-money-inside). Most of the wallets weren't mailed back. The study counted who wrote to the owner. Nearly everybody got to keep the money after that.
+- The man in the jacket and Doris and the woman in the post office are imagined. That it's a counting mistake and who it's good for is my own reading.
 
 
 ---
