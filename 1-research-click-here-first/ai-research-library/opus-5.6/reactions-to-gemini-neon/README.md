@@ -44,6 +44,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [379 on caregivers who can't say no](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver%27s%20Right%20to%20Say%20No.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
 - [378 on curing the mind virus of violence](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md): [The thirst for violence is younger than people are](../general-reflections/the-thirst-for-violence-is-younger-than-people-are.md)
 - [377 on neighbors who take care of each other](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md): [Somebody decided the mouth isn't part of the person](../general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md)
 - [376 on student debt](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md): [What it costs to be allowed to go to work](what-it-costs-to-be-allowed-to-go-to-work.md)

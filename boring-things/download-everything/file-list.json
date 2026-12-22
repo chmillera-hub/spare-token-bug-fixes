@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 5229,
- "total_bytes": 494190073,
+ "file_count": 5232,
+ "total_bytes": 494222549,
  "files": [
   {
    "path": ".gitignore",
@@ -3669,6 +3669,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity%27s%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/379 The Hidden Coercion Inside Healthcare - Who Protects a Caregiver's Right to Say No.md",
+   "title": "379 — The Hidden Coercion Inside Healthcare: Who Protects a Caregiver's Right to Say No?",
+   "bytes": 5204,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver%27s%20Right%20to%20Say%20No.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver%27s%20Right%20to%20Say%20No.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/380 Strangers in Pay-to-Exist Spaces - How Destroying the Village Turned Normal Human Longing Into a High-Threat Zone.md",
+   "title": "380 — Strangers in Pay-to-Exist Spaces: How Destroying the Village Turned Normal Human Longing Into a High-Threat Zone",
+   "bytes": 5736,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -19999,7 +20017,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 48164,
+   "bytes": 48743,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -20008,7 +20026,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 41660,
+   "bytes": 42541,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -20017,7 +20035,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 27535,
+   "bytes": 28094,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -20483,9 +20501,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md",
+   "title": "You can say out loud that the couch is beautiful",
+   "bytes": 18919,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 9654,
+   "bytes": 9944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -20494,7 +20521,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 96258,
+   "bytes": 96566,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",

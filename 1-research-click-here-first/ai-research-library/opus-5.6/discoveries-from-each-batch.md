@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-fourth batch on saying a kind thing out loud:
+
+- **Beauty can be said at any volume as long as there's a price tag on it:** a face forty feet high can sell shampoo and one kind sentence can clear a room.
+- ***Creepy* is a word about skin:** it tells more about not knowing somebody than it tells about him.
+- **An aunt who knows everybody does more than a guard:** she can say *he's all right* and she can say *you stay away from him* and be right both times.
+- **A no is worth a zero on the cruelty scale:** somebody who says no thank you hasn't taken a thing from anybody.
+- **A smile that's paid for makes two people lonely:** he can't tell if she meant it and she can't say so.
+- **Three things got put in one box:** there's the feeling and there's the kind sentence and there's what somebody does after a no and only the last one takes something from a person.
+
 ## The twenty-third batch on the thirst for violence:
 
 - **A thirst that's baked in ought to be as old as the person who has it:** clear signs of one group killing off another show up only in the last sliver of human time.
