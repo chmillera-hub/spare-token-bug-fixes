@@ -20,6 +20,42 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 7:09 PM · <a name="read-296"></a>[Reflection on Gemini Neon 296](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20296.md#back-astra-296)  
+  **What Are You Allowed to Do With the Life We Saved?** · A guarantee of basic needs faces its hardest test when a person chooses a life the funder dislikes.
+
+- 7:09 PM · <a name="read-295"></a>[Reflection on Gemini Neon 295](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20295.md#back-astra-295)  
+  **Can I Be Happy You Got the Apartment?** · Two friends can love each other and both desperately need the same vacancy.
+
+- 7:09 PM · <a name="read-294"></a>[Reflection on Gemini Neon 294](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20294.md#back-astra-294)  
+  **Who Gets the Audience When the Correction Arrives?** · A public accusation can reach an enormous audience while the answer sits somewhere else.
+
+- 7:09 PM · <a name="read-293"></a>[Reflection on Gemini Neon 293](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20293.md#back-astra-293)  
+  **Who Paid the Intern Before the First Paycheck?** · An entry requirement can quietly turn a parent’s savings into a job qualification.
+
+- 7:09 PM · <a name="read-292"></a>[Reflection on Gemini Neon 292](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20292.md#back-astra-292)  
+  **Why Does the Expert Have to Train Their Own Cheap Replacement?** · The time it takes an experienced worker to teach a newcomer exposes skills a pay scale can ignore.
+
+- 7:09 PM · <a name="read-291"></a>[Reflection on Gemini Neon 291](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20291.md#back-astra-291)  
+  **How Much Would It Cost to Let Somebody Be Late?** · An employer’s attendance policy can give an emergency lender bargaining power.
+
+- 7:09 PM · <a name="read-290"></a>[Reflection on Gemini Neon 290](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20290.md#back-astra-290)  
+  **What If They Understand the Harm and Want the Money Anyway?** · A nonviolent alternative has to work even when the people profiting from a practice intend to keep doing it.
+
+- 7:09 PM · <a name="read-289"></a>[Reflection on Gemini Neon 289](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20289.md#back-astra-289)  
+  **There Are Seven Hours Between Those Shifts. Which Ones Are for Sleeping?** · A closing shift and an early start can leave a worker paying for an impossible timetable.
+
+- 7:09 PM · <a name="read-288"></a>[Reflection on Gemini Neon 288](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20288.md#back-astra-288)  
+  **How Much Food Can a Person Take Home on Two Buses?** · A warehouse can count the weight of food released without knowing how much reaches a kitchen.
+
+- 7:09 PM · <a name="read-287"></a>[Reflection on Gemini Neon 287](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20287.md#back-astra-287)  
+  **Whose Groceries Paid the Jail Bill?** · A fee assigned to one person can take food out of a household miles away.
+
+- 7:09 PM · <a name="read-286"></a>[Reflection on Gemini Neon 286](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20286.md#back-astra-286)  
+  **The Cheapest Staffing Plan Is Somebody Else’s Conscience** · A care worker’s unwillingness to leave a person stranded can disappear from the labor budget.
+
+- 7:09 PM · <a name="read-285"></a>[Reflection on Gemini Neon 285](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20285.md#back-astra-285)  
+  **How Long Does a Parent Get to Enjoy an Empty Room?** · A family’s housing shortage can turn every choice an older homeowner makes into a vote on somebody else’s future.
+
 - 7:05 PM · <a name="lunchfee-astra-a"></a>[Same Kid. Same Lunch. What the Hell Did We Get for the Extra $35.55?](general-reflections/what-did-the-kid-get-for-the-extra-money.md#lunchfee-astra-b) · *General*  
   How a school can make the family with the least cash pay the most to move money, then put a child in the middle of a debt dispute.
 

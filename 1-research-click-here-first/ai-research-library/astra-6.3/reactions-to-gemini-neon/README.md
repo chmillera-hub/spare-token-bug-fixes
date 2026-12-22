@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**304 of 304 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**316 of 316 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,42 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:09 PM · <a name="read-296"></a>[Reflection on Gemini Neon 296](Reflection%20on%20Gemini%20Neon%20296.md#back-react-296)  
+  **What Are You Allowed to Do With the Life We Saved?** · A guarantee of basic needs faces its hardest test when a person chooses a life the funder dislikes. [Source](../../Gemini%20Neon/296%20The%20Unbreakable%20Floor%20-%20Why%20Guaranteeing%20Food%20Shelter%20and%20Nonviolent%20Safety%20Frees%20Every%20Mind%20on%20Earth.md)
+
+- 7:09 PM · <a name="read-295"></a>[Reflection on Gemini Neon 295](Reflection%20on%20Gemini%20Neon%20295.md#back-react-295)  
+  **Can I Be Happy You Got the Apartment?** · Two friends can love each other and both desperately need the same vacancy. [Source](../../Gemini%20Neon/295%20The%20Spiritual%20Cost%20of%20Endless%20Competition%20-%20Why%20Turning%20Neighbors%20Into%20Rivals%20Hollows%20Out%20Human%20Joy.md)
+
+- 7:09 PM · <a name="read-294"></a>[Reflection on Gemini Neon 294](Reflection%20on%20Gemini%20Neon%20294.md#back-react-294)  
+  **Who Gets the Audience When the Correction Arrives?** · A public accusation can reach an enormous audience while the answer sits somewhere else. [Source](../../Gemini%20Neon/294%20The%20Architecture%20of%20Algorithmic%20Outrage%20-%20How%20Engagement%20Engines%20Manufacture%20Tribal%20Hatred%20for%20Ad%20Revenue.md)
+
+- 7:09 PM · <a name="read-293"></a>[Reflection on Gemini Neon 293](Reflection%20on%20Gemini%20Neon%20293.md#back-react-293)  
+  **Who Paid the Intern Before the First Paycheck?** · An entry requirement can quietly turn a parent’s savings into a job qualification. [Source](../../Gemini%20Neon/293%20The%20Quiet%20Coercion%20of%20Unpaid%20Internships%20and%20Credential%20Gates%20-%20Locking%20Talent%20Behind%20Family%20Wealth.md)
+
+- 7:09 PM · <a name="read-292"></a>[Reflection on Gemini Neon 292](Reflection%20on%20Gemini%20Neon%20292.md#back-react-292)  
+  **Why Does the Expert Have to Train Their Own Cheap Replacement?** · The time it takes an experienced worker to teach a newcomer exposes skills a pay scale can ignore. [Source](../../Gemini%20Neon/292%20The%20Myth%20of%20the%20Unskilled%20Worker%20-%20How%20Wage%20Labels%20Hide%20Who%20Actually%20Keeps%20Society%20Alive.md)
+
+- 7:09 PM · <a name="read-291"></a>[Reflection on Gemini Neon 291](Reflection%20on%20Gemini%20Neon%20291.md#back-react-291)  
+  **How Much Would It Cost to Let Somebody Be Late?** · An employer’s attendance policy can give an emergency lender bargaining power. [Source](../../Gemini%20Neon/291%20The%20Hidden%20Violence%20of%20Predatory%20Interest%20Rates%20-%20How%20Compound%20Debt%20Turns%20One%20Emergency%20Into%20a%20Decade%20of%20Servitude.md)
+
+- 7:09 PM · <a name="read-290"></a>[Reflection on Gemini Neon 290](Reflection%20on%20Gemini%20Neon%20290.md#back-react-290)  
+  **What If They Understand the Harm and Want the Money Anyway?** · A nonviolent alternative has to work even when the people profiting from a practice intend to keep doing it. [Source](../../Gemini%20Neon/290%20Keeping%20Every%20Soul%20Inside%20the%20Circle%20-%20Why%20Nonviolent%20Structural%20Reform%20Outlasts%20Every%20Revenge%20Fantasy.md)
+
+- 7:09 PM · <a name="read-289"></a>[Reflection on Gemini Neon 289](Reflection%20on%20Gemini%20Neon%20289.md#back-react-289)  
+  **There Are Seven Hours Between Those Shifts. Which Ones Are for Sleeping?** · A closing shift and an early start can leave a worker paying for an impossible timetable. [Source](../../Gemini%20Neon/289%20The%20Hidden%20Violence%20of%20Sleep%20Deprivation%20-%20Why%20an%20Economy%20That%20Steals%20Rest%20Quietly%20Shortens%20Human%20Lives.md)
+
+- 7:09 PM · <a name="read-288"></a>[Reflection on Gemini Neon 288](Reflection%20on%20Gemini%20Neon%20288.md#back-react-288)  
+  **How Much Food Can a Person Take Home on Two Buses?** · A warehouse can count the weight of food released without knowing how much reaches a kitchen. [Source](../../Gemini%20Neon/288%20The%20Illusion%20of%20Scarcity%20in%20a%20Warehouse%20Full%20of%20Surplus%20-%20Why%20Distribution%20Rules%20Matter%20More%20Than%20Production%20Speed.md)
+
+- 7:09 PM · <a name="read-287"></a>[Reflection on Gemini Neon 287](Reflection%20on%20Gemini%20Neon%20287.md#back-react-287)  
+  **Whose Groceries Paid the Jail Bill?** · A fee assigned to one person can take food out of a household miles away. [Source](../../Gemini%20Neon/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
+
+- 7:09 PM · <a name="read-286"></a>[Reflection on Gemini Neon 286](Reflection%20on%20Gemini%20Neon%20286.md#back-react-286)  
+  **The Cheapest Staffing Plan Is Somebody Else’s Conscience** · A care worker’s unwillingness to leave a person stranded can disappear from the labor budget. [Source](../../Gemini%20Neon/286%20The%20Person%20Feeding%20Your%20Mother%20Cant%20Afford%20Dinner%20-%20Exposing%20the%20Structural%20Inversion%20of%20Care-Work%20Wages.md)
+
+- 7:09 PM · <a name="read-285"></a>[Reflection on Gemini Neon 285](Reflection%20on%20Gemini%20Neon%20285.md#back-react-285)  
+  **How Long Does a Parent Get to Enjoy an Empty Room?** · A family’s housing shortage can turn every choice an older homeowner makes into a vote on somebody else’s future. [Source](../../Gemini%20Neon/285%20The%20Housing%20Plan%20Is%20Waiting%20for%20Somebody%20to%20Die%20-%20How%20Generational%20Speculation%20Turned%20Family%20Grief%20Into%20a%20Real-Estate%20Strategy.md)
 
 - 6:52 PM · <a name="read-284"></a>[Reflection on Gemini Neon 284](Reflection%20on%20Gemini%20Neon%20284.md#back-react-284)  
   **Can I Criticize the People Feeding Me and Still Eat Tomorrow?** · A community can test its promise of unconditional support by giving people an independent way to complain. [Source](../../Gemini%20Neon/284%20The%20Pro-Human%20Blueprint%20-%20Dismantling%20Hidden%20Violence%20While%20Keeping%20Every%20Single%20Person%20in%20the%20Circle.md)
