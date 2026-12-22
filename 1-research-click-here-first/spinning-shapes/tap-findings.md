@@ -45,6 +45,18 @@ Yes. The Mobius strip spun flat like a frisbee wobbles between 1.4 and 5.6 degre
 
 The Mobius strip tumbling like a coin also rolls like a wheel at the same time. The marked end of the spin line reached the opposite side after 8 turns and then came back. The Mobius strip has three different pushbacks but the smallest and the middle ones are almost equal (0.637 and 0.639) so the rolling happens slowly.
 
+## Why does a spinning Mobius strip look like the strip is turning inside out?
+
+A stiff Mobius strip that just spins makes exactly the same picture as a rubbery Mobius strip that stays in place and turns itself inside out at half the speed. The two motions put the strip in the same places at every moment so an unpainted strip gives an eye nothing to tell the motions apart. A person who sees the inside flipping to the outside is reading the picture in one of two correct ways.
+
+The match happens because the half twist is spread along the whole strip so each place around the loop leans at a slightly different angle. A person watching one spot in space sees a slice standing up and then a slice leaning over and then a slice lying flat pass through that spot. The passing slices look like one slice rolling over in place.
+
+Paint breaks the tie. A painted patch travels around the loop on the spinning strip and stays in front and rolls over on the strip that turns inside out. The strip in the tap lab is stiff and its white patch travels around the loop so the tap lab shows a spin.
+
+A computer check placed 5000 random points on both strips at 97 moments over 2 full turns and the largest gap between matching points was about 1 part in 100 trillion or less. The inside-out roll needs a stretchy strip because a short piece of the edge gets pulled about 2.6 times longer as that piece moves from the inside of the loop to the outside.
+
+The two animations run together at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/inside-out-mobius.html
+
 ## What happens to a floppy noodle whose ends are joined with a half twist?
 
 The noodle in the program is 192 small beads joined by 1056 springs so the noodle can bend and stretch and bump into itself.

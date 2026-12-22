@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobius strip two ways</title>
+<meta name="claude:search" content="Two synchronized 3D animations of a Mobius strip on a dark plum background. The first strip spins like a frisbee and the second strip stays in place and turns itself inside out. A person can switch the paint between a two color patch and no paint and one lit spot to see that the two motions make the same picture. Also known as a rotation illusion or an inside out ring demo.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1c1127;--deep:#140b1d;--card:#2a1b38;--line:#4a3560;--ink:#fbf3ea;--soft:#cdbdd6;--glaze:#ff8db4;--gold:#ffc93c}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,button{font-family:Gabarito,Figtree,system-ui,sans-serif}
+h1{font-size:clamp(23px,6vw,32px);line-height:1.05;margin:0;padding:10px 16px}h2{font-size:clamp(25px,6vw,34px);line-height:1.1;margin:0 0 12px}
+p{margin:0 0 12px;max-width:68ch}
+button{font-size:16px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;min-height:46px;padding:8px 12px;cursor:pointer;touch-action:manipulation}
+button[aria-pressed=true]{background:var(--ink);color:#1c1127;border-color:var(--ink)}
+button:focus-visible{outline:3px solid #9be3ff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{position:relative;height:clamp(420px,66svh,720px);background:var(--deep);touch-action:none;overflow:hidden;cursor:grab;display:grid;grid-template-rows:1fr 1fr}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.view{position:relative;pointer-events:none;padding:10px 14px;border-top:1px solid var(--line)}
+.view b{font-family:Gabarito,sans-serif;font-size:19px;line-height:1.1;display:block}.view span{color:var(--soft);font-size:15px;line-height:1.3;display:block;margin-top:2px;max-width:34ch}
+#panel{padding:12px 16px 26px;display:grid;gap:12px;max-width:760px;margin:auto}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#play{background:var(--glaze);border-color:var(--glaze);color:#35101f;font-weight:700;font-size:18px}#reset{font-weight:700;font-size:18px}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:8px}.top button{min-height:52px}
+.lab{font-weight:600;font-size:15px;color:var(--soft);margin:0 0 6px}
+.step{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;text-align:center}.step button{font-size:26px;line-height:1;padding:0}.step output{font-family:Gabarito,sans-serif;font-size:18px}
+#say{background:var(--card);border-radius:16px;padding:14px 16px;margin:0;max-width:none}
+#why{background:#0f7f74;color:#fff;padding:clamp(28px,5vw,56px) max(16px,5vw)}#could{background:#5b1f45;padding:clamp(28px,5vw,56px) max(16px,5vw)}
+#why>div,#could>div{max-width:760px;margin:auto}
+@media(min-width:800px){#stage{grid-template-rows:1fr;grid-template-columns:1fr 1fr;height:min(62vh,560px)}.view+.view{border-left:1px solid var(--line)}}
+</style>
+<main>
+<h1>Mobius strip two ways</h1>
+<div id="stage"><canvas id="gl" aria-label="Two moving Mobius strips. The first strip spins and the second strip turns inside out in place."></canvas>
+<div class="view"><b>Spinning like a frisbee</b><span id="ta"></span></div>
+<div class="view"><b>Turning inside out in place</b><span id="tb"></span></div></div>
+<div id="panel">
+<div class="top"><button id="play">Pause</button><button id="reset">Reset</button></div>
+<div><p class="lab">What to look at:</p><div class="three" id="paint" role="group" aria-label="What to look at"><button data-p="patch" aria-pressed="true">Painted patch</button><button data-p="none" aria-pressed="false">No paint</button><button data-p="spot" aria-pressed="false">One spot</button></div></div>
+<div><p class="lab">Watching speed:</p><div class="step"><button id="slow" aria-label="Slower">−</button><output id="sp">normal</output><button id="fast" aria-label="Faster">+</button></div></div>
+<p id="say" aria-live="polite"></p>
+</div>
+<section id="why"><div>
+<h2>Why both strips make the same picture:</h2>
+<p>A Mobius strip leans at a different angle at every place around the loop because the half twist is spread along the whole strip. One side of the loop stands up like a wall and the opposite side lies flat like a plate.</p>
+<p>Keep your eyes on one place in space while the strip spins. A slice standing up passes by and then a slice leaning over passes by and then a slice lying flat passes by. The passing slices look like one slice rolling over in place.</p>
+<p>The two motions match exactly when the inside-out roll runs at half the speed of the spin. A computer check found no gap between the two shapes over 2 full turns so an unpainted strip gives an eye nothing to tell the motions apart.</p>
+</div></section>
+<section id="could"><div>
+<h2>Could a real strip turn inside out like that:</h2>
+<p>A rubbery strip could because the edge has to stretch. A spot on the edge sits close to the middle of the loop at one moment and far from the middle later so a short piece of that edge gets pulled about 2.6 times longer.</p>
+<p>A stiff strip would tear or crack before finishing one roll because a stiff edge has no stretch to give. A thick rubber bracelet rolled down a wrist makes the same kind of inside-out motion because rubber can stretch.</p>
+<p>An AI model (Claude) wrote this page in December 2026.</p>
+</div></section>
+</main>
+<noscript>These animations need JavaScript because the pictures are drawn in the browser.</noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),TAU=2*Math.PI,R0=1.05,HW=.46,HT=.035,S=220,AZ=.5;
+const SAY={patch:'Watch the white and gold patch because the patch is the one clue that separates the two motions. The patch travels around the loop on the spinning strip. The patch stays at the front and rolls over on the strip that turns inside out.',
+ none:'The two strips look the same at every moment with no paint because both motions put the strip in exactly the same places. Your eyes can pick either story and neither story is a mistake.',
+ spot:'The gold bar marks one place at the front that never moves around the loop. The strip passing through that place seems to roll over in both animations because each new slice leans a little more than the slice before.'};
+const TAG={patch:['The patch travels around the loop.','The patch stays in front and rolls over.'],none:['With no paint this strip matches the other one.','With no paint this strip matches the other one.'],spot:['New slices keep passing through the gold bar.','The same slice turns with the gold bar.']};
+const SPEED=[[.25,'quarter'],[.5,'half'],[1,'normal'],[2,'double'],[4,'4 times']];
+const cfg={paint:'patch',speed:2},view={az:AZ,el:.42,zoom:1};let play=!matchMedia('(prefers-reduced-motion:reduce)').matches,a=0,dirty=true;
+const T3=window.THREE,tone=h=>new T3.Color(h).convertSRGBToLinear();let R,scene,cam,spin,roll,bar,glow;
+/* u is the place around the loop and v runs across the width and s through the thickness; turn is the extra roll given to every slice */
+function spot(u,v,s,turn){const c=Math.cos(u),n=Math.sin(u),h=u/2-turn,ch=Math.cos(h),sh=Math.sin(h),d=[ch*c,ch*n,sh];
+ let t=[-(R0+v*ch)*n-v*sh*c/2,(R0+v*ch)*c-v*sh*n/2,v*ch/2];const l=Math.hypot(...t);t=t.map(x=>x/l);
+ const k=[t[1]*d[2]-t[2]*d[1],t[2]*d[0]-t[0]*d[2],t[0]*d[1]-t[1]*d[0]];return[R0*c+v*d[0]+s*k[0],R0*n+v*d[1]+s*k[1],v*d[2]+s*k[2]]}
+const PROF=(()=>{const o=[],n=16;for(let i=0;i<=n;i++)o.push([.97*(1-2*i/n)*(1),1]);o.push([-.992,.6],[-1,0],[-.992,-.6]);for(let i=0;i<=n;i++)o.push([-.97*(1-2*i/n),-1]);o.push([.992,-.6],[1,0],[.992,.6]);return o})(),P=PROF.length;
+const FRONT=((AZ-Math.PI/2)%TAU+TAU)%TAU;
+function strip(){const g=new T3.BufferGeometry(),ix=[];g.setAttribute('position',new T3.BufferAttribute(new Float32Array(S*P*3),3).setUsage(T3.DynamicDrawUsage));g.setAttribute('color',new T3.BufferAttribute(new Float32Array(S*P*3),3));
+ for(let i=0;i<S;i++)for(let k=0;k<P;k++){const j=(i+1)%S,w=i===S-1?P/2:0,p=i*P+k,q=i*P+(k+1)%P,m=j*P+(k+w)%P,n=j*P+(k+1+w)%P;ix.push(p,m,q,q,m,n)}
+ g.setIndex(ix);const mesh=new T3.Mesh(g,new T3.MeshPhysicalMaterial({vertexColors:true,side:T3.DoubleSide,roughness:.4,clearcoat:.5,envMapIntensity:.62}));mesh.frustumCulled=false;return mesh}
+function shape(m,turn){const A=m.geometry.attributes.position;for(let i=0;i<S;i++)for(let k=0;k<P;k++){const q=spot(i/S*TAU,PROF[k][0]*HW,PROF[k][1]*HT,turn);A.setXYZ(i*P+k,q[0],q[1],q[2])}A.needsUpdate=true;m.geometry.computeVertexNormals()}
+function color(m){const C=m.geometry.attributes.color,face=tone('#22a99a'),edge=tone('#ff5f97'),w=tone('#fff6e6'),g=tone('#ffb800');for(let i=0;i<S;i++){const near=Math.abs(i/S*TAU-FRONT)<.2;for(let k=0;k<P;k++){const x=PROF[k][0],c=cfg.paint==='patch'&&near?(x>.03?w:g):Math.abs(x)>.93?edge:face;C.setXYZ(i*P+k,c.r,c.g,c.b)}}C.needsUpdate=true}
+function build(){R=new T3.WebGLRenderer({canvas:$('gl'),antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=T3.sRGBEncoding;R.toneMapping=T3.ACESFilmicToneMapping;R.toneMappingExposure=.82;R.setScissorTest(true);
+ scene=new T3.Scene();const room=new T3.Scene(),box=(w,h,d,x,y,z,c,i)=>{const m=new T3.Mesh(new T3.BoxGeometry(w,h,d),new T3.MeshBasicMaterial({color:tone(c).multiplyScalar(i)}));m.position.set(x,y,z);room.add(m)};
+ room.add(new T3.Mesh(new T3.SphereGeometry(30,24,16),new T3.MeshBasicMaterial({color:tone('#4a3463'),side:T3.BackSide})));box(14,1,14,0,14,2,'#fff4e6',7);box(1,12,8,-15,3,4,'#ffd0e0',4);box(1,10,8,15,1,-4,'#bfe9ff',4);box(10,6,1,0,2,16,'#fff4e6',1.6);
+ const pm=new T3.PMREMGenerator(R);scene.environment=pm.fromScene(room,.03).texture;const sun=new T3.DirectionalLight(0xfff1df,1.6);sun.position.set(-3,6,4);scene.add(sun);scene.add(new T3.HemisphereLight(0xffffff,0xd9c8ff,.35));
+ cam=new T3.PerspectiveCamera(30,1,.1,60);const up=new T3.Group();up.rotation.x=-Math.PI/2;scene.add(up);spin=strip();roll=strip();up.add(spin,roll);shape(spin,0);
+ bar=new T3.Mesh(new T3.BoxGeometry(2*HW+.16,.1,.13),new T3.MeshBasicMaterial({color:tone('#ffc93c'),toneMapped:false}));up.add(bar)}
+function draw(){if(!R)return;spin.rotation.z=a;shape(roll,a/2);
+ {const h=FRONT/2-a/2,c=Math.cos(FRONT),s=Math.sin(FRONT),x=new T3.Vector3(Math.cos(h)*c,Math.cos(h)*s,Math.sin(h)),y=new T3.Vector3(-s,c,0),z=new T3.Vector3().crossVectors(x,y);bar.visible=cfg.paint==='spot';bar.position.set(R0*c,R0*s,0);bar.quaternion.setFromRotationMatrix(new T3.Matrix4().makeBasis(x,y,z))}
+ const b=$('stage').getBoundingClientRect();[...document.querySelectorAll('.view')].forEach((v,i)=>{const r=v.getBoundingClientRect(),w=r.width,h=r.height,x=r.left-b.left,y=b.bottom-r.bottom,pad=w<500?.16:.1;
+  R.setViewport(x,y,w,h);R.setScissor(x,y,w,h);cam.aspect=w/h;const D=1.42/Math.sin(15*Math.PI/180)/Math.min(1,cam.aspect)/view.zoom,e=view.el;cam.position.set(Math.sin(view.az)*Math.cos(e)*D,Math.sin(e)*D,Math.cos(view.az)*Math.cos(e)*D);cam.lookAt(0,0,0);cam.setViewOffset(w,h,0,-h*pad*.55,w,h);cam.updateProjectionMatrix();
+  spin.visible=!i;roll.visible=!!i;R.render(scene,cam)})}
+function paint(){document.querySelectorAll('#paint button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===cfg.paint));$('say').textContent=SAY[cfg.paint];$('ta').textContent=TAG[cfg.paint][0];$('tb').textContent=TAG[cfg.paint][1];$('sp').textContent=SPEED[cfg.speed][1];$('play').textContent=play?'Pause':'Play';if(R){color(spin);color(roll)}dirty=true}
+const on=(i,f)=>$(i).addEventListener('click',f);
+on('play',()=>{play=!play;paint()});on('reset',()=>{a=0;Object.assign(view,{az:AZ,el:.42,zoom:1});dirty=true});on('slow',()=>{cfg.speed=Math.max(0,cfg.speed-1);paint()});on('fast',()=>{cfg.speed=Math.min(4,cfg.speed+1);paint()});
+on('paint',e=>{const b=e.target.closest('button');if(b){cfg.paint=b.dataset.p;paint()}});
+const st=$('stage'),fin=new Map();let pinch=0;
+st.addEventListener('pointerdown',e=>{try{st.setPointerCapture(e.pointerId)}catch{}fin.set(e.pointerId,[e.clientX,e.clientY]);pinch=0});
+st.addEventListener('pointermove',e=>{const p=fin.get(e.pointerId);if(!p)return;const dx=e.clientX-p[0],dy=e.clientY-p[1];fin.set(e.pointerId,[e.clientX,e.clientY]);dirty=true;
+ if(fin.size===2){const[m,n]=[...fin.values()],d=Math.hypot(m[0]-n[0],m[1]-n[1]);if(pinch)view.zoom=Math.max(.6,Math.min(2,view.zoom*d/pinch));pinch=d;return}view.az-=dx*.008;view.el=Math.max(-1.45,Math.min(1.45,view.el+dy*.008))});
+for(const t of['pointerup','pointercancel'])st.addEventListener(t,e=>{fin.delete(e.pointerId);pinch=0});
+st.addEventListener('wheel',e=>{e.preventDefault();view.zoom=Math.max(.6,Math.min(2,view.zoom*Math.exp(-e.deltaY*.001)));dirty=true},{passive:false});
+function fit(){if(R){const r=st.getBoundingClientRect();R.setSize(r.width,r.height,false)}dirty=true}
+let last=0;function tick(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(play&&!window.HOLD){a+=dt*TAU*.2*SPEED[cfg.speed][0];dirty=true}if(dirty&&!window.HOLD){dirty=false;draw()}requestAnimationFrame(tick)}
+if(T3)try{build()}catch(e){R=null}
+if(!R){$('ta').textContent='The 3D picture could not load on this device.'}
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({cfg,a}));
+const go=d=>{if(d&&d.cfg){Object.assign(cfg,d.cfg);a=d.a||0}paint();fit();draw();const ro=new ResizeObserver(fit);ro.observe(st);requestAnimationFrame(tick)};
+hot&&hot.ready?hot.ready(go):go(hot&&hot.data);
+window.TWO={cfg,view,paint,draw,set(v){a=v}};
+}
+</script>
+</body>
+</html>

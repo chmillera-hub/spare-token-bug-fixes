@@ -7,3 +7,4 @@ These programs check the page named tap-findings.md in the spinning-shapes resea
 - verify.py compares the T shape with a separate high precision solver and with the textbook flip time.
 - softness_checks.js launches the noodle with one half twist six ways at each softness and softness_checks_output.txt holds the printed results.
 - twist_checks.js launches noodles with zero to three half twists six ways at each softness and twist_checks_output.txt holds the printed results.
+- same_shape_check.py shows that a spinning Mobius strip and a Mobius strip turning inside out at half speed fill the same places and same_shape_check_output.txt holds the printed results. The matching web page is named inside-out-mobius.html.

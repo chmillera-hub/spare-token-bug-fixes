@@ -82,6 +82,8 @@ A spinning shapes program runs in a web browser at this address and spins flat s
 
 A spin and tap lab runs in a web browser at this address and lets a visitor tap a donut or a T shape or a Mobius strip or a floppy noodle loop spinning in zero gravity: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/tap-lab.html
 
+Two Mobius strip animations run together in a web browser at this address and show why a spinning Mobius strip can look like the strip is turning inside out: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/inside-out-mobius.html
+
 A grid of trees program runs in a web browser at this address and shows which trees a person sees from different spots in a grid and how bright the grid would be if the trees were lamps: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html
 
 A word spirals program runs in a web browser at this address and outlines the common words hidden in alphabet spirals and shuffled grids and number spirals and record grids: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html
