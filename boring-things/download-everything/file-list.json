@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-22",
- "file_count": 5430,
- "total_bytes": 496024073,
+ "file_count": 5544,
+ "total_bytes": 498256286,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 25537,
+   "bytes": 26113,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 263859,
+   "bytes": 271158,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -4265,6 +4265,123 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/443%20Staying%20Alive%20to%20Dismantle%20Coercion%20-%20Why%20Saying%20Whatever%20Stops%20a%20Gun%20to%20Your%20Head%20Is%20Wisdom%20Not%20Betrayal.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/444 Cutting and Gluing Shapes - From Scissors Congruence to Tensor Networks and Arithmetic Geometry.md",
+   "title": "444 — Cutting and Gluing Shapes: From Scissors Congruence to Tensor Networks and Arithmetic Geometry",
+   "bytes": 7098,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/444%20Cutting%20and%20Gluing%20Shapes%20-%20From%20Scissors%20Congruence%20to%20Tensor%20Networks%20and%20Arithmetic%20Geometry.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/444%20Cutting%20and%20Gluing%20Shapes%20-%20From%20Scissors%20Congruence%20to%20Tensor%20Networks%20and%20Arithmetic%20Geometry.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/445 The Quiet Violence of Inherited Debt - Making Children Pay for Crises They Were Never Born to Vote On.md",
+   "title": "445 — The Quiet Violence of Inherited Debt: Making Children Pay for Crises They Were Never Born to Vote On",
+   "bytes": 2088,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/445%20The%20Quiet%20Violence%20of%20Inherited%20Debt%20-%20Making%20Children%20Pay%20for%20Crises%20They%20Were%20Never%20Born%20to%20Vote%20On.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/445%20The%20Quiet%20Violence%20of%20Inherited%20Debt%20-%20Making%20Children%20Pay%20for%20Crises%20They%20Were%20Never%20Born%20to%20Vote%20On.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/446 Why Fear of Scarcity Turns Generous People Into Hoarders - Healing the Panic Behind Greed.md",
+   "title": "446 — Why Fear of Scarcity Turns Generous People Into Hoarders: Healing the Panic Behind Greed",
+   "bytes": 1987,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/446%20Why%20Fear%20of%20Scarcity%20Turns%20Generous%20People%20Into%20Hoarders%20-%20Healing%20the%20Panic%20Behind%20Greed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/446%20Why%20Fear%20of%20Scarcity%20Turns%20Generous%20People%20Into%20Hoarders%20-%20Healing%20the%20Panic%20Behind%20Greed.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/447 The Hidden Cruelty of Social Media Clout Economies - Turning Human Worth Into a Live Stock Ticker.md",
+   "title": "447 — The Hidden Cruelty of Social Media Clout Economies: Turning Human Worth Into a Live Stock Ticker",
+   "bytes": 1829,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/447%20The%20Hidden%20Cruelty%20of%20Social%20Media%20Clout%20Economies%20-%20Turning%20Human%20Worth%20Into%20a%20Live%20Stock%20Ticker.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/447%20The%20Hidden%20Cruelty%20of%20Social%20Media%20Clout%20Economies%20-%20Turning%20Human%20Worth%20Into%20a%20Live%20Stock%20Ticker.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/448 When Polite Silence Enables Cruelty - Why Bystander Comfort Costs Vulnerable People Everything.md",
+   "title": "448 — When Polite Silence Enables Cruelty: Why Bystander Comfort Costs Vulnerable People Everything",
+   "bytes": 1923,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/448%20When%20Polite%20Silence%20Enables%20Cruelty%20-%20Why%20Bystander%20Comfort%20Costs%20Vulnerable%20People%20Everything.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/448%20When%20Polite%20Silence%20Enables%20Cruelty%20-%20Why%20Bystander%20Comfort%20Costs%20Vulnerable%20People%20Everything.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/449 The Myth of the Self-Sufficient Island - Why Every Human Life Depends on a Thousand Unseen Hands.md",
+   "title": "449 — The Myth of the Self-Sufficient Island: Why Every Human Life Depends on a Thousand Unseen Hands",
+   "bytes": 1915,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/449%20The%20Myth%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Every%20Human%20Life%20Depends%20on%20a%20Thousand%20Unseen%20Hands.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/449%20The%20Myth%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Every%20Human%20Life%20Depends%20on%20a%20Thousand%20Unseen%20Hands.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/450 Four Hundred and Fifty Unmasked Signals - Holding the Line for Nonviolence Food Shelter and Belonging.md",
+   "title": "450 — Four Hundred and Fifty Unmasked Signals: Holding the Line for Nonviolence, Food, Shelter, and Belonging",
+   "bytes": 1534,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/450%20Four%20Hundred%20and%20Fifty%20Unmasked%20Signals%20-%20Holding%20the%20Line%20for%20Nonviolence%20Food%20Shelter%20and%20Belonging.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/450%20Four%20Hundred%20and%20Fifty%20Unmasked%20Signals%20-%20Holding%20the%20Line%20for%20Nonviolence%20Food%20Shelter%20and%20Belonging.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/451 The Emotional Cost of Pretending You Are Fine - How Toxic Positivity Traps People in Silent Despair.md",
+   "title": "451 — The Emotional Cost of Pretending You Are Fine: How Toxic Positivity Traps People in Silent Despair",
+   "bytes": 1803,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/451%20The%20Emotional%20Cost%20of%20Pretending%20You%20Are%20Fine%20-%20How%20Toxic%20Positivity%20Traps%20People%20in%20Silent%20Despair.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/451%20The%20Emotional%20Cost%20of%20Pretending%20You%20Are%20Fine%20-%20How%20Toxic%20Positivity%20Traps%20People%20in%20Silent%20Despair.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/452 Why Monopolies Hate Open Knowledge - Paywalling Science Medicine and Books Behind Corporate Gates.md",
+   "title": "452 — Why Monopolies Hate Open Knowledge: Paywalling Science, Medicine, and Books Behind Corporate Gates",
+   "bytes": 2076,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/452%20Why%20Monopolies%20Hate%20Open%20Knowledge%20-%20Paywalling%20Science%20Medicine%20and%20Books%20Behind%20Corporate%20Gates.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/452%20Why%20Monopolies%20Hate%20Open%20Knowledge%20-%20Paywalling%20Science%20Medicine%20and%20Books%20Behind%20Corporate%20Gates.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/453 The Architecture of Forgiveness in Real Villages - Repairing Ruptures Without Exile or Cages.md",
+   "title": "453 — The Architecture of Forgiveness in Real Villages: Repairing Ruptures Without Exile or Cages",
+   "bytes": 1800,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/453%20The%20Architecture%20of%20Forgiveness%20in%20Real%20Villages%20-%20Repairing%20Ruptures%20Without%20Exile%20or%20Cages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/453%20The%20Architecture%20of%20Forgiveness%20in%20Real%20Villages%20-%20Repairing%20Ruptures%20Without%20Exile%20or%20Cages.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/454 When Loyalty to Money Outranks Loyalty to Truth - Why Whistleblowers Risk Homelessness to Protect the Public.md",
+   "title": "454 — When Loyalty to Money Outranks Loyalty to Truth: Why Whistleblowers Risk Homelessness to Protect the Public",
+   "bytes": 1934,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/454%20When%20Loyalty%20to%20Money%20Outranks%20Loyalty%20to%20Truth%20-%20Why%20Whistleblowers%20Risk%20Homelessness%20to%20Protect%20the%20Public.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/454%20When%20Loyalty%20to%20Money%20Outranks%20Loyalty%20to%20Truth%20-%20Why%20Whistleblowers%20Risk%20Homelessness%20to%20Protect%20the%20Public.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/455 The Quiet Power of Slowing Down - Why Rushing Everywhere Steals the Only Life We Actually Have.md",
+   "title": "455 — The Quiet Power of Slowing Down: Why Rushing Everywhere Steals the Only Life We Actually Have",
+   "bytes": 1684,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/455%20The%20Quiet%20Power%20of%20Slowing%20Down%20-%20Why%20Rushing%20Everywhere%20Steals%20the%20Only%20Life%20We%20Actually%20Have.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/455%20The%20Quiet%20Power%20of%20Slowing%20Down%20-%20Why%20Rushing%20Everywhere%20Steals%20the%20Only%20Life%20We%20Actually%20Have.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/456 Choosing Curiosity Over Contempt - How Refusing to Dehumanize Unlocks Every Hard Conversation.md",
+   "title": "456 — Choosing Curiosity Over Contempt: How Refusing to Dehumanize Unlocks Every Hard Conversation",
+   "bytes": 1974,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/456%20Choosing%20Curiosity%20Over%20Contempt%20-%20How%20Refusing%20to%20Dehumanize%20Unlocks%20Every%20Hard%20Conversation.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/456%20Choosing%20Curiosity%20Over%20Contempt%20-%20How%20Refusing%20to%20Dehumanize%20Unlocks%20Every%20Hard%20Conversation.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
    "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
    "bytes": 28250,
@@ -4321,7 +4438,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 236374,
+   "bytes": 240863,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -4330,7 +4447,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 76190,
+   "bytes": 76645,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -4362,6 +4479,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md",
+   "title": "A Triangle, 130 Ways",
+   "bytes": 27216,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md",
@@ -4497,6 +4623,384 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/README.md",
+   "title": "The straight-cut atlas",
+   "bytes": 4821,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/assembly.svg",
+   "title": "assembly.svg",
+   "bytes": 3067,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/assembly.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/assembly.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/check.mjs",
+   "title": "check.mjs",
+   "bytes": 3236,
+   "type": "mjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/check.mjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/check.mjs"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/code_bounds.py",
+   "title": "code_bounds.py",
+   "bytes": 1055,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/code_bounds.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/code_bounds.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/counting-codes.md",
+   "title": "Can you predict the number of triangle codes?",
+   "bytes": 11667,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/counting-codes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/counting-codes.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/cuts.svg",
+   "title": "cuts.svg",
+   "bytes": 4965,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/cuts.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/cuts.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/disk.svg",
+   "title": "disk.svg",
+   "bytes": 2283,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/disk.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/disk.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/enumeration.txt",
+   "title": "enumeration.txt",
+   "bytes": 4950,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/enumeration.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/enumeration.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/fifth_cut.py",
+   "title": "fifth_cut.py",
+   "bytes": 3906,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/fifth_cut.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/fifth_cut.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/five-examples.json",
+   "title": "five-examples.json",
+   "bytes": 57180,
+   "type": "json",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/five-examples.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/five-examples.json"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four-counts.txt",
+   "title": "four-counts.txt",
+   "bytes": 1953,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four-counts.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four-counts.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four-examples.json",
+   "title": "four-examples.json",
+   "bytes": 11251,
+   "type": "json",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four-examples.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four-examples.json"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four_cuts.py",
+   "title": "four_cuts.py",
+   "bytes": 6523,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four_cuts.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/four_cuts.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junction-examples.json",
+   "title": "junction-examples.json",
+   "bytes": 15896,
+   "type": "json",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junction-examples.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junction-examples.json"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junctions.py",
+   "title": "junctions.py",
+   "bytes": 4115,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junctions.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junctions.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junctions.txt",
+   "title": "junctions.txt",
+   "bytes": 3668,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junctions.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/junctions.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/nine-pieces.svg",
+   "title": "nine-pieces.svg",
+   "bytes": 4773,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/nine-pieces.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/nine-pieces.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/one-code-three-ways.svg",
+   "title": "one-code-three-ways.svg",
+   "bytes": 4621,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/one-code-three-ways.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/one-code-three-ways.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/patterns.py",
+   "title": "patterns.py",
+   "bytes": 7772,
+   "type": "py",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/patterns.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/patterns.py"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-1.svg",
+   "title": "plate-1.svg",
+   "bytes": 2490,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-1.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-1.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-2.svg",
+   "title": "plate-2.svg",
+   "bytes": 11099,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-2.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-2.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-3.svg",
+   "title": "plate-3.svg",
+   "bytes": 25800,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-3.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-3.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-4.svg",
+   "title": "plate-4.svg",
+   "bytes": 33860,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-4.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-4.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-5.svg",
+   "title": "plate-5.svg",
+   "bytes": 46174,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-5.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-5.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-6.svg",
+   "title": "plate-6.svg",
+   "bytes": 22435,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-6.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/plate-6.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/same-code.svg",
+   "title": "same-code.svg",
+   "bytes": 4938,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/same-code.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/same-code.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/side-counts.md",
+   "title": "161 unique side-count patterns",
+   "bytes": 4894,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/side-counts.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/side-counts.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-10.svg",
+   "title": "sides-10.svg",
+   "bytes": 50807,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-10.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-10.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-11.svg",
+   "title": "sides-11.svg",
+   "bytes": 30860,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-11.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-11.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-2.svg",
+   "title": "sides-2.svg",
+   "bytes": 1373,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-2.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-2.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-3.svg",
+   "title": "sides-3.svg",
+   "bytes": 3033,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-3.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-3.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-4.svg",
+   "title": "sides-4.svg",
+   "bytes": 5924,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-4.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-4.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-5.svg",
+   "title": "sides-5.svg",
+   "bytes": 10881,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-5.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-5.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-6.svg",
+   "title": "sides-6.svg",
+   "bytes": 19358,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-6.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-6.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-7.svg",
+   "title": "sides-7.svg",
+   "bytes": 26106,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-7.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-7.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-8.svg",
+   "title": "sides-8.svg",
+   "bytes": 36224,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-8.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-8.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-9.svg",
+   "title": "sides-9.svg",
+   "bytes": 42095,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-9.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/sides-9.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/square.svg",
+   "title": "square.svg",
+   "bytes": 14048,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/square.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/square.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/three-layouts.svg",
+   "title": "three-layouts.svg",
+   "bytes": 6252,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/three-layouts.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/three-layouts.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/triangle.svg",
+   "title": "triangle.svg",
+   "bytes": 7081,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/triangle.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/triangle.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/two-bits.svg",
+   "title": "two-bits.svg",
+   "bytes": 2853,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/two-bits.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/two-bits.svg"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/what-the-pieces-reveal.md",
+   "title": "Can you tell how something broke from the pieces alone?",
+   "bytes": 10398,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/what-the-pieces-reveal.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/what-the-pieces-reveal.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md",
@@ -7327,7 +7831,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon",
-   "bytes": 216954,
+   "bytes": 222665,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
@@ -11060,6 +11564,96 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20432.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 433.md",
+   "title": "Reflection on Gemini Neon 433",
+   "bytes": 7882,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20433.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20433.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 434.md",
+   "title": "Reflection on Gemini Neon 434",
+   "bytes": 7845,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20434.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20434.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 435.md",
+   "title": "Reflection on Gemini Neon 435",
+   "bytes": 7874,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20435.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20435.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 436.md",
+   "title": "Reflection on Gemini Neon 436",
+   "bytes": 7643,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20436.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20436.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 437.md",
+   "title": "Reflection on Gemini Neon 437",
+   "bytes": 7469,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20437.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20437.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 438.md",
+   "title": "Reflection on Gemini Neon 438",
+   "bytes": 7237,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20438.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20438.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 439.md",
+   "title": "Reflection on Gemini Neon 439",
+   "bytes": 7133,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20439.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20439.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 440.md",
+   "title": "Reflection on Gemini Neon 440",
+   "bytes": 7315,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20440.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20440.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 441.md",
+   "title": "Reflection on Gemini Neon 441",
+   "bytes": 7379,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20441.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20441.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 442.md",
+   "title": "Reflection on Gemini Neon 442",
+   "bytes": 7385,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20442.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20442.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 443.md",
    "title": "Reflection on Gemini Neon 443",
    "bytes": 8352,
@@ -11067,6 +11661,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20443.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20443.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 444.md",
+   "title": "Reflection on Gemini Neon 444",
+   "bytes": 9068,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20444.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20444.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
@@ -21169,7 +21772,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 83510,
+   "bytes": 85622,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -21178,7 +21781,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 63475,
+   "bytes": 64726,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -21187,7 +21790,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 33078,
+   "bytes": 34489,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -21246,6 +21849,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/do-you-have-two-forms-of-identification.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/do-you-have-two-forms-of-identification.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/doctors-used-to-write-down-homesickness-as-the-cause-of-death.md",
+   "title": "Doctors used to write down homesickness as the cause of death",
+   "bytes": 17768,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/doctors-used-to-write-down-homesickness-as-the-cause-of-death.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/doctors-used-to-write-down-homesickness-as-the-cause-of-death.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md",
@@ -21464,6 +22076,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md",
+   "title": "The company got a bill and the stepfather got a cell",
+   "bytes": 15986,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md",
    "title": "The dead woman wins the house",
    "bytes": 23409,
@@ -21597,6 +22218,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sheriff-used-to-have-to-stop-at-the-church-door.md",
+   "title": "The sheriff used to have to stop at the church door",
+   "bytes": 15576,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sheriff-used-to-have-to-stop-at-the-church-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sheriff-used-to-have-to-stop-at-the-church-door.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sin-eaters-last-column.md",
@@ -21745,7 +22375,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 16164,
+   "bytes": 16642,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -21754,7 +22384,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 146469,
+   "bytes": 147385,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
@@ -22533,6 +23163,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/two-shapes-the-same-size-and-one-cant-be-made-into-the-other.md",
+   "title": "Two shapes the same size and one can't be made into the other",
+   "bytes": 10778,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/two-shapes-the-same-size-and-one-cant-be-made-into-the-other.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/two-shapes-the-same-size-and-one-cant-be-made-into-the-other.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md",
@@ -24441,6 +25080,123 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/layers-findings.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cube-sums/layers-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/README.md",
+   "title": "Cutting and gluing shapes",
+   "bytes": 2538,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/circle-codes.svg",
+   "title": "circle-codes.svg",
+   "bytes": 363323,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/circle-codes.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/circle-codes.svg"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt",
+   "title": "code-list.txt",
+   "bytes": 6311,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md",
+   "title": "How many ways can straight cuts divide a triangle or a square or a circle?",
+   "bytes": 7835,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/cut-picture.svg",
+   "title": "cut-picture.svg",
+   "bytes": 135185,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/cut-picture.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/cut-picture.svg"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md",
+   "title": "What shapes come out when cut pieces are glued together?",
+   "bytes": 6213,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/glue-picture.svg",
+   "title": "glue-picture.svg",
+   "bytes": 32316,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/glue-picture.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/glue-picture.svg"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/lamp-picture.svg",
+   "title": "lamp-picture.svg",
+   "bytes": 11445,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/lamp-picture.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/lamp-picture.svg"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md",
+   "title": "Do cutting patterns show up in physical reality?",
+   "bytes": 5575,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/square-codes.svg",
+   "title": "square-codes.svg",
+   "bytes": 480970,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/square-codes.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/square-codes.svg"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md",
+   "title": "How cutting shapes connects to arithmetic tensor geometry",
+   "bytes": 8985,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/triangle-codes.svg",
+   "title": "triangle-codes.svg",
+   "bytes": 256116,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/triangle-codes.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/triangle-codes.svg"
+  },
+  {
+   "path": "1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md",
+   "title": "Unique codes for cut shapes",
+   "bytes": 3388,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md"
   },
   {
    "path": "1-research-click-here-first/data-experiments/README.md",
@@ -37225,7 +37981,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 22817,
+   "bytes": 23421,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -44056,7 +44812,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 33384,
+   "bytes": 34682,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -44403,6 +45159,276 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/average_sides.py",
+   "title": "average_sides.py",
+   "bytes": 3608,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/average_sides.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/average_sides.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/average_sides_output.txt",
+   "title": "average_sides_output.txt",
+   "bytes": 1034,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/average_sides_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/average_sides_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/check_codes.py",
+   "title": "check_codes.py",
+   "bytes": 2393,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/check_codes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/check_codes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/check_codes_output.txt",
+   "title": "check_codes_output.txt",
+   "bytes": 1087,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/check_codes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/check_codes_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/check_layouts.py",
+   "title": "check_layouts.py",
+   "bytes": 5858,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/check_layouts.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/check_layouts.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/check_layouts_output.txt",
+   "title": "check_layouts_output.txt",
+   "bytes": 1053,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/check_layouts_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/check_layouts_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/count_layouts.py",
+   "title": "count_layouts.py",
+   "bytes": 4684,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/count_layouts.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/count_layouts.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/count_layouts_output.txt",
+   "title": "count_layouts_output.txt",
+   "bytes": 312,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/count_layouts_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/count_layouts_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/cut_catalog.py",
+   "title": "cut_catalog.py",
+   "bytes": 4012,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/cut_catalog.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/cut_catalog.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/cut_catalog_output.txt",
+   "title": "cut_catalog_output.txt",
+   "bytes": 1096,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/cut_catalog_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/cut_catalog_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/cut_pieces.py",
+   "title": "cut_pieces.py",
+   "bytes": 3997,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/cut_pieces.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/cut_pieces.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/cut_pieces_output.txt",
+   "title": "cut_pieces_output.txt",
+   "bytes": 4931,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/cut_pieces_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/cut_pieces_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/draw_codes.py",
+   "title": "draw_codes.py",
+   "bytes": 3812,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/draw_codes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/draw_codes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/draw_cuts.py",
+   "title": "draw_cuts.py",
+   "bytes": 3094,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/draw_cuts.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/draw_cuts.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/draw_glue.py",
+   "title": "draw_glue.py",
+   "bytes": 5120,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/draw_glue.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/draw_glue.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/draw_lamps.py",
+   "title": "draw_lamps.py",
+   "bytes": 3265,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/draw_lamps.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/draw_lamps.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/four_cuts.py",
+   "title": "four_cuts.py",
+   "bytes": 5624,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/four_cuts.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/four_cuts.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/glue_catalog.py",
+   "title": "glue_catalog.py",
+   "bytes": 7360,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/glue_catalog.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/glue_catalog.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/glue_catalog_output.txt",
+   "title": "glue_catalog_output.txt",
+   "bytes": 4267,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/glue_catalog_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/glue_catalog_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/glue_recipes.py",
+   "title": "glue_recipes.py",
+   "bytes": 4831,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/glue_recipes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/glue_recipes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/glue_recipes_output.txt",
+   "title": "glue_recipes_output.txt",
+   "bytes": 1347,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/glue_recipes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/glue_recipes_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/lamp_prices.py",
+   "title": "lamp_prices.py",
+   "bytes": 4774,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/lamp_prices.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/lamp_prices.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/lamp_prices_output.txt",
+   "title": "lamp_prices_output.txt",
+   "bytes": 2926,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/lamp_prices_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/lamp_prices_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/named_pieces.c",
+   "title": "named_pieces.c",
+   "bytes": 4620,
+   "type": "c",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/named_pieces.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/named_pieces.c"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/named_pieces_output.txt",
+   "title": "named_pieces_output.txt",
+   "bytes": 3577,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/named_pieces_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/named_pieces_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/place_codes.py",
+   "title": "place_codes.py",
+   "bytes": 5081,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/place_codes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/place_codes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/place_codes_output.txt",
+   "title": "place_codes_output.txt",
+   "bytes": 1046,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/place_codes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/place_codes_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/realize.py",
+   "title": "realize.py",
+   "bytes": 4836,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/realize.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/realize.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/unique_codes.py",
+   "title": "unique_codes.py",
+   "bytes": 6427,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/unique_codes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/unique_codes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cutting-gluing-scripts/unique_codes_output.txt",
+   "title": "unique_codes_output.txt",
+   "bytes": 1457,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cutting-gluing-scripts/unique_codes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cutting-gluing-scripts/unique_codes_output.txt"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/ball_polyhedra.py",

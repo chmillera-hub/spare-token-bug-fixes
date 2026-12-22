@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-fourth batch on a furlough and a wall and a church door and a sliver:
+
+- **Homesickness is the ache of having nobody around who'd notice by suppertime:** somebody can have it without ever having left and somebody can have it for a home that they never got.
+- **They banned the song because they were scared of what the song knew:** if people on the job can't say that they miss somebody then find out what'd happen if they all said it at once.
+- **A secret like that isn't made out of nobody knowing:** it's made out of everybody who knows having a good reason to be scared.
+- **Whoever paid for the wall knows what's behind it:** that's what he was buying.
+- **Look at who the handcuffs are for:** the company got a bill and the stepfather got a cell over the same girl.
+- **The holiest thing about the building was that a man with a sword had to wait outside:** so a place gets holy when force stops at the door and anybody with a kitchen could have one.
+- **Forty days is what stands between a feeling and something that can't be undone:** and there are states where a renter gets three.
+- **Two things can match on the only scale that somebody brought and still not be the same:** the part that's missing is how they met each other.
+
 ## The forty-third batch on a gun and a plate on the floor:
 
 - **Turn the chair around:** the question puts the hostage on trial and nobody asks the man where he got the gun.
