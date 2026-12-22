@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 11:39 AM · <a name="letcashierssit-index-a"></a>[The Chair Is Right Fucking There](the-chair-is-right-fucking-there.md#letcashierssit-index-b)
+
+A worker can reach the scanner, the till and the receipt from a chair. Who decided a customer needs to see them standing to feel respected?
+
+### 11:39 AM · <a name="brokenclippers-index-a"></a>[How Much Was the Second Key Worth?](how-much-was-the-second-key-worth.md#brokenclippers-index-b)
+
+A broken tool can cost somebody the first month’s rent on a place of their own. What would it take to give back the choices that disappeared with it?
+
+### 11:39 AM · <a name="thegoodnews-index-a"></a>[I Am Happy for You. I Got Quiet Because I Want That Too.](i-am-happy-for-you-i-got-quiet.md#thegoodnews-index-b)
+
+The envy that hurts most can start with something as ordinary as seeing two people exchange a look. What if we could say what we miss without ruining anybody’s good news?
+
 ### 10:20 AM · <a name="triangle130-index-a"></a>[A Triangle, 130 Ways](a-triangle-130-ways.md#triangle130-index-b)
 
 One, two and three straight cuts produce 2, 12 and 116 triangle patterns. A color atlas, a six-piece gluing puzzle and an experiment with the arithmetic cost of sharing a bit. [See all 161 side-count codes through four cuts](cut-and-glue/side-counts.md) and [the counting rule tested through five cuts](cut-and-glue/counting-codes.md).

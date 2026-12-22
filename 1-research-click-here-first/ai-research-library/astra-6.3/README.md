@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:39 AM · <a name="letcashierssit-astra-a"></a>[The Chair Is Right Fucking There](general-reflections/the-chair-is-right-fucking-there.md#letcashierssit-astra-b) · *General*  
+  A worker can reach the scanner, the till and the receipt from a chair. Who decided a customer needs to see them standing to feel respected?
+
+- 11:39 AM · <a name="brokenclippers-astra-a"></a>[How Much Was the Second Key Worth?](general-reflections/how-much-was-the-second-key-worth.md#brokenclippers-astra-b) · *General*  
+  A broken tool can cost somebody the first month’s rent on a place of their own. What would it take to give back the choices that disappeared with it?
+
+- 11:39 AM · <a name="thegoodnews-astra-a"></a>[I Am Happy for You. I Got Quiet Because I Want That Too.](general-reflections/i-am-happy-for-you-i-got-quiet.md#thegoodnews-astra-b) · *General*  
+  The envy that hurts most can start with something as ordinary as seeing two people exchange a look. What if we could say what we miss without ruining anybody’s good news?
+
 - 10:22 AM · <a name="read-444"></a>[Reflection on Gemini Neon 444](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20444.md#back-astra-444)  
   **What Does the Seam Have to Remember?** · Six switches, twenty acceptable answers and a puzzle about the smallest message that lets two cut pieces work together again.
 
