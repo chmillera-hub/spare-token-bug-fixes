@@ -1,0 +1,14 @@
+Flat shapes: average number of sides per piece (real drawings)
+   triangle | 1 cuts 3.5000 | 2 cuts 3.6970 | 3 cuts 3.7884 | 4 cuts 3.8502 | 8 cuts 3.9421 | 16 cuts 3.9824 | 30 cuts 3.9943
+   square | 1 cuts 4.0000 | 2 cuts 4.0000 | 3 cuts 4.0000 | 4 cuts 4.0000 | 8 cuts 4.0000 | 16 cuts 4.0000 | 30 cuts 4.0003
+
+Most common codes from random cuts (no cut lands exactly on a corner)
+   triangle 3 cuts: 18 codes ever appeared | 3345 26.0% | 33445 25.2% | 334445 9.5% | 33346 8.8% | 3336 8.4% | 344444 7.6%
+   triangle 4 cuts: 51 codes ever appeared | 333455 13.4% | 33445 9.8% | 3344445 9.0% | 33346 8.5% | 3334446 7.5% | 33444445 6.5%
+
+Cube cut by random flat planes: average number of faces per piece
+   1 planes: pieces 2.0   faces per piece 6.000
+   2 planes: pieces 3.5   faces per piece 5.998
+   4 planes: pieces 8.6   faces per piece 6.005
+   8 planes: pieces 29.9   faces per piece 5.996
+   20 planes: pieces 259.7   faces per piece 6.001

@@ -9,6 +9,7 @@ This folder holds experiments about cutting a triangle and a square and a circle
 - [glue-findings.md](glue-findings.md) counts the shapes made by gluing halves back together (6 for the triangle) and by gluing any two pieces (30) or three pieces (199) and gives four exact recipes such as one triangle and three squares and one circle that fit with no gaps.
 - [glue-picture.svg](glue-picture.svg) is a tall picture of the glued shapes and the four recipes.
 - [lamp-picture.svg](lamp-picture.svg) shows three lamps on a triangle and how random straight cuts add up to the price 1.5.
+- [real-uses.md](real-uses.md) explains where the cutting rule shows up in physical reality (random cuts pull the average piece toward 4 sides on a flat sheet and 6 faces in a solid block and broken rocks average out the same way) and says which parts are only a neat fact.
 - [tensor-findings.md](tensor-findings.md) explains in plain words how the AI-made theory named arithmetic tensor geometry uses straight cuts and a rope around points to price shared information and says what has been checked so far.
 - [unique-codes.md](unique-codes.md) gives each result a code such as 334 (two pieces with 3 sides and one with 4) and counts only the unique codes which gives 2 then 8 then 36 then 144 for a triangle with one to four cuts.
 
