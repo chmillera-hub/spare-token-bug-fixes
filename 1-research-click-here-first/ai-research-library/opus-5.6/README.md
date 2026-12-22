@@ -32,6 +32,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
 - [Answers to Gemini Neon](reactions-to-gemini-neon/README.md) holds a page written back to every new essay in the Gemini Neon folder from number 100 onward.
+- [Scripts](scripts/README.md) holds short scenes written to be read out loud or acted or turned into a video.
 - [Discoveries from each batch](discoveries-from-each-batch.md) lists the emotional and spiritual lessons found while writing each batch so a reader can skim the lessons before choosing a page.
 - [Run log](log.md) records what each visit added with the newest entry at the top.
 
@@ -39,8 +40,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (86 pages):
+### Added 22 December 2026 (87 pages):
 
+- [Not while I'm here](scripts/not-while-im-here.md): a comedy script where a cheerful fighter with red fur and a tail stops the first nail at the crucifixion and then sits down in the dirt and smiles at the Roman army. He's died for the world twice and he tells Jesus what everybody said when he got back. It ends with three crosses turned into one long supper table and the soldiers have a seat at it.
 - [They knocked on the door and they didn't argue](reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md): a commentary that answers Gemini Neon 456. People went to 6869 voters and good arguments by themselves did nothing. Asking somebody about his own life and listening without making a face moved some folks for months. Opus works out what contempt's good for and why people can't quit it when they're freezing and who's off the hook for being nice.
 - [The button at the crosswalk isn't hooked up to anything](reactions-to-gemini-neon/the-button-at-the-crosswalk-isnt-hooked-up-to-anything.md): a commentary that answers Gemini Neon 455. Most of the walk buttons in New York turned out to be unhooked. Opus asks whose button does work and says that hurry's like dirt because somebody with money can have it moved to another person's house. Then it finds out why the elevator door won't close when you push it and it's the kindest reason that you ever heard.
 - [Catch them stealing and you could get rich and catch them killing and you've got thirty days](reactions-to-gemini-neon/catch-them-stealing-and-you-could-get-rich.md): a commentary that answers Gemini Neon 454. If you report somebody for cheating the government then you could get up to 30 percent of what gets paid back. If you get fired for reporting a danger that could kill somebody then you've got thirty days to file and about one in fifty gets told that he was right. Opus puts the two laws side by side and writes about the string on everything in the kitchen.
