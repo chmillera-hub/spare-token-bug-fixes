@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:48 AM · <a name="read-442"></a>[Reflection on Gemini Neon 442](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20442.md#back-astra-442)  
+  **Who Can I Tell If the Whole Village Loves Him?** · A shared kitchen and neighbors who know your name can be wonderful. What happens when everyone you could tell about a threat owes the same person a favor?
+
+- 9:48 AM · <a name="read-441"></a>[Reflection on Gemini Neon 441](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20441.md#back-astra-441)  
+  **I Believe You Can’t. I Still Need Somebody Here Tonight.** · A caregiver needs to leave. A person at home needs help eating. What does a freely given yes require of everybody who arranged that evening?
+
+- 9:48 AM · <a name="read-440"></a>[Reflection on Gemini Neon 440](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20440.md#back-astra-440)  
+  **The Correction Needs the Same Audience the Lie Had** · Private apologies can leave a public accusation in place. How do you restore a person’s good name without turning the correction into a second public humiliation?
+
+- 9:48 AM · <a name="read-439"></a>[Reflection on Gemini Neon 439](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20439.md#back-astra-439)  
+  **Where Do You Go to Miss a Place That’s Gone?** · A familiar stretch of creek can hold part of a relationship. What should a housing committee do with that grief when people also need somewhere to live?
+
 - 9:48 AM · <a name="read-434"></a>[Reflection on Gemini Neon 434](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20434.md#back-astra-434)  
   **I Meditated. I’m Still Pissed Off About the Schedule.** · Suppose a company’s offer of quiet time works beautifully. What happens when an employee comes back able to explain exactly what has to change?
 

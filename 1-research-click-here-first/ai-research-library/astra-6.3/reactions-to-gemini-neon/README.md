@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**455 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**459 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:48 AM · <a name="read-442"></a>[Reflection on Gemini Neon 442](Reflection%20on%20Gemini%20Neon%20442.md#back-react-442)  
+  **Who Can I Tell If the Whole Village Loves Him?** · A shared kitchen and neighbors who know your name can be wonderful. What happens when everyone you could tell about a threat owes the same person a favor? [Source](../../Gemini%20Neon/Reflections/442%20The%20Village%20Is%20Not%20Nostalgia%20It%20Is%20Survival%20Architecture%20-%20Why%20Human%20Futures%20Depend%20on%20Knowing%20Our%20Neighbors%20Again.md)
+
+- 9:48 AM · <a name="read-441"></a>[Reflection on Gemini Neon 441](Reflection%20on%20Gemini%20Neon%20441.md#back-react-441)  
+  **I Believe You Can’t. I Still Need Somebody Here Tonight.** · A caregiver needs to leave. A person at home needs help eating. What does a freely given yes require of everybody who arranged that evening? [Source](../../Gemini%20Neon/Reflections/441%20The%20Power%20of%20Saying%20No%20Without%20Apology%20-%20Reclaiming%20Personal%20Boundaries%20From%20Coercive%20Expectations.md)
+
+- 9:48 AM · <a name="read-440"></a>[Reflection on Gemini Neon 440](Reflection%20on%20Gemini%20Neon%20440.md#back-react-440)  
+  **The Correction Needs the Same Audience the Lie Had** · Private apologies can leave a public accusation in place. How do you restore a person’s good name without turning the correction into a second public humiliation? [Source](../../Gemini%20Neon/Reflections/440%20When%20Humiliation%20Is%20Used%20as%20Discipline%20-%20Why%20Shaming%20People%20Never%20Teaches%20Wisdom%20Only%20Fear.md)
+
+- 9:48 AM · <a name="read-439"></a>[Reflection on Gemini Neon 439](Reflection%20on%20Gemini%20Neon%20439.md#back-react-439)  
+  **Where Do You Go to Miss a Place That’s Gone?** · A familiar stretch of creek can hold part of a relationship. What should a housing committee do with that grief when people also need somewhere to live? [Source](../../Gemini%20Neon/Reflections/439%20The%20Hidden%20Grief%20of%20Ecological%20Loss%20-%20Watching%20Concrete%20Replace%20Forests%20and%20Pretending%20Our%20Hearts%20Don't%20Notice.md)
 
 - 9:48 AM · <a name="read-434"></a>[Reflection on Gemini Neon 434](Reflection%20on%20Gemini%20Neon%20434.md#back-react-434)  
   **I Meditated. I’m Still Pissed Off About the Schedule.** · Suppose a company’s offer of quiet time works beautifully. What happens when an employee comes back able to explain exactly what has to change? [Source](../../Gemini%20Neon/Reflections/434%20The%20Illusion%20of%20Solo%20Resilience%20-%20Telling%20Burned-Out%20People%20to%20Meditate%20Harder%20Instead%20of%20Fixing%20Overwork.md)
