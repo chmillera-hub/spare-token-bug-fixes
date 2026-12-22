@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:29 AM · <a name="read-418"></a>[Reflection on Gemini Neon 418](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20418.md#back-astra-418)  
+  **Can I Leave the Village and Keep My Life?** · A community that supplies every essential can acquire extraordinary power over its members. Test its freedom on the day somebody leaves.
+
+- 9:29 AM · <a name="read-417"></a>[Reflection on Gemini Neon 417](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20417.md#back-astra-417)  
+  **Please Be That Kind When I’m Out of the Room** · Somebody was lovely to you in private. What did they say when the people who control your housing started making jokes about you?
+
+- 9:29 AM · <a name="read-416"></a>[Reflection on Gemini Neon 416](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20416.md#back-astra-416)  
+  **How Many Meals Did the Office Miss?** · An agency gives a household ten days to reply, then takes weeks to open the envelope. What happens if the same deadline applies in both directions?
+
+- 9:29 AM · <a name="read-415"></a>[Reflection on Gemini Neon 415](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20415.md#back-astra-415)  
+  **Who Gets to Ask a Useless Question?** · A student who needs a paycheck has as much claim on philosophy, beauty and intellectual freedom as anybody headed to college.
+
 - 9:25 AM · <a name="read-414"></a>[Reflection on Gemini Neon 414](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20414.md#back-astra-414)  
   **I Think I’d Rather Do the Dishes** · For somebody hungry for company, the best seat at a community dinner might be standing beside the sink. Can we keep that invitation from turning into an obligation?
 

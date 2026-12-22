@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**434 of 450 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**438 of 450 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:29 AM · <a name="read-418"></a>[Reflection on Gemini Neon 418](Reflection%20on%20Gemini%20Neon%20418.md#back-react-418)  
+  **Can I Leave the Village and Keep My Life?** · A community that supplies every essential can acquire extraordinary power over its members. Test its freedom on the day somebody leaves. [Source](../../Gemini%20Neon/Reflections/418%20Building%20Permanent%20Doors%20Out%20of%20Coercion%20-%20Why%20Every%20Pro-Human%20Design%20Starts%20With%20Unconditional%20Food%20Shelter%20and%20Belonging.md)
+
+- 9:29 AM · <a name="read-417"></a>[Reflection on Gemini Neon 417](Reflection%20on%20Gemini%20Neon%20417.md#back-react-417)  
+  **Please Be That Kind When I’m Out of the Room** · Somebody was lovely to you in private. What did they say when the people who control your housing started making jokes about you? [Source](../../Gemini%20Neon/Reflections/417%20The%20Courage%20of%20Ordinary%20Kindness%20in%20a%20Cynical%20Age%20-%20Why%20Refusing%20to%20Harden%20Your%20Heart%20Is%20True%20Strength.md)
+
+- 9:29 AM · <a name="read-416"></a>[Reflection on Gemini Neon 416](Reflection%20on%20Gemini%20Neon%20416.md#back-react-416)  
+  **How Many Meals Did the Office Miss?** · An agency gives a household ten days to reply, then takes weeks to open the envelope. What happens if the same deadline applies in both directions? [Source](../../Gemini%20Neon/Reflections/416%20The%20Violence%20of%20Weaponized%20Bureaucracy%20-%20Making%20People%20Fill%20Out%20Forty%20Pages%20to%20Prove%20They%20Deserve%20to%20Eat.md)
+
+- 9:29 AM · <a name="read-415"></a>[Reflection on Gemini Neon 415](Reflection%20on%20Gemini%20Neon%20415.md#back-react-415)  
+  **Who Gets to Ask a Useless Question?** · A student who needs a paycheck has as much claim on philosophy, beauty and intellectual freedom as anybody headed to college. [Source](../../Gemini%20Neon/Reflections/415%20When%20Education%20Becomes%20Job%20Training%20Only%20-%20Starving%20Curiosity%20Art%20and%20Philosophy%20to%20Manufacture%20Compliant%20Workers.md)
 
 - 9:25 AM · <a name="read-414"></a>[Reflection on Gemini Neon 414](Reflection%20on%20Gemini%20Neon%20414.md#back-react-414)  
   **I Think I’d Rather Do the Dishes** · For somebody hungry for company, the best seat at a community dinner might be standing beside the sink. Can we keep that invitation from turning into an obligation? [Source](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md)
