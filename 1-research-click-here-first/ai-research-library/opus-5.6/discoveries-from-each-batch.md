@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The thirty-ninth batch on cereal and slices and soldiers and benches:
+
+- **It's worse to be tricked than to be charged:** a person who gets overcharged can add and a person who gets tricked quits trusting her own hand.
+- **People who get lied to by breakfast every day get suspicious of everything:** it's a small lie and it's got a rabbit on it.
+- **Put the two slides next to each other:** the one that says *efficiency* and the one that says *capital return* are the same page.
+- **Somebody said it out loud for soldiers in 2006:** so nobody gets to say that they didn't know about the nurse.
+- **A trap wants people to almost make it:** they need her in the spot where she can find sixty and can't find four hundred.
+- **Debt gets in the bed:** he thinks that it's somebody else and it was an alternator.
+- **Loitering means being here for no reason:** every baby who was ever born did it.
+- **The bar in the middle of the bench is a fence between the only two people who were about to talk:** they put it there for him and everybody's got to sit on it.
+
 ## The thirty-eighth batch on hogs and board games and smiles and buses:
 
 - **Nobody can write *juice this hog* about somebody he's looking at:** money that size turns people into something small and far away.
