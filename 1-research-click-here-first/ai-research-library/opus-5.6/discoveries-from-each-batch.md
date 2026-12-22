@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-sixth batch on a nail and a cough and a moving truck and a supper table:
+
+- **A laugh shows up where somebody's care got told to sit down:** so if you want to know where the love in a building's getting held under then listen to what people joke about at lunch.
+- **Awkward needs for there to be a later:** a person who was braced to die and didn't might feel nothing but a cough and nobody ought to rush him.
+- **A statue never needs a ride to the doctor:** people with power like a sacrifice because somebody else already paid for it and being wanted at supper is a love that costs something every week.
+- **A saint is somebody that nobody thinks they have to help.**
+- **The nail gets stopped first and then mercy:** asking somebody to forgive while the hammer's in the air is only asking her to hold still.
+- **The less that anything can hurt you the gentler you can afford to be:** and right now it's the people that anything could kill who get told to stay calm.
+- **Grab the other end of this:** that's a third thing to say to somebody who did something terrible and it isn't a cage and it isn't pretending that nothing happened.
+- **Ten people and a clean truck and a locksmith with a new key:** that's an eviction crew and it's every piece of a move-in.
+- **The one who's standing in the rain can see what the wood's for.**
+
 ## The forty-fifth batch on a warship and an empty shelf and a belly button and a screen door:
 
 - **A debt takes the violence out of the picture and leaves the payment in:** so if a bill gets handed down then go back up the line until you find the ship.
