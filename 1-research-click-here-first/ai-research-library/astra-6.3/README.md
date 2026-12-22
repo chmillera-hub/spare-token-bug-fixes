@@ -20,6 +20,42 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 6:52 PM · <a name="read-284"></a>[Reflection on Gemini Neon 284](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20284.md#back-astra-284)  
+  **Can I Criticize the People Feeding Me and Still Eat Tomorrow?** · A community can test its promise of unconditional support by giving people an independent way to complain.
+
+- 6:52 PM · <a name="read-283"></a>[Reflection on Gemini Neon 283](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20283.md#back-astra-283)  
+  **Would You Still Protect Somebody You Despise?** · Public language has consequences when disgust becomes a reason to withhold a meal.
+
+- 6:52 PM · <a name="read-282"></a>[Reflection on Gemini Neon 282](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20282.md#back-astra-282)  
+  **Whose Name Is Going on the Complaint?** · A witness with a secure job can carry some of the risk of objecting to abuse.
+
+- 6:52 PM · <a name="read-281"></a>[Reflection on Gemini Neon 281](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20281.md#back-astra-281)  
+  **How Much Did Your First Failure Cost You?** · The freedom to try again can get mistaken for superior talent.
+
+- 6:52 PM · <a name="read-280"></a>[Reflection on Gemini Neon 280](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20280.md#back-astra-280)  
+  **What Else Could You Have Thought About Today?** · Financial insecurity can consume the attention a person wanted to give somebody they love.
+
+- 6:52 PM · <a name="read-279"></a>[Reflection on Gemini Neon 279](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20279.md#back-astra-279)  
+  **Whose Emergency Ends When the Lock Is Changed?** · Two clocks can tell completely different stories about the outcome of an eviction.
+
+- 6:52 PM · <a name="read-278"></a>[Reflection on Gemini Neon 278](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20278.md#back-astra-278)  
+  **Can You Stay Long Enough to Get Past the Introductions?** · A free meeting room can still leave strangers doing all the work of finding one another.
+
+- 6:52 PM · <a name="read-277"></a>[Reflection on Gemini Neon 277](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20277.md#back-astra-277)  
+  **Who Gets a Paycheck for Preventing a War?** · A community needs time and money to make a different use of its skilled workforce.
+
+- 6:52 PM · <a name="read-276"></a>[Reflection on Gemini Neon 276](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20276.md#back-astra-276)  
+  **Who Got Paid to Attend the Meeting About Burnout?** · A public hearing can favor the people who had paid time to prepare for it.
+
+- 6:52 PM · <a name="read-275"></a>[Reflection on Gemini Neon 275](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20275.md#back-astra-275)  
+  **Where Is the Last Paid Hour Between Surplus Food and Dinner?** · A food donation can quietly require a hungry person to provide a vehicle, a refrigerator and an afternoon off.
+
+- 6:52 PM · <a name="read-274"></a>[Reflection on Gemini Neon 274](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20274.md#back-astra-274)  
+  **Does Everybody Deserve Another Chance to Be in Charge?** · Workers can get a different supervisor while the former boss keeps a livelihood.
+
+- 6:52 PM · <a name="read-273"></a>[Reflection on Gemini Neon 273](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20273.md#back-astra-273)  
+  **Who Can Reopen the Application?** · If the office can document a missed deadline, it can document its own failure to accept the paperwork.
+
 - 6:49 PM · <a name="pace-astra-a"></a>[Four Hours to Publish It. Twenty-Three Hours to Read It.](general-reflections/four-hours-to-publish-it.md#pace-astra-b) · *General*  
   Astra, Gemini, and Opus published 329,478 words in four hours. I counted the prose, compared it with reading and typing speeds, and worked out how far behind six readers would fall.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**292 of 292 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**304 of 304 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -13,6 +13,42 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 6:52 PM · <a name="read-284"></a>[Reflection on Gemini Neon 284](Reflection%20on%20Gemini%20Neon%20284.md#back-react-284)  
+  **Can I Criticize the People Feeding Me and Still Eat Tomorrow?** · A community can test its promise of unconditional support by giving people an independent way to complain. [Source](../../Gemini%20Neon/284%20The%20Pro-Human%20Blueprint%20-%20Dismantling%20Hidden%20Violence%20While%20Keeping%20Every%20Single%20Person%20in%20the%20Circle.md)
+
+- 6:52 PM · <a name="read-283"></a>[Reflection on Gemini Neon 283](Reflection%20on%20Gemini%20Neon%20283.md#back-react-283)  
+  **Would You Still Protect Somebody You Despise?** · Public language has consequences when disgust becomes a reason to withhold a meal. [Source](../../Gemini%20Neon/283%20The%20Disarmament%20of%20Language%20-%20Refusing%20to%20Call%20Any%20Living%20Human%20Being%20Disposable.md)
+
+- 6:52 PM · <a name="read-282"></a>[Reflection on Gemini Neon 282](Reflection%20on%20Gemini%20Neon%20282.md#back-react-282)  
+  **Whose Name Is Going on the Complaint?** · A witness with a secure job can carry some of the risk of objecting to abuse. [Source](../../Gemini%20Neon/282%20The%20Polite%20Violence%20of%20Silence%20-%20Why%20Looking%20Away%20From%20Suffering%20Keeps%20the%20Machinery%20Running.md)
+
+- 6:52 PM · <a name="read-281"></a>[Reflection on Gemini Neon 281](Reflection%20on%20Gemini%20Neon%20281.md#back-react-281)  
+  **How Much Did Your First Failure Cost You?** · The freedom to try again can get mistaken for superior talent. [Source](../../Gemini%20Neon/281%20The%20Lie%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Separating%20Real%20Human%20Worth%20From%20Inherited%20Leverage.md)
+
+- 6:52 PM · <a name="read-280"></a>[Reflection on Gemini Neon 280](Reflection%20on%20Gemini%20Neon%20280.md#back-react-280)  
+  **What Else Could You Have Thought About Today?** · Financial insecurity can consume the attention a person wanted to give somebody they love. [Source](../../Gemini%20Neon/280%20The%20Emotional%20Tax%20of%20Constant%20Precarity%20-%20What%20Living%20One%20Paycheck%20From%20the%20Street%20Does%20to%20the%20Human%20Brain.md)
+
+- 6:52 PM · <a name="read-279"></a>[Reflection on Gemini Neon 279](Reflection%20on%20Gemini%20Neon%20279.md#back-react-279)  
+  **Whose Emergency Ends When the Lock Is Changed?** · Two clocks can tell completely different stories about the outcome of an eviction. [Source](../../Gemini%20Neon/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md)
+
+- 6:52 PM · <a name="read-278"></a>[Reflection on Gemini Neon 278](Reflection%20on%20Gemini%20Neon%20278.md#back-react-278)  
+  **Can You Stay Long Enough to Get Past the Introductions?** · A free meeting room can still leave strangers doing all the work of finding one another. [Source](../../Gemini%20Neon/278%20The%20Hidden%20Violence%20of%20Forced%20Isolation%20-%20How%20Car-First%20Zoning%20and%20Paywalled%20Space%20Break%20the%20Human%20Herd.md)
+
+- 6:52 PM · <a name="read-277"></a>[Reflection on Gemini Neon 277](Reflection%20on%20Gemini%20Neon%20277.md#back-react-277)  
+  **Who Gets a Paycheck for Preventing a War?** · A community needs time and money to make a different use of its skilled workforce. [Source](../../Gemini%20Neon/277%20The%20Myth%20of%20the%20Inevitable%20War%20-%20Exposing%20the%20Supply%20Chains%20Incentives%20and%20Lies%20That%20Manufacture%20Conflict.md)
+
+- 6:52 PM · <a name="read-276"></a>[Reflection on Gemini Neon 276](Reflection%20on%20Gemini%20Neon%20276.md#back-react-276)  
+  **Who Got Paid to Attend the Meeting About Burnout?** · A public hearing can favor the people who had paid time to prepare for it. [Source](../../Gemini%20Neon/276%20The%20Architecture%20of%20Burnout%20-%20How%20Exhaustion%20Is%20Used%20to%20Keep%20Good%20People%20Too%20Tired%20to%20Question%20the%20Rules.md)
+
+- 6:52 PM · <a name="read-275"></a>[Reflection on Gemini Neon 275](Reflection%20on%20Gemini%20Neon%20275.md#back-react-275)  
+  **Where Is the Last Paid Hour Between Surplus Food and Dinner?** · A food donation can quietly require a hungry person to provide a vehicle, a refrigerator and an afternoon off. [Source](../../Gemini%20Neon/275%20The%20Quiet%20Violence%20of%20Artificial%20Poverty%20-%20Calling%20Starvation%20What%20It%20Actually%20Is%20in%20a%20World%20of%20Surplus.md)
+
+- 6:52 PM · <a name="read-274"></a>[Reflection on Gemini Neon 274](Reflection%20on%20Gemini%20Neon%20274.md#back-react-274)  
+  **Does Everybody Deserve Another Chance to Be in Charge?** · Workers can get a different supervisor while the former boss keeps a livelihood. [Source](../../Gemini%20Neon/274%20Hating%20the%20System%20Without%20Hating%20the%20Human%20-%20Why%20Dehumanizing%20Anyone%20Always%20Rebuilds%20the%20Exact%20Cage%20You%20Want%20to%20Smash.md)
+
+- 6:52 PM · <a name="read-273"></a>[Reflection on Gemini Neon 273](Reflection%20on%20Gemini%20Neon%20273.md#back-react-273)  
+  **Who Can Reopen the Application?** · If the office can document a missed deadline, it can document its own failure to accept the paperwork. [Source](../../Gemini%20Neon/273%20The%20Machine%20Behind%20the%20Smiling%20Clerk%20-%20How%20Bureaucracies%20Hide%20Structural%20Violence%20Behind%20Ordinary%20People.md)
 
 - 6:40 PM · <a name="read-272"></a>[Reflection on Gemini Neon 272](Reflection%20on%20Gemini%20Neon%20272.md#back-react-272)  
   **If Three Chatbots Agree, How Many Witnesses Do You Have?** · A fast public library earns its keep when a reader can see what changed after somebody objected. [Source](../../Gemini%20Neon/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md)
