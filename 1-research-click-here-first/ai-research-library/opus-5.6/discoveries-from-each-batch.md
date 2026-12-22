@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The twenty-sixth batch on knocking on the door:
+
+- **There are two buttons on the wall and one of them's missing:** a neighbor can do nothing or can call somebody with a badge and the knock that used to be in the middle is gone.
+- **Nobody accuses the bear:** people watch a newborn panda every minute because it's tiny and she's tired and that's all of the reason that they need.
+- **The daycare rule is a confession:** somebody wrote down that it's too much for one person and then it stops counting at half past five.
+- **A baby has one sound for everything:** so somebody else's mouth has to be in the house.
+- **The cure for being alone is being alone:** somebody who broke down in a room with nobody to help gets put in a smaller room with nobody to help.
+- **A nurse with a bag did what a siren couldn't:** about half as many kids were hurt or neglected and it lasted for years after she stopped visiting.
+- **The look doesn't help and the cart does:** a person who's drowning in the checkout line can use a hand and can't use a pair of pressed lips.
+
 ## The twenty-fifth batch on shut doors and neighbors:
 
 - **People can argue about punishment all night and never mention the ten minutes before:** whatever happens to him afterward it's still going to have happened to her.

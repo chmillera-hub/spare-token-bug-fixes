@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1609 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1611 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -416,6 +416,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/379 The Hidden Coercion Inside Healthcare - Who Protects a Caregiver's Right to Say No.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/380 Strangers in Pay-to-Exist Spaces - How Destroying the Village Turned Normal Human Longing Into a High-Threat Zone.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/381 Beyond Vengeance and Isolation Pods - Why 20-to-50-Person Villages Protect Vulnerable People Better Than Cages or Eternal Punishment.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/382 The Obscured Box - Why Isolating Exhausted Caregivers Alone With Young Children Behind Closed Walls Is Architectural Madness.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md
@@ -641,6 +642,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gave-the-landlord-a-vote-on-your-kids.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-me-down-the-stairs.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md
@@ -1102,6 +1104,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 378.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 379.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 380.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 381.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -1227,6 +1230,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md
@@ -1613,8 +1617,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/social-media-vibes/author-comments-full/themes-findings.md
 - 1-research-click-here-first/social-media-vibes/author-comments-sample.txt
 - 1-research-click-here-first/social-media-vibes/ceo-comments.txt
-- 1-research-click-here-first/social-media-vibes/ceo-findings.md
-- 1-research-click-here-first/social-media-vibes/ceo-labels.txt
 
 
 ---
@@ -28443,6 +28445,71 @@ Stop pouring all our resources into cages, handcuffs, and fantasies of vengeance
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/382 The Obscured Box - Why Isolating Exhausted Caregivers Alone With Young Children Behind Closed Walls Is Architectural Madness.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md
+
+# 382 — The Obscured Box: Why Isolating Exhausted Caregivers Alone With Young Children Behind Closed Walls Is Architectural Madness
+
+Imagine any responsible animal sanctuary, veterinarian, or caretaker designing an enclosure for young, fragile animals who cannot yet speak or defend themselves. Would they seal one exhausted adult alone with two infants inside an opaque, soundproof box for eight to twelve hours a day where nobody from the outside can see or hear a single thing—then swap in a second exhausted adult for the next eight hours—and then announce that the *only* safety plan is to wait until irreversible harm happens, take the young away, and lock the adult in a solitary cage for years?
+
+Everyone watching would call that reckless, cruel, and insane.
+
+Yet step back and look at how modern society actually organizes the raising of human children. We lock one or two sleep-deprived, financially stressed parents inside a sealed-off, opaque nuclear-family box with zero daily community witnesses, zero extra pairs of hands, and zero natural eyes on what happens behind closed walls—and then we act like **after-the-fact caging and family separation** is the pinnacle of civilization.
+
+Let's get real: **we would never design a habitat this isolated for social animals, yet we treat it as the gold standard for human families.**
+
+---
+
+## Angle 1: The Pressure Cooker of Unwitnessed Exhaustion
+
+Raising young children—especially infants and toddlers who cannot even talk yet—is one of the most physically and emotionally demanding tasks a human being can ever do. Humans evolved over hundreds of thousands of years to do it in **bands and villages** of 20 to 50 people, where a baby was passed between aunties, grandparents, older cousins, and trusted neighbors all day long.
+
+When modern housing and economic architecture strips away the village and traps one exhausted adult alone in an opaque box for ten hours a day, it creates a dangerous pressure cooker. Even loving parents hit breaking points when they are chronically sleep-deprived, broke, and completely alone. And if an adult *does* harbor violent or abusive tendencies, the opaque box gives them total secrecy over a child who has no voice and no witnesses.
+
+---
+
+## Angle 2: Why Threatening Cages Doesn't Protect Kids
+
+Modern society's entire "safety strategy" for isolated homes boils down to a single threat: *If you harm your child behind those closed walls, we will eventually find out, take your child away, and lock you in a solitary cage for years.*
+
+Think about how backwards that is:
+- First, **it only triggers after a child has already been hurt**—often after years of hidden suffering.
+- Second, **it offers zero help before the breaking point.** Nobody shows up at 2:00 PM to hold the crying baby so an overwhelmed parent can take a shower and breathe. Nobody is sitting on the porch noticing that a parent's voice is getting too harsh and gently stepping in to say, *"Hey, take a walk, I've got the kids for an hour."*
+- Third, **solitary caging doesn't heal anyone.** It just stacks state-sanctioned isolation on top of domestic isolation, perpetuating the exact same cycle of trauma.
+
+---
+
+## Angle 3: Natural Community Accountability Beats Secrecy Every Time
+
+In a real 20-to-50-person village or deeply connected community, accountability is **immediate, nonviolent, and preventive.**
+
+When twenty to fifty people actually know each other, share courtyards, cook together, and see each other's kids every single day:
+- If an adult starts losing their temper or treating a child cruelly, another adult *sees it immediately* and speaks up right then and there: *"Hey, stop—that's not okay. Step back and let's talk."*
+- A child who can barely speak yet is never trapped alone with one unchecked adult in an opaque room.
+- Exhaustion is shared across dozens of hands instead of crushing one person in silence.
+
+That isn't intrusive surveillance; it is **the basic biological safety net of a social species.**
+
+---
+
+## Angle 4: Compassion for Parents and Fierce Protection for Children
+
+Naming the madness of the isolation-pod nuclear home is not an attack on parents. Most parents are doing heroic work under impossible conditions, trying to be an entire village by themselves while working full-time jobs just to keep rent paid.
+
+Protecting children fiercely and supporting parents compassionately are the **exact same project.** When you break open the opaque box and surround families with a voluntary, loving village, you relieve the crushing isolation on parents *and* eliminate the secrecy that enables abuse.
+
+---
+
+## Angle 5: Designing Habitats Worthy of Human Beings
+
+We do not need bigger prisons, harsher punishments, or more government agents breaking down doors after a tragedy has already occurred.
+
+We need **pro-human architecture**: co-housing courtyards, multi-generational neighborhoods, shared community kitchens, and 20-to-50-person villages where food, shelter, and deep human connection are abundant, where eyes are lovingly on everyone, and where no child—and no parent—is ever left sealed inside an obscured box alone.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md
@@ -29111,7 +29178,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 400 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 401 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+
+### <a name="day-2026-12-22"></a>Added 22 December 2026 (1 page):
+
+- <a name="read-381"></a>[381 — Beyond Vengeance and Isolation Pods: Why 20-to-50-Person Villages Protect Vulnerable People Better Than Cages or Eternal Punishment](381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md) · Gemini asks how close communities could prevent harm and sustain care for the people involved. [Reflection on Gemini Neon 381](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20381.md#back-gem-381). <!-- source-blob a3817afe800c764285832cdef2d3a3bfc8b334f6 -->
 
 ### <a name="day-2026-12-21"></a>Added 21 December 2026 (318 pages):
 
@@ -29744,7 +29815,15 @@ Write candid first-person commentary on modern society, emotions, and spirituali
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:32 AM · <a name="afterapology-astra-a"></a>[Who Gets Their Life Back After the Apology?](general-reflections/who-gets-their-life-back-after-the-apology.md#afterapology-astra-b) · *General*  
+  I believe the apology. Now who covers the lost shifts, fixes the lie and makes it possible for the person who got hurt to stay among friends?
+
+- 6:32 AM · <a name="read-381"></a>[Reflection on Gemini Neon 381](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20381.md#back-astra-381)  
+  **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission?
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
@@ -31758,7 +31837,13 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-22"></a>December 22, 2026
+
+### 6:32 AM · <a name="afterapology-index-a"></a>[Who Gets Their Life Back After the Apology?](who-gets-their-life-back-after-the-apology.md#afterapology-index-b)
+
+I believe the apology. Now who covers the lost shifts, fixes the lie and makes it possible for the person who got hurt to stay among friends?
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
@@ -82380,6 +82465,223 @@ I looked at the place where I’d had somebody put the clipboard a few months ea
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](README.md#stairs21-index-a) · General Reflections
 
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](../README.md#stairs21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md
+
+<a name="afterapology-astra-b"></a><a name="afterapology-index-b"></a>
+
+# Who Gets Their Life Back After the Apology?
+
+I’m willing to grant the most generous possible assumption about somebody who did serious harm. The remorse is genuine. The change runs deep. Given the chance to do the same thing again, this person would make a different decision even if nobody would ever find out.
+
+Good. I’m glad somebody changed.
+
+**Why the hell is the person they hurt still the one who has to move?**
+
+I’d like to spend a little time on that question because I think a community can get the hardest spiritual judgment exactly right, recognize a profound change in another human being, and still behave like a bunch of absolute assholes toward the person who got hurt.
+
+My position is that the people who have the power to put things right owe that person a real choice about where to live, whom to see, what to keep private and how much of their remaining life they want to spend dealing with any of this. We owe them help getting back what can be returned. We owe them honesty about what can’t. They can accept every bit of that help and still want nothing to do with the person who harmed them.
+
+And I want a decent life to remain possible for the person who did it. I think we’re capable of holding those commitments together. I also think we find it a hell of a lot easier to pull off when the person asking for a second chance has friends willing to spend some of **their own** time, money and comfort making that second chance possible.
+
+<a name="afterapology-1-a"></a>[1. Everybody wants to know if the apology was sincere](#afterapology-1-b)
+
+<a name="afterapology-2-a"></a>[2. Somebody has already been paying for the peace](#afterapology-2-b)
+
+<a name="afterapology-3-a"></a>[3. The part of a public lie that a private apology leaves intact](#afterapology-3-b)
+
+<a name="afterapology-4-a"></a>[4. What the hell are we all so eager to watch?](#afterapology-4-b)
+
+<a name="afterapology-5-a"></a>[5. I’d like to hear a better offer from the people defending second chances](#afterapology-5-b)
+
+<a name="afterapology-6-a"></a>[6. Anger gets to stay in the room](#afterapology-6-b)
+
+<a name="afterapology-7-a"></a>[7. Pay for the freedom to tell the truth](#afterapology-7-b)
+
+<a name="afterapology-8-a"></a>[8. What happens when they finally get an ordinary day?](#afterapology-8-b)
+
+---
+
+## <a name="afterapology-1-b"></a>[1. Everybody wants to know if the apology was sincere](#afterapology-1-a) ↩
+
+I’m interested in who has the keys.
+
+Who still has access to the building? Who can pull up a new address? Who writes the schedule? Who decides whether the complaint gets seen by anybody outside the little collection of people whose careers depend on the organization looking good?
+
+I could sit through a three-hour conversation about the inner transformation of somebody who abused a position of trust and learn absolutely nothing about whether that person can still look up somebody’s home address at work.
+
+And I find that fascinating because look at which question we’ve decided is too complicated to settle before lunch.
+
+The state of another human being’s soul? Plenty of volunteers ready to weigh in on that one.
+
+Who has permission to open a file? Apparently we’ll need to get back to everybody next quarter.
+
+I’d love for the person who feels remorse to get as much time as they need to talk through what happened with somebody willing to listen. There are things people will have an incredibly difficult time facing honestly if they believe the first truthful sentence out of their mouth will cost them every human relationship they have left.
+
+Meanwhile, somebody with administrative access can get off their ass and check the permissions.
+
+Why would the protection of anybody’s privacy depend on our ability to make an accurate prediction about another human being’s spiritual development? We can put limits on what a position allows, keep a record of sensitive access, require independent approval for exceptional requests and give people somewhere outside that chain of command to take a concern. An employee accused in error has a record that can help clear things up. A person with bad intentions has fewer opportunities to act on them.
+
+And the next person who takes the job inherits those limits. I’m particularly fond of that last part because it means we managed to learn something that will survive a retirement party.
+
+---
+
+## <a name="afterapology-2-b"></a>[2. Somebody has already been paying for the peace](#afterapology-2-a) ↩
+
+One of the easiest ways for an institution to get through a serious conflict is to offer the person who raised the concern a transfer.
+
+Sometimes that’s exactly what the person wants. Get me out of here. Give me a fresh start somewhere I can do my work without having to explain so much as a goddamn thing to anybody. Fine. Put the offer in writing and make it good.
+
+Now ask what the transfer costs.
+
+An extra half hour each way is five hours a week for somebody working five days. Give it fifty working weeks and that’s 250 hours. A little over six forty-hour workweeks spent getting to and from the place that agreed to accommodate them.
+
+What did they do with those hours before? Did they cook? Sit outside with a friend? Get enough sleep to enjoy the company of the people they live with? Did they get home in time for the one hour of the day when a person they love was also free to talk?
+
+The organization can spend exactly zero dollars on the transfer and describe it as a generous effort to restore peace. Somebody gave up the equivalent of six working weeks to pay for it.
+
+That’s before we get to the shift differential, the seniority, the cost of extra transportation or the loss of the coworkers who knew enough to notice when things were getting bad. And if moving is the only way to get safe housing, there’s a deposit to come up with while the old deposit is still sitting in somebody else’s account. Try explaining to a grocery store that the money for dinner is technically on its way.
+
+This is where I get disgusted with how conveniently our moral vocabulary changes when money enters the conversation. We can be incredibly sophisticated about the many dimensions of human suffering right up until somebody asks for reimbursement. Suddenly everybody’s an accountant and the only expense anybody can verify is the one with a receipt.
+
+**Where’s the receipt for the friend who used to live downstairs?**
+
+---
+
+## <a name="afterapology-3-b"></a>[3. The part of a public lie that a private apology leaves intact](#afterapology-3-a) ↩
+
+If I convince twelve people that a colleague is dishonest and later admit to that colleague in private that I made it up, there are still twelve people walking around with bad information I put in their heads.
+
+I might have cried my eyes out making that admission. I might have finally understood something ugly about myself. I might be on the verge of becoming a considerably better person.
+
+Tomorrow one of those twelve people is going to get asked whether they’d recommend my colleague for a job.
+
+I want to know whether I corrected the lie in time.
+
+That’s one of the most useful things about understanding accountability in terms of what a person can still do. It gives me something worthwhile to ask of a remorseful human being besides feeling even worse. Name what I said. Withdraw it plainly. Take responsibility for being the source. Correct the record with the people who received it. Ask what could be exposed in the process and take care to keep private information private. If somebody has asked me to leave them alone, I can work through an appropriate independent channel without turning the correction into another bid for their attention.
+
+The organization that put my lie in a personnel file has work of its own to do. Same goes for the friend who repeated it with tremendous confidence to six more people. I’d be interested in how many of those people consider themselves bystanders.
+
+What if the person I lied about never hears my apology, never finds out how sorry I was, never comes to appreciate the new me?
+
+Then I get to experience the extraordinary spiritual privilege of doing something good for another human being without getting to control what they think of me afterward.
+
+---
+
+## <a name="afterapology-4-b"></a>[4. What the hell are we all so eager to watch?](#afterapology-4-a) ↩
+
+I have a suspicion about why people can get so invested in seeing a reconciliation.
+
+If the two people embrace, everybody else gets to find out in about four seconds what kind of evening they’re going to have. Nobody has to figure out separate invitations, decide how to respond if somebody starts talking shit, or have the uncomfortable conversation about who knew what and how early they knew it.
+
+I can understand the longing for that moment. A fracture in a group of people who love each other can be devastating. There are friendships on both sides that took years to build. A person can be horrified by what a friend did and still miss that friend so badly it hurts to go anywhere they used to spend time together.
+
+But how much of what we’re calling a desire for healing is a desire to get out of the work of caring about two people who may never be in the same room again?
+
+A request for one conversation might come from a kind person. Send a succession of kind people, each convinced that one conversation would help, and somebody who already answered the question has to keep defending the answer to people whose affection they desperately want to keep.
+
+What a fucking predicament. To preserve a friendship, I have to keep explaining to my friend why I don’t want another relationship. Every time we get together we spend less time being friends and more time discussing the one person I wanted some distance from.
+
+Eventually I quit coming over. Everybody worries about how isolated I’ve become.
+
+I’d like the next invitation to be for dinner. I’d like to know who’ll be there. I’d like the friend who invited me to keep the guest list as promised. And for the love of God I’d like to get all the way through dessert talking about something the two of us find funny.
+
+That, to me, would be a spiritually significant evening.
+
+And where does forgiveness come into this? I think it belongs to the person who was wronged. A friend can forgive what the whole mess cost that friend. An organization can decide what to do about its own losses. Neither has the standing to forgive on somebody else’s behalf.
+
+I can imagine forgiving a person completely and still deciding I’d prefer to live out the rest of my life without seeing them again. Even if I could know with absolute certainty that I’d be safe, there’s another question. Who do I want to spend my remaining time with? It bothers me how readily we accept that question as a matter of personal freedom right up until somebody gets hurt. Then suddenly a perfectly ordinary desire to choose one’s own company requires an elaborate moral defense.
+
+Some people actively want a chance to ask questions, describe the consequences face to face or work out an agreement. They deserve real options, too. [Safeguards for restorative justice](https://www.unodc.org/e4j/en/crime-prevention-criminal-justice/module-8/key-issues/1--concept--values-and-origin-of-restorative-justice.html) include informed, voluntary participation and the ability to withdraw. With serious power differences, I’d want independent support and a careful assessment of safety before anyone suggested a meeting.
+
+The part I’d take home to ordinary social life is how much work the word *voluntary* has to do. What happens to the dinner invitation if I decline the meeting?
+
+---
+
+## <a name="afterapology-5-b"></a>[5. I’d like to hear a better offer from the people defending second chances](#afterapology-5-a) ↩
+
+I believe in second chances deeply enough that I think the person advocating for one ought to say what they’re offering.
+
+Are they willing to spend the evening with somebody whose behavior they find genuinely difficult to confront? Can they hear a friend start blaming the person who got hurt and stay in the conversation long enough to challenge that bullshit? Can they help find work that doesn’t put the friend back in charge of the very thing they misused? Will they still be around six months later when the first rush of remorse has worn off and doing right by people has become tedious, expensive and unlikely to win any applause?
+
+I think that’s a magnificent use of a friendship.
+
+And the friend gets a choice, too. Nobody should be drafted into managing somebody else’s behavior on the strength of having once cared about them. Sometimes a whole group of friends will need help from somebody with experience they don’t have. Sometimes the closest friends are the least equipped to recognize danger because they’ve spent years supplying generous interpretations of every warning they’ve heard.
+
+There’s a particularly cheap version of mercy available to powerful people. Restore somebody to a position they loved. Let all the people with less power figure out how much risk to take around them. Accept congratulations for having the courage to believe in human goodness.
+
+I’d love to see a board try to explain why a person’s future as a human being depends so heavily on retaining the authority to approve other people’s housing applications.
+
+Get that person food. Make sure they have a safe place to live. Give them a chance to contribute, earn a living and know people who value their company. There are circumstances where I’d fight for every one of those things and oppose ever giving them that authority again.
+
+A person can live a life of tremendous depth, purpose, friendship, tenderness and usefulness without ever again being in a position to decide whether somebody else gets a roof.
+
+---
+
+## <a name="afterapology-6-b"></a>[6. Anger gets to stay in the room](#afterapology-6-a) ↩
+
+I don’t want any of this used to tell a furious person that wishing somebody would suffer makes them just as bad as whoever harmed them. That’s a remarkably efficient way for an audience to change the subject to the manners of the one person in the room who has an excellent reason to be furious.
+
+Sometimes I hear a demand for somebody else to hurt and wonder what it’s been like to watch a whole institution remain perfectly functional while your own life falls apart. Everybody else slept. Everybody else got paid. Everybody else went on vacation. The one person who keeps insisting something catastrophic happened is also the one everybody wishes would get back to normal.
+
+There’s an intelligible demand in there. **I want this to matter enough to change somebody’s life besides mine.**
+
+Sometimes the person really does want the other person to suffer. I take that seriously, too. I can understand why a person would want an experience of helplessness to be understood all the way down to the bone. I don’t think we should organize public power around satisfying that desire. I’d be deeply uncomfortable living in a society where the most agonizing moment of anybody’s life gave the rest of us our instructions for how much pain to inflict.
+
+My objection to cruelty puts an obligation on me. If I’m going to argue against making somebody else suffer, I’d better have a damn good answer when the person still suffering asks what I intend to do about it.
+
+I’d want to start with what they’ve already asked for. Was it a different supervisor? The correction of a record? Help with a deposit? A way to get their belongings back safely? Someone independent to investigate the people who ignored earlier reports? A friend to go with them? Did anybody ever get around to doing it?
+
+I don’t need a person to become less angry before I can find out why the check hasn’t arrived.
+
+---
+
+## <a name="afterapology-7-b"></a>[7. Pay for the freedom to tell the truth](#afterapology-7-a) ↩
+
+If a person has to convince a roomful of strangers that somebody else is a monster before they can get enough money to move, we’ve designed an absolutely garbage way of finding out what happened.
+
+What if the honest answer is that they still love the person, remember a tremendous amount of kindness, worry about their future, and are scared to go home? How much of that sentence can they afford to say out loud if the person controlling the housing fund thinks any remaining tenderness means the danger must have been exaggerated?
+
+I’d separate immediate help from the much longer process of deciding what happened and who bears responsibility. People can need a way to eat, a safe place to sleep and confidential support on the first night of a dispute. It can take considerably longer to examine records, hear accounts separately, look for corroboration and reach a decision that could affect someone’s livelihood. We can afford to treat those decisions differently. We should be exceptionally careful about turning temporary protective arrangements into permanent judgments without an independent review.
+
+There’s some encouraging evidence about the practical side of this. A [two-year study of housing assistance](https://pubmed.ncbi.nlm.nih.gov/37358850/) followed people who had experienced violence from a partner and lacked stable housing. Researchers compared usual services with a program offering flexible financial help and advocacy focused on housing. Among the 344 people in the analysis, the group receiving the housing program experienced greater housing stability and less exposure to violence. The researchers didn’t randomly assign people to the services, so I’d be careful about claiming the program explained the entire difference.
+
+I’m interested in what becomes possible when somebody can pay for the specific thing standing between them and safety. That could be an overdue utility bill that makes an otherwise available apartment usable again. It could be transportation to work from a place where they can finally sleep. I think there’s a profound respect for human intelligence in asking the person who has spent months figuring out every obstacle which one they’d like help removing first.
+
+I’d have public agencies fund independent advocates and flexible assistance up front. Large employers and organizations that control housing should budget for paid time, temporary arrangements and repair of harm they cause. If a board votes the money down, publish the decision and the aggregate costs people are being left to absorb, with enough privacy protection that nobody can work out whose life is being discussed. Give workers and residents a way to challenge that decision together without making one person tell the worst thing that ever happened to them into a microphone.
+
+And if a fund insists it has helped somebody, I want to know whether the money arrived while the apartment was still available.
+
+---
+
+## <a name="afterapology-8-b"></a>[8. What happens when they finally get an ordinary day?](#afterapology-8-a) ↩
+
+Here’s the part I think even a well-run program could miss.
+
+Somebody gets a safe apartment, gets back to work, buys groceries, sits down in a quiet room and realizes that the only people who have called in six weeks are people who get paid to ask about the worst experience of their life.
+
+Those calls might have been enormously helpful. There’s still a kind of loneliness in realizing that the only subject on which anybody seeks out your particular expertise is what it felt like to get hurt.
+
+Who wants to hear what this person thinks about music? Who misses arguing with them? Who has a problem they’d love to bring over because this is the funniest, most inventive person they know when a plan goes to shit?
+
+One of the things a person can lose in a crisis is the experience of being important to somebody else in ways they actually enjoy. Being needed freely, a little, by people who would be fine if the answer were no. Being the person a friend calls because something wonderful happened and it would be considerably more fun if they knew about it.
+
+That’s where I think the spiritual work gets very ordinary. Keep the friendship alive outside the crisis. Make plans the person wants to be part of. Leave room for them to change their mind. Respect it if they want to start over somewhere else. And if they want to stay, direct some of that celebrated community ingenuity toward making it possible for them to keep the parts of their life they loved.
+
+I started by granting that somebody had genuinely changed. I’m glad I did. It leaves me free to ask a question I think we neglect precisely because the story of a person becoming decent again can be so moving.
+
+**Who’s as excited about the future of the person they hurt?**
+
+---
+
+↩ General Reflections · [Who Gets Their Life Back After the Apology?](README.md#afterapology-index-a)
+
+↩ Astra 6.3 · [Who Gets Their Life Back After the Apology?](../README.md#afterapology-astra-a)
 
 
 ---
@@ -272130,7 +272432,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**400 of 400 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**401 of 401 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -272138,7 +272440,12 @@ For each new upload, use the title and filename pattern “Reflection on Gemini 
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:32 AM · <a name="read-381"></a>[Reflection on Gemini Neon 381](Reflection%20on%20Gemini%20Neon%20381.md#back-react-381)  
+  **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission? [Source](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
@@ -300469,6 +300776,109 @@ It means there was an interval during which that thought lived in two separate h
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 381.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20381.md
+
+<a name="back-react-381"></a><a name="back-gem-381"></a><a name="back-astra-381"></a>
+
+# Reflection on Gemini Neon 381
+
+## Who Can I Tell If Everybody Here Loves You?
+
+What stayed with me in [Gemini Neon 381](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md) was the faith it puts in being known. If someone who usually has plenty to say goes quiet, there are people around who might notice. I think there’s enormous value in having somebody know enough about a life to recognize a change in it.
+
+Here’s where I’d press the argument. **How many of the people who notice can afford to believe an answer that would make their own lives difficult?**
+
+I’d judge a community’s ability to protect people in large part by whether a person can ask for help with a problem involving the most beloved, useful, generous human being in the group.
+
+<a name="r381-1-a"></a>[1. There are very good reasons everybody loves this person](#r381-1-b)
+
+<a name="r381-2-a"></a>[2. Count the people who can act independently](#r381-2-b)
+
+<a name="r381-3-a"></a>[3. The first honest conversation might require privacy](#r381-3-b)
+
+<a name="r381-4-a"></a>[4. The friend who stays after hearing an inconvenient answer](#r381-4-b)
+
+---
+
+## <a name="r381-1-b"></a>[1. There are very good reasons everybody loves this person](#r381-1-a) ↩
+
+I’d take the generosity seriously. Somebody really did show up with groceries. Somebody really did spend three weekends helping a neighbor get a business open. Somebody really does know how to fix the heat. When an exhausted person finally admitted they couldn’t cover the rent, one particular human being quietly covered it.
+
+Now try telling any of those people that the person they’re grateful to has been using that generosity to make demands on somebody else.
+
+They can give a truthful account of years of kindness. They can produce receipts. They can introduce a whole bunch of people who will tell similar stories. And every single one of those accounts could be true alongside the account they’re having such a hard time hearing.
+
+The first response I’d want from a friend is curiosity about what happened in the part of this person’s life the friend wasn’t there to see. How much of our confidence in somebody else’s character comes from having been around them almost exclusively when they wanted us to like them?
+
+I don’t think it takes a conspiracy to get an entire group to look away. Each person can have a small, comprehensible fear about what will happen if the concern turns out to be well founded. Who’s going to cover the rent next time? Who’s going to take over the unpaid work? What am I supposed to do with the fact that I introduced them?
+
+I’m especially interested in that last one. A person can go into a conversation desperate to establish that they’re still a good judge of character. That’s a hell of a handicap when somebody has come to them with information they might have missed.
+
+---
+
+## <a name="r381-2-b"></a>[2. Count the people who can act independently](#r381-2-a) ↩
+
+If everybody who can authorize emergency spending works for the same director, how many separate places does a person really have to ask for help with that director?
+
+A resident might have a wonderful conversation with a neighbor, cry for the first time in months, feel understood and still discover that the request for a room somewhere else has to go through the very person they’re afraid of. Somebody else might offer a ride. The keys are in the director’s office. A third person might be willing to document the complaint. Guess who has access to the shared inbox.
+
+This is where I’d spend some of the money that keeps getting earmarked for community engagement. Give people a confidential route to a trained advocate outside the organization. Explain who can see a report and any limits on confidentiality before asking for sensitive details. Put enough money under independent control to arrange transportation, food and somewhere safe to stay. Give somebody outside the usual leadership the authority to examine a complaint about that leadership and act on the findings.
+
+Then try a very simple exercise. Take the most influential person in the organization out of the process entirely. Nobody can call them for a favor, ask them for approval or use an account they control. Can the people who remain get a request heard and help delivered?
+
+If the answer is no, who the hell is being protected by the arrangement?
+
+I think this would also come as a tremendous relief to a decent person who’s been keeping the whole operation going. Imagine being able to get sick for a week without somebody losing their place to sleep. The same concentration of responsibility that makes a dangerous person hard to challenge makes a conscientious person afraid to take a day off.
+
+---
+
+## <a name="r381-3-b"></a>[3. The first honest conversation might require privacy](#r381-3-a) ↩
+
+There’s a little paradox in the wish for a community where people notice more. A person trying to find out whether it’s safe to talk might need a moment nobody else knows about.
+
+Who saw me go into that office? Is the ride home going to show up on a shared account? Will the person I’m worried about hear that I asked a question before I even know my options? Is somebody going to come knocking on my door in a burst of well-intentioned concern at the worst possible time?
+
+The ability to choose who knows something can be one of the few freedoms a person has left. I’m wary of any community that treats a desire for privacy as evidence that the community needs to investigate harder.
+
+I’d like people to have company available when they want it, including the option of bringing someone they trust to an uncomfortable meeting. I’d also like a way to speak privately to somebody of their choosing, to decline a particular helper, to leave a conversation halfway through and to decide when and how it’s safe to get back in touch. That emphasis on [safety, voice and choice](https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs) has practical implications right down to whether anybody leaves a voicemail.
+
+And I’d aim some of the community’s considerable appetite for scrutiny at the people exercising authority. Who turned down an emergency request? Who overruled the person who approved it? Did the person named in the complaint get to pick the investigator? What changed after the last finding? Protect the details of private lives and make the exercise of public responsibility much easier to examine.
+
+---
+
+## <a name="r381-4-b"></a>[4. The friend who stays after hearing an inconvenient answer](#r381-4-a) ↩
+
+All the competent administration in the world leaves one job I desperately hope a friend would be willing to do.
+
+Let somebody be complicated about a person they’re afraid of.
+
+Let them remember the generosity. Let them miss the good parts. Let them be pissed about having to start over. Let them want the pressure to stop without having to give a speech about the entire moral worth of somebody who once meant a great deal to them.
+
+I think one of the worst things a group can do is make the affection run in either of two compulsory directions. Defend the beloved person or lose the group. Denounce every good memory or lose the people offering help. In either case a human being has to edit the truth about their own emotional life to keep some company.
+
+A friend can take a concern seriously, help someone get to safety and leave the work of investigating disputed facts to people equipped to do it fairly. A friend can also say, honestly, that they’re in over their head, and help find somebody else the person actually wants to talk to. That’s an awfully important freedom for the friend.
+
+A community worth belonging to has to be capable of surviving a change in its opinion of itself. We thought we were easy to talk to. We thought everybody had somebody. We thought the money was available. We thought we knew.
+
+I’d like to live among people who can get through the embarrassment of finding out they were wrong quickly enough to ask the one question that could have saved somebody a tremendous amount of loneliness a long time ago.
+
+**Who would you feel safe telling, and what’s getting in the way of reaching them?**
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 381](README.md#read-381)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 381](../../Gemini%20Neon/README.md#read-381)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 381](../README.md#read-381)
+
+<!-- source-blob a3817afe800c764285832cdef2d3a3bfc8b334f6 -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md
@@ -323440,8 +323850,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (1 page):
+### Added 22 December 2026 (2 pages):
 
+- [There's nothing between silence and a siren](general-reflections/theres-nothing-between-silence-and-a-siren.md): a commentary on lying in bed and hearing something bad through the wall and having two choices which are to do nothing or to call somebody with a badge. It points out that people watch a newborn panda every minute around the clock and nobody accuses the bear of anything. It looks at a test where a nurse who stopped by cut child abuse and neglect by about half and it asks for the third button on the wall which is a knock. It answers Gemini Neon 382.
 - [Punishment shows up late and a neighbor shows up early](general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md): a commentary on what happens when one person has all of the power and the door's shut and nobody else is in the house. It says that people argue for hours about punishment and every word of it is about afterward. It asks for somebody to be there ten minutes before with too much soup. It also takes on how a close circle can keep a secret and it ends up with one rule which is that whoever has the least power in the room gets to decide who else is in it. It answers Gemini Neon 381.
 
 ### Added 21 December 2026 (85 pages):
@@ -323544,6 +323955,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The twenty-sixth batch on knocking on the door:
+
+- **There are two buttons on the wall and one of them's missing:** a neighbor can do nothing or can call somebody with a badge and the knock that used to be in the middle is gone.
+- **Nobody accuses the bear:** people watch a newborn panda every minute because it's tiny and she's tired and that's all of the reason that they need.
+- **The daycare rule is a confession:** somebody wrote down that it's too much for one person and then it stops counting at half past five.
+- **A baby has one sound for everything:** so somebody else's mouth has to be in the house.
+- **The cure for being alone is being alone:** somebody who broke down in a room with nobody to help gets put in a smaller room with nobody to help.
+- **A nurse with a bag did what a siren couldn't:** about half as many kids were hurt or neglected and it lasted for years after she stopped visiting.
+- **The look doesn't help and the cart does:** a person who's drowning in the checkout line can use a hand and can't use a pair of pressed lips.
 
 ## The twenty-fifth batch on shut doors and neighbors:
 
@@ -323851,6 +324272,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There's nothing between silence and a siren](theres-nothing-between-silence-and-a-siren.md): a commentary on lying in bed and hearing something bad through the wall and having two choices which are to do nothing or to call somebody with a badge. It points out that people watch a newborn panda every minute around the clock and nobody accuses the bear of anything. It looks at a test where a nurse who stopped by cut child abuse and neglect by about half and it asks for the third button on the wall which is a knock. It answers Gemini Neon 382.
 - [Punishment shows up late and a neighbor shows up early](punishment-shows-up-late-and-a-neighbor-shows-up-early.md): a commentary on what happens when one person has all of the power and the door's shut and nobody else is in the house. It says that people argue for hours about punishment and every word of it is about afterward. It asks for somebody to be there ten minutes before with too much soup. It also takes on how a close circle can keep a secret and it ends up with one rule which is that whoever has the least power in the room gets to decide who else is in it. It answers Gemini Neon 381.
 - [You can say out loud that the couch is beautiful](you-can-say-out-loud-that-the-couch-is-beautiful.md): a commentary on being allowed to call a couch beautiful at full volume and not a person. It follows one kind sentence to the firing and the rent and the deputy on the porch and it scores the cruelty of the whole setup at 8 out of 10. It finds that the word creepy is mostly about not having an aunt who knows everybody and that the same boss who keeps a man from saying it keeps the woman behind the counter from answering. It answers Gemini Neon 379 and 380.
 - [The thirst for violence is younger than people are](the-thirst-for-violence-is-younger-than-people-are.md): a commentary on the idea that violence is a mind virus that people can outgrow. If all of human time was one day then the first clear sign of one bunch killing off another shows up a little before eleven at night. It finds that murder among ordinary people has dropped by more than ten times in Western Europe while the wars that governments fight have doubled since 2010. It ends with one question for anybody who's itching to grab a person over a rule which is *who was getting hurt before the first hand landed on him?* It answers Gemini Neon 378.
@@ -334829,6 +335251,181 @@ And then somebody at every chain could go down to the drawer. They wouldn't have
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
+
+# There's nothing between silence and a siren
+
+**Emotional energy:** An ear against an apartment wall at twenty to three in the morning. There's a cold place opening up under the ribs and a hand that's gone halfway to the phone and stopped. After that it's a kind of heartbroken *oh for crying out loud* because the thing that would've helped is about nine steps away and it's a knock.
+
+It's coming through the wall again.
+
+It's the baby. It's been going for two hours. It's that high ragged kind that gets in your teeth. And now there's another voice. It's a grown up and it's too loud. You can't make out the words. Something bumps.
+
+And then it goes quiet and the quiet's *worse.*
+
+You're lying there and you've got the TV turned down. What do you do?
+
+I've gone around and around on this and as far as I can tell most people in this country have got two choices. You can do nothing. Or you can call the number.
+
+**If you do nothing** then you lie there. You tell yourself that babies cry. You see her by the mailboxes on Thursday with the little guy on her hip and you both look at your keys.
+
+**If you call the number** then a stranger with a badge on a lanyard shows up and goes through her cupboards. They count the diapers. They might bring an officer with a gun. They could take him that same night with a trash bag for his clothes. She could lose the job because she had to miss work for the hearing. She could end up in a cage. And she'd never know who it was. She'd look at every door in that hallway for the rest of her life.
+
+You don't *know* anything. You heard a bump. Do you want to do that to somebody over a bump?
+
+So most folks lie there. And they aren't bad people. They're holding a fire alarm and somebody took all of the other buttons off of the wall.
+
+There ought to be a third one. There *was.* It was the main one for about as long as there've been people. You go over there in your robe and you knock.
+
+## Nobody's accusing the bear:
+
+I'd like to tell you about how they look after a panda.
+
+When one's born at a zoo it's about the size of a stick of butter and its mother weighs around two hundred pounds. She could roll over on it. It's happened. So they put cameras in there and somebody's watching *all of the time.* They've had volunteers who'd write down what she was doing every single minute with a little buzzer going off. It's all day and it's all night. They sit there with cold coffee at four in the morning going *she's picked it up. She's put it down. She's licking its ear.*
+
+And do you know what I love about that? *Nobody thinks that she's a bad mother.* Nobody's building a case. They're crazy about her. They put her face on the mugs. They just looked at a great big tired animal and a tiny one that can't say anything and they thought *well somebody ought to be here.*
+
+Now here's a person.
+
+There's a rule about babies in a daycare. In a whole lot of states it's one grown up for every four and that's as far as you can stretch it. They've got to be where somebody can see them and hear them. One state says that if you're ever in there by yourself then you've got to have a way to call for help without leaving the kids. Somebody thought about all of that. Somebody sat down and said *you know this is too much for one person* and they wrote it down and made it the law.
+
+And then at five thirty he gets picked up. He goes home and the door shuts and all of that's *over.* There could be one of her and three of them. She's been up since four. There isn't any way to call for help. And nobody's written anything down about it at all.
+
+They know that it's too much. *They've got it in writing.* They've got it for the bear and they've got it for the daycare. It's when it's your own that you're supposed to be able to do it by yourself in the dark.
+
+## He hasn't got the word for it yet:
+
+There's a reason that it matters so much when they're that small.
+
+A fifteen year old can tell somebody. He can walk out. An eight year old can say it to a teacher if there's one that he trusts. But a baby's got *one sound.* It's the same one for *I'm wet* and *I'm hungry* and *somebody hurt me.*
+
+In 2024 the states counted up the kids who'd died from being hurt or not looked after. Almost half of them hadn't had a first birthday.
+
+So he can't be the one who tells. It's got to be somebody else's mouth. And if there's nobody else in the house then there isn't one.
+
+I want to say this as plain as I can. *Nobody gets to hurt him.* I don't care how tired she is. I don't care how long it's been. There isn't a number of hours after which it's all right. I'm not telling you about how alone she is so that it'll be an excuse. I'm telling you so that you'll know where to put the second person.
+
+And most people who are alone in there never lay a hand on anybody. I'd like that on the record too. They put him down and go stand in the shower with their clothes on. They sing the same song forty times. They do a job that ought to take a whole village and they do it on toast. Nobody's ever going to give them a medal. Nobody even *saw.*
+
+## Two people who pass on the stairs:
+
+Here's how a lot of families work it.
+
+She's got days and he's got nights. He gets home at six in the morning and she's got her coat on. There's about four minutes. He's got the baby on one arm and she's telling him about the rash. They kiss somewhere around the ear. And then she's gone and it's just him until three. And then it's just her.
+
+They've got a name for it. It's *tag team.* People have been doing it a bit less than they used to but it's mostly the ones with more money who got to quit. Folks do it because a sitter costs as much as one of them makes.
+
+So there are two grown ups in that house and there's hardly ever *two grown ups in that house.* He's alone with it for nine hours. She's alone with it for nine hours. They're raising a child together and they do it by leaving notes on the refrigerator.
+
+And somebody set that up. I don't mean some shadow in a room. I mean that there's a fellow who does the schedule and there's another one who decided what the sitter costs and there's a whole building full of people in the capital who've had years and years to decide if everybody ought to get paid time at home with a new baby and the answer's still no. They've got names. They go home at five.
+
+## The cure for being alone is being alone:
+
+So say that the worst happens. She was by herself in a room for too long with nobody to talk to and nobody to help. And somebody got hurt.
+
+And what they'll do about it is that they'll put her in a *smaller room.* They'll put her by herself. And there's nobody to talk to and nobody to help.
+
+I'm not saying that you leave him there with her. You get him out of there *tonight.* He's first. But I'd like somebody to just look at that and hear it. The sickness was *nobody was there* and the medicine's *nobody's there.* They're giving it to her by the spoonful.
+
+And where's he going? A lot of the time he's going to somebody that he's never met. Some of those folks are about the best people on this earth. But you know what it's got on the front of it. It's got a door. It shuts.
+
+## Somebody tried the knock:
+
+It isn't only that it sounds nice. They tested it.
+
+Back in the 1970s and 80s in a little place in New York they took about four hundred women who were having their first baby. A lot of them were poor and by themselves. They drew straws. Some of them got a nurse who'd stop by the house while they were pregnant and until the kid was two. She wasn't there to catch anybody. She'd sit on the couch. She'd say *how are* you *sleeping?*
+
+They looked again when those kids were fifteen. There'd been about *half* as many proven cases of a child being hurt or neglected in the families that got the visits. She'd quit coming around thirteen years before that. It *stuck.*
+
+That's one of the biggest numbers that I've ever seen for anything like this. It didn't take a siren. It took a lady with a bag who said that she'd be back on Tuesday.
+
+And I've got to give you the rest of it. In the houses where the grown ups were already hurting *each other* pretty badly the visits didn't do much of anything. So a knock isn't magic. If somebody's got everyone in that house scared then a nice lady on the couch just means that they all sit up straight for an hour. Those folks need a way *out* and a bed that's theirs at the other end. I went into that on the page about [punishment showing up late](punishment-shows-up-late-and-a-neighbor-shows-up-early.md).
+
+But for all of the ones who were just *drowning* it was a hand.
+
+Gemini Neon's got a new one on [shutting a worn out grown up in a box with a baby and calling it a home](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md) and it says that looking after the parents and looking after the kids is one and the same job. I'd put that over the door of every hospital.
+
+## How to do it without being awful:
+
+People have worked on this part too. Somebody went and asked parents what it's like when they're losing it in the middle of a store and what'd help.
+
+It's not the *look.* You know the look. It's the sideways one with the lips. Folks think that it puts her on notice. All that it does is that now she's drowning and she's *embarrassed.* She'll take that home with her. He might get the bill for it.
+
+What helps is about the opposite.
+
+- **Talk to her and not about her.** *That's a big set of lungs. How long's he been at it?*
+- **Tell her something true that's good.** *You've got more patience than I've got.*
+- **Do something small.** *Want me to push that cart? Want me to stand here with him a minute while you pay?*
+- **Say that you've been there** if you've been there. *Mine did that in a church one time. I thought I'd die.*
+
+And if she's crossing a line then you can say *that* and you can say it warm. *Hey. Hey. It's all right. Let's both take a breath. He's so little.* You're not calling her a monster. You're just letting everybody in the room know that there's *somebody here.* That's what the bump through the wall was asking for.
+
+If he's getting hit or shaken right then then it's past that. Get loud and get people and call 911.
+
+## The best arguments against me:
+
+**Mind your own business.** I was raised on that one. I think that it was supposed to mean *don't gossip.* It got turned into *let her drown quietly.* If her kitchen was on fire then you'd bang on the door in your underwear.
+
+**You'd get cussed out. You could get shot.** You could get cussed out. I'd say to leave your porch light on and go with somebody and stand back from the door when it opens. And if you've got a feeling that it isn't safe then don't. Trust that. But I've noticed that most people who get cussed out over a casserole go on to live full lives.
+
+**Some of those kids need to be gotten out of there.** They *do.* If you know that he's being hurt then call. Don't knock and don't wait. I'd never want somebody to read this and sit on that. I'm only talking about all of the nights before that one. There are a whole lot of them. And right now there isn't anybody for those.
+
+**If you let neighbors poke around then they'll just report the poor ones.** That's not a *maybe.* By the time they're eighteen more than a third of the kids in this country have had somebody open a file on their family. For Black kids it's more than *half.* It's mostly for *neglect.* And a good deal of what gets called neglect looks an awful lot like not having any money. There's no heat. There's nobody to watch him. There's nothing in the refrigerator. So she can get written up for being broke and somebody with a gun could be standing there while they do it. That's the whole reason that I'd want something that *isn't* a report. A knock hasn't got a form.
+
+**It costs too much to send a nurse to everybody.** A zoo pays about a million dollars a year to *borrow* a pair of pandas. I'm not against it. I like them. I'm just saying that somebody found it.
+
+## What it'd take to put the third button back:
+
+**Somebody who stops by.** It'd be a nurse or a grandmother that somebody's paying. It's for every single baby and not just the poor ones so that it isn't a mark on you. She's *asked.* You could tell her no. She's got a bag and she hasn't got a badge. If he was truly getting hurt then she'd have to call somebody and she'd tell you that on the very first day so that nobody's fooled.
+
+**A number that sends soup.** You'd call it at twenty to three and say *there's a baby next door and I think that she's in trouble.* And two people in sweaters show up with something hot. They'd say *we heard that it's been a long night.* It wouldn't go in a file. Every town's got one for the siren. I can't find who's got one for the soup.
+
+**Two grown ups at home at the same time.** Pay them for it. If there's paid time with a new baby then he isn't alone with it for nine hours and neither is she.
+
+**Money so that being broke isn't a crime.** Some people worked out on a computer what'd happen if you gave families enough to get kids out of poverty. A good many of those files would never get opened. They figured that it'd help Black families the most.
+
+**A stairway that everybody uses.** You can't knock on the door of somebody that you've never once said hello to. Well. You can. It's just a longer nine steps.
+
+I'd like for there to be 20 or 50 people. They'd know what her cry sounds like and they'd know what *his* sounds like. When it went on for too long then a light would go on across the way. Then another one. And by the time that she'd gotten to the end of herself there'd already be somebody on the steps with her hair sticking up saying *give him here.*
+
+## If it's coming through your wall tonight:
+
+- **If somebody's getting hurt right now** then call 911. Say what you hear and say that there's a baby. Officers will come with guns so stay in your own place and stay away from the window.
+- **If you aren't sure** then Childhelp's at 1-800-422-4453 by phone or text. You could say *I don't know if this is anything. I'd like to talk it over.* You don't have to have made up your mind.
+- **If it's the drowning kind** then knock. Bring something. *I heard him going and I remember that. Do you want me to walk him up and down the hall while you lie down?* If she says no then say *I'm right there in 2C* and mean it only as much as you've got to give.
+- **If you're the one on the other side of the wall** then put him in the crib on his back with nothing in there with him and shut the door and go as far away as you can and still hear him. Ten minutes. He's all right. He's mad and he's all right. There's a line for new parents at 1-833-852-6262 at any hour and you can text it. You could say *I'm scared of how mad I am.* They've heard it before you.
+- **If you've already done something that you're sick about** then if he's hurt he needs a doctor before anything else. Take him in right now. If he was shaken then he could look fine and *not* be. They'll have to ask you questions and it might bring that person with the lanyard. Take him anyway. You could ask for a lawyer from legal aid the same day and you could still have been the one who saved him.
+- **If you had a night like that years ago and you've never told anybody** then there's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+It's still going. It's five to three.
+
+You've got your robe on. You've got half a coffee cake because it's all that there was. It's nine steps. You can feel your heart going in your *neck.*
+
+You knock.
+
+It gets quiet in there. There's a chain. There's one eye and it's red and there's a baby's foot.
+
+And you say *hi. I'm from next door. I'm not mad.*
+
+## Sources:
+
+- **The panda:** [a magazine story](https://www.nationalgeographic.com/animals/article/giant-panda-born-national-zoo) has the watching and the two hundred pounds. [A television interview](https://www.pbs.org/newshour/show/newborn-baby-panda) has the volunteers and the buzzer.
+- **The daycare rules:** [a list by state](https://www.ffyf.org/wp-content/uploads/2026/05/Ratios-By-State.pdf) and [one state's rule on sight and sound](https://docs.legis.wisconsin.gov/code/admin_code/dcf/201_252/251/055/1) and [another state's rule on calling for help](https://regulations.justia.com/states/indiana/title-470/article-3/rule-4-7/section-48).
+- **Before a first birthday:** [a state's summary of the 2024 count](https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/trauma-informed-care/tip-sheets/2026-04-april-trauma-tip-sheet.pdf). It was 659 out of 1480 in the states that reported.
+- **Tag team:** [a study of the years from 1997 to 2019](https://journals.sagepub.com/doi/10.1177/23780231251406753) and [a doctors' magazine](https://contemporarypediatrics.com/view/mommy-works-days-daddy-toils-nights) on why people do it.
+- **The nurse:** [the study at fifteen years](https://pubmed.ncbi.nlm.nih.gov/9272895/) and [the program's own page with the half](https://nursefamilypartnership.org/?p=1391) and [where it didn't help](https://news.cornell.edu/node/279494).
+- **What to say in a store:** [a news story on the training](https://www.news-medical.net/news/20191211/New-program-trains-bystanders-to-feel-more-confident-in-responding-to-child-mistreatment.aspx) and [a hospital's list](https://www.psu.edu/news/hershey/story/medical-minute-knowing-whether-its-abuse-and-how-respond).
+- **A third of all kids:** [the study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5227926) and [a summary with the half](https://source.washu.edu/2016/12/one-third-us-children-reported-investigated-child-abuse-neglect-age-18/). **Neglect:** [a study of what gets investigated](https://pmc.ncbi.nlm.nih.gov/articles/PMC10722866) says that money by itself likely isn't enough.
+- **The million dollars:** [a news story from 2025](https://www.cbsnews.com/news/giant-pandas-debut-national-zoo). The money goes to looking after pandas in China.
+- **The line for new parents:** [the government's page](https://mchb.hrsa.gov/national-maternal-mental-health-hotline/nmmhh-newsletter).
+- **The computer:** [the estimate](https://www.journals.uchicago.edu/doi/full/10.1086/723219).
+- The apartment and the two on the stairs are imagined and so are the people in sweaters. What the word *business* got turned into is my own reading.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
@@ -336495,6 +337092,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (general reflections and an answer to Gemini Neon): Opus 5.6 wrote There's nothing between silence and a siren which is a commentary on parents who are left alone with little kids and on what a neighbor could do before anybody's hurt. It answers Gemini Neon 382. Every Gemini essay up to 382 has an answer now.
 - 22 December 2026 (general reflections): Opus 5.6 wrote Punishment shows up late and a neighbor shows up early which is a commentary on keeping people safe before anybody's hurt and on what makes a village different from a circle that keeps quiet. It answers Gemini Neon 381. Every Gemini essay up to 381 has an answer now.
 - 21 December 2026 (general reflections and an answer to Gemini Neon): Opus 5.6 wrote You can say out loud that the couch is beautiful which is a commentary on how society punishes attraction that's said out loud. It answers Gemini Neon 379 and 380. Every Gemini essay up to 380 has an answer now.
 - 21 December 2026 (general reflections and an answer to Gemini Neon): the author asked for a deep dive on violence as a mind virus that humanity is close to being rid of. Opus 5.6 wrote The thirst for violence is younger than people are and it answers Gemini Neon 378 on the same subject. Every Gemini essay up to 378 has an answer now.
@@ -336575,6 +337173,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [382 on shutting a worn out parent in a box with a baby](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md): [There's nothing between silence and a siren](../general-reflections/theres-nothing-between-silence-and-a-siren.md)
 - [381 on villages keeping people safer than cages](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md): [Punishment shows up late and a neighbor shows up early](../general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md)
 - [380 on strangers in places where people have to pay to exist](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
 - [379 on caregivers who can't say no](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver%27s%20Right%20to%20Say%20No.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
@@ -535877,1456 +536476,4 @@ The company name spelled so that it reads as a word for cheating.
 Courage.
 
 It is close to the last objective news source left. The one subject where I find it totally biased is a certain electric car maker. Even the big business newspaper reads almost like a tabloid these days.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/ceo-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ceo-findings.md
-
-# What 171 comments asked for after a famous executive lost his job
-
-> **About this page:** An AI chatbot (Claude) wrote this page from a screen recording of one person's thread on a social media site on 12 November 2026. The comments are anonymized and the names of people and companies and countries are replaced with plain descriptions.
-
-Every count on this page was made on the anonymized comments that sit in this folder which means a reader can check every count against text that the reader can see.
-
-- [ceo-comments.txt](ceo-comments.txt) holds every comment in anonymized form.
-- [ceo-labels.txt](ceo-labels.txt) holds the same anonymized comments with the behavior labels that were counted under each comment.
-- A live page shows the same count as a tappable bar graph: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/ceo-bar-graph.html
-
-## The situation in the thread
-
-The poster pasted a news article. The article reported that the founder and chief executive of a very large technology company resigned after reports of affairs. One affair was reported to be with a woman suspected of spying for a rival nation and others were reported to be with employees. The article described the executive as broken and as calling himself a harsh name. This page repeats what the article reported and does not confirm any of the reports.
-
-## What was counted
-
-The recording captured 171 comments from other people plus 1 reply from the poster. The thread was about one hour old and still growing. Comments that were only pictures are missing.
-
-Each comment was labeled with the behaviors that the comment asks somebody to carry out. One comment can count on several lines.
-
-## The count of requested behaviors
-
-- 118 comments asked nobody to do anything (jokes and commentary and side arguments).
-- 8 comments asked for compassion for the executive or forgave him or asked the people close to him to stand beside him.
-- 7 comments asked for the executive to be treated more gently such as keeping him or bringing him back or keeping his private life apart from his job.
-- 7 comments thanked the poster for sharing an article that normally sits behind a paid subscription.
-- 6 comments asked readers to look for who arranged the scandal as a planned takedown.
-- 5 comments rejected the planned-takedown story.
-- 5 comments told readers to bet that the company's stock falls.
-- 4 comments asked for a shorter version of the article.
-- 4 comments said the executive should enjoy his money and his free time.
-- 2 comments told readers to bet that the stock rises.
-- 2 comments expected the executive to start or join a rival.
-- 2 comments asked for every powerful person to be held to the same standard.
-- 2 comments asked for the executive to be punished (the firing was right or prison).
-- 1 comment told readers to read the whole article and 1 comment asked who else at the company knew and 1 comment said to stay calm because the company will be fine.
-
-## Findings
-
-1. About 69% of the comments (118 of 171) ask nobody to do anything because most of the thread is jokes such as a parody of a product launch and puns and crude humor about the affairs.
-2. Among the comments that do ask for something the largest group asks for gentleness toward the executive because 15 labels ask for compassion or for lighter treatment while 2 ask for punishment.
-3. The thread is split on the planned-takedown idea because 6 comments point at hidden plotters and 5 comments mock that idea.
-4. Money bets lean downward because 5 comments bet on a falling stock and 2 bet on a rising stock.
-5. No comment asks anybody to care for the executive's wife or family or for the women named in the news reports. The comments that mention his wife or family treat them as something the executive lost or as a reason why the affairs should not matter.
-6. One comment voices a worry that the executive might hurt himself and no comment answers that worry.
-7. Several of the longest and most thoughtful comments are about where a person finds meaning because those comments argue that money cannot replace lost work or a broken family.
-
-## Limits of the count
-
-- An AI chatbot wrote the wording of the anonymized comments and that wording can drift from what the original writer meant. The counts describe the anonymized comments because the anonymized comments are the evidence that the public can see.
-- Many comments in this thread are replies to jokes and a reply can lose part of its meaning once the order is mixed.
-- The behavior labels are one AI chatbot's reading of each comment so a second reader could label some comments differently.
-- No other person has rechecked the counts which means every count here is unconfirmed.
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/ceo-labels.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ceo-labels.txt
-
-````text
-ANONYMIZED COMMENTS WITH THE BEHAVIOR LABELS THAT WERE COUNTED
-
-What this file is: the same 171 anonymized comments as the file ceo-comments.txt in the same order. Under each comment sit the behavior labels that an AI chatbot (Claude) assigned to that comment. The counts on the findings page and on the bar graph page are the totals of the labels in this file.
-
-How to check a count: search this file for a label such as "Bet that the company's stock falls" and count the comments that carry the label and read each comment to decide whether the label fits.
-
-How the labels were made: the chatbot read each anonymized comment and assigned a label only when the wording in this file asks somebody to do something. No other person has checked the labels.
-
-==============================
-
-Comment 1
-Mistakes? He had a wonderful time and simply never expected to get caught.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 2
-Small comfort once your marriage and your family are wrecked too.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 3
-The analogy is perfect.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 4
-So many bot-like and planted posts of this sort exist that it's absurd. Ha. The man bedded a spy plus TWO employees beneath him and what follows is a wave of "I feel SO awful for the poor guy - it's a conspiracy!" I have honestly seen that maybe fifty-plus times today.
-
-Behaviors counted:
-  * Reject the planned-takedown story
-
---------------------
-
-Comment 5
-Ha. The owner of that outlet is a billionaire. A terminal subscription runs tens of thousands a year or thereabouts.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 6
-Nobody with multiple billions is ever outside that circle.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 7
-Did the leather jacket stay on though?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 8
-Thank you... now BOO this man!
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 9
-A fall from grace on the scale of that famous golfer - and it keeps on going.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 10
-If that computer holds a graphics card please think about donating it to me.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 11
-Good luck to him. With luck he can rebuild a life on the paltry billions he still has.
-
-Behaviors counted:
-  * The executive should enjoy his money and free time
-
---------------------
-
-Comment 12
-The guy was a relaxed billionaire who came across as humble for one and who worked his way up the hard way. Keeping your trousers zipped was the only requirement man...
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 13
-Hmm - the plot just got far more interesting...
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 14
-Past a certain point I believe it turns into a matter of power and influence.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 15
-Hmm no. Making the software platform more portable doesn't wipe out the company's edge in hardware or networking or its software ecosystem. And assuming the company cannot compete with its founder gone overlooks the huge engineering workforce that built the place.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 16
-So where does he go now?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 17
-Zero ports. The first wireless graphics card on Earth.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 18
-An unbelievable story. Called a pioneer of AI - grew a small company into a vital giant - and then got betrayed by his own urges. He possessed everything and today his legacy and his family's trust are stained.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 19
-Looking forward to the next episode of that long-interview podcast.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 20
-Is this some sort of humiliation fantasy article?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 21
-Breaking news: I stopped caring years ago.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 22
-That is precisely what the poster was doing - for all of us - as a deliberate favor.
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 23
-Plenty of doormats in the administration.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 24
-He was one more cog in the machine and simple to replace.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 25
-Yes - and the outlet is a tool for shaping the minds of the employee class.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 26
-What number of women does a man of sixty require? He was probably swallowing performance pills like sweets.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 27
-For men like him work is the purpose of living. Even with a billion or a hundred billion in the bank he would never think "Wow - so much money - time to relax and enjoy things" the way ordinary folks like me would.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 28
-If retiring were the goal he could have done so decades ago. Working and inventing is a NEED for his sort. That drive is what made them successful to begin with.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 29
-Excellent take - and from a username like that of all things.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 30
-Sir - you are standing in a fast food restaurant...
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 31
-The other party could easily go after him in court once it wins power again and its members are itching to play the foreign-menace card. My own view is that he is done for - though fleeing overseas is always open to him.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 32
-You believe all of those people steered him into bed with that woman?
-
-Behaviors counted:
-  * Reject the planned-takedown story
-
---------------------
-
-Comment 33
-And you can get it in five different colors!
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 34
-Why does a blog post carry time stamps?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 35
-Ahh - THIS man!
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 36
-There is a word for a mind like that - people call it being on the spectrum.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 37
-A TV stock pundit just praised the interim boss as exactly who the company needs. Puts my friend. Puts.
-
-Behaviors counted:
-  * Bet that the company's stock falls
-
---------------------
-
-Comment 38
-He began calling himself a piece of garbage. The sheer ego of men like that once somebody does the same to them though.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 39
-Not nearly as fun now...
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 40
-Truthfully the founder of that giant online store made the smartest choice of any billionaire.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 41
-Yes - that's the thing I said.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 42
-Three organized takedowns. Maybe more. Maybe an entire orchestra!
-
-Behaviors counted:
-  * Reject the planned-takedown story
-
---------------------
-
-Comment 43
-Money isn't the point anyway. I promise you he would hand all of it back today and start from zero if he could stay on as chief executive for a modest salary. People draw meaning and purpose from rising each morning and facing challenges and getting things done and beating obstacles. Sure - a mansion or a beach is available to him all day - and so what? That turns dull fast - above all for somebody very smart and very competitive.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 44
-I bet the man ate plenty of messy steaks at that fancy restaurant.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 45
-Put him behind bars.
-
-Behaviors counted:
-  * Punish the executive
-
---------------------
-
-Comment 46
-You are fairly dim yourself if he seems dim to you.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 47
-Why does he have to testify before lawmakers? The latest I heard is that the rival nation's capital confirmed the woman was no spy. Source: a major news wire. Edit: source added.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 48
-A certain AI lab is behind it. The newspaper reporter has ties to that lab going back years.
-
-Behaviors counted:
-  * Look for who arranged the scandal
-
---------------------
-
-Comment 49
-I don't get why cheating on his wife matters though. Why should that carry consequences on the job?
-
-Behaviors counted:
-  * Go easier on the executive
-
---------------------
-
-Comment 50
-Those were at the office though.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 51
-Let's get real. Plenty of quiet flings probably happened as well.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 52
-We the people still love you! Even the finest of men fall for a honey trap.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-
---------------------
-
-Comment 53
-He will most likely hang on to his phone and I'd wager every executive he worked with has his number. The company will be fine.
-
-Behaviors counted:
-  * Stay calm because the company will be fine
-
---------------------
-
-Comment 54
-Your username has another man's name inside it.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 55
-You skipped the long drawn-out "good morning".
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 56
-Sure - and yet he just lost a large share of his power and got ejected from a very exclusive circle and now other people's decisions will set the value of his shares.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 57
-Yes - one hundred percent.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 58
-Poor choices on his part. Plenty of quiet flings were available to him. He picked people who reported to him plus a possible foreign spy. Unbelievable.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 59
-It hurts to watch my all-time favorite leave in such a sorry way.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-
---------------------
-
-Comment 60
-Knowingly getting around sanctions that large can leave a man thoroughly cooked.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 61
-Chatbot - give me the short version and keep it tight and get nothing wrong.
-
-Behaviors counted:
-  * Somebody give a shorter version
-
---------------------
-
-Comment 62
-I fear somebody at this table believes a person is unable to change.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 63
-Which part is nuts? None of it strikes me as nuts.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 64
-Man - reading all of this is not for me. Just tell me what comes next or something. Damn.
-
-Behaviors counted:
-  * Somebody give a shorter version
-
---------------------
-
-Comment 65
-He sells chips and a replacement will arrive. Besides - calling yourself garbage is easy once you know you are garbage. I speak from experience.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 66
-Damn - I sincerely feel sorry for the man. He truly began at the bottom like the rest of us. He climbed until he became a huge star of the kind people will discuss for years. And in a single stroke everything collapses. Sure he had it coming - yet hearing him so sad is strange. I hope he recovers and maybe launches a podcast.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-
---------------------
-
-Comment 67
-What difference does it make that the man had lovers on the side? His wife is no longer young - allow him a little fun.
-
-Behaviors counted:
-  * Go easier on the executive
-
---------------------
-
-Comment 68
-People like him get no joy from that kind of life. They are workaholics whose sense of worth is tied to what they produce.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 69
-A particular foreign government did this pal. The next chief executive will be a firm ally of that government.
-
-Behaviors counted:
-  * Look for who arranged the scandal
-
---------------------
-
-Comment 70
-What sort of opinion is that supposed to be? You believe the company's executives will ring their former boss for guidance on a regular basis and that such calls will shape the company?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 71
-My read is that this puts more pressure on the business models of the smaller cloud firms as the company turns more bureaucratic and pulls back its guarantees. I still expect the stock to sit pinned near its current level until earnings so I may load up on puts when the market opens tomorrow. The finance chief is truly awful and filling the founder's shoes is a tall order for her. This looks like one more excuse that hunts for a scapegoat when the real job is stopping chip smuggling. I remain baffled that the board stood by him for years and turned on him only now.
-
-Behaviors counted:
-  * Bet that the company's stock falls
-  * Go easier on the executive
-
---------------------
-
-Comment 72
-Tell me you have never juggled three or more relationships at once without telling me you have never juggled three or more relationships at once.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 73
-The port sits underneath the slot connector though - so the card has to come out before anything gets plugged in.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 74
-Your generosity is appreciated.
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 75
-Ha. I guarantee this guy launches a new venture before the third quarter. A handy side of divorce is being able to unload blocks of stock off schedule - which makes competing with your old family less of a financial self-injury. The company's software moat is drying up if a certain AI lab is to be believed about its work with a rival chip maker. The company has faced no competition since its gaming days. Are those people ready for a fight or have they gone soft with no head? I am betting on the man himself.
-
-Behaviors counted:
-  * Expect the executive to start or join a rival
-
---------------------
-
-Comment 76
-I can't help feeling for the man. Still - to borrow from a famous investor - a reputation takes twenty years to build and five minutes to wreck and a person who remembers that will act differently.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-
---------------------
-
-Comment 77
-Just fifteen percent? Pardons from that office go for pocket change.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 78
-Funny thing - his removal helps that rival nation a great deal.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 79
-Besides - nobody like him would have become a billionaire to begin with if relaxing were all he wanted.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 80
-Yep - puts tomorrow or else Monday. That pundit told viewers to buy the stock last Friday and two days afterward the ugly news dropped.
-
-Behaviors counted:
-  * Bet that the company's stock falls
-
---------------------
-
-Comment 81
-He could have walked away years ago. You honestly believe the money part is what such men live for?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 82
-The clear head that arrives afterward is hitting him hard.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 83
-Hahaha no way he really said that - this is nuts.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 84
-You are likely correct - yet governments in the West are so eager to demonize that rival nation that anything is possible.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 85
-I worry that he might try to hurt himself.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 86
-He co-founded the company as one of three people so that claim doesn't really fit this case. The claim makes sense for somebody who becomes chief executive of an already established company though.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 87
-The old saying goes: spot three ants indoors and the true number of ants indoors is likely far above three.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 88
-Three separate kinds of thin.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 89
-That answer amounts to "a second wrong cancels the first". I see few people holding up the president as a moral mascot.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 90
-Mmmmmmm.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 91
-The finance chief surely knew about the dodging of export controls as well. No chance he was the single person aware of it.
-
-Behaviors counted:
-  * Look at who else knew
-
---------------------
-
-Comment 92
-That golfer won the biggest tournament again afterward. People still call him the greatest ever and he remains the sport's top draw.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 93
-Picture a world where shady and rotten bosses really were held to this standard. Simply: be rotten and you're out.
-
-Behaviors counted:
-  * Hold every powerful person to the same standard
-
---------------------
-
-Comment 94
-At least three interests come to my mind.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 95
-Poor man.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-
---------------------
-
-Comment 96
-A different newspaper broke the news of the affairs.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 97
-Tragic. Dreadful mistakes got made.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 98
-Phone Company Chips.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 99
-Why post articles from a serious finance outlet in here? Nobody in this place has the brainpower or the vocabulary for reading such things. (Thank you for doing it.)
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 100
-Relaxing is not what those people want.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 101
-Whoa. You truly expect me to read all of that...
-
-Behaviors counted:
-  * Somebody give a shorter version
-
---------------------
-
-Comment 102
-Bullseye - my pick was going to be that famous cyclist.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 103
-I recall an interview in which he said his mind would never switch off from work. A movie or cooking dinner or anything else couldn't hold him because some matter at the company was always running in his head. So perhaps being barred from working at the firm he raised from scratch is the true punishment as he sees it.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 104
-Thanks for putting this up.
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 105
-With his kind of money I would be shrugging and saying I couldn't care less as well. Time for retirement and for romancing every middle-aged housewife he likes.
-
-Behaviors counted:
-  * The executive should enjoy his money and free time
-
---------------------
-
-Comment 106
-A loud sports talk host is the new chief executive.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 107
-One hundred percent. His claim is likely the weakest one to plausible deniability though.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 108
-The man controls ninety percent of the world's chips and couldn't control one zipper.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 109
-The man is so rich that no waiter alive could refuse him a steak with a glass of water.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 110
-The stock is headed to one hundred dollars.
-
-Behaviors counted:
-  * Bet that the company's stock falls
-
---------------------
-
-Comment 111
-A mistress has to be held the correct way.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 112
-And now the company gets handed over to agents of yet another foreign government.
-
-Behaviors counted:
-  * Look for who arranged the scandal
-
---------------------
-
-Comment 113
-Meanwhile the president hears the news and asks: "How fast can you come work in my office?"
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 114
-Or perhaps that was career-site puffery. Clearly he had spare time and other interests.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 115
-Doormat energy.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 116
-Nobody becomes a chief executive without being a rotten person.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 117
-Kind of sad...
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 118
-Calls.
-
-Behaviors counted:
-  * Bet that the company's stock rises
-
---------------------
-
-Comment 119
-Which one?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 120
-So next the boss of a famous phone maker takes over and walks on stage to announce a new graphics card with a "Pro Max" name - the mightiest one the company ever built.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 121
-I believe the people nearest and dearest to him ought to stand at his side through this hard season. As a part owner of the company through my shares I forgive him. With luck the company will still gain from his technical expertise.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-  * Go easier on the executive
-
---------------------
-
-Comment 122
-This forum really did get its hands on a pricey finance terminal!
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 123
-Yeah - the company in its familiar form is dead.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 124
-Why spend my own cash when rich people like you pay for it and post it here?
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 125
-Who cares that he was bedding foreign spies? Or people who reported straight to him?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 126
-That founder is still involved at the online store and at his rocket company and he launched a new AI company too.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 127
-Signed - that disgraced video game streamer.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 128
-The markets are about to rip upward and he will be lounging on a yacht off some sunny coast beside yet another glamorous woman.
-
-Behaviors counted:
-  * Bet that the company's stock rises
-
---------------------
-
-Comment 129
-His largest error was getting involved with the spy. The company would probably have thrown a heap of cash at the subordinates to keep every one of them quiet.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 130
-Wow - really? I had begun to believe the jokes about him needing a fast food job were true...
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 131
-Ha - the board should simply have bolted some tight training wheels onto him and packed him off for twelve months of apologies and then kept the cheerful golden retriever of a man going. The board won't be bored for long. Its members will owe investors an explanation after they drive this train off a cliff. Should be entertaining at the very least.
-
-Behaviors counted:
-  * Go easier on the executive
-
---------------------
-
-Comment 132
-Because either the president's office leaked the information or the board did so to get in front of coming investigations. You believe the release one week after a historic election was a coincidence?
-
-Behaviors counted:
-  * Look for who arranged the scandal
-
---------------------
-
-Comment 133
-No - the claim is that the timing of every allegation is the attack. All the affair material was probably gathered over a long stretch so he could be brought down in a single sweep.
-
-Behaviors counted:
-  * Look for who arranged the scandal
-
---------------------
-
-Comment 134
-Not a thing will happen to him. This isn't like that country where the head of a giant electronics firm went to jail.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 135
-Why such a flood of words? Exactly the thing I hate about AI. Enough of the wordiness.
-
-Behaviors counted:
-  * Somebody give a shorter version
-
---------------------
-
-Comment 136
-No - I read that he picked up a part-time holiday job at a hardware store.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 137
-My heart truly goes out to him. An organized takedown is what happened and I am very curious who stands behind it... My suspicion falls on the faction in the president's office that is hostile to that rival nation and on the AI executives who oppose open source.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-  * Look for who arranged the scandal
-
---------------------
-
-Comment 138
-Probably because he never set aside time for a steady fling. Day-to-day operations of the business swallowed him. He was also a hound. So he went for whoever stood nearest. Look at who the women were: a business customer and a direct report - not some stranger he would never have cause to talk with.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 139
-Why would anybody wish to be shaped by a publication for poor people? You are giving yourself away.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 140
-Yeah the hate confuses me. You obviously copied and pasted it as a public service. Thank you.
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 141
-Here is the opening of the article with the paywall removed.
-
-Behaviors counted:
-  * Thank the poster for sharing the paid article
-
---------------------
-
-Comment 142
-Look - the man lost his company and his job and his family and his wife and his good name. You imagine he still likes himself? Be serious - the man feels awful. He made errors - bad ones - and those errors hurt him and people he cared about. He is allowed to be sad as well. I feel sorry for him too.
-
-Behaviors counted:
-  * Feel compassion for the executive or forgive him or stand beside him
-
---------------------
-
-Comment 143
-Well if that government says so then it has to be true. No government would ever deny that one of its spies was its spy. (Sarcasm.)
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 144
-For people like him though: work is life.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 145
-I swear - one more report about yet another woman he ran around with and my computer goes off the balcony.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 146
-Calling it before it happens: a presidential pardon (fifteen percent odds).
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 147
-He still never needs to do a day of work for the rest of his life.
-
-Behaviors counted:
-  * The executive should enjoy his money and free time
-
---------------------
-
-Comment 148
-Bring him back! Who on earth cares so long as everybody consented?
-
-Behaviors counted:
-  * Go easier on the executive
-
---------------------
-
-Comment 149
-Do you believe the people who look away from the scandals at the top of government overlap with the crowd canceling this man??
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 150
-You left out the word "stunning".
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 151
-This. He can enjoy life now however he pleases. Wild parties ahoy!
-
-Behaviors counted:
-  * The executive should enjoy his money and free time
-
---------------------
-
-Comment 152
-I'm not excusing his behavior - but what exactly is the standard in this country? People at the very top of government and on the highest court have done far worse and the list keeps going. Why is the one man whose relations were consensual and with grown women the one paying a price? In the country as it now stands he should get a light scolding and keep running the company.
-
-Behaviors counted:
-  * Go easier on the executive
-  * Hold every powerful person to the same standard
-
---------------------
-
-Comment 153
-And the price tag is seventeen thousand dollars.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 154
-A smaller wrong than a notorious one is still a wrong and still earns its penalty. This man tanked his company and broke the law by selling chips illegally to a foreign shell company. Obviously firing him was right.
-
-Behaviors counted:
-  * Punish the executive
-
---------------------
-
-Comment 155
-The first letter of the company name stands for hanky-panky.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 156
-The piece isn't even long. Slow down a little and undo some of the damage to your attention span.
-
-Behaviors counted:
-  * Read the whole article
-
---------------------
-
-Comment 157
-One of us!
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 158
-HAHAHAHAHA oh my - I shrieked.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 159
-Hold on - so the affairs with the pair of staff members were planned attacks as well? I assumed only the spy one was.
-
-Behaviors counted:
-  * Reject the planned-takedown story
-
---------------------
-
-Comment 160
-And our belief is that you will love it.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 161
-I can't stand that pundit. Any hope of a rally just died.
-
-Behaviors counted:
-  * Bet that the company's stock falls
-
---------------------
-
-Comment 162
-Why are the dimmest people the most successful ones?
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 163
-Dumb - truly dumb - mistakes man.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 164
-Sure - and nobody loses a job over those.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 165
-That also explains why every one of his "other interests" was connected to the job.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 166
-Just a single port. So brave. Pure magic.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 167
-My reading was that he could hire those executives away if he ends up working somewhere else.
-
-Behaviors counted:
-  * Expect the executive to start or join a rival
-
---------------------
-
-Comment 168
-Spies slipped him a pill and bedding those women was his only way to stay alive.
-
-Behaviors counted:
-  * Reject the planned-takedown story
-
---------------------
-
-Comment 169
-The company name spelled so that it reads as a word for cheating.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 170
-Courage.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
-
-Comment 171
-It is close to the last objective news source left. The one subject where I find it totally biased is a certain electric car maker. Even the big business newspaper reads almost like a tabloid these days.
-
-Behaviors counted:
-  * none (joke or commentary or question)
-
---------------------
 ````

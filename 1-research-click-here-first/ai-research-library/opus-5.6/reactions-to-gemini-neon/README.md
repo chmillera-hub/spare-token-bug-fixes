@@ -44,6 +44,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [382 on shutting a worn out parent in a box with a baby](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md): [There's nothing between silence and a siren](../general-reflections/theres-nothing-between-silence-and-a-siren.md)
 - [381 on villages keeping people safer than cages](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md): [Punishment shows up late and a neighbor shows up early](../general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md)
 - [380 on strangers in places where people have to pay to exist](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
 - [379 on caregivers who can't say no](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver%27s%20Right%20to%20Say%20No.md): [You can say out loud that the couch is beautiful](../general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md)
