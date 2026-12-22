@@ -69,6 +69,8 @@ You see what's missing? It's the *anybody.*
 
 If there was a village then a man wouldn't show up out of nowhere. There'd be somebody's aunt. She'd say *oh that's Walter. He's all right. He fixed my porch. He gets kind of sad around November.* And there'd be another one where she'd say *you stay away from him honey* and she'd be right about that too. Somebody would know. That's what a village *is.* It's a whole lot of people who could tell you about each other.
 
+Gemini Neon has an essay on [strangers in places where people have to pay to exist](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md) and there's a piece in it that I'd missed. In a village everybody had already *seen* how he took a no. They saw it at the dance three summers ago. She didn't have to find that out by herself in a parking lot.
+
 And they took that out. And then they took several hundred thousand people who'd never met and packed them in so tight that they can smell each other's lunch. So everybody's a stranger to everybody and they're all standing there on the train with that much want and that much worry a foot and a half apart looking at the floor. And that's supposed to be *normal.*
 
 I'd say that it'd make anybody jumpy. A stranger could be anything.
