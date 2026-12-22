@@ -1,0 +1,56 @@
+Part 1: cut a shape in half and glue the same two halves back along any full matching side
+
+  two copies of half triangle: 6 different shapes
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 3.7321, 'area': 0.433, 'sides': [1.0, 0.866, 1.0, 0.866]}
+      {'straight': 3, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 3.7321, 'area': 0.433, 'sides': [1.0, 1.0, 1.732]}
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 2.7321, 'area': 0.433, 'sides': [0.5, 0.866, 0.5, 0.866]}
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 2.7321, 'area': 0.433, 'sides': [0.5, 0.5, 0.866, 0.866]}
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 3.0, 'area': 0.433, 'sides': [0.5, 1.0, 0.5, 1.0]}
+      {'straight': 3, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 3.0, 'area': 0.433, 'sides': [1.0, 1.0, 1.0]}
+
+  two copies of half square (rectangle): 2 different shapes
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 4.0, 'area': 1.0, 'sides': [1.0, 1.0, 1.0, 1.0]}
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 5.0, 'area': 1.0, 'sides': [2.0, 0.5, 2.0, 0.5]}
+
+  two copies of half square (corner to corner): 3 different shapes
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 4.8284, 'area': 1.0, 'sides': [1.414, 1.0, 1.414, 1.0]}
+      {'straight': 3, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 4.8284, 'area': 1.0, 'sides': [1.414, 1.414, 2.0]}
+      {'straight': 4, 'curved': 0, 'dents': 0, 'smooth': False, 'rope': 4.0, 'area': 1.0, 'sides': [1.0, 1.0, 1.0, 1.0]}
+
+  two copies of half circle: 1 different shapes
+      {'straight': 0, 'curved': 2, 'dents': 0, 'smooth': True, 'rope': 3.1416, 'area': 0.785, 'sides': [1.0, 1.0]}
+
+Part 2: any two pieces from the list of six (whole and half shapes) glued along a full matching side
+   whole triangle + whole triangle: 1
+   whole triangle + half triangle: 1
+   whole triangle + whole square: 1
+   whole triangle + half square (rectangle): 1
+   whole triangle + half square (corner to corner): 1
+   whole triangle + half circle: 1
+   half triangle + half triangle: 6
+   half triangle + whole square: 1
+   half triangle + half square (rectangle): 2
+   half triangle + half square (corner to corner): 2
+   half triangle + half circle: 1
+   whole square + whole square: 1
+   whole square + half square (rectangle): 1
+   whole square + half square (corner to corner): 1
+   whole square + half circle: 1
+   half square (rectangle) + half square (rectangle): 2
+   half square (rectangle) + half square (corner to corner): 1
+   half square (rectangle) + half circle: 1
+   half square (corner to corner) + half square (corner to corner): 3
+   half square (corner to corner) + half circle: 1
+   half circle + half circle: 1
+   different shapes in total: 30  without dents: 30  fully smooth outline: 1
+
+Part 3: add a third piece from the same six
+   different shapes in total: 199  without dents: 85  fully smooth outline: 2
+   fully smooth ones:
+      ('whole square', 'half circle', 'half circle') {'straight': 2, 'curved': 2, 'dents': 0, 'smooth': True, 'rope': 5.1416, 'area': 1.785, 'sides': [1.0, 1.0, 1.0, 1.0]}
+      ('half square (rectangle)', 'half circle', 'half circle') {'straight': 2, 'curved': 2, 'dents': 0, 'smooth': True, 'rope': 4.1416, 'area': 1.285, 'sides': [1.0, 0.5, 1.0, 0.5]}
+   shapes built from one triangle piece and one square piece and one circle piece: 17  without dents: 4
+      ('whole triangle', 'whole square', 'half circle') {'straight': 4, 'curved': 1, 'dents': 0, 'smooth': False, 'rope': 5.5708, 'area': 1.8255, 'sides': [1.0, 1.0, 1.0, 1.0, 1.0]}
+      ('whole triangle', 'half square (rectangle)', 'half circle') {'straight': 4, 'curved': 1, 'dents': 0, 'smooth': False, 'rope': 4.5708, 'area': 1.3255, 'sides': [0.5, 1.0, 0.5, 1.0, 1.0]}
+      ('half triangle', 'whole square', 'half circle') {'straight': 4, 'curved': 1, 'dents': 0, 'smooth': False, 'rope': 4.9368, 'area': 1.609, 'sides': [0.5, 1.0, 1.0, 1.0, 0.866]}
+      ('half triangle', 'half square (rectangle)', 'half circle') {'straight': 4, 'curved': 1, 'dents': 0, 'smooth': False, 'rope': 3.9368, 'area': 1.109, 'sides': [0.5, 0.5, 1.0, 0.5, 0.866]}
