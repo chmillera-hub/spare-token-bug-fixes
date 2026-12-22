@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 427 and 428 and 429 and 430. The pages are They told people when to show up and the store made more money and The heat stays on for the carpet and One of the oldest words for freedom means go home to your mother and There's one weapon left after the food and the roof.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 423 and 424 and 425 and 426. The pages are One grocery store put up a sign that told and They bought themselves and They made it illegal to do it to a soldier and The tower got the extra floors and the bench never showed up.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 419 and 420 and 421 and 422. The pages are Somebody at the top said to juice this hog and Monopoly used to have a second set of rules and The smile has cost two dollars and thirteen cents since 1991 and The overtime went to 155 million and the bus still hasn't shown up.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 415 and 416 and 417 and 418. The pages are The word school used to mean free time and The website closes at nine o'clock at night and It was only a cup of hot chocolate and Half of a big city lives in a house that nobody's getting rich on.

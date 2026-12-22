@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fortieth batch on trees and carpets and mothers and dots:
+
+- **They were wrecking her Thursday and losing money on it:** so some of it isn't about money and it's about having people lean toward you.
+- ***I'll be there* is what love's made of:** a schedule that changes every week takes out the part that everything else was hung on.
+- **Protecting a pretend thing from a real one is what's wrong with the whole works:** there's a number on the paper and there's a toe.
+- **There's only the one thermostat:** she can't turn it down for the man on the grate and leave it up for her daughter.
+- **When those folks wanted to say *free* they pictured a girl on a road:** debt's what keeps everybody who used to sit at the table somewhere else.
+- **Break the tablet while she can still see the smoke:** wiping it off after the house is gone leaves a person with a broken tablet.
+- **A village with one table is a cage with no bars on it:** there's got to be another one down the road that'll pull up a chair.
+- **It only takes one person to throw the ball:** nobody's got to fix it for everybody and they've only got to be the one on the end.
+
 ## The thirty-ninth batch on cereal and slices and soldiers and benches:
 
 - **It's worse to be tricked than to be charged:** a person who gets overcharged can add and a person who gets tricked quits trusting her own hand.

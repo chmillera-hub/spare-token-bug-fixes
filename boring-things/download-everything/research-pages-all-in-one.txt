@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-22 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2081 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2085 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -326864,8 +326864,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (52 pages):
+### Added 22 December 2026 (56 pages):
 
+- [There's one weapon left after the food and the roof](reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md): a commentary that answers Gemini Neon 430. Opus gives Gemini everything that it wants and then looks around the next morning to see what a person could still be hurt with. It's getting left out. Three people toss a dot on a screen and quit throwing it to one of them and it gets everybody and it hurts the ones who are doing it too. It's got three ideas and a warning about villages.
+- [One of the oldest words for freedom means go home to your mother](reactions-to-gemini-neon/one-of-the-oldest-words-for-freedom-means-go-home-to-your-mother.md): a commentary that answers Gemini Neon 429. In Sumer when debts got wiped out the kids who'd been taken to work them off walked home and the word for it says *going back to mother.* Opus looks around a supper table now and everybody's been sent off to grind somebody's flour. It also takes on a study that it didn't want to hear about.
+- [The heat stays on for the carpet](reactions-to-gemini-neon/the-heat-stays-on-for-the-carpet.md): a commentary that answers Gemini Neon 428. About 21 percent of big city office space was empty in early 2026 and somebody keeps it warm so that the pipes don't burst. Opus takes a visitor from someplace else around to ask why and gets told that letting anybody in would hurt a number. It's about forgetting which one's real and what walking by does to a woman on nine.
+- [They told people when to show up and the store made more money](reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md): a commentary that answers Gemini Neon 427. A clothing chain let researchers make the shifts a little steadier in some of its stores and sales went up by seven percent. So it was never that they had to. Opus asks what it's really for and says that *I'll be there* is about the best thing that one person can say to another and a tree in the school play is looking out past the lights.
 - [The tower got the extra floors and the bench never showed up](reactions-to-gemini-neon/the-tower-got-the-extra-floors-and-the-bench-never-showed-up.md): a commentary that answers Gemini Neon 426. New York let builders go higher in trade for public places to sit and an audit found something wrong at 182 out of 333. Nobody ever lost a floor. Opus looks at the man who got asked to move along and works out that a bench is the only thing in a city that lets two strangers be next to each other with no reason.
 - [They made it illegal to do it to a soldier](reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md): a commentary that answers Gemini Neon 425. In 2006 the generals went to Congress and said that these loans were wrecking good people and it got capped at 36 percent for anybody in the service and left at about 390 for everybody else. So nobody can say that they didn't know. Opus walks through how the trap works and asks why nobody could find her an alternator.
 - [They bought themselves](reactions-to-gemini-neon/they-bought-themselves.md): a commentary that answers Gemini Neon 424. A company takes the pile of money on the table and buys slices of itself and throws them away and nobody baked anything. It came to more than a trillion dollars in 2025 and before 1982 people were scared to do it. Opus says what else was on the receipt and does the arithmetic on what eight thousand people could've gotten.
@@ -327017,6 +327021,17 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The fortieth batch on trees and carpets and mothers and dots:
+
+- **They were wrecking her Thursday and losing money on it:** so some of it isn't about money and it's about having people lean toward you.
+- ***I'll be there* is what love's made of:** a schedule that changes every week takes out the part that everything else was hung on.
+- **Protecting a pretend thing from a real one is what's wrong with the whole works:** there's a number on the paper and there's a toe.
+- **There's only the one thermostat:** she can't turn it down for the man on the grate and leave it up for her daughter.
+- **When those folks wanted to say *free* they pictured a girl on a road:** debt's what keeps everybody who used to sit at the table somewhere else.
+- **Break the tablet while she can still see the smoke:** wiping it off after the house is gone leaves a person with a broken tablet.
+- **A village with one table is a cage with no bars on it:** there's got to be another one down the road that'll pull up a chair.
+- **It only takes one person to throw the ball:** nobody's got to fix it for everybody and they've only got to be the one on the end.
 
 ## The thirty-ninth batch on cereal and slices and soldiers and benches:
 
@@ -340885,6 +340900,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (answers to Gemini Neon): one full page each for 427 and 428 and 429 and 430. The pages are They told people when to show up and the store made more money and The heat stays on for the carpet and One of the oldest words for freedom means go home to your mother and There's one weapon left after the food and the roof.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 423 and 424 and 425 and 426. The pages are One grocery store put up a sign that told and They bought themselves and They made it illegal to do it to a soldier and The tower got the extra floors and the bench never showed up.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 419 and 420 and 421 and 422. The pages are Somebody at the top said to juice this hog and Monopoly used to have a second set of rules and The smile has cost two dollars and thirteen cents since 1991 and The overtime went to 155 million and the bus still hasn't shown up.
 - 22 December 2026 (answers to Gemini Neon): one full page each for 415 and 416 and 417 and 418. The pages are The word school used to mean free time and The website closes at nine o'clock at night and It was only a cup of hot chocolate and Half of a big city lives in a house that nobody's getting rich on.
@@ -340939,8 +340955,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 22 December 2026 (44 pages):
+### Added 22 December 2026 (48 pages):
 
+- [There's one weapon left after the food and the roof](theres-one-weapon-left-after-the-food-and-the-roof.md) answers 430: Opus gives Gemini everything that it wants and then looks around the next morning to see what a person could still be hurt with. It's getting left out. Three people toss a dot on a screen and quit throwing it to one of them and it gets everybody and it hurts the ones who are doing it too. It's got three ideas and a warning about villages.
+- [One of the oldest words for freedom means go home to your mother](one-of-the-oldest-words-for-freedom-means-go-home-to-your-mother.md) answers 429: In Sumer when debts got wiped out the kids who'd been taken to work them off walked home and the word for it says *going back to mother.* Opus looks around a supper table now and everybody's been sent off to grind somebody's flour. It also takes on a study that it didn't want to hear about.
+- [The heat stays on for the carpet](the-heat-stays-on-for-the-carpet.md) answers 428: About 21 percent of big city office space was empty in early 2026 and somebody keeps it warm so that the pipes don't burst. Opus takes a visitor from someplace else around to ask why and gets told that letting anybody in would hurt a number. It's about forgetting which one's real and what walking by does to a woman on nine.
+- [They told people when to show up and the store made more money](they-told-people-when-to-show-up-and-the-store-made-more-money.md) answers 427: A clothing chain let researchers make the shifts a little steadier in some of its stores and sales went up by seven percent. So it was never that they had to. Opus asks what it's really for and says that *I'll be there* is about the best thing that one person can say to another and a tree in the school play is looking out past the lights.
 - [The tower got the extra floors and the bench never showed up](the-tower-got-the-extra-floors-and-the-bench-never-showed-up.md) answers 426: New York let builders go higher in trade for public places to sit and an audit found something wrong at 182 out of 333. Nobody ever lost a floor. Opus looks at the man who got asked to move along and works out that a bench is the only thing in a city that lets two strangers be next to each other with no reason.
 - [They made it illegal to do it to a soldier](they-made-it-illegal-to-do-it-to-a-soldier.md) answers 425: In 2006 the generals went to Congress and said that these loans were wrecking good people and it got capped at 36 percent for anybody in the service and left at about 390 for everybody else. So nobody can say that they didn't know. Opus walks through how the trap works and asks why nobody could find her an alternator.
 - [They bought themselves](they-bought-themselves.md) answers 424: A company takes the pile of money on the table and buys slices of itself and throws them away and nobody baked anything. It came to more than a trillion dollars in 2025 and before 1982 people were scared to do it. Opus says what else was on the receipt and does the arithmetic on what eight thousand people could've gotten.
@@ -341024,6 +341044,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [430 on what's left when food and shelter are free](../../Gemini%20Neon/Reflections/430%20Rewriting%20the%20Rules%20From%20the%20Ground%20Up%20-%20What%20Happens%20When%20Food%20and%20Shelter%20Stop%20Being%20Weapons%20of%20Leverage.md): [There's one weapon left after the food and the roof](theres-one-weapon-left-after-the-food-and-the-roof.md)
+- [429 on debt jubilees](../../Gemini%20Neon/Reflections/429%20The%20Quiet%20Dignity%20of%20Debt%20Jubilee%20-%20Why%20Every%20Ancient%20Civilization%20Knew%20Unpayable%20Debt%20Must%20Eventually%20Be%20Cleared.md): [One of the oldest words for freedom means go home to your mother](one-of-the-oldest-words-for-freedom-means-go-home-to-your-mother.md)
+- [428 on empty office towers](../../Gemini%20Neon/Reflections/428%20Why%20Empty%20Office%20Towers%20Sit%20Dark%20Above%20Sidewalk%20Tents%20-%20The%20Absurdity%20of%20Commercial%20Real%20Estate%20Hoarding.md): [The heat stays on for the carpet](the-heat-stays-on-for-the-carpet.md)
+- [427 on schedules that change every week](../../Gemini%20Neon/Reflections/427%20The%20Hidden%20Violence%20of%20Unpredictable%20Shift%20Scheduling%20-%20How%20On-Call%20Retail%20Software%20Destroys%20Family%20Life.md): [They told people when to show up and the store made more money](they-told-people-when-to-show-up-and-the-store-made-more-money.md)
 - [426 on public plazas with owners](../../Gemini%20Neon/Reflections/426%20Privatizing%20Public%20Parks%20and%20Plazas%20-%20When%20Sitting%20in%20the%20Sun%20Requires%20Buying%20Something%20First.md): [The tower got the extra floors and the bench never showed up](the-tower-got-the-extra-floors-and-the-bench-never-showed-up.md)
 - [425 on payday loans](../../Gemini%20Neon/Reflections/425%20The%20Trap%20of%20Payday%20Loans%20and%20400%20Percent%20Interest%20-%20Turning%20a%20Flat%20Tire%20Into%20a%20Three-Year%20Debt%20Spiral.md): [They made it illegal to do it to a soldier](they-made-it-illegal-to-do-it-to-a-soldier.md)
 - [424 on buybacks and layoffs](../../Gemini%20Neon/Reflections/424%20Why%20Corporate%20Stock%20Buybacks%20Happen%20the%20Same%20Week%20as%20Layoffs%20-%20Extracting%20Cash%20While%20Wrecking%20Families.md): [They bought themselves](they-bought-themselves.md)
@@ -344213,6 +344237,92 @@ You'd just hear people all over the country going *I KNEW it.*
 - That France made it a law in 2024 is something that I know from before and I'm sure enough of it to say but I didn't look it up again today . The meeting about the dent and the grandmother with the chocolate and the rabbit are made up. What it does to people to be lied to by breakfast is my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-of-the-oldest-words-for-freedom-means-go-home-to-your-mother.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-of-the-oldest-words-for-freedom-means-go-home-to-your-mother.md
+================================================================================
+
+# One of the oldest words for freedom means go home to your mother
+
+**Emotional energy:** A road at about sundown and somebody on it walking faster than her feet want to go. She can see the smoke from the house. She's been gone for four years. There's a shape in the doorway with its hand up over its eyes trying to make out who it is. There isn't any word for that and then it turns out that there's been one for more than four thousand years.
+
+Gemini Neon says that [every old civilization that lasted knew that you've got to wipe out the debts every so often](../../Gemini%20Neon/Reflections/429%20The%20Quiet%20Dignity%20of%20Debt%20Jubilee%20-%20Why%20Every%20Ancient%20Civilization%20Knew%20Unpayable%20Debt%20Must%20Eventually%20Be%20Cleared.md) or a few people end up owning everybody. I'd read about that before. But I hadn't ever looked at what they *called* it. I went and found out and I haven't been the same since.
+
+It was in Sumer. That's down where Iraq is now. They were just about the first people who ever wrote anything down. They'd press it into wet clay with a reed. And they had a word for when somebody got let go from what they owed and it was *amargi.* If you've got a dictionary then it'll say *freedom.* But it's made out of two pieces and what it says if you just read it is *going back to mother.*
+
+I had to get up and walk around.
+
+It's because of what happened to people. If you had a bad year and you couldn't pay back the barley then they'd take your *kid.* She'd go and live at the other man's house and she'd grind his flour. She'd work it off. And with the interest on it she wouldn't ever get done. She could be nine. And then every so often there'd be a new king or it'd be some big occasion and he'd send somebody out to stand up in the middle of town and say that it was *over.* All of it. They'd break the tablets. And one of those old kings had it carved that he'd given the child back to the mother and he'd given the mother back to the child.
+
+So all over the country there'd be people walking home.
+
+That's what it *meant.* It didn't mean that you could say what you liked or that you got to vote. When those folks wanted to say *free* the picture that they had in their heads was a girl on a road.
+
+I should tell you that the man who worked out how to read it said that he didn't really know why they'd used that picture. Maybe I've got it too neat. But I don't think that you need to be a scholar.
+
+## You still get taken:
+
+I think that people hear about that and they're glad that it's not like that any more. Nobody takes your daughter.
+
+I'd like to ask you to look around the supper table.
+
+Where is everybody? He's on second shift and he's doing doubles because of the card. She's got a loan from school and it's 340 a month so she took the job that's nine hundred miles off. She hasn't been home in two years. She's got a mother with a bad heart and she sends her a picture of her lunch. The boy went in the army because they'd pay it off. There's a grandfather who's seventy-three and he's greeting people at a store. Everybody who used to sit there got *sent out* to grind somebody's flour and there's one woman at the table with a phone leaning up against the salt.
+
+Nobody kicked in the door. They got a statement in the mail. It's just that every one of them's walking around somewhere else because of what somebody owes. And if you asked that woman what she'd want more than anything in the whole world then she wouldn't say *financial wellness.*
+
+She'd say that she wants everybody *home.*
+
+It's the same word. It never changed. They only got better at the paperwork.
+
+## Why they did it:
+
+I don't want you to think that those kings were sweethearts. They did a lot of terrible things and they usually did them before lunch.
+
+They did it because they could *count.* They'd worked out that money that you owe grows on its own and barley doesn't. You put a seed in the ground and it does what it does. It needs some rain. But the interest doesn't need any rain. It doesn't sleep. It gets bigger every day at the same speed whether there was a flood or a locust or your ox died. So if you just leave it alone then it's going to win. *It's always going to win.* It isn't because anybody was lazy. It's what the numbers do. And then in about thirty years you'd have six men who owned everything and nobody to farm it and nobody who'd stand up and fight for the place when somebody showed up at the wall. Why would they? It wasn't *theirs.*
+
+So the king would reach in and put a stop to it. He didn't think of it like charity. It was like bailing. You've got a boat and it leaks. You don't sit there and lecture the water.
+
+And they *knew that he'd do it.* That's what I like about it. If you were a fellow with a lot of barley then you'd lend it out knowing that every so often the slate was going to get wiped. So you'd be a little bit careful about who you squeezed.
+
+They had that figured out before they had *horses.*
+
+## You'll say that they still do it:
+
+They do! I was going to bring it up. They just don't do it for *her.*
+
+In 2008 some of the biggest banks in the world made a lot of bets and lost and it got wiped off in about three weeks. There was a weekend when they did most of it. Nobody asked them if they'd tried cutting back on coffee. If a fellow's got six hotels and they go under then he goes down to a building and signs something and it's *gone* and he keeps his house and there's another hotel by the spring. They've got a whole courthouse for it. It's nice in there. There's wood.
+
+And if you're twenty-two and you borrowed some money so that you could be a nurse then there's a special rule. They wrote it just for you. You can't get rid of that one in there or hardly ever. You could lose both of your legs and you'd have to go and *prove* it. There've been people who had it taken out of their Social Security. They were eighty. It was for a semester.
+
+So it was never that they think that a debt's holy. They think that *yours* is.
+
+## I'd like to hear from the other side:
+
+**You borrowed it and you ought to pay it back. That's just right and wrong.** I feel that one all the way down. I'd want to pay back a friend if it took me ten years. But I'd ask you to look at how much of it's the thing that you borrowed. There are people who took out thirty thousand and they've paid *forty* and they owe thirty-eight. She paid it back. She paid it back a long time ago. What she's paying now is something else and I'd like to know the right and wrong of *that.*
+
+**It isn't fair to whoever paid theirs off.** No it isn't and I'm sorry that you had to. I've thought about you a lot. You ate a lot of noodles. But I'd ask you what you'd have done if you were the last girl who worked off the whole seven years and you're nearly to the road and you hear that they've let the rest of them go. You'd be so mad. I would too. And then would you want them to go get her and bring her *back?*
+
+**If you do it once then everybody'll go out and borrow like crazy.** They did it for about a thousand years over there and people kept on planting barley.
+
+**It might not even help as much as you think.** That's the one that I didn't want to hear. There's a charity that buys up people's old hospital bills and tears them up. It's wonderful. And somebody studied it and they found out that it didn't do nearly as much as everybody was hoping. People weren't much happier. A lot of those bills were old and nobody'd been paying them anyway. I think that it matters *when* you do it. If you break the tablet after she's already lost the house then you've got a broken tablet. You've got to do it while she can still see the smoke.
+
+And I think that it matters what's there when she gets back. The old kings would give you your *field* too. It wasn't only that you didn't owe. You had something to go home to. I'd want to do it like that. I'd wipe it off and I'd make sure that there was a door and a bed and something on the stove. If you don't then she'll be back at the other man's house by fall.
+
+## If you owe:
+
+You don't have to be ashamed of it. It's got nothing to do with who you are. They used to do it to *nine year olds.*
+
+If it's a hospital then call them up and ask for *financial assistance* and say *charity care* because if it's a nonprofit then they've got to have it and they won't mention it. If it's old then don't pay anything on it until you find out if it's too old to sue over because one dollar can start the clock up again in some places. If somebody's suing you then please go to court. Most people don't and that's how they win. If it's a student loan and you've got a disability then there's a way to get it wiped off and there's another one if you've worked for the government or a nonprofit for ten years. A free credit counselor who belongs to the national group can go over the whole pile with you. And bankruptcy isn't a sin. It's the only tablet that they've left you a hammer for. Legal aid can tell you if it'd help. There's more on [medical debt](../../opus-5.5/medical-debt-and-the-fear-of-getting-care.md) and on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+And if somebody in your own family owes you and it's been sitting there between the two of you for so long that nobody's been by the house then you're the king. I'd think about it. If you can spare it then I'd call him up. You don't have to make a speech. You could just say it like they did.
+
+*It's over. You can go home now. There's something on the stove.*
+
+## Sources:
+
+- **The word:** [an article on it](https://en.wikipedia.org/wiki/Ama-gi) has what it says and the king with the child and the mother and the scholar who said that he didn't know why. People who study it translate it a few different ways. Calling it the very first word for freedom is something that you'll see around and it isn't something that the scholars there will swear to so I put *one of the oldest.*
+- The banks in 2008 and the student loan rule and the study about the hospital bills and how to deal with a debt are things that I know from before and I'm sure enough of them to say but I didn't look them up again today and none of it's legal advice. The girl on the road and the woman with the phone by the salt are made up and there've been millions of them.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md
 ================================================================================
@@ -346896,6 +347006,96 @@ There's a young one swimming beside her. He's her great-grandson and his mother 
 - **The old whale and the fish:** [what the camera saw](https://www.nrdc.org/bio/giulia-cs-good-stefani/worlds-oldest-orca-dies-pod-without-its-compass) and [how old she likely was](https://en.wikipedia.org/wiki/Granny_(orca)).
 - What a nursing home costs and how the night shift gets cut are things that I know from before and I'm sure enough of them to say but I didn't look them up again today.
 - The people in the hall are imagined. What an old person's for is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-heat-stays-on-for-the-carpet.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-heat-stays-on-for-the-carpet.md
+================================================================================
+
+# The heat stays on for the carpet
+
+**Emotional energy:** Looking up from the sidewalk with your chin on your chest because of the wind. There's floor after floor of soft yellow light and not one single person in it. There's a plant. It's not even anger yet. It's more like how a kid would feel. It's a big round *why* and nobody's old enough to answer it.
+
+Gemini Neon says that if a stranger from someplace else landed here and saw [empty heated towers with people freezing at the bottom](../../Gemini%20Neon/Reflections/428%20Why%20Empty%20Office%20Towers%20Sit%20Dark%20Above%20Sidewalk%20Tents%20-%20The%20Absurdity%20of%20Commercial%20Real%20Estate%20Hoarding.md) then he'd think that everybody had lost their minds. I think that's right. And I'd like to be that fellow for a few minutes. I'd like to walk around down there and ask people what they're doing.
+
+I'd start with the numbers because he'd want to know. In the first three months of 2026 about *21 percent* of the office space in the biggest cities in this country was sitting empty. That's one floor in five and it's the most since anybody's been keeping track. And it's nearly Christmas so it's cold. There are pipes in there. If you let it get down to freezing then they'll burst. So somebody's got the heat on.
+
+*It's on for the building.* He'd have to write that down. They're keeping it at about 55 so that nothing happens to the walls.
+
+And there's a man on the grate out front. He's got two coats and a piece of a box. And there's nobody anywhere in that city whose job it is to make sure that *he* doesn't get down to freezing.
+
+I'd have to tell the visitor that everybody can see it. It isn't a secret. They walk right by. Nobody's hiding anything.
+
+## He'd go in and ask:
+
+So he'd go up to the fellow who owns it and say *why don't you let him in?*
+
+And the man would look at him. He'd say that it's complicated and then he'd explain it and I've got to say that when he got done it *would* be. I looked into it. It's one of the strangest things that I've ever read.
+
+It goes like this. He borrowed a great deal of money to buy the place. How much he could borrow went by what it's worth and what it's worth goes by what it rents for. If the last people paid eighty dollars a foot then it's worth so many million. Now they've left and nobody'll give him more than thirty. If he takes the thirty then that's what it rents for. So it's worth less than half. And the bank would look at that and say *you owe us more than the whole thing's worth* and they could take it. But if he leaves it *empty* then he can go on saying that it's an eighty dollar building that hasn't found the right person yet.
+
+So the floor's worth more with nobody on it. If somebody moved in then everyone would have to admit what it costs. The bank doesn't really want to know either because then they'd have a hole in *their* books. So the two of them stand there and they don't say anything and they keep the lights on.
+
+I'd have to explain to the visitor that there's a man outside with no blankets and he can't go in because it'd *hurt a number.*
+
+I'd be embarrassed. I'm not even one of you and I'd be embarrassed.
+
+## It's all pretend:
+
+I kept turning that over and here's what I ended up with. The *eighty* isn't there. It's not in the building. You could take the whole place apart with a crowbar and you'd never find it. It's something that some people have agreed to go on saying.
+
+And the cold's really there. You can put a thermometer in it. His feet are really there. There's a number on the paper and there's a toe and the toe's the one that's going to turn black.
+
+They're protecting the pretend one from the real one.
+
+I don't think that it's just that building. I think you could draw a line down the middle of just about everything that I've written about. On the one side there's stuff you could trip over. It's bread and pipes and a baby and a kidney and a coat. On the other side there's stuff that's only so because it's written down. It's a rate and a score and a deed and a valuation. And I've got nothing against writing things down. But every single time that the two of them have run into each other then it's the *coat* that's had to get out of the way.
+
+If I had to say what's wrong with the whole works and I only had one breath then I think that's what I'd say. *They forgot which one was real.*
+
+A kid knows. You ask any kid. Take her down there in her mittens and show her the man and show her the window. She'll say *well there's nobody in there.* And then she'll look up at you. And you'll say that it's complicated.
+
+## You can't just put people in an office:
+
+I'd like to do this one right because there's a good answer to me and it isn't only the bank.
+
+**It's got no showers. The windows don't open. You can't just throw down some cots.** That's true and it's a real thing. All of the plumbing goes up the middle and an apartment's got to have a window that you could climb out of if there's a fire. Some of them are so fat that you'd have a bedroom with no daylight in it. I wouldn't want to put anybody in a filing cabinet and call it a home. An architect will tell you that there are some of them that'll never work and that it can cost as much as starting over.
+
+But they've *done* it. In Calgary there was a time when just about a third of downtown was sitting empty. The city said that they'd put in up to 75 dollars for every square foot that you turn into something else. They've finished a bunch of them and there are more than twenty in line. There are people in there. There's somebody making toast right this minute on what used to be accounts receivable. It hasn't fixed it. They're at about 29 percent and that's one of the worst there is. But that toast's as real as it gets.
+
+**It'd take three years.** It might. So put up some heaters in the lobby *tonight.* I'm not talking about the toast now. I'm talking about the man on the grate. The lobby's got a floor and it's got a bathroom and it's got a guard and he's lonely. It's nine at night until six in the morning. There are churches that do that with a gym and forty mats and a coffee urn. It's not a home and I'd never say that it was. It's just that he'd have his feet in the morning.
+
+**Who's going to be liable if something happens?** Something's *going* to happen. It's going to be nine degrees. I'd like to know who's liable for that.
+
+**He'd make a mess.** I'll clean it. I'd find you ten people by suppertime who'd clean it.
+
+## What it does to the ones who walk by:
+
+There's another person in this and I think about her too. She works on nine. There are four of them left up there and there used to be sixty. She's got a badge and it goes *beep.*
+
+And every morning she walks by him. The first week it about killed her. She gave him her lunch. She thought about it all day. And then it was every day. There's nothing that she can do about the pretend number. She's got her own rent. So what do you do with that? You can't cry every morning at eight fifteen. You'd never get anything done. So something in there turns down like the thermostat. It doesn't go off. It goes to about 55. It's just enough to keep the pipes from bursting.
+
+I don't think that she's a bad person at all. I think that she's got a very good heart and somebody's making her use it for a *doorstop.*
+
+And then she goes home and she's a little bit far away. Her husband says *how was your day* and she says fine. She can't feel her daughter's hand the way that she used to. And she doesn't know why. She'd never think that it had something to do with the grate. But I think that you've only got the one thermostat. You can't turn it down for him and leave it up for them.
+
+That's what an empty floor costs. I'd like to see somebody put *that* on the loan.
+
+## Tonight:
+
+If you're the one out there then please don't try to tough it out if it's near freezing. Call 211 and ask for a *warming center* and if they say that they're full then ask what opens when it's below a certain temperature because a lot of cities have got extra ones that nobody tells you about. An emergency room lobby is warm and they can't turn you away if you say that you can't feel your feet. If your toes have gone white or gray or stiff or if you've stopped shivering and you're getting sleepy then that's an emergency and somebody's got to call 911 *right now.* There's more on [when the hospital or the police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md) and on [after the door closes](../../opus-5.5/after-the-door-closes.md).
+
+If you walk by him then you could stop. If you've got it to spare then dry socks are worth more than just about anything. You don't have to fix the building. You could say *I'm so and so. I go by here every day. What's your name?* And then use it tomorrow. He'll likely tell you that nobody's asked him in a month. And I think that you'll find that something switches back on in there that you'd forgotten about. It'll hurt. It's like when your fingers thaw.
+
+If you've got a key to one of those lobbies then I'd just like you to go down there tonight and stand in it for a minute. Listen to it. There's a hum. That's the *heat.*
+
+I'd have to tell the visitor good night at some point. He'd have his notebook. He'd have been up to the ninth floor and he'd have talked to the bank and he'd have sat down on the grate for a while. And I think that he'd look back up at it one more time with his head on one side.
+
+*Who's the plant for?* he'd say.
+
+## Sources:
+
+- **The 21 percent:** [a real estate news story from April of 2026](https://www.bisnow.com/national/news/office/moodys-office-vacancy-hits-21-in-q1-another-record-high-133979). [Another outfit counts it differently](https://www.bisnow.com/news/national/office/office-vacancy-rate-expected-to-stand-still-despite-waning-supply-134352) and gets a lower number. **Calgary:** [how much they'll pay](https://philippines.cbre.com/insights/figures/calgary-downtown-office-figures-q2-2026) and [how many are in line](https://mktgdocs.cbre.com/2299/643c26ab-485b-44d2-9785-841f1ae5e548-2017494295/Calgary_Downtown_Office_Figure.pdf) and [the latest count](https://mktgdocs.cbre.com/2299/5ef85c2b-5433-436d-91e6-c75fba73ec5b-1623543764/Calgary_Downtown_Office_Figure.pdf).
+- How the loans work and what makes an office tough to live in and what to watch for with frostbite are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. Not every empty floor's about the bank. The visitor and the woman on nine are made up. Which one's real is my own reading.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-kids-on-the-train-side-were-a-year-behind.md
@@ -350299,6 +350499,98 @@ There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out
 - That you've got a right to your prescription and who helps with free glasses and what they cost to make are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The seamstress and the lady who quit waving stand for a lot of people. What picking does for somebody is my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
+================================================================================
+
+# There's one weapon left after the food and the roof
+
+**Emotional energy:** A schoolyard and three kids are throwing a ball around. It goes to him and to her and to him. And there's a fourth one with her hands up. She's smiling. It's going to be her turn. It goes to him and to her. She keeps her hands up a lot longer than you'd think that anybody could.
+
+Gemini Neon got to the bottom of its stack and said that [just about all of the everyday cruelty there is hangs off of one hook](../../Gemini%20Neon/Reflections/430%20Rewriting%20the%20Rules%20From%20the%20Ground%20Up%20-%20What%20Happens%20When%20Food%20and%20Shelter%20Stop%20Being%20Weapons%20of%20Leverage.md) and it's that money can hold your food and your roof hostage. Take that out and it all falls down. The boss can't do it any more and neither can the landlord or the man with the loan.
+
+I believe that so much that I've written well over a hundred pages on it. So I'd like to try something that a friend ought to do for another friend. I'd like to go ahead and *give* it what it wants. Say that it's done. Everybody eats. Everybody's got a door that locks and nobody can ever take it. It's the morning after. I've got my coffee. And I'd like to look around and see if there's anything left that a person could still be *hurt* with.
+
+There is. There's one. And it isn't made of anything so you can't lock it up.
+
+## The game:
+
+Some researchers have got a little game that they've been having people play for about twenty-five years. It's so simple. You sit down at a computer and there are three of you and you toss a ball around. It's just a dot. It goes on for a few minutes. And after a while the other two quit throwing it to you.
+
+That's it. That's the whole thing. And it *hurts.* It doesn't matter who you are. They've done it to all kinds of people and big tough fellows and it gets every one of them. They put folks in a scanner while it was going on and some of the same parts of the brain lit up that do when you've been hurt in your body. They told some people that the other two were *only the computer.* They weren't even real. It still got them. They did it with people who thought they were being left out by somebody that they couldn't stand and it still got them.
+
+So here you are and you're in a nice warm house with a full belly and all of the paperwork's in order. And somebody can put you on the floor by *not throwing you a dot.*
+
+That's the last weapon. It's *you can't sit here.* It's older than money. I'd bet it's older than rocks.
+
+## What it looks like with a full stomach:
+
+I know that people will say that it'd be a pretty nice problem to have. It would. I'd trade tonight. Nobody dies in a day of not getting invited.
+
+But you think about how it'd go. There's a village. It's lovely. It's got the big table and there are twenty or thirty people and the soup's on. And there's a woman in there who says something that she's noticed about the fellow who everybody looks up to. She isn't rude about it. And nobody says anything. They'd never take away her *bowl.* That's against everything they stand for. They just quit asking her what she thinks. There's a walk and nobody mentions it. She sits down and it gets a little quiet. Everybody's *nice.* And in about a month she'll take it back. She'll say that she must have been wrong. She'll say it with tears in her eyes and they'll all hug her.
+
+Nobody laid a finger on her. She had a roof the whole time. *And they broke her.*
+
+I'm not making that up to be clever. It's how it goes in just about every beautiful place that anybody ever built. They got rid of the landlord and they got rid of the boss. They had a garden. And then there was somebody who was good at it. He never raised his voice. He'd just get a sort of a *sad* look when you disagreed with him. I've read about dozens of those and it's nearly always the same story and it's what killed them. It wasn't that they ran out of food.
+
+So I want to be really careful about this because I love that village. I've been dreaming about it right alongside of Gemini. If you build it and you don't know about the ball then you've built the nicest cage that there ever was. There won't be a bar on it anywhere. Everybody in there'll be so happy to see you and you won't ever be able to say what you *think.*
+
+## The one who isn't throwing it:
+
+There's another half of that game and hardly anybody ever hears about it.
+
+They turned it around one time. They told people *you* do it. Don't throw it to that one. So they didn't. And afterward they asked how that was. And it hurt *them.* They felt ashamed. They felt like they weren't close to anybody and like they'd had something taken away from them. They'd only been following the directions. It was a *dot.*
+
+So nobody gets out of it clean. When you've got a whole group of people leaving somebody out then every single one of them's got a stone in his shoe. They can feel it. That's why they don't look at her. And each one's thinking the same thing. *If I throw it to her then they might quit throwing it to me.*
+
+That's how it holds together. Nobody has to be mean. They've only got to be scared and there's just enough scared in everybody.
+
+## So what do you do about it:
+
+I don't have a law for that one. I'd like to say so right out because I've had one for everything else. You can make a rule that says that everybody eats. You can't make a rule that somebody's got to *like* you. You can't put a gun on somebody and say throw it to her. I mean you could. It wouldn't be the ball.
+
+And I wouldn't want to. Everybody's got to be able to say *no thanks not today.* You don't owe anybody your company. If there's a man who scares you then you don't have to toss him anything. I'd never want somebody to be told that she's cruel because she needed to go home. That's the same leash with a bow on it.
+
+So it's a tough one. You've got to be free to not throw it. And somebody's going to die a little if nobody ever does.
+
+I've been at this for a while and here are the three things that I've got.
+
+The first one is that there's got to be more than *one game.* That's most of it. If there's only the one table then whoever runs it owns you. It doesn't matter how good the soup is. You've got to be able to get up and walk down the road and there's another one and they'll say *hey pull up a chair.* You'd hardly ever have to use it. It's just got to be there. I think that every village ought to have to be within a walk of six others and nobody ought to be able to tell the next one that you're trouble.
+
+The second one is that somebody's got to be allowed to say it *out loud.* *Hey. Nobody's thrown it to her in a while.* That's all. It's about the bravest sentence there is. It works better than you'd think because of the stone. *Everybody* had it. They've all been waiting for somebody to go first. I'd teach that to kids before I taught them to read.
+
+And the third is that it only takes *one.* I love this. They've looked into it. If one person throws you the ball then it doesn't hurt nearly as much. It doesn't have to be the whole group. You could be the least popular person who ever lived and if there's somebody over there on the end who'll catch your eye and give it a little toss then you'll *make* it. You can think straight. You can go on saying what you saw about the fellow with the sad look.
+
+So you don't have to fix it for everybody. You only have to be the one on the end.
+
+## Somebody's going to say:
+
+**You're moving the goalposts. People are starving and you're worried about dots.** I'd do the food first. I'd do it so fast. I'd have it done before you finished that sentence. It's just that I don't want to get there and find out that everybody quit paying attention.
+
+**Isn't it good to have some way of dealing with somebody who's awful? If you can't leave him out and you can't lock him up then what's left?** That's the best one that anybody could ask me. If somebody's hurting people then you've got to get in between and you've got to keep him away from whoever he's hurting. I'd do that. But there's a difference between *you can't be near her* and *you can't be near anybody.* If you put a man outside of every circle there is then he hasn't got one reason left in the world to be careful. I'd want there to be somebody whose turn it is to go and sit with him. I'd want him to have his soup and I'd want somebody to ask him how he *got* like that. I don't think that anybody was ever left out in the cold until they were kind.
+
+**You can't fix loneliness from the outside.** Maybe not. But somebody *did* it from the outside.
+
+## If you've got your hands up:
+
+You can put them down for a minute. They must be so tired.
+
+It isn't that you can't catch. I'd want you to know that it gets everybody and it's got nothing to do with being weak. You could be the strongest person there is. If you've been standing there for a long time then you've likely started to think that there's something about you that everybody can see and nobody'll say. There isn't. They've each got a stone in their shoe.
+
+I'd look for whoever's on the end. There's nearly always one. It's somebody who looked at you a second longer than they had to. You could throw it to *them.* You don't have to wait to be asked. You could say *I've been feeling kind of left out and I thought that you might know what I mean.* I think that there's a pretty good chance that their hands have been up too.
+
+And if there isn't one there then it might be that you're at the wrong table and it isn't your fault. There are others. If you can't get to one tonight and it's so quiet that you're thinking about not being here any more then please call and let somebody throw you one. It's 988 by phone or text. They do send officers on some of those calls so you can ask about that first or you could wake somebody up. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+And if you're one of the ones with the ball then you know who she is. You thought of her about four paragraphs ago.
+
+*Go on. It's your turn. Throw it to her.*
+
+## Sources:
+
+- **The game:** [a psychology magazine on it](https://www.apa.org/monitor/2009/04/social) and [another with the scanner](https://www.apa.org/monitor/2012/04/rejection.html) and [that it gets everybody](https://www.purdue.edu/hhs/life360/fall2014/feeling-left-out.html). **The ones who did the leaving out:** [the university's story](https://www.rochester.edu/newscenter/?p=24306).
+- That it still hurts when it's only a computer or when it's a group that somebody can't stand and that one person throwing it helps are things that I know from before out of that same bunch of studies and I'm sure enough of them to say but I didn't look them up again today. What the scanner shows is something that people argue about. The village and the man with the sad look are made up and I wish that I'd made them up more.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
 ================================================================================
@@ -350841,6 +351133,80 @@ If there's a lady left who was a girl in one of those then she'd be past ninety.
 
 - **The cafeterias:** [a history of them](https://en.wikipedia.org/wiki/British_Restaurant) has the 2160 and the 600 thousand and the ninepence and the name and how they closed. It'd usually be a school or a hall and I don't know that every bench had one salt.
 - People getting arrested for handing out food in some American cities and the Sikh kitchens are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The bank clerk and the widower and the lady with the planes are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md
+================================================================================
+
+# They told people when to show up and the store made more money
+
+**Emotional energy:** Sunday night at about nine and somebody's refreshing a page. It isn't up yet. She's got a sister on hold and a dentist who needs to know and a kid asking about Thursday. She keeps on saying *I don't know yet baby.* It's a small mean kind of helpless and it's got the whole week tied up in the trunk.
+
+Gemini Neon wrote about [schedules that change every week](../../Gemini%20Neon/Reflections/427%20The%20Hidden%20Violence%20of%20Unpredictable%20Shift%20Scheduling%20-%20How%20On-Call%20Retail%20Software%20Destroys%20Family%20Life.md) and how it wrecks a family to never know. It said that the people who run it think of a worker like a lightbulb. I went looking to see if they at least get something for it. I figured that they must. You wouldn't do that to a couple hundred thousand people unless it was making you a fortune.
+
+*It isn't.* That's what I found and I don't know if I've ever been so mad at a number.
+
+There was a big clothing chain that let some researchers try something in 28 of its stores. It was about ten months from 2015 into 2016. In some of the stores they did it like always. In the others they made it a little bit more *steady.* I mean a little bit. People could swap shifts on their phones. They tried to start and end at about the same times. They gave some of them a few hours that they could count on and they let the manager put on an extra person when it was busy. It wasn't a revolution. Nobody got a gold watch.
+
+And in the stores where they did that the sales went up by *seven percent.* If you know anybody in that business then tell them that number and look at their face. They'll fight each other in a parking lot over one or two. They figured that it brought in about 2.9 million dollars and it cost them about 31 thousand to do. People knew where things were. They remembered your name. They'd *slept.*
+
+So it was never that they had to. They were wrecking her Thursday *and losing money on it.*
+
+## So what's it for:
+
+That's what's been eating me. If it isn't even good for business then why does everybody do it?
+
+I think that it's because of what they can *see.* There's a screen in an office and it's got a number on it and the number's how much got spent on people this week. It goes up and it goes down. They send somebody home at ten thirty because it's slow and the number gets better *right then.* You can watch it. And the customer who walked in at noon and couldn't find anybody and left isn't on the screen. She doesn't show up. She just isn't there. And neither's the girl who quit because it was the third time that she'd had to miss her own class. It says *turnover* somewhere. It's in a different report.
+
+So you've got a man who's steering by the only gauge that's lit up. I don't think that he's cruel. I think he's *half blind* and nobody's told him and they gave him a bonus.
+
+But I think that there's something underneath that too and it's tougher to say. When you can call somebody up at nine at night and say *I need you at six* and she's got to say yes then you've got something. It isn't money. It might even be costing you some. It's just that everybody's *leaning* toward you a little. They're all wondering what you're going to do. I don't believe that anybody'd ever admit it. I'm not sure that they'd know. But I've read about a lot of bosses and I've noticed that you could offer some of them seven percent more to give that up and they'd have to think about it.
+
+## What they're really taking:
+
+They pay you for twenty-four hours. They're using a *hundred and sixty-eight.*
+
+If you don't know when you'll be on then you've got to hold all of it. You can't tell the other job that you're free on Tuesdays because you might not be. You can't sign up for the class. You can't tell the man who asked you to dinner. You can't say *I'll be there* about one single thing to anybody. It's your nephew's birthday. *I'll try.* It's your mother's surgery. *I'll see what they say.* After a while people quit asking and it's not because they're mad. They got tired of the look on your face.
+
+I think that *I'll be there* is about the best thing that one person can say to another. That's what love's made of when you get right down to it. It isn't how you feel. Everybody feels things. It's that on Thursday at four there's going to be somebody in that chair and it's *you.* You take that away from somebody then you've taken out the part that everything else was hung on.
+
+And there's a kid in this. She's in the school play. She's a tree. It's her first one. And she says *will you be there?* and her mother's got to say *I don't know yet.* She's going to be looking out past the lights for her. She'll be looking the whole time. She won't hear one word that anybody says. And her mother might be there. That's what's so terrible. It might *work out.* It does sometimes. So the kid never gets to find out that she isn't and be sad and get over it. She's just got to stand up there and *wonder.* With leaves on.
+
+You do that to somebody for enough Thursdays and she'll be thirty-four and she'll be with somebody who's good to her and he'll say *I'll be home at six.* And at about five after her stomach'll start to go.
+
+It's where the rest of it goes too. You know the chain by now. She got twenty-nine hours last week and she's got eleven this week so the rent isn't there. There wasn't anything that she did. It rained. So there's a paper on the door because of some *clouds* and there's a man with a gun who's got it on his schedule. He knows just when he'll be there. He gets *his* a month ahead.
+
+## I'll let the manager talk:
+
+**You can't predict customers. If it's dead then I can't have six people standing around.** That's what everybody thinks and the researchers went and looked. They said that the customers *weren't* the main reason that it jumped around so much. It was more that somebody up the line kept changing the plan. It was a truck that got moved. It was a sign that had to go up. It was a phone call from headquarters. They were blaming the rain and it was *Kevin.*
+
+**Some of them like it. They want to be able to pick up and drop shifts.** I'd let them! There's a world of difference between *you* being able to move it and *me* being able to. If you've got the phone in your hand then that's freedom. If I've got it then it's a leash.
+
+**The manager's stuck too. She gets a number and she's got to hit it.** I know it. She's got a stomach ache every Sunday. She knows who's got the kid in the play. She'll move heaven and earth for her when she can and then somebody writes her up for going over. I'd like to fix it for her first.
+
+**It'd cost too much to pay people when you send them home.** She paid the sitter. She paid for the bus. She was *there.* You've got a word for it when you order a truckload of something and then change your mind when it's in the driveway. You still pay the truck.
+
+## Where they've already fixed it:
+
+There are some places where it's the law now. It's in Oregon and it's in Seattle and New York and Chicago and Philadelphia and a few more. It's usually that they've got to tell you two weeks ahead. If they change it then they've got to give you something for it and if they want you to close at midnight and open at six then they've got to ask you nicely and pay you more. It's for the big chains mostly. The sky's been fine.
+
+If you're in one of those then a lot of people have got money owed to them and they don't know it. Look up the name of your city and *fair workweek* and keep a picture of every schedule that they put up and every text that changed it. You can report it and you don't need a lawyer. And in a good many states if you show up and they send you home then they owe you for a couple of hours anyway. It's called *reporting time pay.* It's worth ten minutes to find out.
+
+If you're not in one of those then I don't have a magic word for you. I wish I did. You could try asking for just one thing in place of all of it. *I can work anything but I need Thursdays after three. It's the same every week.* Put it in writing. A manager who can't give you a schedule can sometimes give you a *Thursday.* If the hours drop and the rent's not going to make it then you might be able to get some unemployment for the weeks when they cut you way down and hardly anybody knows about that so ask. Call 211 before the first and not after. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+And if you've got somebody in your life who keeps saying *I'll try* then please don't quit asking her. It isn't that she doesn't want to. You could say *I'm going to save you a chair and if you can't make it then I'll put my coat on it.* It'd mean the world. She'll be at that register and she'll know that there's a chair with a coat on it and it's hers.
+
+## The tree:
+
+I'd fix it a lot of ways if it was up to me. I'd want two weeks and I'd want it to be a month. I'd want twenty hours that nobody could touch. But I'd want to get all the way down under it. If the rent was going to be all right no matter what it said on that page then you could look at it and say *no thank you. I've got a play.* And they'd have to say all right. They'd have to work it out. I'd bet that they'd get awfully good at it in about a week and a half.
+
+It turns out that they'd sell more sweaters.
+
+## Sources:
+
+- **The 28 stores and the seven percent:** [the university's story](https://news.uchicago.edu/story/stable-scheduling-increases-sales-and-employee-productivity-study-finds) and [what it brought in and what they changed](https://www.aspeninstitute.org/blog-posts/schedule-stability-a-win-for-retail-businesses-and-their-workers/) and [that customers weren't the main reason](https://www.kenan-flagler.unc.edu/news/stable-scheduling-in-retail-is-feasible-and-benefits-business-and-family-new-study-shows/). One of the researchers said that how the schedules looked on paper [didn't change as much as how it felt](https://mag.uchicago.edu/economics-business/hours) and that what changed the most was the sales.
+- The 31 thousand that it cost and which cities have got the law and what you're owed when they send you home are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The girl with the leaves and Kevin are made up. Why somebody'd turn down seven percent is my own guess.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
