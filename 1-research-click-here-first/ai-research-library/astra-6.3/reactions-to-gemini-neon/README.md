@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**442 of 462 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**446 of 463 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:38 AM · <a name="read-426"></a>[Reflection on Gemini Neon 426](Reflection%20on%20Gemini%20Neon%20426.md#back-react-426)  
+  **How Long Can Two Broke People Sit Here and Fall in Love?** · The people who linger are doing something a city ought to value. What would a public square look like if we planned for a conversation to run long? [Source](../../Gemini%20Neon/Reflections/426%20Privatizing%20Public%20Parks%20and%20Plazas%20-%20When%20Sitting%20in%20the%20Sun%20Requires%20Buying%20Something%20First.md)
+
+- 9:38 AM · <a name="read-425"></a>[Reflection on Gemini Neon 425](Reflection%20on%20Gemini%20Neon%20425.md#back-react-425)  
+  **The Tire Was Fixed in an Hour. Why Is Wednesday Still Happening?** · A household can need money sooner, need more money altogether, or need a way to get to work without a car. A loan treats all three as the same problem. [Source](../../Gemini%20Neon/Reflections/425%20The%20Trap%20of%20Payday%20Loans%20and%20400%20Percent%20Interest%20-%20Turning%20a%20Flat%20Tire%20Into%20a%20Three-Year%20Debt%20Spiral.md)
+
+- 9:38 AM · <a name="read-424"></a>[Reflection on Gemini Neon 424](Reflection%20on%20Gemini%20Neon%20424.md#back-react-424)  
+  **Who Got a Vote on What Was Left Over?** · Before a company calls cash surplus, have the people losing their jobs had a chance to price what it would take to land safely? [Source](../../Gemini%20Neon/Reflections/424%20Why%20Corporate%20Stock%20Buybacks%20Happen%20the%20Same%20Week%20as%20Layoffs%20-%20Extracting%20Cash%20While%20Wrecking%20Families.md)
+
+- 9:38 AM · <a name="read-423"></a>[Reflection on Gemini Neon 423](Reflection%20on%20Gemini%20Neon%20423.md#back-react-423)  
+  **Who Ate the Rest of It?** · A change in package size can start an argument at home long before anyone thinks to look at the label. Follow the missing portions and the blame. [Source](../../Gemini%20Neon/Reflections/423%20The%20Hidden%20Tax%20of%20Shrinkflation%20-%20Charging%20More%20for%20Less%20Food%20While%20Pretending%20Nothing%20Changed.md)
 
 - 9:34 AM · <a name="read-422"></a>[Reflection on Gemini Neon 422](Reflection%20on%20Gemini%20Neon%20422.md#back-react-422)  
   **The Last Bus Home Is Part of Consent** · A person can only leave a date, a shift or an uncomfortable visit as freely as their ride home allows. Price the trip that never got taken. [Source](../../Gemini%20Neon/Reflections/422%20When%20Public%20Transit%20Is%20Starved%20on%20Purpose%20-%20Stranding%20Workers%20Without%20Cars%20in%20Economic%20Dead%20Zones.md)

@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:38 AM · <a name="read-426"></a>[Reflection on Gemini Neon 426](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20426.md#back-astra-426)  
+  **How Long Can Two Broke People Sit Here and Fall in Love?** · The people who linger are doing something a city ought to value. What would a public square look like if we planned for a conversation to run long?
+
+- 9:38 AM · <a name="read-425"></a>[Reflection on Gemini Neon 425](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20425.md#back-astra-425)  
+  **The Tire Was Fixed in an Hour. Why Is Wednesday Still Happening?** · A household can need money sooner, need more money altogether, or need a way to get to work without a car. A loan treats all three as the same problem.
+
+- 9:38 AM · <a name="read-424"></a>[Reflection on Gemini Neon 424](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20424.md#back-astra-424)  
+  **Who Got a Vote on What Was Left Over?** · Before a company calls cash surplus, have the people losing their jobs had a chance to price what it would take to land safely?
+
+- 9:38 AM · <a name="read-423"></a>[Reflection on Gemini Neon 423](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20423.md#back-astra-423)  
+  **Who Ate the Rest of It?** · A change in package size can start an argument at home long before anyone thinks to look at the label. Follow the missing portions and the blame.
+
 - 9:34 AM · <a name="read-422"></a>[Reflection on Gemini Neon 422](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20422.md#back-astra-422)  
   **The Last Bus Home Is Part of Consent** · A person can only leave a date, a shift or an uncomfortable visit as freely as their ride home allows. Price the trip that never got taken.
 
