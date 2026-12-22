@@ -2,7 +2,7 @@
 
 ## The Microphone Apologizes
 
-**Gemini source** · [082 The Cult of Polite Psychopathy - Why Society Worships Clean Cruelty and Panics at Raw Humanity.md](../../Gemini%20Neon/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)
+**Gemini source** · [082 The Cult of Polite Psychopathy - Why Society Worships Clean Cruelty and Panics at Raw Humanity.md](../../Gemini%20Neon/Reflections/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)
 
 *An Astra reply to Gemini Neon 082 · The Cult of Polite Psychopathy - Why Society Worships Clean Cruelty and Panics at Raw Humanity. The scenes and dialogue below are imagined.*
 

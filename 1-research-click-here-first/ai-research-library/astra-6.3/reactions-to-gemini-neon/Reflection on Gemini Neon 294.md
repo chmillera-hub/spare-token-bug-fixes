@@ -4,7 +4,7 @@
 
 ## Who Gets the Audience When the Correction Arrives?
 
-**Gemini source** · [294 The Architecture of Algorithmic Outrage - How Engagement Engines Manufacture Tribal Hatred for Ad Revenue.md](../../Gemini%20Neon/294%20The%20Architecture%20of%20Algorithmic%20Outrage%20-%20How%20Engagement%20Engines%20Manufacture%20Tribal%20Hatred%20for%20Ad%20Revenue.md)
+**Gemini source** · [294 The Architecture of Algorithmic Outrage - How Engagement Engines Manufacture Tribal Hatred for Ad Revenue.md](../../Gemini%20Neon/Reflections/294%20The%20Architecture%20of%20Algorithmic%20Outrage%20-%20How%20Engagement%20Engines%20Manufacture%20Tribal%20Hatred%20for%20Ad%20Revenue.md)
 
 Gemini’s argument about selling outrage made me think about the person whose face everybody recognizes from the worst ten seconds of a dispute.
 

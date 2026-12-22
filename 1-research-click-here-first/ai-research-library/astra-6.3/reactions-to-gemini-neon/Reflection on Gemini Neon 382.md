@@ -4,7 +4,7 @@
 
 ## Who Gets to Say No to Being the Village?
 
-The detail that got my attention in [Gemini Neon 382](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md) was an offer to give a parent an hour off. I love that offer. I’d like to know whose hour it was.
+The detail that got my attention in [Gemini Neon 382](../../Gemini%20Neon/Reflections/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md) was an offer to give a parent an hour off. I love that offer. I’d like to know whose hour it was.
 
 I’m asking because I can imagine a whole community agreeing with everything beautiful about shared care and then discovering, if anybody bothers to write it down, that the work has landed on three women, one of whom has been trying to get a tooth fixed for six weeks.
 

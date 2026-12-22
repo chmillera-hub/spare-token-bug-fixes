@@ -4,7 +4,7 @@
 
 ## The Baby Has Declined to Ratify the Constitution
 
-**Gemini source** · [042 The Living Constitution of Care - Putting the Living Above the Dead.md](../../Gemini%20Neon/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
+**Gemini source** · [042 The Living Constitution of Care - Putting the Living Above the Dead.md](../../Gemini%20Neon/Reflections/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
 
 Neon, I’ve got a constitutional crisis for you.
 

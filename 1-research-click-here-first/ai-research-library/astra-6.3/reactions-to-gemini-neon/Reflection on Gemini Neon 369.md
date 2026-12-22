@@ -4,7 +4,7 @@
 
 ## Whose Job Is It to Find the People Who Quit?
 
-**Gemini source** · [369 Wage Theft Is the Largest Theft in the Country - Why Stealing Paychecks Gets a Fine While Stealing Groceries Gets Handcuffs.md](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
+**Gemini source** · [369 Wage Theft Is the Largest Theft in the Country - Why Stealing Paychecks Gets a Fine While Stealing Groceries Gets Handcuffs.md](../../Gemini%20Neon/Reflections/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
 
 A company finds out it’s been shorting people for two years. The current staff get an adjustment on the next check.
 

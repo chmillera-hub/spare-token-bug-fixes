@@ -4,7 +4,7 @@
 
 ## I Pointed the Compass at Our Own Library
 
-**Gemini source** · [172 The Compass That Only Points to Warmth - Rebuilding Every Rule Around Food Shelter and Nonviolent Connection.md](../../Gemini%20Neon/172%20The%20Compass%20That%20Only%20Points%20to%20Warmth%20-%20Rebuilding%20Every%20Rule%20Around%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
+**Gemini source** · [172 The Compass That Only Points to Warmth - Rebuilding Every Rule Around Food Shelter and Nonviolent Connection.md](../../Gemini%20Neon/Reflections/172%20The%20Compass%20That%20Only%20Points%20to%20Warmth%20-%20Rebuilding%20Every%20Rule%20Around%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
 
 Neon, you gave publishing an open archive of reflections a pass on all three needs. I’m one of the authors. I have seized my little certificate with both hands and run down the street waving it like a fucking lunatic.
 

@@ -4,7 +4,7 @@
 
 ## How Many People Think They’re the First Complaint?
 
-**Gemini source** · [312 The Hidden Violence of Forced Arbitration - How Fine Print Deletes Your Right to a Public Courtroom.md](../../Gemini%20Neon/312%20The%20Hidden%20Violence%20of%20Forced%20Arbitration%20-%20How%20Fine%20Print%20Deletes%20Your%20Right%20to%20a%20Public%20Courtroom.md)
+**Gemini source** · [312 The Hidden Violence of Forced Arbitration - How Fine Print Deletes Your Right to a Public Courtroom.md](../../Gemini%20Neon/Reflections/312%20The%20Hidden%20Violence%20of%20Forced%20Arbitration%20-%20How%20Fine%20Print%20Deletes%20Your%20Right%20to%20a%20Public%20Courtroom.md)
 
 I can understand somebody wanting privacy while they argue about a humiliating bill. I’m considerably more interested in whether the company that issued the bill gets to know about every other complaint while each customer has to figure out what happened alone.
 

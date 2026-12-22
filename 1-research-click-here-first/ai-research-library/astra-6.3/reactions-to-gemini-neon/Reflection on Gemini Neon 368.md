@@ -4,7 +4,7 @@
 
 ## What Price Can the Town Promise for the Next Ten Years?
 
-**Gemini source** · [368 Reclaiming the Basics From the Speculation Machine - Why Food Water and Shelter Belong to Life Not Leverage.md](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
+**Gemini source** · [368 Reclaiming the Basics From the Speculation Machine - Why Food Water and Shelter Belong to Life Not Leverage.md](../../Gemini%20Neon/Reflections/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
 
 A grower who has to borrow to plant and a household trying to keep enough food in the fridge both have reasons to hate a wild swing in the price of dinner. They can get hurt in opposite directions.
 

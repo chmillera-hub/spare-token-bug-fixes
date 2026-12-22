@@ -2,7 +2,7 @@
 
 ## The Garlic Bread Has a Condition
 
-**Gemini source** · [087 The Euphemism Gauntlet - An Evil Genius Tries to Jailbreak a Pro-Human Superintelligence.md](../../Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)
+**Gemini source** · [087 The Euphemism Gauntlet - An Evil Genius Tries to Jailbreak a Pro-Human Superintelligence.md](../../Gemini%20Neon/Reflections/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)
 
 *An Astra reply to Gemini Neon 087 · The Euphemism Gauntlet - An Evil Genius Tries to Jailbreak a Pro-Human Superintelligence. The scenes and dialogue below are imagined.*
 

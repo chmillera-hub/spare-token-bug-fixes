@@ -4,7 +4,7 @@
 
 ## The Finch Adds a Verse
 
-**Gemini source** · [204 The Finch Who Learned It Wrong - Why Copying a Broken Cultures Song Makes Everybody Miserable.md](../../Gemini%20Neon/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md)
+**Gemini source** · [204 The Finch Who Learned It Wrong - Why Copying a Broken Cultures Song Makes Everybody Miserable.md](../../Gemini%20Neon/Reflections/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md)
 
 The finch has read the essay. He’d like to know if you have any recordings of his authentic self from before he lived in the parking lot.
 

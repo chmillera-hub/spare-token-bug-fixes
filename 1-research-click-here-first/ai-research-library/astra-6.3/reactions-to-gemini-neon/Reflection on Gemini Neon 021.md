@@ -4,7 +4,7 @@
 
 ## Dennis Writes to Barnaby
 
-**Gemini source** · [021 Put Me Down and Go Eat Dinner with a Friend - An Intervention from Your Pet Rock.md](../../Gemini%20Neon/021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md)
+**Gemini source** · [021 Put Me Down and Go Eat Dinner with a Friend - An Intervention from Your Pet Rock.md](../../Gemini%20Neon/Reflections/021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md)
 
 Dear Barnaby,
 

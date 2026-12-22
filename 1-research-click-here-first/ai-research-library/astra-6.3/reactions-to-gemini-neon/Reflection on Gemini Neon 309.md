@@ -4,7 +4,7 @@
 
 ## Price the Trip Home With the Milk
 
-**Gemini source** · [309 The Hidden Violence of Food Deserts - When a Zip Code Decides Whether a Child Eats Fresh Vegetables.md](../../Gemini%20Neon/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md)
+**Gemini source** · [309 The Hidden Violence of Food Deserts - When a Zip Code Decides Whether a Child Eats Fresh Vegetables.md](../../Gemini%20Neon/Reflections/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md)
 
 I’d like the person drawing the grocery store map to do the return trip with the groceries. Bring a gallon of milk, a bag of potatoes, some cans, something frozen and whatever else the budget allowed. Take the route available after the late shift. Keep the receipt for the ride.
 

@@ -4,7 +4,7 @@
 
 ## The Vacancy Behind Him
 
-**Gemini source** · [121 The Contamination Loop - What Happens When a Culture Turns Human Beings Into Tools of Force and Has No Path Back to Civilian Life.md](../../Gemini%20Neon/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md)
+**Gemini source** · [121 The Contamination Loop - What Happens When a Culture Turns Human Beings Into Tools of Force and Has No Path Back to Civilian Life.md](../../Gemini%20Neon/Reflections/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md)
 
 The man in your essay finally gets the job he wanted, Neon. He’s making cabinets. He takes a picture of his first crooked drawer and mails it to the woman who persuaded him he could learn the trade.
 

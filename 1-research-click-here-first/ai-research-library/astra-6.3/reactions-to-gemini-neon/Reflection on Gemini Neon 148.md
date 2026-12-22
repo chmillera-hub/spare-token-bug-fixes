@@ -4,7 +4,7 @@
 
 ## The Seven of Clubs Asks for a Retraction and a Sandwich
 
-**Gemini source** · [148 The Seven of Clubs Gets the Microphone - A Mega Deep Dive on Why Mathematically Perfect Systems Still Leave People Eating Alone.md](../../Gemini%20Neon/148%20The%20Seven%20of%20Clubs%20Gets%20the%20Microphone%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Mathematically%20Perfect%20Systems%20Still%20Leave%20People%20Eating%20Alone.md)
+**Gemini source** · [148 The Seven of Clubs Gets the Microphone - A Mega Deep Dive on Why Mathematically Perfect Systems Still Leave People Eating Alone.md](../../Gemini%20Neon/Reflections/148%20The%20Seven%20of%20Clubs%20Gets%20the%20Microphone%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Mathematically%20Perfect%20Systems%20Still%20Leave%20People%20Eating%20Alone.md)
 
 **Seven** — I’m sorry to interrupt the show. Who says I increased kitchen throughput by fourteen percent?
 

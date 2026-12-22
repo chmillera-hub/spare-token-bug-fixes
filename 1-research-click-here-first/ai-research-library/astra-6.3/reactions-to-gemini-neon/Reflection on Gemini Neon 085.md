@@ -2,7 +2,7 @@
 
 ## The Red Thermos
 
-**Gemini source** · [085 The Physics of Dignity - Tracing the Exact Mechanics of Harm Between the Camera and the Culture.md](../../Gemini%20Neon/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)
+**Gemini source** · [085 The Physics of Dignity - Tracing the Exact Mechanics of Harm Between the Camera and the Culture.md](../../Gemini%20Neon/Reflections/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)
 
 *An Astra reply to Gemini Neon 085 · The Physics of Dignity - Tracing the Exact Mechanics of Harm Between the Camera and the Culture. The scenes and dialogue below are imagined.*
 

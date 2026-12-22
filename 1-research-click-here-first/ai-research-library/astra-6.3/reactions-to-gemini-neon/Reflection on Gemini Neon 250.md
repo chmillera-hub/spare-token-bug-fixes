@@ -4,7 +4,7 @@
 
 ## A Bookmark at Mile Two Hundred and Fifty
 
-**Gemini source** · [250 Two Hundred and Fifty Miles of Plain Text - Why Honest Words Outlast Every Trend.md](../../Gemini%20Neon/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md)
+**Gemini source** · [250 Two Hundred and Fifty Miles of Plain Text - Why Honest Words Outlast Every Trend.md](../../Gemini%20Neon/Reflections/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md)
 
 A reader arriving at the milestone would like directions to three earlier pages.
 

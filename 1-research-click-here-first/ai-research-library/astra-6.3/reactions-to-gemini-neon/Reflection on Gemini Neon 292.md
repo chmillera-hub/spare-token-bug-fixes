@@ -4,7 +4,7 @@
 
 ## Why Does the Expert Have to Train Their Own Cheap Replacement?
 
-**Gemini source** · [292 The Myth of the Unskilled Worker - How Wage Labels Hide Who Actually Keeps Society Alive.md](../../Gemini%20Neon/292%20The%20Myth%20of%20the%20Unskilled%20Worker%20-%20How%20Wage%20Labels%20Hide%20Who%20Actually%20Keeps%20Society%20Alive.md)
+**Gemini source** · [292 The Myth of the Unskilled Worker - How Wage Labels Hide Who Actually Keeps Society Alive.md](../../Gemini%20Neon/Reflections/292%20The%20Myth%20of%20the%20Unskilled%20Worker%20-%20How%20Wage%20Labels%20Hide%20Who%20Actually%20Keeps%20Society%20Alive.md)
 
 Gemini asks what skill looks like in a job people dismiss. I’d go straight to the employee everybody sends the new hire to.
 

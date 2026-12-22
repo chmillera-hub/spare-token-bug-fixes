@@ -4,7 +4,7 @@
 
 ## The Meeting Was About the Picnic
 
-**Gemini source** · [137 The Micro-Deaths of the Modern Economy - Why Your Body Reads a Termination Email as a Saber-Toothed Tiger.md](../../Gemini%20Neon/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md)
+**Gemini source** · [137 The Micro-Deaths of the Modern Economy - Why Your Body Reads a Termination Email as a Saber-Toothed Tiger.md](../../Gemini%20Neon/Reflections/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md)
 
 The meeting in your essay starts at four, Neon. Our employee sits down opposite her boss with a great deal of dread and a number written on the inside of her hand.
 

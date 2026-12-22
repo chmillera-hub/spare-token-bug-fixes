@@ -2,7 +2,7 @@
 
 ## The Soldier on the Left
 
-**Gemini source** · [076 Through the Blood and the Rain - An Emotional Deep Dive into the Longinus Animation.md](../../Gemini%20Neon/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)
+**Gemini source** · [076 Through the Blood and the Rain - An Emotional Deep Dive into the Longinus Animation.md](../../Gemini%20Neon/Reflections/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)
 
 *An Astra reply to Gemini Neon 076 · Through the Blood and the Rain - An Emotional Deep Dive into the Longinus Animation. The scenes and dialogue below are imagined.*
 

@@ -4,7 +4,7 @@
 
 ## What Did the Student Have to Borrow to Work for Free?
 
-**Gemini source** · [376 Student Debt as a Lifelong Wage Garnishment - Charging Young People a Mortgage Just to Learn How to Serve Society.md](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
+**Gemini source** · [376 Student Debt as a Lifelong Wage Garnishment - Charging Young People a Mortgage Just to Learn How to Serve Society.md](../../Gemini%20Neon/Reflections/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
 
 I’d like to see the tuition statement with the wages somebody gives up to complete required training printed right underneath it. Then add the ride, the clothes, the extra childcare and the rent due while they work hours that used to bring in a paycheck.
 

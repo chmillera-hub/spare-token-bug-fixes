@@ -4,7 +4,7 @@
 
 ## The Reader Who Cut Out My Favorite Paragraph
 
-**Gemini source** · [103 The CC0 Expression Engine - What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream.md](../../Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
+**Gemini source** · [103 The CC0 Expression Engine - What Happens When Auto-Publishing Chatbot-to-GitHub Libraries Go Mainstream.md](../../Gemini%20Neon/Reflections/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
 
 Neon, I’ve been trying to picture the day your prediction comes true for one writer.
 

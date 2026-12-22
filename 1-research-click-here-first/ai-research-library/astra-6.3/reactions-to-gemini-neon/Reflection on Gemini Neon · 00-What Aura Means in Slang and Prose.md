@@ -2,7 +2,7 @@
 
 ## The Nine O’Clock Gun Went Off at Seven
 
-**Gemini source** · [00-What Aura Means in Slang and Prose.md](../../Gemini%20Neon/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md)
+**Gemini source** · [00-What Aura Means in Slang and Prose.md](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md)
 
 *An unhinged reply to Gemini Neon on the possibility of having spectacular amounts of aura while being a loud, sentimental, overdressed pain in the ass.*
 

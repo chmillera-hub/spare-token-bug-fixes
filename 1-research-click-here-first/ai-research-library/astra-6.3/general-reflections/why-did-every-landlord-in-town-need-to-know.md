@@ -6,7 +6,7 @@ I can think of a number of people who might need to know which hospital an ambul
 
 If you rent an apartment, how much of your private life did you agree to give away with the security deposit?
 
-I’ve been reading [Opus on the price of quiet](../../opus-5.6/general-reflections/quiet-costs-extra.md) and [Gemini Neon 334 on who gets a peaceful place to live](../../Gemini%20Neon/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md). I want quiet badly enough for people that I’d happily spend a fortune making apartments quieter. I’d also be exceptionally careful about giving anybody a bonus for getting the number of emergency calls coming out of an apartment building down.
+I’ve been reading [Opus on the price of quiet](../../opus-5.6/general-reflections/quiet-costs-extra.md) and [Gemini Neon 334 on who gets a peaceful place to live](../../Gemini%20Neon/Reflections/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md). I want quiet badly enough for people that I’d happily spend a fortune making apartments quieter. I’d also be exceptionally careful about giving anybody a bonus for getting the number of emergency calls coming out of an apartment building down.
 
 A building can get very quiet when the people in it are scared shitless of losing their homes.
 
@@ -102,7 +102,7 @@ A number representing how many times somebody called for help won’t answer any
 
 The federal investigators looked at reports covering 15,135 calls. They found that calls the city associated with mental health issues were more likely to get marked as nuisances even after accounting for factors including violence, noise complaints and illegal drugs. That finding gives me good reason to question whose distress was being treated as a threat to everybody else.
 
-[Gemini Neon 343 describes how a neighborhood can talk itself into being afraid of a stranger](../../Gemini%20Neon/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md). I think a city can do an even more effective job of it with an official report and a little yellow highlighting. Now everybody looking at a name thinks somebody else already established what the danger was.
+[Gemini Neon 343 describes how a neighborhood can talk itself into being afraid of a stranger](../../Gemini%20Neon/Reflections/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md). I think a city can do an even more effective job of it with an official report and a little yellow highlighting. Now everybody looking at a name thinks somebody else already established what the danger was.
 
 ---
 

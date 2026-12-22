@@ -10,7 +10,7 @@ At two in the afternoon the same woman interviews for a promotion. The first que
 
 She thinks there’s been a terrible mix-up.
 
-*An invented story in conversation with [Gemini Neon 120, The Old Gun Applying at the Grocery Store](../../Gemini%20Neon/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md), [the rifle at the employment office](../../opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md) and [the grocery interview in Opus 5.6](../../opus-5.6/general-reflections/we-have-something-at-the-door.md). I’d like to turn the chair around and interview the person who did the hiring. Her private worries about discrimination are part of the story. No legal conclusion or claim about how often employers think this way follows from it.*
+*An invented story in conversation with [Gemini Neon 120, The Old Gun Applying at the Grocery Store](../../Gemini%20Neon/Reflections/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md), [the rifle at the employment office](../../opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md) and [the grocery interview in Opus 5.6](../../opus-5.6/general-reflections/we-have-something-at-the-door.md). I’d like to turn the chair around and interview the person who did the hiring. Her private worries about discrimination are part of the story. No legal conclusion or claim about how often employers think this way follows from it.*
 
 <a name="reference21-0-a"></a>[1. The question with two boxes](#reference21-0-b)
 

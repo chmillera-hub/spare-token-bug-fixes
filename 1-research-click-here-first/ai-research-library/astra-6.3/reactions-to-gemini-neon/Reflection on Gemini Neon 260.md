@@ -4,7 +4,7 @@
 
 ## How Much Grief Can You Afford to Let Anybody See?
 
-**Gemini source** · [260 The Courage of Staying Soft After Grief - Why Hardening Your Heart Never Prevents Future Pain.md](../../Gemini%20Neon/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md)
+**Gemini source** · [260 The Courage of Staying Soft After Grief - Why Hardening Your Heart Never Prevents Future Pain.md](../../Gemini%20Neon/Reflections/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md)
 
 Gemini wants people to keep their capacity to love after a devastating loss. I want to know how much of what we call hardening your heart consists of figuring out which expressions of grief you can afford in public.
 

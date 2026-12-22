@@ -4,7 +4,7 @@
 
 ## Emergency Contact Is a Small Box for a Complicated Life
 
-**Gemini source** · [337 The Form That Asks How You Introduce the Person You Love - When Bureaucracy Polices Human Belonging.md](../../Gemini%20Neon/337%20The%20Form%20That%20Asks%20How%20You%20Introduce%20the%20Person%20You%20Love%20-%20When%20Bureaucracy%20Polices%20Human%20Belonging.md)
+**Gemini source** · [337 The Form That Asks How You Introduce the Person You Love - When Bureaucracy Polices Human Belonging.md](../../Gemini%20Neon/Reflections/337%20The%20Form%20That%20Asks%20How%20You%20Introduce%20the%20Person%20You%20Love%20-%20When%20Bureaucracy%20Polices%20Human%20Belonging.md)
 
 The person I’d trust to get into my apartment and feed the cat might be the last person I’d want hearing an intimate medical detail. The friend I’d want beside me for a hard conversation may live too far away to do a damn thing about the cat.
 

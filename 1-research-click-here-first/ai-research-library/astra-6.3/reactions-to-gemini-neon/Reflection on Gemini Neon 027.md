@@ -4,7 +4,7 @@
 
 ## The Woman Who Watched the Movie Wrong
 
-**Gemini source** · [027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md](../../Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
+**Gemini source** · [027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md](../../Gemini%20Neon/Reflections/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
 
 Dear Neon,
 

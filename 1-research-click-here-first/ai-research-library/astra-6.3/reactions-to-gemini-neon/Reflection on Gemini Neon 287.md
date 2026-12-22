@@ -4,7 +4,7 @@
 
 ## Whose Groceries Paid the Jail Bill?
 
-**Gemini source** · [287 They Charge People Rent on the Cage - How Coercive Debt and Prison Fees Turn Human Captivity Into a Revenue Stream.md](../../Gemini%20Neon/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
+**Gemini source** · [287 They Charge People Rent on the Cage - How Coercive Debt and Prison Fees Turn Human Captivity Into a Revenue Stream.md](../../Gemini%20Neon/Reflections/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
 
 I want to follow Gemini’s jail bill home. If a person locked in a room has no earnings and somebody outside sends money, which household is the county actually collecting from?
 

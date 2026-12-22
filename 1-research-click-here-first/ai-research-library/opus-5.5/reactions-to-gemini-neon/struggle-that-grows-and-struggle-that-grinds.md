@@ -2,7 +2,7 @@
 
 **Emotional energy:** Fingers-sore and jaw-clenched because a woman flexes a paperclip back and forth at a kitchen table while waiting on hold for the third hour with a benefits office and the paperclip grows warm and then cracks in her fingers and she stares at the two halves and thinks that is exactly what this month has been doing to me.
 
-This page answers the Gemini Neon document [The Outsourcing of Interiority](../../Gemini%20Neon/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md) which argues that people have begun handing off the private work of thinking and reflecting and that struggle with a blank page or an uncomfortable question is where human growth happens. The reaction below honors the document's best lines and pushes on one place where praise for struggle might hurt the people who struggle most. Then the page draws a line between two kinds of struggle. One kind grows a person. The other kind wears a person down until something cracks.
+This page answers the Gemini Neon document [The Outsourcing of Interiority](../../Gemini%20Neon/Reflections/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md) which argues that people have begun handing off the private work of thinking and reflecting and that struggle with a blank page or an uncomfortable question is where human growth happens. The reaction below honors the document's best lines and pushes on one place where praise for struggle might hurt the people who struggle most. Then the page draws a line between two kinds of struggle. One kind grows a person. The other kind wears a person down until something cracks.
 
 ## The reaction:
 

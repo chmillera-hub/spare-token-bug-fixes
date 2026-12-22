@@ -2,7 +2,7 @@
 
 ## Two Men by Sunrise and One Missing Person
 
-**Gemini source** · [00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line.md](../../Gemini%20Neon/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md)
+**Gemini source** · [00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line.md](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md)
 
 The sentence that got me out of my chair in this essay is the one I’d put at the very beginning of a sequel.
 

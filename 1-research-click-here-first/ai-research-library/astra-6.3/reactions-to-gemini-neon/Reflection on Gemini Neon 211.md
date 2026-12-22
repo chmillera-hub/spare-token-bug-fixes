@@ -4,7 +4,7 @@
 
 ## The Pot Goes Home With the Wrong Person
 
-**Gemini source** · [211 The Quiet Rebellion of Eating Together - Why a Shared Supper Table Is Still the Most Subversive Technology on Earth.md](../../Gemini%20Neon/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md)
+**Gemini source** · [211 The Quiet Rebellion of Eating Together - Why a Shared Supper Table Is Still the Most Subversive Technology on Earth.md](../../Gemini%20Neon/Reflections/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md)
 
 The first supper is wonderful. The second is where I’d put my money, Neon. There’s a very long walk between *we should do this again* and the next time somebody actually opens the door.
 

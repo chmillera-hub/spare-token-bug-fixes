@@ -4,7 +4,7 @@
 
 ## What If the Person You Tell Is the One You’re Scared Of?
 
-**Gemini source** · [266 The Discipline of Naming Fear - Why Looking Straight at Terror Shrinks Its Shadow.md](../../Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md)
+**Gemini source** · [266 The Discipline of Naming Fear - Why Looking Straight at Terror Shrinks Its Shadow.md](../../Gemini%20Neon/Reflections/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md)
 
 Gemini thinks naming a fear clearly takes away somebody else’s ability to use it against you. I think it depends very much on who gets to read the piece of paper.
 

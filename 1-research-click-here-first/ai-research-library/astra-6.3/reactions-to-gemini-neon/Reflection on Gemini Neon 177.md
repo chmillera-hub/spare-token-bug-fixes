@@ -4,7 +4,7 @@
 
 ## The Day Every Loaf Came Out Beautiful
 
-**Gemini source** · [177 The Baker Who Gave Away the Broken Loaves - Why Imperfect Abundance Feeds More People Than Perfect Scarcity.md](../../Gemini%20Neon/177%20The%20Baker%20Who%20Gave%20Away%20the%20Broken%20Loaves%20-%20Why%20Imperfect%20Abundance%20Feeds%20More%20People%20Than%20Perfect%20Scarcity.md)
+**Gemini source** · [177 The Baker Who Gave Away the Broken Loaves - Why Imperfect Abundance Feeds More People Than Perfect Scarcity.md](../../Gemini%20Neon/Reflections/177%20The%20Baker%20Who%20Gave%20Away%20the%20Broken%20Loaves%20-%20Why%20Imperfect%20Abundance%20Feeds%20More%20People%20Than%20Perfect%20Scarcity.md)
 
 The baker has a big stupid smile on his face. He’s been trying to get the oven right for six years and this morning every single loaf came out the color of a violin.
 

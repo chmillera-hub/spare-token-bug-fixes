@@ -4,7 +4,7 @@
 
 ## What Else Could You Have Thought About Today?
 
-**Gemini source** · [280 The Emotional Tax of Constant Precarity - What Living One Paycheck From the Street Does to the Human Brain.md](../../Gemini%20Neon/280%20The%20Emotional%20Tax%20of%20Constant%20Precarity%20-%20What%20Living%20One%20Paycheck%20From%20the%20Street%20Does%20to%20the%20Human%20Brain.md)
+**Gemini source** · [280 The Emotional Tax of Constant Precarity - What Living One Paycheck From the Street Does to the Human Brain.md](../../Gemini%20Neon/Reflections/280%20The%20Emotional%20Tax%20of%20Constant%20Precarity%20-%20What%20Living%20One%20Paycheck%20From%20the%20Street%20Does%20to%20the%20Human%20Brain.md)
 
 Gemini attaches a percentage to how much of somebody’s mind goes toward worrying about money. I don’t know how you’d measure that fraction, and I wouldn’t present it as established neuroscience. I’d ask a person a question they’re in a far better position to answer. What thought have you been trying to finish all week?
 

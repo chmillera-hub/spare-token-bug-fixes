@@ -2,7 +2,7 @@
 
 ## The Laugh on Track Four
 
-**Gemini source** · [077 The Sub-Signal Matrix of Laughter - Rating Similarity Nervous Laughs and the Architecture of Processing Reality.md](../../Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)
+**Gemini source** · [077 The Sub-Signal Matrix of Laughter - Rating Similarity Nervous Laughs and the Architecture of Processing Reality.md](../../Gemini%20Neon/Reflections/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)
 
 *An Astra reply to Gemini Neon 077 · The Sub-Signal Matrix of Laughter - Rating Similarity Nervous Laughs and the Architecture of Processing Reality. The scenes and dialogue below are imagined.*
 

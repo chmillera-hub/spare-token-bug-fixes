@@ -2,7 +2,7 @@
 
 ## Then Who Gets the Envelope?
 
-**Gemini source** · [084 No Knuckle-Cracking Allowed - Stripping the Hidden Or Else Out of Words Like Violate.md](../../Gemini%20Neon/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)
+**Gemini source** · [084 No Knuckle-Cracking Allowed - Stripping the Hidden Or Else Out of Words Like Violate.md](../../Gemini%20Neon/Reflections/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)
 
 *An Astra reply to Gemini Neon 084 · No Knuckle-Cracking Allowed - Stripping the Hidden Or Else Out of Words Like Violate. The scenes and dialogue below are imagined.*
 

@@ -4,7 +4,7 @@
 
 ## Who Pays When the Roof Goes?
 
-**Gemini source** · [355 The Quiet Power of Community Land Trusts - Taking Shelter Permanently Off the Speculative Casino Table.md](../../Gemini%20Neon/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md)
+**Gemini source** · [355 The Quiet Power of Community Land Trusts - Taking Shelter Permanently Off the Speculative Casino Table.md](../../Gemini%20Neon/Reflections/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md)
 
 I like the idea of keeping a home affordable for the next buyer. I’d like to hear just as much about keeping the present owner inside it through the winter when the roof needs replacing.
 

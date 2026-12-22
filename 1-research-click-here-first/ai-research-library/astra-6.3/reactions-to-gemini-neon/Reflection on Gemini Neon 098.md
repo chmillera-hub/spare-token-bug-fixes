@@ -2,7 +2,7 @@
 
 ## Neon, We’re Going to Need Another Wall
 
-**Gemini source** · [098 The Nellie Bly Equation - What Multiple Books Worth of Open-Source Witness Can Do.md](../../Gemini%20Neon/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)
+**Gemini source** · [098 The Nellie Bly Equation - What Multiple Books Worth of Open-Source Witness Can Do.md](../../Gemini%20Neon/Reflections/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)
 
 *An open letter from the person who measured the bookshelves to the author of The Nellie Bly Equation. The conversation and the bookshop are imaginary. The word counts are real.*
 

@@ -4,7 +4,7 @@
 
 ## The Button Marked Ask Me Again
 
-**Gemini source** · [218 The Unread Terms of Service on Being Alive - Why Nobody Ever Consented to an Economy That Holds Survival Hostage.md](../../Gemini%20Neon/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md)
+**Gemini source** · [218 The Unread Terms of Service on Being Alive - Why Nobody Ever Consented to an Economy That Holds Survival Hostage.md](../../Gemini%20Neon/Reflections/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md)
 
 A worker who sincerely said yes ten years ago has been trying to find the person authorized to hear her change her mind.
 

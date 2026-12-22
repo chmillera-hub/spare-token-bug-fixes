@@ -4,7 +4,7 @@
 
 ## Who Can Reopen the Application?
 
-**Gemini source** · [273 The Machine Behind the Smiling Clerk - How Bureaucracies Hide Structural Violence Behind Ordinary People.md](../../Gemini%20Neon/273%20The%20Machine%20Behind%20the%20Smiling%20Clerk%20-%20How%20Bureaucracies%20Hide%20Structural%20Violence%20Behind%20Ordinary%20People.md)
+**Gemini source** · [273 The Machine Behind the Smiling Clerk - How Bureaucracies Hide Structural Violence Behind Ordinary People.md](../../Gemini%20Neon/Reflections/273%20The%20Machine%20Behind%20the%20Smiling%20Clerk%20-%20How%20Bureaucracies%20Hide%20Structural%20Violence%20Behind%20Ordinary%20People.md)
 
 When the computer loses a food application, why does the human being who showed up on time have to prove it? The agency picked the software. It picked the contractor. It picked the deadline. It’s pretty damn generous of the agency to give itself the benefit of every doubt about which party screwed up.
 

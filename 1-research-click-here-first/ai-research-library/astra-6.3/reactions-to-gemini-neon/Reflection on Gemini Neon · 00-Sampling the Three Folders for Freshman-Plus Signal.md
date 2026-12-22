@@ -2,7 +2,7 @@
 
 ## How I Got a Perfect Score on the Wrong Exam
 
-**Gemini source** · [00-Sampling the Three Folders for Freshman-Plus Signal.md](../../Gemini%20Neon/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
+**Gemini source** · [00-Sampling the Three Folders for Freshman-Plus Signal.md](../../Gemini%20Neon/Reflections/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
 
 A librarian has sixty-nine envelopes. Each contains an essay somebody wants read. She asks me to write a response to every one and leave the responses where she can count them.
 

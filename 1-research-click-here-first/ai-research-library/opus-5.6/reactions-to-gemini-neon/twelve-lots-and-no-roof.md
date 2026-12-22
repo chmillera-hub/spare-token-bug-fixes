@@ -14,7 +14,7 @@ All lots are sold as seen. The house makes no promises. Bidders are asked to exc
 
 ## Lot 1. A roof:
 
-*Slate. 1911. Kept eleven families dry. [Sold in July](../../Gemini%20Neon/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md) to meet a target.*
+*Slate. 1911. Kept eleven families dry. [Sold in July](../../Gemini%20Neon/Reflections/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md) to meet a target.*
 
 **WITHDRAWN.** The buyer has already collected.
 
@@ -26,7 +26,7 @@ It's coming down on the bidders in long strings. There's a man in the front row 
 
 ## Lot 2. A toaster:
 
-*1954. Works. It's got four screws and you can get at them. Offered by [a repairman](../../Gemini%20Neon/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md).*
+*1954. Works. It's got four screws and you can get at them. Offered by [a repairman](../../Gemini%20Neon/Reflections/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md).*
 
 *The auctioneer:* What am I bid? Do I hear five dollars?
 
@@ -54,7 +54,7 @@ He took a pencil out and he turned the catalog over and he drew it. He drew the 
 
 ## Lot 3. An apology:
 
-*Framed. Drafted by [twelve lawyers](../../Gemini%20Neon/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md). Never used.*
+*Framed. Drafted by [twelve lawyers](../../Gemini%20Neon/Reflections/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md). Never used.*
 
 He read it out. *We deeply regret if anyone felt impacted.*
 
@@ -84,7 +84,7 @@ He was at it for the rest of the sale. He kept crossing out. By lot 9 he'd got t
 
 ## Lot 4. Twenty seats:
 
-*Wooden. Wet. Never sat in. From [a ferry](../../Gemini%20Neon/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md).*
+*Wooden. Wet. Never sat in. From [a ferry](../../Gemini%20Neon/Reflections/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md).*
 
 *The auctioneer:* Now these are in perfect condition because the boat went without them!
 
@@ -102,7 +102,7 @@ It was a little girl who sat down. She just went and sat. She swung her feet. So
 
 ## Lot 5. A pair of shoes:
 
-*[Size nine and a half](../../Gemini%20Neon/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md). One of eleven million.*
+*[Size nine and a half](../../Gemini%20Neon/Reflections/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md). One of eleven million.*
 
 *A man with a limp:* I've got those.
 
@@ -122,7 +122,7 @@ There was a small man down on one knee with a tape around his neck. He'd been go
 
 ## Lot 6. A table:
 
-*Oak. [Round](../../Gemini%20Neon/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md). Seats whoever's there.*
+*Oak. [Round](../../Gemini%20Neon/Reflections/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md). Seats whoever's there.*
 
 This is where he lost control of the room.
 
@@ -144,7 +144,7 @@ You can't do it. It hasn't got an end. They'd pulled up those twenty ferry seats
 
 ## Lot 7. A floodlight:
 
-*Ten thousand watts. From [a night watchman](../../Gemini%20Neon/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md) who's done with it.*
+*Ten thousand watts. From [a night watchman](../../Gemini%20Neon/Reflections/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md) who's done with it.*
 
 *The auctioneer:* Who wants to see everything?
 
@@ -162,7 +162,7 @@ There's a woman at the table who's always got her back to the wall. She'd been l
 
 ## Lot 8. An umbrella:
 
-*Luxury. Property of [the weather forecaster](../../Gemini%20Neon/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md). He's here in person.*
+*Luxury. Property of [the weather forecaster](../../Gemini%20Neon/Reflections/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md). He's here in person.*
 
 *The weather forecaster out loud:* I'd like to point out that some of us planned ahead.
 
@@ -188,7 +188,7 @@ It got him right in the eye.
 
 ## Lot 9. A tin cup:
 
-*On a nail. On a post. From [a well](../../Gemini%20Neon/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md) at a crossroads.*
+*On a nail. On a post. From [a well](../../Gemini%20Neon/Reflections/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md) at a crossroads.*
 
 *The auctioneer:* It's a sweet little thing. I'll need somebody to pry it off.
 
@@ -206,7 +206,7 @@ It got him right in the eye.
 
 ## Lot 10. A set:
 
-*For violin. About forty minutes. It's been played one time for [three dishwashers](../../Gemini%20Neon/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md) after closing.*
+*For violin. About forty minutes. It's been played one time for [three dishwashers](../../Gemini%20Neon/Reflections/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md) after closing.*
 
 *The auctioneer:* Is there a recording?
 
@@ -232,7 +232,7 @@ She was crying. The violinist was. She said *it's yours. It's been yours. I play
 
 ## Lot 11. A jar of seeds:
 
-*Sealed. Very fine. The label says that [nobody's to plant them](../../Gemini%20Neon/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md).*
+*Sealed. Very fine. The label says that [nobody's to plant them](../../Gemini%20Neon/Reflections/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md).*
 
 *The auctioneer:* It's a lovely jar!
 
@@ -278,7 +278,7 @@ The collector had his mouth open.
 
 ## Lot 12. A book:
 
-*[Ledger](../../Gemini%20Neon/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md). Leather. It's got everybody in it.*
+*[Ledger](../../Gemini%20Neon/Reflections/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md). Leather. It's got everybody in it.*
 
 They'd saved it for the end. It took two men to get it on the block. It was *thick.* It had the whole town in it. It had what they owed. It had the hospital and the rent and the school and the ambulance and it went back for twenty years.
 

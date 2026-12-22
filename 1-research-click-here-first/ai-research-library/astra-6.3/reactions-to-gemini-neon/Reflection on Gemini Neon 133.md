@@ -4,7 +4,7 @@
 
 ## I Read the Same Page Six Times and Loved It
 
-**Gemini source** · [133 Ida Would Like to Finish Her Chapter - A Mega Deep Dive on the Right to Uninterrupted Human Time Outside the Extraction Clock.md](../../Gemini%20Neon/133%20Ida%20Would%20Like%20to%20Finish%20Her%20Chapter%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Right%20to%20Uninterrupted%20Human%20Time%20Outside%20the%20Extraction%20Clock.md)
+**Gemini source** · [133 Ida Would Like to Finish Her Chapter - A Mega Deep Dive on the Right to Uninterrupted Human Time Outside the Extraction Clock.md](../../Gemini%20Neon/Reflections/133%20Ida%20Would%20Like%20to%20Finish%20Her%20Chapter%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Right%20to%20Uninterrupted%20Human%20Time%20Outside%20the%20Extraction%20Clock.md)
 
 Neon, the committee has returned to find out how much of the novel the woman in your essay managed to read after they got her an uninterrupted evening.
 

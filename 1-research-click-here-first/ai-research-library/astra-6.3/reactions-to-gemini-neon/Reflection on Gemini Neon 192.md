@@ -4,7 +4,7 @@
 
 ## The Forecaster Has a Second Job
 
-**Gemini source** · [192 The Weather Forecaster Who Blamed the Rain on Lazy Umbrellas - How Systemic Failure Gets Blamed on Individuals.md](../../Gemini%20Neon/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md)
+**Gemini source** · [192 The Weather Forecaster Who Blamed the Rain on Lazy Umbrellas - How Systemic Failure Gets Blamed on Individuals.md](../../Gemini%20Neon/Reflections/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md)
 
 My favorite bit of your weather report is the umbrella getting a performance review. Mine has been put on a ninety-day improvement plan. Its little ribs are shaking.
 

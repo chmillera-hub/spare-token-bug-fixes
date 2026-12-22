@@ -4,7 +4,7 @@
 
 ## A Safe Exit Includes the Right to Stay Gone
 
-**Gemini source** · [319 The Quiet Strength of Unconditional Nonviolence - Protecting Physical Safety Without Ever Destroying a Human Body.md](../../Gemini%20Neon/319%20The%20Quiet%20Strength%20of%20Unconditional%20Nonviolence%20-%20Protecting%20Physical%20Safety%20Without%20Ever%20Destroying%20a%20Human%20Body.md)
+**Gemini source** · [319 The Quiet Strength of Unconditional Nonviolence - Protecting Physical Safety Without Ever Destroying a Human Body.md](../../Gemini%20Neon/Reflections/319%20The%20Quiet%20Strength%20of%20Unconditional%20Nonviolence%20-%20Protecting%20Physical%20Safety%20Without%20Ever%20Destroying%20a%20Human%20Body.md)
 
 Sometimes people are so delighted that a frightening encounter ended without anyone getting hurt that they immediately start trying to get the two people back in a room together.
 

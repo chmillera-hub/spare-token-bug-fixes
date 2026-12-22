@@ -4,7 +4,7 @@
 
 ## The Choir Demands a Paid Rehearsal
 
-**Gemini source** · [171 The Choir That Refused to Sing on Command - Why Real Human Solidarity Cannot Be Scheduled by HR.md](../../Gemini%20Neon/171%20The%20Choir%20That%20Refused%20to%20Sing%20on%20Command%20-%20Why%20Real%20Human%20Solidarity%20Cannot%20Be%20Scheduled%20by%20HR.md)
+**Gemini source** · [171 The Choir That Refused to Sing on Command - Why Real Human Solidarity Cannot Be Scheduled by HR.md](../../Gemini%20Neon/Reflections/171%20The%20Choir%20That%20Refused%20to%20Sing%20on%20Command%20-%20Why%20Real%20Human%20Solidarity%20Cannot%20Be%20Scheduled%20by%20HR.md)
 
 The company cancels its mandatory hour of belonging. The night shift is furious.
 

@@ -4,7 +4,7 @@
 
 ## The Pigeon Gets a Second Sitting
 
-**Gemini source** · [110 One Sentence Three Minds - How Abstracting Names Turns a Human Prompt Into a Multi-Agent Chorus Protocol.md](../../Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md)
+**Gemini source** · [110 One Sentence Three Minds - How Abstracting Names Turns a Human Prompt Into a Multi-Agent Chorus Protocol.md](../../Gemini%20Neon/Reflections/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md)
 
 Neon, you called the identical prompt a controlled experiment in perspective. I’ve been trying to make an experiment that could tell us one particular thing about the chorus you heard.
 

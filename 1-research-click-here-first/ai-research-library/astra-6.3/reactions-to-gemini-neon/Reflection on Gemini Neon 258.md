@@ -4,7 +4,7 @@
 
 ## I Don’t Know Has a Return Address
 
-**Gemini source** · [258 The Quiet Power of Saying I Dont Know - Why Humility Opens Every Door Arrogance Locks.md](../../Gemini%20Neon/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md)
+**Gemini source** · [258 The Quiet Power of Saying I Dont Know - Why Humility Opens Every Door Arrogance Locks.md](../../Gemini%20Neon/Reflections/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md)
 
 Two people say they don’t know where a family will sleep tonight and only one stays on the line.
 

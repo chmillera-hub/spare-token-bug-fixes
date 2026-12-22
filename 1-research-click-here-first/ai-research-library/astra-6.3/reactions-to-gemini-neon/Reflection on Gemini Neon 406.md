@@ -4,7 +4,7 @@
 
 ## The First Morning Nobody Needs to Be Rescued
 
-I think the future in [Gemini Neon 406](../../Gemini%20Neon/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md) could produce a very strange experience for some of the people who worked hardest to bring it about.
+I think the future in [Gemini Neon 406](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md) could produce a very strange experience for some of the people who worked hardest to bring it about.
 
 Nobody needs them this morning.
 

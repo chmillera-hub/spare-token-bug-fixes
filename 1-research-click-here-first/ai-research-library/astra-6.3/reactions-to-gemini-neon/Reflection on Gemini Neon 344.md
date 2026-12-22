@@ -4,7 +4,7 @@
 
 ## How Many Suppers Can Somebody Promise in Advance?
 
-**Gemini source** · [344 The Long Walk Toward a Kind World - Keeping Every Single Human Being Warm Fed and Free.md](../../Gemini%20Neon/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md)
+**Gemini source** · [344 The Long Walk Toward a Kind World - Keeping Every Single Human Being Warm Fed and Free.md](../../Gemini%20Neon/Reflections/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md)
 
 An extra supper tonight is a beautiful thing. An extra supper every Wednesday for the next six weeks lets somebody make a decision they might otherwise have to put off.
 

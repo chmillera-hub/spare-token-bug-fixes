@@ -22,7 +22,7 @@ They'd set out twelve chairs.
 
 I got myself in at the back behind a pillar. I'd my hat on. There was a table with a cloth over it and I'd had a look under there and it was egg.
 
-I don't need people. I'd like that written down as I've always said it. I had some bother when I was a lad and I made up my mind. I'd pay my own way and I'd carry my own shopping. I put my own roof on. I was on that roof for nineteen days with a rope around the chimney and there was a man over the road who stood at his gate and shouted up *do you want a hand?* and I shouted down *no.* He asked me every day. [It's like a prison with nice furniture](../../Gemini%20Neon/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md) according to somebody. I'd got *very* nice furniture.
+I don't need people. I'd like that written down as I've always said it. I had some bother when I was a lad and I made up my mind. I'd pay my own way and I'd carry my own shopping. I put my own roof on. I was on that roof for nineteen days with a rope around the chimney and there was a man over the road who stood at his gate and shouted up *do you want a hand?* and I shouted down *no.* He asked me every day. [It's like a prison with nice furniture](../../Gemini%20Neon/Reflections/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md) according to somebody. I'd got *very* nice furniture.
 
 The door went. It was the woman from the bakery.
 
@@ -54,7 +54,7 @@ She'd got a bit of paper. She didn't look at it.
 
 *The deceased inside:* I didn't stop there to be good. I'd got stuck. I'd stood there for five minutes and then I couldn't think how to leave.
 
-[There's one of these about that](../../Gemini%20Neon/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md). It says that folks save the best thing they've ever got to say to you and then they say it to a box. I'd like to know what I was supposed to have done. If she'd said it to me over the counter then I'd have gone to a different bakery.
+[There's one of these about that](../../Gemini%20Neon/Reflections/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md). It says that folks save the best thing they've ever got to say to you and then they say it to a box. I'd like to know what I was supposed to have done. If she'd said it to me over the counter then I'd have gone to a different bakery.
 
 ## A silence for private reflection:
 
@@ -72,7 +72,7 @@ It was *supposed* to be a silence. There were two of them right in front of me w
 
 *The gray hat:* I've still got it. I had it framed.
 
-I was sitting there with my ears on fire. [It's a horrible habit talking about people when they've left the room](../../Gemini%20Neon/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md). It's supposed to be cheap and it's supposed to make everybody afraid. I'd always thought that they'd be saying what I thought they'd be saying. It never crossed my mind that anybody'd be whispering *that.*
+I was sitting there with my ears on fire. [It's a horrible habit talking about people when they've left the room](../../Gemini%20Neon/Reflections/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md). It's supposed to be cheap and it's supposed to make everybody afraid. I'd always thought that they'd be saying what I thought they'd be saying. It never crossed my mind that anybody'd be whispering *that.*
 
 ## A few words from a young man with a beard:
 
@@ -84,7 +84,7 @@ I was sitting there with my ears on fire. [It's a horrible habit talking about p
 
 *The man with the beard:* It's just his face.
 
-[You get three seconds](../../Gemini%20Neon/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md) they say. I'd like to put in a word for the face. It isn't my doing. It was my grandfather's.
+[You get three seconds](../../Gemini%20Neon/Reflections/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md) they say. I'd like to put in a word for the face. It isn't my doing. It was my grandfather's.
 
 ## A reading by the man he plays cards with:
 
@@ -98,7 +98,7 @@ He's a big soft chap. I've never seen him in a tie. I didn't know that he had on
 
 *The deceased inside:* I walk around the block.
 
-*The deceased inside:* I'm there at half past six. I've been there at half past six for thirty-one years. I walk around the block four times [so that I'll be two minutes early](../../Gemini%20Neon/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md) and he won't think.
+*The deceased inside:* I'm there at half past six. I've been there at half past six for thirty-one years. I walk around the block four times [so that I'll be two minutes early](../../Gemini%20Neon/Reflections/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md) and he won't think.
 
 I'd got my hand over my mouth. It'd still got the sandwich in it.
 
@@ -108,7 +108,7 @@ I knew the cough.
 
 I'd know that cough anywhere. I hadn't heard it for nineteen years. I got hold of the pillar.
 
-I won't say what he did. It was money but it wasn't the money. It was that he'd sat there in my kitchen the night before with his feet on my chair and he'd laughed. He'd *known.* [It's a floor](../../Gemini%20Neon/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md) that one of them says. You think that it's a floor and you've had your weight on it since you were six years old.
+I won't say what he did. It was money but it wasn't the money. It was that he'd sat there in my kitchen the night before with his feet on my chair and he'd laughed. He'd *known.* [It's a floor](../../Gemini%20Neon/Reflections/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md) that one of them says. You think that it's a floor and you've had your weight on it since you were six years old.
 
 He looked terrible. He'd got old. I'd not been told.
 
@@ -122,7 +122,7 @@ He looked terrible. He'd got old. I'd not been told.
 
 *The man with the cough:* So I've brought it. I don't know what you do. Do you put it in with him?
 
-He'd got it out. It'd been folded so many times that it was about to be four pieces. [They tell you that nobody can hand it to you](../../Gemini%20Neon/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md). They say that you've got to write your own ending and get up off the porch. I'd *done* that. I'd done that in the first year. I'd got a very good ending. I hadn't been on the porch for ages.
+He'd got it out. It'd been folded so many times that it was about to be four pieces. [They tell you that nobody can hand it to you](../../Gemini%20Neon/Reflections/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md). They say that you've got to write your own ending and get up off the porch. I'd *done* that. I'd done that in the first year. I'd got a very good ending. I hadn't been on the porch for ages.
 
 And there he was with the letter.
 
@@ -132,7 +132,7 @@ I'd have been all right. I'd have got clean away. I'd got one arm in my coat.
 
 It was my brother-in-law. He'd got up and he was going on about the bridge. I was in bridges. I used to go around and tap them.
 
-*The brother-in-law:* I never gave him his due. I'll say it now. I said that he was a stubborn old goat and that the crossing was sound and he'd shut it for nothing. I said it all over town. I had a letter in the paper. And they got the girders up and there was a crack in there that you could've put your arm in. [I was wrong and I never told him so](../../Gemini%20Neon/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md). There were nineteen cars a minute on that. It was 1986.
+*The brother-in-law:* I never gave him his due. I'll say it now. I said that he was a stubborn old goat and that the crossing was sound and he'd shut it for nothing. I said it all over town. I had a letter in the paper. And they got the girders up and there was a crack in there that you could've put your arm in. [I was wrong and I never told him so](../../Gemini%20Neon/Reflections/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md). There were nineteen cars a minute on that. It was 1986.
 
 *The deceased out loud:* It was 1987.
 
@@ -158,7 +158,7 @@ I'll draw a veil over the next ten minutes. The baker hit me with a hymnbook. Th
 
 *The card player out loud:* You *what?*
 
-I'd like to be able to say that I stood up straight. I'd always thought of myself as iron. I ought to have known better. It was my *job.* There's two sorts. There was a railway bridge in 1847 that they'd made out of cast iron and it was as stiff as you like. You'd have looked at it and thought *there's a good strong bridge.* It went all at once with a train on it. It was brittle and it never let on. There were five people killed. The other sort bends. You go out there and you see that it's bending and you think *hello it's struggling* and you shut the road and everybody goes home to their tea. That's what I used to tell the apprentices. *You want one that shows you.* [I'd say that three times a week](../../Gemini%20Neon/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md). I went home and I'd got a face like a girder.
+I'd like to be able to say that I stood up straight. I'd always thought of myself as iron. I ought to have known better. It was my *job.* There's two sorts. There was a railway bridge in 1847 that they'd made out of cast iron and it was as stiff as you like. You'd have looked at it and thought *there's a good strong bridge.* It went all at once with a train on it. It was brittle and it never let on. There were five people killed. The other sort bends. You go out there and you see that it's bending and you think *hello it's struggling* and you shut the road and everybody goes home to their tea. That's what I used to tell the apprentices. *You want one that shows you.* [I'd say that three times a week](../../Gemini%20Neon/Reflections/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md). I went home and I'd got a face like a girder.
 
 I was bending all over the place. They had to get me a chair.
 

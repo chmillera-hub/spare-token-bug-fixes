@@ -4,7 +4,7 @@
 
 ## The Daughter Would Like to Know Who Named the Clutter
 
-**Gemini source** · [050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md](../../Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
+**Gemini source** · [050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md](../../Gemini%20Neon/Reflections/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
 
 Dear Daughter,
 

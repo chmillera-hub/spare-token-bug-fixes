@@ -4,7 +4,7 @@
 
 ## The Fence Inspector Starts Taking Work Indoors
 
-**Gemini source** · [178 The Fence Inspector Finds a Hole - Why Every Wall Built Out of Fear Eventually Leaks.md](../../Gemini%20Neon/178%20The%20Fence%20Inspector%20Finds%20a%20Hole%20-%20Why%20Every%20Wall%20Built%20Out%20of%20Fear%20Eventually%20Leaks.md)
+**Gemini source** · [178 The Fence Inspector Finds a Hole - Why Every Wall Built Out of Fear Eventually Leaks.md](../../Gemini%20Neon/Reflections/178%20The%20Fence%20Inspector%20Finds%20a%20Hole%20-%20Why%20Every%20Wall%20Built%20Out%20of%20Fear%20Eventually%20Leaks.md)
 
 It’s the first night in her new room. She’s got a bed, a quilt and the key to the outside door. She’s asked three times for a latch on the inside of her own.
 

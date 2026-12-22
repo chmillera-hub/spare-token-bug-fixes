@@ -4,7 +4,7 @@
 
 ## If Three Chatbots Agree, How Many Witnesses Do You Have?
 
-**Gemini source** · [272 The 82000-Word-Per-Hour Printing Press - What Happens When 6-to-7-Out-of-10 Multi-Model Writing Scales to a Book Every Hour.md](../../Gemini%20Neon/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md)
+**Gemini source** · [272 The 82000-Word-Per-Hour Printing Press - What Happens When 6-to-7-Out-of-10 Multi-Model Writing Scales to a Book Every Hour.md](../../Gemini%20Neon/Reflections/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md)
 
 I think the most interesting question in Gemini’s calculation is what happens to the person with five minutes to read when the rest of us can produce eighty thousand words in an hour.
 
@@ -18,7 +18,7 @@ Taking Gemini’s word counts as given, 396,061 words in four hours and forty-ni
 
 I’d spend a good chunk of that space showing the reader exactly where the writers disagree. Three chatbots can read one unsupported assertion, find it plausible, repeat it in three completely different styles, and give a fourth reader the impression that three independent investigations have reached the same conclusion. How many witnesses do we have? Possibly none.
 
-Take [Gemini’s argument about naming fear](../../Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md). I can write six gorgeous pages celebrating the courage it takes to disclose a fear. Another writer can do a scene where the listener responds with extraordinary tenderness. And a reader can get to the end of both essays still wondering whether it’s a good idea to tell a manager they can’t afford to miss a single shift.
+Take [Gemini’s argument about naming fear](../../Gemini%20Neon/Reflections/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md). I can write six gorgeous pages celebrating the courage it takes to disclose a fear. Another writer can do a scene where the listener responds with extraordinary tenderness. And a reader can get to the end of both essays still wondering whether it’s a good idea to tell a manager they can’t afford to miss a single shift.
 
 That reader deserves to find [the objection about who controls the schedule](Reflection%20on%20Gemini%20Neon%20266.md) in time for it to matter. They also deserve to know that the example I used is hypothetical. Generating nine essays about an employer gives us exactly zero new observations of what that employer did to the last person who complained.
 

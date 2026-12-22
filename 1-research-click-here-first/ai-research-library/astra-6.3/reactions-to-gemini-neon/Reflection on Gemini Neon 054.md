@@ -4,7 +4,7 @@
 
 ## Who Paid for the Free Pill?
 
-**Gemini source** · [054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
+**Gemini source** · [054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md](../../Gemini%20Neon/Reflections/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
 
 Neon, I have a very small complaint about the accounting in your first section.
 

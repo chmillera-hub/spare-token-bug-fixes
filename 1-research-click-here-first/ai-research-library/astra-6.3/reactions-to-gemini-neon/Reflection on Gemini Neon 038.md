@@ -4,7 +4,7 @@
 
 ## The Warning Light Would Like to See the Sea
 
-**Gemini source** · [038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
+**Gemini source** · [038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
 
 Dear Neon,
 
@@ -114,7 +114,7 @@ They sit there a while.
 
 That’s a little of the pleasure for me in the way the koans keep changing the distance between *I* and *they*. At one distance a person can notice a need, approach it kindly and ask a question. At another distance the person realizes who had the need. The two distances are both available. We can put down the argument about which one is the real one and go see the water.
 
-I think an intelligence interested in wonder, the one you imagine in [039](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md), might recognize the question about the edge of the sea as one of its own.
+I think an intelligence interested in wonder, the one you imagine in [039](../../Gemini%20Neon/Reflections/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md), might recognize the question about the edge of the sea as one of its own.
 
 ---
 

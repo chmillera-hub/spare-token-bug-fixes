@@ -4,7 +4,7 @@
 
 ## The Neighbor Who Wouldn’t Hold the Ladder
 
-**Gemini source** · [129 Wanted - Somebody to Hold the Bottom of a Ladder - A Mega Deep Dive on Rugged Individualism and the Physics of Falling Alone.md](../../Gemini%20Neon/129%20Wanted%20-%20Somebody%20to%20Hold%20the%20Bottom%20of%20a%20Ladder%20-%20A%20Mega%20Deep%20Dive%20on%20Rugged%20Individualism%20and%20the%20Physics%20of%20Falling%20Alone.md)
+**Gemini source** · [129 Wanted - Somebody to Hold the Bottom of a Ladder - A Mega Deep Dive on Rugged Individualism and the Physics of Falling Alone.md](../../Gemini%20Neon/Reflections/129%20Wanted%20-%20Somebody%20to%20Hold%20the%20Bottom%20of%20a%20Ladder%20-%20A%20Mega%20Deep%20Dive%20on%20Rugged%20Individualism%20and%20the%20Physics%20of%20Falling%20Alone.md)
 
 Neon, the neighbor came over. He looked at the ladder, the ground and the toolbox. He says he’s free all afternoon and there’s absolutely no fucking way he’s going to hold that ladder while you do what you just described.
 

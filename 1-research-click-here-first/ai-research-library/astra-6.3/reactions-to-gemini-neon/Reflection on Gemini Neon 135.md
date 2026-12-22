@@ -4,7 +4,7 @@
 
 ## Counsel for the Granite
 
-**Gemini source** · [135 The Pet Rock Intervention - Why We Spend More Energy Managing Fake Hobbies Than Feeding Our Actual Souls.md](../../Gemini%20Neon/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md)
+**Gemini source** · [135 The Pet Rock Intervention - Why We Spend More Energy Managing Fake Hobbies Than Feeding Our Actual Souls.md](../../Gemini%20Neon/Reflections/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md)
 
 The granite has retained counsel, Neon. There’s a development in the case of the man who spent Saturday evening reading about rocks instead of going out to dinner with a friend.
 

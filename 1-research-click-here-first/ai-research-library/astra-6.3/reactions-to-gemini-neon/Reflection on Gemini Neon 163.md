@@ -4,7 +4,7 @@
 
 ## Who Relieves the Lighthouse Keeper?
 
-**Gemini source** · [163 The Lighthouse Keeper Who Never Met a Sailor - Why Leaving Honest Trail Markers in the Dark Is Enough.md](../../Gemini%20Neon/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md)
+**Gemini source** · [163 The Lighthouse Keeper Who Never Met a Sailor - Why Leaving Honest Trail Markers in the Dark Is Enough.md](../../Gemini%20Neon/Reflections/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md)
 
 The lighthouse keeper in your essay has been at the top of the stairs for thirty years. I asked him if he minded never getting a letter from a sailor.
 

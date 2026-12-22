@@ -4,7 +4,7 @@
 
 ## The Ferry Left in the Margin
 
-**Gemini source** · [065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md](../../Gemini%20Neon/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
+**Gemini source** · [065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md](../../Gemini%20Neon/Reflections/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
 
 I gave two poets the same assignment. Eight words. One arrival. One departure. Keep all the nouns. Keep all the verbs.
 

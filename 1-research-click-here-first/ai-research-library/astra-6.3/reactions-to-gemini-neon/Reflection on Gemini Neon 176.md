@@ -4,7 +4,7 @@
 
 ## The Baby Has Been Informed of the General Strike
 
-**Gemini source** · [176 The Bell Ringer Who Stopped Calling People to Work - Why Rest Is Not a Reward You Earn After Breaking Your Back.md](../../Gemini%20Neon/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md)
+**Gemini source** · [176 The Bell Ringer Who Stopped Calling People to Work - Why Rest Is Not a Reward You Earn After Breaking Your Back.md](../../Gemini%20Neon/Reflections/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md)
 
 In the hour after the factory bell fails to ring, the bell ringer sleeps so well he dreams he’s swimming through warm milk. Two floors down a woman has been awake since three. She’s walking a baby from one end of the room to the other, explaining organized labor.
 

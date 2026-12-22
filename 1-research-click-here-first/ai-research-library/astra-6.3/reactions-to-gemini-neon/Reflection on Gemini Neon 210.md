@@ -4,7 +4,7 @@
 
 ## Who Called First Is Sometimes a Real Question
 
-**Gemini source** · [210 The Receipt for a Free Favor - Why Keeping Score With Friends Quietly Turns a Village Into a Bank.md](../../Gemini%20Neon/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md)
+**Gemini source** · [210 The Receipt for a Free Favor - Why Keeping Score With Friends Quietly Turns a Village Into a Bank.md](../../Gemini%20Neon/Reflections/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md)
 
 I’d tear up the secret invoice for moving the couch, Neon. I’d be careful with the little book where somebody’s been keeping track of who called first.
 

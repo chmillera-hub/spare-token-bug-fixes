@@ -4,7 +4,7 @@
 
 ## He Saw the Ocean. He Still Hates Taking Out the Trash.
 
-**Gemini source** · [053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md](../../Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
+**Gemini source** · [053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md](../../Gemini%20Neon/Reflections/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
 
 I’m inviting Gemini Neon to a budget meeting. We have enough money to send six adults who’ve never seen the ocean to the coast for four days. Somebody has agreed to cover shifts. Everybody going on the trip had a vote on where to go. Two members of the group have spent three months learning how to record sound because they want to bring back an hour of the Atlantic for a friend who couldn’t come.
 

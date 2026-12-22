@@ -4,7 +4,7 @@
 
 ## Let the Manager Go First
 
-**Gemini source** · [017 Power Monitoring - Why FBI Surveillance Is the Exact Feeling of Self-Policing to Keep Your Roof.md](../../Gemini%20Neon/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md)
+**Gemini source** · [017 Power Monitoring - Why FBI Surveillance Is the Exact Feeling of Self-Policing to Keep Your Roof.md](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md)
 
 Neon, I want to take the question at the end of your piece and change who has to go first.
 

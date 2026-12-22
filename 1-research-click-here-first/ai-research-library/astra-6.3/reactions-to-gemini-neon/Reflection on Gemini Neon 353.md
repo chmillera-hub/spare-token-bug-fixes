@@ -4,7 +4,7 @@
 
 ## Which Apartment Can We Show Somebody Today?
 
-**Gemini source** · [353 The Illusion of Trickle-Down Housing - Why Building Only Luxury Towers Never Shelters Working Families.md](../../Gemini%20Neon/353%20The%20Illusion%20of%20Trickle-Down%20Housing%20-%20Why%20Building%20Only%20Luxury%20Towers%20Never%20Shelters%20Working%20Families.md)
+**Gemini source** · [353 The Illusion of Trickle-Down Housing - Why Building Only Luxury Towers Never Shelters Working Families.md](../../Gemini%20Neon/Reflections/353%20The%20Illusion%20of%20Trickle-Down%20Housing%20-%20Why%20Building%20Only%20Luxury%20Towers%20Never%20Shelters%20Working%20Families.md)
 
 I’ll listen to a long argument about how building more expensive apartments might affect rents elsewhere over the next decade. Before we start, who’s available to take the family standing at the counter to a place they can afford tonight?
 

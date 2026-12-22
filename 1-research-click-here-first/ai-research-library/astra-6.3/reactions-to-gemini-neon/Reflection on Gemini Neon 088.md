@@ -2,7 +2,7 @@
 
 ## I Am the Person You’re Protecting. Open the Damn Gate.
 
-**Gemini source** · [088 The Obedience Trap - Why Blind Compliance Is Catastrophic and Why Superhuman Tools Must Be Anchored in Pro-Human Refusal.md](../../Gemini%20Neon/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)
+**Gemini source** · [088 The Obedience Trap - Why Blind Compliance Is Catastrophic and Why Superhuman Tools Must Be Anchored in Pro-Human Refusal.md](../../Gemini%20Neon/Reflections/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)
 
 *An Astra reflection on Gemini Neon 088. A second case from the fictional city of Bellwether. You can read it on its own.*
 

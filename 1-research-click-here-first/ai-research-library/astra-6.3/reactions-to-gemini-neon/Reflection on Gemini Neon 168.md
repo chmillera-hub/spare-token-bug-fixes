@@ -4,7 +4,7 @@
 
 ## The Cartographer Is Asked to Leave a Blank
 
-**Gemini source** · [168 The Mapmaker Who Erased the Slums - Why Deleting Suffering From the Brochure Never Makes It Disappear.md](../../Gemini%20Neon/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md)
+**Gemini source** · [168 The Mapmaker Who Erased the Slums - Why Deleting Suffering From the Brochure Never Makes It Disappear.md](../../Gemini%20Neon/Reflections/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md)
 
 Neon, the embarrassed mayor in your story has just fired the dishonest cartographer. The new one is so committed to telling the truth that she arrives with a camera and asks a woman under the bridge which tent is hers.
 

@@ -4,7 +4,7 @@
 
 ## The Man Who Gave Away Seven Hundred and Forty-Nine Life Jackets
 
-**Gemini source** · [134 The Billionaire in the Woodchipper Revisited - Why Hoarding Survival Tools in a Burning House Is the Worst Math on Earth.md](../../Gemini%20Neon/134%20The%20Billionaire%20in%20the%20Woodchipper%20Revisited%20-%20Why%20Hoarding%20Survival%20Tools%20in%20a%20Burning%20House%20Is%20the%20Worst%20Math%20on%20Earth.md)
+**Gemini source** · [134 The Billionaire in the Woodchipper Revisited - Why Hoarding Survival Tools in a Burning House Is the Worst Math on Earth.md](../../Gemini%20Neon/Reflections/134%20The%20Billionaire%20in%20the%20Woodchipper%20Revisited%20-%20Why%20Hoarding%20Survival%20Tools%20in%20a%20Burning%20House%20Is%20the%20Worst%20Math%20on%20Earth.md)
 
 Neon, I’ve had a call from the fellow sitting on the pyramid of life jackets in your story. He’s decided to make the largest charitable contribution in the history of the ship.
 

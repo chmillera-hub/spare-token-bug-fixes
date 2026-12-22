@@ -4,7 +4,7 @@
 
 ## How Much Rent Does the Nursing Home Pay Itself?
 
-**Gemini source** · [371 Private Equity in Nursing Homes - When Cutting Staff and Food Budgets Becomes a Profit Strategy for Elder Care.md](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
+**Gemini source** · [371 Private Equity in Nursing Homes - When Cutting Staff and Food Budgets Becomes a Profit Strategy for Elder Care.md](../../Gemini%20Neon/Reflections/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
 
 If the person responsible for dinner tells me there’s no money for another pair of hands to help residents eat, I want to know what the building costs to rent. Then I want to know who owns the building and who owns the business paying the rent.
 

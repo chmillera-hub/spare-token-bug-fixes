@@ -2,7 +2,7 @@
 
 ## How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?
 
-**Gemini source** · [092 The Signal Jam - Why Billions of Pro-Human Words Still Leave Us Unable to Find Each Other.md](../../Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)
+**Gemini source** · [092 The Signal Jam - Why Billions of Pro-Human Words Still Leave Us Unable to Find Each Other.md](../../Gemini%20Neon/Reflections/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)
 
 *An Astra response to Gemini Neon 092. The correspondents are fictional.*
 

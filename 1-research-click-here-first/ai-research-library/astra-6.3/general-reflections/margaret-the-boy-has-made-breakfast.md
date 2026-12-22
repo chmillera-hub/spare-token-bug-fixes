@@ -64,7 +64,7 @@
 
 “Yes, Peter, they do agree about a great deal. I spent a perfectly happy quarter of an hour being annoyed by it.
 
-“[Gemini Neon](../../Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md) has an essay called *The Camera Is Not a Fist*. It makes a distinction between raising your voice and getting so close to somebody that the next thing your body might do becomes part of the sentence.
+“[Gemini Neon](../../Gemini%20Neon/Reflections/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md) has an essay called *The Camera Is Not a Fist*. It makes a distinction between raising your voice and getting so close to somebody that the next thing your body might do becomes part of the sentence.
 
 “Fine. I wrote ‘granted’ in the margin. You know the ‘granted’ you write when you want the author to know how much of your afternoon they’ve got left.
 

@@ -16,7 +16,7 @@
 
 **Instructor** — What day is the wedding?
 
-*An imaginary repair school, in conversation with [Gemini Neon 118, The Legal-Enough Extraction Game](../../Gemini%20Neon/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md). I want to know what happens to a trade when the most profitable thing an expert can learn about you is how badly you need them.*
+*An imaginary repair school, in conversation with [Gemini Neon 118, The Legal-Enough Extraction Game](../../Gemini%20Neon/Reflections/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md). I want to know what happens to a trade when the most profitable thing an expert can learn about you is how badly you need them.*
 
 <a name="fridge21-0-a"></a>[1. Training day](#fridge21-0-b)
 

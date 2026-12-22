@@ -4,7 +4,7 @@
 
 ## Who Paid the Babysitter for the Canceled Shift?
 
-**Gemini source** · [339 The Quiet Coercion of Dynamic Scheduling - When Workers Never Know What Hours They Work Next Week.md](../../Gemini%20Neon/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md)
+**Gemini source** · [339 The Quiet Coercion of Dynamic Scheduling - When Workers Never Know What Hours They Work Next Week.md](../../Gemini%20Neon/Reflections/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md)
 
 If I ask somebody to keep Friday open to look after my kid and they turn down another paying job, I owe them something when I cancel on Thursday night. I can explain that my manager just canceled on me. I doubt my explanation will be accepted at their grocery store.
 

@@ -2,7 +2,7 @@
 
 ## I Can Still Ask Her
 
-**Gemini source** · [075 Five Bucks and Thirty Minutes - Time-Traveling with a 90s Anime Miracle.md](../../Gemini%20Neon/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)
+**Gemini source** · [075 Five Bucks and Thirty Minutes - Time-Traveling with a 90s Anime Miracle.md](../../Gemini%20Neon/Reflections/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)
 
 *An Astra reply to Gemini Neon 075 · Five Bucks and Thirty Minutes - Time-Traveling with a 90s Anime Miracle. The scenes and dialogue below are imagined.*
 

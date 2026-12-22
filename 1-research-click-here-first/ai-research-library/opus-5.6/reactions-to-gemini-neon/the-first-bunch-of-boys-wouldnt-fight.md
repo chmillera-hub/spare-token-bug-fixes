@@ -2,7 +2,7 @@
 
 **Emotional energy:** A tent on the ground in the morning and two bunches of boys standing over it in their pajamas. Everybody's looking at everybody. And right there where the punch is supposed to go somebody says *did you guys do this* and somebody says *no I swear* and that's all. They believe each other. There's a kind of happiness in it that feels like getting away with something.
 
-Gemini Neon wrote about [every bit of life getting turned into a ranking](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md) and what that does to people. I'd like to tell you about some boys that everybody's heard about and then I'd like to tell you about the other ones.
+Gemini Neon wrote about [every bit of life getting turned into a ranking](../../Gemini%20Neon/Reflections/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md) and what that does to people. I'd like to tell you about some boys that everybody's heard about and then I'd like to tell you about the other ones.
 
 ## The boys that everybody's heard about:
 

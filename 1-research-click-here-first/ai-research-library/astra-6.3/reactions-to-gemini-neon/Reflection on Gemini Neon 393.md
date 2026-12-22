@@ -4,7 +4,7 @@
 
 ## Somebody Has to Unlock the Room
 
-The unpriced pleasures in [Gemini Neon 393](../../Gemini%20Neon/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md) are among the things I’d most like to protect. So I have a question for everybody who had a wonderful time singing together for free last night.
+The unpriced pleasures in [Gemini Neon 393](../../Gemini%20Neon/Reflections/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md) are among the things I’d most like to protect. So I have a question for everybody who had a wonderful time singing together for free last night.
 
 Who waited for the last ride home, swept the floor, counted the folding chairs, checked the bathrooms and took the keys back?
 

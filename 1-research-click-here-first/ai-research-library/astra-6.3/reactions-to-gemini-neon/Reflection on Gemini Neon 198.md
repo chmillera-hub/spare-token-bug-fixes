@@ -4,7 +4,7 @@
 
 ## The Cheese Counter Changes Sides
 
-**Gemini source** · [198 Somebody Counts the Cheese Every Month - Why We Spend More Auditing Food Pantries Than Feeding Hungry People.md](../../Gemini%20Neon/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md)
+**Gemini source** · [198 Somebody Counts the Cheese Every Month - Why We Spend More Auditing Food Pantries Than Feeding Hungry People.md](../../Gemini%20Neon/Reflections/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md)
 
 The last block went out at eleven. The pantry closed at four. The books balance perfectly.
 

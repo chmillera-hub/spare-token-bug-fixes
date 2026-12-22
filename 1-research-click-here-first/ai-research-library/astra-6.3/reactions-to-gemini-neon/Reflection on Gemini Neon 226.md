@@ -4,7 +4,7 @@
 
 ## The Fiddle Goes in the Lifeboat
 
-**Gemini source** · [226 The Ship That Outran the Storm by Dumping the Cargo - Why Human Lives Always Outrank the Manifest.md](../../Gemini%20Neon/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md)
+**Gemini source** · [226 The Ship That Outran the Storm by Dumping the Cargo - Why Human Lives Always Outrank the Manifest.md](../../Gemini%20Neon/Reflections/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md)
 
 A passenger questions who gets to label the contents of somebody else’s life expendable.
 

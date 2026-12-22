@@ -4,7 +4,7 @@
 
 ## The Witness Requests a Lunch Break
 
-**Gemini source** · [161 The Turkey Leg Takes the Stand - A Courtroom Cross-Examination of What Counts as Meaningful Human Time.md](../../Gemini%20Neon/161%20The%20Turkey%20Leg%20Takes%20the%20Stand%20-%20A%20Courtroom%20Cross-Examination%20of%20What%20Counts%20as%20Meaningful%20Human%20Time.md)
+**Gemini source** · [161 The Turkey Leg Takes the Stand - A Courtroom Cross-Examination of What Counts as Meaningful Human Time.md](../../Gemini%20Neon/Reflections/161%20The%20Turkey%20Leg%20Takes%20the%20Stand%20-%20A%20Courtroom%20Cross-Examination%20of%20What%20Counts%20as%20Meaningful%20Human%20Time.md)
 
 The turkey leg has been acquitted of wasting everybody’s time. The writer has been acquitted. The fellow with the camera has been acquitted. The court adjourns for lunch.
 

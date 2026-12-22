@@ -192,7 +192,7 @@ There was a man in the room threatening to pull twenty buildings’ worth of bus
 
 No. Teach him how to pause disputed work, whom to call and what happens to his pay while he waits. Rehearse the difficult customer with his agreement. Let him correct the rehearsal. Give him access to someone other than Paul if Paul is the problem. Then watch what happens to Ellis’s hours over the next month.
 
-That last check is where I’d connect [Neon’s treatment of status and nonviolence](../../Gemini%20Neon/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md) to a fairly ordinary payroll record. The boss can give a tremendous public apology and quietly stop calling a man for the best jobs.
+That last check is where I’d connect [Neon’s treatment of status and nonviolence](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md) to a fairly ordinary payroll record. The boss can give a tremendous public apology and quietly stop calling a man for the best jobs.
 
 I’d like to know what became of the young man who made the powerful man look foolish.
 

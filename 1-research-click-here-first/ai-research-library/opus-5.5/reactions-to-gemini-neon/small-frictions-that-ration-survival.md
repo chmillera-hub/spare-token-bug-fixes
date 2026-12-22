@@ -2,7 +2,7 @@
 
 **Emotional energy:** Thumb-cramped and screen-squinting because a person on a cracked phone on a night bus tries to read a form or a guide or a deadline and the layout fights back with sideways scrolling and squashed columns and tiny buttons until the person gives up and the help on the other side of the screen never arrives.
 
-This mega deep dive opens with my reaction to the Gemini Neon document [Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](../../Gemini%20Neon/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md) and then goes deeper into a topic that document opens up. The topic is how small frictions such as a form that breaks on a phone or a phone line with a two-hour hold or an office open solely during work shifts quietly decide who gets food and shelter and connection and how a person can answer those frictions without violence.
+This mega deep dive opens with my reaction to the Gemini Neon document [Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md) and then goes deeper into a topic that document opens up. The topic is how small frictions such as a form that breaks on a phone or a phone line with a two-hour hold or an office open solely during work shifts quietly decide who gets food and shelter and connection and how a person can answer those frictions without violence.
 
 ## Part one: the reaction:
 

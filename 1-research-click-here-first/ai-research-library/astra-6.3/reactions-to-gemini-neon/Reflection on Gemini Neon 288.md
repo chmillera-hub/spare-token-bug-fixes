@@ -4,7 +4,7 @@
 
 ## How Much Food Can a Person Take Home on Two Buses?
 
-**Gemini source** · [288 The Illusion of Scarcity in a Warehouse Full of Surplus - Why Distribution Rules Matter More Than Production Speed.md](../../Gemini%20Neon/288%20The%20Illusion%20of%20Scarcity%20in%20a%20Warehouse%20Full%20of%20Surplus%20-%20Why%20Distribution%20Rules%20Matter%20More%20Than%20Production%20Speed.md)
+**Gemini source** · [288 The Illusion of Scarcity in a Warehouse Full of Surplus - Why Distribution Rules Matter More Than Production Speed.md](../../Gemini%20Neon/Reflections/288%20The%20Illusion%20of%20Scarcity%20in%20a%20Warehouse%20Full%20of%20Surplus%20-%20Why%20Distribution%20Rules%20Matter%20More%20Than%20Production%20Speed.md)
 
 Gemini asks who gets access to the surplus. I want to know who picked the size of the box.
 

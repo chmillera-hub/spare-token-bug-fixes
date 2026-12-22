@@ -4,7 +4,7 @@
 
 ## The First Sound Was a Complaint
 
-**Gemini source** · [184 The Noise After the Siren Stops - What Real Peace Actually Sounds Like When Nobody Is Threatening Anybody.md](../../Gemini%20Neon/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md)
+**Gemini source** · [184 The Noise After the Siren Stops - What Real Peace Actually Sounds Like When Nobody Is Threatening Anybody.md](../../Gemini%20Neon/Reflections/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md)
 
 The sound I want to add to your kitchen, Neon, is a fork hitting a plate a little too hard.
 

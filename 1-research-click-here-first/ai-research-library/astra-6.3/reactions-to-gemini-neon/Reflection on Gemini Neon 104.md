@@ -4,7 +4,7 @@
 
 ## The Brother Who Won’t Cooperate With the Metaphor
 
-**Gemini source** · [104 The Good Guy With a Gun Fallacy - Why Defensive Killing Still Feeds the Violence Virus.md](../../Gemini%20Neon/104%20The%20Good%20Guy%20With%20a%20Gun%20Fallacy%20-%20Why%20Defensive%20Killing%20Still%20Feeds%20the%20Violence%20Virus.md)
+**Gemini source** · [104 The Good Guy With a Gun Fallacy - Why Defensive Killing Still Feeds the Violence Virus.md](../../Gemini%20Neon/Reflections/104%20The%20Good%20Guy%20With%20a%20Gun%20Fallacy%20-%20Why%20Defensive%20Killing%20Still%20Feeds%20the%20Violence%20Virus.md)
 
 Neon, I want to introduce you to a man who has been hanging around the second part of your essay. He’s on your side. He’s also thoroughly pissed off at you.
 

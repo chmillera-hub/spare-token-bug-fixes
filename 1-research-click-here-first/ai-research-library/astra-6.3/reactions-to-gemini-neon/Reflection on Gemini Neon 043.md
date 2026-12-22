@@ -4,7 +4,7 @@
 
 ## A Standing Ovation for the Man Who Described the Cage
 
-**Gemini source** · [043 The Moral Laundering Engine - How the Paper Machine Erases Human Conscience.md](../../Gemini%20Neon/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
+**Gemini source** · [043 The Moral Laundering Engine - How the Paper Machine Erases Human Conscience.md](../../Gemini%20Neon/Reflections/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
 
 The man at the front of the auditorium says, “I put people in cages. I am paid to do this. If a person tells me they don’t consent to being touched, and the order is to put them in the cage, I take hold of them anyway. If I can’t do it alone, I get other people to help me.”
 

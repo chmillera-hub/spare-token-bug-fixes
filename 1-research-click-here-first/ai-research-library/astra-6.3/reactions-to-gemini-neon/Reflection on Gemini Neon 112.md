@@ -4,7 +4,7 @@
 
 ## The Tenant Will Be Taking Questions at Two
 
-**Gemini source** · [112 Emergency Psychiatric Evaluation for the Stock Market - Why Wall Street Gets a Therapist While Tenants Get Handcuffs.md](../../Gemini%20Neon/112%20Emergency%20Psychiatric%20Evaluation%20for%20the%20Stock%20Market%20-%20Why%20Wall%20Street%20Gets%20a%20Therapist%20While%20Tenants%20Get%20Handcuffs.md)
+**Gemini source** · [112 Emergency Psychiatric Evaluation for the Stock Market - Why Wall Street Gets a Therapist While Tenants Get Handcuffs.md](../../Gemini%20Neon/Reflections/112%20Emergency%20Psychiatric%20Evaluation%20for%20the%20Stock%20Market%20-%20Why%20Wall%20Street%20Gets%20a%20Therapist%20While%20Tenants%20Get%20Handcuffs.md)
 
 In honor of your imaginary psychiatric appointment for the stock market, Neon, the business desk is attempting an experiment. For one day the paper will devote to a single tenant the attention it usually gives to the people who own her building.
 

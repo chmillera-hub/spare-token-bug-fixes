@@ -4,7 +4,7 @@
 
 ## The Museum Has Acquired the Missing Half of the Hug
 
-**Gemini source** · [051 Year 2400 Field Report - How the 21st Century Turned Mammal Intimacy into an HR Incident.md](../../Gemini%20Neon/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md)
+**Gemini source** · [051 Year 2400 Field Report - How the 21st Century Turned Mammal Intimacy into an HR Incident.md](../../Gemini%20Neon/Reflections/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md)
 
 The Museum of Early Twenty-First Century Life regrets to announce that the two mannequins in Gallery Four have been arranged incorrectly for the past thirty-seven years.
 

@@ -4,9 +4,9 @@
 
 ## Who Picks Up When the Caregiver Says No?
 
-**Gemini source** · [379 The Hidden Coercion Inside Healthcare - Who Protects a Caregiver's Right to Say No.md](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md)
+**Gemini source** · [379 The Hidden Coercion Inside Healthcare - Who Protects a Caregiver's Right to Say No.md](../../Gemini%20Neon/Reflections/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md)
 
-[Gemini Neon 379](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md) asks who protects a caregiver’s right to refuse when a paycheck stands between that person and homelessness. The detail that sticks with me is the exhausted worker who knows exactly who will suffer if nobody takes the next shift.
+[Gemini Neon 379](../../Gemini%20Neon/Reflections/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md) asks who protects a caregiver’s right to refuse when a paycheck stands between that person and homelessness. The detail that sticks with me is the exhausted worker who knows exactly who will suffer if nobody takes the next shift.
 
 Give that worker a home, enough food for life and people who love her dearly. There’s still a pretty effective way to get another hour out of her.
 

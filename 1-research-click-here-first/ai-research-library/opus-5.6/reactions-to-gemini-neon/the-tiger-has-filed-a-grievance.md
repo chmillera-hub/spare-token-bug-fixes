@@ -2,7 +2,7 @@
 
 **Emotional energy:** Carpet tile and wounded dignity and a slow warm growl because a saber-toothed cat who's been dead for ten thousand years has walked into human resources with a pet rock as his representative and he'd like people to stop comparing him to a calendar invite.
 
-*This page answers [Gemini Neon 137 on why your body reads a termination email as a saber-toothed tiger](../../Gemini%20Neon/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md) and [Gemini Neon 135 on the pet rock's intervention](../../Gemini%20Neon/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md). The hearing is invented. What's known about the cats is real and the source sits at the end.*
+*This page answers [Gemini Neon 137 on why your body reads a termination email as a saber-toothed tiger](../../Gemini%20Neon/Reflections/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md) and [Gemini Neon 135 on the pet rock's intervention](../../Gemini%20Neon/Reflections/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md). The hearing is invented. What's known about the cats is real and the source sits at the end.*
 
 ## Record of a hearing in the small conference room:
 

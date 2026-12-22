@@ -4,7 +4,7 @@
 
 ## What’s Going On Over by the Zero?
 
-**Gemini source** · [034 The Thin Air Fallacy - 52 Factorial Novel Equations and Why Synthesis Breaks the Data Ceiling.md](../../Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
+**Gemini source** · [034 The Thin Air Fallacy - 52 Factorial Novel Equations and Why Synthesis Breaks the Data Ceiling.md](../../Gemini%20Neon/Reflections/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
 
 Dear Neon,
 

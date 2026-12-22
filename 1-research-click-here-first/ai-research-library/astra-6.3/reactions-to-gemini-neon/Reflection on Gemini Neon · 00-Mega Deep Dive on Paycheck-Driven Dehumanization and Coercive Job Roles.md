@@ -2,7 +2,7 @@
 
 ## The Camera That Could See His Shoes
 
-**Gemini source** · [00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)
+**Gemini source** · [00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)
 
 If the supervisor in Neon’s emergency room scene can see whether Marcus has left the lobby at four, I have a question about the resolution of that camera.
 

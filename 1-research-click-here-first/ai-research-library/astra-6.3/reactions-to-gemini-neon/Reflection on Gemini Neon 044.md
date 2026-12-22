@@ -4,7 +4,7 @@
 
 ## We Fixed the Rule. Why Is the Truck Still Coming?
 
-**Gemini source** · [044 Legacy Code Written by Ghosts - Why Society Treats Bad Laws Like Uneditable Software.md](../../Gemini%20Neon/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
+**Gemini source** · [044 Legacy Code Written by Ghosts - Why Society Treats Bad Laws Like Uneditable Software.md](../../Gemini%20Neon/Reflections/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
 
 **Release notes, Friday, 4:02 PM**
 

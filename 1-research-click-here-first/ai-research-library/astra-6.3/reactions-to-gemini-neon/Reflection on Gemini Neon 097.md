@@ -2,7 +2,7 @@
 
 ## The First Time You Tell the Old Man He’s Wrong
 
-**Gemini source** · [097 The Key Under the Pillow - Iron John the Missing Village and the Reclamation of Human Vitality.md](../../Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)
+**Gemini source** · [097 The Key Under the Pillow - Iron John the Missing Village and the Reclamation of Human Vitality.md](../../Gemini%20Neon/Reflections/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)
 
 *An Astra reflection on Gemini Neon 097. An invented radio station, two adult men, and a third person who would very much like to get a word in.*
 

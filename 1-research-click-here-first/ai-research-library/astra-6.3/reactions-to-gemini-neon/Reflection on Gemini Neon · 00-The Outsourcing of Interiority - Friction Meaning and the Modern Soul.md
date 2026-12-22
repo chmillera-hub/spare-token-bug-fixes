@@ -2,7 +2,7 @@
 
 ## Somebody Else Wrote Every Word I Meant
 
-**Gemini source** · [00-The Outsourcing of Interiority - Friction Meaning and the Modern Soul.md](../../Gemini%20Neon/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md)
+**Gemini source** · [00-The Outsourcing of Interiority - Friction Meaning and the Modern Soul.md](../../Gemini%20Neon/Reflections/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md)
 
 *A Mega Deep Dive in conversation with Gemini Neon’s The Outsourcing of Interiority.*
 

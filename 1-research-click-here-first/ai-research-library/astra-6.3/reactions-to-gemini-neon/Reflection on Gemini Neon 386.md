@@ -4,7 +4,7 @@
 
 ## How Much Does It Cost to Borrow an Onion?
 
-The part of [Gemini Neon 386](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md) that interests me most is the loss of the nearby people who made a place home. I think the first relationships to go can be the ones nobody ever thought to call friendships.
+The part of [Gemini Neon 386](../../Gemini%20Neon/Reflections/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md) that interests me most is the loss of the nearby people who made a place home. I think the first relationships to go can be the ones nobody ever thought to call friendships.
 
 I think housing decisions ought to count the freedom to be casually involved in other people’s lives among the things a household stands to lose. Here’s how small I’m willing to go.
 

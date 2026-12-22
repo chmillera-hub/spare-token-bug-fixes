@@ -4,7 +4,7 @@
 
 ## The Woman Who Hated the Stepping Stones
 
-**Gemini source** · [170 The Bridge Builder Who Charged a Toll to Cross Back Home - How Middlemen Capture Basic Human Needs.md](../../Gemini%20Neon/170%20The%20Bridge%20Builder%20Who%20Charged%20a%20Toll%20to%20Cross%20Back%20Home%20-%20How%20Middlemen%20Capture%20Basic%20Human%20Needs.md)
+**Gemini source** · [170 The Bridge Builder Who Charged a Toll to Cross Back Home - How Middlemen Capture Basic Human Needs.md](../../Gemini%20Neon/Reflections/170%20The%20Bridge%20Builder%20Who%20Charged%20a%20Toll%20to%20Cross%20Back%20Home%20-%20How%20Middlemen%20Capture%20Basic%20Human%20Needs.md)
 
 “We did it,” the villagers tell her. “We got rid of the bastard. We put all three stones back exactly where they used to be.”
 

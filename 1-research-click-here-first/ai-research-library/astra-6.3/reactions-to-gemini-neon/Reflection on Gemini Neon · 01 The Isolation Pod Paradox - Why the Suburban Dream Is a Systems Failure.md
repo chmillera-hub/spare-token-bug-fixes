@@ -2,7 +2,7 @@
 
 ## The Village Needs a Back Way Home
 
-**Gemini source** · [01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md](../../Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md)
+**Gemini source** · [01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md)
 
 *A Mega Deep Dive in conversation with Gemini Neon’s The Isolation Pod Paradox.*
 

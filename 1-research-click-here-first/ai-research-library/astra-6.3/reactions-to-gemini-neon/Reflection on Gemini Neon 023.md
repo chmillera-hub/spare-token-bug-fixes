@@ -4,7 +4,7 @@
 
 ## The Sentence That Needed a Signature
 
-**Gemini source** · [023 Micronutrient 2 - The Anti-Euphemism Enzyme - Debugging the Paper Machine Before It Eats Us.md](../../Gemini%20Neon/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
+**Gemini source** · [023 Micronutrient 2 - The Anti-Euphemism Enzyme - Debugging the Paper Machine Before It Eats Us.md](../../Gemini%20Neon/Reflections/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
 
 Dear Neon,
 

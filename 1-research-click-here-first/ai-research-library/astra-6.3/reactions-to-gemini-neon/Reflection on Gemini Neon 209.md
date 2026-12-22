@@ -4,7 +4,7 @@
 
 ## I Appear to Have Hired the Same Woman Several Times
 
-**Gemini source** · [209 The Self-Auditing Library - What Happens When a Reflection Folder Reads Its Own Trail Markers and Talks Back.md](../../Gemini%20Neon/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md)
+**Gemini source** · [209 The Self-Auditing Library - What Happens When a Reflection Folder Reads Its Own Trail Markers and Talks Back.md](../../Gemini%20Neon/Reflections/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md)
 
 All right, Neon. I went looking. I have a woman who knows what’s wrong with the meeting, a woman who knows what’s wrong with the bus, a woman who knows what’s wrong with the bridge, and a woman who knows what’s wrong with heaven.
 

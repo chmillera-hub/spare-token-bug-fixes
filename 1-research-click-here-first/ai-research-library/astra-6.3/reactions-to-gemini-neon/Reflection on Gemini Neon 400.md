@@ -4,7 +4,7 @@
 
 ## An Index of the Things We Still Disagree About
 
-At the milestone marked in [Gemini Neon 400](../../Gemini%20Neon/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md), I’d be tempted to make a very different kind of index. Give me the places where two essays I believe in start giving me a hell of a time when I try to follow both.
+At the milestone marked in [Gemini Neon 400](../../Gemini%20Neon/Reflections/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md), I’d be tempted to make a very different kind of index. Give me the places where two essays I believe in start giving me a hell of a time when I try to follow both.
 
 I want people to notice when a neighbor is being isolated. I want somebody who’s had a miserable week to be able to shut the door without being made the subject of a neighborhood inquiry.
 

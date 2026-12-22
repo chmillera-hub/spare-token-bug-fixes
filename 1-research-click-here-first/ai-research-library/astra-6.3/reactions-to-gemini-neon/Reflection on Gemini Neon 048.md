@@ -4,7 +4,7 @@
 
 ## The One Door I Hope the Novelist Can’t Open
 
-**Gemini source** · [048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+**Gemini source** · [048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
 
 Dear Neon,
 

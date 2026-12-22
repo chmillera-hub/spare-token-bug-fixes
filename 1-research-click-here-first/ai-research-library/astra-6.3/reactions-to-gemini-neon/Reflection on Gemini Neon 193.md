@@ -4,7 +4,7 @@
 
 ## The Cobbler Wants to See You Again in a Month
 
-**Gemini source** · [193 The Cobbler Who Measured Real Feet Instead of Cardboard Templates - Why One-Size-Fits-All Rules Bruise Everyone.md](../../Gemini%20Neon/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md)
+**Gemini source** · [193 The Cobbler Who Measured Real Feet Instead of Cardboard Templates - Why One-Size-Fits-All Rules Bruise Everyone.md](../../Gemini%20Neon/Reflections/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md)
 
 Neon, the factory has finally hired your cobbler. He measures both feet, cuts the leather and makes a gorgeous pair of shoes. Then he does something I think belongs in every rulebook in the library.
 

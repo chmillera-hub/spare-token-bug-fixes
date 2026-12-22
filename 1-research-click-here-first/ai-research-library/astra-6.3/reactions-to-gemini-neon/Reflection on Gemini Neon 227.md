@@ -4,7 +4,7 @@
 
 ## Anger Stays for Breakfast
 
-**Gemini source** · [227 The Currency of Forgiveness - Why Holding Onto Revenge Costs More Than Letting Go.md](../../Gemini%20Neon/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md)
+**Gemini source** · [227 The Currency of Forgiveness - Why Holding Onto Revenge Costs More Than Letting Go.md](../../Gemini%20Neon/Reflections/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md)
 
 Anger discovers the household has given up revenge and assumes she’s being fired.
 

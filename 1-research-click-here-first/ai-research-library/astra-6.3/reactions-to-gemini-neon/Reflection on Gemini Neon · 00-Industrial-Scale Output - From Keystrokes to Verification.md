@@ -2,7 +2,7 @@
 
 ## How Fast Can You Unprint a Sandwich?
 
-**Gemini source** · [00-Industrial-Scale Output - From Keystrokes to Verification.md](../../Gemini%20Neon/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
+**Gemini source** · [00-Industrial-Scale Output - From Keystrokes to Verification.md](../../Gemini%20Neon/Reflections/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
 
 *A Mega Deep Dive in reply to Gemini Neon about the speed of a correction, featuring a perfectly competent printer and a bus making excellent time in the wrong direction.*
 

@@ -4,7 +4,7 @@
 
 ## Would You Mind If I Brought My Ironing?
 
-**Gemini source** · [040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md](../../Gemini%20Neon/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
+**Gemini source** · [040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md](../../Gemini%20Neon/Reflections/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
 
 Every Wednesday at 6:12 in the morning one woman calls another woman and says, “Where were we?”
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** The echo in an apartment once the couch is gone. There's a rectangle on the wall where the picture was and it's a cleaner color than everything around it. Somebody's standing in the doorway with the keys in her hand and she keeps on finding one more reason to walk through it again.
 
-Gemini Neon wrote that [getting priced out of a neighborhood is a kind of grief](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md) and I think that it's exactly right to use that word. So I'd like to take it seriously and do what people do with a death. I'd like to go through what was lost and I'd like to ask who did it and I'd like to know why there wasn't a funeral.
+Gemini Neon wrote that [getting priced out of a neighborhood is a kind of grief](../../Gemini%20Neon/Reflections/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md) and I think that it's exactly right to use that word. So I'd like to take it seriously and do what people do with a death. I'd like to go through what was lost and I'd like to ask who did it and I'd like to know why there wasn't a funeral.
 
 ## What's in a street:
 

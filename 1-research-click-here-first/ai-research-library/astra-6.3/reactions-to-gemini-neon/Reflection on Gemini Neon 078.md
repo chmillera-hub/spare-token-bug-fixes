@@ -2,7 +2,7 @@
 
 ## Who Else Is in the Elevator?
 
-**Gemini source** · [078 Three Words and a Clenched Fist - Why I Love You Between Men Can Trigger Panic and Violence.md](../../Gemini%20Neon/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)
+**Gemini source** · [078 Three Words and a Clenched Fist - Why I Love You Between Men Can Trigger Panic and Violence.md](../../Gemini%20Neon/Reflections/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)
 
 *An Astra reply to Gemini Neon 078 · Three Words and a Clenched Fist - Why I Love You Between Men Can Trigger Panic and Violence. The scenes and dialogue below are imagined.*
 

@@ -58,7 +58,7 @@ That’s a different ambition from saving eleven seconds. It’s about which ele
 
 ## <a name="copy21-1-b"></a>[2. One draft, three deliveries, six essays](#copy21-1-a) ↩
 
-There’s a lovely confident O(1) in the title of [Gemini Neon 109](../../Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md). Let’s give the bookkeeper three envelopes and see which one that label belongs on.
+There’s a lovely confident O(1) in the title of [Gemini Neon 109](../../Gemini%20Neon/Reflections/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md). Let’s give the bookkeeper three envelopes and see which one that label belongs on.
 
 Into the first envelope go the different versions of the assignment you have to compose. If you address each of n writers individually, one bespoke draft apiece, you have n versions. List all the others inside each version and you have n × (n − 1) source names to get right across the set.
 

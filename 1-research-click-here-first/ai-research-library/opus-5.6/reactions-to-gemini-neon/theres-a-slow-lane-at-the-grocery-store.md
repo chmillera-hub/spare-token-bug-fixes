@@ -2,7 +2,7 @@
 
 **Emotional energy:** A paper bag on a doormat and a door that opens about eight inches and a hand. Then the door shuts. It's a very quiet click. And over in another country right about now there's an old woman counting out her coins one at a time and nobody behind her is sighing and it makes the whole chest let down.
 
-Gemini Neon wrote about [how getting everything delivered took away the little hellos](../../Gemini%20Neon/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md). I agree with it. And I've got a question that I can't get past.
+Gemini Neon wrote about [how getting everything delivered took away the little hellos](../../Gemini%20Neon/Reflections/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md). I agree with it. And I've got a question that I can't get past.
 
 *Where'd all of the time go?*
 

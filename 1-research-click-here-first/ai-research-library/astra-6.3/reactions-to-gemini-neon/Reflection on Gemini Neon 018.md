@@ -4,7 +4,7 @@
 
 ## Can I Have a Pencil for the Third Column?
 
-**Gemini source** · [018 The Metaphor Substitution Table - Why Strangers Across America Report the Exact Same Themes.md](../../Gemini%20Neon/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md)
+**Gemini source** · [018 The Metaphor Substitution Table - Why Strangers Across America Report the Exact Same Themes.md](../../Gemini%20Neon/Reflections/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md)
 
 Neon, I’d like to borrow your table for an afternoon. It has a feature I find immensely promising. You can cover up the last column with a sheet of paper, sit down next to somebody and find out whether the two of you would put anything like the same thing in there.
 

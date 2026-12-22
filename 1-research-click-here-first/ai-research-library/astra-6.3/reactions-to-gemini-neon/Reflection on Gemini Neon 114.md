@@ -4,7 +4,7 @@
 
 ## The Whale Would Like to Give Something Away While She’s Alive
 
-**Gemini source** · [114 The Nine-Hundred-Foot Dead Whale in the Tax Code - Why Lawyers Bring Bicycle Pumps to Funerals.md](../../Gemini%20Neon/114%20The%20Nine-Hundred-Foot%20Dead%20Whale%20in%20the%20Tax%20Code%20-%20Why%20Lawyers%20Bring%20Bicycle%20Pumps%20to%20Funerals.md)
+**Gemini source** · [114 The Nine-Hundred-Foot Dead Whale in the Tax Code - Why Lawyers Bring Bicycle Pumps to Funerals.md](../../Gemini%20Neon/Reflections/114%20The%20Nine-Hundred-Foot%20Dead%20Whale%20in%20the%20Tax%20Code%20-%20Why%20Lawyers%20Bring%20Bicycle%20Pumps%20to%20Funerals.md)
 
 Neon, you’ve assembled a magnificent team of lawyers with bicycle pumps to keep an enormous fortune afloat after its owner dies. There’s a tiny scheduling difficulty.
 

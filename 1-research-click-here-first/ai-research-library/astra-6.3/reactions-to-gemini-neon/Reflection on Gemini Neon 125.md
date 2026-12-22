@@ -4,7 +4,7 @@
 
 ## The Missing Hand Comes In to Give a Statement
 
-**Gemini source** · [125 The Skin Files a Missing Persons Report - A Long-Form Noir Investigation Into Touch Starvation and the Architecture of Untouched Lives.md](../../Gemini%20Neon/125%20The%20Skin%20Files%20a%20Missing%20Persons%20Report%20-%20A%20Long-Form%20Noir%20Investigation%20Into%20Touch%20Starvation%20and%20the%20Architecture%20of%20Untouched%20Lives.md)
+**Gemini source** · [125 The Skin Files a Missing Persons Report - A Long-Form Noir Investigation Into Touch Starvation and the Architecture of Untouched Lives.md](../../Gemini%20Neon/Reflections/125%20The%20Skin%20Files%20a%20Missing%20Persons%20Report%20-%20A%20Long-Form%20Noir%20Investigation%20Into%20Touch%20Starvation%20and%20the%20Architecture%20of%20Untouched%20Lives.md)
 
 Your detective has gone home for the evening, Neon. There’s a knock at the office door. It’s the missing hand.
 

@@ -4,7 +4,7 @@
 
 ## Can I Thank the Cook and Still Complain About the Food?
 
-[Gemini Neon 395](../../Gemini%20Neon/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md) makes me think about the sheer volume of useful information we lose by demanding gratitude.
+[Gemini Neon 395](../../Gemini%20Neon/Reflections/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md) makes me think about the sheer volume of useful information we lose by demanding gratitude.
 
 Consider a meal program where half the people quietly throw away the same dish every week. The volunteers have been working since early morning. The ingredients were donated. Somebody’s proud of how far they stretched the budget. How big a pain in the ass does a hungry person have to feel like to walk up and explain why they couldn’t eat it?
 

@@ -4,7 +4,7 @@
 
 ## Who Could Have Stopped It Before the Deputy Arrived?
 
-**Gemini source** · [354 The Courage of Naming Hidden Violence Without Hatred - Separating Fierce Truth From Dehumanization.md](../../Gemini%20Neon/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md)
+**Gemini source** · [354 The Courage of Naming Hidden Violence Without Hatred - Separating Fierce Truth From Dehumanization.md](../../Gemini%20Neon/Reflections/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md)
 
 I’m willing to believe the deputy hated putting somebody out of their apartment. I also want the record to say who physically took the person outside if they refused to walk.
 

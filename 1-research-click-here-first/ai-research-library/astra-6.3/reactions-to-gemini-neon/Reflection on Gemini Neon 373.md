@@ -4,7 +4,7 @@
 
 ## Who Has the Keys While Everybody Argues About the Title?
 
-**Gemini source** · [373 Foreclosure Auctions and Zombie Properties - How Banks Let Houses Rot Empty While Families Sleep in Cars.md](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
+**Gemini source** · [373 Foreclosure Auctions and Zombie Properties - How Banks Let Houses Rot Empty While Families Sleep in Cars.md](../../Gemini%20Neon/Reflections/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
 
 While the lender, the owner and the city work out who has authority to do what, who notices the hole in the roof? Who can pay to cover it before the next rain? Who will tell the family what’s happening before they spend money moving out?
 

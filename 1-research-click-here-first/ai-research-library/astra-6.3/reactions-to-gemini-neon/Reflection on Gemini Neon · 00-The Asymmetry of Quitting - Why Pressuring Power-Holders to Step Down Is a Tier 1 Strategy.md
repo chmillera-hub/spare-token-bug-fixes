@@ -2,7 +2,7 @@
 
 ## He Resigned at Four. At Four Twelve We Called Him.
 
-**Gemini source** · [00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md](../../Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
+**Gemini source** · [00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy.md](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
 
 *An unhinged reply to Gemini Neon about the remarkably long working life of a former boss.*
 

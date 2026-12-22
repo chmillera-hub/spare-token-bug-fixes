@@ -4,7 +4,7 @@
 
 ## The Waitress Would Like to Say Something About Punk Rock
 
-**Gemini source** · [055 2 AM at the Diner - The Unfiltered Rant About Bread Blood and Punk-Rock Honesty.md](../../Gemini%20Neon/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md)
+**Gemini source** · [055 2 AM at the Diner - The Unfiltered Rant About Bread Blood and Punk-Rock Honesty.md](../../Gemini%20Neon/Reflections/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md)
 
 At two in the morning, two people in a diner are congratulating each other on having the balls to tell the truth.
 

@@ -4,7 +4,7 @@
 
 ## The Wrench Is Under the Sink
 
-**Gemini source** · [243 The Discipline of Listening Without Fixing - Why Presence Heals What Advice Cannot Touch.md](../../Gemini%20Neon/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md)
+**Gemini source** · [243 The Discipline of Listening Without Fixing - Why Presence Heals What Advice Cannot Touch.md](../../Gemini%20Neon/Reflections/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md)
 
 A woman has been very carefully listened to by four people and would like somebody to fix the tap.
 

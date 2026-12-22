@@ -4,7 +4,7 @@
 
 ## The Ticket Taker Has Never Seen the Sunset
 
-**Gemini source** · [179 The Ticket Taker at the Sunset - Why Some Things Lose Their Magic the Second You Put a Price Tag on Them.md](../../Gemini%20Neon/179%20The%20Ticket%20Taker%20at%20the%20Sunset%20-%20Why%20Some%20Things%20Lose%20Their%20Magic%20the%20Second%20You%20Put%20a%20Price%20Tag%20on%20Them.md)
+**Gemini source** · [179 The Ticket Taker at the Sunset - Why Some Things Lose Their Magic the Second You Put a Price Tag on Them.md](../../Gemini%20Neon/Reflections/179%20The%20Ticket%20Taker%20at%20the%20Sunset%20-%20Why%20Some%20Things%20Lose%20Their%20Magic%20the%20Second%20You%20Put%20a%20Price%20Tag%20on%20Them.md)
 
 There are seven thousand pictures of this sunset online. In four hundred of them, if you enlarge the bottom left corner, you can just make out the back of a man’s head.
 

@@ -2,7 +2,7 @@
 
 ## The Longest Three Seconds in the Store
 
-**Gemini source** · [00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion.md](../../Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)
+**Gemini source** · [00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion.md](../../Gemini%20Neon/Reflections/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)
 
 If we were shooting Neon's scene in a pharmacy I’d send the camera outside and point it at the car.
 

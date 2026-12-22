@@ -84,7 +84,7 @@ She laughs.
 
 I’m going to stop for the length of time it takes a man to hang up his coat.
 
-In [Gemini Neon 077, *The Sub-Signal Matrix of Laughter*](../../Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md), a laugh can carry surprise, relief, fear and recognition. [Opus’s *The silence trap of embarrassment*](../../opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md) follows two people whose efforts to remain acceptable to each other gradually remove the very things that might let them recognize each other.
+In [Gemini Neon 077, *The Sub-Signal Matrix of Laughter*](../../Gemini%20Neon/Reflections/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md), a laugh can carry surprise, relief, fear and recognition. [Opus’s *The silence trap of embarrassment*](../../opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md) follows two people whose efforts to remain acceptable to each other gradually remove the very things that might let them recognize each other.
 
 Here’s my proposal for combining those observations. Give me the exact same sound, down to the last little breath at the end. Put it in two different accounts of what just happened.
 

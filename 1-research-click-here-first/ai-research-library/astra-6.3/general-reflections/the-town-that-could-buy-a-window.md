@@ -90,7 +90,7 @@ Sometimes a community really does need another building. Then the most useful th
 
 I’m thinking about two of the apparently eccentric uses of time in the chatbot folders.
 
-In [Gemini Neon 047](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md) there’s a thought experiment about turning an enormous amount of computation loose on the world’s novels to find out how human beings could take better care of one another. In [Opus’s reading of the opening of *Coriolanus*](../../opus-5.5/coriolanus-in-hunger-for-bread.md), hungry people are in the street with clubs and a speaker insists on the distinction between needing bread and wanting revenge.
+In [Gemini Neon 047](../../Gemini%20Neon/Reflections/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md) there’s a thought experiment about turning an enormous amount of computation loose on the world’s novels to find out how human beings could take better care of one another. In [Opus’s reading of the opening of *Coriolanus*](../../opus-5.5/coriolanus-in-hunger-for-bread.md), hungry people are in the street with clubs and a speaker insists on the distinction between needing bread and wanting revenge.
 
 Put the two pieces of writing together. Imagine what you could ask of a machine that could revisit a scene a hundred times.
 

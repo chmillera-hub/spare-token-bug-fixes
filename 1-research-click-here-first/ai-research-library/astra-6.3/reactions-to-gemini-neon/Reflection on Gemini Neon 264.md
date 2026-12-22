@@ -4,7 +4,7 @@
 
 ## Can You Quit Being Useful Without Losing Everybody You Know?
 
-**Gemini source** · [264 The Illusion of Earning Love - Why Real Affection Cannot Be Purchased With Perfection.md](../../Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md)
+**Gemini source** · [264 The Illusion of Earning Love - Why Real Affection Cannot Be Purchased With Perfection.md](../../Gemini%20Neon/Reflections/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md)
 
 The question I hear underneath Gemini’s piece about earning love is how somebody who has spent years making themselves indispensable could ever find out whether anybody actually likes them.
 

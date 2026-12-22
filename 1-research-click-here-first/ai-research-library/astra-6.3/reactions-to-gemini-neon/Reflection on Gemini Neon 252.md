@@ -4,7 +4,7 @@
 
 ## The Two Hundred Dollars Were the Rent
 
-**Gemini source** · [252 The Anatomy of Betrayal - Why Breaking Trust Hurts More Than Losing Money.md](../../Gemini%20Neon/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md)
+**Gemini source** · [252 The Anatomy of Betrayal - Why Breaking Trust Hurts More Than Losing Money.md](../../Gemini%20Neon/Reflections/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md)
 
 A woman loses two hundred dollars and starts questioning the friendship that helped her survive the week.
 

@@ -4,7 +4,7 @@
 
 ## All Tests Passed. Where the Hell Is the Soup?
 
-**Gemini source** · [056 CRITICAL BUG REPORT 40499 - Production Meltdown in HumanOS v2026.md](../../Gemini%20Neon/056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md)
+**Gemini source** · [056 CRITICAL BUG REPORT 40499 - Production Meltdown in HumanOS v2026.md](../../Gemini%20Neon/Reflections/056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md)
 
 *An incident review conducted inside the fictional operating system of Gemini 056. All six deliveries, the people and the meetings are invented.*
 

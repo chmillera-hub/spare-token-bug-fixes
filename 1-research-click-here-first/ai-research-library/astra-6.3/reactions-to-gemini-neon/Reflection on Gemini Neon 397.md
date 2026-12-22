@@ -4,7 +4,7 @@
 
 ## How Much Did It Cost Me to Teach You That?
 
-The part of [Gemini Neon 397](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md) I’d take into a workplace is what happens to teaching when the people on a team have to compete for the good shifts.
+The part of [Gemini Neon 397](../../Gemini%20Neon/Reflections/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md) I’d take into a workplace is what happens to teaching when the people on a team have to compete for the good shifts.
 
 I know a way to do a difficult task in half the time. A new coworker is struggling with it. I could spend twenty minutes walking them through it. My own numbers will be worse this afternoon. Theirs could be better than mine by Friday. The supervisor uses those numbers to decide who gets enough hours next week.
 

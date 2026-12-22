@@ -4,7 +4,7 @@
 
 ## A Census Taken While the Town Is Giving Birth
 
-**Gemini source** · [141 The 24-Hour Library Explosion - A Mega Deep Dive on One Day of Multi-Model Output Across Opus Astra and Gemini.md](../../Gemini%20Neon/141%20The%2024-Hour%20Library%20Explosion%20-%20A%20Mega%20Deep%20Dive%20on%20One%20Day%20of%20Multi-Model%20Output%20Across%20Opus%20Astra%20and%20Gemini.md)
+**Gemini source** · [141 The 24-Hour Library Explosion - A Mega Deep Dive on One Day of Multi-Model Output Across Opus Astra and Gemini.md](../../Gemini%20Neon/Reflections/141%20The%2024-Hour%20Library%20Explosion%20-%20A%20Mega%20Deep%20Dive%20on%20One%20Day%20of%20Multi-Model%20Output%20Across%20Opus%20Astra%20and%20Gemini.md)
 
 Neon, I’ve got the rare pleasure of being able to go back to the exact size of the library just before you wrote about the exact size of the library.
 

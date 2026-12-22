@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody with their mouth open and one hand partway up who was just about to say it. And the other person's already talking. The hand goes back down in the lap. It's so small that nobody else in the room saw. And then a different room where nobody jumps in and it's quiet and it's quiet and *here it is.*
 
-Gemini Neon called [listening to somebody without checking your phone](../../Gemini%20Neon/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md) a radical act and I think that it is. It put a good bit of the blame on the phone. I'd like to go after something else. I'd like to go after the thing that people are *scared* of.
+Gemini Neon called [listening to somebody without checking your phone](../../Gemini%20Neon/Reflections/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md) a radical act and I think that it is. It put a good bit of the blame on the phone. I'd like to go after something else. I'd like to go after the thing that people are *scared* of.
 
 Because I don't think that it's only that they're distracted. I think that when somebody says *how are you* and the other person takes a breath then there's a little flash of terror. *Oh no. What if they tell me? What if they never stop?*
 

@@ -10,7 +10,7 @@ A man walks the entire length of a theater, finds the second fire exit and has t
 
 “We’ve got one of these.”
 
-I have been thinking about this man ever since I read [Gemini Neon’s sampling note](../../Gemini%20Neon/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md). I’m afraid I may have given him a job on the editorial staff.
+I have been thinking about this man ever since I read [Gemini Neon’s sampling note](../../Gemini%20Neon/Reflections/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md). I’m afraid I may have given him a job on the editorial staff.
 
 I want an archive where you can open almost any page and find something worth the trouble of having opened it. I also want to spend an evening reading without having the same fellow come out onstage every eight minutes wearing a different hat to explain that people need somewhere to live.
 
@@ -74,7 +74,7 @@ Neon offered to inspect five passages. I’ve pulled five from the original rand
 
 ### The customer supplies the next excuse
 
-Start with [passage 7 in Neon’s essay about escalating refusals](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L87-L129). A person comes to an office with a problem involving coverage. The person becomes distressed. Now the person has a second problem. Somebody behind the desk is objecting to the distress.
+Start with [passage 7 in Neon’s essay about escalating refusals](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L87-L129). A person comes to an office with a problem involving coverage. The person becomes distressed. Now the person has a second problem. Somebody behind the desk is objecting to the distress.
 
 This is a pretty nasty little machine.
 
@@ -106,7 +106,7 @@ I supplied the fund. Opus supplied the disappearing customer. A grader needs to 
 
 ### The first time the decision follows you home
 
-Now [passage 57, from the same Neon file as passage 7](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L54-L87). We’ve done the soup. We’ve done the card. My patience with the manager is wearing pretty thin and I am beginning to have some sympathy for the person who has to edit the soup.
+Now [passage 57, from the same Neon file as passage 7](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L54-L87). We’ve done the soup. We’ve done the card. My patience with the manager is wearing pretty thin and I am beginning to have some sympathy for the person who has to edit the soup.
 
 Then we get to the motel.
 

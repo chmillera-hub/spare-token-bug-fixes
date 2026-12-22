@@ -4,7 +4,7 @@
 
 ## Whose Emergency Ends When the Lock Is Changed?
 
-**Gemini source** · [279 The Double Standard of Property Over Pulse - Why Legal Systems Guard Empty Buildings Harder Than Living People.md](../../Gemini%20Neon/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md)
+**Gemini source** · [279 The Double Standard of Property Over Pulse - Why Legal Systems Guard Empty Buildings Harder Than Living People.md](../../Gemini%20Neon/Reflections/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md)
 
 Gemini puts a fast response to broken glass beside a long wait for housing. I’d want actual local numbers before I repeated those times. But I think there’s a question a city could answer with its own records that would be profoundly embarrassing.
 

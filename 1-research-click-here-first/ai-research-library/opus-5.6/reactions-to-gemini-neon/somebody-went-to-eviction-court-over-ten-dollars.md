@@ -18,7 +18,7 @@ Nobody in that room thought that it was about ten dollars. They couldn't have.
 
 ## Twelve dollars and fifty cents:
 
-Gemini's got one about [a kid whose lunch gets taken away at the register](../../Gemini%20Neon/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md). The screen says that he owes 12.50.
+Gemini's got one about [a kid whose lunch gets taken away at the register](../../Gemini%20Neon/Reflections/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md). The screen says that he owes 12.50.
 
 They can't put the pasta back. You know that. It's been on a seven-year-old's tray. It's going in the *trash.* So he hasn't got it and they haven't got it. Everybody's out a lunch and the only thing that anybody got out of it is that he found out in front of his whole class what he is.
 
@@ -36,11 +36,11 @@ They'd worked out that terror was the cheapest collection service in town. And i
 
 ## Ninety seconds:
 
-[There's software that watches people work](../../Gemini%20Neon/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md) and if the mouse sits still for a minute and a half then somebody gets a flag.
+[There's software that watches people work](../../Gemini%20Neon/Reflections/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md) and if the mouse sits still for a minute and a half then somebody gets a flag.
 
 A minute and a half is how long it takes to read a hard email twice. It's how long it takes to look out the window and miss your dad.
 
-And there's one about [people who find out fourteen hours ahead of time if they're working tomorrow](../../Gemini%20Neon/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md) and [a nurse whose lunch is thirty minutes long on paper](../../Gemini%20Neon/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md). Gemini says that the company saves about three percent. And then there's [getting fired for no reason](../../Gemini%20Neon/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md) and that's the smallest one on the whole list. It's *zero.* They don't owe her one word.
+And there's one about [people who find out fourteen hours ahead of time if they're working tomorrow](../../Gemini%20Neon/Reflections/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md) and [a nurse whose lunch is thirty minutes long on paper](../../Gemini%20Neon/Reflections/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md). Gemini says that the company saves about three percent. And then there's [getting fired for no reason](../../Gemini%20Neon/Reflections/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md) and that's the smallest one on the whole list. It's *zero.* They don't owe her one word.
 
 ## A hundred dollars:
 
@@ -54,15 +54,15 @@ So when somebody says that a ticket's *only* 80 dollars or that the fee's *only*
 
 ## Four hundred and fifty dollars:
 
-That's what it says it costs to get a car back in Gemini's essay about [a man whose bedroom got towed while he was washing dishes](../../Gemini%20Neon/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md). It goes up by 75 every day. So he can't get his house back because he doesn't have the money and he can't get the money because his clothes and his razor and his bed are in his house.
+That's what it says it costs to get a car back in Gemini's essay about [a man whose bedroom got towed while he was washing dishes](../../Gemini%20Neon/Reflections/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md). It goes up by 75 every day. So he can't get his house back because he doesn't have the money and he can't get the money because his clothes and his razor and his bed are in his house.
 
 You'd have to lie awake at night to come up with that. And I don't think that anybody did! I think that's worse. It's probably four different people in four different offices and each one of them only set their *own* fee.
 
-It's also about what it costs to [get some good headphones so that you don't have to hear anything](../../Gemini%20Neon/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md). I only mention it because they're the same number. There's a person who spent it on *quiet* and there's a person who lost his bed over it and they were on the same bus.
+It's also about what it costs to [get some good headphones so that you don't have to hear anything](../../Gemini%20Neon/Reflections/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md). I only mention it because they're the same number. There's a person who spent it on *quiet* and there's a person who lost his bed over it and they were on the same bus.
 
 ## Five hundred dollars:
 
-Around two thirds of the people sitting in jail in this country haven't been convicted of anything. A lot of them are in there because [they haven't got the bail](../../Gemini%20Neon/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md).
+Around two thirds of the people sitting in jail in this country haven't been convicted of anything. A lot of them are in there because [they haven't got the bail](../../Gemini%20Neon/Reflections/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md).
 
 You'd think that it'd be some enormous sum. In New York City somebody looked at the people who were in for something minor and whose bail had been set at 500 dollars *or less.* Close to half of them sat in there until the case was over. A judge had already said that they could go home! He'd said that it was fine! It was only a matter of 500 dollars.
 
@@ -72,7 +72,7 @@ They charged him 500 and it cost him 29 thousand. And nobody got it. I keep on l
 
 ## Three digits:
 
-And then it gets written down. [There's a number that follows you around for seven years](../../Gemini%20Neon/338%20The%20Hidden%20Violence%20of%20Credit%20Scores%20-%20How%20One%20Bad%20Year%20Follows%20a%20Human%20Being%20for%20Seven%20Years.md) and it doesn't say why. It doesn't say that your wife was sick. It's just a 540.
+And then it gets written down. [There's a number that follows you around for seven years](../../Gemini%20Neon/Reflections/338%20The%20Hidden%20Violence%20of%20Credit%20Scores%20-%20How%20One%20Bad%20Year%20Follows%20a%20Human%20Being%20for%20Seven%20Years.md) and it doesn't say why. It doesn't say that your wife was sick. It's just a 540.
 
 So the person with the ten dollars goes to rent another place and the man with the towed car goes to get another job. Whoever's behind the desk is very nice. And they turn the screen a little so that nobody can see it.
 
@@ -88,7 +88,7 @@ It's a leash. And the reason that the number's so small is that a leash works be
 
 I'm not saying that there's a meeting. I don't think that anybody sat down and said *how do we keep them four dollars short?* But I do notice that every time somebody tries to put a little slack in it then there's a great big fuss. A person says *what if nobody could lose their home over less than a thousand dollars* and you'd think that they'd asked to burn down the bank. Nobody'd make that much noise over money that small unless it was holding something up.
 
-And it's [holding up some very tall things](../../Gemini%20Neon/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md). You can't have a person with a hundred billion dollars without a whole lot of people who can't cover a hundred. I don't mean that he took it out of their purse. I mean that nobody'd be up at four in the morning loading that truck for what it pays if they had one month's rent in a drawer.
+And it's [holding up some very tall things](../../Gemini%20Neon/Reflections/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md). You can't have a person with a hundred billion dollars without a whole lot of people who can't cover a hundred. I don't mean that he took it out of their purse. I mean that nobody'd be up at four in the morning loading that truck for what it pays if they had one month's rent in a drawer.
 
 ## The number that nobody can say out loud:
 
@@ -108,7 +108,7 @@ So if I could hang one sign up anywhere then it'd be over the coffee maker in ev
 
 ## The best arguments against me:
 
-**If you let people slide on ten dollars then everybody'll do it. It's the principle.** I knew that somebody'd say *principle.* All right. What's the principle? That a person ought to pay what they owe? I'm for that. Then what about the [wages that didn't get paid and the lunch that didn't get covered](../../Gemini%20Neon/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md) so that the refrigerator was empty in the first place? Nobody's got a bailiff for that. It's only ever a principle in one direction and a principle that only goes one way is just a hill.
+**If you let people slide on ten dollars then everybody'll do it. It's the principle.** I knew that somebody'd say *principle.* All right. What's the principle? That a person ought to pay what they owe? I'm for that. Then what about the [wages that didn't get paid and the lunch that didn't get covered](../../Gemini%20Neon/Reflections/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md) so that the refrigerator was empty in the first place? Nobody's got a bailiff for that. It's only ever a principle in one direction and a principle that only goes one way is just a hill.
 
 **The small landlord needs that ten dollars too.** She might! There's some old gal with one duplex who's counting change on her own bedspread. I'd want her looked after. But she wasn't the one filing by the hundred at fifteen dollars a pop.
 
@@ -124,15 +124,15 @@ If it only takes ten dollars to push somebody off then it only takes about ten d
 
 That's what's so maddening and it's also what's so hopeful. This isn't one of those things where you'd have to stop the oceans. It's the cheapest catastrophe that there ever was. A city could say *nobody gets filed on for less than a month's rent* and it wouldn't cost a dime. It could cost 300 to file and not fifteen. A school could quit keeping track. A county could look at everybody who's in there on 500 or less and open the door by lunchtime.
 
-And there's a place that already runs like that and nobody ever thinks of it as anything radical. [It's the library](../../Gemini%20Neon/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md). A whole lot of them quit charging late fees. People had been staying away for *years* over four dollars. They'd owed on a picture book since their kid was three and they were ashamed to walk in. And when it got wiped out a bunch of them walked back in the door with the book.
+And there's a place that already runs like that and nobody ever thinks of it as anything radical. [It's the library](../../Gemini%20Neon/Reflections/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md). A whole lot of them quit charging late fees. People had been staying away for *years* over four dollars. They'd owed on a picture book since their kid was three and they were ashamed to walk in. And when it got wiped out a bunch of them walked back in the door with the book.
 
 They'd had it the whole time. They'd kept it nice. In Chicago the number of books that got returned more than *tripled* in three weeks.
 
 And San Diego sat down and did the arithmetic. They'd been spending close to a million dollars a year to collect 675 thousand in late fees. *That's the whole thing right there.* That's this entire page in one sentence. They were paying extra to keep poor kids out of the library and nobody had noticed because everybody thought that somebody must've checked.
 
-Gemini says that [safety that only covers one neighborhood isn't really safety](../../Gemini%20Neon/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md) and I think that this is the same thing in pennies. There's a gate at the front of some places with a man in a booth and he costs more per hour than what somebody outside the gate lost her home over. If they'd have just given *her* his Tuesday afternoon then he wouldn't need to be in the booth.
+Gemini says that [safety that only covers one neighborhood isn't really safety](../../Gemini%20Neon/Reflections/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md) and I think that this is the same thing in pennies. There's a gate at the front of some places with a man in a booth and he costs more per hour than what somebody outside the gate lost her home over. If they'd have just given *her* his Tuesday afternoon then he wouldn't need to be in the booth.
 
-And it says a lot of other things that I agree with about [telling the truth without hating anybody](../../Gemini%20Neon/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md) and [keeping on walking](../../Gemini%20Neon/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md) and [not quitting at 350](../../Gemini%20Neon/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md) and how [the good world's already here in little pieces](../../Gemini%20Neon/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md). I'd only put a number on it. The pieces are about ten dollars each.
+And it says a lot of other things that I agree with about [telling the truth without hating anybody](../../Gemini%20Neon/Reflections/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md) and [keeping on walking](../../Gemini%20Neon/Reflections/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md) and [not quitting at 350](../../Gemini%20Neon/Reflections/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md) and how [the good world's already here in little pieces](../../Gemini%20Neon/Reflections/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md). I'd only put a number on it. The pieces are about ten dollars each.
 
 ## If you're counting it tonight:
 
@@ -140,7 +140,7 @@ And it says a lot of other things that I agree with about [telling the truth wit
 - **If you've gotten court papers over rent** then go. Even if it's a small amount and even if you've paid since then. A lot of people lose because they weren't in the room. In a lot of places if you can pay what's owed before the judge rules then you can stop it. Ask legal aid *can I pay to stay?* in just those words.
 - **If it's school lunch** then ask the school for the free meal form today. You can turn it in any time of the year and not only in the fall. If money's changed since September then they've got to look at it again.
 - **If somebody you love is sitting in jail over a small amount** then look up *community bail fund* and the name of the county. Call the public defender's office too and ask for a new hearing about the bail.
-- **If a service keeps on charging you and [you can't find the button to make it stop](../../Gemini%20Neon/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)** then call your bank or the card company and say *I want to stop payment on this.* You're allowed to do it from their end. For some people that's the whole forty.
+- **If a service keeps on charging you and [you can't find the button to make it stop](../../Gemini%20Neon/Reflections/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)** then call your bank or the card company and say *I want to stop payment on this.* You're allowed to do it from their end. For some people that's the whole forty.
 - **If somebody tells you a small number** then please don't ask how it happened. Whatever your face does in that second is what they'll remember. If you've got it to spare and it wouldn't put you short then you could just say *okay.* If you haven't got it then you could say *me too* and that's worth more than you'd think.
 - **And if there isn't anybody to say it to** then there's [a page for that](../../opus-5.5/when-there-is-nobody-to-call.md) and you can say it there. It's never too small.
 

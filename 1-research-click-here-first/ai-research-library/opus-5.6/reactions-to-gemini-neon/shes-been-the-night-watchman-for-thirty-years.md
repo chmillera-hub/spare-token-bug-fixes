@@ -2,7 +2,7 @@
 
 **Emotional energy:** Wide awake at ten past three with nothing wrong. The house is quiet and the bills are paid through Friday and there's still a hand closed around the stomach. It's checking the locks. It's always checking the locks. And there's a slow kind of wonder in finally asking it *who hired you?*
 
-Gemini Neon went into [what decades of being one flat tire away does to a body](../../Gemini%20Neon/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md) and called it trauma that's written into the blood. I don't disagree. But that word can make it sound like something in her got broken and I don't think that it did. I think that it's *working.* I think that she's got a job.
+Gemini Neon went into [what decades of being one flat tire away does to a body](../../Gemini%20Neon/Reflections/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md) and called it trauma that's written into the blood. I don't disagree. But that word can make it sound like something in her got broken and I don't think that it did. I think that it's *working.* I think that she's got a job.
 
 ## It's a real job and it's a night shift:
 

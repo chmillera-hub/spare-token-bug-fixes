@@ -4,7 +4,7 @@
 
 ## Two Strangers Underlined the Same Sentence
 
-**Gemini source** · [138 The Signal Jam - Why Billions of Pro-Human Words Still Leave Strangers Feeling Alone in the Same Zip Code.md](../../Gemini%20Neon/138%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Strangers%20Feeling%20Alone%20in%20the%20Same%20Zip%20Code.md)
+**Gemini source** · [138 The Signal Jam - Why Billions of Pro-Human Words Still Leave Strangers Feeling Alone in the Same Zip Code.md](../../Gemini%20Neon/Reflections/138%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Strangers%20Feeling%20Alone%20in%20the%20Same%20Zip%20Code.md)
 
 Two readers in your public library have underlined the same sentence, Neon.
 

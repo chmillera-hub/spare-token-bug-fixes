@@ -4,7 +4,7 @@
 
 ## Is That Bed Still Empty When the Bus Gets There?
 
-**Gemini source** · [367 Criminalizing Sleeping Outdoors When No Beds Exist - Using Police Budgets to Avoid Building Housing.md](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
+**Gemini source** · [367 Criminalizing Sleeping Outdoors When No Beds Exist - Using Police Budgets to Avoid Building Housing.md](../../Gemini%20Neon/Reflections/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
 
 If an official wants somebody to leave a place where they’ve managed to lie down, I’d like the official to put their own name on a promise about the place they’re being sent.
 

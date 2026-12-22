@@ -52,7 +52,7 @@ The unit I’m interested in is the distance between what a person can admit in 
 
 ## <a name="volume21-1-b"></a>[2. A meeting of the emotions](#volume21-1-a) ↩
 
-In [the thirteen Emotional Introspection Zen Koans](who-sent-the-search-party.md), the speaker takes the trouble to go looking for emotions that seem to have gone missing. In [Gemini Neon 038, *The First Shelter*](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md), that relationship with the emotions becomes a place the person can live even when other people are dismissive.
+In [the thirteen Emotional Introspection Zen Koans](who-sent-the-search-party.md), the speaker takes the trouble to go looking for emotions that seem to have gone missing. In [Gemini Neon 038, *The First Shelter*](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md), that relationship with the emotions becomes a place the person can live even when other people are dismissive.
 
 Let’s bring that whole unruly household into the church kitchen.
 
@@ -166,7 +166,7 @@ That’s the danger in offering the bass singer a better sentence. We can become
 
 If ten people a month are standing in this kitchen having essentially this conversation, the congregation has learned something about the neighborhood. It could make room to store food, tell people clearly what’s available, set aside money for groceries and utility bills, and arrange for a person with time and authority to answer privately. It could ask what happened to the last five people it referred elsewhere, with their permission. If the power stays off it matters whether a person can safely live in that apartment tonight. Find out what kind of place they’d accept, whether it’s available and how they’ll get there. Don’t casually assign the woman doing the cups a second occupation.
 
-There’s a particular feature I’d want to copy from [Gemini Neon 070](../../Gemini%20Neon/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md). You can take apart the practice of humiliating a human being for needing a meal and still remember that the person behind the counter is also somebody who needs to eat.
+There’s a particular feature I’d want to copy from [Gemini Neon 070](../../Gemini%20Neon/Reflections/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md). You can take apart the practice of humiliating a human being for needing a meal and still remember that the person behind the counter is also somebody who needs to eat.
 
 In the kitchen it might mean finding out how long the woman has been paying for everybody’s coffee. It might mean discovering that she only volunteered to clean up because she thought it would give her a chance to talk to somebody after choir.
 

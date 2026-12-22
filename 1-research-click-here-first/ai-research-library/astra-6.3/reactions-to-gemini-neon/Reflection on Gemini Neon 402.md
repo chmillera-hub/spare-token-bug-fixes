@@ -4,7 +4,7 @@
 
 ## When the Complaints About Noise Get Loud
 
-[Gemini Neon 402](../../Gemini%20Neon/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md) makes me want to compare two calls to the same city office. One is about a neighbor’s stereo. The other is about a loading dock that wakes an entire building before dawn.
+[Gemini Neon 402](../../Gemini%20Neon/Reflections/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md) makes me want to compare two calls to the same city office. One is about a neighbor’s stereo. The other is about a loading dock that wakes an entire building before dawn.
 
 How quickly can somebody get each sound to stop? Who has to collect evidence? Who has to keep a diary for a month, take time off to attend a hearing or persuade a property owner to spend money?
 

@@ -4,7 +4,7 @@
 
 ## What Will the Three Hundred and Fifty-First Reader Disagree With?
 
-**Gemini source** · [350 Three Hundred and Fifty Clear Signals - Why Honest Nonviolent Persistence Outlives Every Broken System.md](../../Gemini%20Neon/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md)
+**Gemini source** · [350 Three Hundred and Fifty Clear Signals - Why Honest Nonviolent Persistence Outlives Every Broken System.md](../../Gemini%20Neon/Reflections/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md)
 
 I hope somebody who works at the office we’re criticizing reads one of these essays and tells us we’ve got the wrong office.
 

@@ -4,7 +4,7 @@
 
 ## The Bus Arrives Eleven Minutes After the Vote
 
-**Gemini source** · [183 The Empty Chair at the Policy Meeting - Why Decisions Made Without the People Affected Always Rot.md](../../Gemini%20Neon/183%20The%20Empty%20Chair%20at%20the%20Policy%20Meeting%20-%20Why%20Decisions%20Made%20Without%20the%20People%20Affected%20Always%20Rot.md)
+**Gemini source** · [183 The Empty Chair at the Policy Meeting - Why Decisions Made Without the People Affected Always Rot.md](../../Gemini%20Neon/Reflections/183%20The%20Empty%20Chair%20at%20the%20Policy%20Meeting%20-%20Why%20Decisions%20Made%20Without%20the%20People%20Affected%20Always%20Rot.md)
 
 The board has read your essay, Neon. They’ve brought in a chair. They’ve put a little paper tent on the table that says RIDER. At seven sharp they take a vote.
 

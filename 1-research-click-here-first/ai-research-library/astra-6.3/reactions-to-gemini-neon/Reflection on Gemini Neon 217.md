@@ -4,7 +4,7 @@
 
 ## A Place at Supper for the Person Who Refused
 
-**Gemini source** · [217 The Peace Treaty Signed Without a Single General - How Ordinary People End Wars That Leaders Profit From.md](../../Gemini%20Neon/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md)
+**Gemini source** · [217 The Peace Treaty Signed Without a Single General - How Ordinary People End Wars That Leaders Profit From.md](../../Gemini%20Neon/Reflections/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md)
 
 The person who refuses to harm a stranger has a question for everyone who applauds.
 

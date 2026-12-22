@@ -4,7 +4,7 @@
 
 ## Give the Cynic the Minutes From the Last Meeting
 
-I’d put the most discouraged person in [Gemini Neon 398](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) in charge of a very particular question, if they felt like taking it on.
+I’d put the most discouraged person in [Gemini Neon 398](../../Gemini%20Neon/Reflections/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) in charge of a very particular question, if they felt like taking it on.
 
 Where did the last attempt die?
 

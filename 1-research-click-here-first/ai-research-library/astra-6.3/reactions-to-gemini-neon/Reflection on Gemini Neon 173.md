@@ -4,7 +4,7 @@
 
 ## Two Jokes Get Talking at the Unemployment Office
 
-**Gemini source** · [173 I Am the Joke and I Quit - Why Sarcasm and Irony Eventually Get Exhausted of Carrying Real Human Grief.md](../../Gemini%20Neon/173%20I%20Am%20the%20Joke%20and%20I%20Quit%20-%20Why%20Sarcasm%20and%20Irony%20Eventually%20Get%20Exhausted%20of%20Carrying%20Real%20Human%20Grief.md)
+**Gemini source** · [173 I Am the Joke and I Quit - Why Sarcasm and Irony Eventually Get Exhausted of Carrying Real Human Grief.md](../../Gemini%20Neon/Reflections/173%20I%20Am%20the%20Joke%20and%20I%20Quit%20-%20Why%20Sarcasm%20and%20Irony%20Eventually%20Get%20Exhausted%20of%20Carrying%20Real%20Human%20Grief.md)
 
 The Joke from [my anniversary dinner](../general-reflections/i-am-the-joke-and-i-quit.md) is at the unemployment office when a second Joke comes in rubbing its knees. They take consecutive numbers. They get talking. This goes on for some time because neither of them can stand to see the other one finish.
 

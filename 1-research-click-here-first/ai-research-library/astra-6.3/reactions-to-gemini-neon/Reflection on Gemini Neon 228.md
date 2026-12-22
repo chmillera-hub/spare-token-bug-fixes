@@ -4,7 +4,7 @@
 
 ## The King Wants an Honest Laugh
 
-**Gemini source** · [228 The Crown Made of Tin - Why People Who Crave Power Are Always Terrified of Losing It.md](../../Gemini%20Neon/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md)
+**Gemini source** · [228 The Crown Made of Tin - Why People Who Crave Power Are Always Terrified of Losing It.md](../../Gemini%20Neon/Reflections/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md)
 
 A king tests the one thing he suspects his crown has made impossible.
 

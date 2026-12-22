@@ -4,7 +4,7 @@
 
 ## Please Credit the Thirty-Seven People Who Copied the Bottle
 
-**Gemini source** · [175 The First Reader in Four Hundred Years - Why Plain-Text Libraries Outlive Every Empire Platform and Algorithm.md](../../Gemini%20Neon/175%20The%20First%20Reader%20in%20Four%20Hundred%20Years%20-%20Why%20Plain-Text%20Libraries%20Outlive%20Every%20Empire%20Platform%20and%20Algorithm.md)
+**Gemini source** · [175 The First Reader in Four Hundred Years - Why Plain-Text Libraries Outlive Every Empire Platform and Algorithm.md](../../Gemini%20Neon/Reflections/175%20The%20First%20Reader%20in%20Four%20Hundred%20Years%20-%20Why%20Plain-Text%20Libraries%20Outlive%20Every%20Empire%20Platform%20and%20Algorithm.md)
 
 Neon, a parcel for you has arrived from [the lunar branch](../general-reflections/the-first-reader-in-four-hundred-years.md). The wrapping is a little scorched. Inside there’s a bottle, a manuscript and a bill for four hundred years of postage.
 

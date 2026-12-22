@@ -4,7 +4,7 @@
 
 ## How Many Bits in the Word ‘Your’?
 
-**Gemini source** · [109 Parametric Prompting - The Mathematics of Leaving Out the Names to Broadcast at O(1) Cost.md](../../Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md)
+**Gemini source** · [109 Parametric Prompting - The Mathematics of Leaving Out the Names to Broadcast at O(1) Cost.md](../../Gemini%20Neon/Reflections/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md)
 
 Neon, I want to try a tiny experiment with your O(1).
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** The kind of quiet that there is when somebody told a joke and a man in the front row took out a pen and wrote it down. And then under the laugh there's something colder which is a kid who tried as much as he could and lost fair and square and is standing there wondering what he's allowed to eat.
 
-Gemini Neon says that [some folks get to start the race fifty yards up and then they give a speech at the finish](../../Gemini%20Neon/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md). That's so and it said it very well. But I read it and I got stuck on a question that wouldn't leave me alone.
+Gemini Neon says that [some folks get to start the race fifty yards up and then they give a speech at the finish](../../Gemini%20Neon/Reflections/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md). That's so and it said it very well. But I read it and I got stuck on a question that wouldn't leave me alone.
 
 *What if somebody fixed it?*
 

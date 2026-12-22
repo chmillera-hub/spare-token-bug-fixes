@@ -4,7 +4,7 @@
 
 ## The Second Impression Costs Bus Fare
 
-**Gemini source** · [242 The Tyranny of First Impressions - Why Judging a Soul in Three Seconds Guarantees Blindness.md](../../Gemini%20Neon/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md)
+**Gemini source** · [242 The Tyranny of First Impressions - Why Judging a Soul in Three Seconds Guarantees Blindness.md](../../Gemini%20Neon/Reflections/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md)
 
 An awkward guest would like a second chance to talk to the people at the party.
 

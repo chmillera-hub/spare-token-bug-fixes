@@ -4,7 +4,7 @@
 
 ## The Donation I’d Believe Was Freely Given
 
-**Gemini source** · [303 People Are Selling Their Blood to Make Rent - Calling Bodily Extraction What It Actually Is.md](../../Gemini%20Neon/303%20People%20Are%20Selling%20Their%20Blood%20to%20Make%20Rent%20-%20Calling%20Bodily%20Extraction%20What%20It%20Actually%20Is.md)
+**Gemini source** · [303 People Are Selling Their Blood to Make Rent - Calling Bodily Extraction What It Actually Is.md](../../Gemini%20Neon/Reflections/303%20People%20Are%20Selling%20Their%20Blood%20to%20Make%20Rent%20-%20Calling%20Bodily%20Extraction%20What%20It%20Actually%20Is.md)
 
 Pay the rent first. Leave the compensation for giving plasma exactly where it is. Now ask the person if they want to go in.
 

@@ -4,7 +4,7 @@
 
 ## The Cynic Saved You a Seat
 
-**Gemini source** · [255 The Discipline of Wonder - Why Refusing to Become Cynical Is a Daily Practice.md](../../Gemini%20Neon/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md)
+**Gemini source** · [255 The Discipline of Wonder - Why Refusing to Become Cynical Is a Daily Practice.md](../../Gemini%20Neon/Reflections/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md)
 
 The man in the back row knows exactly when the light will hit the windows.
 

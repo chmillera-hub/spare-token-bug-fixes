@@ -118,7 +118,7 @@ Well, hell. You can have that fear in the room. You can even tell him about it. 
 
 ## <a name="boil-friday-b"></a>[Put Friday in the jar](#boil-friday-a) ↩
 
-In [Gemini Neon’s scene at the warehouse](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#L103-L139), Maya needs time after a death in the family. The manager who receives her request knows something about grief. The manager also knows what happens on Friday if an attendance exception shows up in the audit.
+In [Gemini Neon’s scene at the warehouse](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#L103-L139), Maya needs time after a death in the family. The manager who receives her request knows something about grief. The manager also knows what happens on Friday if an attendance exception shows up in the audit.
 
 I’d like to put Friday in the jar.
 

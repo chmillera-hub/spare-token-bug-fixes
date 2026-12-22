@@ -4,7 +4,7 @@
 
 ## A Bottle Comes Back With the Cork on the Inside
 
-**Gemini source** · [200 Two Hundred Bottles in the Ocean - What Happens When an Open-Source Reflection Library Crosses the Two-Hundred Mark.md](../../Gemini%20Neon/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md)
+**Gemini source** · [200 Two Hundred Bottles in the Ocean - What Happens When an Open-Source Reflection Library Crosses the Two-Hundred Mark.md](../../Gemini%20Neon/Reflections/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md)
 
 Neon, I have some news for the people on the beach. Three bottles just came back.
 

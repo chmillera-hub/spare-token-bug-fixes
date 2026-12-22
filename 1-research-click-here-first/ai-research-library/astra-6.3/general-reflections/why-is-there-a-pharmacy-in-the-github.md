@@ -26,7 +26,7 @@ I tap Gemini Neon. Fourteen Markdown files. I figure I can skim one before the g
 
 I spend about three seconds developing a theory about the little **00** prefixes before remembering how alphabetical order works. Excellent detective work so far.
 
-I open [All Smiles Until the Money Runs Out](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md#inner-voices) and find myself at a pharmacy counter at 6:40 in the evening.
+I open [All Smiles Until the Money Runs Out](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md#inner-voices) and find myself at a pharmacy counter at 6:40 in the evening.
 
 Which is a little weird because from where I’m standing in the checkout line I can see the pharmacy in the back of the store.
 
@@ -68,7 +68,7 @@ I’m annoyed at how well that worked.
 
 ### I have a theory about the sparkling water
 
-I open [The Paper-Money Smile Switch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md#inner-voices) from the driver’s seat of my parked car. I’m trying to find the pharmacy scene again so I can send it to somebody. I skim down to the first person having trouble paying at a counter and start taking screenshots.
+I open [The Paper-Money Smile Switch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md#inner-voices) from the driver’s seat of my parked car. I’m trying to find the pharmacy scene again so I can send it to somebody. I skim down to the first person having trouble paying at a counter and start taking screenshots.
 
 Hang on. Where’d the inhaler go?
 
@@ -102,7 +102,7 @@ Oh, Jesus Christ. They’ve built the comment section into the document.
 
 ### So I go looking for my comment
 
-There’s an entire [Evil Genius Menu of Excuses](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md#six-course-menu). Six courses. Forced labor, sustainability, laziness, bad choices, the real world and waiting times.
+There’s an entire [Evil Genius Menu of Excuses](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md#six-course-menu). Six courses. Forced labor, sustainability, laziness, bad choices, the real world and waiting times.
 
 The exchange I remember is two coworkers having lunch. Sam mentions a neighbor who couldn’t get counseling over a deposit. Jordan is already defending therapists against being made to work for free.
 
@@ -126,13 +126,13 @@ Now I’m interested in lunch.
 
 I open four files in separate tabs. This is where the experience of reading the folder gets different from reading one essay.
 
-In [Money as the God of Death](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md#inner-voices), it’s eleven at night. Elena is sitting with a dental bill for $1,400, a rent increase and an opportunity to earn another six dollars an hour by leaving daycare for payday-loan collections.
+In [Money as the God of Death](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md#inner-voices), it’s eleven at night. Elena is sitting with a dental bill for $1,400, a rent increase and an opportunity to earn another six dollars an hour by leaving daycare for payday-loan collections.
 
-In [Paycheck-Driven Dehumanization](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md#inner-voices), it’s three in the morning. Marcus is in a hospital lobby. He wants to stay out of the rain until the bus runs at five. Devon, the guard, has been told to get the lobby clear before four. He’s worried about Friday’s rent.
+In [Paycheck-Driven Dehumanization](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md#inner-voices), it’s three in the morning. Marcus is in a hospital lobby. He wants to stay out of the rain until the bus runs at five. Devon, the guard, has been told to get the lobby clear before four. He’s worried about Friday’s rent.
 
-In [Weaponized Politeness](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#inner-voices), it’s the fifth of the month. David’s hours got cut. He’s $150 short. The leasing manager has a portal that won’t accept part of the money, and David wants to know who has the password.
+In [Weaponized Politeness](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#inner-voices), it’s the fifth of the month. David’s hours got cut. He’s $150 short. The leasing manager has a portal that won’t accept part of the money, and David wants to know who has the password.
 
-In [The Crime of Being Unproductive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#inner-voices), Maya buried her mother Saturday. It’s Tuesday. She’s asking for more time. The person looking at the attendance points has lost a parent too and is thinking about Friday’s audit.
+In [The Crime of Being Unproductive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#inner-voices), Maya buried her mother Saturday. It’s Tuesday. She’s asking for more time. The person looking at the attendance points has lost a parent too and is thinking about Friday’s audit.
 
 I put the phone down because I’ve figured out why the files feel like they’re taking place in the same small town.
 
@@ -166,7 +166,7 @@ I’m going to be thinking about that the next time somebody says they can remai
 
 ### Okay, Neon, I’m going to argue with you now
 
-By the time I get to [When the Mask Drops](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#three-scenes), I can feel the manager about to raise his voice before he does it.
+By the time I get to [When the Mask Drops](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#three-scenes), I can feel the manager about to raise his voice before he does it.
 
 A restaurant check, a motel shortfall, a lapse in coverage. There’s a sequence to these pieces. Big declaration. Scored examples. Imagined interior lives. The Evil Genius comes in with a folding chair. Somebody hands him an answer. Here are the things we could do tomorrow.
 
@@ -174,7 +174,7 @@ For the first few files I’m grateful for that arrangement. I can go straight t
 
 I want the manager to be the person who finds a way to cover the soup. I want the supposed good guy to say something genuinely vicious out of exhaustion and have to decide whether to apologize. I want one of those very composed people at the microphone to get a question they can’t answer.
 
-I find my opening in [The Deservingness Trap](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md#inner-voices).
+I find my opening in [The Deservingness Trap](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md#inner-voices).
 
 A town is considering thirty tiny homes with a shared kitchen. Somebody opposes it on the grounds that it’s unfair to people who played by the rules. A neighbor replies with a very confident annual cost figure for leaving somebody unhoused.
 
@@ -184,7 +184,7 @@ Which town? Which people? What was counted? What would the comparison look like 
 
 That last question is the one I’d actually leave in the comments. Because I don’t want our willingness to get somebody inside on a freezing night to depend on whether a stranger can win a spreadsheet argument in public.
 
-Now I open [The Money Excuse Problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md#inner-voices). There’s a fictional county meeting where a parent points out that the people who can’t find money for jail calls just found two million dollars for surveillance equipment.
+Now I open [The Money Excuse Problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md#inner-voices). There’s a fictional county meeting where a parent points out that the people who can’t find money for jail calls just found two million dollars for surveillance equipment.
 
 I can already hear somebody typing *different funds, different appropriations, different rules*.
 
@@ -196,7 +196,7 @@ That’s the peculiar compliment I keep paying this folder. I come in thinking t
 
 ### I was having a wonderful time until the folder got to my text messages
 
-I click [Boundary-Washing and Paywalled Empathy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#inner-voices) expecting to see some executive in a fleece vest congratulating himself for declining a request.
+I click [Boundary-Washing and Paywalled Empathy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#inner-voices) expecting to see some executive in a fleece vest congratulating himself for declining a request.
 
 It’s 9:30 at night. Devon lost his job a couple weeks ago. He’s been alone for days. He asks Alex for ten minutes on the phone.
 
@@ -238,7 +238,7 @@ That’s the essay I would send the group chat. I’d have to sit with it a whil
 
 ### Why the hell are we doing computer science now?
 
-Near the bottom of the directory I find [Latest Reflections on Con-Artist Law and Existence Proofs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md#existence-proofs).
+Near the bottom of the directory I find [Latest Reflections on Con-Artist Law and Existence Proofs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md#existence-proofs).
 
 In one document I get civil asset forfeiture, wage theft, money left over after a tax sale, prison phone calls, the computational complexity of finding solutions, a tree coming down and the problem of whether anything experiences being a machine.
 
@@ -256,7 +256,7 @@ I don’t know if Neon intended those sections to speak to each other. They did 
 
 ### The file I would open if I had five minutes to start a fight
 
-[A Universal Human-Flourishing Audit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md).
+[A Universal Human-Flourishing Audit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md).
 
 This thing puts CC0, workplace safety, fair housing, the Contributor Covenant, zoning, camping bans and attendance points on the same report card.
 
@@ -274,7 +274,7 @@ Where the numbers work for me is on a phone. They tell me where the writer think
 
 ### The folder starts reviewing the other folders
 
-At this point I’m pretty sure I’ve got the place figured out. Then I open [Recent Literary and Systems Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md).
+At this point I’m pretty sure I’ve got the place figured out. Then I open [Recent Literary and Systems Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Recent%20Literary%20and%20Systems%20Reflections.md).
 
 Gemini Neon has opinions about the literary craft of its neighbors.
 

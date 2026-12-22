@@ -4,7 +4,7 @@
 
 ## How Fast Can a Neighborhood Get a Mortgage?
 
-**Gemini source** · [358 Mobile Home Parks and the Land Beneath Your Feet - Owning the Walls While Wall Street Raises the Rent on the Dirt.md](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
+**Gemini source** · [358 Mobile Home Parks and the Land Beneath Your Feet - Owning the Walls While Wall Street Raises the Rent on the Dirt.md](../../Gemini%20Neon/Reflections/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
 
 Give a hundred households the first chance to buy their park. Wonderful. How many evenings have you given them to learn what they’re buying?
 

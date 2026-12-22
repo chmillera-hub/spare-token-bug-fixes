@@ -30,7 +30,7 @@ She's not usually the sort. But there wasn't a magazine.
 
 *Well that's just rude.*
 
-*[Somebody wrote about this](../../Gemini%20Neon/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md). I had four months in the hatchback the year that the plant shut. It was behind the big store. There was a fellow who'd tap on the glass. He was ever so polite. He said that the car could stay.*
+*[Somebody wrote about this](../../Gemini%20Neon/Reflections/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md). I had four months in the hatchback the year that the plant shut. It was behind the big store. There was a fellow who'd tap on the glass. He was ever so polite. He said that the car could stay.*
 
 ## Clause 2 on cheese:
 
@@ -40,7 +40,7 @@ She's not usually the sort. But there wasn't a magazine.
 >
 > **2.3** For amounts above ten million dollars the Company operates on trust.
 
-*[It's the same all over](../../Gemini%20Neon/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md). They wanted Mum's bank statements for a box of groceries. They wanted three months. She's eighty-one. She'd put on lipstick to go.*
+*[It's the same all over](../../Gemini%20Neon/Reflections/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md). They wanted Mum's bank statements for a box of groceries. They wanted three months. She's eighty-one. She'd put on lipstick to go.*
 
 **The man with the towel:** What's it say about parking? I'm on a meter.
 
@@ -52,7 +52,7 @@ She's not usually the sort. But there wasn't a magazine.
 
 *Oh no.*
 
-*[I've got one of these](../../Gemini%20Neon/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md). It's in my head. I drove her to the airport. I drove her to the airport* twice. *And when Mum got bad I thought* well she'll ring. *She never rang. I've been so angry with that woman for a year and a half. I never told her that Mum was bad. I never* said. *I just sat there and watched the interest go up.*
+*[I've got one of these](../../Gemini%20Neon/Reflections/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md). It's in my head. I drove her to the airport. I drove her to the airport* twice. *And when Mum got bad I thought* well she'll ring. *She never rang. I've been so angry with that woman for a year and a half. I never told her that Mum was bad. I never* said. *I just sat there and watched the interest go up.*
 
 ## Clause 4 on sitting down:
 
@@ -60,7 +60,7 @@ She's not usually the sort. But there wasn't a magazine.
 >
 > **4.2** A Purchase expires after forty minutes.
 
-*[You can't sit anywhere](../../Gemini%20Neon/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md). Do you know that this is the first chair I've been in since Tuesday that didn't want something? It's a* hospital. *I've had to get to the emergency room to have a sit.*
+*[You can't sit anywhere](../../Gemini%20Neon/Reflections/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md). Do you know that this is the first chair I've been in since Tuesday that didn't want something? It's a* hospital. *I've had to get to the emergency room to have a sit.*
 
 **The man with the towel:** I bought a coffee downstairs just to use the bathroom.
 
@@ -74,7 +74,7 @@ She's not usually the sort. But there wasn't a magazine.
 
 *She'd stopped reading it out. The man with the towel looked up.*
 
-*[It's eighteen months](../../Gemini%20Neon/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md). I had an interview in the spring. She'd got my page there in front of her. She'd got her pen on the white part. She said* can you walk me through this?
+*[It's eighteen months](../../Gemini%20Neon/Reflections/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md). I had an interview in the spring. She'd got my page there in front of her. She'd got her pen on the white part. She said* can you walk me through this?
 
 *I said that I was looking after my mother.*
 
@@ -88,7 +88,7 @@ She's not usually the sort. But there wasn't a magazine.
 >
 > **6.2** A Child who cannot pay may not have a Book.
 
-*[That was me](../../Gemini%20Neon/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md). I was nine. It was four dollars and something. It was about whales. I'd hidden it under the bath because I was so frightened of bringing it back and I never went in there again. I used to cross the road. It's a* library. *I've had that whale for thirty-three years.*
+*[That was me](../../Gemini%20Neon/Reflections/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md). I was nine. It was four dollars and something. It was about whales. I'd hidden it under the bath because I was so frightened of bringing it back and I never went in there again. I used to cross the road. It's a* library. *I've had that whale for thirty-three years.*
 
 **The man with the towel:** They don't do that now. They stopped it.
 
@@ -106,7 +106,7 @@ He's right. A great big city did away with it a few years ago. They'd wiped off 
 >
 > **7.2** The Person is deemed to have chosen this.
 
-*[She was on the kitchen floor](../../Gemini%20Neon/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md). She'd got hold of my wrist. And do you know what she said? She said* don't you ring them. She said *it's two thousand dollars. I'll be all right in a minute. Get me a chair.*
+*[She was on the kitchen floor](../../Gemini%20Neon/Reflections/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md). She'd got hold of my wrist. And do you know what she said? She said* don't you ring them. She said *it's two thousand dollars. I'll be all right in a minute. Get me a chair.*
 
 *She couldn't feel her foot.*
 
@@ -124,7 +124,7 @@ He's right. A great big city did away with it a few years ago. They'd wiped off 
 
 *I like that. "Adjusted."*
 
-*[There's a captain in one of these](../../Gemini%20Neon/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md) who gets an axe and has every crate over the side. He doesn't form a committee. And [there's another one with a barn](../../Gemini%20Neon/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md) and he throws the doors open and they have a three-day supper. I had them read to me over the phone by my cousin. I thought* who are these men? *Where do you meet them?*
+*[There's a captain in one of these](../../Gemini%20Neon/Reflections/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md) who gets an axe and has every crate over the side. He doesn't form a committee. And [there's another one with a barn](../../Gemini%20Neon/Reflections/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md) and he throws the doors open and they have a three-day supper. I had them read to me over the phone by my cousin. I thought* who are these men? *Where do you meet them?*
 
 *I did it though. I threw it all over the side. I'd got a piano. I'd got a pension. I'd got a fellow with a boat. I'd have thrown the* phone. *Nobody ever painted a picture of me with an axe.*
 
@@ -138,7 +138,7 @@ He's right. A great big city did away with it a few years ago. They'd wiped off 
 
 **The man with the towel** *[he was laughing so hard that he had to hold his hand up in the air]*: Go back. Do the last one again.
 
-*[It's a trial with nobody in it](../../Gemini%20Neon/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md). I had one of those. It was over her chair. I'd sent them the letter and they wrote back to say that they'd reviewed their decision and found that they agreed with it.*
+*[It's a trial with nobody in it](../../Gemini%20Neon/Reflections/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md). I had one of those. It was over her chair. I'd sent them the letter and they wrote back to say that they'd reviewed their decision and found that they agreed with it.*
 
 There was a woman over by the plant who'd put her knitting down. There was a security guard. He'd been standing there since clause 5.
 
@@ -148,7 +148,7 @@ There was a woman over by the plant who'd put her knitting down. There was a sec
 
 *There it is.*
 
-*[Nobody ever asked me](../../Gemini%20Neon/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md). That's what gets me. I was born and there was all this already going on. I'd have liked to see the* form. *You can't say that I agreed to it. You've got to be able to say no to a thing before your yes is any good. What happens if I tap the other one? What if I tap NO?*
+*[Nobody ever asked me](../../Gemini%20Neon/Reflections/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md). That's what gets me. I was born and there was all this already going on. I'd have liked to see the* form. *You can't say that I agreed to it. You've got to be able to say no to a thing before your yes is any good. What happens if I tap the other one? What if I tap NO?*
 
 She looked for it. She went all the way up and she went all the way down again with her thumb.
 

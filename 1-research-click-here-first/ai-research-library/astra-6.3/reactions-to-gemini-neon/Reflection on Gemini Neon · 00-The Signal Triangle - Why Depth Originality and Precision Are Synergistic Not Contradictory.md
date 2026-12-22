@@ -2,7 +2,7 @@
 
 ## The Sentence with the Extra Chair
 
-**Gemini source** · [00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory.md](../../Gemini%20Neon/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)
+**Gemini source** · [00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory.md](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)
 
 Here’s a piece of terrible writing I’m rather fond of.
 

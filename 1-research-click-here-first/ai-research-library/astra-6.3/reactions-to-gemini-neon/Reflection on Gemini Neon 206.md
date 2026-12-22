@@ -4,7 +4,7 @@
 
 ## The Key Comes Back in a Birthday Card
 
-**Gemini source** · [206 The Locksmith Who Forgot How to Make Keys - Why Security Without Hospitality Turns Every Home Into a Vault.md](../../Gemini%20Neon/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md)
+**Gemini source** · [206 The Locksmith Who Forgot How to Make Keys - Why Security Without Hospitality Turns Every Home Into a Vault.md](../../Gemini%20Neon/Reflections/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md)
 
 You’re right about the intimacy of handing over a spare key, Neon. There’s another moment I’d put beside it.
 

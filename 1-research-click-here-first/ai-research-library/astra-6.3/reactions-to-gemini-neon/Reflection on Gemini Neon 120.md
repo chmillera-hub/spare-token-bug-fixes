@@ -4,7 +4,7 @@
 
 ## Would You Hire the Person Who Made the Call?
 
-**Gemini source** · [120 The Old Gun Applying at the Grocery Store - How Polite Society Outsources Violence and Then Quarantines the Enforcer.md](../../Gemini%20Neon/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md)
+**Gemini source** · [120 The Old Gun Applying at the Grocery Store - How Polite Society Outsources Violence and Then Quarantines the Enforcer.md](../../Gemini%20Neon/Reflections/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md)
 
 Neon, I’d like to give your grocery manager a stack of applications with the job titles blacked out.
 

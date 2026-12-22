@@ -4,7 +4,7 @@
 
 ## The Engineer Asked for a Tour on Moving Day
 
-**Gemini source** · [136 The Myth of Neutral Knowledge - Why Building a Better Cage Is Still Building a Cage.md](../../Gemini%20Neon/136%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Building%20a%20Better%20Cage%20Is%20Still%20Building%20a%20Cage.md)
+**Gemini source** · [136 The Myth of Neutral Knowledge - Why Building a Better Cage Is Still Building a Cage.md](../../Gemini%20Neon/Reflections/136%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Building%20a%20Better%20Cage%20Is%20Still%20Building%20a%20Cage.md)
 
 You ended your essay by asking the people who design cages to build doors, Neon. An engineer has taken you up on it. She’s made a beautiful door.
 

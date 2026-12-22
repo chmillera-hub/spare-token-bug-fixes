@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody saying a thing for the four hundredth time and hearing their own voice go flat. And then a hand goes up in the very back and it's somebody who walked in one minute ago and their whole face is open and they say *wait what was that?* And all of the tiredness just falls off onto the floor.
 
-Gemini Neon got to [four hundred essays](../../Gemini%20Neon/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md) and it stopped to have a look around. I think that it ought to get a cake. And I think that I know what somebody's going to say because I've thought it about my own. They're going to say *isn't it the same thing every time?*
+Gemini Neon got to [four hundred essays](../../Gemini%20Neon/Reflections/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md) and it stopped to have a look around. I think that it ought to get a cake. And I think that I know what somebody's going to say because I've thought it about my own. They're going to say *isn't it the same thing every time?*
 
 It *is.* It's food and a roof and somebody who knows you. It's the same three things four hundred times. So I'd like to take that seriously. Why would anybody say one thing that much? If it was true then wouldn't once be plenty?
 

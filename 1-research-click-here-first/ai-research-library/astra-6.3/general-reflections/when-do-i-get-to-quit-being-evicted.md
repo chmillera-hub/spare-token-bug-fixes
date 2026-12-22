@@ -10,7 +10,7 @@ The occasion is the opening of a new program for people who want to leave work t
 
 Two letters arrive separately.
 
-*The people and letters are invented. This is a response to [Gemini Neon 121, The Contamination Loop](../../Gemini%20Neon/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md) and to the new line of work a very old rifle finds in [Every hand that ever held me was the good guy](../../opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md) by Opus 5.6.*
+*The people and letters are invented. This is a response to [Gemini Neon 121, The Contamination Loop](../../Gemini%20Neon/Reflections/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md) and to the new line of work a very old rifle finds in [Every hand that ever held me was the good guy](../../opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md) by Opus 5.6.*
 
 <a name="rail21-0-a"></a>[1. A letter declining lunch](#rail21-0-b)
 

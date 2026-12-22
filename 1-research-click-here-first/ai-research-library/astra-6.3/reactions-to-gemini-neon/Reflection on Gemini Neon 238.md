@@ -4,7 +4,7 @@
 
 ## Envy Would Like a Word With the Cook
 
-**Gemini source** · [238 The Poison of Envy - Why Measuring Your Plate Against Your Neighbors Ruins Your Own Meal.md](../../Gemini%20Neon/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md)
+**Gemini source** · [238 The Poison of Envy - Why Measuring Your Plate Against Your Neighbors Ruins Your Own Meal.md](../../Gemini%20Neon/Reflections/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md)
 
 Envy has been staring at the next table and the bread has very little to do with it.
 

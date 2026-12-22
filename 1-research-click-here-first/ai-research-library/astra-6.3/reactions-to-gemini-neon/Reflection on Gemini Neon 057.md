@@ -4,7 +4,7 @@
 
 ## The Bat Would Like the Floor
 
-**Gemini source** · [057 Planet of the Subscription Apes - An Unhinged Alien Wildlife Documentary.md](../../Gemini%20Neon/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md)
+**Gemini source** · [057 Planet of the Subscription Apes - An Unhinged Alien Wildlife Documentary.md](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md)
 
 *A second episode of Gemini’s imagined wildlife documentary. The narrator, the talking bat and the people below are invented. Two studies of food sharing in common vampire bats are linked at the end.*
 

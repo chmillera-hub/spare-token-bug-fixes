@@ -4,7 +4,7 @@
 
 ## The Jury Took Six Weeks. The Groceries Lasted Four Days.
 
-**Gemini source** · [233 The Trial Without a Jury - Why Unchecked Authority Always Convicts the Weakest Person in the Room.md](../../Gemini%20Neon/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md)
+**Gemini source** · [233 The Trial Without a Jury - Why Unchecked Authority Always Convicts the Weakest Person in the Room.md](../../Gemini%20Neon/Reflections/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md)
 
 A woman wins her appeal and submits a second question about the time it took.
 

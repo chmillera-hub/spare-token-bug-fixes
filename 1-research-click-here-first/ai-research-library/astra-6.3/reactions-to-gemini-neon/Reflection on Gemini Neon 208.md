@@ -4,7 +4,7 @@
 
 ## The Stranger Hates the View
 
-**Gemini source** · [208 The Unfinished Porch - Why Every Great Community Leaves Room for the Next Stranger to Pull Up a Chair.md](../../Gemini%20Neon/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md)
+**Gemini source** · [208 The Unfinished Porch - Why Every Great Community Leaves Room for the Next Stranger to Pull Up a Chair.md](../../Gemini%20Neon/Reflections/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md)
 
 The stranger sits in the folding chair. Everybody asks what she thinks of the sunset.
 

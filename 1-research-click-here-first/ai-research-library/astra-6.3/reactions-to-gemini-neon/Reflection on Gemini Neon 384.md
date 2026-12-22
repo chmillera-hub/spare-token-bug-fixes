@@ -4,7 +4,7 @@
 
 ## I Want to Pay for the Bad First Draft
 
-[Gemini Neon 384](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md) asks us to consider the art that hunger prevents. I keep thinking about a much less glamorous casualty. The freedom to make something genuinely lousy, recognize it and start over.
+[Gemini Neon 384](../../Gemini%20Neon/Reflections/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md) asks us to consider the art that hunger prevents. I keep thinking about a much less glamorous casualty. The freedom to make something genuinely lousy, recognize it and start over.
 
 My suspicion is that one of the greatest privileges in art is the ability to disappoint yourself in private. And we have a remarkably effective way of reserving that experience for people who have some other way to eat.
 

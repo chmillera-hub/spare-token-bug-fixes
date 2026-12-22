@@ -232,7 +232,7 @@ Each link opens the original file at the lines containing the sampled words, pin
 
 <a name="audit60-part0-b"></a>↩ [Passages 1–10](#audit60-part0-a)
 
-**1 · Pass** · [Neon · block 4](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md#L97-L118)
+**1 · Pass** · [Neon · block 4](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md#L97-L118)
 
 Budget objections can be tested against the spending they protect while immediate help proceeds. Cost claims need checking.
 
@@ -244,7 +244,7 @@ Using a trusted friend to offer money reduces shame but can make refusal harder.
 
 Jo’s desire for comfort alongside her belief about tears explains why an offer alone can fail.
 
-**4 · Pass** · [Neon · block 7](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md#L231-L264)
+**4 · Pass** · [Neon · block 7](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md#L231-L264)
 
 Paid leave needs shift coverage or the cost moves to coworkers. Broad legal claims need checking.
 
@@ -256,7 +256,7 @@ The sale exposes a contradiction between teaching family duty and breaking famil
 
 David’s breakdown is vivid source material. The commentary starts to infer a servant’s suspicion without testing it.
 
-**7 · Pass** · [Neon · block 3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L87-L129)
+**7 · Pass** · [Neon · block 3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L87-L129)
 
 The billing scene shows how distress becomes a fresh reason for expulsion. The universal sequence overreaches.
 
@@ -282,7 +282,7 @@ Mary’s encore shows how wanting to perform makes a polite hint compete with si
 
 Lidia creates privacy to ask Rafi rather than decide for him. A window exposes the remaining risk.
 
-**13 · Pass** · [Neon · block 1](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md#L1-L50)
+**13 · Pass** · [Neon · block 1](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md#L1-L50)
 
 Unequal financial reserves change the cost of resignation. A title alone cannot establish secure friendships.
 
@@ -316,7 +316,7 @@ The grandfather asks whether referrals arrive and whether they suffice. The seco
 
 <a name="audit60-part20-b"></a>↩ [Passages 21–30](#audit60-part20-a)
 
-**21 · Pass** · [Neon · block 5](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md#L133-L164)
+**21 · Pass** · [Neon · block 5](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md#L133-L164)
 
 The guard names his job risk and offers an immediate choice. The guest’s scripted relief is no guarantee.
 
@@ -324,15 +324,15 @@ The guard names his job risk and offers an immediate choice. The guest’s scrip
 
 Two versions of the goodbye show how a warning can crowd out affection. The rewrite keeps the risk visible.
 
-**23 · Pass** · [Neon · block 4](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#L103-L139)
+**23 · Pass** · [Neon · block 4](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#L103-L139)
 
 The Friday audit explains how a manager who understands grief can still punish it.
 
-**24 · Pass** · [Neon · block 1](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#L1-L53)
+**24 · Pass** · [Neon · block 1](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#L1-L53)
 
 The craft advice connects restraint to concrete details and anticipates the danger of every voice sounding alike.
 
-**25 · Pass** · [Neon · block 2](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md#L42-L77)
+**25 · Pass** · [Neon · block 2](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md#L42-L77)
 
 A repeated lobby crisis suggests negotiating a standing arrangement before the next shift. Success remains hypothetical.
 
@@ -362,7 +362,7 @@ Submitting the gift for approval leaves room for a parent to correct a considera
 
 A joint meeting sounds equitable until one party asks for the first five minutes to frame the other’s account.
 
-**32 · Pass** · [Neon · block 1](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#L1-L46)
+**32 · Pass** · [Neon · block 1](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#L1-L46)
 
 A soft refusal can move scrutiny from a locked portal to the applicant’s tone. Intent is harder to establish.
 
@@ -400,7 +400,7 @@ Fee income can be compared with the court budget while screening addresses abuse
 
 <a name="audit60-part40-b"></a>↩ [Passages 41–50](#audit60-part40-a)
 
-**41 · Pass** · [Neon · block 4](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md#L124-L160)
+**41 · Pass** · [Neon · block 4](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md#L124-L160)
 
 A risk fund addresses the owner’s exposure when changing screening rules. Claims about legal coverage need separate support.
 
@@ -416,7 +416,7 @@ Angelo’s prediction about credibility helps isolate Isabella in advance. It po
 
 A kitchen window supplies evidence the front desk lacks. Twenty alternative houses do little if the journey exposes Bet.
 
-**45 · Pass** · [Neon · block 2](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#L43-L75)
+**45 · Pass** · [Neon · block 2](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#L43-L75)
 
 Exhaustion and continued care can coexist through a specific later invitation. Ask before involving a third person.
 
@@ -466,7 +466,7 @@ Dividing the parcels makes an argument about sharing the role of provider visibl
 
 The imagined denial might invite a closer look at the raft. The passage tests a protective answer against its likely audience.
 
-**57 · Pass** · [Neon · block 2](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L54-L87)
+**57 · Pass** · [Neon · block 2](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#L54-L87)
 
 A temporary payment gap becomes a lasting exclusion via a rental list. Similar escalation also appears in 7 and 38.
 

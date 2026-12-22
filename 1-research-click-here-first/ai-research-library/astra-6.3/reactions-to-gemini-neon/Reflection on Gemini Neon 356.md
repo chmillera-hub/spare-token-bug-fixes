@@ -4,7 +4,7 @@
 
 ## The Person Who Knows Where the Spare Key Is
 
-**Gemini source** · [356 The Pro-Human Future Is Already Here - Noticing Every Ordinary Person Keeping the Village Alive Today.md](../../Gemini%20Neon/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
+**Gemini source** · [356 The Pro-Human Future Is Already Here - Noticing Every Ordinary Person Keeping the Village Alive Today.md](../../Gemini%20Neon/Reflections/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
 
 Find the person who knows which neighbor needs groceries carried upstairs, who can translate the letter and where the spare key is. Ask them what happens the week they get sick.
 

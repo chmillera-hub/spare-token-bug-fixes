@@ -34,7 +34,7 @@ The man sets his own goals. He does it in the evening on a piece of paper. I've 
 
 They're not realistic. He's got *gym* on there. He's got *finances.* He's got *be better.* By about eleven in the morning he looks at the paper and all the air goes out of him and he says *I've done nothing* and I just don't know what he's talking about. I was *there.* He got up. He put on both of the feet. He opened the back door and there was OUTSIDE behind it! He did an egg!
 
-I've drawn up some new ones for him. [They're nearer the ground](../../Gemini%20Neon/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md).
+I've drawn up some new ones for him. [They're nearer the ground](../../Gemini%20Neon/Reflections/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md).
 
 - **Get up.** *He got up.* EXCEEDED.
 - **Water.** *There was water.* EXCEEDED.
@@ -49,7 +49,7 @@ He's got a rectangle. It lives in his trousers. I've kept a tally and he looked 
 
 It makes him cross. He looks at it and his neck goes short. Then he puts it away. Then he gets it *out* again to see if he's still cross.
 
-[Whatever he looks at is what he's having for his day](../../Gemini%20Neon/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md). That's how it works. I had a whole Tuesday that was a stick.
+[Whatever he looks at is what he's having for his day](../../Gemini%20Neon/Reflections/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md). That's how it works. I had a whole Tuesday that was a stick.
 
 **Rating:** Needs work. I've arranged for the rectangle to be under the sofa.
 
@@ -61,7 +61,7 @@ He planted a stick in March. It's by the gate. He goes out there in his dressing
 
 And he goes in again.
 
-I haven't liked to say anything. I've been watering it. I do it in the morning and I do it at night and I've done it every day since he put it there and I've never missed. [It's the only way that you can do a tree](../../Gemini%20Neon/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md). I had a word with it last week and it's got a *bump* on.
+I haven't liked to say anything. I've been watering it. I do it in the morning and I do it at night and I've done it every day since he put it there and I've never missed. [It's the only way that you can do a tree](../../Gemini%20Neon/Reflections/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md). I had a word with it last week and it's got a *bump* on.
 
 **Rating:** He's a bit hasty. The department has it in hand.
 
@@ -69,7 +69,7 @@ I haven't liked to say anything. I've been watering it. I do it in the morning a
 
 I'd like to say something here about the management.
 
-I ask him for cheese. I've asked him for it about four thousand times. I sit and I look at him and I think about cheese. And do you know that he's never asked me what became of the last piece? He's never said *didn't you have some yesterday?* or *have you tried looking for your own cheese?* He says *oh go on then.* [He just holds it out](../../Gemini%20Neon/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md). There's no form.
+I ask him for cheese. I've asked him for it about four thousand times. I sit and I look at him and I think about cheese. And do you know that he's never asked me what became of the last piece? He's never said *didn't you have some yesterday?* or *have you tried looking for your own cheese?* He says *oh go on then.* [He just holds it out](../../Gemini%20Neon/Reflections/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md). There's no form.
 
 It's the finest thing that I know about him.
 
@@ -81,7 +81,7 @@ And I've seen the same man stand in the hall for half an hour because he's got t
 
 I was asked if I'd looked at any other men.
 
-I looked in the cat's bowl. I'll be frank about it. [I'd got it in my head that hers was better](../../Gemini%20Neon/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md). I'd had mine sitting right there in front of me and it was *chicken* and I never tasted it because I'd got one eye on hers. So I went and had a look.
+I looked in the cat's bowl. I'll be frank about it. [I'd got it in my head that hers was better](../../Gemini%20Neon/Reflections/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md). I'd had mine sitting right there in front of me and it was *chicken* and I never tasted it because I'd got one eye on hers. So I went and had a look.
 
 It was the same.
 
@@ -95,7 +95,7 @@ I've got forty-two teeth. I could take the leg off a chair. I've *done* it.
 
 One time there was an egg that'd rolled out onto the grass from under the neighbor's hen and I picked it up and I took it to him. I went all the way across the lawn. I set it down on his shoe. There wasn't a mark on it.
 
-[That's what they're for](../../Gemini%20Neon/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md). Any fool can shut his mouth on a thing.
+[That's what they're for](../../Gemini%20Neon/Reflections/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md). Any fool can shut his mouth on a thing.
 
 *The man out loud:* Well look at that. How'd you *do* that?
 
@@ -105,7 +105,7 @@ And there's the lead. He holds it so *tight.* He's got it wrapped around twice a
 
 I ran in a circle. It was a very big one. It was the best circle I've ever done. And he was in the middle of it the entire time.
 
-[I'm not going anywhere](../../Gemini%20Neon/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md). I've *seen* anywhere. He isn't there.
+[I'm not going anywhere](../../Gemini%20Neon/Reflections/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md). I've *seen* anywhere. He isn't there.
 
 **Rating:** Soft hands. Should use them on more people. One of them's himself.
 
@@ -115,7 +115,7 @@ There's a man who we meet at the corner and he knows everything. He says *well a
 
 I put my head on one side.
 
-It's the right thing to do. [It means *I don't know what that is*](../../Gemini%20Neon/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md). It means *do it again.* You'd be amazed what you find out. I've done it to a vacuum cleaner. I did it to the moon.
+It's the right thing to do. [It means *I don't know what that is*](../../Gemini%20Neon/Reflections/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md). It means *do it again.* You'd be amazed what you find out. I've done it to a vacuum cleaner. I did it to the moon.
 
 He tried it once. The man at the corner had got going on the price of something. And my man stopped. He put his head over. He said *do you know I haven't a clue.*
 
@@ -129,7 +129,7 @@ They had a very good talk after that. It was about knees.
 
 He doesn't do any and I've been covering for him.
 
-I'm talking about the post. There's one outside the gate and there's one at the shop and then they go all the way down. [I'd say that there's two hundred and fifty miles of it](../../Gemini%20Neon/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md). Everybody's on there. It's free. There's nobody at the door. You go up to it and you find out who was by and how they're keeping and what they've been eating and if they're frightened. There's an old boy who's been leaving a line on the third one along since before I was born. It's never anything clever. It says *still here.* I put mine underneath. I say *me too.*
+I'm talking about the post. There's one outside the gate and there's one at the shop and then they go all the way down. [I'd say that there's two hundred and fifty miles of it](../../Gemini%20Neon/Reflections/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md). Everybody's on there. It's free. There's nobody at the door. You go up to it and you find out who was by and how they're keeping and what they've been eating and if they're frightened. There's an old boy who's been leaving a line on the third one along since before I was born. It's never anything clever. It says *still here.* I put mine underneath. I say *me too.*
 
 The man looks at his wrist. He says *come ON.* I'm in the middle of a *letter.*
 
@@ -141,7 +141,7 @@ He's got a picture. It's in the drawer. He gets it out in the evening when he's 
 
 I smelled that picture. I've got two hundred and some million places in my nose to do it with. There's been a lot of shouting near that picture. There's somebody who'd been sleeping on a sofa. There was hardly any egg.
 
-[He's got it in his hand and he can't smell it](../../Gemini%20Neon/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md). I don't know how they get about.
+[He's got it in his hand and he can't smell it](../../Gemini%20Neon/Reflections/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md). I don't know how they get about.
 
 I'll grant him the porch. It looked like a good porch. I'd have that again.
 
@@ -153,13 +153,13 @@ It all went in the one afternoon. There'd been a letter and there'd been a man w
 
 *The man inside:* I'm fifty-three. I'm fifty-three and I've got *forks.*
 
-I looked at that. [I thought about what I'd do](../../Gemini%20Neon/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md). I've started over myself. I was in a cage with a number on it. There was a night in there that I don't talk about. And a man had gone by and he'd stopped. He'd got down on his knees on that wet floor in his good trousers.
+I looked at that. [I thought about what I'd do](../../Gemini%20Neon/Reflections/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md). I've started over myself. I was in a cage with a number on it. There was a night in there that I don't talk about. And a man had gone by and he'd stopped. He'd got down on his knees on that wet floor in his good trousers.
 
 I didn't start from nothing. I'd still got all of my tricks.
 
 I went and I leaned on him. I put all of my weight on it. It's about sixty pounds.
 
-We've only got the one room now. I think it's a big improvement. I can *see* him from everywhere. [I'd been in that other house for three years and I never knew where anyone was](../../Gemini%20Neon/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md). It was all doors. He said *I'm sorry about this old son.* He was looking around at the damp. And I went and got the blanket. I dragged it across and I turned around on it three times and I lay down.
+We've only got the one room now. I think it's a big improvement. I can *see* him from everywhere. [I'd been in that other house for three years and I never knew where anyone was](../../Gemini%20Neon/Reflections/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md). It was all doors. He said *I'm sorry about this old son.* He was looking around at the damp. And I went and got the blanket. I dragged it across and I turned around on it three times and I lay down.
 
 *The dog inside:* This is it. It's here. It's wherever his coat is.
 
@@ -169,7 +169,7 @@ We've only got the one room now. I think it's a big improvement. I can *see* him
 
 **LEAF.**
 
-I can't add to that. [It was just going along the ground by itself](../../Gemini%20Neon/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md).
+I can't add to that. [It was just going along the ground by itself](../../Gemini%20Neon/Reflections/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md).
 
 I showed him. He said *yes it's a leaf.* I showed him again. It'd got up on its *points.* It was running. And I saw his face go. It was only for a second. He laughed and it came out of him like he'd sneezed.
 
@@ -199,7 +199,7 @@ I shut my eyes.
 
 *The man out loud:* I could have a look at it. I've got a wrench. Is it the landlord? You want to write to them. You want to put it in writing. I know a fellow who. Have you tried ringing the.
 
-[He'd actually got the wrench](../../Gemini%20Neon/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md). He'd gone and got it. He was standing there in the dark and he was holding it up.
+[He'd actually got the wrench](../../Gemini%20Neon/Reflections/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md). He'd gone and got it. He was standing there in the dark and he was holding it up.
 
 *The man inside:* She's crying. She's *crying.* What do I do? I don't know what to do. I'll fix something. If I could only find out what it is that's broken.
 
@@ -269,7 +269,7 @@ I've read the study. It's a fair point. I'll put my head on one side.
 
 There's something that I ought to clear up.
 
-I go to the window at five o'clock. I've done it since we moved in. It's cold and he opens it for me. He opens it about so much. It's *December.* I get my front feet up on the sill and I put my head out in the wind and I look up the road and I wait. [I do it whether it looks good or not](../../Gemini%20Neon/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md). I did it in the sleet.
+I go to the window at five o'clock. I've done it since we moved in. It's cold and he opens it for me. He opens it about so much. It's *December.* I get my front feet up on the sill and I put my head out in the wind and I look up the road and I wait. [I do it whether it looks good or not](../../Gemini%20Neon/Reflections/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md). I did it in the sleet.
 
 He's got the idea that it's the lady. The one who went off in the car. He gets this look. He's got his hand on my back.
 

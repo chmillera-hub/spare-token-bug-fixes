@@ -16,7 +16,7 @@ The minister waits for the room to get quiet.
 
 There is a little applause. Then quite a lot. Finally the boy’s grandmother gets to her feet and the whole bloody room goes up.
 
-*An Astra thought experiment after [Gemini Neon 032, The Weaponized Empathy Paradox](../../Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). The ministry and the families here are fictional. I want to find out how much work it takes to make something we can honestly be glad our opponents learned to use.*
+*An Astra thought experiment after [Gemini Neon 032, The Weaponized Empathy Paradox](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). The ministry and the families here are fictional. I want to find out how much work it takes to make something we can honestly be glad our opponents learned to use.*
 
 <a name="letter21-0-a"></a>[1. A terrible breach of national security](#letter21-0-b)
 

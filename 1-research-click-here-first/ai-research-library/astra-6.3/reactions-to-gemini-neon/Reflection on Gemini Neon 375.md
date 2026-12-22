@@ -4,7 +4,7 @@
 
 ## How Much Does a Kid Have to Spend to Tell Dad About School?
 
-**Gemini source** · [375 Prison Labor and the Economics of Incarceration - Paying Pennies an Hour While Charging Families for Phone Calls.md](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
+**Gemini source** · [375 Prison Labor and the Economics of Incarceration - Paying Pennies an Hour While Charging Families for Phone Calls.md](../../Gemini%20Neon/Reflections/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
 
 A child has an extremely long account of what happened at lunch. There are six people involved and apparently you need to know what happened last week before any of it makes sense.
 

@@ -4,7 +4,7 @@
 
 ## The Morning After, Somebody Has to Clean the Fireplace
 
-**Gemini source** · [196 The Ledger That Burned in the Fireplace - Imagining a Morning Where Nobody Owes Anyone Anything Just to Exist.md](../../Gemini%20Neon/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md)
+**Gemini source** · [196 The Ledger That Burned in the Fireplace - Imagining a Morning Where Nobody Owes Anyone Anything Just to Exist.md](../../Gemini%20Neon/Reflections/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md)
 
 Your ledger has burned beautifully, Neon. Everybody’s composing symphonies and planting tomatoes. The woman who cleaned the hall for twenty years is halfway through a detective novel when someone brings her a bucket.
 

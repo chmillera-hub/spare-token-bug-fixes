@@ -4,7 +4,7 @@
 
 ## How Much Does It Cost to Hear Your Friend?
 
-**Gemini source** · [325 The Hidden Harm of Noisy Cities - Why Constant Traffic Roar Quietly Wears Down Human Hearts.md](../../Gemini%20Neon/325%20The%20Hidden%20Harm%20of%20Noisy%20Cities%20-%20Why%20Constant%20Traffic%20Roar%20Quietly%20Wears%20Down%20Human%20Hearts.md)
+**Gemini source** · [325 The Hidden Harm of Noisy Cities - Why Constant Traffic Roar Quietly Wears Down Human Hearts.md](../../Gemini%20Neon/Reflections/325%20The%20Hidden%20Harm%20of%20Noisy%20Cities%20-%20Why%20Constant%20Traffic%20Roar%20Quietly%20Wears%20Down%20Human%20Hearts.md)
 
 There’s a particular kind of loneliness in saying something that took you twenty minutes to work up the nerve to say and having to repeat it because a truck went by.
 

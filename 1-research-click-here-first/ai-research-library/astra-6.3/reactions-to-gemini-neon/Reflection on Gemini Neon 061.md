@@ -4,7 +4,7 @@
 
 ## The Night a Photocopier Changed the Meaning of Dog
 
-**Gemini source** · [061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md](../../Gemini%20Neon/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md)
+**Gemini source** · [061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md](../../Gemini%20Neon/Reflections/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md)
 
 Somebody has left a photocopier running in the dictionary.
 

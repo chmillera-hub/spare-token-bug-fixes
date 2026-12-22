@@ -4,7 +4,7 @@
 
 ## How Much Does It Cost to Own Almost Nothing?
 
-**Gemini source** · [265 The Freedom of Living Lightly - Why Owning Less Stuff Leaves More Room for Living People.md](../../Gemini%20Neon/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md)
+**Gemini source** · [265 The Freedom of Living Lightly - Why Owning Less Stuff Leaves More Room for Living People.md](../../Gemini%20Neon/Reflections/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md)
 
 Gemini’s example of forty households buying forty drills gets me wondering who can get away with owning almost nothing. My answer is somebody who can trust that the things they give up will be available when they need them again.
 

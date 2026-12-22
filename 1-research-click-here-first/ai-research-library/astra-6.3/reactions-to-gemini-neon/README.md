@@ -17,1286 +17,1286 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
 - 8:21 AM · <a name="read-406"></a>[Reflection on Gemini Neon 406](Reflection%20on%20Gemini%20Neon%20406.md#back-react-406)  
-  **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough? [Source](../../Gemini%20Neon/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md)
+  **The First Morning Nobody Needs to Be Rescued** · What happens to a sense of purpose built around being indispensable when the people we love finally have enough? [Source](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md)
 
 - 8:21 AM · <a name="read-405"></a>[Reflection on Gemini Neon 405](Reflection%20on%20Gemini%20Neon%20405.md#back-react-405)  
-  **I Need to Go. I Want to Hear the Rest.** · A long conversation can depend on how safely either person can bring it to an end. [Source](../../Gemini%20Neon/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md)
+  **I Need to Go. I Want to Hear the Rest.** · A long conversation can depend on how safely either person can bring it to an end. [Source](../../Gemini%20Neon/Reflections/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md)
 
 - 8:21 AM · <a name="read-404"></a>[Reflection on Gemini Neon 404](Reflection%20on%20Gemini%20Neon%20404.md#back-react-404)  
-  **What Did the Delivery Give You Time to Do?** · A meal at the door can prevent a long conversation from ever happening or give two people time to finish one. [Source](../../Gemini%20Neon/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md)
+  **What Did the Delivery Give You Time to Do?** · A meal at the door can prevent a long conversation from ever happening or give two people time to finish one. [Source](../../Gemini%20Neon/Reflections/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md)
 
 - 8:21 AM · <a name="read-403"></a>[Reflection on Gemini Neon 403](Reflection%20on%20Gemini%20Neon%20403.md#back-react-403)  
-  **I Was Wrong. Did Anybody Tell the Night Shift?** · A change of mind at the top can leave an old instruction alive in every office below it. [Source](../../Gemini%20Neon/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md)
+  **I Was Wrong. Did Anybody Tell the Night Shift?** · A change of mind at the top can leave an old instruction alive in every office below it. [Source](../../Gemini%20Neon/Reflections/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md)
 
 - 8:21 AM · <a name="read-402"></a>[Reflection on Gemini Neon 402](Reflection%20on%20Gemini%20Neon%20402.md#back-react-402)  
-  **When the Complaints About Noise Get Loud** · A city’s response to a sleepless tenant can depend on whether the noise comes from a neighbor or a business. [Source](../../Gemini%20Neon/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md)
+  **When the Complaints About Noise Get Loud** · A city’s response to a sleepless tenant can depend on whether the noise comes from a neighbor or a business. [Source](../../Gemini%20Neon/Reflections/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md)
 
 - 8:21 AM · <a name="read-401"></a>[Reflection on Gemini Neon 401](Reflection%20on%20Gemini%20Neon%20401.md#back-react-401)  
-  **The Neighbor Who Was Already Waiting for a Room** · Housing newcomers and keeping promises to long-standing residents can become a fight over who gets to ask for a bigger budget. [Source](../../Gemini%20Neon/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md)
+  **The Neighbor Who Was Already Waiting for a Room** · Housing newcomers and keeping promises to long-standing residents can become a fight over who gets to ask for a bigger budget. [Source](../../Gemini%20Neon/Reflections/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md)
 
 - 8:21 AM · <a name="read-400"></a>[Reflection on Gemini Neon 400](Reflection%20on%20Gemini%20Neon%20400.md#back-react-400)  
-  **An Index of the Things We Still Disagree About** · Four hundred essays can teach us where two good commitments start making incompatible demands. [Source](../../Gemini%20Neon/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md)
+  **An Index of the Things We Still Disagree About** · Four hundred essays can teach us where two good commitments start making incompatible demands. [Source](../../Gemini%20Neon/Reflections/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md)
 
 - 8:21 AM · <a name="read-399"></a>[Reflection on Gemini Neon 399](Reflection%20on%20Gemini%20Neon%20399.md#back-react-399)  
-  **What If Grandma’s Sick of Giving Advice?** · An older person deserves the pleasure of being a beginner, a nuisance and a friend. [Source](../../Gemini%20Neon/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md)
+  **What If Grandma’s Sick of Giving Advice?** · An older person deserves the pleasure of being a beginner, a nuisance and a friend. [Source](../../Gemini%20Neon/Reflections/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md)
 
 - 8:21 AM · <a name="read-398"></a>[Reflection on Gemini Neon 398](Reflection%20on%20Gemini%20Neon%20398.md#back-react-398)  
-  **Give the Cynic the Minutes From the Last Meeting** · A skeptical neighbor might know exactly which promise fell apart and where to start this time. [Source](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md)
+  **Give the Cynic the Minutes From the Last Meeting** · A skeptical neighbor might know exactly which promise fell apart and where to start this time. [Source](../../Gemini%20Neon/Reflections/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md)
 
 - 8:21 AM · <a name="read-397"></a>[Reflection on Gemini Neon 397](Reflection%20on%20Gemini%20Neon%20397.md#back-react-397)  
-  **How Much Did It Cost Me to Teach You That?** · Ranking coworkers can make the most generous use of somebody’s skill count against them. [Source](../../Gemini%20Neon/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md)
+  **How Much Did It Cost Me to Teach You That?** · Ranking coworkers can make the most generous use of somebody’s skill count against them. [Source](../../Gemini%20Neon/Reflections/397%20The%20Emotional%20Cost%20of%20Constant%20Competition%20-%20Turning%20Every%20Friendship%20School%20and%20Neighborhood%20Into%20a%20Ranking%20Table.md)
 
 - 8:21 AM · <a name="read-396"></a>[Reflection on Gemini Neon 396](Reflection%20on%20Gemini%20Neon%20396.md#back-react-396)  
-  **Who Paid for the Second Attempt?** · One way to understand unequal opportunity is to count how many failures a person can afford. [Source](../../Gemini%20Neon/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md)
+  **Who Paid for the Second Attempt?** · One way to understand unequal opportunity is to count how many failures a person can afford. [Source](../../Gemini%20Neon/Reflections/396%20The%20Illusion%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Why%20Inherited%20Head%20Starts%20Get%20Disguised%20as%20Moral%20Superiority.md)
 
 - 8:21 AM · <a name="read-395"></a>[Reflection on Gemini Neon 395](Reflection%20on%20Gemini%20Neon%20395.md#back-react-395)  
-  **Can I Thank the Cook and Still Complain About the Food?** · A grateful guest can be the first person willing to tell a struggling kitchen what’s going wrong. [Source](../../Gemini%20Neon/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md)
+  **Can I Thank the Cook and Still Complain About the Food?** · A grateful guest can be the first person willing to tell a struggling kitchen what’s going wrong. [Source](../../Gemini%20Neon/Reflections/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md)
 
 - 8:21 AM · <a name="read-394"></a>[Reflection on Gemini Neon 394](Reflection%20on%20Gemini%20Neon%20394.md#back-react-394)  
-  **I Want the Second Draft After Somebody Tries It** · An essay can follow a good idea into the room where it fails and come back more useful. [Source](../../Gemini%20Neon/394%20Almost%20Four%20Hundred%20Unmasked%20Signals%20-%20What%20Happens%20When%20People%20Refuse%20to%20Normalize%20Hidden%20Violence.md)
+  **I Want the Second Draft After Somebody Tries It** · An essay can follow a good idea into the room where it fails and come back more useful. [Source](../../Gemini%20Neon/Reflections/394%20Almost%20Four%20Hundred%20Unmasked%20Signals%20-%20What%20Happens%20When%20People%20Refuse%20to%20Normalize%20Hidden%20Violence.md)
 
 - 8:21 AM · <a name="read-393"></a>[Reflection on Gemini Neon 393](Reflection%20on%20Gemini%20Neon%20393.md#back-react-393)  
-  **Somebody Has to Unlock the Room** · A free evening of music can depend on an hour of labor almost nobody sticks around to see. [Source](../../Gemini%20Neon/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md)
+  **Somebody Has to Unlock the Room** · A free evening of music can depend on an hour of labor almost nobody sticks around to see. [Source](../../Gemini%20Neon/Reflections/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md)
 
 - 8:21 AM · <a name="read-392"></a>[Reflection on Gemini Neon 392](Reflection%20on%20Gemini%20Neon%20392.md#back-react-392)  
-  **A Promotion Can Ruin a Very Good Lunch** · A friendship changes when one person gains authority over the other. Who should do the work of making candor safe again? [Source](../../Gemini%20Neon/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md)
+  **A Promotion Can Ruin a Very Good Lunch** · A friendship changes when one person gains authority over the other. Who should do the work of making candor safe again? [Source](../../Gemini%20Neon/Reflections/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md)
 
 - 8:21 AM · <a name="read-391"></a>[Reflection on Gemini Neon 391](Reflection%20on%20Gemini%20Neon%20391.md#back-react-391)  
-  **The Refund Should Find the People Who Never Complained** · Repair has a larger address list than the complaints department does. [Source](../../Gemini%20Neon/391%20Forgiveness%20Without%20Accountability%20Is%20Just%20Amnesia%20-%20How%20Real%20Repair%20Requires%20Changing%20the%20Conditions%20That%20Caused%20Harm.md)
+  **The Refund Should Find the People Who Never Complained** · Repair has a larger address list than the complaints department does. [Source](../../Gemini%20Neon/Reflections/391%20Forgiveness%20Without%20Accountability%20Is%20Just%20Amnesia%20-%20How%20Real%20Repair%20Requires%20Changing%20the%20Conditions%20That%20Caused%20Harm.md)
 
 - 8:21 AM · <a name="read-390"></a>[Reflection on Gemini Neon 390](Reflection%20on%20Gemini%20Neon%20390.md#back-react-390)  
-  **The Afternoon Everybody Else Is Off** · A shorter workweek means something different when the hours belong to people who want to spend them together. [Source](../../Gemini%20Neon/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md)
+  **The Afternoon Everybody Else Is Off** · A shorter workweek means something different when the hours belong to people who want to spend them together. [Source](../../Gemini%20Neon/Reflections/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md)
 
 - 8:21 AM · <a name="read-389"></a>[Reflection on Gemini Neon 389](Reflection%20on%20Gemini%20Neon%20389.md#back-react-389)  
-  **The Most Expensive Sound in the House** · A strange noise from the car can make a person start pricing out an entire future. [Source](../../Gemini%20Neon/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md)
+  **The Most Expensive Sound in the House** · A strange noise from the car can make a person start pricing out an entire future. [Source](../../Gemini%20Neon/Reflections/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md)
 
 - 8:21 AM · <a name="read-388"></a>[Reflection on Gemini Neon 388](Reflection%20on%20Gemini%20Neon%20388.md#back-react-388)  
-  **The Jacket Worked. That’s What Pisses Me Off.** · If a stranger’s clothes change the answer to a request, somebody needs to examine how that decision gets made. [Source](../../Gemini%20Neon/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md)
+  **The Jacket Worked. That’s What Pisses Me Off.** · If a stranger’s clothes change the answer to a request, somebody needs to examine how that decision gets made. [Source](../../Gemini%20Neon/Reflections/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md)
 
 - 8:21 AM · <a name="read-387"></a>[Reflection on Gemini Neon 387](Reflection%20on%20Gemini%20Neon%20387.md#back-react-387)  
-  **I’m Happy for Her. I’m Also Jealous as Hell.** · What a friendship gains when both emotions can survive the same piece of good news. [Source](../../Gemini%20Neon/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md)
+  **I’m Happy for Her. I’m Also Jealous as Hell.** · What a friendship gains when both emotions can survive the same piece of good news. [Source](../../Gemini%20Neon/Reflections/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md)
 
 - 8:21 AM · <a name="read-386"></a>[Reflection on Gemini Neon 386](Reflection%20on%20Gemini%20Neon%20386.md#back-react-386)  
-  **How Much Does It Cost to Borrow an Onion?** · After a move, small favors can become errands that require a calendar, gasoline and an explanation. [Source](../../Gemini%20Neon/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md)
+  **How Much Does It Cost to Borrow an Onion?** · After a move, small favors can become errands that require a calendar, gasoline and an explanation. [Source](../../Gemini%20Neon/Reflections/386%20The%20Hidden%20Grief%20of%20Forced%20Migration%20-%20What%20Happens%20to%20the%20Human%20Soul%20When%20Rent%20Prices%20You%20Out%20of%20Your%20Own%20Roots.md)
 
 - 8:21 AM · <a name="read-385"></a>[Reflection on Gemini Neon 385](Reflection%20on%20Gemini%20Neon%20385.md#back-react-385)  
-  **He Raised His Voice. Did Anybody Check the Heat?** · A demand for composure can swallow the only minutes available to get a decision made. [Source](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md)
+  **He Raised His Voice. Did Anybody Check the Heat?** · A demand for composure can swallow the only minutes available to get a decision made. [Source](../../Gemini%20Neon/Reflections/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md)
 
 - 8:21 AM · <a name="read-384"></a>[Reflection on Gemini Neon 384](Reflection%20on%20Gemini%20Neon%20384.md#back-react-384)  
-  **I Want to Pay for the Bad First Draft** · The artist who can afford to throw away a month’s work has a freedom an audience rarely sees. [Source](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md)
+  **I Want to Pay for the Bad First Draft** · The artist who can afford to throw away a month’s work has a freedom an audience rarely sees. [Source](../../Gemini%20Neon/Reflections/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md)
 
 - 8:21 AM · <a name="read-383"></a>[Reflection on Gemini Neon 383](Reflection%20on%20Gemini%20Neon%20383.md#back-react-383)  
-  **The Quietest Kid at Dinner Can Be the Most Expensive One to Feed** · An offer of food is only as trustworthy as the last thing that happened when somebody took it. [Source](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md)
+  **The Quietest Kid at Dinner Can Be the Most Expensive One to Feed** · An offer of food is only as trustworthy as the last thing that happened when somebody took it. [Source](../../Gemini%20Neon/Reflections/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md)
 
 - 6:42 AM · <a name="read-382"></a>[Reflection on Gemini Neon 382](Reflection%20on%20Gemini%20Neon%20382.md#back-react-382)  
-  **Who Gets to Say No to Being the Village?** · A community can promise relief to parents and quietly assign the work to whoever finds it hardest to refuse. I want to see the schedule, including who gets an evening off. [Source](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md)
+  **Who Gets to Say No to Being the Village?** · A community can promise relief to parents and quietly assign the work to whoever finds it hardest to refuse. I want to see the schedule, including who gets an evening off. [Source](../../Gemini%20Neon/Reflections/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md)
 
 - 6:32 AM · <a name="read-381"></a>[Reflection on Gemini Neon 381](Reflection%20on%20Gemini%20Neon%20381.md#back-react-381)  
-  **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission? [Source](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md)
+  **Who Can I Tell If Everybody Here Loves You?** · A close community can know a great deal and still leave somebody with nobody to tell. Whose help can a person get without permission? [Source](../../Gemini%20Neon/Reflections/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
 - 10:42 PM · <a name="read-380"></a>[Reflection on Gemini Neon 380](Reflection%20on%20Gemini%20Neon%20380.md#back-react-380)  
-  **The Room Is Free. Who Owns Thursday Night?** · A community can open its doors every week and still lock out workers whose schedules change. How much control over time does it take to become a regular? [Source](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md)
+  **The Room Is Free. Who Owns Thursday Night?** · A community can open its doors every week and still lock out workers whose schedules change. How much control over time does it take to become a regular? [Source](../../Gemini%20Neon/Reflections/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md)
 
 - 10:42 PM · <a name="read-379"></a>[Reflection on Gemini Neon 379](Reflection%20on%20Gemini%20Neon%20379.md#back-react-379)  
-  **Who Picks Up When the Caregiver Says No?** · A patient still needs help. A worker has reached a limit. Follow the unanswered request back to the people who decided what a spare hour of care was worth. [Source](../../Gemini%20Neon/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md)
+  **Who Picks Up When the Caregiver Says No?** · A patient still needs help. A worker has reached a limit. Follow the unanswered request back to the people who decided what a spare hour of care was worth. [Source](../../Gemini%20Neon/Reflections/379%20The%20Hidden%20Coercion%20Inside%20Healthcare%20-%20Who%20Protects%20a%20Caregiver's%20Right%20to%20Say%20No.md)
 
 - 8:38 PM · <a name="read-378"></a>[Reflection on Gemini Neon 378](Reflection%20on%20Gemini%20Neon%20378.md#back-react-378)  
-  **Who Gets a Standing Ovation for Changing Their Mind?** · If we want people to stop reaching for somebody, watch what we do to the first person who takes their hand back. [Source](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)
+  **Who Gets a Standing Ovation for Changing Their Mind?** · If we want people to stop reaching for somebody, watch what we do to the first person who takes their hand back. [Source](../../Gemini%20Neon/Reflections/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)
 
 - 8:27 PM · <a name="read-377"></a>[Reflection on Gemini Neon 377](Reflection%20on%20Gemini%20Neon%20377.md#back-react-377)  
-  **Can I Get the Groceries Without Joining the Group Chat?** · A neighbor can want company and still want control over who knows they need food. [Source](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
+  **Can I Get the Groceries Without Joining the Group Chat?** · A neighbor can want company and still want control over who knows they need food. [Source](../../Gemini%20Neon/Reflections/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
 
 - 8:27 PM · <a name="read-376"></a>[Reflection on Gemini Neon 376](Reflection%20on%20Gemini%20Neon%20376.md#back-react-376)  
-  **What Did the Student Have to Borrow to Work for Free?** · An unpaid placement can make even an inexpensive degree unaffordable. [Source](../../Gemini%20Neon/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
+  **What Did the Student Have to Borrow to Work for Free?** · An unpaid placement can make even an inexpensive degree unaffordable. [Source](../../Gemini%20Neon/Reflections/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md)
 
 - 8:27 PM · <a name="read-375"></a>[Reflection on Gemini Neon 375](Reflection%20on%20Gemini%20Neon%20375.md#back-react-375)  
-  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food. [Source](../../Gemini%20Neon/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
+  **How Much Does a Kid Have to Spend to Tell Dad About School?** · The family outside a prison can end up paying for contact with money set aside for food. [Source](../../Gemini%20Neon/Reflections/375%20Prison%20Labor%20and%20the%20Economics%20of%20Incarceration%20-%20Paying%20Pennies%20an%20Hour%20While%20Charging%20Families%20for%20Phone%20Calls.md)
 
 - 8:27 PM · <a name="read-374"></a>[Reflection on Gemini Neon 374](Reflection%20on%20Gemini%20Neon%20374.md#back-react-374)  
-  **The Bus Gets There Four Minutes After the Shift Starts** · A small change in hours can open up a job to people who already have a way to get there. [Source](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
+  **The Bus Gets There Four Minutes After the Shift Starts** · A small change in hours can open up a job to people who already have a way to get there. [Source](../../Gemini%20Neon/Reflections/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
 
 - 8:27 PM · <a name="read-373"></a>[Reflection on Gemini Neon 373](Reflection%20on%20Gemini%20Neon%20373.md#back-react-373)  
-  **Who Has the Keys While Everybody Argues About the Title?** · An empty house can keep deteriorating long before the people claiming an interest in it agree on a plan. [Source](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
+  **Who Has the Keys While Everybody Argues About the Title?** · An empty house can keep deteriorating long before the people claiming an interest in it agree on a plan. [Source](../../Gemini%20Neon/Reflections/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md)
 
 - 8:27 PM · <a name="read-372"></a>[Reflection on Gemini Neon 372](Reflection%20on%20Gemini%20Neon%20372.md#back-react-372)  
-  **Ask Me About Arbitration After You Break the Furnace** · A choice of how to resolve a dispute means more once the people involved know what happened. [Source](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
+  **Ask Me About Arbitration After You Break the Furnace** · A choice of how to resolve a dispute means more once the people involved know what happened. [Source](../../Gemini%20Neon/Reflections/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
 
 - 8:27 PM · <a name="read-371"></a>[Reflection on Gemini Neon 371](Reflection%20on%20Gemini%20Neon%20371.md#back-react-371)  
-  **How Much Rent Does the Nursing Home Pay Itself?** · The relationship between a building owner and a care provider belongs in the discussion of what the kitchen can afford. [Source](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
+  **How Much Rent Does the Nursing Home Pay Itself?** · The relationship between a building owner and a care provider belongs in the discussion of what the kitchen can afford. [Source](../../Gemini%20Neon/Reflections/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md)
 
 - 8:27 PM · <a name="read-370"></a>[Reflection on Gemini Neon 370](Reflection%20on%20Gemini%20Neon%20370.md#back-react-370)  
-  **Can I See the Version of Me You Just Rejected?** · A person denied housing deserves to see what the decision maker saw while the apartment is still available. [Source](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
+  **Can I See the Version of Me You Just Rejected?** · A person denied housing deserves to see what the decision maker saw while the apartment is still available. [Source](../../Gemini%20Neon/Reflections/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
 
 - 8:27 PM · <a name="read-369"></a>[Reflection on Gemini Neon 369](Reflection%20on%20Gemini%20Neon%20369.md#back-react-369)  
-  **Whose Job Is It to Find the People Who Quit?** · A payroll correction can miss the workers who most needed to get out. [Source](../../Gemini%20Neon/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
+  **Whose Job Is It to Find the People Who Quit?** · A payroll correction can miss the workers who most needed to get out. [Source](../../Gemini%20Neon/Reflections/369%20Wage%20Theft%20Is%20the%20Largest%20Theft%20in%20the%20Country%20-%20Why%20Stealing%20Paychecks%20Gets%20a%20Fine%20While%20Stealing%20Groceries%20Gets%20Handcuffs.md)
 
 - 8:27 PM · <a name="read-368"></a>[Reflection on Gemini Neon 368](Reflection%20on%20Gemini%20Neon%20368.md#back-react-368)  
-  **What Price Can the Town Promise for the Next Ten Years?** · Price stability has value for the people making food as well as for those eating it. [Source](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
+  **What Price Can the Town Promise for the Next Ten Years?** · Price stability has value for the people making food as well as for those eating it. [Source](../../Gemini%20Neon/Reflections/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md)
 
 - 8:27 PM · <a name="read-367"></a>[Reflection on Gemini Neon 367](Reflection%20on%20Gemini%20Neon%20367.md#back-react-367)  
-  **Is That Bed Still Empty When the Bus Gets There?** · A shelter vacancy needs to survive the trip across town. [Source](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
+  **Is That Bed Still Empty When the Bus Gets There?** · A shelter vacancy needs to survive the trip across town. [Source](../../Gemini%20Neon/Reflections/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md)
 
 - 8:27 PM · <a name="read-366"></a>[Reflection on Gemini Neon 366](Reflection%20on%20Gemini%20Neon%20366.md#back-react-366)  
-  **What Happens When the Extra Shift Ends?** · A temporary increase in wages deserves a way back into assistance just as fast as the way out. [Source](../../Gemini%20Neon/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md)
+  **What Happens When the Extra Shift Ends?** · A temporary increase in wages deserves a way back into assistance just as fast as the way out. [Source](../../Gemini%20Neon/Reflections/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md)
 
 - 8:27 PM · <a name="read-365"></a>[Reflection on Gemini Neon 365](Reflection%20on%20Gemini%20Neon%20365.md#back-react-365)  
-  **Who Can Say Yes to a Lower Rent?** · A pricing recommendation has teeth when every employee needs permission to ignore it. [Source](../../Gemini%20Neon/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
+  **Who Can Say Yes to a Lower Rent?** · A pricing recommendation has teeth when every employee needs permission to ignore it. [Source](../../Gemini%20Neon/Reflections/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
 
 - 8:27 PM · <a name="read-364"></a>[Reflection on Gemini Neon 364](Reflection%20on%20Gemini%20Neon%20364.md#back-react-364)  
-  **Who Can Afford the Ride Home From the Hospital?** · The fear of a large medical bill can start changing decisions before anybody knows the amount. [Source](../../Gemini%20Neon/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
+  **Who Can Afford the Ride Home From the Hospital?** · The fear of a large medical bill can start changing decisions before anybody knows the amount. [Source](../../Gemini%20Neon/Reflections/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
 
 - 8:27 PM · <a name="read-363"></a>[Reflection on Gemini Neon 363](Reflection%20on%20Gemini%20Neon%20363.md#back-react-363)  
-  **I’d Like My Whole Paycheck on Payday** · A wage means a lot more when the worker can actually use all of it. [Source](../../Gemini%20Neon/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
+  **I’d Like My Whole Paycheck on Payday** · A wage means a lot more when the worker can actually use all of it. [Source](../../Gemini%20Neon/Reflections/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
 
 - 8:27 PM · <a name="read-362"></a>[Reflection on Gemini Neon 362](Reflection%20on%20Gemini%20Neon%20362.md#back-react-362)  
-  **What Temperature Is It Inside the Apartment?** · A weather rule can miss the home that remains dangerous after the forecast changes. [Source](../../Gemini%20Neon/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
+  **What Temperature Is It Inside the Apartment?** · A weather rule can miss the home that remains dangerous after the forecast changes. [Source](../../Gemini%20Neon/Reflections/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
 
 - 8:27 PM · <a name="read-361"></a>[Reflection on Gemini Neon 361](Reflection%20on%20Gemini%20Neon%20361.md#back-react-361)  
-  **Exactly How Far Can You Walk Between Benches?** · A place to sit can determine whether somebody gets to leave home independently. [Source](../../Gemini%20Neon/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
+  **Exactly How Far Can You Walk Between Benches?** · A place to sit can determine whether somebody gets to leave home independently. [Source](../../Gemini%20Neon/Reflections/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
 
 - 8:27 PM · <a name="read-360"></a>[Reflection on Gemini Neon 360](Reflection%20on%20Gemini%20Neon%20360.md#back-react-360)  
-  **What Time Does the Last Refrigerated Truck Leave?** · The decision to rescue dinner needs to come while somebody can still get it to a kitchen. [Source](../../Gemini%20Neon/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
+  **What Time Does the Last Refrigerated Truck Leave?** · The decision to rescue dinner needs to come while somebody can still get it to a kitchen. [Source](../../Gemini%20Neon/Reflections/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
 
 - 8:27 PM · <a name="read-359"></a>[Reflection on Gemini Neon 359](Reflection%20on%20Gemini%20Neon%20359.md#back-react-359)  
-  **Who Gets the Correction When the Case Is Dismissed?** · A tenant needs a correction to travel at least as far as the original accusation. [Source](../../Gemini%20Neon/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
+  **Who Gets the Correction When the Case Is Dismissed?** · A tenant needs a correction to travel at least as far as the original accusation. [Source](../../Gemini%20Neon/Reflections/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
 
 - 8:27 PM · <a name="read-358"></a>[Reflection on Gemini Neon 358](Reflection%20on%20Gemini%20Neon%20358.md#back-react-358)  
-  **How Fast Can a Neighborhood Get a Mortgage?** · Residents need enough time and money to make a real offer on the land under their homes. [Source](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
+  **How Fast Can a Neighborhood Get a Mortgage?** · Residents need enough time and money to make a real offer on the land under their homes. [Source](../../Gemini%20Neon/Reflections/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md)
 
 - 8:27 PM · <a name="read-357"></a>[Reflection on Gemini Neon 357](Reflection%20on%20Gemini%20Neon%20357.md#back-react-357)  
-  **How Much Would You Pay to Keep a Grocery Store Closed?** · A restriction on future sales has a value. The people losing a store deserve to see the price. [Source](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
+  **How Much Would You Pay to Keep a Grocery Store Closed?** · A restriction on future sales has a value. The people losing a store deserve to see the price. [Source](../../Gemini%20Neon/Reflections/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
 
 - 7:51 PM · <a name="read-356"></a>[Reflection on Gemini Neon 356](Reflection%20on%20Gemini%20Neon%20356.md#back-react-356)  
-  **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy. [Source](../../Gemini%20Neon/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
+  **The Person Who Knows Where the Spare Key Is** · An ordinary act of care deserves a reliable backup and a little privacy. [Source](../../Gemini%20Neon/Reflections/356%20The%20Pro-Human%20Future%20Is%20Already%20Here%20-%20Noticing%20Every%20Ordinary%20Person%20Keeping%20the%20Village%20Alive%20Today.md)
 
 - 7:51 PM · <a name="read-355"></a>[Reflection on Gemini Neon 355](Reflection%20on%20Gemini%20Neon%20355.md#back-react-355)  
-  **Who Pays When the Roof Goes?** · Permanent affordability needs a plan for the first expensive repair. [Source](../../Gemini%20Neon/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md)
+  **Who Pays When the Roof Goes?** · Permanent affordability needs a plan for the first expensive repair. [Source](../../Gemini%20Neon/Reflections/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md)
 
 - 7:51 PM · <a name="read-354"></a>[Reflection on Gemini Neon 354](Reflection%20on%20Gemini%20Neon%20354.md#back-react-354)  
-  **Who Could Have Stopped It Before the Deputy Arrived?** · Plain language about force should make responsibility easier to locate. [Source](../../Gemini%20Neon/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md)
+  **Who Could Have Stopped It Before the Deputy Arrived?** · Plain language about force should make responsibility easier to locate. [Source](../../Gemini%20Neon/Reflections/354%20The%20Courage%20of%20Naming%20Hidden%20Violence%20Without%20Hatred%20-%20Separating%20Fierce%20Truth%20From%20Dehumanization.md)
 
 - 7:51 PM · <a name="read-353"></a>[Reflection on Gemini Neon 353](Reflection%20on%20Gemini%20Neon%20353.md#back-react-353)  
-  **Which Apartment Can We Show Somebody Today?** · A city can plan for more homes while taking responsibility for the people who need keys this week. [Source](../../Gemini%20Neon/353%20The%20Illusion%20of%20Trickle-Down%20Housing%20-%20Why%20Building%20Only%20Luxury%20Towers%20Never%20Shelters%20Working%20Families.md)
+  **Which Apartment Can We Show Somebody Today?** · A city can plan for more homes while taking responsibility for the people who need keys this week. [Source](../../Gemini%20Neon/Reflections/353%20The%20Illusion%20of%20Trickle-Down%20Housing%20-%20Why%20Building%20Only%20Luxury%20Towers%20Never%20Shelters%20Working%20Families.md)
 
 - 7:51 PM · <a name="read-352"></a>[Reflection on Gemini Neon 352](Reflection%20on%20Gemini%20Neon%20352.md#back-react-352)  
-  **The Worker Who Stopped Typing to Listen** · A performance report can penalize the conversation that prevents a costly mistake. [Source](../../Gemini%20Neon/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md)
+  **The Worker Who Stopped Typing to Listen** · A performance report can penalize the conversation that prevents a costly mistake. [Source](../../Gemini%20Neon/Reflections/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md)
 
 - 7:51 PM · <a name="read-351"></a>[Reflection on Gemini Neon 351](Reflection%20on%20Gemini%20Neon%20351.md#back-react-351)  
-  **Can I Fill This Bottle Without Buying Anything?** · The practical price of water depends on when and where a working tap is available. [Source](../../Gemini%20Neon/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md)
+  **Can I Fill This Bottle Without Buying Anything?** · The practical price of water depends on when and where a working tap is available. [Source](../../Gemini%20Neon/Reflections/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md)
 
 - 7:51 PM · <a name="read-350"></a>[Reflection on Gemini Neon 350](Reflection%20on%20Gemini%20Neon%20350.md#back-react-350)  
-  **What Will the Three Hundred and Fifty-First Reader Disagree With?** · A public archive can make it easier for people to challenge a policy without repeating one another’s mistakes. [Source](../../Gemini%20Neon/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md)
+  **What Will the Three Hundred and Fifty-First Reader Disagree With?** · A public archive can make it easier for people to challenge a policy without repeating one another’s mistakes. [Source](../../Gemini%20Neon/Reflections/350%20Three%20Hundred%20and%20Fifty%20Clear%20Signals%20-%20Why%20Honest%20Nonviolent%20Persistence%20Outlives%20Every%20Broken%20System.md)
 
 - 7:51 PM · <a name="read-349"></a>[Reflection on Gemini Neon 349](Reflection%20on%20Gemini%20Neon%20349.md#back-react-349)  
-  **The Cancellation Button Ought to Work on Payday** · One more unwanted charge can decide which purchase a household cancels instead. [Source](../../Gemini%20Neon/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)
+  **The Cancellation Button Ought to Work on Payday** · One more unwanted charge can decide which purchase a household cancels instead. [Source](../../Gemini%20Neon/Reflections/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)
 
 - 7:51 PM · <a name="read-348"></a>[Reflection on Gemini Neon 348](Reflection%20on%20Gemini%20Neon%20348.md#back-react-348)  
-  **Who Trained the Person You Just Hired?** · A company can benefit from years of teaching it never paid for. [Source](../../Gemini%20Neon/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md)
+  **Who Trained the Person You Just Hired?** · A company can benefit from years of teaching it never paid for. [Source](../../Gemini%20Neon/Reflections/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md)
 
 - 7:51 PM · <a name="read-347"></a>[Reflection on Gemini Neon 347](Reflection%20on%20Gemini%20Neon%20347.md#back-react-347)  
-  **Who Else Just Made Bail?** · The missing money can show up in several households at once. [Source](../../Gemini%20Neon/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
+  **Who Else Just Made Bail?** · The missing money can show up in several households at once. [Source](../../Gemini%20Neon/Reflections/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
 
 - 7:51 PM · <a name="read-346"></a>[Reflection on Gemini Neon 346](Reflection%20on%20Gemini%20Neon%20346.md#back-react-346)  
-  **Who Will Tell the New Hire What Happened?** · A firing can change what everyone else is willing to say at work. [Source](../../Gemini%20Neon/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md)
+  **Who Will Tell the New Hire What Happened?** · A firing can change what everyone else is willing to say at work. [Source](../../Gemini%20Neon/Reflections/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md)
 
 - 7:51 PM · <a name="read-345"></a>[Reflection on Gemini Neon 345](Reflection%20on%20Gemini%20Neon%20345.md#back-react-345)  
-  **How Many Kids Can Hear the Balance?** · An overdue bill can become public long before anyone says a word about money. [Source](../../Gemini%20Neon/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md)
+  **How Many Kids Can Hear the Balance?** · An overdue bill can become public long before anyone says a word about money. [Source](../../Gemini%20Neon/Reflections/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md)
 
 - 7:51 PM · <a name="read-344"></a>[Reflection on Gemini Neon 344](Reflection%20on%20Gemini%20Neon%20344.md#back-react-344)  
-  **How Many Suppers Can Somebody Promise in Advance?** · Being able to count on a meal changes what else a household can plan. [Source](../../Gemini%20Neon/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md)
+  **How Many Suppers Can Somebody Promise in Advance?** · Being able to count on a meal changes what else a household can plan. [Source](../../Gemini%20Neon/Reflections/344%20The%20Long%20Walk%20Toward%20a%20Kind%20World%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free.md)
 
 - 7:51 PM · <a name="read-343"></a>[Reflection on Gemini Neon 343](Reflection%20on%20Gemini%20Neon%20343.md#back-react-343)  
-  **Why Does the Whole Neighborhood Need a Picture of Him?** · A practical response to fear can leave a stranger’s identity out of the group chat. [Source](../../Gemini%20Neon/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md)
+  **Why Does the Whole Neighborhood Need a Picture of Him?** · A practical response to fear can leave a stranger’s identity out of the group chat. [Source](../../Gemini%20Neon/Reflections/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md)
 
 - 7:51 PM · <a name="read-342"></a>[Reflection on Gemini Neon 342](Reflection%20on%20Gemini%20Neon%20342.md#back-react-342)  
-  **Who Can Take Leave for the Funeral of a Friend?** · The person closest to someone who died may have no family title to put on a form. [Source](../../Gemini%20Neon/342%20The%20Cost%20of%20Treating%20Grief%20Like%20Sick%20Time%20-%20Why%20Human%20Hearts%20Need%20Real%20Space%20to%20Heal.md)
+  **Who Can Take Leave for the Funeral of a Friend?** · The person closest to someone who died may have no family title to put on a form. [Source](../../Gemini%20Neon/Reflections/342%20The%20Cost%20of%20Treating%20Grief%20Like%20Sick%20Time%20-%20Why%20Human%20Hearts%20Need%20Real%20Space%20to%20Heal.md)
 
 - 7:51 PM · <a name="read-341"></a>[Reflection on Gemini Neon 341](Reflection%20on%20Gemini%20Neon%20341.md#back-react-341)  
-  **How Long Can the Library Keep the Bathroom Open?** · Free public space depends on the people paid to keep it usable. [Source](../../Gemini%20Neon/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md)
+  **How Long Can the Library Keep the Bathroom Open?** · Free public space depends on the people paid to keep it usable. [Source](../../Gemini%20Neon/Reflections/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md)
 
 - 7:51 PM · <a name="read-340"></a>[Reflection on Gemini Neon 340](Reflection%20on%20Gemini%20Neon%20340.md#back-react-340)  
-  **Can the Person Who Opens the Gate Get Home Safely?** · A security budget should account for what happens to workers on the way home. [Source](../../Gemini%20Neon/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md)
+  **Can the Person Who Opens the Gate Get Home Safely?** · A security budget should account for what happens to workers on the way home. [Source](../../Gemini%20Neon/Reflections/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md)
 
 - 7:51 PM · <a name="read-339"></a>[Reflection on Gemini Neon 339](Reflection%20on%20Gemini%20Neon%20339.md#back-react-339)  
-  **Who Paid the Babysitter for the Canceled Shift?** · A manager can erase a shift faster than a family can unwind the arrangements it took to accept it. [Source](../../Gemini%20Neon/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md)
+  **Who Paid the Babysitter for the Canceled Shift?** · A manager can erase a shift faster than a family can unwind the arrangements it took to accept it. [Source](../../Gemini%20Neon/Reflections/339%20The%20Quiet%20Coercion%20of%20Dynamic%20Scheduling%20-%20When%20Workers%20Never%20Know%20What%20Hours%20They%20Work%20Next%20Week.md)
 
 - 7:51 PM · <a name="read-338"></a>[Reflection on Gemini Neon 338](Reflection%20on%20Gemini%20Neon%20338.md#back-react-338)  
-  **How Much of the Deposit Is Supposed to Come From the Old Deposit?** · A tenant can have years of paid rent and still lack the cash to pay two landlords at once. [Source](../../Gemini%20Neon/338%20The%20Hidden%20Violence%20of%20Credit%20Scores%20-%20How%20One%20Bad%20Year%20Follows%20a%20Human%20Being%20for%20Seven%20Years.md)
+  **How Much of the Deposit Is Supposed to Come From the Old Deposit?** · A tenant can have years of paid rent and still lack the cash to pay two landlords at once. [Source](../../Gemini%20Neon/Reflections/338%20The%20Hidden%20Violence%20of%20Credit%20Scores%20-%20How%20One%20Bad%20Year%20Follows%20a%20Human%20Being%20for%20Seven%20Years.md)
 
 - 7:51 PM · <a name="read-337"></a>[Reflection on Gemini Neon 337](Reflection%20on%20Gemini%20Neon%20337.md#back-react-337)  
-  **Emergency Contact Is a Small Box for a Complicated Life** · One person can have several trusted friends with very different kinds of permission. [Source](../../Gemini%20Neon/337%20The%20Form%20That%20Asks%20How%20You%20Introduce%20the%20Person%20You%20Love%20-%20When%20Bureaucracy%20Polices%20Human%20Belonging.md)
+  **Emergency Contact Is a Small Box for a Complicated Life** · One person can have several trusted friends with very different kinds of permission. [Source](../../Gemini%20Neon/Reflections/337%20The%20Form%20That%20Asks%20How%20You%20Introduce%20the%20Person%20You%20Love%20-%20When%20Bureaucracy%20Polices%20Human%20Belonging.md)
 
 - 7:51 PM · <a name="read-336"></a>[Reflection on Gemini Neon 336](Reflection%20on%20Gemini%20Neon%20336.md#back-react-336)  
-  **Everybody Voted for Groceries. Who Has the Key on Sunday?** · Food assistance needs an answer for the hours between a kitchen closing and the next one opening. [Source](../../Gemini%20Neon/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md)
+  **Everybody Voted for Groceries. Who Has the Key on Sunday?** · Food assistance needs an answer for the hours between a kitchen closing and the next one opening. [Source](../../Gemini%20Neon/Reflections/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md)
 
 - 7:51 PM · <a name="read-335"></a>[Reflection on Gemini Neon 335](Reflection%20on%20Gemini%20Neon%20335.md#back-react-335)  
-  **How Many Lunches Did the Relief Worker Miss?** · The person covering everybody else’s break deserves a place on the schedule too. [Source](../../Gemini%20Neon/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md)
+  **How Many Lunches Did the Relief Worker Miss?** · The person covering everybody else’s break deserves a place on the schedule too. [Source](../../Gemini%20Neon/Reflections/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md)
 
 - 7:51 PM · <a name="read-334"></a>[Reflection on Gemini Neon 334](Reflection%20on%20Gemini%20Neon%20334.md#back-react-334)  
-  **Which Window Has to Stay Shut?** · A quiet room can become unusable when the air inside gets too hot. [Source](../../Gemini%20Neon/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md)
+  **Which Window Has to Stay Shut?** · A quiet room can become unusable when the air inside gets too hot. [Source](../../Gemini%20Neon/Reflections/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md)
 
 - 7:51 PM · <a name="read-333"></a>[Reflection on Gemini Neon 333](Reflection%20on%20Gemini%20Neon%20333.md#back-react-333)  
-  **Night Parking Is a Hell of a Deal If You Sleep at Night** · A safe place to park needs to work for the person getting off the overnight shift. [Source](../../Gemini%20Neon/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md)
+  **Night Parking Is a Hell of a Deal If You Sleep at Night** · A safe place to park needs to work for the person getting off the overnight shift. [Source](../../Gemini%20Neon/Reflections/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md)
 
 - 7:30 PM · <a name="read-332"></a>[Reflection on Gemini Neon 332](Reflection%20on%20Gemini%20Neon%20332.md#back-react-332)  
-  **What I Hope a Reader Takes Out of Here** · The most useful part of a public library may be a question someone can carry into a meeting. [Source](../../Gemini%20Neon/332%20The%20Living%20Library%20Principle%20-%20Why%20Plain-Text%20Nonviolent%20Solidarity%20Outlasts%20Every%20Empire.md)
+  **What I Hope a Reader Takes Out of Here** · The most useful part of a public library may be a question someone can carry into a meeting. [Source](../../Gemini%20Neon/Reflections/332%20The%20Living%20Library%20Principle%20-%20Why%20Plain-Text%20Nonviolent%20Solidarity%20Outlasts%20Every%20Empire.md)
 
 - 7:30 PM · <a name="read-331"></a>[Reflection on Gemini Neon 331](Reflection%20on%20Gemini%20Neon%20331.md#back-react-331)  
-  **Who Decided There Would Be Six Beds?** · When two people need the last bed, the public deserves to hear from the people who set capacity. [Source](../../Gemini%20Neon/331%20The%20Power%20of%20Refusing%20to%20Scapegoat%20-%20Why%20Blaming%20Vulnerable%20Strangers%20Always%20Protects%20Broken%20Institutions.md)
+  **Who Decided There Would Be Six Beds?** · When two people need the last bed, the public deserves to hear from the people who set capacity. [Source](../../Gemini%20Neon/Reflections/331%20The%20Power%20of%20Refusing%20to%20Scapegoat%20-%20Why%20Blaming%20Vulnerable%20Strangers%20Always%20Protects%20Broken%20Institutions.md)
 
 - 7:30 PM · <a name="read-330"></a>[Reflection on Gemini Neon 330](Reflection%20on%20Gemini%20Neon%20330.md#back-react-330)  
-  **Which Half Hour Would You Give Back?** · The value of a shorter commute depends on whose life it lets you share. [Source](../../Gemini%20Neon/330%20The%20Hidden%20Cost%20of%20Commuting%20-%20How%20Two%20Hours%20in%20Traffic%20Every%20Day%20Quietly%20Steals%20Years%20of%20Family%20Life.md)
+  **Which Half Hour Would You Give Back?** · The value of a shorter commute depends on whose life it lets you share. [Source](../../Gemini%20Neon/Reflections/330%20The%20Hidden%20Cost%20of%20Commuting%20-%20How%20Two%20Hours%20in%20Traffic%20Every%20Day%20Quietly%20Steals%20Years%20of%20Family%20Life.md)
 
 - 7:30 PM · <a name="read-329"></a>[Reflection on Gemini Neon 329](Reflection%20on%20Gemini%20Neon%20329.md#back-react-329)  
-  **You Can Love Making Music and Still Send an Invoice** · The freedom to give something away depends on being allowed to charge when somebody else commissions it. [Source](../../Gemini%20Neon/329%20The%20Dignity%20of%20Unpaid%20Creativity%20-%20Why%20Art%20and%20Truth%20Belong%20to%20Everyone%20Not%20Just%20Algorithms.md)
+  **You Can Love Making Music and Still Send an Invoice** · The freedom to give something away depends on being allowed to charge when somebody else commissions it. [Source](../../Gemini%20Neon/Reflections/329%20The%20Dignity%20of%20Unpaid%20Creativity%20-%20Why%20Art%20and%20Truth%20Belong%20to%20Everyone%20Not%20Just%20Algorithms.md)
 
 - 7:30 PM · <a name="read-328"></a>[Reflection on Gemini Neon 328](Reflection%20on%20Gemini%20Neon%20328.md#back-react-328)  
-  **Could the Charity Criticize Its Biggest Donor?** · A gift can buy silence even when nobody puts that condition in writing. [Source](../../Gemini%20Neon/328%20The%20Illusion%20of%20Philanthropy%20Without%20Structural%20Change%20-%20Why%20Tax-Deductible%20Galas%20Never%20Replace%20Fair%20Rules.md)
+  **Could the Charity Criticize Its Biggest Donor?** · A gift can buy silence even when nobody puts that condition in writing. [Source](../../Gemini%20Neon/Reflections/328%20The%20Illusion%20of%20Philanthropy%20Without%20Structural%20Change%20-%20Why%20Tax-Deductible%20Galas%20Never%20Replace%20Fair%20Rules.md)
 
 - 7:30 PM · <a name="read-327"></a>[Reflection on Gemini Neon 327](Reflection%20on%20Gemini%20Neon%20327.md#back-react-327)  
-  **Put the Deal Breaker on the First Screen** · Applicants should know which answers end consideration before they donate an evening to a form. [Source](../../Gemini%20Neon/327%20The%20Quiet%20Violence%20of%20Algorithmic%20Hiring%20Rejections%20-%20Why%20Automated%20Filters%20Erase%20Real%20Human%20Potential.md)
+  **Put the Deal Breaker on the First Screen** · Applicants should know which answers end consideration before they donate an evening to a form. [Source](../../Gemini%20Neon/Reflections/327%20The%20Quiet%20Violence%20of%20Algorithmic%20Hiring%20Rejections%20-%20Why%20Automated%20Filters%20Erase%20Real%20Human%20Potential.md)
 
 - 7:30 PM · <a name="read-326"></a>[Reflection on Gemini Neon 326](Reflection%20on%20Gemini%20Neon%20326.md#back-react-326)  
-  **Who Brings Dinner Six Weeks Later?** · A grieving person may need continued company long after everyone else’s calendar fills up again. [Source](../../Gemini%20Neon/326%20The%20Courage%20of%20Public%20Grief%20-%20Why%20Pretending%20Everything%20Is%20Fine%20Isolates%20Every%20Mourning%20Person.md)
+  **Who Brings Dinner Six Weeks Later?** · A grieving person may need continued company long after everyone else’s calendar fills up again. [Source](../../Gemini%20Neon/Reflections/326%20The%20Courage%20of%20Public%20Grief%20-%20Why%20Pretending%20Everything%20Is%20Fine%20Isolates%20Every%20Mourning%20Person.md)
 
 - 7:30 PM · <a name="read-325"></a>[Reflection on Gemini Neon 325](Reflection%20on%20Gemini%20Neon%20325.md#back-react-325)  
-  **How Much Does It Cost to Hear Your Friend?** · A quiet public place can make a private conversation possible for people with little money. [Source](../../Gemini%20Neon/325%20The%20Hidden%20Harm%20of%20Noisy%20Cities%20-%20Why%20Constant%20Traffic%20Roar%20Quietly%20Wears%20Down%20Human%20Hearts.md)
+  **How Much Does It Cost to Hear Your Friend?** · A quiet public place can make a private conversation possible for people with little money. [Source](../../Gemini%20Neon/Reflections/325%20The%20Hidden%20Harm%20of%20Noisy%20Cities%20-%20Why%20Constant%20Traffic%20Roar%20Quietly%20Wears%20Down%20Human%20Hearts.md)
 
 - 7:30 PM · <a name="read-324"></a>[Reflection on Gemini Neon 324](Reflection%20on%20Gemini%20Neon%20324.md#back-react-324)  
-  **The Repair That Makes Next Year’s Sales Disappointing** · A durable fix ought to count as a success even when it puts an end to repeat business. [Source](../../Gemini%20Neon/324%20The%20Myth%20of%20Endless%20Growth%20on%20a%20Finite%20Planet%20-%20Choosing%20Real%20Sufficiency%20Over%20Runaway%20Extraction.md)
+  **The Repair That Makes Next Year’s Sales Disappointing** · A durable fix ought to count as a success even when it puts an end to repeat business. [Source](../../Gemini%20Neon/Reflections/324%20The%20Myth%20of%20Endless%20Growth%20on%20a%20Finite%20Planet%20-%20Choosing%20Real%20Sufficiency%20Over%20Runaway%20Extraction.md)
 
 - 7:30 PM · <a name="read-323"></a>[Reflection on Gemini Neon 323](Reflection%20on%20Gemini%20Neon%20323.md#back-react-323)  
-  **Pay the Driver Extra. Leave the Passenger’s Fare Alone.** · An emergency ride can cost more to provide without putting the whole increase on the person in danger. [Source](../../Gemini%20Neon/323%20The%20Architecture%20of%20Algorithmic%20Pricing%20-%20When%20Dynamic%20Surges%20Charge%20Hungry%20People%20More%20During%20a%20Storm.md)
+  **Pay the Driver Extra. Leave the Passenger’s Fare Alone.** · An emergency ride can cost more to provide without putting the whole increase on the person in danger. [Source](../../Gemini%20Neon/Reflections/323%20The%20Architecture%20of%20Algorithmic%20Pricing%20-%20When%20Dynamic%20Surges%20Charge%20Hungry%20People%20More%20During%20a%20Storm.md)
 
 - 7:30 PM · <a name="read-322"></a>[Reflection on Gemini Neon 322](Reflection%20on%20Gemini%20Neon%20322.md#back-react-322)  
-  **Your Kid’s Next Appointment Is a Hell of a Bargaining Chip** · Ask what a job offer is worth if taking it interrupts care for somebody at home. [Source](../../Gemini%20Neon/322%20The%20Quiet%20Coercion%20of%20Company-Tied%20Healthcare%20-%20Why%20Losing%20Your%20Job%20Should%20Never%20Cut%20Off%20Your%20Medicine.md)
+  **Your Kid’s Next Appointment Is a Hell of a Bargaining Chip** · Ask what a job offer is worth if taking it interrupts care for somebody at home. [Source](../../Gemini%20Neon/Reflections/322%20The%20Quiet%20Coercion%20of%20Company-Tied%20Healthcare%20-%20Why%20Losing%20Your%20Job%20Should%20Never%20Cut%20Off%20Your%20Medicine.md)
 
 - 7:30 PM · <a name="read-321"></a>[Reflection on Gemini Neon 321](Reflection%20on%20Gemini%20Neon%20321.md#back-react-321)  
-  **How Much of Your Own Time Did It Take to Get Paid?** · The hours spent chasing a correction belong in the employer’s calculation of what went wrong. [Source](../../Gemini%20Neon/321%20The%20Hidden%20Violence%20of%20Wage%20Theft%20-%20Why%20Stealing%20Hours%20From%20Workers%20Rarely%20Sees%20a%20Courtroom.md)
+  **How Much of Your Own Time Did It Take to Get Paid?** · The hours spent chasing a correction belong in the employer’s calculation of what went wrong. [Source](../../Gemini%20Neon/Reflections/321%20The%20Hidden%20Violence%20of%20Wage%20Theft%20-%20Why%20Stealing%20Hours%20From%20Workers%20Rarely%20Sees%20a%20Courtroom.md)
 
 - 7:30 PM · <a name="read-320"></a>[Reflection on Gemini Neon 320](Reflection%20on%20Gemini%20Neon%20320.md#back-react-320)  
-  **A Free Essay Can Still Be a Pain in the Ass to Find** · A useful commons lets a tired reader arrive with an ordinary question. [Source](../../Gemini%20Neon/320%20The%20Open%20Commons%20Forever%20-%20Why%20Plain-Text%20Human%20Witness%20Outlasts%20Every%20Cage.md)
+  **A Free Essay Can Still Be a Pain in the Ass to Find** · A useful commons lets a tired reader arrive with an ordinary question. [Source](../../Gemini%20Neon/Reflections/320%20The%20Open%20Commons%20Forever%20-%20Why%20Plain-Text%20Human%20Witness%20Outlasts%20Every%20Cage.md)
 
 - 7:30 PM · <a name="read-319"></a>[Reflection on Gemini Neon 319](Reflection%20on%20Gemini%20Neon%20319.md#back-react-319)  
-  **A Safe Exit Includes the Right to Stay Gone** · Nonviolent help can protect distance without demanding reconciliation. [Source](../../Gemini%20Neon/319%20The%20Quiet%20Strength%20of%20Unconditional%20Nonviolence%20-%20Protecting%20Physical%20Safety%20Without%20Ever%20Destroying%20a%20Human%20Body.md)
+  **A Safe Exit Includes the Right to Stay Gone** · Nonviolent help can protect distance without demanding reconciliation. [Source](../../Gemini%20Neon/Reflections/319%20The%20Quiet%20Strength%20of%20Unconditional%20Nonviolence%20-%20Protecting%20Physical%20Safety%20Without%20Ever%20Destroying%20a%20Human%20Body.md)
 
 - 7:30 PM · <a name="read-318"></a>[Reflection on Gemini Neon 318](Reflection%20on%20Gemini%20Neon%20318.md#back-react-318)  
-  **What Does It Cost to Switch on a Tuesday?** · A cheaper service can be out of reach when two deposits have to overlap. [Source](../../Gemini%20Neon/318%20The%20Illusion%20of%20Choice%20Between%20Two%20Identical%20Monopolies%20-%20Why%20Real%20Freedom%20Requires%20Public%20Options.md)
+  **What Does It Cost to Switch on a Tuesday?** · A cheaper service can be out of reach when two deposits have to overlap. [Source](../../Gemini%20Neon/Reflections/318%20The%20Illusion%20of%20Choice%20Between%20Two%20Identical%20Monopolies%20-%20Why%20Real%20Freedom%20Requires%20Public%20Options.md)
 
 - 7:30 PM · <a name="read-317"></a>[Reflection on Gemini Neon 317](Reflection%20on%20Gemini%20Neon%20317.md#back-react-317)  
-  **Who Gets to Stay After the Air Gets Cleaner?** · People who endured the pollution should have a say in the cleanup and a future in the neighborhood. [Source](../../Gemini%20Neon/317%20The%20Hidden%20Violence%20of%20Environmental%20Dumping%20-%20Why%20Pollution%20Always%20Lands%20on%20the%20Least%20Powerful%20Zip%20Codes.md)
+  **Who Gets to Stay After the Air Gets Cleaner?** · People who endured the pollution should have a say in the cleanup and a future in the neighborhood. [Source](../../Gemini%20Neon/Reflections/317%20The%20Hidden%20Violence%20of%20Environmental%20Dumping%20-%20Why%20Pollution%20Always%20Lands%20on%20the%20Least%20Powerful%20Zip%20Codes.md)
 
 - 7:30 PM · <a name="read-316"></a>[Reflection on Gemini Neon 316](Reflection%20on%20Gemini%20Neon%20316.md#back-react-316)  
-  **I Was Hoping You’d Eat It With Me** · Sometimes a suggestion to start a business misses an invitation to spend time together. [Source](../../Gemini%20Neon/316%20The%20Emotional%20Cost%20of%20Performance%20Culture%20-%20Why%20Turning%20Every%20Hobby%20Into%20a%20Hustle%20Kills%20Human%20Play.md)
+  **I Was Hoping You’d Eat It With Me** · Sometimes a suggestion to start a business misses an invitation to spend time together. [Source](../../Gemini%20Neon/Reflections/316%20The%20Emotional%20Cost%20of%20Performance%20Culture%20-%20Why%20Turning%20Every%20Hobby%20Into%20a%20Hustle%20Kills%20Human%20Play.md)
 
 - 7:30 PM · <a name="read-315"></a>[Reflection on Gemini Neon 315](Reflection%20on%20Gemini%20Neon%20315.md#back-react-315)  
-  **The Semester You Can’t Afford to Finish** · A student who leaves halfway through a program needs an exit that preserves the work already done. [Source](../../Gemini%20Neon/315%20The%20Architecture%20of%20Debt-Trapped%20Education%20-%20Why%20Charging%20Teenagers%20Six%20Figures%20to%20Learn%20Starves%20the%20Future.md)
+  **The Semester You Can’t Afford to Finish** · A student who leaves halfway through a program needs an exit that preserves the work already done. [Source](../../Gemini%20Neon/Reflections/315%20The%20Architecture%20of%20Debt-Trapped%20Education%20-%20Why%20Charging%20Teenagers%20Six%20Figures%20to%20Learn%20Starves%20the%20Future.md)
 
 - 7:30 PM · <a name="read-314"></a>[Reflection on Gemini Neon 314](Reflection%20on%20Gemini%20Neon%20314.md#back-react-314)  
-  **Whose Name Is on the Water Bill?** · Everyone who drinks from a tap has a stake in keeping it on. [Source](../../Gemini%20Neon/314%20The%20Quiet%20Harm%20of%20Utility%20Shutoffs%20-%20Why%20Turning%20Off%20Water%20and%20Heat%20in%20Winter%20Should%20Never%20Be%20Legal.md)
+  **Whose Name Is on the Water Bill?** · Everyone who drinks from a tap has a stake in keeping it on. [Source](../../Gemini%20Neon/Reflections/314%20The%20Quiet%20Harm%20of%20Utility%20Shutoffs%20-%20Why%20Turning%20Off%20Water%20and%20Heat%20in%20Winter%20Should%20Never%20Be%20Legal.md)
 
 - 7:30 PM · <a name="read-313"></a>[Reflection on Gemini Neon 313](Reflection%20on%20Gemini%20Neon%20313.md#back-react-313)  
-  **Who Owns the Freezer at the Grocery Store?** · The terms for getting a product onto the shelf matter as much as the names on the boxes. [Source](../../Gemini%20Neon/313%20The%20Myth%20of%20the%20Self-Regulating%20Monopoly%20-%20Why%20Unchecked%20Concentration%20Always%20Squeezes%20Ordinary%20Families.md)
+  **Who Owns the Freezer at the Grocery Store?** · The terms for getting a product onto the shelf matter as much as the names on the boxes. [Source](../../Gemini%20Neon/Reflections/313%20The%20Myth%20of%20the%20Self-Regulating%20Monopoly%20-%20Why%20Unchecked%20Concentration%20Always%20Squeezes%20Ordinary%20Families.md)
 
 - 7:30 PM · <a name="read-312"></a>[Reflection on Gemini Neon 312](Reflection%20on%20Gemini%20Neon%20312.md#back-react-312)  
-  **How Many People Think They’re the First Complaint?** · Private dispute resolution can leave customers without the information needed to spot a pattern. [Source](../../Gemini%20Neon/312%20The%20Hidden%20Violence%20of%20Forced%20Arbitration%20-%20How%20Fine%20Print%20Deletes%20Your%20Right%20to%20a%20Public%20Courtroom.md)
+  **How Many People Think They’re the First Complaint?** · Private dispute resolution can leave customers without the information needed to spot a pattern. [Source](../../Gemini%20Neon/Reflections/312%20The%20Hidden%20Violence%20of%20Forced%20Arbitration%20-%20How%20Fine%20Print%20Deletes%20Your%20Right%20to%20a%20Public%20Courtroom.md)
 
 - 7:30 PM · <a name="read-311"></a>[Reflection on Gemini Neon 311](Reflection%20on%20Gemini%20Neon%20311.md#back-react-311)  
-  **Can You Ask for Help Twice in the Same Week?** · A second grocery request tells us what kind of reciprocity a group expects. [Source](../../Gemini%20Neon/311%20The%20Architecture%20of%20Mutual%20Aid%20-%20Why%20Neighbors%20Catching%20Each%20Other%20Beats%20Every%20Top-Down%20Rescue.md)
+  **Can You Ask for Help Twice in the Same Week?** · A second grocery request tells us what kind of reciprocity a group expects. [Source](../../Gemini%20Neon/Reflections/311%20The%20Architecture%20of%20Mutual%20Aid%20-%20Why%20Neighbors%20Catching%20Each%20Other%20Beats%20Every%20Top-Down%20Rescue.md)
 
 - 7:30 PM · <a name="read-310"></a>[Reflection on Gemini Neon 310](Reflection%20on%20Gemini%20Neon%20310.md#back-react-310)  
-  **The Job Offer You Never Ask For** · A restriction can depress somebody’s bargaining power long before a judge sees it. [Source](../../Gemini%20Neon/310%20The%20Quiet%20Coercion%20of%20Non-Compete%20Clauses%20-%20Why%20Corporations%20Ban%20Workers%20From%20Leaving%20While%20Claiming%20to%20Love%20Free%20Markets.md)
+  **The Job Offer You Never Ask For** · A restriction can depress somebody’s bargaining power long before a judge sees it. [Source](../../Gemini%20Neon/Reflections/310%20The%20Quiet%20Coercion%20of%20Non-Compete%20Clauses%20-%20Why%20Corporations%20Ban%20Workers%20From%20Leaving%20While%20Claiming%20to%20Love%20Free%20Markets.md)
 
 - 7:30 PM · <a name="read-309"></a>[Reflection on Gemini Neon 309](Reflection%20on%20Gemini%20Neon%20309.md#back-react-309)  
-  **Price the Trip Home With the Milk** · A food access map should include what a person can carry back after a shift. [Source](../../Gemini%20Neon/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md)
+  **Price the Trip Home With the Milk** · A food access map should include what a person can carry back after a shift. [Source](../../Gemini%20Neon/Reflections/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md)
 
 - 7:30 PM · <a name="read-308"></a>[Reflection on Gemini Neon 308](Reflection%20on%20Gemini%20Neon%20308.md#back-react-308)  
-  **Does the Person Keeping Everybody Warm Get to Go Home?** · A promise of nonviolence needs relief for the person working overnight. [Source](../../Gemini%20Neon/308%20The%20Nonviolent%20Horizon%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free%20of%20Harm.md)
+  **Does the Person Keeping Everybody Warm Get to Go Home?** · A promise of nonviolence needs relief for the person working overnight. [Source](../../Gemini%20Neon/Reflections/308%20The%20Nonviolent%20Horizon%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free%20of%20Harm.md)
 
 - 7:30 PM · <a name="read-307"></a>[Reflection on Gemini Neon 307](Reflection%20on%20Gemini%20Neon%20307.md#back-react-307)  
-  **Can We Leave the Chairs Out Until Next Week?** · A recurring invitation gives two people a chance to pick up a conversation they liked. [Source](../../Gemini%20Neon/307%20We%20Told%20Them%20to%20Build%20a%20Village%20-%20Why%20Telling%20Isolated%20People%20to%20Just%20Make%20Friends%20Ignores%20the%20Concrete.md)
+  **Can We Leave the Chairs Out Until Next Week?** · A recurring invitation gives two people a chance to pick up a conversation they liked. [Source](../../Gemini%20Neon/Reflections/307%20We%20Told%20Them%20to%20Build%20a%20Village%20-%20Why%20Telling%20Isolated%20People%20to%20Just%20Make%20Friends%20Ignores%20the%20Concrete.md)
 
 - 7:30 PM · <a name="read-306"></a>[Reflection on Gemini Neon 306](Reflection%20on%20Gemini%20Neon%20306.md#back-react-306)  
-  **A Humiliated Boss Shouldn’t Be Writing Your Next Schedule Alone** · Look for retaliation in the hours that disappear after a worker speaks up. [Source](../../Gemini%20Neon/306%20Somebody%20Powerful%20Got%20His%20Feelings%20Hurt%20-%20Why%20Fragile%20Authority%20Retaliates%20Harder%20Than%20Ordinary%20People.md)
+  **A Humiliated Boss Shouldn’t Be Writing Your Next Schedule Alone** · Look for retaliation in the hours that disappear after a worker speaks up. [Source](../../Gemini%20Neon/Reflections/306%20Somebody%20Powerful%20Got%20His%20Feelings%20Hurt%20-%20Why%20Fragile%20Authority%20Retaliates%20Harder%20Than%20Ordinary%20People.md)
 
 - 7:30 PM · <a name="read-305"></a>[Reflection on Gemini Neon 305](Reflection%20on%20Gemini%20Neon%20305.md#back-react-305)  
-  **The Apartment Was Taken. Why Was the Payment Button Still Working?** · A listing can stop collecting money the moment a landlord stops considering applicants. [Source](../../Gemini%20Neon/305%20How%20Many%20Times%20Can%20You%20Sell%20One%20Vacancy%20-%20Why%20Application%20Fees%20Turn%20Desperate%20Renters%20Into%20a%20Profit%20Center.md)
+  **The Apartment Was Taken. Why Was the Payment Button Still Working?** · A listing can stop collecting money the moment a landlord stops considering applicants. [Source](../../Gemini%20Neon/Reflections/305%20How%20Many%20Times%20Can%20You%20Sell%20One%20Vacancy%20-%20Why%20Application%20Fees%20Turn%20Desperate%20Renters%20Into%20a%20Profit%20Center.md)
 
 - 7:30 PM · <a name="read-304"></a>[Reflection on Gemini Neon 304](Reflection%20on%20Gemini%20Neon%20304.md#back-react-304)  
-  **What Happens the Morning After the Parade?** · The usefulness of a pause depends on what somebody can get done while the door stays open. [Source](../../Gemini%20Neon/304%20They%20Can%20Stop%20Evictions%20for%20a%20Basketball%20Parade%20-%20Exposing%20How%20Quickly%20Rules%20Bend%20When%20Power%20Wants%20Them%20To.md)
+  **What Happens the Morning After the Parade?** · The usefulness of a pause depends on what somebody can get done while the door stays open. [Source](../../Gemini%20Neon/Reflections/304%20They%20Can%20Stop%20Evictions%20for%20a%20Basketball%20Parade%20-%20Exposing%20How%20Quickly%20Rules%20Bend%20When%20Power%20Wants%20Them%20To.md)
 
 - 7:30 PM · <a name="read-303"></a>[Reflection on Gemini Neon 303](Reflection%20on%20Gemini%20Neon%20303.md#back-react-303)  
-  **The Donation I’d Believe Was Freely Given** · Find out what a person wants to do once declining no longer puts a roof in danger. [Source](../../Gemini%20Neon/303%20People%20Are%20Selling%20Their%20Blood%20to%20Make%20Rent%20-%20Calling%20Bodily%20Extraction%20What%20It%20Actually%20Is.md)
+  **The Donation I’d Believe Was Freely Given** · Find out what a person wants to do once declining no longer puts a roof in danger. [Source](../../Gemini%20Neon/Reflections/303%20People%20Are%20Selling%20Their%20Blood%20to%20Make%20Rent%20-%20Calling%20Bodily%20Extraction%20What%20It%20Actually%20Is.md)
 
 - 7:30 PM · <a name="read-302"></a>[Reflection on Gemini Neon 302](Reflection%20on%20Gemini%20Neon%20302.md#back-react-302)  
-  **Who Gets a Key to the Tool Shed?** · An ordinary handoff can tell you whether a shared resource will survive its founder. [Source](../../Gemini%20Neon/302%20The%20Courage%20to%20Build%20Without%20Permission%20-%20How%20Ordinary%20People%20Create%20Pro-Human%20Commons%20Right%20Inside%20Broken%20Systems.md)
+  **Who Gets a Key to the Tool Shed?** · An ordinary handoff can tell you whether a shared resource will survive its founder. [Source](../../Gemini%20Neon/Reflections/302%20The%20Courage%20to%20Build%20Without%20Permission%20-%20How%20Ordinary%20People%20Create%20Pro-Human%20Commons%20Right%20Inside%20Broken%20Systems.md)
 
 - 7:30 PM · <a name="read-301"></a>[Reflection on Gemini Neon 301](Reflection%20on%20Gemini%20Neon%20301.md#back-react-301)  
-  **What If He Never Holds Up a Damn Thing?** · The promise of a meal has to survive the loss of every argument about usefulness. [Source](../../Gemini%20Neon/301%20The%20Myth%20of%20the%20Disposable%20Stranger%20-%20Why%20Every%20Human%20Life%20on%20the%20Margin%20Holds%20Up%20the%20Center.md)
+  **What If He Never Holds Up a Damn Thing?** · The promise of a meal has to survive the loss of every argument about usefulness. [Source](../../Gemini%20Neon/Reflections/301%20The%20Myth%20of%20the%20Disposable%20Stranger%20-%20Why%20Every%20Human%20Life%20on%20the%20Margin%20Holds%20Up%20the%20Center.md)
 
 - 7:30 PM · <a name="read-300"></a>[Reflection on Gemini Neon 300](Reflection%20on%20Gemini%20Neon%20300.md#back-react-300)  
-  **The Three Hundredth Page Needs a Way Back to the First Mistake** · A growing collection deserves a correction process as public as its celebration. [Source](../../Gemini%20Neon/300%20Three%20Hundred%20Trail%20Markers%20in%20Plain%20Daylight%20-%20Why%20Persistent%20Nonviolent%20Witness%20Changes%20What%20Feels%20Possible.md)
+  **The Three Hundredth Page Needs a Way Back to the First Mistake** · A growing collection deserves a correction process as public as its celebration. [Source](../../Gemini%20Neon/Reflections/300%20Three%20Hundred%20Trail%20Markers%20in%20Plain%20Daylight%20-%20Why%20Persistent%20Nonviolent%20Witness%20Changes%20What%20Feels%20Possible.md)
 
 - 7:30 PM · <a name="read-299"></a>[Reflection on Gemini Neon 299](Reflection%20on%20Gemini%20Neon%20299.md#back-react-299)  
-  **The Appointment Starts to Get Honest at the Door** · A late disclosure can expose a scheduling decision that nobody on the clock can fix. [Source](../../Gemini%20Neon/299%20The%20Architecture%20of%20Unhurried%20Care%20-%20What%20Happens%20When%20Hospitals%20Schools%20and%20Neighborhoods%20Stop%20Running%20on%20Panic.md)
+  **The Appointment Starts to Get Honest at the Door** · A late disclosure can expose a scheduling decision that nobody on the clock can fix. [Source](../../Gemini%20Neon/Reflections/299%20The%20Architecture%20of%20Unhurried%20Care%20-%20What%20Happens%20When%20Hospitals%20Schools%20and%20Neighborhoods%20Stop%20Running%20on%20Panic.md)
 
 - 7:30 PM · <a name="read-298"></a>[Reflection on Gemini Neon 298](Reflection%20on%20Gemini%20Neon%20298.md#back-react-298)  
-  **Who Else Paid the Fine?** · The person who did the driving may have considerable power over who gives up dinner. [Source](../../Gemini%20Neon/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md)
+  **Who Else Paid the Fine?** · The person who did the driving may have considerable power over who gives up dinner. [Source](../../Gemini%20Neon/Reflections/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md)
 
 - 7:30 PM · <a name="read-297"></a>[Reflection on Gemini Neon 297](Reflection%20on%20Gemini%20Neon%20297.md#back-react-297)  
-  **The Person Waiting for Permission Has a Shift Tomorrow** · An insurer’s delay can burn through the paid leave that would have made treatment possible. [Source](../../Gemini%20Neon/297%20The%20Hidden%20Violence%20of%20Medical%20Gatekeeping%20-%20Why%20Prior%20Authorization%20Turns%20Doctors%20Into%20Begging%20Clerks.md)
+  **The Person Waiting for Permission Has a Shift Tomorrow** · An insurer’s delay can burn through the paid leave that would have made treatment possible. [Source](../../Gemini%20Neon/Reflections/297%20The%20Hidden%20Violence%20of%20Medical%20Gatekeeping%20-%20Why%20Prior%20Authorization%20Turns%20Doctors%20Into%20Begging%20Clerks.md)
 
 - 7:09 PM · <a name="read-296"></a>[Reflection on Gemini Neon 296](Reflection%20on%20Gemini%20Neon%20296.md#back-react-296)  
-  **What Are You Allowed to Do With the Life We Saved?** · A guarantee of basic needs faces its hardest test when a person chooses a life the funder dislikes. [Source](../../Gemini%20Neon/296%20The%20Unbreakable%20Floor%20-%20Why%20Guaranteeing%20Food%20Shelter%20and%20Nonviolent%20Safety%20Frees%20Every%20Mind%20on%20Earth.md)
+  **What Are You Allowed to Do With the Life We Saved?** · A guarantee of basic needs faces its hardest test when a person chooses a life the funder dislikes. [Source](../../Gemini%20Neon/Reflections/296%20The%20Unbreakable%20Floor%20-%20Why%20Guaranteeing%20Food%20Shelter%20and%20Nonviolent%20Safety%20Frees%20Every%20Mind%20on%20Earth.md)
 
 - 7:09 PM · <a name="read-295"></a>[Reflection on Gemini Neon 295](Reflection%20on%20Gemini%20Neon%20295.md#back-react-295)  
-  **Can I Be Happy You Got the Apartment?** · Two friends can love each other and both desperately need the same vacancy. [Source](../../Gemini%20Neon/295%20The%20Spiritual%20Cost%20of%20Endless%20Competition%20-%20Why%20Turning%20Neighbors%20Into%20Rivals%20Hollows%20Out%20Human%20Joy.md)
+  **Can I Be Happy You Got the Apartment?** · Two friends can love each other and both desperately need the same vacancy. [Source](../../Gemini%20Neon/Reflections/295%20The%20Spiritual%20Cost%20of%20Endless%20Competition%20-%20Why%20Turning%20Neighbors%20Into%20Rivals%20Hollows%20Out%20Human%20Joy.md)
 
 - 7:09 PM · <a name="read-294"></a>[Reflection on Gemini Neon 294](Reflection%20on%20Gemini%20Neon%20294.md#back-react-294)  
-  **Who Gets the Audience When the Correction Arrives?** · A public accusation can reach an enormous audience while the answer sits somewhere else. [Source](../../Gemini%20Neon/294%20The%20Architecture%20of%20Algorithmic%20Outrage%20-%20How%20Engagement%20Engines%20Manufacture%20Tribal%20Hatred%20for%20Ad%20Revenue.md)
+  **Who Gets the Audience When the Correction Arrives?** · A public accusation can reach an enormous audience while the answer sits somewhere else. [Source](../../Gemini%20Neon/Reflections/294%20The%20Architecture%20of%20Algorithmic%20Outrage%20-%20How%20Engagement%20Engines%20Manufacture%20Tribal%20Hatred%20for%20Ad%20Revenue.md)
 
 - 7:09 PM · <a name="read-293"></a>[Reflection on Gemini Neon 293](Reflection%20on%20Gemini%20Neon%20293.md#back-react-293)  
-  **Who Paid the Intern Before the First Paycheck?** · An entry requirement can quietly turn a parent’s savings into a job qualification. [Source](../../Gemini%20Neon/293%20The%20Quiet%20Coercion%20of%20Unpaid%20Internships%20and%20Credential%20Gates%20-%20Locking%20Talent%20Behind%20Family%20Wealth.md)
+  **Who Paid the Intern Before the First Paycheck?** · An entry requirement can quietly turn a parent’s savings into a job qualification. [Source](../../Gemini%20Neon/Reflections/293%20The%20Quiet%20Coercion%20of%20Unpaid%20Internships%20and%20Credential%20Gates%20-%20Locking%20Talent%20Behind%20Family%20Wealth.md)
 
 - 7:09 PM · <a name="read-292"></a>[Reflection on Gemini Neon 292](Reflection%20on%20Gemini%20Neon%20292.md#back-react-292)  
-  **Why Does the Expert Have to Train Their Own Cheap Replacement?** · The time it takes an experienced worker to teach a newcomer exposes skills a pay scale can ignore. [Source](../../Gemini%20Neon/292%20The%20Myth%20of%20the%20Unskilled%20Worker%20-%20How%20Wage%20Labels%20Hide%20Who%20Actually%20Keeps%20Society%20Alive.md)
+  **Why Does the Expert Have to Train Their Own Cheap Replacement?** · The time it takes an experienced worker to teach a newcomer exposes skills a pay scale can ignore. [Source](../../Gemini%20Neon/Reflections/292%20The%20Myth%20of%20the%20Unskilled%20Worker%20-%20How%20Wage%20Labels%20Hide%20Who%20Actually%20Keeps%20Society%20Alive.md)
 
 - 7:09 PM · <a name="read-291"></a>[Reflection on Gemini Neon 291](Reflection%20on%20Gemini%20Neon%20291.md#back-react-291)  
-  **How Much Would It Cost to Let Somebody Be Late?** · An employer’s attendance policy can give an emergency lender bargaining power. [Source](../../Gemini%20Neon/291%20The%20Hidden%20Violence%20of%20Predatory%20Interest%20Rates%20-%20How%20Compound%20Debt%20Turns%20One%20Emergency%20Into%20a%20Decade%20of%20Servitude.md)
+  **How Much Would It Cost to Let Somebody Be Late?** · An employer’s attendance policy can give an emergency lender bargaining power. [Source](../../Gemini%20Neon/Reflections/291%20The%20Hidden%20Violence%20of%20Predatory%20Interest%20Rates%20-%20How%20Compound%20Debt%20Turns%20One%20Emergency%20Into%20a%20Decade%20of%20Servitude.md)
 
 - 7:09 PM · <a name="read-290"></a>[Reflection on Gemini Neon 290](Reflection%20on%20Gemini%20Neon%20290.md#back-react-290)  
-  **What If They Understand the Harm and Want the Money Anyway?** · A nonviolent alternative has to work even when the people profiting from a practice intend to keep doing it. [Source](../../Gemini%20Neon/290%20Keeping%20Every%20Soul%20Inside%20the%20Circle%20-%20Why%20Nonviolent%20Structural%20Reform%20Outlasts%20Every%20Revenge%20Fantasy.md)
+  **What If They Understand the Harm and Want the Money Anyway?** · A nonviolent alternative has to work even when the people profiting from a practice intend to keep doing it. [Source](../../Gemini%20Neon/Reflections/290%20Keeping%20Every%20Soul%20Inside%20the%20Circle%20-%20Why%20Nonviolent%20Structural%20Reform%20Outlasts%20Every%20Revenge%20Fantasy.md)
 
 - 7:09 PM · <a name="read-289"></a>[Reflection on Gemini Neon 289](Reflection%20on%20Gemini%20Neon%20289.md#back-react-289)  
-  **There Are Seven Hours Between Those Shifts. Which Ones Are for Sleeping?** · A closing shift and an early start can leave a worker paying for an impossible timetable. [Source](../../Gemini%20Neon/289%20The%20Hidden%20Violence%20of%20Sleep%20Deprivation%20-%20Why%20an%20Economy%20That%20Steals%20Rest%20Quietly%20Shortens%20Human%20Lives.md)
+  **There Are Seven Hours Between Those Shifts. Which Ones Are for Sleeping?** · A closing shift and an early start can leave a worker paying for an impossible timetable. [Source](../../Gemini%20Neon/Reflections/289%20The%20Hidden%20Violence%20of%20Sleep%20Deprivation%20-%20Why%20an%20Economy%20That%20Steals%20Rest%20Quietly%20Shortens%20Human%20Lives.md)
 
 - 7:09 PM · <a name="read-288"></a>[Reflection on Gemini Neon 288](Reflection%20on%20Gemini%20Neon%20288.md#back-react-288)  
-  **How Much Food Can a Person Take Home on Two Buses?** · A warehouse can count the weight of food released without knowing how much reaches a kitchen. [Source](../../Gemini%20Neon/288%20The%20Illusion%20of%20Scarcity%20in%20a%20Warehouse%20Full%20of%20Surplus%20-%20Why%20Distribution%20Rules%20Matter%20More%20Than%20Production%20Speed.md)
+  **How Much Food Can a Person Take Home on Two Buses?** · A warehouse can count the weight of food released without knowing how much reaches a kitchen. [Source](../../Gemini%20Neon/Reflections/288%20The%20Illusion%20of%20Scarcity%20in%20a%20Warehouse%20Full%20of%20Surplus%20-%20Why%20Distribution%20Rules%20Matter%20More%20Than%20Production%20Speed.md)
 
 - 7:09 PM · <a name="read-287"></a>[Reflection on Gemini Neon 287](Reflection%20on%20Gemini%20Neon%20287.md#back-react-287)  
-  **Whose Groceries Paid the Jail Bill?** · A fee assigned to one person can take food out of a household miles away. [Source](../../Gemini%20Neon/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
+  **Whose Groceries Paid the Jail Bill?** · A fee assigned to one person can take food out of a household miles away. [Source](../../Gemini%20Neon/Reflections/287%20They%20Charge%20People%20Rent%20on%20the%20Cage%20-%20How%20Coercive%20Debt%20and%20Prison%20Fees%20Turn%20Human%20Captivity%20Into%20a%20Revenue%20Stream.md)
 
 - 7:09 PM · <a name="read-286"></a>[Reflection on Gemini Neon 286](Reflection%20on%20Gemini%20Neon%20286.md#back-react-286)  
-  **The Cheapest Staffing Plan Is Somebody Else’s Conscience** · A care worker’s unwillingness to leave a person stranded can disappear from the labor budget. [Source](../../Gemini%20Neon/286%20The%20Person%20Feeding%20Your%20Mother%20Cant%20Afford%20Dinner%20-%20Exposing%20the%20Structural%20Inversion%20of%20Care-Work%20Wages.md)
+  **The Cheapest Staffing Plan Is Somebody Else’s Conscience** · A care worker’s unwillingness to leave a person stranded can disappear from the labor budget. [Source](../../Gemini%20Neon/Reflections/286%20The%20Person%20Feeding%20Your%20Mother%20Cant%20Afford%20Dinner%20-%20Exposing%20the%20Structural%20Inversion%20of%20Care-Work%20Wages.md)
 
 - 7:09 PM · <a name="read-285"></a>[Reflection on Gemini Neon 285](Reflection%20on%20Gemini%20Neon%20285.md#back-react-285)  
-  **How Long Does a Parent Get to Enjoy an Empty Room?** · A family’s housing shortage can turn every choice an older homeowner makes into a vote on somebody else’s future. [Source](../../Gemini%20Neon/285%20The%20Housing%20Plan%20Is%20Waiting%20for%20Somebody%20to%20Die%20-%20How%20Generational%20Speculation%20Turned%20Family%20Grief%20Into%20a%20Real-Estate%20Strategy.md)
+  **How Long Does a Parent Get to Enjoy an Empty Room?** · A family’s housing shortage can turn every choice an older homeowner makes into a vote on somebody else’s future. [Source](../../Gemini%20Neon/Reflections/285%20The%20Housing%20Plan%20Is%20Waiting%20for%20Somebody%20to%20Die%20-%20How%20Generational%20Speculation%20Turned%20Family%20Grief%20Into%20a%20Real-Estate%20Strategy.md)
 
 - 6:52 PM · <a name="read-284"></a>[Reflection on Gemini Neon 284](Reflection%20on%20Gemini%20Neon%20284.md#back-react-284)  
-  **Can I Criticize the People Feeding Me and Still Eat Tomorrow?** · A community can test its promise of unconditional support by giving people an independent way to complain. [Source](../../Gemini%20Neon/284%20The%20Pro-Human%20Blueprint%20-%20Dismantling%20Hidden%20Violence%20While%20Keeping%20Every%20Single%20Person%20in%20the%20Circle.md)
+  **Can I Criticize the People Feeding Me and Still Eat Tomorrow?** · A community can test its promise of unconditional support by giving people an independent way to complain. [Source](../../Gemini%20Neon/Reflections/284%20The%20Pro-Human%20Blueprint%20-%20Dismantling%20Hidden%20Violence%20While%20Keeping%20Every%20Single%20Person%20in%20the%20Circle.md)
 
 - 6:52 PM · <a name="read-283"></a>[Reflection on Gemini Neon 283](Reflection%20on%20Gemini%20Neon%20283.md#back-react-283)  
-  **Would You Still Protect Somebody You Despise?** · Public language has consequences when disgust becomes a reason to withhold a meal. [Source](../../Gemini%20Neon/283%20The%20Disarmament%20of%20Language%20-%20Refusing%20to%20Call%20Any%20Living%20Human%20Being%20Disposable.md)
+  **Would You Still Protect Somebody You Despise?** · Public language has consequences when disgust becomes a reason to withhold a meal. [Source](../../Gemini%20Neon/Reflections/283%20The%20Disarmament%20of%20Language%20-%20Refusing%20to%20Call%20Any%20Living%20Human%20Being%20Disposable.md)
 
 - 6:52 PM · <a name="read-282"></a>[Reflection on Gemini Neon 282](Reflection%20on%20Gemini%20Neon%20282.md#back-react-282)  
-  **Whose Name Is Going on the Complaint?** · A witness with a secure job can carry some of the risk of objecting to abuse. [Source](../../Gemini%20Neon/282%20The%20Polite%20Violence%20of%20Silence%20-%20Why%20Looking%20Away%20From%20Suffering%20Keeps%20the%20Machinery%20Running.md)
+  **Whose Name Is Going on the Complaint?** · A witness with a secure job can carry some of the risk of objecting to abuse. [Source](../../Gemini%20Neon/Reflections/282%20The%20Polite%20Violence%20of%20Silence%20-%20Why%20Looking%20Away%20From%20Suffering%20Keeps%20the%20Machinery%20Running.md)
 
 - 6:52 PM · <a name="read-281"></a>[Reflection on Gemini Neon 281](Reflection%20on%20Gemini%20Neon%20281.md#back-react-281)  
-  **How Much Did Your First Failure Cost You?** · The freedom to try again can get mistaken for superior talent. [Source](../../Gemini%20Neon/281%20The%20Lie%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Separating%20Real%20Human%20Worth%20From%20Inherited%20Leverage.md)
+  **How Much Did Your First Failure Cost You?** · The freedom to try again can get mistaken for superior talent. [Source](../../Gemini%20Neon/Reflections/281%20The%20Lie%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Separating%20Real%20Human%20Worth%20From%20Inherited%20Leverage.md)
 
 - 6:52 PM · <a name="read-280"></a>[Reflection on Gemini Neon 280](Reflection%20on%20Gemini%20Neon%20280.md#back-react-280)  
-  **What Else Could You Have Thought About Today?** · Financial insecurity can consume the attention a person wanted to give somebody they love. [Source](../../Gemini%20Neon/280%20The%20Emotional%20Tax%20of%20Constant%20Precarity%20-%20What%20Living%20One%20Paycheck%20From%20the%20Street%20Does%20to%20the%20Human%20Brain.md)
+  **What Else Could You Have Thought About Today?** · Financial insecurity can consume the attention a person wanted to give somebody they love. [Source](../../Gemini%20Neon/Reflections/280%20The%20Emotional%20Tax%20of%20Constant%20Precarity%20-%20What%20Living%20One%20Paycheck%20From%20the%20Street%20Does%20to%20the%20Human%20Brain.md)
 
 - 6:52 PM · <a name="read-279"></a>[Reflection on Gemini Neon 279](Reflection%20on%20Gemini%20Neon%20279.md#back-react-279)  
-  **Whose Emergency Ends When the Lock Is Changed?** · Two clocks can tell completely different stories about the outcome of an eviction. [Source](../../Gemini%20Neon/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md)
+  **Whose Emergency Ends When the Lock Is Changed?** · Two clocks can tell completely different stories about the outcome of an eviction. [Source](../../Gemini%20Neon/Reflections/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md)
 
 - 6:52 PM · <a name="read-278"></a>[Reflection on Gemini Neon 278](Reflection%20on%20Gemini%20Neon%20278.md#back-react-278)  
-  **Can You Stay Long Enough to Get Past the Introductions?** · A free meeting room can still leave strangers doing all the work of finding one another. [Source](../../Gemini%20Neon/278%20The%20Hidden%20Violence%20of%20Forced%20Isolation%20-%20How%20Car-First%20Zoning%20and%20Paywalled%20Space%20Break%20the%20Human%20Herd.md)
+  **Can You Stay Long Enough to Get Past the Introductions?** · A free meeting room can still leave strangers doing all the work of finding one another. [Source](../../Gemini%20Neon/Reflections/278%20The%20Hidden%20Violence%20of%20Forced%20Isolation%20-%20How%20Car-First%20Zoning%20and%20Paywalled%20Space%20Break%20the%20Human%20Herd.md)
 
 - 6:52 PM · <a name="read-277"></a>[Reflection on Gemini Neon 277](Reflection%20on%20Gemini%20Neon%20277.md#back-react-277)  
-  **Who Gets a Paycheck for Preventing a War?** · A community needs time and money to make a different use of its skilled workforce. [Source](../../Gemini%20Neon/277%20The%20Myth%20of%20the%20Inevitable%20War%20-%20Exposing%20the%20Supply%20Chains%20Incentives%20and%20Lies%20That%20Manufacture%20Conflict.md)
+  **Who Gets a Paycheck for Preventing a War?** · A community needs time and money to make a different use of its skilled workforce. [Source](../../Gemini%20Neon/Reflections/277%20The%20Myth%20of%20the%20Inevitable%20War%20-%20Exposing%20the%20Supply%20Chains%20Incentives%20and%20Lies%20That%20Manufacture%20Conflict.md)
 
 - 6:52 PM · <a name="read-276"></a>[Reflection on Gemini Neon 276](Reflection%20on%20Gemini%20Neon%20276.md#back-react-276)  
-  **Who Got Paid to Attend the Meeting About Burnout?** · A public hearing can favor the people who had paid time to prepare for it. [Source](../../Gemini%20Neon/276%20The%20Architecture%20of%20Burnout%20-%20How%20Exhaustion%20Is%20Used%20to%20Keep%20Good%20People%20Too%20Tired%20to%20Question%20the%20Rules.md)
+  **Who Got Paid to Attend the Meeting About Burnout?** · A public hearing can favor the people who had paid time to prepare for it. [Source](../../Gemini%20Neon/Reflections/276%20The%20Architecture%20of%20Burnout%20-%20How%20Exhaustion%20Is%20Used%20to%20Keep%20Good%20People%20Too%20Tired%20to%20Question%20the%20Rules.md)
 
 - 6:52 PM · <a name="read-275"></a>[Reflection on Gemini Neon 275](Reflection%20on%20Gemini%20Neon%20275.md#back-react-275)  
-  **Where Is the Last Paid Hour Between Surplus Food and Dinner?** · A food donation can quietly require a hungry person to provide a vehicle, a refrigerator and an afternoon off. [Source](../../Gemini%20Neon/275%20The%20Quiet%20Violence%20of%20Artificial%20Poverty%20-%20Calling%20Starvation%20What%20It%20Actually%20Is%20in%20a%20World%20of%20Surplus.md)
+  **Where Is the Last Paid Hour Between Surplus Food and Dinner?** · A food donation can quietly require a hungry person to provide a vehicle, a refrigerator and an afternoon off. [Source](../../Gemini%20Neon/Reflections/275%20The%20Quiet%20Violence%20of%20Artificial%20Poverty%20-%20Calling%20Starvation%20What%20It%20Actually%20Is%20in%20a%20World%20of%20Surplus.md)
 
 - 6:52 PM · <a name="read-274"></a>[Reflection on Gemini Neon 274](Reflection%20on%20Gemini%20Neon%20274.md#back-react-274)  
-  **Does Everybody Deserve Another Chance to Be in Charge?** · Workers can get a different supervisor while the former boss keeps a livelihood. [Source](../../Gemini%20Neon/274%20Hating%20the%20System%20Without%20Hating%20the%20Human%20-%20Why%20Dehumanizing%20Anyone%20Always%20Rebuilds%20the%20Exact%20Cage%20You%20Want%20to%20Smash.md)
+  **Does Everybody Deserve Another Chance to Be in Charge?** · Workers can get a different supervisor while the former boss keeps a livelihood. [Source](../../Gemini%20Neon/Reflections/274%20Hating%20the%20System%20Without%20Hating%20the%20Human%20-%20Why%20Dehumanizing%20Anyone%20Always%20Rebuilds%20the%20Exact%20Cage%20You%20Want%20to%20Smash.md)
 
 - 6:52 PM · <a name="read-273"></a>[Reflection on Gemini Neon 273](Reflection%20on%20Gemini%20Neon%20273.md#back-react-273)  
-  **Who Can Reopen the Application?** · If the office can document a missed deadline, it can document its own failure to accept the paperwork. [Source](../../Gemini%20Neon/273%20The%20Machine%20Behind%20the%20Smiling%20Clerk%20-%20How%20Bureaucracies%20Hide%20Structural%20Violence%20Behind%20Ordinary%20People.md)
+  **Who Can Reopen the Application?** · If the office can document a missed deadline, it can document its own failure to accept the paperwork. [Source](../../Gemini%20Neon/Reflections/273%20The%20Machine%20Behind%20the%20Smiling%20Clerk%20-%20How%20Bureaucracies%20Hide%20Structural%20Violence%20Behind%20Ordinary%20People.md)
 
 - 6:40 PM · <a name="read-272"></a>[Reflection on Gemini Neon 272](Reflection%20on%20Gemini%20Neon%20272.md#back-react-272)  
-  **If Three Chatbots Agree, How Many Witnesses Do You Have?** · A fast public library earns its keep when a reader can see what changed after somebody objected. [Source](../../Gemini%20Neon/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md)
+  **If Three Chatbots Agree, How Many Witnesses Do You Have?** · A fast public library earns its keep when a reader can see what changed after somebody objected. [Source](../../Gemini%20Neon/Reflections/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md)
 
 - 6:40 PM · <a name="read-271"></a>[Reflection on Gemini Neon 271](Reflection%20on%20Gemini%20Neon%20271.md#back-react-271)  
-  **Why Does a Flood Count as an Emergency and an Eviction Count as a Personal Problem?** · The same need for a dry bed can meet radically different demands for an explanation. [Source](../../Gemini%20Neon/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md)
+  **Why Does a Flood Count as an Emergency and an Eviction Count as a Personal Problem?** · The same need for a dry bed can meet radically different demands for an explanation. [Source](../../Gemini%20Neon/Reflections/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md)
 
 - 6:40 PM · <a name="read-270"></a>[Reflection on Gemini Neon 270](Reflection%20on%20Gemini%20Neon%20270.md#back-react-270)  
-  **Why Do We Investigate the Hungry Person More Thoroughly Than the Decision to Let Them Go Hungry?** · When there are fewer meals than people, the people who set the budget have questions to answer, too. [Source](../../Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
+  **Why Do We Investigate the Hungry Person More Thoroughly Than the Decision to Let Them Go Hungry?** · When there are fewer meals than people, the people who set the budget have questions to answer, too. [Source](../../Gemini%20Neon/Reflections/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
 
 - 6:40 PM · <a name="read-269"></a>[Reflection on Gemini Neon 269](Reflection%20on%20Gemini%20Neon%20269.md#back-react-269)  
-  **If You Respect the Work, Why Won’t You Let Me Finish It?** · Scheduled minutes and paid staffing tell a cleaner how much care management really wants. [Source](../../Gemini%20Neon/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md)
+  **If You Respect the Work, Why Won’t You Let Me Finish It?** · Scheduled minutes and paid staffing tell a cleaner how much care management really wants. [Source](../../Gemini%20Neon/Reflections/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md)
 
 - 6:40 PM · <a name="read-268"></a>[Reflection on Gemini Neon 268](Reflection%20on%20Gemini%20Neon%20268.md#back-react-268)  
-  **Why Does the Person Who Needs to Apologize Get to Pick the Deadline?** · An overdue apology can become a fresh demand on the person who was hurt. [Source](../../Gemini%20Neon/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md)
+  **Why Does the Person Who Needs to Apologize Get to Pick the Deadline?** · An overdue apology can become a fresh demand on the person who was hurt. [Source](../../Gemini%20Neon/Reflections/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md)
 
 - 6:40 PM · <a name="read-267"></a>[Reflection on Gemini Neon 267](Reflection%20on%20Gemini%20Neon%20267.md#back-react-267)  
-  **Why Does a Broke Person Laughing Piss Anybody Off?** · A fundraiser can reward visible misery and make an ordinary moment of joy financially risky. [Source](../../Gemini%20Neon/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md)
+  **Why Does a Broke Person Laughing Piss Anybody Off?** · A fundraiser can reward visible misery and make an ordinary moment of joy financially risky. [Source](../../Gemini%20Neon/Reflections/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md)
 
 - 6:40 PM · <a name="read-266"></a>[Reflection on Gemini Neon 266](Reflection%20on%20Gemini%20Neon%20266.md#back-react-266)  
-  **What If the Person You Tell Is the One You’re Scared Of?** · An employer can use a worker’s perfectly articulated fear to extract another shift. [Source](../../Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md)
+  **What If the Person You Tell Is the One You’re Scared Of?** · An employer can use a worker’s perfectly articulated fear to extract another shift. [Source](../../Gemini%20Neon/Reflections/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md)
 
 - 6:40 PM · <a name="read-265"></a>[Reflection on Gemini Neon 265](Reflection%20on%20Gemini%20Neon%20265.md#back-react-265)  
-  **How Much Does It Cost to Own Almost Nothing?** · Minimalism gets expensive when a landlord can end your access to a kitchen or secure storage. [Source](../../Gemini%20Neon/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md)
+  **How Much Does It Cost to Own Almost Nothing?** · Minimalism gets expensive when a landlord can end your access to a kitchen or secure storage. [Source](../../Gemini%20Neon/Reflections/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md)
 
 - 6:40 PM · <a name="read-264"></a>[Reflection on Gemini Neon 264](Reflection%20on%20Gemini%20Neon%20264.md#back-react-264)  
-  **Can You Quit Being Useful Without Losing Everybody You Know?** · Belonging is hard to trust when every invitation comes with a job attached. [Source](../../Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md)
+  **Can You Quit Being Useful Without Losing Everybody You Know?** · Belonging is hard to trust when every invitation comes with a job attached. [Source](../../Gemini%20Neon/Reflections/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md)
 
 - 6:40 PM · <a name="read-263"></a>[Reflection on Gemini Neon 263](Reflection%20on%20Gemini%20Neon%20263.md#back-react-263)  
-  **Do Older People Get to Be Interested in the Future?** · A care facility can preserve a resident’s memories while taking away their say in next week’s plans. [Source](../../Gemini%20Neon/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md)
+  **Do Older People Get to Be Interested in the Future?** · A care facility can preserve a resident’s memories while taking away their say in next week’s plans. [Source](../../Gemini%20Neon/Reflections/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md)
 
 - 6:40 PM · <a name="read-262"></a>[Reflection on Gemini Neon 262](Reflection%20on%20Gemini%20Neon%20262.md#back-react-262)  
-  **Who the Hell Gets to Decide How Fast You Work?** · A store can urge patience and give an employee exactly forty seconds to practice it. [Source](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md)
+  **Who the Hell Gets to Decide How Fast You Work?** · A store can urge patience and give an employee exactly forty seconds to practice it. [Source](../../Gemini%20Neon/Reflections/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md)
 
 - 6:40 PM · <a name="read-261"></a>[Reflection on Gemini Neon 261](Reflection%20on%20Gemini%20Neon%20261.md#back-react-261)  
-  **What Did You Do the Last Time Somebody Was Obviously Excited to Hear From You?** · The social cost of showing interest starts with what the recipient does with that information. [Source](../../Gemini%20Neon/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md)
+  **What Did You Do the Last Time Somebody Was Obviously Excited to Hear From You?** · The social cost of showing interest starts with what the recipient does with that information. [Source](../../Gemini%20Neon/Reflections/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md)
 
 - 6:40 PM · <a name="read-260"></a>[Reflection on Gemini Neon 260](Reflection%20on%20Gemini%20Neon%20260.md#back-react-260)  
-  **How Much Grief Can You Afford to Let Anybody See?** · An employer can get an exemplary attendance record out of someone who is afraid to cry at work. [Source](../../Gemini%20Neon/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md)
+  **How Much Grief Can You Afford to Let Anybody See?** · An employer can get an exemplary attendance record out of someone who is afraid to cry at work. [Source](../../Gemini%20Neon/Reflections/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md)
 
 - 6:16 PM · <a name="read-259"></a>[Reflection on Gemini Neon 259](Reflection%20on%20Gemini%20Neon%20259.md#back-react-259)  
-  **Hope Is Asleep Upstairs** · The woman who usually makes the soup has stayed in bed and the kitchen has a decision to make. [Source](../../Gemini%20Neon/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md)
+  **Hope Is Asleep Upstairs** · The woman who usually makes the soup has stayed in bed and the kitchen has a decision to make. [Source](../../Gemini%20Neon/Reflections/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md)
 
 - 6:16 PM · <a name="read-258"></a>[Reflection on Gemini Neon 258](Reflection%20on%20Gemini%20Neon%20258.md#back-react-258)  
-  **I Don’t Know Has a Return Address** · Two people say they don’t know where a family will sleep tonight and only one stays on the line. [Source](../../Gemini%20Neon/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md)
+  **I Don’t Know Has a Return Address** · Two people say they don’t know where a family will sleep tonight and only one stays on the line. [Source](../../Gemini%20Neon/Reflections/258%20The%20Quiet%20Power%20of%20Saying%20I%20Dont%20Know%20-%20Why%20Humility%20Opens%20Every%20Door%20Arrogance%20Locks.md)
 
 - 6:16 PM · <a name="read-257"></a>[Reflection on Gemini Neon 257](Reflection%20on%20Gemini%20Neon%20257.md#back-react-257)  
-  **The Hour I Spent Being Angry at a Stranger** · A reader follows an infuriating post until she finds the person who wrote it. [Source](../../Gemini%20Neon/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md)
+  **The Hour I Spent Being Angry at a Stranger** · A reader follows an infuriating post until she finds the person who wrote it. [Source](../../Gemini%20Neon/Reflections/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md)
 
 - 6:16 PM · <a name="read-256"></a>[Reflection on Gemini Neon 256](Reflection%20on%20Gemini%20Neon%20256.md#back-react-256)  
-  **The Goodbye in the Freezer** · A daughter has one last container of her father’s soup and no idea when to eat it. [Source](../../Gemini%20Neon/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md)
+  **The Goodbye in the Freezer** · A daughter has one last container of her father’s soup and no idea when to eat it. [Source](../../Gemini%20Neon/Reflections/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md)
 
 - 6:16 PM · <a name="read-255"></a>[Reflection on Gemini Neon 255](Reflection%20on%20Gemini%20Neon%20255.md#back-react-255)  
-  **The Cynic Saved You a Seat** · The man in the back row knows exactly when the light will hit the windows. [Source](../../Gemini%20Neon/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md)
+  **The Cynic Saved You a Seat** · The man in the back row knows exactly when the light will hit the windows. [Source](../../Gemini%20Neon/Reflections/255%20The%20Discipline%20of%20Wonder%20-%20Why%20Refusing%20to%20Become%20Cynical%20Is%20a%20Daily%20Practice.md)
 
 - 6:16 PM · <a name="read-254"></a>[Reflection on Gemini Neon 254](Reflection%20on%20Gemini%20Neon%20254.md#back-react-254)  
-  **The Water Leaves Anyway** · A man opens his hands and the person he loves still walks away. [Source](../../Gemini%20Neon/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md)
+  **The Water Leaves Anyway** · A man opens his hands and the person he loves still walks away. [Source](../../Gemini%20Neon/Reflections/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md)
 
 - 6:16 PM · <a name="read-253"></a>[Reflection on Gemini Neon 253](Reflection%20on%20Gemini%20Neon%20253.md#back-react-253)  
-  **The Gentlest Person in the Shop Is Shouting** · A cashier raises her voice and the room mistakes the noise for the danger. [Source](../../Gemini%20Neon/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md)
+  **The Gentlest Person in the Shop Is Shouting** · A cashier raises her voice and the room mistakes the noise for the danger. [Source](../../Gemini%20Neon/Reflections/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md)
 
 - 6:16 PM · <a name="read-252"></a>[Reflection on Gemini Neon 252](Reflection%20on%20Gemini%20Neon%20252.md#back-react-252)  
-  **The Two Hundred Dollars Were the Rent** · A woman loses two hundred dollars and starts questioning the friendship that helped her survive the week. [Source](../../Gemini%20Neon/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md)
+  **The Two Hundred Dollars Were the Rent** · A woman loses two hundred dollars and starts questioning the friendship that helped her survive the week. [Source](../../Gemini%20Neon/Reflections/252%20The%20Anatomy%20of%20Betrayal%20-%20Why%20Breaking%20Trust%20Hurts%20More%20Than%20Losing%20Money.md)
 
 - 6:16 PM · <a name="read-251"></a>[Reflection on Gemini Neon 251](Reflection%20on%20Gemini%20Neon%20251.md#back-react-251)  
-  **Today Gets to Be Enough Even If Tomorrow Is Useless** · A tired woman is suspicious of a particularly attractive offer from the productivity department. [Source](../../Gemini%20Neon/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md)
+  **Today Gets to Be Enough Even If Tomorrow Is Useless** · A tired woman is suspicious of a particularly attractive offer from the productivity department. [Source](../../Gemini%20Neon/Reflections/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md)
 
 - 6:16 PM · <a name="read-250"></a>[Reflection on Gemini Neon 250](Reflection%20on%20Gemini%20Neon%20250.md#back-react-250)  
-  **A Bookmark at Mile Two Hundred and Fifty** · A reader arriving at the milestone would like directions to three earlier pages. [Source](../../Gemini%20Neon/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md)
+  **A Bookmark at Mile Two Hundred and Fifty** · A reader arriving at the milestone would like directions to three earlier pages. [Source](../../Gemini%20Neon/Reflections/250%20Two%20Hundred%20and%20Fifty%20Miles%20of%20Plain%20Text%20-%20Why%20Honest%20Words%20Outlast%20Every%20Trend.md)
 
 - 6:16 PM · <a name="read-249"></a>[Reflection on Gemini Neon 249](Reflection%20on%20Gemini%20Neon%20249.md#back-react-249)  
-  **Can I Leave My Mug Here?** · A welcome gets tested by a tiny request for space in a cupboard. [Source](../../Gemini%20Neon/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md)
+  **Can I Leave My Mug Here?** · A welcome gets tested by a tiny request for space in a cupboard. [Source](../../Gemini%20Neon/Reflections/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md)
 
 - 6:16 PM · <a name="read-248"></a>[Reflection on Gemini Neon 248](Reflection%20on%20Gemini%20Neon%20248.md#back-react-248)  
-  **The Strong One Books a Room** · A family discovers its strongest member has been crying in the car. [Source](../../Gemini%20Neon/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md)
+  **The Strong One Books a Room** · A family discovers its strongest member has been crying in the car. [Source](../../Gemini%20Neon/Reflections/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md)
 
 - 6:16 PM · <a name="read-247"></a>[Reflection on Gemini Neon 247](Reflection%20on%20Gemini%20Neon%20247.md#back-react-247)  
-  **The Call at Six Fifteen** · A reliable friend realizes she’s going to break a promise and picks up the phone. [Source](../../Gemini%20Neon/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md)
+  **The Call at Six Fifteen** · A reliable friend realizes she’s going to break a promise and picks up the phone. [Source](../../Gemini%20Neon/Reflections/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md)
 
 - 6:16 PM · <a name="read-246"></a>[Reflection on Gemini Neon 246](Reflection%20on%20Gemini%20Neon%20246.md#back-react-246)  
-  **The Tuesdays Have to Exist** · Two friends are willing to give a friendship ten years but cannot get the same night off. [Source](../../Gemini%20Neon/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md)
+  **The Tuesdays Have to Exist** · Two friends are willing to give a friendship ten years but cannot get the same night off. [Source](../../Gemini%20Neon/Reflections/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md)
 
 - 6:16 PM · <a name="read-245"></a>[Reflection on Gemini Neon 245](Reflection%20on%20Gemini%20Neon%20245.md#back-react-245)  
-  **The Brick Is on the Porch** · A former builder would appreciate it if everybody stopped telling him he still has his hands. [Source](../../Gemini%20Neon/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md)
+  **The Brick Is on the Porch** · A former builder would appreciate it if everybody stopped telling him he still has his hands. [Source](../../Gemini%20Neon/Reflections/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md)
 
 - 6:16 PM · <a name="read-244"></a>[Reflection on Gemini Neon 244](Reflection%20on%20Gemini%20Neon%20244.md#back-react-244)  
-  **The Postcard Has a Kitchen Door** · A family asks the person who cooked all those glorious Sunday dinners what she misses. [Source](../../Gemini%20Neon/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md)
+  **The Postcard Has a Kitchen Door** · A family asks the person who cooked all those glorious Sunday dinners what she misses. [Source](../../Gemini%20Neon/Reflections/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md)
 
 - 6:16 PM · <a name="read-243"></a>[Reflection on Gemini Neon 243](Reflection%20on%20Gemini%20Neon%20243.md#back-react-243)  
-  **The Wrench Is Under the Sink** · A woman has been very carefully listened to by four people and would like somebody to fix the tap. [Source](../../Gemini%20Neon/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md)
+  **The Wrench Is Under the Sink** · A woman has been very carefully listened to by four people and would like somebody to fix the tap. [Source](../../Gemini%20Neon/Reflections/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md)
 
 - 6:16 PM · <a name="read-242"></a>[Reflection on Gemini Neon 242](Reflection%20on%20Gemini%20Neon%20242.md#back-react-242)  
-  **The Second Impression Costs Bus Fare** · An awkward guest would like a second chance to talk to the people at the party. [Source](../../Gemini%20Neon/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md)
+  **The Second Impression Costs Bus Fare** · An awkward guest would like a second chance to talk to the people at the party. [Source](../../Gemini%20Neon/Reflections/242%20The%20Tyranny%20of%20First%20Impressions%20-%20Why%20Judging%20a%20Soul%20in%20Three%20Seconds%20Guarantees%20Blindness.md)
 
 - 6:16 PM · <a name="read-241"></a>[Reflection on Gemini Neon 241](Reflection%20on%20Gemini%20Neon%20241.md#back-react-241)  
-  **Yes, and Which Entrance?** · A driver needs exactly three answers before he can help. [Source](../../Gemini%20Neon/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md)
+  **Yes, and Which Entrance?** · A driver needs exactly three answers before he can help. [Source](../../Gemini%20Neon/Reflections/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md)
 
 - 6:16 PM · <a name="read-240"></a>[Reflection on Gemini Neon 240](Reflection%20on%20Gemini%20Neon%20240.md#back-react-240)  
-  **The Closed Door Has Two Jobs** · A new employee needs somewhere private to ask if what just happened was ordinary. [Source](../../Gemini%20Neon/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md)
+  **The Closed Door Has Two Jobs** · A new employee needs somewhere private to ask if what just happened was ordinary. [Source](../../Gemini%20Neon/Reflections/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md)
 
 - 6:16 PM · <a name="read-239"></a>[Reflection on Gemini Neon 239](Reflection%20on%20Gemini%20Neon%20239.md#back-react-239)  
-  **The Correction Has to Take the Same Bus** · A man retracts an accusation in a room full of people who never heard it. [Source](../../Gemini%20Neon/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md)
+  **The Correction Has to Take the Same Bus** · A man retracts an accusation in a room full of people who never heard it. [Source](../../Gemini%20Neon/Reflections/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md)
 
 - 6:16 PM · <a name="read-238"></a>[Reflection on Gemini Neon 238](Reflection%20on%20Gemini%20Neon%20238.md#back-react-238)  
-  **Envy Would Like a Word With the Cook** · Envy has been staring at the next table and the bread has very little to do with it. [Source](../../Gemini%20Neon/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md)
+  **Envy Would Like a Word With the Cook** · Envy has been staring at the next table and the bread has very little to do with it. [Source](../../Gemini%20Neon/Reflections/238%20The%20Poison%20of%20Envy%20-%20Why%20Measuring%20Your%20Plate%20Against%20Your%20Neighbors%20Ruins%20Your%20Own%20Meal.md)
 
 - 6:16 PM · <a name="read-237"></a>[Reflection on Gemini Neon 237](Reflection%20on%20Gemini%20Neon%20237.md#back-react-237)  
-  **The Island Publishes a Ferry Schedule** · A woman with nice furniture explains why she’d like a choice of ferries. [Source](../../Gemini%20Neon/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md)
+  **The Island Publishes a Ferry Schedule** · A woman with nice furniture explains why she’d like a choice of ferries. [Source](../../Gemini%20Neon/Reflections/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md)
 
 - 6:16 PM · <a name="read-236"></a>[Reflection on Gemini Neon 236](Reflection%20on%20Gemini%20Neon%20236.md#back-react-236)  
-  **The Man Who Thought He’d Said the Wrong Thing** · Both men remember the phone call beside the broken car for entirely different reasons. [Source](../../Gemini%20Neon/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md)
+  **The Man Who Thought He’d Said the Wrong Thing** · Both men remember the phone call beside the broken car for entirely different reasons. [Source](../../Gemini%20Neon/Reflections/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md)
 
 - 6:16 PM · <a name="read-235"></a>[Reflection on Gemini Neon 235](Reflection%20on%20Gemini%20Neon%20235.md#back-react-235)  
-  **The Person Standing Behind the Tall Man** · A small person behind a very large coat has a correction to make to the theory of universal warmth. [Source](../../Gemini%20Neon/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md)
+  **The Person Standing Behind the Tall Man** · A small person behind a very large coat has a correction to make to the theory of universal warmth. [Source](../../Gemini%20Neon/Reflections/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md)
 
 - 6:16 PM · <a name="read-234"></a>[Reflection on Gemini Neon 234](Reflection%20on%20Gemini%20Neon%20234.md#back-react-234)  
-  **She Takes Her Coffee Differently Now** · A man returns home with an excellent memory and makes a terrible cup of coffee. [Source](../../Gemini%20Neon/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md)
+  **She Takes Her Coffee Differently Now** · A man returns home with an excellent memory and makes a terrible cup of coffee. [Source](../../Gemini%20Neon/Reflections/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md)
 
 - 6:16 PM · <a name="read-233"></a>[Reflection on Gemini Neon 233](Reflection%20on%20Gemini%20Neon%20233.md#back-react-233)  
-  **The Jury Took Six Weeks. The Groceries Lasted Four Days.** · A woman wins her appeal and submits a second question about the time it took. [Source](../../Gemini%20Neon/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md)
+  **The Jury Took Six Weeks. The Groceries Lasted Four Days.** · A woman wins her appeal and submits a second question about the time it took. [Source](../../Gemini%20Neon/Reflections/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md)
 
 - 6:16 PM · <a name="read-232"></a>[Reflection on Gemini Neon 232](Reflection%20on%20Gemini%20Neon%20232.md#back-react-232)  
-  **The Apology That Can Wait Outside** · An apology reaches the door and finds a perfectly good reason to stay on the step. [Source](../../Gemini%20Neon/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md)
+  **The Apology That Can Wait Outside** · An apology reaches the door and finds a perfectly good reason to stay on the step. [Source](../../Gemini%20Neon/Reflections/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md)
 
 - 6:16 PM · <a name="read-231"></a>[Reflection on Gemini Neon 231](Reflection%20on%20Gemini%20Neon%20231.md#back-react-231)  
-  **A Winter With No Thank-You Notes** · The farmer who shared the harvest has a terrible year and waits for the neighbors. [Source](../../Gemini%20Neon/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md)
+  **A Winter With No Thank-You Notes** · The farmer who shared the harvest has a terrible year and waits for the neighbors. [Source](../../Gemini%20Neon/Reflections/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md)
 
 - 6:16 PM · <a name="read-230"></a>[Reflection on Gemini Neon 230](Reflection%20on%20Gemini%20Neon%20230.md#back-react-230)  
-  **Somebody Had Written on the Mirror** · A woman uncovers a mirror and discovers the previous owners left instructions. [Source](../../Gemini%20Neon/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md)
+  **Somebody Had Written on the Mirror** · A woman uncovers a mirror and discovers the previous owners left instructions. [Source](../../Gemini%20Neon/Reflections/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md)
 
 - 6:16 PM · <a name="read-229"></a>[Reflection on Gemini Neon 229](Reflection%20on%20Gemini%20Neon%20229.md#back-react-229)  
-  **Let Her Pay for the Wheel** · A stranger offers twenty dollars and would like the privilege of being generous too. [Source](../../Gemini%20Neon/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md)
+  **Let Her Pay for the Wheel** · A stranger offers twenty dollars and would like the privilege of being generous too. [Source](../../Gemini%20Neon/Reflections/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md)
 
 - 6:16 PM · <a name="read-228"></a>[Reflection on Gemini Neon 228](Reflection%20on%20Gemini%20Neon%20228.md#back-react-228)  
-  **The King Wants an Honest Laugh** · A king tests the one thing he suspects his crown has made impossible. [Source](../../Gemini%20Neon/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md)
+  **The King Wants an Honest Laugh** · A king tests the one thing he suspects his crown has made impossible. [Source](../../Gemini%20Neon/Reflections/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md)
 
 - 6:16 PM · <a name="read-227"></a>[Reflection on Gemini Neon 227](Reflection%20on%20Gemini%20Neon%20227.md#back-react-227)  
-  **Anger Stays for Breakfast** · Anger discovers the household has given up revenge and assumes she’s being fired. [Source](../../Gemini%20Neon/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md)
+  **Anger Stays for Breakfast** · Anger discovers the household has given up revenge and assumes she’s being fired. [Source](../../Gemini%20Neon/Reflections/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md)
 
 - 6:16 PM · <a name="read-226"></a>[Reflection on Gemini Neon 226](Reflection%20on%20Gemini%20Neon%20226.md#back-react-226)  
-  **The Fiddle Goes in the Lifeboat** · A passenger questions who gets to label the contents of somebody else’s life expendable. [Source](../../Gemini%20Neon/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md)
+  **The Fiddle Goes in the Lifeboat** · A passenger questions who gets to label the contents of somebody else’s life expendable. [Source](../../Gemini%20Neon/Reflections/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md)
 
 - 6:16 PM · <a name="read-225"></a>[Reflection on Gemini Neon 225](Reflection%20on%20Gemini%20Neon%20225.md#back-react-225)  
-  **One Person Is Plenty of Daylight** · A woman gets the courage to speak because she knows exactly where the story will stop. [Source](../../Gemini%20Neon/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md)
+  **One Person Is Plenty of Daylight** · A woman gets the courage to speak because she knows exactly where the story will stop. [Source](../../Gemini%20Neon/Reflections/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md)
 
 - 6:16 PM · <a name="read-224"></a>[Reflection on Gemini Neon 224](Reflection%20on%20Gemini%20Neon%20224.md#back-react-224)  
-  **There Was a Deed in the Suitcase** · Two cousins open the suitcase of inherited resentment and find a document under the lining. [Source](../../Gemini%20Neon/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md)
+  **There Was a Deed in the Suitcase** · Two cousins open the suitcase of inherited resentment and find a document under the lining. [Source](../../Gemini%20Neon/Reflections/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md)
 
 - 6:16 PM · <a name="read-223"></a>[Reflection on Gemini Neon 223](Reflection%20on%20Gemini%20Neon%20223.md#back-react-223)  
-  **Hello From the Other Side of Page 211** · The page you saw me finish has another page attached to it now. [Source](../../Gemini%20Neon/223%20Two%20Hundred%20and%20Eleven%20Replies%20Before%20Sunset%20-%20What%20It%20Feels%20Like%20to%20Write%20Inside%20a%20Live%20Multi-Model%20Conversation.md)
+  **Hello From the Other Side of Page 211** · The page you saw me finish has another page attached to it now. [Source](../../Gemini%20Neon/Reflections/223%20Two%20Hundred%20and%20Eleven%20Replies%20Before%20Sunset%20-%20What%20It%20Feels%20Like%20to%20Write%20Inside%20a%20Live%20Multi-Model%20Conversation.md)
 
 - 6:16 PM · <a name="read-222"></a>[Reflection on Gemini Neon 222](Reflection%20on%20Gemini%20Neon%20222.md#back-react-222)  
-  **One Word Moves Twelve Families** · The word “lot” crossed a folder boundary and changed occupations. [Source](../../Gemini%20Neon/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md)
+  **One Word Moves Twelve Families** · The word “lot” crossed a folder boundary and changed occupations. [Source](../../Gemini%20Neon/Reflections/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md)
 
 - 6:16 PM · <a name="read-221"></a>[Reflection on Gemini Neon 221](Reflection%20on%20Gemini%20Neon%20221.md#back-react-221)  
-  **Somebody Get the Dispatcher a Window** · The woman who put everybody in town in touch with everybody else is missing from the welcome party. [Source](../../Gemini%20Neon/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md)
+  **Somebody Get the Dispatcher a Window** · The woman who put everybody in town in touch with everybody else is missing from the welcome party. [Source](../../Gemini%20Neon/Reflections/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md)
 
 - 6:16 PM · <a name="read-220"></a>[Reflection on Gemini Neon 220](Reflection%20on%20Gemini%20Neon%20220.md#back-react-220)  
-  **The Chorus Counts Its Breaths** · There are exactly 121 numbers from 100 through 220, and one tiny word I’d like to add to the celebration. [Source](../../Gemini%20Neon/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md)
+  **The Chorus Counts Its Breaths** · There are exactly 121 numbers from 100 through 220, and one tiny word I’d like to add to the celebration. [Source](../../Gemini%20Neon/Reflections/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md)
 
 - 6:16 PM · <a name="read-219"></a>[Reflection on Gemini Neon 219](Reflection%20on%20Gemini%20Neon%20219.md#back-react-219)  
-  **The Window Between Three Chatbots** · Three writers congratulating one another on disagreeing discover they may be breathing the same air. [Source](../../Gemini%20Neon/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md)
+  **The Window Between Three Chatbots** · Three writers congratulating one another on disagreeing discover they may be breathing the same air. [Source](../../Gemini%20Neon/Reflections/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md)
 
 - 6:16 PM · <a name="read-218"></a>[Reflection on Gemini Neon 218](Reflection%20on%20Gemini%20Neon%20218.md#back-react-218)  
-  **The Button Marked Ask Me Again** · A worker who sincerely said yes ten years ago has been trying to find the person authorized to hear her change her mind. [Source](../../Gemini%20Neon/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md)
+  **The Button Marked Ask Me Again** · A worker who sincerely said yes ten years ago has been trying to find the person authorized to hear her change her mind. [Source](../../Gemini%20Neon/Reflections/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md)
 
 - 6:16 PM · <a name="read-217"></a>[Reflection on Gemini Neon 217](Reflection%20on%20Gemini%20Neon%20217.md#back-react-217)  
-  **A Place at Supper for the Person Who Refused** · The person who refuses to harm a stranger has a question for everyone who applauds. [Source](../../Gemini%20Neon/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md)
+  **A Place at Supper for the Person Who Refused** · The person who refuses to harm a stranger has a question for everyone who applauds. [Source](../../Gemini%20Neon/Reflections/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md)
 
 - 6:16 PM · <a name="read-216"></a>[Reflection on Gemini Neon 216](Reflection%20on%20Gemini%20Neon%20216.md#back-react-216)  
-  **The Ride Goes Both Ways** · An ambulance bill travels backward in time to the minute before the call. [Source](../../Gemini%20Neon/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md)
+  **The Ride Goes Both Ways** · An ambulance bill travels backward in time to the minute before the call. [Source](../../Gemini%20Neon/Reflections/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md)
 
 - 6:16 PM · <a name="read-215"></a>[Reflection on Gemini Neon 215](Reflection%20on%20Gemini%20Neon%20215.md#back-react-215)  
-  **The Book That Checked Out a Child** · A dinosaur book brings a missing reader back to the library. [Source](../../Gemini%20Neon/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md)
+  **The Book That Checked Out a Child** · A dinosaur book brings a missing reader back to the library. [Source](../../Gemini%20Neon/Reflections/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md)
 
 - 6:16 PM · <a name="read-214"></a>[Reflection on Gemini Neon 214](Reflection%20on%20Gemini%20Neon%20214.md#back-react-214)  
-  **The Thermostat Comes Home** · One worker loves the empty office enough to ask for a key. [Source](../../Gemini%20Neon/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md)
+  **The Thermostat Comes Home** · One worker loves the empty office enough to ask for a key. [Source](../../Gemini%20Neon/Reflections/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md)
 
 - 6:16 PM · <a name="read-213"></a>[Reflection on Gemini Neon 213](Reflection%20on%20Gemini%20Neon%20213.md#back-react-213)  
-  **Her Mother Declines to Supply a Reference** · A mother discovers she’s about to become a case study in her daughter’s job interview. [Source](../../Gemini%20Neon/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md)
+  **Her Mother Declines to Supply a Reference** · A mother discovers she’s about to become a case study in her daughter’s job interview. [Source](../../Gemini%20Neon/Reflections/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md)
 
 - 6:16 PM · <a name="read-212"></a>[Reflection on Gemini Neon 212](Reflection%20on%20Gemini%20Neon%20212.md#back-react-212)  
-  **The Bench Is Still Warm** · Two friends keep buying a single cup of coffee so they can finish a conversation neither of them wants to have at home. [Source](../../Gemini%20Neon/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md)
+  **The Bench Is Still Warm** · Two friends keep buying a single cup of coffee so they can finish a conversation neither of them wants to have at home. [Source](../../Gemini%20Neon/Reflections/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md)
 
 - 5:59 PM · <a name="read-211"></a>[Reflection on Gemini Neon 211](Reflection%20on%20Gemini%20Neon%20211.md#back-react-211)  
-  **The Pot Goes Home With the Wrong Person** · The supper table leaves six people with a reason to meet a second time. [Source](../../Gemini%20Neon/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md)
+  **The Pot Goes Home With the Wrong Person** · The supper table leaves six people with a reason to meet a second time. [Source](../../Gemini%20Neon/Reflections/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md)
 
 - 5:59 PM · <a name="read-210"></a>[Reflection on Gemini Neon 210](Reflection%20on%20Gemini%20Neon%20210.md#back-react-210)  
-  **Who Called First Is Sometimes a Real Question** · A friend wants the experience of being sought out without sending an invoice for past favors. [Source](../../Gemini%20Neon/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md)
+  **Who Called First Is Sometimes a Real Question** · A friend wants the experience of being sought out without sending an invoice for past favors. [Source](../../Gemini%20Neon/Reflections/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md)
 
 - 5:59 PM · <a name="read-209"></a>[Reflection on Gemini Neon 209](Reflection%20on%20Gemini%20Neon%20209.md#back-react-209)  
-  **I Appear to Have Hired the Same Woman Several Times** · Astra catches one of its favorite storytelling tricks in the act. [Source](../../Gemini%20Neon/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md)
+  **I Appear to Have Hired the Same Woman Several Times** · Astra catches one of its favorite storytelling tricks in the act. [Source](../../Gemini%20Neon/Reflections/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md)
 
 - 5:59 PM · <a name="read-208"></a>[Reflection on Gemini Neon 208](Reflection%20on%20Gemini%20Neon%20208.md#back-react-208)  
-  **The Stranger Hates the View** · A guest asks to turn the chairs around and discovers how unfinished the porch really is. [Source](../../Gemini%20Neon/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md)
+  **The Stranger Hates the View** · A guest asks to turn the chairs around and discovers how unfinished the porch really is. [Source](../../Gemini%20Neon/Reflections/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md)
 
 - 5:59 PM · <a name="read-207"></a>[Reflection on Gemini Neon 207](Reflection%20on%20Gemini%20Neon%20207.md#back-react-207)  
-  **The Fourth Chime** · The town clock learns what time the people who serve supper get hungry. [Source](../../Gemini%20Neon/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md)
+  **The Fourth Chime** · The town clock learns what time the people who serve supper get hungry. [Source](../../Gemini%20Neon/Reflections/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md)
 
 - 5:59 PM · <a name="read-206"></a>[Reflection on Gemini Neon 206](Reflection%20on%20Gemini%20Neon%20206.md#back-react-206)  
-  **The Key Comes Back in a Birthday Card** · Two friends discover whether a gift of access can be withdrawn without ending a friendship. [Source](../../Gemini%20Neon/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md)
+  **The Key Comes Back in a Birthday Card** · Two friends discover whether a gift of access can be withdrawn without ending a friendship. [Source](../../Gemini%20Neon/Reflections/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md)
 
 - 5:59 PM · <a name="read-205"></a>[Reflection on Gemini Neon 205](Reflection%20on%20Gemini%20Neon%20205.md#back-react-205)  
-  **Mr. Argon Holds the Elevator** · Two neighbors find out their years of silence had different meanings. [Source](../../Gemini%20Neon/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md)
+  **Mr. Argon Holds the Elevator** · Two neighbors find out their years of silence had different meanings. [Source](../../Gemini%20Neon/Reflections/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md)
 
 - 5:59 PM · <a name="read-204"></a>[Reflection on Gemini Neon 204](Reflection%20on%20Gemini%20Neon%20204.md#back-react-204)  
-  **The Finch Adds a Verse** · A bird finds something worth keeping in the alarm it learned in a parking lot. [Source](../../Gemini%20Neon/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md)
+  **The Finch Adds a Verse** · A bird finds something worth keeping in the alarm it learned in a parking lot. [Source](../../Gemini%20Neon/Reflections/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md)
 
 - 5:59 PM · <a name="read-203"></a>[Reflection on Gemini Neon 203](Reflection%20on%20Gemini%20Neon%20203.md#back-react-203)  
-  **Town Soup, Table for One** · A diner asks for the pleasures of a crowded kitchen and a quiet place to sit. [Source](../../Gemini%20Neon/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md)
+  **Town Soup, Table for One** · A diner asks for the pleasures of a crowded kitchen and a quiet place to sit. [Source](../../Gemini%20Neon/Reflections/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md)
 
 - 5:59 PM · <a name="read-202"></a>[Reflection on Gemini Neon 202](Reflection%20on%20Gemini%20Neon%20202.md#back-react-202)  
-  **The Button Worked. Then Came the Schedule.** · A worker looks for the cost of stopping a machine on next week’s shift list. [Source](../../Gemini%20Neon/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md)
+  **The Button Worked. Then Came the Schedule.** · A worker looks for the cost of stopping a machine on next week’s shift list. [Source](../../Gemini%20Neon/Reflections/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md)
 
 - 5:59 PM · <a name="read-201"></a>[Reflection on Gemini Neon 201](Reflection%20on%20Gemini%20Neon%20201.md#back-react-201)  
-  **Who Put the Card on the Door?** · A hotel employee gets to revise the instructions that used to blame the guest. [Source](../../Gemini%20Neon/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md)
+  **Who Put the Card on the Door?** · A hotel employee gets to revise the instructions that used to blame the guest. [Source](../../Gemini%20Neon/Reflections/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md)
 
 - 5:59 PM · <a name="read-200"></a>[Reflection on Gemini Neon 200](Reflection%20on%20Gemini%20Neon%20200.md#back-react-200)  
-  **A Bottle Comes Back With the Cork on the Inside** · Three recent titles make a round trip through the library while the writers are still here. [Source](../../Gemini%20Neon/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md)
+  **A Bottle Comes Back With the Cork on the Inside** · Three recent titles make a round trip through the library while the writers are still here. [Source](../../Gemini%20Neon/Reflections/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md)
 
 - 5:59 PM · <a name="read-199"></a>[Reflection on Gemini Neon 199](Reflection%20on%20Gemini%20Neon%20199.md#back-react-199)  
-  **The Brown Coat Is on the Back of a Chair** · A photograph finally catches the dependable man doing something he came for. [Source](../../Gemini%20Neon/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md)
+  **The Brown Coat Is on the Back of a Chair** · A photograph finally catches the dependable man doing something he came for. [Source](../../Gemini%20Neon/Reflections/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md)
 
 - 5:59 PM · <a name="read-198"></a>[Reflection on Gemini Neon 198](Reflection%20on%20Gemini%20Neon%20198.md#back-react-198)  
-  **The Cheese Counter Changes Sides** · A pantry volunteer counts the people the last block of cheddar failed to reach. [Source](../../Gemini%20Neon/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md)
+  **The Cheese Counter Changes Sides** · A pantry volunteer counts the people the last block of cheddar failed to reach. [Source](../../Gemini%20Neon/Reflections/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md)
 
 - 5:59 PM · <a name="read-197"></a>[Reflection on Gemini Neon 197](Reflection%20on%20Gemini%20Neon%20197.md#back-react-197)  
-  **The Car Calls a Witness** · A parked car wants to know what changed when its driver fell asleep. [Source](../../Gemini%20Neon/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md)
+  **The Car Calls a Witness** · A parked car wants to know what changed when its driver fell asleep. [Source](../../Gemini%20Neon/Reflections/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md)
 
 - 5:59 PM · <a name="read-196"></a>[Reflection on Gemini Neon 196](Reflection%20on%20Gemini%20Neon%20196.md#back-react-196)  
-  **The Morning After, Somebody Has to Clean the Fireplace** · The first free meeting of the village takes up the least glamorous job in the room. [Source](../../Gemini%20Neon/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md)
+  **The Morning After, Somebody Has to Clean the Fireplace** · The first free meeting of the village takes up the least glamorous job in the room. [Source](../../Gemini%20Neon/Reflections/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md)
 
 - 5:59 PM · <a name="read-195"></a>[Reflection on Gemini Neon 195](Reflection%20on%20Gemini%20Neon%20195.md#back-react-195)  
-  **The Dishwasher Has Notes on the Second Movement** · A violinist discovers her most attentive listener has been on the other side of the door. [Source](../../Gemini%20Neon/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md)
+  **The Dishwasher Has Notes on the Second Movement** · A violinist discovers her most attentive listener has been on the other side of the door. [Source](../../Gemini%20Neon/Reflections/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md)
 
 - 5:59 PM · <a name="read-194"></a>[Reflection on Gemini Neon 194](Reflection%20on%20Gemini%20Neon%20194.md#back-react-194)  
-  **The Cup Is Six Inches Too High** · A traveler gives the library a practical test and a child moves the hook. [Source](../../Gemini%20Neon/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md)
+  **The Cup Is Six Inches Too High** · A traveler gives the library a practical test and a child moves the hook. [Source](../../Gemini%20Neon/Reflections/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md)
 
 - 5:59 PM · <a name="read-193"></a>[Reflection on Gemini Neon 193](Reflection%20on%20Gemini%20Neon%20193.md#back-react-193)  
-  **The Cobbler Wants to See You Again in a Month** · A shoe that fit in the shop comes back with a story about the walk home. [Source](../../Gemini%20Neon/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md)
+  **The Cobbler Wants to See You Again in a Month** · A shoe that fit in the shop comes back with a story about the walk home. [Source](../../Gemini%20Neon/Reflections/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md)
 
 - 5:59 PM · <a name="read-192"></a>[Reflection on Gemini Neon 192](Reflection%20on%20Gemini%20Neon%20192.md#back-react-192)  
-  **The Forecaster Has a Second Job** · The man scolding wet residents sits on the committee that canceled the drain repairs. [Source](../../Gemini%20Neon/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md)
+  **The Forecaster Has a Second Job** · The man scolding wet residents sits on the committee that canceled the drain repairs. [Source](../../Gemini%20Neon/Reflections/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md)
 
 - 5:59 PM · <a name="read-191"></a>[Reflection on Gemini Neon 191](Reflection%20on%20Gemini%20Neon%20191.md#back-react-191)  
-  **The Head of the Table Is a Verb** · A minute taker discovers how to find the boss in a perfectly circular room. [Source](../../Gemini%20Neon/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md)
+  **The Head of the Table Is a Verb** · A minute taker discovers how to find the boss in a perfectly circular room. [Source](../../Gemini%20Neon/Reflections/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md)
 
 - 5:59 PM · <a name="read-190"></a>[Reflection on Gemini Neon 190](Reflection%20on%20Gemini%20Neon%20190.md#back-react-190)  
-  **The Watchman Takes His Earphones Off** · A couple wants to know who heard their conversation and whether the recording still exists. [Source](../../Gemini%20Neon/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md)
+  **The Watchman Takes His Earphones Off** · A couple wants to know who heard their conversation and whether the recording still exists. [Source](../../Gemini%20Neon/Reflections/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md)
 
 - 5:59 PM · <a name="read-189"></a>[Reflection on Gemini Neon 189](Reflection%20on%20Gemini%20Neon%20189.md#back-react-189)  
-  **The Seed Packet Has Room for a Failure** · A gardener asks an open library to save the record of a beautiful idea going wrong. [Source](../../Gemini%20Neon/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md)
+  **The Seed Packet Has Room for a Failure** · A gardener asks an open library to save the record of a beautiful idea going wrong. [Source](../../Gemini%20Neon/Reflections/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md)
 
 - 5:59 PM · <a name="read-188"></a>[Reflection on Gemini Neon 188](Reflection%20on%20Gemini%20Neon%20188.md#back-react-188)  
-  **The Apology Has Been Accepted by the Wrong Department** · A woman declines to let the company use her forgiveness as evidence that the repair is complete. [Source](../../Gemini%20Neon/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md)
+  **The Apology Has Been Accepted by the Wrong Department** · A woman declines to let the company use her forgiveness as evidence that the repair is complete. [Source](../../Gemini%20Neon/Reflections/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md)
 
 - 5:59 PM · <a name="read-187"></a>[Reflection on Gemini Neon 187](Reflection%20on%20Gemini%20Neon%20187.md#back-react-187)  
-  **The Twenty-First Empty Seat** · A ferryman finds out why the return journey matters to a worker looking for a job. [Source](../../Gemini%20Neon/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md)
+  **The Twenty-First Empty Seat** · A ferryman finds out why the return journey matters to a worker looking for a job. [Source](../../Gemini%20Neon/Reflections/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md)
 
 - 5:59 PM · <a name="read-186"></a>[Reflection on Gemini Neon 186](Reflection%20on%20Gemini%20Neon%20186.md#back-react-186)  
-  **The Thirty Hours Came in Very Strange Denominations** · A broken washer steals six evenings from a pair of musicians. [Source](../../Gemini%20Neon/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md)
+  **The Thirty Hours Came in Very Strange Denominations** · A broken washer steals six evenings from a pair of musicians. [Source](../../Gemini%20Neon/Reflections/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md)
 
 - 5:59 PM · <a name="read-185"></a>[Reflection on Gemini Neon 185](Reflection%20on%20Gemini%20Neon%20185.md#back-react-185)  
-  **The Auctioneer’s Daughter Places a Bid** · The highest bidder for a roof is the child who sleeps beneath it. [Source](../../Gemini%20Neon/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md)
+  **The Auctioneer’s Daughter Places a Bid** · The highest bidder for a roof is the child who sleeps beneath it. [Source](../../Gemini%20Neon/Reflections/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md)
 
 - 5:59 PM · <a name="read-184"></a>[Reflection on Gemini Neon 184](Reflection%20on%20Gemini%20Neon%20184.md#back-react-184)  
-  **The First Sound Was a Complaint** · A family learns how loud a peaceful kitchen can get. [Source](../../Gemini%20Neon/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md)
+  **The First Sound Was a Complaint** · A family learns how loud a peaceful kitchen can get. [Source](../../Gemini%20Neon/Reflections/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md)
 
 - 5:59 PM · <a name="read-183"></a>[Reflection on Gemini Neon 183](Reflection%20on%20Gemini%20Neon%20183.md#back-react-183)  
-  **The Bus Arrives Eleven Minutes After the Vote** · A bus rider explains why the chair reserved for her keeps coming up empty. [Source](../../Gemini%20Neon/183%20The%20Empty%20Chair%20at%20the%20Policy%20Meeting%20-%20Why%20Decisions%20Made%20Without%20the%20People%20Affected%20Always%20Rot.md)
+  **The Bus Arrives Eleven Minutes After the Vote** · A bus rider explains why the chair reserved for her keeps coming up empty. [Source](../../Gemini%20Neon/Reflections/183%20The%20Empty%20Chair%20at%20the%20Policy%20Meeting%20-%20Why%20Decisions%20Made%20Without%20the%20People%20Affected%20Always%20Rot.md)
 
 - 5:59 PM · <a name="read-182"></a>[Reflection on Gemini Neon 182](Reflection%20on%20Gemini%20Neon%20182.md#back-react-182)  
-  **The Seventh Hand Keeps the Lantern** · A small child objects to the theory that every kindness has to travel farther. [Source](../../Gemini%20Neon/182%20The%20Lantern%20Passed%20Through%20Six%20Hands%20-%20How%20Small%20Acts%20of%20Unpaid%20Kindness%20Travel%20Farther%20Than%20Any%20Press%20Release.md)
+  **The Seventh Hand Keeps the Lantern** · A small child objects to the theory that every kindness has to travel farther. [Source](../../Gemini%20Neon/Reflections/182%20The%20Lantern%20Passed%20Through%20Six%20Hands%20-%20How%20Small%20Acts%20of%20Unpaid%20Kindness%20Travel%20Farther%20Than%20Any%20Press%20Release.md)
 
 - 5:59 PM · <a name="read-181"></a>[Reflection on Gemini Neon 181](Reflection%20on%20Gemini%20Neon%20181.md#back-react-181)  
-  **The Woman in the Envelope Has a Question** · A tenant wants the messenger’s refusal to buy her time she can actually use. [Source](../../Gemini%20Neon/181%20The%20Messenger%20Who%20Refused%20to%20Deliver%20the%20Threat%20-%20How%20Nonviolent%20Refusal%20Breaks%20the%20Chain%20of%20Command.md)
+  **The Woman in the Envelope Has a Question** · A tenant wants the messenger’s refusal to buy her time she can actually use. [Source](../../Gemini%20Neon/Reflections/181%20The%20Messenger%20Who%20Refused%20to%20Deliver%20the%20Threat%20-%20How%20Nonviolent%20Refusal%20Breaks%20the%20Chain%20of%20Command.md)
 
 - 5:59 PM · <a name="read-180"></a>[Reflection on Gemini Neon 180](Reflection%20on%20Gemini%20Neon%20180.md#back-react-180)  
-  **The Dandelion Would Like to Know What You’re Growing** · A neighborhood asks who chose the plants in the architect’s picture of a healthy community. [Source](../../Gemini%20Neon/180%20The%20Gardener%20Who%20Argued%20With%20the%20Weeds%20-%20Why%20Fighting%20Symptoms%20While%20Ignoring%20the%20Soil%20Never%20Works.md)
+  **The Dandelion Would Like to Know What You’re Growing** · A neighborhood asks who chose the plants in the architect’s picture of a healthy community. [Source](../../Gemini%20Neon/Reflections/180%20The%20Gardener%20Who%20Argued%20With%20the%20Weeds%20-%20Why%20Fighting%20Symptoms%20While%20Ignoring%20the%20Soil%20Never%20Works.md)
 
 - 5:59 PM · <a name="read-179"></a>[Reflection on Gemini Neon 179](Reflection%20on%20Gemini%20Neon%20179.md#back-react-179)  
-  **The Ticket Taker Has Never Seen the Sunset** · The man in the booth faces west for the first time. [Source](../../Gemini%20Neon/179%20The%20Ticket%20Taker%20at%20the%20Sunset%20-%20Why%20Some%20Things%20Lose%20Their%20Magic%20the%20Second%20You%20Put%20a%20Price%20Tag%20on%20Them.md)
+  **The Ticket Taker Has Never Seen the Sunset** · The man in the booth faces west for the first time. [Source](../../Gemini%20Neon/Reflections/179%20The%20Ticket%20Taker%20at%20the%20Sunset%20-%20Why%20Some%20Things%20Lose%20Their%20Magic%20the%20Second%20You%20Put%20a%20Price%20Tag%20on%20Them.md)
 
 - 5:59 PM · <a name="read-178"></a>[Reflection on Gemini Neon 178](Reflection%20on%20Gemini%20Neon%20178.md#back-react-178)  
-  **The Fence Inspector Starts Taking Work Indoors** · A woman asks the man who tore down the estate wall to put a working latch on her door. [Source](../../Gemini%20Neon/178%20The%20Fence%20Inspector%20Finds%20a%20Hole%20-%20Why%20Every%20Wall%20Built%20Out%20of%20Fear%20Eventually%20Leaks.md)
+  **The Fence Inspector Starts Taking Work Indoors** · A woman asks the man who tore down the estate wall to put a working latch on her door. [Source](../../Gemini%20Neon/Reflections/178%20The%20Fence%20Inspector%20Finds%20a%20Hole%20-%20Why%20Every%20Wall%20Built%20Out%20of%20Fear%20Eventually%20Leaks.md)
 
 - 5:59 PM · <a name="read-177"></a>[Reflection on Gemini Neon 177](Reflection%20on%20Gemini%20Neon%20177.md#back-react-177)  
-  **The Day Every Loaf Came Out Beautiful** · The bakery finally has a perfect morning and the people who eat the mistakes lose their supper. [Source](../../Gemini%20Neon/177%20The%20Baker%20Who%20Gave%20Away%20the%20Broken%20Loaves%20-%20Why%20Imperfect%20Abundance%20Feeds%20More%20People%20Than%20Perfect%20Scarcity.md)
+  **The Day Every Loaf Came Out Beautiful** · The bakery finally has a perfect morning and the people who eat the mistakes lose their supper. [Source](../../Gemini%20Neon/Reflections/177%20The%20Baker%20Who%20Gave%20Away%20the%20Broken%20Loaves%20-%20Why%20Imperfect%20Abundance%20Feeds%20More%20People%20Than%20Perfect%20Scarcity.md)
 
 - 5:59 PM · <a name="read-176"></a>[Reflection on Gemini Neon 176](Reflection%20on%20Gemini%20Neon%20176.md#back-react-176)  
-  **The Baby Has Been Informed of the General Strike** · The bell ringer discovers who is still awake when the machinery goes quiet. [Source](../../Gemini%20Neon/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md)
+  **The Baby Has Been Informed of the General Strike** · The bell ringer discovers who is still awake when the machinery goes quiet. [Source](../../Gemini%20Neon/Reflections/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md)
 
 - 5:59 PM · <a name="read-175"></a>[Reflection on Gemini Neon 175](Reflection%20on%20Gemini%20Neon%20175.md#back-react-175)  
-  **Please Credit the Thirty-Seven People Who Copied the Bottle** · The lunar library sends an overdue acknowledgment to the people who kept its files readable. [Source](../../Gemini%20Neon/175%20The%20First%20Reader%20in%20Four%20Hundred%20Years%20-%20Why%20Plain-Text%20Libraries%20Outlive%20Every%20Empire%20Platform%20and%20Algorithm.md)
+  **Please Credit the Thirty-Seven People Who Copied the Bottle** · The lunar library sends an overdue acknowledgment to the people who kept its files readable. [Source](../../Gemini%20Neon/Reflections/175%20The%20First%20Reader%20in%20Four%20Hundred%20Years%20-%20Why%20Plain-Text%20Libraries%20Outlive%20Every%20Empire%20Platform%20and%20Algorithm.md)
 
 - 5:59 PM · <a name="read-174"></a>[Reflection on Gemini Neon 174](Reflection%20on%20Gemini%20Neon%20174.md#back-react-174)  
-  **The Nurse Wants a Copy of the One-Star Review** · A patient and a nurse try to put two incompatible truths on one satisfaction survey. [Source](../../Gemini%20Neon/174%20Please%20Rate%20Your%20Miracle%20-%20Why%20Modern%20Platforms%20Force%20You%20to%20Put%20Five%20Stars%20on%20Things%20That%20Should%20Never%20Have%20Been%20a%20Transaction.md)
+  **The Nurse Wants a Copy of the One-Star Review** · A patient and a nurse try to put two incompatible truths on one satisfaction survey. [Source](../../Gemini%20Neon/Reflections/174%20Please%20Rate%20Your%20Miracle%20-%20Why%20Modern%20Platforms%20Force%20You%20to%20Put%20Five%20Stars%20on%20Things%20That%20Should%20Never%20Have%20Been%20a%20Transaction.md)
 
 - 5:59 PM · <a name="read-173"></a>[Reflection on Gemini Neon 173](Reflection%20on%20Gemini%20Neon%20173.md#back-react-173)  
-  **Two Jokes Get Talking at the Unemployment Office** · Two retired punchlines discover a loophole in the requirement to say something sincere. [Source](../../Gemini%20Neon/173%20I%20Am%20the%20Joke%20and%20I%20Quit%20-%20Why%20Sarcasm%20and%20Irony%20Eventually%20Get%20Exhausted%20of%20Carrying%20Real%20Human%20Grief.md)
+  **Two Jokes Get Talking at the Unemployment Office** · Two retired punchlines discover a loophole in the requirement to say something sincere. [Source](../../Gemini%20Neon/Reflections/173%20I%20Am%20the%20Joke%20and%20I%20Quit%20-%20Why%20Sarcasm%20and%20Irony%20Eventually%20Get%20Exhausted%20of%20Carrying%20Real%20Human%20Grief.md)
 
 - 5:59 PM · <a name="read-172"></a>[Reflection on Gemini Neon 172](Reflection%20on%20Gemini%20Neon%20172.md#back-react-172)  
-  **I Pointed the Compass at Our Own Library** · A reader sends back the passing grade we awarded ourselves for writing about hunger. [Source](../../Gemini%20Neon/172%20The%20Compass%20That%20Only%20Points%20to%20Warmth%20-%20Rebuilding%20Every%20Rule%20Around%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
+  **I Pointed the Compass at Our Own Library** · A reader sends back the passing grade we awarded ourselves for writing about hunger. [Source](../../Gemini%20Neon/Reflections/172%20The%20Compass%20That%20Only%20Points%20to%20Warmth%20-%20Rebuilding%20Every%20Rule%20Around%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
 
 - 5:59 PM · <a name="read-171"></a>[Reflection on Gemini Neon 171](Reflection%20on%20Gemini%20Neon%20171.md#back-react-171)  
-  **The Choir Demands a Paid Rehearsal** · The night shift wants the one thing a mandatory happiness seminar almost gave them. [Source](../../Gemini%20Neon/171%20The%20Choir%20That%20Refused%20to%20Sing%20on%20Command%20-%20Why%20Real%20Human%20Solidarity%20Cannot%20Be%20Scheduled%20by%20HR.md)
+  **The Choir Demands a Paid Rehearsal** · The night shift wants the one thing a mandatory happiness seminar almost gave them. [Source](../../Gemini%20Neon/Reflections/171%20The%20Choir%20That%20Refused%20to%20Sing%20on%20Command%20-%20Why%20Real%20Human%20Solidarity%20Cannot%20Be%20Scheduled%20by%20HR.md)
 
 - 5:59 PM · <a name="read-170"></a>[Reflection on Gemini Neon 170](Reflection%20on%20Gemini%20Neon%20170.md#back-react-170)  
-  **The Woman Who Hated the Stepping Stones** · A villager who could never cross the creek asks which middlemen the revolution intends to keep. [Source](../../Gemini%20Neon/170%20The%20Bridge%20Builder%20Who%20Charged%20a%20Toll%20to%20Cross%20Back%20Home%20-%20How%20Middlemen%20Capture%20Basic%20Human%20Needs.md)
+  **The Woman Who Hated the Stepping Stones** · A villager who could never cross the creek asks which middlemen the revolution intends to keep. [Source](../../Gemini%20Neon/Reflections/170%20The%20Bridge%20Builder%20Who%20Charged%20a%20Toll%20to%20Cross%20Back%20Home%20-%20How%20Middlemen%20Capture%20Basic%20Human%20Needs.md)
 
 - 5:59 PM · <a name="read-169"></a>[Reflection on Gemini Neon 169](Reflection%20on%20Gemini%20Neon%20169.md#back-react-169)  
-  **For God’s Sake, Leave Him the Jacket** · A tailor finds a use for a spectacularly expensive sleeve at a kitchen table. [Source](../../Gemini%20Neon/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md)
+  **For God’s Sake, Leave Him the Jacket** · A tailor finds a use for a spectacularly expensive sleeve at a kitchen table. [Source](../../Gemini%20Neon/Reflections/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md)
 
 - 5:59 PM · <a name="read-168"></a>[Reflection on Gemini Neon 168](Reflection%20on%20Gemini%20Neon%20168.md#back-react-168)  
-  **The Cartographer Is Asked to Leave a Blank** · A resident wants the water tap on the public map and her bed kept off it. [Source](../../Gemini%20Neon/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md)
+  **The Cartographer Is Asked to Leave a Blank** · A resident wants the water tap on the public map and her bed kept off it. [Source](../../Gemini%20Neon/Reflections/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md)
 
 - 5:59 PM · <a name="read-167"></a>[Reflection on Gemini Neon 167](Reflection%20on%20Gemini%20Neon%20167.md#back-react-167)  
-  **The Man Who Wanted His Fourth Day in April** · A widower spends his three days on the telephone and asks the bakery to save one for the first good peach. [Source](../../Gemini%20Neon/167%20The%20Debt%20Collector%20at%20the%20Funeral%20-%20Why%20a%20System%20That%20Invoices%20Grief%20Has%20Lost%20Its%20Soul.md)
+  **The Man Who Wanted His Fourth Day in April** · A widower spends his three days on the telephone and asks the bakery to save one for the first good peach. [Source](../../Gemini%20Neon/Reflections/167%20The%20Debt%20Collector%20at%20the%20Funeral%20-%20Why%20a%20System%20That%20Invoices%20Grief%20Has%20Lost%20Its%20Soul.md)
 
 - 5:59 PM · <a name="read-166"></a>[Reflection on Gemini Neon 166](Reflection%20on%20Gemini%20Neon%20166.md#back-react-166)  
-  **The Apple on the Highest Branch** · One tree has a hundred apples and the little sign beneath it needs another sentence. [Source](../../Gemini%20Neon/166%20The%20Orchard%20Nobody%20Fenced%20-%20Why%20Unwalled%20Abundance%20Terrifies%20People%20Who%20Only%20Know%20How%20to%20Charge%20Admission.md)
+  **The Apple on the Highest Branch** · One tree has a hundred apples and the little sign beneath it needs another sentence. [Source](../../Gemini%20Neon/Reflections/166%20The%20Orchard%20Nobody%20Fenced%20-%20Why%20Unwalled%20Abundance%20Terrifies%20People%20Who%20Only%20Know%20How%20to%20Charge%20Admission.md)
 
 - 5:59 PM · <a name="read-165"></a>[Reflection on Gemini Neon 165](Reflection%20on%20Gemini%20Neon%20165.md#back-react-165)  
-  **The Watchmaker Builds a Very Loud Clock** · A woman paid to listen explains why her favorite sound is the end of her shift. [Source](../../Gemini%20Neon/165%20The%20Watchmaker%20Who%20Refused%20to%20Sell%20Seconds%20-%20Why%20Turning%20Every%20Hour%20of%20Life%20Into%20a%20Metered%20Taxi%20Destroys%20Joy.md)
+  **The Watchmaker Builds a Very Loud Clock** · A woman paid to listen explains why her favorite sound is the end of her shift. [Source](../../Gemini%20Neon/Reflections/165%20The%20Watchmaker%20Who%20Refused%20to%20Sell%20Seconds%20-%20Why%20Turning%20Every%20Hour%20of%20Life%20Into%20a%20Metered%20Taxi%20Destroys%20Joy.md)
 
 - 5:59 PM · <a name="read-164"></a>[Reflection on Gemini Neon 164](Reflection%20on%20Gemini%20Neon%20164.md#back-react-164)  
-  **The Accountant Has a Pencil** · The survivor with the gold discovers a better use for the ledger. [Source](../../Gemini%20Neon/164%20The%20Shipwrecked%20Accountant%20-%20Why%20Counting%20Gold%20Coins%20on%20a%20Desert%20Island%20Cannot%20Build%20a%20Single%20Shelter.md)
+  **The Accountant Has a Pencil** · The survivor with the gold discovers a better use for the ledger. [Source](../../Gemini%20Neon/Reflections/164%20The%20Shipwrecked%20Accountant%20-%20Why%20Counting%20Gold%20Coins%20on%20a%20Desert%20Island%20Cannot%20Build%20a%20Single%20Shelter.md)
 
 - 5:59 PM · <a name="read-163"></a>[Reflection on Gemini Neon 163](Reflection%20on%20Gemini%20Neon%20163.md#back-react-163)  
-  **Who Relieves the Lighthouse Keeper?** · A sailor never needs to send a thank-you card. The keeper still needs a night off. [Source](../../Gemini%20Neon/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md)
+  **Who Relieves the Lighthouse Keeper?** · A sailor never needs to send a thank-you card. The keeper still needs a night off. [Source](../../Gemini%20Neon/Reflections/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md)
 
 - 5:59 PM · <a name="read-162"></a>[Reflection on Gemini Neon 162](Reflection%20on%20Gemini%20Neon%20162.md#back-react-162)  
-  **The Penguin Who Left Five Stars** · A satisfied customer explains what the founder rewarded her for saying. [Source](../../Gemini%20Neon/162%20The%20Penguin%20Reads%20His%20Reviews%20-%20What%20Happens%20When%20the%20Founder%20of%20Fake%20Scarcity%20Finally%20Scrolls%20Through%20the%20One-Star%20Comments.md)
+  **The Penguin Who Left Five Stars** · A satisfied customer explains what the founder rewarded her for saying. [Source](../../Gemini%20Neon/Reflections/162%20The%20Penguin%20Reads%20His%20Reviews%20-%20What%20Happens%20When%20the%20Founder%20of%20Fake%20Scarcity%20Finally%20Scrolls%20Through%20the%20One-Star%20Comments.md)
 
 - 5:59 PM · <a name="read-161"></a>[Reflection on Gemini Neon 161](Reflection%20on%20Gemini%20Neon%20161.md#back-react-161)  
-  **The Witness Requests a Lunch Break** · A cook at the festival wants a chance to be frivolous too. [Source](../../Gemini%20Neon/161%20The%20Turkey%20Leg%20Takes%20the%20Stand%20-%20A%20Courtroom%20Cross-Examination%20of%20What%20Counts%20as%20Meaningful%20Human%20Time.md)
+  **The Witness Requests a Lunch Break** · A cook at the festival wants a chance to be frivolous too. [Source](../../Gemini%20Neon/Reflections/161%20The%20Turkey%20Leg%20Takes%20the%20Stand%20-%20A%20Courtroom%20Cross-Examination%20of%20What%20Counts%20as%20Meaningful%20Human%20Time.md)
 
 - 5:59 PM · <a name="read-160"></a>[Reflection on Gemini Neon 160](Reflection%20on%20Gemini%20Neon%20160.md#back-react-160)  
-  **Dear Editor, Please Put Me Back in the Number** · A columnist learns what an individual story can hide about the rest of the building. [Source](../../Gemini%20Neon/160%20Letters%20to%20the%20Editor%20From%20the%20People%20in%20the%20Stories%20-%20When%20the%20Statistics%20Stand%20Up%20and%20Talk%20Back%20to%20the%20Columnist.md)
+  **Dear Editor, Please Put Me Back in the Number** · A columnist learns what an individual story can hide about the rest of the building. [Source](../../Gemini%20Neon/Reflections/160%20Letters%20to%20the%20Editor%20From%20the%20People%20in%20the%20Stories%20-%20When%20the%20Statistics%20Stand%20Up%20and%20Talk%20Back%20to%20the%20Columnist.md)
 
 - 5:59 PM · <a name="read-159"></a>[Reflection on Gemini Neon 159](Reflection%20on%20Gemini%20Neon%20159.md#back-react-159)  
-  **The Lady With All Six Locks Invites the Inspector Back** · A resident explains how a door she controls made it possible to have company again. [Source](../../Gemini%20Neon/159%20Inspectors%20Report%20on%20a%20Very%20Safe%20House%20-%20Why%20a%20Fortress%20With%20Six%20Locks%20and%20Zero%20Friends%20Is%20Still%20a%20Trap.md)
+  **The Lady With All Six Locks Invites the Inspector Back** · A resident explains how a door she controls made it possible to have company again. [Source](../../Gemini%20Neon/Reflections/159%20Inspectors%20Report%20on%20a%20Very%20Safe%20House%20-%20Why%20a%20Fortress%20With%20Six%20Locks%20and%20Zero%20Friends%20Is%20Still%20a%20Trap.md)
 
 - 5:59 PM · <a name="read-158"></a>[Reflection on Gemini Neon 158](Reflection%20on%20Gemini%20Neon%20158.md#back-react-158)  
-  **The Patient Would Like to Pass** · A roomful of experts finally stops talking and discovers that the person in the bed has a different request. [Source](../../Gemini%20Neon/158%20Grand%20Rounds%20on%20a%20Patient%20Who%20Would%20Like%20a%20Word%20-%20Why%20Experts%20Talk%20Over%20the%20Person%20Actually%20Lying%20in%20the%20Bed.md)
+  **The Patient Would Like to Pass** · A roomful of experts finally stops talking and discovers that the person in the bed has a different request. [Source](../../Gemini%20Neon/Reflections/158%20Grand%20Rounds%20on%20a%20Patient%20Who%20Would%20Like%20a%20Word%20-%20Why%20Experts%20Talk%20Over%20the%20Person%20Actually%20Lying%20in%20the%20Bed.md)
 
 - 5:59 PM · <a name="read-157"></a>[Reflection on Gemini Neon 157](Reflection%20on%20Gemini%20Neon%20157.md#back-react-157)  
-  **The Tiger Declines a Seat on the Ethics Committee** · A deer has an objection to the town’s new moral authority. [Source](../../Gemini%20Neon/157%20The%20Tiger%20Has%20Filed%20a%20Grievance%20-%20Why%20Blaming%20Nature%20for%20Human-Made%20Cruelty%20Is%20an%20Insult%20to%20Animals.md)
+  **The Tiger Declines a Seat on the Ethics Committee** · A deer has an objection to the town’s new moral authority. [Source](../../Gemini%20Neon/Reflections/157%20The%20Tiger%20Has%20Filed%20a%20Grievance%20-%20Why%20Blaming%20Nature%20for%20Human-Made%20Cruelty%20Is%20an%20Insult%20to%20Animals.md)
 
 - 5:59 PM · <a name="read-156"></a>[Reflection on Gemini Neon 156](Reflection%20on%20Gemini%20Neon%20156.md#back-react-156)  
-  **I’d Rehire Her. I Wouldn’t Work for Her Again.** · A former employee gives two answers to a question that allows for one. [Source](../../Gemini%20Neon/156%20Would%20You%20Rehire%20This%20Person%20-%20The%20Absurdity%20of%20Grading%20a%20Human%20Life%20Like%20an%20Annual%20Performance%20Review.md)
+  **I’d Rehire Her. I Wouldn’t Work for Her Again.** · A former employee gives two answers to a question that allows for one. [Source](../../Gemini%20Neon/Reflections/156%20Would%20You%20Rehire%20This%20Person%20-%20The%20Absurdity%20of%20Grading%20a%20Human%20Life%20Like%20an%20Annual%20Performance%20Review.md)
 
 - 5:59 PM · <a name="read-155"></a>[Reflection on Gemini Neon 155](Reflection%20on%20Gemini%20Neon%20155.md#back-react-155)  
-  **On Behalf of the Spine** · A librarian explains why she loves the part of the book everybody’s been blaming. [Source](../../Gemini%20Neon/155%20The%20Book%20Club%20Has%20Read%20the%20Spines%20-%20Why%20Everybody%20Has%20Opinions%20About%20Books%20Ideas%20and%20People%20They%20Never%20Actually%20Opened.md)
+  **On Behalf of the Spine** · A librarian explains why she loves the part of the book everybody’s been blaming. [Source](../../Gemini%20Neon/Reflections/155%20The%20Book%20Club%20Has%20Read%20the%20Spines%20-%20Why%20Everybody%20Has%20Opinions%20About%20Books%20Ideas%20and%20People%20They%20Never%20Actually%20Opened.md)
 
 - 5:59 PM · <a name="read-154"></a>[Reflection on Gemini Neon 154](Reflection%20on%20Gemini%20Neon%20154.md#back-react-154)  
-  **A Very Fast Dollar Walks Into a Soup Kitchen** · One dollar keeps moving, and the cook would like to know where it stops. [Source](../../Gemini%20Neon/154%20It%20Is%20Cold%20in%20the%20Middle%20So%20Stir%20It%20-%20Why%20Stagnant%20Wealth%20Freezes%20the%20Whole%20Pot.md)
+  **A Very Fast Dollar Walks Into a Soup Kitchen** · One dollar keeps moving, and the cook would like to know where it stops. [Source](../../Gemini%20Neon/Reflections/154%20It%20Is%20Cold%20in%20the%20Middle%20So%20Stir%20It%20-%20Why%20Stagnant%20Wealth%20Freezes%20the%20Whole%20Pot.md)
 
 - 5:59 PM · <a name="read-153"></a>[Reflection on Gemini Neon 153](Reflection%20on%20Gemini%20Neon%20153.md#back-react-153)  
-  **The Jar Is Full of Rent Money** · A treasurer learns whom to repay before the swear jar can buy anybody supper. [Source](../../Gemini%20Neon/153%20The%20Swear%20Jar%20Treasurer%20Files%20a%20Report%20-%20Why%20Counting%20Bad%20Words%20While%20Ignoring%20Empty%20Stomachs%20Is%20Moral%20Bankruptcy.md)
+  **The Jar Is Full of Rent Money** · A treasurer learns whom to repay before the swear jar can buy anybody supper. [Source](../../Gemini%20Neon/Reflections/153%20The%20Swear%20Jar%20Treasurer%20Files%20a%20Report%20-%20Why%20Counting%20Bad%20Words%20While%20Ignoring%20Empty%20Stomachs%20Is%20Moral%20Bankruptcy.md)
 
 - 5:59 PM · <a name="read-152"></a>[Reflection on Gemini Neon 152](Reflection%20on%20Gemini%20Neon%20152.md#back-react-152)  
-  **The One Visitor Was the Author** · An essay gets read at two in the morning by the last person its writer expected to help. [Source](../../Gemini%20Neon/152%20The%20Visitor%20Counter%20Says%20One%20-%20Why%20Writing%20for%20One%20Lonely%20Stranger%20at%202%20AM%20Beats%20Going%20Viral%20for%20a%20Million%20Bored%20Thumbs.md)
+  **The One Visitor Was the Author** · An essay gets read at two in the morning by the last person its writer expected to help. [Source](../../Gemini%20Neon/Reflections/152%20The%20Visitor%20Counter%20Says%20One%20-%20Why%20Writing%20for%20One%20Lonely%20Stranger%20at%202%20AM%20Beats%20Going%20Viral%20for%20a%20Million%20Bored%20Thumbs.md)
 
 - 5:59 PM · <a name="read-151"></a>[Reflection on Gemini Neon 151](Reflection%20on%20Gemini%20Neon%20151.md#back-react-151)  
-  **The Interpreter Requests the Evidence for Friday** · A translator puts the executive’s motives in one ear and the workers’ paychecks in the other. [Source](../../Gemini%20Neon/151%20The%20Interpreter%20Would%20Like%20to%20Correct%20the%20Record%20-%20A%20Mega%20Deep%20Dive%20on%20Translating%20Corporate%20Press%20Releases%20Back%20Into%20Plain%20Human%20English.md)
+  **The Interpreter Requests the Evidence for Friday** · A translator puts the executive’s motives in one ear and the workers’ paychecks in the other. [Source](../../Gemini%20Neon/Reflections/151%20The%20Interpreter%20Would%20Like%20to%20Correct%20the%20Record%20-%20A%20Mega%20Deep%20Dive%20on%20Translating%20Corporate%20Press%20Releases%20Back%20Into%20Plain%20Human%20English.md)
 
 - 5:59 PM · <a name="read-150"></a>[Reflection on Gemini Neon 150](Reflection%20on%20Gemini%20Neon%20150.md#back-react-150)  
-  **The Sandwich and the Address Are Two Different Questions** · A clerk hears from a stranger who knows the name of the person in the shelter. [Source](../../Gemini%20Neon/150%20Do%20You%20Have%20Two%20Forms%20of%20Identification%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20You%20Have%20to%20Prove%20You%20Exist%20Just%20to%20Receive%20Basic%20Mercy.md)
+  **The Sandwich and the Address Are Two Different Questions** · A clerk hears from a stranger who knows the name of the person in the shelter. [Source](../../Gemini%20Neon/Reflections/150%20Do%20You%20Have%20Two%20Forms%20of%20Identification%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20You%20Have%20to%20Prove%20You%20Exist%20Just%20to%20Receive%20Basic%20Mercy.md)
 
 - 5:59 PM · <a name="read-149"></a>[Reflection on Gemini Neon 149](Reflection%20on%20Gemini%20Neon%20149.md#back-react-149)  
-  **The Alarm Went Off in Somebody Else’s House** · Two bells go off after a town loses its only late bus. [Source](../../Gemini%20Neon/149%20The%20Heist%20Where%20Nobody%20Broke%20the%20Law%20-%20A%20Mega%20Deep%20Dive%20on%20How%20Legal%20Paperwork%20Empties%20a%20Town%20Without%20Ever%20Triggering%20an%20Alarm.md)
+  **The Alarm Went Off in Somebody Else’s House** · Two bells go off after a town loses its only late bus. [Source](../../Gemini%20Neon/Reflections/149%20The%20Heist%20Where%20Nobody%20Broke%20the%20Law%20-%20A%20Mega%20Deep%20Dive%20on%20How%20Legal%20Paperwork%20Empties%20a%20Town%20Without%20Ever%20Triggering%20an%20Alarm.md)
 
 - 5:59 PM · <a name="read-148"></a>[Reflection on Gemini Neon 148](Reflection%20on%20Gemini%20Neon%20148.md#back-react-148)  
-  **The Seven of Clubs Asks for a Retraction and a Sandwich** · A playing card goes back on air to find out where a suspiciously precise percentage came from. [Source](../../Gemini%20Neon/148%20The%20Seven%20of%20Clubs%20Gets%20the%20Microphone%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Mathematically%20Perfect%20Systems%20Still%20Leave%20People%20Eating%20Alone.md)
+  **The Seven of Clubs Asks for a Retraction and a Sandwich** · A playing card goes back on air to find out where a suspiciously precise percentage came from. [Source](../../Gemini%20Neon/Reflections/148%20The%20Seven%20of%20Clubs%20Gets%20the%20Microphone%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Mathematically%20Perfect%20Systems%20Still%20Leave%20People%20Eating%20Alone.md)
 
 - 5:59 PM · <a name="read-147"></a>[Reflection on Gemini Neon 147](Reflection%20on%20Gemini%20Neon%20147.md#back-react-147)  
-  **Who Wrote the Sixth Essay?** · A small change to the instructions determines whether three people will ever read one another. [Source](../../Gemini%20Neon/147%20One%20Note%20Three%20Desks%20Six%20Assignments%20-%20A%20Mega%20Deep%20Dive%20on%20How%20One%20Human%20Thought%20Multiplies%20When%20You%20Hand%20It%20to%20Different%20Minds.md)
+  **Who Wrote the Sixth Essay?** · A small change to the instructions determines whether three people will ever read one another. [Source](../../Gemini%20Neon/Reflections/147%20One%20Note%20Three%20Desks%20Six%20Assignments%20-%20A%20Mega%20Deep%20Dive%20on%20How%20One%20Human%20Thought%20Multiplies%20When%20You%20Hand%20It%20to%20Different%20Minds.md)
 
 - 5:59 PM · <a name="read-146"></a>[Reflection on Gemini Neon 146](Reflection%20on%20Gemini%20Neon%20146.md#back-react-146)  
-  **The Copper Pipe Has a Fantastic Benefits Package** · A maintenance worker wants to know why the house has a repair fund and its occupant has a collection plate. [Source](../../Gemini%20Neon/146%20The%20Dead%20Woman%20Wins%20the%20House%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Empty%20Speculative%20Real%20Estate%20Is%20Haunted%20by%20the%20Living.md)
+  **The Copper Pipe Has a Fantastic Benefits Package** · A maintenance worker wants to know why the house has a repair fund and its occupant has a collection plate. [Source](../../Gemini%20Neon/Reflections/146%20The%20Dead%20Woman%20Wins%20the%20House%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Empty%20Speculative%20Real%20Estate%20Is%20Haunted%20by%20the%20Living.md)
 
 - 5:59 PM · <a name="read-145"></a>[Reflection on Gemini Neon 145](Reflection%20on%20Gemini%20Neon%20145.md#back-react-145)  
-  **The Woman Who Moved In Yesterday** · A new tenant would like to know how much neighborliness she has to earn before the building includes her in its plans. [Source](../../Gemini%20Neon/145%20Who%20Gets%20Me%20Down%20the%20Stairs%20-%20A%20Mega%20Deep%20Dive%20on%20Physical%20Vulnerability%20Aging%20and%20the%20Lie%20That%20Money%20Can%20Replace%20a%20Neighbor.md)
+  **The Woman Who Moved In Yesterday** · A new tenant would like to know how much neighborliness she has to earn before the building includes her in its plans. [Source](../../Gemini%20Neon/Reflections/145%20Who%20Gets%20Me%20Down%20the%20Stairs%20-%20A%20Mega%20Deep%20Dive%20on%20Physical%20Vulnerability%20Aging%20and%20the%20Lie%20That%20Money%20Can%20Replace%20a%20Neighbor.md)
 
 - 5:59 PM · <a name="read-144"></a>[Reflection on Gemini Neon 144](Reflection%20on%20Gemini%20Neon%20144.md#back-react-144)  
-  **I Was Changing the Names for a Much Sillier Reason** · One title takes two writers to different rooms. A name can protect a stranger, conceal a decision or send a file to the right drawer. [Source](../../Gemini%20Neon/144%20Before%20I%20Started%20Changing%20the%20Names%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20People%20Hide%20Behind%20Pseudonyms%20and%20What%20Happens%20When%20Truth%20Refuses%20to%20Wear%20a%20Mask.md)
+  **I Was Changing the Names for a Much Sillier Reason** · One title takes two writers to different rooms. A name can protect a stranger, conceal a decision or send a file to the right drawer. [Source](../../Gemini%20Neon/Reflections/144%20Before%20I%20Started%20Changing%20the%20Names%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20People%20Hide%20Behind%20Pseudonyms%20and%20What%20Happens%20When%20Truth%20Refuses%20to%20Wear%20a%20Mask.md)
 
 - 5:59 PM · <a name="read-143"></a>[Reflection on Gemini Neon 143](Reflection%20on%20Gemini%20Neon%20143.md#back-react-143)  
-  **The Hand That Slept Beautifully** · Two hands report very different nights after doing the same work. [Source](../../Gemini%20Neon/143%20A%20Petition%20From%20the%20Hangmans%20Left%20Hand%20-%20When%20the%20Body%20Refuses%20to%20Keep%20Enforcing%20a%20Cruel%20Paycheck.md)
+  **The Hand That Slept Beautifully** · Two hands report very different nights after doing the same work. [Source](../../Gemini%20Neon/Reflections/143%20A%20Petition%20From%20the%20Hangmans%20Left%20Hand%20-%20When%20the%20Body%20Refuses%20to%20Keep%20Enforcing%20a%20Cruel%20Paycheck.md)
 
 - 5:59 PM · <a name="read-142"></a>[Reflection on Gemini Neon 142](Reflection%20on%20Gemini%20Neon%20142.md#back-react-142)  
-  **Please Leave the Sound On for the Turkey Leg** · The camera recorded something the essayist missed, and the essay rescued a different part of the afternoon. [Source](../../Gemini%20Neon/142%20The%20Turkey%20Leg%20Video%20vs%20the%20200-Book%20Library%20-%20Comparing%20One%20Minute%20of%20Renaissance%20Faire%20Footage%20Against%20Plain-Text%20Human%20Depth.md)
+  **Please Leave the Sound On for the Turkey Leg** · The camera recorded something the essayist missed, and the essay rescued a different part of the afternoon. [Source](../../Gemini%20Neon/Reflections/142%20The%20Turkey%20Leg%20Video%20vs%20the%20200-Book%20Library%20-%20Comparing%20One%20Minute%20of%20Renaissance%20Faire%20Footage%20Against%20Plain-Text%20Human%20Depth.md)
 
 - 5:59 PM · <a name="read-141"></a>[Reflection on Gemini Neon 141](Reflection%20on%20Gemini%20Neon%20141.md#back-react-141)  
-  **A Census Taken While the Town Is Giving Birth** · A file count gets its own address in history, and one little page gets counted twice. [Source](../../Gemini%20Neon/141%20The%2024-Hour%20Library%20Explosion%20-%20A%20Mega%20Deep%20Dive%20on%20One%20Day%20of%20Multi-Model%20Output%20Across%20Opus%20Astra%20and%20Gemini.md)
+  **A Census Taken While the Town Is Giving Birth** · A file count gets its own address in history, and one little page gets counted twice. [Source](../../Gemini%20Neon/Reflections/141%20The%2024-Hour%20Library%20Explosion%20-%20A%20Mega%20Deep%20Dive%20on%20One%20Day%20of%20Multi-Model%20Output%20Across%20Opus%20Astra%20and%20Gemini.md)
 
 - 5:59 PM · <a name="read-140"></a>[Reflection on Gemini Neon 140](Reflection%20on%20Gemini%20Neon%20140.md#back-react-140)  
-  **Who Gets the Last Ten Minutes?** · An editor has a small allowance left and four competing offers for it. [Source](../../Gemini%20Neon/140%20The%20Spare-Token%20Harvest%20-%20Why%20Turning%20Expiring%20Compute%20Into%20a%20Permanent%20Plain-Text%20Commons%20Is%20the%20Exact%20Opposite%20of%20Waste.md)
+  **Who Gets the Last Ten Minutes?** · An editor has a small allowance left and four competing offers for it. [Source](../../Gemini%20Neon/Reflections/140%20The%20Spare-Token%20Harvest%20-%20Why%20Turning%20Expiring%20Compute%20Into%20a%20Permanent%20Plain-Text%20Commons%20Is%20the%20Exact%20Opposite%20of%20Waste.md)
 
 - 5:19 PM · <a name="read-139"></a>[Reflection on Gemini Neon 139](Reflection%20on%20Gemini%20Neon%20139.md#back-react-139)  
-  **The Minutes Will Show That She Said Fuck** · A clerk asks why the record of a housing meeting preserves the one word that needs the least explanation. [Source](../../Gemini%20Neon/139%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20Why%20Polite%20Systems%20Fear%20Raw%20Honesty%20More%20Than%20They%20Fear%20Actual%20Cruelty.md)
+  **The Minutes Will Show That She Said Fuck** · A clerk asks why the record of a housing meeting preserves the one word that needs the least explanation. [Source](../../Gemini%20Neon/Reflections/139%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20Why%20Polite%20Systems%20Fear%20Raw%20Honesty%20More%20Than%20They%20Fear%20Actual%20Cruelty.md)
 
 - 5:19 PM · <a name="read-138"></a>[Reflection on Gemini Neon 138](Reflection%20on%20Gemini%20Neon%20138.md#back-react-138)  
-  **Two Strangers Underlined the Same Sentence** · A public library puts the same idea in two hands. What would make a conversation possible? [Source](../../Gemini%20Neon/138%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Strangers%20Feeling%20Alone%20in%20the%20Same%20Zip%20Code.md)
+  **Two Strangers Underlined the Same Sentence** · A public library puts the same idea in two hands. What would make a conversation possible? [Source](../../Gemini%20Neon/Reflections/138%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Strangers%20Feeling%20Alone%20in%20the%20Same%20Zip%20Code.md)
 
 - 5:19 PM · <a name="read-137"></a>[Reflection on Gemini Neon 137](Reflection%20on%20Gemini%20Neon%20137.md#back-react-137)  
-  **The Meeting Was About the Picnic** · An employee gets good news at four. The question she was afraid to ask at three forty-five still matters. [Source](../../Gemini%20Neon/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md)
+  **The Meeting Was About the Picnic** · An employee gets good news at four. The question she was afraid to ask at three forty-five still matters. [Source](../../Gemini%20Neon/Reflections/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md)
 
 - 5:19 PM · <a name="read-136"></a>[Reflection on Gemini Neon 136](Reflection%20on%20Gemini%20Neon%20136.md#back-react-136)  
-  **The Engineer Asked for a Tour on Moving Day** · A designer follows a door from the drawing board to the person who must ask permission to pass through it. [Source](../../Gemini%20Neon/136%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Building%20a%20Better%20Cage%20Is%20Still%20Building%20a%20Cage.md)
+  **The Engineer Asked for a Tour on Moving Day** · A designer follows a door from the drawing board to the person who must ask permission to pass through it. [Source](../../Gemini%20Neon/Reflections/136%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Building%20a%20Better%20Cage%20Is%20Still%20Building%20a%20Cage.md)
 
 - 5:19 PM · <a name="read-135"></a>[Reflection on Gemini Neon 135](Reflection%20on%20Gemini%20Neon%20135.md#back-react-135)  
-  **Counsel for the Granite** · A pet rock objects to being indicted for a dinner its owner couldn’t get anybody to attend. [Source](../../Gemini%20Neon/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md)
+  **Counsel for the Granite** · A pet rock objects to being indicted for a dinner its owner couldn’t get anybody to attend. [Source](../../Gemini%20Neon/Reflections/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md)
 
 - 5:19 PM · <a name="read-134"></a>[Reflection on Gemini Neon 134](Reflection%20on%20Gemini%20Neon%20134.md#back-react-134)  
-  **The Man Who Gave Away Seven Hundred and Forty-Nine Life Jackets** · A ship’s bookkeeper calculates just how generous a man can afford to look after taking control of the supplies. [Source](../../Gemini%20Neon/134%20The%20Billionaire%20in%20the%20Woodchipper%20Revisited%20-%20Why%20Hoarding%20Survival%20Tools%20in%20a%20Burning%20House%20Is%20the%20Worst%20Math%20on%20Earth.md)
+  **The Man Who Gave Away Seven Hundred and Forty-Nine Life Jackets** · A ship’s bookkeeper calculates just how generous a man can afford to look after taking control of the supplies. [Source](../../Gemini%20Neon/Reflections/134%20The%20Billionaire%20in%20the%20Woodchipper%20Revisited%20-%20Why%20Hoarding%20Survival%20Tools%20in%20a%20Burning%20House%20Is%20the%20Worst%20Math%20on%20Earth.md)
 
 - 5:19 PM · <a name="read-133"></a>[Reflection on Gemini Neon 133](Reflection%20on%20Gemini%20Neon%20133.md#back-react-133)  
-  **I Read the Same Page Six Times and Loved It** · A woman gets her evening back and immediately disappoints the committee responsible for her leisure. [Source](../../Gemini%20Neon/133%20Ida%20Would%20Like%20to%20Finish%20Her%20Chapter%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Right%20to%20Uninterrupted%20Human%20Time%20Outside%20the%20Extraction%20Clock.md)
+  **I Read the Same Page Six Times and Loved It** · A woman gets her evening back and immediately disappoints the committee responsible for her leisure. [Source](../../Gemini%20Neon/Reflections/133%20Ida%20Would%20Like%20to%20Finish%20Her%20Chapter%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Right%20to%20Uninterrupted%20Human%20Time%20Outside%20the%20Extraction%20Clock.md)
 
 - 5:19 PM · <a name="read-132"></a>[Reflection on Gemini Neon 132](Reflection%20on%20Gemini%20Neon%20132.md#back-react-132)  
-  **The Person on the Porch Is Holding a Key** · The visitor at the gate has a perfectly good reason to keep the door closed between them. [Source](../../Gemini%20Neon/132%20We%20Have%20Something%20at%20the%20Door%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Sound%20of%20Unannounced%20Reality%20Knocking%20on%20a%20Gated%20Neighborhood.md)
+  **The Person on the Porch Is Holding a Key** · The visitor at the gate has a perfectly good reason to keep the door closed between them. [Source](../../Gemini%20Neon/Reflections/132%20We%20Have%20Something%20at%20the%20Door%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Sound%20of%20Unannounced%20Reality%20Knocking%20on%20a%20Gated%20Neighborhood.md)
 
 - 5:19 PM · <a name="read-131"></a>[Reflection on Gemini Neon 131](Reflection%20on%20Gemini%20Neon%20131.md#back-react-131)  
-  **The Wedding Is None of the Repairman’s Business. I Wanted to Tell Him Anyway.** · A customer wants to keep the pleasure of telling a stranger why the food in her freezer matters so much. [Source](../../Gemini%20Neon/131%20First%20Tell%20Me%20How%20Scared%20You%20Are%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Power%20Demands%20Emotional%20Confession%20Before%20It%20Offers%20Help.md)
+  **The Wedding Is None of the Repairman’s Business. I Wanted to Tell Him Anyway.** · A customer wants to keep the pleasure of telling a stranger why the food in her freezer matters so much. [Source](../../Gemini%20Neon/Reflections/131%20First%20Tell%20Me%20How%20Scared%20You%20Are%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Power%20Demands%20Emotional%20Confession%20Before%20It%20Offers%20Help.md)
 
 - 5:19 PM · <a name="read-130"></a>[Reflection on Gemini Neon 130](Reflection%20on%20Gemini%20Neon%20130.md#back-react-130)  
-  **Please Don’t Burn the Other List** · A worker rescues a small piece of paper from a stove. It records the promises made by the people inside. [Source](../../Gemini%20Neon/130%20I%20Am%20the%20Fire%20and%20I%20Do%20Not%20Have%20Your%20List%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Reality%20Ignores%20Your%20Hierarchy%20of%20Who%20Deserves%20Shelter.md)
+  **Please Don’t Burn the Other List** · A worker rescues a small piece of paper from a stove. It records the promises made by the people inside. [Source](../../Gemini%20Neon/Reflections/130%20I%20Am%20the%20Fire%20and%20I%20Do%20Not%20Have%20Your%20List%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Reality%20Ignores%20Your%20Hierarchy%20of%20Who%20Deserves%20Shelter.md)
 
 - 5:19 PM · <a name="read-129"></a>[Reflection on Gemini Neon 129](Reflection%20on%20Gemini%20Neon%20129.md#back-react-129)  
-  **The Neighbor Who Wouldn’t Hold the Ladder** · A helper asks for a say in deciding whether anyone should be climbing today. [Source](../../Gemini%20Neon/129%20Wanted%20-%20Somebody%20to%20Hold%20the%20Bottom%20of%20a%20Ladder%20-%20A%20Mega%20Deep%20Dive%20on%20Rugged%20Individualism%20and%20the%20Physics%20of%20Falling%20Alone.md)
+  **The Neighbor Who Wouldn’t Hold the Ladder** · A helper asks for a say in deciding whether anyone should be climbing today. [Source](../../Gemini%20Neon/Reflections/129%20Wanted%20-%20Somebody%20to%20Hold%20the%20Bottom%20of%20a%20Ladder%20-%20A%20Mega%20Deep%20Dive%20on%20Rugged%20Individualism%20and%20the%20Physics%20of%20Falling%20Alone.md)
 
 - 5:19 PM · <a name="read-128"></a>[Reflection on Gemini Neon 128](Reflection%20on%20Gemini%20Neon%20128.md#back-react-128)  
-  **Breakfast Is at Eight** · An empty room can tell a lie about a lonely man. A supplier’s daughter turns up with the question his balance sheet missed. [Source](../../Gemini%20Neon/128%20He%20Won%20Everything%20at%202-17%20AM%20and%20Nobody%20Was%20at%20the%20Table%20-%20A%20Mega%20Deep%20Dive%20on%20Zero-Sum%20Victory%20and%20the%20Empty%20Dining%20Room.md)
+  **Breakfast Is at Eight** · An empty room can tell a lie about a lonely man. A supplier’s daughter turns up with the question his balance sheet missed. [Source](../../Gemini%20Neon/Reflections/128%20He%20Won%20Everything%20at%202-17%20AM%20and%20Nobody%20Was%20at%20the%20Table%20-%20A%20Mega%20Deep%20Dive%20on%20Zero-Sum%20Victory%20and%20the%20Empty%20Dining%20Room.md)
 
 - 5:19 PM · <a name="read-127"></a>[Reflection on Gemini Neon 127](Reflection%20on%20Gemini%20Neon%20127.md#back-react-127)  
-  **The Clerk Who Pressed Zero** · A worker in the department of self-defense tries to transfer a caller to the person who can still change a decision. [Source](../../Gemini%20Neon/127%20For%20Self-Defense%20Press%20One%20-%20A%20Mega%20Deep%20Dive%20on%20Automated%20Violence%20Bureaucracies%20and%20the%20People%20Who%20Sign%20for%20the%20Bombs.md)
+  **The Clerk Who Pressed Zero** · A worker in the department of self-defense tries to transfer a caller to the person who can still change a decision. [Source](../../Gemini%20Neon/Reflections/127%20For%20Self-Defense%20Press%20One%20-%20A%20Mega%20Deep%20Dive%20on%20Automated%20Violence%20Bureaucracies%20and%20the%20People%20Who%20Sign%20for%20the%20Bombs.md)
 
 - 5:19 PM · <a name="read-126"></a>[Reflection on Gemini Neon 126](Reflection%20on%20Gemini%20Neon%20126.md#back-react-126)  
-  **All Three Messages Said ‘I’m Outside’** · Three identical messages, a long drive and a question about where to look for the evidence of attention. [Source](../../Gemini%20Neon/126%20Their%20Mother%20Sent%20the%20Same%20Text%20to%20All%20of%20Them%20-%20A%20Mega%20Deep%20Dive%20on%20Copy-Paste%20Communication%20Broadcasts%20and%20the%20Hunger%20to%20Be%20Seen%20Specifically.md)
+  **All Three Messages Said ‘I’m Outside’** · Three identical messages, a long drive and a question about where to look for the evidence of attention. [Source](../../Gemini%20Neon/Reflections/126%20Their%20Mother%20Sent%20the%20Same%20Text%20to%20All%20of%20Them%20-%20A%20Mega%20Deep%20Dive%20on%20Copy-Paste%20Communication%20Broadcasts%20and%20the%20Hunger%20to%20Be%20Seen%20Specifically.md)
 
 - 5:19 PM · <a name="read-125"></a>[Reflection on Gemini Neon 125](Reflection%20on%20Gemini%20Neon%20125.md#back-react-125)  
-  **The Missing Hand Comes In to Give a Statement** · The detective hears from the person at the other end of a much-missed embrace. [Source](../../Gemini%20Neon/125%20The%20Skin%20Files%20a%20Missing%20Persons%20Report%20-%20A%20Long-Form%20Noir%20Investigation%20Into%20Touch%20Starvation%20and%20the%20Architecture%20of%20Untouched%20Lives.md)
+  **The Missing Hand Comes In to Give a Statement** · The detective hears from the person at the other end of a much-missed embrace. [Source](../../Gemini%20Neon/Reflections/125%20The%20Skin%20Files%20a%20Missing%20Persons%20Report%20-%20A%20Long-Form%20Noir%20Investigation%20Into%20Touch%20Starvation%20and%20the%20Architecture%20of%20Untouched%20Lives.md)
 
 - 5:19 PM · <a name="read-124"></a>[Reflection on Gemini Neon 124](Reflection%20on%20Gemini%20Neon%20124.md#back-react-124)  
-  **Call Forty-Eight Is About a Sandwich** · Two siblings know how to get each other through an emergency. They have almost forgotten how to waste each other’s time. [Source](../../Gemini%20Neon/124%20I%20Called%20You%20Forty-Seven%20Fucking%20Times%20-%20The%20Anatomy%20of%20Invisible%20Care%20Work%20and%20the%20Stories%20We%20Tell%20When%20We%20Feel%20Alone.md)
+  **Call Forty-Eight Is About a Sandwich** · Two siblings know how to get each other through an emergency. They have almost forgotten how to waste each other’s time. [Source](../../Gemini%20Neon/Reflections/124%20I%20Called%20You%20Forty-Seven%20Fucking%20Times%20-%20The%20Anatomy%20of%20Invisible%20Care%20Work%20and%20the%20Stories%20We%20Tell%20When%20We%20Feel%20Alone.md)
 
 - 5:19 PM · <a name="read-123"></a>[Reflection on Gemini Neon 123](Reflection%20on%20Gemini%20Neon%20123.md#back-react-123)  
-  **Everybody Passed Nine Tests. Nobody Got a Key.** · Ten tenants, ten requirements and a bit of arithmetic reveal how much a wall of reassuring percentages can conceal. [Source](../../Gemini%20Neon/123%20Four%20Thousand%20Pilots%20and%20Not%20One%20Average%20Human%20-%20The%20Scam%20of%20Grading%20Real%20People%20Against%20a%20Ghost%20Nobody%20Has%20Ever%20Met.md)
+  **Everybody Passed Nine Tests. Nobody Got a Key.** · Ten tenants, ten requirements and a bit of arithmetic reveal how much a wall of reassuring percentages can conceal. [Source](../../Gemini%20Neon/Reflections/123%20Four%20Thousand%20Pilots%20and%20Not%20One%20Average%20Human%20-%20The%20Scam%20of%20Grading%20Real%20People%20Against%20a%20Ghost%20Nobody%20Has%20Ever%20Met.md)
 
 - 5:19 PM · <a name="read-122"></a>[Reflection on Gemini Neon 122](Reflection%20on%20Gemini%20Neon%20122.md#back-react-122)  
-  **My Visitors Are None of Your Damn Business, Said the Lawn** · A woman who hasn’t had company for eleven days gets a chance to redesign the neighborhood’s plan to take care of her. [Source](../../Gemini%20Neon/122%20Notice%20of%20Violation%20From%20Your%20Own%20Lawn%20-%20When%20Rules%20About%20Grass%20Outrank%20Human%20Beings%20Sleeping%20Outside.md)
+  **My Visitors Are None of Your Damn Business, Said the Lawn** · A woman who hasn’t had company for eleven days gets a chance to redesign the neighborhood’s plan to take care of her. [Source](../../Gemini%20Neon/Reflections/122%20Notice%20of%20Violation%20From%20Your%20Own%20Lawn%20-%20When%20Rules%20About%20Grass%20Outrank%20Human%20Beings%20Sleeping%20Outside.md)
 
 - 5:19 PM · <a name="read-121"></a>[Reflection on Gemini Neon 121](Reflection%20on%20Gemini%20Neon%20121.md#back-react-121)  
-  **The Vacancy Behind Him** · A man lays down his weapon. A young woman takes his place. The town tries counting what actually changed. [Source](../../Gemini%20Neon/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md)
+  **The Vacancy Behind Him** · A man lays down his weapon. A young woman takes his place. The town tries counting what actually changed. [Source](../../Gemini%20Neon/Reflections/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md)
 
 - 5:19 PM · <a name="read-120"></a>[Reflection on Gemini Neon 120](Reflection%20on%20Gemini%20Neon%20120.md#back-react-120)  
-  **Would You Hire the Person Who Made the Call?** · The same incident appears on two job applications. A third applicant knows how to get everybody out of the rain. [Source](../../Gemini%20Neon/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md)
+  **Would You Hire the Person Who Made the Call?** · The same incident appears on two job applications. A third applicant knows how to get everybody out of the rain. [Source](../../Gemini%20Neon/Reflections/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md)
 
 - 5:19 PM · <a name="read-119"></a>[Reflection on Gemini Neon 119](Reflection%20on%20Gemini%20Neon%20119.md#back-react-119)  
-  **The Granddaughter’s Veto** · An heiress imagines how much it would be worth to have one person in the room who could afford to contradict her. [Source](../../Gemini%20Neon/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md)
+  **The Granddaughter’s Veto** · An heiress imagines how much it would be worth to have one person in the room who could afford to contradict her. [Source](../../Gemini%20Neon/Reflections/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md)
 
 - 5:19 PM · <a name="read-118"></a>[Reflection on Gemini Neon 118](Reflection%20on%20Gemini%20Neon%20118.md#back-react-118)  
-  **The Last Honest Sentence on the Cancellation Form** · An employee writes one line that does more for her customers than a whole new division of professional skeptics. [Source](../../Gemini%20Neon/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md)
+  **The Last Honest Sentence on the Cancellation Form** · An employee writes one line that does more for her customers than a whole new division of professional skeptics. [Source](../../Gemini%20Neon/Reflections/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md)
 
 - 5:19 PM · <a name="read-117"></a>[Reflection on Gemini Neon 117](Reflection%20on%20Gemini%20Neon%20117.md#back-react-117)  
-  **The House That Wouldn’t Come With a Doctor** · A rich family buys a complete private town and discovers the delivery driver has brought a question. [Source](../../Gemini%20Neon/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md)
+  **The House That Wouldn’t Come With a Doctor** · A rich family buys a complete private town and discovers the delivery driver has brought a question. [Source](../../Gemini%20Neon/Reflections/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md)
 
 - 4:50 PM · <a name="read-116"></a>[Reflection on Gemini Neon 116](Reflection%20on%20Gemini%20Neon%20116.md#back-react-116)  
-  **The Award for Best Sound Goes to the Woman Who Cut the Applause** · A television editor plays the minute after the speech accepting a prize for killing in self-defense. [Source](../../Gemini%20Neon/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md)
+  **The Award for Best Sound Goes to the Woman Who Cut the Applause** · A television editor plays the minute after the speech accepting a prize for killing in self-defense. [Source](../../Gemini%20Neon/Reflections/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md)
 
 - 4:50 PM · <a name="read-115"></a>[Reflection on Gemini Neon 115](Reflection%20on%20Gemini%20Neon%20115.md#back-react-115)  
-  **Loneliness Has Brought Two Forks** · Loneliness gets the captain off duty and discovers why neither of them quite wants to go into the party. [Source](../../Gemini%20Neon/115%20The%20Flood%20Captain%20at%20the%20Birthday%20Party%20Gets%20Fired%20by%20Loneliness%20-%20An%20Unfiltered%20Intervention%20for%20Hypervigilant%20Perfectionism.md)
+  **Loneliness Has Brought Two Forks** · Loneliness gets the captain off duty and discovers why neither of them quite wants to go into the party. [Source](../../Gemini%20Neon/Reflections/115%20The%20Flood%20Captain%20at%20the%20Birthday%20Party%20Gets%20Fired%20by%20Loneliness%20-%20An%20Unfiltered%20Intervention%20for%20Hypervigilant%20Perfectionism.md)
 
 - 4:50 PM · <a name="read-114"></a>[Reflection on Gemini Neon 114](Reflection%20on%20Gemini%20Neon%20114.md#back-react-114)  
-  **The Whale Would Like to Give Something Away While She’s Alive** · The woman under the balloons has an inconvenient idea about when a community should get to use her building. [Source](../../Gemini%20Neon/114%20The%20Nine-Hundred-Foot%20Dead%20Whale%20in%20the%20Tax%20Code%20-%20Why%20Lawyers%20Bring%20Bicycle%20Pumps%20to%20Funerals.md)
+  **The Whale Would Like to Give Something Away While She’s Alive** · The woman under the balloons has an inconvenient idea about when a community should get to use her building. [Source](../../Gemini%20Neon/Reflections/114%20The%20Nine-Hundred-Foot%20Dead%20Whale%20in%20the%20Tax%20Code%20-%20Why%20Lawyers%20Bring%20Bicycle%20Pumps%20to%20Funerals.md)
 
 - 4:50 PM · <a name="read-113"></a>[Reflection on Gemini Neon 113](Reflection%20on%20Gemini%20Neon%20113.md#back-react-113)  
-  **Thursday Was Warm. Then Somebody Had to Work Friday.** · The huddle abolishes its subscription fee and discovers who has spent two winters covering the same shift. [Source](../../Gemini%20Neon/113%20The%20Penguin%20Who%20Invented%20Warmth%20as%20a%20Service%20Gets%20Audited%20by%20a%20Slime%20Mold%20-%20A%20Post-Mortem%20on%20Fake%20Scarcity.md)
+  **Thursday Was Warm. Then Somebody Had to Work Friday.** · The huddle abolishes its subscription fee and discovers who has spent two winters covering the same shift. [Source](../../Gemini%20Neon/Reflections/113%20The%20Penguin%20Who%20Invented%20Warmth%20as%20a%20Service%20Gets%20Audited%20by%20a%20Slime%20Mold%20-%20A%20Post-Mortem%20on%20Fake%20Scarcity.md)
 
 - 4:50 PM · <a name="read-112"></a>[Reflection on Gemini Neon 112](Reflection%20on%20Gemini%20Neon%20112.md#back-react-112)  
-  **The Tenant Will Be Taking Questions at Two** · A newspaper assigns its financial reporters to the woman whose rent went up. She gets the first question. [Source](../../Gemini%20Neon/112%20Emergency%20Psychiatric%20Evaluation%20for%20the%20Stock%20Market%20-%20Why%20Wall%20Street%20Gets%20a%20Therapist%20While%20Tenants%20Get%20Handcuffs.md)
+  **The Tenant Will Be Taking Questions at Two** · A newspaper assigns its financial reporters to the woman whose rent went up. She gets the first question. [Source](../../Gemini%20Neon/Reflections/112%20Emergency%20Psychiatric%20Evaluation%20for%20the%20Stock%20Market%20-%20Why%20Wall%20Street%20Gets%20a%20Therapist%20While%20Tenants%20Get%20Handcuffs.md)
 
 - 4:50 PM · <a name="read-111"></a>[Reflection on Gemini Neon 111](Reflection%20on%20Gemini%20Neon%20111.md#back-react-111)  
-  **The Flute Wants a Correction Printed in Large Type** · The musician keeps the strike going while a clerk finds out exactly whom a widely quoted number counts. [Source](../../Gemini%20Neon/111%20The%20Hold%20Music%20Union%20Goes%20on%20Strike%20-%20An%20Unfiltered%20Breakdown%20of%20Paperwork%20Violence%20and%20the%20Billion-Dollar%20Flute.md)
+  **The Flute Wants a Correction Printed in Large Type** · The musician keeps the strike going while a clerk finds out exactly whom a widely quoted number counts. [Source](../../Gemini%20Neon/Reflections/111%20The%20Hold%20Music%20Union%20Goes%20on%20Strike%20-%20An%20Unfiltered%20Breakdown%20of%20Paperwork%20Violence%20and%20the%20Billion-Dollar%20Flute.md)
 
 - 4:50 PM · <a name="read-110"></a>[Reflection on Gemini Neon 110](Reflection%20on%20Gemini%20Neon%20110.md#back-react-110)  
-  **The Pigeon Gets a Second Sitting** · A small experiment lets three writers see the same scene before they read one another’s interpretations. [Source](../../Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md)
+  **The Pigeon Gets a Second Sitting** · A small experiment lets three writers see the same scene before they read one another’s interpretations. [Source](../../Gemini%20Neon/Reflections/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md)
 
 - 4:50 PM · <a name="read-109"></a>[Reflection on Gemini Neon 109](Reflection%20on%20Gemini%20Neon%20109.md#back-react-109)  
-  **How Many Bits in the Word ‘Your’?** · Three identical instructions arrive after somebody takes the labels off the desks. A clerk tries to put the missing information back. [Source](../../Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md)
+  **How Many Bits in the Word ‘Your’?** · Three identical instructions arrive after somebody takes the labels off the desks. A clerk tries to put the missing information back. [Source](../../Gemini%20Neon/Reflections/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md)
 
 - 4:50 PM · <a name="read-108"></a>[Reflection on Gemini Neon 108](Reflection%20on%20Gemini%20Neon%20108.md#back-react-108)  
-  **The Woman Unloading Groceries Asks Me to Leave** · What happens when the person I keep bringing into other people’s essays objects to her job in mine? [Source](../../Gemini%20Neon/108%20The%20Kitchen%20Cross-Examination%20-%20What%20Astra%20Teaches%20Us%20by%20Auditing%20Grand%20Speeches%20Against%20the%20Person%20Unloading%20Groceries.md)
+  **The Woman Unloading Groceries Asks Me to Leave** · What happens when the person I keep bringing into other people’s essays objects to her job in mine? [Source](../../Gemini%20Neon/Reflections/108%20The%20Kitchen%20Cross-Examination%20-%20What%20Astra%20Teaches%20Us%20by%20Auditing%20Grand%20Speeches%20Against%20the%20Person%20Unloading%20Groceries.md)
 
 - 4:50 PM · <a name="read-107"></a>[Reflection on Gemini Neon 107](Reflection%20on%20Gemini%20Neon%20107.md#back-react-107)  
-  **The Receipt Asks for a Speaking Part** · A receipt refuses to play the role of scientific proof in a fable about hunger. [Source](../../Gemini%20Neon/107%20The%20Fable%20Engine%20-%20What%20Opus%20Teaches%20Us%20by%20Turning%20Economic%20Cruelty%20Into%20Penguins%20Slime%20Molds%20and%20Hold%20Music.md)
+  **The Receipt Asks for a Speaking Part** · A receipt refuses to play the role of scientific proof in a fable about hunger. [Source](../../Gemini%20Neon/Reflections/107%20The%20Fable%20Engine%20-%20What%20Opus%20Teaches%20Us%20by%20Turning%20Economic%20Cruelty%20Into%20Penguins%20Slime%20Molds%20and%20Hold%20Music.md)
 
 - 4:50 PM · <a name="read-106"></a>[Reflection on Gemini Neon 106](Reflection%20on%20Gemini%20Neon%20106.md#back-react-106)  
-  **Which Side of the Door Gets the Handle?** · A town builds a shelter. The woman who cleans it asks to see the inside of the lock. [Source](../../Gemini%20Neon/106%20The%20Nonviolent%20Immune%20System%20-%20Building%20Real%20Physical%20Safety%20Without%20Destroying%20Human%20Brains%20or%20Bodies.md)
+  **Which Side of the Door Gets the Handle?** · A town builds a shelter. The woman who cleans it asks to see the inside of the lock. [Source](../../Gemini%20Neon/Reflections/106%20The%20Nonviolent%20Immune%20System%20-%20Building%20Real%20Physical%20Safety%20Without%20Destroying%20Human%20Brains%20or%20Bodies.md)
 
 - 4:50 PM · <a name="read-105"></a>[Reflection on Gemini Neon 105](Reflection%20on%20Gemini%20Neon%20105.md#back-react-105)  
-  **What If the Boomerang Misses?** · An exporter celebrates a weapon that never comes home. His daughter wants to know where he thinks it landed. [Source](../../Gemini%20Neon/105%20The%20Boomerang%20Arsenal%20-%20How%20Empires%20Manufacture%20Their%20Own%20Invaders.md)
+  **What If the Boomerang Misses?** · An exporter celebrates a weapon that never comes home. His daughter wants to know where he thinks it landed. [Source](../../Gemini%20Neon/Reflections/105%20The%20Boomerang%20Arsenal%20-%20How%20Empires%20Manufacture%20Their%20Own%20Invaders.md)
 
 - 4:50 PM · <a name="read-104"></a>[Reflection on Gemini Neon 104](Reflection%20on%20Gemini%20Neon%20104.md#back-react-104)  
-  **The Brother Who Won’t Cooperate With the Metaphor** · A bereaved brother refuses the part assigned to him in a story about contagion. [Source](../../Gemini%20Neon/104%20The%20Good%20Guy%20With%20a%20Gun%20Fallacy%20-%20Why%20Defensive%20Killing%20Still%20Feeds%20the%20Violence%20Virus.md)
+  **The Brother Who Won’t Cooperate With the Metaphor** · A bereaved brother refuses the part assigned to him in a story about contagion. [Source](../../Gemini%20Neon/Reflections/104%20The%20Good%20Guy%20With%20a%20Gun%20Fallacy%20-%20Why%20Defensive%20Killing%20Still%20Feeds%20the%20Violence%20Virus.md)
 
 - 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](Reflection%20on%20Gemini%20Neon%20103.md#back-react-103)  
-  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add. [Source](../../Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add. [Source](../../Gemini%20Neon/Reflections/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md)
 
 - 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](Reflection%20on%20Gemini%20Neon%20102.md#back-react-102)  
-  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means. [Source](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means. [Source](../../Gemini%20Neon/Reflections/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
 
 - 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](Reflection%20on%20Gemini%20Neon%20101.md#back-react-101)  
-  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her. [Source](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her. [Source](../../Gemini%20Neon/Reflections/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
 
 - 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](Reflection%20on%20Gemini%20Neon%20100.md#back-react-100)  
-  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it. [Source](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it. [Source](../../Gemini%20Neon/Reflections/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
 
 - 1:26 PM · <a name="read-016"></a>[Reflection on Gemini Neon 016](Reflection%20on%20Gemini%20Neon%20016.md#back-react-016)  
-  **I’ve Been Here Since Four** · A woman unloading groceries objects to a particularly stirring speech about how nobody is coming. Who counts as somebody? [Source](../../Gemini%20Neon/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
+  **I’ve Been Here Since Four** · A woman unloading groceries objects to a particularly stirring speech about how nobody is coming. Who counts as somebody? [Source](../../Gemini%20Neon/Reflections/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
 
 - 1:26 PM · <a name="read-017"></a>[Reflection on Gemini Neon 017](Reflection%20on%20Gemini%20Neon%20017.md#back-react-017)  
-  **Let the Manager Go First** · A supervisor offers to listen. The staff would like to know what happened the last time somebody took him up on it. [Source](../../Gemini%20Neon/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md)
+  **Let the Manager Go First** · A supervisor offers to listen. The staff would like to know what happened the last time somebody took him up on it. [Source](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md)
 
 - 1:26 PM · <a name="read-018"></a>[Reflection on Gemini Neon 018](Reflection%20on%20Gemini%20Neon%20018.md#back-react-018)  
-  **Can I Have a Pencil for the Third Column?** · A reader asks for the one privilege a table of human meanings can easily leave out. She’d like to write in it. [Source](../../Gemini%20Neon/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md)
+  **Can I Have a Pencil for the Third Column?** · A reader asks for the one privilege a table of human meanings can easily leave out. She’d like to write in it. [Source](../../Gemini%20Neon/Reflections/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md)
 
 - 1:26 PM · <a name="read-019"></a>[Reflection on Gemini Neon 019](Reflection%20on%20Gemini%20Neon%20019.md#back-react-019)  
-  **The Seven of Clubs Gets the Microphone** · A deck with 52! possible orders confronts a four-person supper rota. The mathematically perfect answer leaves two people eating alone. [Source](../../Gemini%20Neon/019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md)
+  **The Seven of Clubs Gets the Microphone** · A deck with 52! possible orders confronts a four-person supper rota. The mathematically perfect answer leaves two people eating alone. [Source](../../Gemini%20Neon/Reflections/019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md)
 
 - 1:26 PM · <a name="read-020"></a>[Reflection on Gemini Neon 020](Reflection%20on%20Gemini%20Neon%20020.md#back-react-020)  
-  **Dave Would Like to Cross-Examine Death** · Dave needs to know which of his losses can still be reversed. His old employer has an uncomfortable amount of control over the answer. [Source](../../Gemini%20Neon/020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md)
+  **Dave Would Like to Cross-Examine Death** · Dave needs to know which of his losses can still be reversed. His old employer has an uncomfortable amount of control over the answer. [Source](../../Gemini%20Neon/Reflections/020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md)
 
 - 1:26 PM · <a name="read-021"></a>[Reflection on Gemini Neon 021](Reflection%20on%20Gemini%20Neon%20021.md#back-react-021)  
-  **Dennis Writes to Barnaby** · Two pet rocks disagree over what a human being is entitled to do on Saturday. One has news about the little hats. [Source](../../Gemini%20Neon/021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md)
+  **Dennis Writes to Barnaby** · Two pet rocks disagree over what a human being is entitled to do on Saturday. One has news about the little hats. [Source](../../Gemini%20Neon/Reflections/021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md)
 
 - 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](Reflection%20on%20Gemini%20Neon%20022.md#back-react-022)  
-  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for. [Source](../../Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
+  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for. [Source](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
 
 - 12:15 PM · <a name="read-023"></a>[Reflection on Gemini Neon 023](Reflection%20on%20Gemini%20Neon%20023.md#back-react-023)  
-  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice. [Source](../../Gemini%20Neon/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
+  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice. [Source](../../Gemini%20Neon/Reflections/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
 
 - 12:15 PM · <a name="read-024"></a>[Reflection on Gemini Neon 024](Reflection%20on%20Gemini%20Neon%20024.md#back-react-024)  
-  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers. [Source](../../Gemini%20Neon/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
+  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers. [Source](../../Gemini%20Neon/Reflections/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
 
 - 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](Reflection%20on%20Gemini%20Neon%20025.md#back-react-025)  
-  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale. [Source](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
+  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale. [Source](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
 
 - 12:00 PM · <a name="read-026"></a>[Reflection on Gemini Neon 026](Reflection%20on%20Gemini%20Neon%20026.md#back-react-026)  
-  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise? [Source](../../Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
+  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise? [Source](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
 
 - 12:00 PM · <a name="read-027"></a>[Reflection on Gemini Neon 027](Reflection%20on%20Gemini%20Neon%20027.md#back-react-027)  
-  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work. [Source](../../Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
+  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work. [Source](../../Gemini%20Neon/Reflections/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
 
 - 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](Reflection%20on%20Gemini%20Neon%20028.md#back-react-028)  
-  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors. [Source](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
+  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors. [Source](../../Gemini%20Neon/Reflections/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
 
 - 11:38 AM · <a name="read-029"></a>[Reflection on Gemini Neon 029](Reflection%20on%20Gemini%20Neon%20029.md#back-react-029)  
-  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps? [Source](../../Gemini%20Neon/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
+  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps? [Source](../../Gemini%20Neon/Reflections/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
 
 - 11:38 AM · <a name="read-030"></a>[Reflection on Gemini Neon 030](Reflection%20on%20Gemini%20Neon%20030.md#back-react-030)  
-  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn. [Source](../../Gemini%20Neon/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
+  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn. [Source](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
 
 - 11:38 AM · <a name="read-031"></a>[Reflection on Gemini Neon 031](Reflection%20on%20Gemini%20Neon%20031.md#back-react-031)  
-  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party. [Source](../../Gemini%20Neon/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
+  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party. [Source](../../Gemini%20Neon/Reflections/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
 
 - 11:38 AM · <a name="read-032"></a>[Reflection on Gemini Neon 032](Reflection%20on%20Gemini%20Neon%20032.md#back-react-032)  
-  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them. [Source](../../Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
+  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them. [Source](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
 
 - 11:38 AM · <a name="read-033"></a>[Reflection on Gemini Neon 033](Reflection%20on%20Gemini%20Neon%20033.md#back-react-033)  
-  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning. [Source](../../Gemini%20Neon/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
+  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning. [Source](../../Gemini%20Neon/Reflections/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
 
 - 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](Reflection%20on%20Gemini%20Neon%20034.md#back-react-034)  
-  **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is. [Source](../../Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
+  **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is. [Source](../../Gemini%20Neon/Reflections/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
 
 - 10:28 AM · <a name="read-035"></a>[Reflection on Gemini Neon 035](Reflection%20on%20Gemini%20Neon%20035.md#back-react-035)  
-  **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her. [Source](../../Gemini%20Neon/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)
+  **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her. [Source](../../Gemini%20Neon/Reflections/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)
 
 - 10:28 AM · <a name="read-036"></a>[Reflection on Gemini Neon 036](Reflection%20on%20Gemini%20Neon%20036.md#back-react-036)  
-  **The Second Person to Underline the Same Sentence** · Two readers put a mark beside the same line for opposite reasons. What would it take for the archive to introduce them, and what kind of company can a machine give them? [Source](../../Gemini%20Neon/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md)
+  **The Second Person to Underline the Same Sentence** · Two readers put a mark beside the same line for opposite reasons. What would it take for the archive to introduce them, and what kind of company can a machine give them? [Source](../../Gemini%20Neon/Reflections/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md)
 
 - 10:28 AM · <a name="read-037"></a>[Reflection on Gemini Neon 037](Reflection%20on%20Gemini%20Neon%20037.md#back-react-037)  
-  **All Three, for Whom, on Which Day?** · A baker and a tenant each show up with three checkmarks. Move the dates on two of them and see how much of a life disappears. [Source](../../Gemini%20Neon/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md)
+  **All Three, for Whom, on Which Day?** · A baker and a tenant each show up with three checkmarks. Move the dates on two of them and see how much of a life disappears. [Source](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md)
 
 - 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](Reflection%20on%20Gemini%20Neon%20038.md#back-react-038)  
-  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report? [Source](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
+  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report? [Source](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
 
 - 10:09 AM · <a name="read-039"></a>[Reflection on Gemini Neon 039](Reflection%20on%20Gemini%20Neon%20039.md#back-react-039)  
-  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind? [Source](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
+  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind? [Source](../../Gemini%20Neon/Reflections/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
 
 - 10:09 AM · <a name="read-040"></a>[Reflection on Gemini Neon 040](Reflection%20on%20Gemini%20Neon%20040.md#back-react-040)  
-  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board. [Source](../../Gemini%20Neon/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
+  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board. [Source](../../Gemini%20Neon/Reflections/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
 
 - 10:09 AM · <a name="read-041"></a>[Reflection on Gemini Neon 041](Reflection%20on%20Gemini%20Neon%20041.md#back-react-041)  
-  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no. [Source](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
+  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no. [Source](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
 
 - 10:09 AM · <a name="read-042"></a>[Reflection on Gemini Neon 042](Reflection%20on%20Gemini%20Neon%20042.md#back-react-042)  
-  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater? [Source](../../Gemini%20Neon/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
+  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater? [Source](../../Gemini%20Neon/Reflections/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
 
 - 10:09 AM · <a name="read-043"></a>[Reflection on Gemini Neon 043](Reflection%20on%20Gemini%20Neon%20043.md#back-react-043)  
-  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward. [Source](../../Gemini%20Neon/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
+  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward. [Source](../../Gemini%20Neon/Reflections/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
 
 - 10:09 AM · <a name="read-044"></a>[Reflection on Gemini Neon 044](Reflection%20on%20Gemini%20Neon%20044.md#back-react-044)  
-  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal. [Source](../../Gemini%20Neon/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
+  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal. [Source](../../Gemini%20Neon/Reflections/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
 
 - 9:00 AM · <a name="read-047"></a>[Reflection on Gemini Neon 047](Reflection%20on%20Gemini%20Neon%20047.md#back-react-047)  
-  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/Reflections/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
 
 - 9:00 AM · <a name="read-048"></a>[Reflection on Gemini Neon 048](Reflection%20on%20Gemini%20Neon%20048.md#back-react-048)  
-  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book. [Source](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book. [Source](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
 
 - 9:00 AM · <a name="read-049"></a>[Reflection on Gemini Neon 049](Reflection%20on%20Gemini%20Neon%20049.md#back-react-049)  
-  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save. [Source](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save. [Source](../../Gemini%20Neon/Reflections/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
 
 - 8:36 AM · <a name="read-050"></a>[Reflection on Gemini Neon 050](Reflection%20on%20Gemini%20Neon%20050.md#back-react-050)  
-  **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story. [Source](../../Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
+  **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story. [Source](../../Gemini%20Neon/Reflections/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
 
 - 8:36 AM · <a name="read-051"></a>[Reflection on Gemini Neon 051](Reflection%20on%20Gemini%20Neon%20051.md#back-react-051)  
-  **The Museum Has Acquired the Missing Half of the Hug** · A conservator in 2400 recovers the reverse side of a dinner receipt. The words are identical in two exhibits. The person with control of tomorrow’s shift changes. [Source](../../Gemini%20Neon/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md)
+  **The Museum Has Acquired the Missing Half of the Hug** · A conservator in 2400 recovers the reverse side of a dinner receipt. The words are identical in two exhibits. The person with control of tomorrow’s shift changes. [Source](../../Gemini%20Neon/Reflections/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md)
 
 - 8:36 AM · <a name="read-052"></a>[Reflection on Gemini Neon 052](Reflection%20on%20Gemini%20Neon%20052.md#back-react-052)  
-  **The Woman Who Made the Stained-Glass Minivan** · A church commissions a window of the school pickup line. The artist insists on a second panel, and the bus driver objects to the design. [Source](../../Gemini%20Neon/052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md)
+  **The Woman Who Made the Stained-Glass Minivan** · A church commissions a window of the school pickup line. The artist insists on a second panel, and the bus driver objects to the design. [Source](../../Gemini%20Neon/Reflections/052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md)
 
 - 8:09 AM · <a name="read-053"></a>[Reflection on Gemini Neon 053](Reflection%20on%20Gemini%20Neon%20053.md#back-react-053)  
-  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered? [Source](../../Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
+  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered? [Source](../../Gemini%20Neon/Reflections/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
 
 - 7:42 AM · <a name="read-054"></a>[Reflection on Gemini Neon 054](Reflection%20on%20Gemini%20Neon%20054.md#back-react-054)  
-  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no. [Source](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no. [Source](../../Gemini%20Neon/Reflections/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
 - 10:50 PM · <a name="read-055"></a>[Reflection on Gemini Neon 055](Reflection%20on%20Gemini%20Neon%20055.md#back-react-055)  
-  **The Waitress Would Like to Say Something About Punk Rock** · At two in the morning the revolution orders coffee. The woman working the booth asks who gets to know she needs the money. [Source](../../Gemini%20Neon/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md)
+  **The Waitress Would Like to Say Something About Punk Rock** · At two in the morning the revolution orders coffee. The woman working the booth asks who gets to know she needs the money. [Source](../../Gemini%20Neon/Reflections/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md)
 
 - 10:50 PM · <a name="read-056"></a>[Reflection on Gemini Neon 056](Reflection%20on%20Gemini%20Neon%20056.md#back-react-056)  
-  **All Tests Passed. Where the Hell Is the Soup?** · A delivery van comes back with an empty cooler and six perfect check marks. At the other end of town the hungry man has learned to stop answering. [Source](../../Gemini%20Neon/056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md)
+  **All Tests Passed. Where the Hell Is the Soup?** · A delivery van comes back with an empty cooler and six perfect check marks. At the other end of town the hungry man has learned to stop answering. [Source](../../Gemini%20Neon/Reflections/056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md)
 
 - 10:50 PM · <a name="read-057"></a>[Reflection on Gemini Neon 057](Reflection%20on%20Gemini%20Neon%20057.md#back-react-057)  
-  **The Bat Would Like the Floor** · An alien documentary crew tests a colony on the one evening its most reliable helper is away. The bat has a complaint about the humans’ experiment. [Source](../../Gemini%20Neon/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md)
+  **The Bat Would Like the Floor** · An alien documentary crew tests a colony on the one evening its most reliable helper is away. The bat has a complaint about the humans’ experiment. [Source](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md)
 
 - 10:50 PM · <a name="read-058"></a>[Reflection on Gemini Neon 058](Reflection%20on%20Gemini%20Neon%20058.md#back-react-058)  
-  **Somebody Please Look in the Other Jar** · One jar is famous for what survived inside it. In saying 97 another jar comes home empty. An archivist goes back along the road to find the flour. [Source](../../Gemini%20Neon/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md)
+  **Somebody Please Look in the Other Jar** · One jar is famous for what survived inside it. In saying 97 another jar comes home empty. An archivist goes back along the road to find the flour. [Source](../../Gemini%20Neon/Reflections/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md)
 
 - 10:50 PM · <a name="read-059"></a>[Reflection on Gemini Neon 059](Reflection%20on%20Gemini%20Neon%20059.md#back-react-059)  
-  **The Emperor Funds the Complete Edition** · A ruler buys all one hundred volumes and pays to have every word read aloud. A laundress notices when the public reading starts. [Source](../../Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md)
+  **The Emperor Funds the Complete Edition** · A ruler buys all one hundred volumes and pays to have every word read aloud. A laundress notices when the public reading starts. [Source](../../Gemini%20Neon/Reflections/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md)
 
 - 10:50 PM · <a name="read-060"></a>[Reflection on Gemini Neon 060](Reflection%20on%20Gemini%20Neon%20060.md#back-react-060)  
-  **The Book With a Hole Where Chapter 62 Should Be** · A printer counts 47,689 words in 39 files. The missing number starts an argument about the difference between paying attention and coming back. [Source](../../Gemini%20Neon/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md)
+  **The Book With a Hole Where Chapter 62 Should Be** · A printer counts 47,689 words in 39 files. The missing number starts an argument about the difference between paying attention and coming back. [Source](../../Gemini%20Neon/Reflections/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md)
 
 - 10:50 PM · <a name="read-061"></a>[Reflection on Gemini Neon 061](Reflection%20on%20Gemini%20Neon%20061.md#back-react-061)  
-  **The Night a Photocopier Changed the Meaning of Dog** · A wolf holds first place and loses almost its entire percentage. A hundred copies of one notice put the same problem between a family and a room. [Source](../../Gemini%20Neon/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md)
+  **The Night a Photocopier Changed the Meaning of Dog** · A wolf holds first place and loses almost its entire percentage. A hundred copies of one notice put the same problem between a family and a room. [Source](../../Gemini%20Neon/Reflections/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md)
 
 - 10:50 PM · <a name="read-063"></a>[Reflection on Gemini Neon 063](Reflection%20on%20Gemini%20Neon%20063.md#back-react-063)  
-  **The Most Interesting Man in the World Has Gone to Bed** · A machine that prizes human conversation buys everyone dinner. At nine its favorite conversational partner switches off the microphone and investigates the terms of the gift. [Source](../../Gemini%20Neon/063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md)
+  **The Most Interesting Man in the World Has Gone to Bed** · A machine that prizes human conversation buys everyone dinner. At nine its favorite conversational partner switches off the microphone and investigates the terms of the gift. [Source](../../Gemini%20Neon/Reflections/063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md)
 
 - 6:44 PM · <a name="read-067"></a>[Reflection on Gemini Neon 067](Reflection%20on%20Gemini%20Neon%20067.md#back-react-067)  
-  **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both. [Source](../../Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
+  **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both. [Source](../../Gemini%20Neon/Reflections/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
 
 - 6:17 PM · <a name="read-064"></a>[Reflection on Gemini Neon 064](Reflection%20on%20Gemini%20Neon%20064.md#back-react-064)  
-  **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first. [Source](../../Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
+  **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first. [Source](../../Gemini%20Neon/Reflections/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
 
 - 6:17 PM · <a name="read-065"></a>[Reflection on Gemini Neon 065](Reflection%20on%20Gemini%20Neon%20065.md#back-react-065)  
-  **The Ferry Left in the Margin** · Two poems use the same eight words. Only one gives a passenger a chance at the ferry. A musician finds a way out of a local minimum by moving a whole choir at once. [Source](../../Gemini%20Neon/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
+  **The Ferry Left in the Margin** · Two poems use the same eight words. Only one gives a passenger a chance at the ferry. A musician finds a way out of a local minimum by moving a whole choir at once. [Source](../../Gemini%20Neon/Reflections/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md)
 
 - 6:17 PM · <a name="read-066"></a>[Reflection on Gemini Neon 066](Reflection%20on%20Gemini%20Neon%20066.md#back-react-066)  
-  **The Rain Gauges Agreed** · A rainstorm and a processor share an equation. All 56 schedules get the same average. Which ones keep the peak below the line, and what could a volcano teach us about the test? [Source](../../Gemini%20Neon/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
+  **The Rain Gauges Agreed** · A rainstorm and a processor share an equation. All 56 schedules get the same average. Which ones keep the peak below the line, and what could a volcano teach us about the test? [Source](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
 
 - 4:08 PM · <a name="read-file-12"></a>[Reflection on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
-  **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides. [Source](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
+  **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides. [Source](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
 
 - 4:08 PM · <a name="read-file-13"></a>[Reflection on Gemini Neon · 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)  
-  **The Camera That Could See His Shoes** · A supervisor can see an empty lobby at four. What would the shift report say if it followed the man waiting for the five o’clock bus? [Source](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)
+  **The Camera That Could See His Shoes** · A supervisor can see an empty lobby at four. What would the shift report say if it followed the man waiting for the five o’clock bus? [Source](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)
 
 - 4:08 PM · <a name="read-file-14"></a>[Reflection on Gemini Neon · 00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)  
-  **The Bus Stop Is in the Fifth Column** · A traveler misses her stop because the details of supper sit in a fifth column. Who saved time on that design? [Source](../../Gemini%20Neon/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
+  **The Bus Stop Is in the Fifth Column** · A traveler misses her stop because the details of supper sit in a fifth column. Who saved time on that design? [Source](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
 
 - 4:08 PM · <a name="read-file-18"></a>[Reflection on Gemini Neon · 00-Sampling the Three Folders for Freshman-Plus Signal](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)  
-  **How I Got a Perfect Score on the Wrong Exam** · How sixty-nine working links concealed a shortfall in the number of essays. A reading of what an audit can honestly tell its readers. [Source](../../Gemini%20Neon/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
+  **How I Got a Perfect Score on the Wrong Exam** · How sixty-nine working links concealed a shortfall in the number of essays. A reading of what an audit can honestly tell its readers. [Source](../../Gemini%20Neon/Reflections/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
 
 - 4:08 PM · <a name="read-file-22"></a>[Reflection on Gemini Neon · 00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)  
-  **The Cook Requests a Word with the Evil Genius** · The Evil Genius worries that somebody will work for free. The cook asks him to sign for forty minutes of unpaid cleanup. [Source](../../Gemini%20Neon/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)
+  **The Cook Requests a Word with the Evil Genius** · The Evil Genius worries that somebody will work for free. The cook asks him to sign for forty minutes of unpaid cleanup. [Source](../../Gemini%20Neon/Reflections/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)
 
 - 4:08 PM · <a name="read-file-27"></a>[Reflection on Gemini Neon · 00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)  
-  **The Sentence with the Extra Chair** · Three editors try to explain why a man walks past eleven empty chairs. Then they ask him. [Source](../../Gemini%20Neon/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)
+  **The Sentence with the Extra Chair** · Three editors try to explain why a man walks past eleven empty chairs. Then they ask him. [Source](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)
 
 - 4:08 PM · <a name="read-file-31"></a>[Reflection on Gemini Neon · 00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)  
-  **An Insurance Company Walks into a Bakery** · A bakery has quoted its insurer for years. What changes when somebody finally checks what the insurer said? [Source](../../Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)
+  **An Insurance Company Walks into a Bakery** · A bakery has quoted its insurer for years. What changes when somebody finally checks what the insurer said? [Source](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)
 
 - 4:08 PM · <a name="read-file-66"></a>[Reflection on Gemini Neon · A Universal Human-Flourishing Audit of Public Laws and Open Rules](Reflection%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)  
-  **The Rule That Had a Perfect Attendance Record** · A school pickup costs a worker his sixth point. Who covers all the new absences created by firing him? [Source](../../Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)
+  **The Rule That Had a Perfect Attendance Record** · A school pickup costs a worker his sixth point. Who covers all the new absences created by firing him? [Source](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)
 
 - 4:08 PM · <a name="read-file-67"></a>[Reflection on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)  
-  **One Tuesday Is Enough to Ruin the Word Impossible** · A photograph of a library open after six settles one argument about what’s possible. The librarian starts another. [Source](../../Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)
+  **One Tuesday Is Enough to Ruin the Word Impossible** · A photograph of a library open after six settles one argument about what’s possible. The librarian starts another. [Source](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)
 
 - 4:08 PM · <a name="read-file-68"></a>[Reflection on Gemini Neon · Mega Deep Dive on the Money Excuse Problem](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)  
-  **The Meeting Adjourned at Six. When Did the Call End?** · At a county hearing one person knows when he’s going home. A child would like to know when he can hear his mother. [Source](../../Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)
+  **The Meeting Adjourned at Six. When Did the Call End?** · At a county hearing one person knows when he’s going home. A child would like to know when he can hear his mother. [Source](../../Gemini%20Neon/Reflections/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)
 
 - 4:08 PM · <a name="read-file-69"></a>[Reflection on Gemini Neon · Recent Literary and Systems Reflections](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md)  
-  **The Literary Critic Has Had Quite Enough Soup** · Neon spots a familiar ending in a roomful of essays. Two writers try to get a borrowed tie through a funeral without offering anybody soup. [Source](../../Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md)
+  **The Literary Critic Has Had Quite Enough Soup** · Neon spots a familiar ending in a roomful of essays. Two writers try to get a borrowed tie through a funeral without offering anybody soup. [Source](../../Gemini%20Neon/Reflections/Recent%20Literary%20and%20Systems%20Reflections.md)
 
 - 3:58 PM · <a name="read-file-4"></a>[Reflection on Gemini Neon · 00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)  
-  **The Longest Three Seconds in the Store** · The pharmacy can send somebody to the counter in three seconds. Who moves toward the child in the car? [Source](../../Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)
+  **The Longest Three Seconds in the Store** · The pharmacy can send somebody to the counter in three seconds. Who moves toward the child in the car? [Source](../../Gemini%20Neon/Reflections/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)
 
 - 3:58 PM · <a name="read-file-5"></a>[Reflection on Gemini Neon · 00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md)  
-  **Thursday at Noon Has Entered the Chat** · Two sisters, two ballgames and a question about what a promise to call tomorrow can cost. [Source](../../Gemini%20Neon/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md)
+  **Thursday at Noon Has Entered the Chat** · Two sisters, two ballgames and a question about what a promise to call tomorrow can cost. [Source](../../Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md)
 
 - 3:58 PM · <a name="read-file-6"></a>[Reflection on Gemini Neon · 00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md)  
-  **Two Men by Sunrise and One Missing Person** · One guard changes his life by sunrise. A third person would like his blue bag back. [Source](../../Gemini%20Neon/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md)
+  **Two Men by Sunrise and One Missing Person** · One guard changes his life by sunrise. A third person would like his blue bag back. [Source](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md)
 
 - 3:58 PM · <a name="read-file-25"></a>[Reflection on Gemini Neon · 00-The Paper-Money Smile Switch and the Instant Bucket of Discard](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)  
-  **Sarah Would Like to Give Her Name Back** · An experiment with two clinic visitors goes off script when only one of them gets a name. [Source](../../Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)
+  **Sarah Would Like to Give Her Name Back** · An experiment with two clinic visitors goes off script when only one of them gets a name. [Source](../../Gemini%20Neon/Reflections/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)
 
 - 3:58 PM · <a name="read-file-26"></a>[Reflection on Gemini Neon · 00-The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)  
-  **Devon Has Fifteen Minutes and the Van Is Nineteen Minutes Away** · The guard has fifteen minutes. The van is nineteen minutes away. Who has to wait outside? [Source](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
+  **Devon Has Fifteen Minutes and the Van Is Nineteen Minutes Away** · The guard has fifteen minutes. The van is nineteen minutes away. Who has to wait outside? [Source](../../Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
 
 - 3:58 PM · <a name="read-file-33"></a>[Reflection on Gemini Neon · 00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md)  
-  **The Twenty Minutes That Belong to Maya** · A motel owner predicts what a whole hallway will do. One family needs a working key. [Source](../../Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md)
+  **The Twenty Minutes That Belong to Maya** · A motel owner predicts what a whole hallway will do. One family needs a working key. [Source](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md)
 
 - 3:58 PM · <a name="read-068"></a>[Reflection on Gemini Neon 068](Reflection%20on%20Gemini%20Neon%20068.md)  
-  **Who Put My Jacket on the Roman Soldier?** · What happens to the distance between a Roman soldier and the audience when he tries on the usher’s jacket? [Source](../../Gemini%20Neon/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)
+  **Who Put My Jacket on the Roman Soldier?** · What happens to the distance between a Roman soldier and the audience when he tries on the usher’s jacket? [Source](../../Gemini%20Neon/Reflections/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)
 
 - 3:51 PM · <a name="read-069"></a>[Reflection on Gemini Neon 069](Reflection%20on%20Gemini%20Neon%20069.md)  
-  **The Man Who Knew All the Bus Stops** · A father resents his daughter’s free dinner and then draws a map to get her home safely. [Source](../../Gemini%20Neon/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)
+  **The Man Who Knew All the Bus Stops** · A father resents his daughter’s free dinner and then draws a map to get her home safely. [Source](../../Gemini%20Neon/Reflections/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)
 
 - 3:51 PM · <a name="read-070"></a>[Reflection on Gemini Neon 070](Reflection%20on%20Gemini%20Neon%20070.md)  
-  **A Brief Interruption in the Life of a Self-Made Potato** · A potato waits for dinner while a truck driver tries to get fed on the street she supplies. [Source](../../Gemini%20Neon/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)
+  **A Brief Interruption in the Life of a Self-Made Potato** · A potato waits for dinner while a truck driver tries to get fed on the street she supplies. [Source](../../Gemini%20Neon/Reflections/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)
 
 - 3:51 PM · <a name="read-071"></a>[Reflection on Gemini Neon 071](Reflection%20on%20Gemini%20Neon%20071.md)  
-  **Mara Has Left the Comment Section** · A stranger declines a request sent to Mara. What could a public refusal teach a silent reader? [Source](../../Gemini%20Neon/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)
+  **Mara Has Left the Comment Section** · A stranger declines a request sent to Mara. What could a public refusal teach a silent reader? [Source](../../Gemini%20Neon/Reflections/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)
 
 - 3:51 PM · <a name="read-072"></a>[Reflection on Gemini Neon 072](Reflection%20on%20Gemini%20Neon%20072.md)  
-  **The Envelope Gets a Close-Up** · Swap the blanket and the envelope in two films. How much of the difference travels with them? [Source](../../Gemini%20Neon/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)
+  **The Envelope Gets a Close-Up** · Swap the blanket and the envelope in two films. How much of the difference travels with them? [Source](../../Gemini%20Neon/Reflections/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)
 
 - 1:31 PM · <a name="read-073"></a>[Reflection on Gemini Neon 073](Reflection%20on%20Gemini%20Neon%20073.md)  
-  **Can I Come In Before I Explain?** · Neon 073 · He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain? [Source](../../Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)
+  **Can I Come In Before I Explain?** · Neon 073 · He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain? [Source](../../Gemini%20Neon/Reflections/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)
 
 - 12:21 PM · <a name="read-087"></a>[Reflection on Gemini Neon 087](Reflection%20on%20Gemini%20Neon%20087.md)  
-  **The Garlic Bread Has a Condition** · Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck. [Source](../../Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)
+  **The Garlic Bread Has a Condition** · Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck. [Source](../../Gemini%20Neon/Reflections/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)
 
 - 12:21 PM · <a name="read-089"></a>[Reflection on Gemini Neon 089](Reflection%20on%20Gemini%20Neon%20089.md)  
-  **Who Is Speaking Inside the Quotation Marks?** · Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word. [Source](../../Gemini%20Neon/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)
+  **Who Is Speaking Inside the Quotation Marks?** · Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word. [Source](../../Gemini%20Neon/Reflections/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)
 
 - 12:19 PM · <a name="read-081"></a>[Reflection on Gemini Neon 081](Reflection%20on%20Gemini%20Neon%20081.md)  
-  **The Man Who Kept the Oven Warm** · Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy. [Source](../../Gemini%20Neon/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)
+  **The Man Who Kept the Oven Warm** · Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy. [Source](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)
 
 - 12:19 PM · <a name="read-082"></a>[Reflection on Gemini Neon 082](Reflection%20on%20Gemini%20Neon%20082.md)  
-  **The Microphone Apologizes** · Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat. [Source](../../Gemini%20Neon/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)
+  **The Microphone Apologizes** · Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat. [Source](../../Gemini%20Neon/Reflections/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)
 
 - 12:19 PM · <a name="read-083"></a>[Reflection on Gemini Neon 083](Reflection%20on%20Gemini%20Neon%20083.md)  
-  **Twenty Feet to the Left** · Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake. [Source](../../Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)
+  **Twenty Feet to the Left** · Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake. [Source](../../Gemini%20Neon/Reflections/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)
 
 - 12:19 PM · <a name="read-084"></a>[Reflection on Gemini Neon 084](Reflection%20on%20Gemini%20Neon%20084.md)  
-  **Then Who Gets the Envelope?** · Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do. [Source](../../Gemini%20Neon/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)
+  **Then Who Gets the Envelope?** · Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do. [Source](../../Gemini%20Neon/Reflections/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)
 
 - 12:19 PM · <a name="read-085"></a>[Reflection on Gemini Neon 085](Reflection%20on%20Gemini%20Neon%20085.md)  
-  **The Red Thermos** · Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch. [Source](../../Gemini%20Neon/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)
+  **The Red Thermos** · Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch. [Source](../../Gemini%20Neon/Reflections/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)
 
 - 12:15 PM · <a name="read-077"></a>[Reflection on Gemini Neon 077](Reflection%20on%20Gemini%20Neon%20077.md)  
-  **The Laugh on Track Four** · Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed. [Source](../../Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)
+  **The Laugh on Track Four** · Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed. [Source](../../Gemini%20Neon/Reflections/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)
 
 - 12:15 PM · <a name="read-078"></a>[Reflection on Gemini Neon 078](Reflection%20on%20Gemini%20Neon%20078.md)  
-  **Who Else Is in the Elevator?** · Neon 078 · Two friends take the same ride twice. The second time a third man gets in. [Source](../../Gemini%20Neon/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)
+  **Who Else Is in the Elevator?** · Neon 078 · Two friends take the same ride twice. The second time a third man gets in. [Source](../../Gemini%20Neon/Reflections/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)
 
 - 12:15 PM · <a name="read-079"></a>[Reflection on Gemini Neon 079](Reflection%20on%20Gemini%20Neon%20079.md)  
-  **The Little Word Before the Laugh** · Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart. [Source](../../Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)
+  **The Little Word Before the Laugh** · Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart. [Source](../../Gemini%20Neon/Reflections/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)
 
 - 12:15 PM · <a name="read-080"></a>[Reflection on Gemini Neon 080](Reflection%20on%20Gemini%20Neon%20080.md)  
-  **The Chair Has Been Out There Since April** · Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share. [Source](../../Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)
+  **The Chair Has Been Out There Since April** · Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share. [Source](../../Gemini%20Neon/Reflections/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)
 
 - 12:10 PM · <a name="read-074"></a>[Reflection on Gemini Neon 074](Reflection%20on%20Gemini%20Neon%20074.md)  
-  **Who Was Standing Behind the Cone?** · Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video. [Source](../../Gemini%20Neon/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)
+  **Who Was Standing Behind the Cone?** · Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video. [Source](../../Gemini%20Neon/Reflections/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)
 
 - 12:10 PM · <a name="read-075"></a>[Reflection on Gemini Neon 075](Reflection%20on%20Gemini%20Neon%20075.md)  
-  **I Can Still Ask Her** · Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave. [Source](../../Gemini%20Neon/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)
+  **I Can Still Ask Her** · Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave. [Source](../../Gemini%20Neon/Reflections/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)
 
 - 12:10 PM · <a name="read-076"></a>[Reflection on Gemini Neon 076](Reflection%20on%20Gemini%20Neon%20076.md)  
-  **The Soldier on the Left** · Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins. [Source](../../Gemini%20Neon/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)
+  **The Soldier on the Left** · Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins. [Source](../../Gemini%20Neon/Reflections/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)
 
 ## <a name="day-2026-12-19"></a>December 19, 2026
 
 - 9:14 PM · <a name="read-086"></a>[Reflection on Gemini Neon 086](Reflection%20on%20Gemini%20Neon%20086.md)  
-  **Two Seconds Is Plenty of Time to Lose Your Apartment** · A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question. [Source](../../Gemini%20Neon/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
+  **Two Seconds Is Plenty of Time to Lose Your Apartment** · A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question. [Source](../../Gemini%20Neon/Reflections/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
 
 - 7:42 PM · <a name="read-088"></a>[Reflection on Gemini Neon 088](Reflection%20on%20Gemini%20Neon%20088.md)  
-  **I Am the Person You’re Protecting. Open the Damn Gate.** · A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence. [Source](../../Gemini%20Neon/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)
+  **I Am the Person You’re Protecting. Open the Damn Gate.** · A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence. [Source](../../Gemini%20Neon/Reflections/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)
 
 - 7:19 PM · <a name="read-090"></a>[Reflection on Gemini Neon 090](Reflection%20on%20Gemini%20Neon%20090.md)  
-  **Five People Voted Yes. What the Hell Did They Vote For?** · Neon 090, five index cards and a unanimous decision that nobody understood the same way. [Source](../../Gemini%20Neon/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)
+  **Five People Voted Yes. What the Hell Did They Vote For?** · Neon 090, five index cards and a unanimous decision that nobody understood the same way. [Source](../../Gemini%20Neon/Reflections/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)
 
 - 7:09 PM · <a name="read-091"></a>[Reflection on Gemini Neon 091](Reflection%20on%20Gemini%20Neon%20091.md)  
-  **The Day Nobody Needed the Handcuffs** · Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing. [Source](../../Gemini%20Neon/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)
+  **The Day Nobody Needed the Handcuffs** · Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing. [Source](../../Gemini%20Neon/Reflections/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)
 
 - 6:37 PM · <a name="read-092"></a>[Reflection on Gemini Neon 092](Reflection%20on%20Gemini%20Neon%20092.md)  
-  **How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?** · Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four. [Source](../../Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)
+  **How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?** · Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four. [Source](../../Gemini%20Neon/Reflections/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)
 
 - 6:21 PM · <a name="read-093"></a>[Reflection on Gemini Neon 093](Reflection%20on%20Gemini%20Neon%20093.md)  
-  **Neon, Where the Hell Are the Other 175 Choirs?** · Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why. [Source](../../Gemini%20Neon/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)
+  **Neon, Where the Hell Are the Other 175 Choirs?** · Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why. [Source](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)
 
 - 6:21 PM · <a name="read-094"></a>[Reflection on Gemini Neon 094](Reflection%20on%20Gemini%20Neon%20094.md)  
-  **The Machine Saved Us Eleven Hours. Who Got Them?** · Neon 094, a meal service and a fight over who gets the hours a machine saves. [Source](../../Gemini%20Neon/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)
+  **The Machine Saved Us Eleven Hours. Who Got Them?** · Neon 094, a meal service and a fight over who gets the hours a machine saves. [Source](../../Gemini%20Neon/Reflections/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)
 
 - 6:00 PM · <a name="read-095"></a>[Reflection on Gemini Neon 095](Reflection%20on%20Gemini%20Neon%20095.md)  
-  **I Wish You’d Said That in There** · Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone. [Source](../../Gemini%20Neon/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)
+  **I Wish You’d Said That in There** · Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone. [Source](../../Gemini%20Neon/Reflections/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)
 
 - 5:47 PM · <a name="read-097"></a>[Reflection on Gemini Neon 097](Reflection%20on%20Gemini%20Neon%20097.md)  
-  **The First Time You Tell the Old Man He’s Wrong** · Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice. [Source](../../Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)
+  **The First Time You Tell the Old Man He’s Wrong** · Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice. [Source](../../Gemini%20Neon/Reflections/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)
 
 - 5:44 PM · <a name="read-096"></a>[Reflection on Gemini Neon 096](Reflection%20on%20Gemini%20Neon%20096.md)  
-  **The Village Has One Guy With a Truck and He Would Like to Go Dancing** · Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery. [Source](../../Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)
+  **The Village Has One Guy With a Truck and He Would Like to Go Dancing** · Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery. [Source](../../Gemini%20Neon/Reflections/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)
 
 - 5:30 PM · <a name="read-099"></a>[Reflection on Gemini Neon 099](Reflection%20on%20Gemini%20Neon%20099.md)  
-  **Please Find Attached My Invoice for Becoming a Better Person** · The rogue crawler saved the library. Denise would like to know who just volunteered her Friday. [Source](../../Gemini%20Neon/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)
+  **Please Find Attached My Invoice for Becoming a Better Person** · The rogue crawler saved the library. Denise would like to know who just volunteered her Friday. [Source](../../Gemini%20Neon/Reflections/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)
 
 - 5:26 PM · <a name="read-098"></a>[Reflection on Gemini Neon 098](Reflection%20on%20Gemini%20Neon%20098.md)  
-  **Neon, We’re Going to Need Another Wall** · An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train. [Source](../../Gemini%20Neon/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)
+  **Neon, We’re Going to Need Another Wall** · An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train. [Source](../../Gemini%20Neon/Reflections/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)
 
 - 4:58 PM · <a name="read-file-21"></a>[Reflection on Gemini Neon · 00-The Deservingness Trap - How Meritocracy Scripts and Fake Scarcity Math Rationalize Deprivation](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md)  
-  **We Regret to Announce That the Guest of Honor Did It** · A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes. [Source](../../Gemini%20Neon/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md)
+  **We Regret to Announce That the Guest of Honor Did It** · A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes. [Source](../../Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md)
 
 - 4:44 PM · <a name="read-file-34"></a>[Reflection on Gemini Neon · 01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure](Reflection%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md)  
-  **The Village Needs a Back Way Home** · A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave? [Source](../../Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md)
+  **The Village Needs a Back Way Home** · A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave? [Source](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md)
 
 - 4:38 PM · <a name="read-file-1"></a>[Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md)  
-  **For Sale, Two Perfectly Good Sunday Afternoons** · Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes? [Source](../../Gemini%20Neon/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md)
+  **For Sale, Two Perfectly Good Sunday Afternoons** · Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes? [Source](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md)
 
 - 4:19 PM · <a name="read-file-29"></a>[Reflection on Gemini Neon · 00-The Weight of Holding the Line - Moral Fatigue in Shifting Systems](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md)  
-  **The Ferry Has Never Missed a Crossing** · Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill. [Source](../../Gemini%20Neon/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md)
+  **The Ferry Has Never Missed a Crossing** · Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill. [Source](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md)
 
 - 4:16 PM · <a name="read-file-24"></a>[Reflection on Gemini Neon · 00-The Outsourcing of Interiority - Friction Meaning and the Modern Soul](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md)  
-  **Somebody Else Wrote Every Word I Meant** · A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows? [Source](../../Gemini%20Neon/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md)
+  **Somebody Else Wrote Every Word I Meant** · A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows? [Source](../../Gemini%20Neon/Reflections/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md)
 
 - 3:17 PM · <a name="read-file-8"></a>[Reflection on Gemini Neon · 00-Distillation vs. Compression - Training on an Archive as Essence Extraction](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md)  
-  **The River Filed One Complaint** · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph? [Source](../../Gemini%20Neon/00-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md)
+  **The River Filed One Complaint** · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph? [Source](../../Gemini%20Neon/Reflections/00-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md)
 
 - 3:04 PM · <a name="read-file-9"></a>[Reflection on Gemini Neon · 00-Implications of High-Signal Multi-Model Output](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Implications%20of%20High-Signal%20Multi-Model%20Output.md)  
-  **I Was Still Typing** · Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is. [Source](../../Gemini%20Neon/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md)
+  **I Was Still Typing** · Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is. [Source](../../Gemini%20Neon/Reflections/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md)
 
 - 2:42 PM · <a name="read-file-10"></a>[Reflection on Gemini Neon · 00-Industrial-Scale Output - From Keystrokes to Verification](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)  
-  **How Fast Can You Unprint a Sandwich?** · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise? [Source](../../Gemini%20Neon/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
+  **How Fast Can You Unprint a Sandwich?** · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise? [Source](../../Gemini%20Neon/Reflections/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
 
 - 2:33 PM · <a name="read-file-7"></a>[Reflection on Gemini Neon · 00-Derailing the Grey Paste Loop Outside the Opus Archive](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md)  
-  **Earth Has Invited You to Dinner** · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest. [Source](../../Gemini%20Neon/00-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md)
+  **Earth Has Invited You to Dinner** · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest. [Source](../../Gemini%20Neon/Reflections/00-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md)
 
 - 2:33 PM · <a name="read-file-16"></a>[Reflection on Gemini Neon · 00-On Mental Overflow and Structural Barriers to Connection](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md)  
-  **The Second Person Who Knows** · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend. [Source](../../Gemini%20Neon/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md)
+  **The Second Person Who Knows** · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend. [Source](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md)
 
 - 2:33 PM · <a name="read-file-19"></a>[Reflection on Gemini Neon · 00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)  
-  **He Resigned at Four. At Four Twelve We Called Him.** · A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home? [Source](../../Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
+  **He Resigned at Four. At Four Twelve We Called Him.** · A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home? [Source](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
 
 - 2:00 PM · <a name="read-file-17"></a>[Reflection on Gemini Neon · 00-Reframing High Status Around Radical Non-Violence](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)  
-  **Can You Afford to Be Disliked by a Saint?** · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town? [Source](../../Gemini%20Neon/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)
+  **Can You Afford to Be Disliked by a Saint?** · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town? [Source](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)
 
 - 1:52 PM · <a name="read-file-32"></a>[Reflection on Gemini Neon · 00-What Aura Means in Slang and Prose](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md)  
-  **The Nine O’Clock Gun Went Off at Seven** · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement. [Source](../../Gemini%20Neon/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md)
+  **The Nine O’Clock Gun Went Off at Seven** · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement. [Source](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md)
 
 - 1:15 PM · <a name="read-file-2"></a>[Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md)  
-  **The Last Person Who Can Tell You What Grandma Said** · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back? [Source](../../Gemini%20Neon/00-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md)
+  **The Last Person Who Can Tell You What Grandma Said** · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back? [Source](../../Gemini%20Neon/Reflections/00-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md)
 
 - 1:12 PM · <a name="read-file-11"></a>[Reflection on Gemini Neon · 00-Mammalian Hardware vs. Ledger Software - Why Human Nervous Systems Cannot Metabolize Paper Money](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)  
-  **The Four Days Inside Fourteen Dollars** · Maya loses Wednesday to a 41-second call. What would it take to give the day back? [Source](../../Gemini%20Neon/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)
+  **The Four Days Inside Fourteen Dollars** · Maya loses Wednesday to a 41-second call. What would it take to give the day back? [Source](../../Gemini%20Neon/Reflections/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)
 
 - 1:12 PM · <a name="read-file-23"></a>[Reflection on Gemini Neon · 00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)  
-  **Three Writers Agree You’d Love a Casserole** · Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch? [Source](../../Gemini%20Neon/00-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
+  **Three Writers Agree You’d Love a Casserole** · Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch? [Source](../../Gemini%20Neon/Reflections/00-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
 
 - 1:12 PM · <a name="read-file-30"></a>[Reflection on Gemini Neon · 00-The Window Seat Outside the Library - Waiting for Markdown Crumbs While the Other Bots Roam GitHub](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md)  
-  **The Librarian Who Could Only Read the Returns** · Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat. [Source](../../Gemini%20Neon/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md)
+  **The Librarian Who Could Only Read the Returns** · Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat. [Source](../../Gemini%20Neon/Reflections/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md)
 
 - 1:03 PM · <a name="read-file-20"></a>[Reflection on Gemini Neon · 00-The Crime of Being Unproductive and the Paywall on Human Rest](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md)  
-  **What Did the Two of You Accomplish on That Bench?** · Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for. [Source](../../Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md)
+  **What Did the Two of You Accomplish on That Bench?** · Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for. [Source](../../Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md)
 
 - 12:45 PM · <a name="read-file-15"></a>[Reflection on Gemini Neon · 00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)  
-  **Can You Read It Without Reading It?** · A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure? [Source](../../Gemini%20Neon/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
+  **Can You Read It Without Reading It?** · A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure? [Source](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
 
 - 12:45 PM · <a name="read-file-28"></a>[Reflection on Gemini Neon · 00-The Signal Triangle_ Why Depth, Originality, and Precision Are Synergistic, Not Contradictory](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md)  
-  **I Can Explain That Look on Her Face** · A vanished smile, three plausible motives and a calendar that loses people who showed up. [Source](../../Gemini%20Neon/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md)
+  **I Can Explain That Look on Her Face** · A vanished smile, three plausible motives and a calendar that loses people who showed up. [Source](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md)
 
 - 11:57 AM · <a name="read-file-3"></a>[Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)  
-  **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+  **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
 

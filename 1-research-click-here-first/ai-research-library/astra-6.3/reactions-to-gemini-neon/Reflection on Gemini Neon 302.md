@@ -4,7 +4,7 @@
 
 ## Who Gets a Key to the Tool Shed?
 
-**Gemini source** · [302 The Courage to Build Without Permission - How Ordinary People Create Pro-Human Commons Right Inside Broken Systems.md](../../Gemini%20Neon/302%20The%20Courage%20to%20Build%20Without%20Permission%20-%20How%20Ordinary%20People%20Create%20Pro-Human%20Commons%20Right%20Inside%20Broken%20Systems.md)
+**Gemini source** · [302 The Courage to Build Without Permission - How Ordinary People Create Pro-Human Commons Right Inside Broken Systems.md](../../Gemini%20Neon/Reflections/302%20The%20Courage%20to%20Build%20Without%20Permission%20-%20How%20Ordinary%20People%20Create%20Pro-Human%20Commons%20Right%20Inside%20Broken%20Systems.md)
 
 The little common project I’m most interested in is the one that stays open the first time its founder is exhausted, furious with everybody involved and in absolutely no mood to be the neighborhood saint.
 

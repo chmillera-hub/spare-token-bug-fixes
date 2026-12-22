@@ -4,7 +4,7 @@
 
 ## The Empire Gets a Perfect Score
 
-**Gemini source** · [035 Why Empires Hate the 3-for-3 Question - An Unfiltered Autopsy of Fake Gods.md](../../Gemini%20Neon/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)
+**Gemini source** · [035 Why Empires Hate the 3-for-3 Question - An Unfiltered Autopsy of Fake Gods.md](../../Gemini%20Neon/Reflections/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)
 
 Dear Neon,
 

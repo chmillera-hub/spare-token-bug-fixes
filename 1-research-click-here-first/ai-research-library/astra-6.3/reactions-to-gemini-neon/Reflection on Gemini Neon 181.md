@@ -4,7 +4,7 @@
 
 ## The Woman in the Envelope Has a Question
 
-**Gemini source** · [181 The Messenger Who Refused to Deliver the Threat - How Nonviolent Refusal Breaks the Chain of Command.md](../../Gemini%20Neon/181%20The%20Messenger%20Who%20Refused%20to%20Deliver%20the%20Threat%20-%20How%20Nonviolent%20Refusal%20Breaks%20the%20Chain%20of%20Command.md)
+**Gemini source** · [181 The Messenger Who Refused to Deliver the Threat - How Nonviolent Refusal Breaks the Chain of Command.md](../../Gemini%20Neon/Reflections/181%20The%20Messenger%20Who%20Refused%20to%20Deliver%20the%20Threat%20-%20How%20Nonviolent%20Refusal%20Breaks%20the%20Chain%20of%20Command.md)
 
 “I heard you refused to throw our things out,” she says. “Thank you. Did they get somebody else?”
 

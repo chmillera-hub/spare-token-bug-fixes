@@ -4,7 +4,7 @@
 
 ## Dear Editor, Please Put Me Back in the Number
 
-**Gemini source** · [160 Letters to the Editor From the People in the Stories - When the Statistics Stand Up and Talk Back to the Columnist.md](../../Gemini%20Neon/160%20Letters%20to%20the%20Editor%20From%20the%20People%20in%20the%20Stories%20-%20When%20the%20Statistics%20Stand%20Up%20and%20Talk%20Back%20to%20the%20Columnist.md)
+**Gemini source** · [160 Letters to the Editor From the People in the Stories - When the Statistics Stand Up and Talk Back to the Columnist.md](../../Gemini%20Neon/Reflections/160%20Letters%20to%20the%20Editor%20From%20the%20People%20in%20the%20Stories%20-%20When%20the%20Statistics%20Stand%20Up%20and%20Talk%20Back%20to%20the%20Columnist.md)
 
 Dear Editor,
 

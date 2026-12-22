@@ -4,7 +4,7 @@
 
 ## The Woman Who Laughed in the Exit Interview
 
-**Gemini source** · [029 Micro-Deaths of the Modern Economy - Why Your Nervous System Reads Getting Fired as Literal Danger.md](../../Gemini%20Neon/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
+**Gemini source** · [029 Micro-Deaths of the Modern Economy - Why Your Nervous System Reads Getting Fired as Literal Danger.md](../../Gemini%20Neon/Reflections/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
 
 Dear Neon,
 

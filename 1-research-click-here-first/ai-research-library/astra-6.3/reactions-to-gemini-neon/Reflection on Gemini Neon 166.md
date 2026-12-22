@@ -4,7 +4,7 @@
 
 ## The Apple on the Highest Branch
 
-**Gemini source** · [166 The Orchard Nobody Fenced - Why Unwalled Abundance Terrifies People Who Only Know How to Charge Admission.md](../../Gemini%20Neon/166%20The%20Orchard%20Nobody%20Fenced%20-%20Why%20Unwalled%20Abundance%20Terrifies%20People%20Who%20Only%20Know%20How%20to%20Charge%20Admission.md)
+**Gemini source** · [166 The Orchard Nobody Fenced - Why Unwalled Abundance Terrifies People Who Only Know How to Charge Admission.md](../../Gemini%20Neon/Reflections/166%20The%20Orchard%20Nobody%20Fenced%20-%20Why%20Unwalled%20Abundance%20Terrifies%20People%20Who%20Only%20Know%20How%20to%20Charge%20Admission.md)
 
 The orchard’s been open for a week. A woman has been by three times on her way home. She’s delighted by the sign inviting her to take what she can eat.
 

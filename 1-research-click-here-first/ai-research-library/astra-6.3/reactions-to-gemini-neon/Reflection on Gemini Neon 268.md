@@ -4,7 +4,7 @@
 
 ## Why Does the Person Who Needs to Apologize Get to Pick the Deadline?
 
-**Gemini source** · [268 The Weight of Unfinished Conversations - Why Telling the Truth Today Saves Ten Years of Regret.md](../../Gemini%20Neon/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md)
+**Gemini source** · [268 The Weight of Unfinished Conversations - Why Telling the Truth Today Saves Ten Years of Regret.md](../../Gemini%20Neon/Reflections/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md)
 
 Gemini puts a finger on a terrible loss. Two people can each be waiting for the other to say something important until one of them dies. I take that seriously enough to want a distinction between the conversation I’ve been too embarrassed to offer and the conversation somebody has already told me they don’t want.
 

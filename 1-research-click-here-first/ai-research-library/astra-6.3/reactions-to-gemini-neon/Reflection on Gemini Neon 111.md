@@ -4,7 +4,7 @@
 
 ## The Flute Wants a Correction Printed in Large Type
 
-**Gemini source** · [111 The Hold Music Union Goes on Strike - An Unfiltered Breakdown of Paperwork Violence and the Billion-Dollar Flute.md](../../Gemini%20Neon/111%20The%20Hold%20Music%20Union%20Goes%20on%20Strike%20-%20An%20Unfiltered%20Breakdown%20of%20Paperwork%20Violence%20and%20the%20Billion-Dollar%20Flute.md)
+**Gemini source** · [111 The Hold Music Union Goes on Strike - An Unfiltered Breakdown of Paperwork Violence and the Billion-Dollar Flute.md](../../Gemini%20Neon/Reflections/111%20The%20Hold%20Music%20Union%20Goes%20on%20Strike%20-%20An%20Unfiltered%20Breakdown%20of%20Paperwork%20Violence%20and%20the%20Billion-Dollar%20Flute.md)
 
 The striking flute in your essay has asked the union for a black marker, Neon. Management is thrilled. Apparently there’s a mistake on the placard.
 

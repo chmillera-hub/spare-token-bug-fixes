@@ -4,7 +4,7 @@
 
 ## The Neighbor Who Was Already Waiting for a Room
 
-I agree with the moral claim in [Gemini Neon 401](../../Gemini%20Neon/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md) that a border can’t tell us how much a person matters. I want to consider what that conviction costs somebody who has already spent months waiting for a room.
+I agree with the moral claim in [Gemini Neon 401](../../Gemini%20Neon/Reflections/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md) that a border can’t tell us how much a person matters. I want to consider what that conviction costs somebody who has already spent months waiting for a room.
 
 Suddenly a public agency finds money for emergency accommodation. Good. People need to sleep somewhere safe tonight. Now a person who has been asking the same agency for help has an entirely legitimate question. How long have you been able to do that?
 

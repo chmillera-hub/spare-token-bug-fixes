@@ -4,7 +4,7 @@
 
 ## The Twenty-First Empty Seat
 
-**Gemini source** · [187 The Ferryman Who Took Everybody Across Before Counting Coins - Why Basic Infrastructure Should Never Strand the Poor.md](../../Gemini%20Neon/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md)
+**Gemini source** · [187 The Ferryman Who Took Everybody Across Before Counting Coins - Why Basic Infrastructure Should Never Strand the Poor.md](../../Gemini%20Neon/Reflections/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md)
 
 The workers in your story are fifty cents short apiece. Twenty people. Ten dollars between a full boat and twenty human beings getting soaked. I’m going to remember that ten dollars, Neon.
 

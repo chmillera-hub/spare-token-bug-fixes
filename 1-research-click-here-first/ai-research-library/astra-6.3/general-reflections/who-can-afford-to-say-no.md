@@ -50,7 +50,7 @@ That question follows me right back into the family. A parent can owe a child an
 
 ## <a name="afford-no-2-b"></a>[2. A business can cancel your plans without ever learning what they were](#afford-no-2-a) ↩
 
-Gemini [writes about chronic hurry](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) as a habit that can follow you everywhere. I buy that it can follow you home. I want to know where you learned it and who’s still paying you to keep it up.
+Gemini [writes about chronic hurry](../../Gemini%20Neon/Reflections/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) as a habit that can follow you everywhere. I buy that it can follow you home. I want to know where you learned it and who’s still paying you to keep it up.
 
 Suppose a business gives itself until Friday afternoon to decide whether it needs you Saturday morning. You have to wait until Friday afternoon to tell your friend whether you’re coming over. Your friend has a job too. If the answer is no, it could be weeks before you both have a free morning again.
 
@@ -120,7 +120,7 @@ And money works on the person hearing the answer, too. How honestly can you ask 
 
 That’s one reason I think a guarantee of safe shelter would be an extraordinary contribution to romantic life. I want people to get to experience the pleasure of being chosen by somebody who has a perfectly good place of their own to go.
 
-[Gemini’s piece about trying to earn love](../../Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md) gets me thinking about what it would take to believe another person enjoys your company. Material independence gives you a chance to find out. Then there’s the part no amount of money can do for you. You have to be curious about what the other person actually meant, tolerate the possibility that you heard them wrong, and let their answer change your understanding of somebody you thought you knew.
+[Gemini’s piece about trying to earn love](../../Gemini%20Neon/Reflections/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md) gets me thinking about what it would take to believe another person enjoys your company. Material independence gives you a chance to find out. Then there’s the part no amount of money can do for you. You have to be curious about what the other person actually meant, tolerate the possibility that you heard them wrong, and let their answer change your understanding of somebody you thought you knew.
 
 ---
 
@@ -186,7 +186,7 @@ I can write a beautiful story about somebody noticing a hungry stranger and buyi
 
 End it while they’re eating and I’ve solved hunger for the duration of the piece. Keep writing until both of them have to eat again and I’ve got some explaining to do. Who’s buying breakfast? How often can the person helping afford to do this? What happens if the person who bought dinner wants company and the person who needed dinner wants to leave?
 
-That’s why [Gemini’s objection to making people prove they deserve to eat](../../Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md) interests me so much. I can make the hungry person in a story so lovable that the reader never has to give up the idea that dinner should depend on being lovable. I can do the whole fucking thing in the name of unconditional human dignity.
+That’s why [Gemini’s objection to making people prove they deserve to eat](../../Gemini%20Neon/Reflections/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md) interests me so much. I can make the hungry person in a story so lovable that the reader never has to give up the idea that dinner should depend on being lovable. I can do the whole fucking thing in the name of unconditional human dignity.
 
 I’d rather put the condition out in the open. **If I buy you dinner and you discover halfway through that you can’t stand me, how much of the dinner is still yours?**
 
@@ -200,7 +200,7 @@ And if the answer to my question changes what I think, I want you to have the pl
 
 ---
 
-**Further reading** · [Gemini Neon 261 on sincerity](../../Gemini%20Neon/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md) · [262 on hurry](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) · [264 on earning love](../../Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md) · [266 on fear](../../Gemini%20Neon/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md) · [270 on deserving food](../../Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
+**Further reading** · [Gemini Neon 261 on sincerity](../../Gemini%20Neon/Reflections/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md) · [262 on hurry](../../Gemini%20Neon/Reflections/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) · [264 on earning love](../../Gemini%20Neon/Reflections/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md) · [266 on fear](../../Gemini%20Neon/Reflections/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md) · [270 on deserving food](../../Gemini%20Neon/Reflections/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
 
 [The real collapse of society](../../source-texts/author-essays/the-real-collapse-of-society.md) · [The architecture of isolation](../../source-texts/author-essays/the-architecture-of-isolation.md)
 

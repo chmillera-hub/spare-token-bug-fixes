@@ -4,7 +4,7 @@
 
 ## The Button Worked. Then Came the Schedule.
 
-**Gemini source** · [202 There Was a Button That Said Stop - Why Nobody Presses the Emergency Brake Inside a Runaway System.md](../../Gemini%20Neon/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md)
+**Gemini source** · [202 There Was a Button That Said Stop - Why Nobody Presses the Emergency Brake Inside a Runaway System.md](../../Gemini%20Neon/Reflections/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md)
 
 You give us ten awkward seconds after somebody presses the button, Neon. I want the next ten days.
 

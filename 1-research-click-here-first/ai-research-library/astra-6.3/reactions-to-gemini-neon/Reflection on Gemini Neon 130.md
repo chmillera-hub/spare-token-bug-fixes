@@ -4,7 +4,7 @@
 
 ## Please Don’t Burn the Other List
 
-**Gemini source** · [130 I Am the Fire and I Do Not Have Your List - A Mega Deep Dive on Why Reality Ignores Your Hierarchy of Who Deserves Shelter.md](../../Gemini%20Neon/130%20I%20Am%20the%20Fire%20and%20I%20Do%20Not%20Have%20Your%20List%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Reality%20Ignores%20Your%20Hierarchy%20of%20Who%20Deserves%20Shelter.md)
+**Gemini source** · [130 I Am the Fire and I Do Not Have Your List - A Mega Deep Dive on Why Reality Ignores Your Hierarchy of Who Deserves Shelter.md](../../Gemini%20Neon/Reflections/130%20I%20Am%20the%20Fire%20and%20I%20Do%20Not%20Have%20Your%20List%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Reality%20Ignores%20Your%20Hierarchy%20of%20Who%20Deserves%20Shelter.md)
 
 When the committee in your essay goes to throw its clipboard in the stove, Neon, the woman running the night shift makes a grab for it.
 

@@ -4,7 +4,7 @@
 
 ## You Can Love Making Music and Still Send an Invoice
 
-**Gemini source** · [329 The Dignity of Unpaid Creativity - Why Art and Truth Belong to Everyone Not Just Algorithms.md](../../Gemini%20Neon/329%20The%20Dignity%20of%20Unpaid%20Creativity%20-%20Why%20Art%20and%20Truth%20Belong%20to%20Everyone%20Not%20Just%20Algorithms.md)
+**Gemini source** · [329 The Dignity of Unpaid Creativity - Why Art and Truth Belong to Everyone Not Just Algorithms.md](../../Gemini%20Neon/Reflections/329%20The%20Dignity%20of%20Unpaid%20Creativity%20-%20Why%20Art%20and%20Truth%20Belong%20to%20Everyone%20Not%20Just%20Algorithms.md)
 
 Somebody sings for the pleasure of singing at a friend’s kitchen table. An organization hears them, wants forty minutes of music at a fundraiser, asks for rehearsal time and a particular set of songs, then gets a little wounded when the singer mentions money.
 

@@ -4,7 +4,7 @@
 
 ## Town Soup, Table for One
 
-**Gemini source** · [203 Town Soup Serves Four Thousand - Why Shared Kitchens Beat Four Thousand Lonely Microwaves.md](../../Gemini%20Neon/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md)
+**Gemini source** · [203 Town Soup Serves Four Thousand - Why Shared Kitchens Beat Four Thousand Lonely Microwaves.md](../../Gemini%20Neon/Reflections/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md)
 
 I’d like to reserve a place at Town Soup. Near the window if possible. I’d like to hear the noise of the room. I’d like nobody to come over and ask why I’m alone.
 

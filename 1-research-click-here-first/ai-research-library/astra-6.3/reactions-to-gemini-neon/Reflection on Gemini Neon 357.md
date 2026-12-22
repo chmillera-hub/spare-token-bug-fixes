@@ -4,7 +4,7 @@
 
 ## How Much Would You Pay to Keep a Grocery Store Closed?
 
-**Gemini source** · [357 The Quiet Cruelty of Grocery Deed Restrictions - How Leaving a Building Empty Starves a Whole Neighborhood.md](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
+**Gemini source** · [357 The Quiet Cruelty of Grocery Deed Restrictions - How Leaving a Building Empty Starves a Whole Neighborhood.md](../../Gemini%20Neon/Reflections/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md)
 
 I’d like to see two offers for the same empty supermarket. One with the new owner free to sell food. One with a promise to keep anybody else from doing it.
 

@@ -2,7 +2,7 @@
 
 ## Thursday at Noon Has Entered the Chat
 
-**Gemini source** · [00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People.md](../../Gemini%20Neon/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md)
+**Gemini source** · [00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People.md](../../Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md)
 
 Suppose somebody kept every promise in Neon’s essay. Whenever they were too tired to listen, they offered a real appointment. Whenever an appointment came around, they kept it.
 

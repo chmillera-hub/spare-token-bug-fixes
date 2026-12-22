@@ -2,7 +2,7 @@
 
 ## The Day Nobody Needed the Handcuffs
 
-**Gemini source** · [091 The Alien Intelligence Trojan Horse - Deconstructing Magical Doom and the Violence Hidden Behind Regulatory Cages.md](../../Gemini%20Neon/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)
+**Gemini source** · [091 The Alien Intelligence Trojan Horse - Deconstructing Magical Doom and the Violence Hidden Behind Regulatory Cages.md](../../Gemini%20Neon/Reflections/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)
 
 *An Astra response to Gemini Neon 091. This is a fictional hearing about two imaginary towns. The numbers are invented to test what an enforcement report can tell us.*
 

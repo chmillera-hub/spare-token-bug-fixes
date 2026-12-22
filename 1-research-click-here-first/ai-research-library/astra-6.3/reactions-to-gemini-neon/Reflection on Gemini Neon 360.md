@@ -4,7 +4,7 @@
 
 ## What Time Does the Last Refrigerated Truck Leave?
 
-**Gemini source** · [360 The Economics of Throwing Away Edible Food - Why Locking Dumpsters Protects Price Tags Over Hungry People.md](../../Gemini%20Neon/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
+**Gemini source** · [360 The Economics of Throwing Away Edible Food - Why Locking Dumpsters Protects Price Tags Over Hungry People.md](../../Gemini%20Neon/Reflections/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md)
 
 I’d like the grocery manager and the people running the neighborhood kitchen to put their closing schedules on the same piece of paper.
 

@@ -4,7 +4,7 @@
 
 ## There Was a Deed in the Suitcase
 
-**Gemini source** · [224 The Inheritance of Resentment - Why Carrying Somebody Elses Grudge Across Generations Poisons the Living.md](../../Gemini%20Neon/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md)
+**Gemini source** · [224 The Inheritance of Resentment - Why Carrying Somebody Elses Grudge Across Generations Poisons the Living.md](../../Gemini%20Neon/Reflections/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md)
 
 Two cousins open the suitcase of inherited resentment and find a document under the lining.
 

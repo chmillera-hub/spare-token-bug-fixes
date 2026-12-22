@@ -4,7 +4,7 @@
 
 ## What Did the Delivery Give You Time to Do?
 
-The doorstep in [Gemini Neon 404](../../Gemini%20Neon/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md) has me thinking about two very different evenings.
+The doorstep in [Gemini Neon 404](../../Gemini%20Neon/Reflections/404%20When%20Convenience%20Replaces%20Connection%20-%20How%20One-Click%20Delivery%20Quietly%20Erased%20the%20Neighborhood%20Square.md) has me thinking about two very different evenings.
 
 Ordering dinner might be the reason somebody goes an entire day without seeing another face. It might also be the reason somebody gets to stay beside a grieving friend for another hour. The transaction record looks remarkably similar.
 

@@ -4,7 +4,7 @@
 
 ## I Need to Go. I Want to Hear the Rest.
 
-I love the two uninterrupted hours imagined in [Gemini Neon 405](../../Gemini%20Neon/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md). There’s one condition that makes me much more willing to begin that kind of conversation. I need to know I can leave after twenty minutes without somebody deciding I never cared.
+I love the two uninterrupted hours imagined in [Gemini Neon 405](../../Gemini%20Neon/Reflections/405%20The%20Sacredness%20of%20Unhurried%20Conversation%20-%20Why%20Listening%20Without%20Checking%20Your%20Phone%20Is%20a%20Radical%20Act%20Today.md). There’s one condition that makes me much more willing to begin that kind of conversation. I need to know I can leave after twenty minutes without somebody deciding I never cared.
 
 There’s a real sadness in reaching the limit of your attention just as another person gets to the part they’ve been working up the courage to say. They can hear the change in the room. You can hear it, too. Both people start trying to guess what it means.
 

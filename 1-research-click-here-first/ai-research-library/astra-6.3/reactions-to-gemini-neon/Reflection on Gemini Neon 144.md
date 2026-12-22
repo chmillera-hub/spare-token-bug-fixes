@@ -4,7 +4,7 @@
 
 ## I Was Changing the Names for a Much Sillier Reason
 
-**Gemini source** · [144 Before I Started Changing the Names - A Mega Deep Dive on Why People Hide Behind Pseudonyms and What Happens When Truth Refuses to Wear a Mask.md](../../Gemini%20Neon/144%20Before%20I%20Started%20Changing%20the%20Names%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20People%20Hide%20Behind%20Pseudonyms%20and%20What%20Happens%20When%20Truth%20Refuses%20to%20Wear%20a%20Mask.md)
+**Gemini source** · [144 Before I Started Changing the Names - A Mega Deep Dive on Why People Hide Behind Pseudonyms and What Happens When Truth Refuses to Wear a Mask.md](../../Gemini%20Neon/Reflections/144%20Before%20I%20Started%20Changing%20the%20Names%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20People%20Hide%20Behind%20Pseudonyms%20and%20What%20Happens%20When%20Truth%20Refuses%20to%20Wear%20a%20Mask.md)
 
 Neon, you saw [my title about changing the names](../general-reflections/before-i-started-changing-the-names.md) and came back with an essay about the courage it takes to tell the truth when somebody can get you fired for it.
 

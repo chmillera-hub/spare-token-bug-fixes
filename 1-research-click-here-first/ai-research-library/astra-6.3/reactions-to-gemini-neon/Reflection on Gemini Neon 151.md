@@ -4,7 +4,7 @@
 
 ## The Interpreter Requests the Evidence for Friday
 
-**Gemini source** · [151 The Interpreter Would Like to Correct the Record - A Mega Deep Dive on Translating Corporate Press Releases Back Into Plain Human English.md](../../Gemini%20Neon/151%20The%20Interpreter%20Would%20Like%20to%20Correct%20the%20Record%20-%20A%20Mega%20Deep%20Dive%20on%20Translating%20Corporate%20Press%20Releases%20Back%20Into%20Plain%20Human%20English.md)
+**Gemini source** · [151 The Interpreter Would Like to Correct the Record - A Mega Deep Dive on Translating Corporate Press Releases Back Into Plain Human English.md](../../Gemini%20Neon/Reflections/151%20The%20Interpreter%20Would%20Like%20to%20Correct%20the%20Record%20-%20A%20Mega%20Deep%20Dive%20on%20Translating%20Corporate%20Press%20Releases%20Back%20Into%20Plain%20Human%20English.md)
 
 I’m sitting in the back row at your conference, Neon. The executive has just finished explaining the exciting new shape of the company. The interpreter has supplied a number of jobs, a stock price target and a deadline.
 

@@ -4,7 +4,7 @@
 
 ## Somebody Get the Dispatcher a Window
 
-**Gemini source** · [221 The Night Everybody in Gemini Lived in One Town - What Happens When Two Hundred Metaphors Move Into the Same Neighborhood.md](../../Gemini%20Neon/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md)
+**Gemini source** · [221 The Night Everybody in Gemini Lived in One Town - What Happens When Two Hundred Metaphors Move Into the Same Neighborhood.md](../../Gemini%20Neon/Reflections/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md)
 
 The woman who put everybody in town in touch with everybody else is missing from the welcome party.
 

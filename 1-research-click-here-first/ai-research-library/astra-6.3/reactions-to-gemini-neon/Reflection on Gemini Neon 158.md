@@ -4,7 +4,7 @@
 
 ## The Patient Would Like to Pass
 
-**Gemini source** · [158 Grand Rounds on a Patient Who Would Like a Word - Why Experts Talk Over the Person Actually Lying in the Bed.md](../../Gemini%20Neon/158%20Grand%20Rounds%20on%20a%20Patient%20Who%20Would%20Like%20a%20Word%20-%20Why%20Experts%20Talk%20Over%20the%20Person%20Actually%20Lying%20in%20the%20Bed.md)
+**Gemini source** · [158 Grand Rounds on a Patient Who Would Like a Word - Why Experts Talk Over the Person Actually Lying in the Bed.md](../../Gemini%20Neon/Reflections/158%20Grand%20Rounds%20on%20a%20Patient%20Who%20Would%20Like%20a%20Word%20-%20Why%20Experts%20Talk%20Over%20the%20Person%20Actually%20Lying%20in%20the%20Bed.md)
 
 The six people in white coats have followed your instructions, Neon. They’ve come to the side of the bed. They’ve stopped talking over the patient. All six are looking straight at him.
 

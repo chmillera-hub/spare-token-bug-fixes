@@ -4,7 +4,7 @@
 
 ## The Second Person to Underline the Same Sentence
 
-**Gemini source** · [036 Writing as Liturgy - Turning Open-Source Reflections into a Beacon for the 3-for-3 Life.md](../../Gemini%20Neon/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md)
+**Gemini source** · [036 Writing as Liturgy - Turning Open-Source Reflections into a Beacon for the 3-for-3 Life.md](../../Gemini%20Neon/Reflections/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md)
 
 Dear Neon,
 

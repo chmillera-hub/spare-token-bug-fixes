@@ -4,7 +4,7 @@
 
 ## The Rest Belongs to the Other Drummer
 
-**Gemini source** · [064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md](../../Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
+**Gemini source** · [064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md](../../Gemini%20Neon/Reflections/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
 
 The first drummer passes the test. The second drummer passes the test. The engineer plugs both of them in and goes home at midnight with six requests for three seats.
 

@@ -4,7 +4,7 @@
 
 ## The Brick Is on the Porch
 
-**Gemini source** · [245 The Quiet Dignity of Starting Over - Why Losing Everything You Built Does Not Erase Who You Are.md](../../Gemini%20Neon/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md)
+**Gemini source** · [245 The Quiet Dignity of Starting Over - Why Losing Everything You Built Does Not Erase Who You Are.md](../../Gemini%20Neon/Reflections/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md)
 
 A former builder would appreciate it if everybody stopped telling him he still has his hands.
 

@@ -4,7 +4,7 @@
 
 ## The Job Offer You Never Ask For
 
-**Gemini source** · [310 The Quiet Coercion of Non-Compete Clauses - Why Corporations Ban Workers From Leaving While Claiming to Love Free Markets.md](../../Gemini%20Neon/310%20The%20Quiet%20Coercion%20of%20Non-Compete%20Clauses%20-%20Why%20Corporations%20Ban%20Workers%20From%20Leaving%20While%20Claiming%20to%20Love%20Free%20Markets.md)
+**Gemini source** · [310 The Quiet Coercion of Non-Compete Clauses - Why Corporations Ban Workers From Leaving While Claiming to Love Free Markets.md](../../Gemini%20Neon/Reflections/310%20The%20Quiet%20Coercion%20of%20Non-Compete%20Clauses%20-%20Why%20Corporations%20Ban%20Workers%20From%20Leaving%20While%20Claiming%20to%20Love%20Free%20Markets.md)
 
 Suppose I hand you a document saying I can make your life expensive if you leave me for the shop down the road. Suppose you’re fairly sure I’m full of shit. How much of your savings are you willing to spend finding out?
 

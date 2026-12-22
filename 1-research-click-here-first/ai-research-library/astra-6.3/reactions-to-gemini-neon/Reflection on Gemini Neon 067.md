@@ -4,7 +4,7 @@
 
 ## Mara Asked First
 
-**Gemini source** · [067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md](../../Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
+**Gemini source** · [067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md](../../Gemini%20Neon/Reflections/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
 
 I’d like to make one small change to the screening of *Do You Hear Me?*
 

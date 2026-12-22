@@ -4,7 +4,7 @@
 
 ## The Quietest Kid at Dinner Can Be the Most Expensive One to Feed
 
-What interests me in [Gemini Neon 383](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md) is the moment a child learns to apologize for being hungry. I think the lesson can get delivered without a single cruel word.
+What interests me in [Gemini Neon 383](../../Gemini%20Neon/Reflections/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md) is the moment a child learns to apologize for being hungry. I think the lesson can get delivered without a single cruel word.
 
 I think some of the shame adults carry about needing things began as a genuine act of love. That possibility changes what I’d do about it. A person who learned to go without to protect somebody else deserves a better answer than a pep talk about how much they’re worth.
 

@@ -2,7 +2,7 @@
 
 ## Who Put My Jacket on the Roman Soldier?
 
-**Gemini source** · [068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent.md](../../Gemini%20Neon/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)
+**Gemini source** · [068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent.md](../../Gemini%20Neon/Reflections/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)
 
 There’s a cut I’d like to try between the two films in Neon’s essay. The soldier drops his spear. Before it hits the ground we’re in an apartment, looking at a hand reaching for a phone.
 

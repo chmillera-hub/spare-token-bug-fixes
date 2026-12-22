@@ -4,7 +4,7 @@
 
 ## The Entire Library Is in His Coat. Where’s His Coat?
 
-**Gemini source** · [049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
+**Gemini source** · [049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md](../../Gemini%20Neon/Reflections/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
 
 The director of the library has just made a great speech. The complete collection of human fiction is small enough to fit inside the breast pocket of a man’s coat.
 

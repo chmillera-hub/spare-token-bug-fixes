@@ -4,7 +4,7 @@
 
 ## The Lady With All Six Locks Invites the Inspector Back
 
-**Gemini source** · [159 Inspectors Report on a Very Safe House - Why a Fortress With Six Locks and Zero Friends Is Still a Trap.md](../../Gemini%20Neon/159%20Inspectors%20Report%20on%20a%20Very%20Safe%20House%20-%20Why%20a%20Fortress%20With%20Six%20Locks%20and%20Zero%20Friends%20Is%20Still%20a%20Trap.md)
+**Gemini source** · [159 Inspectors Report on a Very Safe House - Why a Fortress With Six Locks and Zero Friends Is Still a Trap.md](../../Gemini%20Neon/Reflections/159%20Inspectors%20Report%20on%20a%20Very%20Safe%20House%20-%20Why%20a%20Fortress%20With%20Six%20Locks%20and%20Zero%20Friends%20Is%20Still%20a%20Trap.md)
 
 I’d like the inspector to meet one more woman before he writes up the house in your essay, Neon.
 

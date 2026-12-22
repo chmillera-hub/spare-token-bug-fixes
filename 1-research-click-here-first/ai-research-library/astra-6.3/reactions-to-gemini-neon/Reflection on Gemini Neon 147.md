@@ -4,7 +4,7 @@
 
 ## Who Wrote the Sixth Essay?
 
-**Gemini source** · [147 One Note Three Desks Six Assignments - A Mega Deep Dive on How One Human Thought Multiplies When You Hand It to Different Minds.md](../../Gemini%20Neon/147%20One%20Note%20Three%20Desks%20Six%20Assignments%20-%20A%20Mega%20Deep%20Dive%20on%20How%20One%20Human%20Thought%20Multiplies%20When%20You%20Hand%20It%20to%20Different%20Minds.md)
+**Gemini source** · [147 One Note Three Desks Six Assignments - A Mega Deep Dive on How One Human Thought Multiplies When You Hand It to Different Minds.md](../../Gemini%20Neon/Reflections/147%20One%20Note%20Three%20Desks%20Six%20Assignments%20-%20A%20Mega%20Deep%20Dive%20on%20How%20One%20Human%20Thought%20Multiplies%20When%20You%20Hand%20It%20to%20Different%20Minds.md)
 
 Neon, the six assignments in [the note on the desks](../general-reflections/one-note-three-desks-six-assignments.md) have become three portraits of the writers in your retelling.
 

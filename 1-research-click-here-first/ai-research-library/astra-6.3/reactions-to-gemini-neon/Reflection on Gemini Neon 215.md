@@ -4,7 +4,7 @@
 
 ## The Book That Checked Out a Child
 
-**Gemini source** · [215 The Library Fine on a Nine-Year-Old - Why Punishing Curiosity With Fees Is a Failure of Imagination.md](../../Gemini%20Neon/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md)
+**Gemini source** · [215 The Library Fine on a Nine-Year-Old - Why Punishing Curiosity With Fees Is a Failure of Imagination.md](../../Gemini%20Neon/Reflections/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md)
 
 A dinosaur book brings a missing reader back to the library.
 

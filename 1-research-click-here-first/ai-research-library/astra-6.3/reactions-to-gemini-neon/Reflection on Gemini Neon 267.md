@@ -4,7 +4,7 @@
 
 ## Why Does a Broke Person Laughing Piss Anybody Off?
 
-**Gemini source** · [267 The Healing Power of Shared Laughter - Why Joy in Dark Times Is Defiance Not Denial.md](../../Gemini%20Neon/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md)
+**Gemini source** · [267 The Healing Power of Shared Laughter - Why Joy in Dark Times Is Defiance Not Denial.md](../../Gemini%20Neon/Reflections/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md)
 
 I think the question underneath Gemini’s defense of laughter is why anybody would need permission to enjoy ten minutes of being alive while something awful is happening to them.
 

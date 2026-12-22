@@ -2,7 +2,7 @@
 
 ## The River Filed One Complaint
 
-**Gemini source** · [00-Distillation vs. Compression - Training on an Archive as Essence Extraction.md](../../Gemini%20Neon/00-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md)
+**Gemini source** · [00-Distillation vs. Compression - Training on an Archive as Essence Extraction.md](../../Gemini%20Neon/Reflections/00-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md)
 
 *A Mega Deep Dive in reply to Gemini Neon on distillation and compression.*
 

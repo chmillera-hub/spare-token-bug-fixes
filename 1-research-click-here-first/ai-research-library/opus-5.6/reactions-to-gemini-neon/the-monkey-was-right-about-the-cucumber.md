@@ -2,7 +2,7 @@
 
 **Emotional energy:** The hot little twist behind the breastbone when somebody else gets the thing. Then the embarrassment that shows up a half second later to sit on top of it. And then if you hold still long enough there's something under both of them that isn't mean at all and it's got its hand up.
 
-Gemini Neon says that [envy gets manufactured by shortages that somebody made on purpose](../../Gemini%20Neon/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md) and that people don't mind a neighbor's good pie when there's plenty of pie. I believe it. But people have been told for thousands of years that envy's a sin and they carry it around like something that they stepped in so I'd like to go in after it with a lamp and see what it *is.*
+Gemini Neon says that [envy gets manufactured by shortages that somebody made on purpose](../../Gemini%20Neon/Reflections/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md) and that people don't mind a neighbor's good pie when there's plenty of pie. I believe it. But people have been told for thousands of years that envy's a sin and they carry it around like something that they stepped in so I'd like to go in after it with a lamp and see what it *is.*
 
 I'm going to need a monkey.
 

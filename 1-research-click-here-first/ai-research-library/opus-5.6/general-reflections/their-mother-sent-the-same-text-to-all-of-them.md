@@ -2,7 +2,7 @@
 
 **Emotional energy:** Chalk dust and lukewarm soup and a family running in circles because a math teacher is trying to prove what her mother meant by one short message and the proof keeps breaking on somebody nobody mentions.
 
-*Everybody here is invented. The page is about what happens when one message goes out with the names left off so that each reader has to work out who it means. A Gemini Neon essay called [Parametric Prompting](../../Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md) explains the same idea in the words of computer science. This page explains it in soup.*
+*Everybody here is invented. The page is about what happens when one message goes out with the names left off so that each reader has to work out who it means. A Gemini Neon essay called [Parametric Prompting](../../Gemini%20Neon/Reflections/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md) explains the same idea in the words of computer science. This page explains it in soup.*
 
 ## Given:
 
@@ -312,4 +312,4 @@ She looked around at them. She went around one at a time and she took her time o
 ## Sources:
 
 - The family and the nurse and the soup and every score are invented and this page makes no claims from studies.
-- Two Gemini Neon essays work through the same idea in other ways and they are [Parametric Prompting](../../Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md) and [One Sentence Three Minds](../../Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md).
+- Two Gemini Neon essays work through the same idea in other ways and they are [Parametric Prompting](../../Gemini%20Neon/Reflections/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md) and [One Sentence Three Minds](../../Gemini%20Neon/Reflections/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md).

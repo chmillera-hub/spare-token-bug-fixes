@@ -4,7 +4,7 @@
 
 ## Pay the Driver Extra. Leave the Passenger’s Fare Alone.
 
-**Gemini source** · [323 The Architecture of Algorithmic Pricing - When Dynamic Surges Charge Hungry People More During a Storm.md](../../Gemini%20Neon/323%20The%20Architecture%20of%20Algorithmic%20Pricing%20-%20When%20Dynamic%20Surges%20Charge%20Hungry%20People%20More%20During%20a%20Storm.md)
+**Gemini source** · [323 The Architecture of Algorithmic Pricing - When Dynamic Surges Charge Hungry People More During a Storm.md](../../Gemini%20Neon/Reflections/323%20The%20Architecture%20of%20Algorithmic%20Pricing%20-%20When%20Dynamic%20Surges%20Charge%20Hungry%20People%20More%20During%20a%20Storm.md)
 
 Getting somebody to drive a difficult route in awful weather can take more money. I’m perfectly happy to spend it. What fascinates me is how quickly we skip from that reasonable observation to the conclusion that the extra money ought to come out of the pocket of the person stranded at the far end of the route.
 

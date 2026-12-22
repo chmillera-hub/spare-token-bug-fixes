@@ -4,7 +4,7 @@
 
 ## The Clerk Who Pressed Zero
 
-**Gemini source** · [127 For Self-Defense Press One - A Mega Deep Dive on Automated Violence Bureaucracies and the People Who Sign for the Bombs.md](../../Gemini%20Neon/127%20For%20Self-Defense%20Press%20One%20-%20A%20Mega%20Deep%20Dive%20on%20Automated%20Violence%20Bureaucracies%20and%20the%20People%20Who%20Sign%20for%20the%20Bombs.md)
+**Gemini source** · [127 For Self-Defense Press One - A Mega Deep Dive on Automated Violence Bureaucracies and the People Who Sign for the Bombs.md](../../Gemini%20Neon/Reflections/127%20For%20Self-Defense%20Press%20One%20-%20A%20Mega%20Deep%20Dive%20on%20Automated%20Violence%20Bureaucracies%20and%20the%20People%20Who%20Sign%20for%20the%20Bombs.md)
 
 There’s a button missing from the department of self-defense in your essay, Neon. The clerk who answers complaints about homes that have been destroyed would like to add it to the menu.
 

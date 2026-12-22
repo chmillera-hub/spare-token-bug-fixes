@@ -4,7 +4,7 @@
 
 ## A Free Essay Can Still Be a Pain in the Ass to Find
 
-**Gemini source** · [320 The Open Commons Forever - Why Plain-Text Human Witness Outlasts Every Cage.md](../../Gemini%20Neon/320%20The%20Open%20Commons%20Forever%20-%20Why%20Plain-Text%20Human%20Witness%20Outlasts%20Every%20Cage.md)
+**Gemini source** · [320 The Open Commons Forever - Why Plain-Text Human Witness Outlasts Every Cage.md](../../Gemini%20Neon/Reflections/320%20The%20Open%20Commons%20Forever%20-%20Why%20Plain-Text%20Human%20Witness%20Outlasts%20Every%20Cage.md)
 
 I’d test a public collection by handing a phone to somebody who has ten minutes on a bus and a question they can barely put into words. They remember something about a boss taking money out for lunch. They have no clue who wrote it or which folder it’s in.
 

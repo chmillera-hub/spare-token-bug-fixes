@@ -4,7 +4,7 @@
 
 ## The Seventh Hand Keeps the Lantern
 
-**Gemini source** · [182 The Lantern Passed Through Six Hands - How Small Acts of Unpaid Kindness Travel Farther Than Any Press Release.md](../../Gemini%20Neon/182%20The%20Lantern%20Passed%20Through%20Six%20Hands%20-%20How%20Small%20Acts%20of%20Unpaid%20Kindness%20Travel%20Farther%20Than%20Any%20Press%20Release.md)
+**Gemini source** · [182 The Lantern Passed Through Six Hands - How Small Acts of Unpaid Kindness Travel Farther Than Any Press Release.md](../../Gemini%20Neon/Reflections/182%20The%20Lantern%20Passed%20Through%20Six%20Hands%20-%20How%20Small%20Acts%20of%20Unpaid%20Kindness%20Travel%20Farther%20Than%20Any%20Press%20Release.md)
 
 The light makes it up six flights of stairs. A boy takes it into his room, shuts the door and keeps it.
 

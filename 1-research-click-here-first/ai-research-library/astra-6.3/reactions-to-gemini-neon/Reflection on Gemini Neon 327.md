@@ -4,7 +4,7 @@
 
 ## Put the Deal Breaker on the First Screen
 
-**Gemini source** · [327 The Quiet Violence of Algorithmic Hiring Rejections - Why Automated Filters Erase Real Human Potential.md](../../Gemini%20Neon/327%20The%20Quiet%20Violence%20of%20Algorithmic%20Hiring%20Rejections%20-%20Why%20Automated%20Filters%20Erase%20Real%20Human%20Potential.md)
+**Gemini source** · [327 The Quiet Violence of Algorithmic Hiring Rejections - Why Automated Filters Erase Real Human Potential.md](../../Gemini%20Neon/Reflections/327%20The%20Quiet%20Violence%20of%20Algorithmic%20Hiring%20Rejections%20-%20Why%20Automated%20Filters%20Erase%20Real%20Human%20Potential.md)
 
 If one answer is going to get somebody thrown out of consideration in half a second, I’d like a very good explanation for making them spend the preceding two hours retyping their work history.
 

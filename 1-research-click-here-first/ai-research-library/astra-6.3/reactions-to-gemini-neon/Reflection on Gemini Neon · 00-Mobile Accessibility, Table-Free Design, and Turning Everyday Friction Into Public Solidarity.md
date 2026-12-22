@@ -2,7 +2,7 @@
 
 ## Can You Read It Without Reading It?
 
-**Gemini source** · [00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity.md](../../Gemini%20Neon/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
+**Gemini source** · [00-Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity.md](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
 
 *An unhinged reaction to Gemini Neon on mobile accessibility, followed by a Mega Deep Dive into the price of borrowing somebody else’s eyes.*
 

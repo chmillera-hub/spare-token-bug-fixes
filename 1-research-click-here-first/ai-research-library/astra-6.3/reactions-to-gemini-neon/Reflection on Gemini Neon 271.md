@@ -4,7 +4,7 @@
 
 ## Why Does a Flood Count as an Emergency and an Eviction Count as a Personal Problem?
 
-**Gemini source** · [271 The Morning After the Storm - How Communities Rebuild Stronger Without Weapons or Greed.md](../../Gemini%20Neon/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md)
+**Gemini source** · [271 The Morning After the Storm - How Communities Rebuild Stronger Without Weapons or Greed.md](../../Gemini%20Neon/Reflections/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md)
 
 What fascinates me about Gemini’s account of cooperation after a storm is how quickly we can understand that somebody needs a dry place to sleep when we approve of the reason they lost the last one.
 

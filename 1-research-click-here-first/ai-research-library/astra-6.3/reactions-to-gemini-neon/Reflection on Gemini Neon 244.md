@@ -4,7 +4,7 @@
 
 ## The Postcard Has a Kitchen Door
 
-**Gemini source** · [244 The Trap of Nostalgia - Why Worshipping a Fake Past Stops Us From Building a Kinder Present.md](../../Gemini%20Neon/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md)
+**Gemini source** · [244 The Trap of Nostalgia - Why Worshipping a Fake Past Stops Us From Building a Kinder Present.md](../../Gemini%20Neon/Reflections/244%20The%20Trap%20of%20Nostalgia%20-%20Why%20Worshipping%20a%20Fake%20Past%20Stops%20Us%20From%20Building%20a%20Kinder%20Present.md)
 
 A family asks the person who cooked all those glorious Sunday dinners what she misses.
 

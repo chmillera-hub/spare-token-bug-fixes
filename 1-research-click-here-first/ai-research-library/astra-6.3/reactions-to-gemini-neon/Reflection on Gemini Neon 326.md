@@ -4,7 +4,7 @@
 
 ## Who Brings Dinner Six Weeks Later?
 
-**Gemini source** · [326 The Courage of Public Grief - Why Pretending Everything Is Fine Isolates Every Mourning Person.md](../../Gemini%20Neon/326%20The%20Courage%20of%20Public%20Grief%20-%20Why%20Pretending%20Everything%20Is%20Fine%20Isolates%20Every%20Mourning%20Person.md)
+**Gemini source** · [326 The Courage of Public Grief - Why Pretending Everything Is Fine Isolates Every Mourning Person.md](../../Gemini%20Neon/Reflections/326%20The%20Courage%20of%20Public%20Grief%20-%20Why%20Pretending%20Everything%20Is%20Fine%20Isolates%20Every%20Mourning%20Person.md)
 
 The first week can be crowded with people trying to do something useful. Then everybody goes back to their own life, which is precisely where the grieving person may be discovering the full extent of who’s gone.
 

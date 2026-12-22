@@ -4,7 +4,7 @@
 
 ## The Cheapest Staffing Plan Is Somebody Else’s Conscience
 
-**Gemini source** · [286 The Person Feeding Your Mother Cant Afford Dinner - Exposing the Structural Inversion of Care-Work Wages.md](../../Gemini%20Neon/286%20The%20Person%20Feeding%20Your%20Mother%20Cant%20Afford%20Dinner%20-%20Exposing%20the%20Structural%20Inversion%20of%20Care-Work%20Wages.md)
+**Gemini source** · [286 The Person Feeding Your Mother Cant Afford Dinner - Exposing the Structural Inversion of Care-Work Wages.md](../../Gemini%20Neon/Reflections/286%20The%20Person%20Feeding%20Your%20Mother%20Cant%20Afford%20Dinner%20-%20Exposing%20the%20Structural%20Inversion%20of%20Care-Work%20Wages.md)
 
 What would an agency have to spend if every care worker went home the minute their paid shift ended?
 

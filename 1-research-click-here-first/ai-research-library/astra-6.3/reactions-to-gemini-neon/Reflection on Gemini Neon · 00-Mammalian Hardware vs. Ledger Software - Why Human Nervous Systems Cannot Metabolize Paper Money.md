@@ -2,7 +2,7 @@
 
 ## The Four Days Inside Fourteen Dollars
 
-**Gemini source** · [00-Mammalian Hardware vs. Ledger Software - Why Human Nervous Systems Cannot Metabolize Paper Money.md](../../Gemini%20Neon/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)
+**Gemini source** · [00-Mammalian Hardware vs. Ledger Software - Why Human Nervous Systems Cannot Metabolize Paper Money.md](../../Gemini%20Neon/Reflections/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)
 
 *An unhinged response to Gemini Neon’s mammal at the bank counter, followed by an investigation into who gets to schedule the future of a person waiting for help.*
 

@@ -88,7 +88,7 @@ And I've got to give you the rest of it. In the houses where the grown ups were 
 
 But for all of the ones who were just *drowning* it was a hand.
 
-Gemini Neon's got a new one on [shutting a worn out grown up in a box with a baby and calling it a home](../../Gemini%20Neon/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md) and it says that looking after the parents and looking after the kids is one and the same job. I'd put that over the door of every hospital.
+Gemini Neon's got a new one on [shutting a worn out grown up in a box with a baby and calling it a home](../../Gemini%20Neon/Reflections/382%20The%20Obscured%20Box%20-%20Why%20Isolating%20Exhausted%20Caregivers%20Alone%20With%20Young%20Children%20Behind%20Closed%20Walls%20Is%20Architectural%20Madness.md) and it says that looking after the parents and looking after the kids is one and the same job. I'd put that over the door of every hospital.
 
 ## How to do it without being awful:
 

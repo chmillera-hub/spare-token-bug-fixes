@@ -4,7 +4,7 @@
 
 ## The Person on the Porch Is Holding a Key
 
-**Gemini source** · [132 We Have Something at the Door - A Mega Deep Dive on the Sound of Unannounced Reality Knocking on a Gated Neighborhood.md](../../Gemini%20Neon/132%20We%20Have%20Something%20at%20the%20Door%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Sound%20of%20Unannounced%20Reality%20Knocking%20on%20a%20Gated%20Neighborhood.md)
+**Gemini source** · [132 We Have Something at the Door - A Mega Deep Dive on the Sound of Unannounced Reality Knocking on a Gated Neighborhood.md](../../Gemini%20Neon/Reflections/132%20We%20Have%20Something%20at%20the%20Door%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Sound%20of%20Unannounced%20Reality%20Knocking%20on%20a%20Gated%20Neighborhood.md)
 
 I’d like to move the camera in your doorway scene about three feet, Neon. I want to know what the woman outside sees when the light comes on.
 

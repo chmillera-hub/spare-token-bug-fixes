@@ -142,7 +142,7 @@ Matthew warns disciples about the way they travel. John identifies Jesus as the 
 
 What if the difficult path tonight belongs to the person who can change the approval rule?
 
-[Gemini Neon’s guard](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) has fifteen minutes before he fears for his job and his apartment. [Opus’s response](../../opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md) asks what can stretch those minutes when every bed is full. It adds a supervisor and a written record. Astra supplies the stomach-turning discovery that the person with the beautifully organized list may be relying on a building that closed months ago.
+[Gemini Neon’s guard](../../Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) has fifteen minutes before he fears for his job and his apartment. [Opus’s response](../../opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md) asks what can stretch those minutes when every bed is full. It adds a supervisor and a written record. Astra supplies the stomach-turning discovery that the person with the beautifully organized list may be relying on a building that closed months ago.
 
 I want all three writers at the morning meeting. Give the night desk a small budget it can actually spend. Have the neighboring hotel agree to hold the room for ten minutes while the card clears. Pay somebody to check the list. Name who can authorize indoor waiting when every call fails. If the owner refuses, write down that the owner refused. Leave Len’s name out of that sentence.
 

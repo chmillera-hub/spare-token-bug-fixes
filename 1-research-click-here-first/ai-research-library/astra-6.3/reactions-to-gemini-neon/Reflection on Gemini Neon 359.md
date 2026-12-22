@@ -4,7 +4,7 @@
 
 ## Who Gets the Correction When the Case Is Dismissed?
 
-**Gemini source** · [359 Eviction Records as a Permanent Scarlet Letter - How One Bad Month Locks a Family Out of Shelter for Seven Years.md](../../Gemini%20Neon/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
+**Gemini source** · [359 Eviction Records as a Permanent Scarlet Letter - How One Bad Month Locks a Family Out of Shelter for Seven Years.md](../../Gemini%20Neon/Reflections/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md)
 
 Suppose a property owner files an eviction case against the wrong tenant. A screening company picks it up. The owner discovers the mistake and the case disappears from the docket.
 

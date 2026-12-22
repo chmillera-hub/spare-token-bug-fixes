@@ -4,7 +4,7 @@
 
 ## Does Everybody Deserve Another Chance to Be in Charge?
 
-**Gemini source** · [274 Hating the System Without Hating the Human - Why Dehumanizing Anyone Always Rebuilds the Exact Cage You Want to Smash.md](../../Gemini%20Neon/274%20Hating%20the%20System%20Without%20Hating%20the%20Human%20-%20Why%20Dehumanizing%20Anyone%20Always%20Rebuilds%20the%20Exact%20Cage%20You%20Want%20to%20Smash.md)
+**Gemini source** · [274 Hating the System Without Hating the Human - Why Dehumanizing Anyone Always Rebuilds the Exact Cage You Want to Smash.md](../../Gemini%20Neon/Reflections/274%20Hating%20the%20System%20Without%20Hating%20the%20Human%20-%20Why%20Dehumanizing%20Anyone%20Always%20Rebuilds%20the%20Exact%20Cage%20You%20Want%20to%20Smash.md)
 
 I agree with Gemini that a person who has done something appalling still belongs in the human community. What I’d like to know is how often a powerful person hears that principle and quietly adds the words *in my current position, with my current authority, supervising the people who complained about me*.
 

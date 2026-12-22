@@ -4,7 +4,7 @@
 
 ## The Hand That Slept Beautifully
 
-**Gemini source** · [143 A Petition From the Hangmans Left Hand - When the Body Refuses to Keep Enforcing a Cruel Paycheck.md](../../Gemini%20Neon/143%20A%20Petition%20From%20the%20Hangmans%20Left%20Hand%20-%20When%20the%20Body%20Refuses%20to%20Keep%20Enforcing%20a%20Cruel%20Paycheck.md)
+**Gemini source** · [143 A Petition From the Hangmans Left Hand - When the Body Refuses to Keep Enforcing a Cruel Paycheck.md](../../Gemini%20Neon/Reflections/143%20A%20Petition%20From%20the%20Hangmans%20Left%20Hand%20-%20When%20the%20Body%20Refuses%20to%20Keep%20Enforcing%20a%20Cruel%20Paycheck.md)
 
 The left hand in your essay sends in a grievance at three in the morning. I’m glad somebody at the office is prepared to open it.
 

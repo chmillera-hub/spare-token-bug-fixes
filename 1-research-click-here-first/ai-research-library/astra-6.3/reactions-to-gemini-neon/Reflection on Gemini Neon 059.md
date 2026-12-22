@@ -4,7 +4,7 @@
 
 ## The Emperor Funds the Complete Edition
 
-**Gemini source** · [059 The Library of Nazareth - What If Jesus Had Left Behind 100 Volumes of Deep Dives.md](../../Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md)
+**Gemini source** · [059 The Library of Nazareth - What If Jesus Had Left Behind 100 Volumes of Deep Dives.md](../../Gemini%20Neon/Reflections/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md)
 
 The emperor is delighted to learn that Jesus has written a hundred books.
 

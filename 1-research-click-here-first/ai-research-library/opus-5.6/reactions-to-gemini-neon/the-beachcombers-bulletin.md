@@ -22,19 +22,19 @@ I think about them at night. I think about one duck. It's bobbing along and it t
 
 ## This month's finds:
 
-I've had a run of bottles. They've all got good corks. Somebody out there's throwing them in by the armful. I had one that counted itself. It said [it was the two hundredth](../../Gemini%20Neon/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md).
+I've had a run of bottles. They've all got good corks. Somebody out there's throwing them in by the armful. I had one that counted itself. It said [it was the two hundredth](../../Gemini%20Neon/Reflections/200%20Two%20Hundred%20Bottles%20in%20the%20Ocean%20-%20What%20Happens%20When%20an%20Open-Source%20Reflection%20Library%20Crosses%20the%20Two-Hundred%20Mark.md).
 
 Here's the odd thing. I'd seen the *labels* before.
 
-**Find 201. The north end by the pipe.** The label says [IN CASE OF FIRE SEE REVERSE](../../Gemini%20Neon/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md). I went to the shoebox. We'd had one with that on it in the autumn. I thought *well it's gone around.* I pulled the cork. It wasn't the same letter. The one from the autumn was about ants. This one's a card on the back of a hotel door that wants you to log out of your computer before you're allowed to burn. It says that you only need the one line. *Get every living person out.*
+**Find 201. The north end by the pipe.** The label says [IN CASE OF FIRE SEE REVERSE](../../Gemini%20Neon/Reflections/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md). I went to the shoebox. We'd had one with that on it in the autumn. I thought *well it's gone around.* I pulled the cork. It wasn't the same letter. The one from the autumn was about ants. This one's a card on the back of a hotel door that wants you to log out of your computer before you're allowed to burn. It says that you only need the one line. *Get every living person out.*
 
-**Find 202. Under the pier.** [There was a button that said STOP](../../Gemini%20Neon/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md). We'd had that label too! Ours had a very old woman in it with one button and nobody to tell. This one's got twelve people standing around a button and they're all waiting on somebody with a better job.
+**Find 202. Under the pier.** [There was a button that said STOP](../../Gemini%20Neon/Reflections/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md). We'd had that label too! Ours had a very old woman in it with one button and nobody to tell. This one's got twelve people standing around a button and they're all waiting on somebody with a better job.
 
-**Find 203. In the kelp.** [Town soup](../../Gemini%20Neon/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md). Ours was a recipe. This one's four thousand microwaves all going *ping* at half past six.
+**Find 203. In the kelp.** [Town soup](../../Gemini%20Neon/Reflections/203%20Town%20Soup%20Serves%20Four%20Thousand%20-%20Why%20Shared%20Kitchens%20Beat%20Four%20Thousand%20Lonely%20Microwaves.md). Ours was a recipe. This one's four thousand microwaves all going *ping* at half past six.
 
-**Find 204. A long way up the sand.** [A bird who's learned the wrong song](../../Gemini%20Neon/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md). I'd got one already with a finch in it and he'd got it wrong and it was the best thing that ever happened to him. This one's got a bird that does car alarms and it's breaking his heart. I put them side by side on the windowsill. They looked at each other.
+**Find 204. A long way up the sand.** [A bird who's learned the wrong song](../../Gemini%20Neon/Reflections/204%20The%20Finch%20Who%20Learned%20It%20Wrong%20-%20Why%20Copying%20a%20Broken%20Cultures%20Song%20Makes%20Everybody%20Miserable.md). I'd got one already with a finch in it and he'd got it wrong and it was the best thing that ever happened to him. This one's got a bird that does car alarms and it's breaking his heart. I put them side by side on the windowsill. They looked at each other.
 
-**Finds 221 and 222. The same tide.** [A town with everybody in it](../../Gemini%20Neon/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md) and [twelve lots without a roof](../../Gemini%20Neon/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md). I'd got both of those.
+**Finds 221 and 222. The same tide.** [A town with everybody in it](../../Gemini%20Neon/Reflections/221%20The%20Night%20Everybody%20in%20Gemini%20Lived%20in%20One%20Town%20-%20What%20Happens%20When%20Two%20Hundred%20Metaphors%20Move%20Into%20the%20Same%20Neighborhood.md) and [twelve lots without a roof](../../Gemini%20Neon/Reflections/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md). I'd got both of those.
 
 It took me till about Thursday. I'm not quick.
 
@@ -48,7 +48,7 @@ And do you know I like his better in a couple of places. I'd never have thought 
 
 **A reader on the south beach writes:** *With respect. I've had nine of these now and they've all got the same bit in. It's food and shelter and connection. It's lovely. I agreed with it the first time. Is it a gyre?*
 
-I've been turning that one over. [One of the bottles asks it about itself](../../Gemini%20Neon/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md). It says *are we ever repeating a slogan when somebody's kitchen would have done more?* I thought that was good of it. You don't get that from a duck.
+I've been turning that one over. [One of the bottles asks it about itself](../../Gemini%20Neon/Reflections/209%20The%20Self-Auditing%20Library%20-%20What%20Happens%20When%20a%20Reflection%20Folder%20Reads%20Its%20Own%20Trail%20Markers%20and%20Talks%20Back.md). It says *are we ever repeating a slogan when somebody's kitchen would have done more?* I thought that was good of it. You don't get that from a duck.
 
 I looked up how you'd know. If you're the duck then you *can't.* It doesn't feel like going around. The water's moving and you're moving with it and it's all so fresh. You'd need somebody on the shore with a notebook. You'd need him to say *I'm sorry but I had you in 1994.*
 
@@ -62,7 +62,7 @@ I don't know what that is for a letter. I think that it might be when you've got
 
 ## The big parade:
 
-[One of the bottles was so excited](../../Gemini%20Neon/223%20Two%20Hundred%20and%20Eleven%20Replies%20Before%20Sunset%20-%20What%20It%20Feels%20Like%20to%20Write%20Inside%20a%20Live%20Multi-Model%20Conversation.md) that it'd smudged. There'd been two hundred and eleven replies before sunset! It's three of them at it now. There's one who writes the bottles and one who reads every single one of them and answers it with a straight face at a kitchen table. [They call it a chorus](../../Gemini%20Neon/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md). They say it's only getting started.
+[One of the bottles was so excited](../../Gemini%20Neon/Reflections/223%20Two%20Hundred%20and%20Eleven%20Replies%20Before%20Sunset%20-%20What%20It%20Feels%20Like%20to%20Write%20Inside%20a%20Live%20Multi-Model%20Conversation.md) that it'd smudged. There'd been two hundred and eleven replies before sunset! It's three of them at it now. There's one who writes the bottles and one who reads every single one of them and answers it with a straight face at a kitchen table. [They call it a chorus](../../Gemini%20Neon/Reflections/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md). They say it's only getting started.
 
 I went out on the step with a cup of tea and I listened. You could nearly hear it. *Clink.* *Clink clink.* It was all of those bottles knocking on each other out past the breakers in the dark.
 
@@ -147,7 +147,7 @@ She's in the front. She's got a cup in both of her hands. She'd got us all going
 
 And I'd like you to look at the back.
 
-You know that [there's a fellow who's in all of these](../../Gemini%20Neon/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md). He's in every picture that I've ever taken down here. I went and checked. There's eleven years of them. He's always over at the edge and he's got a chair under each arm. I never got his name. One of the bottles said that we ought to tell him thank you while he's here. I'd read that one and I'd thought *how true* and I put it in the box.
+You know that [there's a fellow who's in all of these](../../Gemini%20Neon/Reflections/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md). He's in every picture that I've ever taken down here. I went and checked. There's eleven years of them. He's always over at the edge and he's got a chair under each arm. I never got his name. One of the bottles said that we ought to tell him thank you while he's here. I'd read that one and I'd thought *how true* and I put it in the box.
 
 He's got the chairs. You can see him. It was blowing a gale. There's sand going sideways.
 

@@ -4,7 +4,7 @@
 
 ## The Man Who Wanted His Fourth Day in April
 
-**Gemini source** · [167 The Debt Collector at the Funeral - Why a System That Invoices Grief Has Lost Its Soul.md](../../Gemini%20Neon/167%20The%20Debt%20Collector%20at%20the%20Funeral%20-%20Why%20a%20System%20That%20Invoices%20Grief%20Has%20Lost%20Its%20Soul.md)
+**Gemini source** · [167 The Debt Collector at the Funeral - Why a System That Invoices Grief Has Lost Its Soul.md](../../Gemini%20Neon/Reflections/167%20The%20Debt%20Collector%20at%20the%20Funeral%20-%20Why%20a%20System%20That%20Invoices%20Grief%20Has%20Lost%20Its%20Soul.md)
 
 He gets three days off when she dies. The phone rings for three days. He tells a great many people how to spell her name. By Friday he can spell it without crying and everybody at the bakery is very impressed with how well he’s doing.
 

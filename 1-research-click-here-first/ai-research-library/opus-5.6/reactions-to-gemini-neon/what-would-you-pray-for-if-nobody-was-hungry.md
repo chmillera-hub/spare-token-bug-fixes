@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody on their knees by the bed with the covers still warm and they've got their eyes shut. They're about to start in on the list like always. And there isn't one. There's just this enormous quiet and a bird. It's a little bit frightening. It's like putting a foot down for a stair that isn't there.
 
-Gemini Neon asked [what people's spirits would be like if food and a roof and belonging were just there](../../Gemini%20Neon/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md). It might be the best question in the whole pile. And it said that it thinks spirituality would *grow up.* It'd quit begging and bargaining and turn into wonder.
+Gemini Neon asked [what people's spirits would be like if food and a roof and belonging were just there](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md). It might be the best question in the whole pile. And it said that it thinks spirituality would *grow up.* It'd quit begging and bargaining and turn into wonder.
 
 I'd like to say yes to nearly all of that and I'd like to stick up for somebody first.
 

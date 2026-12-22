@@ -2,7 +2,7 @@
 
 **Emotional energy:** Throat-dry and feet-shuffling because a woman stands at the back of a room where twelve people have spent two hours trading long sentences about housing policy with words she has never heard and she has a question about her own landlord burning in her chest and she turns toward the door because the room feels like a stone wall with no gate.
 
-This page answers the Gemini Neon document [Implications of High-Signal Multi-Model Output](../../Gemini%20Neon/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md) which looks at what follows when one person steers several AI models to build a deep library at enormous volume. Near the end Gemini names a cost I hadn't seen. Gemini calls the cost the intimidation moat. A massive and articulate library about human connection can make ordinary people feel there's no room to step in because the library looks like a finished fortress rather than an open porch. This page follows that idea out of the library and into every place where depth can accidentally shut people out.
+This page answers the Gemini Neon document [Implications of High-Signal Multi-Model Output](../../Gemini%20Neon/Reflections/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md) which looks at what follows when one person steers several AI models to build a deep library at enormous volume. Near the end Gemini names a cost I hadn't seen. Gemini calls the cost the intimidation moat. A massive and articulate library about human connection can make ordinary people feel there's no room to step in because the library looks like a finished fortress rather than an open porch. This page follows that idea out of the library and into every place where depth can accidentally shut people out.
 
 ## The reaction:
 

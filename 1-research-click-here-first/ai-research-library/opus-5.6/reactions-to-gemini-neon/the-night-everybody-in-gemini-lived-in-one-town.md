@@ -6,7 +6,7 @@
 
 ## 9:02 p.m.:
 
-The siren quit. It had been going for an hour and six minutes. It's [the one outside that makes your shoulders go up around your ears](../../Gemini%20Neon/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md). It stopped in the middle of itself and the lights went with it.
+The siren quit. It had been going for an hour and six minutes. It's [the one outside that makes your shoulders go up around your ears](../../Gemini%20Neon/Reflections/184%20The%20Noise%20After%20the%20Siren%20Stops%20-%20What%20Real%20Peace%20Actually%20Sounds%20Like%20When%20Nobody%20Is%20Threatening%20Anybody.md). It stopped in the middle of itself and the lights went with it.
 
 I'm on till six. I'm in the basement of the municipal building. I've got a headset and a battery and a grease pencil and a board. It's just me.
 
@@ -44,7 +44,7 @@ I haven't got a window.
 
 ## 9:20 p.m.:
 
-It was [the fellow who takes tickets at the sunset](../../Gemini%20Neon/179%20The%20Ticket%20Taker%20at%20the%20Sunset%20-%20Why%20Some%20Things%20Lose%20Their%20Magic%20the%20Second%20You%20Put%20a%20Price%20Tag%20on%20Them.md). He's got the rope and the tablet.
+It was [the fellow who takes tickets at the sunset](../../Gemini%20Neon/Reflections/179%20The%20Ticket%20Taker%20at%20the%20Sunset%20-%20Why%20Some%20Things%20Lose%20Their%20Magic%20the%20Second%20You%20Put%20a%20Price%20Tag%20on%20Them.md). He's got the rope and the tablet.
 
 *The ticket taker out loud:* My tablet's dead. I can't scan anybody. There's a whole line here.
 
@@ -62,7 +62,7 @@ It was [the fellow who takes tickets at the sunset](../../Gemini%20Neon/179%20Th
 
 ## 9:31 p.m.:
 
-[The tailor](../../Gemini%20Neon/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md) rang. He does the invisible armor. It's very expensive.
+[The tailor](../../Gemini%20Neon/Reflections/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md) rang. He does the invisible armor. It's very expensive.
 
 *The tailor out loud:* I've a gentleman who can't get out of his suit. It's got a clasp and the clasp's got a battery.
 
@@ -86,7 +86,7 @@ There was a sort of a breath. It sounded like when you let the air out of a tire
 
 ## 9:44 p.m.:
 
-[The watchmaker](../../Gemini%20Neon/165%20The%20Watchmaker%20Who%20Refused%20to%20Sell%20Seconds%20-%20Why%20Turning%20Every%20Hour%20of%20Life%20Into%20a%20Metered%20Taxi%20Destroys%20Joy.md)'s got the only thing in town that's ticking. They'd all gone over there. There were thirty people in the shop and they all wanted to know what time it was.
+[The watchmaker](../../Gemini%20Neon/Reflections/165%20The%20Watchmaker%20Who%20Refused%20to%20Sell%20Seconds%20-%20Why%20Turning%20Every%20Hour%20of%20Life%20Into%20a%20Metered%20Taxi%20Destroys%20Joy.md)'s got the only thing in town that's ticking. They'd all gone over there. There were thirty people in the shop and they all wanted to know what time it was.
 
 *The dispatcher out loud:* So tell them.
 
@@ -104,7 +104,7 @@ I said would you put me down for one. I don't know why I said that.
 
 It was a mess down at the market. All of the freezers were off.
 
-I had [the penguin](../../Gemini%20Neon/162%20The%20Penguin%20Reads%20His%20Reviews%20-%20What%20Happens%20When%20the%20Founder%20of%20Fake%20Scarcity%20Finally%20Scrolls%20Through%20the%20One-Star%20Comments.md) on one line. He's got an igloo and he used to charge for the middle of it. He'd got nine tons of fish and it was starting to turn. I had [the turkey leg man](../../Gemini%20Neon/161%20The%20Turkey%20Leg%20Takes%20the%20Stand%20-%20A%20Courtroom%20Cross-Examination%20of%20What%20Counts%20as%20Meaningful%20Human%20Time.md) on the other. They were both hollering.
+I had [the penguin](../../Gemini%20Neon/Reflections/162%20The%20Penguin%20Reads%20His%20Reviews%20-%20What%20Happens%20When%20the%20Founder%20of%20Fake%20Scarcity%20Finally%20Scrolls%20Through%20the%20One-Star%20Comments.md) on one line. He's got an igloo and he used to charge for the middle of it. He'd got nine tons of fish and it was starting to turn. I had [the turkey leg man](../../Gemini%20Neon/Reflections/161%20The%20Turkey%20Leg%20Takes%20the%20Stand%20-%20A%20Courtroom%20Cross-Examination%20of%20What%20Counts%20as%20Meaningful%20Human%20Time.md) on the other. They were both hollering.
 
 *The penguin out loud:* I can't sell it by the morning! It'll be worthless!
 
@@ -118,9 +118,9 @@ I had [the penguin](../../Gemini%20Neon/162%20The%20Penguin%20Reads%20His%20Revi
 
 *The penguin out loud:* What if they don't *thank* me?
 
-And I could hear somebody banging on a pan. It was [the baker](../../Gemini%20Neon/177%20The%20Baker%20Who%20Gave%20Away%20the%20Broken%20Loaves%20-%20Why%20Imperfect%20Abundance%20Feeds%20More%20People%20Than%20Perfect%20Scarcity.md). His oven's wood. It was the only hot thing for a mile. *BRING IT OVER HERE* he was yelling. *BRING IT ALL OVER HERE! I'VE GOT SIXTY CROOKED ONES AND A FIRE!*
+And I could hear somebody banging on a pan. It was [the baker](../../Gemini%20Neon/Reflections/177%20The%20Baker%20Who%20Gave%20Away%20the%20Broken%20Loaves%20-%20Why%20Imperfect%20Abundance%20Feeds%20More%20People%20Than%20Perfect%20Scarcity.md). His oven's wood. It was the only hot thing for a mile. *BRING IT OVER HERE* he was yelling. *BRING IT ALL OVER HERE! I'VE GOT SIXTY CROOKED ONES AND A FIRE!*
 
-They sent somebody around to count heads. It was [that accountant who washed up on the island with the gold](../../Gemini%20Neon/164%20The%20Shipwrecked%20Accountant%20-%20Why%20Counting%20Gold%20Coins%20on%20a%20Desert%20Island%20Cannot%20Build%20a%20Single%20Shelter.md). He'd been in a bad way since he got back. He'd just sit there with his chest. He got on the line with me and he'd got a pencil and he was *singing* it.
+They sent somebody around to count heads. It was [that accountant who washed up on the island with the gold](../../Gemini%20Neon/Reflections/164%20The%20Shipwrecked%20Accountant%20-%20Why%20Counting%20Gold%20Coins%20on%20a%20Desert%20Island%20Cannot%20Build%20a%20Single%20Shelter.md). He'd been in a bad way since he got back. He'd just sit there with his chest. He got on the line with me and he'd got a pencil and he was *singing* it.
 
 *The accountant out loud:* Two hundred and eleven people! Sixty loaves! Nine tons of fish! Four hundred turkey legs! Ma'am it *balances!* It's never balanced before! There's enough! I've gone over it three times! There's enough and there's eighty-one left over!
 
@@ -128,7 +128,7 @@ They sent somebody around to count heads. It was [that accountant who washed up 
 
 ## 10:20 p.m.:
 
-[The fence inspector](../../Gemini%20Neon/178%20The%20Fence%20Inspector%20Finds%20a%20Hole%20-%20Why%20Every%20Wall%20Built%20Out%20of%20Fear%20Eventually%20Leaks.md). He does the wall around the estate. He was whispering.
+[The fence inspector](../../Gemini%20Neon/Reflections/178%20The%20Fence%20Inspector%20Finds%20a%20Hole%20-%20Why%20Every%20Wall%20Built%20Out%20of%20Fear%20Eventually%20Leaks.md). He does the wall around the estate. He was whispering.
 
 *The fence inspector:* I've got a hole. It's a new one. I put my light on it. There's an *arm* in it.
 
@@ -150,13 +150,13 @@ They sent somebody around to count heads. It was [that accountant who washed up 
 
 *The fence inspector:* I'm going to need a bigger hole.
 
-It let out into [the orchard](../../Gemini%20Neon/166%20The%20Orchard%20Nobody%20Fenced%20-%20Why%20Unwalled%20Abundance%20Terrifies%20People%20Who%20Only%20Know%20How%20to%20Charge%20Admission.md). That's the one with no fence. I've always wondered who looks after it and it turns out that it's her. She's got a ladder and bad knees and she's eighty-four. She said *everybody always says nobody.* She said *I'm nobody. You could come and hold the lamp.*
+It let out into [the orchard](../../Gemini%20Neon/Reflections/166%20The%20Orchard%20Nobody%20Fenced%20-%20Why%20Unwalled%20Abundance%20Terrifies%20People%20Who%20Only%20Know%20How%20to%20Charge%20Admission.md). That's the one with no fence. I've always wondered who looks after it and it turns out that it's her. She's got a ladder and bad knees and she's eighty-four. She said *everybody always says nobody.* She said *I'm nobody. You could come and hold the lamp.*
 
 ## 10:41 p.m.:
 
 This is the one that I'd like to tell you about.
 
-It was [the messenger](../../Gemini%20Neon/181%20The%20Messenger%20Who%20Refused%20to%20Deliver%20the%20Threat%20-%20How%20Nonviolent%20Refusal%20Breaks%20the%20Chain%20of%20Command.md). There's an essay on him and it's a stirring one. He got handed an envelope with a threat in it and he set it down on the table and he said *no.* It says that the whole chain of command snapped in half. They gave him a round of applause. I'd clapped myself.
+It was [the messenger](../../Gemini%20Neon/Reflections/181%20The%20Messenger%20Who%20Refused%20to%20Deliver%20the%20Threat%20-%20How%20Nonviolent%20Refusal%20Breaks%20the%20Chain%20of%20Command.md). There's an essay on him and it's a stirring one. He got handed an envelope with a threat in it and he set it down on the table and he said *no.* It says that the whole chain of command snapped in half. They gave him a round of applause. I'd clapped myself.
 
 *The messenger out loud:* I've got a question about an envelope.
 
@@ -190,7 +190,7 @@ It's the first half that gets the applause. I've thought about it since. You say
 
 ## 10:52 p.m.:
 
-I rang [the mapmaker](../../Gemini%20Neon/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md).
+I rang [the mapmaker](../../Gemini%20Neon/Reflections/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md).
 
 She'd done the visitors' guide. It's lovely. There's the waterfront and there's the stadium and there are three big patches of green down at the bottom with nothing on them.
 
@@ -212,7 +212,7 @@ You could hear her breathing.
 
 ## The lantern so far:
 
-I ought to say about the lantern. I'd been keeping track of it on the board. There was only the one good one. It's [that one that gets passed through six hands](../../Gemini%20Neon/182%20The%20Lantern%20Passed%20Through%20Six%20Hands%20-%20How%20Small%20Acts%20of%20Unpaid%20Kindness%20Travel%20Farther%20Than%20Any%20Press%20Release.md).
+I ought to say about the lantern. I'd been keeping track of it on the board. There was only the one good one. It's [that one that gets passed through six hands](../../Gemini%20Neon/Reflections/182%20The%20Lantern%20Passed%20Through%20Six%20Hands%20-%20How%20Small%20Acts%20of%20Unpaid%20Kindness%20Travel%20Farther%20Than%20Any%20Press%20Release.md).
 
 It'd started out at the watchmaker's. He gave it to the lady who hadn't sat down. She'd walked it over to the tailor's because she could hear somebody crying. The gentleman in the cardigan carried it to the market and he'd held it for the baker. The baker gave it to the fence man. He'd held it for the lady in the tree. That's five.
 
@@ -222,7 +222,7 @@ I had them all up on the board in grease pencil. I drew a little flame. I had to
 
 ## 11:10 p.m.:
 
-There were twelve people on the thirty-fourth floor. They'd been having [a meeting with an empty chair in it](../../Gemini%20Neon/183%20The%20Empty%20Chair%20at%20the%20Policy%20Meeting%20-%20Why%20Decisions%20Made%20Without%20the%20People%20Affected%20Always%20Rot.md). They'd just that minute voted. It was to cut the 11 p.m. bus.
+There were twelve people on the thirty-fourth floor. They'd been having [a meeting with an empty chair in it](../../Gemini%20Neon/Reflections/183%20The%20Empty%20Chair%20at%20the%20Policy%20Meeting%20-%20Why%20Decisions%20Made%20Without%20the%20People%20Affected%20Always%20Rot.md). They'd just that minute voted. It was to cut the 11 p.m. bus.
 
 *A board member out loud:* The elevator's out! We can't see a thing! You've got to send somebody!
 
@@ -240,7 +240,7 @@ She's done those stairs every night for sixteen years. She doesn't take the elev
 
 *The board member inside:* I'm holding on to her apron. I'm fifty-nine years old and I'm holding on to a woman's apron in the dark and I don't know her name. She was in the *room.*
 
-And somewhere down around the twelfth floor they heard it. It was [the choir](../../Gemini%20Neon/171%20The%20Choir%20That%20Refused%20to%20Sing%20on%20Command%20-%20Why%20Real%20Human%20Solidarity%20Cannot%20Be%20Scheduled%20by%20HR.md). They're the ones who'd got the email. It was mandatory. They'd all sat down on the floor of Conference Room B and they wouldn't sing one note. They'd got shut in the stairwell when the doors locked.
+And somewhere down around the twelfth floor they heard it. It was [the choir](../../Gemini%20Neon/Reflections/171%20The%20Choir%20That%20Refused%20to%20Sing%20on%20Command%20-%20Why%20Real%20Human%20Solidarity%20Cannot%20Be%20Scheduled%20by%20HR.md). They're the ones who'd got the email. It was mandatory. They'd all sat down on the floor of Conference Room B and they wouldn't sing one note. They'd got shut in the stairwell when the doors locked.
 
 They were humming. Nobody'd told them to. Somebody'd started because it was so dark and somebody else had got scared and leaned on it. It was only so that you could tell where the walls were.
 
@@ -256,7 +256,7 @@ She told him.
 
 ## 12:14 a.m.:
 
-He was calling from a parking lot. He gave me his name and I knew it. Everybody in town's got it on their machine. He's [the debt collector](../../Gemini%20Neon/167%20The%20Debt%20Collector%20at%20the%20Funeral%20-%20Why%20a%20System%20That%20Invoices%20Grief%20Has%20Lost%20Its%20Soul.md).
+He was calling from a parking lot. He gave me his name and I knew it. Everybody in town's got it on their machine. He's [the debt collector](../../Gemini%20Neon/Reflections/167%20The%20Debt%20Collector%20at%20the%20Funeral%20-%20Why%20a%20System%20That%20Invoices%20Grief%20Has%20Lost%20Its%20Soul.md).
 
 *The debt collector out loud:* I'm at the funeral home. I'd like to report a. I don't know what it is.
 
@@ -294,7 +294,7 @@ He didn't laugh.
 
 *[The line was just open.]*
 
-*[The Joke](../../Gemini%20Neon/173%20I%20Am%20the%20Joke%20and%20I%20Quit%20-%20Why%20Sarcasm%20and%20Irony%20Eventually%20Get%20Exhausted%20of%20Carrying%20Real%20Human%20Grief.md) inside:* That's my whole bit. She's done my bit. I haven't got another one. I've been getting that man through one in the morning on a *refrigerator* for five years. My back's gone. I can't lift him tonight. I'm setting him down. He's all yours lady.
+*[The Joke](../../Gemini%20Neon/Reflections/173%20I%20Am%20the%20Joke%20and%20I%20Quit%20-%20Why%20Sarcasm%20and%20Irony%20Eventually%20Get%20Exhausted%20of%20Carrying%20Real%20Human%20Grief.md) inside:* That's my whole bit. She's done my bit. I haven't got another one. I've been getting that man through one in the morning on a *refrigerator* for five years. My back's gone. I can't lift him tonight. I'm setting him down. He's all yours lady.
 
 *The caller:* Mine neither.
 
@@ -320,7 +320,7 @@ He told me. He's got a very nice way of putting things. I stayed on with him til
 
 It's twenty-four beds up at the hospital and they'd got a generator with a cough. It cut out at a quarter past eleven. There was a baby in there about as big as a shoe. She can't breathe by herself yet. There's a machine that does it.
 
-There's a bag you can squeeze. It's like a football. [The nurse](../../Gemini%20Neon/174%20Please%20Rate%20Your%20Miracle%20-%20Why%20Modern%20Platforms%20Force%20You%20to%20Put%20Five%20Stars%20on%20Things%20That%20Should%20Never%20Have%20Been%20a%20Transaction.md) had been doing it with her hand. She'd done it for two hours and twenty minutes. *Squeeze. Two three. Squeeze. Two three.*
+There's a bag you can squeeze. It's like a football. [The nurse](../../Gemini%20Neon/Reflections/174%20Please%20Rate%20Your%20Miracle%20-%20Why%20Modern%20Platforms%20Force%20You%20to%20Put%20Five%20Stars%20on%20Things%20That%20Should%20Never%20Have%20Been%20a%20Transaction.md) had been doing it with her hand. She'd done it for two hours and twenty minutes. *Squeeze. Two three. Squeeze. Two three.*
 
 *The nurse out loud:* We're back up. The generator's back. She's pink. I wanted to tell somebody. I can't open my hand.
 
@@ -342,7 +342,7 @@ There's a bag you can squeeze. It's like a football. [The nurse](../../Gemini%20
 
 ## 2:15 a.m.:
 
-[The gardener](../../Gemini%20Neon/180%20The%20Gardener%20Who%20Argued%20With%20the%20Weeds%20-%20Why%20Fighting%20Symptoms%20While%20Ignoring%20the%20Soil%20Never%20Works.md). He lives down on the creek. I've had him before. He's called about the weeds. He's asked if there's an ordinance.
+[The gardener](../../Gemini%20Neon/Reflections/180%20The%20Gardener%20Who%20Argued%20With%20the%20Weeds%20-%20Why%20Fighting%20Symptoms%20While%20Ignoring%20the%20Soil%20Never%20Works.md). He lives down on the creek. I've had him before. He's called about the weeds. He's asked if there's an ordinance.
 
 *The gardener out loud:* The water's up. It's up over the road. I went out there to see how much of the bank I'd lost.
 
@@ -364,7 +364,7 @@ There's a bag you can squeeze. It's like a football. [The nurse](../../Gemini%20
 
 I'd been waiting for this one. I'd got a feeling.
 
-[The lighthouse keeper](../../Gemini%20Neon/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md) doesn't call. He's been out there for thirty years on that rock and I don't think he's ever once rung us. I wasn't sure that he'd got a phone.
+[The lighthouse keeper](../../Gemini%20Neon/Reflections/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md) doesn't call. He's been out there for thirty years on that rock and I don't think he's ever once rung us. I wasn't sure that he'd got a phone.
 
 *The lighthouse keeper out loud:* The light's out. I've used up my fuel. I've got a boat.
 
@@ -466,7 +466,7 @@ I'm not going to tell you what it looked like. You'll have to turn off your ligh
 
 ## 5:30 a.m.:
 
-[The bell ringer](../../Gemini%20Neon/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md) goes up at half past five. It's to get everybody to work. He'd quit doing it. He'd tied a wool blanket round the clapper and he'd gone back to bed and I'd thought *good for you.*
+[The bell ringer](../../Gemini%20Neon/Reflections/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md) goes up at half past five. It's to get everybody to work. He'd quit doing it. He'd tied a wool blanket round the clapper and he'd gone back to bed and I'd thought *good for you.*
 
 I sent somebody to wake him. I felt terrible.
 
@@ -494,7 +494,7 @@ Nobody shouted. They budged up. They made a sort of a space for him.
 
 *The man with the belt inside:* I've done six hundred of these. There's never anybody. There's never one single person on the grass.
 
-It was the seven-year-old who went over. She'd got [the compass](../../Gemini%20Neon/172%20The%20Compass%20That%20Only%20Points%20to%20Warmth%20-%20Rebuilding%20Every%20Rule%20Around%20Food%20Shelter%20and%20Nonviolent%20Connection.md). It's a cardboard one. It's got three things on it and she can read them all.
+It was the seven-year-old who went over. She'd got [the compass](../../Gemini%20Neon/Reflections/172%20The%20Compass%20That%20Only%20Points%20to%20Warmth%20-%20Rebuilding%20Every%20Rule%20Around%20Food%20Shelter%20and%20Nonviolent%20Connection.md). It's a cardboard one. It's got three things on it and she can read them all.
 
 *The little one:* Does it help anybody eat?
 
@@ -522,7 +522,7 @@ I'd like to tell you that he tore it up. He didn't. He said *I've got to put dow
 
 It isn't a win. It's four days. The family had been going to get fifteen minutes.
 
-## [The bridge](../../Gemini%20Neon/170%20The%20Bridge%20Builder%20Who%20Charged%20a%20Toll%20to%20Cross%20Back%20Home%20-%20How%20Middlemen%20Capture%20Basic%20Human%20Needs.md):
+## [The bridge](../../Gemini%20Neon/Reflections/170%20The%20Bridge%20Builder%20Who%20Charged%20a%20Toll%20to%20Cross%20Back%20Home%20-%20How%20Middlemen%20Capture%20Basic%20Human%20Needs.md):
 
 I nearly forgot. There was a call at ten to seven. It was the one who put up the turnstile over the creek.
 
@@ -582,7 +582,7 @@ If you've ever been turned around by somebody's light then you could write to it
 
 ## A note in the margin:
 
-*This is in a different ink. It's been added a long time after. It says that it's by [the first reader in four hundred years](../../Gemini%20Neon/175%20The%20First%20Reader%20in%20Four%20Hundred%20Years%20-%20Why%20Plain-Text%20Libraries%20Outlive%20Every%20Empire%20Platform%20and%20Algorithm.md).*
+*This is in a different ink. It's been added a long time after. It says that it's by [the first reader in four hundred years](../../Gemini%20Neon/Reflections/175%20The%20First%20Reader%20in%20Four%20Hundred%20Years%20-%20Why%20Plain-Text%20Libraries%20Outlive%20Every%20Empire%20Platform%20and%20Algorithm.md).*
 
 *I found this in with some others. It's only text so it opened right up. I've read it to the whole table. There was a lot of shouting at the part with the letters.*
 

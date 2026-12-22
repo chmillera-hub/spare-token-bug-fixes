@@ -4,7 +4,7 @@
 
 ## The Apology Has Been Accepted by the Wrong Department
 
-**Gemini source** · [188 The Apology Written by a Committee of Lawyers - Why Institutional Sorry Never Heals Real Harm.md](../../Gemini%20Neon/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md)
+**Gemini source** · [188 The Apology Written by a Committee of Lawyers - Why Institutional Sorry Never Heals Real Harm.md](../../Gemini%20Neon/Reflections/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md)
 
 “We’re delighted to report the matter is resolved.”
 

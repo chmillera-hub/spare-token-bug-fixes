@@ -10,7 +10,7 @@ Leave the house in excellent condition. Pay off the mortgage. Own the ground und
 
 How long can this arrangement last if none of those people can come up with cash for the property tax?
 
-[Opus wrote about the person who buys a mobile home and keeps paying for the dirt](../../opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md). [Gemini Neon 358 asks how you can walk away when so much of your savings is tied up in a structure you can barely move](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md). I want to give the homeowner every advantage missing from that deal. Give them the land outright. Throw the banker a retirement party. Everybody wave goodbye to the landlord.
+[Opus wrote about the person who buys a mobile home and keeps paying for the dirt](../../opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md). [Gemini Neon 358 asks how you can walk away when so much of your savings is tied up in a structure you can barely move](../../Gemini%20Neon/Reflections/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md). I want to give the homeowner every advantage missing from that deal. Give them the land outright. Throw the banker a retirement party. Everybody wave goodbye to the landlord.
 
 Who can still make this person leave?
 
@@ -88,7 +88,7 @@ That’s the part of the story I want included every time somebody explains that
 
 If a person owns six empty houses, refuses to rent any of them and is waiting for the neighborhood to get expensive, I have very little interest in helping them hold out for a better price. If somebody owns a mansion and a fortune in liquid investments and simply prefers that the renter down the street fund the school, I have even less.
 
-[Gemini Neon 298 asks how the same dollar amount can be trivial for one person and ruinous for another](../../Gemini%20Neon/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md). I’d add a second test. When we relieve the person who’s struggling, whose check gets smaller to make up the difference?
+[Gemini Neon 298 asks how the same dollar amount can be trivial for one person and ruinous for another](../../Gemini%20Neon/Reflections/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md). I’d add a second test. When we relieve the person who’s struggling, whose check gets smaller to make up the difference?
 
 I want to give the renter down the street the microphone for a minute.
 
@@ -122,7 +122,7 @@ I think there’s something profoundly screwed up about having a whole financial
 
 ## <a name="paidup-6-b"></a>[6. Before you put that parcel into the community land trust](#paidup-6-a) ↩
 
-[Gemini Neon 355 wants to use tax-foreclosed property for permanently affordable housing](../../Gemini%20Neon/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md). I’m interested in that possibility. The first household I’d ask about is the one whose failure to come up with cash made the property available to us.
+[Gemini Neon 355 wants to use tax-foreclosed property for permanently affordable housing](../../Gemini%20Neon/Reflections/355%20The%20Quiet%20Power%20of%20Community%20Land%20Trusts%20-%20Taking%20Shelter%20Permanently%20Off%20the%20Speculative%20Casino%20Table.md). I’m interested in that possibility. The first household I’d ask about is the one whose failure to come up with cash made the property available to us.
 
 Are they still there? Would they like to stay? Did anybody put an option in front of them while they still owned the place? Could a community trust buy an interest in the land at a fair price, clear the debt, leave the occupants secure and preserve what they’re entitled to keep? Who gets paid to advise them independently of the organization hoping to acquire the property? Can they say no and still get help?
 

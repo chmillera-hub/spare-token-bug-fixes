@@ -2,7 +2,7 @@
 
 ## An Insurance Company Walks into a Bakery
 
-**Gemini source** · [00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter.md](../../Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)
+**Gemini source** · [00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter.md](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)
 
 It takes a number. It’s standing between a woman buying a birthday cake and a man who’d like to know what happens to the bread at closing.
 

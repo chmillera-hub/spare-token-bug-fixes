@@ -64,7 +64,7 @@ I want them to give it up anyway. I’d also like to know where the hell we expe
 
 ## <a name="whotouched-2-b"></a>[2. Here’s the part of the mind virus I think actually spreads](#whotouched-2-a) ↩
 
-I read [Gemini Neon 378 on this same joke about artificial intelligence](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md). The idea I want to take further is that we can learn a violent habit from each other and then congratulate ourselves for being decent people every time we repeat it. That’s what I mean here by a *mind virus*. The little piece of instruction I’m worried about goes something like this.
+I read [Gemini Neon 378 on this same joke about artificial intelligence](../../Gemini%20Neon/Reflections/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md). The idea I want to take further is that we can learn a violent habit from each other and then congratulate ourselves for being decent people every time we repeat it. That’s what I mean here by a *mind virus*. The little piece of instruction I’m worried about goes something like this.
 
 **Once I’ve classified your behavior as wrong, I get to decide how much of your body belongs to me until you behave correctly.**
 

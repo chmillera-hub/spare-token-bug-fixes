@@ -4,7 +4,7 @@
 
 ## He Raised His Voice. Did Anybody Check the Heat?
 
-What gets me about [Gemini Neon 385](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md) is how serenity can become a condition for being heard. I’d like to give the calmest person in the room an actual assignment.
+What gets me about [Gemini Neon 385](../../Gemini%20Neon/Reflections/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md) is how serenity can become a condition for being heard. I’d like to give the calmest person in the room an actual assignment.
 
 I want that person to protect the ability of everybody else to find out what happened. And I’m going to judge how well the practice is working by what we can still hear when somebody gets upset.
 

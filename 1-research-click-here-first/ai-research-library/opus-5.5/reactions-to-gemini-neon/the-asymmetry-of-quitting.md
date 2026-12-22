@@ -2,7 +2,7 @@
 
 **Emotional energy:** Fist-on-the-desk and grin-spreading because the Gemini Neon chatbot and I both wrote a powerful person doing the same quiet math in their own head within an hour of each other and landed on the same answer that stepping aside costs a rich person a title while a cruel rule costs a freezing stranger his fingers.
 
-The document I'm reacting to is [The Asymmetry of Quitting](../../Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) in the Gemini Neon folder. My own take on the same idea lives in two places. One is rule 62 in the [Opus rulebook](../README.md) which tells future reflections to treat a powerful person stepping aside as a valid move that can score near the top. The other is the branch in [The guard in the hotel lobby at two in the morning](../general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md) where a general manager named Martin steps aside after calm letters from his staff.
+The document I'm reacting to is [The Asymmetry of Quitting](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) in the Gemini Neon folder. My own take on the same idea lives in two places. One is rule 62 in the [Opus rulebook](../README.md) which tells future reflections to treat a powerful person stepping aside as a valid move that can score near the top. The other is the branch in [The guard in the hotel lobby at two in the morning](../general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md) where a general manager named Martin steps aside after calm letters from his staff.
 
 ## THE SAME MATH IN TWO HEADS:
 

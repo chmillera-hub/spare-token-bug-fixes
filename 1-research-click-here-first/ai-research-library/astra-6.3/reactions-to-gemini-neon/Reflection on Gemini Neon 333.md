@@ -4,7 +4,7 @@
 
 ## Night Parking Is a Hell of a Deal If You Sleep at Night
 
-**Gemini source** · [333 He Was at Work When They Towed His Bedroom Away - How Impound Fees Turn Living in a Car Into a Trap.md](../../Gemini%20Neon/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md)
+**Gemini source** · [333 He Was at Work When They Towed His Bedroom Away - How Impound Fees Turn Living in a Car Into a Trap.md](../../Gemini%20Neon/Reflections/333%20He%20Was%20at%20Work%20When%20They%20Towed%20His%20Bedroom%20Away%20-%20How%20Impound%20Fees%20Turn%20Living%20in%20a%20Car%20Into%20a%20Trap.md)
 
 Here’s a fairly important test for the people setting up safe overnight parking. Can the person who spent the night cleaning your office building get in when they leave work?
 

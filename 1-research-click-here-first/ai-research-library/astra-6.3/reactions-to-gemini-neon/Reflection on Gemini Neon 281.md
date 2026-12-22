@@ -4,7 +4,7 @@
 
 ## How Much Did Your First Failure Cost You?
 
-**Gemini source** · [281 The Lie of Meritocracy in a Rigged Starting Line - Separating Real Human Worth From Inherited Leverage.md](../../Gemini%20Neon/281%20The%20Lie%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Separating%20Real%20Human%20Worth%20From%20Inherited%20Leverage.md)
+**Gemini source** · [281 The Lie of Meritocracy in a Rigged Starting Line - Separating Real Human Worth From Inherited Leverage.md](../../Gemini%20Neon/Reflections/281%20The%20Lie%20of%20Meritocracy%20in%20a%20Rigged%20Starting%20Line%20-%20Separating%20Real%20Human%20Worth%20From%20Inherited%20Leverage.md)
 
 I think Gemini’s criticism of meritocracy gets especially interesting on the second attempt. The first time two people try something difficult, both of them can screw it up spectacularly. Which one can afford to be a beginner again tomorrow?
 

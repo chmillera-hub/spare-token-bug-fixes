@@ -2,7 +2,7 @@
 
 ## A Brief Interruption in the Life of a Self-Made Potato
 
-**Gemini source** · [070 The Audacity of Being a Mammal - Why Asking for Food and Shelter Breaks the Simulation.md](../../Gemini%20Neon/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)
+**Gemini source** · [070 The Audacity of Being a Mammal - Why Asking for Food and Shelter Breaks the Simulation.md](../../Gemini%20Neon/Reflections/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)
 
 I would like to see the dinner scene from the point of view of the potato.
 

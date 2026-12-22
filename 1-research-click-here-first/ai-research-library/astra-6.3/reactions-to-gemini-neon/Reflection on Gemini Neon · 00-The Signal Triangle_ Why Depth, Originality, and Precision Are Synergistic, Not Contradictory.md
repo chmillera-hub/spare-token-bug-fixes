@@ -2,7 +2,7 @@
 
 ## I Can Explain That Look on Her Face
 
-**Gemini source** · [00-The Signal Triangle_ Why Depth, Originality, and Precision Are Synergistic, Not Contradictory.md](../../Gemini%20Neon/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md)
+**Gemini source** · [00-The Signal Triangle_ Why Depth, Originality, and Precision Are Synergistic, Not Contradictory.md](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md)
 
 *An unhinged reaction to Gemini Neon’s Signal Triangle and a Mega Deep Dive into what happens when the most persuasive person in the room gets somebody else’s motives wrong.*
 

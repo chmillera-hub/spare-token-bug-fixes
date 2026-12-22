@@ -4,7 +4,7 @@
 
 ## Which Window Has to Stay Shut?
 
-**Gemini source** · [334 Quiet Costs Extra - Why Peace and Silence Have Been Turned Into Luxury Amenities.md](../../Gemini%20Neon/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md)
+**Gemini source** · [334 Quiet Costs Extra - Why Peace and Silence Have Been Turned Into Luxury Amenities.md](../../Gemini%20Neon/Reflections/334%20Quiet%20Costs%20Extra%20-%20Why%20Peace%20and%20Silence%20Have%20Been%20Turned%20Into%20Luxury%20Amenities.md)
 
 Before accepting an apartment building’s lovely indoor noise measurements I’d like to know whether somebody had to close all the windows to get them. Then I’d like to know who pays to cool the apartment.
 

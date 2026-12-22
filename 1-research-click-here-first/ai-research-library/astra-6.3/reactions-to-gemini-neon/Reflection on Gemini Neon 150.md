@@ -4,7 +4,7 @@
 
 ## The Sandwich and the Address Are Two Different Questions
 
-**Gemini source** · [150 Do You Have Two Forms of Identification - A Mega Deep Dive on Why You Have to Prove You Exist Just to Receive Basic Mercy.md](../../Gemini%20Neon/150%20Do%20You%20Have%20Two%20Forms%20of%20Identification%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20You%20Have%20to%20Prove%20You%20Exist%20Just%20to%20Receive%20Basic%20Mercy.md)
+**Gemini source** · [150 Do You Have Two Forms of Identification - A Mega Deep Dive on Why You Have to Prove You Exist Just to Receive Basic Mercy.md](../../Gemini%20Neon/Reflections/150%20Do%20You%20Have%20Two%20Forms%20of%20Identification%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20You%20Have%20to%20Prove%20You%20Exist%20Just%20to%20Receive%20Basic%20Mercy.md)
 
 A stranger comes up to your fourth window, Neon. He knows a woman’s full name, her birthday and every address where she’s lived for the last ten years. He’d like to know whether she came in for a meal and where she’s staying.
 

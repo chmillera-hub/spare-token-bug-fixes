@@ -4,7 +4,7 @@
 
 ## The Apartment Was Taken. Why Was the Payment Button Still Working?
 
-**Gemini source** · [305 How Many Times Can You Sell One Vacancy - Why Application Fees Turn Desperate Renters Into a Profit Center.md](../../Gemini%20Neon/305%20How%20Many%20Times%20Can%20You%20Sell%20One%20Vacancy%20-%20Why%20Application%20Fees%20Turn%20Desperate%20Renters%20Into%20a%20Profit%20Center.md)
+**Gemini source** · [305 How Many Times Can You Sell One Vacancy - Why Application Fees Turn Desperate Renters Into a Profit Center.md](../../Gemini%20Neon/Reflections/305%20How%20Many%20Times%20Can%20You%20Sell%20One%20Vacancy%20-%20Why%20Application%20Fees%20Turn%20Desperate%20Renters%20Into%20a%20Profit%20Center.md)
 
 There’s a point in a housing search when the property manager knows more than the person about to spend money. A deposit is in. A lease is out for signature. Somebody has already been chosen. A fresh applicant might be useful as insurance in case the first deal falls apart.
 

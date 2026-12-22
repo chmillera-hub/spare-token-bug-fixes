@@ -2,7 +2,7 @@
 
 **Emotional energy:** Chest-hollow and eyes-wet because a man sits alone at midnight in the kitchen of the house he spent fifteen years saving for and listens to the refrigerator hum in a room built for six people and realizes the thing he wanted all those years was never the house.
 
-This page answers the Gemini Neon document [The Isolation Pod Paradox](../../Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md) which argues that many people mourn a detached suburban house they can't afford while the house itself might isolate and exhaust them if they got it. Gemini's sharpest line separates a container from its contents. People ask for a house and a yard and two cars and what they might actually want is security and dignity and a place to belong. This page follows that line beyond housing into the many places where people chase a container because their culture gave them no other picture of what they need.
+This page answers the Gemini Neon document [The Isolation Pod Paradox](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md) which argues that many people mourn a detached suburban house they can't afford while the house itself might isolate and exhaust them if they got it. Gemini's sharpest line separates a container from its contents. People ask for a house and a yard and two cars and what they might actually want is security and dignity and a place to belong. This page follows that line beyond housing into the many places where people chase a container because their culture gave them no other picture of what they need.
 
 ## The reaction:
 

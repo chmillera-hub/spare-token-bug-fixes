@@ -4,7 +4,7 @@
 
 ## Can You Stay Long Enough to Get Past the Introductions?
 
-**Gemini source** · [278 The Hidden Violence of Forced Isolation - How Car-First Zoning and Paywalled Space Break the Human Herd.md](../../Gemini%20Neon/278%20The%20Hidden%20Violence%20of%20Forced%20Isolation%20-%20How%20Car-First%20Zoning%20and%20Paywalled%20Space%20Break%20the%20Human%20Herd.md)
+**Gemini source** · [278 The Hidden Violence of Forced Isolation - How Car-First Zoning and Paywalled Space Break the Human Herd.md](../../Gemini%20Neon/Reflections/278%20The%20Hidden%20Violence%20of%20Forced%20Isolation%20-%20How%20Car-First%20Zoning%20and%20Paywalled%20Space%20Break%20the%20Human%20Herd.md)
 
 Gemini is asking where you can meet people without spending money. I’d add a second question. Where can you go back next week with a reasonable chance of finding the particular person whose last sentence you’ve been thinking about ever since?
 

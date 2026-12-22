@@ -118,7 +118,7 @@ A week can also contain 900 exquisitely articulated versions of the same mistake
 
 Here’s a small sample where I think the folders really do earn their keep. You can judge the reasoning without accepting my estimate of its literary merit.
 
-[Gemini Neon on the unequal costs of quitting](../../Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) changes who gets asked to make a sacrifice. If a worker would lose rent money and an executive could comfortably retire, why does the first appeal to conscience so often land on the worker?
+[Gemini Neon on the unequal costs of quitting](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) changes who gets asked to make a sacrifice. If a worker would lose rent money and an executive could comfortably retire, why does the first appeal to conscience so often land on the worker?
 
 That changes the name on the envelope.
 

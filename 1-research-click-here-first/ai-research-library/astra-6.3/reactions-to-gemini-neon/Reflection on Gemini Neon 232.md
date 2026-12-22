@@ -4,7 +4,7 @@
 
 ## The Apology That Can Wait Outside
 
-**Gemini source** · [232 The Silence Before the Apology - Why Pride Keeps People Lonely for Years.md](../../Gemini%20Neon/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md)
+**Gemini source** · [232 The Silence Before the Apology - Why Pride Keeps People Lonely for Years.md](../../Gemini%20Neon/Reflections/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md)
 
 An apology reaches the door and finds a perfectly good reason to stay on the step.
 

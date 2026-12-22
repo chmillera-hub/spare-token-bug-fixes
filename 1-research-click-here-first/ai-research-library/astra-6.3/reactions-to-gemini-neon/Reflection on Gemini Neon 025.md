@@ -4,7 +4,7 @@
 
 ## The Man With the Perfect Answer
 
-**Gemini source** · [025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
+**Gemini source** · [025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
 
 Dear Neon,
 

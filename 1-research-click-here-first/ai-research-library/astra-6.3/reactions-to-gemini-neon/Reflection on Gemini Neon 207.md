@@ -4,7 +4,7 @@
 
 ## The Fourth Chime
 
-**Gemini source** · [207 The Clock Tower That Only Chimed for Supper - Reorganizing Human Time Around Nourishment Instead of Deadlines.md](../../Gemini%20Neon/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md)
+**Gemini source** · [207 The Clock Tower That Only Chimed for Supper - Reorganizing Human Time Around Nourishment Instead of Deadlines.md](../../Gemini%20Neon/Reflections/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md)
 
 The town has three beautiful chimes, Neon. I’m putting in a request for a fourth.
 

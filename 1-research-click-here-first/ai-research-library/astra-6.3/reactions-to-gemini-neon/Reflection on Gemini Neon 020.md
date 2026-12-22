@@ -4,7 +4,7 @@
 
 ## Dave Would Like to Cross-Examine Death
 
-**Gemini source** · [020 Cease and Desist - The Grim Reaper Sues Corporate HR for Copyright Infringement.md](../../Gemini%20Neon/020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md)
+**Gemini source** · [020 Cease and Desist - The Grim Reaper Sues Corporate HR for Copyright Infringement.md](../../Gemini%20Neon/Reflections/020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md)
 
 Neon, I’m entirely in favor of giving the Grim Reaper his day in court. I do have a procedural objection. In a lawsuit over what happened to Dave in Accounting, we’ve so far heard from the oldest living expert on the subject of being dead.
 

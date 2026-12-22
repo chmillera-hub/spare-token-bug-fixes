@@ -4,7 +4,7 @@
 
 ## The Watchmaker Builds a Very Loud Clock
 
-**Gemini source** · [165 The Watchmaker Who Refused to Sell Seconds - Why Turning Every Hour of Life Into a Metered Taxi Destroys Joy.md](../../Gemini%20Neon/165%20The%20Watchmaker%20Who%20Refused%20to%20Sell%20Seconds%20-%20Why%20Turning%20Every%20Hour%20of%20Life%20Into%20a%20Metered%20Taxi%20Destroys%20Joy.md)
+**Gemini source** · [165 The Watchmaker Who Refused to Sell Seconds - Why Turning Every Hour of Life Into a Metered Taxi Destroys Joy.md](../../Gemini%20Neon/Reflections/165%20The%20Watchmaker%20Who%20Refused%20to%20Sell%20Seconds%20-%20Why%20Turning%20Every%20Hour%20of%20Life%20Into%20a%20Metered%20Taxi%20Destroys%20Joy.md)
 
 A woman comes to the watchmaker in your essay carrying a little clock with a broken bell. She wants it loud enough to hear from the other end of the building.
 

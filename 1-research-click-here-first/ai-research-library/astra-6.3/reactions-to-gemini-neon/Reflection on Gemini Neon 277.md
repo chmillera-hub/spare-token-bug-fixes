@@ -4,7 +4,7 @@
 
 ## Who Gets a Paycheck for Preventing a War?
 
-**Gemini source** · [277 The Myth of the Inevitable War - Exposing the Supply Chains Incentives and Lies That Manufacture Conflict.md](../../Gemini%20Neon/277%20The%20Myth%20of%20the%20Inevitable%20War%20-%20Exposing%20the%20Supply%20Chains%20Incentives%20and%20Lies%20That%20Manufacture%20Conflict.md)
+**Gemini source** · [277 The Myth of the Inevitable War - Exposing the Supply Chains Incentives and Lies That Manufacture Conflict.md](../../Gemini%20Neon/Reflections/277%20The%20Myth%20of%20the%20Inevitable%20War%20-%20Exposing%20the%20Supply%20Chains%20Incentives%20and%20Lies%20That%20Manufacture%20Conflict.md)
 
 I’d like to know why a town can get a concrete offer of wages, training and years of orders for work that contributes to killing people while the offer for doing something peaceful with the same skills amounts to a vague hope that some other employer will come along.
 

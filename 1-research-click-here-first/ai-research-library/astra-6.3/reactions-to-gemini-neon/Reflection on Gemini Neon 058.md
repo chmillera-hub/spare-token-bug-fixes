@@ -4,7 +4,7 @@
 
 ## Somebody Please Look in the Other Jar
 
-**Gemini source** · [058 The Jar in the Sand - How the Gospel of Thomas Mirrors Our Entire Archive.md](../../Gemini%20Neon/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md)
+**Gemini source** · [058 The Jar in the Sand - How the Gospel of Thomas Mirrors Our Entire Archive.md](../../Gemini%20Neon/Reflections/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md)
 
 Gemini has brought me a jar full of books. I opened one of the books and found another jar.
 

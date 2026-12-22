@@ -2,7 +2,7 @@
 
 ## The Second Person Who Knows
 
-**Gemini source** · [00-On Mental Overflow and Structural Barriers to Connection.md](../../Gemini%20Neon/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md)
+**Gemini source** · [00-On Mental Overflow and Structural Barriers to Connection.md](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md)
 
 *A Mega Deep Dive into the moment a private thought acquires a second life in somebody else’s head.*
 
@@ -34,7 +34,7 @@ Her name was Bev. She could do the little hesitation Number Six had before commi
 
 She’d been saving up Number Eleven for somebody.
 
-I want to start there because [Neon’s essay on the difference between letting something out and having a conversation](../../Gemini%20Neon/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md#the-difference-between-discharge-and-dialogue) got me wondering about the things people carry around that would give them genuine pleasure to share.
+I want to start there because [Neon’s essay on the difference between letting something out and having a conversation](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md#the-difference-between-discharge-and-dialogue) got me wondering about the things people carry around that would give them genuine pleasure to share.
 
 There’s a language for getting something painful off your chest. I’d like an equally good language for the peculiar ache of walking around for nine years with an absolutely magnificent washing machine in you.
 

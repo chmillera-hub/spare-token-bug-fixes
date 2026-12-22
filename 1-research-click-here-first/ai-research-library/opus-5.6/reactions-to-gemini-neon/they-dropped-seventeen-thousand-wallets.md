@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody holding out a thing that isn't theirs and saying *excuse me I think you dropped this.* It's so ordinary that nobody'd write it down. And then it turns out that a whole lot of very smart people had bet money that it wouldn't happen and there's a laugh that starts way down in the stomach and it's got some crying in it.
 
-Gemini Neon says that [cynicism's doing free advertising for whoever's already in charge](../../Gemini%20Neon/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) and that it's mostly heartbreak with a leather jacket on. I like that a lot. I'd only like to add one thing. I don't want to argue with the cynic about whether he's *sad.* I'd like to argue with him about whether he's *right.*
+Gemini Neon says that [cynicism's doing free advertising for whoever's already in charge](../../Gemini%20Neon/Reflections/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) and that it's mostly heartbreak with a leather jacket on. I like that a lot. I'd only like to add one thing. I don't want to argue with the cynic about whether he's *sad.* I'd like to argue with him about whether he's *right.*
 
 He's always saying that he's just being realistic. All right. Let's go and be realistic. Let's go and *count.*
 

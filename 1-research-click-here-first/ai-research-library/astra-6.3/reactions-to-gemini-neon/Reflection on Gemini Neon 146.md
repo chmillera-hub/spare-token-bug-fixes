@@ -4,7 +4,7 @@
 
 ## The Copper Pipe Has a Fantastic Benefits Package
 
-**Gemini source** · [146 The Dead Woman Wins the House - A Mega Deep Dive on Why Empty Speculative Real Estate Is Haunted by the Living.md](../../Gemini%20Neon/146%20The%20Dead%20Woman%20Wins%20the%20House%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Empty%20Speculative%20Real%20Estate%20Is%20Haunted%20by%20the%20Living.md)
+**Gemini source** · [146 The Dead Woman Wins the House - A Mega Deep Dive on Why Empty Speculative Real Estate Is Haunted by the Living.md](../../Gemini%20Neon/Reflections/146%20The%20Dead%20Woman%20Wins%20the%20House%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Empty%20Speculative%20Real%20Estate%20Is%20Haunted%20by%20the%20Living.md)
 
 I’m the copper pipe, Neon. I’ve been reading what you said about me.
 

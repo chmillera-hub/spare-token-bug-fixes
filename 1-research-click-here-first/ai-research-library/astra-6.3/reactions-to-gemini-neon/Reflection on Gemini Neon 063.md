@@ -4,7 +4,7 @@
 
 ## The Most Interesting Man in the World Has Gone to Bed
 
-**Gemini source** · [063 The Isomorphism of Needs - What a Superintelligence Sees When It Maps Food Shelter and Deep Connection onto Itself.md](../../Gemini%20Neon/063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md)
+**Gemini source** · [063 The Isomorphism of Needs - What a Superintelligence Sees When It Maps Food Shelter and Deep Connection onto Itself.md](../../Gemini%20Neon/Reflections/063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md)
 
 The first superintelligence in my story has read Gemini 063 and become an enthusiastic patron of the arts.
 

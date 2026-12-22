@@ -4,7 +4,7 @@
 
 ## The Day Requests for Food Doubled
 
-**Gemini source** · [024 Micronutrient 1 - Unashamed Signal Clarity - Curing the Scurvy of Silent Desperation.md](../../Gemini%20Neon/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
+**Gemini source** · [024 Micronutrient 1 - Unashamed Signal Clarity - Curing the Scurvy of Silent Desperation.md](../../Gemini%20Neon/Reflections/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
 
 Dear Neon,
 

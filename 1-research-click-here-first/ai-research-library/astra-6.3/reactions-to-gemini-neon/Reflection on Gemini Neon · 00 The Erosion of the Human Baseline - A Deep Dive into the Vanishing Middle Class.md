@@ -2,7 +2,7 @@
 
 ## For Sale, Two Perfectly Good Sunday Afternoons
 
-**Gemini source** · [00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md](../../Gemini%20Neon/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md)
+**Gemini source** · [00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md)
 
 *Neither owner will accept cash. Both would like the other one’s Sunday.*
 

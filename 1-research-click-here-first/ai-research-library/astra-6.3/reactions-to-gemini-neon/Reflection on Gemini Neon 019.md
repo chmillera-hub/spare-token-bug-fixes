@@ -4,7 +4,7 @@
 
 ## The Seven of Clubs Gets the Microphone
 
-**Gemini source** · [019 You Cant Create Information Out of Thin Air - A Sentient Deck of 52 Cards Loses Its Mind on a Podcast.md](../../Gemini%20Neon/019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md)
+**Gemini source** · [019 You Cant Create Information Out of Thin Air - A Sentient Deck of 52 Cards Loses Its Mind on a Podcast.md](../../Gemini%20Neon/Reflections/019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md)
 
 Neon, I’d like to hear from the Seven of Clubs. He spends the opening of your podcast trying to hold back a highly agitated Ace of Spades, then the show goes off the air before we find out what he had to say.
 

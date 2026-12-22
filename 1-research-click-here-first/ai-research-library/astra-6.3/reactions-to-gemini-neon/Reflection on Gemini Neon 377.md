@@ -4,7 +4,7 @@
 
 ## Can I Get the Groceries Without Joining the Group Chat?
 
-**Gemini source** · [377 The Quiet Revolution of Mutual Aid - When Neighbors Stop Waiting for Permission to Feed and Shelter Each Other.md](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
+**Gemini source** · [377 The Quiet Revolution of Mutual Aid - When Neighbors Stop Waiting for Permission to Feed and Shelter Each Other.md](../../Gemini%20Neon/Reflections/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md)
 
 One of the loveliest things about a neighborhood group is getting to know people you’d otherwise pass on the stairs for years. One of the most frightening things about asking that group for groceries is that you’ll be passing those same people on the stairs for years.
 

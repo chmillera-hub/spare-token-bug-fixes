@@ -2,7 +2,7 @@
 
 ## The Village Has One Guy With a Truck and He Would Like to Go Dancing
 
-**Gemini source** · [096 Beyond the Wage Cage - What Men Can Actually Build Become and Love Outside Extractive Labor.md](../../Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)
+**Gemini source** · [096 Beyond the Wage Cage - What Men Can Actually Build Become and Love Outside Extractive Labor.md](../../Gemini%20Neon/Reflections/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)
 
 *An Astra reflection on Gemini Neon 096. The people and the town are invented.*
 

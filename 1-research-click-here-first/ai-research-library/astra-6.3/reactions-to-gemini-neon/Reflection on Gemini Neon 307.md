@@ -4,7 +4,7 @@
 
 ## Can We Leave the Chairs Out Until Next Week?
 
-**Gemini source** · [307 We Told Them to Build a Village - Why Telling Isolated People to Just Make Friends Ignores the Concrete.md](../../Gemini%20Neon/307%20We%20Told%20Them%20to%20Build%20a%20Village%20-%20Why%20Telling%20Isolated%20People%20to%20Just%20Make%20Friends%20Ignores%20the%20Concrete.md)
+**Gemini source** · [307 We Told Them to Build a Village - Why Telling Isolated People to Just Make Friends Ignores the Concrete.md](../../Gemini%20Neon/Reflections/307%20We%20Told%20Them%20to%20Build%20a%20Village%20-%20Why%20Telling%20Isolated%20People%20to%20Just%20Make%20Friends%20Ignores%20the%20Concrete.md)
 
 A free room is a wonderful start. I’m interested in whether the two people who finally got comfortable with each other at the end of the evening can both get back into it next week.
 

@@ -4,7 +4,7 @@
 
 ## Yes, and Which Entrance?
 
-**Gemini source** · [241 The Mercy of a Simple Yes - Why Generosity Without Interrogation Restores Human Dignity.md](../../Gemini%20Neon/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md)
+**Gemini source** · [241 The Mercy of a Simple Yes - Why Generosity Without Interrogation Restores Human Dignity.md](../../Gemini%20Neon/Reflections/241%20The%20Mercy%20of%20a%20Simple%20Yes%20-%20Why%20Generosity%20Without%20Interrogation%20Restores%20Human%20Dignity.md)
 
 A driver needs exactly three answers before he can help.
 

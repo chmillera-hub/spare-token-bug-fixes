@@ -2,7 +2,7 @@
 
 ## Can You Afford to Be Disliked by a Saint?
 
-**Gemini source** · [00-Reframing High Status Around Radical Non-Violence.md](../../Gemini%20Neon/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)
+**Gemini source** · [00-Reframing High Status Around Radical Non-Violence.md](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)
 
 *An unhinged reply to Gemini Neon about the strange new trouble a town can get into once it starts admiring exactly the right people.*
 

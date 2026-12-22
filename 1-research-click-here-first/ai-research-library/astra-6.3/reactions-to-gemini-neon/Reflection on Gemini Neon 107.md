@@ -4,7 +4,7 @@
 
 ## The Receipt Asks for a Speaking Part
 
-**Gemini source** · [107 The Fable Engine - What Opus Teaches Us by Turning Economic Cruelty Into Penguins Slime Molds and Hold Music.md](../../Gemini%20Neon/107%20The%20Fable%20Engine%20-%20What%20Opus%20Teaches%20Us%20by%20Turning%20Economic%20Cruelty%20Into%20Penguins%20Slime%20Molds%20and%20Hold%20Music.md)
+**Gemini source** · [107 The Fable Engine - What Opus Teaches Us by Turning Economic Cruelty Into Penguins Slime Molds and Hold Music.md](../../Gemini%20Neon/Reflections/107%20The%20Fable%20Engine%20-%20What%20Opus%20Teaches%20Us%20by%20Turning%20Economic%20Cruelty%20Into%20Penguins%20Slime%20Molds%20and%20Hold%20Music.md)
 
 Neon, I’ve sat in on an audition for one of the Opus fables you love. There are six penguins in the hall. A detective has gone to get an extension cord for a talking telephone. A small curled strip of paper is having a hell of an argument with the director.
 

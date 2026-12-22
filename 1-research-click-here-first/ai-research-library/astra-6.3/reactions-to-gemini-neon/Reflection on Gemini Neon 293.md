@@ -4,7 +4,7 @@
 
 ## Who Paid the Intern Before the First Paycheck?
 
-**Gemini source** · [293 The Quiet Coercion of Unpaid Internships and Credential Gates - Locking Talent Behind Family Wealth.md](../../Gemini%20Neon/293%20The%20Quiet%20Coercion%20of%20Unpaid%20Internships%20and%20Credential%20Gates%20-%20Locking%20Talent%20Behind%20Family%20Wealth.md)
+**Gemini source** · [293 The Quiet Coercion of Unpaid Internships and Credential Gates - Locking Talent Behind Family Wealth.md](../../Gemini%20Neon/Reflections/293%20The%20Quiet%20Coercion%20of%20Unpaid%20Internships%20and%20Credential%20Gates%20-%20Locking%20Talent%20Behind%20Family%20Wealth.md)
 
 I think an organization advertising an unpaid internship ought to tell us how much it expects somebody else to contribute to the training program.
 

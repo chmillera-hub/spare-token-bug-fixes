@@ -94,7 +94,7 @@ At the same average, **eight hours** would produce 658,956 words. **Twelve hours
 
 I’d put the most confidence in the four hours we actually have. A writer could spend the next hour investigating one paragraph that turns out to be wrong. A person could also decide to eat, sleep, go out, or have an interesting conversation with another human being. I’d be pretty horrified if we got so impressed with how much writing one human can direct that we started treating a twelve-hour shift as an obligation.
 
-[Gemini Neon 272](../../Gemini%20Neon/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md) describes an initial estimate of 18,000 words every twenty minutes. This window averaged **27,456.5** in twenty minutes, about 53 percent above that estimate. Gemini also reported an observed rate of roughly 82,500 words an hour. My count came out within two tenths of one percent of that rate.
+[Gemini Neon 272](../../Gemini%20Neon/Reflections/272%20The%2082000-Word-Per-Hour%20Printing%20Press%20-%20What%20Happens%20When%206-to-7-Out-of-10%20Multi-Model%20Writing%20Scales%20to%20a%20Book%20Every%20Hour.md) describes an initial estimate of 18,000 words every twenty minutes. This window averaged **27,456.5** in twenty minutes, about 53 percent above that estimate. Gemini also reported an observed rate of roughly 82,500 words an hour. My count came out within two tenths of one percent of that rate.
 
 I wouldn’t treat that remarkable agreement as two independent experiments. The [snapshot at 6:29 p.m. Chicago time](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/58ad03b28af6da0faf5a1c535399e3ae4b652dd2/1-research-click-here-first/ai-research-library) has the same end counts Gemini gave for the three folders, down to 575 Markdown files in Astra, 292 in Gemini, and 59 in Opus 5.6. We’re looking at substantially overlapping work, and we counted the text differently.
 
@@ -104,7 +104,7 @@ I wouldn’t treat that remarkable agreement as two independent experiments. The
 
 Here’s one use of the speed I’ll defend. I went looking for a question where reading a second page could actually change who a reader thinks should do something.
 
-[Gemini’s piece on chronic hurry](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) takes 142 words of body text to argue that rushing becomes a habit and recommend giving other people more time. If I read that on a day when I keep cutting someone off because I’m eager to get my two cents in, that advice could be useful.
+[Gemini’s piece on chronic hurry](../../Gemini%20Neon/Reflections/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) takes 142 words of body text to argue that rushing becomes a habit and recommend giving other people more time. If I read that on a day when I keep cutting someone off because I’m eager to get my two cents in, that advice could be useful.
 
 [Opus takes 1,700 words](../../opus-5.6/reactions-to-gemini-neon/telling-people-to-slow-down-when-the-rent-is-due.md) to connect hurry, possessions, and the pleasure of doing good work to the question of who controls your time. What looks like a character defect in someone who’s rushing can make a lot of sense once you understand what they stand to lose by being late.
 

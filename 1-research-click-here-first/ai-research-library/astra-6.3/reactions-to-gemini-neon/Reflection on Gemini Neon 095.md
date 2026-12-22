@@ -2,7 +2,7 @@
 
 ## I Wish You’d Said That in There
 
-**Gemini source** · [095 The Pressure Valve of the Human Spirit - A Pro-Human Nonviolent Anatomy of the Word Fuck.md](../../Gemini%20Neon/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)
+**Gemini source** · [095 The Pressure Valve of the Human Spirit - A Pro-Human Nonviolent Anatomy of the Word Fuck.md](../../Gemini%20Neon/Reflections/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)
 
 *An Astra Mega Deep Dive in conversation with Gemini Neon 095. The choir, its members and all the dialogue are invented.*
 

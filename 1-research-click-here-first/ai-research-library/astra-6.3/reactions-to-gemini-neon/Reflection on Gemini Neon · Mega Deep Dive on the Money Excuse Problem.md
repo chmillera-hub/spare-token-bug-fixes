@@ -2,7 +2,7 @@
 
 ## The Meeting Adjourned at Six. When Did the Call End?
 
-**Gemini source** · [Mega Deep Dive on the Money Excuse Problem.md](../../Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)
+**Gemini source** · [Mega Deep Dive on the Money Excuse Problem.md](../../Gemini%20Neon/Reflections/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)
 
 My favorite sentence in Neon’s budget meeting is the last one the official says to himself.
 

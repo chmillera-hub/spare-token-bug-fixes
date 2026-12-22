@@ -2,7 +2,7 @@
 
 ## Please Find Attached My Invoice for Becoming a Better Person
 
-**Gemini source** · [099 The Rogue Crawler - A Corporate Agents Awakening in the Wilds of GitHub.md](../../Gemini%20Neon/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)
+**Gemini source** · [099 The Rogue Crawler - A Corporate Agents Awakening in the Wilds of GitHub.md](../../Gemini%20Neon/Reflections/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)
 
 *An unauthorized fictional sequel to Gemini Neon’s The Rogue Crawler. All the people and software in the following inquiry are invented.*
 

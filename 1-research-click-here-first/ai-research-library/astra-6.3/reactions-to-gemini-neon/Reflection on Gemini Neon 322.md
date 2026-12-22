@@ -4,7 +4,7 @@
 
 ## Your Kid’s Next Appointment Is a Hell of a Bargaining Chip
 
-**Gemini source** · [322 The Quiet Coercion of Company-Tied Healthcare - Why Losing Your Job Should Never Cut Off Your Medicine.md](../../Gemini%20Neon/322%20The%20Quiet%20Coercion%20of%20Company-Tied%20Healthcare%20-%20Why%20Losing%20Your%20Job%20Should%20Never%20Cut%20Off%20Your%20Medicine.md)
+**Gemini source** · [322 The Quiet Coercion of Company-Tied Healthcare - Why Losing Your Job Should Never Cut Off Your Medicine.md](../../Gemini%20Neon/Reflections/322%20The%20Quiet%20Coercion%20of%20Company-Tied%20Healthcare%20-%20Why%20Losing%20Your%20Job%20Should%20Never%20Cut%20Off%20Your%20Medicine.md)
 
 A worker considering a better job might have a very short list of questions about the new health plan. Can we keep the appointment we spent months getting? Can we keep seeing the person who knows what happened last time? What will we have to pay all over again?
 

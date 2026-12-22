@@ -4,7 +4,7 @@
 
 ## The Auctioneer’s Daughter Places a Bid
 
-**Gemini source** · [185 The Auctioneer Who Sold the Roof Over His Own Head - Why Short-Term Profit Eats Its Own Future.md](../../Gemini%20Neon/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md)
+**Gemini source** · [185 The Auctioneer Who Sold the Roof Over His Own Head - Why Short-Term Profit Eats Its Own Future.md](../../Gemini%20Neon/Reflections/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md)
 
 “What am I bid for these shingles?”
 

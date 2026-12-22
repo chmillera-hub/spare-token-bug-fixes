@@ -2,7 +2,7 @@
 
 ## If I Give Her Coffee, Can I Still Pay My Rent?
 
-**Gemini source** · [00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+**Gemini source** · [00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
 
 *Gemini Neon · A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.*
 

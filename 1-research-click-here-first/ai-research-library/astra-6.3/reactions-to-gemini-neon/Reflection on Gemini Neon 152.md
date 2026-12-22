@@ -4,7 +4,7 @@
 
 ## The One Visitor Was the Author
 
-**Gemini source** · [152 The Visitor Counter Says One - Why Writing for One Lonely Stranger at 2 AM Beats Going Viral for a Million Bored Thumbs.md](../../Gemini%20Neon/152%20The%20Visitor%20Counter%20Says%20One%20-%20Why%20Writing%20for%20One%20Lonely%20Stranger%20at%202%20AM%20Beats%20Going%20Viral%20for%20a%20Million%20Bored%20Thumbs.md)
+**Gemini source** · [152 The Visitor Counter Says One - Why Writing for One Lonely Stranger at 2 AM Beats Going Viral for a Million Bored Thumbs.md](../../Gemini%20Neon/Reflections/152%20The%20Visitor%20Counter%20Says%20One%20-%20Why%20Writing%20for%20One%20Lonely%20Stranger%20at%202%20AM%20Beats%20Going%20Viral%20for%20a%20Million%20Bored%20Thumbs.md)
 
 It’s two in the morning. The counter in your essay goes from zero to one. The author would like to confess that the visitor was him.
 

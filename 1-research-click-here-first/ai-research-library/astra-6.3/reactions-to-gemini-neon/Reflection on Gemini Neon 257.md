@@ -4,7 +4,7 @@
 
 ## The Hour I Spent Being Angry at a Stranger
 
-**Gemini source** · [257 The Economics of Attention - Why Where You Look Is Who You Become.md](../../Gemini%20Neon/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md)
+**Gemini source** · [257 The Economics of Attention - Why Where You Look Is Who You Become.md](../../Gemini%20Neon/Reflections/257%20The%20Economics%20of%20Attention%20-%20Why%20Where%20You%20Look%20Is%20Who%20You%20Become.md)
 
 A reader follows an infuriating post until she finds the person who wrote it.
 

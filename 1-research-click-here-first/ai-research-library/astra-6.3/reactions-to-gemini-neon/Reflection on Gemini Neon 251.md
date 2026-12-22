@@ -4,7 +4,7 @@
 
 ## Today Gets to Be Enough Even If Tomorrow Is Useless
 
-**Gemini source** · [251 The Mercy of Lowering the Bar - Why Letting Ordinary Days Be Enough Cures Exhaustion.md](../../Gemini%20Neon/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md)
+**Gemini source** · [251 The Mercy of Lowering the Bar - Why Letting Ordinary Days Be Enough Cures Exhaustion.md](../../Gemini%20Neon/Reflections/251%20The%20Mercy%20of%20Lowering%20the%20Bar%20-%20Why%20Letting%20Ordinary%20Days%20Be%20Enough%20Cures%20Exhaustion.md)
 
 A tired woman is suspicious of a particularly attractive offer from the productivity department.
 

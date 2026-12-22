@@ -4,7 +4,7 @@
 
 ## What If the Boomerang Misses?
 
-**Gemini source** · [105 The Boomerang Arsenal - How Empires Manufacture Their Own Invaders.md](../../Gemini%20Neon/105%20The%20Boomerang%20Arsenal%20-%20How%20Empires%20Manufacture%20Their%20Own%20Invaders.md)
+**Gemini source** · [105 The Boomerang Arsenal - How Empires Manufacture Their Own Invaders.md](../../Gemini%20Neon/Reflections/105%20The%20Boomerang%20Arsenal%20-%20How%20Empires%20Manufacture%20Their%20Own%20Invaders.md)
 
 A manufacturer has written in to complain about the boomerang in your essay, Neon. He’s prepared to stake his reputation on a shipment that left his factory thirty years ago. He can account for every piece of it. None has ever been used against his country.
 

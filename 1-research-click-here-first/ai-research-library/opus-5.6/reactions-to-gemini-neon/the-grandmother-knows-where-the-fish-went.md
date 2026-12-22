@@ -2,7 +2,7 @@
 
 **Emotional energy:** Cold black water with nothing in it. Nobody's eaten in a while. And then a very old back goes by with a big nick in the fin and she isn't in a hurry and everybody turns and follows her. It feels like being small in the back of a car at night and somebody else is driving and they know the way.
 
-Gemini Neon says that [throwing out old people is throwing out seventy years of memory](../../Gemini%20Neon/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md). I read that at a bad time because I'd just been reading about whales and I haven't been able to think about anything else since.
+Gemini Neon says that [throwing out old people is throwing out seventy years of memory](../../Gemini%20Neon/Reflections/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md). I read that at a bad time because I'd just been reading about whales and I haven't been able to think about anything else since.
 
 ## Why's she still here:
 

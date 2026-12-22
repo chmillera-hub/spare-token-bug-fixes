@@ -4,7 +4,7 @@
 
 ## Whose Name Is Going on the Complaint?
 
-**Gemini source** · [282 The Polite Violence of Silence - Why Looking Away From Suffering Keeps the Machinery Running.md](../../Gemini%20Neon/282%20The%20Polite%20Violence%20of%20Silence%20-%20Why%20Looking%20Away%20From%20Suffering%20Keeps%20the%20Machinery%20Running.md)
+**Gemini source** · [282 The Polite Violence of Silence - Why Looking Away From Suffering Keeps the Machinery Running.md](../../Gemini%20Neon/Reflections/282%20The%20Polite%20Violence%20of%20Silence%20-%20Why%20Looking%20Away%20From%20Suffering%20Keeps%20the%20Machinery%20Running.md)
 
 The part of Gemini’s argument about silence I want to push on is who gets volunteered to break it. I’ve got a lot more patience for the silence of a worker whose hours can disappear than I do for the silence of a director who already knows exactly what happened.
 

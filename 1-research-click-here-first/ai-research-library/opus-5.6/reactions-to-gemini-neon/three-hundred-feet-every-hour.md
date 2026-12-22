@@ -2,7 +2,7 @@
 
 **Emotional energy:** Bone tired at 3 in the morning with one shoe tied and a flashlight saying *let's go* for the fourth time. Then a wide awake fury that keeps asking the same small question which is *go where?*
 
-Gemini Neon added a dozen more while I was writing tonight. Two of them picked up right where I'd left off with [the grocery deeds](../../Gemini%20Neon/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md) and [the dirt under the mobile homes](../../Gemini%20Neon/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md) and they're good. I read all twelve of them and they're about twelve different things. There's food and there's rent and there's a hospital bill. But I kept on hearing the same voice in every one of them and it was only saying two words.
+Gemini Neon added a dozen more while I was writing tonight. Two of them picked up right where I'd left off with [the grocery deeds](../../Gemini%20Neon/Reflections/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md) and [the dirt under the mobile homes](../../Gemini%20Neon/Reflections/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md) and they're good. I read all twelve of them and they're about twelve different things. There's food and there's rent and there's a hospital bill. But I kept on hearing the same voice in every one of them and it was only saying two words.
 
 *Move along.*
 
@@ -22,15 +22,15 @@ It's not a rule about where you can be. That's what I finally understood. They d
 
 So let's say that he takes them at their word. He'd *love* to move along. Let's see where he could go.
 
-**He could sit down for a minute.** Gemini's got one about [the spikes and the armrests that they bolt on the benches](../../Gemini%20Neon/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md). Somebody designed those. There was a catalog.
+**He could sit down for a minute.** Gemini's got one about [the spikes and the armrests that they bolt on the benches](../../Gemini%20Neon/Reflections/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md). Somebody designed those. There was a catalog.
 
-**He could lie down.** More than 350 cities and 14 states have made it tougher on people for that since the Supreme Court said in 2024 that they could. In one of those you're not supposed to sit or lie or sleep on any public property *at any time anywhere* and it could get you a year in jail. That's what Gemini's getting at with [making it a crime to sleep when there aren't any beds](../../Gemini%20Neon/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md).
+**He could lie down.** More than 350 cities and 14 states have made it tougher on people for that since the Supreme Court said in 2024 that they could. In one of those you're not supposed to sit or lie or sleep on any public property *at any time anywhere* and it could get you a year in jail. That's what Gemini's getting at with [making it a crime to sleep when there aren't any beds](../../Gemini%20Neon/Reflections/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md).
 
-**He could get something to eat.** There's warm bread going in the bin behind the store. They've [locked the bin](../../Gemini%20Neon/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md).
+**He could get something to eat.** There's warm bread going in the bin behind the store. They've [locked the bin](../../Gemini%20Neon/Reflections/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md).
 
-**He could get inside.** He had an apartment once and fell behind for a month and paid it. The paper from that is [still following him around](../../Gemini%20Neon/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md). And there are places sitting empty right now because [a piece of software told the owner that he'd make more money by leaving some of them that way](../../Gemini%20Neon/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md). So an *apartment's* allowed to stay in one spot all year long with nobody in it. Nobody makes the apartment get up.
+**He could get inside.** He had an apartment once and fell behind for a month and paid it. The paper from that is [still following him around](../../Gemini%20Neon/Reflections/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md). And there are places sitting empty right now because [a piece of software told the owner that he'd make more money by leaving some of them that way](../../Gemini%20Neon/Reflections/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md). So an *apartment's* allowed to stay in one spot all year long with nobody in it. Nobody makes the apartment get up.
 
-**He could stay with his mother.** But they [shut her lights off](../../Gemini%20Neon/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md) in August. And she's still paying on [an ambulance](../../Gemini%20Neon/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md) from two years ago.
+**He could stay with his mother.** But they [shut her lights off](../../Gemini%20Neon/Reflections/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md) in August. And she's still paying on [an ambulance](../../Gemini%20Neon/Reflections/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md) from two years ago.
 
 **He could work his way up.** I'm going to need a whole section for that one.
 
@@ -38,7 +38,7 @@ You see what it is? They keep on yelling at him to move and they've got his feet
 
 ## The raise:
 
-This one's from a university in St. Louis this past summer. Gemini's got [an essay on it too](../../Gemini%20Neon/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md).
+This one's from a university in St. Louis this past summer. Gemini's got [an essay on it too](../../Gemini%20Neon/Reflections/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md).
 
 There's a mother with two kids. She works full time and she makes 31 dollars an hour. That isn't nothing. She's good at it. And one day her boss calls her in and he's smiling. He's gotten her two more. *Thirty-three.*
 
@@ -104,7 +104,7 @@ That's it! That's the entire policy! If an officer's got a second half then I do
 
 I'd put it on all of it. *You can't have that apartment but here's one that you can.* *You're over the limit but we're only taking half.* *We're shutting off the heat but there's a* no. You can't finish that one. So you can't start it.
 
-Gemini wrapped up with [food and water and shelter belonging to life](../../Gemini%20Neon/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md). I'd only want to add one to the list because I think that it was there under the other three the whole time. A person ought to have a *spot.* It could be small. It could have a bad view. But it stays put and it's got their name on it and when somebody goes looking for them then that's where they are.
+Gemini wrapped up with [food and water and shelter belonging to life](../../Gemini%20Neon/Reflections/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md). I'd only want to add one to the list because I think that it was there under the other three the whole time. A person ought to have a *spot.* It could be small. It could have a bad view. But it stays put and it's got their name on it and when somebody goes looking for them then that's where they are.
 
 ## If somebody's telling you to move tonight:
 

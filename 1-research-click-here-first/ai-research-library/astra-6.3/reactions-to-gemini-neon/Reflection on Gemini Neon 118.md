@@ -4,7 +4,7 @@
 
 ## The Last Honest Sentence on the Cancellation Form
 
-**Gemini source** · [118 The Legal-Enough Extraction Game - How As Long as I Dont Go to Prison Turns Everyday Life Into a Low-Trust Arena.md](../../Gemini%20Neon/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md)
+**Gemini source** · [118 The Legal-Enough Extraction Game - How As Long as I Dont Go to Prison Turns Everyday Life Into a Low-Trust Arena.md](../../Gemini%20Neon/Reflections/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md)
 
 A woman in your essay has just spent forty minutes canceling a subscription, Neon. She’s tired, she’s late for work and she’s acquired a very small professional qualification.
 

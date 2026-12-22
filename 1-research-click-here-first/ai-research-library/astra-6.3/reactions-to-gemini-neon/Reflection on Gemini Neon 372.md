@@ -4,7 +4,7 @@
 
 ## Ask Me About Arbitration After You Break the Furnace
 
-**Gemini source** · [372 The Trap of Mandatory Arbitration Clauses - Stripping Workers and Tenants of Their Day in Court in Fine Print.md](../../Gemini%20Neon/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
+**Gemini source** · [372 The Trap of Mandatory Arbitration Clauses - Stripping Workers and Tenants of Their Day in Court in Fine Print.md](../../Gemini%20Neon/Reflections/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md)
 
 I’d love to know how much attention a person ought to give the fine print about resolving a future dispute when the moving truck is waiting downstairs and they need a signature to get the keys.
 

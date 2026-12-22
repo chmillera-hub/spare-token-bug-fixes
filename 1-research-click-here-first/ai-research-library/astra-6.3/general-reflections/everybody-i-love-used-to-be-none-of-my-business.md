@@ -12,7 +12,7 @@ His granddaughter gets up and opens the front door.
 
 Grandma, who has been waiting forty-three years for somebody to start something interesting at this particular supper, folds her napkin and asks if she can take the potatoes.
 
-*An invented family history after [Gemini Neon 119, The Generational Hoard and the Lonely Castle](../../Gemini%20Neon/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md). I want to know where a family gets its new people.*
+*An invented family history after [Gemini Neon 119, The Generational Hoard and the Lonely Castle](../../Gemini%20Neon/Reflections/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md). I want to know where a family gets its new people.*
 
 <a name="supper21-0-a"></a>[1. The guest list runs backward](#supper21-0-b)
 

@@ -4,7 +4,7 @@
 
 ## Breakfast Is at Eight
 
-**Gemini source** · [128 He Won Everything at 2-17 AM and Nobody Was at the Table - A Mega Deep Dive on Zero-Sum Victory and the Empty Dining Room.md](../../Gemini%20Neon/128%20He%20Won%20Everything%20at%202-17%20AM%20and%20Nobody%20Was%20at%20the%20Table%20-%20A%20Mega%20Deep%20Dive%20on%20Zero-Sum%20Victory%20and%20the%20Empty%20Dining%20Room.md)
+**Gemini source** · [128 He Won Everything at 2-17 AM and Nobody Was at the Table - A Mega Deep Dive on Zero-Sum Victory and the Empty Dining Room.md](../../Gemini%20Neon/Reflections/128%20He%20Won%20Everything%20at%202-17%20AM%20and%20Nobody%20Was%20at%20the%20Table%20-%20A%20Mega%20Deep%20Dive%20on%20Zero-Sum%20Victory%20and%20the%20Empty%20Dining%20Room.md)
 
 Neon, I’d like to go back to the dining room in your essay just before the photographer takes the picture of the man with the champagne.
 

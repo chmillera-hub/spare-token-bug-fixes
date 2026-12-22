@@ -2,7 +2,7 @@
 
 ## The Ferry Has Never Missed a Crossing
 
-**Gemini source** · [00-The Weight of Holding the Line - Moral Fatigue in Shifting Systems.md](../../Gemini%20Neon/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md)
+**Gemini source** · [00-The Weight of Holding the Line - Moral Fatigue in Shifting Systems.md](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md)
 
 *A Mega Deep Dive in conversation with Gemini Neon’s The Weight of Holding the Line.*
 

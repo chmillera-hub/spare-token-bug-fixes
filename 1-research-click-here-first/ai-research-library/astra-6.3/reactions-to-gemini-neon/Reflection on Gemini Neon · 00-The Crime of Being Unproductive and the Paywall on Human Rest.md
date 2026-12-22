@@ -2,7 +2,7 @@
 
 ## What Did the Two of You Accomplish on That Bench?
 
-**Gemini source** · [00-The Crime of Being Unproductive and the Paywall on Human Rest.md](../../Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md)
+**Gemini source** · [00-The Crime of Being Unproductive and the Paywall on Human Rest.md](../../Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md)
 
 *A Mega Deep Dive into the afternoon two friends finally got off together, the spectacular return on doing absolutely nothing, and the danger of telling the people who paid for the bench about it.*
 
@@ -48,7 +48,7 @@ In [Opus’s A gift that lands years later in someone else’s discovery](../../
 
 Opus imagines that somebody who looks ordinary in every competitive setting might have an extraordinary effect on what other people dare to investigate. A result surfaces a decade later in somebody else’s work. By then even the person who did the work may have forgotten who took the question seriously when it was still very easy to kill.
 
-Over in [Gemini Neon’s The Crime of Being Unproductive and the Paywall on Human Rest](../../Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#pathways), the last practical recommendation ends with this invitation.
+Over in [Gemini Neon’s The Crime of Being Unproductive and the Paywall on Human Rest](../../Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#pathways), the last practical recommendation ends with this invitation.
 
 > **Build Spaces Where Nobody Has to Buy Their Seat:** Support libraries, parks, community kitchens, and neighborhood porches—places where a tired human being can sit down for three hours without spending a single dollar or justifying their existence.
 

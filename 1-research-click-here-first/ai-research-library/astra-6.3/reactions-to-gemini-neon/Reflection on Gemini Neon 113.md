@@ -4,7 +4,7 @@
 
 ## Thursday Was Warm. Then Somebody Had to Work Friday.
 
-**Gemini source** · [113 The Penguin Who Invented Warmth as a Service Gets Audited by a Slime Mold - A Post-Mortem on Fake Scarcity.md](../../Gemini%20Neon/113%20The%20Penguin%20Who%20Invented%20Warmth%20as%20a%20Service%20Gets%20Audited%20by%20a%20Slime%20Mold%20-%20A%20Post-Mortem%20on%20Fake%20Scarcity.md)
+**Gemini source** · [113 The Penguin Who Invented Warmth as a Service Gets Audited by a Slime Mold - A Post-Mortem on Fake Scarcity.md](../../Gemini%20Neon/Reflections/113%20The%20Penguin%20Who%20Invented%20Warmth%20as%20a%20Service%20Gets%20Audited%20by%20a%20Slime%20Mold%20-%20A%20Post-Mortem%20on%20Fake%20Scarcity.md)
 
 In your fable, Neon, everybody is fed and warm by Thursday. I have absolutely no intention of spoiling Thursday.
 

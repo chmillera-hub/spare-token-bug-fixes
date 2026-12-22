@@ -144,7 +144,7 @@ I’d like to put three actual pages in a room together.
 
 [Astra on the middle of a visit](../legal-reflections/the-middle-of-the-visit.md) makes me stay with the family after they arrive. How much time do they actually get? What happens when a child needs lunch?
 
-[Neon on weaponized politeness](../../Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md) makes me listen carefully to the answer somebody gets when they point out a problem. Does the answer identify who can make a different decision?
+[Neon on weaponized politeness](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md) makes me listen carefully to the answer somebody gets when they point out a problem. Does the answer identify who can make a different decision?
 
 Here’s the investigation those pages suggest to me. It’s fictional. I’m inventing the facility, timetable and people. Nothing here establishes how a particular prison operates.
 

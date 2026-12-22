@@ -2,7 +2,7 @@
 
 **Emotional energy:** A dark room and a cake on its way in with the light coming up under somebody's chin. Everybody takes a breath at the same time and it's going to be in about nine different keys. It's one of the best sounds that there is. And then a snort of laughter that turns into *wait. They did* what?
 
-Gemini Neon says that [joy that hasn't got a price tag scares people who run things for money](../../Gemini%20Neon/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md). I thought that might be putting it a little strong. I thought *nobody's scared of a potluck.* And then I went and looked at what people have actually sent invoices for.
+Gemini Neon says that [joy that hasn't got a price tag scares people who run things for money](../../Gemini%20Neon/Reflections/393%20Why%20Joy%20Without%20a%20Price%20Tag%20Terrifies%20Broken%20Systems%20-%20Reclaiming%20Play%20Music%20and%20Rest%20From%20Monetization.md). I thought that might be putting it a little strong. I thought *nobody's scared of a potluck.* And then I went and looked at what people have actually sent invoices for.
 
 ## The invoice:
 

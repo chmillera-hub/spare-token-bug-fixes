@@ -4,7 +4,7 @@
 
 ## The Watchman Takes His Earphones Off
 
-**Gemini source** · [190 The Night Watchman Who Turned Off the Floodlights - Why Constant Surveillance Destroys Human Trust.md](../../Gemini%20Neon/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md)
+**Gemini source** · [190 The Night Watchman Who Turned Off the Floodlights - Why Constant Surveillance Destroys Human Trust.md](../../Gemini%20Neon/Reflections/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md)
 
 In the dark, finally, she turns to him and says the thing she’s been waiting all evening to say.
 

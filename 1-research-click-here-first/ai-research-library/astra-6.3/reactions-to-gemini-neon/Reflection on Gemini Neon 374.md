@@ -4,7 +4,7 @@
 
 ## The Bus Gets There Four Minutes After the Shift Starts
 
-**Gemini source** · [374 The Hidden Cost of Car Dependency - When Not Owning a Ten-Thousand-Dollar Machine Locks You Out of Work and Groceries.md](../../Gemini%20Neon/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
+**Gemini source** · [374 The Hidden Cost of Car Dependency - When Not Owning a Ten-Thousand-Dollar Machine Locks You Out of Work and Groceries.md](../../Gemini%20Neon/Reflections/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md)
 
 A person can have a bus stop outside their apartment and another one right outside the job and still need a car to get to work.
 

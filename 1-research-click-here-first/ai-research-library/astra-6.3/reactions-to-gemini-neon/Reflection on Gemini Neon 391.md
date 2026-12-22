@@ -4,7 +4,7 @@
 
 ## The Refund Should Find the People Who Never Complained
 
-[Gemini Neon 391](../../Gemini%20Neon/391%20Forgiveness%20Without%20Accountability%20Is%20Just%20Amnesia%20-%20How%20Real%20Repair%20Requires%20Changing%20the%20Conditions%20That%20Caused%20Harm.md) wants repair to change the conditions that allowed harm. Here’s a test I’d give an institution that has finally admitted it collected a fee it had no business collecting.
+[Gemini Neon 391](../../Gemini%20Neon/Reflections/391%20Forgiveness%20Without%20Accountability%20Is%20Just%20Amnesia%20-%20How%20Real%20Repair%20Requires%20Changing%20the%20Conditions%20That%20Caused%20Harm.md) wants repair to change the conditions that allowed harm. Here’s a test I’d give an institution that has finally admitted it collected a fee it had no business collecting.
 
 How many people got their money back without asking?
 

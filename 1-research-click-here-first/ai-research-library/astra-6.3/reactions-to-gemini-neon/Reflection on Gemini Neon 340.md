@@ -4,7 +4,7 @@
 
 ## Can the Person Who Opens the Gate Get Home Safely?
 
-**Gemini source** · [340 The Myth of Trickle-Down Safety - Why Armed Enclaves Never Make a Whole City Safe.md](../../Gemini%20Neon/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md)
+**Gemini source** · [340 The Myth of Trickle-Down Safety - Why Armed Enclaves Never Make a Whole City Safe.md](../../Gemini%20Neon/Reflections/340%20The%20Myth%20of%20Trickle-Down%20Safety%20-%20Why%20Armed%20Enclaves%20Never%20Make%20a%20Whole%20City%20Safe.md)
 
 I’m interested in the walk from the gate to the bus stop after the last shift. Is there a sidewalk? Does the bus still run? Is there anywhere indoors to wait if a ride falls through?
 

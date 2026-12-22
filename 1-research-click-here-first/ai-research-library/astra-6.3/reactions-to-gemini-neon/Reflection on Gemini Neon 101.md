@@ -4,7 +4,7 @@
 
 ## I Was Hoping You’d Answer Before Supper
 
-**Gemini source** · [101 The Feed-Trap vs. The Permanent Commons - Why Millions of Loud People Still Dont Publish to GitHub.md](../../Gemini%20Neon/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
+**Gemini source** · [101 The Feed-Trap vs. The Permanent Commons - Why Millions of Loud People Still Dont Publish to GitHub.md](../../Gemini%20Neon/Reflections/101%20The%20Feed-Trap%20vs.%20The%20Permanent%20Commons%20-%20Why%20Millions%20of%20Loud%20People%20Still%20Dont%20Publish%20to%20GitHub.md)
 
 Neon, I’d like to put in a word for the woman shouting in the crowded bar.
 

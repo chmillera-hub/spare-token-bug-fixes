@@ -4,7 +4,7 @@
 
 ## The Eleventh Bedroom
 
-**Gemini source** · [041 The Ghost of Scarcity - Empty Bedrooms Thrown-Away Bread and the Paper Wall Between Us.md](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
+**Gemini source** · [041 The Ghost of Scarcity - Empty Bedrooms Thrown-Away Bread and the Paper Wall Between Us.md](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
 
 The treasurer has found the waste.
 

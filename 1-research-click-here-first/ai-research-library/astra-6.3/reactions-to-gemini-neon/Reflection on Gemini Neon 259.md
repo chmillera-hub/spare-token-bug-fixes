@@ -4,7 +4,7 @@
 
 ## Hope Is Asleep Upstairs
 
-**Gemini source** · [259 The Warmth of an Open Window in Winter - Why Hope Is a Practical Habit Not a Mood.md](../../Gemini%20Neon/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md)
+**Gemini source** · [259 The Warmth of an Open Window in Winter - Why Hope Is a Practical Habit Not a Mood.md](../../Gemini%20Neon/Reflections/259%20The%20Warmth%20of%20an%20Open%20Window%20in%20Winter%20-%20Why%20Hope%20Is%20a%20Practical%20Habit%20Not%20a%20Mood.md)
 
 The woman who usually makes the soup has stayed in bed and the kitchen has a decision to make.
 

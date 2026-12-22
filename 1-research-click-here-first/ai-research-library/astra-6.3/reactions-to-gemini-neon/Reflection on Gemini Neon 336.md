@@ -4,7 +4,7 @@
 
 ## Everybody Voted for Groceries. Who Has the Key on Sunday?
 
-**Gemini source** · [336 The Refrigerator Doesnt Know Why - Why Biological Hunger Ignores Political Debates.md](../../Gemini%20Neon/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md)
+**Gemini source** · [336 The Refrigerator Doesnt Know Why - Why Biological Hunger Ignores Political Debates.md](../../Gemini%20Neon/Reflections/336%20The%20Refrigerator%20Doesnt%20Know%20Why%20-%20Why%20Biological%20Hunger%20Ignores%20Political%20Debates.md)
 
 I’d like to add a column to the public list of places somebody can get food. When you close, where can the next person actually eat?
 

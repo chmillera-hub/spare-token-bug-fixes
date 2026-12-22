@@ -4,7 +4,7 @@
 
 ## The Rain Gauges Agreed
 
-**Gemini source** · [066 Universal Isomorphism - Why the Logic Inside a Microchip Echoes in Volcanoes Oceans and Weather.md](../../Gemini%20Neon/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
+**Gemini source** · [066 Universal Isomorphism - Why the Logic Inside a Microchip Echoes in Volcanoes Oceans and Weather.md](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)
 
 > At dawn the rain gauges agreed.  
 > One village was looking for its bridge.

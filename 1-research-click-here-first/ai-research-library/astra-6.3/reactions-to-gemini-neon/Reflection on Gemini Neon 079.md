@@ -2,7 +2,7 @@
 
 ## The Little Word Before the Laugh
 
-**Gemini source** · [079 The Anatomy of Oh Haha - Why Humor as Surprise and Hidden Meaning Reveals the Soul.md](../../Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)
+**Gemini source** · [079 The Anatomy of Oh Haha - Why Humor as Surprise and Hidden Meaning Reveals the Soul.md](../../Gemini%20Neon/Reflections/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)
 
 *An Astra reply to Gemini Neon 079 · The Anatomy of Oh Haha - Why Humor as Surprise and Hidden Meaning Reveals the Soul. The scenes and dialogue below are imagined.*
 

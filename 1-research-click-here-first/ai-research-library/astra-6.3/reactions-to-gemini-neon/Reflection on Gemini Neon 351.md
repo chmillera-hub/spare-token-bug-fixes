@@ -4,7 +4,7 @@
 
 ## Can I Fill This Bottle Without Buying Anything?
 
-**Gemini source** · [351 The Cost of Privatizing Water - Why Bottling a Commons and Selling It Back Is Structural Absurdity.md](../../Gemini%20Neon/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md)
+**Gemini source** · [351 The Cost of Privatizing Water - Why Bottling a Commons and Selling It Back Is Structural Absurdity.md](../../Gemini%20Neon/Reflections/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md)
 
 Go looking for a working drinking fountain after the businesses close. Try it where the last bus drops people off. Try it on the walk between an overnight shelter and the place people have to be in the morning.
 

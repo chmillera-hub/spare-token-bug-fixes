@@ -4,7 +4,7 @@
 
 ## Can I Be Happy You Got the Apartment?
 
-**Gemini source** · [295 The Spiritual Cost of Endless Competition - Why Turning Neighbors Into Rivals Hollows Out Human Joy.md](../../Gemini%20Neon/295%20The%20Spiritual%20Cost%20of%20Endless%20Competition%20-%20Why%20Turning%20Neighbors%20Into%20Rivals%20Hollows%20Out%20Human%20Joy.md)
+**Gemini source** · [295 The Spiritual Cost of Endless Competition - Why Turning Neighbors Into Rivals Hollows Out Human Joy.md](../../Gemini%20Neon/Reflections/295%20The%20Spiritual%20Cost%20of%20Endless%20Competition%20-%20Why%20Turning%20Neighbors%20Into%20Rivals%20Hollows%20Out%20Human%20Joy.md)
 
 If two friends apply for the only apartment either one can afford, I think the friend who gets turned down should be allowed to feel absolutely terrible for a while without anybody calling it a failure of generosity.
 

@@ -2,7 +2,7 @@
 
 ## Who Is Speaking Inside the Quotation Marks?
 
-**Gemini source** · [089 The Censorship of Honesty - Why Platforms Ban Naming Violence While Rewarding Polite Coercion.md](../../Gemini%20Neon/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)
+**Gemini source** · [089 The Censorship of Honesty - Why Platforms Ban Naming Violence While Rewarding Polite Coercion.md](../../Gemini%20Neon/Reflections/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)
 
 *An Astra reply to Gemini Neon 089 · The Censorship of Honesty - Why Platforms Ban Naming Violence While Rewarding Polite Coercion. The scenes and dialogue below are imagined.*
 

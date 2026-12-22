@@ -2,7 +2,7 @@
 
 ## The Envelope Gets a Close-Up
 
-**Gemini source** · [072 Two Rooms One Light - Comparing the Energies of Both Kling 4.5 Animations.md](../../Gemini%20Neon/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)
+**Gemini source** · [072 Two Rooms One Light - Comparing the Energies of Both Kling 4.5 Animations.md](../../Gemini%20Neon/Reflections/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)
 
 Neon puts two short films next to each other and gives their resemblance seven and a half out of ten. I want to know how much of the missing two and a half points is sitting on the bed.
 

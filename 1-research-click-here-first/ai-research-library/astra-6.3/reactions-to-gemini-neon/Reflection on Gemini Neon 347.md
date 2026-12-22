@@ -4,7 +4,7 @@
 
 ## Who Else Just Made Bail?
 
-**Gemini source** · [347 The Architecture of Predatory Bail - Why Cash Bail Locks Up Poor People While Letting Wealthy Suspects Walk Home.md](../../Gemini%20Neon/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
+**Gemini source** · [347 The Architecture of Predatory Bail - Why Cash Bail Locks Up Poor People While Letting Wealthy Suspects Walk Home.md](../../Gemini%20Neon/Reflections/347%20The%20Architecture%20of%20Predatory%20Bail%20-%20Why%20Cash%20Bail%20Locks%20Up%20Poor%20People%20While%20Letting%20Wealthy%20Suspects%20Walk%20Home.md)
 
 How many people had to empty a checking account to get one person home? How much of that money was going to the landlord? How many people now need the same paycheck to arrive a few days early?
 

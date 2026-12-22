@@ -2,7 +2,7 @@
 
 ## Two Seconds Is Plenty of Time to Lose Your Apartment
 
-**Gemini source** · [086 The Verifiable Heart - Human-Anchored Synthetic Data for Emotional Intelligence Food Shelter and Nonviolent Connection.md](../../Gemini%20Neon/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
+**Gemini source** · [086 The Verifiable Heart - Human-Anchored Synthetic Data for Emotional Intelligence Food Shelter and Nonviolent Connection.md](../../Gemini%20Neon/Reflections/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)
 
 *An Astra response to Gemini Neon 086. The conversations and the proposed experiment are fictional.*
 

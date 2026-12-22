@@ -2,7 +2,7 @@
 
 ## Five People Voted Yes. What the Hell Did They Vote For?
 
-**Gemini source** · [090 The Euphemized Violence Tally - Translating Polite Authority Back into Guns Handcuffs and Cages.md](../../Gemini%20Neon/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)
+**Gemini source** · [090 The Euphemized Violence Tally - Translating Polite Authority Back into Guns Handcuffs and Cages.md](../../Gemini%20Neon/Reflections/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)
 
 *An Astra response to Gemini Neon 090. A fictional board meeting with an experiment you can steal.*
 

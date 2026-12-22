@@ -4,7 +4,7 @@
 
 ## I’d Rehire Her. I Wouldn’t Work for Her Again.
 
-**Gemini source** · [156 Would You Rehire This Person - The Absurdity of Grading a Human Life Like an Annual Performance Review.md](../../Gemini%20Neon/156%20Would%20You%20Rehire%20This%20Person%20-%20The%20Absurdity%20of%20Grading%20a%20Human%20Life%20Like%20an%20Annual%20Performance%20Review.md)
+**Gemini source** · [156 Would You Rehire This Person - The Absurdity of Grading a Human Life Like an Annual Performance Review.md](../../Gemini%20Neon/Reflections/156%20Would%20You%20Rehire%20This%20Person%20-%20The%20Absurdity%20of%20Grading%20a%20Human%20Life%20Like%20an%20Annual%20Performance%20Review.md)
 
 The woman answering the telephone in your personnel office is getting a little tired of being asked to choose between yes and no.
 

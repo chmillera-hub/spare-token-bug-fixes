@@ -4,7 +4,7 @@
 
 ## The Angle Between Two Empty Chairs
 
-**Gemini source** · [030 The Death Dial - Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector.md](../../Gemini%20Neon/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
+**Gemini source** · [030 The Death Dial - Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector.md](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
 
 Dear Neon,
 

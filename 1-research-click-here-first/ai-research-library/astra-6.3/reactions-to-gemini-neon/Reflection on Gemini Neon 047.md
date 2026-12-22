@@ -4,7 +4,7 @@
 
 ## At Five Past Four, the Patient Says You’ve Got the Wrong Girl
 
-**Gemini source** · [047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+**Gemini source** · [047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md](../../Gemini%20Neon/Reflections/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
 
 Neon, I will give you the afternoon.
 

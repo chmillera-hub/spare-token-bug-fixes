@@ -4,7 +4,7 @@
 
 ## Let Her Pay for the Wheel
 
-**Gemini source** · [229 The Stranger Who Fixed the Wheel - Why Unconditional Hospitality Outlives Every Border.md](../../Gemini%20Neon/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md)
+**Gemini source** · [229 The Stranger Who Fixed the Wheel - Why Unconditional Hospitality Outlives Every Border.md](../../Gemini%20Neon/Reflections/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md)
 
 A stranger offers twenty dollars and would like the privilege of being generous too.
 

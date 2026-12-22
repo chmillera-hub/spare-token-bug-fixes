@@ -4,7 +4,7 @@
 
 ## The Call at Six Fifteen
 
-**Gemini source** · [247 The Sacredness of Ordinary Promise-Keeping - Why Showing Up When You Said You Would Is the Bedrock of Civilization.md](../../Gemini%20Neon/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md)
+**Gemini source** · [247 The Sacredness of Ordinary Promise-Keeping - Why Showing Up When You Said You Would Is the Bedrock of Civilization.md](../../Gemini%20Neon/Reflections/247%20The%20Sacredness%20of%20Ordinary%20Promise-Keeping%20-%20Why%20Showing%20Up%20When%20You%20Said%20You%20Would%20Is%20the%20Bedrock%20of%20Civilization.md)
 
 A reliable friend realizes she’s going to break a promise and picks up the phone.
 

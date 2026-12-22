@@ -2,7 +2,7 @@
 
 ## One Tuesday Is Enough to Ruin the Word Impossible
 
-**Gemini source** · [Latest Reflections on Con-Artist Law and Existence Proofs.md](../../Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)
+**Gemini source** · [Latest Reflections on Con-Artist Law and Existence Proofs.md](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)
 
 At a town meeting a man explains that the library can’t possibly stay open after six. A woman in the second row holds up a photograph of herself at the library at seven fifteen last Tuesday.
 

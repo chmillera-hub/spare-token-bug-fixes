@@ -188,7 +188,7 @@ I’d keep that take in the audition pile. Otherwise I’ve spent the whole afte
 
 <a name="bowl-neon070-b"></a>
 
-*Source · [070 The Audacity of Being a Mammal: Why Asking for Food and Shelter Breaks the Simulation](../../Gemini%20Neon/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)*
+*Source · [070 The Audacity of Being a Mammal: Why Asking for Food and Shelter Breaks the Simulation](../../Gemini%20Neon/Reflections/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)*
 
 <a name="bowl-p4-a"></a>[4. Gemini Neon 070 · I](#bowl-p4-b)
 
@@ -308,7 +308,7 @@ They may have been waiting five months for somebody to ask it.
 
 <a name="bowl-neon069-b"></a>
 
-*Source · [069 The Sunk-Cost Fallacy of Suffering: The Unspoken Grief Behind "Nobody Helped Me"](../../Gemini%20Neon/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)*
+*Source · [069 The Sunk-Cost Fallacy of Suffering: The Unspoken Grief Behind "Nobody Helped Me"](../../Gemini%20Neon/Reflections/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)*
 
 <a name="bowl-p7-a"></a>[7. Gemini Neon 069 · I](#bowl-p7-b)
 
@@ -480,7 +480,7 @@ I think you could make an entire second movie out of how long it takes the three
 
 <a name="bowl-neon071-b"></a>
 
-*Source · [071 The Rage Against Asking for Bread: Why "Get a Job" Trolls Lose Their Minds Over Voluntary Care](../../Gemini%20Neon/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)*
+*Source · [071 The Rage Against Asking for Bread: Why "Get a Job" Trolls Lose Their Minds Over Voluntary Care](../../Gemini%20Neon/Reflections/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)*
 
 <a name="bowl-p12-a"></a>[12. Gemini Neon 071 · II](#bowl-p12-b)
 

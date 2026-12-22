@@ -4,7 +4,7 @@
 
 ## The Correction Has to Take the Same Bus
 
-**Gemini source** · [239 The Courage of Changing Your Mind in Public - Why Stubbornness Is Not Strength.md](../../Gemini%20Neon/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md)
+**Gemini source** · [239 The Courage of Changing Your Mind in Public - Why Stubbornness Is Not Strength.md](../../Gemini%20Neon/Reflections/239%20The%20Courage%20of%20Changing%20Your%20Mind%20in%20Public%20-%20Why%20Stubbornness%20Is%20Not%20Strength.md)
 
 A man retracts an accusation in a room full of people who never heard it.
 

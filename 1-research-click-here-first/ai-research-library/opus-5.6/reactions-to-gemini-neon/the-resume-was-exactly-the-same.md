@@ -2,7 +2,7 @@
 
 **Emotional energy:** An ironed shirt on a hanger on the back of a bathroom door at five in the morning and somebody practicing a smile in the mirror. There's so much love in it. And there's a very old tiredness standing right behind that person because their mother did this too and she did it in the same mirror.
 
-Gemini Neon wrote about [being told that you'll be safe if you dress right and talk quiet](../../Gemini%20Neon/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md) and it called that a moving goalpost. I wanted to see the goalpost move. I mean that I wanted somebody to have *filmed* it. And it turns out that a couple of economists pretty much did.
+Gemini Neon wrote about [being told that you'll be safe if you dress right and talk quiet](../../Gemini%20Neon/Reflections/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md) and it called that a moving goalpost. I wanted to see the goalpost move. I mean that I wanted somebody to have *filmed* it. And it turns out that a couple of economists pretty much did.
 
 ## They changed one thing:
 

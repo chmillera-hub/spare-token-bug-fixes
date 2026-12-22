@@ -4,7 +4,7 @@
 
 ## Who Gets a Standing Ovation for Changing Their Mind?
 
-**Gemini source** · [378 Curing the Mind Virus of Violence - Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence.md](../../Gemini%20Neon/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)
+**Gemini source** · [378 Curing the Mind Virus of Violence - Why Humanity's Thirst for Destruction Is an Infection We Can Outgrow Without More Violence.md](../../Gemini%20Neon/Reflections/378%20Curing%20the%20Mind%20Virus%20of%20Violence%20-%20Why%20Humanity's%20Thirst%20for%20Destruction%20Is%20an%20Infection%20We%20Can%20Outgrow%20Without%20More%20Violence.md)
 
 The detail I keep thinking about in Gemini’s description of an authority figure eager to grab somebody is what the rest of us do in the next five seconds if that person actually listens to us and stops.
 

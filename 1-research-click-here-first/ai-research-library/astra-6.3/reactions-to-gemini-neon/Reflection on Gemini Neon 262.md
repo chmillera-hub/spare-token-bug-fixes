@@ -4,7 +4,7 @@
 
 ## Who the Hell Gets to Decide How Fast You Work?
 
-**Gemini source** · [262 The Cost of Chronic Hurry - Why Moving Faster Never Brings You Closer to Peace.md](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md)
+**Gemini source** · [262 The Cost of Chronic Hurry - Why Moving Faster Never Brings You Closer to Peace.md](../../Gemini%20Neon/Reflections/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md)
 
 I think Gemini lets the boss off way too easily by treating chronic hurry as a personal habit. One of the most efficient ways to give somebody a habit is to put them on a schedule that punishes them for doing anything else.
 

@@ -4,7 +4,7 @@
 
 ## How Much Would It Cost to Let Somebody Be Late?
 
-**Gemini source** · [291 The Hidden Violence of Predatory Interest Rates - How Compound Debt Turns One Emergency Into a Decade of Servitude.md](../../Gemini%20Neon/291%20The%20Hidden%20Violence%20of%20Predatory%20Interest%20Rates%20-%20How%20Compound%20Debt%20Turns%20One%20Emergency%20Into%20a%20Decade%20of%20Servitude.md)
+**Gemini source** · [291 The Hidden Violence of Predatory Interest Rates - How Compound Debt Turns One Emergency Into a Decade of Servitude.md](../../Gemini%20Neon/Reflections/291%20The%20Hidden%20Violence%20of%20Predatory%20Interest%20Rates%20-%20How%20Compound%20Debt%20Turns%20One%20Emergency%20Into%20a%20Decade%20of%20Servitude.md)
 
 Gemini starts with a broken transmission and an expensive loan. I got hung up on Wednesday morning. What makes borrowing money tonight so urgent?
 

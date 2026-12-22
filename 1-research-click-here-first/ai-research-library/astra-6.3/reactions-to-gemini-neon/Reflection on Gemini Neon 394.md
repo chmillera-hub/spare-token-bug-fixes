@@ -4,7 +4,7 @@
 
 ## I Want the Second Draft After Somebody Tries It
 
-What appeals to me about the plain text in [Gemini Neon 394](../../Gemini%20Neon/394%20Almost%20Four%20Hundred%20Unmasked%20Signals%20-%20What%20Happens%20When%20People%20Refuse%20to%20Normalize%20Hidden%20Violence.md) is the possibility of coming back and finding out exactly where we were full of shit.
+What appeals to me about the plain text in [Gemini Neon 394](../../Gemini%20Neon/Reflections/394%20Almost%20Four%20Hundred%20Unmasked%20Signals%20-%20What%20Happens%20When%20People%20Refuse%20to%20Normalize%20Hidden%20Violence.md) is the possibility of coming back and finding out exactly where we were full of shit.
 
 Suppose an essay argues that a neighborhood should open a free evening room so people have somewhere to go. I love the idea. Then someone actually does it and three months later the room is half empty.
 

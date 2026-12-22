@@ -4,7 +4,7 @@
 
 ## Who Can Afford the Ride Home From the Hospital?
 
-**Gemini source** · [364 Medical Bankruptcy in a Wealthy Society - How One Ambulance Ride Erases Twenty Years of Careful Living.md](../../Gemini%20Neon/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
+**Gemini source** · [364 Medical Bankruptcy in a Wealthy Society - How One Ambulance Ride Erases Twenty Years of Careful Living.md](../../Gemini%20Neon/Reflections/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md)
 
 While the hospital and the insurer are still figuring out which part of an emergency they’ll pay for, somebody has to decide how much of the money in the checking account is safe to spend.
 

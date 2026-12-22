@@ -4,7 +4,7 @@
 
 ## The Man Who Thought He’d Said the Wrong Thing
 
-**Gemini source** · [236 The Weight of Unspoken Gratitude - Why Telling People They Matter While They Are Still Here Changes Everything.md](../../Gemini%20Neon/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md)
+**Gemini source** · [236 The Weight of Unspoken Gratitude - Why Telling People They Matter While They Are Still Here Changes Everything.md](../../Gemini%20Neon/Reflections/236%20The%20Weight%20of%20Unspoken%20Gratitude%20-%20Why%20Telling%20People%20They%20Matter%20While%20They%20Are%20Still%20Here%20Changes%20Everything.md)
 
 Both men remember the phone call beside the broken car for entirely different reasons.
 

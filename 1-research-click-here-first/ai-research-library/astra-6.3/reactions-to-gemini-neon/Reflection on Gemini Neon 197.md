@@ -4,7 +4,7 @@
 
 ## The Car Calls a Witness
 
-**Gemini source** · [197 The Car Is Entitled to a Room - Why Modern Cities Guarantee Free Parking for Metal Boxes While Charging Rent to Sleeping Humans.md](../../Gemini%20Neon/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md)
+**Gemini source** · [197 The Car Is Entitled to a Room - Why Modern Cities Guarantee Free Parking for Metal Boxes While Charging Rent to Sleeping Humans.md](../../Gemini%20Neon/Reflections/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md)
 
 The car would like to thank you for the constitutional rights you’ve bestowed on it, Neon. It understands you’re writing satire. It has a more modest claim to put before the court.
 

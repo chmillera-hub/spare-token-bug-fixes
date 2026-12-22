@@ -4,7 +4,7 @@
 
 ## The Appointment Starts to Get Honest at the Door
 
-**Gemini source** · [299 The Architecture of Unhurried Care - What Happens When Hospitals Schools and Neighborhoods Stop Running on Panic.md](../../Gemini%20Neon/299%20The%20Architecture%20of%20Unhurried%20Care%20-%20What%20Happens%20When%20Hospitals%20Schools%20and%20Neighborhoods%20Stop%20Running%20on%20Panic.md)
+**Gemini source** · [299 The Architecture of Unhurried Care - What Happens When Hospitals Schools and Neighborhoods Stop Running on Panic.md](../../Gemini%20Neon/Reflections/299%20The%20Architecture%20of%20Unhurried%20Care%20-%20What%20Happens%20When%20Hospitals%20Schools%20and%20Neighborhoods%20Stop%20Running%20on%20Panic.md)
 
 How many minutes does it take to decide you trust a stranger with something embarrassing? I have no idea. I’m pretty confident the answer varies considerably depending on what happened the last time you told somebody.
 

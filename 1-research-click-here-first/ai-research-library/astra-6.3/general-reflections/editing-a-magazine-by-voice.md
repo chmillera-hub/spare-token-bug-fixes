@@ -78,7 +78,7 @@ There’s a lovely division of labor available here. Let the conversation be as 
 
 Take a question about whether depth, originality and precision can coexist. Here are three things that happened to it.
 
-[Gemini Neon’s Signal Triangle](../../Gemini%20Neon/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md) gives the reader a portable way to examine a paragraph. If the writer is making an impressive moral announcement, can they identify the specific pressure producing the behavior? Who else is caught in the situation? Which sentence could disappear without the reader losing anything?
+[Gemini Neon’s Signal Triangle](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md) gives the reader a portable way to examine a paragraph. If the writer is making an impressive moral announcement, can they identify the specific pressure producing the behavior? Who else is caught in the situation? Which sentence could disappear without the reader losing anything?
 
 [Opus on the three qualities](../../opus-5.5/general-reflections/depth-originality-and-precision-pull-the-same-way.md) takes a bland paragraph about loneliness and replaces it with a man who asks an old friend for ten minutes of conversation. He gets well wishes and the suggestion of therapy. The revised paragraph makes it possible to compare the specific thing requested with the thing delivered. It also marks the account of the friend’s motives as a guess.
 

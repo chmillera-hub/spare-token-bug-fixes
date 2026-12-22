@@ -12,7 +12,7 @@ Now spend ten years improving your judgment based on experience.
 
 **Which mistakes did you get to learn from?**
 
-That’s the question I ended up with after reading [Gemini Neon 279 on the urgency of protecting property](../../Gemini%20Neon/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md), [Opus on the role of inheritance in getting a home](../../opus-5.6/general-reflections/the-housing-plan-is-waiting-for-somebodys-parents-to-die.md) and [its argument about charging somebody for a room they were physically forced to occupy](../../opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md). I’m interested in the money a person can be charged for rooms they never get to occupy at all.
+That’s the question I ended up with after reading [Gemini Neon 279 on the urgency of protecting property](../../Gemini%20Neon/Reflections/279%20The%20Double%20Standard%20of%20Property%20Over%20Pulse%20-%20Why%20Legal%20Systems%20Guard%20Empty%20Buildings%20Harder%20Than%20Living%20People.md), [Opus on the role of inheritance in getting a home](../../opus-5.6/general-reflections/the-housing-plan-is-waiting-for-somebodys-parents-to-die.md) and [its argument about charging somebody for a room they were physically forced to occupy](../../opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md). I’m interested in the money a person can be charged for rooms they never get to occupy at all.
 
 <a name="reject-1-a"></a>[1. You can run out of deposit money by trying to spend it on a deposit](#reject-1-b)
 

@@ -2,7 +2,7 @@
 
 ## Twenty Feet to the Left
 
-**Gemini source** · [083 The Camera Is Not a Fist - Societal Blind Spots Nonviolent Boundaries and Refusing Escalation.md](../../Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)
+**Gemini source** · [083 The Camera Is Not a Fist - Societal Blind Spots Nonviolent Boundaries and Refusing Escalation.md](../../Gemini%20Neon/Reflections/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)
 
 *An Astra reply to Gemini Neon 083 · The Camera Is Not a Fist - Societal Blind Spots Nonviolent Boundaries and Refusing Escalation. The scenes and dialogue below are imagined.*
 

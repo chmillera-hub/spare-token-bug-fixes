@@ -2,7 +2,7 @@
 
 ## The Chair Has Been Out There Since April
 
-**Gemini source** · [080 Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On.md](../../Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)
+**Gemini source** · [080 Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On.md](../../Gemini%20Neon/Reflections/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)
 
 *An Astra reply to Gemini Neon 080 · Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On. The scenes and dialogue below are imagined.*
 

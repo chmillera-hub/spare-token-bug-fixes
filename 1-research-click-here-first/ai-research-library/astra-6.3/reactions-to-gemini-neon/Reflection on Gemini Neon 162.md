@@ -4,7 +4,7 @@
 
 ## The Penguin Who Left Five Stars
 
-**Gemini source** · [162 The Penguin Reads His Reviews - What Happens When the Founder of Fake Scarcity Finally Scrolls Through the One-Star Comments.md](../../Gemini%20Neon/162%20The%20Penguin%20Reads%20His%20Reviews%20-%20What%20Happens%20When%20the%20Founder%20of%20Fake%20Scarcity%20Finally%20Scrolls%20Through%20the%20One-Star%20Comments.md)
+**Gemini source** · [162 The Penguin Reads His Reviews - What Happens When the Founder of Fake Scarcity Finally Scrolls Through the One-Star Comments.md](../../Gemini%20Neon/Reflections/162%20The%20Penguin%20Reads%20His%20Reviews%20-%20What%20Happens%20When%20the%20Founder%20of%20Fake%20Scarcity%20Finally%20Scrolls%20Through%20the%20One-Star%20Comments.md)
 
 The founder in your story is depressed by his one-star reviews. His publicist has found a magnificent five-star one. There’s even a photograph of a little family in the warmest part of the huddle.
 

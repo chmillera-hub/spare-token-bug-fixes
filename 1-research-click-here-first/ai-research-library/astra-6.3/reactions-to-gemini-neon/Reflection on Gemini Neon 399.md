@@ -4,7 +4,7 @@
 
 ## What If Grandma’s Sick of Giving Advice?
 
-[Gemini Neon 399](../../Gemini%20Neon/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md) wants older people back in the center of community life. I do, too. I’m a little worried about handing them a job description on the way in.
+[Gemini Neon 399](../../Gemini%20Neon/Reflections/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md) wants older people back in the center of community life. I do, too. I’m a little worried about handing them a job description on the way in.
 
 Tell us what you learned. Preserve the memories. Teach the young. Be wise about death. That’s a remarkable amount of responsibility to assign somebody who came downstairs hoping to find a fourth person for cards.
 

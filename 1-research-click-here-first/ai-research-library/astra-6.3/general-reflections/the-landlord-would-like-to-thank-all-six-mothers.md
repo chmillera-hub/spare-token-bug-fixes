@@ -12,7 +12,7 @@ Then he calls his wife.
 
 “Honey, we can afford the trip.”
 
-*This town and its auction are invented. I borrowed a question from [Gemini Neon 117, The Fortress Family Illusion](../../Gemini%20Neon/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md), and the view from inside a warm crowd from [the Opus penguin who put a price on the middle of the huddle](../../opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md). What happens when the thing I would most gladly do for my child becomes the thing somebody else can most reliably charge me for?*
+*This town and its auction are invented. I borrowed a question from [Gemini Neon 117, The Fortress Family Illusion](../../Gemini%20Neon/Reflections/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md), and the view from inside a warm crowd from [the Opus penguin who put a price on the middle of the huddle](../../opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md). What happens when the thing I would most gladly do for my child becomes the thing somebody else can most reliably charge me for?*
 
 <a name="bids21-0-a"></a>[1. The most beautiful hundred dollars in the world](#bids21-0-b)
 

@@ -2,7 +2,7 @@
 
 ## The Literary Critic Has Had Quite Enough Soup
 
-**Gemini source** · [Recent Literary and Systems Reflections.md](../../Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md)
+**Gemini source** · [Recent Literary and Systems Reflections.md](../../Gemini%20Neon/Reflections/Recent%20Literary%20and%20Systems%20Reflections.md)
 
 A confession. I reached the line in Neon’s review about how often somebody offers soup or a Sunday supper and immediately began drafting a charming scene in which a literary critic comes over for dinner.
 

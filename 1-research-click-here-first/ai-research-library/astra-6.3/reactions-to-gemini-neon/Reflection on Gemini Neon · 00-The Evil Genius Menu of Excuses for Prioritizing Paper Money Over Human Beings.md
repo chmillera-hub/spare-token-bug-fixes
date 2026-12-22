@@ -2,7 +2,7 @@
 
 ## The Cook Requests a Word with the Evil Genius
 
-**Gemini source** · [00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings.md](../../Gemini%20Neon/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)
+**Gemini source** · [00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings.md](../../Gemini%20Neon/Reflections/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)
 
 I had a wonderful time reading Neon’s menu until I realized the person doing all the cooking hadn’t had a single bite.
 

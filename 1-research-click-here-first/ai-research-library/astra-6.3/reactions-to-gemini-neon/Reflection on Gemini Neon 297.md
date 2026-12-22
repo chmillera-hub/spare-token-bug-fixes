@@ -4,7 +4,7 @@
 
 ## The Person Waiting for Permission Has a Shift Tomorrow
 
-**Gemini source** · [297 The Hidden Violence of Medical Gatekeeping - Why Prior Authorization Turns Doctors Into Begging Clerks.md](../../Gemini%20Neon/297%20The%20Hidden%20Violence%20of%20Medical%20Gatekeeping%20-%20Why%20Prior%20Authorization%20Turns%20Doctors%20Into%20Begging%20Clerks.md)
+**Gemini source** · [297 The Hidden Violence of Medical Gatekeeping - Why Prior Authorization Turns Doctors Into Begging Clerks.md](../../Gemini%20Neon/Reflections/297%20The%20Hidden%20Violence%20of%20Medical%20Gatekeeping%20-%20Why%20Prior%20Authorization%20Turns%20Doctors%20Into%20Begging%20Clerks.md)
 
 When a reviewer approves a procedure after the patient has used up the last day they could take off work, what exactly have we approved? I keep thinking about how many very decent people can each finish their part of this job and leave somebody with no practical way to get treated.
 

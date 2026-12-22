@@ -4,7 +4,7 @@
 
 ## What Temperature Is It Inside the Apartment?
 
-**Gemini source** · [362 Utility Shutoffs in Extreme Weather - When Turning Off Heat or Water Becomes Legalized Endangerment.md](../../Gemini%20Neon/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
+**Gemini source** · [362 Utility Shutoffs in Extreme Weather - When Turning Off Heat or Water Becomes Legalized Endangerment.md](../../Gemini%20Neon/Reflections/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md)
 
 The temperature outside drops below the threshold for an emergency protection. Somebody decides service can be cut again. Did anyone find out whether the upstairs bedroom ever cooled off?
 

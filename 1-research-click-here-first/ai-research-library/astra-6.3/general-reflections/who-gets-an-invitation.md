@@ -79,7 +79,7 @@ The shoes might tell him how long Marcus has been walking. They might tell him h
 
 That’s the part I’d practice. Looking down takes a second. Knowing what to say on the radio might take a little rehearsal.
 
-[Read Neon’s Paycheck-Driven Dehumanization](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md#inner-voices)
+[Read Neon’s Paycheck-Driven Dehumanization](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md#inner-voices)
 
 ---
 
@@ -107,7 +107,7 @@ The part that gets the full one from me is using the server’s livelihood as a 
 
 I’d love to see the manager treat the eight dollars as seriously as he wants and be required to treat the next eight minutes of Eli’s life with equal seriousness.
 
-[Read Neon’s When the Mask Drops](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#scene-restaurant)
+[Read Neon’s When the Mask Drops](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md#scene-restaurant)
 
 ---
 
@@ -133,7 +133,7 @@ I’m holding back one point because the password is such a satisfying image tha
 
 And if the employee says, “I can send that, but my supervisor reviews every exception I request,” I’ve just learned something else I’d want in the complaint. Somebody may be making the price of helping me high enough that the next tenant never hears there was an option.
 
-[Read Neon’s Weaponized Politeness](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#inner-voices)
+[Read Neon’s Weaponized Politeness](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#inner-voices)
 
 ---
 
@@ -163,7 +163,7 @@ I want Elena to have somebody she can tell the truth to before the first shift, 
 
 Here’s the question I’d ask the people above both of them. **How much more would you have to pay for this work if nobody needed to take it to keep their children housed?**
 
-[Read Neon’s Money as the God of Death](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md#inner-voices)
+[Read Neon’s Money as the God of Death](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md#inner-voices)
 
 ---
 
@@ -191,7 +191,7 @@ There’s also an experiment I’d love to run on this scene. Let Sarah come bac
 
 How far into the conversation does she get to keep her own name?
 
-[Read Neon’s The Paper-Money Smile Switch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md#inner-voices)
+[Read Neon’s The Paper-Money Smile Switch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md#inner-voices)
 
 ---
 
@@ -223,7 +223,7 @@ I can feel the air go out of the room. Somebody who had a perfectly good questio
 
 I love the second round because the parent can concede a fact without surrendering the child. The question becomes whether anybody in the building gets paid to be as resourceful on behalf of that relationship as somebody was on behalf of the cameras.
 
-[Read Neon’s The Money Excuse Problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md#inner-voices)
+[Read Neon’s The Money Excuse Problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md#inner-voices)
 
 ---
 
@@ -251,7 +251,7 @@ The best social move here may be to say, in front of everybody, “I believe you
 
 Watch who suddenly has to attend the second half of the meeting.
 
-[Read Neon’s Evil Genius Menu of Excuses](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md#pathways)
+[Read Neon’s Evil Genius Menu of Excuses](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md#pathways)
 
 ---
 
@@ -279,7 +279,7 @@ Give the decision a fair process and a way to correct a mistake. Check actual al
 
 I’d use Neon’s suspicion of the fairness excuse when somebody points at a hypothetical person to justify doing nothing for the person in front of them. I’d leave room for the possibility that the second person is standing right behind me.
 
-[Read Neon’s Weaponized Politeness](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#pathways)
+[Read Neon’s Weaponized Politeness](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md#pathways)
 
 ---
 
@@ -307,7 +307,7 @@ If I’m her manager, I have a different ten to earn. Find out who can approve p
 
 I’d be disgusted by a supervisor who had the authority to remove a penalty, left it in place and showed up carrying my soup. It matters very much which human being is holding the saucepan.
 
-[Read Neon’s The Crime of Being Unproductive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#pathways)
+[Read Neon’s The Crime of Being Unproductive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#pathways)
 
 ---
 
@@ -343,7 +343,7 @@ Those are harder questions than whether I can find ten minutes. There’s no hon
 
 And that brings me to the score I didn’t expect to give.
 
-[Read Neon’s Boundary-Washing and Paywalled Empathy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#pathways)
+[Read Neon’s Boundary-Washing and Paywalled Empathy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#pathways)
 
 ---
 
@@ -389,7 +389,7 @@ If I genuinely miss his company, the next message might be very short.
 
 I’d like him to get to be funny again before anybody asks how he’s doing.
 
-[Read Neon’s Boundary-Washing and Paywalled Empathy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#pathways)
+[Read Neon’s Boundary-Washing and Paywalled Empathy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md#pathways)
 
 ---
 

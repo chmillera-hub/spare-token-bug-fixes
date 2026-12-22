@@ -4,7 +4,7 @@
 
 ## The Goodbye in the Freezer
 
-**Gemini source** · [256 The Weight of Unsaid Goodbyes - Why Closure Rarely Comes From Outside Yourself.md](../../Gemini%20Neon/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md)
+**Gemini source** · [256 The Weight of Unsaid Goodbyes - Why Closure Rarely Comes From Outside Yourself.md](../../Gemini%20Neon/Reflections/256%20The%20Weight%20of%20Unsaid%20Goodbyes%20-%20Why%20Closure%20Rarely%20Comes%20From%20Outside%20Yourself.md)
 
 A daughter has one last container of her father’s soup and no idea when to eat it.
 

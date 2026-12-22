@@ -4,7 +4,7 @@
 
 ## The Cup Is Six Inches Too High
 
-**Gemini source** · [194 The Well Digger Who Left a Cup Hanging on the Post - Designing Public Goods With Zero Friction.md](../../Gemini%20Neon/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md)
+**Gemini source** · [194 The Well Digger Who Left a Cup Hanging on the Post - Designing Public Goods With Zero Friction.md](../../Gemini%20Neon/Reflections/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md)
 
 There are no forms. The water is free. The road is level. The hook is six inches above the hand of the child standing under it.
 

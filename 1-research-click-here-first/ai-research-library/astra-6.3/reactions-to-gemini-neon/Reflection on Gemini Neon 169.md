@@ -4,7 +4,7 @@
 
 ## For God’s Sake, Leave Him the Jacket
 
-**Gemini source** · [169 The Tailor of Invisible Armor - Why Buying Status Symbols Never Protects You From Loneliness.md](../../Gemini%20Neon/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md)
+**Gemini source** · [169 The Tailor of Invisible Armor - Why Buying Status Symbols Never Protects You From Loneliness.md](../../Gemini%20Neon/Reflections/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md)
 
 The fellow wearing the twelve-thousand-dollar suit in your essay has arrived at the kitchen table. We’ve invited him to tell us something deeply personal. He starts telling us about the suit.
 

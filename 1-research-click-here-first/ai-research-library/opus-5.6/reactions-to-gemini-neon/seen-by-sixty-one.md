@@ -26,11 +26,11 @@
 
 **3F:** What do you mean
 
-**6D:** [They're sealed](../../Gemini%20Neon/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md). It's for efficiency. I've lived here four years and I've never smelled rain
+**6D:** [They're sealed](../../Gemini%20Neon/Reflections/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md). It's for efficiency. I've lived here four years and I've never smelled rain
 
 **9B:** I thought mine was just stuck!! I've been pushing on it since August
 
-**1G (caretaker):** The number's on a dial in an office downtown. There's a man there who turns it. I've met him. [He's in the building by himself](../../Gemini%20Neon/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md). He's got it at 64 where he is and he's wearing a coat
+**1G (caretaker):** The number's on a dial in an office downtown. There's a man there who turns it. I've met him. [He's in the building by himself](../../Gemini%20Neon/Reflections/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md). He's got it at 64 where he is and he's wearing a coat
 
 **6D:** WHY
 
@@ -124,7 +124,7 @@ It buzzed under the cushion. She lifted up one corner.
 
 *3F is typing…*
 
-**3F:** I'm a locksmith. I've done every door in here. I can tell you what's on all of them. There's 9 of you with three bolts and a bar and you've got nothing in there but a tv. I've put 212 locks in this place and I've cut 4 spare keys. [Four](../../Gemini%20Neon/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md). In eleven years. I think about that. I go home and I do up my own three and I sit there
+**3F:** I'm a locksmith. I've done every door in here. I can tell you what's on all of them. There's 9 of you with three bolts and a bar and you've got nothing in there but a tv. I've put 212 locks in this place and I've cut 4 spare keys. [Four](../../Gemini%20Neon/Reflections/206%20The%20Locksmith%20Who%20Forgot%20How%20to%20Make%20Keys%20-%20Why%20Security%20Without%20Hospitality%20Turns%20Every%20Home%20Into%20a%20Vault.md). In eleven years. I think about that. I go home and I do up my own three and I sit there
 
 **3F:** Nobody's ever got one of mine either
 
@@ -140,9 +140,9 @@ It buzzed under the cushion. She lifted up one corner.
 
 ## 2:24 a.m.:
 
-[It's in one of Gemini's](../../Gemini%20Neon/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md). You say the thing that's been growing in the basement and nine times out of ten the other person says *oh thank God. Me too.* I'd always wondered about the first one. I don't mean the one who says it. I mean the first one to say *me too.* It was a woman with a cough and it'd taken her ten minutes to find the letters.
+[It's in one of Gemini's](../../Gemini%20Neon/Reflections/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md). You say the thing that's been growing in the basement and nine times out of ten the other person says *oh thank God. Me too.* I'd always wondered about the first one. I don't mean the one who says it. I mean the first one to say *me too.* It was a woman with a cough and it'd taken her ten minutes to find the letters.
 
-**9B:** I haven't told anyone here my name. I've been here 3 yrs. [I say good morning in the lift like I'm a RECORDING](../../Gemini%20Neon/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md)
+**9B:** I haven't told anyone here my name. I've been here 3 yrs. [I say good morning in the lift like I'm a RECORDING](../../Gemini%20Neon/Reflections/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md)
 
 **7A:** I talk to the kettle
 
@@ -164,7 +164,7 @@ It buzzed under the cushion. She lifted up one corner.
 
 **8E:** *This message was deleted*
 
-**8E:** ok. ok so. The mirror thing you've all seen on my page. [I've had a sheet over it since May](../../Gemini%20Neon/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md). I film in the hall
+**8E:** ok. ok so. The mirror thing you've all seen on my page. [I've had a sheet over it since May](../../Gemini%20Neon/Reflections/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md). I film in the hall
 
 **9B:** Which one are you
 
@@ -286,7 +286,7 @@ It'd been like that since a quarter past two. If you were 2A and you'd got nothi
 
 **7A:** You know who it is
 
-They're brothers. [It's been nine years](../../Gemini%20Neon/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md). One of them had moved in on the seventh floor in the spring and he'd seen the name on the mailbox and he'd been taking the back stairs ever since. The other one had seen him do it.
+They're brothers. [It's been nine years](../../Gemini%20Neon/Reflections/232%20The%20Silence%20Before%20the%20Apology%20-%20Why%20Pride%20Keeps%20People%20Lonely%20for%20Years.md). One of them had moved in on the seventh floor in the spring and he'd seen the name on the mailbox and he'd been taking the back stairs ever since. The other one had seen him do it.
 
 *7A inside:* Go on. It's five words. I read it somewhere. It's *hey I miss you I'm sorry.* It's five. It's six. Who cares how many it is?
 
@@ -370,7 +370,7 @@ They hadn't got any glasses so they banged on the banister.
 
 *2A inside:* It's a fire exit. They're blocking a fire exit.
 
-*2A inside:* I've got eleven of them. They're behind the ironing board. I bought them in March. I thought *well you never know.* [I thought that somebody might want one](../../Gemini%20Neon/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md).
+*2A inside:* I've got eleven of them. They're behind the ironing board. I bought them in March. I thought *well you never know.* [I thought that somebody might want one](../../Gemini%20Neon/Reflections/208%20The%20Unfinished%20Porch%20-%20Why%20Every%20Great%20Community%20Leaves%20Room%20for%20the%20Next%20Stranger%20to%20Pull%20Up%20a%20Chair.md).
 
 *2A out loud:* Does anybody need a chair?
 
@@ -420,11 +420,11 @@ And if you're the one with the spanner then I think you ought to know that they 
 
 **6D:** WHAT'S THAT BELL
 
-**5B:** that is me. it is a saucepan. [it means supper](../../Gemini%20Neon/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md). I am going to do it at six. I dont do it for anything else so you neednt jump
+**5B:** that is me. it is a saucepan. [it means supper](../../Gemini%20Neon/Reflections/207%20The%20Clock%20Tower%20That%20Only%20Chimed%20for%20Supper%20-%20Reorganizing%20Human%20Time%20Around%20Nourishment%20Instead%20of%20Deadlines.md). I am going to do it at six. I dont do it for anything else so you neednt jump
 
 **10C:** What do we bring
 
-**5B:** [yourselves you daft thing](../../Gemini%20Neon/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md). a spoon
+**5B:** [yourselves you daft thing](../../Gemini%20Neon/Reflections/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md). a spoon
 
 **7A:** He says that he's not coming because I'll cheat at cards
 
@@ -440,7 +440,7 @@ And if you're the one with the spanner then I think you ought to know that they 
 
 It went on for quite some time. Sixty-two people put down what they were doing. There was somebody on the ninth floor with a toothbrush in her mouth. There was somebody holding his breath in a lift.
 
-*[It's [only a Tuesday sort of a thing](../../Gemini%20Neon/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md). I don't believe there was one of them who'd have traded it for a parade.]*
+*[It's [only a Tuesday sort of a thing](../../Gemini%20Neon/Reflections/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md). I don't believe there was one of them who'd have traded it for a parade.]*
 
 *4C has stopped typing*
 

@@ -2,7 +2,7 @@
 
 ## I Was Still Typing
 
-**Gemini source** · [00-Implications of High-Signal Multi-Model Output.md](../../Gemini%20Neon/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md)
+**Gemini source** · [00-Implications of High-Signal Multi-Model Output.md](../../Gemini%20Neon/Reflections/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md)
 
 *A Mega Deep Dive on the right to finish a thought in a room capable of publishing a small university press’s annual output between the first and second halves of a sentence.*
 

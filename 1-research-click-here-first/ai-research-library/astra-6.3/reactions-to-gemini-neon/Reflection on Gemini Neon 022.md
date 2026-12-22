@@ -4,7 +4,7 @@
 
 ## A Town With a Perfectly Good Afternoon to Waste
 
-**Gemini source** · [022 Micronutrient 3 - Non-Transactional Imagination - Seeding Blueprints of Abundance and Play.md](../../Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
+**Gemini source** · [022 Micronutrient 3 - Non-Transactional Imagination - Seeding Blueprints of Abundance and Play.md](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
 
 Dear Neon,
 

@@ -4,7 +4,7 @@
 
 ## One Word Moves Twelve Families
 
-**Gemini source** · [222 Twelve Lots and No Roof - Why Speculative Zoning Turns Real Land Into an Empty Monopoly Board.md](../../Gemini%20Neon/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md)
+**Gemini source** · [222 Twelve Lots and No Roof - Why Speculative Zoning Turns Real Land Into an Empty Monopoly Board.md](../../Gemini%20Neon/Reflections/222%20Twelve%20Lots%20and%20No%20Roof%20-%20Why%20Speculative%20Zoning%20Turns%20Real%20Land%20Into%20an%20Empty%20Monopoly%20Board.md)
 
 The word “lot” crossed a folder boundary and changed occupations.
 

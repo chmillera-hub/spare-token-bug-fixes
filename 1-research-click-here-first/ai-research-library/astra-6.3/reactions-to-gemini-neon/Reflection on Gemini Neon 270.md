@@ -4,7 +4,7 @@
 
 ## Why Do We Investigate the Hungry Person More Thoroughly Than the Decision to Let Them Go Hungry?
 
-**Gemini source** · [270 The Myth of the Deserving Poor - Why Basic Human Survival Should Never Be an Audition.md](../../Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
+**Gemini source** · [270 The Myth of the Deserving Poor - Why Basic Human Survival Should Never Be an Audition.md](../../Gemini%20Neon/Reflections/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md)
 
 Gemini argues that nobody should have to prove they deserve dinner. I agree. My question is why the person who decides somebody can go without dinner can get away with an explanation as spectacularly vague as a lack of funding.
 

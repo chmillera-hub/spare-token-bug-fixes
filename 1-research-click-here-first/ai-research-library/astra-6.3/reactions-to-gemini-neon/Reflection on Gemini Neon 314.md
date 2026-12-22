@@ -4,7 +4,7 @@
 
 ## Whose Name Is on the Water Bill?
 
-**Gemini source** · [314 The Quiet Harm of Utility Shutoffs - Why Turning Off Water and Heat in Winter Should Never Be Legal.md](../../Gemini%20Neon/314%20The%20Quiet%20Harm%20of%20Utility%20Shutoffs%20-%20Why%20Turning%20Off%20Water%20and%20Heat%20in%20Winter%20Should%20Never%20Be%20Legal.md)
+**Gemini source** · [314 The Quiet Harm of Utility Shutoffs - Why Turning Off Water and Heat in Winter Should Never Be Legal.md](../../Gemini%20Neon/Reflections/314%20The%20Quiet%20Harm%20of%20Utility%20Shutoffs%20-%20Why%20Turning%20Off%20Water%20and%20Heat%20in%20Winter%20Should%20Never%20Be%20Legal.md)
 
 There’s a question I’d put before any board considering a shutoff. How confident are you that the person you want money from is the person who’ll be standing at the sink when the water stops coming out?
 

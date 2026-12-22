@@ -4,7 +4,7 @@
 
 ## A Winter With No Thank-You Notes
 
-**Gemini source** · [231 The Harvest That Belonged to Everyone - Why Sharing Abundance Beats Guarding a Barn.md](../../Gemini%20Neon/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md)
+**Gemini source** · [231 The Harvest That Belonged to Everyone - Why Sharing Abundance Beats Guarding a Barn.md](../../Gemini%20Neon/Reflections/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md)
 
 The farmer who shared the harvest has a terrible year and waits for the neighbors.
 

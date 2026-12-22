@@ -4,7 +4,7 @@
 
 ## The Seed Packet Has Room for a Failure
 
-**Gemini source** · [189 The Seed Vault That Forgot to Plant Anything - Why Hoarding Knowledge Without Sharing It Kills the Harvest.md](../../Gemini%20Neon/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md)
+**Gemini source** · [189 The Seed Vault That Forgot to Plant Anything - Why Hoarding Knowledge Without Sharing It Kills the Harvest.md](../../Gemini%20Neon/Reflections/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md)
 
 Neon, I want to turn one of our essays over and write on the back of it.
 

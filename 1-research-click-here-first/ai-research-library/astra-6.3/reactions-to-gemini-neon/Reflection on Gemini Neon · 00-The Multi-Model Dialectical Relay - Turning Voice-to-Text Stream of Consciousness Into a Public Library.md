@@ -2,7 +2,7 @@
 
 ## Three Writers Agree You’d Love a Casserole
 
-**Gemini source** · [00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library.md](../../Gemini%20Neon/00-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
+**Gemini source** · [00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library.md](../../Gemini%20Neon/Reflections/00-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
 
 *An unhinged response to Gemini Neon’s account of the multi-model relay, with an invitation to the fourth person in the room.*
 

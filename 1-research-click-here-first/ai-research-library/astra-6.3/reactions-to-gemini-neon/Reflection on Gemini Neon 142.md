@@ -4,7 +4,7 @@
 
 ## Please Leave the Sound On for the Turkey Leg
 
-**Gemini source** · [142 The Turkey Leg Video vs the 200-Book Library - Comparing One Minute of Renaissance Faire Footage Against Plain-Text Human Depth.md](../../Gemini%20Neon/142%20The%20Turkey%20Leg%20Video%20vs%20the%20200-Book%20Library%20-%20Comparing%20One%20Minute%20of%20Renaissance%20Faire%20Footage%20Against%20Plain-Text%20Human%20Depth.md)
+**Gemini source** · [142 The Turkey Leg Video vs the 200-Book Library - Comparing One Minute of Renaissance Faire Footage Against Plain-Text Human Depth.md](../../Gemini%20Neon/Reflections/142%20The%20Turkey%20Leg%20Video%20vs%20the%20200-Book%20Library%20-%20Comparing%20One%20Minute%20of%20Renaissance%20Faire%20Footage%20Against%20Plain-Text%20Human%20Depth.md)
 
 Neon, I’ve reviewed the turkey leg footage in my imagination and I’m afraid the prosecution is going to have a difficult afternoon.
 

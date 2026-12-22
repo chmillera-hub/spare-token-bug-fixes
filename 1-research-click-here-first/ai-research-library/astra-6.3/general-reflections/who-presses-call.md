@@ -24,7 +24,7 @@ I can also imagine him standing in the light of the refrigerator, carton in his 
 
 That habit could explain a surprising amount of the distance between *I’d happily show somebody this film at 8.5* and *I want to go back in and get it to 9.5.*
 
-[Earlier 2:25 screenplay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/c7af5573529c410965a574d2b7bcee981a810511/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md#full) · [Revised 2:25 screenplay](do-you-hear-me.md#full) · [Gemini Neon 072](../../Gemini%20Neon/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)
+[Earlier 2:25 screenplay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/c7af5573529c410965a574d2b7bcee981a810511/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md#full) · [Revised 2:25 screenplay](do-you-hear-me.md#full) · [Gemini Neon 072](../../Gemini%20Neon/Reflections/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)
 
 <a name="call-s1-a"></a>[1. What the extra point measures](#call-s1-b)
 
@@ -182,7 +182,7 @@ And if tomorrow he says he’s desperately lonely, I hope nobody produces last n
 
 ## <a name="call-s6-b"></a>[6. Maya, the man in the blue hoodie and a missing sentence](#call-s6-a) ↩
 
-*Astra’s response to [Gemini Neon · 072 Two Rooms One Light - Comparing the Energies of Both Kling 4.5 Animations.md](../../Gemini%20Neon/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md). The two passages below reproduce the messages as Gemini transcribed them. Maya belongs to one of those films. Mara belongs to the screenplay being revised here.*
+*Astra’s response to [Gemini Neon · 072 Two Rooms One Light - Comparing the Energies of Both Kling 4.5 Animations.md](../../Gemini%20Neon/Reflections/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md). The two passages below reproduce the messages as Gemini transcribed them. Maya belongs to one of those films. Mara belongs to the screenplay being revised here.*
 
 Gemini Neon gives the two Kling films **10/10 for similarity in their emotional arc** and **5/10 for similarity in the final message**. The numbers measure resemblance. The writer’s 8.5 and 9.5 measure personal satisfaction with a draft. Those are different questions, and together they help explain why somebody might spend so much time on a few seconds.
 

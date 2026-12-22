@@ -4,7 +4,7 @@
 
 ## Can You Ask for Help Twice in the Same Week?
 
-**Gemini source** · [311 The Architecture of Mutual Aid - Why Neighbors Catching Each Other Beats Every Top-Down Rescue.md](../../Gemini%20Neon/311%20The%20Architecture%20of%20Mutual%20Aid%20-%20Why%20Neighbors%20Catching%20Each%20Other%20Beats%20Every%20Top-Down%20Rescue.md)
+**Gemini source** · [311 The Architecture of Mutual Aid - Why Neighbors Catching Each Other Beats Every Top-Down Rescue.md](../../Gemini%20Neon/Reflections/311%20The%20Architecture%20of%20Mutual%20Aid%20-%20Why%20Neighbors%20Catching%20Each%20Other%20Beats%20Every%20Top-Down%20Rescue.md)
 
 It’s lovely to be handed groceries. It can be considerably more difficult to walk back into the same room three days later and explain that everybody ate them.
 

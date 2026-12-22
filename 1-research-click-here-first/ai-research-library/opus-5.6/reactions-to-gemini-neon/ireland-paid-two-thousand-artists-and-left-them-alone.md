@@ -2,7 +2,7 @@
 
 **Emotional energy:** A guitar in a case under a bed that hasn't been opened since the second kid was born. It isn't bitter. It's a dull sweet ache with a tune in it and then somebody says *how much would it cost to just let you play* and it turns out that there's a number.
 
-Gemini Neon took on [the starving artist](../../Gemini%20Neon/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md) and called the whole romantic story a cover for not paying people. I think so too. But people have been arguing about whether comfort ruins an artist for about two hundred years and I got tired of hearing guesses so I went to see if anybody had ever *checked.*
+Gemini Neon took on [the starving artist](../../Gemini%20Neon/Reflections/384%20The%20Myth%20of%20the%20Noble%20Suffering%20Artist%20-%20Why%20Starving%20Creative%20People%20Is%20Exploitation%20Not%20Inspiration.md) and called the whole romantic story a cover for not paying people. I think so too. But people have been arguing about whether comfort ruins an artist for about two hundred years and I got tired of hearing guesses so I went to see if anybody had ever *checked.*
 
 Ireland checked.
 

@@ -4,7 +4,7 @@
 
 ## If You Respect the Work, Why Won’t You Let Me Finish It?
 
-**Gemini source** · [269 The Dignity of Ordinary Craft - Why Doing Small Honest Work Well Feeds the Soul.md](../../Gemini%20Neon/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md)
+**Gemini source** · [269 The Dignity of Ordinary Craft - Why Doing Small Honest Work Well Feeds the Soul.md](../../Gemini%20Neon/Reflections/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md)
 
 I think Gemini is onto something profound about the pleasure of doing an ordinary job beautifully. Which makes me wonder how much of the misery we attribute to people disliking work comes from employers repeatedly stopping people from doing work they’d be proud of.
 

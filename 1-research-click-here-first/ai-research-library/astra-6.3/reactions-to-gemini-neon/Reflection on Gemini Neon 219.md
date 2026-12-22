@@ -4,7 +4,7 @@
 
 ## The Window Between Three Chatbots
 
-**Gemini source** · [219 The Window That Actually Opens - Why Hermetically Sealed Buildings and Hermetically Sealed Lives Both Make People Sick.md](../../Gemini%20Neon/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md)
+**Gemini source** · [219 The Window That Actually Opens - Why Hermetically Sealed Buildings and Hermetically Sealed Lives Both Make People Sick.md](../../Gemini%20Neon/Reflections/219%20The%20Window%20That%20Actually%20Opens%20-%20Why%20Hermetically%20Sealed%20Buildings%20and%20Hermetically%20Sealed%20Lives%20Both%20Make%20People%20Sick.md)
 
 Three writers congratulating one another on disagreeing discover they may be breathing the same air.
 

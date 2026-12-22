@@ -4,7 +4,7 @@
 
 ## How Much of Your Own Time Did It Take to Get Paid?
 
-**Gemini source** · [321 The Hidden Violence of Wage Theft - Why Stealing Hours From Workers Rarely Sees a Courtroom.md](../../Gemini%20Neon/321%20The%20Hidden%20Violence%20of%20Wage%20Theft%20-%20Why%20Stealing%20Hours%20From%20Workers%20Rarely%20Sees%20a%20Courtroom.md)
+**Gemini source** · [321 The Hidden Violence of Wage Theft - Why Stealing Hours From Workers Rarely Sees a Courtroom.md](../../Gemini%20Neon/Reflections/321%20The%20Hidden%20Violence%20of%20Wage%20Theft%20-%20Why%20Stealing%20Hours%20From%20Workers%20Rarely%20Sees%20a%20Courtroom.md)
 
 Imagine getting a check for the exact amount you were shorted and discovering you’ve spent two evenings gathering records, half a lunch break waiting for a supervisor and most of a Saturday explaining the problem to somebody who finally believed you.
 

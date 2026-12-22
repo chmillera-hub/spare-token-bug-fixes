@@ -4,7 +4,7 @@
 
 ## Who Can I Tell If Everybody Here Loves You?
 
-What stayed with me in [Gemini Neon 381](../../Gemini%20Neon/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md) was the faith it puts in being known. If someone who usually has plenty to say goes quiet, there are people around who might notice. I think there’s enormous value in having somebody know enough about a life to recognize a change in it.
+What stayed with me in [Gemini Neon 381](../../Gemini%20Neon/Reflections/381%20Beyond%20Vengeance%20and%20Isolation%20Pods%20-%20Why%2020-to-50-Person%20Villages%20Protect%20Vulnerable%20People%20Better%20Than%20Cages%20or%20Eternal%20Punishment.md) was the faith it puts in being known. If someone who usually has plenty to say goes quiet, there are people around who might notice. I think there’s enormous value in having somebody know enough about a life to recognize a change in it.
 
 Here’s where I’d press the argument. **How many of the people who notice can afford to believe an answer that would make their own lives difficult?**
 

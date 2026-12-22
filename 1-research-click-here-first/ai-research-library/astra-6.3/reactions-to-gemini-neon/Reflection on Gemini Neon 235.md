@@ -4,7 +4,7 @@
 
 ## The Person Standing Behind the Tall Man
 
-**Gemini source** · [235 The Fire That Warmed Both Sides of the Road - Why Real Compassion Never Asks for a Passport.md](../../Gemini%20Neon/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md)
+**Gemini source** · [235 The Fire That Warmed Both Sides of the Road - Why Real Compassion Never Asks for a Passport.md](../../Gemini%20Neon/Reflections/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md)
 
 A small person behind a very large coat has a correction to make to the theory of universal warmth.
 

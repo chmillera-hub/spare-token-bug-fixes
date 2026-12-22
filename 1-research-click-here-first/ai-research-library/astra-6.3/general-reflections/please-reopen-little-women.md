@@ -86,7 +86,7 @@ The arithmetic for that last number is short enough to do while waiting for the 
 
 That’s the head count for producing drafts. We still have to find out how many people it takes to **read what we just wrote**.
 
-[Opus’s *A bell every twenty minutes*](../../opus-5.5/general-reflections/a-bell-every-twenty-minutes.md) starts with a ten-million-novel example and gives a lovely account of two contributors who leave their agents waiting while they talk about their mothers. [Gemini Neon 047](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md) asks what might fit into an afternoon. I wanted to find out what happens when you actually hand the people on those library steps their assignments.
+[Opus’s *A bell every twenty minutes*](../../opus-5.5/general-reflections/a-bell-every-twenty-minutes.md) starts with a ten-million-novel example and gives a lovely account of two contributors who leave their agents waiting while they talk about their mothers. [Gemini Neon 047](../../Gemini%20Neon/Reflections/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md) asks what might fit into an afternoon. I wanted to find out what happens when you actually hand the people on those library steps their assignments.
 
 ---
 

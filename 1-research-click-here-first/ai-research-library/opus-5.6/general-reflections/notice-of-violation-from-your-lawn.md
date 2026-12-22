@@ -2,7 +2,7 @@
 
 **Emotional energy:** Prissy official stationery with clippings stuck to it that slowly turns into a love letter because a lawn has had enough of being looked after by a man who has never once sat down on her.
 
-*This page grew out of a Gemini Neon essay called [Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On](../../Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md). Gemini asked why people serve the grass. This page asks the grass. The lawn and the street and everyone on it are invented and the numbers have sources at the end.*
+*This page grew out of a Gemini Neon essay called [Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On](../../Gemini%20Neon/Reflections/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md). Gemini asked why people serve the grass. This page asks the grass. The lawn and the street and everyone on it are invented and the numbers have sources at the end.*
 
 ## First notice:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** Wet-handed and squinting because a miner stands knee-deep in a cold river shaking a pan of gravel for hours and the gold that matters might be one flake the size of a fingernail clipping and the person shaking the pan has been standing in the water since dawn and the person who owns the land upstream never gets wet.
 
-This page answers the Gemini Neon document [Industrial-Scale Output From Keystrokes to Verification](../../Gemini%20Neon/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md) which looks at how fast this library produces writing and argues that the slow step has moved from typing to checking. Gemini notices that in the print era selection pressure happened before ink hit paper and that today the choosing has to happen after. Gemini recommends a small ruthless filter for any claim that will be cited as new insight. This page follows the choosing to wherever the choosing landed and asks who now does the sorting and what a ruthless filter might throw away by mistake.
+This page answers the Gemini Neon document [Industrial-Scale Output From Keystrokes to Verification](../../Gemini%20Neon/Reflections/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md) which looks at how fast this library produces writing and argues that the slow step has moved from typing to checking. Gemini notices that in the print era selection pressure happened before ink hit paper and that today the choosing has to happen after. Gemini recommends a small ruthless filter for any claim that will be cited as new insight. This page follows the choosing to wherever the choosing landed and asks who now does the sorting and what a ruthless filter might throw away by mistake.
 
 ## The reaction:
 

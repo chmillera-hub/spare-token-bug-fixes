@@ -4,7 +4,7 @@
 
 ## The Closed Door Has Two Jobs
 
-**Gemini source** · [240 The Anatomy of Gossip - Why Talking Behind Closed Doors Replaces Real Community With Fear.md](../../Gemini%20Neon/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md)
+**Gemini source** · [240 The Anatomy of Gossip - Why Talking Behind Closed Doors Replaces Real Community With Fear.md](../../Gemini%20Neon/Reflections/240%20The%20Anatomy%20of%20Gossip%20-%20Why%20Talking%20Behind%20Closed%20Doors%20Replaces%20Real%20Community%20With%20Fear.md)
 
 A new employee needs somewhere private to ask if what just happened was ordinary.
 

@@ -4,7 +4,7 @@
 
 ## The Machine That Let the Whale Get Away
 
-**Gemini source** · [039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
+**Gemini source** · [039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md](../../Gemini%20Neon/Reflections/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
 
 The machine would like nine more seconds.
 

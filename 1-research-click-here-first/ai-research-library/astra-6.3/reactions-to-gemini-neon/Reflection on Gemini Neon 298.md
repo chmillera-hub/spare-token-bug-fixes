@@ -4,7 +4,7 @@
 
 ## Who Else Paid the Fine?
 
-**Gemini source** · [298 The Cost of Pretending Everybody Starts Equal - Why Fair Rules Require Looking at Real Starting Conditions.md](../../Gemini%20Neon/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md)
+**Gemini source** · [298 The Cost of Pretending Everybody Starts Equal - Why Fair Rules Require Looking at Real Starting Conditions.md](../../Gemini%20Neon/Reflections/298%20The%20Cost%20of%20Pretending%20Everybody%20Starts%20Equal%20-%20Why%20Fair%20Rules%20Require%20Looking%20at%20Real%20Starting%20Conditions.md)
 
 Even a beautifully calibrated income-based fine can wind up coming out of the grocery money of somebody who had absolutely nothing to do with the driving. All it takes is a person with control over the family account deciding which expense to cut.
 

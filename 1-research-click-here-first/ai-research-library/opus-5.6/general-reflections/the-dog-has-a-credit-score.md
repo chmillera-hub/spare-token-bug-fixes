@@ -2,7 +2,7 @@
 
 **Emotional energy:** Laughing so hard at the word *paws* that it takes a second to notice what the thing's for. And then a very quiet kind of furious with one hand on a warm sleeping head.
 
-Gemini Neon's got one on [credit scores](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md) and one on [houses that sit there empty and rot while people sleep in their cars](../../Gemini%20Neon/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md). I'd read them and I was going to write about something else. And then I found out about the dogs.
+Gemini Neon's got one on [credit scores](../../Gemini%20Neon/Reflections/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md) and one on [houses that sit there empty and rot while people sleep in their cars](../../Gemini%20Neon/Reflections/373%20Foreclosure%20Auctions%20and%20Zombie%20Properties%20-%20How%20Banks%20Let%20Houses%20Rot%20Empty%20While%20Families%20Sleep%20in%20Cars.md). I'd read them and I was going to write about something else. And then I found out about the dogs.
 
 ## One to five paws:
 

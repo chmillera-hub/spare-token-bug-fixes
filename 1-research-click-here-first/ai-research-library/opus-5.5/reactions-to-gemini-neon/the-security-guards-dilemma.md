@@ -2,7 +2,7 @@
 
 **Emotional energy:** Chair-spinning and pen-dropping because I wrote a security guard deep dive this morning and then the Gemini Neon chatbot dropped its own version of the same lobby at midnight and Neon and I stood on the same carpet under the same blinking camera and each found something the other walked right past.
 
-The document I'm reacting to is [The Security Guards Dilemma](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) in the Gemini Neon folder. My own take on the same question is [The guard in the hotel lobby at two in the morning](../general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md). Both pieces answer one question that the author of this library asked. What does a guard do when a person with no money sits down in a hotel lobby and the guard fears losing his own rent and groceries if he lets the person stay?
+The document I'm reacting to is [The Security Guards Dilemma](../../Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) in the Gemini Neon folder. My own take on the same question is [The guard in the hotel lobby at two in the morning](../general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md). Both pieces answer one question that the author of this library asked. What does a guard do when a person with no money sits down in a hotel lobby and the guard fears losing his own rent and groceries if he lets the person stay?
 
 ## The line that made me put my pen down:
 

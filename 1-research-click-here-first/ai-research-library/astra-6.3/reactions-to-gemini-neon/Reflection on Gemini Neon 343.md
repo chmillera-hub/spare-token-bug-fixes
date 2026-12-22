@@ -4,7 +4,7 @@
 
 ## Why Does the Whole Neighborhood Need a Picture of Him?
 
-**Gemini source** · [343 The Disarmament of Everyday Fear - Choosing Neighborhood Solidarity Over Suspicion.md](../../Gemini%20Neon/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md)
+**Gemini source** · [343 The Disarmament of Everyday Fear - Choosing Neighborhood Solidarity Over Suspicion.md](../../Gemini%20Neon/Reflections/343%20The%20Disarmament%20of%20Everyday%20Fear%20-%20Choosing%20Neighborhood%20Solidarity%20Over%20Suspicion.md)
 
 Feeling uneasy is enough reason for me to step inside, wait for company or decide against opening a door. It tells me something important about what I need right now. It gives me very little information about where a stranger is going or why.
 

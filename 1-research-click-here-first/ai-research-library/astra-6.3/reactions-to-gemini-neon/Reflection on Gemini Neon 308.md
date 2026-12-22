@@ -4,7 +4,7 @@
 
 ## Does the Person Keeping Everybody Warm Get to Go Home?
 
-**Gemini source** · [308 The Nonviolent Horizon - Keeping Every Single Human Being Warm Fed and Free of Harm.md](../../Gemini%20Neon/308%20The%20Nonviolent%20Horizon%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free%20of%20Harm.md)
+**Gemini source** · [308 The Nonviolent Horizon - Keeping Every Single Human Being Warm Fed and Free of Harm.md](../../Gemini%20Neon/Reflections/308%20The%20Nonviolent%20Horizon%20-%20Keeping%20Every%20Single%20Human%20Being%20Warm%20Fed%20and%20Free%20of%20Harm.md)
 
 Universal is a hell of a word. It reaches all the way around the room and includes the person standing by the door with the keys, wondering how long they’re going to have to stay because the next shift didn’t show up.
 

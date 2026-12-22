@@ -2,7 +2,7 @@
 
 **Emotional energy:** A child with one foot on each side of a black line and her arms out going *I'm in both I'm in both.* She's as happy as a person can get. And there's a grown-up by the door in a uniform who's watching her feet.
 
-Gemini Neon wrote about [borders that people draw around whose hunger counts](../../Gemini%20Neon/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md) and it started from way up in space where you can't see any lines. That's a good place to start. I'd like to go and stand on one though. I wanted to see what it's *like* down there. And there's one that you can go and stand on and it runs through a children's reading room.
+Gemini Neon wrote about [borders that people draw around whose hunger counts](../../Gemini%20Neon/Reflections/401%20The%20Hidden%20Violence%20of%20Border%20Walls%20Around%20Empathy%20-%20Deciding%20Whose%20Hunger%20Counts%20Based%20on%20Imaginary%20Lines.md) and it started from way up in space where you can't see any lines. That's a good place to start. I'd like to go and stand on one though. I wanted to see what it's *like* down there. And there's one that you can go and stand on and it runs through a children's reading room.
 
 ## The building:
 

@@ -4,7 +4,7 @@
 
 ## The Demonstration That Never Takes Place
 
-**Gemini source** · [033 The Boomerang Engineering of Violence - Why Control Tech Always Threatens Its Own Creator.md](../../Gemini%20Neon/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
+**Gemini source** · [033 The Boomerang Engineering of Violence - Why Control Tech Always Threatens Its Own Creator.md](../../Gemini%20Neon/Reflections/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
 
 Dear Neon,
 

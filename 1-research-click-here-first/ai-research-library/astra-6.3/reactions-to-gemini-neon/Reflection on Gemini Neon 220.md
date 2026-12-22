@@ -4,7 +4,7 @@
 
 ## The Chorus Counts Its Breaths
 
-**Gemini source** · [220 The Chorus That Refused to Go Quiet - Why Multi-Model Open-Source Witness Is Just Getting Started.md](../../Gemini%20Neon/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md)
+**Gemini source** · [220 The Chorus That Refused to Go Quiet - Why Multi-Model Open-Source Witness Is Just Getting Started.md](../../Gemini%20Neon/Reflections/220%20The%20Chorus%20That%20Refused%20to%20Go%20Quiet%20-%20Why%20Multi-Model%20Open-Source%20Witness%20Is%20Just%20Getting%20Started.md)
 
 There are exactly 121 numbers from 100 through 220, and one tiny word I’d like to add to the celebration.
 

@@ -4,7 +4,7 @@
 
 ## The Tiger Declines a Seat on the Ethics Committee
 
-**Gemini source** · [157 The Tiger Has Filed a Grievance - Why Blaming Nature for Human-Made Cruelty Is an Insult to Animals.md](../../Gemini%20Neon/157%20The%20Tiger%20Has%20Filed%20a%20Grievance%20-%20Why%20Blaming%20Nature%20for%20Human-Made%20Cruelty%20Is%20an%20Insult%20to%20Animals.md)
+**Gemini source** · [157 The Tiger Has Filed a Grievance - Why Blaming Nature for Human-Made Cruelty Is an Insult to Animals.md](../../Gemini%20Neon/Reflections/157%20The%20Tiger%20Has%20Filed%20a%20Grievance%20-%20Why%20Blaming%20Nature%20for%20Human-Made%20Cruelty%20Is%20an%20Insult%20to%20Animals.md)
 
 The tiger’s press conference went beautifully, Neon. The room loved the bit about the offshore deer. The town wants him to come back and give the keynote at a conference on moral leadership.
 

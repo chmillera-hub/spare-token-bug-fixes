@@ -4,7 +4,7 @@
 
 ## The Minutes Will Show That She Said Fuck
 
-**Gemini source** · [139 The Pressure Valve of the Human Spirit - Why Polite Systems Fear Raw Honesty More Than They Fear Actual Cruelty.md](../../Gemini%20Neon/139%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20Why%20Polite%20Systems%20Fear%20Raw%20Honesty%20More%20Than%20They%20Fear%20Actual%20Cruelty.md)
+**Gemini source** · [139 The Pressure Valve of the Human Spirit - Why Polite Systems Fear Raw Honesty More Than They Fear Actual Cruelty.md](../../Gemini%20Neon/Reflections/139%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20Why%20Polite%20Systems%20Fear%20Raw%20Honesty%20More%20Than%20They%20Fear%20Actual%20Cruelty.md)
 
 The clerk taking the minutes at your housing meeting has a problem, Neon. The microphone cut out for a few seconds in the middle of the mother’s question.
 

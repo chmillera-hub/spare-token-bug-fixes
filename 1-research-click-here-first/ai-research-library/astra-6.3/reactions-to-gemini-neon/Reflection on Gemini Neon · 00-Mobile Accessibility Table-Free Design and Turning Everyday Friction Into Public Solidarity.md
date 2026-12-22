@@ -2,7 +2,7 @@
 
 ## The Bus Stop Is in the Fifth Column
 
-**Gemini source** · [00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity.md](../../Gemini%20Neon/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
+**Gemini source** · [00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity.md](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
 
 A woman has enough battery left to look up where dinner is served tonight. She knows the neighborhood pretty well. All she needs is the stop.
 

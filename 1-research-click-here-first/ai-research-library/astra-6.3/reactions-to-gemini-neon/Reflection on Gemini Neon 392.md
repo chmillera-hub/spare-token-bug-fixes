@@ -4,7 +4,7 @@
 
 ## A Promotion Can Ruin a Very Good Lunch
 
-I’d like to put a slightly different explanation next to the loneliness in [Gemini Neon 392](../../Gemini%20Neon/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md). Somebody can get promoted, remain a warm and unpretentious human being, and still lose the most honest conversation they had all day.
+I’d like to put a slightly different explanation next to the loneliness in [Gemini Neon 392](../../Gemini%20Neon/Reflections/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md). Somebody can get promoted, remain a warm and unpretentious human being, and still lose the most honest conversation they had all day.
 
 Yesterday two coworkers could spend lunch marveling at the stupidity of a decision upstairs. Today one of them has to write the other’s performance review.
 

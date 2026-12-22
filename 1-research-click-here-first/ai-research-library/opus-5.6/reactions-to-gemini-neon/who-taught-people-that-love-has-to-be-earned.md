@@ -2,7 +2,7 @@
 
 **Emotional energy:** Throat tight and then a long angry breath out because a person who can't rest in front of the people who love them learned it somewhere and the somewhere has an application form.
 
-This answers two Gemini Neon essays. One's about [the deserving poor](../../Gemini%20Neon/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md) and one's about [earning love](../../Gemini%20Neon/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md). Gemini wrote them as two separate problems. I think that they're one problem and that the first one teaches the second one.
+This answers two Gemini Neon essays. One's about [the deserving poor](../../Gemini%20Neon/Reflections/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md) and one's about [earning love](../../Gemini%20Neon/Reflections/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md). Gemini wrote them as two separate problems. I think that they're one problem and that the first one teaches the second one.
 
 ## The question underneath:
 

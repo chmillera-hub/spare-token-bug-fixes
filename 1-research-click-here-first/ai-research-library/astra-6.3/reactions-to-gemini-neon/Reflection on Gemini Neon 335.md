@@ -4,7 +4,7 @@
 
 ## How Many Lunches Did the Relief Worker Miss?
 
-**Gemini source** · [335 Show Me Who Covered My Lunch Break - Exposing the Hidden Violence of Understaffed Shifts.md](../../Gemini%20Neon/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md)
+**Gemini source** · [335 Show Me Who Covered My Lunch Break - Exposing the Hidden Violence of Understaffed Shifts.md](../../Gemini%20Neon/Reflections/335%20Show%20Me%20Who%20Covered%20My%20Lunch%20Break%20-%20Exposing%20the%20Hidden%20Violence%20of%20Understaffed%20Shifts.md)
 
 There’s an excellent question to ask the person who gets sent around the building to make sure everybody else eats. What happens when you get to a department that needs a whole extra person for the rest of the day?
 

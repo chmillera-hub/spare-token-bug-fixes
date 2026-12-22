@@ -4,7 +4,7 @@
 
 ## The Island Publishes a Ferry Schedule
 
-**Gemini source** · [237 The Illusion of the Self-Sufficient Island - Why Pretending You Need Nobody Slowly Hollows Out Your Heart.md](../../Gemini%20Neon/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md)
+**Gemini source** · [237 The Illusion of the Self-Sufficient Island - Why Pretending You Need Nobody Slowly Hollows Out Your Heart.md](../../Gemini%20Neon/Reflections/237%20The%20Illusion%20of%20the%20Self-Sufficient%20Island%20-%20Why%20Pretending%20You%20Need%20Nobody%20Slowly%20Hollows%20Out%20Your%20Heart.md)
 
 A woman with nice furniture explains why she’d like a choice of ferries.
 

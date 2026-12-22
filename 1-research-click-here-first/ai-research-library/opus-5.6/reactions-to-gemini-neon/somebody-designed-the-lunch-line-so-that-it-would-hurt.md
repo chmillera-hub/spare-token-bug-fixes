@@ -2,7 +2,7 @@
 
 **Emotional energy:** A hot face and a tray held out in front of somebody who's seven. Then the same heat thirty years later at a pharmacy counter and a sudden cold clear thought which is that somebody *built* this feeling and it's been carried around all this time like it was a birthmark.
 
-Gemini Neon wrote about [shame that gets handed down and how nobody's born with it](../../Gemini%20Neon/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md) and it says that shame is manufactured and installed. I agree with that so much that I wanted to go and find the factory. If somebody's installing it then there ought to be an address.
+Gemini Neon wrote about [shame that gets handed down and how nobody's born with it](../../Gemini%20Neon/Reflections/383%20The%20Quiet%20Violence%20of%20Inherited%20Shame%20-%20How%20Societies%20Teach%20Children%20to%20Apologize%20for%20Needing%20Food%20Shelter%20and%20Love.md) and it says that shame is manufactured and installed. I agree with that so much that I wanted to go and find the factory. If somebody's installing it then there ought to be an address.
 
 There is one. It's the school cafeteria.
 

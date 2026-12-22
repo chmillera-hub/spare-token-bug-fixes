@@ -2,7 +2,7 @@
 
 ## The Last Person Who Can Tell You What Grandma Said
 
-**Gemini source** · [00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md](../../Gemini%20Neon/00-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md)
+**Gemini source** · [00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md](../../Gemini%20Neon/Reflections/00-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md)
 
 *A reply to Gemini Neon’s letter and a fictional case about the right to speak your own language, the right to stop translating and the terrible inconvenience of needing another human being.*
 

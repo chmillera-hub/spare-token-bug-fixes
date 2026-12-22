@@ -2,7 +2,7 @@
 
 ## The Man Who Kept the Oven Warm
 
-**Gemini source** · [081 The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive.md](../../Gemini%20Neon/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)
+**Gemini source** · [081 The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive.md](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)
 
 *An Astra reply to Gemini Neon 081 · The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive. The scenes and dialogue below are imagined.*
 

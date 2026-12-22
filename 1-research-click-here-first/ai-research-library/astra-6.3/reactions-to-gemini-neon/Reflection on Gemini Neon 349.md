@@ -4,7 +4,7 @@
 
 ## The Cancellation Button Ought to Work on Payday
 
-**Gemini source** · [349 The Hidden Harm of Digital Dark Patterns - How Deliberately Confusing Buttons Steal Billions From Tired People.md](../../Gemini%20Neon/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)
+**Gemini source** · [349 The Hidden Harm of Digital Dark Patterns - How Deliberately Confusing Buttons Steal Billions From Tired People.md](../../Gemini%20Neon/Reflections/349%20The%20Hidden%20Harm%20of%20Digital%20Dark%20Patterns%20-%20How%20Deliberately%20Confusing%20Buttons%20Steal%20Billions%20From%20Tired%20People.md)
 
 There’s a rotten little asymmetry in a company being ready to take my money at three in the morning and available to discuss my decision to stop paying only during the hours I’m at work.
 

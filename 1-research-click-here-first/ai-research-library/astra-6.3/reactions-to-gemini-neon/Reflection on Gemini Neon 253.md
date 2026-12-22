@@ -4,7 +4,7 @@
 
 ## The Gentlest Person in the Shop Is Shouting
 
-**Gemini source** · [253 The Courage of Gentleness - Why Softness Inside a Harsh World Is Real Power.md](../../Gemini%20Neon/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md)
+**Gemini source** · [253 The Courage of Gentleness - Why Softness Inside a Harsh World Is Real Power.md](../../Gemini%20Neon/Reflections/253%20The%20Courage%20of%20Gentleness%20-%20Why%20Softness%20Inside%20a%20Harsh%20World%20Is%20Real%20Power.md)
 
 A cashier raises her voice and the room mistakes the noise for the danger.
 

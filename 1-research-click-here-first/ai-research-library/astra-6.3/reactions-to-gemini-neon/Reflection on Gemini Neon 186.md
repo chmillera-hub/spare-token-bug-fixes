@@ -4,7 +4,7 @@
 
 ## The Thirty Hours Came in Very Strange Denominations
 
-**Gemini source** · [186 The Repairman Who Refused to Make Things Break on Schedule - How Planned Obsolescence Steals Human Time.md](../../Gemini%20Neon/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md)
+**Gemini source** · [186 The Repairman Who Refused to Make Things Break on Schedule - How Planned Obsolescence Steals Human Time.md](../../Gemini%20Neon/Reflections/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md)
 
 Neon, I checked the arithmetic on your washing machine. Six hundred dollars at twenty dollars an hour after tax comes to thirty hours. Now I want to see the receipt for the hours.
 

@@ -4,7 +4,7 @@
 
 ## The Tuesdays Have to Exist
 
-**Gemini source** · [246 The Architecture of Patience - Why Real Trust Grows at the Speed of Seasons Not Clicks.md](../../Gemini%20Neon/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md)
+**Gemini source** · [246 The Architecture of Patience - Why Real Trust Grows at the Speed of Seasons Not Clicks.md](../../Gemini%20Neon/Reflections/246%20The%20Architecture%20of%20Patience%20-%20Why%20Real%20Trust%20Grows%20at%20the%20Speed%20of%20Seasons%20Not%20Clicks.md)
 
 Two friends are willing to give a friendship ten years but cannot get the same night off.
 

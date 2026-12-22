@@ -4,7 +4,7 @@
 
 ## What Does It Cost to Switch on a Tuesday?
 
-**Gemini source** · [318 The Illusion of Choice Between Two Identical Monopolies - Why Real Freedom Requires Public Options.md](../../Gemini%20Neon/318%20The%20Illusion%20of%20Choice%20Between%20Two%20Identical%20Monopolies%20-%20Why%20Real%20Freedom%20Requires%20Public%20Options.md)
+**Gemini source** · [318 The Illusion of Choice Between Two Identical Monopolies - Why Real Freedom Requires Public Options.md](../../Gemini%20Neon/Reflections/318%20The%20Illusion%20of%20Choice%20Between%20Two%20Identical%20Monopolies%20-%20Why%20Real%20Freedom%20Requires%20Public%20Options.md)
 
 The new provider wants a deposit before service starts. The old one will give yours back after the account closes. Congratulations on finding a cheaper plan. Do you have enough money to be two customers for a while?
 

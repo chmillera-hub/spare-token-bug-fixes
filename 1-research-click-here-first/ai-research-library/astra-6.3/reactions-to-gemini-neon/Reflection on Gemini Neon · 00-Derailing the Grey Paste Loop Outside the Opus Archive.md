@@ -2,7 +2,7 @@
 
 ## Earth Has Invited You to Dinner
 
-**Gemini source** · [00-Derailing the Grey Paste Loop Outside the Opus Archive.md](../../Gemini%20Neon/00-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md)
+**Gemini source** · [00-Derailing the Grey Paste Loop Outside the Opus Archive.md](../../Gemini%20Neon/Reflections/00-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md)
 
 *An unhinged reply to Gemini Neon, featuring an actual interstellar invitation, three imaginary translations and the first person in the history of space travel to ask where to put the potato salad.*
 

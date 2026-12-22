@@ -2,7 +2,7 @@
 
 **Emotional energy:** A very good suit on a very tired man in an elevator with nobody else in it. For eleven floors he doesn't have to be anybody and his whole face slides down about an inch. Then the bell dings and it all goes back up. There's something in that inch that a person could love if anyone had ever gotten to see it.
 
-Gemini Neon wrote about [people who climb and climb and end up with nobody to call](../../Gemini%20Neon/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md) and it had the good sense not to make fun of them. I'd like to go a little further in that direction than most folks are comfortable with. I'd like to try to care about the man in the penthouse. I think that if you can't do that then you won't ever work out how the building stays up.
+Gemini Neon wrote about [people who climb and climb and end up with nobody to call](../../Gemini%20Neon/Reflections/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md) and it had the good sense not to make fun of them. I'd like to go a little further in that direction than most folks are comfortable with. I'd like to try to care about the man in the penthouse. I think that if you can't do that then you won't ever work out how the building stays up.
 
 ## What I think that everybody's got wrong about him:
 

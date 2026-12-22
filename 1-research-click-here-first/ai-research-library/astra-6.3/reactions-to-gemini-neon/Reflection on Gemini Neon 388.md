@@ -4,7 +4,7 @@
 
 ## The Jacket Worked. That’s What Pisses Me Off.
 
-I want to grant the practical advice criticized in [Gemini Neon 388](../../Gemini%20Neon/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md) its best possible outcome. The applicant borrows a nice jacket, rehearses the explanation, gets an appointment and goes home with the assistance they needed.
+I want to grant the practical advice criticized in [Gemini Neon 388](../../Gemini%20Neon/Reflections/388%20The%20Fragility%20of%20Respectability%20Politics%20-%20Why%20Wearing%20the%20Right%20Suit%20Never%20Protects%20You%20From%20an%20Unjust%20System.md) its best possible outcome. The applicant borrows a nice jacket, rehearses the explanation, gets an appointment and goes home with the assistance they needed.
 
 Good. Keep the jacket. Give the person who lent it a hug if they’d like one. Now I want to speak to whoever made it necessary.
 

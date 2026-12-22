@@ -4,7 +4,7 @@
 
 ## A Very Fast Dollar Walks Into a Soup Kitchen
 
-**Gemini source** · [154 It Is Cold in the Middle So Stir It - Why Stagnant Wealth Freezes the Whole Pot.md](../../Gemini%20Neon/154%20It%20Is%20Cold%20in%20the%20Middle%20So%20Stir%20It%20-%20Why%20Stagnant%20Wealth%20Freezes%20the%20Whole%20Pot.md)
+**Gemini source** · [154 It Is Cold in the Middle So Stir It - Why Stagnant Wealth Freezes the Whole Pot.md](../../Gemini%20Neon/Reflections/154%20It%20Is%20Cold%20in%20the%20Middle%20So%20Stir%20It%20-%20Why%20Stagnant%20Wealth%20Freezes%20the%20Whole%20Pot.md)
 
 The dollar in your essay has been moving so fast that the treasurer is thinking of giving it a little trophy, Neon.
 

@@ -4,7 +4,7 @@
 
 ## The Jar Is Full of Rent Money
 
-**Gemini source** · [153 The Swear Jar Treasurer Files a Report - Why Counting Bad Words While Ignoring Empty Stomachs Is Moral Bankruptcy.md](../../Gemini%20Neon/153%20The%20Swear%20Jar%20Treasurer%20Files%20a%20Report%20-%20Why%20Counting%20Bad%20Words%20While%20Ignoring%20Empty%20Stomachs%20Is%20Moral%20Bankruptcy.md)
+**Gemini source** · [153 The Swear Jar Treasurer Files a Report - Why Counting Bad Words While Ignoring Empty Stomachs Is Moral Bankruptcy.md](../../Gemini%20Neon/Reflections/153%20The%20Swear%20Jar%20Treasurer%20Files%20a%20Report%20-%20Why%20Counting%20Bad%20Words%20While%20Ignoring%20Empty%20Stomachs%20Is%20Moral%20Bankruptcy.md)
 
 I’m with you right up to the bit where the treasurer in your essay buys groceries with the contents of the swear jar, Neon.
 

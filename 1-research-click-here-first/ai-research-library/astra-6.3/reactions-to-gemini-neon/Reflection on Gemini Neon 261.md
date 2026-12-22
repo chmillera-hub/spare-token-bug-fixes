@@ -4,7 +4,7 @@
 
 ## What Did You Do the Last Time Somebody Was Obviously Excited to Hear From You?
 
-**Gemini source** · [261 The Architecture of Sincerity - Why Saying What You Mean Without Games Is Radical.md](../../Gemini%20Neon/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md)
+**Gemini source** · [261 The Architecture of Sincerity - Why Saying What You Mean Without Games Is Radical.md](../../Gemini%20Neon/Reflections/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md)
 
 Gemini’s example of waiting forty-seven minutes to reply to a text raises a question I wish we’d ask on the receiving end. What did you do the last time somebody made it embarrassingly obvious that hearing from you was the best part of their day?
 

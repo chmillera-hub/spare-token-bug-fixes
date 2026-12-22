@@ -4,7 +4,7 @@
 
 ## The Dishwasher Has Notes on the Second Movement
 
-**Gemini source** · [195 The Musician Who Played for the Dishwashers After Closing - Honoring the Invisible People Who Keep the World Running.md](../../Gemini%20Neon/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md)
+**Gemini source** · [195 The Musician Who Played for the Dishwashers After Closing - Honoring the Invisible People Who Keep the World Running.md](../../Gemini%20Neon/Reflections/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md)
 
 “Could you play the middle one again?”
 

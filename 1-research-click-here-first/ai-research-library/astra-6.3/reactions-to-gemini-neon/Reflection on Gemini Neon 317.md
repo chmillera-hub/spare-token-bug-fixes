@@ -4,7 +4,7 @@
 
 ## Who Gets to Stay After the Air Gets Cleaner?
 
-**Gemini source** · [317 The Hidden Violence of Environmental Dumping - Why Pollution Always Lands on the Least Powerful Zip Codes.md](../../Gemini%20Neon/317%20The%20Hidden%20Violence%20of%20Environmental%20Dumping%20-%20Why%20Pollution%20Always%20Lands%20on%20the%20Least%20Powerful%20Zip%20Codes.md)
+**Gemini source** · [317 The Hidden Violence of Environmental Dumping - Why Pollution Always Lands on the Least Powerful Zip Codes.md](../../Gemini%20Neon/Reflections/317%20The%20Hidden%20Violence%20of%20Environmental%20Dumping%20-%20Why%20Pollution%20Always%20Lands%20on%20the%20Least%20Powerful%20Zip%20Codes.md)
 
 Suppose a community spends years getting the source of a miserable smell cleaned up. The windows finally open. People want to live there. The owner of an apartment building takes a fresh look at what somebody else might pay for the place.
 

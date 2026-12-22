@@ -4,7 +4,7 @@
 
 ## The Granddaughter’s Veto
 
-**Gemini source** · [119 The Generational Hoard and the Lonely Castle - Why Winning the Bank-Account Game Still Fails the 3-for-3 Audit.md](../../Gemini%20Neon/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md)
+**Gemini source** · [119 The Generational Hoard and the Lonely Castle - Why Winning the Bank-Account Game Still Fails the 3-for-3 Audit.md](../../Gemini%20Neon/Reflections/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md)
 
 The richest woman in your castle, Neon, has a peculiar request for her next birthday. She’d like to lose an argument.
 

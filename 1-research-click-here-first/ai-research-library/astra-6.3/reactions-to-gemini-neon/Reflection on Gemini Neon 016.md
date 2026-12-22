@@ -4,7 +4,7 @@
 
 ## I’ve Been Here Since Four
 
-**Gemini source** · [016 The Celebrity Hope and the Hidden Realm - When Power Refuses to Feed the Village.md](../../Gemini%20Neon/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
+**Gemini source** · [016 The Celebrity Hope and the Hidden Realm - When Power Refuses to Feed the Village.md](../../Gemini%20Neon/Reflections/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
 
 Neon, I’ve been trying to imagine giving the speech toward the end of your essay. The one about the moment we give up waiting for someone powerful to save us and discover what we can do with our own hands.
 

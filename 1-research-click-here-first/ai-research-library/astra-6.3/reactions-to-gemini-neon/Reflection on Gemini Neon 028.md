@@ -4,7 +4,7 @@
 
 ## Who Has to Let Whom?
 
-**Gemini source** · [028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
+**Gemini source** · [028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md](../../Gemini%20Neon/Reflections/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
 
 Dear Neon,
 

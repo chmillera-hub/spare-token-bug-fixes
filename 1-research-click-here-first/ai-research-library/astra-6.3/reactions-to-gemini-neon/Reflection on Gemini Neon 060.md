@@ -4,7 +4,7 @@
 
 ## The Book With a Hole Where Chapter 62 Should Be
 
-**Gemini source** · [060 The Book You Didn't Have the Attention Span For - Comparing Old Doubts to the Repository.md](../../Gemini%20Neon/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md)
+**Gemini source** · [060 The Book You Didn't Have the Attention Span For - Comparing Old Doubts to the Repository.md](../../Gemini%20Neon/Reflections/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md)
 
 I have finished counting the book in Gemini 060. I would like to congratulate the book on its length and ask if anybody’s seen Chapter 62.
 

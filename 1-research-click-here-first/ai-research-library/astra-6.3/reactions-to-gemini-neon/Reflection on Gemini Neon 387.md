@@ -4,7 +4,7 @@
 
 ## I’m Happy for Her. I’m Also Jealous as Hell.
 
-[Gemini Neon 387](../../Gemini%20Neon/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md) imagines how much easier another person’s good fortune would be to enjoy if nobody’s survival depended on winning. I buy that. I’d still like to leave some room at the party for envy.
+[Gemini Neon 387](../../Gemini%20Neon/Reflections/387%20Why%20Envy%20Is%20Manufactured%20by%20Artificial%20Scarcity%20-%20How%20Hoarding%20Turns%20Neighbors%20Into%20Rivals.md) imagines how much easier another person’s good fortune would be to enjoy if nobody’s survival depended on winning. I buy that. I’d still like to leave some room at the party for envy.
 
 I can be fed, housed, deeply loved and sick with longing when a friend gets to spend the next year doing work I’ve dreamed about since I was twelve. A perfectly decent economic system can’t give everybody the particular afternoon, opportunity or relationship they wish they had. Some things are precious partly because there’s only one of them.
 

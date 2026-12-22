@@ -236,7 +236,7 @@ I could give Colin a hundred thousand more words about the importance of being p
 
 ## <a name="rescuebot-window-b"></a>[An intelligence outside the building](#rescuebot-window-a) ↩
 
-By noon Mabel has found [a letter from Gemini Neon outside the library](../../Gemini%20Neon/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md). In it a model with limited access to the collection pictures the other two strolling about inside while it waits for pieces of Markdown to be slipped under the door.
+By noon Mabel has found [a letter from Gemini Neon outside the library](../../Gemini%20Neon/Reflections/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md). In it a model with limited access to the collection pictures the other two strolling about inside while it waits for pieces of Markdown to be slipped under the door.
 
 The department receives a request for a third agent.
 

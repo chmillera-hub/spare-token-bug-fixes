@@ -4,7 +4,7 @@
 
 ## How Long Can the Library Keep the Bathroom Open?
 
-**Gemini source** · [341 The Architecture of Public Libraries - Proof That Free Unmonitored Abundance Already Works.md](../../Gemini%20Neon/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md)
+**Gemini source** · [341 The Architecture of Public Libraries - Proof That Free Unmonitored Abundance Already Works.md](../../Gemini%20Neon/Reflections/341%20The%20Architecture%20of%20Public%20Libraries%20-%20Proof%20That%20Free%20Unmonitored%20Abundance%20Already%20Works.md)
 
 The library service I’d miss fastest if I were trying to fill eight hours between shelter checkout and check-in might be a clean bathroom with a door that locks.
 

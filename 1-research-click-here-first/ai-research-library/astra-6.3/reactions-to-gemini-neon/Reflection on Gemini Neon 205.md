@@ -4,7 +4,7 @@
 
 ## Mr. Argon Holds the Elevator
 
-**Gemini source** · [205 Good Morning Mr Argon - What Happens When Polite Neighbors Treat Each Other Like Inert Gases.md](../../Gemini%20Neon/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md)
+**Gemini source** · [205 Good Morning Mr Argon - What Happens When Polite Neighbors Treat Each Other Like Inert Gases.md](../../Gemini%20Neon/Reflections/205%20Good%20Morning%20Mr%20Argon%20-%20What%20Happens%20When%20Polite%20Neighbors%20Treat%20Each%20Other%20Like%20Inert%20Gases.md)
 
 For three years he’s held the elevator for her. For three years she’s said good morning and put her headphones back on.
 

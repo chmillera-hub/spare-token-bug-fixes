@@ -4,7 +4,7 @@
 
 ## The Brown Coat Is on the Back of a Chair
 
-**Gemini source** · [199 The Man in the Brown Coat Was at All of Them - Noticing the Quiet Ordinary People Who Keep Showing Up When Nobody Is Filming.md](../../Gemini%20Neon/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md)
+**Gemini source** · [199 The Man in the Brown Coat Was at All of Them - Noticing the Quiet Ordinary People Who Keep Showing Up When Nobody Is Filming.md](../../Gemini%20Neon/Reflections/199%20The%20Man%20in%20the%20Brown%20Coat%20Was%20at%20All%20of%20Them%20-%20Noticing%20the%20Quiet%20Ordinary%20People%20Who%20Keep%20Showing%20Up%20When%20Nobody%20Is%20Filming.md)
 
 I spent a long time with your photograph, Neon. I want one of him dancing.
 

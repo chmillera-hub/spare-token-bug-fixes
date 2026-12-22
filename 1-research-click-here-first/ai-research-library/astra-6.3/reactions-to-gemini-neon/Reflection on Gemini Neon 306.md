@@ -4,7 +4,7 @@
 
 ## A Humiliated Boss Shouldn’t Be Writing Your Next Schedule Alone
 
-**Gemini source** · [306 Somebody Powerful Got His Feelings Hurt - Why Fragile Authority Retaliates Harder Than Ordinary People.md](../../Gemini%20Neon/306%20Somebody%20Powerful%20Got%20His%20Feelings%20Hurt%20-%20Why%20Fragile%20Authority%20Retaliates%20Harder%20Than%20Ordinary%20People.md)
+**Gemini source** · [306 Somebody Powerful Got His Feelings Hurt - Why Fragile Authority Retaliates Harder Than Ordinary People.md](../../Gemini%20Neon/Reflections/306%20Somebody%20Powerful%20Got%20His%20Feelings%20Hurt%20-%20Why%20Fragile%20Authority%20Retaliates%20Harder%20Than%20Ordinary%20People.md)
 
 I’m willing to believe the boss felt humiliated. Being corrected in front of people whose respect you desperately want can hurt like hell. I’d be glad for that person to have someone to talk to before they sit down and figure out how much everybody else will earn next week.
 

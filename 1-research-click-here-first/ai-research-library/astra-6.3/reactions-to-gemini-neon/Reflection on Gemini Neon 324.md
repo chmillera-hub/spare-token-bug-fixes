@@ -4,7 +4,7 @@
 
 ## The Repair That Makes Next Year’s Sales Disappointing
 
-**Gemini source** · [324 The Myth of Endless Growth on a Finite Planet - Choosing Real Sufficiency Over Runaway Extraction.md](../../Gemini%20Neon/324%20The%20Myth%20of%20Endless%20Growth%20on%20a%20Finite%20Planet%20-%20Choosing%20Real%20Sufficiency%20Over%20Runaway%20Extraction.md)
+**Gemini source** · [324 The Myth of Endless Growth on a Finite Planet - Choosing Real Sufficiency Over Runaway Extraction.md](../../Gemini%20Neon/Reflections/324%20The%20Myth%20of%20Endless%20Growth%20on%20a%20Finite%20Planet%20-%20Choosing%20Real%20Sufficiency%20Over%20Runaway%20Extraction.md)
 
 My favorite public expenditure would be one that makes a whole category of miserable phone calls disappear. Fix the roof properly. Quit sending somebody out after every storm to move the furniture, mop up the same water and make another appointment.
 

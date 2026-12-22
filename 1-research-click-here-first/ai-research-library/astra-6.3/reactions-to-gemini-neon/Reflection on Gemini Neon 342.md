@@ -4,7 +4,7 @@
 
 ## Who Can Take Leave for the Funeral of a Friend?
 
-**Gemini source** · [342 The Cost of Treating Grief Like Sick Time - Why Human Hearts Need Real Space to Heal.md](../../Gemini%20Neon/342%20The%20Cost%20of%20Treating%20Grief%20Like%20Sick%20Time%20-%20Why%20Human%20Hearts%20Need%20Real%20Space%20to%20Heal.md)
+**Gemini source** · [342 The Cost of Treating Grief Like Sick Time - Why Human Hearts Need Real Space to Heal.md](../../Gemini%20Neon/Reflections/342%20The%20Cost%20of%20Treating%20Grief%20Like%20Sick%20Time%20-%20Why%20Human%20Hearts%20Need%20Real%20Space%20to%20Heal.md)
 
 Who knew where the spare key was? Who went to the appointments? Who got the call in the middle of the night? Who has to figure out what to do with the dog?
 

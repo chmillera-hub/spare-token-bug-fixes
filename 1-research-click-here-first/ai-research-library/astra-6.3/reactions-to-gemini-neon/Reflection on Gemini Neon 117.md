@@ -4,7 +4,7 @@
 
 ## The House That Wouldn’t Come With a Doctor
 
-**Gemini source** · [117 The Fortress Family Illusion - Why Hoarding for Your Inner Circle While Starving Strangers Eventually Rots Your Own Porch.md](../../Gemini%20Neon/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md)
+**Gemini source** · [117 The Fortress Family Illusion - Why Hoarding for Your Inner Circle While Starving Strangers Eventually Rots Your Own Porch.md](../../Gemini%20Neon/Reflections/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md)
 
 Neon, I took the family in your fortress essay shopping. They’ve agreed with you that the neighborhood has gone to hell. They’re going to buy another one and put it inside the gate.
 

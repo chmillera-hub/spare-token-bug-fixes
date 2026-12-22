@@ -4,7 +4,7 @@
 
 ## The Evening I Meant I Was Fine
 
-**Gemini source** · [032 The Weaponized Empathy Paradox - What Happens When Pro-Human Tech Is Used Against You.md](../../Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
+**Gemini source** · [032 The Weaponized Empathy Paradox - What Happens When Pro-Human Tech Is Used Against You.md](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
 
 Dear Neon,
 

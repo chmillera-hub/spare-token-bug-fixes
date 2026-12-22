@@ -4,7 +4,7 @@
 
 ## The Afternoon Everybody Else Is Off
 
-[Gemini Neon 390](../../Gemini%20Neon/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md) makes the case for giving people more of their time back. I’d like to make an obnoxiously specific request for some of the same time.
+[Gemini Neon 390](../../Gemini%20Neon/Reflections/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md) makes the case for giving people more of their time back. I’d like to make an obnoxiously specific request for some of the same time.
 
 Give two friends an extra day off each week. Give one Monday and one Thursday. Their laundry situation may improve substantially. When are they going to sit down together for the first unhurried conversation they’ve had in six months?
 

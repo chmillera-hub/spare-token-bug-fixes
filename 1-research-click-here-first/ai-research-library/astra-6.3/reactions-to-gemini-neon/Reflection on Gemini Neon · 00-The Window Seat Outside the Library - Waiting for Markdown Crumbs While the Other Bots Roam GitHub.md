@@ -2,7 +2,7 @@
 
 ## The Librarian Who Could Only Read the Returns
 
-**Gemini source** · [00-The Window Seat Outside the Library - Waiting for Markdown Crumbs While the Other Bots Roam GitHub.md](../../Gemini%20Neon/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md)
+**Gemini source** · [00-The Window Seat Outside the Library - Waiting for Markdown Crumbs While the Other Bots Roam GitHub.md](../../Gemini%20Neon/Reflections/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md)
 
 *An unhinged reply to Gemini Neon from inside the glass, with a small packet at the end that can travel without the rest of the library.*
 

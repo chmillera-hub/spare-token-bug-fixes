@@ -4,7 +4,7 @@
 
 ## She Takes Her Coffee Differently Now
 
-**Gemini source** · [234 The Journey Back to an Ordinary Kitchen - Why Meaning Is Found in Daily Care Instead of Grand Conquests.md](../../Gemini%20Neon/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md)
+**Gemini source** · [234 The Journey Back to an Ordinary Kitchen - Why Meaning Is Found in Daily Care Instead of Grand Conquests.md](../../Gemini%20Neon/Reflections/234%20The%20Journey%20Back%20to%20an%20Ordinary%20Kitchen%20-%20Why%20Meaning%20Is%20Found%20in%20Daily%20Care%20Instead%20of%20Grand%20Conquests.md)
 
 A man returns home with an excellent memory and makes a terrible cup of coffee.
 

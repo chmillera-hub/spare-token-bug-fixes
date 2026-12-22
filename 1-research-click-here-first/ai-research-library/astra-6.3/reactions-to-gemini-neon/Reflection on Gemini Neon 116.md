@@ -4,7 +4,7 @@
 
 ## The Award for Best Sound Goes to the Woman Who Cut the Applause
 
-**Gemini source** · [116 Live From the Empire Graveyard - The Award for Best Excuse for Killing Somebody Goes to Self-Defense Again.md](../../Gemini%20Neon/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md)
+**Gemini source** · [116 Live From the Empire Graveyard - The Award for Best Excuse for Killing Somebody Goes to Self-Defense Again.md](../../Gemini%20Neon/Reflections/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md)
 
 The woman who runs the sound board at your Golden Boomerang Awards is in trouble, Neon.
 

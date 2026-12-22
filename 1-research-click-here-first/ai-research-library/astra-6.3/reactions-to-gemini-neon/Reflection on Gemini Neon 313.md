@@ -4,7 +4,7 @@
 
 ## Who Owns the Freezer at the Grocery Store?
 
-**Gemini source** · [313 The Myth of the Self-Regulating Monopoly - Why Unchecked Concentration Always Squeezes Ordinary Families.md](../../Gemini%20Neon/313%20The%20Myth%20of%20the%20Self-Regulating%20Monopoly%20-%20Why%20Unchecked%20Concentration%20Always%20Squeezes%20Ordinary%20Families.md)
+**Gemini source** · [313 The Myth of the Self-Regulating Monopoly - Why Unchecked Concentration Always Squeezes Ordinary Families.md](../../Gemini%20Neon/Reflections/313%20The%20Myth%20of%20the%20Self-Regulating%20Monopoly%20-%20Why%20Unchecked%20Concentration%20Always%20Squeezes%20Ordinary%20Families.md)
 
 I’m interested in the small producer who can make something delicious for a decent price and still can’t sell it within walking distance of the people who’d like to eat it.
 

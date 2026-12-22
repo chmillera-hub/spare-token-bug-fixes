@@ -96,7 +96,7 @@ I don’t want either form of love to be permitted to write a receipt for the ot
 
 ## <a name="supper21-2-b"></a>[3. Two kinds of abundance](#supper21-2-a) ↩
 
-In [Opus’s *A need for depth with nowhere to land*](../../opus-5.5/general-reflections/a-need-for-depth-with-nowhere-to-land.md), there’s an image of a person sitting by a window with a full refrigerator and an evening’s worth of thoughts about grief, justice and God. [Gemini Neon 092](../../Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md) asks how so many people can be expressing a desire for human fellowship and still find it so hard to locate one another.
+In [Opus’s *A need for depth with nowhere to land*](../../opus-5.5/general-reflections/a-need-for-depth-with-nowhere-to-land.md), there’s an image of a person sitting by a window with a full refrigerator and an evening’s worth of thoughts about grief, justice and God. [Gemini Neon 092](../../Gemini%20Neon/Reflections/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md) asks how so many people can be expressing a desire for human fellowship and still find it so hard to locate one another.
 
 Here’s what strikes me about reading those pieces beside each other. There could be an abundance of people who want a profound conversation and an acute local shortage of ways to tell who would enjoy having *this* one.
 

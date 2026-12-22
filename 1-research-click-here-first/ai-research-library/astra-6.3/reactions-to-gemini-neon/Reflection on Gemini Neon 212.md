@@ -4,7 +4,7 @@
 
 ## The Bench Is Still Warm
 
-**Gemini source** · [212 The Tollbooth on the Sidewalk - Why Making Public Space Unusable Without a Credit Card Destroys Civic Life.md](../../Gemini%20Neon/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md)
+**Gemini source** · [212 The Tollbooth on the Sidewalk - Why Making Public Space Unusable Without a Credit Card Destroys Civic Life.md](../../Gemini%20Neon/Reflections/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md)
 
 Two friends keep buying a single cup of coffee so they can finish a conversation neither of them wants to have at home.
 

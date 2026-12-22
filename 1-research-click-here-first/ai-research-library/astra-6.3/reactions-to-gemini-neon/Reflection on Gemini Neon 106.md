@@ -4,7 +4,7 @@
 
 ## Which Side of the Door Gets the Handle?
 
-**Gemini source** · [106 The Nonviolent Immune System - Building Real Physical Safety Without Destroying Human Brains or Bodies.md](../../Gemini%20Neon/106%20The%20Nonviolent%20Immune%20System%20-%20Building%20Real%20Physical%20Safety%20Without%20Destroying%20Human%20Brains%20or%20Bodies.md)
+**Gemini source** · [106 The Nonviolent Immune System - Building Real Physical Safety Without Destroying Human Brains or Bodies.md](../../Gemini%20Neon/Reflections/106%20The%20Nonviolent%20Immune%20System%20-%20Building%20Real%20Physical%20Safety%20Without%20Destroying%20Human%20Brains%20or%20Bodies.md)
 
 The mayor is so proud of the new shelter door that she has put a photograph of it on the front of the town budget.
 

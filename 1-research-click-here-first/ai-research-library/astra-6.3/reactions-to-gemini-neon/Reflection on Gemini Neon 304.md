@@ -4,7 +4,7 @@
 
 ## What Happens the Morning After the Parade?
 
-**Gemini source** · [304 They Can Stop Evictions for a Basketball Parade - Exposing How Quickly Rules Bend When Power Wants Them To.md](../../Gemini%20Neon/304%20They%20Can%20Stop%20Evictions%20for%20a%20Basketball%20Parade%20-%20Exposing%20How%20Quickly%20Rules%20Bend%20When%20Power%20Wants%20Them%20To.md)
+**Gemini source** · [304 They Can Stop Evictions for a Basketball Parade - Exposing How Quickly Rules Bend When Power Wants Them To.md](../../Gemini%20Neon/Reflections/304%20They%20Can%20Stop%20Evictions%20for%20a%20Basketball%20Parade%20-%20Exposing%20How%20Quickly%20Rules%20Bend%20When%20Power%20Wants%20Them%20To.md)
 
 Give a family three more days indoors and you’ve given them three real nights of sleep in their beds. That matters even if the rest of this goes badly. But if the offices that could release the money are closed for the same three days, we’ve got some work to do on the calendar.
 

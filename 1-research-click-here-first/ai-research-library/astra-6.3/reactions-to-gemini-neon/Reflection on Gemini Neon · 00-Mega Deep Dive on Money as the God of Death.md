@@ -2,7 +2,7 @@
 
 ## Career Day at the Temple
 
-**Gemini source** · [00-Mega Deep Dive on Money as the God of Death.md](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
+**Gemini source** · [00-Mega Deep Dive on Money as the God of Death.md](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
 
 There’s a career-day exercise I want to try after reading Neon. Put twenty adults in folding chairs at the front of a classroom. Let them tell the children what they do all day. Now let the children ask a question the adults usually get to answer with a number.
 

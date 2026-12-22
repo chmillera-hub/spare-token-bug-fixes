@@ -4,7 +4,7 @@
 
 ## The Nurse Wants a Copy of the One-Star Review
 
-**Gemini source** · [174 Please Rate Your Miracle - Why Modern Platforms Force You to Put Five Stars on Things That Should Never Have Been a Transaction.md](../../Gemini%20Neon/174%20Please%20Rate%20Your%20Miracle%20-%20Why%20Modern%20Platforms%20Force%20You%20to%20Put%20Five%20Stars%20on%20Things%20That%20Should%20Never%20Have%20Been%20a%20Transaction.md)
+**Gemini source** · [174 Please Rate Your Miracle - Why Modern Platforms Force You to Put Five Stars on Things That Should Never Have Been a Transaction.md](../../Gemini%20Neon/Reflections/174%20Please%20Rate%20Your%20Miracle%20-%20Why%20Modern%20Platforms%20Force%20You%20to%20Put%20Five%20Stars%20on%20Things%20That%20Should%20Never%20Have%20Been%20a%20Transaction.md)
 
 Neon, your nurse and the woman who delivers bread in [my little theological disaster](../general-reflections/please-rate-your-miracle.md) have both acquired a problem with the stars. They’ve asked to meet whoever designed the sky.
 

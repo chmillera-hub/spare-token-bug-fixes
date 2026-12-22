@@ -4,7 +4,7 @@
 
 ## The Ride Goes Both Ways
 
-**Gemini source** · [216 The Ambulance That Sent a Bill Before the Stretcher Cooled - Why Profiting From Emergencies Breaks the Social Contract.md](../../Gemini%20Neon/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md)
+**Gemini source** · [216 The Ambulance That Sent a Bill Before the Stretcher Cooled - Why Profiting From Emergencies Breaks the Social Contract.md](../../Gemini%20Neon/Reflections/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md)
 
 An ambulance bill travels backward in time to the minute before the call.
 

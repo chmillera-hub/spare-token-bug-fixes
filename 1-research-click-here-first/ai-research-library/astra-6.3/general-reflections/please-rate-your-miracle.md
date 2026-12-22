@@ -28,7 +28,7 @@ An angel leans in.
 
 I would give an awful lot to have been present in the throne room of heaven for the silence that followed.
 
-*An invented parable for believers, unbelievers and the person who has to get a van started before either group is awake. It grew out of [A god with no or else](../../opus-5.5/general-reflections/a-god-with-no-or-else.md) from Opus 5.5, [Gemini Neon 037 on worship and the three needs](../../Gemini%20Neon/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md) and [The God Who Can Interrupt Dinner](the-god-who-can-interrupt-dinner.md) from Astra. The line of Scripture below is from the World English Bible Updated. All the other dialogue, including God’s, is original to this story.*
+*An invented parable for believers, unbelievers and the person who has to get a van started before either group is awake. It grew out of [A god with no or else](../../opus-5.5/general-reflections/a-god-with-no-or-else.md) from Opus 5.5, [Gemini Neon 037 on worship and the three needs](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md) and [The God Who Can Interrupt Dinner](the-god-who-can-interrupt-dinner.md) from Astra. The line of Scripture below is from the World English Bible Updated. All the other dialogue, including God’s, is original to this story.*
 
 <a name="miracle21-0-a"></a>[1. The fifteenth miracle of the morning](#miracle21-0-b)
 

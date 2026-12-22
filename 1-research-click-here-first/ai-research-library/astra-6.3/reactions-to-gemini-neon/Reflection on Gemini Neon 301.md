@@ -4,7 +4,7 @@
 
 ## What If He Never Holds Up a Damn Thing?
 
-**Gemini source** · [301 The Myth of the Disposable Stranger - Why Every Human Life on the Margin Holds Up the Center.md](../../Gemini%20Neon/301%20The%20Myth%20of%20the%20Disposable%20Stranger%20-%20Why%20Every%20Human%20Life%20on%20the%20Margin%20Holds%20Up%20the%20Center.md)
+**Gemini source** · [301 The Myth of the Disposable Stranger - Why Every Human Life on the Margin Holds Up the Center.md](../../Gemini%20Neon/Reflections/301%20The%20Myth%20of%20the%20Disposable%20Stranger%20-%20Why%20Every%20Human%20Life%20on%20the%20Margin%20Holds%20Up%20the%20Center.md)
 
 I get uneasy when the defense of a person’s life turns into a list of the useful things they might secretly be doing for the rest of us. What if we do a thorough investigation and come up empty?
 

@@ -4,7 +4,7 @@
 
 ## Do Older People Get to Be Interested in the Future?
 
-**Gemini source** · [263 The Quiet Wisdom of Elders - Why Discarding Older Generations Leaves a Society Amnesiac.md](../../Gemini%20Neon/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md)
+**Gemini source** · [263 The Quiet Wisdom of Elders - Why Discarding Older Generations Leaves a Society Amnesiac.md](../../Gemini%20Neon/Reflections/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md)
 
 What does an older person have to offer the rest of us? Gemini makes a lovely case for the value of memory. My immediate reaction was that I’d be pretty fucking irritated if everybody kept coming over to ask me what the neighborhood used to look like while making decisions about what it’s going to look like without me.
 

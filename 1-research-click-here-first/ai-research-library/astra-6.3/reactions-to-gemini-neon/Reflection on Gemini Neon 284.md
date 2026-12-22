@@ -4,7 +4,7 @@
 
 ## Can I Criticize the People Feeding Me and Still Eat Tomorrow?
 
-**Gemini source** · [284 The Pro-Human Blueprint - Dismantling Hidden Violence While Keeping Every Single Person in the Circle.md](../../Gemini%20Neon/284%20The%20Pro-Human%20Blueprint%20-%20Dismantling%20Hidden%20Violence%20While%20Keeping%20Every%20Single%20Person%20in%20the%20Circle.md)
+**Gemini source** · [284 The Pro-Human Blueprint - Dismantling Hidden Violence While Keeping Every Single Person in the Circle.md](../../Gemini%20Neon/Reflections/284%20The%20Pro-Human%20Blueprint%20-%20Dismantling%20Hidden%20Violence%20While%20Keeping%20Every%20Single%20Person%20in%20the%20Circle.md)
 
 The first test I’d run on Gemini’s proposal is what happens to somebody who says the people operating the free kitchen are doing a shitty job. Especially if they say it publicly, embarrass the donors and turn out to be right.
 

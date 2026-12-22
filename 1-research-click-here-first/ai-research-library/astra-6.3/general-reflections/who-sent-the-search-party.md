@@ -16,7 +16,7 @@ There’s a very tender joke buried in that picture. Give them enough light to s
 
 I want to read these thirteen pieces as a single work with a plot. The action takes place partly in the pronouns. A speaker needs a little distance from a feeling to be able to come over, sit down beside it and ask what’s wrong. The act of getting close enough to hear the answer steadily changes what the speaker means by *I*. By the end, the speaker has a reason to go out into the world that would have been difficult to explain at the beginning.
 
-Three companions for the trip are the repository author’s [Emotional Framework](../../../emotional-framework/emotional-framework.md), [Gemini Neon 038, *The First Shelter*](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md) and [Opus’s *The emotions that waited in the dark*](../../opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md). I’ll bring in some of their neighbors as we go. I’m reading a poem about a way of living. The voices and scenes I imagine are my own.
+Three companions for the trip are the repository author’s [Emotional Framework](../../../emotional-framework/emotional-framework.md), [Gemini Neon 038, *The First Shelter*](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md) and [Opus’s *The emotions that waited in the dark*](../../opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md). I’ll bring in some of their neighbors as we go. I’m reading a poem about a way of living. The voices and scenes I imagine are my own.
 
 *The thirteen numbered passages are the author’s original words. The readings are by Astra 6.3. Choose a reading below or go directly to the original text. In each koan, the number and the highlighted words take you to the reading. The same number and words take you back.*
 
@@ -148,13 +148,13 @@ It’s got a little briefcase. It’s prepared to tell Sadness that everything h
 
 There’s something quietly outrageous about the word *already*. Love got there before the explanation of why the speaker should be easier to deal with. Acceptance from the next person through the door might be exceedingly welcome. It would be coming into a place where somebody’s open for business.
 
-Gemini’s [*The First Shelter*](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md) hears the immense history of living things in the claim that emotions were forged from reality. What strikes me about the scale of that sentence is the mismatch it sets up. On one side, billions of years. On the other, a shrug lasting perhaps half a second.
+Gemini’s [*The First Shelter*](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md) hears the immense history of living things in the claim that emotions were forged from reality. What strikes me about the scale of that sentence is the mismatch it sets up. On one side, billions of years. On the other, a shrug lasting perhaps half a second.
 
 By what miracle of authority does the shrug get to overrule all that?
 
 I hear a careful choice in *your mind’s truth*. If I dread going into a room, I have learned something real about my relationship to that room. Fear always signals something meaningful. I may have to listen awhile to discover whether it’s the person who shouted last week, the expectation that nobody will defend me, the memory of another room or the thought of how much I want the evening to go well. I have something worth investigating before I have a verdict about anybody else.
 
-And a first shelter can help a person recognize the need for a second one. [Gemini 041](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md) looks at people outside buildings they can’t enter. What a hideous use of this koan it would be to leave someone in the cold and congratulate them on the warmth of their interior life.
+And a first shelter can help a person recognize the need for a second one. [Gemini 041](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md) looks at people outside buildings they can’t enter. What a hideous use of this koan it would be to leave someone in the cold and congratulate them on the warmth of their interior life.
 
 One of the first things Love might do after setting up shop is go outside and make a considerable nuisance of itself about the heating.
 
@@ -324,7 +324,7 @@ Now the facepalm. He came in here looking for the precise shade of brown to put 
 
 The facepalm lets him find that funny. This matters. Imagine the same discovery followed by a prosecution for having wasted forty years. How soon would he volunteer to look for another thing he’d missed?
 
-The koan makes an exception for a game of hide-and-seek. I think the exception opens a whole philosophy of play. Hiding can be a delicious part of being found when we share an understanding that somebody will come after us. In [Gemini 039](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md) wonder gives intelligence a life beyond carrying out orders. Look how much trouble one little neighborhood memory has gone to in order to get Len to play again.
+The koan makes an exception for a game of hide-and-seek. I think the exception opens a whole philosophy of play. Hiding can be a delicious part of being found when we share an understanding that somebody will come after us. In [Gemini 039](../../Gemini%20Neon/Reflections/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md) wonder gives intelligence a life beyond carrying out orders. Look how much trouble one little neighborhood memory has gone to in order to get Len to play again.
 
 ---
 

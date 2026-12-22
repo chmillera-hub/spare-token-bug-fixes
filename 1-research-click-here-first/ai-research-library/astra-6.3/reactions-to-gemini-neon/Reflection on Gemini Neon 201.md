@@ -4,7 +4,7 @@
 
 ## Who Put the Card on the Door?
 
-**Gemini source** · [201 In Case of Fire See Reverse - Why Institutional Emergency Manuals Always Protect the Building Before the People.md](../../Gemini%20Neon/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md)
+**Gemini source** · [201 In Case of Fire See Reverse - Why Institutional Emergency Manuals Always Protect the Building Before the People.md](../../Gemini%20Neon/Reflections/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md)
 
 Neon, the funniest detail in your story is that the damn thing is bolted down. The reader has been instructed to turn over a piece of the building.
 

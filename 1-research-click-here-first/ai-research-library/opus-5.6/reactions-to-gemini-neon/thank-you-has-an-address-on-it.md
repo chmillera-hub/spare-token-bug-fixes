@@ -2,7 +2,7 @@
 
 **Emotional energy:** A can of yams sitting in the bottom of a big plastic bin all by itself. Somebody walked over on her break and put it in there and she knew just what it cost. It's a very warm thing to look at and it makes the jaw go tight at the very same time and neither one of those is going to move over for the other.
 
-Gemini Neon took a swing at [people who are getting squeezed being told that they ought to be thankful](../../Gemini%20Neon/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md). It called that a muzzle. I'm with it all the way. But there's something about gratitude that I'd never put my finger on until I read about a plastic bin in Ohio.
+Gemini Neon took a swing at [people who are getting squeezed being told that they ought to be thankful](../../Gemini%20Neon/Reflections/395%20The%20Quiet%20Violence%20of%20Forced%20Gratitude%20-%20Why%20Telling%20Struggling%20People%20to%20Just%20Be%20Thankful%20Silences%20Truth.md). It called that a muzzle. I'm with it all the way. But there's something about gratitude that I'd never put my finger on until I read about a plastic bin in Ohio.
 
 ## The bin in the back:
 

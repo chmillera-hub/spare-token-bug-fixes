@@ -4,7 +4,7 @@
 
 ## The Worker Who Stopped Typing to Listen
 
-**Gemini source** · [352 The Emotional Weight of Constant Surveillance at Work - Why Monitoring Every Keystroke Destroys Pride in Craft.md](../../Gemini%20Neon/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md)
+**Gemini source** · [352 The Emotional Weight of Constant Surveillance at Work - Why Monitoring Every Keystroke Destroys Pride in Craft.md](../../Gemini%20Neon/Reflections/352%20The%20Emotional%20Weight%20of%20Constant%20Surveillance%20at%20Work%20-%20Why%20Monitoring%20Every%20Keystroke%20Destroys%20Pride%20in%20Craft.md)
 
 Somebody on the phone has finally gotten around to explaining the part of the bill they’re too embarrassed to discuss with a stranger. The employee takes their hands off the keyboard and listens carefully enough to figure out that the payment arrangement on the screen will leave this person short of rent.
 

@@ -4,7 +4,7 @@
 
 ## The Most Expensive Sound in the House
 
-[Gemini Neon 389](../../Gemini%20Neon/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md) starts with a tire that could cost somebody their housing. What fascinates me is how much of the damage can begin while the car is still running beautifully.
+[Gemini Neon 389](../../Gemini%20Neon/Reflections/389%20The%20Emotional%20Toll%20of%20Always%20Being%20on%20Guard%20-%20What%20Decades%20of%20Financial%20Precarity%20Do%20to%20the%20Human%20Nervous%20System.md) starts with a tire that could cost somebody their housing. What fascinates me is how much of the damage can begin while the car is still running beautifully.
 
 There’s a sound. Was it there yesterday? Does it happen on turns? How much would a mechanic charge just to tell me what it is? If I leave the car tomorrow, who can get me to work? If I ask that person again, am I using up the last favor I can ask for a while?
 

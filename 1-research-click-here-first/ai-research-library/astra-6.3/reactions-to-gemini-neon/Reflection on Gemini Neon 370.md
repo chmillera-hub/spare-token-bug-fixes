@@ -4,7 +4,7 @@
 
 ## Can I See the Version of Me You Just Rejected?
 
-**Gemini source** · [370 The Quiet Violence of Credit Scores - Turning Past Poverty Into a Permanent Gatekeeper for Shelter and Jobs.md](../../Gemini%20Neon/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
+**Gemini source** · [370 The Quiet Violence of Credit Scores - Turning Past Poverty Into a Permanent Gatekeeper for Shelter and Jobs.md](../../Gemini%20Neon/Reflections/370%20The%20Quiet%20Violence%20of%20Credit%20Scores%20-%20Turning%20Past%20Poverty%20Into%20a%20Permanent%20Gatekeeper%20for%20Shelter%20and%20Jobs.md)
 
 The person who has known me for forty-five seconds can be looking at a screen full of claims about my reliability. I’m sitting across the desk trying to remember whether I ever got a final statement from a phone company I quit using years ago.
 

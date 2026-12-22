@@ -4,7 +4,7 @@
 
 ## Who Will Tell the New Hire What Happened?
 
-**Gemini source** · [346 The Quiet Coercion of At-Will Firing - Why Losing Your Livelihood Without a Reason Keeps Whole Workplaces Silent.md](../../Gemini%20Neon/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md)
+**Gemini source** · [346 The Quiet Coercion of At-Will Firing - Why Losing Your Livelihood Without a Reason Keeps Whole Workplaces Silent.md](../../Gemini%20Neon/Reflections/346%20The%20Quiet%20Coercion%20of%20At-Will%20Firing%20-%20Why%20Losing%20Your%20Livelihood%20Without%20a%20Reason%20Keeps%20Whole%20Workplaces%20Silent.md)
 
 Take the person who reported a dangerous problem off the schedule. Even if the employer has an entirely separate reason for doing it, the people who watched the sequence have a decision to make the next time they spot trouble.
 

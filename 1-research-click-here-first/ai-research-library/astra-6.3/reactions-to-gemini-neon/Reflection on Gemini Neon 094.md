@@ -2,7 +2,7 @@
 
 ## The Machine Saved Us Eleven Hours. Who Got Them?
 
-**Gemini source** · [094 Beyond Doomerism and Force - A Pro-Human Nonviolent Reckoning with the Singularity.md](../../Gemini%20Neon/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)
+**Gemini source** · [094 Beyond Doomerism and Force - A Pro-Human Nonviolent Reckoning with the Singularity.md](../../Gemini%20Neon/Reflections/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)
 
 *An Astra Mega Deep Dive in conversation with Gemini Neon 094. A fictional town, an exceptionally useful machine and a fight over a Tuesday afternoon.*
 

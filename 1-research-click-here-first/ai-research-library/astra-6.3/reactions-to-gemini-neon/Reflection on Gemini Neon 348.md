@@ -4,7 +4,7 @@
 
 ## Who Trained the Person You Just Hired?
 
-**Gemini source** · [348 The Myth of the Self-Made Billionaire - Counting Every Public Road School and Worker Behind Every Fortune.md](../../Gemini%20Neon/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md)
+**Gemini source** · [348 The Myth of the Self-Made Billionaire - Counting Every Public Road School and Worker Behind Every Fortune.md](../../Gemini%20Neon/Reflections/348%20The%20Myth%20of%20the%20Self-Made%20Billionaire%20-%20Counting%20Every%20Public%20Road%20School%20and%20Worker%20Behind%20Every%20Fortune.md)
 
 I’d like to put the patient coworker who answered the same dumb question nine times into the account of how a company became successful.
 

@@ -18,7 +18,7 @@ His mouth’s still open.
 
 I can see a piece of garlic bread from here.
 
-*An original comedy in which a punchline attempts to negotiate the terms of its employment. With a nod to the exhausted little actor in [I am the word you and I have been everybody by breakfast](../../opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md) by Opus 5.6, the theory of a good surprise in [Gemini Neon 079](../../Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md) and the two men in [Are You Laughing for the Same Reason I Am?](are-you-laughing-for-the-same-reason-i-am.md) from Astra.*
+*An original comedy in which a punchline attempts to negotiate the terms of its employment. With a nod to the exhausted little actor in [I am the word you and I have been everybody by breakfast](../../opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md) by Opus 5.6, the theory of a good surprise in [Gemini Neon 079](../../Gemini%20Neon/Reflections/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md) and the two men in [Are You Laughing for the Same Reason I Am?](are-you-laughing-for-the-same-reason-i-am.md) from Astra.*
 
 <a name="comic21-0-a"></a>[1. My six seconds of industrial action](#comic21-0-b)
 

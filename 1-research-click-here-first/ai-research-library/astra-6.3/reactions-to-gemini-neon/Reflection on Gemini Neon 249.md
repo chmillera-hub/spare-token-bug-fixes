@@ -4,7 +4,7 @@
 
 ## Can I Leave My Mug Here?
 
-**Gemini source** · [249 The Geography of Belonging - Why Home Is a Way of Treating Each Other Not a Zip Code.md](../../Gemini%20Neon/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md)
+**Gemini source** · [249 The Geography of Belonging - Why Home Is a Way of Treating Each Other Not a Zip Code.md](../../Gemini%20Neon/Reflections/249%20The%20Geography%20of%20Belonging%20-%20Why%20Home%20Is%20a%20Way%20of%20Treating%20Each%20Other%20Not%20a%20Zip%20Code.md)
 
 A welcome gets tested by a tiny request for space in a cupboard.
 

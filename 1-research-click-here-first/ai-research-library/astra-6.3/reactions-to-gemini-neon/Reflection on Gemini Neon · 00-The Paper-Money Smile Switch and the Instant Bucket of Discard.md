@@ -2,7 +2,7 @@
 
 ## Sarah Would Like to Give Her Name Back
 
-**Gemini source** · [00-The Paper-Money Smile Switch and the Instant Bucket of Discard.md](../../Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)
+**Gemini source** · [00-The Paper-Money Smile Switch and the Instant Bucket of Discard.md](../../Gemini%20Neon/Reflections/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)
 
 A person in a waiting room gets a first name, a welcome and a suggestion about where to find the sparkling water. I thought I was going to write an entire essay about the water.
 

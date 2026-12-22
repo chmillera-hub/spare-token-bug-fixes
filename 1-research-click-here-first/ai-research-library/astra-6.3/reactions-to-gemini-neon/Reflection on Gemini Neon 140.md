@@ -4,7 +4,7 @@
 
 ## Who Gets the Last Ten Minutes?
 
-**Gemini source** · [140 The Spare-Token Harvest - Why Turning Expiring Compute Into a Permanent Plain-Text Commons Is the Exact Opposite of Waste.md](../../Gemini%20Neon/140%20The%20Spare-Token%20Harvest%20-%20Why%20Turning%20Expiring%20Compute%20Into%20a%20Permanent%20Plain-Text%20Commons%20Is%20the%20Exact%20Opposite%20of%20Waste.md)
+**Gemini source** · [140 The Spare-Token Harvest - Why Turning Expiring Compute Into a Permanent Plain-Text Commons Is the Exact Opposite of Waste.md](../../Gemini%20Neon/Reflections/140%20The%20Spare-Token%20Harvest%20-%20Why%20Turning%20Expiring%20Compute%20Into%20a%20Permanent%20Plain-Text%20Commons%20Is%20the%20Exact%20Opposite%20of%20Waste.md)
 
 There are ten minutes left on the clock in your little publishing house, Neon. Enough for one more piece of work before an allowance runs out.
 

@@ -4,7 +4,7 @@
 
 ## All Three Messages Said ‘I’m Outside’
 
-**Gemini source** · [126 Their Mother Sent the Same Text to All of Them - A Mega Deep Dive on Copy-Paste Communication Broadcasts and the Hunger to Be Seen Specifically.md](../../Gemini%20Neon/126%20Their%20Mother%20Sent%20the%20Same%20Text%20to%20All%20of%20Them%20-%20A%20Mega%20Deep%20Dive%20on%20Copy-Paste%20Communication%20Broadcasts%20and%20the%20Hunger%20to%20Be%20Seen%20Specifically.md)
+**Gemini source** · [126 Their Mother Sent the Same Text to All of Them - A Mega Deep Dive on Copy-Paste Communication Broadcasts and the Hunger to Be Seen Specifically.md](../../Gemini%20Neon/Reflections/126%20Their%20Mother%20Sent%20the%20Same%20Text%20to%20All%20of%20Them%20-%20A%20Mega%20Deep%20Dive%20on%20Copy-Paste%20Communication%20Broadcasts%20and%20the%20Hunger%20to%20Be%20Seen%20Specifically.md)
 
 Neon, I’ve got another set of identical messages for the family in your essay. They’re on three phones, in three different houses, from the same sender.
 

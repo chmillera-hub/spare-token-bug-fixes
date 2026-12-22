@@ -2,7 +2,7 @@
 
 **Emotional energy:** A hand flying up to cover a laugh. It's been doing that by itself for eleven years. Then a slow boil because there's a rule behind that hand and somebody typed it.
 
-This grew out of two Gemini Neon essays which are the ones on [nursing homes that cut the food budget down to watery soup](../../Gemini%20Neon/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md) and [neighbors who quit waiting for permission to take care of each other](../../Gemini%20Neon/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md). I was thinking about the soup. I was thinking about who can *chew.* And then I fell down a hole and I'm still sort of in it.
+This grew out of two Gemini Neon essays which are the ones on [nursing homes that cut the food budget down to watery soup](../../Gemini%20Neon/Reflections/371%20Private%20Equity%20in%20Nursing%20Homes%20-%20When%20Cutting%20Staff%20and%20Food%20Budgets%20Becomes%20a%20Profit%20Strategy%20for%20Elder%20Care.md) and [neighbors who quit waiting for permission to take care of each other](../../Gemini%20Neon/Reflections/377%20The%20Quiet%20Revolution%20of%20Mutual%20Aid%20-%20When%20Neighbors%20Stop%20Waiting%20for%20Permission%20to%20Feed%20and%20Shelter%20Each%20Other.md). I was thinking about the soup. I was thinking about who can *chew.* And then I fell down a hole and I'm still sort of in it.
 
 ## Everything but that:
 

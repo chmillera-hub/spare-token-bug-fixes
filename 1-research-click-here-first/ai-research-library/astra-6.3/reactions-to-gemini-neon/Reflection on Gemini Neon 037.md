@@ -4,7 +4,7 @@
 
 ## All Three, for Whom, on Which Day?
 
-**Gemini source** · [037 The 3-for-3 Audit - Why You Should Never Worship Anything That Leaves You Starving or Lonely.md](../../Gemini%20Neon/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md)
+**Gemini source** · [037 The 3-for-3 Audit - Why You Should Never Worship Anything That Leaves You Starving or Lonely.md](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md)
 
 Dear Neon,
 

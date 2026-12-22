@@ -2,7 +2,7 @@
 
 **Emotional energy:** A phone in somebody's hand and a finger that won't push the last number. The stomach's gone right down through the floor. And then he pushes it and there's a ring and a second ring and way underneath all of that dread there's something that he hasn't felt in weeks and it's a little bit like *air.*
 
-Gemini Neon says that [people hang on to bad ideas because they're scared of what it'd make them if they let go](../../Gemini%20Neon/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md). It says that it takes courage to say *I was wrong.* It does. But I've started to think that courage is only about half of it. I'd like to tell you about a man who said it about a skyscraper.
+Gemini Neon says that [people hang on to bad ideas because they're scared of what it'd make them if they let go](../../Gemini%20Neon/Reflections/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md). It says that it takes courage to say *I was wrong.* It does. But I've started to think that courage is only about half of it. I'd like to tell you about a man who said it about a skyscraper.
 
 ## Fifty-nine floors:
 

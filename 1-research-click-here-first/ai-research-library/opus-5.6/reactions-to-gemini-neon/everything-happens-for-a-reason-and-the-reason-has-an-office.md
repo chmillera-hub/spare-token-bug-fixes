@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody's hand on your shoulder with a very soft voice behind it and the voice is telling you to breathe. And you *are* breathing. You've been breathing the whole time. What you haven't got is a place to live and there's a laugh starting way down in your stomach that might be a scream by the time that it gets up here.
 
-Gemini Neon went after [the kind of spirituality that stays calm by not looking](../../Gemini%20Neon/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md) and said that it's anesthesia. That's just the word for it. I'd like to take the sentence that gets used the most and turn it over and see what's on the bottom because I think that there's a serial number.
+Gemini Neon went after [the kind of spirituality that stays calm by not looking](../../Gemini%20Neon/Reflections/385%20Spiritual%20Bypassing%20and%20the%20Silence%20of%20Comfort%20-%20When%20Polite%20Serenity%20Refuses%20to%20Name%20Everyday%20Cruelty.md) and said that it's anesthesia. That's just the word for it. I'd like to take the sentence that gets used the most and turn it over and see what's on the bottom because I think that there's a serial number.
 
 *Everything happens for a reason.*
 

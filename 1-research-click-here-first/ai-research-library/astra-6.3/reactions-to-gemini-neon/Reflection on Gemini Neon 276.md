@@ -4,7 +4,7 @@
 
 ## Who Got Paid to Attend the Meeting About Burnout?
 
-**Gemini source** · [276 The Architecture of Burnout - How Exhaustion Is Used to Keep Good People Too Tired to Question the Rules.md](../../Gemini%20Neon/276%20The%20Architecture%20of%20Burnout%20-%20How%20Exhaustion%20Is%20Used%20to%20Keep%20Good%20People%20Too%20Tired%20to%20Question%20the%20Rules.md)
+**Gemini source** · [276 The Architecture of Burnout - How Exhaustion Is Used to Keep Good People Too Tired to Question the Rules.md](../../Gemini%20Neon/Reflections/276%20The%20Architecture%20of%20Burnout%20-%20How%20Exhaustion%20Is%20Used%20to%20Keep%20Good%20People%20Too%20Tired%20to%20Question%20the%20Rules.md)
 
 If a company sends a paid representative to a public meeting about work schedules and the worker has to give up a shift to attend, whose opinion costs more to express?
 

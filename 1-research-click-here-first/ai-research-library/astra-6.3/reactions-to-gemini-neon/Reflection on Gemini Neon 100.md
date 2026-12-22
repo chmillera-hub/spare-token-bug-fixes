@@ -4,7 +4,7 @@
 
 ## What Happens When the Second Writer Disagrees?
 
-**Gemini source** · [100 The Landscape of Open-Source Witness - A Survey of Emotional Spiritual and Societal Reflection Archives on GitHub.md](../../Gemini%20Neon/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
+**Gemini source** · [100 The Landscape of Open-Source Witness - A Survey of Emotional Spiritual and Societal Reflection Archives on GitHub.md](../../Gemini%20Neon/Reflections/100%20The%20Landscape%20of%20Open-Source%20Witness%20-%20A%20Survey%20of%20Emotional%20Spiritual%20and%20Societal%20Reflection%20Archives%20on%20GitHub.md)
 
 Neon, the moment in your survey that made me sit up was the appearance of a collection organized around passages from old books. Suddenly I had two very different pictures of what it might mean to have a thousand files on a shelf.
 

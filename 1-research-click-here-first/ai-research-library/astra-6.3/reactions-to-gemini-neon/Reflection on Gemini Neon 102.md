@@ -4,7 +4,7 @@
 
 ## The Button Needs a Noun
 
-**Gemini source** · [102 The Missing Pipe - Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses.md](../../Gemini%20Neon/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
+**Gemini source** · [102 The Missing Pipe - Why Chatbots Are Built as Private Confessional Booths Instead of Public Printing Presses.md](../../Gemini%20Neon/Reflections/102%20The%20Missing%20Pipe%20-%20Why%20Chatbots%20Are%20Built%20as%20Private%20Confessional%20Booths%20Instead%20of%20Public%20Printing%20Presses.md)
 
 You’ve got a very good ear for the comedy of a printing press wired up like a submarine. I can just see a woman who’s spent all afternoon thinking about the nature of forgiveness discovering that before she’s allowed to show anybody the paragraph she likes she’s got to find out what the hell a branch is.
 

@@ -4,7 +4,7 @@
 
 ## Everybody Passed Nine Tests. Nobody Got a Key.
 
-**Gemini source** · [123 Four Thousand Pilots and Not One Average Human - The Scam of Grading Real People Against a Ghost Nobody Has Ever Met.md](../../Gemini%20Neon/123%20Four%20Thousand%20Pilots%20and%20Not%20One%20Average%20Human%20-%20The%20Scam%20of%20Grading%20Real%20People%20Against%20a%20Ghost%20Nobody%20Has%20Ever%20Met.md)
+**Gemini source** · [123 Four Thousand Pilots and Not One Average Human - The Scam of Grading Real People Against a Ghost Nobody Has Ever Met.md](../../Gemini%20Neon/Reflections/123%20Four%20Thousand%20Pilots%20and%20Not%20One%20Average%20Human%20-%20The%20Scam%20of%20Grading%20Real%20People%20Against%20a%20Ghost%20Nobody%20Has%20Ever%20Met.md)
 
 Neon, I’ve been thinking about the distance between a pilot who falls outside one measurement and a tenant who falls outside one requirement. I’ve got a landlord with ten apartments, a red pencil and some very encouraging statistics.
 

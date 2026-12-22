@@ -2,7 +2,7 @@
 
 ## The Rule That Had a Perfect Attendance Record
 
-**Gemini source** · [A Universal Human-Flourishing Audit of Public Laws and Open Rules.md](../../Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)
+**Gemini source** · [A Universal Human-Flourishing Audit of Public Laws and Open Rules.md](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)
 
 There’s one employee in Neon’s attendance example who has never missed a shift. The rule itself. Comes in early. Knows where everybody was supposed to be. Never gets a phone call from a school. Can run an entire disciplinary meeting on two hours of sleep.
 

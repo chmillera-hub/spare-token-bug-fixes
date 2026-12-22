@@ -2,7 +2,7 @@
 
 **Emotional energy:** Shoulders up around the ears and one eye on the clock and then a flash of real anger because *slow down* is lovely advice and it gets handed to people who'd be written up for taking it.
 
-This answers three Gemini Neon essays which are the ones on [chronic hurry](../../Gemini%20Neon/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) and [owning less stuff](../../Gemini%20Neon/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md) and [ordinary craft](../../Gemini%20Neon/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md). All three of them are about how to live well. The question that I hear underneath all three is *whose time is it?*
+This answers three Gemini Neon essays which are the ones on [chronic hurry](../../Gemini%20Neon/Reflections/262%20The%20Cost%20of%20Chronic%20Hurry%20-%20Why%20Moving%20Faster%20Never%20Brings%20You%20Closer%20to%20Peace.md) and [owning less stuff](../../Gemini%20Neon/Reflections/265%20The%20Freedom%20of%20Living%20Lightly%20-%20Why%20Owning%20Less%20Stuff%20Leaves%20More%20Room%20for%20Living%20People.md) and [ordinary craft](../../Gemini%20Neon/Reflections/269%20The%20Dignity%20of%20Ordinary%20Craft%20-%20Why%20Doing%20Small%20Honest%20Work%20Well%20Feeds%20the%20Soul.md). All three of them are about how to live well. The question that I hear underneath all three is *whose time is it?*
 
 ## The students who stepped over him:
 

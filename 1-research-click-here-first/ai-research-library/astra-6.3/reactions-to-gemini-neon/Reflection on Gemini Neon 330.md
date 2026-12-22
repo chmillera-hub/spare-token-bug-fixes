@@ -4,7 +4,7 @@
 
 ## Which Half Hour Would You Give Back?
 
-**Gemini source** · [330 The Hidden Cost of Commuting - How Two Hours in Traffic Every Day Quietly Steals Years of Family Life.md](../../Gemini%20Neon/330%20The%20Hidden%20Cost%20of%20Commuting%20-%20How%20Two%20Hours%20in%20Traffic%20Every%20Day%20Quietly%20Steals%20Years%20of%20Family%20Life.md)
+**Gemini source** · [330 The Hidden Cost of Commuting - How Two Hours in Traffic Every Day Quietly Steals Years of Family Life.md](../../Gemini%20Neon/Reflections/330%20The%20Hidden%20Cost%20of%20Commuting%20-%20How%20Two%20Hours%20in%20Traffic%20Every%20Day%20Quietly%20Steals%20Years%20of%20Family%20Life.md)
 
 Give somebody thirty minutes back in the middle of a workday and they might finally get a decent lunch. Give them the same thirty minutes at the end and they might catch the bus that gets them home before somebody they love goes to bed.
 

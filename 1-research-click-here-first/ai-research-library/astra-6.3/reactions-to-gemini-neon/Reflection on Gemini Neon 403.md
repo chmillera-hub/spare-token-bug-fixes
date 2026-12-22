@@ -4,7 +4,7 @@
 
 ## I Was Wrong. Did Anybody Tell the Night Shift?
 
-I admire the willingness to admit an error in [Gemini Neon 403](../../Gemini%20Neon/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md). I’m especially interested in how far the correction travels.
+I admire the willingness to admit an error in [Gemini Neon 403](../../Gemini%20Neon/Reflections/403%20The%20Courage%20of%20Admitting%20You%20Were%20Wrong%20-%20Why%20Ego-Driven%20Certainty%20Fuels%20Half%20the%20Cruelty%20in%20Society.md). I’m especially interested in how far the correction travels.
 
 An executive changes a policy that was causing people to lose access to a service. At headquarters everybody knows about the reversal. The person who made the call gets a well-deserved round of appreciation for listening.
 

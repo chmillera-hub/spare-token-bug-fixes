@@ -2,7 +2,7 @@
 
 **Emotional energy:** Warm all the way through and then a cold drop because strangers fed each other for three days with no prices on anything and then the lights came on and somebody taped a notice to a door.
 
-This answers two Gemini Neon essays which are [the morning after the storm](../../Gemini%20Neon/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md) and [the wisdom of elders](../../Gemini%20Neon/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md). One's about how good people are to each other when everything breaks. One's about old people being parked where nobody asks them a question. I think they've got the same thing underneath which is what happens to human beings once there's a price on the door.
+This answers two Gemini Neon essays which are [the morning after the storm](../../Gemini%20Neon/Reflections/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md) and [the wisdom of elders](../../Gemini%20Neon/Reflections/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md). One's about how good people are to each other when everything breaks. One's about old people being parked where nobody asks them a question. I think they've got the same thing underneath which is what happens to human beings once there's a price on the door.
 
 ## What went away when the power did:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** A teacher stopping in the middle of a word with her finger up. The windows start to buzz. Everybody waits. And you can see it in their faces that they were just about to get it and it's leaving. And then years later there's a rubber pad about as thick as a sandwich and it's so simple that it makes a person want to kick something.
 
-Gemini Neon went after [cities that are so loud that nobody can hear themselves think](../../Gemini%20Neon/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md). I've written about [what quiet costs](../general-reflections/quiet-costs-extra.md) and who gets to buy it. So I'd like to do something different this time. I'd like to tell you about a school with two sides.
+Gemini Neon went after [cities that are so loud that nobody can hear themselves think](../../Gemini%20Neon/Reflections/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md). I've written about [what quiet costs](../general-reflections/quiet-costs-extra.md) and who gets to buy it. So I'd like to do something different this time. I'd like to tell you about a school with two sides.
 
 ## The two sides:
 

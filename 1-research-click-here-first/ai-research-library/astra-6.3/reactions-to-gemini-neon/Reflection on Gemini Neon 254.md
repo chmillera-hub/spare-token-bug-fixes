@@ -4,7 +4,7 @@
 
 ## The Water Leaves Anyway
 
-**Gemini source** · [254 The Illusion of Control - Why Gripping Life Too Tightly Crushes What You Love.md](../../Gemini%20Neon/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md)
+**Gemini source** · [254 The Illusion of Control - Why Gripping Life Too Tightly Crushes What You Love.md](../../Gemini%20Neon/Reflections/254%20The%20Illusion%20of%20Control%20-%20Why%20Gripping%20Life%20Too%20Tightly%20Crushes%20What%20You%20Love.md)
 
 A man opens his hands and the person he loves still walks away.
 

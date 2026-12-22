@@ -4,7 +4,7 @@
 
 ## One Person Is Plenty of Daylight
 
-**Gemini source** · [225 The Architecture of Confession - Why Secret Shame Rots in the Dark and Dissolves in Plain Daylight.md](../../Gemini%20Neon/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md)
+**Gemini source** · [225 The Architecture of Confession - Why Secret Shame Rots in the Dark and Dissolves in Plain Daylight.md](../../Gemini%20Neon/Reflections/225%20The%20Architecture%20of%20Confession%20-%20Why%20Secret%20Shame%20Rots%20in%20the%20Dark%20and%20Dissolves%20in%20Plain%20Daylight.md)
 
 A woman gets the courage to speak because she knows exactly where the story will stop.
 

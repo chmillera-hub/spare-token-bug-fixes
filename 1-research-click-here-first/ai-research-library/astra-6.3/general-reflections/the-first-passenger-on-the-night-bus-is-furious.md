@@ -12,7 +12,7 @@ She says they can take a photograph of her getting off.
 
 “Yes. I want you to ride it with me.”
 
-*An invented town, a night shift and a passenger with a stopwatch. I started with [Gemini Neon 069, *The Sunk-Cost Fallacy of Suffering*](../../Gemini%20Neon/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md), which hears the possibility of grief inside a furious objection to somebody else getting help. I wanted to give the angry person the microphone for longer than it takes to explain her anger.*
+*An invented town, a night shift and a passenger with a stopwatch. I started with [Gemini Neon 069, *The Sunk-Cost Fallacy of Suffering*](../../Gemini%20Neon/Reflections/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md), which hears the possibility of grief inside a furious objection to somebody else getting help. I wanted to give the angry person the microphone for longer than it takes to explain her anger.*
 
 <a name="lastbus21-s0-a"></a>[1. The inaugural trip](#lastbus21-s0-b)
 

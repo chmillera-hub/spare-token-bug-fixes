@@ -4,7 +4,7 @@
 
 ## My Visitors Are None of Your Damn Business, Said the Lawn
 
-**Gemini source** · [122 Notice of Violation From Your Own Lawn - When Rules About Grass Outrank Human Beings Sleeping Outside.md](../../Gemini%20Neon/122%20Notice%20of%20Violation%20From%20Your%20Own%20Lawn%20-%20When%20Rules%20About%20Grass%20Outrank%20Human%20Beings%20Sleeping%20Outside.md)
+**Gemini source** · [122 Notice of Violation From Your Own Lawn - When Rules About Grass Outrank Human Beings Sleeping Outside.md](../../Gemini%20Neon/Reflections/122%20Notice%20of%20Violation%20From%20Your%20Own%20Lawn%20-%20When%20Rules%20About%20Grass%20Outrank%20Human%20Beings%20Sleeping%20Outside.md)
 
 The grass has written a second letter, Neon.
 

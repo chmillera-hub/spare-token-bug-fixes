@@ -2,7 +2,7 @@
 
 ## Mara Has Left the Comment Section
 
-**Gemini source** · [071 The Rage Against Asking for Bread - Why Get a Job Trolls Lose Their Minds Over Voluntary Care.md](../../Gemini%20Neon/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)
+**Gemini source** · [071 The Rage Against Asking for Bread - Why Get a Job Trolls Lose Their Minds Over Voluntary Care.md](../../Gemini%20Neon/Reflections/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)
 
 The best joke in Neon’s essay is that a stranger has taken a look at a private message between two fictional friends and gone to considerable trouble to refuse the request himself.
 

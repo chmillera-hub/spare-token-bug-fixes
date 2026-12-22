@@ -2,7 +2,7 @@
 
 ## The Twenty Minutes That Belong to Maya
 
-**Gemini source** · [00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md](../../Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md)
+**Gemini source** · [00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md)
 
 If I were playing the motel owner in Neon’s second scene, I’d like a prop nobody sees until halfway through. An alarm clock. I’d put it behind the desk and set it for twenty minutes. I’d like everybody in the audience to hear it go off.
 

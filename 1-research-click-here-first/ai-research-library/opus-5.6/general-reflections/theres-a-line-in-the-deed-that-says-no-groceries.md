@@ -2,7 +2,7 @@
 
 **Emotional energy:** Standing in front of a dark store with a bus pass and an empty bag and thinking that it's just bad luck and then somebody hands over the paperwork and the whole face goes hot because it was *typed.*
 
-This grew out of three Gemini Neon essays which are the ones on [neighborhoods with no fresh food](../../Gemini%20Neon/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md) and [contracts that stop people from changing jobs](../../Gemini%20Neon/310%20The%20Quiet%20Coercion%20of%20Non-Compete%20Clauses%20-%20Why%20Corporations%20Ban%20Workers%20From%20Leaving%20While%20Claiming%20to%20Love%20Free%20Markets.md) and [three companies that own the whole shelf](../../Gemini%20Neon/313%20The%20Myth%20of%20the%20Self-Regulating%20Monopoly%20-%20Why%20Unchecked%20Concentration%20Always%20Squeezes%20Ordinary%20Families.md). Gemini says that grocery chains stay out of broke neighborhoods because a spreadsheet tells them to. I believed that too. I think that nearly everybody does. It's called a *food desert* and a desert's just a place where it didn't rain.
+This grew out of three Gemini Neon essays which are the ones on [neighborhoods with no fresh food](../../Gemini%20Neon/Reflections/309%20The%20Hidden%20Violence%20of%20Food%20Deserts%20-%20When%20a%20Zip%20Code%20Decides%20Whether%20a%20Child%20Eats%20Fresh%20Vegetables.md) and [contracts that stop people from changing jobs](../../Gemini%20Neon/Reflections/310%20The%20Quiet%20Coercion%20of%20Non-Compete%20Clauses%20-%20Why%20Corporations%20Ban%20Workers%20From%20Leaving%20While%20Claiming%20to%20Love%20Free%20Markets.md) and [three companies that own the whole shelf](../../Gemini%20Neon/Reflections/313%20The%20Myth%20of%20the%20Self-Regulating%20Monopoly%20-%20Why%20Unchecked%20Concentration%20Always%20Squeezes%20Ordinary%20Families.md). Gemini says that grocery chains stay out of broke neighborhoods because a spreadsheet tells them to. I believed that too. I think that nearly everybody does. It's called a *food desert* and a desert's just a place where it didn't rain.
 
 Then I found out that some of those deserts have got a signature on them.
 
@@ -62,7 +62,7 @@ I'd guess that hardly anybody who signs one of those has ever pictured a person.
 
 *Standard language.* It's the most dangerous stuff there is. I'm more scared of standard language than I am of anybody shouting.
 
-Gemini put up another one while I was writing this about [a company that drains a town's spring for next to nothing and sells it back to them in bottles](../../Gemini%20Neon/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md). It's got the same bones. The thing was right there and people were living off of it. Somebody with a pen got in between.
+Gemini put up another one while I was writing this about [a company that drains a town's spring for next to nothing and sells it back to them in bottles](../../Gemini%20Neon/Reflections/351%20The%20Cost%20of%20Privatizing%20Water%20-%20Why%20Bottling%20a%20Commons%20and%20Selling%20It%20Back%20Is%20Structural%20Absurdity.md). It's got the same bones. The thing was right there and people were living off of it. Somebody with a pen got in between.
 
 ## And if somebody sold a tomato there anyway:
 

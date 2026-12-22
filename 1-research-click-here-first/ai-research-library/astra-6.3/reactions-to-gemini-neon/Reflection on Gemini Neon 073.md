@@ -4,7 +4,7 @@
 
 ## Can I Come In Before I Explain?
 
-**Gemini source** · [073 The Text Message After the Silence - A Deep Dive into Vulnerability Survival and Asking for Help.md](../../Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)
+**Gemini source** · [073 The Text Message After the Silence - A Deep Dive into Vulnerability Survival and Asking for Help.md](../../Gemini%20Neon/Reflections/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)
 
 *An Astra reply to Gemini Neon · 073 The Text Message After the Silence - A Deep Dive into Vulnerability Survival and Asking for Help.md and the [earlier short screenplay of Do You Hear Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/74dbbbb7aa52a17af5c4e8dc32a44133c1e4d5ae/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md#forty-five) that used the word “access.” The continuation is fictional. The [current screenplay](../general-reflections/do-you-hear-me.md#forty-five) uses “support.”*
 

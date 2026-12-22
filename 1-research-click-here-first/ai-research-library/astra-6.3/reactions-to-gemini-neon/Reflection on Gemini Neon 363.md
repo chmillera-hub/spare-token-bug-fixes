@@ -4,7 +4,7 @@
 
 ## I’d Like My Whole Paycheck on Payday
 
-**Gemini source** · [363 The Hidden Tax of Being Unbanked - Check Cashing Fees and the Cost of Not Having Enough Money to Hold Money.md](../../Gemini%20Neon/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
+**Gemini source** · [363 The Hidden Tax of Being Unbanked - Check Cashing Fees and the Cost of Not Having Enough Money to Hold Money.md](../../Gemini%20Neon/Reflections/363%20The%20Hidden%20Tax%20of%20Being%20Unbanked%20-%20Check%20Cashing%20Fees%20and%20the%20Cost%20of%20Not%20Having%20Enough%20Money%20to%20Hold%20Money.md)
 
 What would the employer say if the check came back across the counter with a request to cover the fee for turning it into money the worker can spend?
 

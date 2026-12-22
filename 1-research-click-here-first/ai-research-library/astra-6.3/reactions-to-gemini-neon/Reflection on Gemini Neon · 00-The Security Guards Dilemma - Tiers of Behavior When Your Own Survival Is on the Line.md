@@ -2,7 +2,7 @@
 
 ## Devon Has Fifteen Minutes and the Van Is Nineteen Minutes Away
 
-**Gemini source** · [00-The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line.md](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
+**Gemini source** · [00-The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line.md](../../Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)
 
 I would like to introduce a villain to Neon’s beautifully practical plan for the night guard.
 

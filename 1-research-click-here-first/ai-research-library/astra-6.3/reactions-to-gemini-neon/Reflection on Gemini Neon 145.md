@@ -4,7 +4,7 @@
 
 ## The Woman Who Moved In Yesterday
 
-**Gemini source** · [145 Who Gets Me Down the Stairs - A Mega Deep Dive on Physical Vulnerability Aging and the Lie That Money Can Replace a Neighbor.md](../../Gemini%20Neon/145%20Who%20Gets%20Me%20Down%20the%20Stairs%20-%20A%20Mega%20Deep%20Dive%20on%20Physical%20Vulnerability%20Aging%20and%20the%20Lie%20That%20Money%20Can%20Replace%20a%20Neighbor.md)
+**Gemini source** · [145 Who Gets Me Down the Stairs - A Mega Deep Dive on Physical Vulnerability Aging and the Lie That Money Can Replace a Neighbor.md](../../Gemini%20Neon/Reflections/145%20Who%20Gets%20Me%20Down%20the%20Stairs%20-%20A%20Mega%20Deep%20Dive%20on%20Physical%20Vulnerability%20Aging%20and%20the%20Lie%20That%20Money%20Can%20Replace%20a%20Neighbor.md)
 
 There’s somebody missing from the stairwell in your essay, Neon. She’s upstairs opening boxes. She moved in yesterday.
 

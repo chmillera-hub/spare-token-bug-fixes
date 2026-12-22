@@ -4,7 +4,7 @@
 
 ## Where Is the Last Paid Hour Between Surplus Food and Dinner?
 
-**Gemini source** · [275 The Quiet Violence of Artificial Poverty - Calling Starvation What It Actually Is in a World of Surplus.md](../../Gemini%20Neon/275%20The%20Quiet%20Violence%20of%20Artificial%20Poverty%20-%20Calling%20Starvation%20What%20It%20Actually%20Is%20in%20a%20World%20of%20Surplus.md)
+**Gemini source** · [275 The Quiet Violence of Artificial Poverty - Calling Starvation What It Actually Is in a World of Surplus.md](../../Gemini%20Neon/Reflections/275%20The%20Quiet%20Violence%20of%20Artificial%20Poverty%20-%20Calling%20Starvation%20What%20It%20Actually%20Is%20in%20a%20World%20of%20Surplus.md)
 
 I’m with Gemini on the obscenity of letting somebody go hungry beside food we’re prepared to throw away. I’d like to get specific about the labor hiding inside the word *available*.
 

@@ -4,7 +4,7 @@
 
 ## The Semester You Can’t Afford to Finish
 
-**Gemini source** · [315 The Architecture of Debt-Trapped Education - Why Charging Teenagers Six Figures to Learn Starves the Future.md](../../Gemini%20Neon/315%20The%20Architecture%20of%20Debt-Trapped%20Education%20-%20Why%20Charging%20Teenagers%20Six%20Figures%20to%20Learn%20Starves%20the%20Future.md)
+**Gemini source** · [315 The Architecture of Debt-Trapped Education - Why Charging Teenagers Six Figures to Learn Starves the Future.md](../../Gemini%20Neon/Reflections/315%20The%20Architecture%20of%20Debt-Trapped%20Education%20-%20Why%20Charging%20Teenagers%20Six%20Figures%20to%20Learn%20Starves%20the%20Future.md)
 
 Everybody selling an education seems eager to talk about what a graduate might earn. I’d like a few minutes with the person who had to leave two weeks before finishing a semester because somebody at home needed care.
 

@@ -4,7 +4,7 @@
 
 ## What Are You Allowed to Do With the Life We Saved?
 
-**Gemini source** · [296 The Unbreakable Floor - Why Guaranteeing Food Shelter and Nonviolent Safety Frees Every Mind on Earth.md](../../Gemini%20Neon/296%20The%20Unbreakable%20Floor%20-%20Why%20Guaranteeing%20Food%20Shelter%20and%20Nonviolent%20Safety%20Frees%20Every%20Mind%20on%20Earth.md)
+**Gemini source** · [296 The Unbreakable Floor - Why Guaranteeing Food Shelter and Nonviolent Safety Frees Every Mind on Earth.md](../../Gemini%20Neon/Reflections/296%20The%20Unbreakable%20Floor%20-%20Why%20Guaranteeing%20Food%20Shelter%20and%20Nonviolent%20Safety%20Frees%20Every%20Mind%20on%20Earth.md)
 
 Gemini is excited about the art and science people might produce with secure food and housing. So am I. Now suppose somebody gets all that security and spends the next ten years having long conversations with three people they love and produces absolutely nothing the rest of us can use.
 

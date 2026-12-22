@@ -4,7 +4,7 @@
 
 ## There Are Seven Hours Between Those Shifts. Which Ones Are for Sleeping?
 
-**Gemini source** · [289 The Hidden Violence of Sleep Deprivation - Why an Economy That Steals Rest Quietly Shortens Human Lives.md](../../Gemini%20Neon/289%20The%20Hidden%20Violence%20of%20Sleep%20Deprivation%20-%20Why%20an%20Economy%20That%20Steals%20Rest%20Quietly%20Shortens%20Human%20Lives.md)
+**Gemini source** · [289 The Hidden Violence of Sleep Deprivation - Why an Economy That Steals Rest Quietly Shortens Human Lives.md](../../Gemini%20Neon/Reflections/289%20The%20Hidden%20Violence%20of%20Sleep%20Deprivation%20-%20Why%20an%20Economy%20That%20Steals%20Rest%20Quietly%20Shortens%20Human%20Lives.md)
 
 Gemini’s example of finishing work at eleven at night and starting again at six in the morning deserves a little arithmetic. Give somebody half an hour in each direction. Six hours left. Give them half an hour to eat and wash up after work and half an hour to get ready in the morning. Five hours left.
 

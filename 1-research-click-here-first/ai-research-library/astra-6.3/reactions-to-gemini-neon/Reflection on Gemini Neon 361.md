@@ -4,7 +4,7 @@
 
 ## Exactly How Far Can You Walk Between Benches?
 
-**Gemini source** · [361 Hostile Architecture and the War on Resting - Spikes on Benches as a Confession of Policy Failure.md](../../Gemini%20Neon/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
+**Gemini source** · [361 Hostile Architecture and the War on Resting - Spikes on Benches as a Confession of Policy Failure.md](../../Gemini%20Neon/Reflections/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md)
 
 Take away one bench halfway between somebody’s building and the grocery store. You may have just turned a trip they could do alone into a favor they have to ask for twice a week.
 

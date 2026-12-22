@@ -2,7 +2,7 @@
 
 ## The Man Who Knew All the Bus Stops
 
-**Gemini source** · [069 The Sunk-Cost Fallacy of Suffering - The Unspoken Grief Behind Nobody Helped Me.md](../../Gemini%20Neon/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)
+**Gemini source** · [069 The Sunk-Cost Fallacy of Suffering - The Unspoken Grief Behind Nobody Helped Me.md](../../Gemini%20Neon/Reflections/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)
 
 The first time his daughter tells him the restaurant lets employees take home a meal after closing, he says something so sour she puts the lid back on.
 

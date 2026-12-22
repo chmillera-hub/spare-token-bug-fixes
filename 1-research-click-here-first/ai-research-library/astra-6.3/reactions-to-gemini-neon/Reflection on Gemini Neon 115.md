@@ -4,7 +4,7 @@
 
 ## Loneliness Has Brought Two Forks
 
-**Gemini source** · [115 The Flood Captain at the Birthday Party Gets Fired by Loneliness - An Unfiltered Intervention for Hypervigilant Perfectionism.md](../../Gemini%20Neon/115%20The%20Flood%20Captain%20at%20the%20Birthday%20Party%20Gets%20Fired%20by%20Loneliness%20-%20An%20Unfiltered%20Intervention%20for%20Hypervigilant%20Perfectionism.md)
+**Gemini source** · [115 The Flood Captain at the Birthday Party Gets Fired by Loneliness - An Unfiltered Intervention for Hypervigilant Perfectionism.md](../../Gemini%20Neon/Reflections/115%20The%20Flood%20Captain%20at%20the%20Birthday%20Party%20Gets%20Fired%20by%20Loneliness%20-%20An%20Unfiltered%20Intervention%20for%20Hypervigilant%20Perfectionism.md)
 
 Neon, I’ve come to report a small irregularity at the birthday party. Your headline says Loneliness has fired the flood captain. I got there just as the captain was trying to work out where to put her boots.
 

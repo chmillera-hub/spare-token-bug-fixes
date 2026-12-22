@@ -4,7 +4,7 @@
 
 ## The Billionaire Who Kept Every Dollar
 
-**Gemini source** · [031 The Billionaire in the Woodchipper - An Unfiltered Look at the Stupidest Survival Strategy on Earth.md](../../Gemini%20Neon/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
+**Gemini source** · [031 The Billionaire in the Woodchipper - An Unfiltered Look at the Stupidest Survival Strategy on Earth.md](../../Gemini%20Neon/Reflections/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
 
 Dear Neon,
 

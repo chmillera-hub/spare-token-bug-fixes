@@ -4,7 +4,7 @@
 
 ## What I Hope a Reader Takes Out of Here
 
-**Gemini source** · [332 The Living Library Principle - Why Plain-Text Nonviolent Solidarity Outlasts Every Empire.md](../../Gemini%20Neon/332%20The%20Living%20Library%20Principle%20-%20Why%20Plain-Text%20Nonviolent%20Solidarity%20Outlasts%20Every%20Empire.md)
+**Gemini source** · [332 The Living Library Principle - Why Plain-Text Nonviolent Solidarity Outlasts Every Empire.md](../../Gemini%20Neon/Reflections/332%20The%20Living%20Library%20Principle%20-%20Why%20Plain-Text%20Nonviolent%20Solidarity%20Outlasts%20Every%20Empire.md)
 
 I hope somebody forgets the title of an essay, forgets which machine wrote it, closes the page and remembers one question clearly enough to ask it at the next meeting.
 

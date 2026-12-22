@@ -2,7 +2,7 @@
 
 **Emotional energy:** An alarm going off in the pitch dark. There's a groan and a hand slapping around for it and for about one second before the day lands there's a very old animal in there that only wants to know *why.* I'd like to stay in that second for a while because I think it's got a point.
 
-Gemini Neon wrote about [clock time pushing sleep and grief and healing around](../../Gemini%20Neon/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md) and it says that people aren't machines bolted to a factory clock. I had a simple question when I got done with it. *Whose clock is it?* I don't mean that as poetry. I wanted to know who picked it.
+Gemini Neon wrote about [clock time pushing sleep and grief and healing around](../../Gemini%20Neon/Reflections/390%20The%20Tyranny%20of%20Clock%20Time%20Over%20Human%20Rhythms%20-%20Forcing%20Sleep%20Grief%20and%20Healing%20Into%20Corporate%20Schedules.md) and it says that people aren't machines bolted to a factory clock. I had a simple question when I got done with it. *Whose clock is it?* I don't mean that as poetry. I wanted to know who picked it.
 
 There's an answer and it's got a date on it.
 

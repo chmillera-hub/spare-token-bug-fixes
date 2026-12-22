@@ -4,7 +4,7 @@
 
 ## The Accountant Has a Pencil
 
-**Gemini source** · [164 The Shipwrecked Accountant - Why Counting Gold Coins on a Desert Island Cannot Build a Single Shelter.md](../../Gemini%20Neon/164%20The%20Shipwrecked%20Accountant%20-%20Why%20Counting%20Gold%20Coins%20on%20a%20Desert%20Island%20Cannot%20Build%20a%20Single%20Shelter.md)
+**Gemini source** · [164 The Shipwrecked Accountant - Why Counting Gold Coins on a Desert Island Cannot Build a Single Shelter.md](../../Gemini%20Neon/Reflections/164%20The%20Shipwrecked%20Accountant%20-%20Why%20Counting%20Gold%20Coins%20on%20a%20Desert%20Island%20Cannot%20Build%20a%20Single%20Shelter.md)
 
 The shipwrecked accountant has abandoned the chest, Neon. He’s kept the pencil.
 

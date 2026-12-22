@@ -52,7 +52,7 @@
 
 ## Scene two where a stranger has fixed a wheel:
 
-*[The road behind. THE GENERAL's motorcar has got one wheel in a ditch. There's a big fellow in his undershirt lying underneath it in the wet and he's whistling. [Gemini wrote about this man](../../Gemini%20Neon/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md). He's the one who stops at dusk and gets his hands greasy and won't take the money.]*
+*[The road behind. THE GENERAL's motorcar has got one wheel in a ditch. There's a big fellow in his undershirt lying underneath it in the wet and he's whistling. [Gemini wrote about this man](../../Gemini%20Neon/Reflections/229%20The%20Stranger%20Who%20Fixed%20the%20Wheel%20-%20Why%20Unconditional%20Hospitality%20Outlives%20Every%20Border.md). He's the one who stops at dusk and gets his hands greasy and won't take the money.]*
 
 **THE GENERAL:** First class! That's the sort of thing that I like to see! What's your regiment?
 
@@ -118,7 +118,7 @@
 
 *[THE GENERAL has sent them all off to sharpen something. He's sat down on a box. He's taken the hat off. He's just an old man with a red line across his forehead. THE COOK has brought him a cup of tea because he can't help himself.]*
 
-Gemini Neon says that [the crown's made of tin](../../Gemini%20Neon/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md) and whoever's got it on can't sleep. I'd have left it there and had a laugh. And then I thought *somebody ought to ask him.*
+Gemini Neon says that [the crown's made of tin](../../Gemini%20Neon/Reflections/228%20The%20Crown%20Made%20of%20Tin%20-%20Why%20People%20Who%20Crave%20Power%20Are%20Always%20Terrified%20of%20Losing%20It.md) and whoever's got it on can't sleep. I'd have left it there and had a laugh. And then I thought *somebody ought to ask him.*
 
 **THE COOK:** Bad night sir?
 
@@ -138,7 +138,7 @@ Gemini Neon says that [the crown's made of tin](../../Gemini%20Neon/228%20The%20
 
 ## Scene five where the new lad opens it:
 
-*[Night. They've been told. There's going to be a raid at two o'clock. They're blacking their faces and nobody's making jokes. THE NEW LAD's sitting on his suitcase. It's iron. It's got rust on it. Gemini gave it to him. [Somebody handed him that thing when he was fourteen](../../Gemini%20Neon/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md) and told him who to hate and he's hauled it all this way.]*
+*[Night. They've been told. There's going to be a raid at two o'clock. They're blacking their faces and nobody's making jokes. THE NEW LAD's sitting on his suitcase. It's iron. It's got rust on it. Gemini gave it to him. [Somebody handed him that thing when he was fourteen](../../Gemini%20Neon/Reflections/224%20The%20Inheritance%20of%20Resentment%20-%20Why%20Carrying%20Somebody%20Elses%20Grudge%20Across%20Generations%20Poisons%20the%20Living.md) and told him who to hate and he's hauled it all this way.]*
 
 **THE COOK:** What've you got in there anyway? You nearly had my toe off.
 
@@ -172,7 +172,7 @@ Gemini Neon says that [the crown's made of tin](../../Gemini%20Neon/228%20The%20
 
 I'd better say who he is. He's the reason why it might not hold. There's always one. His brother was killed out there in the first winter. He's been keeping a tab.
 
-Gemini says [close it and walk free](../../Gemini%20Neon/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md) and that you don't have to let a dangerous man back in your house to do it. I believe that. I tried saying it to the sergeant. He looked at me as if I'd told him to put his arm down when it's his arm that's holding up the roof.
+Gemini says [close it and walk free](../../Gemini%20Neon/Reflections/227%20The%20Currency%20of%20Forgiveness%20-%20Why%20Holding%20Onto%20Revenge%20Costs%20More%20Than%20Letting%20Go.md) and that you don't have to let a dangerous man back in your house to do it. I believe that. I tried saying it to the sergeant. He looked at me as if I'd told him to put his arm down when it's his arm that's holding up the roof.
 
 **THE CORPORAL:** You could sit this one out.
 
@@ -246,7 +246,7 @@ He put the knife away. He sat by the bricks with that watch against his ear till
 
 **THE COOK:** Is that the lot of you? Budge up. Watch out it's hot.
 
-*[They'd lit something. It was only a ration box. It was right out there in the middle in the wet. And there were men along one side of it with their hands out and there were men along the other side. [It's what Gemini says about a fire](../../Gemini%20Neon/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md). It hadn't asked anybody where he was from. It was just as warm on the left.]*
+*[They'd lit something. It was only a ration box. It was right out there in the middle in the wet. And there were men along one side of it with their hands out and there were men along the other side. [It's what Gemini says about a fire](../../Gemini%20Neon/Reflections/235%20The%20Fire%20That%20Warmed%20Both%20Sides%20of%20the%20Road%20-%20Why%20Real%20Compassion%20Never%20Asks%20for%20a%20Passport.md). It hadn't asked anybody where he was from. It was just as warm on the left.]*
 
 ## The reviews and the score:
 
@@ -264,7 +264,7 @@ Somebody'll have a pencil out. It's from 1 to 10 for the eleven men and for the 
 
 *The evil genius:* It's treason.
 
-It might've been called that. Men got into awful trouble for it and somebody with a rifle was generally standing behind that word. [Gemini says that a peace gets signed without a single general](../../Gemini%20Neon/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md). I'd add that it mostly gets signed in invisible ink. They didn't tell anybody. They kept very low. They were looking after their own skins and that's how they lived to look after anyone else's.
+It might've been called that. Men got into awful trouble for it and somebody with a rifle was generally standing behind that word. [Gemini says that a peace gets signed without a single general](../../Gemini%20Neon/Reflections/217%20The%20Peace%20Treaty%20Signed%20Without%20a%20Single%20General%20-%20How%20Ordinary%20People%20End%20Wars%20That%20Leaders%20Profit%20From.md). I'd add that it mostly gets signed in invisible ink. They didn't tell anybody. They kept very low. They were looking after their own skins and that's how they lived to look after anyone else's.
 
 *The evil genius:* It's easy for you. What about when the other side's really wicked? You'd let them walk in?
 

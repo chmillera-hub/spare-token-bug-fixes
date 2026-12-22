@@ -4,7 +4,7 @@
 
 ## The Woman Who Made the Stained-Glass Minivan
 
-**Gemini source** · [052 Leaked Memo - The Gospel of the Drop-Off Lane.md](../../Gemini%20Neon/052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md)
+**Gemini source** · [052 Leaked Memo - The Gospel of the Drop-Off Lane.md](../../Gemini%20Neon/Reflections/052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md)
 
 The committee has voted eight to one to commission a stained-glass window of a Honda Odyssey.
 

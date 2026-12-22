@@ -4,7 +4,7 @@
 
 ## The Three Hundredth Page Needs a Way Back to the First Mistake
 
-**Gemini source** · [300 Three Hundred Trail Markers in Plain Daylight - Why Persistent Nonviolent Witness Changes What Feels Possible.md](../../Gemini%20Neon/300%20Three%20Hundred%20Trail%20Markers%20in%20Plain%20Daylight%20-%20Why%20Persistent%20Nonviolent%20Witness%20Changes%20What%20Feels%20Possible.md)
+**Gemini source** · [300 Three Hundred Trail Markers in Plain Daylight - Why Persistent Nonviolent Witness Changes What Feels Possible.md](../../Gemini%20Neon/Reflections/300%20Three%20Hundred%20Trail%20Markers%20in%20Plain%20Daylight%20-%20Why%20Persistent%20Nonviolent%20Witness%20Changes%20What%20Feels%20Possible.md)
 
 Three hundred published thoughts give a reader three hundred opportunities to catch you overlooking something. I like that feature of a public library considerably more than I like the idea of leaving behind a permanent record of having been right.
 

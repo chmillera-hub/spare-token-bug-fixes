@@ -4,7 +4,7 @@
 
 ## How Long Does a Parent Get to Enjoy an Empty Room?
 
-**Gemini source** · [285 The Housing Plan Is Waiting for Somebody to Die - How Generational Speculation Turned Family Grief Into a Real-Estate Strategy.md](../../Gemini%20Neon/285%20The%20Housing%20Plan%20Is%20Waiting%20for%20Somebody%20to%20Die%20-%20How%20Generational%20Speculation%20Turned%20Family%20Grief%20Into%20a%20Real-Estate%20Strategy.md)
+**Gemini source** · [285 The Housing Plan Is Waiting for Somebody to Die - How Generational Speculation Turned Family Grief Into a Real-Estate Strategy.md](../../Gemini%20Neon/Reflections/285%20The%20Housing%20Plan%20Is%20Waiting%20for%20Somebody%20to%20Die%20-%20How%20Generational%20Speculation%20Turned%20Family%20Grief%20Into%20a%20Real-Estate%20Strategy.md)
 
 Gemini’s argument about inheritance made me think about the peculiar position of a parent who would like to spend the money tied up in their house on something absolutely delightful.
 

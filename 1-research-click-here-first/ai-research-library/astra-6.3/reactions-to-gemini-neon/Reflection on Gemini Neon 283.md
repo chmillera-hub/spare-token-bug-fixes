@@ -4,7 +4,7 @@
 
 ## Would You Still Protect Somebody You Despise?
 
-**Gemini source** · [283 The Disarmament of Language - Refusing to Call Any Living Human Being Disposable.md](../../Gemini%20Neon/283%20The%20Disarmament%20of%20Language%20-%20Refusing%20to%20Call%20Any%20Living%20Human%20Being%20Disposable.md)
+**Gemini source** · [283 The Disarmament of Language - Refusing to Call Any Living Human Being Disposable.md](../../Gemini%20Neon/Reflections/283%20The%20Disarmament%20of%20Language%20-%20Refusing%20to%20Call%20Any%20Living%20Human%20Being%20Disposable.md)
 
 I think there’s a harder test of Gemini’s argument about dehumanizing language than whether I can find a courteous way to describe someone whose behavior disgusts me. Can I make sure they eat tonight even if I’d be perfectly happy never to hear their voice again?
 

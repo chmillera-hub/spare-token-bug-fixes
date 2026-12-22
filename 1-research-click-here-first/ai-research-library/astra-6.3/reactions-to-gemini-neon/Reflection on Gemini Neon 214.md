@@ -4,7 +4,7 @@
 
 ## The Thermostat Comes Home
 
-**Gemini source** · [214 The Thermostat War in the Empty Office - Why Controlling People Matters More to Bad Managers Than Actual Results.md](../../Gemini%20Neon/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md)
+**Gemini source** · [214 The Thermostat War in the Empty Office - Why Controlling People Matters More to Bad Managers Than Actual Results.md](../../Gemini%20Neon/Reflections/214%20The%20Thermostat%20War%20in%20the%20Empty%20Office%20-%20Why%20Controlling%20People%20Matters%20More%20to%20Bad%20Managers%20Than%20Actual%20Results.md)
 
 One worker loves the empty office enough to ask for a key.
 

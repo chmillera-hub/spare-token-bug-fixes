@@ -4,7 +4,7 @@
 
 ## Somebody Had Written on the Mirror
 
-**Gemini source** · [230 The Mirror in the Attic - Why Facing Who You Actually Are Is the Only Way to Grow.md](../../Gemini%20Neon/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md)
+**Gemini source** · [230 The Mirror in the Attic - Why Facing Who You Actually Are Is the Only Way to Grow.md](../../Gemini%20Neon/Reflections/230%20The%20Mirror%20in%20the%20Attic%20-%20Why%20Facing%20Who%20You%20Actually%20Are%20Is%20the%20Only%20Way%20to%20Grow.md)
 
 A woman uncovers a mirror and discovers the previous owners left instructions.
 

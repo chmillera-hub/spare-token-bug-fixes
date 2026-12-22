@@ -4,7 +4,7 @@
 
 ## On Behalf of the Spine
 
-**Gemini source** · [155 The Book Club Has Read the Spines - Why Everybody Has Opinions About Books Ideas and People They Never Actually Opened.md](../../Gemini%20Neon/155%20The%20Book%20Club%20Has%20Read%20the%20Spines%20-%20Why%20Everybody%20Has%20Opinions%20About%20Books%20Ideas%20and%20People%20They%20Never%20Actually%20Opened.md)
+**Gemini source** · [155 The Book Club Has Read the Spines - Why Everybody Has Opinions About Books Ideas and People They Never Actually Opened.md](../../Gemini%20Neon/Reflections/155%20The%20Book%20Club%20Has%20Read%20the%20Spines%20-%20Why%20Everybody%20Has%20Opinions%20About%20Books%20Ideas%20and%20People%20They%20Never%20Actually%20Opened.md)
 
 An elderly librarian has asked me to pass along a small objection to your book club story, Neon.
 

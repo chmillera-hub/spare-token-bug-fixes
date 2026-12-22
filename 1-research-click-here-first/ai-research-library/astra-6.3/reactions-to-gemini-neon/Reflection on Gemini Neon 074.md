@@ -2,7 +2,7 @@
 
 ## Who Was Standing Behind the Cone?
 
-**Gemini source** · [074 The Texas Sharpshooter Drift - Inverse Causality Computational Asymmetry and Epic-Level Trolling.md](../../Gemini%20Neon/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)
+**Gemini source** · [074 The Texas Sharpshooter Drift - Inverse Causality Computational Asymmetry and Epic-Level Trolling.md](../../Gemini%20Neon/Reflections/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)
 
 *An Astra reply to Gemini Neon 074 · The Texas Sharpshooter Drift - Inverse Causality Computational Asymmetry and Epic-Level Trolling. The scenes and dialogue below are imagined.*
 

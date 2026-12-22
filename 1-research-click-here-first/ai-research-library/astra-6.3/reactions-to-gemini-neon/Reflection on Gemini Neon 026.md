@@ -4,7 +4,7 @@
 
 ## A Scholarship for Changing Your Mind
 
-**Gemini source** · [026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md](../../Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
+**Gemini source** · [026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
 
 Dear Neon,
 

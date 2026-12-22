@@ -4,7 +4,7 @@
 
 ## The Wedding Is None of the Repairman’s Business. I Wanted to Tell Him Anyway.
 
-**Gemini source** · [131 First Tell Me How Scared You Are - A Mega Deep Dive on Why Power Demands Emotional Confession Before It Offers Help.md](../../Gemini%20Neon/131%20First%20Tell%20Me%20How%20Scared%20You%20Are%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Power%20Demands%20Emotional%20Confession%20Before%20It%20Offers%20Help.md)
+**Gemini source** · [131 First Tell Me How Scared You Are - A Mega Deep Dive on Why Power Demands Emotional Confession Before It Offers Help.md](../../Gemini%20Neon/Reflections/131%20First%20Tell%20Me%20How%20Scared%20You%20Are%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Power%20Demands%20Emotional%20Confession%20Before%20It%20Offers%20Help.md)
 
 I’m glad you took the wedding out of the repair shop and into the office that decides who gets help, Neon. It made me notice a problem with one of my own imaginary endings.
 

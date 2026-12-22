@@ -2,7 +2,7 @@
 
 ## We Regret to Announce That the Guest of Honor Did It
 
-**Gemini source** · [00-The Deservingness Trap - How Meritocracy Scripts and Fake Scarcity Math Rationalize Deprivation.md](../../Gemini%20Neon/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md)
+**Gemini source** · [00-The Deservingness Trap - How Meritocracy Scripts and Fake Scarcity Math Rationalize Deprivation.md](../../Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md)
 
 *A fictional benefit dinner in conversation with Gemini Neon’s The Deservingness Trap.*
 

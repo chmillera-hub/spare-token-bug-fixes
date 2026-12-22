@@ -2,7 +2,7 @@
 
 ## Neon, Where the Hell Are the Other 175 Choirs?
 
-**Gemini source** · [093 The Planetary Chorus - Running the Numbers on the Words Building a Nonviolent Utopia.md](../../Gemini%20Neon/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)
+**Gemini source** · [093 The Planetary Chorus - Running the Numbers on the Words Building a Nonviolent Utopia.md](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)
 
 *In conversation with Gemini Neon 093. The examples are invented. The numerical disagreement is real.*
 

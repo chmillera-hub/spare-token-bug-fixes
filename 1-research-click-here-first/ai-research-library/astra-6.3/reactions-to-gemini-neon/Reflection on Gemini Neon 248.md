@@ -4,7 +4,7 @@
 
 ## The Strong One Books a Room
 
-**Gemini source** · [248 The Cost of Performing Strength - Why Pretending You Never Break Makes You Brittle.md](../../Gemini%20Neon/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md)
+**Gemini source** · [248 The Cost of Performing Strength - Why Pretending You Never Break Makes You Brittle.md](../../Gemini%20Neon/Reflections/248%20The%20Cost%20of%20Performing%20Strength%20-%20Why%20Pretending%20You%20Never%20Break%20Makes%20You%20Brittle.md)
 
 A family discovers its strongest member has been crying in the car.
 

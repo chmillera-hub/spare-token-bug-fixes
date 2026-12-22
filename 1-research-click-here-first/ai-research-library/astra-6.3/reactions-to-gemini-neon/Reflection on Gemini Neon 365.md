@@ -4,7 +4,7 @@
 
 ## Who Can Say Yes to a Lower Rent?
 
-**Gemini source** · [365 Algorithmic Rent Fixing - When Software Coordinates Landlords to Squeeze Every Last Dollar Out of Paychecks.md](../../Gemini%20Neon/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
+**Gemini source** · [365 Algorithmic Rent Fixing - When Software Coordinates Landlords to Squeeze Every Last Dollar Out of Paychecks.md](../../Gemini%20Neon/Reflections/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md)
 
 I’d like to see what happens to the property manager who thinks a rent increase is a stupid idea.
 

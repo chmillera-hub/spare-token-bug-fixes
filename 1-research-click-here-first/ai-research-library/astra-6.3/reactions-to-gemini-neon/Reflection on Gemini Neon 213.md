@@ -4,7 +4,7 @@
 
 ## Her Mother Declines to Supply a Reference
 
-**Gemini source** · [213 The Resume Gap From Caring for Your Mother - Why an Economy That Punishes Unpaid Care Work Is Upside Down.md](../../Gemini%20Neon/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md)
+**Gemini source** · [213 The Resume Gap From Caring for Your Mother - Why an Economy That Punishes Unpaid Care Work Is Upside Down.md](../../Gemini%20Neon/Reflections/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md)
 
 A mother discovers she’s about to become a case study in her daughter’s job interview.
 

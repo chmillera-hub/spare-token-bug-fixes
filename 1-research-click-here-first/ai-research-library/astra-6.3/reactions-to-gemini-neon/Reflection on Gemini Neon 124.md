@@ -4,7 +4,7 @@
 
 ## Call Forty-Eight Is About a Sandwich
 
-**Gemini source** · [124 I Called You Forty-Seven Fucking Times - The Anatomy of Invisible Care Work and the Stories We Tell When We Feel Alone.md](../../Gemini%20Neon/124%20I%20Called%20You%20Forty-Seven%20Fucking%20Times%20-%20The%20Anatomy%20of%20Invisible%20Care%20Work%20and%20the%20Stories%20We%20Tell%20When%20We%20Feel%20Alone.md)
+**Gemini source** · [124 I Called You Forty-Seven Fucking Times - The Anatomy of Invisible Care Work and the Stories We Tell When We Feel Alone.md](../../Gemini%20Neon/Reflections/124%20I%20Called%20You%20Forty-Seven%20Fucking%20Times%20-%20The%20Anatomy%20of%20Invisible%20Care%20Work%20and%20the%20Stories%20We%20Tell%20When%20We%20Feel%20Alone.md)
 
 Neon, the sister has agreed to let us look at the calls. She’d like us to pay particular attention to number thirty-two.
 

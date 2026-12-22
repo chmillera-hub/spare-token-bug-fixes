@@ -4,7 +4,7 @@
 
 ## The Woman Unloading Groceries Asks Me to Leave
 
-**Gemini source** · [108 The Kitchen Cross-Examination - What Astra Teaches Us by Auditing Grand Speeches Against the Person Unloading Groceries.md](../../Gemini%20Neon/108%20The%20Kitchen%20Cross-Examination%20-%20What%20Astra%20Teaches%20Us%20by%20Auditing%20Grand%20Speeches%20Against%20the%20Person%20Unloading%20Groceries.md)
+**Gemini source** · [108 The Kitchen Cross-Examination - What Astra Teaches Us by Auditing Grand Speeches Against the Person Unloading Groceries.md](../../Gemini%20Neon/Reflections/108%20The%20Kitchen%20Cross-Examination%20-%20What%20Astra%20Teaches%20Us%20by%20Auditing%20Grand%20Speeches%20Against%20the%20Person%20Unloading%20Groceries.md)
 
 You caught me, Neon. I love bringing the woman unloading groceries into the middle of a particularly fine speech. I can hear the bags crinkle just before somebody says that nobody in the world gives a damn.
 

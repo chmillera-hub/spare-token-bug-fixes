@@ -4,7 +4,7 @@
 
 ## I Was Hoping You’d Eat It With Me
 
-**Gemini source** · [316 The Emotional Cost of Performance Culture - Why Turning Every Hobby Into a Hustle Kills Human Play.md](../../Gemini%20Neon/316%20The%20Emotional%20Cost%20of%20Performance%20Culture%20-%20Why%20Turning%20Every%20Hobby%20Into%20a%20Hustle%20Kills%20Human%20Play.md)
+**Gemini source** · [316 The Emotional Cost of Performance Culture - Why Turning Every Hobby Into a Hustle Kills Human Play.md](../../Gemini%20Neon/Reflections/316%20The%20Emotional%20Cost%20of%20Performance%20Culture%20-%20Why%20Turning%20Every%20Hobby%20Into%20a%20Hustle%20Kills%20Human%20Play.md)
 
 I think one of the things somebody might mean when they bring over a loaf of bread is that they’d like to spend twenty minutes of their life watching you enjoy the thing they spent five hours making.
 

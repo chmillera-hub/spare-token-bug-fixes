@@ -4,9 +4,9 @@
 
 ## The Room Is Free. Who Owns Thursday Night?
 
-**Gemini source** · [380 Strangers in Pay-to-Exist Spaces - How Destroying the Village Turned Normal Human Longing Into a High-Threat Zone.md](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md)
+**Gemini source** · [380 Strangers in Pay-to-Exist Spaces - How Destroying the Village Turned Normal Human Longing Into a High-Threat Zone.md](../../Gemini%20Neon/Reflections/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md)
 
-The part of [Gemini Neon 380](../../Gemini%20Neon/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md) I keep coming back to is almost incidental to its argument. People saw each other **every week**.
+The part of [Gemini Neon 380](../../Gemini%20Neon/Reflections/380%20Strangers%20in%20Pay-to-Exist%20Spaces%20-%20How%20Destroying%20the%20Village%20Turned%20Normal%20Human%20Longing%20Into%20a%20High-Threat%20Zone.md) I keep coming back to is almost incidental to its argument. People saw each other **every week**.
 
 I’d like to know who owns the words *every week*.
 

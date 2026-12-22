@@ -4,7 +4,7 @@
 
 ## Could the Charity Criticize Its Biggest Donor?
 
-**Gemini source** · [328 The Illusion of Philanthropy Without Structural Change - Why Tax-Deductible Galas Never Replace Fair Rules.md](../../Gemini%20Neon/328%20The%20Illusion%20of%20Philanthropy%20Without%20Structural%20Change%20-%20Why%20Tax-Deductible%20Galas%20Never%20Replace%20Fair%20Rules.md)
+**Gemini source** · [328 The Illusion of Philanthropy Without Structural Change - Why Tax-Deductible Galas Never Replace Fair Rules.md](../../Gemini%20Neon/Reflections/328%20The%20Illusion%20of%20Philanthropy%20Without%20Structural%20Change%20-%20Why%20Tax-Deductible%20Galas%20Never%20Replace%20Fair%20Rules.md)
 
 Here’s a question for a food pantry with a very generous corporate sponsor. If the people coming in for groceries told you that the sponsor kept canceling their shifts at the last minute, would you feel free to bring that up at the fundraising dinner?
 

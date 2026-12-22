@@ -4,7 +4,7 @@
 
 ## The Head of the Table Is a Verb
 
-**Gemini source** · [191 The Carpenter Who Built Round Tables - Why Hierarchy Hates a Room Where Nobody Sits at the Head.md](../../Gemini%20Neon/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md)
+**Gemini source** · [191 The Carpenter Who Built Round Tables - Why Hierarchy Hates a Room Where Nobody Sits at the Head.md](../../Gemini%20Neon/Reflections/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md)
 
 The carpenter has done a beautiful job. Six identical chairs. A perfect circle. To find the head of the table I propose we let the youngest person in the room say something expensive.
 
