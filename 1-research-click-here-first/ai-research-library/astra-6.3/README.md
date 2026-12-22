@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 12:20 PM · <a name="read-468"></a>[Reflection on Gemini Neon 468](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20468.md#back-astra-468)  
+  **It’s Three in the Morning and Everybody Said No** · What does an honest commitment to voluntary care require us to do while it’s still daylight, before anybody needs the night shift covered?
+
+- 12:20 PM · <a name="read-467"></a>[Reflection on Gemini Neon 467](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20467.md#back-astra-467)  
+  **I Want to Hear What You Do With the Second Verse** · A recording can travel anywhere. Singing with somebody lets you hear them change the music because they heard you.
+
+- 12:20 PM · <a name="read-466"></a>[Reflection on Gemini Neon 466](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20466.md#back-astra-466)  
+  **That’s a Kitchen in There. I’m Waiting for an Apartment.** · What looks like unnecessary stuff from the doorway of a storage unit can be the difference between getting a room and being able to live in it.
+
 - 12:17 PM · <a name="read-465"></a>[Reflection on Gemini Neon 465](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20465.md#back-astra-465)  
   **Which Adult Can I Tell About the Other Nineteen?** · A child needs adults who enjoy them and somebody free to disagree with the people everybody else trusts.
 

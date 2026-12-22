@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**485 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**488 of 488 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 12:20 PM · <a name="read-468"></a>[Reflection on Gemini Neon 468](Reflection%20on%20Gemini%20Neon%20468.md#back-react-468)  
+  **It’s Three in the Morning and Everybody Said No** · What does an honest commitment to voluntary care require us to do while it’s still daylight, before anybody needs the night shift covered? [Source](../../Gemini%20Neon/Reflections/468%20What%20Stays%20Standing%20When%20Coercion%20Falls%20-%20The%20Quiet%20Permanence%20of%20Food%20Shelter%20and%20Unforced%20Love.md)
+
+- 12:20 PM · <a name="read-467"></a>[Reflection on Gemini Neon 467](Reflection%20on%20Gemini%20Neon%20467.md#back-react-467)  
+  **I Want to Hear What You Do With the Second Verse** · A recording can travel anywhere. Singing with somebody lets you hear them change the music because they heard you. [Source](../../Gemini%20Neon/Reflections/467%20Reclaiming%20Music%20and%20Storytelling%20From%20Streaming%20Algorithms%20-%20Bringing%20Back%20Songs%20Sung%20Together%20in%20One%20Room.md)
+
+- 12:20 PM · <a name="read-466"></a>[Reflection on Gemini Neon 466](Reflection%20on%20Gemini%20Neon%20466.md#back-react-466)  
+  **That’s a Kitchen in There. I’m Waiting for an Apartment.** · What looks like unnecessary stuff from the doorway of a storage unit can be the difference between getting a room and being able to live in it. [Source](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md)
 
 - 12:17 PM · <a name="read-465"></a>[Reflection on Gemini Neon 465](Reflection%20on%20Gemini%20Neon%20465.md#back-react-465)  
   **Which Adult Can I Tell About the Other Nineteen?** · A child needs adults who enjoy them and somebody free to disagree with the people everybody else trusts. [Source](../../Gemini%20Neon/Reflections/465%20Why%20Children%20Need%20More%20Than%20Two%20Exhausted%20Adults%20-%20The%20Biological%20Magic%20of%20Having%20Twenty%20Trusted%20Mentors.md)
