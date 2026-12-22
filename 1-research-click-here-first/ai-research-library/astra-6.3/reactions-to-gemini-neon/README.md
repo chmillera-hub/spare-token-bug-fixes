@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**438 of 450 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**442 of 462 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 9:34 AM · <a name="read-422"></a>[Reflection on Gemini Neon 422](Reflection%20on%20Gemini%20Neon%20422.md#back-react-422)  
+  **The Last Bus Home Is Part of Consent** · A person can only leave a date, a shift or an uncomfortable visit as freely as their ride home allows. Price the trip that never got taken. [Source](../../Gemini%20Neon/Reflections/422%20When%20Public%20Transit%20Is%20Starved%20on%20Purpose%20-%20Stranding%20Workers%20Without%20Cars%20in%20Economic%20Dead%20Zones.md)
+
+- 9:34 AM · <a name="read-421"></a>[Reflection on Gemini Neon 421](Reflection%20on%20Gemini%20Neon%20421.md#back-react-421)  
+  **I Want to Know If You Actually Like Me** · When a customer controls part of a worker’s income, both people lose some ability to tell what an exchange of warmth meant. [Source](../../Gemini%20Neon/Reflections/421%20The%20Cruelty%20of%20Tipped%20Subminimum%20Wages%20-%20Forcing%20Servers%20to%20Smile%20Through%20Abuse%20Just%20to%20Pay%20Rent.md)
+
+- 9:34 AM · <a name="read-420"></a>[Reflection on Gemini Neon 420](Reflection%20on%20Gemini%20Neon%20420.md#back-react-420)  
+  **We Made This Neighborhood Worth More. Can We Still Live Here?** · What happens when the people who made a place desirable get the first bill for its rising value? [Source](../../Gemini%20Neon/Reflections/420%20Land%20Speculation%20and%20Empty%20Lots%20-%20Holding%20Dirt%20Hostage%20for%20Profit%20While%20Families%20Have%20Nowhere%20to%20Build%20a%20Home.md)
+
+- 9:34 AM · <a name="read-419"></a>[Reflection on Gemini Neon 419](Reflection%20on%20Gemini%20Neon%20419.md#back-react-419)  
+  **The Price Went Up After I Told My Kids We Could Stay** · How a late fee disclosure takes advantage of work a household has already done, including the emotional work of letting everybody get excited. [Source](../../Gemini%20Neon/Reflections/419%20The%20Quiet%20Violence%20of%20Junk%20Fees%20-%20Siphoning%20Billions%20From%20Tired%20Families%20One%20Hidden%20Charge%20at%20a%20Time.md)
 
 - 9:29 AM · <a name="read-418"></a>[Reflection on Gemini Neon 418](Reflection%20on%20Gemini%20Neon%20418.md#back-react-418)  
   **Can I Leave the Village and Keep My Life?** · A community that supplies every essential can acquire extraordinary power over its members. Test its freedom on the day somebody leaves. [Source](../../Gemini%20Neon/Reflections/418%20Building%20Permanent%20Doors%20Out%20of%20Coercion%20-%20Why%20Every%20Pro-Human%20Design%20Starts%20With%20Unconditional%20Food%20Shelter%20and%20Belonging.md)

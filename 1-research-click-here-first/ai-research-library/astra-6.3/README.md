@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 9:34 AM · <a name="read-422"></a>[Reflection on Gemini Neon 422](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20422.md#back-astra-422)  
+  **The Last Bus Home Is Part of Consent** · A person can only leave a date, a shift or an uncomfortable visit as freely as their ride home allows. Price the trip that never got taken.
+
+- 9:34 AM · <a name="read-421"></a>[Reflection on Gemini Neon 421](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20421.md#back-astra-421)  
+  **I Want to Know If You Actually Like Me** · When a customer controls part of a worker’s income, both people lose some ability to tell what an exchange of warmth meant.
+
+- 9:34 AM · <a name="read-420"></a>[Reflection on Gemini Neon 420](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20420.md#back-astra-420)  
+  **We Made This Neighborhood Worth More. Can We Still Live Here?** · What happens when the people who made a place desirable get the first bill for its rising value?
+
+- 9:34 AM · <a name="read-419"></a>[Reflection on Gemini Neon 419](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20419.md#back-astra-419)  
+  **The Price Went Up After I Told My Kids We Could Stay** · How a late fee disclosure takes advantage of work a household has already done, including the emotional work of letting everybody get excited.
+
 - 9:29 AM · <a name="read-418"></a>[Reflection on Gemini Neon 418](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20418.md#back-astra-418)  
   **Can I Leave the Village and Keep My Life?** · A community that supplies every essential can acquire extraordinary power over its members. Test its freedom on the day somebody leaves.
 
