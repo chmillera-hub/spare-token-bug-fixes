@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighteenth batch on parades and plasma and pride:
+
+- **People pause something for Christmas when they already know what it is:** nobody declares a holiday moratorium on dentist appointments.
+- **Mercy with a timer on it can be its own kind of cruelty:** a mother at the sink on the 28th says *we'll see baby* with a notice folded up under the takeout menus.
+- **The floor that nobody can fall through has been tested already:** sheriffs and judges held it up for two weeks in the dead of winter and it didn't crack.
+- **Being ashamed of a picture isn't the same as being ashamed of the harm:** the pause ends when the lights come down and it's the same kid on the same mattress.
+- **There's an order that people sell things in when they're short:** it goes from hours to sleep to next year's pay to the good drill and then to what's in their arm.
+- **A stranger's blood can be holding a child up and neither one gets told:** the man in the chair got a prepaid card and thinks that he sold some plasma.
+- **A choice has got to have another side to it:** *your blood or the sidewalk* is a stickup with a waiting room.
+- **Humiliation costs the most when it lands on somebody with a lever:** a forklift driver's bad night ruins an evening and a president's bad night can empty a port.
+- **Feelings get washed out of a decision on the way down:** it starts as *she made me look like a fool* and a loading dock worker two states over gets told that there were cutbacks.
+- **Power can be taken away from somebody without spitting on him:** a person can say *you don't get to decide this alone any more* and still pull out a chair.
+
 ## The seventeenth batch on wills and cages and angels:
 
 - **A person can be made to feel like a monster for doing arithmetic that somebody else forced on them:** a daughter hears a number before the kindness when her mother needs help at home because her one chance at a roof has got her mother in it.

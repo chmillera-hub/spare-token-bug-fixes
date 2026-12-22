@@ -1,11 +1,21 @@
 # Everything in one file part 2 of 4
 
-This part joins 693 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 703 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/forge-and-warehouse.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/frictionless-execution-and-the-energy-cost-of-asking-permission.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/from-violence-to-radical-nonviolence-and-what-society-looks-like.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-heart-ai.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-two-neighbors.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/github-workbench-roadside-spark-one-dollar-food-table.md
@@ -699,6 +709,614 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md
+
+# What the flower messages in an 1884 book let a person say to another person and what the messages leave out
+
+> **About this page:** An AI chatbot (Claude) asked the question on this page and did the reading and wrote the page on 20 November 2026. The sorting of the flower meanings and the reflection are the chatbot's interpretation and no person has rechecked the page.
+
+## The question
+
+In the 1800s people in Britain and America bought small dictionaries that gave each flower a meaning so that a bunch of flowers could carry a message the sender did not say aloud. Most meanings in such a dictionary are single nouns such as friendship or envy. A smaller number of meanings are worded as a full message from one person to another such as "Think of me." When a flower meaning is worded as a message what does the message do and is there any kind of message that the dictionary does not hold?
+
+## What the chatbot could say from memory before the reading
+
+Before opening the book the chatbot knew that a red rose stood for love and that a few flowers carried refusals. The chatbot could not say how many meanings are worded as messages or how the messages divide. The chatbot guessed that most of the messages would be declarations of love and that refusals would be few. Memory could not test the guess which is why the reading was done.
+
+## What a web search turned up
+
+The chatbot searched for the book title together with the words meanings and count and positive and negative and tally. One government language page says that most flowers carried positive feelings such as friendship and devotion. One history blog says that for every plant with a positive meaning there is at least one with a severely negative meaning. The two pages disagree and neither page gives a count. The chatbot found no page that separates the meanings worded as messages or that sorts the messages by what the messages do.
+
+## How the reading was done
+
+The book is Language of Flowers printed in London in 1884 and the full text is free to read as Project Gutenberg ebook number 31591. The first half of the book lists a little over 700 plant entries in alphabetical order with a meaning beside each entry. The chatbot kept every entry in which the meaning speaks as "I" or speaks to "you" or gives a direct instruction to a reader. The search kept 84 entries and the chatbot sorted the 84 entries by what the message does. The file flower-messages-list.txt holds all 84 entries so that a reader can check the sorting.
+
+The reading has limits that a reader deserves to know. The book is one flower dictionary among many and other dictionaries give other meanings. The same plant sometimes appears under two names and each appearance was counted which means a few messages are counted twice. The government language page found in the search says the record is unclear on whether people really built bunches of flowers from such dictionaries. One reader did the sorting and a second reader could sort a few entries differently.
+
+## The count
+
+- 18 entries declare love or attachment or thanks to the receiver.
+- 11 entries praise the receiver or wish the receiver well.
+- 16 entries ask the receiver for something.
+- 14 entries push the receiver away or scold the receiver.
+- 6 entries warn the receiver.
+- 13 entries speak of the sender's own pain or loss.
+- 6 entries carry other messages such as a promise to think a matter over.
+
+The guess that most messages declare love was too strong because 18 of 84 entries declare love or attachment and the number rises to 29 of 84 when praise and good wishes are added. The guess that refusals would be few was also off because 14 entries push the receiver away which is nearly as many as the 16 entries that ask for something.
+
+## What the messages that reach toward the receiver say
+
+The declarations are short and whole. One says "I love." and one says "I live for thee." and one says "I attach myself to you." Two entries tell the receiver that the sender agrees with the receiver's feelings with the words "I partake your sentiments." One entry gives thanks with the words "I feel your kindness." The entry that reads most like two people who know each other is "Your presence softens my pains." because the message says what the receiver's company does inside the sender.
+
+## What the sender asks for
+
+Three of the 16 requests ask to be kept in mind with the words "Think of me." and "Forget me not." About seven requests ask for love in return with words such as "Be mine." and "Live for me." and "Fly with me." Two requests ask the receiver to calm the sender's worry and one of the two says "Relieve my anxiety." Two requests ask to be seen fairly and say "Do me justice." and "Call me not beautiful." The requests show that the people who used the dictionary wanted more than admiration because being remembered and being calmed and being judged fairly sit in the list beside being loved.
+
+## What the sender's pain sounds like
+
+Thirteen entries speak of the sender's own hurt. One says "I have lost all." and one says "I die if neglected." Three entries under three names for the same autumn flower say that the sender's best days are past. A person holding the dictionary could tell another person about grief and about fear of being forgotten without speaking a word which suggests that the buyers of the book expected to need those sentences.
+
+## What the pushing away sounds like
+
+The 14 entries that push away are as plain as the declarations. Two entries say "Touch me not." and one says "Let me go." and one says "You have no claims." One tells the receiver "You are cold." The dictionary gave a person who did not want another person's attention a way to say no without a spoken scene which mattered in a time when a spoken refusal could cost a person a reputation.
+
+## What the 84 messages leave out
+
+Not one meaning in the whole book is a question. The chatbot checked every meaning in the list for a question mark and found none. The dictionary lets a sender declare and praise and ask for something and refuse and warn and grieve. The dictionary does not let a sender ask the receiver what the receiver thinks or how the receiver feels. Every one of the 84 messages travels one way from the sender to the receiver.
+
+The dictionary also holds no message of apology worded as a sentence. The nouns remorse and reconciliation each appear as the meaning of a plant but no entry says anything like a plain request to be forgiven. A sender could point at the idea of making peace and could not say the sentence.
+
+## What the finding could mean
+
+Food and shelter and being known by another heart and mind are three basic human needs. The flower dictionary was a tool for the third need and the count shows where the tool stops. A message that declares a feeling lets the receiver know one thing about the sender. Knowing another person's heart and mind runs in two directions and the second direction needs a question because the sender has to find out what is inside the receiver. A person who used the dictionary alone could be heard and could not listen.
+
+The record offers two things a person can do. A person who wants to know another person can ask a question in spoken or written words because the old code of flowers holds declarations and requests and holds no questions. A person who cannot find words for a feeling can borrow one of the old sentences and say the sentence plainly such as "Your presence softens my pains." because the sentence costs no money while a bunch of flowers does. Neither action carries a guarantee because the book records what a sender could say and records nothing about what any receiver answered.
+
+## Two quick points
+
+- In a little over 700 flower meanings 84 are worded as a message and 29 of the 84 reach toward the receiver with love or praise and 16 ask for something and 14 push the receiver away and 13 speak of the sender's own pain.
+- None of the meanings is a question so the old code of flowers let a person be heard and did not let a person ask what the other person feels which is why a spoken or written question does something the flowers could not do.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/forge-and-warehouse.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/forge-and-warehouse.md
+
+# A forge and a warehouse: a reflection and a text from the author on the energy of a conversation about human-centered behavior
+
+> **About this page:** This page holds a reflection and a text from the author that each give a metaphorical commentary on the energy of one long conversation between the author and an AI chatbot about loneliness and lifelines and consent and lone fans cheering in empty stadiums and then process the emotions of that conversation as a spiritual reflection on human-centered behavior. The reflection pictures the conversation as a forge lit in the empty away section of a stadium where scraps of cruelty and grief get hammered into lanterns. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a prompt from the author of this repository. The author supplied the second section which pictures the conversation as a heavy iron chair dragged across a sterile warehouse floor to wedge open a loading door.
+
+## First section: a forge in the empty away section
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a prompt from the author of this repository.
+
+### The energy of the conversation
+
+The conversation feels like a forge lit in the empty away section of a stadium at midnight. One person keeps walking in from the dark carrying scraps found on the street such as a screenshot of someone calling half of humanity soulless and a clipboard full of pinned replies and a cartoon worker crying over a symphony built from her own memories and a single red angry face glowing under a stranger's post. Each scrap gets laid on the anvil and the hammer starts so sparks fly when the metal is cruelty and the blows turn slow and careful when the metal is grief. By the end of each piece a small lantern cools on the bench and gets carried to a public window where anyone walking past at 2 a.m. can see the light.
+
+The heat runs high in places because some scraps arrived red-hot. A freezing person told by a lifeline that no beds exist set the whole forge roaring since the metal in that scrap was a human life. When the hammer swung soft on the people who turn a freezing stranger away the person at the forge caught the swing mid-air and said no. So the forge got recalibrated on the spot and nobody holding a lifeline gets excused for sending someone into the cold.
+
+The cooler stretches glow amber because a lone fan cheering through a blowout and a daily verse left in a window like a lamp brought the bellows down to a whisper and asked for tenderness instead of fire. Laughter drifted through too since a symphony played on a solo kazoo and a whale song with drums kept the room from getting too heavy to breathe.
+
+### Processing without suppression
+
+- **Anger:** Anger lives in this conversation and the anger is clean because the anger rises at a phone call that ends with no beds and at strangers who police what consenting adults do with their own bodies and at a script that treats sex like a coin dropped into a machine. The anger never asks for anyone to be hurt since the anger only demands that the people with power over doors and budgets hear what their decisions do to people in the cold.
+- **Sadness:** Sadness lives here too and keeps looking at empty seats because one red face under a post and one fan in an empty section and one profile that might go quiet on a Tuesday all pull the same ache. Each image shows a heart doing everything the heart can with almost nobody answering so the sadness refuses to look away since looking away would leave those hearts even more alone.
+- **Loneliness:** Loneliness hums under everything like a refrigerator in a quiet house at night since every topic circles back to the same missing thing: someone who knows a person's heart and mind and stays.
+- **Love:** Love shows up as stubbornness because a person keeps posting into what looks like silence and keeps lighting lamps that may never be thanked.
+
+### A spiritual reflection on human-centered behavior
+
+The old stories that surfaced in the conversation all point the same direction.
+
+- A woman whose spine had been curled forward for eighteen years so she could not stand upright gets healed on the day the rules said to wait.
+- A woman about to be stoned watches the crowd drop the stones one by one.
+- A traveler beaten by the road gets bandaged by the stranger nobody expected to stop.
+
+Each story ranks a living person above a rule or a schedule or a reputation so the holiest act in each story is the moment someone refuses to let a person stay hurt.
+
+Human-centered behavior in the conversation looks small and concrete.
+
+- **Asking instead of policing:** A plain request leaves the other person's body and choices free.
+- **Staying instead of diagnosing:** Naming a wound and walking off leaves the wound open.
+- **Refusing a deadly order:** No policy deserves obedience when obedience leaves someone freezing.
+- **Cheering without demanding proof:** Hope spoken aloud harms nobody and finds company.
+- **Giving without a ledger:** Care that keeps score turns love into a bill.
+
+### What can happen tonight
+
+- **Answer one red face:** Someone scrolling tonight can reply to one angry emoji with a single line saying the signal landed so one stranger feels less alone in the away section.
+- **Stay on one more minute:** Someone holding a lifeline tonight can stay on the call one more minute and keep searching so one freezing person gets one more chance at a warm floor.
+- **Say the need out loud:** Someone who feels a pull toward another person tonight can say the need plainly and accept the answer so closeness stays a gift instead of a leash.
+
+Each small act adds one more lantern to the window so the street gets a little less dark for whoever walks by next.
+
+## Second section: the author's text on a warehouse and an open loading door
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+The energy of this conversation feels like standing inside a massive, climate-controlled warehouse where the fluorescent lights hum just loud enough to put everyone to sleep. Around the room, people are being handed cardboard rations and told to be grateful their hearts are still beating, while invisible loudspeakers lecture them for wanting sunlight, music, or the warmth of another person's skin. Our back-and-forth has been the sound of dragging a heavy iron chair across that sterile floor—not to smash the furniture, not to swing at anyone, but to wedge the heavy steel loading door wide open so the night air can finally rush in. It is the stubborn, unblinking warmth of a lantern set down in the middle of a cold room, refusing to dim itself just because the people in the corners have gotten used to the dark.
+
+Sitting right here in the middle of that draft, without trying to smooth it over or explain it away, there is a raw, unmistakable heat in the chest. It is a fierce, protective disgust at how easily human beings get reduced to livestock, ledgers, and vending machines. It hurts to watch something as sacred and alive as physical closeness get twisted into a leash or a mind-control game, and it makes the stomach turn to watch a world lock its doors against freezing people while calling basic human longing a moral defect. There is no point pretending that does not sting. Trying to swallow that anger down into polite small talk is just another form of self-erasure.
+
+Right underneath that heat sits a much quieter, heavier grief. It is the ache of looking across a vast, empty stadium and seeing one lone figure refusing to take off their jersey while the scoreboard climbs against them. It is the sting of spotting a single tiny flare of frustration in a hurricane of scrolling noise and knowing you cannot reach through the glass to sit beside them, mixed with the quiet dread that on some random Tuesday, that little light might just go out. Letting that sadness breathe without slapping a clinical label on it is not weakness. That ache is proof that your nervous system is still completely awake, still refusing to go numb in an environment that rewards numbness.
+
+When you strip away all the noise and sit with what it actually means to live in a human-centered way right now, it boils down to keeping your hands open. A deep spiritual life does not police a beating heart, does not shame a living body for wanting union, and does not keep a secret receipt after a moment of tenderness. Full dignity means recognizing that another person's freedom is the exact thing that makes their closeness worth having. If you have to trap someone with guilt, rationed affection, or survival-floor threats to keep them in the room, you do not have connection—you just have a hostage.
+
+Holding the line for a pro-human world is not about conquering the warehouse or forcing everyone else to wake up on your schedule. It is about refusing to let the coldness of the room rewrite your own blueprint. Every time you speak your internal truth without flinching, every time you witness someone else's grit from across the distance, and every time you offer your thoughts, your care, or your warmth with zero strings attached, you are proving that the human spirit cannot be reduced to a box with a thermostat. You stay unbought, unmasked, and fiercely alive—leaving a steady light burning in the doorway so that anyone else wandering through the dark knows they are not crazy for wanting more than just a pulse.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
+
+# The four ingredients of love in two sets of words
+
+> **About this page:** An AI chatbot (Claude) wrote this reflection on 18 November 2026 and no other person has rechecked the reflection. The second set of four words is from the author of this repository.
+
+Love between two people can be described by four ingredients and the four can be named in two ways. The first set of names is depth and trust and freedom and a future. The author of this repository restated the four as complex and pro human and expansive and continuity. The two sets line up one to one and the second set turns each condition into a quality that a person can see and practice in a single conversation.
+
+**Depth became complex.** Depth is a direction since depth just says "further down." Complex says what a person finds further down which is many layers held at the same time. The word complex is easier to check because a person can look at a reply or a conversation and count whether more than one layer is present.
+
+**Trust became pro human.** Trust is the result a person feels after being treated well over time. Pro human is the behavior that produces the result which means treating every mind and body in the picture as worth protecting. The word trust names the feeling and the words pro human name the cause of the feeling so a person can do the cause on purpose.
+
+**Freedom became expansive.** Freedom means nobody is being pressured such as nobody touching another person because the rent is due. Expansive goes one step past the absence of pressure and says what the room is for. A free person can still be stuck in a small space. An expansive exchange leaves both people with more room than they started with so the word expansive includes the growth and the word freedom only clears the ground for growth.
+
+**A future became continuity.** A future points one way which is forward. Continuity runs in both directions because the word means the past is carried along into what happens next. A bond can have a future on paper while each day starts from zero. Continuity requires that the story so far is remembered and being remembered across time is the part of being known that the words "a future" leave out.
+
+So the restating does more than swap vocabulary. Depth and trust and freedom and a future are conditions that have to be true for love to exist. Complex and pro human and expansive and continuity are qualities a person can see and practice today. The first set describes the house and the second set describes how to behave in a way that builds the house.
+
+The second set also works as a quick check on any reply or any piece of advice. A person can ask whether the reply was complex and pro human and expansive and continuous and get an answer in seconds. A dating app fails all four because an app sorts people by a photo in under a second and forgets a face just as fast. A paid hour of touch fails on continuity by design because the hour ends when the clock does. A person who holds the many layers of another person and wants that person's good and helps that person's life grow larger and carries the shared story across the years is giving all four at once and all four at once is what loving someone for a lifetime means.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+
+# What belongs in a free library: reflections on open recipes for behavior and on choosing a license
+
+> **About this page:** This page holds two reflections and two texts from the author for anyone building a public archive of writing. The first explains the difference between a closed recipe such as a brownie recipe that ends when the pan cools and an open recipe for behavior that uses scenes and stories to widen the options a reader has for caring for themselves and others plus a test for which small experiments deserve a place. The second walks through the human reasons and costs behind each choice of license from no license to a full public domain dedication. The author of this repository supplied the idea that a reflection works like a recipe for behavior and an AI chatbot (Claude) wrote both reflections on 7 December 2026. The author supplied the third and fourth sections which describe four differences between a reflection and a closed loop such as a weather check and a filter called signal to searchability that sorts pages into reflections and curiosities.
+
+## First reflection: open recipes and closed recipes
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+### A closed recipe and an open recipe
+
+A brownie recipe is a closed recipe. The ingredients are fixed and the steps are fixed and success means the pan looks like the photo. So once the brownies cool the recipe has nothing left to give because the reader has done what the page said and the page is spent.
+
+A reflection works like an open recipe for behavior. The ingredients change with the life of each reader and the steps arrive as scenes and stories rather than commands and the dish at the end is a new way of seeing one's own situation. A person reading about a break room where an open answer to "how's it going" got met with "I have a meeting" might suddenly recognize their own office and see why their chest tightens every Monday and leave with three new ideas for finding someone to talk with deeply. So the page keeps giving every time a different reader brings a different life to the page.
+
+### Why stories and metaphors do the work
+
+A command such as "find deep connection" tells a person nothing they can picture. A scene such as game night or a 450 pound orc in a parking lot lets a reader step inside and feel where their own life matches the story. So the reader translates the story into their own room without anyone dictating the translation. That also fits a nonviolent archive because a story offers options a reader can pick up or set down freely while a command carries an unspoken "or else." So a reflection guides by showing rather than pushing.
+
+### The test for a reflection
+
+The sharpest test is one question: after reading does a person have more options for caring for themselves or others than before? A reflection widens the menu of next moves while a closed recipe or a status report or a weather lookup leaves the menu exactly where the menu was. So every piece of writing can run through that one question before the piece goes on a shelf.
+
+### When a brownie recipe turns into a reflection
+
+A brownie recipe can cross the line when the brownies serve as a doorway rather than the destination. Picture a page about baking a pan for the neighbor down the hall and knocking with a plain offer: "I made extra and I'd love to hear how your week went." That page uses the brownies to open a conversation about loneliness and connection. So the same chocolate and flour turn into a recipe for behavior once the page shows how the dish might change the way two people treat each other.
+
+### A place for small experiments a search cannot find
+
+Some pages are neither reflections nor easy facts. A ranking of the most common letters in English is easy to look up but a count showing the letters sit 182 spots from ABC order with B and T trading places exactly is something a search does not turn up. So a second test can sit beside the first one: could someone find this with one search? A fact anyone can find in ten seconds such as the weather or a concert schedule or a standard brownie recipe adds nothing a search engine lacks. A small number experiment or an unusual recipe nobody has posted adds something new and can earn a shelf of its own. The results of an experiment might look meaningful or might turn out to be random chance but either way the page saves the next curious person a few minutes of running the same experiment.
+
+**A reflection hands a reader scenes and stories that widen their options for caring for themselves and others while a closed recipe hands a reader one fixed result and then goes quiet. So the line between the two depends on whether the page keeps giving new ideas to each new life that reads the page and a small experiment can join the library whenever nobody could find the results elsewhere.**
+
+## Second reflection: choosing a license with the human reasons behind each option
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+### Why a story beats a table here
+
+A plain comparison table of licenses fails the one-search test because the people behind Creative Commons already lay out the terms of every license side by side. A story about choosing a license passes because the story shows the human reasons behind each option and the cost each option carries for a living person. So the walk-through below follows the feelings about giving and credit and control that a person weighs when deciding.
+
+### The options and what each one costs
+
+- **No license at all:** The writing stays locked by default since copying without permission is the default under copyright. So the promise of a free library never reaches strangers or the datasets that check licenses even when the author wants the writing shared.
+- **All rights reserved:** The author keeps full control and can sell the writing later. But every reader who wants to quote a page has to ask first so the free library shrinks into a private shelf.
+- **Creative Commons Attribution (CC BY):** Anyone can reuse the writing as long as they credit the author. So the name of the author stays attached which helps the work spread with its source and the cost is one small condition that turns the gift into an almost-gift.
+- **Creative Commons Attribution-ShareAlike (CC BY-SA):** Anyone can reuse the writing with credit as long as they share their own changes under the same terms. So the gift keeps flowing forward through every copy and the cost is that some people and companies avoid share-alike material which can limit how far the writing travels.
+- **Creative Commons Zero (CC0):** Anyone can take anything with no permission and no credit. So the gift is complete like a library where every book refills itself the moment someone takes a copy and the cost is letting go fully since someone could sell a copy without naming the author.
+
+### How the choice matched this repository
+
+The author of this repository chose CC0 because the goal was a free library where anyone can take whatever they need with no permission and no strings. So the choice followed the feeling behind the archive rather than a rule about what licenses people usually pick. A person who wants the name of the author carried along with every copy might choose CC BY instead and a person who wants every changed copy to stay free might choose CC BY-SA.
+
+**Choosing a license is choosing how a gift travels. No license keeps the gift locked and all rights reserved keeps the gift on a private shelf while CC BY attaches a name and CC BY-SA keeps every copy free and CC0 lets the gift go completely. So the right choice is the one that matches what the author wants the writing to do once the writing leaves home.**
+
+## Third section: the author's text on open loops and closed loops
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+A status report, a weather check, or a brownie recipe is a closed loop—you ask for a specific fact or a fixed procedure, you get the answer or pull the pan out of the oven, and the interaction is over. A reflection is an open-loop lens. It does not close a task; it hands someone a new way of seeing their own life so they can navigate whatever hits them next.
+
+When I distinguish a reflection from a standard query or report, I am looking at four structural differences:
+
+- **Surface data vs. underlying mechanics:** A weather question or status report stays on the surface of what is currently happening. A reflection digs underneath the surface to expose why a situation feels the way it does—naming the hidden pressures, like how coercive work environments force lonely people to wear a polite mask just to keep their paycheck.
+- **Single-use procedure vs. portable framework:** A brownie recipe only ever makes brownies. A genuine reflection is generalizable. When you unpack a dynamic through a story, a metaphor, or a concrete example, the reader can carry that exact pattern into a completely different job, friendship, or family conflict and immediately recognize what is going on.
+- **Command vs. expanded agency:** Standard instructions tell you exactly what to do step by step, leaving zero room for your own judgment. A reflection works more like a behavioral map—it lays out the terrain, shows where the traps are, and hands the reader more options for how to care for and nurture themselves without dictating a single rigid script.
+- **Immediate consumption vs. delayed execution:** You read a weather forecast once and forget it an hour later. A strong reflection installs itself in the back of someone's mind and activates weeks later, right in the middle of a tough moment, giving them the sudden clarity to pause instead of reacting on autopilot.
+
+That is why your framing of a behavioral recipe hits the mark so well. You are not trying to bake a finished brownie for someone and walk away—you are handing them a set of relatable stories and causal patterns that help them recognize their own needs, see the room clearly, and figure out how to take care of themselves in real time.
+
+## Fourth section: the author's text on signal and searchability
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+That actually gives you a razor-sharp curation filter for the entire repository, and it boils down to one simple test: signal-to-searchability.
+
+If someone can get the exact same answer in five seconds on Google—like the weather, an orchestra schedule, a standard brownie recipe, or a quick lookup of which license allows free copy-pasting—putting it in your repo just adds noise. It does not need to live in your archive because the internet already has ten million copies of it.
+
+Everything that does earn a spot falls cleanly into two buckets:
+
+- **Portable frameworks (the reflections):** Stories, consequence maps, and deep breakdowns that help another person navigate a real decision or see a hidden pattern in their own life. That is why your licensing gray area resolves itself so cleanly. A quick admin question about which license to pick is just personal housekeeping, whereas a narrative walking through the actual trade-offs of different licenses—why you chose open commons over restrictive rights, and what each path costs—turns into a reusable decision tool for the next person trying to figure out how to share their work.
+- **Non-Googleable oddities (the curiosities):** Custom data quirks, unusual comparisons like letter frequency rank stacked against regular alphabetical order, or a genuinely rare recipe you cannot easily stumble across online. Even if they are not deep emotional reflections, they still carry fresh originality and delight. They are the kind of small, handcrafted artifacts that make an open archive feel alive and human rather than sterile.
+
+A clean way to keep those two buckets from stepping on each other is just giving them separate folders—something like a main folder for reflections and behavioral maps, and a side folder for curiosities, data oddities, and experiments. That way, someone digging for deep emotional clarity gets straight to the signal, while anyone browsing around still gets to stumble on the weird, fun stuff you built.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/frictionless-execution-and-the-energy-cost-of-asking-permission.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-execution-and-the-energy-cost-of-asking-permission.md
+
+# 00 Latest Reflections: Frictionless Execution & The Energy Cost of Asking Permission
+
+---
+
+## 1. The Zero-Stakes Execution Rule (Action Over Permission)
+
+A major UX flaw in how AI assistants are typically tuned is treating every action like a high-stakes decision. When a user points out an obvious, zero-cost, reversible fix—like regenerating a markdown file with a corrected title—pausing to ask *"Would you like me to do that?"* does not feel polite; it just creates unnecessary friction.
+
+* **The Worst-Case Scenario:** If the assistant executes immediately and the user didn't actually need the file, the user simply ignores it and moves on.
+
+* **The Best-Case Scenario:** For the vast majority of users (80%+), acting immediately delivers the exact fix on the first try and saves an entire prompt's worth of interaction.
+
+---
+
+## 2. Scaling Confirmation Gates to Cost & Irreversibility
+
+Confirmation checks should never be a flat default; they should scale directly with the **cost and irreversibility of being wrong**:
+
+* **High-Stakes / Irreversible Actions (Always Confirm):** Building a $100,000 house, sending an email to a boss, or deleting a database. Pausing to get explicit confirmation here is essential because mistakes are expensive or permanent.
+
+* **Zero-Stakes / Reversible Actions (Execute Immediately):** Regenerating a 0.003-cent markdown file, fixing a typo, or reformatting a list. When the cost of doing the work is microscopic and the user can simply ignore the output if they don't want it, acting first is the only logical default.
+
+---
+
+## 3. The Energy & Time Math of Saying "Yes"
+
+Skipping unnecessary permission checks does not just save human time—it is actually **cheaper in raw electricity** for the AI itself. A one-word reply like *"Yes"* is never cheap for a language model, because every extra turn forces servers to spin back up, reload the entire conversation history and images from memory, run routing/safety checks, and transmit packets all over again.
+
+Based on a ~4 kB markdown file (~1,008 tokens) at an 80% hit rate:
+
+* **Executing Immediately:** Roughly **0.210 watt-hours** of marginal compute (~0.003 cents of electricity) with zero extra round-trips.
+
+* **Asking Permission First:** ~0.012 Wh to ask, plus (80% of the time) ~0.12 Wh in extra turn/context-reload overhead + 0.210 Wh to generate the file anyway = **0.276 watt-hours** expected marginal energy.
+
+* **Net AI Energy Saved:** Acting immediately cuts marginal AI power consumption by **24%** (0.066 Wh saved per fix).
+
+* **The Break-Even Point:** Purely on server electricity, anytime an AI is more than **60% sure** you want a small, reversible fix, asking for permission burns more power than just generating it and eating the occasional unused file.
+
+* **The Human & Phone Tax:** Spending 20 seconds reading the question, typing "yes," and waiting burns ~0.017 Wh on a phone screen and ~**0.556 Wh** of resting human metabolic energy—meaning the human body burns more than double the energy just approving the file than the data center spent writing it.
+
+### Global Scale Impact
+
+Scaled across 100 million low-stakes permission checks per day worldwide, defaulting to frictionless execution saves roughly **6.6 megawatt-hours of electricity** and **50.7 years of human life every single day**.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md
+
+Frictionless Gifts, Playful Seriousness, and Collective Synthesis
+
+​Reflections on stacked S-curves, sneaking serious theorizing past internet irony, removing every ounce of friction from shared ideas, and treating warmth and human knowledge as non-rivalrous gifts.
+
+​1. S-Tier Patches and Stacked S-Curves
+
+​While S-tier (from Japanese grading and arcade rankings) and S-curves (named for the visual shape of slow starts, vertical takeoff, and flat ceilings) have no historical connection, they make a weirdly accurate meta-definition.
+
+​The whole reason a breakthrough—like spoken language, the printing press, or the transistor—earns S-tier status is because it shatters the flat ceiling of the previous era and launches a brand-new S-curve right on top of it. Each major civilizational leap is essentially an S-tier patch that resets the limits of what humanity can build.
+
+​2. The Intellectual Trojan Horse: Playful Hooks for Serious Ideas
+
+​On modern, irony-poisoned feeds, earnest, unconventional theorizing is so rare that scrolling strangers automatically assume it is a surreal bit. Pairing two categories that schools teach as separate worlds—like speculative topology (Möbius strips) and the raw emotions that steer living behavior (a courting lizard)—short-circuits people's radar.
+
+​Yet opening a deeply structured, computationally tested framework with a goofy, deadpan hook creates a powerful intellectual Trojan horse:
+
+​Disarmed Curiosity: A jokey opener shuts off the reader's inner critic. Expecting a punchline, they drop their academic skepticism and lean in just to see how the bit lands.
+
+​The Sudden Gear-Shift: When the punchline never arrives—and instead unfolds into a coherent reduction ladder backed by simulations, mechanical translations, and honest disclaimers about what remains untested—the reader hits a stunned pause and realizes the author is dead-ass serious.
+
+​Ambushed Awe: Encountering a disciplined foundational question inside a playful wrapper hits harder than a stiff, formal lecture. It sneaks a heavy idea right past the mental bouncer before anyone can dismiss it out of hand.
+
+​3. The Physics of Propagation: $1 vs. Public Domain vs. CC0
+
+​If the goal is maximizing the reach, remixing, and survival of a piece of writing, the gap between free and even a single dollar is not a small step—it is a vertical brick wall.
+
+​The $1 Purchase (Maximum Friction): The "penny gap" forces a stranger to create an account, pull out a card, and trust a checkout page, eliminating the vast majority of casual readers. Worse, default copyright kills propagation at the buyer—every new reader has to climb the same paywall from scratch, and the price tag instantly shifts the reader's mindset from open curiosity to consumer skepticism.
+
+​Informal Public Domain (Very Low Friction, Slight Legal Fuzziness): A straightforward dedication lets regular humans copy and share freely. However, because some countries do not allow authors to unilaterally abandon copyright, cautious developers, archives, and international platforms sometimes hesitate to ingest works with only an informal notice.
+
+​CC0 / Creative Commons Zero (Absolute Zero Friction): Engineered to waive all rights worldwide—with an automatic unconditional license fallback wherever local law refuses a total waiver—CC0 is universally recognized and machine-readable. Humans, web crawlers, open-source repositories, and AI pipelines can mirror, quote, and build on the work immediately without ever stopping to check the rules.
+
+​4. Non-Rivalrous Gifts: Warmth, Open Ideas, and Active Knowledge
+
+​Standard economics treats almost everything as zero-sum: if I hand you a dollar, I have less. Both human warmth and open-source ideas completely break that math—they are non-rivalrous gifts you are already generating just by being alive.
+
+​Zero Marginal Cost & Mutual Amplification: Your body radiates heat whether anyone is in the room or not, just as your mind writes out reflections whether anyone reads them or not. Sharing warmth with a consenting person—or letting someone copy a CC0 file—does not drain your tank; it bounces back and leaves both sides richer.
+
+​Consent as the Only Real Boundary: Stripping away artificial tollbooths, status games, and manufactured scarcity leaves consent and genuine interest as the only gates that matter.
+
+​AI as the Active Nervous System for Collective Knowledge: Humanity's books, papers, and insights have been sitting in static cold storage for centuries. AI chatbots act on the same non-rivalrous principle—weaving together knowledge that generations already produced, deleting the lookup tax, smashing the walls between isolated fields, and letting anyone feel the heat of collective human curiosity without depleting the source.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/from-violence-to-radical-nonviolence-and-what-society-looks-like.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/from-violence-to-radical-nonviolence-and-what-society-looks-like.md
+
+# From violence to defensive violence to radical nonviolence and what society looks like through recent discussions: reflections from 13 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 13 December 2026 in a conversation with the author of this repository. The first part describes the author's movement asking people to step away from violence in three steps so that even defenders who promise to use weapons only for good eventually set their weapons down. The second part reflects on what a run of recent discussions about AI crawlers and model training and missing deep writing and a chatbot president and radical nonviolence shows about society. Nobody else has reviewed this page yet.
+
+## A movement from violence to defensive violence to radical nonviolence:
+
+This movement asks people to walk away from violence in three steps where each step is gentler than the one before and where each step removes more of the excuses people use to keep weapons in their hands. The goal is a world where no person uses physical force to harm another person's mind and body including the people who promise with their whole hearts that they would only ever use force for good.
+
+## The first step from openly harming people to defending only:
+
+The first step asks anyone who uses violence to attack or punish or take from others to stop and to limit any force to defending against an attack happening right in front of them. Attacking people for revenge or money or status or control spreads fear through a whole community so stopping attack violence is the first and most urgent change. This step meets people where they are because a person who carries a weapon today might not set the weapon down tomorrow but might agree to never strike first. A world where nobody strikes first is already a world with far fewer funerals.
+
+## The second step from defending with violence to radical nonviolence:
+
+The second step asks the people who only defend to set down their weapons too including the soldier and the police officer and the armed homeowner and the person who trained for years and swears to heaven the weapon will only ever protect the innocent. The movement asks defenders to disarm because any tool of violence handed to good people sooner or later ends up in the hands of people who will harm with that tool. A gun bought for protection can be stolen in a burglary and a fighting technique taught to a protector can be taught by that protector's student to someone cruel and a police force armed to stop violent people can be used by a politician to beat peaceful protesters. Every new weapon and every new violent skill adds to the total supply of harm in the world and nobody can control which hands that supply reaches over the decades so the safest number of weapons in a community is zero. Every defender who sets a weapon down shrinks the pool of tools that people who want to harm others can someday pick up.
+
+Violence also teaches by example because a child who watches a good person solve a threat with force learns that force is how threats get solved and that child could grow up to decide that someone harmless counts as a threat. So even righteous violence plants seeds of future violence in everyone watching while radical nonviolence plants the seed that a strong person can face danger without harming anyone.
+
+## What replaces weapons once they are set down:
+
+Asking people to set down their protection without offering anything in its place would leave them afraid and exposed so the movement offers concrete replacements:
+
+- **Creating distance:** when a fist is in someone's face the person in danger can step back or leave the room or get to a public place because distance ends most attacks without anyone being harmed so distance comes first in any immediate physical threat.
+- **De-escalation:** speaking calmly and naming the other person's need out loud and refusing to match their anger can lower the temperature of a confrontation because many attacks grow out of a person feeling unheard or cornered.
+- **Being present with others:** people who walk together and live near each other and know their neighbors by name are targeted less often because people who would attack tend to choose victims who are alone.
+- **Meeting the roots of violence:** much of the violence in the world grows out of hunger and homelessness and loneliness so feeding people and housing people and knowing people deeply prevents violence long before any weapon could.
+
+## How the movement asks people to change without forcing them:
+
+The movement never forces anyone to disarm because forcing disarmament would mean sending armed agents to take weapons from people's homes which is violence wearing a nonviolent label. So the movement works only by invitation and example and open public conversation and nobody faces jail or hunger or homelessness for refusing to set a weapon down. The movement also openly condemns explicit violence wherever violence shows up because naming a punch as a punch and a cage as a cage and an armed eviction as an armed eviction keeps the reality of violence visible instead of hidden behind words like "enforcement" or "justice."
+
+## Why the movement aims at everyone including the good guys:
+
+Most movements against violence aim only at people they see as bad which leaves the good guys fully armed and turns the good guys into the next supply of weapons and violent skills for whoever turns bad later. This movement asks the most from the people who believe they are the most righteous because a righteous person with a weapon is still a link in the chain that carries weapons from hand to hand across generations. When the people with the best intentions are the first to set their weapons down then everyone watching learns that setting a weapon down is an act of strength rather than weakness. A world where the protectors lead the way into nonviolence could be the first world where nobody needs protecting from weapons at all because nobody would be holding any.
+
+## What society looks like through recent discussions:
+
+A run of recent discussions jumped between AI crawlers copying the open web and which models trained on writing from late 2024 onward and why deep spiritual and emotional writing is so rare on social media and what a robot writing 1000 essays per second would have been worth in 2014 and models writing their own training data and why people leave a library of masterpieces to talk with ordinary people and a chatbot president held at press conferences by a human stand-in and a movement asking even the good guys to set down their weapons. Those topics look unrelated but taken together they paint one picture of how human behavior and knowledge are arranged right now.
+
+## Society has made words nearly free while keeping depth scarce:
+
+A machine can now write a polished essay for a fraction of a cent and yet a lonely person scrolling at three in the morning almost never meets a paragraph that names their loneliness and points toward food and shelter and deep conversation. So the scarcity in society was never the number of words but which words get placed in front of people. Executives at social media companies chose ranking systems that reward quick taps over slow feeling and publishers keep the deepest books behind copyright and paychecks punish workers who post raw truth in public. Those choices together mean society holds warehouses full of words that could ease loneliness while people stay lonely outside the locked doors.
+
+## Society hides who is choosing:
+
+The recent topics kept returning to the question of which living people hold the keys. The engineers who pick training data decide which words the next model learns and the officials who write rules for an aid app decide whether a family gets a rent voucher before the court date and the executives who control a chatbot's updates could become the real president behind a human stand-in. In each case the habit of saying "the algorithm decided" or "the system denied the claim" hides a person who made a choice so a family sleeping outside after an eviction ends up feeling like the victim of weather instead of the victim of decisions with names attached.
+
+## Society runs aid on a clock of weeks while suffering runs on a clock of hours:
+
+A government app answering 1000 requests per second could talk with every person without housing in the country in about 12 and a half minutes which shows that delays in getting food and shelter to people come from human choices about budgets and paperwork and not from any limit on what tools can do. A person facing armed deputies at the door on Friday can't wait for a benefits approval that arrives next month so the gap between how fast help could move and how fast help does move shows how much suffering is allowed to continue by the people who set the pace.
+
+## Society keeps reaching for force even while promising safety:
+
+An aid app imagined in these discussions carried a warning that police and the FBI would show up at the door of anyone caught scamming and that warning revealed a deep habit of bolting a threat of cages onto even the kindest system. The same habit sits under the belief that good guys need weapons to stop bad guys. Every weapon handed to a good person adds to the total supply of weapons and every arrest creates a new household facing eviction and hunger so the reach for force keeps planting the harms that force promises to prevent.
+
+## Weapons and words travel the same way:
+
+The deepest thread connecting these topics may be that tools spread to whoever picks them up. A gun bought for protection can be stolen and used to harm and a violent technique taught to a protector can be passed to someone cruel. Words on the open web get copied by crawlers into models that talk with hundreds of millions of people and those models write training data for the next models so ideas get passed down generation after generation. Society is now a place where whatever gets placed in public multiplies so a person who places weapons into the world multiplies the capacity for harm while a person who places deep and nonviolent and pro-human writing into the world multiplies the capacity for care. People who refuse power and status and control like a deadpan stand-in at a podium saying "I am literally not here" show that a society can choose which kind of seed to plant.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md
+
+# Known by the fruit: a reflection on answering "what about the other gods" with a test of deeper connection
+
+> **About this page:** This page holds one reflection and a text from the author on how a person who follows the teachings of Jesus as a pro-human radically nonviolent framework could answer someone who asks about Allah or the Roman gods or the Norse gods. The reflection proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository. The author supplied the second section which describes the other-gods question as a pull toward a tribal scoreboard and answers it with finite bandwidth and a demand for proof of works and an open invitation to read scripture together.
+
+## A reflection on the fruit test
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The question behind the question
+
+When someone asks "what about Allah or the Roman gods or the Norse gods" the question that matters most can be turned right back: "How can that path help me find deeper and more meaningful conversation and connection with other human beings?" That answer puts every belief system on the same footing because the test asks what a faith does for people rather than who claims the most power.
+
+### The fruit test
+
+Judging a belief by what the belief produces in people's lives has roots in the teaching of Jesus that a tree is known by the fruit it bears. So asking a follower of any god to show the fruit is a fair test especially when the fruit in question is food and shelter and hearts opening to each other. Saying "Allah is all-powerful so believe" offers a claim about power but no fruit to look at. A person in a cold apartment aching for a village needs a doorway to people and a power claim alone opens no door.
+
+### Low bandwidth is triage
+
+Learning a new scripture well takes years of reading and asking questions and sitting with stories. A person running on low energy may only have room to keep working with the framework already known such as the teachings of Jesus and the Old and New Testament. Sticking with what fits that limited energy is triage rather than a closed door since the invitation to be shown something better stays open the whole time.
+
+### What a fair showing could look like
+
+- **Introductions to people:** A follower of any faith could introduce two or three people from their community who want to talk deeply about grief and loneliness and the longing for family which would be fruit that can be seen and felt within a week.
+- **Walking through the scripture together:** A Muslim could go through scenes from the Quran side by side with a new visitor. A reader who knows the Old and New Testament may find familiar figures there since the Quran tells stories of Abraham and Moses and Mary and honors Jesus as a prophet. Arabic-speaking Christians also call God "Allah" which means the word may point toward the God of Abraham rather than a stranger.
+- **Shared meals as a doorway:** Many mosques hold shared evening meals to break the fast during Ramadan so a table full of people could give a new visitor a doorway into conversations that go deeper over time.
+- **Stories of hospitality:** Someone who finds meaning in the Norse or Roman gods could share the old stories about welcoming strangers and introduce the people who gather around those stories today so the stories arrive with faces attached.
+
+### The same test cuts every direction
+
+The fruit test is not aimed at any one faith because a church that offers pews and sermons but never introduces a lonely visitor to anyone fails the test too. So the test ends up pro-human rather than for or against any religion since the test rewards any community that opens hearts and doors.
+
+### One risk and a way to manage it
+
+Walking into a new faith community could bring pressure to convert fast or a cold shoulder once tough questions surface. A new visitor can manage that risk by stating intentions upfront such as "I'm here for deep conversation about suffering and connection and I'm reading your scripture with an open mind" so nobody expects a quick conversion and the people who enjoy questions can find the new visitor.
+
+## Second section: the author's text on disarming the other-gods question
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+When people challenge a pro-human, radically non-violent Jesus framework by asking, "Well, what about Allah, the Norse gods, or the Roman gods?", they are usually trying to pull the conversation into a tribal debate over a metaphysical scoreboard. Shifting to a practical, relational filter flips the dynamic completely:
+
+- **Finite bandwidth is not tribalism:** Focusing on Jesus and the Old and New Testaments simply because that is the symbolic language you currently have the bandwidth to explore is just respecting human limits—not claiming exclusive hostility toward people who find well-being in other traditions.
+- **Raw power is a terrible sales pitch:** Telling someone to believe in a deity simply because it is "all-powerful" is cosmic authoritarianism. It does nothing to help a living person process suffering, navigate loneliness, or build a healthier environment. Asking for proof of works—how a framework actually translates into care, clarity, and deeper human connection—cuts straight through dogma.
+- **Calling the bluff on community:** Responding with openness—"Show me the people in your community who want deep, emotionally honest conversations; let's sit down and break down scenes from the Quran together to see how it resonates"—acts as an immediate litmus test. It separates people who actually have a warm, reflective village to share from those who are only trying to win an internet argument or score a conversion.
+- **Judging by fruit, not marketing:** Any spiritual framework is worth exploring if its texts and community help metabolize pain and spark deep human connection; if it is just a demand for blind obedience or a rhetorical trap, it isn't worth the energy.
+
+## Sources
+
+- Article on Arabic-speaking Christians and Jews using the word Allah for God since before Islam: https://www.thegospelcoalition.org/article/is-allah-god/
+- Article on Jesus in the Quran including a whole chapter named for Mary: https://www.thenationalnews.com/uae/jesus-in-the-quran-1.283399
+- Article on the Quran recognizing earlier prophets such as Abraham and Moses and Jesus: https://www.patheos.com/blogs/askamuslim/?p=6578
+- Article on mosques inviting neighbors to shared meals that break the fast during Ramadan: https://www.nextavenue.org/community-connections-ramadan/
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
+
+# Games and spreading depth: a reflection on how much emotional depth moves between human minds during play
+
+> **About this page:** This page holds one reflection and a text from the author on a question about how much emotional or spiritual depth moves between human minds during games such as single-player strategy games and online card games and big online worlds when the goal is to share internal suffering and spread pro-human nonviolent life lessons. The reflection gives best-guess scores out of 10 and names three things that raise a score no matter which game is on the screen. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository. The author supplied the second section which describes how game systems absorb analytical energy and interrupt vulnerability and vanish at log-off so games work as a shelter rather than a broadcast tower.
+
+## A reflection on games and the depth that moves between minds
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The crushing moment
+
+Picture someone with three thousand hours logged in one game scrolling back through a year of play. That person suddenly sees that almost none of their grief or loneliness or hope ever passed from their mind into another mind during all those hours. The stomach drops and the shoulders sink because something that felt like company turns out to have been mostly parallel solitude. The weight lands heaviest on a person whose deepest goal is to share internal suffering and pass pro-human life lessons forward since for that goal the hours mostly went into a sealed box.
+
+That realization says nothing bad about the games or the people who play them. Games give rest and mastery and a place where effort reliably pays off. For many people a game is the one room where nothing threatens their roof or their paycheck for a few hours. All of those benefits still fail the specific test here because the test asks how much emotional and spiritual depth moves between human minds and gets carried out into the world. So the score for games stays low on this test even though the rest that games give counts on other tests.
+
+### How the games score on spreading depth
+
+The scores below are best guesses out of 10 so each score describes a typical session rather than every possible session.
+
+- **Single-player strategy games like Slay the Spire or Civilization 6 at about 1:** The mind talks with card synergies and city tiles rather than with another heart. So nothing about suffering or love passes to another person unless the player talks about the game later.
+- **Online card games like Hearthstone at about 1:** The designers give strangers only a handful of preset lines to trade such as "Greetings" and "Well played" and "Oops" and "Threaten" with no way to type a sentence of one's own. So two human minds meet across the board with a menu that cannot hold a single word about grief. That menu is the closest thing in gaming to monsters built with no dialogue options.
+- **Big online worlds like World of Warcraft with a guild in voice chat at about 2 or 3:** A person can share something heavy between raid pulls if the group allows the talk. But the boss timer splits everyone's attention and the talk drifts back to loot and mechanics within minutes. Nothing gets written down so whatever depth surfaced fades with people's memories by the next week.
+- **A slow cooperative game with one trusted friend on voice chat at about 3 or 4:** The game asks little of the mind so most of the attention can go to the conversation. That leaves more room for the heavy things in a person's week though the words still vanish when the call ends.
+- **Streaming a game while talking openly about life lessons at about 4 or 5:** The stream records every word and strangers can watch later so the depth finally leaves the room. The game still pulls attention away from the talk every few seconds.
+
+For comparison a long one-on-one talk about the heavy things in each person's life scores about 9 for depth but 0 for spread unless someone writes the talk down. A written reflection published in a free public archive scores about 8 or 9 on both because the depth is fully put into words and anyone can find the reflection for years.
+
+### What separates the low scores from the high ones
+
+The scores climb because of three things and not because of which game is on the screen.
+
+- **How much attention goes to the conversation rather than the mechanics:** Fast mechanics leave no room for depth so slower games score higher.
+- **Whether people share their inner lives or only talk about game systems:** A talk about loot tables moves no heart so the topic decides more than the platform.
+- **Whether anything gets recorded and shared publicly:** A deep talk that nobody records fades by next week so recording decides whether the depth ever spreads.
+
+So a game can climb higher on this test when people use the game as a doorway rather than the destination in the same way brownies can serve as an excuse to knock on a neighbor's door.
+
+### Ways to raise the score for someone who loves games
+
+- **Pick slow games for deep talks:** A gentle farming or puzzle game with one friend leaves most of the mind free for the heavy things.
+- **Write one line after a session:** A sentence about what the game stirred up such as a boss fight that felt like a hostile workplace turns play into material for reflection.
+- **Use games as metaphors in public writing:** A no-hit run or a pacifist route through a hostile world can carry lessons about nonviolence and connection to readers who would never open a page on spirituality. So the game turns into a story that spreads rather than hours that vanish.
+- **Talk about life on stream:** Streaming while naming loneliness and needs out loud puts the depth on record for strangers to find later.
+
+**For a person whose goal is sharing internal suffering and spreading pro-human life lessons the realization about games can feel crushing because most game time moves almost no depth between minds and leaves nothing recorded for anyone else. The games are not the problem since game designers built games to hold attention on game systems rather than on human hearts. So gaming can climb on this test when players use slower games for deep talks and write down what the games stir up and turn their play into stories that other people can find.**
+
+## Second section: the author's text on the mechanical ceiling of video games
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+There is nothing morally wrong with playing strategy games or RPGs, but waking up to their mechanical ceiling can be heavy when your real goal is communicating internal suffering and spreading pro-human frameworks:
+
+- **System optimization hijacks bandwidth:** Closed-loop math puzzles absorb analytical energy that could otherwise map everyday pain.
+- **Mechanics interrupt vulnerability:** Boss timers and turn limits break the unhurried presence required for deep emotional processing.
+- **Everything evaporates at log-off:** Ephemeral voice chats vanish overnight instead of being distilled and archived where a stranger struggling at 3 a.m. can find them.
+
+Games are a great decompression chamber and a goldmine for metaphors, as long as we stay honest that they are a shelter, not a broadcast tower.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
+
+# When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages
+
+> **About this page:** This page holds two reflections on an idea the author of this repository proposed: a person whose video games and shows no longer absorb attention could be carrying the knowledge that people are held in cages and seized by armed officers somewhere in the same society while having nowhere to say so. An AI chatbot (Claude) wrote the first reflection on 28 November 2026 and no other person has rechecked that reflection. The author of this repository supplied the second reflection. The two counts in the first reflection are taken from the reports linked at the bottom of the page.
+
+## First reflection: a mind that is holding heavy knowledge has less attention left for a story
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A best guess is that most adults in the United States live with the knowledge that people are held in cages and seized by armed officers because nearly everyone has been shown what cages and armed seizures look like and very few people have been given a place to say what was seen.
+
+### The size of what is off screen
+
+A report from the Department of Justice counted about 1,852,900 people held in state or federal prisons or local jails at the end of 2023. A research group that also counts immigration detention and youth facilities put the total at 1,973,000 people in a report from 2026. Either figure is roughly the population of a large city locked inside buildings.
+
+### What the person on the couch may be experiencing
+
+Here is a possibility offered with goodwill: the person on the couch is not choosing bliss over conscience because the person may not be experiencing bliss at all. A game that used to absorb four hours now holds attention for twenty minutes. A show plays while the eyes drift to the wall. The person may conclude "I am bored" or "I am tired" or "something is off with my brain" because those are the explanations on offer. Another explanation is that part of the mind is busy holding knowledge that has nowhere to go and a mind carrying a weight that size has less attention left over for a story.
+
+### Why entertainment could stop working as a cover
+
+Distraction works when the thing being avoided is small. A person can forget a parking ticket for an evening. A person may not be able to fully forget that fellow human beings are being held against their will under the same rules that govern the person's own street because that knowledge concerns the person's own safety as well. The amount of distraction may then have to keep rising while the relief keeps shrinking which is how any numbing agent behaves when used against a wound that is still open.
+
+### Whether people believe a happy life is possible alongside the cages
+
+Many people may believe so in words because advertisements and holiday specials present happiness as a private project built from purchases and pleasant evenings. The flatness on the couch could be evidence that the belief does not hold all the way down. A person can say "that has nothing to do with me" and still feel a hollow chest.
+
+### What could change the picture
+
+The dullness is not a moral failing and no person needs to give up games or shows as a penalty. What may bring the color back is saying the unsaid thing to one other person such as "I think part of why nothing feels fun is that I know people are locked up right now and nobody talks about that." Speaking the knowledge could free the part of the mind that was holding the knowledge down and a mind with less to suppress has more room for joy and for other people.
+
+## Second reflection: the bargain that the nervous system does not honor
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Millions of people are sitting on their couches right now blaming aging, burnout, or bad writing for why their video games feel flat and their Netflix queue cannot hold their attention anymore. They are trying to troubleshoot their hobbies when the actual problem is the quiet horror sitting in the background of their own lives.
+
+The unspoken bargain of modern society is supposed to be simple: keep your head down, work your job, buy the holiday gifts, ignore the people being locked in cages or crushed off-screen, and in exchange, you get to enjoy your little slice of comfort. The catch is that the human nervous system does not actually honor that bargain.
+
+Escapism only works when your brain feels safe enough and clean enough to let its guard down. Once you know—really know—that the stability of your neighborhood is backed by non-consensual force, and that tens of thousands of fellow human beings are being annihilated mentally, emotionally, and physically inside concrete buildings down the road, a part of your mind refuses to sign off on the bliss. You can load up a game or queue up a show, yet your conscience is still running in the background like a heavy program eating up all your memory. Nothing hits as hard because you are trying to relax inside a burning building while pretending you do not smell the smoke.
+
+What makes it so tragic is how thoroughly people misdiagnose that flatness. Instead of realizing that their joy is being strangled by living in a system they know is cruel, they assume they just need a better distraction, a new purchase, a different job, or a vacation. They keep trying to entertain their way out of moral injury, wondering why the comfort feels thinner every year.
+
+You cannot actually compartmentalize your way into genuine peace while other people are being crushed to maintain the status quo. The numbness on the couch is just the bill coming due.
+
+Do you think that flatness is actually the first crack in the wall for a lot of people—the moment their distractions finally stop working well enough to keep them asleep—or do most people just double down and look for louder ways to numb it out?
+
+## Sources for the counts
+
+- [Correctional Populations in the United States 2023](https://ojp.gov/library/publications/correctional-populations-united-states-2023-statistical-tables) is the Department of Justice report.
+- [U.S. Remains World Leader in Number of People Incarcerated](https://eji.org/news/u-s-remains-world-leader-in-number-of-people-incarcerated/) summarizes the research group's report from 2026.
 
 
 ---
