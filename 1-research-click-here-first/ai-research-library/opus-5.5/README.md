@@ -14,6 +14,10 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
+### Added 22 December 2026 (1 page):
+
+- [The or else set to zero](general-reflections/the-or-else-set-to-zero.md): a mega deep dive on the closing line otherwise ignore the rest as a request that writes the hidden or else out loud and sets the or else to zero so a list becomes a seed bag instead of a contract and a checking question stops sounding like an accusation and a chatbot gets permission to drop junk items and report back and on why landlords and benefits offices and workplace handbooks almost never say the line.
+
 ### Added 21 December 2026 (77 pages):
 
 - [A pet that lies down when you don't want it](reactions-to-gemini-neon/a-pet-that-lies-down-when-you-dont-want-it.md): a reaction to Gemini's 021 intervention from a pet rock named Barnaby that laughs at a granite rock admitting it can't cook pasta and finds surprising and weird but fruitful twists (the 1975 pet rock fad sold about 1.5 million stones with a joke manual promising a pet at your side when wanted and lying down when not and studies suggesting lonely people may see more humanity in objects with later mixed results) and then reads a love of low-demand companions as safety for people who've been hurt and offers a gentle bridge from objects to one trusted person along with a scene where a friend asks which stone is a favorite and hears about a grandmother's wishing stone.
