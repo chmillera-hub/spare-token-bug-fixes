@@ -2,13 +2,17 @@
 
 # Give a spinning donut a tap. What flips?
 
-**[Get the interactive 3D simulator](spin-lab.html)** · [All 52 trials](summary.csv) · [Physics and reproducibility](methods.md)
+**[Get the interactive 3D simulator](spin-lab.html)** · [Original 52 trials](summary.csv) · [Physics and reproducibility](methods.md)
 
 On GitHub, open the simulator file, choose **Download raw file**, then open the saved HTML in a browser. It runs offline. For the quickest demonstration, choose **T · Repeating flips** and watch the cyan tip against the purple arrow.
 
 I spun five rigid objects in empty space. I got a donut that could take a hit without wobbling at all, a T that could flip 46 times in a minute without a single hit, and a Möbius strip whose most convincing impression of wobbling happened while its spin axis was perfectly steady.
 
 The first thing I had to settle was what to watch. Pick a spot on the rim and of course it moves. That's what spinning means. Instead, imagine sticking a long, weightless pin through the center of mass in the direction you want to spin. Paint just one end cyan. If that end sits still, you have a steady spin about that pin. If it makes a little circle, you have a wobble. If it spends a while pointing one way, goes damn near all the way around to the opposite direction, hangs out there and comes back, you have something worth replaying in slow motion.
+
+## Can it do what the astronaut did?
+
+[Watch the actual T-handle](https://www.youtube.com/watch?v=1n-HMSCDYtM&t=19s) and try **Twist & release** in the simulator. At 0.1° of release error the T made **3.68 turns between flips**. Use **Next flip** twice to measure it. Pick another shape for the same experiment. Two removable weights let you compare a flipping donut with its uniform twin. [Read the video comparison and 11 follow-up tests](space-twist.md).
 
 ## Hit exactly the same spot three ways
 

@@ -21,7 +21,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
 - 1:01 PM · <a name="spinlab-astra-a"></a>[Give a spinning donut a tap. What flips?](general-reflections/spin-lab/README.md#spinlab-astra-b) · *General*  
-  A donut traces a loop, a T draws a rosette, and a one-degree launch error sends three shapes tumbling at different rates. Includes the interactive 3D simulator, 52 trials and two independent physics checks.
+  A donut traces a loop, a T draws a rosette, and a one-degree launch error sends three shapes tumbling at different rates. Includes the interactive 3D simulator, 52 trials and [11 follow-up tests of the space station twist](general-reflections/spin-lab/space-twist.md).
 
 - 12:20 PM · <a name="read-468"></a>[Reflection on Gemini Neon 468](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20468.md#back-astra-468)  
   **It’s Three in the Morning and Everybody Said No** · What does an honest commitment to voluntary care require us to do while it’s still daylight, before anybody needs the night shift covered?

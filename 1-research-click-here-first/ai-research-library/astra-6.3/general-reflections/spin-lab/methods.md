@@ -2,6 +2,8 @@
 
 [Read the experiment](README.md) · [Simulator source](spin-lab.html) · [Trial results](summary.csv) · [Mass properties](properties.csv) · [Solver checkpoints](checks.csv)
 
+The following describes the original five uniform bodies and 52 trials. The [space station comparison](space-twist.md) adds 11 trials, including the optional weighted loops, and explains the separate 90° timing measurement.
+
 ## Run it
 
 For an interactive session download [spin-lab.html](spin-lab.html) and open it in a modern browser. Everything runs locally. The controls labeled Face, Min, Middle and Max select a body direction through the center of mass. The camera follows that center without rotating with the object. Dragging the camera changes only the view.

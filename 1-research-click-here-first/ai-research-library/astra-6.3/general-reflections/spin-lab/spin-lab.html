@@ -111,6 +111,29 @@ dialog button{color:#e7edfa}
 @media(max-width:1090px){#chartBox .title{flex-wrap:wrap}.metrics{gap:13px}.chartTitle{gap:9px}}
 @media(max-width:480px){.metrics{width:100%}.chartTitle{width:100%}#plotMode{margin-left:auto}}
 @media(max-width:360px){.head{padding:0 12px;gap:5px}.brand{white-space:nowrap;font-size:1.12rem}.head button{font-size:.8rem;gap:5px}.head button svg{display:none}.bar{padding:9px 8px}#play{flex-shrink:0}#tap{padding-inline:10px;gap:6px}#choices button{font-size:.75rem}.legend{gap:10px;font-size:.75rem}.buttons button{padding-inline:3px;font-size:.81rem}}
+
+#mode{padding:0;margin:0 0 16px}
+#mode button{min-height:38px}
+#mode button[aria-pressed=true]{color:#ffbe91;background:#382920}
+#pair,#demoInfo{font-size:.875rem;margin:12px 0 0;color:#c9d2de;line-height:1.5}
+#pair label{display:flex;gap:8px;align-items:center;cursor:pointer;color:#f2f4f9}
+#pair input{flex:none}
+#pair .small{margin-top:6px}
+#timing{border-top:1px solid var(--edge);background:#10151c;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px 19px}
+#timing[hidden],#pair[hidden],#demoInfo[hidden]{display:none}
+#timing b{font-size:.92rem;color:var(--mint)}
+#timing span{display:block;font-size:.84rem;color:#c3cddc}
+#jump{color:#e7edfa;border-color:#414c5e}
+#watch{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+a{color:#8beadb;text-underline-offset:3px}
+#statusLine{min-width:0}
+#turns{font-variant-numeric:tabular-nums}
+#nextText{color:#e2c1ff}
+#choices{margin-top:11px}
+aside section{padding-block:17px}
+#stage{height:clamp(435px,50vh,710px)}
+@media(max-width:940px){#stage{height:46svh;min-height:335px}.lab{flex:0 0 auto}#mode{margin-bottom:11px}#timing{padding:9px 14px}#pair,#demoInfo{margin-top:9px}aside section{padding-block:13px}}
+@media(max-width:580px){#stage{height:41svh;min-height:304px}#timing span{font-size:.78rem}#timing b{font-size:.865rem}#jump{font-size:.82rem;padding-inline:10px}#choices button{padding:3px 0 5px}#mode button{min-height:34px}}
 </style></head><body>
 <header><div class="head">
 <div class="brand"><svg class="logo" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="18" ry="8" transform="rotate(-32 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="8" transform="rotate(32 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor" stroke="none"/></svg>Spin Lab</div>
@@ -131,6 +154,10 @@ dialog button{color:#e7edfa}
 <span class="drag"><svg viewBox="0 0 24 24"><path d="M5 15C-3 9 8 5 18 8l-2-3m2 3-4 1M19 9c8 6-3 10-13 7l2 3m-2-3 4-1"/></svg>Drag to orbit</span></div>
 <div id="notice" role="status"></div>
 </div>
+<div id="timing" hidden>
+<div id="statusLine"><b id="lead"></b><span id="turns"></span></div>
+<button id="jump" title="Integrate to the next sideways crossing, then pause">Next flip</button>
+</div>
 <div class="bar">
 <button id="play" class="square" title="Pause" aria-label="Pause"></button>
 <button id="reset" class="square" title="Restart launch" aria-label="Restart launch"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2.5 8M3 4v6h6"/></svg></button>
@@ -142,7 +169,11 @@ dialog button{color:#e7edfa}
 <canvas id="polar" hidden aria-label="Direction of the body axis mapped around its original direction, from the last twelve seconds"></canvas><canvas id="chart" aria-label="Angle of the marked axis from its launch direction versus simulated time"></canvas>
 </div></div>
 <aside class="box">
-<section><div class="title"><h2>Object</h2><span class="small">Rigid · 1 kg</span></div><div id="choices"></div></section>
+<section>
+<div class="buttons" id="mode"><button id="space">Twist &amp; release</button><button id="manual">Free setup</button></div>
+<div class="title"><h2>Object</h2><span class="small">Rigid · 1 kg</span></div><div id="choices"></div>
+<div id="pair" hidden><label><input type="checkbox" id="weights"> Two opposite rim weights</label><p class="small" id="pairInfo"></p></div>
+<p id="demoInfo" hidden></p></section>
 <section>
 <div class="title"><h2>Launch axis</h2><span class="small" id="axisLabel"></span></div>
 <div id="axes" class="buttons"><button data-v="face">Face</button><button data-v="0">Min</button><button data-v="1">Middle</button><button data-v="2">Max</button></div>
@@ -156,11 +187,17 @@ dialog button{color:#e7edfa}
 <div class="slider"><label for="force" class="row">Impulse <output id="fOut"></output></label><input type="range" id="force" min=".1" max="6" step=".1" value="2"></div>
 </section>
 <section id="things"><label for="trials"><h2>Try an experiment</h2></label>
-<select id="trials"><option value="custom">Custom setup</option><option value="wobble" selected>Möbius · Natural wobble</option><option value="true">Möbius · Balanced spin</option><option value="donut">Donut · Lift the edge</option><option value="neutral">Donut · Push inward</option><option value="flower">T · Rosette after a tap</option><option value="flip">T · Repeating flips</option><option value="exact">T · Perfect alignment</option><option value="twist">Möbius · Slow flips</option><option value="paint">Round noodle · Painted twist</option><option value="egg">Oval noodle · Slow flips</option></select></section>
+<select id="trials"><option value="iss">T · Space station twist</option><option value="launchStrip">Möbius · Twist &amp; release</option><option value="launchOval">Oval · Twist &amp; release</option><option value="launchRing">Donut · With weights</option><option value="launchRound">Round noodle · With weights</option><option value="custom">Custom setup</option><option value="wobble" selected>Möbius · Natural wobble</option><option value="true">Möbius · Balanced spin</option><option value="donut">Donut · Lift the edge</option><option value="neutral">Donut · Push inward</option><option value="flower">T · Rosette after a tap</option><option value="flip">T · Repeating flips</option><option value="exact">T · Perfect alignment</option><option value="twist">Möbius · Slow flips</option><option value="paint">Round noodle · Painted twist</option><option value="egg">Oval noodle · Slow flips</option></select></section>
 <details><summary>Live measurements</summary><div id="vectors"></div></details>
 </aside></main>
 <dialog id="notes"><div class="title"><h2>Experiment notes</h2><button class="square" id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12m-12 0L6 18"/></svg></button></div>
 <p>Drag to orbit the body. Follow the cyan axis and the orange trail left by a point on the rim. Select Show path to plot where the cyan tip points. The purple arrow shows angular momentum about the center of mass. It stays fixed in space between taps.</p>
+<h3>What happens after the astronaut lets go?</h3>
+<div class="row">Space station twist<button data-run="iss">Run</button></div>
+<p><a href="https://www.youtube.com/watch?v=1n-HMSCDYtM&amp;t=19s" target="_blank" rel="noopener noreferrer">Watch the actual T-handle</a>. The crossbar leads, then the stem leads, then the crossbar leads again. A <a href="https://doi.org/10.1119/10.0003372" target="_blank" rel="noopener noreferrer">published analysis</a> describes about three or four turns between flips. This model begins in free flight with an illustrative 120 rpm spin just 0.1° off the stem. It omits the threads and hand.</p>
+<p><b>Twist &amp; release</b> sets the object drifting along its original marked direction. The camera follows it. The cyan pole moves with the body. The purple arrow gives the fixed angular momentum between taps. Use <b>Next flip</b> to pause halfway through a reversal, then press Play. The turn estimate appears after two such midpoints. It measures a transverse axis circling the purple arrow.</p>
+<p>Choose another object in this mode to apply the same release. For the round bodies, switch the two silver weights on or off. A 0.84 kg ring with two 0.08 kg weights has three distinct moments. A uniform 1 kg ring has two equal moments. A painted diameter can drift even on a uniform ring, so the ordinary reversal counter alone cannot identify the instability.</p>
+<p>Choosing another axis takes you to Free setup. An extra tap ends the uninterrupted release measurement. Restart to repeat the launch. Changing speed or release error restarts the experiment.</p>
 <h3>Run the comparisons</h3>
 <div class="row">Lift a spinning donut’s edge<button data-run="donut">Run</button></div>
 <p>At 120 rpm a 2 N·s lift makes the axis circle angular momentum at a constant 10.61°. It reaches 21.22° from its starting direction. Try an inward push for zero extra rotation.</p>
@@ -173,12 +210,12 @@ dialog button{color:#e7edfa}
 <div class="row">Try the oval noodle<button data-run="egg">Run</button></div>
 <p>The round noodle has the same uniform mass distribution as the donut. Its light stripe reveals the half-turn. An oval section moves mass around. It can reverse near its middle axis, with a first reversal at 7.83 s in this preset.</p>
 <h3>Reading the experiment</h3>
-<p>Face is perpendicular to the original loop plane or the flat T. Every spin passes through the center of mass. Min, Middle and Max are the axes of least, intermediate and greatest rotational inertia. The two round bodies have two equal moments, so they have no distinct middle axis.</p>
+<p>Face is perpendicular to the original loop plane or the flat T. Every spin passes through the center of mass. Min, Middle and Max are the axes of least, intermediate and greatest rotational inertia. Without weights the two round bodies have two equal moments, so they have no distinct middle axis.</p>
 <p>Tilt measures movement of the selected body axis from its original direction. A reversal counts when it reaches 150°, then returns to within 30°, counting each crossing in turn. A painted diameter can also drift around a round donut. A reversal alone does not prove instability.</p>
 <p>Each tap acts at the marked point. Lift pushes perpendicular to the reference face, inward aims at the center of mass, and tangential pushes sideways in the face plane. The camera follows the moving center. Live measurements show its drift. Repeated taps add impulses.</p>
 <p>Changing a launch setting restarts the spin. Playback changes viewing speed only. Restart repeats the selected launch, including any preset tap. Use slow playback to resolve fast spins.</p>
 <h3>What the model leaves out</h3>
-<p>Each body is rigid with uniform density. No gravity, drag, flexibility, internal friction or residual twist stress. The solver integrates Euler’s equations and a rotation quaternion using fourth-order Runge–Kutta. The results describe these particular dimensions and initial conditions.</p>
+<p>Each component is rigid with uniform density within that component. No gravity, drag, flexibility, internal friction or residual twist stress. The solver integrates Euler’s equations and a rotation quaternion using fourth-order Runge–Kutta. The results describe these particular dimensions and initial conditions.</p>
 </dialog>
 <script id="physics">
 // Spin Lab. SI units. Vectors use the principal frame unless explicitly marked.
@@ -255,6 +292,43 @@ function step(s,h){
     s.flips++;s.sign*=-1;if(s.first===null)s.first=s.t;
   }
 }
+// Two rigidly attached uniform spheres on the outer rim. Keep total mass at 1 kg.
+const ballast={radius:.18,offset:1.4,pairMass:.16};
+function withWeights(s){
+  if(!['ring','round'].includes(s.id))throw Error('Weights require a circular tube');
+  const {radius:r,offset:d,pairMass:m}=ballast;
+  const I=s.I.map((v,i)=>(1-m)*v + m*(.4*r*r+(i===0?0:d*d)));
+  const tip=[d+r,0,0];
+  return {...s,weighted:true,I,tip,arm:tip};
+}
+for(let k of ['ring','round'])shapes[k+'Pair']=withWeights(shapes[k]);
+// A twist launch begins in free flight. Its translation has no effect on spin.
+function release(key,err=.1,rpm=120){
+  const s=launch(key,'1',err,rpm);
+  s.vel=mul(s.n,.25);
+  const z=unit(s.L0),x=E[0];
+  s.track={z,x,y:cross(z,x),az:0,turns:0,alignment:dot(z,s.n),
+    count:0,last:null,interval:null,delta:null};
+  return s;
+}
+// Monitor one directed transverse axis around L. This is a measurement only.
+// Interpolate consecutive 90-degree crossings for the center-to-center cadence.
+function advanceRelease(s,h){
+  const a=s.track;
+  if(!a){step(s,h);return}
+  const before=s.t;
+  step(s,h);
+  const arm=rot(s.y,E[0]),az=Math.atan2(dot(a.y,arm),dot(a.x,arm));
+  const next=dot(pole(s),a.z);
+  const delta=Math.atan2(Math.sin(az-a.az),Math.cos(az-a.az))/tau;
+  if((next<0)!==(a.alignment<0)){
+    const f=a.alignment/(a.alignment-next), t=before+f*h, r=a.turns+delta*f;
+    if(a.last){a.interval=t-a.last.t;a.delta=r-a.last.r}
+    a.count++;
+    a.last={t,r};
+  }
+  a.az=az;a.turns+=delta;a.alignment=next;
+}
 </script><script>
 // Standalone orthographic renderer. Procedural meshes, per-vertex studio lighting
 // and a depth buffer keep the two sides of the half twist in the right order.
@@ -309,9 +383,15 @@ function mesh(sh){
       })
     }
   }
+  if(sh.weighted){
+    for(let sign of [-1,1])grid(40,20,(t,h)=>{
+      let q=pi*h,f=tau*t,N=[Math.cos(q),Math.sin(q)*Math.cos(f),Math.sin(q)*Math.sin(f)];
+      return [add([sign*ballast.offset,0,0],mul(N,ballast.radius)),N]
+    },()=>5)
+  }
   return {vert,tri,span:Math.max(...vert.map(v=>Math.hypot(v[0],v[1],v[2]))),points:vert.map(()=>new Float32Array(6))};
 }
-const meshes=Object.fromEntries(ids.map(i=>[i,mesh(shapes[i])]));
+const meshes=Object.fromEntries(Object.keys(shapes).map(i=>[i,mesh(shapes[i])]));
 const surfCanvas=document.createElement('canvas'),surface=surfCanvas.getContext('2d');
 let zbuf,buffer;
 function solid(ctx,model,basis,cx,cy,scale,cap=940){
@@ -359,7 +439,8 @@ function solid(ctx,model,basis,cx,cy,scale,cap=940){
         if(z<=zbuf[index])continue;
         zbuf[index]=z;
         const d=index*4,r=A[3]*l+B[3]*m+C[3]*n;
-        if(mat===2){px[d]=r*1.03+22;px[d+1]=r+20;px[d+2]=r*.94+25}
+        if(mat===5){px[d]=r*.74;px[d+1]=r*.93;px[d+2]=r+27}
+        else if(mat===2){px[d]=r*1.03+22;px[d+1]=r+20;px[d+2]=r*.94+25}
         else{px[d]=gain*r;px[d+1]=gain*(A[4]*l+B[4]*m+C[4]*n);px[d+2]=gain*(A[5]*l+B[5]*m+C[5]*n)}
         px[d+3]=255
       }
@@ -390,12 +471,13 @@ function disk(c,x,y,r,color){
   c.beginPath();c.arc(x,y,r,0,tau);c.fillStyle=color;c.fill()
 }
 function draw(){
-  const [c,w,h]=fit($('view')),cx=w/2,cy=h/2+8,mid=[cx,cy],sh=sim.shape,model=meshes[sh.id];
+  const [c,w,h]=fit($('view')),cx=w/2,cy=h/2+8,mid=[cx,cy],sh=sim.shape,model=meshes[sh.id+(sh.weighted?"Pair":"")];
   const length=Math.min(h*(w<570?.362:.392),w*.376),scale=length/model.span;
   const cam=camera(yaw,elev),world=v=>sh.fromP(v),body=v=>world(rot(sim.y,sh.toP(v))),
    proj=v=>{const [x,y,z]=cam(v);return [cx+x*scale,cy+y*scale,z]};
+  const drift=cam(world(sim.pos)),shift=sh.weighted||inSpace?scale*.25:0;
   for(let i=0;i<Math.min(stars.length,w*h/600);i++){
-    let [x,y,r,a]=stars[i];c.globalAlpha=a;disk(c,x*w,y*h,r,'#c4d9f5')
+    let [x,y,r,a]=stars[i];c.globalAlpha=a;disk(c,((x*w-shift*drift[0])%w+w)%w,((y*h-shift*drift[1])%h+h)%h,r,'#c4d9f5')
   }
   c.globalAlpha=1;
   // Inertial reference circle in the plane perpendicular to the launch pole.
@@ -417,7 +499,7 @@ function draw(){
     }
     c.globalAlpha=1;c.lineCap='butt'
   }
-  const tip=proj(body(sh.arm)),axis=world(pole(sim)),extent=model.span*1.15;
+  const tip=proj(body(sh.arm)),axis=world(pole(sim)),extent=model.span*(inSpace?1.03:1.15);
   if($('show').checked)line(c,proj(mul(axis,-extent)),mid,'#67edd590',1.55,[5,5]);
   solid(c,model,E.map(e=>cam(body(e))),cx,cy,scale);
   function arrow(vec,color,len,dashed){
@@ -431,7 +513,7 @@ function draw(){
     }
     disk(c,cx,cy,3.2,'#f3fffd')
   }
-  if($('ang').checked&&norm(sim.L0)>1e-9)arrow(world(unit(sim.L0)),'#c0a7ff',extent*1.06,true);
+  if($('ang').checked&&norm(sim.L0)>1e-9)arrow(world(unit(sim.L0)),'#c0a7ff',extent*(inSpace?1.16:1.06),true);
   if($('show').checked)arrow(axis,'#65f2d8',extent,false);
   c.save();c.shadowBlur=10;c.shadowColor='#ff8a40';disk(c,tip[0],tip[1],5,'#ff7b30');disk(c,tip[0],tip[1],3,'white');c.restore();
   if(tapAge<.7){
@@ -463,6 +545,79 @@ function polarView(){
   c.font='13px system-ui';c.textAlign='center';c.fillStyle='#b4c4d6';
   c.fillText('Last 12 s   ·   '+(max/4)+'° per ring   ·   Orange is now',cx,h-9)
 }
+let inSpace=false;
+const canWeight=key=>key==='ring'||key==='round';
+const shapeKey=()=>id+(canWeight(id)&&$('weights').checked?'Pair':'');
+const spaceNames={tee:'iss',strip:'launchStrip',oval:'launchOval',ring:'launchRing',round:'launchRound'};
+function relaunch(key,reset=false,scroll=false){
+  id=key;inSpace=true;axis='1';
+  $('weights').checked=canWeight(key);
+  currentPreset=$('trials').value=(reset||(+$('skew').value===.1&&+$('rpm').value===120))?spaceNames[key]:'custom';
+  if(reset){$('skew').value=.1;$('rpm').value=120;kind='lift';$('force').value=2}
+  $('speed').value=(key==='strip'||key==='oval')?1:0.5;
+  $('show').checked=$('ang').checked=true;$('trace').checked=false;
+  running=true;home();restart();switchPlot(false);
+  if(scroll&&innerWidth<=940)$('stage').scrollIntoView({block:'start'})
+}
+function launchControls(){
+  $('space').setAttribute('aria-pressed',String(inSpace));
+  $('manual').setAttribute('aria-pressed',String(!inSpace));
+  $('pair').hidden=!canWeight(id);
+  $('pairInfo').textContent=$('weights').checked?
+    'Two 80 g spheres sit on an 840 g loop. Switch them off to compare.':
+    'Uniform loop. Turn on both weights to give it a distinct middle axis.';
+  $('demoInfo').hidden=!inSpace||canWeight(id);
+  $('demoInfo').textContent=id==='tee'?'Watch the crossbar and stem trade places against the fixed purple arrow.':
+    'This loop takes longer to flip. Use Next flip to pause at the halfway point.';
+  $('timing').hidden=!inSpace;
+  $('axes').children[2].textContent=canWeight(id)&&!$('weights').checked&&inSpace?'Across':'Middle';
+}
+function trackDisplay(){
+  const tr=sim.track;
+  if(!inSpace)return;
+  const tied=sim.I[0]===sim.I[1];
+  const exact=+$('skew').value===0;
+  $('jump').disabled=!tr||tied||exact;
+  if(!tr){
+    $('lead').textContent='Tap applied';$('turns').textContent='Restart to measure a free release.';return
+  }
+  const forward=tr.alignment>0;
+  $('lead').textContent=tied?'Symmetric loop':Math.abs(tr.alignment)<.6?'Turning over':
+     id==='tee'?(forward?'Crossbar first':'Stem first'):(forward?'Cyan tip forward':'Cyan tip reversed');
+  $('turns').textContent=tied?'No distinct middle axis':exact?'Perfect alignment · steady spin':
+    tr.delta!==null?tr.delta.toFixed(2)+' turns between flips · '+tr.interval.toFixed(2)+' s':
+    tr.count===0?'Watch the cyan tip · 0 flips':'Measuring the next interval';
+}
+function tick(h){
+  advanceRelease(sim,h);peak=Math.max(peak,deviation(sim));
+  if(sim.t-lastSample>=1/180)record()
+}
+function nextFlip(){
+  if(finding||!sim.track||+($('skew').value)===0||sim.I[0]===sim.I[1])return;
+  running=false;carry=0;lastT=0;
+  const count=sim.track.count,h=1/Math.max(960,Math.ceil(norm(sim.y.slice(4))*55));
+  const end=sim.t+32*120/Number($('rpm').value);
+  function batch(){
+    if(!finding)return;
+    let i=0;
+    while(sim.track.count===count&&sim.t<end&&i++<6500)tick(h);
+    $('jump').textContent='Seeking…';
+    if(sim.track.count===count&&sim.t<end){requestAnimationFrame(batch);return}
+    finding=false;$('jump').textContent='Next flip';sync();
+    if(sim.track.count===count)notify('No midpoint in this interval');
+  }
+  finding=false;sync();finding=true;batch();
+}
+let finding=false;
+$('space').onclick=()=>relaunch(id,true,true);
+$('manual').onclick=()=>{inSpace=false;$('weights').checked=false;axis='face';$('skew').value=0;
+  $('speed').value=.25;$('ang').checked=false;$('trace').checked=true;home();custom()};
+$('jump').onclick=nextFlip;
+$('weights').onchange=()=>{
+  if(!inSpace&&axis==='1'&&!$('weights').checked)axis='0';
+  if(inSpace)running=true;
+  custom()
+};
 const names=['Donut','T-shaped bar','Möbius strip','Round noodle','Oval noodle'];
 let id='strip',axis='face',kind='lift',running=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 let sim,yaw=-.47,elev=.65,path=[],historyData=[],marks=[],peak=0,carry=0,tapAge=1,trailLife=1,lastT=0,lastSample=0,dirty=true;
@@ -487,8 +642,14 @@ function setupChoices(){
     el.onclick=()=>{
       let value=el.dataset.v;
       if(group==='kinds'){kind=value;sync();return}
-      if(group==='choices'){id=value;if(shapes[id].I[0]===shapes[id].I[1]&&axis==='1')axis='0'}
-      else axis=value;
+      if(group==='choices'){
+        if(inSpace){relaunch(value,false,true);return}
+        id=value;$('weights').checked=false;
+        if(shapes[id].I[0]===shapes[id].I[1]&&axis==='1')axis='0'
+      }else{
+        if(inSpace&&value==='1'){restart();return}
+        axis=value;inSpace=false;home()
+      }
       custom()
     }
   }
@@ -496,16 +657,17 @@ function setupChoices(){
 function sync(){
   for(let [group,v] of [['choices',id],['axes',axis],['kinds',kind]])
     for(let el of $(group).querySelectorAll('button'))el.setAttribute('aria-pressed',String(v===el.dataset.v));
-  const sh=shapes[id],equal=sh.I[0]===sh.I[1];
-  $('axes').children[2].disabled=equal;
-  $('name').textContent=names[ids.indexOf(id)];
+  finding=false;$('jump').textContent='Next flip';launchControls();
+  const sh=shapes[shapeKey()],equal=sh.I[0]===sh.I[1];
+  $('axes').children[2].disabled=equal&&!inSpace;
+  $('name').textContent=sh.weighted?(id==='ring'?'Weighted donut':'Weighted noodle'):names[ids.indexOf(id)];
   $('axisLabel').textContent=axis==='face'?'Geometric':sh.I[+axis].toFixed(4)+' kg·m²';
   const desc={
-    face:sh.tilt?'Through the opening, '+(sh.tilt/rad).toFixed(2)+'° from the maximum-inertia axis.':
+    face:sh.weighted?'Through the hole. The weights leave this maximum-inertia axis stable.':sh.tilt?'Through the opening, '+(sh.tilt/rad).toFixed(2)+'° from the maximum-inertia axis.':
       id==='tee'?'Perpendicular to the flat T. This is also its maximum-inertia axis.':'Through the hole. Both diameters have equal inertia, so there’s no middle axis.',
-    '0':equal?'Across a diameter. A launch error can make this marked diameter drift.':
+    '0':sh.weighted?'Along the two weights. Small errors stay bounded.':equal?'Across a diameter. A launch error can make this marked diameter drift.':
       id==='tee'?'Along the crossbar. Small errors stay bounded near this axis.':'The least-inertia axis lies slightly out of the loop plane.',
-    '1':(id==='tee'?'Along the stem. ':'Across the wide end of the loop. ')+
+    '1':equal?'Along a diameter. The two equal moments allow a slow drift of the marked tip.':sh.weighted?'Across the diameter perpendicular to the weights. Watch the cyan tip.':(id==='tee'?'Along the stem. ':'Across the wide end of the loop. ')+
        (+$('skew').value?'Watch the cyan tip reverse direction.':'Try 1° of misalignment to trigger flips.'),
     '2':'The greatest-inertia axis. Launch at 0° error to keep the cyan pole fixed.'
   };
@@ -519,7 +681,7 @@ function sync(){
   $('play').title=label;$('play').setAttribute('aria-label',label);
   $('play').innerHTML='<svg viewBox="0 0 24 24" style="stroke:none;fill:currentColor">'+
     (running?'<path d="M5 4h5v16H5zM14 4h5v16h-5z"/>':'<path d="M6 3l15 9-15 9z"/>')+'</svg>';
-  dirty=true
+  trackDisplay();dirty=true
 }
 function record(){
   historyData.push([sim.t,deviation(sim),sim.shape.fromP(pole(sim))]);
@@ -529,7 +691,7 @@ function record(){
   lastSample=sim.t
 }
 function restart(){
-  sim=launch(id,axis,+$('skew').value,+$('rpm').value);historyData=[];path=[];marks=[];
+  sim=inSpace?release(shapeKey(),+$('skew').value,+$('rpm').value):launch(shapeKey(),axis,+$('skew').value,+$('rpm').value);historyData=[];path=[];marks=[];
   peak=carry=0;tapAge=1;lastT=0;trailLife=Math.min(3,1.45*60/+$('rpm').value);
   record();sync();$('notice').style.opacity=0;
   if(presets[currentPreset]?.[4])impact(presets[currentPreset][4],2)
@@ -537,7 +699,10 @@ function restart(){
 function custom(){currentPreset=$('trials').value='custom';restart()}
 function preset(v){
   currentPreset=$('trials').value=v;
-  if(v==='custom'){restart();return}
+  let keyToRun=Object.keys(spaceNames).find(k=>spaceNames[k]===v);
+  if(keyToRun){relaunch(keyToRun,true,true);return}
+  inSpace=false;$('weights').checked=false;$('trace').checked=true;
+  if(v==='custom'){axis='face';home();restart();return}
   let [key,a,sk,speed,t]=presets[v];
   id=key;axis=a;$('rpm').value=120;$('skew').value=sk;$('force').value=2;kind=t||'lift';$('speed').value=speed;
   running=true;$('show').checked=true;$('ang').checked=!!t||a==='1';home();restart();switchPlot(v==='flower');
@@ -548,7 +713,7 @@ function notify(message){
   noticeTimer=setTimeout(()=>$('notice').style.opacity=0,1950)
 }
 function impact(type,J){
-  tap(sim,type,J);marks.push(sim.t);tapAge=0;dirty=true;
+  finding=false;sim.track=null;$('jump').textContent='Next flip';tap(sim,type,J);marks.push(sim.t);tapAge=0;dirty=true;
   notify(({center:'Inward push',lift:'Edge lift',tangent:'Tangential push'})[type]+' · '+J.toFixed(1)+' N·s'+(running?'':' · Paused'))
 }
 function plot(){
@@ -572,6 +737,7 @@ function plot(){
   disk(c,x(sim.t),y(deviation(sim)),3,'#9effef')
 }
 function readout(){
+  trackDisplay();
   $('time').textContent=sim.t.toFixed(2)+' s';
   $('now').textContent=deviation(sim).toFixed(1)+'°';$('peak').textContent=peak.toFixed(1)+'°';
   $('flips').textContent=sim.flips;
@@ -596,14 +762,16 @@ function frame(t){
     carry+=dt*Number($('speed').value);
     let h=1/Math.max(960,Math.ceil(norm(sim.y.slice(4))*55));
     while(carry>=h){
-      step(sim,h);carry-=h;peak=Math.max(peak,deviation(sim));
-      if(sim.t-lastSample>=1/180)record()
+      tick(h);carry-=h;
     }
   }
   if(running||dirty||tapAge<.7){draw();plot();readout();dirty=false;tapAge+=dt}
   requestAnimationFrame(frame)
 }
-function home(){yaw=-.47;elev=.65;dirty=true}
+function home(){
+  yaw=inSpace?(id==='strip'||id==='oval'?.22:pi/2-.22):-.47;
+  elev=inSpace?.4:.65;dirty=true
+}
 function orbit(a,b){yaw+=a;elev=Math.min(1.56,Math.max(-1.56,elev+b));dirty=true}
 let pointer;
 $('view').onpointerdown=e=>{pointer=e.pointerId;$('view').setPointerCapture(pointer)};
@@ -620,7 +788,7 @@ $('play').onclick=()=>{running=!running;lastT=0;sync()};
 $('trials').onchange=e=>preset(e.target.value);
 $('open').onclick=()=>$('notes').showModal();$('close').onclick=()=>$('notes').close();
 for(let b of document.querySelectorAll('button[data-run]'))b.onclick=()=>{$('notes').close();preset(b.dataset.run)};
-for(let e of document.querySelectorAll('input[type=checkbox],details'))e.onchange=e.ontoggle=()=>dirty=true;
+for(let e of document.querySelectorAll('.legend input[type=checkbox],details'))e.onchange=e.ontoggle=()=>dirty=true;
 window.addEventListener('resize',()=>dirty=true);
 document.addEventListener('visibilitychange',()=>lastT=0);
 function switchPlot(showPath){
@@ -630,6 +798,13 @@ function switchPlot(showPath){
 $('plotMode').onclick=()=>switchPlot($('polar').hidden);
 setupChoices();
 const atStart=location.hash.slice(1);
-if(Object.hasOwn(presets,atStart))preset(atStart);else restart();
+const reduce=!running;
+if(Object.hasOwn(presets,atStart)||Object.values(spaceNames).includes(atStart))preset(atStart);
+else relaunch('tee',true,false);
+if(reduce){running=false;sync()}
+window.addEventListener('hashchange',()=>{
+  const tag=location.hash.slice(1);
+  if(Object.hasOwn(presets,tag)||Object.values(spaceNames).includes(tag))preset(tag)
+});
 requestAnimationFrame(frame);
 </script></body></html>
