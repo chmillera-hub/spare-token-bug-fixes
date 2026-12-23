@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 5950,
- "total_bytes": 522734377,
+ "file_count": 5970,
+ "total_bytes": 522900044,
  "files": [
   {
    "path": ".gitignore",
@@ -24157,7 +24157,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 117988,
+   "bytes": 124620,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -24166,7 +24166,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 85142,
+   "bytes": 86211,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -25219,7 +25219,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 23342,
+   "bytes": 23570,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -25228,7 +25228,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 168866,
+   "bytes": 180460,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
@@ -25251,6 +25251,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/catch-them-stealing-and-you-could-get-rich.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/catch-them-stealing-and-you-could-get-rich.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-brings-a-can-of-corn.md",
+   "title": "Everybody brings a can of corn",
+   "bytes": 7254,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-brings-a-can-of-corn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-brings-a-can-of-corn.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-guessed-what-hed-do-with-it.md",
+   "title": "Everybody guessed what he'd do with it",
+   "bytes": 7240,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-guessed-what-hed-do-with-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-guessed-what-hed-do-with-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-said-they-were-hoarding-and-a-lot-of-them-were-just-home.md",
@@ -25406,6 +25424,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/in-case-of-fire-see-reverse.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/in-norway-you-could-look-everybody-up.md",
+   "title": "In Norway you could look everybody up",
+   "bytes": 7200,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/in-norway-you-could-look-everybody-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/in-norway-you-could-look-everybody-up.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/inspectors-report-on-a-very-safe-house.md",
    "title": "Inspector's report on a very safe house",
    "bytes": 16985,
@@ -25442,6 +25469,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-is-cold-in-the-middle-so-stir-it.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-started-with-somebody-knocking-on-a-door.md",
+   "title": "It started with somebody knocking on a door",
+   "bytes": 7453,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-started-with-somebody-knocking-on-a-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-started-with-somebody-knocking-on-a-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-used-to-be-that-everybody-paid-a-different-price.md",
+   "title": "It used to be that everybody paid a different price",
+   "bytes": 6814,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-used-to-be-that-everybody-paid-a-different-price.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-used-to-be-that-everybody-paid-a-different-price.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-only-a-cup-of-hot-chocolate.md",
    "title": "It was only a cup of hot chocolate",
    "bytes": 10017,
@@ -25460,6 +25505,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-the-same-hundred-degrees-on-both-sides-of-the-street.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-wrong-ninety-three-times-out-of-a-hundred.md",
+   "title": "It was wrong ninety-three times out of a hundred",
+   "bytes": 7995,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-wrong-ninety-three-times-out-of-a-hundred.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-wrong-ninety-three-times-out-of-a-hundred.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-still-good-and-thats-why-hes-guarding-it.md",
    "title": "It's still good and that's why he's guarding it",
    "bytes": 6740,
@@ -25467,6 +25521,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-still-good-and-thats-why-hes-guarding-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-still-good-and-thats-why-hes-guarding-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-ten-cents-a-page-to-read-what-the-judge-said.md",
+   "title": "It's ten cents a page to read what the judge said",
+   "bytes": 7242,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-ten-cents-a-page-to-read-what-the-judge-said.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-ten-cents-a-page-to-read-what-the-judge-said.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/letters-to-the-editor-from-the-people-in-the-stories.md",
@@ -25523,6 +25586,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/no-pressure-is-a-strange-way-to-say-i-want-you-there.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-ever-put-a-stopwatch-on-the-boss.md",
+   "title": "Nobody ever put a stopwatch on the boss",
+   "bytes": 7400,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-ever-put-a-stopwatch-on-the-boss.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-ever-put-a-stopwatch-on-the-boss.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-forgave-anybody-and-the-hole-in-the-sky-is-closing.md",
    "title": "Nobody forgave anybody and the hole in the sky is closing",
    "bytes": 10525,
@@ -25530,6 +25602,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-forgave-anybody-and-the-hole-in-the-sky-is-closing.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-forgave-anybody-and-the-hole-in-the-sky-is-closing.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-in-the-van-had-a-gun.md",
+   "title": "Nobody in the van had a gun",
+   "bytes": 7725,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-in-the-van-had-a-gun.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-in-the-van-had-a-gun.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-plants-asparagus-on-a-one-year-lease.md",
@@ -25586,6 +25667,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-time-the-crowd-brought-flowers.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/say-it-five-hundred-times-and-itll-sound-true.md",
+   "title": "Say it five hundred times and it'll sound true",
+   "bytes": 7055,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/say-it-five-hundred-times-and-itll-sound-true.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/say-it-five-hundred-times-and-itll-sound-true.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md",
    "title": "Seen by sixty-one",
    "bytes": 18291,
@@ -25595,6 +25685,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/seen-by-sixty-one.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-lent-the-electric-company-three-hundred-dollars.md",
+   "title": "She lent the electric company three hundred dollars",
+   "bytes": 7608,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-lent-the-electric-company-three-hundred-dollars.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-lent-the-electric-company-three-hundred-dollars.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md",
    "title": "She's been the night watchman for thirty years",
    "bytes": 10346,
@@ -25602,6 +25701,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-been-the-night-watchman-for-thirty-years.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-on-her-third-school-and-its-only-february.md",
+   "title": "She's on her third school and it's only February",
+   "bytes": 7461,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-on-her-third-school-and-its-only-february.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-on-her-third-school-and-its-only-february.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/sixty-seven-percent-of-the-ads-wanted-one-and-sixteen-percent-of-the-people-had-one.md",
@@ -25629,6 +25737,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-made-a-flute-in-the-middle-of-the-ice-age.md",
+   "title": "Somebody made a flute in the middle of the ice age",
+   "bytes": 7297,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-made-a-flute-in-the-middle-of-the-ice-age.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-made-a-flute-in-the-middle-of-the-ice-age.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-used-to-send-a-bill-for-happy-birthday.md",
@@ -25667,6 +25784,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thank-you-has-an-address-on-it.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-bankers-went-home-for-six-months.md",
+   "title": "The bankers went home for six months",
+   "bytes": 7067,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-bankers-went-home-for-six-months.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-bankers-went-home-for-six-months.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md",
    "title": "The beachcomber's bulletin",
    "bytes": 15666,
@@ -25674,6 +25800,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-beachcombers-bulletin.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-bins-were-in-the-break-room.md",
+   "title": "The bins were in the break room",
+   "bytes": 6890,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-bins-were-in-the-break-room.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-bins-were-in-the-break-room.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-book-club-has-read-the-spines.md",
@@ -25728,6 +25863,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-dogs-annual-review-of-the-man.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-empires-going-to-fall-and-her-court-dates-on-thursday.md",
+   "title": "The empire's going to fall and her court date's on Thursday",
+   "bytes": 6650,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-empires-going-to-fall-and-her-court-dates-on-thursday.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-empires-going-to-fall-and-her-court-dates-on-thursday.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-finch-who-learned-it-wrong.md",
@@ -25964,6 +26108,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-isnt-an-if-in-it.md",
+   "title": "There isn't an if in it",
+   "bytes": 7611,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-isnt-an-if-in-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-isnt-an-if-in-it.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-was-a-button-that-said-stop.md",
    "title": "There was a button that said stop",
    "bytes": 16757,
@@ -26081,6 +26234,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-forty-six-thousand-people-a-breathing-app.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md",
+   "title": "They gave her three days",
+   "bytes": 7706,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md",
    "title": "They knocked on the door and they didn't argue",
    "bytes": 9926,
@@ -26178,6 +26340,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md",
+   "title": "They towed his house",
+   "bytes": 7683,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-still-paying-for-their-great-grandparents-in-1947.md",
@@ -26349,6 +26520,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-have-the-chicken-as-soon-as-its-cold.md",
+   "title": "You can have the chicken as soon as it's cold",
+   "bytes": 6793,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-have-the-chicken-as-soon-as-its-cold.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-have-the-chicken-as-soon-as-its-cold.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md",

@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-third batch on the tag and the truck and the flute:
+
+- **One price was somebody's conscience:** a shopkeeper couldn't charge a maid more than a banker if he believed that they were worth the same.
+- **A low number says how scared somebody was when he said okay:** it doesn't measure what a person's worth.
+- **We didn't lose the way to grieve:** somebody won't give people the time off.
+- **Start at his end:** helping goes wrong when it starts with what's left over in your own cupboard.
+- **In the long run belongs to people who can wait:** everybody else has got a Thursday.
+- **Repeating a thing makes it feel true and it doesn't make it true:** that goes for the kind side as much as for the cruel one.
+- **A mistake gets fixed at the speed of whoever it's hurting:** a machine that hurts a laid-off welder can be wrong for two years.
+- **Look and see who it is:** a fine that falls out of one man's pocket is another man's whole winter.
+- **Beauty isn't what you get after the basics:** people brought the flute and the meat into the cave together.
+
 ## The sixty-second batch on the clock and the glass and the meter:
 
 - **Free isn't what makes people ashamed:** it's the sign that sorts the room first. Nobody looks at the floor by the waffle machine.
