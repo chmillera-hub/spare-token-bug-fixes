@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-seventh batch on what comes through the hole in the fence:
+
+- **They put him out at three o'clock and then they bought something to watch him with:** and it was on the next page of the same meeting.
+- **She thinks that it's her:** and it's sixteen thousand cars.
+- **They were all there for the part when she couldn't feel it:** so put week six on the calendar.
+- **They practice for a fire four times a year:** and nobody ever rang the bell for Marcus.
+- **A late fee is a coat with somebody inside of it:** so somebody's got to go around and lift up every one.
+- **You say whoa to a horse that you're on:** so it was his own self who he was stopping.
+- **You don't ask the fella from the store to come in:** so nine dollars cost him the hallway.
+
 ## The eighty-sixth batch on minute forty-five:
 
 - **It's warm in there right now for the pipes:** so it isn't that a town hasn't got the room.
