@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-seventh batch on who's got the pencil:
+
+- **They'd built a machine for finding the meanest man in town:** because the kind one figured what it'd take to do right by her and lost.
+- **You'll have to take that up with my other hand:** because the one who pays you and the one who charges you are the same fella.
+- **You shouldn't have to be liked to get the plain things:** so put them in a catalog.
+- **Nobody ever put a blank in with the bakers:** because if you're proud of a thing then you want to know that it was you.
+- **You could show anybody dying as long as they didn't want anything:** and that's why the picnic went in a can.
+- **They're both being polite:** and each one's protecting the other from something that he's dying to have.
+- **He'd been at the table for eighteen years and nobody ever asked him what he brought to it.**
+
 ## The seventy-sixth batch on what was already in the drawer:
 
 - **Skip the lovely part and look for *shall*:** because that's the part that's got an *or else* on it.
