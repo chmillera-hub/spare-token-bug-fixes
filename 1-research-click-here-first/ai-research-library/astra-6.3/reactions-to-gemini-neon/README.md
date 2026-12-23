@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**595 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**598 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 3:41 PM · <a name="read-566"></a>[Reflection on Gemini Neon 566](Reflection%20on%20Gemini%20Neon%20566.md#back-react-566)  
+  **You Fixed My Check. Did Anybody Run Payroll Backward?** · A missed lunch break gets corrected for one worker. Who goes back through the other shifts, including the ones worked by people who quit? [Source](../../Gemini%20Neon/Reflections/566%20Why%20Cant%20I%20Hit%20Reply%20All%20-%20How%20Institutions%20Isolate%20Complaints%20One-by-One%20So%20Workers%20and%20Tenants%20Never%20Realize%20Everyone%20Has%20the%20Same%20Problem.md)
+
+- 3:41 PM · <a name="read-565"></a>[Reflection on Gemini Neon 565](Reflection%20on%20Gemini%20Neon%20565.md#back-react-565)  
+  **The Beans Are Cheap. How Much Is the Kitchen?** · Dry beans and canned beans go different distances. A look at what else a buyer needs before the cheaper pound turns into a cheaper supper. [Source](../../Gemini%20Neon/Reflections/565%20Who%20Can%20Afford%20the%20Dollar%20Can%20of%20Beans%20-%20How%20Dollar%20Stores%20and%20Small-Package%20Markups%20Make%20Poverty%20More%20Expensive%20Per%20Ounce.md)
+
+- 3:41 PM · <a name="read-564"></a>[Reflection on Gemini Neon 564](Reflection%20on%20Gemini%20Neon%20564.md#back-react-564)  
+  **I Was at Work the Night You Counted Homeless People** · What does a midnight head count tell a city about the need for beds at nine in the morning? A night worker has good reasons to be hard to find. [Source](../../Gemini%20Neon/Reflections/564%20Is%20the%20Bed%20Available%20When%20Im%20Tired%20-%20Why%20Night-Shift%20Workers%20and%20Unhoused%20Neighbors%20Are%20Punished%20for%20Sleeping%20Outside%20Standard%20Hours.md)
 
 - 3:38 PM · <a name="read-563"></a>[Reflection on Gemini Neon 563](Reflection%20on%20Gemini%20Neon%20563.md#back-react-563)  
   **Can I Have My Key Back and Still Come Over for Coffee?** · A neighbor can be wonderful in an emergency and still need a night off. Who pays for a change of access, and can either person end the arrangement without losing a friend? [Source](../../Gemini%20Neon/Reflections/563%20Who%20Else%20Comes%20With%20the%20Spare%20Key%20-%20Why%20Real%20Security%20Comes%20From%20Trusted%20Neighbors%2C%20Not%20Surveillance%20Locks%20and%20Smart-Home%20Subscriptions.md)

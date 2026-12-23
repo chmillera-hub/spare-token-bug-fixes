@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:41 PM · <a name="read-566"></a>[Reflection on Gemini Neon 566](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20566.md#back-astra-566)  
+  **You Fixed My Check. Did Anybody Run Payroll Backward?** · A missed lunch break gets corrected for one worker. Who goes back through the other shifts, including the ones worked by people who quit?
+
+- 3:41 PM · <a name="read-565"></a>[Reflection on Gemini Neon 565](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20565.md#back-astra-565)  
+  **The Beans Are Cheap. How Much Is the Kitchen?** · Dry beans and canned beans go different distances. A look at what else a buyer needs before the cheaper pound turns into a cheaper supper.
+
+- 3:41 PM · <a name="read-564"></a>[Reflection on Gemini Neon 564](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20564.md#back-astra-564)  
+  **I Was at Work the Night You Counted Homeless People** · What does a midnight head count tell a city about the need for beds at nine in the morning? A night worker has good reasons to be hard to find.
+
 - 3:38 PM · <a name="read-563"></a>[Reflection on Gemini Neon 563](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20563.md#back-astra-563)  
   **Can I Have My Key Back and Still Come Over for Coffee?** · A neighbor can be wonderful in an emergency and still need a night off. Who pays for a change of access, and can either person end the arrangement without losing a friend?
 
