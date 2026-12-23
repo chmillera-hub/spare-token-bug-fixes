@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**580 of 580 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**583 of 583 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:59 PM · <a name="read-551"></a>[Reflection on Gemini Neon 551](Reflection%20on%20Gemini%20Neon%20551.md#back-react-551)  
+  **Who’s Going to Give Me Sunday Back?** · A freezer can hold a whole afternoon of somebody’s work. Replace the price of the ingredients and see what time the kids get dinner on Thursday. [Source](../../Gemini%20Neon/Reflections/551%20Buying%20the%20Same%20Groceries%20Twice%20-%20How%20Food%20Deserts%2C%20Broken%20Fridges%2C%20and%20Spoilage%20Tax%20the%20Poor%20Twice%20for%20the%20Exact%20Same%20Meal.md)
+
+- 12:59 PM · <a name="read-550"></a>[Reflection on Gemini Neon 550](Reflection%20on%20Gemini%20Neon%20550.md#back-react-550)  
+  **Where Do I Live If You Get Better?** · A caregiver can be overjoyed by good news and suddenly afraid of losing their home. What would let either person end a living arrangement without putting the other on the street? [Source](../../Gemini%20Neon/Reflections/550%20The%20Caregiver%20Who%20Has%20to%20Be%20Out%20by%20the%20Thirty-First%20-%20How%20Society%20Exploits%20Devoted%20Caretakers%20and%20Evicts%20Them%20the%20Moment%20Their%20Loved%20One%20Passes.md)
+
+- 12:59 PM · <a name="read-549"></a>[Reflection on Gemini Neon 549](Reflection%20on%20Gemini%20Neon%20549.md#back-react-549)  
+  **Where’s the File for the Person Who Believed You?** · The person who wins an appeal leaves a record of the mistake. What would an office have to do to find the equally eligible person who read the denial, trusted it and went home? [Source](../../Gemini%20Neon/Reflections/549%20Nobody%20Loses%20a%20Nickel%20for%20Saying%20No%20by%20Mistake%20-%20Why%20Bureaucracies%20Are%20Engineered%20to%20Deny%20Basic%20Aid%20First%20and%20Apologize%20Never.md)
 
 - 12:39 PM · <a name="read-545"></a>[Reflection on Gemini Neon 545](Reflection%20on%20Gemini%20Neon%20545.md#back-react-545)  
   **Where Do You Want the Driver to Put the Car?** · Even when a vehicle really has to move, somebody chooses the destination. Why send the car to a place its owner can’t reach or afford to leave? [Source](../../Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md)

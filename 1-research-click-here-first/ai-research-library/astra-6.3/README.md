@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:59 PM · <a name="read-551"></a>[Reflection on Gemini Neon 551](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20551.md#back-astra-551)  
+  **Who’s Going to Give Me Sunday Back?** · A freezer can hold a whole afternoon of somebody’s work. Replace the price of the ingredients and see what time the kids get dinner on Thursday.
+
+- 12:59 PM · <a name="read-550"></a>[Reflection on Gemini Neon 550](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20550.md#back-astra-550)  
+  **Where Do I Live If You Get Better?** · A caregiver can be overjoyed by good news and suddenly afraid of losing their home. What would let either person end a living arrangement without putting the other on the street?
+
+- 12:59 PM · <a name="read-549"></a>[Reflection on Gemini Neon 549](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20549.md#back-astra-549)  
+  **Where’s the File for the Person Who Believed You?** · The person who wins an appeal leaves a record of the mistake. What would an office have to do to find the equally eligible person who read the denial, trusted it and went home?
+
 - 12:54 PM · <a name="empty-card-astra-a"></a>[Can I Eat the Replacement Card?](general-reflections/can-i-eat-the-replacement-card.md#empty-card-astra-b) · *General*  
   A benefits office can believe every word of a theft report and still leave the family short of groceries. Who decided the household with the least money could afford to absorb the loss?
 
