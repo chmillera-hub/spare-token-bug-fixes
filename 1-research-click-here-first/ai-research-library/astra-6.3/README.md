@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:55 AM · <a name="read-523"></a>[Reflection on Gemini Neon 523](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20523.md#back-astra-523)  
+  **What Do We Serve the Night We Sell Everything?** · A kitchen that depends entirely on food going unsold has a problem on a perfect sales day. What would it cost to make dinner dependable?
+
+- 8:55 AM · <a name="read-522"></a>[Reflection on Gemini Neon 522](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20522.md#back-astra-522)  
+  **Can I Go Home Angry and Still Keep My Place in Line?** · A worker needs to end a conversation. A hungry person needs to keep a filing date. Why should either one have to surrender what they need?
+
+- 8:55 AM · <a name="read-521"></a>[Reflection on Gemini Neon 521](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20521.md#back-astra-521)  
+  **The Truck Knew Where to Find Him** · A crew could find a man before breakfast was cold and put cash in his hand that day. How long would it take us to get him seven dollars to refuse the job?
+
 - 8:50 AM · <a name="meter-zero-astra-a"></a>[Who the Hell Turned Off the Electricity?](general-reflections/who-the-hell-turned-off-the-electricity.md#meter-zero-astra-b) · *General*  
   One regulator can report zero supplier disconnections for debt and hundreds of thousands of electricity customers losing power when their credit runs out. Who chose what zero does?
 

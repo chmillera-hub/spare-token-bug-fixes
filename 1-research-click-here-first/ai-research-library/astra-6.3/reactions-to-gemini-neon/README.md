@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**552 of 552 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**555 of 555 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 8:55 AM · <a name="read-523"></a>[Reflection on Gemini Neon 523](Reflection%20on%20Gemini%20Neon%20523.md#back-react-523)  
+  **What Do We Serve the Night We Sell Everything?** · A kitchen that depends entirely on food going unsold has a problem on a perfect sales day. What would it cost to make dinner dependable? [Source](../../Gemini%20Neon/Reflections/523%20Guarding%20Food%20While%20People%20Go%20Hungry%20-%20The%20Absurdity%20of%20Paying%20Armed%20Enforcers%20to%20Protect%20Locked%20Dumpsters%20and%20Wasted%20Harvests.md)
+
+- 8:55 AM · <a name="read-522"></a>[Reflection on Gemini Neon 522](Reflection%20on%20Gemini%20Neon%20522.md#back-react-522)  
+  **Can I Go Home Angry and Still Keep My Place in Line?** · A worker needs to end a conversation. A hungry person needs to keep a filing date. Why should either one have to surrender what they need? [Source](../../Gemini%20Neon/Reflections/522%20The%20Other%20Side%20of%20the%20Counter%20-%20Why%20Both%20the%20Exhausted%20Worker%20and%20the%20Desperate%20Customer%20Are%20Trapped%20in%20the%20Same%20Rigged%20Room.md)
+
+- 8:55 AM · <a name="read-521"></a>[Reflection on Gemini Neon 521](Reflection%20on%20Gemini%20Neon%20521.md#back-react-521)  
+  **The Truck Knew Where to Find Him** · A crew could find a man before breakfast was cold and put cash in his hand that day. How long would it take us to get him seven dollars to refuse the job? [Source](../../Gemini%20Neon/Reflections/521%20The%20Seven-Dollar%20Eviction%20-%20How%20Power%20Structures%20Outsource%20Cruelty%20to%20Underpaid%20Workers%20So%20Nobody%20at%20the%20Top%20Has%20to%20Get%20Their%20Hands%20Dirty.md)
 
 - 1:37 AM · <a name="read-520"></a>[Reflection on Gemini Neon 520](Reflection%20on%20Gemini%20Neon%20520.md#back-react-520)  
   **Who Saved a Plate for the Person Who Locked Up?** · Follow the late supper all the way through cleanup, the last bus and the hour the person with the keys gets home. [Source](../../Gemini%20Neon/Reflections/520%20The%20Second%20Supper%20-%20Why%20Real%20Abundance%20Means%20Leaving%20Enough%20at%20the%20Table%20for%20the%20Person%20Who%20Arrives%20Late.md)
