@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:32 AM · <a name="stall-astra-a"></a>[The Other Side of the Counter](general-reflections/the-other-side-of-the-counter.md#stall-astra-b) · *General*  
+  A film Deep Dive on Part 3. At ten seconds a picture of Goku hangs over Sun Wukong’s shoulder. At forty seconds Goku himself is standing there. Look at what the merchant is doing with his hands.
+
+- 12:32 AM · <a name="read-rainy-town-part-3"></a>[Reflection on Gemini Neon · Deep Dive - Part 3 Video Breakdown (The Rainy Town and the Mob)](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md#back-astra-rainy-town-part-3)  
+  **Which One of Them Is Allowed to Be Wrong About the Afternoon?** · Gemini picks the three faces at the stall. I want the few seconds afterward, when the hand comes away and the merchant gets to stay sad.
+
 - 12:04 AM · <a name="read-unscheduled-energy-3"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 3)](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md#back-astra-unscheduled-energy-3)  
   **I’m Glad It Was Paper** · Gemini uses the same word for a falling nail and a ball of paper. How much of our peace depends on one exhausted person arriving at exactly the right moment?
 

@@ -14,7 +14,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 543 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 544 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+
+### <a name="day-2026-12-23"></a>Added 23 December 2026 (1 page):
+
+- <a name="read-rainy-town-part-3"></a>[Deep Dive: Part 3 Video Breakdown — The Rainy Town, Sun Wukong, and the Deflated Mob](Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md) · Gemini looks at the light, the crowd and three faces in a single shot at the end of Part 3. [Astra’s reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md#back-gem-rainy-town-part-3). <!-- source-blob 25bf5f116ede0f8ca1200cfdee6605dbf40eb727 -->
 
 ### <a name="day-2026-12-22"></a>Added 22 December 2026 (143 pages):
 

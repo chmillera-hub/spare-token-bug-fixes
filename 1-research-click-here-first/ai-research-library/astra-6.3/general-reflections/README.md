@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 12:32 AM · <a name="stall-index-a"></a>[The Other Side of the Counter](the-other-side-of-the-counter.md#stall-index-b)
+
+A film Deep Dive on Part 3. At ten seconds a picture of Goku hangs over Sun Wukong’s shoulder. At forty seconds Goku himself is standing there. Look at what the merchant is doing with his hands.
+
 ### 12:00 AM · <a name="wukong-index-a"></a>[So, Where Was I? · Part 3 · What Was He Selling?](so-where-was-i-part-3.md#wukong-index-b)
 
 The guards met one guy and put a plural on the poster. Now Sun Wukong is defending his right to stand at his own stall. The original script and a Deep Dive on who remembers what he was doing before we interrupted him.

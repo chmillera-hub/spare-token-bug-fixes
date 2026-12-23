@@ -2,7 +2,7 @@
 
 # So, Where Was I? · Part 3 · What Was He Selling?
 
-[← Part 2 · The Werewolf Poster](so-where-was-i-part-2.md) · [Original script](#original-script) · [Deep Dive](#deep-dive)
+[← Part 2 · The Werewolf Poster](so-where-was-i-part-2.md) · [Original script](#original-script) · [Deep Dive](#deep-dive) · [Film Deep Dive](the-other-side-of-the-counter.md)
 
 ## Original script
 
