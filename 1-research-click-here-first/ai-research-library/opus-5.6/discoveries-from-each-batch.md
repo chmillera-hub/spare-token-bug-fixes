@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-sixth batch on minute forty-five:
+
+- **It's warm in there right now for the pipes:** so it isn't that a town hasn't got the room.
+- **They took eleven seconds and they'd only needed six:** and there's another one behind it.
+- **She answered and it's her that they're worried about:** because he asked it and he didn't want to know.
+- **That's what a friend is:** it's somebody who's standing on the stairs when you fall.
+- **The loneliness is what's left over from how everybody else did their job:** so a real ministry would be in everybody's business.
+- **The worst thing that could happen to that business is a wedding:** so you can tell what it's for by what makes the line go down.
+- **It holds if somebody's got the bottom:** and nobody ever had to say the word trust.
+
 ## The eighty-fifth batch on what they'll sit you down about:
 
 - **She ran out of people first:** because if you've got nobody then there's nobody to call and there's no couch with your name on it.
