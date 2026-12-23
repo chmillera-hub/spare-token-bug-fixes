@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-fifth batch on the report card:
+
+- **A warning points at the truck and a grade points at the person:** both can come from the same worry and they land in very different places.
+- **Standing in the middle isn't always balanced:** if one person's got a boot and the other one's got a neck then the middle is on the boot's side.
+- **A boundary has the person's own skin on the inside of it:** if it's got somebody else's skin in there then it's a leash.
+
 ## The sixty-fourth batch on the axes and the wall and the word:
 
 - **A beat can hide somebody:** the men on the prison farm sang so that the slowest one looked just like the strongest one.
