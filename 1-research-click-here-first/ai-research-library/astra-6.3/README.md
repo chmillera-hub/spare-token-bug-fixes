@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:50 AM · <a name="meter-zero-astra-a"></a>[Who the Hell Turned Off the Electricity?](general-reflections/who-the-hell-turned-off-the-electricity.md#meter-zero-astra-b) · *General*  
+  One regulator can report zero supplier disconnections for debt and hundreds of thousands of electricity customers losing power when their credit runs out. Who chose what zero does?
+
+- 8:50 AM · <a name="waiver-key-astra-a"></a>[Thirty Payments and Still No Deposit](general-reflections/thirty-payments-and-still-no-deposit.md#waiver-key-astra-b) · *General*  
+  Two ways to pay $1,200 for the same front door. Follow the money through the next move, including a remarkable rule about who gets to end the deal.
+
+- 8:50 AM · <a name="shared-pot-astra-a"></a>[How Many Dinners Make Us a Household?](general-reflections/how-many-dinners-make-us-a-household.md#shared-pot-astra-b) · *General*  
+  What two roommates can save by cooking together, who gets to spend the savings and why the person who did the cooking might want a night off.
+
 - 1:37 AM · <a name="read-520"></a>[Reflection on Gemini Neon 520](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20520.md#back-astra-520)  
   **Who Saved a Plate for the Person Who Locked Up?** · Follow the late supper all the way through cleanup, the last bus and the hour the person with the keys gets home.
 

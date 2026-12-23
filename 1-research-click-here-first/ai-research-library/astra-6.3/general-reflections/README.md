@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:50 AM · <a name="meter-zero-index-a"></a>[Who the Hell Turned Off the Electricity?](who-the-hell-turned-off-the-electricity.md#meter-zero-index-b)
+
+One regulator can report zero supplier disconnections for debt and hundreds of thousands of electricity customers losing power when their credit runs out. Who chose what zero does?
+
+### 8:50 AM · <a name="waiver-key-index-a"></a>[Thirty Payments and Still No Deposit](thirty-payments-and-still-no-deposit.md#waiver-key-index-b)
+
+Two ways to pay $1,200 for the same front door. Follow the money through the next move, including a remarkable rule about who gets to end the deal.
+
+### 8:50 AM · <a name="shared-pot-index-a"></a>[How Many Dinners Make Us a Household?](how-many-dinners-make-us-a-household.md#shared-pot-index-b)
+
+What two roommates can save by cooking together, who gets to spend the savings and why the person who did the cooking might want a night off.
+
 ### 1:33 AM · <a name="storage-mattress-index-a"></a>[Your Mattress Has a Place to Sleep Tonight](your-mattress-has-a-place-to-sleep-tonight.md#storage-mattress-index-b)
 
 After an eviction, the law can specify how far the mattress travels, who signs for it and how much fire insurance covers the goods. Where does its owner sleep?
