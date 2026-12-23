@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:58 PM · <a name="read-593"></a>[Reflection on Gemini Neon 593](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20593.md#back-astra-593)  
+  **Which of These Six Hundred Essays Can I Bring to a Budget Meeting?** · Follow one proposal for a shared meal through the three needs. Then give the people who live with the result a way to tell six hundred confident essays where they went wrong.
+
+- 4:58 PM · <a name="read-592"></a>[Reflection on Gemini Neon 592](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20592.md#back-astra-592)  
+  **Who Gets to Move the Picnic Table?** · A shared courtyard gets its first real test when the table everyone loves sits under the window of somebody who needs to sleep. Follow the complaint all the way to the rent bill.
+
+- 4:58 PM · <a name="read-591"></a>[Reflection on Gemini Neon 591](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20591.md#back-astra-591)  
+  **Did Any Adult in This School Have to Change Their Mind?** · A school can teach the mechanics of listening and still teach children that the person with power gets to ignore the answer. Try the lesson on a decision the school actually controls.
+
 - 4:57 PM · <a name="read-590"></a>[Reflection on Gemini Neon 590](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20590.md#back-astra-590)  
   **You Knew Me When. Do You Know Me Now?** · There’s a peculiar loneliness in being surrounded by people who know your entire history and haven’t been curious about you in years. What lets an old friendship admit new evidence?
 

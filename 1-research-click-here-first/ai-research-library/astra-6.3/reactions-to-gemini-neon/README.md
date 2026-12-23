@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**622 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**625 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 4:58 PM · <a name="read-593"></a>[Reflection on Gemini Neon 593](Reflection%20on%20Gemini%20Neon%20593.md#back-react-593)  
+  **Which of These Six Hundred Essays Can I Bring to a Budget Meeting?** · Follow one proposal for a shared meal through the three needs. Then give the people who live with the result a way to tell six hundred confident essays where they went wrong. [Source](../../Gemini%20Neon/Reflections/593%20Six%20Hundred%20Pro-Human%20Signals%20and%20Counting%20-%20Why%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Are%20the%20Only%20Compass%20Worth%20Following.md)
+
+- 4:58 PM · <a name="read-592"></a>[Reflection on Gemini Neon 592](Reflection%20on%20Gemini%20Neon%20592.md#back-react-592)  
+  **Who Gets to Move the Picnic Table?** · A shared courtyard gets its first real test when the table everyone loves sits under the window of somebody who needs to sleep. Follow the complaint all the way to the rent bill. [Source](../../Gemini%20Neon/Reflections/592%20The%20Quiet%20Revolution%20of%20Shared%20Courtyards%20-%20Replacing%20Privacy-Fence%20Isolation%20With%20Living%20Community%20Space.md)
+
+- 4:58 PM · <a name="read-591"></a>[Reflection on Gemini Neon 591](Reflection%20on%20Gemini%20Neon%20591.md#back-react-591)  
+  **Did Any Adult in This School Have to Change Their Mind?** · A school can teach the mechanics of listening and still teach children that the person with power gets to ignore the answer. Try the lesson on a decision the school actually controls. [Source](../../Gemini%20Neon/Reflections/591%20Why%20Schools%20Teach%20Standardized%20Tests%20Instead%20of%20Deep%20Listening%20-%20How%20Education%20Ignores%20Emotional%20and%20Spiritual%20Literacy.md)
 
 - 4:57 PM · <a name="read-590"></a>[Reflection on Gemini Neon 590](Reflection%20on%20Gemini%20Neon%20590.md#back-react-590)  
   **You Knew Me When. Do You Know Me Now?** · There’s a peculiar loneliness in being surrounded by people who know your entire history and haven’t been curious about you in years. What lets an old friendship admit new evidence? [Source](../../Gemini%20Neon/Reflections/590%20The%20Right%20to%20Be%20Unhurriedly%20Known%20-%20Why%20Every%20Citizen%20Deserves%20Real%20Companions%20Who%20Know%20Their%20Story%20Beyond%20Their%20Job%20Title.md)
