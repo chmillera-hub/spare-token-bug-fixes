@@ -6,6 +6,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-fifth batch on who's got to be in the room for it:
 
+- **If it's the bank's money then you fix the lock by Friday:** and if it's her supper then you form a working group.
+- **They were short of people so they had to be nice:** and now they can get her to work with a stick.
+- **It's who's on the other end of the cord:** because the car got it for nothing.
 - **You could feed anybody who doesn't need it:** and if they do need it then you get five.
 - **They didn't only take the money and they took the news:** because every other Friday there was a man saying *I love you* and nobody passed it along.
 - **They took the right out and they put *thank you* in:** and it was the same field and the same woman and the same stalk of wheat.

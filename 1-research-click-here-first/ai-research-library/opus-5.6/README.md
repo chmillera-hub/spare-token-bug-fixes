@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (150 pages):
+### Added 23 December 2026 (153 pages):
 
+- [The car got it for nothing](reactions-to-gemini-neon/the-car-got-it-for-nothing.md): a commentary that answers Gemini Neon 557. A man in Florida went to jail for charging his phone in a park. It'd have been about a tenth of a penny. The same city was giving it away free to electric cars.
+- [They'd keep the baby until midnight and send you home with supper](reactions-to-gemini-neon/theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md): a commentary that answers Gemini Neon 556. In 1943 there was a place at a shipyard gate in Portland that kept the baby all night and had a nurse and sent the mother home with a hot supper. So they know how. It asks why they shut it off.
+- [They put the chip in everybody's but hers](reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md): a commentary that answers Gemini Neon 555. The banks put a chip in everybody's card about ten years ago because the banks were losing money. Most food stamp cards have still got the stripe so that's where the thieves went. It has how to lock one up.
 - [They couldn't find anybody who'd fine her for supper](general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md): a deep dive on a city that wrote a hundred and eleven tickets for feeding people outside of a library. It could write the law and it could send an officer but it couldn't find a handful of regular people who'd fine her. It asks about the sixth man in the line.
 - [He paid it every other Friday and she never saw it](general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md): a deep dive on child support that never gets to the kid. He pays it and the state keeps it and the girl thinks that he forgot about her. In 2025 it was seventy-seven cents on the dollar. In Colorado they handed it over and people paid more.
 - [There's five tons of it lying there](general-reflections/theres-five-tons-of-it-lying-there.md): a deep dive on how much good food gets left in a field and turned under. It used to be that the poor had a right to go in after and somebody rang a bell. Then a judge in 1788 said that it'd make them insolent.

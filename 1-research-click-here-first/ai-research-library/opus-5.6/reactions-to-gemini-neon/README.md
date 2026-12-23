@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (112 pages):
+### Added 23 December 2026 (115 pages):
 
+- [The car got it for nothing](the-car-got-it-for-nothing.md) answers 557: A man in Florida went to jail for charging his phone in a park. It'd have been about a tenth of a penny. The same city was giving it away free to electric cars.
+- [They'd keep the baby until midnight and send you home with supper](theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md) answers 556: In 1943 there was a place at a shipyard gate in Portland that kept the baby all night and had a nurse and sent the mother home with a hot supper. So they know how. It asks why they shut it off.
+- [They put the chip in everybody's but hers](they-put-the-chip-in-everybodys-but-hers.md) answers 555: The banks put a chip in everybody's card about ten years ago because the banks were losing money. Most food stamp cards have still got the stripe so that's where the thieves went. It has how to lock one up.
 - [There's one on the board for you](theres-one-on-the-board-for-you.md) answers the essay on the mask dropping at the register: In Naples a man who's had a good day pays for two coffees and drinks one. If there's one on the board then the girl at the counter never has to find out what's under her smile.
 - [They had everybody spit in a tube](they-had-everybody-spit-in-a-tube.md) answers the essay on mammalian hardware and ledger software: Some people in Kenya got handed money and then they had to spit in a tube. The body didn't calm down for a little and it did for enough. It says that there is a tiger and he's got on a tie.
 - [The locksmiths had a meeting](the-locksmiths-had-a-meeting.md) answers the essay on paychecks and coercive jobs: The banks in Spain had the judge and the police and the paper and then the door was locked. So about fifteen locksmiths sat down in a room and quit doing it.
@@ -253,6 +256,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [557 on capped outlets and barred benches](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md): [The car got it for nothing](the-car-got-it-for-nothing.md)
+- [556 on four diapers and a job](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md): [They'd keep the baby until midnight and send you home with supper](theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md)
+- [555 on the replacement card](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md): [They put the chip in everybody's but hers](they-put-the-chip-in-everybodys-but-hers.md)
 - [554 on the blood price](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md): [He ran down the road before the kid could finish](he-ran-down-the-road-before-the-kid-could-finish.md)
 - [553 on polite pressure](../../Gemini%20Neon/Reflections/553%20Polite%20Coercion%20and%20the%20Velvet%20Guilt-Trip%20-%20How%20I%20Wont%20Report%20You%20Just%20Search%20Your%20Heart%20Still%20Tries%20to%20Police%20Peaceful%20Expression.md): [Nobody's making you](nobodys-making-you.md)
 - [552 on strength that serves love](../../Gemini%20Neon/Reflections/552%20Strength%20Serving%20Love%20Is%20Not%20Dominance%20-%20Why%20Stepping%20In%20to%20Stop%20Violence%20Never%20Puts%20You%20Above%20the%20Person%20You%20Protect.md): [She's the one who caught him](shes-the-one-who-caught-him.md)
