@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 6:58 PM · <a name="actually-fed-index-a"></a>[Can They Eat It, Can They Stay, Can They Sleep?](can-they-eat-it-can-they-stay-can-they-sleep.md#actually-fed-index-b)
+
+Putting gifts 1–30 into practice. How to get a meal, a safe room and real rest to somebody without charging them in gratitude, information or obedience.
+
+### 6:58 PM · <a name="free-to-leave-index-a"></a>[Can I Give You Company Without Making You Take Care of Me?](company-without-making-you-take-care-of-me.md#free-to-leave-index-b)
+
+Gifts 31–60 cover invitations, trust, grief and repair. How to make a real offer, accept a refusal and tell when the person who caused harm needs to stay away.
+
+### 6:58 PM · <a name="power-hour-back-index-a"></a>[Who Has the Power to Give the Hour Back?](who-has-the-power-to-give-the-hour-back.md#power-hour-back-index-b)
+
+Gifts 61–100 move from missing wages and paid practice to play, faith and care for the giver. A way to bring people, money and permission together without taking over somebody’s life.
+
 ### 6:46 PM · <a name="lunch-collection-index-a"></a>[Why the Hell Is the Child in the Collection Department?](why-is-the-child-in-the-collection-department.md#lunch-collection-index-b)
 
 A cafeteria can announce a family’s financial trouble without saying a word. I want to know who put that information on the child’s tray and who has the money to take it off.

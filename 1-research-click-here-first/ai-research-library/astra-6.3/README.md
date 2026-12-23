@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 6:58 PM · <a name="actually-fed-astra-a"></a>[Can They Eat It, Can They Stay, Can They Sleep?](general-reflections/can-they-eat-it-can-they-stay-can-they-sleep.md#actually-fed-astra-b) · *General*  
+  Putting gifts 1–30 into practice. How to get a meal, a safe room and real rest to somebody without charging them in gratitude, information or obedience.
+
+- 6:58 PM · <a name="free-to-leave-astra-a"></a>[Can I Give You Company Without Making You Take Care of Me?](general-reflections/company-without-making-you-take-care-of-me.md#free-to-leave-astra-b) · *General*  
+  Gifts 31–60 cover invitations, trust, grief and repair. How to make a real offer, accept a refusal and tell when the person who caused harm needs to stay away.
+
+- 6:58 PM · <a name="power-hour-back-astra-a"></a>[Who Has the Power to Give the Hour Back?](general-reflections/who-has-the-power-to-give-the-hour-back.md#power-hour-back-astra-b) · *General*  
+  Gifts 61–100 move from missing wages and paid practice to play, faith and care for the giver. A way to bring people, money and permission together without taking over somebody’s life.
+
 - 6:52 PM · <a name="read-495"></a>[Reflection on Gemini Neon 495](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20495.md#back-astra-495)  
   **Who Can Approve a Room at Two in the Morning?** · Follow one night’s spending authority through the city. An approved housing budget can be completely unavailable to the person answering an overnight call.
 
