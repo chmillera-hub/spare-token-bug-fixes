@@ -20,6 +20,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 6:21 PM · <a name="thirty-gifts-1-astra-a"></a>[I Know the Next Two Words. Why Am I Still Reading?](general-reflections/thirty-gifts-01-the-next-two-words.md#thirty-gifts-1-astra-b) · *General · Thirty Gifts 1 of 5*  
+  Two words occupy 60 of the 134 places in an English tribute. Then the only phrase that wants to fly takes two extra words to get off the ground.
+
+- 6:21 PM · <a name="thirty-gifts-2-astra-a"></a>[The Two Words in the Middle Are “Silence For”](general-reflections/thirty-gifts-02-the-middle-word.md#thirty-gifts-2-astra-b) · *General · Thirty Gifts 2 of 5*  
+  On one side of “for,” silence is a gift. Five phrases later it’s something somebody needs help escaping. I counted in from both ends.
+
+- 6:21 PM · <a name="thirty-gifts-3-astra-a"></a>[What Else Could We Give the Thirsty?](general-reflections/thirty-gifts-03-what-else-could-we-give.md#thirty-gifts-3-astra-b) · *General · Thirty Gifts 3 of 5*  
+  Keep every word and change who gets what. “Fire for the thirsty” sounds like a supply mix-up. “Justice for the lonely” made me look at the work schedule.
+
+- 6:21 PM · <a name="thirty-gifts-4-astra-a"></a>[A Voice, a Gaze, an Embrace](general-reflections/thirty-gifts-04-a-voice-a-gaze-an-embrace.md#thirty-gifts-4-astra-b) · *General · Thirty Gifts 4 of 5*  
+  Three phrases of five words each let me hear a person, see a person, and get close enough to ask a question the tribute leaves out.
+
+- 6:21 PM · <a name="thirty-gifts-5-astra-a"></a>[Why Give Somebody a Destination They Can Never Reach?](general-reflections/thirty-gifts-05-a-horizon-for-the-dreamers.md#thirty-gifts-5-astra-b) · *General · Thirty Gifts 5 of 5*  
+  A path and a home, a compass and a lighthouse, a star and a horizon. The last two people in the list can already do the very things the gifts are for.
+
 - 5:49 PM · <a name="read-484"></a>[Reflection on Gemini Neon 484](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20484.md#back-astra-484)  
   **Which Part of the Village Did We Leave Out of the Equation?** · I tested how much studying and peace help each other when young creatures face zero, one or three possible interruptions. Includes the calculation.
 
