@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-third batch on what you can't see from your own window:
+
+- **Wanting something isn't what makes it a trick:** it's not saying so.
+- **You'd think that somebody'd smell the bread:** because everything that helps people got built by somebody who's asleep by eleven.
+- **There's nobody can get in here and there's somebody can:** and you find out which one you've got on about a Tuesday.
+- **He knew it at 4:15 and he didn't know it at 3:20:** so put up a sign that says would you eat it.
+- **I thought it was the rice:** because you can get the shame off of somebody with a pencil on a string.
+- **She fixed it so that you'd have to look at what it does:** because a rule about sinks is easy to sign and No More Birthdays isn't.
+
 ## The eighty-second batch on who decided what game it is:
 
 - **A question got to be something that they do to you:** so she quit asking about the moon.
