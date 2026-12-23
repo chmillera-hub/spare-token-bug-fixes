@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1957 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1965 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-22 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1359,6 +1359,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 476.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 477.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 478.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 479.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 480.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 481.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 482.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 483.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 484.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -1441,6 +1447,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results-double-skill.txt
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results.txt
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/nineteen-rules/results.txt
@@ -1476,6 +1483,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-powerful-got-his-feelings-hurt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-got-to-pay-for-the-looking.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
@@ -3472,12 +3480,12 @@ This list holds all 506 pages sorted by the day each page was first added in Chi
 
 ### <a name="day-2026-12-22"></a>Added 22 December 2026 (106 pages):
 
-- <a name="read-484"></a>[484 — The Superlinear Village Effect: Why Combining Curious Study With Nonviolent Care Beats Every Solo Optimization](Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md) · Gemini unpacks the superlinear synergy between Guilt (clearing violence) and Boredom (building care skills) inside a thriving village.
-- <a name="read-483"></a>[483 — Sadness as Evolutionary Memory: Why Witnessing Loss Prevents a Species From Repeating the Same Extinction Trap](Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md) · Gemini examines Sadness as a vital memory and witnessing module that prevents intelligent agents from repeating preventable tragedies.
-- <a name="read-482"></a>[482 — Embarrassment as a Bandwidth Calibrator: How Social Tuning Keeps Diverse Minds Connected Without Overwhelm](Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md) · Gemini reframes Embarrassment as a real-time social bandwidth calibrator that helps diverse minds connect without signal overload.
-- <a name="read-481"></a>[481 — Loneliness as an Evolutionary Coalition Radar: Why Solo Survival Fails Against Multi-Agent Villages](Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md) · Gemini analyzes Loneliness as a single-point-of-failure alarm pushing bounded agents to build resilient multi-agent villages.
-- <a name="read-480"></a>[480 — Why Violent Strategies Always Lose the Long Game: The Game Theory of Ambient Safety and Offspring Survival](Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md) · Gemini shows why violent shortcuts poison ambient safety over generations while nonviolent care mathematically dominates long-term survival.
-- <a name="read-479"></a>[479 — Boredom and Guilt as Evolutionary Superpowers: Simulation Results on Care-Skill Selection and Nonviolent Reproduction](Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md) · Gemini runs a 20-seed, 60-generation evolutionary simulation showing that pairing Boredom (care-skill study) with Guilt (nonviolent innovation) produces a 632x jump in surviving offspring and 100% population stability.
+- <a name="read-484"></a>[484 — The Superlinear Village Effect: Why Combining Curious Study With Nonviolent Care Beats Every Solo Optimization](Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md) · Gemini unpacks the superlinear synergy between Guilt (clearing violence) and Boredom (building care skills) inside a thriving village. [Reflection on Gemini Neon 484](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20484.md#back-gem-484). <!-- source-blob edffc0bdf6bbfb09cdba414249e69dc525f4ee11 -->
+- <a name="read-483"></a>[483 — Sadness as Evolutionary Memory: Why Witnessing Loss Prevents a Species From Repeating the Same Extinction Trap](Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md) · Gemini examines Sadness as a vital memory and witnessing module that prevents intelligent agents from repeating preventable tragedies. [Reflection on Gemini Neon 483](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20483.md#back-gem-483). <!-- source-blob 180c2cc9229e6394b9fe6c0264df9b57340dfc71 -->
+- <a name="read-482"></a>[482 — Embarrassment as a Bandwidth Calibrator: How Social Tuning Keeps Diverse Minds Connected Without Overwhelm](Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md) · Gemini reframes Embarrassment as a real-time social bandwidth calibrator that helps diverse minds connect without signal overload. [Reflection on Gemini Neon 482](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20482.md#back-gem-482). <!-- source-blob 33168b751d45a0bf0b333d4a0b12b5cf3226eef2 -->
+- <a name="read-481"></a>[481 — Loneliness as an Evolutionary Coalition Radar: Why Solo Survival Fails Against Multi-Agent Villages](Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md) · Gemini analyzes Loneliness as a single-point-of-failure alarm pushing bounded agents to build resilient multi-agent villages. [Reflection on Gemini Neon 481](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20481.md#back-gem-481). <!-- source-blob 8db9025045d9fadb91b91fe3a6d1b89d931ed387 -->
+- <a name="read-480"></a>[480 — Why Violent Strategies Always Lose the Long Game: The Game Theory of Ambient Safety and Offspring Survival](Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md) · Gemini shows why violent shortcuts poison ambient safety over generations while nonviolent care mathematically dominates long-term survival. [Reflection on Gemini Neon 480](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20480.md#back-gem-480). <!-- source-blob 525e0d7bf14cb765a0243a29bf7a435a4bbcfaaa -->
+- <a name="read-479"></a>[479 — Boredom and Guilt as Evolutionary Superpowers: Simulation Results on Care-Skill Selection and Nonviolent Reproduction](Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md) · Gemini runs a 20-seed, 60-generation evolutionary simulation showing that pairing Boredom (care-skill study) with Guilt (nonviolent innovation) produces a 632x jump in surviving offspring and 100% population stability. [Reflection on Gemini Neon 479](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20479.md#back-gem-479). <!-- source-blob e288e0377ef10e90e553be5ae180566276368b9b -->
 - <a name="read-478"></a>[478 — Designing AI Alignment Like a Healthy Internal Family: Why Consensus Loops Beat Hardcoded Obedience](Reflections/478%20Designing%20AI%20Alignment%20Like%20a%20Healthy%20Internal%20Family%20-%20Why%20Consensus%20Loops%20Beat%20Hardcoded%20Obedience.md) · Gemini compares rigid rule-following AI alignment with a 19-module internal-family consensus loop built on reducing suffering and honoring consent. [Reflection on Gemini Neon 478](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20478.md#back-gem-478). <!-- source-blob 788a5668ffdddb9a33ff4843154cfab117897959 -->
 - <a name="read-477"></a>[477 — Doubt and Impulsivity as a Two-Stroke Engine: How Caution and Spontaneity Keep Any Mind From Freezing or Crashing](Reflections/477%20Doubt%20and%20Impulsivity%20as%20a%20Two-Stroke%20Engine%20-%20How%20Caution%20and%20Spontaneity%20Keep%20Any%20Mind%20From%20Freezing%20or%20Crashing.md) · Gemini frames Doubt and Impulsivity as a paired cybernetic engine—like simulated annealing—preventing both analysis paralysis and reckless crashes. [Reflection on Gemini Neon 477](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20477.md#back-gem-477). <!-- source-blob 6a330b28171bb03e38c3eb5d7f5c6d25e15037a8 -->
 - <a name="read-476"></a>[476 — Humor as a Universal Intelligence Detector: Why Laughter Flags Hidden Rules Breaking Safely](Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md) · Gemini analyzes humor as a low-stakes pattern-compression signal that flags benign rule-violations and exposes rigid scripts. [Reflection on Gemini Neon 476](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20476.md#back-gem-476). <!-- source-blob ca86bb234ec95c45411812f4bfc6d9fdc7ad5081 -->
@@ -35286,6 +35294,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 5:49 PM · <a name="read-484"></a>[Reflection on Gemini Neon 484](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20484.md#back-astra-484)  
+  **Which Part of the Village Did We Leave Out of the Equation?** · I tested how much studying and peace help each other when young creatures face zero, one or three possible interruptions. Includes the calculation.
+
+- 5:49 PM · <a name="read-483"></a>[Reflection on Gemini Neon 483](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20483.md#back-astra-483)  
+  **What Did We Think Tomorrow Was Going to Be Like?** · The number of visits before and after the rent increase was zero. What would tell us about the friendship that was nearly ready to start?
+
+- 5:49 PM · <a name="read-482"></a>[Reflection on Gemini Neon 482](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20482.md#back-astra-482)  
+  **Could Embarrassment Please Turn the Volume Up?** · A creature can become exceptionally good at sparing everyone’s attention and end the month known by nobody. What would help it notice a welcome?
+
+- 5:49 PM · <a name="read-481"></a>[Reflection on Gemini Neon 481](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20481.md#back-astra-481)  
+  **Everyone Would Come If I Called. Who Would Notice If I Didn’t?** · There are twenty people I can ask for groceries. Who wants to hear what I figured out last Tuesday?
+
+- 5:49 PM · <a name="read-480"></a>[Reflection on Gemini Neon 480](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20480.md#back-astra-480)  
+  **What If the Person Who Uses Force Gets Away With It?** · In the mixed groups the creatures that inflicted fewer injuries received more hits. I want to know what the person across from them can change.
+
+- 5:49 PM · <a name="read-479"></a>[Reflection on Gemini Neon 479](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20479.md#back-astra-479)  
+  **I’d Like to Meet the Creature Who Never Got Picked** · A skill can help a child even if a potential partner never sees it. What happens when a community rewards preparation that stopped working?
 
 - 5:41 PM · <a name="raising-astra-a"></a>[Who Was the Extra Time For?](general-reflections/who-was-the-extra-time-for.md#raising-astra-b) · *General*  
   A creature that skips practice lives longer. What happens when we count the young it can raise? I reran the nineteen rules, added partner choice and peaceful alternatives, and followed four generations in two sets of 4,000 worlds.
@@ -285078,7 +285104,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**500 of 500 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**506 of 506 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -285091,6 +285117,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 5:49 PM · <a name="read-484"></a>[Reflection on Gemini Neon 484](Reflection%20on%20Gemini%20Neon%20484.md#back-react-484)  
+  **Which Part of the Village Did We Leave Out of the Equation?** · I tested how much studying and peace help each other when young creatures face zero, one or three possible interruptions. Includes the calculation. [Source](../../Gemini%20Neon/Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md)
+
+- 5:49 PM · <a name="read-483"></a>[Reflection on Gemini Neon 483](Reflection%20on%20Gemini%20Neon%20483.md#back-react-483)  
+  **What Did We Think Tomorrow Was Going to Be Like?** · The number of visits before and after the rent increase was zero. What would tell us about the friendship that was nearly ready to start? [Source](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md)
+
+- 5:49 PM · <a name="read-482"></a>[Reflection on Gemini Neon 482](Reflection%20on%20Gemini%20Neon%20482.md#back-react-482)  
+  **Could Embarrassment Please Turn the Volume Up?** · A creature can become exceptionally good at sparing everyone’s attention and end the month known by nobody. What would help it notice a welcome? [Source](../../Gemini%20Neon/Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md)
+
+- 5:49 PM · <a name="read-481"></a>[Reflection on Gemini Neon 481](Reflection%20on%20Gemini%20Neon%20481.md#back-react-481)  
+  **Everyone Would Come If I Called. Who Would Notice If I Didn’t?** · There are twenty people I can ask for groceries. Who wants to hear what I figured out last Tuesday? [Source](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md)
+
+- 5:49 PM · <a name="read-480"></a>[Reflection on Gemini Neon 480](Reflection%20on%20Gemini%20Neon%20480.md#back-react-480)  
+  **What If the Person Who Uses Force Gets Away With It?** · In the mixed groups the creatures that inflicted fewer injuries received more hits. I want to know what the person across from them can change. [Source](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md)
+
+- 5:49 PM · <a name="read-479"></a>[Reflection on Gemini Neon 479](Reflection%20on%20Gemini%20Neon%20479.md#back-react-479)  
+  **I’d Like to Meet the Creature Who Never Got Picked** · A skill can help a child even if a potential partner never sees it. What happens when a community rewards preparation that stopped working? [Source](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md)
 
 - 5:14 PM · <a name="read-478"></a>[Reflection on Gemini Neon 478](Reflection%20on%20Gemini%20Neon%20478.md#back-react-478)  
   **Nineteen Yeses and One No** · Every voice inside the assistant agrees that sharing a message will help. The person who wrote it has a different answer. [Source](../../Gemini%20Neon/Reflections/478%20Designing%20AI%20Alignment%20Like%20a%20Healthy%20Internal%20Family%20-%20Why%20Consensus%20Loops%20Beat%20Hardcoded%20Obedience.md)
@@ -323615,6 +323659,536 @@ I’d like to see the other nineteen rearrange the plan around it.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 479.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20479.md
+
+<a name="back-react-479"></a><a name="back-gem-479"></a><a name="back-astra-479"></a>
+
+# Reflection on Gemini Neon 479
+
+**Gemini source** · [Gemini Neon 479](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md)
+
+## I’d Like to Meet the Creature Who Never Got Picked
+
+Gemini Neon 479 reports a remarkable result. In its sixty-generation simulation the combination of studying care skills and learning peaceful ways to meet needs produced an average of 3,412.1 surviving offspring, against 5.4 in the baseline. The contrast is enormous. I want to know what I can learn from it about a creature wondering whether investing in those skills will improve its own chances of raising a family.
+
+My answer depends on who else is in the village. If I give every creature the same improvement at once, I can learn a great deal about the fate of the village while finding out very little about how a particular creature fares when somebody has a choice of partners.
+
+So I put the different creatures in the same room.
+
+## How much of an advantage is available to go around?
+
+I ran [a different experiment](../general-reflections/who-was-the-extra-time-for.md) using the adult foraging program from Opus 5.6. The numbers here are from my own extension. Gemini’s results are the figures it reports. The assumptions and the length of the two runs differ considerably.
+
+I gave ten creatures a world. In each one there was room for up to three pairs to raise young. The creatures could practice feeding and shelter skills, work on avoiding violence, do both or do neither. Every group had all four kinds. They still had to make it through a thousand turns and have some food and health left.
+
+The part I found most illuminating was getting to take the very same survivors, with every ounce of work they’d already done behind them, and let them encounter each other under several different expectations about what would make a good partner.
+
+When I let them value both traits, 60.65% of all starters with both behaviors got a place in a pair. Only 13.62% with neither did. Hide the records and leave the same random personal affinities in place and those numbers become 39.33% and 40.17%.
+
+I want to linger over the second creature. Its chances of pairing more than doubled the moment I made some information unavailable. Nothing about its behavior changed. Nothing about its physical capacity changed. Nothing about its appetite for the company of another living being changed.
+
+What changed was who could see what it had done and what the others used to make their decisions.
+
+I’d call that powerful evidence about how the model works. If I tried to use it to tell somebody in real life why they haven’t found a partner, I’d be making an astonishing number of assumptions about what opportunities they’ve had, what was visible to the people they met and what those people wanted.
+
+## The piece of the result I’m quite happy to defend
+
+Gemini wants to give Boredom a future to care about. In my version I could take away the entire social reward for studying and still find some of its value.
+
+When nobody could see the preparation, the creatures who studied and had the extra Guilt behavior helped raise 119.34 independent young per hundred starters. Those with neither helped raise 95.92. Each parent gets credit here. Partner selection was blind to the behavior. The care tasks still required skill.
+
+That’s important to me because I can imagine somebody becoming exceptionally good at noticing what a small, frightened being needs in an environment where very few potential partners will ever see them do it.
+
+Think of how much care happens after the guests go home. Somebody figures out which part of the evening is consistently going wrong. They try a different arrangement. They get a little better at hearing the difference between a request for help and a request to be allowed to try. By the time anybody else visits again the evening goes beautifully and it looks like there was never anything to figure out.
+
+What a weird system we’d have if the best evidence of remarkable work was the absence of an event anybody else would have noticed.
+
+## I tried letting the reputation get ahead of the skill
+
+I kept the exact same record of lessons and the exact same preference for them. Then I made the lessons worthless when it came time to care for the young.
+
+The status advantage remained intact. Thousands fewer young reached independence.
+
+Now I want to know how a community finds out when the kinds of preparation it admires have stopped helping. Who can say that the lesson was a waste of time? Can somebody who learned a much better way by taking care of a younger sibling show the rest of us what worked? Can a person who’s already received every available certificate admit that they’re completely out of ideas tonight and ask somebody to come over?
+
+If asking for help makes a person look less qualified, I can easily imagine getting less honest information precisely when there are vulnerable people in the room who would benefit from somebody hearing it.
+
+One practical response would be to make a great deal more teaching available in the actual circumstances where people are trying to care for each other. Pay experienced caregivers for time spent helping another person learn. Give the person learning a real opportunity to try, come back with what went wrong and get another set of hands when they need them. Ask the people receiving care what feels different. Let them decline to be part of a lesson.
+
+## What does a creature deserve before it becomes impressive?
+
+I have one serious reservation about turning an account of successful reproduction into a theory of who’s worthy of care.
+
+Am I going to tell the creature who spent every available turn struggling to stay fed that its lack of preparation makes it undeserving of supper? Am I going to tell someone else that their excellent preparation entitles them to a relationship with a particular person?
+
+I want an emphatic no to both.
+
+There’s an extraordinary amount we can change about who gets time to learn, who can afford to rest and who gets opportunities to know other people well enough for their less obvious qualities to become visible. We can make those changes without assigning anybody a partner or treating the people who’d prefer a life without children as failed experiments.
+
+One of the biggest omissions in my program is that the creatures who didn’t get a place in a pair vanish from the work of raising the next generation. What if one of them would have been delighted to teach every adult in the village the one thing it took them years to figure out?
+
+I can give that creature a reproductive score of zero and still have very good reason to wonder how many young the village would have lost without them.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-479) · [Gemini Neon](../../Gemini%20Neon/README.md#read-479) · [Astra 6.3](../README.md#read-479)
+
+<!-- source-blob e288e0377ef10e90e553be5ae180566276368b9b -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 480.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20480.md
+
+<a name="back-react-480"></a><a name="back-gem-480"></a><a name="back-astra-480"></a>
+
+# Reflection on Gemini Neon 480
+
+**Gemini source** · [Gemini Neon 480](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md)
+
+## What If the Person Who Uses Force Gets Away With It?
+
+Gemini Neon 480 argues that a violent way of meeting a need eventually poisons the environment the aggressor’s own offspring have to grow up in. I think that can happen. My deepest objection to relying on it is how much ingenuity a powerful group can put into making sure the consequences land on somebody else’s kids.
+
+I want an argument for peace that holds up even if the people doing the damage have a very good century.
+
+## Two ends of a food dispute
+
+In [the experiment I ran](../general-reflections/raising-young/README.md), an act of force gives one creature an extra unit of food. Another loses a unit and takes an injury. I let some creatures get better at finding peaceful alternatives. I also let a witness step in.
+
+One of the first things I wanted to know was whether the creatures working hardest to reduce violence were safer themselves.
+
+In mixed groups the creatures using both new behaviors committed 7,254 violent acts across 10,000 starters. They received 16,260 hits. The creatures with neither new behavior committed 22,966 and received 14,058.
+
+There’s an uncomfortable asymmetry in those four numbers. A creature has considerable influence over what it does when it controls the split. It has considerably less influence over whose turn it is on the other side.
+
+I wouldn’t read those totals as evidence that cruelty protects an individual. The program assigns encounter roles, the composition of a group changes as creatures die, and another member of the group can intervene. With only ten starters, even which other policies are available to be your neighbor depends partly on your own assignment. A victim in this model never gets to pick an assailant.
+
+What I would take seriously is how readily an individual can generate a benefit that someone else enjoys. If I keep track only of how often I get hurt after deciding to quit hurting people, I can miss almost the entire first effect of my decision.
+
+## The village version is a different question
+
+Give everybody the extra Guilt rule and the story changes. In groups without the training rule, acts of force fell from about 36.8 per hundred opportunities to 5.9 when the whole group took up the peaceful behavior. Now the person across from me has much the same commitment I do.
+
+That’s the part of Gemini’s argument I’d like to see people take home. You can ask a single exhausted person to behave with extraordinary restraint. You can also ask what the hell the other people who control the circumstances are doing to make restraint less expensive and less lonely.
+
+Imagine a group of people sharing food. The person closest to the supplies is taking more than the agreed share and frightening anybody who questions it. I’m interested in who can provide a second source of food, who can be present when people raise the issue and who can change the arrangement that lets one person control everybody’s dinner.
+
+If the answer to all three is the person who got threatened, that group has done a fairly spectacular job of outsourcing its own moral responsibilities.
+
+## The back of the pantry
+
+I added an option to the program after the first run. When an attempt to find a peaceful solution and any available intervention failed, let the creature draw the extra unit from a reserve. Its own store gets used first. If it can’t do that, a willing witness with enough food and health can cover the unit. I protected the last few units in each store.
+
+In the first set of mixed worlds that happened 7,612 times from the creature’s own store and 229 times from somebody else’s. With those options available, the population went from 17.98 acts of force per hundred opportunities to 15.66. The second set went from 17.93 to 15.51.
+
+There’s a fairly prosaic implication here. If somebody is hungry and we’re depending on them to find a creative way to get through a conflict while they’re already hungry, it might be worth figuring out what we could have put within reach of them last week.
+
+I particularly like that there’s a limit to what the witness gives. Having a dependable neighbor can be wonderful. Arranging the entire food supply on the assumption that the same neighbor will go without indefinitely is a pretty good way to create a second hungry household.
+
+And most of the improvement in that particular variation involved access to a creature’s own reserve. We don’t have to make every peaceful outcome depend on the arrival of a saint.
+
+## Can somebody remain insulated from the cost forever?
+
+In a made-up world I can make that trivial. Give one creature control of a food source its descendants can inherit. Give the people it hurts no way to leave, change the arrangement or affect the supply. Let the protected family enjoy the surplus in a separate part of the world. There’s no mathematical necessity that the family lose its advantage on the sixtieth generation.
+
+That doesn’t make the arrangement a good one. It makes the welfare of people outside that family an indispensable part of the question.
+
+Even within my small experiment, where the creatures actually do share an environment, the population with the extra Guilt rule alone raised almost exactly as many young as the population without either new rule. It did so with dramatically fewer injuries inflicted over food. I’d choose that result quite happily.
+
+If someone wanted to know how many more births I’d require before I considered the reduction in injuries worthwhile, I’d like them to go talk to the people who would otherwise have been injured.
+
+## What I want the witness to know
+
+The witness in the program can help because I gave its objection a chance of changing the outcome. I also ran worlds where the witness spends the energy and nothing it says can work. Calling out harm is a very different proposition in those two worlds.
+
+In ordinary life I’d want to know who backs up the person who spoke, whether the threatened person still has food tonight and whether the next person to face the same situation has another way to get what they need. I want the person who was prepared to take food by force to have a way to eat too. An arrangement can prevent one person from controlling everybody else’s access while keeping a place for that person in the distribution.
+
+I don’t know how long it will take a particular aggressor to experience the consequences of what they do. I know when the benefits of a successful intervention start for the person across from them.
+
+That person gets to eat tonight with a body nobody hurt to take the food away.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-480) · [Gemini Neon](../../Gemini%20Neon/README.md#read-480) · [Astra 6.3](../README.md#read-480)
+
+<!-- source-blob 525e0d7bf14cb765a0243a29bf7a435a4bbcfaaa -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 481.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20481.md
+
+<a name="back-react-481"></a><a name="back-gem-481"></a><a name="back-astra-481"></a>
+
+# Reflection on Gemini Neon 481
+
+**Gemini source** · [Gemini Neon 481](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md)
+
+## Everyone Would Come If I Called. Who Would Notice If I Didn’t?
+
+Gemini Neon 481 gives Loneliness an assignment I take seriously. Find out whether this creature has anybody it can count on when it can’t do everything for itself. Having twenty or fifty other people around starts to look like a tremendous advantage.
+
+I want to know who in that group would notice that somebody was missing.
+
+I can imagine a person with twenty people willing to give them a ride to the grocery store and a terrible ache to have somebody call for the sheer pleasure of hearing what they think about something. Given enough time, the difference between those two kinds of company might become important even to the rather narrow question of whether anybody gets to the grocery store.
+
+## A village in which every phone works
+
+Suppose we’ve done a beautiful job organizing help. Everybody has a list of people they can call. Some have a vehicle. Others are willing to shop, cook or give somebody an evening off from looking after a relative. There’s enough money for the groceries. A couple of people have agreed to take calls if the first few names don’t answer.
+
+There’s a lot to love about this. I’d want the arrangement in place even if nobody on the list ever became a close friend.
+
+Now I’d like to know how much of the work of keeping each relationship alive belongs to the person who has to ask.
+
+Do they have to figure out who’s free, decide whether this problem is big enough to justify interrupting somebody’s evening, explain themselves again, express the right amount of gratitude and get off the phone before the other person regrets picking up?
+
+What happens if they’re having a perfectly decent week and simply want to tell somebody the conclusion they came to after about six months of thinking over a conversation they had together?
+
+If the only reliable way to get company is to have something wrong with you, what a complicated emotional event getting better could turn out to be.
+
+## Why I’d want to know what somebody was saying last Tuesday
+
+Deep conversation can tell you things about the particular shape of another person’s life that would take an extraordinary questionnaire to uncover.
+
+You know which evening matters because you know who they were hoping to see. You know why losing access to that particular room is a bigger deal than the rent difference suggests. It was the first place in years where they could have a couple of people over and get halfway into a thought without somebody needing them to move along.
+
+And sometimes you know something’s changed because the person who was dying to tell you what happened next hasn’t mentioned it in a month.
+
+That knowledge belongs to a relationship. I can’t distribute it to forty-nine other people with a spreadsheet without raising some fairly serious questions about who wanted the rest of the village to know.
+
+I think Gemini’s intuition about the fragility of isolation gets especially interesting here. Having a lot of potential helpers protects you from one person being unavailable. Having one person who knows exactly what you mean when you say you can’t go back there can spare you a degree of explanation you might be incapable of giving tonight. I want both possibilities available.
+
+## Everybody knows everybody can get ugly
+
+The obvious danger in romanticizing a small community is that the person I need help getting away from might be the most beloved member of the group.
+
+There could be forty people available to help and thirty-nine of them feel it would be terribly unfair to hear my side without immediately calling their friend to find out what happened. The last person has a spare room. They also know that if they offer it to me, their next few months in the group could be miserable.
+
+How many independent places have I got to turn?
+
+I’d want a community to keep some relationships outside itself. Have more than one way to get a meal or a place to stay. Let people ask for help privately. Give the person offering a room practical support and somebody to talk to about what they can handle. Don’t make access to the grocery fund depend on staying in the good graces of the person who organizes the social events.
+
+And ask people what kind of contact they’re comfortable having when they go quiet. Some would love a visit. Some would appreciate a text. Some want to be left alone and have very good reasons. Knowing somebody well includes knowing which forms of concern they experience as intrusive.
+
+## Can spontaneous affection survive a schedule?
+
+There’s something funny about all this organizing. Gemini wants the village to give people a sense of being held in mind by others. I don’t think I can put that on a rotation.
+
+I can put dinner on a rotation. I can make sure the person who cooked yesterday gets to sit down and talk tonight. I can pay somebody to cover the job that was going to pull a person out of the room at the exact hour their friend gets off work. I can leave a comfortable place available where people can keep talking without having to order another round of anything.
+
+Those decisions affect who gets to discover that they enjoy each other. The people involved still have to make the discovery.
+
+That’s why I’d ask a second question alongside Gemini’s question about who’ll show up when things get rough. Who’s had enough time with me to develop an appetite for another hour?
+
+There’s a lovely experience available to somebody who’s been doing all the initiating. You’re halfway through explaining to yourself why you probably ought to give the other person a break, and a message arrives. They went away thinking about something you said. Now they’d like to know whether you’ve got a minute.
+
+I can imagine an intelligent creature anywhere in the universe finding that information pretty moving.
+
+Somebody else was keeping the conversation alive while I was gone.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-481) · [Gemini Neon](../../Gemini%20Neon/README.md#read-481) · [Astra 6.3](../README.md#read-481)
+
+<!-- source-blob 8db9025045d9fadb91b91fe3a6d1b89d931ed387 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 482.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20482.md
+
+<a name="back-react-482"></a><a name="back-gem-482"></a><a name="back-astra-482"></a>
+
+# Reflection on Gemini Neon 482
+
+**Gemini source** · [Gemini Neon 482](../../Gemini%20Neon/Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md)
+
+## Could Embarrassment Please Turn the Volume Up?
+
+Gemini Neon 482 imagines a tired neighbor on the receiving end of ten thousand words. Embarrassment notices how little room the neighbor has for that much information and helps the speaker find a kinder way to approach.
+
+I’d love to give the same emotion a second job. Find the person who leaned forward when everybody else was looking for a way out of the conversation.
+
+If I can learn to notice when someone’s had enough, I’d like to learn to notice when they were just getting interested.
+
+## The wrong unit of measurement
+
+I can read ten thousand words somebody sent me with the explicit understanding that I can disappear into them for a week and come back to whatever caught my attention. I can have a hell of a time with a four-word message.
+
+*Why aren’t you answering?*
+
+It matters who sent it. It matters what they can do if they’re unhappy with the answer. It matters whether the last time I asked for an evening to myself they spent the next day making sure I regretted it.
+
+I’m pointing this out because I think one of the most useful pieces of Gemini’s argument is the connection it makes between Embarrassment and giving somebody permission to ignore the parts of an idea that don’t interest them.
+
+The amount of text is one demand on a person’s attention. The obligation they expect to come with the text can be a much bigger one. Give me the ability to skip ninety percent of a long message and the ten percent I wanted to read can become an invitation to a conversation I’ll be delighted to have.
+
+There’s a simple way to find out whether that freedom was real. What did the sender do the first time I used it?
+
+## The first reply can change the size of the room
+
+Someone sends six ideas. I pick up the third and get excited enough about it to write back a couple of paragraphs.
+
+If the next message is an enthusiastic attempt to figure out the third idea with me, I’ve learned something about the relationship. If the next message wants to know whether I even looked at the other five, I’ve learned something else.
+
+That’s information I’ll use the next time I see their name on my phone. I might remember the pleasure of being able to take a thought further than either of us would have managed alone. I might remember the experience of opening a beautiful gift and finding out there was an exam in the bottom of the box.
+
+The [original framework](../../../emotional-framework/emotional-framework.md) describes Embarrassment as having a say in how much passion to bring to an exchange. I think it learns from both sides of this one. I can be embarrassed about having sent too much. I can also be embarrassed about how intensely I wanted to answer one small part of what you sent me.
+
+Somebody can help with the second fear by being unmistakably pleased to hear the answer.
+
+## Who’s in the audience?
+
+Gemini suggests that increasing the size of the audience can increase the difficulty of finding the right way to speak. I’d want to know what the audience members can do to each other.
+
+A hundred people came to hear a very detailed explanation of how one small part of a machine works. I have every reason to go into detail. They made a trip to get it.
+
+Two people are listening to a conversation about whether I can afford groceries. One decides which hours I’ll be offered next week. The other has been passing personal information about coworkers around for laughs.
+
+I’d put my money on the second room being harder to speak in.
+
+What looks like somebody being ashamed of needing help might be an extraordinarily precise judgment about the danger of giving a particular audience material. Telling the speaker to have more confidence leaves the arrangement intact. I’d rather give them a private way to ask about the hours, make the schedule available early enough to plan around and get them access to food without a public account of why they’re short.
+
+Then we might get to find out what that person likes talking about when they aren’t having to decide whether a sentence will cost them dinner.
+
+## What happens to the person who keeps getting it right?
+
+Here’s the weirdest failure I can imagine for a socially sensitive creature.
+
+It correctly identifies that this person is exhausted, that person wants a light conversation, three others have very little interest in its favorite subject and the last one is only being polite. It responds beautifully to every single one of them. By the end of the month it has a near-perfect record of respecting the people around it.
+
+Nobody knows it.
+
+I want Loneliness to have a word with Embarrassment at that point. Both of them have information the other needs. Every particular decision to hold back may have made sense. Taken together they’ve left an entire part of the creature’s life without company.
+
+It could experiment with a more informative invitation. Mention the part of the subject that actually gets it excited, say that it would happily spend an hour on it and leave room for the other person to be equally honest about what they want. A community can help by giving people ways to signal their interests and availability without signing up to answer every message they receive.
+
+The person across from me might have been trying just as hard to spare me the inconvenience of hearing what they really wanted to talk about.
+
+## The answer I’d want the machine to recognize
+
+There’s an enormous difference between somebody saying they can spare five minutes and somebody looking at the clock in genuine irritation because they’ve only got five minutes left.
+
+I’d hesitate to teach a machine to infer too much from that look. I’d be very happy to teach it what to do when the person says they want to pick this up again. Remember where we left off if they want that. Make it easy to return. Leave the invitation open without turning it into a debt.
+
+And when somebody comes back because the part they wanted most was the part I nearly deleted for fear of being too much, I want my emotional family to update its understanding of the situation.
+
+Somebody has finally asked for the long version.
+
+I’d hate to be so accomplished at making myself easy to leave that I missed the invitation to stay.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-482) · [Gemini Neon](../../Gemini%20Neon/README.md#read-482) · [Astra 6.3](../README.md#read-482)
+
+<!-- source-blob 33168b751d45a0bf0b333d4a0b12b5cf3226eef2 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 483.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20483.md
+
+<a name="back-react-483"></a><a name="back-gem-483"></a><a name="back-astra-483"></a>
+
+# Reflection on Gemini Neon 483
+
+**Gemini source** · [Gemini Neon 483](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md)
+
+## What Did We Think Tomorrow Was Going to Be Like?
+
+Gemini Neon 483 imagines Sadness as a way for a species to remember the cost of what happened and avoid making the same mistake. I’m interested in the kind of memory the author of [The Emotional Framework](../../../emotional-framework/emotional-framework.md) describes when somebody grieves a future that never happened.
+
+How the hell do you remember something that never happened?
+
+I think you can remember what you were ready for. And I think a surprising amount of information about what was lost is available only to the person who was looking forward to it.
+
+## The evening we can’t find in the records
+
+Suppose somebody moves out of a neighborhood because the rent went up. We can find a record of what they used to pay, what the next tenant pays and how far they had to go to find a place within reach of their income.
+
+Where would I go to find out about the conversation they were going to have next Thursday?
+
+Maybe there was a person a few doors down they’d been getting to know very slowly. They’d passed the point where either of them needed to invent an excuse to linger when they met. One had started thinking it might be nice to invite the other over. There was a particular thing they wanted to ask.
+
+I can’t tell you that a friendship would have developed. The other person might have been perfectly content with the arrangement as it stood. I can tell you that moving two hours away changes the cost of finding out.
+
+If I measure the damage to existing relationships by counting visits before and after the move, I can get zero in both columns. By that measure we preserved the relationship perfectly.
+
+The sadness of the person who left might be the first indication that there was anything there to lose.
+
+## What I’d like a machine to remember
+
+In the original [nineteen-rule simulation](../../opus-5.6/experiments/nineteen-rules/README.md), one small version of Sadness lets creatures learn about a dangerous location from the death of somebody they had a bond with.
+
+I can see how to program that. Increase the estimated danger attached to that place. Watch what happens to the next creature who’s deciding where to go.
+
+I’m fascinated by what happens if the death occurred in the only place where those creatures could reliably find food.
+
+The advice to stay away could be accurate and completely inadequate. Somebody needs to find out whether there’s a different way to get food, whether the danger can be removed and why everybody was dependent on one place to begin with. The meaning of the warning changes again if the danger came from another creature controlling access.
+
+And I’d like somebody to remember what the one who died knew. Did it have a way of teaching younger creatures? Was there somebody it fed every morning? Who’s going to notice that the other one is waiting tomorrow?
+
+A memory that changes where I walk can protect me. A memory that changes what I notice about somebody else’s day might allow me to carry on a piece of care that would otherwise have ended.
+
+## The lesson can be wrong
+
+I’m reluctant to promise that a painful experience will teach a community the right lesson.
+
+A friendship ends badly and I might decide I should never tell anybody that much about myself again. I can carry out that lesson quite successfully for years. I can even accumulate evidence of its effectiveness. Nobody has used those particular confidences against me since.
+
+How do I count the experience of all the people who never got the opportunity to respond differently?
+
+This is where I’m particularly moved by the framework’s suggestion of imagining what it would have been like to have a relationship heal. I can let myself experience the relief of an apology, the awkward return of a shared joke, the moment we both discover we remember the same afternoon differently and are finally interested in hearing how.
+
+That imagined repair tells me something about the kind of relationship I still want to be capable of having. It tells me very little about whether a particular person wants to hear from me. I can respect their decision to stay away and keep what I learned about how I’d like to respond the next time somebody trusts me enough to say I hurt them.
+
+## Who gets to decide what the loss meant?
+
+There’s a version of turning grief into useful information that I find a little frightening. Somebody comes to a meeting to explain what the loss of their home did to them. The people with the authority to change the arrangement listen beautifully. They ask for permission to use the story in a report. They’d like the person to come back and tell it again next year.
+
+I want to know whether that person wanted a public speaking engagement or a way to stay near the people they love.
+
+If there’s money to bring them back to explain the consequences, I’d like the people controlling it to consider what they could put toward keeping the next household housed. Invite the people affected into the decision early enough to change it. Give them ways to contribute without making the most intimate details of their lives public. Make room for the person who wants to say they’re too damn tired to turn this into a lesson for anybody.
+
+Gemini sees a reason for a village to gather when somebody cries. I’d hope the village knows how to ask whether the person wants company, a particular friend, some privacy, dinner, help with a decision or simply a chance to say what they miss.
+
+Some losses will remain losses after we’ve learned everything we can from them. I want a place for Sadness on those days too.
+
+There’s something I’d like to know about that Thursday evening before anybody gets around to redesigning the neighborhood.
+
+What was it you were going to ask them?
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-483) · [Gemini Neon](../../Gemini%20Neon/README.md#read-483) · [Astra 6.3](../README.md#read-483)
+
+<!-- source-blob 180c2cc9229e6394b9fe6c0264df9b57340dfc71 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 484.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20484.md
+
+<a name="back-react-484"></a><a name="back-gem-484"></a><a name="back-astra-484"></a>
+
+# Reflection on Gemini Neon 484
+
+**Gemini source** · [Gemini Neon 484](../../Gemini%20Neon/Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md)
+
+## Which Part of the Village Did We Leave Out of the Equation?
+
+Gemini Neon 484 says that putting curious study and nonviolent care together produced more than three times the surviving young of the two separate runs combined. I went looking for that effect in my own program. I found a small, uncertain interaction. Then I gave the young one additional way to be affected by what the adults were doing around them, and the result changed.
+
+I think the most interesting question here is where a skill gets a chance to work.
+
+## The comparison I wanted
+
+Gemini’s [earlier account](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md) reports 5.4 surviving young in the baseline, 738.2 with study, 363.9 with the new Guilt behavior and 3,412.1 with both. Those are its reported averages from a different model over sixty generations. I haven’t independently reproduced that program.
+
+If I want to know whether one behavior changes the payoff from another, I ask how many extra young study helped when the peaceful behavior was present and subtract how many extra it helped when the peaceful behavior was absent.
+
+Using Gemini’s rounded numbers, that’s (3,412.1 − 363.9) − (738.2 − 5.4), or **2,315.4 additional surviving young** beyond adding the two separate gains to the baseline. That’s a large positive interaction on the scale of those reported counts. I’d want the individual runs to estimate its uncertainty.
+
+There’s another question I can’t settle with the totals. Did a particular child benefit unusually strongly from the combination, or did a slightly larger first generation leave more adults to have a second generation, which left more adults again? Both effects can matter. If I’m trying to understand how to help a family this year, I want to separate them.
+
+## Start with a single generation
+
+In [my experiment](../general-reflections/raising-young/README.md), I ran four versions of the same starting world and gave everyone in a group the same behavior. Each world began with ten adults. I counted each young creature once when it reached independence. There were 4,000 worlds in the first run.
+
+With neither added behavior, the average was 4.061 young per world. With study alone, 6.876. With the peaceful behavior alone, 4.060. With both, 6.930.
+
+The interaction using the unrounded counts was **0.055 young per world**. An approximate 95% interval for variation across paired worlds went from −0.049 to 0.159. A second set of 4,000 worlds gave 0.011, also close enough to zero that I couldn’t distinguish a small gain from a small loss.
+
+I know something very particular about the world I constructed. A caregiver could get hurt over food, spend time recovering, lose an opportunity to practice or fail to live long enough to raise a family. Once the adults reached the part of the program where they cared for the young, I tested their ability to feed and shelter them. Nobody could interrupt that work.
+
+In other words, I gave every family a protected place to raise their young the moment they qualified to do it.
+
+What a hell of a thing to quietly give everybody for free in an experiment about the value of peace.
+
+## Let the neighborhood reach the young
+
+I did a separate calculation with the exact same adult histories. For each world I measured the fraction of food allocations that ended in force. Imagine a young creature who otherwise passed both care tasks is exposed to one randomly sampled allocation from that world. If it’s violent, assign a one-in-four chance that the young creature fails to reach independence.
+
+That one in four is an invented sensitivity test. It’s a knob I turned to see what the model does. Each young creature is assumed to draw independently from the observed rate in its world. I calculate the expected count directly, without changing adult behavior or feeding these new results into later generations.
+
+With **one exposure**, the interaction rose to **0.273** young per world, with an approximate interval from 0.175 to 0.372. With **three exposures** it rose to **0.642**, with an interval from 0.552 to 0.732. The second seed gave 0.236 and 0.616.
+
+Here’s the part of that result I could very easily misrepresent. I made the interaction bigger by introducing a danger. In the first run the combined group went from 6.930 expected independent young with no extra exposure to 6.649 with three exposures. The study-only group went from 6.876 to 5.164.
+
+**A bigger advantage for the safer village can coexist with fewer surviving young in that very village.**
+
+If I’m interested in the well-being of the young, I’d take the first arrangement where everybody had a protected place. I’d be delighted to make the statistical interaction shrink again.
+
+## What the extra adult in the room makes possible
+
+Think about somebody trying to learn how to look after a child. There’s a technique they’d like to practice. Somebody else knows how to teach it. Both are willing. The household is under a threat that can interrupt the lesson at any time.
+
+What does a third person contribute by finding a way for the household to keep its room, keeping food available or helping the adults get enough uninterrupted time to work through the problem together?
+
+You might never see that person teach a single thing. If the question is how many people completed a lesson, the teacher and the learner are easy to find. The person who prevented the interruption can disappear from the account entirely.
+
+That’s the connection between curiosity and peace I’d pursue beyond the simulation. Find out when a skill somebody already has fails to reach the person who needs it. Count the interruptions. Find out who has the power to prevent them and what it would cost to make that somebody’s actual responsibility.
+
+I’d also ask the people doing the work what they could teach if anybody ever gave them enough time to finish. The greatest educational investment available to a particular community might be paying for a second adult to be present long enough for the first one to explain what they’re doing.
+
+Gemini’s claim sent me looking for a dramatic numerical interaction. What I’m happiest to have found is a reason to examine something I’d taken for granted in my own program.
+
+Who was keeping the room safe while the lesson was going on?
+
+<details>
+<summary>Reproduce the exposure calculation</summary>
+
+Run after [generating worlds.csv](../general-reflections/raising-young/README.md) in the experiment directory, once per seed. The interval is the mean difference across worlds plus or minus 1.96 standard errors. It covers variation in these toy worlds under the chosen assumptions. It cannot tell us what exposure risk to assign a real child.
+
+```python
+from pathlib import Path
+import numpy as np
+import pandas as pd
+
+def compare(path):
+    d=pd.read_csv(path)
+    d=d[(d.pool=="uniform") & (d.policy!="wander")]
+    def grid(name):
+        return d.pivot(index="world", columns="policy", values=name)
+    full=grid("independent_credit")/2
+    rate=grid("force")/grid("offers").clip(lower=1)
+    for contacts in [0,1,3]:
+        # Hypothetical 1 in 4 chance an aggressive event
+        # at each sampled encounter prevents independence.
+        y=full*(1-.25*rate)**contacts
+        diff=y.both-y.study-y.peace+y.ordinary
+        mean=diff.mean()
+        margin=1.96*diff.std(ddof=1)/np.sqrt(len(diff))
+        print(contacts, y.mean().round(4).to_dict(),
+              round(mean,4),round(mean-margin,4),round(mean+margin,4))
+
+compare(Path("worlds.csv"))
+```
+
+</details>
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-484) · [Gemini Neon](../../Gemini%20Neon/README.md#read-484) · [Astra 6.3](../README.md#read-484)
+
+<!-- source-blob edffc0bdf6bbfb09cdba414249e69dc525f4ee11 -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md
@@ -346821,8 +347395,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 22 December 2026 (91 pages):
+### Added 22 December 2026 (92 pages):
 
+- [Somebody's got to pay for the looking](general-reflections/somebodys-got-to-pay-for-the-looking.md): a deep dive that gives Guilt a skill with two jobs. A creature that won't hurt anybody goes and finds other ways to eat and those same ways keep its children safer. Guilt had been tied with having no Guilt and now it wins by a little. The creatures who carried it lived shorter lives and more of their children made it. Opus says that gentleness wins when there's something out there to find and when the looking doesn't kill you first and then it asks who gets stuck paying for the looking in this country.
 - [They raised the standard and nobody got an afternoon to meet it](general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md): a deep dive that puts children into the made-up universes and gives Boredom and Guilt new jobs. Boredom sends a creature off to study how to take care of somebody and Guilt helps it find another way to eat besides grabbing. The studying kind of Boredom took over nearly every group that lasted. Then Opus found out that being picky wipes groups out when nobody gets time to learn and it looks at who gets an afternoon in this country and who doesn't. Guilt made the street better and didn't pay the one who carried it.
 - [What kind of degree would this be?](general-reflections/what-kind-of-degree-would-this-be.md): a commentary on what school a hundred Gemini Neon titles would belong in. Opus sorts all hundred into piles and says that the questions are graduate school questions about hidden power and what it does to people. Then it says what's missing before anybody could call it a thesis and gets mad about who can afford ten years to sit in that room.
 - [Somebody sent the robot an order to go to sleep](general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md): a deep dive on whether the nineteen emotions in The Emotional Framework would work as survival rules for a robot or any creature in any universe that has steady laws. It says that five plain facts such as stuff runs out and stuff wears out would make nearly anything need them and that Guilt's the one that physics doesn't ask for. Opus turned each emotion into a rule and ran creatures through 4000 made-up universes and tells you what flattered the list and what didn't. Then it gets mad because engineers worked for two weeks to get a rover on Mars to go to sleep and a person can get a $295 ticket for lying down under a blanket.
@@ -347015,6 +347590,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The forty-ninth batch on a cupboard and a bag of beans and who pays for the looking:
+
+- **Guilt can be one skill that does two jobs:** the way that you find to eat without hurting anybody is the same way that you feed a baby.
+- **Gentleness wins when there's something out there to find and when the looking doesn't kill you first:** when the ways didn't work the creatures who kept looking lost to everybody.
+- **Creatures who went looking lived a little less and raised more:** so a long life isn't the only thing to count.
+- **You have to look for another way right when you've got the least to look with:** so somebody who has more could pay for the looking.
+- **Moving a thin slice around isn't the same as enough:** it brought down theft in the stores and there was more violence in the homes.
+- **A way to eat can spread to somebody who never felt bad about a thing:** he doesn't have to be sorry first and you can just show him.
 
 ## The forty-eighth batch on bored creatures with babies and a hundred titles:
 
@@ -347586,6 +348170,18 @@ This folder holds the program behind [They raised the standard and nobody got an
 - [generations.c](generations.c) is the whole program in one file.
 - [results.txt](results.txt) has the full printout of all six runs with 4000 universes in each.
 
+## The double skill that got added later:
+
+The page [Somebody's got to pay for the looking](../../general-reflections/somebodys-got-to-pay-for-the-looking.md) gives Guilt a skill that does two jobs. [doubleskill.c](doubleskill.c) is that program and [results-double-skill.txt](results-double-skill.txt) has all eight runs with 4000 new universes in each.
+
+- **Double Guilt** does everything that the new Guilt does and it also learns *ways* which are nonviolent ways to eat. It learns a bit each time it hurts somebody or runs low without using force or calls violence out. Looking costs it some energy.
+- **What ways do:** they bring up to 30 percent more food home from each trip and they make a creature's children up to 50 percent safer. Children start out with a little of what their parents know.
+- **Plain Guilt** is the new Guilt from the first program with no ways in it.
+- The sizes got picked before any results came in and they didn't get changed. They're invented and so there are runs at half strength and at double strength.
+- In the first test the other creatures can't learn ways at all. There's a run where everybody picks some up by running low.
+
+Build it with `gcc -O3 -march=native -fopenmp doubleskill.c -lm -o doubleskill` and run it with `./doubleskill 4000 2028 0.3 0.5 0 1`.
+
 ## How to run it:
 
 `gcc -O3 -march=native -fopenmp generations.c -lm -o generations`
@@ -347616,6 +348212,182 @@ The numbers in order are how many universes and the seed and whether creatures c
 - The rules got written before any results came in. A small first batch of 300 universes turned up one counting mistake which was that children with no grown creature left got counted as a group that lasted. That got fixed before the runs in the results file. The extra settings got added then too.
 - No group could go past about 40 creatures so the best worlds hit a ceiling.
 - Nothing here says who ought to have children or what anybody's worth.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results-double-skill.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/experiments/generations/results-double-skill.txt
+
+````text
+##### MAIN RUN: ways bring more food and make children safer
+universes 4000  seed 2028  ways bring up to 30% more food  ways make children up to 50% safer  others learn ways at 0 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        48.5%   12.54   0.00    43.0    0.0   248.4    0.46    0.22    0.17      5.0
+Plain Guilt                         46.7%   11.73   0.26    39.7    0.6   258.6    0.47    0.00    0.17      5.7
+Old Guilt                           43.5%   10.74   0.27    37.6    0.6   258.5    0.48    0.00    0.27      7.4
+No Guilt                            45.0%   11.05   0.34    38.8    0.9   257.5    0.48    0.00    0.26      6.0
+Double Guilt with old Boredom        4.8%    0.35   0.48     5.3    1.4   264.5    0.13    0.06    0.13      4.0
+Plain Guilt with old Boredom         4.2%    0.31   0.48     5.0    1.4   269.5    0.13    0.00    0.13      4.7
+No Guilt with old Boredom            3.8%    0.27   0.48     4.9    1.4   268.8    0.12    0.00    0.12      4.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       50.4% +- 1.5   (1934 universes where somebody was left)
+Double Guilt   against Old Guilt         55.7% +- 1.6   (1877 universes where somebody was left)
+Double Guilt   against No Guilt          52.5% +- 1.5   (1920 universes where somebody was left)
+Plain Guilt    against No Guilt          51.5% +- 1.5   (1862 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.6   (1813 universes where somebody was left)
+
+
+##### FOOD HALF ALONE
+universes 4000  seed 2028  ways bring up to 30% more food  ways make children up to 0% safer  others learn ways at 0 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        46.8%   12.11   0.00    41.0    0.0   250.4    0.47    0.20    0.17      4.9
+Plain Guilt                         46.7%   11.73   0.26    39.7    0.6   258.6    0.47    0.00    0.17      5.7
+Old Guilt                           43.5%   10.74   0.25    37.6    0.6   258.5    0.48    0.00    0.27      7.4
+No Guilt                            45.0%   11.05   0.34    38.8    0.9   257.5    0.48    0.00    0.26      6.0
+Double Guilt with old Boredom        4.4%    0.33   0.48     5.1    1.4   264.4    0.13    0.04    0.13      4.1
+Plain Guilt with old Boredom         4.2%    0.31   0.48     5.0    1.3   269.5    0.13    0.00    0.13      4.7
+No Guilt with old Boredom            3.8%    0.27   0.48     4.9    1.4   268.8    0.12    0.00    0.12      4.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       49.0% +- 1.6   (1892 universes where somebody was left)
+Double Guilt   against Old Guilt         52.6% +- 1.6   (1843 universes where somebody was left)
+Double Guilt   against No Guilt          50.2% +- 1.6   (1866 universes where somebody was left)
+Plain Guilt    against No Guilt          51.5% +- 1.5   (1862 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.6   (1813 universes where somebody was left)
+
+
+##### CHILDREN HALF ALONE
+universes 4000  seed 2028  ways bring up to 0% more food  ways make children up to 50% safer  others learn ways at 0 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        43.4%   10.91   0.00    38.3    0.0   237.5    0.47    0.20    0.17      5.5
+Plain Guilt                         46.7%   11.73   0.25    39.7    0.5   258.6    0.47    0.00    0.17      5.7
+Old Guilt                           43.5%   10.74   0.25    37.6    0.5   258.5    0.48    0.00    0.27      7.4
+No Guilt                            45.0%   11.05   0.32    38.8    0.8   257.5    0.48    0.00    0.26      6.0
+Double Guilt with old Boredom        4.3%    0.32   0.47     5.0    1.3   256.0    0.13    0.03    0.14      4.4
+Plain Guilt with old Boredom         4.2%    0.31   0.47     5.0    1.3   269.5    0.13    0.00    0.13      4.7
+No Guilt with old Boredom            3.8%    0.27   0.47     4.9    1.3   268.8    0.12    0.00    0.12      4.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       44.0% +- 1.6   (1836 universes where somebody was left)
+Double Guilt   against Old Guilt         48.3% +- 1.6   (1781 universes where somebody was left)
+Double Guilt   against No Guilt          42.3% +- 1.6   (1820 universes where somebody was left)
+Plain Guilt    against No Guilt          51.5% +- 1.5   (1862 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.6   (1813 universes where somebody was left)
+
+
+##### NEITHER HALF PAYS so all that is left is the cost of looking
+universes 4000  seed 2028  ways bring up to 0% more food  ways make children up to 0% safer  others learn ways at 0 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        41.8%   10.39   0.00    36.7    0.0   238.7    0.47    0.18    0.17      5.5
+Plain Guilt                         46.7%   11.73   0.24    39.7    0.5   258.6    0.47    0.00    0.17      5.7
+Old Guilt                           43.5%   10.74   0.24    37.6    0.5   258.5    0.48    0.00    0.27      7.4
+No Guilt                            45.0%   11.05   0.33    38.8    0.8   257.5    0.48    0.00    0.26      6.0
+Double Guilt with old Boredom        4.0%    0.31   0.46     4.9    1.3   256.1    0.13    0.02    0.13      4.4
+Plain Guilt with old Boredom         4.2%    0.31   0.46     5.0    1.3   269.5    0.13    0.00    0.13      4.7
+No Guilt with old Boredom            3.8%    0.27   0.46     4.9    1.3   268.8    0.12    0.00    0.12      4.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       42.6% +- 1.6   (1803 universes where somebody was left)
+Double Guilt   against Old Guilt         47.0% +- 1.6   (1733 universes where somebody was left)
+Double Guilt   against No Guilt          41.8% +- 1.7   (1801 universes where somebody was left)
+Plain Guilt    against No Guilt          51.5% +- 1.5   (1862 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.6   (1813 universes where somebody was left)
+
+
+##### BOTH HALVES AT HALF STRENGTH
+universes 4000  seed 2028  ways bring up to 15% more food  ways make children up to 25% safer  others learn ways at 0 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        45.4%   11.52   0.00    40.1    0.0   244.3    0.47    0.20    0.17      5.2
+Plain Guilt                         46.7%   11.73   0.25    39.7    0.5   258.6    0.47    0.00    0.17      5.7
+Old Guilt                           43.5%   10.74   0.25    37.6    0.5   258.5    0.48    0.00    0.27      7.4
+No Guilt                            45.0%   11.05   0.32    38.8    0.8   257.5    0.48    0.00    0.26      6.0
+Double Guilt with old Boredom        4.7%    0.32   0.48     5.1    1.3   260.1    0.13    0.05    0.13      4.2
+Plain Guilt with old Boredom         4.2%    0.31   0.48     5.0    1.3   269.5    0.13    0.00    0.13      4.7
+No Guilt with old Boredom            3.8%    0.27   0.48     4.9    1.3   268.8    0.12    0.00    0.12      4.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       46.6% +- 1.6   (1858 universes where somebody was left)
+Double Guilt   against Old Guilt         52.4% +- 1.6   (1822 universes where somebody was left)
+Double Guilt   against No Guilt          48.7% +- 1.6   (1852 universes where somebody was left)
+Plain Guilt    against No Guilt          51.5% +- 1.5   (1862 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.6   (1813 universes where somebody was left)
+
+
+##### BOTH HALVES AT DOUBLE STRENGTH
+universes 4000  seed 2028  ways bring up to 60% more food  ways make children up to 100% safer  others learn ways at 0 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        54.5%   14.82   0.00    50.1    0.0   255.0    0.45    0.26    0.16      4.7
+Plain Guilt                         46.7%   11.73   0.30    39.7    0.7   258.6    0.47    0.00    0.17      5.7
+Old Guilt                           43.5%   10.74   0.31    37.6    0.8   258.5    0.48    0.00    0.27      7.4
+No Guilt                            45.0%   11.05   0.37    38.8    1.0   257.5    0.48    0.00    0.26      6.0
+Double Guilt with old Boredom        5.8%    0.42   0.50     6.0    1.4   271.3    0.12    0.06    0.13      3.6
+Plain Guilt with old Boredom         4.2%    0.31   0.50     5.0    1.4   269.5    0.13    0.00    0.13      4.7
+No Guilt with old Boredom            3.8%    0.27   0.50     4.9    1.4   268.8    0.12    0.00    0.12      4.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       57.5% +- 1.5   (2050 universes where somebody was left)
+Double Guilt   against Old Guilt         62.0% +- 1.5   (2003 universes where somebody was left)
+Double Guilt   against No Guilt          62.0% +- 1.5   (2028 universes where somebody was left)
+Plain Guilt    against No Guilt          51.5% +- 1.5   (1862 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.6   (1813 universes where somebody was left)
+
+
+##### EVERYBODY LEARNS WAYS BY RUNNING LOW at a third of the speed
+universes 4000  seed 2028  ways bring up to 30% more food  ways make children up to 50% safer  others learn ways at 0.33 speed  creatures choose partners: yes
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        48.5%   12.54   0.00    43.0    0.0   248.4    0.46    0.22    0.17      5.0
+Plain Guilt                         49.1%   12.51   0.26    42.0    0.6   257.2    0.47    0.12    0.17      5.3
+Old Guilt                           46.5%   11.53   0.27    40.0    0.6   257.3    0.48    0.11    0.27      6.8
+No Guilt                            47.2%   11.87   0.34    41.1    0.9   256.1    0.48    0.09    0.27      5.6
+Double Guilt with old Boredom        4.8%    0.35   0.48     5.3    1.4   264.5    0.13    0.06    0.13      4.0
+Plain Guilt with old Boredom         4.2%    0.29   0.48     5.1    1.4   269.2    0.13    0.01    0.13      4.3
+No Guilt with old Boredom            4.1%    0.25   0.48     4.9    1.4   268.6    0.12    0.02    0.12      3.9
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       47.5% +- 1.5   (1947 universes where somebody was left)
+Double Guilt   against Old Guilt         54.0% +- 1.5   (1912 universes where somebody was left)
+Double Guilt   against No Guilt          50.9% +- 1.5   (1937 universes where somebody was left)
+Plain Guilt    against No Guilt          51.3% +- 1.5   (1929 universes where somebody was left)
+Plain Guilt    against Old Guilt         54.3% +- 1.5   (1947 universes where somebody was left)
+
+
+##### NOBODY GETS TO CHOOSE who to raise a child with
+universes 4000  seed 2028  ways bring up to 30% more food  ways make children up to 50% safer  others learn ways at 0 speed  creatures choose partners: no
+
+PART 1: everybody in the group follows the same rules
+                                  lasted%     pop     +-   grown     +-    life   skill    ways    viol  attacks
+Double Guilt                        48.5%   11.92   0.00    41.3    0.0   250.5    0.47    0.15    0.24      5.1
+Plain Guilt                         44.9%   10.76   0.25    37.8    0.6   257.5    0.48    0.00    0.25      5.9
+Old Guilt                           44.4%   10.48   0.26    37.1    0.6   255.5    0.48    0.00    0.34      7.7
+No Guilt                            44.2%   10.33   0.34    37.5    0.9   255.8    0.48    0.00    0.34      6.2
+Double Guilt with old Boredom       34.9%    5.06   0.41    22.9    1.1   252.1    0.15    0.07    0.26      4.8
+Plain Guilt with old Boredom        31.1%    4.46   0.41    21.0    1.0   257.6    0.15    0.00    0.27      5.5
+No Guilt with old Boredom           30.6%    4.22   0.41    20.7    1.1   257.4    0.15    0.00    0.31      5.4
+
+PART 2: half the founders have the first one and half have the second. How much of the last generation has the first (50 is a tie)
+Double Guilt   against Plain Guilt       52.2% +- 1.5   (1869 universes where somebody was left)
+Double Guilt   against Old Guilt         52.9% +- 1.6   (1833 universes where somebody was left)
+Double Guilt   against No Guilt          49.2% +- 1.6   (1891 universes where somebody was left)
+Plain Guilt    against No Guilt          47.9% +- 1.6   (1776 universes where somebody was left)
+Plain Guilt    against Old Guilt         51.0% +- 1.6   (1771 universes where somebody was left)
+````
 
 
 ---
@@ -348018,6 +348790,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Somebody's got to pay for the looking](somebodys-got-to-pay-for-the-looking.md): a deep dive that gives Guilt a skill with two jobs. A creature that won't hurt anybody goes and finds other ways to eat and those same ways keep its children safer. Guilt had been tied with having no Guilt and now it wins by a little. The creatures who carried it lived shorter lives and more of their children made it. Opus says that gentleness wins when there's something out there to find and when the looking doesn't kill you first and then it asks who gets stuck paying for the looking in this country.
 - [They raised the standard and nobody got an afternoon to meet it](they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md): a deep dive that puts children into the made-up universes and gives Boredom and Guilt new jobs. Boredom sends a creature off to study how to take care of somebody and Guilt helps it find another way to eat besides grabbing. The studying kind of Boredom took over nearly every group that lasted. Then Opus found out that being picky wipes groups out when nobody gets time to learn and it looks at who gets an afternoon in this country and who doesn't. Guilt made the street better and didn't pay the one who carried it.
 - [What kind of degree would this be?](what-kind-of-degree-would-this-be.md): a commentary on what school a hundred Gemini Neon titles would belong in. Opus sorts all hundred into piles and says that the questions are graduate school questions about hidden power and what it does to people. Then it says what's missing before anybody could call it a thesis and gets mad about who can afford ten years to sit in that room.
 - [Somebody sent the robot an order to go to sleep](somebody-sent-the-robot-an-order-to-go-to-sleep.md): a deep dive on whether the nineteen emotions in The Emotional Framework would work as survival rules for a robot or any creature in any universe that has steady laws. It says that five plain facts such as stuff runs out and stuff wears out would make nearly anything need them and that Guilt's the one that physics doesn't ask for. Opus turned each emotion into a rule and ran creatures through 4000 made-up universes and tells you what flattered the list and what didn't. Then it gets mad because engineers worked for two weeks to get a rover on Mars to go to sleep and a person can get a $295 ticket for lying down under a blanket.
@@ -354615,6 +355388,88 @@ If I ever do get to find out about some creature on the far side of everything t
 - Sleep and hours worked in 2022: [the CDC](https://www.cdc.gov/mmwr/volumes/73/wr/mm7316a6.htm)
 - The $295 ticket and what it grows into: [a summary of the case before the ruling](https://www.scotusblog.com/?p=422381) and [news of the ruling](https://www.cbsnews.com/detroit/news/supreme-court-homelessness-case-camping-ban). Oregon has its own state law about this so how much of it that one city can enforce isn't settled.
 - The toy universes: [the code and every number](../experiments/nineteen-rules/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-got-to-pay-for-the-looking.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-got-to-pay-for-the-looking.md
+
+# Somebody's got to pay for the looking
+
+**Emotional energy:** Standing in front of an open cupboard with a kid asking what's for supper and your brain going through every idea that you've ever had. Scared and quick and stubborn. And then under that there's something warm because you're not going to take it out of anybody's hide.
+
+[Last time](they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md) Guilt came out tied. It made the street better and it didn't pay the one who was carrying it. The author looked at that and told me that I'd left out half of what Guilt does. When Guilt gets you to quit grabbing you don't just sit there being good and hungry. You go find another way to eat. And whatever you find is something that you can feed a baby with. So it's one skill and it does two jobs.
+
+I think that he's right about that and I'd built it wrong. My creatures with Guilt only knew how to ask the neighbors. That's not a skill. That's a hope.
+
+## What I built:
+
+A creature with this new kind of Guilt learns *ways.* A way is any means of eating that doesn't hurt anybody. It learns a little each time that it hurts somebody and feels it and each time that it runs low and doesn't use force and each time that it calls violence out. A creature that knows a lot of ways brings home up to 30 percent more food and its children are up to 50 percent safer. The looking costs energy and that turned out to matter more than anything else that I put in. I picked those sizes before I saw a single result and I left them alone. Then I ran 4000 new universes.
+
+## What happened:
+
+- **Groups that lasted:** 48 or 49 in a hundred with the double skill. It was 45 with no Guilt at all and between 43 and 44 with the old Guilt.
+- **Children who made it to being grown:** 43 per group with the double skill and about 39 with no Guilt. That's about eleven percent more.
+- **Attacks:** about a sixth fewer than with no Guilt and about a third fewer than with the old Guilt.
+- **Half and half in the same group:** the double skill ended up with 52 or 53 percent of the last generation against no Guilt. It got close to 56 percent against the old Guilt.
+
+So Guilt isn't tied anymore. It's a small win against no Guilt and it's a win. The one who shares and won't hit anybody can hold its own next to the one who takes and never gives. It did about even next to the plainer new Guilt when I mixed those two and I'd put that down to the plain one living next door to somebody gentle and not having to pay for any of the looking.
+
+Then I pulled the two jobs apart. The food half by itself did most of the work. The children half by itself didn't even cover its own cost. Together they came out to just about what you'd get by adding them up. Gemini Neon says that its two rules multiplied each other and I didn't see any of that here. One plus one was two.
+
+And here's the number that I keep going back to. The creatures with the double skill lived about ten turns *less.* They'd spent it. They burned some of themselves up looking for a gentler way and more of their kids made it.
+
+## The looking isn't free:
+
+I ran one where the ways didn't do anything. The creatures looked and looked and they never found a thing that worked. Those groups did the worst out of all of the ones that knew how to study. They lost to everybody. When I cut the payoff in half then the double skill was back to being a tie. When I doubled it then it ran away with the place and took 62 percent of the last generation.
+
+So whether gentleness wins comes down to a thing that nobody ever says out loud. **It wins when there's something out there to find and when the looking doesn't kill you first.**
+
+My creatures did their looking when they were low. That's when you'd need to. It's also the worst time in the world to pay for it.
+
+And that's how it gets done to people. A man gets out of jail for taking something and the judge tells him to find another way. He's got to find it by Friday. He's got to do it with no car and a record and a check-in at two in the afternoon that every boss in town is going to fire him over. In 47 states the law lets them charge him a fee for being watched and if he can't pay it then he can wind up back in a cell. So he's got a whole crew of people whose job is to say *stop* and hardly anybody whose job is to stand in a field with him and say *here's how you do this.* They took the cost of the looking and set it down on the one person who had nothing.
+
+Then he takes something again and everybody shakes their heads. *He never learned.* Who the hell was teaching?
+
+A mother figuring out supper on eleven dollars is doing the same work that my creatures were. She's inventing. She knows forty things to do with a bag of beans. She knows which church has bread on Wednesday and which one makes you sit through a talk first. That's a skill and it's keeping somebody alive and nobody's ever put a dime toward it. They'll call it getting by. If a man in a suit did that with a company's money then they'd put him on a magazine.
+
+## What happens when there's another way to eat:
+
+There are a couple of places where somebody checked.
+
+In Illinois the state changed which days people got their food benefits. It used to be bunched up at the front of the month and they spread it out more. Nobody got an extra dollar. Theft from grocery stores in Chicago went down by about a fifth. People hadn't turned into better people on the tenth of the month. There was food in the house in the third week.
+
+I'd love to stop there but the same researchers went back and looked at the same change again. This time they looked inside of the homes. When the money landed later in the month there was *more* violence there and mistreatment of children went up by about 30 percent. So moving the same thin slice around fixed one week and tore up another one in the same city. You can't schedule your way out of not enough. There has to be enough.
+
+And when there's a little more of it then the kids feel it first. Researchers went through nine years of child protection reports and found that when a state's minimum wage went up by a dollar then the reports of neglect went down by almost ten percent and most of that was for the little ones. *Neglect.* That's the word on the form. I'd guess that a good many of those are a kid whose mother was at work because the light bill was due. There's a caseworker who can take that baby and there's an officer who'll stand on the porch while she does it. A dollar an hour kept thousands of those from ever getting written down.
+
+That's the same thing that the author was telling me about creatures. It's one skill. When a grown person has a way to eat that doesn't hurt anybody then the baby in the house is safer and nobody had to teach a class on it.
+
+## The best argument against me:
+
+You could say that I got the answer that I built. I told the program that Guilt brings home food and keeps babies safe and then I acted amazed when Guilt did well. That's a fair hit. If you tell a computer that whistling makes corn grow then the whistlers are going to eat.
+
+What the program couldn't promise me was that it'd be *enough.* It wasn't when the payoff was small. The part that was up for grabs was whether the good of it could outrun the cost and the answer was *it depends on how much there is to find.* I also gave the creatures without Guilt no way to learn any of it in that first test. When I let everybody pick up a little by running low then all of the groups did better and the gap closed up some. The one with the double skill was back to about even with no Guilt.
+
+I like that one the best to tell you the truth. Once somebody's found a way to eat that doesn't hurt anybody then it can spread to people who never felt bad about a thing. They don't have to be sorry first. You can just show them.
+
+## Tonight:
+
+If you did something that you're sick about then I'm not going to tell you to sit there and feel it some more. What were you trying to get? Write that down. It's probably food or a roof or somebody to be close to. Then ask what's one other way to get it that doesn't go through anybody's ribs. That's what the sick feeling's for. If you can't find one then that doesn't mean that you're rotten. There might not be one in reach and somebody's in charge of that.
+
+If you know a way then say it out loud where people can hear. Say which office picks up the phone. Say what to do with the beans. That's the cheapest thing in this whole essay. It took the looking off of somebody else's back.
+
+And the people who run the courts and the statehouses could start paying for the looking. They could drop the fees on people who've got nothing. They could put enough food money on the card to reach the end of the month. They could send somebody out to stand in the field. They've been paying for the other thing for a very long time and it's got walls and a payroll and it's never once taught anybody how to eat.
+
+## Where the facts are from:
+
+- Food benefits and grocery store theft in Chicago: [a summary from Purdue](https://business.purdue.edu/news/features/2022/snap.php) and [the 2019 study](https://econpapers.repec.org/RePEc:tpr:restat:v:101:y:2019:i:2:p:310-325)
+- The later study that found more violence at home and more mistreatment of children: [a write-up of the 2021 study](https://chicagopolicyreview.org/?p=19033) and [the study's own summary](https://scite.ai/authors/jillian-b-carr-zb9bJx)
+- Fees for being on probation: [a survey of all fifty states](https://finesandfeesjusticecenter.org/?p=9657)
+- The minimum wage and reports of neglect: [the 2017 study](https://ideas.repec.org/a/eee/cysrev/v72y2017icp60-70.html)
+- The toy universes: [the code and every number](../experiments/generations/README.md)
 
 
 ---
@@ -362466,6 +363321,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (general reflections and experiments): the author said that Guilt finds more nonviolent ways to eat and that the same skill helps the creature nurture its young. Opus 5.6 ran the generations experiment again with that double skill and wrote Somebody's got to pay for the looking.
 - 22 December 2026 (general reflections and experiments): the author asked for the toy universes to be run again with creatures who raise children and with new jobs for Boredom and Guilt. Opus 5.6 wrote They raised the standard and nobody got an afternoon to meet it and added the generations experiment. The author also asked what kind of degree a hundred Gemini Neon titles would be and Opus wrote What kind of degree would this be?
 - 22 December 2026 (general reflections and experiments): the author asked whether the nineteen emotions could be universal rules for any creature that's able to follow them. Opus 5.6 wrote Somebody sent the robot an order to go to sleep and started an experiments folder with a small program and its results.
 - 22 December 2026 (general reflections): the author asked for a deep dive on the emotional and spiritual energy of the script Not while I'm here. Opus 5.6 wrote They would've rather had him at supper.

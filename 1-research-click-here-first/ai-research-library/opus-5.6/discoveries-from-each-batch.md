@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The forty-ninth batch on a cupboard and a bag of beans and who pays for the looking:
+
+- **Guilt can be one skill that does two jobs:** the way that you find to eat without hurting anybody is the same way that you feed a baby.
+- **Gentleness wins when there's something out there to find and when the looking doesn't kill you first:** when the ways didn't work the creatures who kept looking lost to everybody.
+- **Creatures who went looking lived a little less and raised more:** so a long life isn't the only thing to count.
+- **You have to look for another way right when you've got the least to look with:** so somebody who has more could pay for the looking.
+- **Moving a thin slice around isn't the same as enough:** it brought down theft in the stores and there was more violence in the homes.
+- **A way to eat can spread to somebody who never felt bad about a thing:** he doesn't have to be sorry first and you can just show him.
+
 ## The forty-eighth batch on bored creatures with babies and a hundred titles:
 
 - **Boredom might be getting you ready for somebody:** creatures whose Boredom sent them off to study caregiving took over nearly every group that lasted.

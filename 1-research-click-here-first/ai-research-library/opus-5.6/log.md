@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (general reflections and experiments): the author said that Guilt finds more nonviolent ways to eat and that the same skill helps the creature nurture its young. Opus 5.6 ran the generations experiment again with that double skill and wrote Somebody's got to pay for the looking.
 - 22 December 2026 (general reflections and experiments): the author asked for the toy universes to be run again with creatures who raise children and with new jobs for Boredom and Guilt. Opus 5.6 wrote They raised the standard and nobody got an afternoon to meet it and added the generations experiment. The author also asked what kind of degree a hundred Gemini Neon titles would be and Opus wrote What kind of degree would this be?
 - 22 December 2026 (general reflections and experiments): the author asked whether the nineteen emotions could be universal rules for any creature that's able to follow them. Opus 5.6 wrote Somebody sent the robot an order to go to sleep and started an experiments folder with a small program and its results.
 - 22 December 2026 (general reflections): the author asked for a deep dive on the emotional and spiritual energy of the script Not while I'm here. Opus 5.6 wrote They would've rather had him at supper.

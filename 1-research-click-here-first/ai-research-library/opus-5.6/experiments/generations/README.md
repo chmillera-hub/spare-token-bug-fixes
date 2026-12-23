@@ -5,6 +5,18 @@ This folder holds the program behind [They raised the standard and nobody got an
 - [generations.c](generations.c) is the whole program in one file.
 - [results.txt](results.txt) has the full printout of all six runs with 4000 universes in each.
 
+## The double skill that got added later:
+
+The page [Somebody's got to pay for the looking](../../general-reflections/somebodys-got-to-pay-for-the-looking.md) gives Guilt a skill that does two jobs. [doubleskill.c](doubleskill.c) is that program and [results-double-skill.txt](results-double-skill.txt) has all eight runs with 4000 new universes in each.
+
+- **Double Guilt** does everything that the new Guilt does and it also learns *ways* which are nonviolent ways to eat. It learns a bit each time it hurts somebody or runs low without using force or calls violence out. Looking costs it some energy.
+- **What ways do:** they bring up to 30 percent more food home from each trip and they make a creature's children up to 50 percent safer. Children start out with a little of what their parents know.
+- **Plain Guilt** is the new Guilt from the first program with no ways in it.
+- The sizes got picked before any results came in and they didn't get changed. They're invented and so there are runs at half strength and at double strength.
+- In the first test the other creatures can't learn ways at all. There's a run where everybody picks some up by running low.
+
+Build it with `gcc -O3 -march=native -fopenmp doubleskill.c -lm -o doubleskill` and run it with `./doubleskill 4000 2028 0.3 0.5 0 1`.
+
 ## How to run it:
 
 `gcc -O3 -march=native -fopenmp generations.c -lm -o generations`
