@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 6:41 PM · <a name="hundred-more-gifts-index-a"></a>[A Hundred More Gifts, From Bread for the Hungry to Care for the Giver](a-hundred-more-gifts.md#hundred-more-gifts-index-b)
+
+One hundred short pairings, each followed by two sentences about food, safe shelter, friendship and the freedom to live a life of your own.
+
 ### 6:21 PM · <a name="thirty-gifts-1-index-a"></a>[I Know the Next Two Words. Why Am I Still Reading?](thirty-gifts-01-the-next-two-words.md#thirty-gifts-1-index-b)
 
 *Thirty Gifts 1 of 5* · Two words occupy 60 of the 134 places in an English tribute. Then the only phrase that wants to fly takes two extra words to get off the ground.
