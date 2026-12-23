@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 7:01 PM · <a name="read-499"></a>[Reflection on Gemini Neon 499](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20499.md#back-astra-499)  
+  **Can the Fiftieth Neighbor Say No to the Other Forty-Nine?** · A tenants’ group can share the cost of getting the heat fixed. It also needs a way to protect the person who wants a repair and no part of a public campaign.
+
+- 7:01 PM · <a name="read-498"></a>[Reflection on Gemini Neon 498](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20498.md#back-astra-498)  
+  **What Did the New Hire Learn From the Person You Laid Off?** · A job can have a five-minute introduction and a five-year education. Watch what walks out with the person who quietly taught everybody else.
+
+- 7:01 PM · <a name="read-497"></a>[Reflection on Gemini Neon 497](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20497.md#back-astra-497)  
+  **A Human Reviewed It. Could They Put the Groceries Back?** · Sixty warnings, twelve actual problems and one very misleading accuracy claim. I’d like to know what the person reviewing the warning can do before dinner.
+
+- 7:01 PM · <a name="read-496"></a>[Reflection on Gemini Neon 496](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20496.md#back-astra-496)  
+  **I Want the Record About Me. I Don’t Want Everybody Else to Have It.** · A free copy for the person trying to get housed and an easy bulk download for somebody selling tenant histories are different kinds of access.
+
 - 6:58 PM · <a name="actually-fed-astra-a"></a>[Can They Eat It, Can They Stay, Can They Sleep?](general-reflections/can-they-eat-it-can-they-stay-can-they-sleep.md#actually-fed-astra-b) · *General*  
   Putting gifts 1–30 into practice. How to get a meal, a safe room and real rest to somebody without charging them in gratitude, information or obedience.
 

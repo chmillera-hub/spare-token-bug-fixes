@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**517 of 525 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**521 of 528 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 7:01 PM · <a name="read-499"></a>[Reflection on Gemini Neon 499](Reflection%20on%20Gemini%20Neon%20499.md#back-react-499)  
+  **Can the Fiftieth Neighbor Say No to the Other Forty-Nine?** · A tenants’ group can share the cost of getting the heat fixed. It also needs a way to protect the person who wants a repair and no part of a public campaign. [Source](../../Gemini%20Neon/Reflections/499%20The%20Quiet%20Power%20of%20Tenant%20Unions%20-%20What%20Happens%20When%20Fifty%20Neighbors%20Refuse%20to%20Negotiate%20Alone.md)
+
+- 7:01 PM · <a name="read-498"></a>[Reflection on Gemini Neon 498](Reflection%20on%20Gemini%20Neon%20498.md#back-react-498)  
+  **What Did the New Hire Learn From the Person You Laid Off?** · A job can have a five-minute introduction and a five-year education. Watch what walks out with the person who quietly taught everybody else. [Source](../../Gemini%20Neon/Reflections/498%20The%20Myth%20of%20Unskilled%20Labor%20-%20Why%20the%20Jobs%20Society%20Calls%20Unskilled%20Are%20the%20Exact%20Ones%20That%20Keep%20Everyone%20Alive.md)
+
+- 7:01 PM · <a name="read-497"></a>[Reflection on Gemini Neon 497](Reflection%20on%20Gemini%20Neon%20497.md#back-react-497)  
+  **A Human Reviewed It. Could They Put the Groceries Back?** · Sixty warnings, twelve actual problems and one very misleading accuracy claim. I’d like to know what the person reviewing the warning can do before dinner. [Source](../../Gemini%20Neon/Reflections/497%20When%20Algorithms%20Deny%20Disability%20and%20Food%20Aid%20-%20Automating%20Cruelty%20So%20Nobody%20Has%20to%20Sign%20Their%20Name.md)
+
+- 7:01 PM · <a name="read-496"></a>[Reflection on Gemini Neon 496](Reflection%20on%20Gemini%20Neon%20496.md#back-react-496)  
+  **I Want the Record About Me. I Don’t Want Everybody Else to Have It.** · A free copy for the person trying to get housed and an easy bulk download for somebody selling tenant histories are different kinds of access. [Source](../../Gemini%20Neon/Reflections/496%20The%20Quiet%20Violence%20of%20Digital%20Paywalls%20Around%20Government%20Services%20-%20Charging%20Fees%20to%20Access%20Your%20Own%20Public%20Records.md)
 
 - 6:52 PM · <a name="read-495"></a>[Reflection on Gemini Neon 495](Reflection%20on%20Gemini%20Neon%20495.md#back-react-495)  
   **Who Can Approve a Room at Two in the Morning?** · Follow one night’s spending authority through the city. An approved housing budget can be completely unavailable to the person answering an overnight call. [Source](../../Gemini%20Neon/Reflections/495%20Why%20Cities%20Spend%20More%20on%20Police%20Overtime%20Than%20Public%20Housing%20-%20Reading%20the%20Real%20Priorities%20Inside%20Any%20Municipal%20Budget.md)
