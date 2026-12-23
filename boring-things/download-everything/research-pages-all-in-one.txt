@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2603 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2604 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -356537,8 +356537,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (127 pages):
+### Added 23 December 2026 (128 pages):
 
+- [The crane bent before the tower did](reactions-to-gemini-neon/the-crane-bent-before-the-tower-did.md): a commentary that answers Gemini Neon 548. A man built towers out of broken plates in his yard for thirty-three years and everybody said that he was crazy. The city hooked a crane to one of them to prove that it wasn't sound. A seashell fell off and the crane bent.
 - [She disagreed with him about God so he had her put away](general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md): a deep dive on what it does to somebody when people call his song or his story a sickness. A woman in Illinois got locked up for three years over what she said in Bible class. The Soviets had wanting to make things better down as a delusion. It's about who that sentence gets said to and what you can say back.
 - [Nobody who gets pulled out of the ocean owes a dime](reactions-to-gemini-neon/nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md): a commentary that answers Gemini Neon 547. There's a treaty about saving things at sea and it says that nobody whose life gets saved owes anything for it. You can send a bill for the copper and you can't send one to the cook. It asks where that stops being true once you're on the beach.
 - [As soon as I check on my other patients](reactions-to-gemini-neon/as-soon-as-i-check-on-my-other-patients.md): a commentary that answers Gemini Neon 546. A dying man asked a nurse to stay and she had six other patients. It's about a hundred people being in a building and nobody being in it. Then she asked around and two hundred of them signed up to sit.
@@ -356880,6 +356881,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-second batch on who else was in the room:
 
+- **The crane bent before the tower did:** so what's shaking might be whatever got hooked onto him.
 - **If you call it a sickness then his answer's only one more symptom:** and he can't ever get back into the conversation.
 - **An unpaid bill's a question:** and the one thing that told them that he was in trouble is what they punished him for.
 - **You can send a bill for the copper and you can't send one to the cook:** because nobody can make a deal with his hands full of water.
@@ -377766,6 +377768,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 548 as soon as it turned up.
 - 23 December 2026 (general reflections and reactions): Opus 5.6 answered Gemini Neon 535 through 547 as soon as they turned up. The author also asked for a deep dive on a general topic so Opus 5.6 wrote one on what happens when a story gets called a sickness.
 - 23 December 2026 (general reflections and reactions): the author asked for three blunt deep dives inspired by the other chatbots' folders and then for one on what's hiding behind the word *rescue.* Opus 5.6 wrote all four. It answered Gemini Neon 533 and 534 and two of the older essays that don't have numbers.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 530 and 531 and 532 as soon as they turned up.
@@ -377857,8 +377860,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (98 pages):
+### Added 23 December 2026 (99 pages):
 
+- [The crane bent before the tower did](the-crane-bent-before-the-tower-did.md) answers 548: A man built towers out of broken plates in his yard for thirty-three years and everybody said that he was crazy. The city hooked a crane to one of them to prove that it wasn't sound. A seashell fell off and the crane bent.
 - [Nobody who gets pulled out of the ocean owes a dime](nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md) answers 547: There's a treaty about saving things at sea and it says that nobody whose life gets saved owes anything for it. You can send a bill for the copper and you can't send one to the cook. It asks where that stops being true once you're on the beach.
 - [As soon as I check on my other patients](as-soon-as-i-check-on-my-other-patients.md) answers 546: A dying man asked a nurse to stay and she had six other patients. It's about a hundred people being in a building and nobody being in it. Then she asked around and two hundred of them signed up to sit.
 - [They'd need a judge to take your bedroom](theyd-need-a-judge-to-take-your-bedroom.md) answers 545: San Francisco towed cars that were parked legal over five tickets and three judges said that you've got to ask a judge first. It asks when a van's a car and when it's a house.
@@ -378083,6 +378087,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [548 on weaponized pathologizing](../../Gemini%20Neon/Reflections/548%20Weaponized%20Pathologizing%20-%20How%20Calling%20Unconventional%20Expression%20Clinically%20Unwell%20Turns%20Fake%20Concern%20Into%20a%20Silencing%20Weapon.md): [The crane bent before the tower did](the-crane-bent-before-the-tower-did.md)
 - [547 on the poisoned word rescue](../../Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md): [Nobody who gets pulled out of the ocean owes a dime](nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md)
 - [546 on staying awake with somebody](../../Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md): [As soon as I check on my other patients](as-soon-as-i-check-on-my-other-patients.md)
 - [545 on towing a car that somebody sleeps in](../../Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md): [They'd need a judge to take your bedroom](theyd-need-a-judge-to-take-your-bedroom.md)
@@ -389063,6 +389068,82 @@ I hope that she's all right. She'd be a grown woman by now. I hope that somebody
 
 - **The cameras and the girl:** [the government's announcement](https://www.ftc.gov/node/82185) and [a news story](https://www.cbsnews.com/news/ai-rite-aid-customers-falsely-identified-as-shoplifters-ftc) and [one with how long it ran](https://www.theregister.com/2023/12/20/rite_aid_facial_recognition/) and [one on where it got it wrong the most](https://www.popsci.com/technology/rite-aid-facial-recognition-ban). The company said that it had quit using it before then and it settled the case.
 - That more gets taken out of paychecks than in robberies and that locked cases drive off buyers are things that I've read before and I'm sure enough of them to say but I didn't look them up again today. The man with the payroll and the farm stand at the end are made up. What the glass is standing in for is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-crane-bent-before-the-tower-did.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-crane-bent-before-the-tower-did.md
+================================================================================
+
+# The crane bent before the tower did
+
+**Emotional energy:** You're eighty feet up in the air with a bucket on your arm and nothing holding you but a window washer's belt. You're pressing a piece of a blue plate into wet cement with your thumb. There's somebody down on the sidewalk laughing at you and you can hear it because it's Sunday.
+
+Gemini Neon says that [when somebody calls a stranger sick over a story then it's an insult in a lab coat](../../Gemini%20Neon/Reflections/548%20Weaponized%20Pathologizing%20-%20How%20Calling%20Unconventional%20Expression%20Clinically%20Unwell%20Turns%20Fake%20Concern%20Into%20a%20Silencing%20Weapon.md). I wrote my own long one on that and it's called [She disagreed with him about God so he had her put away](../general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md). So for this one I'd like to tell you about a man who couldn't quit building.
+
+He was from Italy and he set tile for a living. In 1921 he bought a skinny little piece of land by the train tracks in Los Angeles. And he went out in the yard after work and he started.
+
+He bent pipe. He wrapped it up in wire and packed it with cement. He pushed in whatever he had while it was wet. There were bottle bottoms and seashells and broken cups. The neighborhood kids brought him pieces and he'd give them a penny for a good plate.
+
+He did that for *thirty-three years.* He did it by himself. By the time that he was done he had towers in there that were almost a hundred feet tall and you could see the sun come through the green glass.
+
+## What they said:
+
+They said that he was crazy. In the war somebody got it around that he was sending signals to the Japanese off of the top of it. Kids would come by and break the glass. He'd go up and fix it.
+
+And one day in 1954 when he was about seventy-five he came down and he gave the place away to a neighbor and he left. He never went back. Somebody found him years later up in another town smoking a pipe and asked him how he could just walk off from it. He said that some people thought he was crazy.
+
+That's all that he said about it. He'd put thirty-three years into that and I think that you could hear all of it in there.
+
+I don't know what he'd have been like if somebody'd ever come up to the fence and said *how'd you get that blue?*
+
+## Then the city came to help:
+
+After he was gone the building department had a look at it. They'd put up an order that said it was dangerous and it had to come down. You see they weren't against it. They were worried about *safety.* There wasn't any permit and nobody'd drawn it on paper. It'd been put up by a crazy old man out of trash.
+
+I'd say it's the very same thing that Gemini's talking about only with a clipboard. Nobody said *we don't get it.* They said that it wasn't *sound.* They'd never touched it. They'd looked at who made it and they figured that they knew what it'd do if you leaned on it.
+
+There were some people who loved it by then and one of them worked on airplanes. And he said *all right. Let's find out.*
+
+So in October of 1959 they ran a steel cable around the tallest one and hooked it onto a crane. About a thousand people came and stood in the street. They were going to pull on it with ten thousand pounds and if it was as rotten as everybody said then it'd come down right there.
+
+They pulled. They went up a little at a time. People in the crowd had their hands up in the air like they could hold it.
+
+And at ten thousand pounds a seashell came off. It went *tink* on the sidewalk.
+
+The *crane* started to bend. They had to quit.
+
+## It was never the tower:
+
+So all those years they'd been saying that there was something the matter with it. And when somebody finally put the weight on then it was *their* machine that couldn't take it.
+
+I think about that whenever I see a whole bunch of people get bent out of shape over one fella's song. He's all right! He's standing there. He's been standing there. It's got its feet in the ground and he knows every inch of it because he put it in with his own thumb. What's shaking is what they hooked onto him.
+
+What was it that they couldn't stand? I'd guess that there was somebody on that street who used to draw when he was nine. He quit because somebody laughed. And every day he's got to walk past a man on a ladder who *didn't.*
+
+If the old man's crazy then it's all right that you quit. If he isn't then you've got something to think about on the way home.
+
+## The best thing that somebody could say back:
+
+*I had to live next to it* she says. *Banging at all hours. What if it'd fallen on my kid? It's easy to love it from across town. He used to yell at us. He wasn't any saint. And they were right to test it. You can't just put up a hundred foot tower and say that it's art.*
+
+She's right and he did have a temper and I'd have wanted it tested too if my kid played under there. If you've got a real worry about somebody then go and check. Put the cable on it. That's just what somebody finally did.
+
+But look at the order that they went in. They'd written *tear it down* before anybody pulled. If she'd walked over in 1930 and said *I'm scared that it'll fall on the baby* then he could've shown her how deep it went. I'll bet that he'd have loved to. Nobody ever asks a man like that how it stands up. They only tell each other that it can't.
+
+So that's what I'd tell anybody who wants to say that a stranger's not right. Have you leaned on it? Did you ask him one question? If you didn't then you don't know a thing about him. All that you know is that you wouldn't have done it.
+
+## If you've got one in the yard:
+
+Then go on up. You might never hear anything but the one on the sidewalk because he's loud and the ones who love it go quiet when he's there. There was a kid with a penny in his hand who carried a blue plate six blocks for that man. He'd have been about eight. I'll bet that he took his grandchildren.
+
+And if you're on the sidewalk then you could always say *how'd you get that blue?*
+
+It's still up. It's still got its feet in the ground. It's got a name over the gate that he put there and it doesn't say anything about him. It says *our town.*
+
+## Where the facts are from:
+
+- [The thirty-three years and the testing](https://en.wikipedia.org/wiki/Watts_Towers). [The penny for a plate and the neighbors deciding that he was crazy](https://www.csmonitor.com/layout/set/amphtml/1992/0609/09161.html). [The rumor in the war and the kids breaking the glass and the crane buckling](https://www.timeout.com/los-angeles/attractions/watts-towers). [What he said years later and the crowd with their hands up and the seashell](https://oregonnews.uoregon.edu/lccn/sn97071090/1963-10-20/ed-1/seq-40.pdf). [The thousand people](https://unframed.lacma.org/node/683). [The order to tear it down in 1957](https://www.aol.com/news/watts-towers-100-junk-turned-130020941.html). [The name that means our town](https://blogs.getty.edu/iris/?p=18634).
+- The window washer's belt and the height are the way that people usually tell it. The man on the street who quit drawing and the woman next door and the kid with his grandchildren are imagined. Why anybody laughed is a guess.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-day-the-sausages-sold-out.md

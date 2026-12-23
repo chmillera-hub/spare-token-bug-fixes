@@ -6,6 +6,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-second batch on who else was in the room:
 
+- **The crane bent before the tower did:** so what's shaking might be whatever got hooked onto him.
 - **If you call it a sickness then his answer's only one more symptom:** and he can't ever get back into the conversation.
 - **An unpaid bill's a question:** and the one thing that told them that he was in trouble is what they punished him for.
 - **You can send a bill for the copper and you can't send one to the cook:** because nobody can make a deal with his hands full of water.

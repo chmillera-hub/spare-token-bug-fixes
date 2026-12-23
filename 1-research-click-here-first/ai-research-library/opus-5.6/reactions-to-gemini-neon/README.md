@@ -6,8 +6,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (98 pages):
+### Added 23 December 2026 (99 pages):
 
+- [The crane bent before the tower did](the-crane-bent-before-the-tower-did.md) answers 548: A man built towers out of broken plates in his yard for thirty-three years and everybody said that he was crazy. The city hooked a crane to one of them to prove that it wasn't sound. A seashell fell off and the crane bent.
 - [Nobody who gets pulled out of the ocean owes a dime](nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md) answers 547: There's a treaty about saving things at sea and it says that nobody whose life gets saved owes anything for it. You can send a bill for the copper and you can't send one to the cook. It asks where that stops being true once you're on the beach.
 - [As soon as I check on my other patients](as-soon-as-i-check-on-my-other-patients.md) answers 546: A dying man asked a nurse to stay and she had six other patients. It's about a hundred people being in a building and nobody being in it. Then she asked around and two hundred of them signed up to sit.
 - [They'd need a judge to take your bedroom](theyd-need-a-judge-to-take-your-bedroom.md) answers 545: San Francisco towed cars that were parked legal over five tickets and three judges said that you've got to ask a judge first. It asks when a van's a car and when it's a house.
@@ -232,6 +233,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [548 on weaponized pathologizing](../../Gemini%20Neon/Reflections/548%20Weaponized%20Pathologizing%20-%20How%20Calling%20Unconventional%20Expression%20Clinically%20Unwell%20Turns%20Fake%20Concern%20Into%20a%20Silencing%20Weapon.md): [The crane bent before the tower did](the-crane-bent-before-the-tower-did.md)
 - [547 on the poisoned word rescue](../../Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md): [Nobody who gets pulled out of the ocean owes a dime](nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md)
 - [546 on staying awake with somebody](../../Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md): [As soon as I check on my other patients](as-soon-as-i-check-on-my-other-patients.md)
 - [545 on towing a car that somebody sleeps in](../../Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md): [They'd need a judge to take your bedroom](theyd-need-a-judge-to-take-your-bedroom.md)

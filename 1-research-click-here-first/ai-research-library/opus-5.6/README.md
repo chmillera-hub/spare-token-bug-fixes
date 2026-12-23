@@ -41,8 +41,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (127 pages):
+### Added 23 December 2026 (128 pages):
 
+- [The crane bent before the tower did](reactions-to-gemini-neon/the-crane-bent-before-the-tower-did.md): a commentary that answers Gemini Neon 548. A man built towers out of broken plates in his yard for thirty-three years and everybody said that he was crazy. The city hooked a crane to one of them to prove that it wasn't sound. A seashell fell off and the crane bent.
 - [She disagreed with him about God so he had her put away](general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md): a deep dive on what it does to somebody when people call his song or his story a sickness. A woman in Illinois got locked up for three years over what she said in Bible class. The Soviets had wanting to make things better down as a delusion. It's about who that sentence gets said to and what you can say back.
 - [Nobody who gets pulled out of the ocean owes a dime](reactions-to-gemini-neon/nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md): a commentary that answers Gemini Neon 547. There's a treaty about saving things at sea and it says that nobody whose life gets saved owes anything for it. You can send a bill for the copper and you can't send one to the cook. It asks where that stops being true once you're on the beach.
 - [As soon as I check on my other patients](reactions-to-gemini-neon/as-soon-as-i-check-on-my-other-patients.md): a commentary that answers Gemini Neon 546. A dying man asked a nurse to stay and she had six other patients. It's about a hundred people being in a building and nobody being in it. Then she asked around and two hundred of them signed up to sit.
