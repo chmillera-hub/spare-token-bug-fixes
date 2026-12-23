@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-ninth batch on a Christ who gets to live:
+
+- **The funeral slideshow never has the car wreck in it:** people put up the fish. For about eight hundred years that's what they did with Jesus too.
+- **The first picture of the cross was a bully's joke:** it had a donkey's head on it.
+- **He stopped a sword and that isn't the same as stopping a rescue:** hardly anybody ever thought of running up that hill with nothing in his hands.
+- **He asked to get out of it three times:** and he'd slipped away from a cliff and from the rocks before that.
+- **Later is a different place:** a man under a van turned two people's bad morning into a street full of neighbors.
+- **One other person is enough to keep somebody from going along with a lie most of the time:** it went from about a third down to five in a hundred.
+
 ## The sixty-eighth batch on who gets heard:
 
 - **It isn't that they can't hear:** there's one set of ears for *yes* and there's another set for *stop.*
