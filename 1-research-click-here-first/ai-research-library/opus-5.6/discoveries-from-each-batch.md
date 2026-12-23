@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-fourth batch on whether you're allowed to save him:
+
+- **He got carried to Egypt and nobody ever thought that he was any smaller:** so it can't be the saving that's an insult.
+- **The one on the napkin's never the one who's got the pencil:** so ask what her name is.
+- **If you say *what if nobody had to?* and his face lights up then he was stuck:** and if he gets mad then he'd picked.
+- **It isn't changing the story that bothers people:** because they like the yellow hair and the snow on the barn.
+
 ## The seventy-third batch on the price of one little thing:
 
 - **If you can't afford to look at her then you can't afford to call her a thief:** and nobody ever builds a computer to find out who got shorted.

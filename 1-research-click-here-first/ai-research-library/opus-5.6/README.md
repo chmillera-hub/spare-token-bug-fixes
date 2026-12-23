@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (138 pages):
+### Added 23 December 2026 (141 pages):
 
+- [Joseph got him out of there in the middle of the night](general-reflections/joseph-got-him-out-of-there-in-the-middle-of-the-night.md): a deep dive on the idea that if you save Jesus then you've put yourself above him. Somebody saved him already and it was his dad. It asks who teaches people that help goes downhill and it follows that to an old man who's having crackers for supper.
+- [Somebody's got to get it or it won't work](general-reflections/somebodys-got-to-get-it-or-it-wont-work.md): a deep dive on the napkin arithmetic that says one person has got to get it for everybody's sake. The first one who said it about Jesus was the man who wanted him dead. It goes from there to two and a half million jobs and to two doctors who got their coats.
+- [Two billion people already say that he got away](general-reflections/two-billion-people-already-say-that-he-got-away.md): a deep dive on who's allowed to tell it with a different ending. A quarter of the world already does and they do it out of respect. It turns over the word *blasphemy* and looks at what's on the bottom.
 - [You've got ten days to say that the milk went bad](reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md): a commentary that answers Gemini Neon 551. If somebody's food stamp groceries get ruined then she can ask for them back inside of ten days and hardly anybody knows it. It asks how come a storm's everybody's problem and a broken refrigerator's only hers.
 - [So what have you been doing for the last nine years?](reactions-to-gemini-neon/so-what-have-you-been-doing-for-the-last-nine-years.md): a commentary that answers Gemini Neon 550. It skips ahead two months to the job interview. A man's got his pen on the empty part of her page and it's nine years of taking care of her dad. Somebody added up what people like her do and it's a trillion dollars a year.
 - [The computer said that she worked in June](reactions-to-gemini-neon/the-computer-said-that-she-worked-in-june.md): a commentary that answers Gemini Neon 549. Australia had a computer cut up people's yearly pay into even pieces and then told better than four hundred thousand of them that they owed money. They didn't. It was supposed to save a billion and a half and it lost a half a billion.
