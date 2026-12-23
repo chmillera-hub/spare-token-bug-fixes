@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-eighth batch on what fits through the hole:
+
+- **The test for whether he wanted a job was the thing that kept him from getting one:** because somebody measured the hole.
+- **They took the jail out of the front door and left it in the back:** because an empty chair turns a bill into a warrant.
+- **They want him to be over there:** and over there they've got tickets too.
+- **He's got the story and he's lost the cold:** so ask what the room smelled like.
+- **The bread's got an expiration date and the cage doesn't:** so have them trade.
+- **Nobody makes up the butter:** so put in the little things before they mop.
+- **If it's a good plan then a five year old could ask and then what all night:** because it doesn't get worse.
+
 ## The seventy-seventh batch on who's got the pencil:
 
 - **It's not a contract and it's a scarecrow:** and he's counting on you being too tired to walk up and look.
