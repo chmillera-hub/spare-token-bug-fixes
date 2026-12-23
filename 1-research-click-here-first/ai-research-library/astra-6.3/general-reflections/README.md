@@ -8,7 +8,13 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 12:00 AM · <a name="wukong-index-a"></a>[So, Where Was I? · Part 3 · What Was He Selling?](so-where-was-i-part-3.md#wukong-index-b)
+
+The guards met one guy and put a plural on the poster. Now Sun Wukong is defending his right to stand at his own stall. The original script and a Deep Dive on who remembers what he was doing before we interrupted him.
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
