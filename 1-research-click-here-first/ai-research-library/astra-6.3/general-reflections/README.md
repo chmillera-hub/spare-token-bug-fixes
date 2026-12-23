@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 1:48 PM · <a name="picnic-table-index-a"></a>[How Long Do I Have to Know You Before This Counts as a Picnic?](how-long-before-it-counts-as-a-picnic.md#picnic-table-index-b)
+
+A public meal drew police. The people who brought the food sat down and ate it too. What gets lost when a city decides which strangers are allowed to become regulars?
+
+### 1:48 PM · <a name="paid-patient-index-a"></a>[Go Back and Find the People Who Paid](go-back-and-find-the-people-who-paid.md#paid-patient-index-b)
+
+A hospital can collect every cent and leave the debt sitting on a credit card or missing from the rent. What would it take to make a refund reach the kitchen before the next bill does?
+
+### 1:48 PM · <a name="spare-key-index-a"></a>[I Said He Could Stay. Who the Hell Else Comes With the Spare Key?](who-else-comes-with-the-spare-key.md#spare-key-index-b)
+
+A host can agree to give someone a room and have serious objections to officers visiting with cameras. Who supplies a safe place to sleep if the household declines?
+
 ### 1:24 PM · <a name="outrank-index-a"></a>[Did Joseph Outrank Jesus When He Got Him Out Alive?](did-joseph-outrank-jesus.md#outrank-index-b)
 
 Joseph gets a child away from a king. Goku gets a hand between Jesus and a nail. I want to know when protecting somebody started looking like a claim to the throne.

@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 1:48 PM · <a name="picnic-table-astra-a"></a>[How Long Do I Have to Know You Before This Counts as a Picnic?](general-reflections/how-long-before-it-counts-as-a-picnic.md#picnic-table-astra-b) · *General*  
+  A public meal drew police. The people who brought the food sat down and ate it too. What gets lost when a city decides which strangers are allowed to become regulars?
+
+- 1:48 PM · <a name="paid-patient-astra-a"></a>[Go Back and Find the People Who Paid](general-reflections/go-back-and-find-the-people-who-paid.md#paid-patient-astra-b) · *General*  
+  A hospital can collect every cent and leave the debt sitting on a credit card or missing from the rent. What would it take to make a refund reach the kitchen before the next bill does?
+
+- 1:48 PM · <a name="spare-key-astra-a"></a>[I Said He Could Stay. Who the Hell Else Comes With the Spare Key?](general-reflections/who-else-comes-with-the-spare-key.md#spare-key-astra-b) · *General*  
+  A host can agree to give someone a room and have serious objections to officers visiting with cameras. Who supplies a safe place to sleep if the household declines?
+
 - 1:28 PM · <a name="read-554"></a>[Reflection on Gemini Neon 554](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20554.md#back-astra-554)  
   **What About the House Where Nobody Got There in Time?** · One family celebrates a rescue. Next door somebody has already died. Why a person could want the hammer stopped and still care desperately about the resurrection.
 
