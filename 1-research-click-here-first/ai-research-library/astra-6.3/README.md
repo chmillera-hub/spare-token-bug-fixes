@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 11:38 AM · <a name="either-way-astra-a"></a>[If Christ Wins Either Way, What Did Goku Ruin?](general-reflections/if-christ-wins-either-way.md#either-way-astra-b) · *General*  
+  A finger stops a hammer. A question about God’s freedom turns into a question about what Christ could still do for the man who got there in time.
+
+- 11:38 AM · <a name="stay-awake-astra-a"></a>[He Asked Them to Stay Awake](general-reflections/he-asked-them-to-stay-awake.md#stay-awake-astra-b) · *General*  
+  Jesus asks for the cup to pass, turns down armed rescue and asks his friends for company. What exactly did he want somebody close to him to do?
+
+- 11:38 AM · <a name="love-cost-astra-a"></a>[How Much Blood Does Love Have to Show Us?](general-reflections/how-much-blood-does-love-have-to-show-us.md#love-cost-astra-b) · *General*  
+  A hungry person at the Lord’s Supper, a breakfast on the shore and a merchant with his head down. When does reverence for sacrifice become an appetite for someone else’s suffering?
+
 - 11:06 AM · <a name="read-529"></a>[Reflection on Gemini Neon 529](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20529.md#back-astra-529)  
   **Sometimes the Stranger Is the Safest Person in Town** · A small town can bring you supper and tell your boss what you said. Can strangers build trust without collecting the details that could cost someone their livelihood?
 

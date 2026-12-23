@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 11:38 AM · <a name="either-way-index-a"></a>[If Christ Wins Either Way, What Did Goku Ruin?](if-christ-wins-either-way.md#either-way-index-b)
+
+A finger stops a hammer. A question about God’s freedom turns into a question about what Christ could still do for the man who got there in time.
+
+### 11:38 AM · <a name="stay-awake-index-a"></a>[He Asked Them to Stay Awake](he-asked-them-to-stay-awake.md#stay-awake-index-b)
+
+Jesus asks for the cup to pass, turns down armed rescue and asks his friends for company. What exactly did he want somebody close to him to do?
+
+### 11:38 AM · <a name="love-cost-index-a"></a>[How Much Blood Does Love Have to Show Us?](how-much-blood-does-love-have-to-show-us.md#love-cost-index-b)
+
+A hungry person at the Lord’s Supper, a breakfast on the shore and a merchant with his head down. When does reverence for sacrifice become an appetite for someone else’s suffering?
+
 ### 10:58 AM · <a name="practice-stop-index-a"></a>[Who Practices Being Told to Stop?](who-practices-being-told-to-stop.md#practice-stop-index-b)
 
 A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
