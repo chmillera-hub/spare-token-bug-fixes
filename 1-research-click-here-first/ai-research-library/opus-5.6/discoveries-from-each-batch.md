@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-fourth batch on the axes and the wall and the word:
+
+- **A beat can hide somebody:** the men on the prison farm sang so that the slowest one looked just like the strongest one.
+- **Being gentle alone isn't a plan:** a group where everybody's gentle does about as well as anything can. One gentle creature in a mean place gets eaten. They've got to find each other.
+- **A wall keeps a bad thing going:** the ones who could stop it aren't getting any on them.
+- **Embarrassment runs downhill:** somebody up top ought to be red and it lands on the woman with the grapes.
+- **There's a toll between one lonely person and another one:** the rules never say that you've got to be alone. They only send a bill when you aren't.
+- **A light needs a brake:** telling somebody to feel how tired he is doesn't help if he can't go home.
+- **Friends used to come for free:** the hours piled up on the walk to school and somebody took out the walk.
+- **If there's ice on the wing then say so:** a hint gives the listener permission to miss it.
+- **The biggest word can hide the truest one:** *I felt like nobody heard me* was in there and somebody picked up a rock.
+
 ## The sixty-third batch on the tag and the truck and the flute:
 
 - **One price was somebody's conscience:** a shopkeeper couldn't charge a maid more than a banker if he believed that they were worth the same.
