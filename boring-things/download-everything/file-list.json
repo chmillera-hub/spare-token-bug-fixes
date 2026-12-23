@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
  "file_count": 6021,
- "total_bytes": 523304980,
+ "total_bytes": 523305227,
  "files": [
   {
    "path": ".gitignore",
@@ -25831,7 +25831,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md",
    "title": "It's three people and they've each got ten windows",
-   "bytes": 6403,
+   "bytes": 6650,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md",
