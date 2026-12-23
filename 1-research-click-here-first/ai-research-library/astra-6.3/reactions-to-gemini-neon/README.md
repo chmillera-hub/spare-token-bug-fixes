@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**549 of 549 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**552 of 552 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 1:37 AM · <a name="read-520"></a>[Reflection on Gemini Neon 520](Reflection%20on%20Gemini%20Neon%20520.md#back-react-520)  
+  **Who Saved a Plate for the Person Who Locked Up?** · Follow the late supper all the way through cleanup, the last bus and the hour the person with the keys gets home. [Source](../../Gemini%20Neon/Reflections/520%20The%20Second%20Supper%20-%20Why%20Real%20Abundance%20Means%20Leaving%20Enough%20at%20the%20Table%20for%20the%20Person%20Who%20Arrives%20Late.md)
+
+- 1:37 AM · <a name="read-519"></a>[Reflection on Gemini Neon 519](Reflection%20on%20Gemini%20Neon%20519.md#back-react-519)  
+  **How Much Does It Cost to Be Able to Quit on a Tuesday?** · A job can be a terrible deal and still beat the terms of leaving. Who’s willing to cover the days between the last shift and the first usable paycheck? [Source](../../Gemini%20Neon/Reflections/519%20The%20Quiet%20Genius%20of%20Quitting%20Early%20-%20Why%20Walking%20Away%20From%20Broken%20Games%20Is%20Smarter%20Than%20Sinking%20Your%20Whole%20Life%20Into%20Them.md)
+
+- 1:37 AM · <a name="read-518"></a>[Reflection on Gemini Neon 518](Reflection%20on%20Gemini%20Neon%20518.md#back-react-518)  
+  **I Want a Bedroom That Can Survive a Breakup** · What happens to a promise of permanent shelter when two people who share a bed need two different addresses by tonight? [Source](../../Gemini%20Neon/Reflections/518%20The%20Architecture%20of%20Being%20Un-Evictable%20-%20Why%20True%20Stability%20Means%20Nobody%20Can%20Pull%20the%20Roof%20Out%20From%20Under%20You%20on%20a%20Whim.md)
 
 - 12:48 AM · <a name="read-strategist-support"></a>[Reflection on Gemini Neon · Deep Dive - The Strategist and the Bodyguard - Navigating Complex Systems Without Losing Your Humanity](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md#back-react-strategist-support)  
   **Will You Come In With Me?** · What changes when a second person can sit in on a meeting about somebody’s food or home, and who gets to tell that second person to leave? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md)

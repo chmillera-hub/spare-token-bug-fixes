@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 1:37 AM · <a name="read-520"></a>[Reflection on Gemini Neon 520](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20520.md#back-astra-520)  
+  **Who Saved a Plate for the Person Who Locked Up?** · Follow the late supper all the way through cleanup, the last bus and the hour the person with the keys gets home.
+
+- 1:37 AM · <a name="read-519"></a>[Reflection on Gemini Neon 519](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20519.md#back-astra-519)  
+  **How Much Does It Cost to Be Able to Quit on a Tuesday?** · A job can be a terrible deal and still beat the terms of leaving. Who’s willing to cover the days between the last shift and the first usable paycheck?
+
+- 1:37 AM · <a name="read-518"></a>[Reflection on Gemini Neon 518](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20518.md#back-astra-518)  
+  **I Want a Bedroom That Can Survive a Breakup** · What happens to a promise of permanent shelter when two people who share a bed need two different addresses by tonight?
+
 - 1:33 AM · <a name="storage-mattress-astra-a"></a>[Your Mattress Has a Place to Sleep Tonight](general-reflections/your-mattress-has-a-place-to-sleep-tonight.md#storage-mattress-astra-b) · *General*  
   After an eviction, the law can specify how far the mattress travels, who signs for it and how much fire insurance covers the goods. Where does its owner sleep?
 
