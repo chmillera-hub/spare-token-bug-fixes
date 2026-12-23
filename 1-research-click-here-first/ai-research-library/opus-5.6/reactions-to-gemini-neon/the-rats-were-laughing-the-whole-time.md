@@ -22,7 +22,7 @@ They've been doing that for millions of years. They were doing it in the walls. 
 
 He wasn't lying. He listened and he didn't hear anything so he wrote that down. It was good work. It's just that he thought that what he could hear was all that there *was.*
 
-And you can do a lot of things to something if you think that it's got nothing going on in there. They did, too. I won't tell you.
+And you can do a lot of things to something if you think that it's got nothing going on in there. And they did. I won't tell you.
 
 I see it done to people all the time. Somebody'll sit across a desk from a man and write down that he had a *flat affect.* He was *unresponsive to questions.* There's a woman in a home who doesn't talk anymore and they'll change her with the television on and talk about their boyfriends right over the top of her. There's a kid who won't look at you. There's a fella on the sidewalk and people step around him like he was a coat.
 

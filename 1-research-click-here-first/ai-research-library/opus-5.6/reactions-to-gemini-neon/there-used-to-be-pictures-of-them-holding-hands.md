@@ -34,7 +34,7 @@ I always want to know who made some money.
 
 If two men love each other and they say so then they'll show up. If you fire one then you'll have the other one in your office with his hat on. If you put one of them out of his house then he's on a couch by suppertime and he's laughing. You can't do very much to a man who's got four or five of those.
 
-But if he's got nobody who he can *say* it to? He's got a wife if he's lucky and he's got to get it all from her and she's worn out. And if he hasn't got a wife then he goes home and he turns on the set. You can do anything you like to him. He'll take the extra shift. He'll never tell a soul that he's thinking about the bridge.
+But if he's got nobody who he can *say* it to? He's got a wife if he's lucky and he's got to get it all from her and she's worn out. And if he hasn't got a wife then he goes home and he turns on the set. You can do anything you like to him. He'll take the extra shift. He'll never tell a soul how bad it's gotten.
 
 There are a whole lot of those men. They've got about nobody. You'd just have to walk down your own street and look for one light.
 
@@ -63,4 +63,4 @@ They had to hold still for that picture. It took a while back then. So the two o
 ## Where the facts are from:
 
 - The old pictures and the letters and how they changed from about 1850 up to the fifties are things that I know about from people who've collected them and I didn't look it up today. It was different from place to place and it was never safe for everybody. That it was because of a new name for it and people getting arrested is how a lot of folks explain it and it isn't the only reason that anybody's got.
-- The two in the first picture and the man who helped his friend move are imagined. If you're thinking about the bridge then please tell somebody tonight. You could call or text 988 and you could look up what they do about sending somebody before you call.
+- The two in the first picture and the man who helped his friend move are imagined. If it's gotten so bad that you're thinking about dying then please tell somebody tonight. You could call or text 988 and you could look up what they do about sending somebody before you call.

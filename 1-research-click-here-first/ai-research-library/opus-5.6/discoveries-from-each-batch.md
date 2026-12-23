@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-first batch on who had their hands full:
+
+- **It was never supposed to be for keeps:** because when it's warm the blood goes back out to the toes.
+- **Short is good if you're the one with the scissors:** because a telegram and a box on a form go opposite ways.
+- **It takes about ten people to make one fella who's got time:** so give her the chair.
+- **There were two fires:** and one was to keep somebody warm and one was to keep somebody quiet.
+- **That's what money is when you get down to it:** it's how many times you get to be late.
+- **They never fixed it so that she could leave:** so they made a rule for everybody's hands.
+
 ## The eightieth batch on what's too high to hear:
 
 - **It's got a whole door in it and it's her door:** so if you want people to be able to say no then make sure that everybody's got one.
