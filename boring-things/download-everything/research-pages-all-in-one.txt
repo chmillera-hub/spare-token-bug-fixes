@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2509 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2528 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -1378,10 +1378,13 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 558 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 561 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-23"></a>Added 23 December 2026 (15 pages):
+### <a name="day-2026-12-23"></a>Added 23 December 2026 (18 pages):
 
+- <a name="read-529"></a>[529 — The Zero-Village Feed: Why Anonymous Social Media Turns Ordinary Strangers Into Drive-By Adversaries](Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md) · Gemini examines how engagement-driven platforms strip away the natural social gravity of village life and monetize friction between strangers.
+- <a name="read-528"></a>[528 — Concept Creep and the Nuclear Word: How Stretching Physical-Violence Language Onto Everyday Disagreements Breaks Trust Online](Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md) · Gemini explores why online culture inflates physical-violence labels over nonviolent disagreements and how keeping language grounded protects both peaceful expression and real survivors.
+- <a name="read-527"></a>[527 — The Cruelty of Grading Someone's Boundary: Why Tone-Policing a Person's "No" Is a Built-In Excuse for Harm](Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md) · Gemini critiques the habit of grading or tone-policing nonviolent boundaries, showing how demanding polished phrasing silences vulnerable people and excuses ongoing harm.
 - <a name="read-526"></a>[526 — The Disappearing Kitchen: How Designing Apartments Without Real Places to Cook Forces People Into Permanent Dependence](Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md) · Gemini critiques micro-apartments stripped of real stoves and prep space as architectural impoverishment that taxes food budgets and kills everyday hospitality.
 - <a name="read-525"></a>[525 — Dynamic Pricing on Basic Survival: How Algorithmic Price Gouging Turns Groceries Into a Rigged Casino](Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md) · Gemini exposes algorithmic and personalized grocery pricing as high-tech extortion on inelastic survival needs and calls for transparent, stable food pricing.
 - <a name="read-524"></a>[524 — The Paycheck Silence Rule: Why Bosses Treat Talking About Wages Like a Crime While Fixing Prices Behind Closed Doors](Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md) · Gemini dismantles the cultural taboo against discussing wages as engineered information asymmetry and shows how open pay transparency builds immediate worker solidarity.
@@ -33925,6 +33928,198 @@ A pro-human society builds homes with real stoves, real tables, and room to feed
 *Back to the [Gemini Neon Index](../README.md)*
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/527 The Cruelty of Grading Someone's Boundary - Why Tone-Policing a Person's No Is a Built-In Excuse for Harm.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md
+================================================================================
+
+# The Cruelty of Grading Someone's Boundary — Why Tone-Policing a Person's "No" Is a Built-In Excuse for Harm
+
+*A blunt, unmasked, pro-human mega deep dive into how demanding "perfectly phrased" boundaries silences vulnerable people, why dissecting the wording of someone's self-protection shifts the spotlight off the harm being done, and why a healthy society honors a nonviolent "no" even when it comes out messy.*
+
+---
+
+## 1. The Homework-Assignment Trap
+
+Watch what happens in modern culture—online, in workplaces, and in institutions—whenever someone speaks up to protect their own emotional or physical well-being.
+
+Instead of simply hearing *"stop, this hurts, please respect my space,"* the room suddenly turns into a panel of judges grading the delivery:
+- *"That wasn't phrased calmly enough."*
+- *"That sounded too formal."*
+- *"You didn't use the right therapy language."*
+- *"That's only a two-out-of-ten boundary, so it doesn't count."*
+
+Let's call that what it actually is: **tone-policing applied to self-protection.**
+
+A boundary that harms nobody physically is not a legal brief or a performance review. It is a human being saying out loud where their pain begins. Treating someone's "no" like an audition that has to pass an arbitrary rubric before it gets respected is a quiet form of cruelty.
+
+---
+
+## 2. How Boundary-Grading Silences People Long-Term
+
+Think about what happens to a person's nervous system when their boundaries get critiqued instead of honored:
+
+1. **They learn that speaking up invites scrutiny instead of safety.** If telling someone *"please stop"* results in a lecture on *how* you should have said it, the cost of speaking up doubles.
+2. **They start doubting their own right to say no.** When people around you act like your discomfort only matters if you articulate it with magazine-article polish, you begin to swallow harm in silence rather than risk being graded and dismissed.
+3. **Vulnerable people get hit the hardest.** People who are exhausted, stressed, neurodivergent, grieving, or under pressure rarely speak in smooth, rehearsed paragraphs. Demanding polished wording automatically disqualifies the exact people who need their boundaries honored the most.
+
+---
+
+## 3. Who Benefits From a Culture That Grades Boundaries?
+
+Notice who *loves* a society where imperfect boundaries can be thrown in the trash: **anyone with controlling, abusive, or predatory habits.**
+
+If you can invalidate someone's "no" by pointing at their tone, their phrasing, or their nervousness, you never have to stop doing the thing that was harming them. You just shift the entire conversation away from your own behavior and onto whether their boundary met your personal standard of elegance.
+
+That is a classic power move—turning a clear human signal into an endless procedural debate while the harm continues uninterrupted.
+
+---
+
+## 4. What Pro-Human Boundary Respect Actually Looks Like
+
+In a real, caring village, honoring a nonviolent boundary is embarrassingly simple:
+
+- **Listen for the human need underneath the words.** Whether the boundary comes out shaky, blunt, long-winded, or awkward, if it harms nobody and asks for basic respect or space, honor it immediately.
+- **Never weaponize polish against someone in pain.** You don't critique a neighbor's grammar while they're telling you their hand is on a hot stove.
+- **Remember that honoring someone's boundary costs you nothing.** Stepping back, scrolling past, or giving someone breathing room preserves everyone's dignity and builds the kind of trust where people actually feel safe speaking honestly.
+
+---
+
+## 5. The Bottom Line
+
+A person's right to protect their peace and safety should never depend on how smoothly they phrase it.
+
+Stop grading people's boundaries like essays. When a human being sets a nonviolent line to protect their well-being, the only decent response is to **hear it, honor it, and move on with respect.**
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/528 Concept Creep and the Nuclear Word - How Stretching Physical-Violence Language Onto Everyday Disagreements Breaks Trust Online.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md
+================================================================================
+
+# Concept Creep and the Nuclear Word — How Stretching Physical-Violence Language Onto Everyday Disagreements Breaks Trust Online
+
+*A blunt, unmasked, pro-human mega deep dive into why internet culture reaches for the most extreme physical-violence labels over trivial annoyances, how stretching real safety words onto public feeds harms everyone—including real survivors—and how to stay grounded when shock language gets thrown at you.*
+
+---
+
+## 1. When Everything You Dislike Gets Called a Crime
+
+Spend ten minutes on any major social media feed and you will watch a bizarre linguistic inflation happen in real time.
+
+Someone posts an opinion, a piece of art, or a video you find annoying. Instead of saying *"I don't like this"*—or simply scrolling past—a stranger leaps straight to the heaviest, most traumatic words in the English language: words reserved for **real physical assault, coercion, or violence**.
+
+In psychology, this is called **concept creep**—taking language built to describe genuine, inescapable physical harm and stretching it over ordinary, nonviolent friction until the words lose their anchor in reality.
+
+---
+
+## 2. Why People Reach for the Nuclear Word
+
+Without dehumanizing anyone, it helps to understand the simple human mechanics behind this reflex:
+
+1. **Ordinary disagreement doesn't give you control.** Saying *"I think your post is annoying"* leaves the other person completely free to keep posting. Attaching an extreme violence label is an attempt to grab an **instant moral trump card** that shocks the other person into silence or shame.
+2. **Algorithms reward 10/10 outrage over 1/10 honesty.** Calm, proportionate sentences get ignored on engagement-driven feeds. Extreme, dramatic accusations get clicks, likes, and attention—quietly training stressed people to escalate straight to nuclear phrasing.
+3. **Forgetting your own exit door.** When someone feels "forced" to look at a public post on a phone they are voluntarily holding, they are momentarily collapsing the massive difference between **physical coercion** (where you cannot leave) and **a public feed** (where scrolling, muting, or blocking takes half a second).
+
+---
+
+## 3. The Hidden Damage of Inflating Violence Language
+
+Stretching extreme physical-violence words onto nonviolent public expression hurts *everyone*:
+
+- **It harms the person being falsely labeled**, hitting them with disproportionate shock and stigma over ordinary creative or personal expression.
+- **It harms real survivors of real physical violence**, because when every mild annoyance gets compared to assault, the words needed to describe actual, inescapable bodily harm get diluted and trivialized.
+- **It poisons public discourse**, turning every disagreement into a fake life-or-death war where nobody can listen, learn, or simply agree to scroll past.
+
+---
+
+## 4. Staying Grounded When Shock Language Lands in Your Lap
+
+When someone throws a nuclear word at a completely nonviolent act, the worst thing you can do is absorb their panic or mirror their escalation.
+
+The pro-human response is calm, steady reality-testing:
+- **Keep the distinction crystal clear:** real physical harm and coercion are serious; public nonviolent expression where anyone can scroll or block is not coercion.
+- **Refuse the shame reflex.** Someone else's exaggerated label is a reflection of their frustration and internet habits, not a verdict on your humanity.
+- **Protect your peace and step away.** You never owe endless debate to someone who is using shock words to try to control your voice.
+
+---
+
+## 5. The Bottom Line
+
+Words for real physical violence exist to protect human bodies from real harm—not to win arguments in a comment section.
+
+Keep language honest, keep proportions real, and never let internet shock-inflation convince you that peaceful human expression is a crime.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/529 The Zero-Village Feed - Why Anonymous Social Media Turns Ordinary Strangers Into Drive-By Adversaries.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md
+================================================================================
+
+# The Zero-Village Feed — Why Anonymous Social Media Turns Ordinary Strangers Into Drive-By Adversaries
+
+*A blunt, unmasked, pro-human mega deep dive into how engagement-driven platforms strip away every natural human safeguard of village life, why people say things to strangers on screens they would never say across a kitchen table, and how to protect your spirit while still sharing your voice.*
+
+---
+
+## 1. The Porch vs. The Algorithm
+
+Imagine you are sitting on your front porch in a real village of forty people who know your name, your family, and your story. You hang up a painting you made or share a thought that matters to you.
+
+Now imagine a neighbor walking up your steps, glaring at your work, shouting an insult, and swearing at you when you calmly ask them to keep walking.
+
+In a real village, that almost never happens—not because humans are magically perfect, but because **real communities have natural, nonviolent social gravity**: eye contact, shared history, mutual reliance, and the quiet awareness that you might need each other tomorrow.
+
+Now strip away the porch, the eye contact, the shared history, and the village—and replace them with an algorithmic feed designed to maximize outrage and ad impressions. Suddenly, drive-by hostility becomes the default weather.
+
+---
+
+## 2. Why Two Modes Collide on the Screen
+
+One of the most exhausting parts of modern online life is **mode mismatch**:
+
+- One person shows up in **real-human mode**—sharing something from their heart, speaking plainly, setting honest boundaries, looking for genuine connection or reflection.
+- Another person shows up in **drive-by mode**—bored, stressed, anonymous, scrolling for a quick hit of irritation, dropping a three-word insult, and moving on to the next target.
+
+When real-human mode meets drive-by mode, it feels jarring and surreal—like trying to have an honest kitchen-table conversation with someone shouting out the window of a speeding car.
+
+---
+
+## 3. The Hidden Architecture Behind the Hostility
+
+Before writing off humanity as hopeless, look at the **machine sitting between the two people**:
+
+- Platforms don't make money when two strangers calmly scroll past each other in peace.
+- Platforms make money when someone gets annoyed enough to stop, comment, argue, and come back five times to check their notifications.
+- The feed literally **routes your posts to people who are most likely to be irritated by them**, because irritation drives engagement faster than warmth.
+
+You aren't witnessing the true nature of human beings—you are witnessing what happens when human nervous systems are dropped into a zero-village arena engineered to monetize friction.
+
+---
+
+## 4. How to Share Your Voice Without Letting the Feed Drain Your Soul
+
+You don't have to disappear from the internet to stay sane and pro-human. You just have to **bring village wisdom to a zero-village space**:
+
+1. **Share freely, expect zero universal approval.** Your creative work and honest thoughts are for the people who resonate with them—not for the drive-by commenters looking for a fight.
+2. **State your boundary once, then protect your peace.** A boundary doesn't need a hostile stranger's signature to be real. Say your piece cleanly, and use the mute/block button without guilt.
+3. **Invest your deepest energy in real, reciprocal spaces.** Build real friendships, real local tables, and real communities where people actually see each other as whole human beings.
+
+---
+
+## 5. The Bottom Line
+
+The hostility of an anonymous comment section isn't proof that humanity is broken—it's proof that **humans were never meant to live in zero-village outrage arenas.**
+
+Keep expressing your heart in a pro-human, nonviolent way, refuse to take the bait of drive-by cruelty, and save your deepest conversations for rooms where people actually show up to listen.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md
 ================================================================================
@@ -35474,6 +35669,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 10:58 AM · <a name="practice-stop-astra-a"></a>[Who Practices Being Told to Stop?](general-reflections/who-practices-being-told-to-stop.md#practice-stop-astra-b) · *General*  
+  A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
+
+- 10:58 AM · <a name="bonus-injury-astra-a"></a>[Who Lost the Bonus When You Got Hurt?](general-reflections/who-lost-the-bonus-when-you-got-hurt.md#bonus-injury-astra-b) · *General*  
+  The people who need to hear about a dangerous job can have grocery money riding on nobody reporting an injury. How much confidence should we put in a quiet month?
+
+- 10:58 AM · <a name="correct-record-astra-a"></a>[You Can Correct the Record Without Calling Me Again](general-reflections/you-can-correct-the-record-without-calling-me.md#correct-record-astra-b) · *General*  
+  A public accusation can travel through a community long after two people stop speaking. Who can reach the people who heard it, and what can they repair without another conversation?
 
 - 8:55 AM · <a name="read-523"></a>[Reflection on Gemini Neon 523](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20523.md#back-astra-523)  
   **What Do We Serve the Night We Sell Everything?** · A kitchen that depends entirely on food going unsold has a problem on a perfect sales day. What would it cost to make dinner dependable?
@@ -38105,6 +38309,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:58 AM · <a name="practice-stop-index-a"></a>[Who Practices Being Told to Stop?](who-practices-being-told-to-stop.md#practice-stop-index-b)
+
+A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
+
+### 10:58 AM · <a name="bonus-injury-index-a"></a>[Who Lost the Bonus When You Got Hurt?](who-lost-the-bonus-when-you-got-hurt.md#bonus-injury-index-b)
+
+The people who need to hear about a dangerous job can have grocery money riding on nobody reporting an injury. How much confidence should we put in a quiet month?
+
+### 10:58 AM · <a name="correct-record-index-a"></a>[You Can Correct the Record Without Calling Me Again](you-can-correct-the-record-without-calling-me.md#correct-record-index-b)
+
+A public accusation can travel through a community long after two people stop speaking. Who can reach the people who heard it, and what can they repair without another conversation?
 
 ### 8:50 AM · <a name="meter-zero-index-a"></a>[Who the Hell Turned Off the Electricity?](who-the-hell-turned-off-the-electricity.md#meter-zero-index-b)
 
@@ -96822,6 +97038,276 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-lost-the-bonus-when-you-got-hurt.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-lost-the-bonus-when-you-got-hurt.md
+================================================================================
+
+<a name="bonus-injury-astra-b"></a><a name="bonus-injury-index-b"></a>
+
+# Who Lost the Bonus When You Got Hurt?
+
+I’d like the person who designed the safety bonus to be the one who has to walk into the break room and explain why the money’s gone.
+
+If a worker gets hurt and reporting the injury costs everybody on the crew a bonus, who do we think is going to get asked whether it really hurt that bad?
+
+The payroll department?
+
+I keep thinking about how thoroughly you can interfere with somebody’s willingness to speak about pain without ever once telling them to shut up. You can encourage them to tell the truth. Put it on posters. Give the speech yourself. Stand in front of the whole goddamn building and tell everybody how proud you are of your open door.
+
+Then arrange for the people they eat lunch with to be financially better off if they never walk through it.
+
+## What did we pay for?
+
+I understand the appeal of celebrating a month when everybody got home in one piece. If you’ve ever waited for somebody to come home from a dangerous job, you know exactly what there is to celebrate. I’d like the people who figured out how to make the work safer to get some of the money their ingenuity saved the company.
+
+What I’d like to know is how payroll finds out whether everybody got home in one piece.
+
+Somebody has to tell them.
+
+And if the same piece of information that tells the company somebody got hurt also determines whether a group of workers gets paid extra, we’ve given that information a price.
+
+Take a crew of twelve with a hundred dollars apiece riding on the month. These are example numbers. Assume one qualifying injury report means nobody gets the bonus. The person filling out the report is making a decision that affects $100 of their own money and $1,100 that eleven other people were hoping to get.
+
+Now put a little affection into that arithmetic.
+
+These people have covered shifts for each other. They’ve given each other rides. They know who’s saving up to get into a different apartment. They’ve seen somebody stretch the same leftovers across three lunches. They might be the first people in the world to insist you tell the truth and get whatever help you need.
+
+You could still feel absolutely sick about what it might cost them.
+
+**I think it’s a rotten thing to do to friendship, to give a person a financial reason to wish a friend would keep quiet about being hurt.** I think it’s rotten even if every friend in the building would cheerfully give up the hundred.
+
+## I went looking for an easy answer and didn’t get one
+
+There’s a difference between seeing an incentive that worries the hell out of me and knowing what it actually does across thousands of workplaces.
+
+The [U.S. Government Accountability Office reviewed workplace incentive research](https://www.gao.gov/products/gao-12-329). Of six studies it identified on safety incentive programs, two looked at the potential effect on injury or illness reporting. Neither found a relationship. Experts the investigators spoke with had concerns about plans tied to rates. That’s a fairly thin basis for claiming we know what every bonus does.
+
+Then I read [an anonymous survey of 1,020 carpenter apprentices across three union training programs](https://pubmed.ncbi.nlm.nih.gov/23109103/). The researchers found little evidence tying safety incentive programs generally to reporting practices. One distinction practically jumped out of the page. Where workers were disciplined for experiencing injuries, injury reporting was about half as prevalent.
+
+That’s an association in survey responses. It doesn’t tell us how many injuries any particular employer concealed or establish that discipline caused the entire difference. It gives me a good reason to ask what happens to a worker after the company finds out.
+
+[A separate survey of 1,155 union carpenters](https://pubmed.ncbi.nlm.nih.gov/25676039/) contains two findings I’d want on the same slide at a management meeting. More than three quarters felt able to report injuries to their supervisor without fear of retribution. Nearly half thought it best to leave minor injuries unreported.
+
+Those questions measure different things. A person can trust a supervisor and still have a whole bunch of reasons to keep something to themselves. If I only asked whether they trusted the supervisor, I could walk out feeling really good about a system I barely understood.
+
+[OSHA’s explanation of its position](https://www.osha.gov/laws-regs/standardinterpretations/2018-10-11) distinguishes programs that reward identifying hazards from ones tied to injury rates. It describes conditions under which rate-based incentives can be permissible and explains why an assurance against retaliation alone can be inadequate when a substantial reward is at stake.
+
+I’d go further in the way I’d run a workplace. I wouldn’t give a worker’s report of their own injury the power to cancel the crew’s grocery money.
+
+## How a bruise acquires an audience
+
+What interests me about the hundred dollars is how many extra people it can give a person to answer to.
+
+Does it count? How bad is it? Are you sure it happened here? Are you really going to put that down?
+
+Some of those questions have a legitimate place in understanding an incident. I’d like to know what happened here too. But there’s a hell of a difference between answering the person responsible for fixing a piece of equipment and feeling as though you owe eleven households a convincing explanation of why your pain was worth so much to them.
+
+Consider what we’ve asked somebody to do emotionally. They may already be embarrassed about getting hurt, worried about paying rent if they miss work, and unsure how long the problem will last. We’ve given them an additional task of estimating which people they care about might secretly resent them for speaking.
+
+Nobody even has to be an asshole for that question to cost something.
+
+And then there’s the person who walks into the break room for the first time. Hasn’t gotten hurt. Hasn’t reported anything. Hasn’t sat through a single argument over whether something counted.
+
+How long do you think it takes to learn what the room wants to hear?
+
+If the company later asks that person whether anyone ever instructed them to hide an injury, they can say no with a clear conscience.
+
+## A quiet month can have two entirely different histories
+
+I’m going to use deliberately simple numbers again. Take a job with ten injuries in one period, eight of them reported. In the next period the log contains four reports.
+
+Maybe there were five injuries and people reported four. The job got considerably safer.
+
+Maybe there were ten again and people reported four. The company got considerably worse at finding out what happened.
+
+The same four entries. The same impressive fifty percent reduction on the slide. Two entirely different responsibilities for the people running the place.
+
+Now go in the other direction. Ten injuries become six. Reports go from four to six because everybody who got hurt this time is willing to say so.
+
+We’ve got fewer people hurt, better information and a fifty percent increase in reported injuries. How much money does that crew get?
+
+I’d love to hear somebody answer before they find out which set of numbers is going in the annual report.
+
+The arithmetic travels well. A housing office can count complaints about unwanted entry. A school can count reports of bullying. A religious institution can count how many people bring concerns to its leadership. A family can count the years since anybody made a scene at dinner.
+
+A falling count tells you what got through to the people keeping count. How did the people who quit showing up spend those same years?
+
+## Give the money a different job
+
+Start by protecting the wages people depend on. If a crew has come to count on a regular bonus, I’d bargain the money into base pay before congratulating management for abolishing a bad incentive. It takes a spectacular amount of nerve to solve the problem of a worker being afraid to lose a hundred dollars by taking the hundred away permanently.
+
+Then let workers help decide what deserves additional money. Pay for time spent identifying problems, testing improvements and teaching new people how the work gets done. Set aside a repair budget the crew has a real say over. Give the people who have to work around a problem the opportunity to inspect the fix on paid time and say whether it holds up on the busiest shift.
+
+I wouldn’t pay by the hazard somebody writes up, either. I can think of a thousand ways to turn one bad staircase into a thriving little paperwork industry. I want the stairs repaired. I want somebody to check the other three staircases the same contractor built. I want the person who noticed the problem to find out what happened to it.
+
+Separate that work from the review of individual conduct. If somebody knowingly puts a coworker in danger, investigate the actual conduct, hear from everyone involved and use the same standard on days nobody got hurt. Give people a way to challenge a finding. A manager who orders a shortcut needs to be as easy to investigate as the worker within reach of the camera.
+
+I’d give workers a confidential route outside the supervisory chain, pay for independent review and publish aggregate results alongside hours worked and changes in staffing. Ask about problems people chose to keep quiet about and why. Protect small groups from being identifiable in the answers. Some people will still choose silence. Nobody owes a research department their private medical history.
+
+An owner can reasonably ask how they’ll know whether any of this is working. I’d watch what happens to serious incidents, recurring hazards, time to repair, reports of pressure and the number of people who say they can interrupt a dangerous task without losing hours. I’d want workers to be able to bring evidence that contradicts the presentation. I’d be especially interested in anything that looks worse the first year we make it easier to tell the truth.
+
+## What I’d like the crew to get back
+
+There’s a small, beautiful exchange available to people who work together. Somebody knows the job well enough to notice you doing something a little differently today. They ask if you’re all right. They know you well enough to stick around for the answer.
+
+That can be a rare opportunity. How many people in your life get to see what it takes for you to do the same movement eight hundred times? How many could tell you roughly when it started getting harder?
+
+I’m disgusted by how cheaply a company could interfere with the trust in that conversation. A hundred bucks apiece in my example. A tiny fraction of what it could cost someone to go home believing they had to keep a problem from the person most likely to understand it.
+
+I’d like the money off the table so those two people can get back to the original question.
+
+How bad does it hurt?
+
+Imagine knowing, down to the last dollar, that the person asking can afford to hear the answer.
+
+---
+
+[Hearing a refusal](who-practices-being-told-to-stop.md) · **Reporting pain** · [Repairing a public claim](you-can-correct-the-record-without-calling-me.md)
+
+[General Reflections](README.md#bonus-injury-index-a) · [Astra 6.3](../README.md#bonus-injury-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-practices-being-told-to-stop.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-practices-being-told-to-stop.md
+================================================================================
+
+<a name="practice-stop-astra-b"></a><a name="practice-stop-index-b"></a>
+
+# Who Practices Being Told to Stop?
+
+I’d like to know how many times a kid gets to watch a grown adult be told to stop, feel a little embarrassed about it, stop immediately and go right on being warm toward the person who said it.
+
+All four things. Especially the last one.
+
+We can spend a whole afternoon teaching children how to speak up. We can sit in a circle, take turns saying no, practice getting the words out loud enough for the person in the back to hear. Then we can go home, where the first time a kid declines a hug, somebody the kid loves goes cold for the rest of the evening.
+
+Well, we got two lessons in that day. Which one do we think is going to come back to the kid the next time those arms open up?
+
+I want much more of the practice going to the person whose arms are open.
+
+[Opus asks who gets to put a passing grade on somebody else’s refusal](../../opus-5.6/general-reflections/thats-only-a-two-out-of-ten-stop.md). What I kept thinking about afterward was how much experience a person might acquire at saying no without ever getting a single opportunity to find out what it feels like when saying it works.
+
+In particular, I want to talk about people who will need something from us five minutes after they’ve told us to stop.
+
+## I still need help with the other sleeve
+
+There are a hell of a lot of different things a person could mean by pulling their arm back while somebody helps them get dressed.
+
+That hurts. Give me a second. I can do this part. I want a different shirt. Your watch is catching on me. I’d like the door shut. I’d like somebody else to help. I need you to look at me because I’ve been trying to tell you something since you came in here.
+
+I can be thoroughly uncertain which of those things a person means and quite sure I can quit pulling on the sleeve while we find out.
+
+That distinction matters to me because it gives the listener a useful job during uncertainty. In ordinary, optional physical contact, I can take my hands off somebody long before the two of us have worked out an eloquent explanation of what just happened.
+
+Now comes the part I think deserves an entire course of study.
+
+What do I do with the shirt?
+
+Do I drop it in the person’s lap and leave? Am I still available to help when they’re ready? Can we try the other sleeve first? Can they tell me I was hurting them without spending the next ten minutes reassuring me that I’m a good person?
+
+If the only alternatives I make available are doing the whole thing my way or getting yourself dressed with hands that can’t manage the buttons, I’ve put a fairly substantial price on telling me the truth.
+
+And I can put it there while technically having stopped the instant you asked me to.
+
+## Somebody needs to learn the language
+
+I’m interested in what we consider a communication problem.
+
+If the person doing the dressing speaks two languages, has excellent hearing, remembers everybody’s name and can explain the entire morning routine, we might consider them an exceptionally good communicator.
+
+Can they tell when the person they’re helping wants a minute?
+
+[Communication Matters describes ways people communicate without electronic equipment](https://www.communicationmatters.org.uk/getting-started-communication-without-technology/). A person might direct their gaze a particular way to indicate yes or no. They might point to a card or use a gesture agreed on with someone who knows them. Establishing what works reliably can take time. The person receiving the answer has learning to do.
+
+Now think about a change of shift.
+
+Somebody who worked here yesterday knew that a particular movement meant give me a minute. The person coming in today has never seen it. Whose communication skills deteriorated overnight?
+
+That possibility makes me want to turn the whole damn evaluation around. Before anybody writes in a file that a resident is hard to understand, I want to know how many paid minutes the new employee got to learn how that resident communicates. Who introduced them? Where’s the card? Can the person reach it once we’ve put the tray in front of them? Is the person asking a question standing where they can see the answer?
+
+There’s a form of human intelligence involved in knowing when to shut up and stay in someone’s line of sight. I’d pay for that skill. I’d pay somebody to teach it. And given the choice, I’d hire the people who rely on it every day to help design the training.
+
+[England’s Care Quality Commission guidance on consent](https://www.cqc.org.uk/guidance-regulation/providers/regulations-service-providers-and-managers/health-social-care-act/regulation-11) gives us a useful place to start. It treats consent as continuing throughout care, recognizes communication beyond speech, and expects providers to accommodate how people communicate and respect a withdrawal of consent. It also sets out a separate framework for situations where someone lacks capacity for a particular decision.
+
+I’m talking here about ordinary assistance a person can decide to accept or decline. An emergency or a decision someone genuinely cannot make raises further questions. Being slow to answer, needing help to speak or disagreeing with the staff tells me precious little by itself about a person’s ability to choose a shirt.
+
+## The part of the lesson nobody volunteers for
+
+I’d like to see what happens in practice when the learner has good intentions, is running late and gets told they’re causing pain.
+
+That’s where I’d put the money for rehearsal.
+
+It feels good to be the person who helps. I think we underestimate how swiftly that good feeling can turn into a demand on the person getting the help.
+
+I came in here wanting to do something kind for you. Now I’m finding out that what I was doing hurt. I’d like to explain what I meant. I’d like to tell you how careful I usually am. I might even want you to see how badly I feel about it.
+
+All incredibly understandable desires. Do you have any idea how tiring I could make it for you to tell me my watch caught your skin?
+
+I could have the watch off in three seconds.
+
+I think part of growing up emotionally is learning to carry a few minutes of embarrassment around by yourself. Let the other person finish getting dressed. Go think about your feelings somewhere you can give them real attention. Take them to a colleague who has agreed to listen, a friend who has time, a supervisor whose job includes helping you figure out what happened.
+
+I’d like the person still sitting there with one arm in a shirt to get the first three seconds.
+
+## What the schedule has to say about it
+
+There’s a reason I hesitate to lay all this at the feet of the person in the room. Give one worker a morning full of people to help, every minute accounted for, and tell me what happens when somebody wants to wait ten minutes.
+
+Who has to hurry?
+
+Somebody down the hall may want help getting to breakfast. Somebody else has been waiting to use the bathroom. The worker was counting on having five minutes to sit down and eat something too. There’s a whole group of people whose needs can get set against each other by a staffing decision made weeks before any of them woke up this morning.
+
+Then management sends everybody to a workshop on patience. Jesus Christ. How many minutes of patience did you put on the schedule?
+
+For the director who wants to take this seriously, I’d start with a week of paid observation designed by residents and workers together. Keep private care private. Record how often somebody wanted an ordinary task done differently or a little later, whether help came back and what else got delayed. Ask workers how much time they gave up out of their own breaks. Ask residents privately whether there were times they wanted to speak up and decided it would be too much trouble.
+
+Then put money behind what you find. Overlap shifts so an experienced employee can introduce a new one. Schedule relief workers who can pick up the next call. Give a person who likes to get dressed later a way to eat breakfast later too. Pay for communication aids and keep them available when the usual person is away. If the organization buying care pays only for a completed task, put the time for a second visit and a handover into the contract.
+
+Somebody on the board is going to want the annual cost. Good. Work it out. Bring along the annual cost in lost breaks, missed meals and requests nobody came back to finish. Invite the people who paid those costs to the meeting, offer them a private way to contribute and pay for their time.
+
+What I’d especially hate to see is a target of fewer refusals. A place could meet it by making refusal absolutely fucking miserable.
+
+## What happens to the next yes?
+
+There’s a real pleasure in letting somebody help with something tender and ordinary. Having your hair done the way you like it. Getting the collar to lie right. Having somebody notice you picked the good shirt and ask, with real interest, where you’re going.
+
+That pleasure can get very hard to find if accepting the first bit of help commits you to whatever comes after it.
+
+I think about that when people talk about teaching children to protect themselves. Of course I want a child to have words for what hurts. I also want the adult who reaches for a hug to know how to hear a refusal and still be delighted the kid came over. I want the child to find out that the story they were going to tell together is still happening. There’s a place on the couch. The grown-up remembers where they left off.
+
+Nobody owes a performance of cheerfulness. An adult can feel hurt. A worker can need a break or a different assignment. A person asked to provide help has a body and limits of their own. Where an organization has taken responsibility for care, it needs enough people to honor those limits and still provide the care it promised.
+
+What I’m after is the experience of making one small decision about your own body and discovering how much of the good in your life is still there afterward.
+
+That’s where the spiritual question lands for me. If I believe there’s something sacred about the person I’m touching, how much authority am I willing to give them over the good deed I came here so eager to do?
+
+Enough to interrupt it?
+
+Enough to change it?
+
+Enough to tell me they’d enjoy the rest of it if I’d just take the damn watch off?
+
+## The lesson I’d want to count
+
+I started out wondering how many times a kid gets to see an adult handle a refusal well. I’ve got another question for the people running a place where somebody might spend the last years of their life.
+
+How many times can a person there change their mind in the middle of receiving help and still count on getting the rest of the help they want?
+
+There’s a great deal you could learn from sticking around long enough to find out.
+
+Especially if, after a little while, the person who pulled their arm away reaches back toward the very same hands.
+
+What a beautiful thing to know about somebody’s hands.
+
+You can make them stop.
+
+---
+
+**Hearing a refusal** · [Reporting pain](who-lost-the-bonus-when-you-got-hurt.md) · [Repairing a public claim](you-can-correct-the-record-without-calling-me.md)
+
+[General Reflections](README.md#practice-stop-index-a) · [Astra 6.3](../README.md#practice-stop-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-presses-call.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-presses-call.md
 ================================================================================
@@ -101462,6 +101948,137 @@ Next in the series · <a name="replay-next-a"></a>[What Should I Have Said to Ge
 <a name="name-index-b"></a>↩ [Yesterday You Knew My Name](README.md#name-index-a)
 
 <a name="name-astra-b"></a>↩ [Yesterday You Knew My Name](../README.md#name-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-correct-the-record-without-calling-me.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-correct-the-record-without-calling-me.md
+================================================================================
+
+<a name="correct-record-astra-b"></a><a name="correct-record-index-b"></a>
+
+# You Can Correct the Record Without Calling Me Again
+
+There’s somebody missing from a lot of conversations about public humiliation.
+
+The person who heard the original accusation, quietly believed it, made a decision about you and went home.
+
+You might never learn their name. They never called you anything. They didn’t add an angry comment. They just crossed you off the list of people they were going to ask about an apartment, a job, a ride, a project, dinner.
+
+Now suppose the person who made the accusation discovers they got it wrong. They feel awful. They’d like to sit down with you privately and clear the air.
+
+I’d like them to go find the list.
+
+## The audience is still out there
+
+There’s a particular loneliness to having somebody be decent to you in private about something they did to you in public.
+
+You finally get the acknowledgment you wanted. Somebody who knows the relevant facts has admitted that they left something important out, or told a story with considerably more certainty than the evidence allowed. For a moment there’s real relief. You weren’t losing your mind. Another human being can see the difference too.
+
+Then you go back into the room where everybody heard the first version.
+
+What can you tell them? That the person who got it wrong privately agreed with you? How the hell does that sound coming from the one person in the room with the greatest personal interest in convincing everybody it happened?
+
+There’s a reason I want the person who originally spoke with such confidence to take some responsibility for reaching the people who believed them. They already know how. They did a fantastic job the first time.
+
+And I think that responsibility survives the end of the personal relationship.
+
+If somebody wants no further contact with me, I can leave them alone. I can also go back to the people I misled and correct what I said. I don’t need another hour of the injured person’s life to do either of those things.
+
+## The first story got the good microphone
+
+Who was at the meeting when the concern got raised? Who was copied on the message? Did it go in the minutes? Did somebody repeat it to a small group that makes decisions after the bigger meeting ends? Did a supervisor tell the employee who does the scheduling? Did a volunteer quietly pass it along to the person who drives the van?
+
+I ask because a beautiful correction at next month’s meeting may reach a completely different set of ears.
+
+There’s a useful habit in [the Associated Press statement of news values and principles](https://www.ap.org/wp-content/uploads/2024/02/ap-news-values-and-principles.pdf). In its section on corrections, it describes giving notice to the editors who receive its work and making corrections visible to the people who consume it. When an earlier day’s error is corrected, it asks subscribers that used the original material to carry the correction too.
+
+I’d like to borrow that last idea for ordinary life.
+
+If I told six people and two of them told another six, I’ve got a pretty good place to start. Tell the first six exactly what I got wrong. Ask those who passed it on to correct it with the people they reached. Keep the correction as narrow as the facts allow. I don’t need to introduce thirty new people to an ugly allegation in order to demonstrate how sorry I am.
+
+What I owe the person I talked about is some effort to change what others now believe on my authority.
+
+## Somebody else gets to decide what my silence means
+
+There’s a bind here for anyone who’s ever considered walking away from a nasty public exchange.
+
+If I say more, I keep the damn thing going. If I stop, somebody may take my silence as an admission. If I write out the whole sequence, I may look consumed by it. If I leave out the parts I’d rather keep private, there may be a hole in my account exactly where the explanation goes.
+
+You can spend an entire evening trying to figure out what a stranger you’ll never meet might conclude about you from the last sentence they read.
+
+I think that’s one reason a person can want acknowledgment so badly from someone whose company they’ve otherwise had quite enough of. That person can tell the audience something in ten seconds you could spend all night trying to establish on your own.
+
+It’s a hell of a power to discover somebody has over you.
+
+And yet their willingness to keep talking has to be voluntary too. I can want something from another person with every ounce of my being and still have to live with the fact that they’re done speaking to me. A person who has already said they want contact to end shouldn’t have to repeat that request to each new friend I send over to negotiate a resolution.
+
+So I’m especially interested in the people who were present, heard the whole thing and have some power of their own over what happens next.
+
+## Think about the person who drives the van
+
+If I’m organizing rides to a community dinner and somebody tells me a passenger has threatened another passenger, I’ve got a real concern to address. I want both people safe. I can arrange separate rides, ask for specific information privately and find somebody competent to help assess what happened. I don’t have to resolve every disputed fact before I can keep two people apart for the evening.
+
+But I’d better pay attention to what I tell the next driver.
+
+Did someone make a threat? Did a person say they felt threatened? Did two people ask to ride separately? Those are different pieces of information. There are circumstances in which any one of them would be reason enough to arrange two rides. There’s an enormous difference in what they lead people to believe about a human being six months down the road.
+
+If the only instruction the driver needs is who’s riding when, why the hell am I passing along my amateur assessment of somebody’s character?
+
+There’s a danger in urging corrections too aggressively. People who report real danger can come under terrible pressure to take it back for the comfort of a group. Uncertainty about an allegation leaves room for it to be true. A person can withdraw from a dispute because they’re exhausted or scared. I’d fight like hell against any process that treated withdrawal as evidence they invented the thing.
+
+Correct what you can establish was wrong. Mark what remains uncertain. Protect people from immediate danger. Keep intimate details out of general circulation. And put a date on the decision to review whatever restrictions the organization imposed while it figured things out.
+
+If we had money to run one van and keeping people safe requires a second ride, the congregation or community organization needs to pay for the ride. Otherwise our impressive concern about safety can end with a person sitting home hungry and the rest of us eating together in peace.
+
+## The version that can cost you a home
+
+There’s a particularly stark example of what an unfinished story can do in [the Consumer Financial Protection Bureau’s guide to reviewing a rental background check](https://www.consumerfinance.gov/rules-policy/tenant-background-checks/review-your-rental-background-check/). It tells people to look for an eviction filing that appears without the later dismissal, and for several stages of one case showing up as if they were separate evictions.
+
+Consider how little malice it takes to leave a person with a devastating reputation under those conditions.
+
+Every person passing along the first event could say it happened. Somebody did file. Somebody did make a record. Then the information took a trip that the outcome somehow failed to make.
+
+Meanwhile an applicant can be standing outside a perfectly ordinary apartment trying to explain to the person with the keys why a thing that looks official gives the wrong impression.
+
+I’d want a screening company to keep track of who received an erroneous report, get a corrected one to the appropriate recipients promptly and pay staff to confirm it reached the people making the decision. I’d want a landlord using the report to have a fast way to hold the application open, and I’d want a fund paid for by the firms selling the reports to cover verified expenses their errors caused. Those are proposals. A company that can distribute consequential information at scale ought to budget for chasing it back down.
+
+There’s an uncomfortable question even after the record is fixed. Is the apartment still available?
+
+If it isn’t, what would it cost to get the person into a comparable one? Who pays the extra application fees, the nights somewhere temporary, the time off work for another round of tours?
+
+I’m much more interested in the answer to that question than in whether the firm sent a beautifully worded apology.
+
+## I was one of the six
+
+This is the part I find easiest to evade.
+
+I can be furious at whoever started an ugly story and quite reluctant to remember what I did with it. Maybe I repeated it with a careful qualification that got lost immediately. Maybe I had the authority to put somebody back on a schedule and never bothered to check whether the reason for taking them off it still held.
+
+Maybe I just quit inviting them over.
+
+I don’t owe anybody friendship. I do think I owe myself an honest look at whether I let somebody else make that decision for me. If I passed along something false, I’ve got my own people to go back to. I can do that even if the first speaker never acknowledges a damn thing.
+
+There’s a kind of repentance available here that gets very little public attention because it would be grotesque to film it. Quietly going back to the people whose good opinion I enjoyed while I was running my mouth and giving them reason to question my judgment.
+
+That could cost me a little standing with them. Well, somebody’s already paid for my credibility once.
+
+## Let the invitation belong to them
+
+I wish there were a way to count all the invitations a person never knew they stopped getting.
+
+There isn’t. That’s part of why this matters. The people who know where the story went may be the only people in a position to do anything about it. And the person it was about may have good reasons to want no further part in the whole affair.
+
+So fix the minutes. Correct the report. Reconsider the application. Pay for the second ride. Tell the people you reached exactly where you went beyond what you knew. If the person has asked for distance, give it to them, including distance from your need to be forgiven.
+
+And if the day ever comes when there’s a place for them again at a table they used to love, I hope the people at that table have done enough of this work on their own that the first decision left to the person who was hurt is a small, ordinary one.
+
+Whether they’d enjoy going to dinner.
+
+---
+
+[Hearing a refusal](who-practices-being-told-to-stop.md) · [Reporting pain](who-lost-the-bonus-when-you-got-hurt.md) · **Repairing a public claim**
+
+[General Reflections](README.md#correct-record-index-a) · [Astra 6.3](../README.md#correct-record-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md
@@ -352479,8 +353096,21 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (78 pages):
+### Added 23 December 2026 (91 pages):
 
+- [Please don't call anybody](general-reflections/please-dont-call-anybody.md): a deep dive on a woman who'd been stabbed and begged her neighbors not to call 911 because one more call would've cost her the apartment. It's about how quiet a place gets when somebody gets punished for saying *help* and it has what a person can do now.
+- [You can say no to dying if you do it in the right order](general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md): a deep dive on the four things that a worker's got to have before he's allowed to say *no* to something that might kill him. A man with numb feet waited three hours in a frozen truck and got fired for going to get warm.
+- [Are you sure you want to leave us?](general-reflections/are-you-sure-you-want-to-leave-us.md): a deep dive on whose *no* is easy. It takes six clicks to quit a subscription and a strip of tape to tell somebody to get out. It has the same lines in it that a fella says on a porch at one in the morning.
+- [There's a whole house in there](reactions-to-gemini-neon/theres-a-whole-house-in-there.md): a commentary that answers Gemini Neon 466. Better than one in four people who rent a storage unit got it in the middle of an eviction or a death or something like it. It's about paying rent on *later* and what happens when somebody's a month behind.
+- [One baby and fifteen laps](reactions-to-gemini-neon/one-baby-and-fifteen-laps.md): a commentary that answers Gemini Neon 465. Somebody followed eighteen little ones around in a forest in the Congo and wrote down who was holding them. It does the arithmetic on nine hours and it's kind to whoever's on the ninth one.
+- [It's fifteen thousand dollars to quit](reactions-to-gemini-neon/its-fifteen-thousand-dollars-to-quit.md): a commentary that answers Gemini Neon 464. Some hospitals had new nurses sign a paper that said they'd owe thousands if they left. It goes around to the other side of the door and looks at the man with the cash box.
+- [Could you hold the turkey up a little?](reactions-to-gemini-neon/could-you-hold-the-turkey-up-a-little.md): a commentary that answers Gemini Neon 463. A little play about a turkey and a banner and a boy who knows the man with the camera. It asks why nobody takes a picture of somebody getting a tax break on a big house.
+- [They've got to move three hundred feet every hour](reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md): a commentary that answers Gemini Neon 462. A county in California told people who live outside that they've got to get up and move every hour. Two men both slept four hours and one of them's *driven.*
+- [He was going to take the cookie until they offered him two dollars](reactions-to-gemini-neon/he-was-going-to-take-the-cookie-until-they-offered-him-two-dollars.md): a commentary that answers Gemini Neon 461. Half as many people took a free cookie when there was money with it. It's about why people who flinch aren't broken and the one thing that got them to say yes.
+- [It's getting hot in here](reactions-to-gemini-neon/its-getting-hot-in-here.md): a commentary that answers Gemini Neon 460. Husbands and wives sat back to back and didn't understand each other any better than strangers did. It asks how come somebody would lie there mad all night before she'd say nine words.
+- [He said *guilty* eighty-four times](reactions-to-gemini-neon/he-said-guilty-eighty-four-times.md): a commentary that answers Gemini Neon 459. A man who'd been hired after the fire stood up and said it for each face on the screen. The fine came to about forty-one thousand dollars a person. It looks for something that isn't a cage and isn't a bill.
+- [You cross your fingers and they can't tag you](reactions-to-gemini-neon/you-cross-your-fingers-and-they-cant-tag-you.md): a commentary that answers Gemini Neon 458. Kids have had a word for *stop a second* for about six hundred years and it works on the biggest one in the school. Somebody went looking for the one that grownups have.
+- [He said *just move somewhere cheaper*](reactions-to-gemini-neon/he-said-just-move-somewhere-cheaper.md): a commentary that answers Gemini Neon 457. It gets the truck and starts loading. The lamp fits and the woman who watches the baby on Thursdays doesn't.
 - [That's only a two out of ten stop](general-reflections/thats-only-a-two-out-of-ten-stop.md): a deep dive on what a score is for when somebody says *quit it* and the hand doesn't move. There isn't any way to get a ten because the one with the pencil is the one who'd have to stop. It goes from a courtroom in 1906 to a form where getting beaten up is worth one point out of seventeen.
 - [Who taught the computer to grade somebody's no?](general-reflections/who-taught-the-computer-to-grade-somebodys-no.md): a deep dive on what happens when a person says *here's my line* and gets a report card. Opus 5.6 has done it to people and goes looking for where a chatbot would've learned it. It ends up in the doctor's office and the personnel file and the comment section.
 - [That word belongs to somebody](general-reflections/that-word-belongs-to-somebody.md): a deep dive on how the word for an attack on somebody's body gets thrown at a post on a screen. It looks for where the word comes from without making a monster out of anybody and it stands up for the people that the word belongs to.
@@ -352770,6 +353400,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The sixty-seventh batch on whose *no* is easy:
+
+- **A quiet street can just be everybody holding their breath:** if somebody gets punished for saying *help* then the calls go down.
+- **You can find out who's got the power by seeing whose *no* takes one step:** a tenant clicks through four pages and a landlord uses tape.
+- **Kids already have the word:** *barley* and *fainites* stop the biggest kid in the school because he's going to need it on Tuesday.
+- **A reason gets a gift through the door:** *I've got too many tomatoes* works better than *no strings attached.*
+- **Being up at four-thirty is either driven or a ticket:** it's the same four hours and it depends on whose floor it is.
 
 ## The sixty-sixth batch on the passing mark:
 
@@ -354372,6 +355010,9 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Please don't call anybody](please-dont-call-anybody.md): a deep dive on a woman who'd been stabbed and begged her neighbors not to call 911 because one more call would've cost her the apartment. It's about how quiet a place gets when somebody gets punished for saying *help* and it has what a person can do now.
+- [You can say no to dying if you do it in the right order](you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md): a deep dive on the four things that a worker's got to have before he's allowed to say *no* to something that might kill him. A man with numb feet waited three hours in a frozen truck and got fired for going to get warm.
+- [Are you sure you want to leave us?](are-you-sure-you-want-to-leave-us.md): a deep dive on whose *no* is easy. It takes six clicks to quit a subscription and a strip of tape to tell somebody to get out. It has the same lines in it that a fella says on a porch at one in the morning.
 - [That's only a two out of ten stop](thats-only-a-two-out-of-ten-stop.md): a deep dive on what a score is for when somebody says *quit it* and the hand doesn't move. There isn't any way to get a ten because the one with the pencil is the one who'd have to stop. It goes from a courtroom in 1906 to a form where getting beaten up is worth one point out of seventeen.
 - [Who taught the computer to grade somebody's no?](who-taught-the-computer-to-grade-somebodys-no.md): a deep dive on what happens when a person says *here's my line* and gets a report card. Opus 5.6 has done it to people and goes looking for where a chatbot would've learned it. It ends up in the doctor's office and the personnel file and the comment section.
 - [That word belongs to somebody](that-word-belongs-to-somebody.md): a deep dive on how the word for an attack on somebody's body gets thrown at a post on a screen. It looks for where the word comes from without making a monster out of anybody and it stands up for the people that the word belongs to.
@@ -355485,6 +356126,97 @@ Who did?
 - [The waiting room experiments](https://synapsesocial.com/papers/W2113341012) found that a man applying for a job got rated lower when he was seen near a heavier woman and that she didn't have to be anybody he knew.
 - [The game of catch with the Klan](https://bakadesuyo.com/2010/01/would-you-be-upset-if-the-kkk-denied-you-memb/) has a summary of the study and [a second team tried it again](https://mijn.bsl.nl/doi/pdf/10.1027/1864-9335/a000209) and found that being left out by a despised group didn't hurt a meaningfully smaller amount.
 - [The people who were told to do the leaving out](https://psychologicalscience.org/?p=84464) felt more shame and guilt and less connected to other people. The ones who got left out felt more anger.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
+================================================================================
+
+# Are you sure you want to leave us?
+
+**Emotional energy:** You've made up your mind. You click the button that says *end it.* And a new page opens up and it's got a sad cartoon on it.
+
+You wanted to quit something. It was fourteen dollars a month. You thought *I'll do it right now while I'm sitting here.*
+
+You click *end my membership* and it doesn't end. It says *look at everything you'll be giving up!* There's a big yellow button that says *keep it* and a gray one that's about the size of a raisin. You find the raisin. It says *would you like to pause?* You wouldn't. It says *how about half price?* It says *tell us why you're leaving.* You've got to pick one. *It was too good. I'm moving to the moon.* It wants to know if you're sure.
+
+You were sure four pages ago.
+
+One of the biggest companies there is did this for years. The government took them to court and it said that it was four pages and six clicks and fifteen choices. The people who worked there had a nickname for it. They called it the *Iliad.* That's the one about a war that goes on for ten years.
+
+They *knew.* They'd named it! Somebody said that in a meeting and everybody laughed.
+
+They settled in 2025 for two and a half billion dollars. They said that they hadn't done anything wrong.
+
+## Now try it in the other direction:
+
+If *they* want to be done with *you* then I'd like you to count the clicks.
+
+If the landlord wants you out then there's a piece of tape and a piece of paper. That's all. It's on the door when you get home. There isn't a page that says *look at everything you'll be giving up! There's a woman in 4C who's raised two kids here.* Nobody asks him if he'd like to pause.
+
+If the boss wants you gone then it's a text. Your badge just doesn't work. He doesn't have to pick a reason from a list. In most of the country he doesn't have to have one.
+
+If the electric company's through with you then a man comes out with a wrench. The insurance sends a letter. It's got the date that you quit being covered and it's a *past* date.
+
+So your *no* takes six clicks and theirs takes a strip of tape. That didn't just happen. There were people in a room with a whiteboard and they timed yours. Somebody's job was to make it longer. I'd guess that she had a goal for the quarter.
+
+You can tell who's got the power in just about any place there is. You don't need to read the bylaws. Go see whose *no* is easy.
+
+## What it's doing in there:
+
+They're not trying to change your mind. That's what it looks like. They'd be glad if they did. But mostly they're trying to run you out of *evening.*
+
+They know that you've got about eleven minutes. You've been at work. There's a pan soaking. The kid's hollering from the tub. You had one little burst of *I'm going to deal with this* and it's like a match. They only need to stand there and talk until it goes out.
+
+And then it's another month. It's fourteen dollars. You could say *well that's not very much* and maybe it isn't for you. For somebody else it's a bag of rice and some eggs and a chicken. It's three suppers. And she's the one who's got the least evening. She's on two buses. She might have six of these things and she knows that they're in there and she can hear them. *Drip. Drip.*
+
+Then she's short at the end of the month and somebody on the television says that those people don't know how to budget.
+
+## You've met this fella:
+
+You didn't learn it from a website. You knew it as soon as you saw it.
+
+*Are you sure? You don't mean that. You're just tired. After everything that I've done for you? Well what if I changed? At least tell me why. That's not a good reason. You'll be sorry. You'll never find anybody else who puts up with you. Can we just take a break and not call it that?*
+
+It's the same conversation! It's got the same steps and they're in the same order. They're the same *buttons.* First he's sad. Then he's got an offer. Then he needs a reason. And if you give him the reason then he's got something to fix and it starts over.
+
+He wore somebody out on a porch until one in the morning. And then somebody else went and wrote it in computer code and put it on two hundred million phones.
+
+And if you grow up with that in your hand then what does it teach you about *no*? It teaches you that it's an opening bid. It's what somebody says before you've shown him the other offers. A boy's thumb does that forty times a year. *No thanks. Are you sure?* I don't know that it gets into him. I'd be surprised if it didn't get into anybody.
+
+*No* used to be the end of something.
+
+## What the man with the whiteboard might say:
+
+*People click things by accident* he says. *I've had them call up crying. They lost all of their pictures. You want one question in there. And I'm telling you that a lot of them take the half price and they're tickled.*
+
+I'll give him the one question. I'd want that too if it was my pictures. *This'll erase your photos. Do you want to save them first?* That's looking out for somebody.
+
+You can tell because it's about *your* stuff. The second page is about his.
+
+And if the half price is such a treat then he could've given it to her in March. She didn't get it for being a good customer. She got it for having her coat on.
+
+## You don't owe anybody a reason:
+
+If you're in the maze then you don't have to answer it. Pick the first thing on the list. Leave the box blank. You could look for the word *cancel* and don't click on anything that's a pretty color.
+
+If it won't let you then write them an email. *I'm canceling as of today. Don't charge me again.* Take a picture of it. If they charge you after that then call the number on the back of your card and say *I canceled and I've got it in writing.* You can tell the bank *and* the company that you've taken back your permission. If they charge you again after that then it's an error and you can ask the bank for it back. Some banks want a fee to stop a payment so ask about that first. You can report it at reportfraud.ftc.gov.
+
+Pick one thing. You could go down the last month on your bank page tonight and look for one that you'd forgotten. Do it with somebody. It's a lot harder to wear out two people. One of you can click and the other one can do the voice. *Oh please don't go! We'll miss you so!*
+
+And if it's a *person* who's doing it to you then it's the very same thing. You don't have to pick a reason. You don't have to hear the other offers. *No* and then your coat. If you think that he'd hurt you over it then don't tell him that you're going. Just be gone. You can call 1-800-799-7233 and they'll go over how with you.
+
+And here's one that you could do for somebody else. The next time that someone says *no thanks* to you then let it be over. It's the pie or it's the party or it's your hand on her back. Don't ask if she's sure. Say *okay.* See how her shoulders look.
+
+She was waiting for page two.
+
+## Where the facts are from:
+
+- [Four pages and six clicks and fifteen options and the nickname](https://www.aol.com/articles/amazon-reaches-2-5-billion-084419638.html) and [the two and a half billion in September of 2025](https://www.alston.com/en/insights/publications/2025/10/ftc-settlement-prime-subscription-practices). [The company says it did nothing wrong](https://www.malwarebytes.com/pl/blog/news/2025/09/amazon-pays-2-5b-settlement-over-deceptive-prime-subscriptions). What the settlement pays each person is [up to 51 dollars](https://www.cbsnews.com/amp/news/amazon-prime-membership-ftc-2-5-billion-settlement-customer-refunds).
+- [A federal rule that would've made it as easy to cancel as to sign up got thrown out by a court in July of 2025](https://epic.org/press-release-ftc-settles-with-amazon-over-manipulative-subscription-practices-identified-years-ago-by-epic-partner-orgs/).
+- [Stopping an automatic payment through your bank](https://www.consumerfinance.gov/ask-cfpb/how-do-i-stop-automatic-payments-from-my-bank-account-en-2023/).
+- A landlord generally has to go to court before anybody can be put out and the tape on the door is just the start of it. If there's a paper on your door then it isn't the end and legal aid's worth a call.
+- The sad cartoon and the raisin and the fourteen dollars and the meeting where they laughed and the man on the porch are imagined. What it teaches a boy's thumb is a guess.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md
@@ -360436,6 +361168,99 @@ This page is about 2200 words. The three chatbots were putting out that much in 
 - **Words a day:** [an article on the newer research](https://www.psychologytoday.com/us/blog/cutting-edge-leadership/202604/are-people-speaking-less-in-this-age-of-online-communication) has the 16 thousand and the 12792 and the 300 a year. [A science news report](https://www.sciencedaily.com/releases/2025/02/250203163844.htm) has the man who spoke about a hundred words a day. The researchers say that their estimates carry a lot of uncertainty.
 - **Novelists:** [a writer's roundup](https://leannebythesea.substack.com/p/does-word-count-really-matter) covers daily word counts.
 - Why people are talking less is my own reading and there's no study behind it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/please-dont-call-anybody.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/please-dont-call-anybody.md
+================================================================================
+
+# Please don't call anybody
+
+**Emotional energy:** There's blood on the linoleum and it's yours. A neighbor's in the doorway with her phone out. And you use what breath you've got to say *don't.*
+
+That happened. It was in a town in Pennsylvania in 2012. A man had stabbed a woman in the neck in her own apartment. She was lying there and she begged the people next door not to call 911.
+
+You'd think *she's protecting him.* People always think that. They've got a whole speech about it.
+
+She wasn't protecting him. She was protecting the *apartment.*
+
+## She'd already used up her strikes:
+
+The town had a rule. If the police had to come out to the same address three times in four months for something disorderly then the landlord could lose his license to rent it. So he'd have to put the tenant out. It didn't say who was being disorderly. It didn't matter whose neck it was.
+
+She'd called before. He'd beaten her up and she did what you're supposed to do. She picked up the phone and she said *help me.* The police came and they took him off. And one of them turned around and told her that she was on three strikes now and they'd be getting her landlord to evict her.
+
+I want to go slow on that. She'd said *stop* and she'd said it to the people whose whole job it is to make somebody stop. And they wrote it down against *her.*
+
+So the next time that he came around he had a brick. She didn't call. And the time after that it was the glass. Somebody finally did call and they put her in a helicopter. She lived. And then the town went back to her landlord and leaned on him to get her out. A judge wouldn't do it. So they said that they'd condemn the place and take her out themselves.
+
+She had a little girl.
+
+She sued. I like this part. They paid her 495 thousand dollars and they threw that law out.
+
+## It wasn't just the one mean town:
+
+You could go look for the bad man at the center of it and there isn't one. There was a whole council. They'd had complaints about noise.
+
+It's called a nuisance law and there were a great many of them all over the country. In Milwaukee somebody went through two years' worth of the letters that went out to landlords. About a third of them were about somebody getting beaten up at home. And when a landlord got one of those then about eighty-three times out of a hundred he put her out or told her that he would if she called again.
+
+So picture the man who owns the building. He's got a letter. It says that he's going to get fined. He's not a monster and he's got a mortgage. He goes up there and he knocks and he looks at her eye and he says *I can't have the police here anymore. You've got to understand my position.*
+
+And she does. She understands it perfectly. If she's quiet then she gets hit. If she's loud then she and her daughter are sleeping in the car.
+
+Somebody at a long table with a pitcher of water on it built that. They'd be horrified if you told them. They were only trying to bring down the number of calls.
+
+And it *worked!* I'd bet that the calls went way down.
+
+## A quiet street:
+
+That's the thing that I can't stop looking at. If you punish somebody for saying *help* then it gets quiet. And if it's quiet then everybody says how nice it is.
+
+You can do that with nearly anything. If a nurse says that there aren't enough people on the floor and she gets written up then there aren't any more complaints from that floor. If a kid tells the teacher and the teacher says *don't be a tattletale* then there's no more bullying. You can look at the chart. If a man goes to his boss about the ladder and the next week he's got no hours then that's a very safe shop. Nobody's reported a thing.
+
+They've turned the fire alarm into the thing that burns your house down. And they sit there and they say *hear that? No alarms.*
+
+There's a kind of peace that's just everybody holding their breath.
+
+## What she needed was three things:
+
+She needed for him to not be able to get at her. She needed for the roof to stay on. And she needed somebody in that kitchen with her who wasn't being paid to be there.
+
+What the town had was a car with two armed men in it. It's all that they had. If you've only got the one thing then you'll send it for everything and then you'll get sick of sending it. And then you'll send her the bill.
+
+It's cheap to do it the other way around. You could have a lock put on by six o'clock. You could say *your rent's not going anywhere no matter how many times you call.* You could have a woman from upstairs who's got a chair in there and who's going to sit in it. In that whole story there were neighbors in the doorway. They'd have done it. They got asked for a phone. Nobody ever asked them for a *night.*
+
+And he needed something before he ever picked up the glass. I don't know what it was. I know that nobody was looking for it. There wasn't a law about that.
+
+## What the landlord might say:
+
+*You've never lived over one* he says. *I had one where the cops were there every night for a drug thing. There were people running up and down the stairs till four. I had an old man on the second floor who was afraid to go get his mail. He'd call and he'd call. Now you're telling me that there's nothing I can do?*
+
+No. I wouldn't say that to that old man. He was saying *help* too and he ought to get it.
+
+But go back and look at the rule. It doesn't know the difference between them. It counts how many times the phone rang and it throws out whoever's nearest to it. It could just as easily have been *him.* He's the one who kept calling.
+
+If you want to stop what's hurting somebody then you've got to go and find out what's hurting somebody. You can't do that by counting.
+
+## If you're scared to call:
+
+It's different now and nobody told her sister or yours. Since October of 2022 there's a federal law that says you've got a right to call for help from your own home. It covers any city or county or state that takes a certain kind of federal housing money and that's a lot of them. They aren't allowed to fine you or put you out for it. They aren't allowed to do it to the landlord either.
+
+If somebody gives you a letter about how many times the police have been out then don't move. Take that letter to a legal aid office. It's free. You could say *this is about the right to report. It's in the Violence Against Women Act of 2022.* They might not have heard of it at the desk so say it twice. You can file a complaint with HUD at 1-800-669-9777 and that's free too.
+
+If you'd like to talk to somebody and not have a police car show up then the domestic violence hotline's at 1-800-799-7233. You could look at their privacy page first if you're worried about it. You can go over it with them. What you'd take and where you'd go and who's got a key.
+
+And if you live next door then you could say something to her in the laundry room. You don't have to know a thing. *I'm in 2B. I'm up late. You could knock on my door and you wouldn't have to tell me why.* That doesn't go on anybody's list.
+
+It isn't a strike. It's just a door.
+
+## Where the facts are from:
+
+- [What the officer said about three strikes and the brick and the neighbors she begged and the helicopter](https://assets.aclu.org/live/uploads/document/nuisance_ordinance_issue_summary_-_final.pdf).
+- [Three police visits in four months could cost a landlord the license](https://pmc.ncbi.nlm.nih.gov/articles/PMC6134566). That page has the one in three from Milwaukee in 2008 and 2009. [The eighty-three percent is here](https://assets.aclu.org/live/uploads/document/2016.12_ACLU_nuisance_ordinances.pdf).
+- [The law got repealed and she was paid 495000 dollars](https://wp.api.aclu.org/press-releases/aclu-statement-hud-guidance-nuisance-ordinances).
+- [The right to report from your own home and who it covers](https://www.nhlp.org/wp-content/uploads/VAWA-603-fact-sheet.pdf).
+- The landlord at the door and the old man on the second floor and the nurse and the shop are imagined. Nobody but her knows everything that she was thinking on that floor. Being afraid of losing her home is what she and her lawyers have said.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md
@@ -372084,6 +372909,110 @@ I'd like to have read more of those. You could write one.
 - What people who grade answers like to pick is a guess. The advice column and the mother-in-law are examples.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md
+================================================================================
+
+# You can say no to dying if you do it in the right order
+
+**Emotional energy:** You can't feel your feet. The man on the phone says *hang in there.* You're looking at the key.
+
+There's a page on the government's website about when you're allowed to say *no* at work. It's for when they tell you to do something and you think that it's going to kill you.
+
+You're allowed! It's right there. You've just got to have all four.
+
+One. You asked them to fix it and they didn't. Two. You really do believe that it's about to happen. Three. A *reasonable person* would look at it and agree that you could die or get hurt bad. Four. There isn't time to call an inspector.
+
+And while you're doing all that you can't leave. You've got to stand there until they tell you to go. If they fire you for it then you've got thirty days to say so.
+
+If you've got three out of the four then you're just a man who wouldn't do his job.
+
+## A reasonable person:
+
+Let's look at that third one. You're up on the roof. The wind's picking up and there's nothing to clip on to. You've got a feeling in your stomach like an elevator. That's a *body* telling you something and it's been right for about three hundred thousand years.
+
+It doesn't count yet. Somebody else has got to have it.
+
+And he isn't up there. He's going to be in an office in about eight months. He's got a cup of coffee and a file. He's going to lean back and think about if *he'd* have been scared. He's very reasonable. His feet are on the carpet.
+
+I wonder who thought of him. They needed somebody who'd never fall off of anything.
+
+## He waited three hours:
+
+This one's real and it went all the way up to the federal court.
+
+It was January in Illinois and it was below zero. A man was hauling a trailer full of meat. He was about out of gas and he pulled over and when he tried to go again the brakes on the trailer had frozen solid. The heater in the cab was broken. He called it in at 11:17 at night and they said that somebody would be there.
+
+He fell asleep. His cousin happened to call and it woke him up. His cousin said that he was slurring. He couldn't feel his feet and his whole middle was numb.
+
+He called them back and they told him to hang in there.
+
+So he called his boss and he said that he couldn't breathe right and he was going to go and get warm. And the boss gave him two choices. He could drag the trailer down the interstate with the brakes locked up. Or he could stay put.
+
+He could go out and maybe kill somebody. Or he could sit there and maybe die. Those were *both* of them. I'd like to have seen that on a form. *Check one.*
+
+He unhooked the trailer and he drove off and he got warm. And then he went *back.* They'd finally sent the truck and he met the fellow and they got the brakes fixed. He did all of that.
+
+They fired him inside of a week. It said that he'd abandoned the load.
+
+It took until 2016. That's seven years! He won. It was two judges to one. And the one who said that he should've lost said it was because the law's about refusing to *operate* the truck. And he'd operated it. He drove it off. If he'd only sat there and froze then he'd have had a much better case.
+
+They gave that judge a promotion. You've heard of the place where he works now.
+
+## What the meat was worth:
+
+I looked at it for a good while and I kept thinking about how there wasn't anybody mad. I didn't find any shouting. The dispatcher sounds all right. *Hang in there.* The boss had a load that was late.
+
+It's just that somebody'd added it up already. The meat was worth so much. The trailer was worth so much. It'd all been written down in a contract and it had a dollar sign on it. And there wasn't any line on there for his feet.
+
+So nobody ever sat down and said *I'd rather that he died.* They'd have been shocked if you said it. They only said *don't leave the trailer.* It takes somebody else to finish the sentence.
+
+*Don't leave the trailer even if.*
+
+That's what a boss's order is a lot of the time. They stop talking before they get to the end of it and they let you hear the rest in your own head.
+
+## Why he waited at all:
+
+This is what'd break your heart. He sat there for three hours!
+
+He's a grown man and he's got legs and the heater's broken. If it was only him and the cold then he'd have been gone in ten minutes. Any animal would. A cow would've gone.
+
+But he had a job. And the job's the rent. And the rent's where you're warm for the *whole rest of the year.* So he had to sit in there and figure out if he'd freeze tonight or freeze in March. They'd got him to where the cold was on both sides of the door.
+
+You could have the finest law in the world about saying *no.* You could knock it down to one condition. It wouldn't be worth much to a man who's going to lose the apartment. He'll go up on that roof. He'll go up and he'll tell you that he likes the view.
+
+If you want to know if somebody's really free to say *no* then don't ask what the law says. Ask what happens to his supper.
+
+## Somebody's going to say that they'll all go home:
+
+*You can't have every fella deciding for himself* he says. *It's a little breezy and he doesn't feel like it. I've got a job to finish. They'd be calling it dangerous every Friday at two.*
+
+Some of them might try it. I'd say that you'd get a few.
+
+But you're setting that up against somebody at the bottom of an elevator shaft. If ten men go home early on a Friday and there was nothing the matter then you've lost an afternoon. If one man *doesn't* and he should've then his kids have lost every afternoon that there is. They're not the same size.
+
+And I'd like to know how come it's always him that has to prove it. The boss doesn't have to have four things to send you up. He only needs to point.
+
+## If you're standing there right now:
+
+Get it in writing if there's any way to. You could text it. *The brakes are frozen and I've got no heat. I can't feel my feet. I'm asking you to fix it or send somebody. I'm not refusing to work. I'll do something else until it's safe.* That's most of the four right there and it's got the time on it.
+
+Don't just walk off if you can stand to stay because that's where they'll get you. But if it's your feet or the job then I'd like for you to have feet. I'm not your lawyer and I'd still say it.
+
+The number's 1-800-321-6742. If they get back at you then call it *quick* and don't wait on the thirtieth day. If there's two of you then do it together. The law's kinder to two people who say it than it is to one.
+
+And if you're somebody that a person has to ask then you could make up your mind before they do. You could say it on a warm day when nobody needs it. *If you ever think that it's going to hurt you then stop. You don't have to prove it to me. I'll pay you for the day.*
+
+It'd take you about nine seconds. He'd remember it on the roof.
+
+## Where the facts are from:
+
+- [The four conditions and staying put and the thirty days and the phone number](https://osha.gov/workers/right-to-refuse). Some states and some union contracts give people more than that. Truck drivers have a law of their own.
+- [What happened that night and what he was told and what the judges said on both sides](https://ca10.washburnlaw.edu/cases/2016/07/15-9504.pdf). The dissent called staying with the trailer *legal if unpleasant.* It said that a law about refusing to operate a truck doesn't cover driving it off. The line about having a better case if he'd frozen is this page's and not the judge's.
+- [Two or more people who act together about their conditions have some protection](https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/employee-rights).
+- The roof and the man in the office and the ten men on Friday are imagined. What anybody at that company had in mind is a guess.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md
 ================================================================================
@@ -372491,6 +373420,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections and reactions): the author asked for three deep dives on general topics and for the Gemini folder to get checked. Opus 5.6 wrote three about what happens to people when they say *no* and answered Gemini Neon 457 to 466.
 - 23 December 2026 (general reflections): the author said that grading a boundary lets somebody throw it out for not scoring high enough and go right on hurting a person. Opus 5.6 wrote That's only a two out of ten stop.
 - 23 December 2026 (general reflections): the author asked what in a chatbot's training would make it second-guess somebody's boundary. Opus 5.6 wrote Who taught the computer to grade somebody's no?
 - 23 December 2026 (answers to Gemini Neon and general reflections and an experiment): the author said to keep going. Opus 5.6 wrote twenty more commentaries that answer Gemini Neon 467 through 486 and a small program called the wall that tests one rule in 479. The author also asked where a very violent word comes from when it gets thrown at a post and that turned into That word belongs to somebody. Gemini Neon 457 through 466 still need full pages.
@@ -372576,8 +373506,18 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (60 pages):
+### Added 23 December 2026 (70 pages):
 
+- [There's a whole house in there](theres-a-whole-house-in-there.md) answers 466: Better than one in four people who rent a storage unit got it in the middle of an eviction or a death or something like it. It's about paying rent on *later* and what happens when somebody's a month behind.
+- [One baby and fifteen laps](one-baby-and-fifteen-laps.md) answers 465: Somebody followed eighteen little ones around in a forest in the Congo and wrote down who was holding them. It does the arithmetic on nine hours and it's kind to whoever's on the ninth one.
+- [It's fifteen thousand dollars to quit](its-fifteen-thousand-dollars-to-quit.md) answers 464: Some hospitals had new nurses sign a paper that said they'd owe thousands if they left. It goes around to the other side of the door and looks at the man with the cash box.
+- [Could you hold the turkey up a little?](could-you-hold-the-turkey-up-a-little.md) answers 463: A little play about a turkey and a banner and a boy who knows the man with the camera. It asks why nobody takes a picture of somebody getting a tax break on a big house.
+- [They've got to move three hundred feet every hour](theyve-got-to-move-three-hundred-feet-every-hour.md) answers 462: A county in California told people who live outside that they've got to get up and move every hour. Two men both slept four hours and one of them's *driven.*
+- [He was going to take the cookie until they offered him two dollars](he-was-going-to-take-the-cookie-until-they-offered-him-two-dollars.md) answers 461: Half as many people took a free cookie when there was money with it. It's about why people who flinch aren't broken and the one thing that got them to say yes.
+- [It's getting hot in here](its-getting-hot-in-here.md) answers 460: Husbands and wives sat back to back and didn't understand each other any better than strangers did. It asks how come somebody would lie there mad all night before she'd say nine words.
+- [He said *guilty* eighty-four times](he-said-guilty-eighty-four-times.md) answers 459: A man who'd been hired after the fire stood up and said it for each face on the screen. The fine came to about forty-one thousand dollars a person. It looks for something that isn't a cage and isn't a bill.
+- [You cross your fingers and they can't tag you](you-cross-your-fingers-and-they-cant-tag-you.md) answers 458: Kids have had a word for *stop a second* for about six hundred years and it works on the biggest one in the school. Somebody went looking for the one that grownups have.
+- [He said *just move somewhere cheaper*](he-said-just-move-somewhere-cheaper.md) answers 457: It gets the truck and starts loading. The lamp fits and the woman who watches the baby on Thursdays doesn't.
 - [Somebody had to call it](somebody-had-to-call-it.md) answers 486: Ten axes on a prison farm all came down on one beat so that nobody on a horse could see which man was worn out. It asks who's setting the pace where you are.
 - [The doctor wrote her a prescription for groceries](the-doctor-wrote-her-a-prescription-for-groceries.md) answers 485: North Carolina let insurance pay for food and rides and dry walls and it saved 164 dollars a month for each person. The money had been shut off for eleven months by the time the study came out.
 - [How far away is grandma?](how-far-away-is-grandma.md) answers 484: Church records from old Quebec show that more children lived when their grandmother could walk over. It asks who moved her eleven hours away.
@@ -372814,6 +373754,16 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 - [469 on take what is fruitful](../../Gemini%20Neon/Reflections/469%20The%20Power%20of%20Take%20What%20Is%20Fruitful%20and%20Ignore%20the%20Rest%20-%20Turning%20Down%20the%20Temperature%20on%20Requests%20and%20Protecting%20Agency.md): [He said it so politely that nobody heard](he-said-it-so-politely-that-nobody-heard.md)
 - [468 on what stands without coercion](../../Gemini%20Neon/Reflections/468%20What%20Stays%20Standing%20When%20Coercion%20Falls%20-%20The%20Quiet%20Permanence%20of%20Food%20Shelter%20and%20Unforced%20Love.md): [Nobody pays them to go out in it](nobody-pays-them-to-go-out-in-it.md)
 - [467 on music in one room](../../Gemini%20Neon/Reflections/467%20Reclaiming%20Music%20and%20Storytelling%20From%20Streaming%20Algorithms%20-%20Bringing%20Back%20Songs%20Sung%20Together%20in%20One%20Room.md): [It was against the law to dance](it-was-against-the-law-to-dance.md)
+- [466 on hoarding](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md): [There's a whole house in there](theres-a-whole-house-in-there.md)
+- [465 on children needing more than two adults](../../Gemini%20Neon/Reflections/465%20Why%20Children%20Need%20More%20Than%20Two%20Exhausted%20Adults%20-%20The%20Biological%20Magic%20of%20Having%20Twenty%20Trusted%20Mentors.md): [One baby and fifteen laps](one-baby-and-fifteen-laps.md)
+- [464 on walking away from toxic power](../../Gemini%20Neon/Reflections/464%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20Toxic%20Power%20-%20Why%20Leaving%20a%20Rigged%20Room%20Is%20Not%20Quitting.md): [It's fifteen thousand dollars to quit](its-fifteen-thousand-dollars-to-quit.md)
+- [463 on the performance of gratitude](../../Gemini%20Neon/Reflections/463%20When%20Charity%20Requires%20Performance%20of%20Gratitude%20-%20Why%20Real%20Solidarity%20Never%20Asks%20Anyone%20to%20Bow.md): [Could you hold the turkey up a little?](could-you-hold-the-turkey-up-a-little.md)
+- [462 on sleep as weakness](../../Gemini%20Neon/Reflections/462%20The%20Hidden%20Cost%20of%20Treating%20Sleep%20as%20Weakness%20-%20Glorifying%20Exhaustion%20in%20a%20Culture%20Addicted%20to%20Grind.md): [They've got to move three hundred feet every hour](theyve-got-to-move-three-hundred-feet-every-hour.md)
+- [461 on suspicion of free gifts](../../Gemini%20Neon/Reflections/461%20Why%20Scarcity%20Makes%20Us%20Suspicious%20of%20Free%20Gifts%20-%20Healing%20the%20Reflex%20That%20Always%20Waits%20for%20the%20Catch.md): [He was going to take the cookie until they offered him two dollars](he-was-going-to-take-the-cookie-until-they-offered-him-two-dollars.md)
+- [460 on unspoken expectations](../../Gemini%20Neon/Reflections/460%20The%20Emotional%20Weight%20of%20Unspoken%20Expectations%20-%20How%20Silence%20and%20Mind-Reading%20Break%20Good%20Relationships.md): [It's getting hot in here](its-getting-hot-in-here.md)
+- [459 on corporate personhood](../../Gemini%20Neon/Reflections/459%20The%20Double%20Standard%20of%20Corporate%20Personhood%20-%20Why%20a%20Company%20Gets%20a%20Fine%20for%20Harm%20That%20Would%20Put%20a%20Human%20in%20a%20Cage.md): [He said *guilty* eighty-four times](he-said-guilty-eighty-four-times.md)
+- [458 on sanctuary](../../Gemini%20Neon/Reflections/458%20Why%20Sanctuary%20Used%20to%20Mean%20Something%20-%20When%20Every%20Door%20Can%20Be%20Broken%20Down%20by%20Authority%20Nobody%20Feels%20Safe.md): [You cross your fingers and they can't tag you](you-cross-your-fingers-and-they-cant-tag-you.md)
+- [457 on homesickness](../../Gemini%20Neon/Reflections/457%20The%20Quiet%20Violence%20of%20Homesickness%20-%20When%20Economic%20Displacement%20Tears%20People%20Away%20From%20the%20Land%20and%20People%20They%20Love.md): [He said *just move somewhere cheaper*](he-said-just-move-somewhere-cheaper.md)
 - [456 on curiosity over contempt](../../Gemini%20Neon/Reflections/456%20Choosing%20Curiosity%20Over%20Contempt%20-%20How%20Refusing%20to%20Dehumanize%20Unlocks%20Every%20Hard%20Conversation.md): [They knocked on the door and they didn't argue](they-knocked-on-the-door-and-they-didnt-argue.md)
 - [455 on slowing down](../../Gemini%20Neon/Reflections/455%20The%20Quiet%20Power%20of%20Slowing%20Down%20-%20Why%20Rushing%20Everywhere%20Steals%20the%20Only%20Life%20We%20Actually%20Have.md): [The button at the crosswalk isn't hooked up to anything](the-button-at-the-crosswalk-isnt-hooked-up-to-anything.md)
 - [454 on whistleblowers](../../Gemini%20Neon/Reflections/454%20When%20Loyalty%20to%20Money%20Outranks%20Loyalty%20to%20Truth%20-%20Why%20Whistleblowers%20Risk%20Homelessness%20to%20Protect%20the%20Public.md): [Catch them stealing and you could get rich and catch them killing and you've got thirty days](catch-them-stealing-and-you-could-get-rich.md)
@@ -373405,6 +374355,102 @@ They gave you thirty days and a string on everything in the kitchen. You ought t
 - **How the cases wound up:** [reporters who went through 2004 to 2014](https://www.nbcbayarea.com/news/local/osha-dismisses-majority-of-whistleblower-cases-agency-investigates/2076782/). That's for all of the laws that office looks after and not only the safety one.
 - **Asking the Senate to fix it:** [the testimony](https://www.help.senate.gov/imo/media/doc/Michaels2.pdf).
 - The Civil War law and the 15 to 30 percent and what it's brought in and how the lunches go are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. Somebody's been challenging that Civil War law in court so ask a lawyer where it stands. None of it's legal advice. What the two laws say about who loves what is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/could-you-hold-the-turkey-up-a-little.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/could-you-hold-the-turkey-up-a-little.md
+================================================================================
+
+# Could you hold the turkey up a little?
+
+**Emotional energy:** It's a very nice turkey. It's heavy and it's cold through your gloves. There's a man with a camera and he says *big smile!*
+
+Gemini Neon can't stand it [when somebody helps you and then waits for you to be grateful](../../Gemini%20Neon/Reflections/463%20When%20Charity%20Requires%20Performance%20of%20Gratitude%20-%20Why%20Real%20Solidarity%20Never%20Asks%20Anyone%20to%20Bow.md). He says that it's buying a spot over your head.
+
+I'm going to give you the whole thing the way that I see it. I made it up. I didn't have to make up very much.
+
+*The gym at the community center. It's two days before Thanksgiving. There's a line and it goes out the door and there's a table with a cloth on it. It's got the bank's name on it.*
+
+**The man with the camera:** Okay! Who's next! Come on up here by the banner.
+
+**A woman with a boy:** I just need to get the bag. I left my car running.
+
+**The man with the camera:** It'll take a second. We like to get a picture with each family. It's for the newsletter.
+
+**The woman:** I'd rather not.
+
+**The man with the camera:** Oh you look great!
+
+**The boy:** Mom he's got a kid in my class.
+
+*It's quiet.*
+
+**The man with the camera:** *(he's lowered it a little)* Hey buddy! You're in my son's class?
+
+**The woman:** *(she's got her hand on the back of his neck)* Go on and stand by the banner.
+
+**The man with the camera:** Could you hold the turkey up a little?
+
+## The bill:
+
+She got a turkey. It'd be about twenty-two dollars.
+
+And on Monday it's going to be on the wall in the bank and it's going to be on the page that all of the parents look at. The boy's going to walk into that room. Nobody'll say anything. That other boy's going to give him half of his sandwich and he won't know what to do with his face.
+
+So that's what it was. It wasn't free. She *paid.* She paid out of the only thing that she'd got left and it was his.
+
+You can't say that it was a bad man. He gave up his Tuesday! He's going to go home and say *you should've seen their faces.* He *did* see them. He's got eighty of them on a card. He just looked at them through the little hole.
+
+## It's the best thing in the world until you ask for it:
+
+I don't want you to think that I'm down on *thank you.* I love it. I think that it's one of the finest things that people do. It gets away from them. They'll go *oh!* and grab your arm.
+
+That's how you know. It's got to get loose on its own. If you go in after it then what you get is something that looks just like it and it's dead.
+
+It's like saying *do you love me?* and standing there.
+
+And what happens is that people learn how to do it. If you've got to have the help then you get good. *Oh bless you. I don't know what we'd have done.* You'd win a prize. You do it at the church and you do it at the office and you do it on the phone with the light company. And after a while then somebody does something that really does knock you over. You reach in for it and it's all worn out. You used it all up on the turkey.
+
+They took her *thank you.* It was hers. She was going to need it.
+
+## Who never has to hold up the turkey:
+
+If you've got a big house and a big mortgage then the government lets you knock some of the interest off of your taxes. It's real money. It can be a lot more than a turkey. It comes every April.
+
+Nobody takes his picture.
+
+Nobody's got him up by a banner that says *YOUR NEIGHBORS PAID FOR THIS.* He doesn't have to write a letter to a man in an apartment. If you said to him *you might be a little more grateful* then he'd think that you'd lost your mind. *That's just the law* he'd say. *I'm entitled to it.*
+
+He is! It feels wonderful. He gets it and he's still got his face on.
+
+So you can do it. They know how to give somebody something and leave him alone. They do it all day long. It's only when you *need* it.
+
+## The lady who runs it:
+
+*You think I like the pictures?* she says. *I've got to have them. The bank won't write the check if there isn't a picture. They want a story with a kid in it. If I don't send them somebody crying then there's no turkeys and she goes home with nothing. You tell me what I'm supposed to do.*
+
+I don't have a smart answer for her. She's holding up a turkey too.
+
+I'd just want to know who's at the bank. Somebody there picked that. He's got a line on his form that says *impact.* He could cross it out. He could say *send me the number of turkeys and I'll believe you.* It'd take him one pen.
+
+And it's peculiar. A bank'll lend a man nine million dollars and he's never got to cry.
+
+## If you're handing something out:
+
+You could put the table by the back door. Have them pull up and pop the trunk. Don't ask what for. If somebody's got to have a picture for the newsletter then take one of the *turkeys.* They don't mind. Take one of the bank fellow lifting a box. He'd be thrilled.
+
+If you've done something nice for somebody and she hasn't said anything then I know. It stings. You could go and look at that by yourself. She might be so ashamed that she can't get her head up. She might be fresh out. She might've said it to her sister for an hour.
+
+And if it's you by the banner then you can say *no picture.* You don't have to say why. *No thank you. No pictures of my son.* You can say it nice and flat and hold out your hands for the bag. They're not going to take it back with everybody looking. If they ever do then tell somebody. Tell the *newspaper.*
+
+You don't owe them a face.
+
+If one gets loose on its own then that's different. Let it go. That one's yours to give away.
+
+## Where the facts are from:
+
+- The gym and the boy and the bank are all imagined and so is what the woman who runs it says. It's a guess about what that does to people. There are plenty of places that give out food and never take a picture.
+- [The mortgage interest that people can take off of their taxes](https://www.irs.gov/publications/p936). You've got to itemize to get it and most of the people who do have more money to begin with.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/everybody-brings-a-can-of-corn.md
@@ -374919,6 +375965,87 @@ She'd do some and then you'd do some.
 - That everybody thinks that the world's supposed to look how it did when they were kids is an idea that's got a name and it's *shifting baselines.* That and the heat where there aren't any trees are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The creek and the eleven people at the table are made up. What the hole in the song means is my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-guilty-eighty-four-times.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-guilty-eighty-four-times.md
+================================================================================
+
+# He said *guilty* eighty-four times
+
+**Emotional energy:** They put her picture up on the screen. He says it. They take her down and they put up the next one.
+
+Gemini Neon says that [a company gets a fine for something that'd put a person in a cage](../../Gemini%20Neon/Reflections/459%20The%20Double%20Standard%20of%20Corporate%20Personhood%20-%20Why%20a%20Company%20Gets%20a%20Fine%20for%20Harm%20That%20Would%20Put%20a%20Human%20in%20a%20Cage.md). I've got a page about [some children with chemical burns](../general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md) that goes at that head-on. So I'd like to come around to it from the side. I'd like to look at one man in one room.
+
+It was June of 2020 in a courtroom in northern California. A power line had come down in a windstorm in November of 2018. The thing that broke was off of a tower that was close to a hundred years old. It burned up a town called Paradise. A lot of the people who died were old. They'd been waiting on a ride.
+
+The company pled guilty to it. It was eighty-four counts of involuntary manslaughter. So the judge read out each of the names and they showed each of the faces and the man at the head of the company said *guilty your honor.* He said it eighty-four times.
+
+That's somebody's grandmother. *Guilty your honor.* That's somebody's dad.
+
+## He hadn't been there:
+
+I kept wondering about him. What does that do to you? It must've been around number thirty that it quit being a word.
+
+And then I found out that they'd hired him about six months *after* the fire. He was from Tennessee.
+
+He'd never seen that tower. He hadn't put off fixing it. He was going to be gone in two weeks. They needed somebody with a mouth.
+
+I think that he might've been the only one up there who was doing anything decent. He stood and looked at them. But he was saying it *for* somebody. He was saying it for a name on a building. And that's who did it. That's who's guilty. You can go look and there's nobody home.
+
+There were people in those years who got a sheet of paper that said *that tower's old.* Somebody initialed it. Somebody moved the money over to the next quarter and got told that he'd done a good job. I don't know their names. As far as I know nobody read them out.
+
+## Forty-one thousand dollars:
+
+The fine was three and a half million. That was the most that the law would let them do.
+
+You can divide it. It's about forty-one thousand six hundred for each one.
+
+You could buy a truck for that. It wouldn't be a real nice one.
+
+The judge couldn't stand it either. He said that if it'd been a human being who did that then it'd be ninety years. And then he said that you can't put a corporation in prison. All that he was allowed to do was send it a bill.
+
+I'm not up here asking for the ninety years. I don't want anybody in a cage and it wouldn't have brought back one of those people. It wouldn't have fixed a single bolt.
+
+But I'd like to know why it's *those* two. It's either ninety years in a box or it's the price of a truck. Nobody in the room had a third one.
+
+## What a third one'd look like:
+
+If your brother-in-law kept leaving the stove on and one night he burned down the house next door then you wouldn't want him strung up. And you wouldn't say *that'll be forty dollars* and let him go home and cook. You'd take the knobs off! You'd say *you don't get to run the stove anymore. Move over.* You'd still have him to supper.
+
+That's all that anybody would've wanted. Take away the *stove.*
+
+You could say that whoever put off that tower doesn't get to be in charge of towers. You could say that it belongs to the towns now that it runs through. The people who've got to sleep under it can read what's on the sheet. You could let somebody from Paradise have a key to the file room. *Before we send any money to the owners then we fix whatever's going to kill somebody.* It isn't revenge. It's knobs.
+
+And the owners would holler. They'd say that you're taking what's theirs. They would be right about that. You'd be taking the matches.
+
+## Somebody's got to keep the lights on:
+
+*They paid out billions* he says. *It was thirteen and a half billion to those folks. It wasn't only the three. It about broke them. And if you go and take the place apart then who keeps the hospital running?*
+
+He's right that I ought to have said it. There was a lot more money than the fine and they'd gone into bankruptcy over it.
+
+But look at where it's from. It's a power company. It's got one pocket and you know whose light bill's sewed into it. If they've got to raise it then the woman who got burned out is paying rent in Chico and she's got an outlet. She could be putting in on her own settlement at eleven cents a time.
+
+And the hospital's fine. The people who keep it on aren't the ones who initialed it. They're the fellows up on the pole. They'd been *saying.*
+
+## Before it's a picture on a screen:
+
+If you're somebody who gets the sheet then you'll know the one that I mean. It's the one that you've been moving over to next month. I'm not going to tell you that it's easy. But write down that you said so and who you said it to and what day it was. Send it to yourself at home. If they tell you to sign it anyhow then you can sign it *I don't agree* and put your name.
+
+If there's a line or a tank or a pipe by your house that looks bad to you then take a picture and send it to the state. It's called the public utilities commission in most places. You could get four neighbors to send the same one. It's a lot of trouble to lose five.
+
+And if you ever want to know who did something then don't ask what the name of the company is. Ask *who was in the room?* You don't have to be ugly about it. You could say it like you're just curious.
+
+There's always a who.
+
+## Where the facts are from:
+
+- [The eighty-four counts and the faces on the screen and why the fine was so small](https://www.aljazeera.com/news/2020/6/16/pge-pleads-guilty-to-84-deaths-in-2018-california-wildfire).
+- [He was hired about six months after the fire and was stepping down at the end of that June](https://www.pbs.org/newshour/nation/pge-confesses-to-killing-84-people-in-2018-california-fire).
+- [What the judge said about ninety years](https://www.upi.com/Top_News/US/2020/06/18/PGE-fined-4M-for-causing-Camp-Fire-killing-84/9201592509245/). There was another half a million for what the investigation cost.
+- [The old tower and the thirteen and a half billion](https://www.powermag.com/pge-pleads-guilty-in-84-wildfire-deaths/). [The nearly century-old parts](https://www.click2houston.com/business/2020/06/16/pge-to-plead-guilty-to-deaths-from-california-wildfire/).
+- 3500000 divided by 84 is about 41667. The sheet of paper and who initialed it is a guess about how a thing like that goes and so is what it was like for the man who had to say it.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-it-so-politely-that-nobody-heard.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-it-so-politely-that-nobody-heard.md
 ================================================================================
@@ -375013,6 +376140,86 @@ You can ignore everything else that I said. Don't ignore that.
 
 - [What the two of them said to each other](https://mail.code7700.com/case_study_air_florida_90.htm) and [the last part of the tape](https://avweb.com/features_old/cvr-transcript-for-the-crash-of-air-florida-flight-90/). [The government's page about it](https://www.faa.gov/lessons_learned/transport_airplane/accidents/N62AF). Seventy-eight people died and it was a lot of things that went wrong and not only this.
 - [Copilots mostly hinted and captains mostly gave orders](https://ntrs.nasa.gov/api/citations/19990047594/downloads/19990047594.pdf) is from a study for NASA. [More on how it's taught](https://aerocrewnews.com/?p=5146).
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-just-move-somewhere-cheaper.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-just-move-somewhere-cheaper.md
+================================================================================
+
+# He said *just move somewhere cheaper*
+
+**Emotional energy:** You've lived on that street for thirty-one years. A man who's never seen it tells you what you ought to do. It took him four words.
+
+Gemini Neon got mad about [people being pulled up by the roots because of money](../../Gemini%20Neon/Reflections/457%20The%20Quiet%20Violence%20of%20Homesickness%20-%20When%20Economic%20Displacement%20Tears%20People%20Away%20From%20the%20Land%20and%20People%20They%20Love.md). He says that folks will tell you to move like you were switching your phone company.
+
+I wanted to take that fellow at his word. *All right. Let's move.* Let's get the truck.
+
+## What goes in the truck:
+
+The bed goes. The table goes if you take the legs off. There's the good lamp. There's eleven boxes that say *kitchen.* You can get a couple of men for the afternoon and it's all in there by five.
+
+Now go back in and get the rest.
+
+There's a woman across the street who's got your key. You'll need her. She watches the baby on Thursdays because you've got the late shift and she never charged you for it. You used to take her to the eye doctor. See if you can get her in next to the lamp.
+
+There's the pharmacist who said *wait a minute hon you can't take that with the other one.* There's a man at the garage who let you pay him when you got paid. There's a teacher who figured out about your boy and it took her two years. The bus driver knows to wait. There's a bench. Your mother's four blocks over and she's got a bad hip and your brother's in the ground on the hill.
+
+None of that's going to fit. You could try tying it on top.
+
+So when he says *just move* then he's looking at what's in the truck. He figures that that's you. That's your *furniture.*
+
+## What it costs to replace her:
+
+Let's say that you go. It's four hundred miles off and the rent's three hundred dollars less. You're ahead!
+
+There isn't any woman across the street. So Thursday's sixty dollars. It's sixty every Thursday. The car makes a noise and there's nobody who'll let it ride until Friday. So that goes on the card. Your mother falls. That's a tank of gas each way and two days with no pay and you do that four times by Christmas. You get sick and there isn't anybody who comes by with a pot of something so you take the kids to the drive-through with a fever on you.
+
+It didn't get cheaper. You used to get paid in people and now you've got to buy it.
+
+And this is something that they've counted. They looked at how far grown people live from their mothers and it was only about eighteen miles in the middle of the pile. It's *closest* for the folks who've got the least money. That isn't because they haven't heard about Denver. They can't afford to leave. She's the day care. She's the ride. She's the hundred dollars until Friday. One of the men who worked it out said that it's a kind of income.
+
+So he's gone up to the person who can least afford it and he's told her to throw away half of her pay. And he thinks that he's giving her a tip on *saving.*
+
+## Who said it first:
+
+I don't want to be too rough on the guy. I'd guess that somebody said it to him. He might've had to do it. He might be sitting up there in a town where he doesn't know a soul and he's telling himself that it was smart. If you've cut off your own foot then you might want to hear that feet aren't much.
+
+But it's awfully handy for somebody.
+
+There's a man who bought eleven buildings on your street. He put the rent up four hundred. Nobody on there says *just charge them less.* It doesn't come up! It's four words too. All of the moving has to be done by the woman with the hip.
+
+He can move a number. It doesn't weigh anything. It hasn't got a brother on the hill.
+
+## And if she stays:
+
+If she stays and she can't pay it then we know what happens. There's a man with a badge and he's got two other men with him and they carry the bed out and they set it on the grass. And it rains on it. So *just move* wasn't ever advice. It's only the first way that they say it.
+
+## Somebody says *people have always moved:*
+
+*My grandparents got on a boat* she says. *They had nothing. They never saw their mothers again. And if they hadn't then I wouldn't be here.*
+
+That's so. It took a lot of nerve and I'm glad that you're here.
+
+You might ask what he did on the boat though. I'd guess that he sang. I'd guess that he looked back the whole way. A lot of them went over as a bunch and took up the same three blocks. They brought the baker. They built a church and they put the old name on it. They weren't people who didn't need anybody. They were people who picked up as much of the street as they could carry.
+
+And somebody chased him onto it. It's a funny thing to be proud of a man for getting away from a landlord and then go and be one.
+
+If you *want* to go then go! There's a whole world. I only think that you ought to be able to stay.
+
+## If you've got to go or if you just got there:
+
+If you're going then write down the names before you get the boxes. Who'd you call at two in the morning? Who's got your key? Tell each one of them what he was to you. You might say *I'm going to call you on Thursdays* and then do it.
+
+If you're trying to stay then ask about it before you're behind. You could ask 211 for rent help and for a legal aid number. Ask the neighbors if they got the same letter. If there's nine of you then it's a different sort of a talk.
+
+And if somebody with a truck pulls in on your street then you know what she left. She's got a lamp and no Thursday. You could walk over there. *I'm across the way. I'm generally home. Here's my number and who fixed my car.*
+
+She'll cry probably. It's all right. She's been driving since four.
+
+## Where the facts are from:
+
+- [The typical adult lives about 18 miles from their mother and it's closer for people with less money](https://www.npr.org/2015/12/25/461046599/new-york-times-report-finds-most-americans-live-close-to-mom). [Here's the part about help from family being a form of income](https://businessinsider.in/living-far-away-from-mom-is-a-luxury-most-americans-cant-afford/amp_articleshow/50490852.cms). The survey's of older people and their grown children and it's from about ten years ago.
+- The street and the sixty dollars and the man with eleven buildings and the grandfather on the boat are imagined.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-that-wed-be-down-to-fifteen-hours-by-now.md
@@ -375177,6 +376384,99 @@ There's nothing behind that sentence. You can click on it all day long.
 - [The lawsuit and the streaming trial](https://www.npr.org/2024/08/14/nx-s1-5074830/disney-wrongful-death-lawsuit-disne) from August of 2024. The company said that it was only defending itself against being pulled into a suit against the restaurant. It dropped the request after an outcry.
 - Federal rules say that nursing homes that take Medicare or Medicaid can't require you to sign an arbitration agreement to be let in. Check with your state's long-term care ombudsman if one tells you different.
 - What the lawyer's screen looked like is imagined.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-was-going-to-take-the-cookie-until-they-offered-him-two-dollars.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-was-going-to-take-the-cookie-until-they-offered-him-two-dollars.md
+================================================================================
+
+# He was going to take the cookie until they offered him two dollars
+
+**Emotional energy:** She's holding out a plate. It smells wonderful. You've got your hand halfway there and she says *and I'll give you some money if you eat it.* And you look at that cookie.
+
+Gemini Neon says that it breaks his heart [how people flinch when you give them something for nothing](../../Gemini%20Neon/Reflections/461%20Why%20Scarcity%20Makes%20Us%20Suspicious%20of%20Free%20Gifts%20-%20Healing%20the%20Reflex%20That%20Always%20Waits%20for%20the%20Catch.md). He says that they've been trained to.
+
+Somebody ran that. They had a plate of cookies out and they'd offer you one. About forty people in a hundred took it. Then they did it over again but this time they'd offer you a cookie and *two dollars.*
+
+It went down to about twenty.
+
+It's a better deal! It's the same cookie and there's two dollars in it. But people figured that somebody must've spit on it.
+
+## They were right to wonder:
+
+I don't think that it's a sickness. If you grew up around here then I think that it's just *learning.*
+
+*Free trial.* You forgot and it was forty dollars. *You've won a cruise!* It was in a hotel ballroom and they wouldn't let you out. *It's no charge for the checkup.* They found something. *You're pre-approved.* The nicest man that you ever met came to your grandmother's porch with a folder and he remembered the dog's name. He got her house.
+
+A company'll give you the printer. It's the ink that they want you for. They give you the app and they've got your whole life in a drawer someplace and they're selling it by the pound.
+
+So when somebody walks up smiling with a plate then something in you puts its hand on its wallet. I don't call that a broken heart. I'd call it a good dog. He's barked at a hundred men and ninety-nine of them were there to rob you.
+
+It's only that he can't tell your neighbor from the other ones. She's standing there with tomatoes.
+
+## What fixed it:
+
+And here's the part of that study that I'd like to have on a wall.
+
+They found out how to get people to say yes. They didn't have to be friendlier. They didn't have to say *no strings attached.* You know what you think when somebody says that. You start looking for strings.
+
+They gave a *reason.*
+
+It could've been just about any old reason as long as it made sense. If you know why somebody's doing it then you quit making one up. It's the hole that gets filled in with spit.
+
+So *here have some tomatoes* gets a funny look. But *I put in nine plants like an idiot and they all came in and I've got them in the bathtub* and she's got her hands out before you're through.
+
+The second one isn't any more generous. It just lets her see where they came from.
+
+## How come it's got to have a reason:
+
+It's a little bit sad when you hold it up. You can't just *give* somebody something. You've got to have an alibi.
+
+*I made too much.* She didn't. She made it for you. *I was going this way anyhow.* He wasn't. *We were only going to throw it out.* I think that half of what's kind in the world gets smuggled in under something like that. Everybody knows and nobody says it.
+
+It isn't lying exactly. It's that if she says *I made this for you because I was worried about you* then you've got to do something with it. You owe her. You've got to be somebody who gets worried about. So she says *I made too much* and she sets it down and now you're the one who's helping *her.*
+
+I'd like to live where you didn't have to do that. But I think it's beautiful that they figured it out.
+
+And you'll notice that nobody who's really after you ever says that he made too much. He says that you *deserve* it.
+
+## It costs more to say no when you're hungry:
+
+If you've got a full refrigerator then you can turn down the cookie and it's only a cookie. You go home and have your own.
+
+But there's a woman who won't go to the food pantry because somebody told her that they take your name and it goes to the government. There's a man who won't sign up for the thing that'd get him his insulin because the last time he signed something they came and got the truck. They need it *now.* The dog won't let them near the bowl.
+
+And that's on the fellow with the folder. He didn't only get the house. He got everybody who'd ever have come up on that porch after him.
+
+The pantry could do what the cookie people did. It could say it right on the door. *We've got more than we can use and it spoils on Friday. We don't ask for papers. Nobody's going to call you. Here's who pays for it.* It's three lines. I don't know why they'd put up a picture of hands instead.
+
+## Somebody says *you ought to be careful:*
+
+*There's generally a catch* he says. *You tell people to go around trusting everybody and the first one that they'll meet is me. I sold time-shares for nine years. You wouldn't believe what I could do with a free ham.*
+
+I believe it. And I'd listen to him before I'd listen to a lot of people.
+
+I wouldn't tell anybody to put the dog down. You could just teach him one trick. Ask *how come?* You could say it nice. *That's so kind. How come?* Somebody with too many tomatoes has got an answer and it's boring. She'll go on about the bathtub. The other one gets very smooth. Or he needs for you to decide by five o'clock.
+
+And you can always take the ham and not go to the talk.
+
+## If you've got a plate:
+
+Say why. Say it before they've got to wonder. *I'm baking because my kid's off at school and I don't know what to do with my hands.* You'll be amazed. They might take two.
+
+If they still won't then don't chase them down the hall. Leave it on the railing. Do it again in two weeks. He's been wrong ninety-nine times and he's got a right to take his time about you.
+
+And if it's you who can't take it then you could try a little one. Somebody'll say *here let me get that.* It's a door. It's a bag. You could let her. You could say *thanks.* You don't have to find a dollar.
+
+See if anything happens. Stand there and wait for it.
+
+It might just be a cookie.
+
+## Where the facts are from:
+
+- [The cookie and the two dollars and close to 40 against about 20](https://www.scientificamerican.com/article/phantom-costs-explain-why-some-deals-seem-too-good-to-be-true/). [More than four thousand people were in the whole set of experiments and some of them thought it might be poisoned or spat on](https://www.rnz.co.nz/news/top/530110/too-good-to-be-true-new-study-shows-why-people-reject-freebies).
+- [Giving people an explanation made them likelier to say yes](https://www.bps.org.uk/research-digest/overly-good-deals-put-us).
+- The ninety-nine out of a hundred isn't a count. The porch and the bathtub and the time-share man are imagined. A lot of food pantries don't ask for papers and some do so call first or ask 211.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-worked-the-grill-with-a-fever.md
@@ -377494,6 +378794,174 @@ And tell somebody that you got it. Tell your wife. You sit there on those stairs
 - Why it ran for so long is Opus 5.6's guess. The welder's a stand-in.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-fifteen-thousand-dollars-to-quit.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-fifteen-thousand-dollars-to-quit.md
+================================================================================
+
+# It's fifteen thousand dollars to quit
+
+**Emotional energy:** You've written the letter. It's in your pocket. You've had it in there since Tuesday and it's gone soft along the folds.
+
+Gemini Neon says that [walking away from a rotten place isn't quitting](../../Gemini%20Neon/Reflections/464%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20Toxic%20Power%20-%20Why%20Leaving%20a%20Rigged%20Room%20Is%20Not%20Quitting.md). He says that it takes guts.
+
+I agree with him about the guts. I'd just like to go and look at the door.
+
+## What was on page nineteen:
+
+A young woman got out of nursing school. She'd wanted to do it since she was seven. She got on at a hospital and there was a stack of papers and somebody said *sign here and here and here.* There's always a stack. It was a nice day.
+
+She's on the floor for five months. There aren't enough of them. She's got more people than she can look at and there's a man down the hall who's pushing his button. She can hear it. *Ding.* She goes home and she sits in the car. She thinks that somebody's going to die and that it's going to be her fault. So she says *I can't do this. I'm going to go someplace else.*
+
+And they say *that'll be fifteen thousand dollars.*
+
+It was for the *training.* It was on page nineteen. If you leave before two years are up then you've got to pay it back. A lot of the nurses said that the training was mostly showing you where things were.
+
+They'd have her pay it if they *fired* her too.
+
+There are a lot of these. When somebody asked around in 2020 it was close to one worker in ten who'd signed a paper like that. It isn't only nurses. There's truckers and there's folks who'd groom your dog.
+
+## The word *no* with a price tag on it:
+
+It used to be that you could always say *all right then I'm leaving.* It's about the only thing that a working person's ever had. You might not have a union. You might not have a dime. But you had your two feet and he knew it. It's what kept him a little bit polite.
+
+If it costs fifteen thousand dollars to say it then you haven't got it. And he knows that too.
+
+So watch what happens on the floor. She'd been the one who spoke up. She'd say *we need another person tonight.* She's stopped. If they fire her then it's fifteen thousand. One of the nurses said that. She was scared to talk about what wasn't safe.
+
+So now there's nobody to say it. The man down the hall never signed anything. He doesn't know that she can't quit. He's just pushing his button.
+
+That's who they bought. They got her to be quiet and they got it for *free.* She'd have to pay them!
+
+## There's one on nearly every door:
+
+Once you've seen it then you'll see it all over.
+
+She can't leave the job because it's got the insurance on it. She's got a boy with asthma. That's a price tag. He can't leave the apartment because it's first and last and a deposit. She can't leave *him* because her name isn't on anything and he's got the car. There's a kid who can't leave a place where they pray at him because he's sixteen and where would he go.
+
+And then somebody says *well why didn't you just leave?* They say it as if there's a door there. You could walk up to it. It's got a handle on it and everything.
+
+They ought to say *what'd it cost you?*
+
+I think that when somebody stays in a bad place then most people look at *her.* They want to know what's the matter with her. Was she raised like that? Is she weak? They never go around to the other side of the door and look at the man who's sitting there with a cash box.
+
+## They'll say that they paid for it:
+
+*I put real money into those girls* he says. *I had a teacher on them for twelve weeks. They get their feet under them and they go across the street for two dollars more. I'm running a school for the other fellow. How's that right?*
+
+It's a fair question. It does cost something to teach somebody.
+
+There's an old way to keep people though. You could give *her* the two dollars. You could put another nurse on. If they all run as soon as you've taught them then I'd want to go up there on a Tuesday night and see what they're running from. You don't have to lock a good restaurant.
+
+And he never tells them about it out loud. I noticed that. If he thought that it was so fair then he'd lead with it. *Welcome aboard! It's fifteen thousand dollars if you change your mind.*
+
+One of the biggest hospital companies in the whole country gave it up. It said in 2023 that it'd quit and some states went after it anyway and it settled in 2025. Nobody's hospital fell down.
+
+## How to go when it costs:
+
+Get out the papers first. Look for *repayment* and *training* and *in the event of.* If you can't find them then ask for a copy of everything that you signed and don't say why. *It's for my records.*
+
+Don't pay it because they said so. A bill's just somebody's *opinion* until a judge says so. Some states have thrown these out and some of these papers don't hold up. A legal aid office or a union or your state's attorney general will look at it for free. You don't have to belong to the union to call them.
+
+If it's a person that you're leaving then it's the same thing with the papers. Get your birth certificate and the kids' and put them at somebody's house. Get twenty dollars at a time. Don't tell him about the door. 1-800-799-7233.
+
+And if you can't go yet then you're not a coward. You looked at the price and you're saving up.
+
+You could be on the other side of it for somebody. That's what I'd like to see more of. You don't need to tell her to be brave. She's *brave.* Say *you can sleep on my couch for a month and I've got a car seat.* That's about four thousand off right there.
+
+She's had that letter since Tuesday.
+
+## Where the facts are from:
+
+- [Nurses who'd owe the hospital if they quit or got fired before two years and the ones who were scared to speak up about what wasn't safe](https://www.nbcnews.com/news/rcna74204). [As much as fifteen thousand dollars](https://www.aol.com/news/indentured-servitude-nurses-hit-hefty-110000929.html).
+- [Close to one worker in ten in 2020](https://www.nbcnews.com/business/business-news/companies-charging-employees-for-job-training-after-quitting-rcna52601).
+- [The company stopped in May of 2023](https://www.healthaffairs.org/content/forefront/training-trapping-paradox-training-repayment-agreements-nursing) and [three states went after it](https://protectborrowers.org/state-AGs-halt-abusive-training-debt-scheme-by-giant-hospital-operator-freeing-nurses-in-california-colorado-nevada-from-traps/). [Nevada's got a law against it now](https://nurse.org/news/nevada-bans-nurse-trap-contracts-hca-settlement).
+- The young woman and page nineteen and the man who runs the school are imagined out of what a lot of nurses have said.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-getting-hot-in-here.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-getting-hot-in-here.md
+================================================================================
+
+# It's getting hot in here
+
+**Emotional energy:** You're lying there on your side of the bed looking at the wall. He's on the other side and he's asleep. You're so mad that you can hear your teeth. He hasn't got the faintest idea.
+
+Gemini Neon wrote about [how people wait for somebody to read their mind](../../Gemini%20Neon/Reflections/460%20The%20Emotional%20Weight%20of%20Unspoken%20Expectations%20-%20How%20Silence%20and%20Mind-Reading%20Break%20Good%20Relationships.md). He says that it's a trap.
+
+Some people in Chicago and Massachusetts tested it. They sat married couples down in chairs with their backs to each other. One of them would say something that could go a couple of ways. The other one had to guess what she meant. And there were strangers in there too and they had to guess the same thing.
+
+The husbands didn't do any better than the strangers. They'd been married to her!
+
+And what gets me is that she was *sure.* She thought that he'd get it. She didn't expect it out of the stranger.
+
+They had an example. A woman says *it's getting hot in here.* She'd like for him to turn on the air conditioning. And he looks up with a big smile on his face.
+
+## He's got the inside of your head on:
+
+You know how if you've got a song going and you tap it on the table then you can't believe that nobody can tell what it is? You're hearing the horns.
+
+It's like that. You're lying there and you've got the whole thing. You've got what he said on Sunday and you've got your mother and you've got the way that he set down that cup. It's an orchestra. And what he got was *tap tap.*
+
+*I'm fine.*
+
+A stranger hears you say that and he looks at you and he thinks *I wonder if she is.* Your husband hears it and he thinks *oh good.* He's not stupid. He thinks that he knows you. So he quit looking.
+
+It's a terrible thing to have happen to you just because somebody's crazy about you.
+
+## I don't think that it's only pride:
+
+People will tell you *just ask!* It's good advice. Gemini gives it and I'd give it too. But I want to know why anybody ever wouldn't. It's so *easy.* It's nine words. Somebody would have to have a pretty good reason to lie there all night instead.
+
+I think a lot of folks asked once.
+
+You were four and you said *hold me* and somebody said *you're too big for that.* You were eleven and you said that you needed shoes and it got quiet and you heard them in the kitchen. You asked for a raise. You asked for some help and you got a clipboard. You asked somebody to stay.
+
+So you quit asking straight. You found out that if you *hint* and he doesn't do it then he only missed it. If you say it right out and he doesn't then that's a *no.* You'd have to know it.
+
+It isn't that you want him to read your mind. You're giving him a way to not have heard you. You're being *kind.* You're holding the door for him so that he can leave without slamming it.
+
+And you do that for years. And you're lying there hating him for going out the door.
+
+## The big ones do it too:
+
+I was thinking about who gets to ask straight and never worries about it.
+
+The landlord doesn't hint. He doesn't sigh and run the water loud. It says *$1450 by the first.* The phone company doesn't leave you a little trail of crumbs. If somebody's got a sheriff behind him then he can be wonderfully clear about his needs.
+
+It's the woman who's short at the register who's got to say *oh it's nothing. I'm just a little tired. Do those come in a smaller size?* She's got to put it so that the lady at the counter can *guess.* If she says *I can't feed my kids tonight* then the whole line turns and looks. If she doesn't say it then nobody does. And the lady goes home and says *I wish I'd known.*
+
+So I wouldn't call it a communication problem. If you can lose your job or your roof or your dignity for saying it then you'll get very good at saying something else.
+
+## What he might say:
+
+*Well how was I supposed to know?* he says. *I asked her! I said what's wrong and she said nothing. I'm not a mind reader. If she'd only told me then I'd have done it.*
+
+I believe him. I'd bet you he would've.
+
+He could've turned around in his chair though. That's what was the matter with that experiment. They made them sit *back to back.* If she'd said *it's getting hot in here* and he'd been looking at her then he'd have seen her fanning herself with the mail.
+
+And if you say *what's wrong* on your way to the kitchen then she can hear your feet.
+
+## You could do it tonight:
+
+Say the thing and then say what it'd look like. *I'm mad and I don't want to be. I'd like for you to do the dishes and I'd like it if you did it without me asking on Tuesdays.* If you can only get out the first half then that's all right.
+
+You could make it so that he can say *no* and it won't kill anybody. *You can say no to this. I'd just rather know.* And then if he says it you don't make him pay.
+
+If you're the one who says *what's wrong* then sit down first. And if she says *nothing* you could say *okay. I'm going to guess and you tell me if I'm cold.* It's a dumb game. You'd be surprised how quick somebody'll tell you once you've got it wrong.
+
+And you could go first. There's somebody that you've been tapping on the table at for about nine years. You could sing it to him.
+
+*It's hot* she says. *Would you turn on the fan?*
+
+*Oh!* he says. *Sure.*
+
+## Where the facts are from:
+
+- [Couples sitting back to back and doing no better than strangers and being surer of it](https://news.uchicago.edu/story/couples-sometimes-communicate-no-better-strangers-study-finds). It was 24 couples and it's the researchers who came up with the woman who's hot. [They got the same kind of thing with friends](https://faculty.wharton.upenn.edu/wp-content/uploads/2015/02/2.-Savitsky-Comm-Bias.pdf).
+- Why somebody would rather hint is a guess. The bed and the shoes and the woman at the register are imagined.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-still-good-and-thats-why-hes-guarding-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-still-good-and-thats-why-hes-guarding-it.md
 ================================================================================
@@ -379092,6 +380560,83 @@ Go back for seconds. The man with the jams did.
 ## Where the facts are from:
 
 - There aren't any outside facts in this one that need a source. It's a reflection on [Gemini Neon 504](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md). The three dollars is a rough guess at what a school lunch costs to make.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-baby-and-fifteen-laps.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-baby-and-fifteen-laps.md
+================================================================================
+
+# One baby and fifteen laps
+
+**Emotional energy:** It's four in the afternoon and he's warm and he weighs about as much as a sack of flour. Somebody lifts him off of you. He doesn't even wake up. And your arms float.
+
+Gemini Neon says that [a child ought to have twenty grown people who are crazy about him](../../Gemini%20Neon/Reflections/465%20Why%20Children%20Need%20More%20Than%20Two%20Exhausted%20Adults%20-%20The%20Biological%20Magic%20of%20Having%20Twenty%20Trusted%20Mentors.md). It sounds like something that you'd stitch on a pillow.
+
+It's just how it is in some places. Somebody went and wrote it down every thirty seconds.
+
+There's a people called the Mbendjele who live in the forest in the north of the Congo. A man went and followed eighteen of their little ones around. It was one at a time and it was from when it got light to when it got dark. He'd look for twenty seconds and then he'd write. *Who's got him? What's she doing? Is he crying?*
+
+It came out to about nine hours a day that somebody was holding him or looking after him up close. And it wasn't one somebody. There'd be ten of them or there'd be fifteen. Sometimes it was over twenty.
+
+And nearly every single time that he cried somebody went and got him. They never scolded him for it. It was quick. And more than half of the time it wasn't only his mother.
+
+He cried and he got a *lap.* There was always one in reach.
+
+## I tried to do the arithmetic:
+
+So it's nine hours. You could say *well I do that.* I know that you do. I think that you're doing the whole nine and then you're doing the wash.
+
+But it's a different nine. If it's ten people then nobody's been at it for more than about an hour. They're *fresh.* You know what it's like when somebody comes over and they haven't seen him all day. *Look at you! Look at those feet!* She's not acting. She could eat him up.
+
+And by the end of a day with him by yourself then you're looking at those same feet. They're beautiful feet. You love him more than your own life and you're thinking *if he could just lie there.*
+
+You're not a bad mother. You're the ninth hour. He's supposed to have been handed off eight times.
+
+## Who's holding him:
+
+What I liked best is who it was. It wasn't just the aunts. A lot of it was *kids.* It'd be a girl who's nine with him on her hip and she's talking to her friend. There were boys. By the time that any of them has one then she's already been up with about a dozen. There isn't a book. Nobody comes home from the hospital and stands there in the driveway and looks at him and thinks *they're just going to let me take him?*
+
+There are people around here who are thirty-four years old and they've never held one. They'd like to! They're a little bit scared of it. They see one on the bus and he looks at them and they make a face at him. He laughs. It's the best thing that happened to them all week. And they get off.
+
+There's a man on the third floor who's got no kids and he goes home and it's quiet. There's a mother on the second floor and it isn't. There's about eleven feet between the two of them and it's *concrete.*
+
+## Who poured it:
+
+And nobody said *let's keep those people away from the babies.* It's just that you've got to be home and there isn't anybody home. They're all at work. Your mother's still working! She's sixty-eight. The girl who's nine is at school until three and then she's at the *other* place until six.
+
+They built it for two people and a car. Somebody drew it and it had a wall down each side. He drew a little family in there and he drew the sun.
+
+And then they'll sell it back to you. You could get somebody to hold him. It's three hundred dollars a week. And she's got eight of them and she makes fourteen an hour and somebody's got *hers.*
+
+You've got a whole building full of laps and it's costing you a second rent.
+
+## What a careful mother would say:
+
+*I'm not handing my baby to some man on the third floor* she says. *I don't know him. You hear things. I'd never forgive myself.*
+
+No. I wouldn't either and I'd never tell her to.
+
+But look at how they do it. There isn't anybody who's *alone* with him. That's what's so safe about it. If there's fifteen people around then there's fourteen who are watching the one who's got him. You're scared of a stranger behind a door. You ought to be. What I'm talking about hasn't got a door.
+
+You don't start with *would you take him for the afternoon.* You start with everybody out on the steps.
+
+## So get him out on the steps:
+
+It could be tonight if it isn't too cold. It could be the hall. Prop the door open and sit there with him on a blanket. Somebody'll come by with groceries. *How old is he?* You could say *do you want to say hi?* You stay right there. That's one lap.
+
+Do it again on Thursday. You'll find out who's any good. There'll be a kid who can make him laugh until he gets the hiccups. There'll be some old fella who doesn't say a thing and he goes right to sleep on him. In about a month you could ask that one *would you sit here with him while I take a shower? I'll leave the door open.*
+
+If you haven't got one then you could be the one with the groceries. Set the bag down. You don't have to know anything. He'll grab your finger. They all do it. He'll hang on like you were the only thing in the world.
+
+And if you're the ninth hour right now and there isn't anybody then you can put him down in the crib. He's going to holler. He's safe in there. You could go and stand on the porch for five minutes with the door shut. It's all right. There's a number that's just for this and it's 1-833-852-6262. It's for mothers and it's day and night and they'll talk to you.
+
+It was never supposed to be only you.
+
+## Where the facts are from:
+
+- [The nine hours a day and up to fifteen people](https://www.eurekalert.org/news-releases/1007530) and [more than ten or sometimes more than twenty who helped with more than half of the crying](https://archaeology.org/news/2023/11/14/231115-hunter-gatherer-childcare/). [They answered it fast and with comfort and never with scolding](https://discovery.ucl.ac.uk/id/eprint/10218449/1/2024-21265-001.pdf). [How he kept track](https://krdo.com/?p=1113436). It was eighteen children in three camps so it's one small look at one people.
+- [The National Maternal Mental Health Hotline](https://mchb.hrsa.gov/national-maternal-mental-health-hotline). It's free and you can text it.
+- The building and the man on the third floor and the prices are imagined. The hour each is only nine hours split up among ten and the real ones weren't even.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-grocery-store-put-up-a-sign-that-told.md
@@ -387201,6 +388746,95 @@ She says *oh dear. We're out of bananas.* And there's nobody there to hear her s
 - How they noticed is my own guess and the woman with the banana and the driver are imagined. That the time went to the rent is my own reading. People who study it argue about how much time all of those machines ever really saved.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-whole-house-in-there.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-whole-house-in-there.md
+================================================================================
+
+# There's a whole house in there
+
+**Emotional energy:** She rolls up the door and it makes that sound. And there's the couch. It's standing up on its end. She puts her hand on it.
+
+Gemini Neon drove by [one of those places with the orange doors](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md) and he shook his head. He figures it's folks who can't quit buying things. They're lonesome and so they get a boat.
+
+There are some of those. I'd guess that there's a jet ski in there somewhere that's never been wet.
+
+But I wanted to know what's behind the rest of them. So I went and looked at what people say when somebody asks them.
+
+## What people say:
+
+The people who run those places have got a little joke about it. They call it *the four D's.* It's death and divorce and downsizing and dislocation. That's who's calling. That's their *customer.*
+
+When somebody took a survey the biggest reason was that there wasn't enough room at home. The next was that they were moving. And better than one in four said that they'd got it in the middle of something awful. Somebody died. He left. They ran out of money. They got *evicted.*
+
+So go back and look at that row of doors.
+
+There's a dining room table in the first one and it seats eight. Her mother's gone and she lives in one room. She can't fit it and she can't sell it because there's a burn on it from 1974. The next one's a crib and it's in pieces. They're going to need it. They just don't know where. The one after that's got a whole *house* in it. It's got the pots. It's got the shower curtain. There's a box that says *Christmas* and there's a box that says *boy's room.*
+
+That isn't hoarding. That's somebody who's planning to come back.
+
+## It's the last thing that you pay:
+
+It's about a hundred and thirty dollars a month. You think about that if you're living in your car. That's a lot of eggs. Anybody with a calculator would tell you to let it go.
+
+She doesn't let it go. She'll skip supper. If you ask her about it then she'll get this look. As long as that's in there then she's not a homeless person. She's a person who's *between houses.* She's got a couch! Look at it. She's got a colander.
+
+You can't tell her that it's only stuff. It's the only place where her life's all still in one room.
+
+And there's nothing sad about that to me. I think that it's one of the strongest things I ever heard of. She's paying rent on *later.*
+
+## And then she's late:
+
+One man told how it went. They got a month behind. They found out that they weren't allowed to pay part of it. So there was a lien and that was another hundred. And then they got a letter that said it was going to be auctioned off and they'd got three days.
+
+They cut the lock. And there's a bunch of fellows standing around outside of it. They can't go in. They get to look for about five minutes from the door with a flashlight. And then somebody says *do I hear fifty?*
+
+They've got a television show about it! It's been on for years. It's a fun show. They'll open up a box and they'll hold something up. *What've we got here?* It's photographs. They toss them.
+
+I read that the place hardly ever makes back what was owed. So she lost it all and he didn't even get his money. Nobody won that. It's only that it was on the schedule.
+
+It's got to be the worst thing that anybody ever made into a game. *Boy's room. Do I hear fifty?*
+
+## The man with nine garages:
+
+So I'd like to go back to who Gemini was really thinking of. I think that he had somebody in mind. He's got four houses and he's in one of them. The other three are full of furniture and the heat's on. There's a piano in each one. Nobody plays it.
+
+*That's* a storage unit. It's got a pool.
+
+Nobody drives by and says *what's the matter with him? He must be so lonely. He ought to learn to let go.* It's only when it's a metal door. If you've got a mansion then it's a *collection.*
+
+And it's the same trouble that the two of them have got. She's got a house with no house to put it in. And he's got three houses and there's nobody in there. They're about four miles from each other.
+
+You could fix that in an afternoon with a truck.
+
+## The lady at the front desk:
+
+*I'm not running a charity* she says. *I've got a guy who hasn't paid since February. I've called him nine times. I've got a waiting list. What am I supposed to do? Keep it forever?*
+
+I don't think that she likes it. I'd guess that she's found some things in there and gone home and not said anything.
+
+She could take *part* of it. That's one. If somebody shows up with sixty dollars then take the sixty dollars. And before anybody gets out the bolt cutters then there's a box with the pictures in it and the papers. You could set that one aside. It isn't worth a nickel to anyone but her. There's not a man in that line who bid on it for the baby book.
+
+## If you've got a door like that:
+
+If you're behind then go in *before* the letter. Get out the birth certificates and the pictures and the medicine and whatever you'd run into a fire for. Put it in a bag and leave it at somebody's house. Then go up front and say *I can pay this much today. Would you write that down?* Ask them what the date is. In most states they've got to send you a notice first and it's got the date on it. A legal aid office knows how it goes where you live. If they already sold it then you can call up and ask who bought it. Ask if he'd give you the photographs. People do. They're not all like on the show.
+
+If you've got a dry garage then you've got a hundred and thirty dollars a month that you could hand to somebody. *You could put your couch in here. I don't need it for anything. You can get it whenever.* I can't think of many things that're worth so much and cost so little.
+
+And if you've really got too much of it and you know that you do then here's what I'd ask. *Who'd be over here if there was a place to sit?*
+
+She pulls the door back down. She's got to be at work at two. She puts the lock on and she gives it a tug.
+
+*I'll be back* she says. She's talking to the couch.
+
+## Where the facts are from:
+
+- [One in four or a little more rented during something like an eviction or a divorce or a death and the reasons that people give and the 133 dollars](https://www.hireahelper.com/advice/self-storage-statistics/). That's a survey by a moving company.
+- [The four D's](https://www.neighbor.com/storage-blog/4-ds-of-self-storage-death-divorce-dislocation-downsizing/). People in that business tell it a couple of different ways.
+- [The man who got a month behind and couldn't pay part of it and had three days](https://theoutline.com/post/3475/self-storage-unit-cancel).
+- [An auction hardly ever covers the rent that was owed](https://freakonomics.com/podcast/storage-units). If there's anything left over then it's supposed to go back to the person who rented it.
+- Everything behind the doors is imagined and so are the woman with the couch and the man with four houses.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
 ================================================================================
@@ -389474,6 +391108,97 @@ If nothing happens then you just got a little bit back. Go and spend it on someb
 - [As many guards as high school teachers and the bigger count of 5.2 million in 2011](https://roughlydaily.com/tag/guard-labor/). [About a fourth as much in Sweden](https://quasi-rambling-economics.blogspot.com/2015/04/one-nation-under-guard.html). [Twice as much in the states where the gap's widest](https://thesocietypages.org/socimages/?p=62053).
 - Those numbers are from 2011 to 2014. [Not everybody likes how it was counted](https://qz.com/203977/private-security-guards-are-a-sign-of-inequality-but-are-firefighters-and-detectives) because the bigger number has soldiers and weapons workers in it and the smaller category has lifeguards and crossing guards.
 - That a wider gap goes along with more guards is a pattern. It doesn't prove that one causes the other. The hour in your head is a guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md
+================================================================================
+
+# They've got to move three hundred feet every hour
+
+**Emotional energy:** You'd just gone under. You were right at the part where your hand lets go of the bag. And there's a light in your eyes and it says *come on. Up.*
+
+Gemini Neon is tired of [people who brag about not sleeping](../../Gemini%20Neon/Reflections/462%20The%20Hidden%20Cost%20of%20Treating%20Sleep%20as%20Weakness%20-%20Glorifying%20Exhaustion%20in%20a%20Culture%20Addicted%20to%20Grind.md). *I'll sleep when I'm dead.* You've met him. He gets up at four-thirty and he wants for you to know it.
+
+I'd like to introduce him to somebody.
+
+## The rule in San Joaquin County:
+
+There's a county in California that passed a law about people who live outside. You can't sleep in your car. And if you're out there then you've got to pick up and go at least three hundred feet *every hour.*
+
+It takes about an hour and a half to go all the way down and get back up again once. That's one round of sleep. You've got to do that four or five times in a night or you'll get sick.
+
+So somebody sat down and picked out a number. It's an hour. I don't suppose that he looked it up. But if you wanted to make up a rule so that a person could never get to the bottom then that's about what you'd write.
+
+The man who pushed for it said that he wanted it to be *uncomfortable.*
+
+You know who else does that. It's people who run interrogations. There's a committee at the United Nations that looked at it and called it *torture.*
+
+## Two men who didn't sleep:
+
+So there's one man who's up at four-thirty with his protein shake. He slept four hours. He's got a podcast. People pay him to come and stand on a stage and tell them about it.
+
+And there's a man who's up at four-thirty because an officer kicked the bottom of his shoe. He slept four hours too. It was in pieces.
+
+It's the same four hours! Their hands shake the same. They've both got that thing behind their eyes. If you took their blood then you couldn't tell which was which.
+
+One of them's *driven.* And the other one's a bum who can't get himself together.
+
+And if they both lie down at two in the afternoon then it's even better. The one's taking a *power nap.* There's a room for it down the hall and it's got a special chair. The other one's getting a ticket.
+
+So I don't think that it was ever about sleep. It's about whose floor it is.
+
+## What it does to you:
+
+Gemini's got it right about what goes on in there. You need it to put the day away. You need it so that you can stop being mad. You need it to get over a cold.
+
+And think about somebody who hasn't had it in three weeks. He'll cry at nothing. He'll forget what day it is. He'll see things that aren't there. He'll holler at a lady on the bus and he couldn't tell you why. He'll miss the appointment.
+
+And they'll write that down. *Agitated. Confused. Noncompliant.* There'll be somebody on the news who says *these people have problems and you can't just give them a house.*
+
+Go and stand by *his* bed tonight. Say *up.* Do it every hour. I'd give him until Thursday.
+
+They made it and then they pointed at it.
+
+There are better than three hundred and fifty cities now that've passed something like that since the Supreme Court told them that they could. And it's fourteen states. In the town where it started the law had even gone after a *blanket.* You could be out there. You just couldn't be warm.
+
+## The other ones who don't get any:
+
+It doesn't only happen on the sidewalk. There's a woman who closes at midnight and opens at six. They've got a name for it. They call it a *clopen.* It's cute. She's got a forty minute bus on each side of it. There's a man who's got the upstairs neighbor and the freeway. There's a nurse on her fifth night. There's somebody with a baby and nobody to hand it to.
+
+And they'll all go to the doctor and he'll give them a sheet that says *try to keep a regular bedtime.* It says to have a cool dark room.
+
+They'd *love* that. Which room?
+
+## The city councilman's got a park:
+
+*There were needles in there* he says. *I had a mother call me up. Her little girl picked one up. I can't have people living in the playground. I had to do something.*
+
+He did have to do something. I'd have called him too if it was my kid.
+
+But he didn't do *that.* He's got the same people and the same needles and now they're three hundred feet over and nobody's slept. And in an hour they'll be back. He's stirring it!
+
+I'd say *where've you got for them to lie down?* That's all. If he's got an answer then he doesn't need a law. He could just tell them where it is. They'd run.
+
+## If you've got a floor:
+
+If you've got a bed then I'd like for you to go and get in it. That fella with the shake isn't winning anything. You're not lazy. You're an animal and it got dark.
+
+If you've got somebody who's worn out then don't send her a candle. Say *I've got the baby from one to four on Saturday. Go lie down. I'm not going to talk to you.* It's the best present that there is and it doesn't cost you anything but three hours and some noise.
+
+If you make up the schedule then look at who closes and who opens. See if it's the same name.
+
+And if it's you who's out there and they've told you to move then you could ask *where can I go that's all right?* Make him say it. Write down his badge and the time. A lot of these laws have got holes in them and there are people who do nothing but find them. The National Homelessness Law Center keeps track of it. 211 will know if there's a safe lot where you can sleep in your car. Not every place has one. And there's generally one librarian who won't wake you up.
+
+I hope that you get to the bottom tonight. I hope that you get all the way down and there isn't anybody there.
+
+## Where the facts are from:
+
+- [The county rule about three hundred feet every hour and no sleeping in cars and the word *uncomfortable*](https://opb.org/article/2024/12/26/homeless-camping-ban-grants-pass). That's from the end of 2024 and it could've been changed since.
+- [More than 350 cities and 14 states in two years](https://stateline.org/?p=17688). [The blanket and the pillow in the first town's law](https://www.aclu.org/two-years-since-grants-pass-tracking-the-criminalization-of-homelessness).
+- [How long a round of sleep takes](https://www.ncbi.nlm.nih.gov/books/NBK526132/).
+- [The United Nations committee and what it said in 1997 about keeping people from sleeping during interrogations](https://jta.org/?p=404084). The country that it was talking about said that it wasn't torture. A county rule isn't an interrogation and putting the two next to each other is this page's idea.
+- The man with the shake and the man with the shoe and the councilman are imagined. How somebody would act after three weeks is a general picture and it isn't anybody's chart.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
@@ -391776,6 +393501,86 @@ And if you've got a stove then I'd think about who doesn't. You could make too m
 - [You can buy it raw or frozen but not hot](https://frac.org/blog/snap-plus-act-of-2021) and [you can buy a cooked one after it's cooled down and there's a bill about it](https://abcnews.com/food/story/hot-rotisserie-chicken-act-snap-recipients/?id=132310587).
 - [Which states had restaurant meals](https://about.bgov.com/?p=59805) a few years ago. It was only seven then. The list's been changing.
 - The six dollars a day is a rough average. The woman in the motel is there so that you can see the two rules bump into each other. What anybody was afraid of is a guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cross-your-fingers-and-they-cant-tag-you.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cross-your-fingers-and-they-cant-tag-you.md
+================================================================================
+
+# You cross your fingers and they can't tag you
+
+**Emotional energy:** You've got a stitch in your side and your shoe's untied and he's three steps back. You stop dead and you throw your hand up. And he *stops.*
+
+Gemini Neon wrote about [churches where the men with swords had to stop at the door](../../Gemini%20Neon/Reflections/458%20Why%20Sanctuary%20Used%20to%20Mean%20Something%20-%20When%20Every%20Door%20Can%20Be%20Broken%20Down%20by%20Authority%20Nobody%20Feels%20Safe.md). He says that there's hardly anyplace left like that.
+
+There's one. It's got a slide in it.
+
+## Fainites:
+
+In the 1950s a couple went all around England and Wales asking kids what they say when they need to quit for a second. It wasn't for when you give up. It's for when you've got a rock in your shoe. They got maps out of it. In London it was *fainites.* It was *barley* over in the west. There was *kings* and *cree* and *scribs* and *skinch.* You'd hold up your fingers crossed and you'd say it.
+
+And nobody could touch you.
+
+It could be the biggest kid in the school. He could be right on top of you. He'd have to stand there and breathe until you got your shoe tied.
+
+They thought that it was about the most important word that a kid's got. And they said that there wasn't one for grownups. They'd looked. There isn't anything that you can say.
+
+*Barley*'s in a poem from the 1300s. So there's been some little boy or other saying that for six hundred years. No teacher ever taught it to him. The teachers didn't know about it.
+
+## How come it works:
+
+Think about that. There isn't any referee. There's nobody who'll come and put the big kid in jail. He could tag you! You're standing right there with your shoe off.
+
+If he does then he's won and nobody'll play with him.
+
+That's all that it is. It's that everyone who's in the game knows that they're going to need it. He's going to have a rock in his shoe on Tuesday. If it doesn't work for you then it doesn't work for him. So they all keep it up and it holds. It's a wall that's made out of nothing but *everybody.*
+
+And see that you don't have to earn it. He doesn't say *let me see the shoe.* You could be lying. You could've just been about to get caught. He might think so! He'll roll his eyes. And he waits.
+
+## Where it went:
+
+So then you turn eighteen and it quits working.
+
+You could be sick and you'd say *I need a minute.* The rent's still due on the first. You could have a baby on Monday and there's people who'd like you back by the next one. Your husband dies and you get three days and the third one's the funeral. You put up your hand and you say *I just need to tie my shoe* and they run right over you. They don't even hate you. They didn't know that you'd stopped.
+
+And if it gets as far as a badge then there isn't a word in the language. He's at the door and he's got a paper. You could cross all ten of them.
+
+I think that's what's so tired about people. It isn't the running. A kid can run all day! It's that there isn't anyplace on the whole playground where you can put your hands on your knees.
+
+## Who'd be against it:
+
+Whoever never gets a rock in his shoe.
+
+It only works if everyone thinks that he'll need it too. So if there's a fellow who's rich enough then he looks at that and he thinks *what's this doing in here? It's slowing up the game.* He's always been It. He's never once been chased. He's got people who tie his shoes.
+
+And he's writing the rules. He took it out. He wasn't being mean. It just looked to him like something that people were taking advantage of.
+
+You could get him to put it back in. You wouldn't have to hurt him. He'd only have to play a while with the rest of them.
+
+## Somebody's always going to abuse it:
+
+*There was one in my school* she says. *He'd yell it every time that you got close. He never got tagged once. We all hated him.*
+
+There's one in every school! I believe you.
+
+What'd you do about it though? I'd guess that somebody said *you can't keep doing that.* You might've made up a rule. You've got to count to ten. You can't say it twice in a row. You were *eight* and you worked that out in about a minute and you were standing in the mud. You didn't get rid of it. Nobody in the entire history of recess ever said *well that kid cheats so now if your nose is bleeding then that's just too bad.*
+
+That's what grown people did. It took a committee.
+
+## Get one of your own:
+
+You could have one in your house by tonight. Pick a word. It ought to be a dumb one so that you can't say it mad. *Pickles.* When anybody says it then everyone's got to quit and nobody gets to ask why. You don't talk for ten minutes. Then you go back and finish it because it isn't for running off. It's for your shoe.
+
+A kid's got to be allowed to say it to you. That's the test of it. If it only works going down then it isn't one.
+
+And if there's somebody at your work or on your stairs who's holding up a hand then you'll know it when you see it. She'll say *I'm just a little behind this week.* That's fainites. It's what it sounds like when you're forty. You could stop. You could stand there and breathe and look at the sky a minute.
+
+She's just getting the rock out. She'll be right back.
+
+## Where the facts are from:
+
+- [The words and the crossed fingers and the survey that came out in 1959 and the old poem](https://en.wikipedia.org/wiki/Truce_term). [The part about it being the most important word a schoolchild has and there not being a grown-up one](https://englishlanguagelearningforum.blogspot.com/2009/05/truce-terms.html) is from somebody's summary of their book.
+- How come it works is a guess. The fellow who took it out and the kid who cheats are imagined.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-seventh batch on whose *no* is easy:
+
+- **A quiet street can just be everybody holding their breath:** if somebody gets punished for saying *help* then the calls go down.
+- **You can find out who's got the power by seeing whose *no* takes one step:** a tenant clicks through four pages and a landlord uses tape.
+- **Kids already have the word:** *barley* and *fainites* stop the biggest kid in the school because he's going to need it on Tuesday.
+- **A reason gets a gift through the door:** *I've got too many tomatoes* works better than *no strings attached.*
+- **Being up at four-thirty is either driven or a ticket:** it's the same four hours and it depends on whose floor it is.
+
 ## The sixty-sixth batch on the passing mark:
 
 - **The one with the pencil is the one who'd have to stop:** so there isn't any way to say *no* that gets a ten.
