@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixtieth batch on the truck and the eggs and the note:
+
+- **They put the ladder in the compactor:** somebody needs his ID to get a room and the same city that wants him in a room threw out the ID.
+- **You can't make a person uncomfortable enough to fit into a room that isn't there:** all that it does is move him four blocks from the friend who'd have checked on him.
+- **They sold her another lap:** the scared neighbor asked for it to be over and she got a truck. She and the man in the tent both want a door with a lock on it.
+- **The answer for food is all of it:** testing how high a price can go works on sunglasses. On groceries it only finds out how much she'll give up first.
+- **They took the I know it's terrible out of the aisle:** a price tag that everybody can see is a little bit of company and a little bit of power.
+- **It isn't your secret:** the only person who loses anything when everybody knows the pay is the one who's got the list.
+- **They've got you by yourself on both ends:** nobody can see what the next person got paid and nobody can see what the next person got charged. *What does yours say* fixes both.
+
 ## The fifty-ninth batch on the hammer and the word associates and the stall:
 
 - **That van runs on somebody not having had any supper:** if everybody had a bed that nobody could take then a lot of cruelty would stop for lack of help.
