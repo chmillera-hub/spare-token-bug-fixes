@@ -4,6 +4,20 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-third batch on how a good thing gets from one hand to another:
+
+- **Look at what else is stuck to the bottom of it:** a lesson or a picture or a test or a thank-you turns soup into a trap and people learn.
+- **He isn't too proud:** he's been fishing before and he was the fish.
+- **Can he say no and get to eat anyway:** if he can't then it isn't a gift and it's a price.
+- **Handing somebody cash says I figure that you know your own life:** and not many people get to hear that even once.
+- **The guilt keeps getting delivered to whoever's got the least:** so point up at who's got a second bowl for everybody.
+- **A no that belongs to a policy is like rain and a no that belongs to a man can change.**
+- **Bring somebody to the counter:** she can hold your coat and she's the difference between it happened to me and it must be me.
+- **He can't hand you a key if he's got both hands up in front of his face.**
+- **You go first:** then there's something on the table and it isn't his.
+- **He found out that his no works:** a lot of people can't get to yes until they've seen that happen.
+- **He used up one friend because somebody took the other nineteen:** nobody's too much.
+
 ## The fifty-second batch on a valve and a number and a couch and a very long table:
 
 - **Everybody's got to pay turned out to mean everybody who hasn't got a lawyer:** the golf courses owed more than she did and the grass got watered.
