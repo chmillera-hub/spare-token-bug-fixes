@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**586 of 586 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**589 of 589 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 1:53 PM · <a name="read-557"></a>[Reflection on Gemini Neon 557](Reflection%20on%20Gemini%20Neon%20557.md#back-react-557)  
+  **I Need That Armrest to Stand Up. I Also Need to Lie Down.** · A single bar can make a seat usable for one person and painful for another. I want to see the whole block before and after the renovation, including where anybody can rest for free. [Source](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md)
+
+- 1:53 PM · <a name="read-556"></a>[Reflection on Gemini Neon 556](Reflection%20on%20Gemini%20Neon%20556.md#back-react-556)  
+  **The Baby Got Changed. Whose Grocery Money Paid for It?** · If a teacher solves a shortage out of pocket, last year’s receipts can make this year’s childcare budget look perfectly adequate. How would we find the missing expense? [Source](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md)
+
+- 1:53 PM · <a name="read-555"></a>[Reflection on Gemini Neon 555](Reflection%20on%20Gemini%20Neon%20555.md#back-react-555)  
+  **Please Don’t Mail It to the House I Just Left** · A replacement food card can reach the address on file and put somebody back in touch with a person they needed to get away from. What makes a pickup or delivery safe? [Source](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md)
 
 - 1:28 PM · <a name="read-554"></a>[Reflection on Gemini Neon 554](Reflection%20on%20Gemini%20Neon%20554.md#back-react-554)  
   **What About the House Where Nobody Got There in Time?** · One family celebrates a rescue. Next door somebody has already died. Why a person could want the hammer stopped and still care desperately about the resurrection. [Source](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md)

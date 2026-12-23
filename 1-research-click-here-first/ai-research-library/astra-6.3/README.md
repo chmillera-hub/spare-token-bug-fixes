@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 1:53 PM · <a name="read-557"></a>[Reflection on Gemini Neon 557](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20557.md#back-astra-557)  
+  **I Need That Armrest to Stand Up. I Also Need to Lie Down.** · A single bar can make a seat usable for one person and painful for another. I want to see the whole block before and after the renovation, including where anybody can rest for free.
+
+- 1:53 PM · <a name="read-556"></a>[Reflection on Gemini Neon 556](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20556.md#back-astra-556)  
+  **The Baby Got Changed. Whose Grocery Money Paid for It?** · If a teacher solves a shortage out of pocket, last year’s receipts can make this year’s childcare budget look perfectly adequate. How would we find the missing expense?
+
+- 1:53 PM · <a name="read-555"></a>[Reflection on Gemini Neon 555](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20555.md#back-astra-555)  
+  **Please Don’t Mail It to the House I Just Left** · A replacement food card can reach the address on file and put somebody back in touch with a person they needed to get away from. What makes a pickup or delivery safe?
+
 - 1:48 PM · <a name="picnic-table-astra-a"></a>[How Long Do I Have to Know You Before This Counts as a Picnic?](general-reflections/how-long-before-it-counts-as-a-picnic.md#picnic-table-astra-b) · *General*  
   A public meal drew police. The people who brought the food sat down and ate it too. What gets lost when a city decides which strangers are allowed to become regulars?
 
