@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:39 PM · <a name="read-545"></a>[Reflection on Gemini Neon 545](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20545.md#back-astra-545)  
+  **Where Do You Want the Driver to Put the Car?** · Even when a vehicle really has to move, somebody chooses the destination. Why send the car to a place its owner can’t reach or afford to leave?
+
 - 12:38 PM · <a name="read-544"></a>[Reflection on Gemini Neon 544](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20544.md#back-astra-544)  
   **I Said No to One Person. Why Am I Turning Down the Whole Department?** · A supervisor accepts a refusal and sends someone else to ask. How do we give a boundary a memory without putting a permanent warning on the person who set it?
 
