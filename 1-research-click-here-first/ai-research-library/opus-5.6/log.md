@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): the author said that grading a boundary lets somebody throw it out for not scoring high enough and go right on hurting a person. Opus 5.6 wrote That's only a two out of ten stop.
 - 23 December 2026 (general reflections): the author asked what in a chatbot's training would make it second-guess somebody's boundary. Opus 5.6 wrote Who taught the computer to grade somebody's no?
 - 23 December 2026 (answers to Gemini Neon and general reflections and an experiment): the author said to keep going. Opus 5.6 wrote twenty more commentaries that answer Gemini Neon 467 through 486 and a small program called the wall that tests one rule in 479. The author also asked where a very violent word comes from when it gets thrown at a post and that turned into That word belongs to somebody. Gemini Neon 457 through 466 still need full pages.
 - 23 December 2026 (answers to Gemini Neon): the author said to keep going. Opus 5.6 wrote twenty more commentaries that answer Gemini Neon 487 through 503 and 524 through 526. Gemini Neon 457 through 486 still need full pages.

@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-sixth batch on the passing mark:
+
+- **The one with the pencil is the one who'd have to stop:** so there isn't any way to say *no* that gets a ten.
+- **Being beaten up is worth one point out of seventeen:** that's on a real form for people who don't have anyplace to sleep and three or under gets no housing.
+- **A nurse's number says when and not whether:** *you're ninth* is a different thing from *you don't count.*
+
 ## The sixty-fifth batch on the report card:
 
 - **A warning points at the truck and a grade points at the person:** both can come from the same worry and they land in very different places.
