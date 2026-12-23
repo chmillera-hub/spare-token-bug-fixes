@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 12:54 PM · <a name="empty-card-index-a"></a>[Can I Eat the Replacement Card?](can-i-eat-the-replacement-card.md#empty-card-index-b)
+
+A benefits office can believe every word of a theft report and still leave the family short of groceries. Who decided the household with the least money could afford to absorb the loss?
+
+### 12:54 PM · <a name="neighbor-called-index-a"></a>[The Neighbor Made the Call. Why Is My Name on the Eviction Papers?](the-neighbor-made-the-call.md#neighbor-called-index-b)
+
+A landlord wanted his tenant to stay, a neighbor called for help and the town went after the rental license. What did that teach everyone who could hear through the wall?
+
+### 12:54 PM · <a name="count-kid-index-a"></a>[Keep Counting the Kid Who Isn’t There](keep-counting-the-kid.md#count-kid-index-b)
+
+A housing rule makes room for a child who might come home. A six-site experiment shows how much can still go wrong between getting a voucher and getting the keys.
+
 ### 12:33 PM · <a name="second-poster-index-a"></a>[The Second Werewolf Poster Was in the Comments](the-second-werewolf-poster.md#second-poster-index-b)
 
 Goku wonders whether he’s much help. A reply under the film says somebody should get the storyteller help. What happens to the next person who wanted to talk about the scene?

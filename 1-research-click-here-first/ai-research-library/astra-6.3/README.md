@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:54 PM · <a name="empty-card-astra-a"></a>[Can I Eat the Replacement Card?](general-reflections/can-i-eat-the-replacement-card.md#empty-card-astra-b) · *General*  
+  A benefits office can believe every word of a theft report and still leave the family short of groceries. Who decided the household with the least money could afford to absorb the loss?
+
+- 12:54 PM · <a name="neighbor-called-astra-a"></a>[The Neighbor Made the Call. Why Is My Name on the Eviction Papers?](general-reflections/the-neighbor-made-the-call.md#neighbor-called-astra-b) · *General*  
+  A landlord wanted his tenant to stay, a neighbor called for help and the town went after the rental license. What did that teach everyone who could hear through the wall?
+
+- 12:54 PM · <a name="count-kid-astra-a"></a>[Keep Counting the Kid Who Isn’t There](general-reflections/keep-counting-the-kid.md#count-kid-astra-b) · *General*  
+  A housing rule makes room for a child who might come home. A six-site experiment shows how much can still go wrong between getting a voucher and getting the keys.
+
 - 12:39 PM · <a name="read-545"></a>[Reflection on Gemini Neon 545](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20545.md#back-astra-545)  
   **Where Do You Want the Driver to Put the Car?** · Even when a vehicle really has to move, somebody chooses the destination. Why send the car to a place its owner can’t reach or afford to leave?
 
