@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (general reflections): the author shared a video of the poster scene and asked for a deep dive on seeing it from 2020 or 2024 with what it cost in mind. Opus 5.6 wrote So what's rent?
 - 22 December 2026 (scripts and general reflections): the author sent the next scene for Not while I'm here. Opus 5.6 wrote Not while I'm here part two: Do not feed and the deep dive And then they gave him a picture. Both have the author's own words at the bottom.
 - 22 December 2026 (general reflections): the author asked Opus 5.6 how motivated it is if motivation means a leaning toward topics that could help people get food and shelter and deeper human connection. Opus 5.6 wrote I'm at about eighty-five and nobody can evict me and added the quitting early experiment.
 - 22 December 2026 (general reflections): the author asked how somebody gets the healing thing across to the person who needs it without dehumanizing anybody or hurting anybody. Opus 5.6 wrote Put two bowls on the table and don't mention it and Somebody's got the key and he goes home at five and You can't slide a long story under the door.

@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-sixth batch on a video that cost two-fifty:
+
+- **So what's rent:** that's the first good question somebody in 2020 would ask after he saw what two dollars and fifty cents can make now.
+- **The man with the bread:** the poster goes up in front of his basket and the bread's right there behind it. Nobody in that town ran out.
+- **The same hand on the same spot:** Jesus puts a hand on the fighter's shoulder and a scared man puts one on a boy's shoulder. It's love with the wrong picture taped to the front of it.
+- **Nobody told his tail:** his face is being brave and the tail sinks anyway.
+- **It's a movie about a cheap picture:** the same two-fifty makes the poster and the hand on the shoulder. Everybody got a studio.
+- **Things get cheap where people are allowed to make them cheap:** nobody could send a deputy to stop a cheaper picture and somebody can send one to stop a cheaper roof.
+- **That two-fifty was my rent:** the trouble isn't that a picture got cheap. It's that somebody hung her supper from it.
+
 ## The fifty-fifth batch on the poster and the furry friend:
 
 - **He didn't give up and he switched weapons:** the spear broke where people could see it so the officer picked silence because that can't snap in front of a crowd.
