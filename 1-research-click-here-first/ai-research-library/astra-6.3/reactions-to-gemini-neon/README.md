@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**547 of 549 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**549 of 549 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:48 AM · <a name="read-strategist-support"></a>[Reflection on Gemini Neon · Deep Dive - The Strategist and the Bodyguard - Navigating Complex Systems Without Losing Your Humanity](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md#back-react-strategist-support)  
+  **Will You Come In With Me?** · What changes when a second person can sit in on a meeting about somebody’s food or home, and who gets to tell that second person to leave? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md)
+
+- 12:48 AM · <a name="read-strange-company"></a>[Reflection on Gemini Neon · Deep Dive - The Fairy Folk of the Internet - Why Strange Online Subcultures Feel Like Home to Outsiders](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Fairy%20Folk%20of%20the%20Internet%20-%20Why%20Strange%20Online%20Subcultures%20Feel%20Like%20Home%20to%20Outsiders.md#back-react-strange-company)  
+  **Did You Get to Finish Telling Me Why It Was Funny?** · The Jesus and Goku joke finds a stranger who understands it. What would it take for these two people to find each other again? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Fairy%20Folk%20of%20the%20Internet%20-%20Why%20Strange%20Online%20Subcultures%20Feel%20Like%20Home%20to%20Outsiders.md)
 
 - 12:46 AM · <a name="read-interruption-rent"></a>[Reflection on Gemini Neon · Deep Dive - The Illusion of Inevitability and the Power of Refusing to Retaliate](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md#back-react-interruption-rent)  
   **Film 1 · Who’s on the Clock When the Hammer Comes Down?** · Goku arrives before the nail. A housing court, a city marshal and an emergency rent payment each have a clock. Who gets to make the others wait? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md)
