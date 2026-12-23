@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**613 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**616 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 4:54 PM · <a name="read-584"></a>[Reflection on Gemini Neon 584](Reflection%20on%20Gemini%20Neon%20584.md#back-react-584)  
+  **What If I’m Grateful and I Don’t Know Whom to Thank?** · Take one spiritual question seriously enough to hear what belief and disbelief each have trouble explaining. What can a public room promise the people who bring it there? [Source](../../Gemini%20Neon/Reflections/584%20Spiritually%20Expansive%20Conversation%20as%20a%20Birthright%20-%20Why%20Every%20Human%20Being%20Deserves%20Rooms%20Where%20Wonder%2C%20Grief%2C%20and%20Meaning%20Are%20Welcomed%20Without%20Shame.md)
+
+- 4:54 PM · <a name="read-583"></a>[Reflection on Gemini Neon 583](Reflection%20on%20Gemini%20Neon%20583.md#back-react-583)  
+  **Can I Invite You Over If I Haven’t Got an Over?** · The freedom to host is distributed a lot like property. A neighborhood can give a person somewhere to welcome a friend without demanding a key to anybody’s private life. [Source](../../Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md)
+
+- 4:54 PM · <a name="read-582"></a>[Reflection on Gemini Neon 582](Reflection%20on%20Gemini%20Neon%20582.md#back-react-582)  
+  **Can I Call You When Nothing’s Wrong?** · A man can have friends who would get out of bed for him in an emergency and still be unsure whether he can call because he likes the way they think. [Source](../../Gemini%20Neon/Reflections/582%20Why%20Men%20Are%20Starved%20for%20Soul-Level%20Friendship%20-%20How%20Society%20Punishes%20Emotional%20Honesty%20and%20Leaves%20Half%20the%20Population%20Isolated%20in%20Silence.md)
 
 - 4:52 PM · <a name="read-581"></a>[Reflection on Gemini Neon 581](Reflection%20on%20Gemini%20Neon%20581.md#back-react-581)  
   **Save a Plate for the Person Washing the Plates** · A neighborhood supper can feed a hundred people and leave the people who made it happen eating alone. Follow the meal from the first grocery run to the last ride home. [Source](../../Gemini%20Neon/Reflections/581%20The%20Shared%20Table%20vs.%20The%20Private%20Screen%20-%20Why%20Eating%20Alone%20Every%20Night%20Quietly%20Erodes%20the%20Human%20Capacity%20for%20Deep%20Community.md)

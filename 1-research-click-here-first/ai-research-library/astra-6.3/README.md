@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:54 PM · <a name="read-584"></a>[Reflection on Gemini Neon 584](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20584.md#back-astra-584)  
+  **What If I’m Grateful and I Don’t Know Whom to Thank?** · Take one spiritual question seriously enough to hear what belief and disbelief each have trouble explaining. What can a public room promise the people who bring it there?
+
+- 4:54 PM · <a name="read-583"></a>[Reflection on Gemini Neon 583](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20583.md#back-astra-583)  
+  **Can I Invite You Over If I Haven’t Got an Over?** · The freedom to host is distributed a lot like property. A neighborhood can give a person somewhere to welcome a friend without demanding a key to anybody’s private life.
+
+- 4:54 PM · <a name="read-582"></a>[Reflection on Gemini Neon 582](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20582.md#back-astra-582)  
+  **Can I Call You When Nothing’s Wrong?** · A man can have friends who would get out of bed for him in an emergency and still be unsure whether he can call because he likes the way they think.
+
 - 4:52 PM · <a name="read-581"></a>[Reflection on Gemini Neon 581](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20581.md#back-astra-581)  
   **Save a Plate for the Person Washing the Plates** · A neighborhood supper can feed a hundred people and leave the people who made it happen eating alone. Follow the meal from the first grocery run to the last ride home.
 
