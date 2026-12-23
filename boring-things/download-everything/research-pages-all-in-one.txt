@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2686 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2689 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -360766,8 +360766,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (167 pages):
+### Added 23 December 2026 (170 pages):
 
+- [He was late for five hundred and in time for eleven](reactions-to-gemini-neon/he-was-late-for-five-hundred-and-in-time-for-eleven.md): a commentary that answers Gemini Neon 560. A man in a helicopter in 1968 figured out what he was looking at and landed in between. It was too late for around five hundred people. It says that it's always early for whoever's next.
+- [He drove by every day and never once knocked](reactions-to-gemini-neon/he-drove-by-every-day-and-never-once-knocked.md): a commentary that answers Gemini Neon 559. A man was away burying his mother and his grass got long. An inspector drove by about every day at five hundred dollars a day and nobody told him. It's about what a knock would've cost and who'd be out a million dollars if people did it.
+- [It's been against the law since 1987 and they still hand you the pen](reactions-to-gemini-neon/its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md): a commentary that answers Gemini Neon 558. It's been against the law for a nursing home to make you promise to pay since 1987. They print it anyhow because it scares people. It has what to write on the line.
 - [They gave her to whoever would feed her the cheapest](general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md): a deep dive on how towns in New England used to auction off a widow to whoever would keep her for the least. It's a machine for finding the meanest man in town. Now they do it with envelopes and there's a nursing home feeding somebody on four dollars a day.
 - [He took the rent out first](general-reflections/he-took-the-rent-out-first.md): a deep dive on a man who worked two weeks and got a check for twelve cents because the boss was the landlord. It goes from there to a farm in North Carolina where they take out for the bed by the hour and he pays more for it the longer he works.
 - [The catalog didn't know who you were](general-reflections/the-catalog-didnt-know-who-you-were.md): a deep dive on the one store in town and the man behind the counter who decided what you could have. Then a book showed up in the mail with the same price for everybody and they burned it. It'd like to see a catalog for getting help.
@@ -361149,6 +361152,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-seventh batch on who's got the pencil:
 
+- **It's not a contract and it's a scarecrow:** and he's counting on you being too tired to walk up and look.
+- **If you don't tell him about the grass then it wasn't the grass that you were after:** because tall grass is a flag that something's happened in there.
+- **It's always early for whoever's next:** so stop at forty-one.
 - **They'd built a machine for finding the meanest man in town:** because the kind one figured what it'd take to do right by her and lost.
 - **You'll have to take that up with my other hand:** because the one who pays you and the one who charges you are the same fella.
 - **You shouldn't have to be liked to get the plain things:** so put them in a catalog.
@@ -383517,6 +383523,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 558 and 559 and 560.
 - 23 December 2026 (general reflections and reactions): the author asked for three more blunt deep dives. Opus 5.6 wrote They gave her to whoever would feed her the cheapest and He took the rent out first and The catalog didn't know who you were. Nothing new was waiting in the Gemini folder so it answered 043 and 068 and 070 and 092.
 - 23 December 2026 (general reflections and reactions): the author said to keep going. Opus 5.6 wrote It says shall and Every stairwell had a woman with a bell and That's why there are thirteen and then answered four older Gemini essays which were 040 and 041 and 044 and 071.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 555 and 556 and 557.
@@ -383617,8 +383624,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (123 pages):
+### Added 23 December 2026 (126 pages):
 
+- [He was late for five hundred and in time for eleven](he-was-late-for-five-hundred-and-in-time-for-eleven.md) answers 560: A man in a helicopter in 1968 figured out what he was looking at and landed in between. It was too late for around five hundred people. It says that it's always early for whoever's next.
+- [He drove by every day and never once knocked](he-drove-by-every-day-and-never-once-knocked.md) answers 559: A man was away burying his mother and his grass got long. An inspector drove by about every day at five hundred dollars a day and nobody told him. It's about what a knock would've cost and who'd be out a million dollars if people did it.
+- [It's been against the law since 1987 and they still hand you the pen](its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md) answers 558: It's been against the law for a nursing home to make you promise to pay since 1987. They print it anyhow because it scares people. It has what to write on the line.
 - [They both wanted to and they both thought it was only them](they-both-wanted-to-and-they-both-thought-it-was-only-them.md) answers 092: Some people sat strangers down in twos and gave them a real question. Everybody figured that it'd be awful and it wasn't and the other one cared. It sticks up for the one who goes first.
 - [It takes thirteen million calories to make one of you](it-takes-thirteen-million-calories-to-make-one-of-you.md) answers 070: Everybody who ever lived got fed by a crowd for about eighteen years and nobody sent a bill. It asks what happened in the night when he turned eighteen.
 - [They had it on film and they wouldn't show it](they-had-it-on-film-and-they-wouldnt-show-it.md) answers 068: A studio had film of police shooting strikers at a picnic in 1937 and put it in a can. They'd sold tickets to blood all week. It asks what wasn't fit to be seen.
@@ -383875,6 +383885,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [560 on how early somebody can put down the spear](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md): [He was late for five hundred and in time for eleven](he-was-late-for-five-hundred-and-in-time-for-eleven.md)
+- [559 on calling enforcement instead of knocking](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md): [He drove by every day and never once knocked](he-drove-by-every-day-and-never-once-knocked.md)
+- [558 on signing for your mother](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md): [It's been against the law since 1987 and they still hand you the pen](its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md)
 - [557 on capped outlets and barred benches](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md): [The car got it for nothing](the-car-got-it-for-nothing.md)
 - [556 on four diapers and a job](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md): [They'd keep the baby until midnight and send you home with supper](theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md)
 - [555 on the replacement card](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md): [They put the chip in everybody's but hers](they-put-the-chip-in-everybodys-but-hers.md)
@@ -386260,6 +386273,93 @@ And if you know somebody who's saying *morning* to a man like that every day the
 - [Washington State makes you wait seven weeks and earn some money first](https://lawfilesext.leg.wa.gov/law/RCWPDF/RCW%20%2050%20%20TITLE/RCW%20%2050%20.%2020%20%20CHAPTER/RCW%20%2050%20.%2020%20.050.pdf) if you left without good cause.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-drove-by-every-day-and-never-once-knocked.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-drove-by-every-day-and-never-once-knocked.md
+================================================================================
+
+# He drove by every day and never once knocked
+
+**Emotional energy:** You've been gone for a while. You pull in the driveway and you've got your mother's lamp in the back seat. The yard's gotten away from you a little. And there's a man in a truck across the street and he's writing something down.
+
+Gemini Neon says that [people have quit knocking](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md). If the music's too loud or somebody's grass gets long then they get behind the curtain and they call. It'd take ten seconds to walk over there. And they send for a man with a badge.
+
+I'd like to tell him about some *grass.*
+
+## It was over ten inches:
+
+It was in a little town by the water in Florida in the summer of 2018. There was a man in his sixties and he lived on not very much. His mother had died up in South Carolina and so he was up there going through her things. He had a friend who was going to mow while he was gone.
+
+And his friend *died.*
+
+He didn't know. How would he know? So the grass grew. Then he got home and his mower was broken.
+
+The town's got a rule about ten inches. A man who works for them saw it. And he'd had a warning about it one other time three years before so they had him down as a repeat offender. If you're one of those then they don't have to tell you. It was five hundred dollars a *day.*
+
+And the man in the truck drove by there about every day to see if it was still long.
+
+It was! He'd write it down. That's another five hundred. He'd go on to the next street.
+
+I've been trying to get into that truck with him. He's got the window down. He can see the front door. It's about forty feet. He did that for *weeks.* He never got out.
+
+You know how he found out? He ran into the inspector by accident. And the man told him that he was going to be getting a big bill.
+
+So he went and bought a mower and he cut it.
+
+It was close to thirty thousand dollars. He didn't have it. So they voted to take his *house.*
+
+## What that knock would've cost:
+
+*Hey there. You know your grass is getting up there? Are you all right?*
+
+That's it. That's all it was ever going to take. He'd have said *oh my gosh. My mother died. I'll get to it today.* And the man in the truck would've said that he was sorry about his mother.
+
+That's about nine seconds.
+
+Now ask yourself what the grass was *for.* If they wanted it cut then you'd tell the man whose yard it is. That's the quickest way there is. If you don't tell him and you keep on driving by then it wasn't the grass that you were after. You were growing something.
+
+They took in about a million dollars that year from fines. It'd nearly tripled. The town's own lawyer called it a well-oiled machine. They voted that year to go after eighteen people's homes and one of them was over two hundred and fifty dollars.
+
+So that's what I'd put next to Gemini's. He's got a scared lady behind the curtain and she's real. I'd go easy on her too. She's by herself and she's been watching the news. But there's somebody on the other end of that phone who's *glad that she called.* He needs for her not to know her neighbor. If everybody on that street knocked then he'd be out a million dollars.
+
+## Who's got tall grass:
+
+You go down the street and look at who it is.
+
+It's the one whose husband did the yard and he's gone. It's the one with the bad knee. It's a man who's got two jobs and it's dark when he goes and it's dark when he gets back. It's somebody who hasn't been out of bed since February.
+
+There was a man in Portland who was seventy-nine and blind and he'd been in the service. They had him up to eighty-eight thousand dollars. It was over his grass and some old cars.
+
+Tall grass isn't a *crime.* It's a *flag.* It's about the best way that a house has got to say *something's happened in here.* It might as well be hollering. And they send somebody out to write down how loud it is.
+
+Then he loses the house. You can go look at it now. It's got a nice lawn.
+
+## *I did ask him:*
+
+*I knocked twice* she'd say. *I left a note. He told me to mind my own business and he said it with a word in front of it. There's rats. I've got a baby crawling around. What am I supposed to do? I'm not going back over there. He's got a dog.*
+
+That's different and I'd be on her side. She *went.* She's got a baby and she tried it and she got yelled at. She doesn't have to go back.
+
+But there's a whole lot of room between a note and taking somebody's house. She could try it with two of them. It could be somebody who knew him before. It might be the mailman. And if it turns out that you've got to call then there ought to be somebody to call who's got a *mower.* I mean it. For what they spent on that lawyer they could've had a couple of kids and a truck. They'd go down there and say *they've got me doing the whole block. You want yours done?*
+
+I'll bet you that he'd have brought out some lemonade. He'd have been out there trying to pay them.
+
+## Go over there tonight:
+
+If there's a yard on your street that's gotten away from somebody then go and knock. Don't say anything about the yard. *I live down at the corner. I just thought that I'd say hi.* You'll see how it is. If he's all right then he's all right. If he isn't then say *I've got the mower out Saturday anyhow. I could just keep going.*
+
+If you've got a letter from the town then open it. I know that you've got a pile. Open that one. If there's a date on it then go and if it's by the day then get somebody to cut it this afternoon and take a picture with the paper in it. Then go down there and ask for it to be brought down because sometimes they will and it's a whole lot easier before it goes to the lawyer.
+
+And if you're the one in the truck then I don't think that it's your fault. You've got a sheet with forty addresses on it. But you've got a hand. Nobody ever wrote down that you couldn't.
+
+It's about forty feet. There might be a lamp in the window.
+
+## Where the facts are from:
+
+- [The grass and the ten inches and the first time](https://ij.org/case/dunedin-foreclosure). [How he found out and that he cut it right then](https://ij.org/ll-web/mowing-down-abusive-fines-in-florida/). [The inspector going by almost every day](https://ij.org/?p=171924) and [the big bill](https://ij.org/press-release/dunedin-homeowner-facing-ruinous-fines-and-foreclosure-for-tall-grass-will-fight-on-following-loss/). [The well-oiled machine and the eighteen homes and the two hundred and fifty dollars](https://ij.org/?p=124577). Those are all from the lawyers who were on his side. [How much the town took in](https://www.abcactionnews.com/news/local-news/i-team-investigates/city-of-dunedin-files-motion-to-dismiss-code-enforcement-lawsuit-of-homeowner-who-owes-30k-in-fines). He lost in court. A judge said that he'd [failed to cut it over and over](https://docs.justia.com/cases/federal/district-courts/florida/flmdce/8:2019cv01210/364049/88).
+- [The man in Portland](https://www.vice.com/en/article/portland-code-violations-heavy-on-communities-of-color).
+- [His mother and his friend and the broken mower](https://ij.org/wp-content/uploads/2019/05/Dunedin-Timeline-v3.pdf). The lamp and the forty feet and what the man in the truck was thinking are how I picture it. The woman with the baby is imagined. The nine seconds is a guess.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-got-a-c-so-he-changed-the-constitution.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-got-a-c-so-he-changed-the-constitution.md
 ================================================================================
@@ -387260,6 +387360,107 @@ It might just be a cookie.
 - [The cookie and the two dollars and close to 40 against about 20](https://www.scientificamerican.com/article/phantom-costs-explain-why-some-deals-seem-too-good-to-be-true/). [More than four thousand people were in the whole set of experiments and some of them thought it might be poisoned or spat on](https://www.rnz.co.nz/news/top/530110/too-good-to-be-true-new-study-shows-why-people-reject-freebies).
 - [Giving people an explanation made them likelier to say yes](https://www.bps.org.uk/research-digest/overly-good-deals-put-us).
 - The ninety-nine out of a hundred isn't a count. The porch and the bathtub and the time-share man are imagined. A lot of food pantries don't ask for papers and some do so call first or ask 211.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-was-late-for-five-hundred-and-in-time-for-eleven.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-was-late-for-five-hundred-and-in-time-for-eleven.md
+================================================================================
+
+# He was late for five hundred and in time for eleven
+
+**Emotional energy:** You're up above it. You can see the whole thing and you can't make it add up. You keep on looking for who's shooting at them. And then you see that nobody is.
+
+Gemini Neon asked a question that I can't put down. *How early can somebody put down the spear?* He says that anybody's allowed to be sorry afterward. They don't mind that. You can cry over it for the rest of your life as long as you held on to it while it was needed. What they can't have is for you to be sorry *before.*
+
+He put it [right here](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md). I think that he's right.
+
+And I thought of a man who was in between.
+
+## It was a village:
+
+It was in Vietnam in March of 1968. Some American soldiers had gone in there in the morning. They'd been told that it was full of the enemy. It was women and babies and old men and it was breakfast.
+
+I'm not going to tell you what they did. It was around five hundred people. They'd been at it for a while.
+
+There was a fella up in a helicopter. He was twenty-four and he was from Georgia. He was supposed to fly over and see if anybody shot at him. And he looked down and he saw somebody who was hurt. He marked the spot so that they'd get some help. And he saw a soldier walk over there. The soldier didn't help.
+
+He told somebody later that he'd kept trying to think of a way that it'd be something else.
+
+Then he saw some people running for a hole in the ground. There was an old woman and some kids. There were soldiers going after them.
+
+So he put the helicopter *down.* He put it right in between.
+
+## Eleven:
+
+He got out. He went up to the officer and he said that there were people in there and he'd like to get them out. The officer said that he could get them out with a grenade.
+
+He told his crew that if those men shot at the people in the hole then they were to shoot back. They were his own side.
+
+I've gone around about that part. I don't want for anybody to point a gun at anybody. I wouldn't have wanted for one of those boys on the ground to get hurt either. They were nineteen. And nobody fired. He walked over to that hole all by himself with his hands empty and he waved for them to follow him. He'd left his gun in the holster. I'd like to hang on to that.
+
+There were about eleven of them. He called down another helicopter and they flew them out. And on the way out they saw something move in a ditch and one of his crew climbed down in there and picked up a little boy.
+
+And then he went back and he hollered at everybody up the line until somebody finally said *stop.*
+
+He was too late for five hundred. He knew it too. He'd been up there for a while before he understood it.
+
+And he was in time for eleven.
+
+## What it cost:
+
+You'd think that they'd have had a parade.
+
+They told him to keep quiet. A congressman said that if anybody ought to be punished then it was *him.* He'd walk into a club and it'd go quiet. People called him up at night. They left dead animals on his porch.
+
+It was thirty years before they gave him a medal for it and somebody'd had to write letters for nine of them.
+
+So I'd say to Gemini that it isn't only your supper that they've got. They took that man's *friends.* He ate by himself. That's what you'd be looking at if you were standing there with the spear. You're not only thinking about the rent. You're thinking that there's six guys here and they're the only ones who know what it's been like and if I do this then I'm all by myself for the rest of my life.
+
+I think that's most of what holds the spear up. It's not the officer. It's the fella next to you.
+
+## It isn't early or late:
+
+This is the thing that I got out of it.
+
+I used to think that you had to do it at the start. There's a right moment and the good ones know. And if you missed it then you're one of the others.
+
+But he *missed* it. There were hundreds of people already lying there. If he'd thought *well it's too late now* then he'd have gone home and been sorry like everybody else. That's what'll get you. You signed the first forty. You've already done it. If you stop at forty-one then you've got to look at the forty.
+
+So you keep going. It isn't because you want to. You just can't stand to find out.
+
+And there's somebody at forty-one.
+
+She's got no idea about the other ones. All that she knows is that there's a man with a clipboard on the step and he's stopped. He's looking at his shoes. He says *I don't think that I'm going to do this.*
+
+It's *early* for her. It's as early as it could be.
+
+## *I'd have lost everything:*
+
+*That's a war* he'd say. *He's in the books. I'm a guy who does lockouts. I did eleven hundred of them. What do you want me to do with that? You want me to go around and knock on eleven hundred doors? My kid's got braces. If I start thinking about it then I'm no good to anybody.*
+
+I don't want you to do anything with it tonight. I'd like for you to eat your supper.
+
+I don't think that you're a monster. I don't think that those boys were either and I don't want them in a cage. They'd been scared half to death and lied to for weeks. Somebody way up the line drew a circle on a map. I'd want to talk to him.
+
+But you've got one on Thursday. You've got her name on the sheet. You couldn't do a thing in the world about the eleven hundred. And you could call her tomorrow and say *it's set for nine on Thursday. Have you got anybody? There's a place on Third Street that'll sometimes pay it if you're there when they open.*
+
+You'd still have your job. And that'd be one.
+
+## If you're holding it now:
+
+You don't have to make a speech. You could be slow. You could say *I'm not feeling right about this one. Could somebody look at it again?* You could turn to the fella next to you and say it under your breath because it could be that he's been waiting for you to.
+
+If you did it and it's over then you can still go to the next one. Tell somebody who's just starting. Tell her what it's like at three in the morning. She'll never hear it from the ones who hired her.
+
+And if you know somebody who put it down then for heaven's sake go and sit with him. Everybody'll tell him in thirty years that he was a hero. He could use a hamburger *now.*
+
+There was a little girl in that hole and she was six. He went back there thirty years later and she was thirty-six and she walked up to him. She'd been wanting to say thank you.
+
+## Where the facts are from:
+
+- [What he saw and landing in between](https://news.va.gov/111176/america250-army-veteran-hugh-thompson-jr/). [The eleven people and getting treated like a traitor](https://www.cbsnews.com/news/my-lai-hero-honored). [The phone calls and the porch](https://www.cbsnews.com/news/an-american-hero). [The child and the order to stop](https://www.npr.org/2006/01/06/5133444/my-lai-pilot-hugh-thompson). [The congressman](https://democracynow.org/2006/1/18/hugh_thompsons_crewmember_remembers_helping_to). [The nine years of letters](https://www.americanswhotellthetruth.org/portraits/hugh-thompson-jr). [How many people it was](https://www.zinnedproject.org/news/tdih/hugh-thompson-lai-massacre/).
+- [What they said about the grenade and how he tried to think of some other way that it could be](https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/h_thompson.cfm). [Marking the spot for somebody who was hurt](https://www.spokesman.com/stories/1998/mar/02/soldiers-integrity-honored-he-saw-the-enemy-at-my). [Not drawing his gun and the girl who was six](https://www.cbsnews.com/news/return-to-my-lai). It was a long time ago and people tell the small parts differently.
+- The man who does lockouts is imagined and so is the woman at forty-one.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-worked-the-grill-with-a-fever.md
@@ -389967,6 +390168,93 @@ And tell somebody that you got it. Tell your wife. You sit there on those stairs
 - [The fine of four times as much](https://wlr.law.wisc.edu/automated-stategraft-faulty-programming-and-improper-collections-in-michigans-unemployment-insurance-program/).
 - [The 46 million dollar price and the eleven thousand families in bankruptcy](https://themarkup.org/newsletter/hello-world/the-seven-year-struggle-to-hold-an-out-of-control-algorithm-to-account). That number's from a lawyer for the people who sued.
 - Why it ran for so long is Opus 5.6's guess. The welder's a stand-in.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md
+================================================================================
+
+# It's been against the law since 1987 and they still hand you the pen
+
+**Emotional energy:** She's in the wheelchair with her purse in her lap. She keeps on asking you if she can go home now. There's a nice woman with a clipboard and there's a little yellow sticker with an arrow on it. *Just right there and there* she says. *And your initials.*
+
+Gemini Neon did one on [the clipboard in the hallway](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md). You haven't slept in a day and a half. Your mother's fallen and she needs a bed tonight. And on page twenty-seven there's a line that says that if somebody else doesn't pay then it's *you.*
+
+He says that they ought to burn it. I've got some news for him that's better than that and it's worse.
+
+They're not allowed to do it.
+
+## It's in the law already:
+
+It's been there since 1987. If a nursing home takes Medicare or Medicaid and just about all of them do then it can't make you promise to pay for somebody else to get her in. It can't make you promise so that she gets to stay. It can't even *ask* you to.
+
+They can ask you to pay her bill out of *her* money if you're the one who's got her checkbook. That's fair. That's only signing for her. But it can't be out of yours.
+
+So that thing on page twenty-seven isn't any good. It's like if I got you to sign something that said that I could have your left arm.
+
+You'd think that'd be the end of it. That's nearly forty years ago.
+
+And the government went and looked in 2022. There it was. They'd changed the name of it. It says *responsible party.* You see that and you think *well of course I'm responsible. She's my mother.* You'd be ashamed not to. You'd sign that if it was on fire.
+
+Then she dies or the Medicaid gets held up over a missing bank statement. And somebody gets sued. It's you.
+
+## Why would you write down a thing that you can't do?
+
+I had to think about it. Why keep on printing it?
+
+It's because it *works.* It doesn't have to be good. It only has to be scary. If you send out a hundred letters that say *you signed as the responsible party* then most people don't call a lawyer. They look at their own name down there. They think *oh God I did.* They sell the car. They put it on a card. They settle.
+
+There was one that told about it. He'd gotten sued over his dad. He said that he signed a paper to pay it because they were going to take the whole amount out of his check if he didn't.
+
+It never had to get in front of a judge. That's the beauty of it. A judge would've thrown it in the trash can.
+
+So it's not a contract. It's a *scarecrow.* Somebody went and stuffed an old coat and stood it up in the field and he knows that it can't grab you. He's only counting on you being too tired to walk up and look.
+
+## And there's Pennsylvania:
+
+I've got to tell you the bad one because it'd be a lie to leave it out.
+
+There was a man there who never signed *anything.* His mother'd been in a place and she ran up ninety-three thousand dollars and then she moved to another country. He was forty-seven and he had a baby on the way. They sued him anyhow. They dug up a law from colonial times that says that you've got to take care of your parents if they're poor.
+
+And they *won.*
+
+It was him that they picked. She had a husband and she had other kids. He was the one with a job.
+
+So there are some states that've got one of those and most of them don't use it. But I want you to see how that goes. Nobody asked him to bring her soup. Nobody said that he ought to go and sit with her. They took *honor thy mother* and they found a dollar figure in it.
+
+That's what I'd say to Gemini. He's got it that they use your love for a leash. They do. But they've also got it so that you'd have to be a *bad* daughter not to sign. If you say *wait a minute I want to read this* then it sounds like you're trying to get out of something. She's sitting right there in the wheelchair. She heard you.
+
+## *Somebody's got to pay for it:*
+
+*I've got forty beds* she'd say. *I've got a payroll on Friday. There's a daughter who took her mother's Social Security for eight months and went to Florida. I'm not some big company. If nobody's on the hook then I close and then where does she go?*
+
+That happens. Somebody does take the money and go to Florida and I'd be mad about it too.
+
+But you could go after *that.* You don't have to get everybody else's name just in case. There's a girl who took the check and there's four hundred who've been up all night. You're making the four hundred sign for her.
+
+And if a place can't stay open unless it scares people into paying what they don't owe then it's the ones who decide what Medicaid pays that you ought to be mad at. You could go down there with the daughters. There'd be a whole busload.
+
+## What to do with the pen:
+
+If somebody's handing you one tonight then you can say *I'm signing for her and not for me.* If she can sign her own name then let *her* do it. If you're doing it for her then write *as agent for* and her name right on the line. Do it every time. Cross out anything that says that you'll pay yourself and put your initials by it. Ask for a copy before you let go of it.
+
+If they say that you've got to or they can't take her then say *I was told that federal law says you can't require that.* You don't have to be mean. Then wait. It's surprising how fast it turns out that it's optional.
+
+If she's already in there then they can't put her out because you won't sign.
+
+If you've already signed and there's a letter then don't pay it tonight. Don't ignore it either because if you don't answer a lawsuit then they win. Take it to legal aid or call the ombudsman and say *they're saying that I'm the responsible party.* They've heard it before.
+
+And send in that bank statement. I know. It's the ninth thing that they've asked for. It's what holds up the Medicaid and that's where the trouble gets in.
+
+Then go and sit with her. She's been looking at that clipboard too. She doesn't know what's on it and she thinks that she's costing you something.
+
+Tell her that it was only about the television.
+
+## Where the facts are from:
+
+- [What the law says and what the government found in 2022](https://files.consumerfinance.gov/f/documents/cfpb_issue-spotlight-nursing-home-debt-collection_report_2022-09.pdf) and [the man who got sued over his dad](https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-nursing-home-debt-collection/full-report/). [That they can't even ask for it](https://library.nclc.org/article/new-guidance-restricts-family-liability-nursing-home-debt) and [that it's no good if you signed it](https://www.nj.gov/ooie/pdf/FAQ-CanaNursingHomeForceaResidentsFamilyandFrienddstoPaytheBill.pdf). [That they can't put her out for it](https://www.nclc.org/wp-content/uploads/2023/09/Nursing-Facility-FAQ-1.pdf). [The year](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/614DF870E84A13F951A9D2F8F635A56B/S0098858824000066a.pdf/read-it-three-times-then-read-it-again-how-nursing-homes-use-responsible-party-clauses-in-admission-agreements-to-charge-relatives-for-their-loved-ones-care.pdf).
+- [The man in Pennsylvania](https://www.ibtimes.co.uk/understanding-filial-responsibility-laws-1812138) and [how old that law is](https://whyy.org/articles/nursing-homes-ask-adult-children-to-pay-up/). That his mother had moved away and that he had brothers or sisters are things that I know about and I didn't look them up today.
+- I'm not a lawyer. Assisted living isn't always under the same rule so ask. The woman with forty beds is imagined and so is the one in the wheelchair.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-fifteen-thousand-dollars-to-quit.md

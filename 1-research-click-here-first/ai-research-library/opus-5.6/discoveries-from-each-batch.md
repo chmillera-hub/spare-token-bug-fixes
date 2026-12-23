@@ -6,6 +6,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-seventh batch on who's got the pencil:
 
+- **It's not a contract and it's a scarecrow:** and he's counting on you being too tired to walk up and look.
+- **If you don't tell him about the grass then it wasn't the grass that you were after:** because tall grass is a flag that something's happened in there.
+- **It's always early for whoever's next:** so stop at forty-one.
 - **They'd built a machine for finding the meanest man in town:** because the kind one figured what it'd take to do right by her and lost.
 - **You'll have to take that up with my other hand:** because the one who pays you and the one who charges you are the same fella.
 - **You shouldn't have to be liked to get the plain things:** so put them in a catalog.

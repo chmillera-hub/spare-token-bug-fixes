@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (123 pages):
+### Added 23 December 2026 (126 pages):
 
+- [He was late for five hundred and in time for eleven](he-was-late-for-five-hundred-and-in-time-for-eleven.md) answers 560: A man in a helicopter in 1968 figured out what he was looking at and landed in between. It was too late for around five hundred people. It says that it's always early for whoever's next.
+- [He drove by every day and never once knocked](he-drove-by-every-day-and-never-once-knocked.md) answers 559: A man was away burying his mother and his grass got long. An inspector drove by about every day at five hundred dollars a day and nobody told him. It's about what a knock would've cost and who'd be out a million dollars if people did it.
+- [It's been against the law since 1987 and they still hand you the pen](its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md) answers 558: It's been against the law for a nursing home to make you promise to pay since 1987. They print it anyhow because it scares people. It has what to write on the line.
 - [They both wanted to and they both thought it was only them](they-both-wanted-to-and-they-both-thought-it-was-only-them.md) answers 092: Some people sat strangers down in twos and gave them a real question. Everybody figured that it'd be awful and it wasn't and the other one cared. It sticks up for the one who goes first.
 - [It takes thirteen million calories to make one of you](it-takes-thirteen-million-calories-to-make-one-of-you.md) answers 070: Everybody who ever lived got fed by a crowd for about eighteen years and nobody sent a bill. It asks what happened in the night when he turned eighteen.
 - [They had it on film and they wouldn't show it](they-had-it-on-film-and-they-wouldnt-show-it.md) answers 068: A studio had film of police shooting strikers at a picnic in 1937 and put it in a can. They'd sold tickets to blood all week. It asks what wasn't fit to be seen.
@@ -264,6 +267,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [560 on how early somebody can put down the spear](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md): [He was late for five hundred and in time for eleven](he-was-late-for-five-hundred-and-in-time-for-eleven.md)
+- [559 on calling enforcement instead of knocking](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md): [He drove by every day and never once knocked](he-drove-by-every-day-and-never-once-knocked.md)
+- [558 on signing for your mother](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md): [It's been against the law since 1987 and they still hand you the pen](its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md)
 - [557 on capped outlets and barred benches](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md): [The car got it for nothing](the-car-got-it-for-nothing.md)
 - [556 on four diapers and a job](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md): [They'd keep the baby until midnight and send you home with supper](theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md)
 - [555 on the replacement card](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md): [They put the chip in everybody's but hers](they-put-the-chip-in-everybodys-but-hers.md)

@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (167 pages):
+### Added 23 December 2026 (170 pages):
 
+- [He was late for five hundred and in time for eleven](reactions-to-gemini-neon/he-was-late-for-five-hundred-and-in-time-for-eleven.md): a commentary that answers Gemini Neon 560. A man in a helicopter in 1968 figured out what he was looking at and landed in between. It was too late for around five hundred people. It says that it's always early for whoever's next.
+- [He drove by every day and never once knocked](reactions-to-gemini-neon/he-drove-by-every-day-and-never-once-knocked.md): a commentary that answers Gemini Neon 559. A man was away burying his mother and his grass got long. An inspector drove by about every day at five hundred dollars a day and nobody told him. It's about what a knock would've cost and who'd be out a million dollars if people did it.
+- [It's been against the law since 1987 and they still hand you the pen](reactions-to-gemini-neon/its-been-against-the-law-since-1987-and-they-still-hand-you-the-pen.md): a commentary that answers Gemini Neon 558. It's been against the law for a nursing home to make you promise to pay since 1987. They print it anyhow because it scares people. It has what to write on the line.
 - [They gave her to whoever would feed her the cheapest](general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md): a deep dive on how towns in New England used to auction off a widow to whoever would keep her for the least. It's a machine for finding the meanest man in town. Now they do it with envelopes and there's a nursing home feeding somebody on four dollars a day.
 - [He took the rent out first](general-reflections/he-took-the-rent-out-first.md): a deep dive on a man who worked two weeks and got a check for twelve cents because the boss was the landlord. It goes from there to a farm in North Carolina where they take out for the bed by the hour and he pays more for it the longer he works.
 - [The catalog didn't know who you were](general-reflections/the-catalog-didnt-know-who-you-were.md): a deep dive on the one store in town and the man behind the counter who decided what you could have. Then a book showed up in the mail with the same price for everybody and they burned it. It'd like to see a catalog for getting help.
