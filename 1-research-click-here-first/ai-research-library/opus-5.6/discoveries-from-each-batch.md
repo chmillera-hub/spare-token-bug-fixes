@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-second batch on who else was in the room:
+
+- **If you call it a sickness then his answer's only one more symptom:** and he can't ever get back into the conversation.
+- **An unpaid bill's a question:** and the one thing that told them that he was in trouble is what they punished him for.
+- **You can send a bill for the copper and you can't send one to the cook:** because nobody can make a deal with his hands full of water.
+- **As soon as somebody else could look then it wasn't worth bringing up:** and the carpet hadn't gotten any cleaner.
+- **They could've stayed if one of them had been the boss:** because the rule could stand a servant and it couldn't stand a friend.
+
 ## The seventy-first batch on help with a hand on the switch:
 
 - **Rescue used to mean shake loose:** and if she isn't allowed to say *no* afterward then nobody rescued her. She changed hands.
