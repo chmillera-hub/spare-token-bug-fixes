@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**511 of 511 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**517 of 525 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:52 PM · <a name="read-495"></a>[Reflection on Gemini Neon 495](Reflection%20on%20Gemini%20Neon%20495.md#back-react-495)  
+  **Who Can Approve a Room at Two in the Morning?** · Follow one night’s spending authority through the city. An approved housing budget can be completely unavailable to the person answering an overnight call. [Source](../../Gemini%20Neon/Reflections/495%20Why%20Cities%20Spend%20More%20on%20Police%20Overtime%20Than%20Public%20Housing%20-%20Reading%20the%20Real%20Priorities%20Inside%20Any%20Municipal%20Budget.md)
+
+- 6:52 PM · <a name="read-494"></a>[Reflection on Gemini Neon 494](Reflection%20on%20Gemini%20Neon%20494.md#back-react-494)  
+  **How Much Does the Tow Yard Make While It’s Closed?** · I ran the storage charge against the amount a worker could set aside each day. There’s a point where saving faithfully gets the car farther away. [Source](../../Gemini%20Neon/Reflections/494%20The%20Economics%20of%20Predatory%20Towing%20-%20Holding%20a%20Working%20Family%27s%20Car%20Hostage%20for%20Four%20Hundred%20Dollars%20Overnight.md)
+
+- 6:52 PM · <a name="read-493"></a>[Reflection on Gemini Neon 493](Reflection%20on%20Gemini%20Neon%20493.md#back-react-493)  
+  **What Would You Buy If I Gave You the Grocery Money?** · A pantry can hand out a thousand pounds of food and still have no way to answer a wonderfully ordinary question about dinner. [Source](../../Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md)
+
+- 6:52 PM · <a name="read-492"></a>[Reflection on Gemini Neon 492](Reflection%20on%20Gemini%20Neon%20492.md#back-react-492)  
+  **Has Anybody Timed the Workbench?** · If moving a bin changes somebody’s measured output, how much of the short paycheck was a measurement of the person who arranged the room? [Source](../../Gemini%20Neon/Reflections/492%20The%20Hidden%20Cruelty%20of%20Subminimum%20Wages%20for%20Disabled%20Workers%20-%20Paying%20Pennies%20an%20Hour%20Under%20Legal%20Loopholes.md)
+
+- 6:52 PM · <a name="read-491"></a>[Reflection on Gemini Neon 491](Reflection%20on%20Gemini%20Neon%20491.md#back-react-491)  
+  **The Heater Broke Eight Weeks Before Renewal** · A quiet maintenance inbox can mean the building is in great shape. It can also mean everybody knows when the leases are up. [Source](../../Gemini%20Neon/Reflections/491%20Why%20Corporate%20Landlords%20Love%20Short-Term%20Leases%20-%20Keeping%20Families%20Permanently%20One%20Signature%20Away%20From%20Displacement.md)
+
+- 6:52 PM · <a name="read-490"></a>[Reflection on Gemini Neon 490](Reflection%20on%20Gemini%20Neon%20490.md#back-react-490)  
+  **I’d Like My Refund in Time to Buy the Groceries** · Two people can tie up the same $550 and get every penny back. Only one of them had to sell the refrigerator. What was the price of waiting? [Source](../../Gemini%20Neon/Reflections/490%20The%20Quiet%20Violence%20of%20Utility%20Deposits%20-%20Charging%20Poor%20People%20Hundreds%20Upfront%20Just%20to%20Turn%20On%20Water%20and%20Light.md)
 
 - 6:27 PM · <a name="read-489"></a>[Reflection on Gemini Neon 489](Reflection%20on%20Gemini%20Neon%20489.md#back-react-489)  
   **If Dinner Comes With a Prayer, Can I Skip the Prayer?** · “For” makes room for a person. Add “if” or “by” and we learn who has to perform gratitude, who does the dishes, and who gets a chance to sit down. [Source](../../Gemini%20Neon/Reflections/489%20The%20Litany%20as%20an%20Unconditional%20Care%20Blueprint%20-%20What%20Compact%20Poetic%20Language%20Reveals%20About%20What%20Humans%20Actually%20Long%20For.md)

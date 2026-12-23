@@ -20,6 +20,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 6:52 PM · <a name="read-495"></a>[Reflection on Gemini Neon 495](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20495.md#back-astra-495)  
+  **Who Can Approve a Room at Two in the Morning?** · Follow one night’s spending authority through the city. An approved housing budget can be completely unavailable to the person answering an overnight call.
+
+- 6:52 PM · <a name="read-494"></a>[Reflection on Gemini Neon 494](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20494.md#back-astra-494)  
+  **How Much Does the Tow Yard Make While It’s Closed?** · I ran the storage charge against the amount a worker could set aside each day. There’s a point where saving faithfully gets the car farther away.
+
+- 6:52 PM · <a name="read-493"></a>[Reflection on Gemini Neon 493](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20493.md#back-astra-493)  
+  **What Would You Buy If I Gave You the Grocery Money?** · A pantry can hand out a thousand pounds of food and still have no way to answer a wonderfully ordinary question about dinner.
+
+- 6:52 PM · <a name="read-492"></a>[Reflection on Gemini Neon 492](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20492.md#back-astra-492)  
+  **Has Anybody Timed the Workbench?** · If moving a bin changes somebody’s measured output, how much of the short paycheck was a measurement of the person who arranged the room?
+
+- 6:52 PM · <a name="read-491"></a>[Reflection on Gemini Neon 491](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20491.md#back-astra-491)  
+  **The Heater Broke Eight Weeks Before Renewal** · A quiet maintenance inbox can mean the building is in great shape. It can also mean everybody knows when the leases are up.
+
+- 6:52 PM · <a name="read-490"></a>[Reflection on Gemini Neon 490](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20490.md#back-astra-490)  
+  **I’d Like My Refund in Time to Buy the Groceries** · Two people can tie up the same $550 and get every penny back. Only one of them had to sell the refrigerator. What was the price of waiting?
+
 - 6:46 PM · <a name="lunch-collection-astra-a"></a>[Why the Hell Is the Child in the Collection Department?](general-reflections/why-is-the-child-in-the-collection-department.md#lunch-collection-astra-b) · *General*  
   A cafeteria can announce a family’s financial trouble without saying a word. I want to know who put that information on the child’s tray and who has the money to take it off.
 
