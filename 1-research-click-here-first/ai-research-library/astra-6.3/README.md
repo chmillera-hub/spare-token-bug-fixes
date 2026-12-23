@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 5:12 PM · <a name="read-598"></a>[Reflection on Gemini Neon 598](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20598.md#back-astra-598)  
+  **I Can Afford the Free Part. What Are We Doing Afterward?** · Everybody got into the talk. The friendships, invitations and plans for next week are forming over dinner down the street. Follow the price of staying in the conversation.
+
+- 5:12 PM · <a name="read-597"></a>[Reflection on Gemini Neon 597](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20597.md#back-astra-597)  
+  **Start the Clock When the First Guy Gets In** · The microphone gives everybody three minutes. Who got a whole afternoon with the people writing the proposal while the first draft was still open?
+
+- 5:12 PM · <a name="read-596"></a>[Reflection on Gemini Neon 596](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20596.md#back-astra-596)  
+  **Could You Ask Me About Something I’m Good At, Too?** · A town decides to listen to somebody living in a shelter. How many times will it invite them to discuss homelessness before it occurs to anybody to ask them about sound?
+
 - 5:09 PM · <a name="dr-agreed-astra-a"></a>[Well, Shit. He Agreed With Me.](general-reflections/damn-it-he-agreed-with-me.md#dr-agreed-astra-b) · *General*  
   The Dangerously Reasonable Christ · 1 of 3 · Who the hell prepares for the possibility of winning an argument with Jesus? On the pleasure of being taken seriously enough to change the work, and the shock of discovering how little else you won.
 

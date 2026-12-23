@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**627 of 627 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**630 of 630 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 5:12 PM · <a name="read-598"></a>[Reflection on Gemini Neon 598](Reflection%20on%20Gemini%20Neon%20598.md#back-react-598)  
+  **I Can Afford the Free Part. What Are We Doing Afterward?** · Everybody got into the talk. The friendships, invitations and plans for next week are forming over dinner down the street. Follow the price of staying in the conversation. [Source](../../Gemini%20Neon/Reflections/598%20The%20City%20Will%20Introduce%20You%20If%20You%20Have%20a%20Pay%20Stub%20-%20Why%20Modern%20Belonging%20Is%20Gated%20Behind%20Income%2C%20Credentials%2C%20and%20Ticket%20Prices.md)
+
+- 5:12 PM · <a name="read-597"></a>[Reflection on Gemini Neon 597](Reflection%20on%20Gemini%20Neon%20597.md#back-react-597)  
+  **Start the Clock When the First Guy Gets In** · The microphone gives everybody three minutes. Who got a whole afternoon with the people writing the proposal while the first draft was still open? [Source](../../Gemini%20Neon/Reflections/597%20Three%20Minutes%20at%20the%20Microphone%20-%20How%20Civic%20Meetings%20Ration%20Public%20Speech%20Into%20Timers%20That%20Kill%20Real%20Dialogue%20Before%20It%20Starts.md)
+
+- 5:12 PM · <a name="read-596"></a>[Reflection on Gemini Neon 596](Reflection%20on%20Gemini%20Neon%20596.md#back-react-596)  
+  **Could You Ask Me About Something I’m Good At, Too?** · A town decides to listen to somebody living in a shelter. How many times will it invite them to discuss homelessness before it occurs to anybody to ask them about sound? [Source](../../Gemini%20Neon/Reflections/596%20Who%20Calls%20Just%20to%20Find%20Out%20What%20You%20Think%20-%20Why%20Citizens%20Are%20Only%20Ever%20Surveyed%20as%20Consumers%20or%20Voters%20Instead%20of%20Heard%20as%20Whole%20Human%20Beings.md)
 
 - 5:04 PM · <a name="read-595"></a>[Reflection on Gemini Neon 595](Reflection%20on%20Gemini%20Neon%20595.md#back-react-595)  
   **Do We Have to Make Somebody Else Wear the Funny Hat?** · A cheap laugh goes wrong in public. Now the person who started it may be the one looking for a way out of town. I want to know where Jesus would put his next foot. [Source](../../Gemini%20Neon/Reflections/595%20The%20Funny%20Hat%20Test%20-%20Why%20People%20Who%20Police%20Harmless%20Joy%20Are%20Actually%20Afraid%20of%20Looking%20Foolish%20Themselves.md)
