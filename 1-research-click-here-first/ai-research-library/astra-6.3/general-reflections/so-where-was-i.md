@@ -4,7 +4,7 @@
 
 *A short comedy. The scene, the parable and the words spoken by Jesus are imagined.*
 
-[Screenplay](#screenplay) · [Original story pitch](#original-story-pitch) · [Reflection on the story](the-relief-of-getting-to-love-jesus-back.md)
+[Part 2 · The Werewolf Poster →](so-where-was-i-part-2.md) · [Screenplay](#screenplay) · [Original story pitch](#original-story-pitch) · [Reflection on the story](the-relief-of-getting-to-love-jesus-back.md)
 
 ## Screenplay
 
@@ -257,6 +257,8 @@ I was closer.
 He puts down his hammer and offers the man his hand.
 
 **CUT TO BLACK.**
+
+[Continue to Part 2 · The Werewolf Poster →](so-where-was-i-part-2.md#screenplay)
 
 ---
 

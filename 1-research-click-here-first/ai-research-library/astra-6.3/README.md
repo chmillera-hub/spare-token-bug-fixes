@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:07 PM · <a name="poster-astra-a"></a>[A Piece of Paper Almost Made Him Leave](general-reflections/a-piece-of-paper-almost-made-him-leave.md#poster-astra-b) · *General*  
+  The guards can’t budge Goku with a spear. What if they can make him believe that a good friend would leave? A Deep Dive on the second laugh and the hand on Goku’s shoulder.
+
+- 11:07 PM · <a name="werewolf-astra-a"></a>[So, Where Was I? · Part 2 · The Werewolf Poster](general-reflections/so-where-was-i-part-2.md#werewolf-astra-b) · *Screenplay*  
+  A warning arrives in town ahead of Jesus and Goku. Includes the author’s original scene in full.
+
 - 7:23 PM · <a name="read-516"></a>[Reflection on Gemini Neon 516](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20516.md#back-astra-516)  
   **What Would We Do Differently If We Knew?** · I gave a kitchen two ways to spend an evening’s budget. The value of one question changes from zero to four extra visits without changing how much we care about either group.
 

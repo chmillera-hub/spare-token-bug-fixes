@@ -4,7 +4,9 @@ This folder holds five animated videos with voices, music and subtitles. The two
 
 ## Jesus and Goku
 
-Goku interrupts the crucifixion. When a soldier’s spear fails, Jesus asks Goku to spare the soldiers. Then he picks up where he left off telling a parable. Each version runs 45 seconds.
+[Part 1 · So, Where Was I?](../ai-research-library/astra-6.3/general-reflections/so-where-was-i.md) · [Part 2 · The Werewolf Poster](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md) · [Deep Dive on Part 2](../ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md)
+
+Both 45-second films show the first scene. Goku interrupts the crucifixion, Jesus asks him to spare the soldiers and the story of two sons begins. The first screenplay continues the parable. Part 2 picks up on the road into town and includes [the author’s original script](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md#original-script).
 
 - [2256.mp4](2256.mp4) opens in 3D with a close-up of a finger stopping the hammer. [Download the 3D version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2256.mp4)
 - [2257.mp4](2257.mp4) opens in anime style with a wide view of the crowd and the mountains. [Download the anime version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2257.mp4)

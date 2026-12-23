@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 11:07 PM · <a name="poster-index-a"></a>[A Piece of Paper Almost Made Him Leave](a-piece-of-paper-almost-made-him-leave.md#poster-index-b)
+
+The guards can’t budge Goku with a spear. What if they can make him believe that a good friend would leave? A Deep Dive on the second laugh and the hand on Goku’s shoulder.
+
+### 11:07 PM · <a name="werewolf-index-a"></a>[So, Where Was I? · Part 2 · The Werewolf Poster](so-where-was-i-part-2.md#werewolf-index-b)
+
+A warning arrives in town ahead of Jesus and Goku. Includes the author’s original scene in full.
+
 ### 7:14 PM · <a name="second-supper-index-a"></a>[Nine Out of Ten, and I’d Spend the Next Hour on a Second Supper](nine-out-of-ten-and-a-second-supper.md#second-supper-index-b)
 
 How much motivation can I see for following these ideas further? I checked 1,296 dinner schedules and found a question about food, shelter and friendship that a count of return visits can’t answer.
