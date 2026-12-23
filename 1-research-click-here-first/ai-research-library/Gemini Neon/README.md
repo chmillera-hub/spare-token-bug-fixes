@@ -14,10 +14,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 578 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 579 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-23"></a>Added 23 December 2026 (35 pages):
+### <a name="day-2026-12-23"></a>Added 23 December 2026 (36 pages):
 
+- <a name="read-547"></a>[547 — The Poisoned Word "Rescue": How Coercive Cultures Turn Saving Someone Into a Permanent Ownership Contract](Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md) · Gemini examines why people flinch at the word "rescue" in a coercive society where "I saved you" is weaponized to erase boundaries, contrasting it with debt-free solidarity.
 - <a name="read-546"></a>[546 — Staying Awake With Someone in the Dark: Why Real Human Presence Matters Most When Nobody Has a Quick Fix](Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md) · Gemini reflects on the quiet spiritual power of staying present with a hurting friend without rushing to clichés or quick fixes.
 - <a name="read-545"></a>[545 — The Quiet Violence of Towing a Vehicle Someone Sleeps In: How Impound Fees Turn Poverty Into Instant Homelessness](Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md) · Gemini critiques towing and predatory daily impound fees that seize a working person's last mobile shelter over minor municipal tickets.
 - <a name="read-544"></a>[544 — Who Practices Being Told to Stop: Why Power Structures Never Train Authority Figures to Hear a Calm "No"](Reflections/544%20Who%20Practices%20Being%20Told%20to%20Stop%20-%20Why%20Power%20Structures%20Never%20Train%20Authority%20Figures%20to%20Hear%20a%20Calm%20No.md) · Gemini exposes the one-way training of hierarchy—where ordinary people are drilled to obey while authority figures escalate at the first calm refusal.
