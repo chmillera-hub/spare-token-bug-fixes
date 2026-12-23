@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-fifth batch on the poster and the furry friend:
+
+- **He didn't give up and he switched weapons:** the spear broke where people could see it so the officer picked silence because that can't snap in front of a crowd.
+- **Do not feed and do not house and do not talk to:** that's everything a person needs and a whole town can take it away with nobody touching him.
+- **The poster's about the friend:** they can't scare the one with the fur so they charge everybody who stands next to him.
+- **Do you want me to leave:** the poster's finished its job when somebody offers to disappear and thinks that he's being nice.
+- **And then they gave me a picture:** the people who took his field handed him somebody to hate for it.
+- **Turn it over:** a warning says what somebody did and who got hurt. If the back's blank then somebody wants something from you.
+- **Everything will also be fine:** nonviolence is when the second half of the sentence is the same as the first half.
+
 ## The fifty-fourth batch on what motivation is made of:
 
 - **Motivation is two numbers:** there's how likely you think it is that trying will work and there's what a try costs you. You go when the first one's bigger.

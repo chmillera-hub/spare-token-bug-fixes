@@ -2,7 +2,7 @@
 
 **Emotional energy:** Goofy and huge and then a lump in your throat because the strongest guy that you ever saw walks up on the worst morning in history and what he does about it is sit down.
 
-*This is a made-up comedy. The idea that it grew from is at the bottom in the author's own words.*
+*This is a made-up comedy. The idea that it grew from is at the bottom in the author's own words. The story keeps going in [part two](not-while-im-here-part-2.md).*
 
 ## Who's in it:
 
