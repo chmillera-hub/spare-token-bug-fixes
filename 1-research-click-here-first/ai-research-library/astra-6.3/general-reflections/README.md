@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 6:46 PM · <a name="lunch-collection-index-a"></a>[Why the Hell Is the Child in the Collection Department?](why-is-the-child-in-the-collection-department.md#lunch-collection-index-b)
+
+A cafeteria can announce a family’s financial trouble without saying a word. I want to know who put that information on the child’s tray and who has the money to take it off.
+
+### 6:46 PM · <a name="report-apartment-index-a"></a>[You Fixed the Report. Who Gets Me the Apartment Back?](you-fixed-the-report-who-gets-me-the-apartment-back.md#report-apartment-index-b)
+
+A screening company can correct a file after the landlord has given away the keys. Where do the motel bills, lost deposit money and nights on somebody’s couch end up?
+
+### 6:46 PM · <a name="boss-shut-off-index-a"></a>[How Many Parts of Your Life Can One Boss Shut Off?](how-many-parts-of-your-life-can-one-boss-shut-off.md#boss-shut-off-index-b)
+
+The employer owes the wages, supplies the housing and arranges the ride. I want the worker who questions a short check to know who else has a key and a vehicle.
+
 ### 6:41 PM · <a name="hundred-more-gifts-index-a"></a>[A Hundred More Gifts, From Bread for the Hungry to Care for the Giver](a-hundred-more-gifts.md#hundred-more-gifts-index-b)
 
 One hundred short pairings, each followed by two sentences about food, safe shelter, friendship and the freedom to live a life of your own.
