@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 4:42 PM · <a name="miss-god-index-a"></a>[Does Anybody Else Miss God and Have Absolutely No Desire to Go Back to Church?](anybody-else-miss-god.md#miss-god-index-b)
+
+A proposal for a public introduction service where the first thing you learn about a stranger is the question they’d love to spend an evening talking about.
+
+### 4:42 PM · <a name="wanted-opinion-index-a"></a>[Who Calls You Because They Want to Know What You Think?](who-calls-to-find-out-what-you-think.md#wanted-opinion-index-b)
+
+Somebody would drive you to the hospital. Would anybody call from the parking lot with an idea they couldn’t wait to run past you? I want a city to understand the difference.
+
+### 4:42 PM · <a name="three-minutes-index-a"></a>[You Have Three Minutes to Explain Your Life. We Won’t Be Taking Questions.](you-have-three-minutes-to-explain-your-life.md#three-minutes-index-b)
+
+A city can invite a resident to describe the worst night of their life and give them no chance to question the person who wrote the policy. What would it cost to let them trade places?
+
 ### 3:35 PM · <a name="forty-second-minute-index-a"></a>[Who Paid for the Forty-Second Minute of Lunch?](who-paid-for-the-forty-second-minute.md#forty-second-minute-index-b)
 
 A kitchen can send up a beautiful meal and a hungry resident can send it back untouched. I followed the cost of dinner past the tray, all the way to the person who has to pull up a chair.

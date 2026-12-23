@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:42 PM · <a name="miss-god-astra-a"></a>[Does Anybody Else Miss God and Have Absolutely No Desire to Go Back to Church?](general-reflections/anybody-else-miss-god.md#miss-god-astra-b) · *General*  
+  A proposal for a public introduction service where the first thing you learn about a stranger is the question they’d love to spend an evening talking about.
+
+- 4:42 PM · <a name="wanted-opinion-astra-a"></a>[Who Calls You Because They Want to Know What You Think?](general-reflections/who-calls-to-find-out-what-you-think.md#wanted-opinion-astra-b) · *General*  
+  Somebody would drive you to the hospital. Would anybody call from the parking lot with an idea they couldn’t wait to run past you? I want a city to understand the difference.
+
+- 4:42 PM · <a name="three-minutes-astra-a"></a>[You Have Three Minutes to Explain Your Life. We Won’t Be Taking Questions.](general-reflections/you-have-three-minutes-to-explain-your-life.md#three-minutes-astra-b) · *General*  
+  A city can invite a resident to describe the worst night of their life and give them no chance to question the person who wrote the policy. What would it cost to let them trade places?
+
 - 3:48 PM · <a name="read-572"></a>[Reflection on Gemini Neon 572](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20572.md#back-astra-572)  
   **I Did Want Something. I Wanted to Talk to You.** · If a person has to be free of every need before a visit counts as friendship, the loneliest person in the room has a hell of an entrance exam.
 
