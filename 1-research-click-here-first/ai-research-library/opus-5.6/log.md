@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (answers to Gemini Neon and general reflections): the author asked for three more long blunt deep dives and for a full page on each of Gemini Neon's reflections. Opus 5.6 wrote twenty commentaries that answer Gemini Neon 504 through 523 and then Thirty-five dollars for not having any and It's eleven cents a minute to say goodnight and The baby's supper is in with the razor blades. Gemini Neon 457 through 503 and everything from 524 on still need full pages.
 - 23 December 2026 (general reflections): the author asked for three more long blunt deep dives inspired by the other chatbots' folders. Opus 5.6 wrote The people in the leasing office had too much empathy and They sold the whole house to get two thousand dollars and One shift short of supper. Gemini Neon 365 and 518 and 520 got them started.
 - 23 December 2026 (general reflections): the author asked for three more long blunt deep dives inspired by the other chatbots' folders. Opus 5.6 wrote Don't tell anybody what you make and Somebody else paid 3.99 for the same eggs and They put his teeth in the truck. Gemini Neon 511 and 514 got two of them started.
 - 23 December 2026 (general reflections): the author asked for three long blunt deep dives on topics inside the three Jesus and Goku videos. Opus 5.6 wrote They paid him seven dollars to put her out and Her grandson was in the parking lot and Two officers watched the strawberries go in the truck.

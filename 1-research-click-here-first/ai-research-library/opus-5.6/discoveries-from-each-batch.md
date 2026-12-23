@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-second batch on the clock and the glass and the meter:
+
+- **Free isn't what makes people ashamed:** it's the sign that sorts the room first. Nobody looks at the floor by the waffle machine.
+- **Hurry runs downhill:** a deadline doesn't say how much something matters. It says who can do something to you if you're late.
+- **Safe ears can't have a form in the drawer:** somebody who can't do anything to you is about the nicest thing that a person can be.
+- **The most expensive receipt in the world:** if help waits until there's a notice on the door then most of the money goes to proving it.
+- **It was a race and somebody called it sharing:** when nobody's allowed to say how much is enough then the careful people get beat.
+- **The soldier's scared of himself:** people at the top hang on because they know just what they did to people at the bottom.
+- **The lock's the label:** nobody guards food that's gone bad.
+- **There's no end to the money as long as it's for stopping her:** the glass and the guard and the judge and the cell all got paid for and the can of milk didn't.
+
 ## The sixty-first batch on the shift and the auction and the desk:
 
 - **It isn't your eighty:** somebody else picks your hours. One cancelled shift out of ten leaves you at seventy-two and an assistant manager who's never heard of it just took your groceries.
