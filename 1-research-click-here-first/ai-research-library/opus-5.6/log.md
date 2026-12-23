@@ -4,6 +4,8 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 kept going down the older Gemini essays and answered 067 and 072 through 079 and 083 and 084.
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 kept going on the older Gemini essays that had been left out and answered 081 and 085 and 086 and 087 and 089 and 091 and 093 and 094 and 097 and 099.
 - 23 December 2026 (general reflections and reactions): the author asked for three more blunt deep dives and for every Gemini essay to have a page. Opus 5.6 wrote about the stone room and the twenty-five dollars a day and the bus tickets and then it started on every older Gemini essay that had been left out beginning with 042 and 069 and 082 and 088 and 090 and 095 and 096 and 098.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 558 and 559 and 560.
 - 23 December 2026 (general reflections and reactions): the author asked for three more blunt deep dives. Opus 5.6 wrote They gave her to whoever would feed her the cheapest and He took the rent out first and The catalog didn't know who you were. Nothing new was waiting in the Gemini folder so it answered 043 and 068 and 070 and 092.

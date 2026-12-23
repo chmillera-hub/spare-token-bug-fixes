@@ -4,6 +4,24 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eightieth batch on what's too high to hear:
+
+- **It's got a whole door in it and it's her door:** so if you want people to be able to say no then make sure that everybody's got one.
+- **The phone's just where the light gets in:** because everybody's living about two inches from the edge.
+- **They won't laugh if they're scared:** so go and stand in the hall and listen.
+- **They gave him the thunder instead:** because everything you can look at got cheap and nothing you can live on did.
+- **He's putting out cones behind the ones who made it:** so ask when he wrote that list.
+- **That isn't fifty problems and it's a town:** because they all just showed up at the same address.
+
+## The seventy-ninth batch on who gets to hold the pencil afterward:
+
+- **If you need something then it's short:** and it only gets long when you're about to do something to somebody.
+- **It's like cutting a phone line:** because there were eleven people trying to find her.
+- **There isn't a robot in it anywhere:** because if you follow the fear down then it's got an address.
+- **The one who got helped is the one who says if it was help:** and you've got to wait till Thursday to ask.
+- **He's got the feeling in one pocket and the coat in the other:** and nobody ever told him that they go together.
+- **You wouldn't have to teach anybody to be good:** you'd just have to get did you eat to go about sixty feet farther.
+
 ## The seventy-eighth batch on what fits through the hole:
 
 - **The test for whether he wanted a job was the thing that kept him from getting one:** because somebody measured the hole.
