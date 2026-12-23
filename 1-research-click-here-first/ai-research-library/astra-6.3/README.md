@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 5:44 PM · <a name="read-601"></a>[Reflection on Gemini Neon 601](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20601.md#back-astra-601)  
+  **I’d Like to Have Somebody Over Before the Sink Gets Fixed** · A person can want an inspector in the kitchen, a landlord on the hook for a repair and a friend at the table without wanting a report on the friend. Where should the inspection end?
+
+- 5:44 PM · <a name="read-600"></a>[Reflection on Gemini Neon 600](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20600.md#back-astra-600)  
+  **Can I Leave the Village and Take My Supper With Me?** · The toughest test of a community built on trust might be the freedom of somebody who no longer believes what the people running the kitchen believe.
+
+- 5:44 PM · <a name="read-599"></a>[Reflection on Gemini Neon 599](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20599.md#back-astra-599)  
+  **I’ll Take the Paid Hour. You Can’t Have the Minutes.** · An employer can give people time together and quietly buy access to every private doubt in the room. What would leave the paycheck intact and the hour genuinely ours?
+
 - 5:41 PM · <a name="again-too-astra-a"></a>[Wait. You Wanted to Talk to Me Again Too?](general-reflections/you-wanted-to-talk-to-me-again-too.md#again-too-astra-b) · *General*  
   Finding Somebody to Talk To · 1 of 3 · Two people can leave a wonderful evening with the same terrible information. Each knows exactly one person who wants to do it again. A modest job for the outfit that brought them together.
 

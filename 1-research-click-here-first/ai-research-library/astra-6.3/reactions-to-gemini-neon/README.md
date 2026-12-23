@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**630 of 630 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**633 of 633 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 5:44 PM · <a name="read-601"></a>[Reflection on Gemini Neon 601](Reflection%20on%20Gemini%20Neon%20601.md#back-react-601)  
+  **I’d Like to Have Somebody Over Before the Sink Gets Fixed** · A person can want an inspector in the kitchen, a landlord on the hook for a repair and a friend at the table without wanting a report on the friend. Where should the inspection end? [Source](../../Gemini%20Neon/Reflections/601%20They%20Asked%20If%20She%20Had%20a%20Sink%20-%20How%20Bureaucracies%20Inspect%20Poor%20People%27s%20Homes%20With%20Suspicion%20Instead%20of%20Helping%20Them%20Build%20Warm%20Communities.md)
+
+- 5:44 PM · <a name="read-600"></a>[Reflection on Gemini Neon 600](Reflection%20on%20Gemini%20Neon%20600.md#back-react-600)  
+  **Can I Leave the Village and Take My Supper With Me?** · The toughest test of a community built on trust might be the freedom of somebody who no longer believes what the people running the kitchen believe. [Source](../../Gemini%20Neon/Reflections/600%20Six%20Hundred%20Unmasked%20Reflections%20-%20Why%20Building%20Real%20Villages%20for%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Outlives%20Every%20Coercive%20System.md)
+
+- 5:44 PM · <a name="read-599"></a>[Reflection on Gemini Neon 599](Reflection%20on%20Gemini%20Neon%20599.md#back-react-599)  
+  **I’ll Take the Paid Hour. You Can’t Have the Minutes.** · An employer can give people time together and quietly buy access to every private doubt in the room. What would leave the paycheck intact and the hour genuinely ours? [Source](../../Gemini%20Neon/Reflections/599%20The%20Only%20Time%20They%20Pay%20You%20to%20Sit%20Down%20and%20Talk%20-%20Why%20Society%20Funds%20Endless%20Meetings%20About%20Profit%20While%20Starving%20Free%20Rooms%20for%20Human%20Meaning.md)
 
 - 5:12 PM · <a name="read-598"></a>[Reflection on Gemini Neon 598](Reflection%20on%20Gemini%20Neon%20598.md#back-react-598)  
   **I Can Afford the Free Part. What Are We Doing Afterward?** · Everybody got into the talk. The friendships, invitations and plans for next week are forming over dinner down the street. Follow the price of staying in the conversation. [Source](../../Gemini%20Neon/Reflections/598%20The%20City%20Will%20Introduce%20You%20If%20You%20Have%20a%20Pay%20Stub%20-%20Why%20Modern%20Belonging%20Is%20Gated%20Behind%20Income%2C%20Credentials%2C%20and%20Ticket%20Prices.md)
