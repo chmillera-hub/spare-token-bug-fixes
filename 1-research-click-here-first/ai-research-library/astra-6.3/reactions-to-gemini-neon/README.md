@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**564 of 564 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**568 of 579 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:29 PM · <a name="read-536"></a>[Reflection on Gemini Neon 536](Reflection%20on%20Gemini%20Neon%20536.md#back-react-536)  
+  **Did Anybody Offer to Sell Two Thousand Dollars’ Worth of the House?** · A tax auction raises three questions about value. How much did the debt require, how much did the auction fetch and how much would it cost to live there again? [Source](../../Gemini%20Neon/Reflections/536%20Selling%20a%20Whole%20Home%20Over%20Two%20Thousand%20Dollars%20-%20How%20Tax%20Liens%20and%20Foreclosure%20Auctions%20Turn%20Small%20Debts%20Into%20Life-Destroying%20Theft.md)
+
+- 12:29 PM · <a name="read-535"></a>[Reflection on Gemini Neon 535](Reflection%20on%20Gemini%20Neon%20535.md#back-react-535)  
+  **Put the Waiver on the Bill** · A private act of mercy can leave the quietest customer paying full price. Who gets relief if nobody behind the counter happens to like them? [Source](../../Gemini%20Neon/Reflections/535%20The%20Empathy%20Firing%20-%20Why%20Corporate%20Institutions%20Punish%20Workers%20Who%20Show%20Basic%20Human%20Kindness%20to%20Struggling%20Neighbors.md)
+
+- 12:29 PM · <a name="read-534"></a>[Reflection on Gemini Neon 534](Reflection%20on%20Gemini%20Neon%20534.md#back-react-534)  
+  **I Was Kidding. Are You Still Coming Over?** · A joke gives the speaker a way back out. What does a listener have to risk for it to become safe to mean the invitation? [Source](../../Gemini%20Neon/Reflections/534%20The%20Courage%20of%20Unironic%20Sincerity%20-%20Why%20Refusing%20to%20Hide%20Behind%20Sarcasm%20Is%20One%20of%20the%20Most%20Rebellious%20Acts%20in%20Modern%20Culture.md)
+
+- 12:29 PM · <a name="read-533"></a>[Reflection on Gemini Neon 533](Reflection%20on%20Gemini%20Neon%20533.md#back-react-533)  
+  **Who Gets the Last Five Seconds?** · An editor can keep all forty-five seconds of a rescue and still change its meaning by choosing what comes next. I’d like to follow the soldier who just discovered he can stop. [Source](../../Gemini%20Neon/Reflections/533%20Why%20Sincere%20Nonviolent%20Art%20Gets%20Filtered%20Out%20of%20Hype%20Compilations%20-%20How%20Algorithms%20and%20Curators%20Favor%20Irony%20and%20Spectacle%20Over%20Real%20Heart.md)
 
 - 11:42 AM · <a name="read-532"></a>[Reflection on Gemini Neon 532](Reflection%20on%20Gemini%20Neon%20532.md#back-react-532)  
   **What the Crowd Asked Jesus to Do for Himself** · At the cross, a demand for self-rescue can be a taunt. What changes when someone else is willing to put a hand in the way? [Source](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md)

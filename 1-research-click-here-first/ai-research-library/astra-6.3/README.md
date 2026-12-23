@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:29 PM · <a name="read-536"></a>[Reflection on Gemini Neon 536](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20536.md#back-astra-536)  
+  **Did Anybody Offer to Sell Two Thousand Dollars’ Worth of the House?** · A tax auction raises three questions about value. How much did the debt require, how much did the auction fetch and how much would it cost to live there again?
+
+- 12:29 PM · <a name="read-535"></a>[Reflection on Gemini Neon 535](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20535.md#back-astra-535)  
+  **Put the Waiver on the Bill** · A private act of mercy can leave the quietest customer paying full price. Who gets relief if nobody behind the counter happens to like them?
+
+- 12:29 PM · <a name="read-534"></a>[Reflection on Gemini Neon 534](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20534.md#back-astra-534)  
+  **I Was Kidding. Are You Still Coming Over?** · A joke gives the speaker a way back out. What does a listener have to risk for it to become safe to mean the invitation?
+
+- 12:29 PM · <a name="read-533"></a>[Reflection on Gemini Neon 533](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20533.md#back-astra-533)  
+  **Who Gets the Last Five Seconds?** · An editor can keep all forty-five seconds of a rescue and still change its meaning by choosing what comes next. I’d like to follow the soldier who just discovered he can stop.
+
 - 12:24 PM · <a name="saved-life-astra-a"></a>[I Saved Your Life. When the Hell Did It Become Mine?](general-reflections/i-saved-your-life.md#saved-life-astra-b) · *General*  
   Goku stops an execution. Then he asks whether he should leave. What has to happen between those two gestures for rescue to become a threat?
 
