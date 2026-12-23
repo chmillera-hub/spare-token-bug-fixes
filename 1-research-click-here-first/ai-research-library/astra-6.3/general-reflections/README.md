@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 3:35 PM · <a name="forty-second-minute-index-a"></a>[Who Paid for the Forty-Second Minute of Lunch?](who-paid-for-the-forty-second-minute.md#forty-second-minute-index-b)
+
+A kitchen can send up a beautiful meal and a hungry resident can send it back untouched. I followed the cost of dinner past the tray, all the way to the person who has to pull up a chair.
+
+### 3:35 PM · <a name="private-visitor-index-a"></a>[I’ll Get the Lawyer for You. I’m Going to Sit In.](can-my-boss-sit-in-on-this-conversation.md#private-visitor-index-b)
+
+A farm owner offered to find a worker who needed legal help, on the condition that he could hear the consultation. How much of a person’s private life comes with employer-provided housing?
+
+### 3:35 PM · <a name="four-dollar-eggs-index-a"></a>[Who Got the Four-Dollar Eggs?](who-got-the-four-dollar-eggs.md#four-dollar-eggs-index-b)
+
+Five prices for the same dozen eggs. I want to know what a grocery company thinks it learned about the person who paid the highest one, and which missing purchase never made it into the experiment.
+
 ### 3:12 PM · <a name="case-of-beans-index-a"></a>[Who the Hell Can Afford the Dollar Can of Beans?](who-can-afford-the-dollar-can-of-beans.md#case-of-beans-index-b)
 
 Twelve neighbors each buy one can. The store moves a case. Who gets the case price, who can spare twelve dollars, and who has enough room to store the other eleven cans?

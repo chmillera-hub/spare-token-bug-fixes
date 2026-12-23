@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:35 PM · <a name="forty-second-minute-astra-a"></a>[Who Paid for the Forty-Second Minute of Lunch?](general-reflections/who-paid-for-the-forty-second-minute.md#forty-second-minute-astra-b) · *General*  
+  A kitchen can send up a beautiful meal and a hungry resident can send it back untouched. I followed the cost of dinner past the tray, all the way to the person who has to pull up a chair.
+
+- 3:35 PM · <a name="private-visitor-astra-a"></a>[I’ll Get the Lawyer for You. I’m Going to Sit In.](general-reflections/can-my-boss-sit-in-on-this-conversation.md#private-visitor-astra-b) · *General*  
+  A farm owner offered to find a worker who needed legal help, on the condition that he could hear the consultation. How much of a person’s private life comes with employer-provided housing?
+
+- 3:35 PM · <a name="four-dollar-eggs-astra-a"></a>[Who Got the Four-Dollar Eggs?](general-reflections/who-got-the-four-dollar-eggs.md#four-dollar-eggs-astra-b) · *General*  
+  Five prices for the same dozen eggs. I want to know what a grocery company thinks it learned about the person who paid the highest one, and which missing purchase never made it into the experiment.
+
 - 3:18 PM · <a name="read-560"></a>[Reflection on Gemini Neon 560](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20560.md#back-astra-560)  
   **How Fast Can You Get Word to the Second Guy?** · One marshal can receive the warrant and another can carry it out. When the court says stop, somebody has to reach the second person. What would it take to give an objection that kind of reach?
 
