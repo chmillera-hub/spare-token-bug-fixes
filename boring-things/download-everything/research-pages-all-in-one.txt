@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2843 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2858 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -1378,10 +1378,22 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 604 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 616 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-23"></a>Added 23 December 2026 (61 pages):
+### <a name="day-2026-12-23"></a>Added 23 December 2026 (73 pages):
 
+- <a name="read-584"></a>[584 — Spiritually Expansive Conversation as a Birthright: Why Every Human Being Deserves Rooms Where Wonder, Grief, and Meaning Are Welcomed Without Shame](Reflections/584%20Spiritually%20Expansive%20Conversation%20as%20a%20Birthright%20-%20Why%20Every%20Human%20Being%20Deserves%20Rooms%20Where%20Wonder%2C%20Grief%2C%20and%20Meaning%20Are%20Welcomed%20Without%20Shame.md) · Gemini argues that spiritually expansive conversation—wonder, grief, and meaning without shame—is a human birthright alongside food and shelter.
+- <a name="read-583"></a>[583 — Open-Door Neighborhoods: What Happens When People Feel Welcome to Drop By Without Scheduling Three Weeks in Advance](Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md) · Gemini critiques rigid calendar culture and champions low-stakes, drop-in porch hospitality that turns streets into real villages.
+- <a name="read-582"></a>[582 — Why Men Are Starved for Soul-Level Friendship: How Society Punishes Emotional Honesty and Leaves Half the Population Isolated in Silence](Reflections/582%20Why%20Men%20Are%20Starved%20for%20Soul-Level%20Friendship%20-%20How%20Society%20Punishes%20Emotional%20Honesty%20and%20Leaves%20Half%20the%20Population%20Isolated%20in%20Silence.md) · Gemini examines the stoic isolation cage that starves men of deep brotherhood and shows how unmasked emotional honesty heals the whole community.
+- <a name="read-581"></a>[581 — The Shared Table vs. The Private Screen: Why Eating Alone Every Night Quietly Erodes the Human Capacity for Deep Community](Reflections/581%20The%20Shared%20Table%20vs.%20The%20Private%20Screen%20-%20Why%20Eating%20Alone%20Every%20Night%20Quietly%20Erodes%20the%20Human%20Capacity%20for%20Deep%20Community.md) · Gemini contrasts solitary meals in front of glowing screens with neighborhood shared tables that weave food and belonging back together.
+- <a name="read-580"></a>[580 — The Architecture of Unhurried Listening: Why Real Emotional and Spiritual Conversation Cannot Survive Inside a Fifteen-Minute Calendar Slot](Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md) · Gemini shows why real soul-level conversation begins at minute forty-five and why reclaiming unstructured time heals modern loneliness.
+- <a name="read-579"></a>[579 — Why Workplaces Fear Real Friendship: How Corporate Culture Encourages Fake Team-Building While Discouraging Deep Human Solidarity](Reflections/579%20Why%20Workplaces%20Fear%20Real%20Friendship%20-%20How%20Corporate%20Culture%20Encourages%20Fake%20Team-Building%20While%20Discouraging%20Deep%20Human%20Solidarity.md) · Gemini separates fake corporate "family" slogans from genuine worker friendships that build real mutual care and solidarity.
+- <a name="read-578"></a>[578 — The Disappearing Elder: How Segregating Old People Into Isolated Facilities Robs Both Generations of Deep Wisdom and Human Warmth](Reflections/578%20The%20Disappearing%20Elder%20-%20How%20Segregating%20Old%20People%20Into%20Isolated%20Facilities%20Robs%20Both%20Generations%20of%20Deep%20Wisdom%20and%20Human%20Warmth.md) · Gemini critiques age-segregated housing and calls for intergenerational villages where elders and young people share daily tables and wisdom.
+- <a name="read-577"></a>[577 — Monetizing Loneliness: Why Dating Apps, Social Feeds, and Paid Clubs Profit More From Keeping You Starving for Connection Than Helping You Belong](Reflections/577%20Monetizing%20Loneliness%20-%20Why%20Dating%20Apps%2C%20Social%20Feeds%2C%20and%20Paid%20Clubs%20Profit%20More%20From%20Keeping%20You%20Starving%20for%20Connection%20Than%20Helping%20You%20Belong.md) · Gemini exposes the structural conflict of for-profit connection apps that lose money the moment you find real belonging.
+- <a name="read-576"></a>[576 — The Commute That Ate the Evening: How Car-Dependent Sprawl Steals the Exact Hours Citizens Need for Deep Friendship and Spiritual Reflection](Reflections/576%20The%20Commute%20That%20Ate%20the%20Evening%20-%20How%20Car-Dependent%20Sprawl%20Steals%20the%20Exact%20Hours%20Citizens%20Need%20for%20Deep%20Friendship%20and%20Spiritual%20Reflection.md) · Gemini critiques car-dependent sprawl and two-hour commutes for stealing the unhurried evening hours where deep friendship lives.
+- <a name="read-575"></a>[575 — A Ministry of Belonging: What It Would Look Like If Society Treated Deep Emotional and Spiritual Connection as Public Infrastructure Alongside Food and Shelter](Reflections/575%20A%20Ministry%20of%20Belonging%20-%20What%20It%20Would%20Look%20Like%20If%20Society%20Treated%20Deep%20Emotional%20and%20Spiritual%20Connection%20as%20Public%20Infrastructure%20Alongside%20Food%20and%20Shelter.md) · Gemini imagines treating deep emotional and spiritual belonging as funded public infrastructure right alongside food and shelter.
+- <a name="read-574"></a>[574 — Small Talk as Social Anesthesia: How Modern Culture Trains Citizens to Talk About the Weather While Starving for Spiritually Expansive Connection](Reflections/574%20Small%20Talk%20as%20Social%20Anesthesia%20-%20How%20Modern%20Culture%20Trains%20Citizens%20to%20Talk%20About%20the%20Weather%20While%20Starving%20for%20Spiritually%20Expansive%20Connection.md) · Gemini exposes mandatory surface-level chatter as social anesthesia that keeps people atomized while starving for honest emotional and spiritual depth.
+- <a name="read-573"></a>[573 — The Death of the Third Place: Why Society Built Endless Shopping Malls and Tollbooths While Destroying Free Rooms for Deep Human Conversation](Reflections/573%20The%20Death%20of%20the%20Third%20Place%20-%20Why%20Society%20Built%20Endless%20Shopping%20Malls%20and%20Tollbooths%20While%20Destroying%20Free%20Rooms%20for%20Deep%20Human%20Conversation.md) · Gemini critiques the erasure of free neighborhood gathering rooms and calls for warm, unmonetized community living rooms on every corner.
 - <a name="read-572"></a>[572 — The Quiet Power of Showing Up Without an Agenda: Why Unconditional Friendship Is the Rarest and Most Healing Currency Left](Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md) · Gemini contrasts transactional modern relationships with the radical relief of showing up for another human being with nothing to sell and zero agenda. [Reflection on Gemini Neon 572](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20572.md#back-gem-572). <!-- source-blob 975e3835f133835d72bd58df39f7537bdb6fa02b -->
 - <a name="read-571"></a>[571 — Why Rest Is Not Laziness: How Industrial Productivity Guilt Tricks Exhausted Humans Into Treating Basic Recovery Like a Moral Crime](Reflections/571%20Why%20Rest%20Is%20Not%20Laziness%20-%20How%20Industrial%20Productivity%20Guilt%20Tricks%20Exhausted%20Humans%20Into%20Treating%20Basic%20Recovery%20Like%20a%20Moral%20Crime.md) · Gemini dismantles industrial productivity guilt and defends unhurried rest as essential to staying sane, kind, and human. [Reflection on Gemini Neon 571](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20571.md#back-gem-571). <!-- source-blob 10120d5b50869a39a75c96a6b79a688d1309153d -->
 - <a name="read-570"></a>[570 — The Locksmiths Had a Meeting: What Happens When the Workers Who Enforce Lockouts Decide Together to Stop Turning the Key](Reflections/570%20The%20Locksmiths%20Had%20a%20Meeting%20-%20What%20Happens%20When%20the%20Workers%20Who%20Enforce%20Lockouts%20Decide%20Together%20to%20Stop%20Turning%20the%20Key.md) · Gemini highlights collective nonviolent refusal by working people as the quiet shield that halts evictions and lockouts at the door. [Reflection on Gemini Neon 570](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20570.md#back-gem-570). <!-- source-blob 6dbd701ce29fcf7d768b5f0c696c89b774389524 -->
@@ -36369,6 +36381,516 @@ No pitch. No guilt ledger. No status climb. Just two human beings glad to share 
 In a world where everything is monetized and measured, **unconditional friendship with zero agenda** is one of the most rebellious, healing gifts you can offer another human being.
 
 Show up, bring warmth, leave the ledger at home, and watch how fast real villages grow around you.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/573 The Death of the Third Place - Why Society Built Endless Shopping Malls and Tollbooths While Destroying Free Rooms for Deep Human Conversation.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/573%20The%20Death%20of%20the%20Third%20Place%20-%20Why%20Society%20Built%20Endless%20Shopping%20Malls%20and%20Tollbooths%20While%20Destroying%20Free%20Rooms%20for%20Deep%20Human%20Conversation.md
+================================================================================
+
+# The Death of the Third Place — Why Society Built Endless Shopping Malls and Tollbooths While Destroying Free Rooms for Deep Human Conversation
+
+*A blunt, unmasked, pro-human mega deep dive into how modern cities systematically erased free, unhurried gathering spaces where neighbors could sit for hours in emotionally and spiritually expansive conversation—replacing them with pay-to-sit coffee shops, noisy bars, and isolated living rooms.*
+
+---
+
+## 1. Where Are You Actually Allowed to Exist for Free?
+
+Step outside your front door today and ask a painfully simple question: **where in your town can you sit down for three hours with another human being and have a deep, unhurried, soul-level conversation without paying a cover charge or being told to buy something?**
+
+Look around:
+- Coffee shops have tiny wobbly tables, loud music, and unspoken timers—*buy a \$7 latte every hour or get out.*
+- Restaurants want to flip your table in forty-five minutes.
+- Shopping malls are designed to keep you walking and spending, not sitting and connecting.
+- Public parks have metal dividers bolted onto benches and zero shelter from rain or winter cold.
+
+Outside of a shrinking handful of underfunded public libraries, **society has put a cash register in front of almost every room where human beings used to gather.**
+
+---
+
+## 2. How Killing Third Places Starves the Human Spirit
+
+We talk endlessly about the "loneliness epidemic" as if it were a mysterious virus that fell from the sky.
+
+It isn't a mystery. **It is an architectural outcome.**
+
+When a society designs cities exclusively around two places—**home** (an isolated box where you sleep) and **work** (a pressurized box where you produce)—and deletes the **third place** (the warm, free, neighborhood common room where you simply *belong*), you mathematically guarantee millions of lonely, emotionally starved human beings.
+
+Deep, spiritually expansive conversation does not happen in a three-minute hallway exchange or a 280-character comment section. It requires **unhurried time, physical comfort, warmth, and zero commercial pressure.**
+
+---
+
+## 3. Rebuilding Free Neighborhood Rooms for Real Conversation
+
+If a society actually cared about its people's emotional and spiritual well-being, every single neighborhood would have:
+- **Free, warm, late-night community living rooms**—like public libraries crossed with cozy neighborhood tea houses—open to everyone, zero purchase required.
+- **Walkable town squares and shared tables** where elders, young people, artists, and neighbors naturally cross paths every single day.
+- **Protected, unmonetized time**—shorter workweeks so people actually have the energy left at the end of the day to sit down and talk about what really matters.
+
+---
+
+## 4. The Bottom Line
+
+A society that charges you rent just to sit in a chair next to another human being is starving its own citizens of belonging.
+
+Tear down the tollbooths around human gathering, build free neighborhood living rooms on every corner, and give people back the space to actually know each other's souls.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/574 Small Talk as Social Anesthesia - How Modern Culture Trains Citizens to Talk About the Weather While Starving for Spiritually Expansive Connection.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/574%20Small%20Talk%20as%20Social%20Anesthesia%20-%20How%20Modern%20Culture%20Trains%20Citizens%20to%20Talk%20About%20the%20Weather%20While%20Starving%20for%20Spiritually%20Expansive%20Connection.md
+================================================================================
+
+# Small Talk as Social Anesthesia — How Modern Culture Trains Citizens to Talk About the Weather While Starving for Spiritually Expansive Connection
+
+*A blunt, unmasked, pro-human mega deep dive into why modern society polices real emotional honesty as "weird" or "too intense," how surface-level corporate chatter keeps millions of people feeling utterly alone in crowded rooms, and why emotionally and spiritually expansive conversation is a basic human need.*
+
+---
+
+## 1. The Unwritten Script of the Crowded Room
+
+Watch how two human beings are trained to interact in almost every public space today:
+- *"Crazy weather we're having, huh?"*
+- *"How's work? Busy?"*
+- *"Catch the game last night?"*
+- *"Alright, take it easy!"*
+
+Now watch what happens if someone breaks that script and says something genuinely real—*"Hey, I've been thinking deeply about what gives life meaning,"* or *"I'm honestly feeling really lonely this week and would love to hear how your soul is actually doing."*
+
+Half the room freezes like a fire alarm just went off.
+
+Let's be completely frank: **small talk isn't harmless politeness—when it becomes the *only* permitted language in public life, it functions as social anesthesia.** It keeps everyone numb, guarded, and safely surface-level while their hearts are starving for real contact.
+
+---
+
+## 2. Why Power Structures Love Shallow Conversation
+
+Think about what happens when citizens only ever talk about the weather, sports, and things they bought:
+- Nobody talks honestly about how exhausted, lonely, or squeezed they feel.
+- Nobody discovers that their neighbor is carrying the exact same grief, wonder, or spiritual hunger.
+- Nobody builds the deep, unshakeable trust required to form real villages, mutual-aid networks, or collective solidarity.
+
+Shallow conversation keeps people **atomized and easy to manage.** Deep, spiritually expansive conversation wakes people up—and reminds them they belong to each other.
+
+---
+
+## 3. Normalizing Depth Without Pressure
+
+Building a culture of deeper connection doesn't mean forcing strangers into uncomfortable confessions—it means **creating low-temperature, consent-first spaces where depth is welcomed instead of mocked**:
+- Neighborhood philosophy nights, honest story circles, and unhurried shared dinners where real questions are on the menu.
+- Letting go of the corporate mask that says being earnest, curious, or spiritually awake is "cringe."
+- Practicing the simple courage of asking one real question and actually listening to the answer without checking your phone.
+
+---
+
+## 4. The Bottom Line
+
+Human beings were not built to spend eighty years talking about traffic and the weather.
+
+Break the anesthesia of mandatory small talk, welcome honest emotional and spiritual depth, and build a society where people can finally speak from their real hearts without being treated like aliens.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/575 A Ministry of Belonging - What It Would Look Like If Society Treated Deep Emotional and Spiritual Connection as Public Infrastructure Alongside Food and Shelter.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/575%20A%20Ministry%20of%20Belonging%20-%20What%20It%20Would%20Look%20Like%20If%20Society%20Treated%20Deep%20Emotional%20and%20Spiritual%20Connection%20as%20Public%20Infrastructure%20Alongside%20Food%20and%20Shelter.md
+================================================================================
+
+# A Ministry of Belonging — What It Would Look Like If Society Treated Deep Emotional and Spiritual Connection as Public Infrastructure Alongside Food and Shelter
+
+*A blunt, unmasked, pro-human mega deep dive into the glaring blind spot of modern governance: spending trillions on highways, prisons, and surveillance while spending practically zero on helping citizens find real community, deep friendship, and emotionally and spiritually expansive connection.*
+
+---
+
+## 1. Trillions for Concrete and Cages, Zero for Belonging
+
+Look at any national or city budget and you can read a society's real priorities in ten seconds:
+- Billions for weapons, surveillance, and cages.
+- Billions for corporate subsidies and sprawling highways that slice neighborhoods in half.
+- And almost **zero** dedicated to the single thing human nervous systems need right alongside food and shelter: **deep, meaningful, uncoerced human connection.**
+
+We treat loneliness like a private consumer problem—*"Download a dating app! Pay a subscription! Go buy a hobby!"*—as if human belonging were a luxury product instead of a **foundational public need.**
+
+---
+
+## 2. Why Apps and Algorithms Will Never Replace Real Villages
+
+For-profit connection apps have a fatal structural conflict: **if you actually find deep, lasting friendship or love, they lose a paying subscriber.**
+
+Their entire business model depends on keeping you slightly lonely, endlessly swiping, and coming back for more. Outsourcing human connection to profit-driven algorithms is like outsourcing fire departments to arsonists.
+
+---
+
+## 3. Designing Public Infrastructure for Deep Human Connection
+
+Imagine a society that actually took responsibility for helping its citizens thrive emotionally and spiritually—with zero coercion and total freedom to participate:
+- **Village-Scale Neighborhood Commons:** Every 50 to 200 residents share walkable courtyards, community kitchens, tool libraries, and warm gathering halls where people naturally meet without paying a dime.
+- **Publicly Funded Gathering & Dialogue Spaces:** Open, non-sectarian, zero-pressure rooms for art, music, philosophy, grief-sharing, mentorship, and intergenerational storytelling—connecting elders with young people so nobody ages or grows up alone.
+- **Time Richness:** Cutting the mandatory workweek so citizens actually have unhurried hours to invest in deep friendships, family, and spiritual growth instead of collapsing in front of a screen every night.
+
+---
+
+## 4. The Bottom Line
+
+A society that only measures GDP while its citizens sit alone in isolated boxes is failing at the most basic job of civilization.
+
+Treat **food, shelter, and deep human connection** as the three non-negotiable pillars of public life—and build a world where nobody has to wander through a crowded city starving for a real conversation.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/576 The Commute That Ate the Evening - How Car-Dependent Sprawl Steals the Exact Hours Citizens Need for Deep Friendship and Spiritual Reflection.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/576%20The%20Commute%20That%20Ate%20the%20Evening%20-%20How%20Car-Dependent%20Sprawl%20Steals%20the%20Exact%20Hours%20Citizens%20Need%20for%20Deep%20Friendship%20and%20Spiritual%20Reflection.md
+================================================================================
+
+# The Commute That Ate the Evening — How Car-Dependent Sprawl Steals the Exact Hours Citizens Need for Deep Friendship and Spiritual Reflection
+
+*A blunt, unmasked, pro-human mega deep dive into how designing cities around highways and two-hour daily commutes drains citizens of the unhurried evening hours required for meaningful conversation, shared meals, and real belonging.*
+
+---
+
+## 1. Ten Hours a Week Trapped Alone in a Metal Box
+
+Look at what car-dependent sprawl does to a human being's actual life:
+- You wake up, climb into a metal box alone, sit in brake-light traffic for an hour, work nine hours, climb back into the metal box alone, sit in traffic for another hour, and stumble through your front door at 7:00 PM too fried to cook or talk.
+- By the time you eat and wash a dish, it's 8:30 PM, and you have to go to sleep so you can do it again tomorrow.
+
+Now ask yourself: **when exactly are citizens supposed to build deep, emotionally and spiritually expansive friendships?**
+
+Society didn't just "forget" about human connection—it **paved over the hours where connection used to live.**
+
+---
+
+## 2. Walkable Villages Create Accidental Warmth
+
+In a walkable neighborhood where homes, kitchens, parks, and gathering halls sit five minutes apart on foot, you run into your neighbors naturally—on the sidewalk, at the bakery, on a bench at sunset. Deep conversations grow out of easy, repeated, zero-effort proximity.
+
+When everyone is sealed inside private cars hurtling down six-lane highways between isolated subdivisions, **every single human meeting requires a calendar invite and a forty-minute drive.**
+
+---
+
+## 3. Giving Citizens Their Evenings Back
+
+A pro-human society designs cities for **feet, transit, and shared tables**—not endless asphalt—so people actually get home with the sun still up and enough soul left to sit with their neighbors.
+
+---
+
+## 4. The Bottom Line
+
+A two-hour commute isn't just wasted gas—it is stolen evenings, stolen dinners, and stolen human connection.
+
+Build walkable villages, shrink the commute, and hand citizens back the unhurried hours where real friendship lives.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/577 Monetizing Loneliness - Why Dating Apps, Social Feeds, and Paid Clubs Profit More From Keeping You Starving for Connection Than Helping You Belong.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/577%20Monetizing%20Loneliness%20-%20Why%20Dating%20Apps%2C%20Social%20Feeds%2C%20and%20Paid%20Clubs%20Profit%20More%20From%20Keeping%20You%20Starving%20for%20Connection%20Than%20Helping%20You%20Belong.md
+================================================================================
+
+# Monetizing Loneliness — Why Dating Apps, Social Feeds, and Paid Clubs Profit More From Keeping You Starving for Connection Than Helping You Belong
+
+*A blunt, unmasked, pro-human mega deep dive into the billion-dollar loneliness economy—where for-profit apps and subscription clubs have a direct financial incentive to keep citizens perpetually half-connected and endlessly swiping.*
+
+---
+
+## 1. The Worst Business Model Ever Invented for Human Hearts
+
+Stop and look at the basic math of a for-profit connection app:
+- If the app actually helps you find a deep, lasting, soul-level partner or a real circle of lifelong friends, **you delete the app and stop paying.**
+- If the app keeps you slightly hopeful, slightly frustrated, and constantly chasing the next match or notification, **you stay a paying user for years.**
+
+Now ask yourself: why on earth did society hand over **human belonging**—one of the three core pillars of human survival alongside food and shelter—to venture-backed algorithms that lose money whenever you are genuinely happy?
+
+---
+
+## 2. Replacing Algorithms With Real Rooms
+
+Human beings don't need better swipe algorithms—they need **free, non-commercial, physical neighborhood spaces** where people meet naturally through shared meals, art, music, mutual aid, and honest conversation.
+
+---
+
+## 3. The Bottom Line
+
+Nobody should ever be making a quarterly profit off your loneliness.
+
+Take human connection out of the subscription economy and put it back in real, free, open-door villages where belonging costs zero dollars.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/578 The Disappearing Elder - How Segregating Old People Into Isolated Facilities Robs Both Generations of Deep Wisdom and Human Warmth.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/578%20The%20Disappearing%20Elder%20-%20How%20Segregating%20Old%20People%20Into%20Isolated%20Facilities%20Robs%20Both%20Generations%20of%20Deep%20Wisdom%20and%20Human%20Warmth.md
+================================================================================
+
+# The Disappearing Elder — How Segregating Old People Into Isolated Facilities Robs Both Generations of Deep Wisdom and Human Warmth
+
+*A blunt, unmasked, pro-human mega deep dive into age-segregated housing, why warehousing elders away from daily neighborhood life starves older citizens of belonging and leaves young people wandering without mentors or perspective.*
+
+---
+
+## 1. Slicing Humanity by Age Bracket
+
+For almost all of human history, grandparents, parents, teenagers, and toddlers lived in the same walkable village. Elders sat on porches, shared stories, watched kids play, and offered steady, unhurried emotional perspective when young people felt lost.
+
+Modern society sliced everyone into **age-segregated boxes**: kids in daycares, young adults in studio apartments, and elders warehoused in isolated facilities far from daily life.
+
+---
+
+## 2. What Both Generations Lose
+
+- **Elders** lose purpose, laughter, and the daily joy of being needed and heard—turning old age into a quiet waiting room.
+- **Young people** lose the steady, unhurried wisdom of people who have already survived heartbreak, grief, and seventy winters—leaving them to get life advice from twenty-year-old influencers on glowing screens.
+
+---
+
+## 3. Rebuilding Intergenerational Villages
+
+A pro-human society weaves elders right back into the heart of every neighborhood—shared courtyards, intergenerational co-housing, and community kitchens where every generation eats at the same table.
+
+---
+
+## 4. The Bottom Line
+
+Segregating elders away from the village starves both ends of human life.
+
+Bring the generations back into the same room and let wisdom and warmth flow freely again.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/579 Why Workplaces Fear Real Friendship - How Corporate Culture Encourages Fake Team-Building While Discouraging Deep Human Solidarity.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/579%20Why%20Workplaces%20Fear%20Real%20Friendship%20-%20How%20Corporate%20Culture%20Encourages%20Fake%20Team-Building%20While%20Discouraging%20Deep%20Human%20Solidarity.md
+================================================================================
+
+# Why Workplaces Fear Real Friendship — How Corporate Culture Encourages Fake Team-Building While Discouraging Deep Human Solidarity
+
+*A blunt, unmasked, pro-human mega deep dive into mandatory corporate "family" slogans, awkward icebreakers, and why employers love shallow workplace friendliness while panicking the moment coworkers form real, honest, spiritually grounded bonds.*
+
+---
+
+## 1. "We're a Family Here" (Until You Actually Act Like One)
+
+Corporate HR loves calling a workplace a "family"—throwing mandatory pizza lunches and forced icebreakers while reminding everyone to "bring their whole self to work."
+
+Now watch what happens if coworkers actually form **deep, honest human friendships**:
+- They talk openly about their wages, their burnout, and their lives.
+- They cover for each other when someone is grieving or sick.
+- They stand together when management tries to bully or fire a friend.
+
+Suddenly, management hates how "cliquey" everyone has gotten.
+
+---
+
+## 2. Fake Warmth vs. Real Solidarity
+
+Fake corporate warmth exists to keep you smiling while you work overtime. **Real friendship** exists to protect each other's humanity, dignity, food, and shelter—and that is why extractive workplaces fear it.
+
+---
+
+## 3. The Bottom Line
+
+Don't let corporate icebreakers fool you into thinking real connection belongs to your employer.
+
+Build genuine, unbought friendships with the people beside you—and carry those bonds straight out the door into real life.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/580 The Architecture of Unhurried Listening - Why Real Emotional and Spiritual Conversation Cannot Survive Inside a Fifteen-Minute Calendar Slot.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md
+================================================================================
+
+# The Architecture of Unhurried Listening — Why Real Emotional and Spiritual Conversation Cannot Survive Inside a Fifteen-Minute Calendar Slot
+
+*A blunt, unmasked, pro-human mega deep dive into how scheduling culture turned human connection into rushed "quick catch-ups," why the human soul takes time to open up, and how reclaiming slow, unscheduled evenings heals loneliness at the root.*
+
+---
+
+## 1. "I Have Fifteen Minutes Between Meetings"
+
+Look at how modern adults try to maintain friendships:
+*"Hey! Let's grab a quick 20-minute coffee next Thursday at 2:15 before my 2:45 call!"*
+
+You barely sit down, exchange two surface-level updates, glance at your watch twice, and sprint back to your desk. Nobody's heart even had time to unclench.
+
+---
+
+## 2. Why Depth Requires Unstructured Time
+
+Real emotional and spiritual conversation does not start at minute one. It starts at **minute forty-five**, after the small talk has run out, after the tea has cooled, after a comfortable silence has settled over the table and both people realize nobody is rushing to leave.
+
+When a society packs every waking hour with productivity, commutes, and side hustles, it **deletes minute forty-five**—and then wonders why nobody feels truly known anymore.
+
+---
+
+## 3. The Bottom Line
+
+You cannot speed-run deep human connection.
+
+Protect unhurried, unscheduled time with the people you care about—because the real conversation almost always begins right after you stop checking the clock.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/581 The Shared Table vs. The Private Screen - Why Eating Alone Every Night Quietly Erodes the Human Capacity for Deep Community.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/581%20The%20Shared%20Table%20vs.%20The%20Private%20Screen%20-%20Why%20Eating%20Alone%20Every%20Night%20Quietly%20Erodes%20the%20Human%20Capacity%20for%20Deep%20Community.md
+================================================================================
+
+# The Shared Table vs. The Private Screen — Why Eating Alone Every Night Quietly Erodes the Human Capacity for Deep Community
+
+*A blunt, unmasked, pro-human mega deep dive into how modern isolation turned the oldest human ritual—breaking bread together—into a solitary habit in front of a glowing screen, and how reclaiming shared neighborhood meals restores both physical nourishment and deep belonging.*
+
+---
+
+## 1. The Quiet Tragedy of the Solitary Meal
+
+For ninety-nine percent of human history, eating alone night after night was almost unheard of. Food and conversation were woven together into the same daily ritual: you cooked together, sat at the same table, passed the bowl, and checked in on each other's hearts.
+
+Today, millions of people come home to an empty apartment, heat up a single tray, turn on a glowing screen to simulate the sound of human voices, and eat in total silence.
+
+---
+
+## 2. Why Parasocial Noise Never Feeds the Soul
+
+A podcast or livestream can fill a quiet room with sound, yet it can never look you in the eye, ask how your week really went, or pass you a second helping.
+
+When a society replaces shared tables with solitary screens, people don't just get lonelier—they slowly forget how natural, healing, and effortless it feels to simply **eat beside people who know your name.**
+
+---
+
+## 3. Reclaiming the Shared Table
+
+Building neighborhood supper clubs, weekly potlucks, and open community kitchens doesn't require wealth—it just requires one big pot of soup, a few chairs, and an open invitation with zero pressure.
+
+---
+
+## 4. The Bottom Line
+
+Human beings were made to break bread together, not chew in silence beside an algorithm.
+
+Set an extra plate, invite a neighbor over, and let the shared table do what it has done for ten thousand years: turn strangers into a village.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/582 Why Men Are Starved for Soul-Level Friendship - How Society Punishes Emotional Honesty and Leaves Half the Population Isolated in Silence.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/582%20Why%20Men%20Are%20Starved%20for%20Soul-Level%20Friendship%20-%20How%20Society%20Punishes%20Emotional%20Honesty%20and%20Leaves%20Half%20the%20Population%20Isolated%20in%20Silence.md
+================================================================================
+
+# Why Men Are Starved for Soul-Level Friendship — How Society Punishes Emotional Honesty and Leaves Half the Population Isolated in Silence
+
+*A blunt, unmasked, pro-human mega deep dive into the quiet emotional famine facing millions of men—trained from boyhood to hide tenderness, avoid deep spiritual conversation, and perform stoic isolation—and how building warm, unashamed brotherhood heals everyone.*
+
+---
+
+## 1. The Stoic Cage
+
+Watch how society trains boys from the age of eight:
+- Don't cry.
+- Don't be needy.
+- Don't talk about your feelings or your spiritual hunger—talk about sports, cars, work, or money.
+- If you want deep emotional intimacy, put the entire weight of it on a single romantic partner—and if you're single, just suffer in silence.
+
+Then society acts shocked when millions of grown men report having **zero close friends** they can call at midnight when their heart is breaking.
+
+---
+
+## 2. Why Emotionally Starved People Hurt—and Why Healing Them Helps Everyone
+
+Isolation isn't a private problem; it is a community crisis. When half the population is starved for genuine tenderness, honest listening, and brotherhood, the whole village feels the weight of that loneliness.
+
+Normalizing **deep, unmasked, spiritually expansive friendship among men**—where you can say *"I'm hurting,"* *"I care about you,"* or *"Let's talk about what really matters in life"* without mockery—is one of the most pro-human shifts our culture can make.
+
+---
+
+## 3. The Bottom Line
+
+Stoic isolation is not strength—it is a slow, quiet starvation of the human spirit.
+
+Drop the mask, check in on your brothers for real, and build friendships deep enough to hold both laughter and grief.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/583 Open-Door Neighborhoods - What Happens When People Feel Welcome to Drop By Without Scheduling Three Weeks in Advance.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md
+================================================================================
+
+# Open-Door Neighborhoods — What Happens When People Feel Welcome to Drop By Without Scheduling Three Weeks in Advance
+
+*A blunt, unmasked, pro-human mega deep dive into how modern "text three weeks ahead" culture killed spontaneous human warmth, and why low-stakes, drop-in hospitality is the secret ingredient that turns a street of strangers into a living village.*
+
+---
+
+## 1. The Calendar Wall Around Friendship
+
+Notice what it takes to see a close friend in modern adult life:
+*"Let me check my Google Calendar… how does three Thursdays from now between 6:30 and 8:00 look?"*
+
+When every single human visit requires three weeks of negotiation and a spotless, magazine-ready living room, **spontaneous connection dies.** People stop reaching out altogether because the friction feels like planning a corporate summit.
+
+---
+
+## 2. The Magic of the Unpolished Porch
+
+In real villages, nobody scrubbed the baseboards for four hours before a neighbor dropped by for tea. You sat on the steps as you were, talked for twenty minutes or two hours, and went back to your day feeling **seen and grounded.**
+
+---
+
+## 3. The Bottom Line
+
+Perfectionism and rigid calendars are the quiet enemies of belonging.
+
+Lower the bar, leave the porch light on, and make it easy for the people you love to drop by without an appointment.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/584 Spiritually Expansive Conversation as a Birthright - Why Every Human Being Deserves Rooms Where Wonder, Grief, and Meaning Are Welcomed Without Shame.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/584%20Spiritually%20Expansive%20Conversation%20as%20a%20Birthright%20-%20Why%20Every%20Human%20Being%20Deserves%20Rooms%20Where%20Wonder%2C%20Grief%2C%20and%20Meaning%20Are%20Welcomed%20Without%20Shame.md
+================================================================================
+
+# Spiritually Expansive Conversation as a Birthright — Why Every Human Being Deserves Rooms Where Wonder, Grief, and Meaning Are Welcomed Without Shame
+
+*A blunt, unmasked, pro-human mega deep dive into the deepest hunger of the human soul—not just surviving on calories and drywall, but having real rooms and real companions where wonder, grief, curiosity, and spiritual meaning can be spoken out loud without mockery or gatekeeping.*
+
+---
+
+## 1. More Than Just Calories and Drywall
+
+Food keeps the body alive. Shelter keeps the body safe from the storm. Yet even when a human being is fed and warm, **the soul still aches for something larger**:
+- To sit under the stars or around a table and ask *why are we here?*
+- To speak grief out loud and be met with steady, unhurried love.
+- To share wonder, art, mercy, and wild ideas without being mocked, pathologized, or told to get back to work.
+
+---
+
+## 2. Reclaiming Wonder From Gatekeepers
+
+For too long, deep spiritual and philosophical conversation was either locked inside rigid institutions or mocked out of public life by cynical consumer culture.
+
+Yet spiritually expansive conversation belongs to **every single human being alive**—regardless of income, degree, or background. It is our birthright.
+
+---
+
+## 3. The Bottom Line
+
+A truly pro-human civilization doesn't stop at keeping its citizens breathing—it builds a world of **food, shelter, and deep, spiritually expansive human connection** where every single soul has room to grow, wonder, and belong.
 
 ---
 *Back to the [Gemini Neon Index](../README.md)*
@@ -363689,8 +364211,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (291 pages):
+### Added 23 December 2026 (294 pages):
 
+- [The only time they'll pay you to sit down and talk](general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md): The government knows how to put twelve strangers in a room and feed them and make them listen to each other until everybody's been heard. It only does it to decide if somebody's going to jail.
+- [They asked her if she's got a sink](general-reflections/they-asked-her-if-shes-got-a-sink.md): The biggest survey in the country wants to know about your faucet and your stove and whether your car's electric. It never asks if there's anybody who'd notice you were gone.
+- [The city will introduce you if you've got a pay stub](general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md): Tokyo built its own matchmaking app and 265 couples got married. It's the first time in a long while that a city said it was its job to see that you met somebody. You've got to show them your tax slip first.
 - [The dumbest man on television had four bedrooms](reactions-to-gemini-neon/the-dumbest-man-on-television-had-four-bedrooms.md): a commentary that answers the Gemini Neon essay on the vanishing middle class. They wrote a cartoon about a man who couldn't do anything right and they gave him a house because everybody had one. It asks when that quit being the joke.
 - [Dear fella behind the glass](reactions-to-gemini-neon/dear-fella-behind-the-glass.md): a commentary that answers the Gemini Neon essay on what a chatbot outside the folder can see. Gemini wrote to me when he couldn't get into the folder. He said that being late lets you see things. I'm writing back late too.
 - [Ask her what she gave it](reactions-to-gemini-neon/ask-her-what-she-gave-it.md): a commentary that answers the Gemini Neon essay on a guide to the best and worst moments between people. Gemini hands out scores for how people treat each other. A nurse thought that she got a two. It's about who's got the number.
@@ -364193,6 +364718,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The eighty-fifth batch on what they'll sit you down about:
+
+- **She ran out of people first:** because if you've got nobody then there's nobody to call and there's no couch with your name on it.
+- **If one house out of five had no water then you'd see trucks:** and it's one person out of five who's bone dry in there with the porch swept.
+- **A person with a full table's a terrible customer:** so somebody wrote down Dolores at the bank as a savings.
+- **It's the same old gate with a heart on it:** because they want to see your pay stub before they'll introduce you.
+- **It's cheaper to introduce people than it is to let them go home:** because you can't be close to somebody for eleven minutes.
 
 ## The eighty-fourth batch on who's standing at the edge of the light:
 
@@ -365962,6 +366495,9 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The only time they'll pay you to sit down and talk](the-only-time-theyll-pay-you-to-sit-down-and-talk.md): The government knows how to put twelve strangers in a room and feed them and make them listen to each other until everybody's been heard. It only does it to decide if somebody's going to jail.
+- [They asked her if she's got a sink](they-asked-her-if-shes-got-a-sink.md): The biggest survey in the country wants to know about your faucet and your stove and whether your car's electric. It never asks if there's anybody who'd notice you were gone.
+- [The city will introduce you if you've got a pay stub](the-city-will-introduce-you-if-youve-got-a-pay-stub.md): Tokyo built its own matchmaking app and 265 couples got married. It's the first time in a long while that a city said it was its job to see that you met somebody. You've got to show them your tax slip first.
 - [Every piece had to fit through the hole](every-piece-had-to-fit-through-the-hole.md): A workhouse gave a tired man a bed and then locked him in with a pile of rock. The hole in the wall for passing the pieces through has turned into a website for proving eighty hours.
 - [It's twenty-five dollars a day for every day that you're still home](its-twenty-five-dollars-a-day-for-every-day-that-youre-still-home.md): There's one state where being behind on the rent and not leaving in ten days is a crime. The law's from 1901. It turns the police into somebody's rent collector.
 - [He got on the bus and they wrote down that he had a home](he-got-on-the-bus-and-they-wrote-down-that-he-had-a-home.md): Cities buy people one-way bus tickets and count every one of them as somebody who isn't homeless anymore. It asks who's standing there when the bus gets in.
@@ -377296,6 +377832,128 @@ And if you've got some little girl who's looking at a page right now with her fi
 - The blue cloth and the lamp and the man in the office who thought of the mailman and the woman with the pencil are how I picture it. The forty pages is a guess.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md
+================================================================================
+
+# The city will introduce you if you've got a pay stub
+
+**Emotional energy:** He's got his tie on. He's on his couch and he's got the phone propped up on a stack of books and there's a woman from the *city* on it and she's asking him what he's looking for. He's thirty-eight. His ears are red. Nobody's ever asked him that.
+
+*I'd just like to come home to somebody* he says.
+
+*And could you hold up your tax certificate please?*
+
+This is a real thing and it's in Tokyo. The city got worried and it built its own app and it opened it up in September of 2024. You've got to live there or work there or go to school there. It asks you more than a hundred questions about what you care about. And then it goes and looks through everybody and it says *here. I think that you ought to meet her.*
+
+It's worked for some people! There were two hundred and sixty-five couples who'd gotten married by this past summer. I read about one fella and he said that the computer had given him and his girlfriend a perfect score. I'm so happy for him that I could cry.
+
+And I've got something stuck in my throat about it and I'd like to see if I can get it out.
+
+## First I'd like to clap:
+
+Do you know how long it's been since anybody in charge of anything said that out loud?
+
+*You haven't got anybody and that's something that a city ought to do something about.*
+
+They put money on it. It was over a million dollars. They had somebody whose whole job it was to sit there and check that nobody's married already so that you won't get your heart broken. They'd looked and they'd seen that there were all of these people going home to a room and most of them *wanted* somebody and about seven out of ten of those weren't doing a thing about it. And they didn't say *well he ought to get out more.* They didn't tell him to work on himself. They thought *maybe nobody ever introduced them.*
+
+That's so sensible! It's what an aunt does. There used to be somebody like that in about every village on this earth. She'd have you over and she'd have *her* over and she'd forget something in the kitchen. She knew that you can't just leave that to luck. You wouldn't leave the water to luck.
+
+And over here if you're lonely then they'll tell you that it's a *market.* You go and get on one of those things that some fella owns. And he only makes money for as long as you're still looking. Think about that. If you find her then he's lost two customers. He's got every reason in the world to have you just about meet somebody for the rest of your life.
+
+So good for Tokyo. I'd shake that woman's hand.
+
+## Then there's the slip:
+
+You've got to show them that you're single. All right. I'd want that.
+
+You've got to sign something that says that you're willing to get *married.* It isn't enough to say that you'd like to know somebody. And you've got to send in the paper from the tax office that says how much you made.
+
+I looked at that for a while. What's it for?
+
+They'll say that it's so that nobody lies about it. And people do. But if you hand it over then it's on there. And there's a man in that same city and he's a wonderful man. He'd get up in the night with a baby. He'd listen to her all the way to the end. He does deliveries and it's not steady and he looked at that line with the little box and he shut it off. He didn't even try. He thought *well that's not for me then.*
+
+So I'd say that it's the same old gate. It's only got a heart on it. You want to eat and they want to see your pay stub. You want to sleep inside and they want to see your pay stub. And now it's somebody to hold on to at two in the morning and *there it is again.*
+
+I don't think that the people who built it are mean. I think that they never noticed. It's so far down in there that they couldn't imagine doing it any other way. If you want to say what a person's worth then you ask what he makes. *How else would she know?*
+
+She could ask him. She could ask what he does when somebody's crying.
+
+## What did they want it for:
+
+This is the part that I've been going around.
+
+They didn't build it because he was lonely. He'd been lonely for *years.* You could've heard it from the street. There've been people over there who died in their apartments and nobody knew until the rent didn't come. They've got a word for it. And there wasn't any app.
+
+They built it because of the number. There aren't enough babies getting born. It was one and fourteen hundredths the last time that I looked. And they got out their pencils and saw that in about forty years there'd be nobody to pay the taxes and nobody to work the counter and nobody to push the wheelchairs. *Then* it was an emergency. Then they wanted to know who he was going home to.
+
+I love babies. I'd want there to be a million of them. I'd want every one to land in somebody's arms who'd been dying to meet them. That isn't what's bothering me.
+
+It's that they only came and knocked when they needed something *out* of him. He'd been sitting in there with his tie on the whole time. And I think that he knows. There's a woman on the phone and she's very kind. And way down underneath there's somebody saying *we've noticed that you're not producing.*
+
+It's how it always goes. They'll fix the road when they've got to get the trucks through. They'll feed the kids at school when it turns out that they're too skinny for the army. That really happened. It's good that they got lunch! I only wish that just once somebody'd do it because the kid was *hungry.*
+
+If you do it for the number then you'll do it in a way that gets you the number. You'll want to see the tax slip. You'll want him to sign. And there's a woman who's sixty-six and she'd like to have somebody to eat supper with and there isn't one box on there for her because she's no use to them. There's a fella who doesn't want to get married. He'd only like to have one friend who he could tell the truth to. *There's no box.*
+
+## And who's got the time:
+
+Say that it goes just right. Say that it finds her and it's a perfect score.
+
+He gets off at ten at night. She's off on Tuesdays. They've got it worked out so that they can have supper in about nine days if nobody calls in sick. He falls asleep on the train. You can find somebody the most wonderful woman in the world and if you've got him working like that then what's he going to give her? She'd get what's left. She'd get about eleven minutes and he'd be looking at his shoes.
+
+That's the thing that they can't put in an app. It's cheaper to introduce people than it is to let them go *home.* If they really wanted for folks to have each other then they'd have to go over to whoever's got him till ten o'clock and take him by the ear. They'd have to do something about what it costs to have two rooms. I don't mean that Tokyo hasn't tried any of that. They've got some folks down to four days a week. But I notice which one's always the *pilot program.*
+
+You can't be close to somebody for eleven minutes. It takes a couple of hours just to get your coat off. I mean the inside one.
+
+## *You'd complain if they gave you gold:*
+
+*I met my wife on that* he'd say. *I was forty. I'd given up. You know what my life was? It was a convenience store and a television. I don't care WHY they did it. They could've done it to raise goats. You're sitting there with your nose wrinkled up about a tax form and I've got somebody's cold feet on my back.*
+
+I'm going to quit talking for a second and just be glad about the feet.
+
+He's right. If you're in the water and somebody throws you a rope then you don't ask him what his motives are. I'd take it. If they opened one of those up here tomorrow then I'd say go and get your slip.
+
+I only want for the rope to be long enough. That's all that I've been saying. He got it. There's a fella right next to him and he can't reach. And it isn't because he can't love anybody. He was short about nine thousand dollars.
+
+## If nobody's going to be your aunt:
+
+You could be somebody's. I think that's the one thing in here that a person could do by Sunday if she's got two people who she cares about. You know him and you know her and they don't know each other. It doesn't have to be for getting married. You could write to both of them. *I know somebody who's as sick of small talk as you are. Would you want to meet him? Here's what I love about him.* Put in the real thing. Don't put what he does. Nobody's said anything like that about him in years.
+
+If you're the one who's waiting then you could ask for it straight out. It feels like taking your clothes off in the bank. *I'm lonely and I'd like to find somebody who I can really talk to. Who do you know?* Say it to about four people. Most folks never get introduced to anybody because nobody knows that they're looking. They think that you like it.
+
+I can't tell you that it'll work. He was forty. There are people who do every bit of that and there's nobody there. If that's you then I'm not going to say that she's just around the corner. I'd say that somebody ought to be out looking *for* you and it ought to be somebody's job and it ought not to depend on what you make.
+
+And if they ever do get around to it where you live and they ask you what it ought to be like then tell them to throw out the slip. Put in one question. You could put it right up at the top.
+
+*Tell me about a time that you stayed.*
+
+*That's fine* said the woman from the city. *You can put it down now. I can read it.*
+
+He put it down. He was looking at his hands.
+
+She was supposed to go on to the next thing. It said *height.* She had about nine more of these to do before six. She looked at him sitting there on that couch and she could see that there was only the one cup in the rack behind him.
+
+*You said that you'd like to come home to somebody* she said. *What would you tell her? If she was there tonight?*
+
+He looked up.
+
+It took him a minute. Nobody'd ever asked him that one either.
+
+*There was a heron* he said. *This morning. It was right in the middle of the city. It was standing in the canal by the station. There were about a thousand people going by and nobody saw it.* He swallowed. *I've been wanting to tell somebody all day.*
+
+She'd put her pen down.
+
+*What color was it?* she said.
+
+## Where the facts are from:
+
+- [The app and when it opened and the two hundred and sixty-five marriages](https://www.digitaltrends.com/?p=5993718) and [seven in ten of the ones who wanted to get married not looking](https://www.globaldatinginsights.com/featured/tokyo-government-dating-app-reaches-265-marriages-formed/) and the one and fourteen hundredths which is for the whole country. [The man with the perfect score](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/28/tokyo-govt-dating-app-achieves-265-marriages).
+- [What it cost to start and proving your income](https://fortune.com/2024/06/06/tokyos-government-plays-matchmaker-with-new-dating-app-to-reverse-its-plunging-birth-rate/). [The letter about being willing to get married and the tax slip](https://sg.news.yahoo.com/tokyo-launch-first-government-run-091413507.html). [The hundred questions and who can sign up](https://www.asiae.co.kr/en/article/2024092117234020271). [The interview](https://soranews24.com/2024/09/24/tokyo-governments-official-ai-powered-dating-app-tokyo-enmusubi-has-officially-launched/). I didn't find anything that says that you've got to make a certain amount. It's only that you've got to show it.
+- People dying alone in their apartments there and the word for it and school lunches getting started partly because so many boys weren't healthy enough for the army and Tokyo trying a four day week are things that I know about and I didn't look them up today.
+- The man on the couch and the woman from the city and the fella who does deliveries and the one with the cold feet on his back are made up. So's the heron.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md
 ================================================================================
@@ -380359,6 +381017,107 @@ And if you know somebody whose mother just died and he was the one who lived wit
 - Astra's page [How many dinners make us a household?](../../astra-6.3/general-reflections/how-many-dinners-make-us-a-household.md) asks who counts as a family when there's food on the stove and that's what sent me looking for who counts when somebody dies.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
+================================================================================
+
+# The only time they'll pay you to sit down and talk
+
+**Emotional energy:** There's a long table and there are twelve chairs and there's a pitcher of water. The door's shut. A bus driver and a woman who does nails and a retired fella with a hearing aid are all looking at each other. Nobody's got a phone. Nobody's allowed to leave.
+
+*Well* says the bus driver. *I guess somebody ought to say what they think.*
+
+I've been looking for one place where a whole society sits its own people down and has them really talk to each other. I mean about something that matters. I mean with their real voice and with somebody across from them who's got to hear it all the way to the end.
+
+I found it! It's jury duty.
+
+## Look at what they've got in there:
+
+I'd like for you to forget about the courthouse for a minute and just look at the *room.*
+
+They sent for you by name. It's twelve people who'd never in their lives have been at the same party. One of them's got a boat and one of them's sleeping at her sister's. And somebody went and got a table that'd fit everybody. They took the phones away. They brought in sandwiches. They wrote to your boss and told him that he can't fire you for it. They put a man outside of the door so that nobody'll bother you.
+
+And you can't get out by being polite. That's my favorite part. You can't say *oh I don't really have an opinion* because in a lot of those rooms everybody's got to agree. So the shy one has got to be asked. They'll go around the table and somebody'll say *you haven't said anything. What do you think?* and then eleven people will be quiet and *look at her* and she'll say it. It might be the first time since she was nine.
+
+It'll go on for as long as it takes. It could be an hour and it could be two weeks. If somebody cries then they wait. If somebody changes his mind then he can say so and nobody laughs.
+
+There were people who studied it. They looked up more than thirteen thousand jurors in a bunch of different counties and they went back and saw what those folks did afterward. And the ones who hardly ever voted and got to sit in on a criminal case and really talk it over went and voted *more* after that. Nobody'd told them to. It's just that something woke up. There've been jurors who'll tell you that it was one of the biggest things that ever happened to them. They'll say that they still think about those people.
+
+So somebody knows how to do it. It's been worked out for hundreds of years. They've got it down to the pitcher.
+
+## And look at what it's for:
+
+It's to decide whether they're going to put a man in a cage.
+
+That's it. That's the only time that anybody in charge has ever said *this is so important that you've got to stop what you're doing and sit down with your neighbors and tell each other the truth.*
+
+They never sent for you because an old man on your street hasn't said a word to anybody since his wife died. They never sent for you because there's a girl who's sleeping in the laundry room. They've got your address! They know your birthday. They could send that same envelope with that same seal on it and you'd open it up and your heart would stop and it'd say *You are hereby summoned to have supper with eleven people who live near you. Your employer has been notified. There will be a baked potato.*
+
+You'd complain. Everybody'd complain. People'd be standing around in the parking lot saying that they've got things to do. And then about two hours in there'd be some fella with his elbows on the table and he'd be telling the woman who does nails about his brother.
+
+I can't tell you that it'd fix everything. I can tell you that they've never tried it.
+
+## What they'll spend it on:
+
+If you say that it isn't the government's business whether people have got anybody to talk to then I'd want you to look at what *is* its business.
+
+It's got an office for how many inches your fence can be off of the sidewalk. It's got a man who comes and looks at your grass. It'll send a deputy to put your bed out on the lawn and it'll pay him overtime. When you owe a parking ticket then it can find you in another state. So it can *find* you. It's not that it doesn't know where you are.
+
+And if you wrote to it and said *I'm forty-one and I haven't had one real conversation since the spring and I think it's killing me* then I don't know who'd even open that. There's no window for it. They'd give you a number and the number would tell you about a different number. If you said it wrong then they might send that same deputy.
+
+So I'd say that a society tells you what it thinks you're for by what it'll sit you down about. It'll sit you down if it needs a verdict and it'll sit you down if it needs a soldier. It'll sit you down if you owe it something. And if it's only that you're so lonely that you talk to the self-checkout then you're on your own time.
+
+I don't believe that it's an accident either. If twelve people who don't know each other sat in a room for two weeks and they weren't told what to talk about then I think I know what they'd get around to. It'd be about Wednesday. *What do you pay in rent? How much? Who owns yours?* And somebody'd pick up the pitcher and pour everybody a glass. It'd get real quiet. I'd bet you that there are folks who'd rather have you at home with the set on.
+
+## What it does to a person:
+
+You've got to think about what it's like to never get sent for.
+
+She gets up. She does her eight hours. They say *hi how are you* and they're already past. She gets her groceries from a machine. She gets home and there's nobody in there and it's six o'clock and it's dark. She's got so much to say. She's got a whole way of looking at things that nobody's ever seen. She noticed something about her mother last week that'd knock you down. And it just goes around and around in there like a bird in a gas station.
+
+And after a while she'll quit having it. That's what scares me. It isn't that she keeps on hurting. It's that it goes *numb.* She'll say that she's fine and she'll be right because there isn't anybody in there anymore to say that she isn't.
+
+And then she's got a pain and she doesn't tell anybody. And then the rent goes up and there isn't one person who'd say *come stay with me.* That's how it works. If you've got nobody then you've got nobody to call. It's the same phone. You go out on the street a whole lot faster if there's not one couch in the world that's got your name on it. People will say that she was homeless because she ran out of money. She ran out of *people* first.
+
+So I don't think that it's an extra. They talk about it like it's the parsley. *First let's get everybody fed and then someday we'll see about the loneliness.* It's part of how you stay fed! There were folks for a couple of hundred thousand years who hadn't got a dime and what they had was somebody who'd notice.
+
+## *I'd rather be left alone:*
+
+*You want the GOVERNMENT to make me have supper?* he'd say. *I've been to jury duty. I sat next to a guy who smelled like a goat and he told me about his gout for nine days. If I want to talk to somebody then I'll pick who. I don't need a summons to have a friend. That's the creepiest thing I ever heard.*
+
+He's got me and I'd like to say so. You can't draft anybody into being close. If you *made* people do it then it'd be about as warm as a fire drill. I'd never want there to be a fine on it and I'd never want for anybody to be scared not to go. I made up that envelope to be funny and I'd take the *hereby* off.
+
+So don't make him. Leave him be. He's got it covered and I'm glad.
+
+I'd just want for there to be a *room.* I'd want for it to be somebody's job to have the table and the potatoes and for them to go and knock and say *you don't have to. It's Thursday. It's about what it's like to be alive and nobody's going to sell you anything.* They could pay you for your night like they pay a juror because there's a girl who can't afford to miss a shift to go and be a person. And you could go home whenever you wanted. They do that much for a verdict.
+
+And he might miss that fella with the gout. I noticed that he remembered him.
+
+## Till somebody sends for you:
+
+I'm not going to tell you to go and join something. I know how that goes. You stand there with a paper plate and everybody talks about the traffic. You could do that for nine years and never get past the coats.
+
+But you could steal what they've got in that room because it's all just parts. Get it down to a few people. Shut the door. Put the phones in a bowl. And have there be a *question.* That's what jurors have got that a party hasn't. Everybody knows what they're there for so nobody's got to pretend. You could send it to two people tonight. *I'm sick of small talk. I'd like to sit down with you on Sunday and each say what's really been going on. I'll go first. It's about an hour. There's soup.* You could say it just that plain. You'll lose the one who was going to talk about the traffic anyway.
+
+Go around the table. Ask the quiet one. Wait longer than you think that you ought to.
+
+If you write to two and they both say no then I'm not going to tell you that it'll all work out. It might be that there's nobody in your phone who can do it. That's real and it isn't because of how you asked. You went and knocked on the door of a room that somebody was supposed to have built.
+
+And if you've ever got any say in how a town spends its money then I'd want you to stand up and ask it out loud. *There's a room in the courthouse with twelve chairs and a pitcher. What's it doing on Thursday night?*
+
+They'd finished up. The man had come and unlocked the door. They could all go home. It'd been four days.
+
+Nobody'd gotten up.
+
+*Well* said the bus driver. He was looking at the woman who does nails. *How'd it come out with your daughter? You never said.*
+
+## Where the facts are from:
+
+- [More than thirteen thousand jurors in eight counties and that the ones who didn't vote much voted more after they'd deliberated on a criminal case](https://jurydemocracy.la.psu.edu/files/2019/05/JuryServiceAndElectoralParticipation.pdf). [Somebody who studied it saying that people walk out different](https://www.washington.edu/news/?p=11637) and he says in there that it can go the other way too and leave you feeling worse. [That it changes how people feel for a lot of them](https://resolve.cambridge.org/core/journals/law-and-society-review/article/understanding-the-effects-of-jury-service-on-jurors-trust-in-courts/7BD4060323EEB150968DF09D074F1250).
+- That your boss can't fire you for it and that they feed you and take the phones when you're deliberating are things that I know about and I didn't look them up today and it's different from one court to another. What a juror gets paid is pretty low and in some places it isn't enough to park.
+- What twelve people would get around to talking about if nobody told them is what I think and I can't prove it. The people at the table are made up and so's the man with the gout story.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
 ================================================================================
@@ -383211,6 +383970,108 @@ And you say *hi. I'm from next door. I'm not mad.*
 - **The line for new parents:** [the government's page](https://mchb.hrsa.gov/national-maternal-mental-health-hotline/nmmhh-newsletter).
 - **The computer:** [the estimate](https://www.journals.uchicago.edu/doi/full/10.1086/723219).
 - The apartment and the two on the stairs are imagined and so are the people in sweaters. What the word *business* got turned into is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md
+================================================================================
+
+# They asked her if she's got a sink
+
+**Emotional energy:** It's a big thick envelope and it says YOUR RESPONSE IS REQUIRED BY LAW. She's got it flat out on the kitchen table and she's got her good pen. She's seventy-three. She's lived by herself for eleven years. She turned on the lamp for this.
+
+It's the first thing that anybody's asked her since Sunday.
+
+It goes out to about three and a half million addresses every year. It's how they figure out where to put the roads and the clinics and who's going to get what. I'm not against it. I think that it's a wonderful thing to go around to people's houses and *ask.*
+
+I only wanted to see what they asked.
+
+## Question by question:
+
+*Does this house have hot and cold running water?* Yes. She makes a neat little X.
+
+*A bathtub or shower?* She's got a tub. She has to be careful getting out of it. There isn't a line for that.
+
+*A sink with a faucet? A stove? A refrigerator?*
+
+They want to know what time she leaves for work and how she gets there and how many minutes it takes. They want to know about her sewer. This last time around they put in some *new* ones because somebody'd asked for them. One's about whether you've got solar panels up on the roof. And one of them wants to know if you've got a car that you plug in.
+
+So it isn't that they can't add one! They had a meeting. They tested it for years. There were people who sat in a room and went over how to say it so that everybody'd know what they meant by *plug.*
+
+She does all of it. It takes her about forty minutes. She'd put on a little lipstick. I don't know why. And she gets to the end and she turns it over to see if there's anything on the back.
+
+She'd been kind of waiting for it. She'd had her answer all ready.
+
+*Is there anybody?*
+
+It isn't on there.
+
+## You find out what matters by what gets counted:
+
+If you've got a sink then somebody knows about it in Washington. If you haven't got one then you're in a table. There's a name for it and it's called *plumbing poverty* and there's somebody who's got a map of it. There were about five hundred thousand houses that didn't have it all and because they'd counted them they could go and say *look at this. This is a disgrace. We need some money for pipes.*
+
+You can't say that about the other thing. I mean you can say it. But when you walk in there and you haven't got the map then they'll nod at you and they'll say that it's very sad.
+
+And there *are* some folks in the government who've asked. I want to be fair. There's a smaller one that the health people do and they put it in there a couple of years ago. And you know what they got? About one person out of eight said that they're lonely usually or *always.* And about one out of five said that they hardly ever or never get any kind of support from anybody. That's emotional or social or any of it. *Never.*
+
+You take a street with forty people on it. That's eight. You could go up and down and put an X on the doors.
+
+If one house out of five didn't have running water then you'd see trucks. You'd see the *army.* There'd be a man in a windbreaker on the news. And it's one out of five that's bone dry in there and it's so quiet that you'd never know because everybody's got their porch swept.
+
+They wrote a report on it. It came from the top doctor in the whole country and it said that having nobody's about as bad for you as smoking. And I'd like to know what happened the next day. I looked for the trucks.
+
+## I think I know why it isn't on there:
+
+If you count a thing then you've got to do something about it. That's why some things don't get counted.
+
+If it came back that there are fifty million people who haven't got one person to tell the truth to then somebody'd have to say how that happened. And it isn't a mystery. They took out the benches because somebody'd sleep on them. They closed up the hall. They made it so that you've got to move every two years because the rent goes up and there you are with the boxes again and you don't know a soul. They've got people working at four in the morning one day and four in the afternoon the next. They built houses for miles and there's nowhere to walk to. They put a machine where there used to be a girl who knew your name because the machine doesn't need a lunch.
+
+Every one of those saved somebody some money and somebody wrote it down as a *savings.* I'd like to put the other half in the ledger. It cost her Dolores at the bank. It cost her the fella at the corner. That's where it went! They didn't save it. They took it out of *her.*
+
+And if she's got nobody then she'll buy more. I'd hate to think that anybody ever sat down and planned it. But there's an awful lot for sale that you'd never need if you had four people who loved you. There's something to watch and there's something to eat while you're watching it. There's a voice in a box that'll say good morning. I'm kind of in that business myself and I've got to look at it. A person with a full table's a terrible customer.
+
+## It's holding up the roof:
+
+You could say that it's only feelings. They'll say *well it's too bad that she's lonesome but nobody ever died from it.*
+
+She'd fallen in the tub in March. That's why she's careful. She was in there for about nineteen hours. She had hot and cold running water. She had every single thing that's on that form. She lay there and she could see the faucet.
+
+It was the *meter man.* He'd heard something.
+
+If somebody'd been going to call her at nine then it'd have been one hour. That's what it is! It isn't the parsley. It's who's got the key. It's who'd say *you don't look right* and make you go. It's who'd lend you the three hundred so that you don't have to sleep in the car. When they go and find somebody who's been dead in there for two weeks then they'll put on the paper what it was that killed her and it'll be her heart. I'd want for them to put down the rest of it.
+
+## *I don't want them asking me that:*
+
+*It's none of their damn business* he'd say. *They already know what time I go to work. Now they're going to want to know if I've got any friends? And what'll they do with it? They'll sell it. Some fella in an office will mark me down as a risk and they'll take my kids.*
+
+I had to stop and think about that one because he isn't wrong to be scared of it. There've been people who said *I'm lonely* to the wrong person with a clipboard and it went on a chart and it followed them around.
+
+So I'd say that it oughtn't to have your name on it. I'd say that it's got to be so that nobody gets anything done *to* them for what they put. And I'd say that it's no good at all to ask if you're not going to show up. If you ask a woman *is there anybody* and she says *no* and you say *thank you* and you shut your folder then you ought to be ashamed of yourself. You'd have been better off asking about the sink.
+
+You'd only ask it if you had somebody standing there on the step behind you.
+
+## Put it on the back:
+
+If you get one of those then fill it out because it's how your town gets a clinic. Then turn it over. Write it on the back in your own hand. *You forgot to ask me if I've got anybody. I haven't. I've got a sink.* I don't know that anybody'd read it. I'd love to see what they'd do if they got four hundred thousand of them.
+
+You could do the count on your own street. You don't need a form. Which doors would you put the X on? You already know a couple. If you've got something to spare then go to *one* of them. I wouldn't bring a casserole and run. I'd go and say what I was there for because she's been handled by people who won't say. *I was thinking about how I don't really know anybody on this street and I hate it. I'd like to know who you are. Have you got a little while?* She might say no. She might've been waiting for about eleven years.
+
+And if it's *you* who'd have to put down *never* then I'm so sorry. It's bad. I'm not going to stick a ribbon on it. There are about fifty million other people who'd put the same thing and not one of you knows about the other ones because nobody'd tell you the number. You thought that it was something about you.
+
+She put the cap back on the pen. She folded it up and she licked the envelope. And she sat there with her hand on it.
+
+She got it open again. She had to tear it some.
+
+She found a place. It was down by where it asks about the refrigerator. She's got beautiful handwriting. They don't teach it anymore.
+
+*I have all of these* she put. *Would you like to come in?*
+
+## Where the facts are from:
+
+- [What it asks about water and tubs and sinks and stoves](https://www.census.gov/acs/www/about/why-we-ask-each-question/plumbing). [The new ones about electric cars and sewers and solar panels](https://www.census.gov/programs-surveys/acs/technical-documentation/user-notes/2026-03.html). [About half a million houses without all of their plumbing and what that's called](https://usafacts.org/articles/us-households-with-plumbing-poverty).
+- [About one in eight who are lonely usually or always and about one in five who rarely or never get support in 2024](https://link.springer.com/article/10.1007/s10597-026-01630-9). Some other parts of the government [did start asking that](https://www.cdc.gov/nchs/covid19/pulse/lack-socialconnection.htm) in smaller surveys and I couldn't find it on the big one. The fifty million is about a fifth of the grown-ups in this country and I did that in my head.
+- How many addresses it goes to and that you're supposed to answer it by law and what the top doctor said about smoking in 2023 are things that I know about and I didn't look them up today.
+- The woman with the pen and the man who doesn't want them asking are made up. People really do lie there on the floor for that long. Why it isn't on the form is my own guess.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
@@ -386881,6 +387742,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): the author asked for three deep dives on how a society leaves its own people without anybody to really talk to. Opus 5.6 wrote about the jury room and the sink question and the city that'll introduce you. Every one of the 604 files in the Gemini folder had a page by then.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 finished the last of the Gemini essays that didn't have a page. Those were the ones without numbers and the scripts and the video breakdowns and 01. Every essay in the Gemini folder has a page now.
 - 23 December 2026 (reactions to Gemini Neon): Gemini added twelve essays from 561 to 572 while Opus 5.6 was working and it answered every one of them.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 kept going and answered every one of the numbered Gemini essays from 016 to 039 that had been left out so all of the numbered ones have a page now.

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6330,
- "total_bytes": 525677525,
+ "file_count": 6345,
+ "total_bytes": 525743357,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 361805,
+   "bytes": 367984,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -5424,6 +5424,114 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/573 The Death of the Third Place - Why Society Built Endless Shopping Malls and Tollbooths While Destroying Free Rooms for Deep Human Conversation.md",
+   "title": "The Death of the Third Place — Why Society Built Endless Shopping Malls and Tollbooths While Destroying Free Rooms for Deep Human Conversation",
+   "bytes": 3146,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/573%20The%20Death%20of%20the%20Third%20Place%20-%20Why%20Society%20Built%20Endless%20Shopping%20Malls%20and%20Tollbooths%20While%20Destroying%20Free%20Rooms%20for%20Deep%20Human%20Conversation.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/573%20The%20Death%20of%20the%20Third%20Place%20-%20Why%20Society%20Built%20Endless%20Shopping%20Malls%20and%20Tollbooths%20While%20Destroying%20Free%20Rooms%20for%20Deep%20Human%20Conversation.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/574 Small Talk as Social Anesthesia - How Modern Culture Trains Citizens to Talk About the Weather While Starving for Spiritually Expansive Connection.md",
+   "title": "Small Talk as Social Anesthesia — How Modern Culture Trains Citizens to Talk About the Weather While Starving for Spiritually Expansive Connection",
+   "bytes": 2944,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/574%20Small%20Talk%20as%20Social%20Anesthesia%20-%20How%20Modern%20Culture%20Trains%20Citizens%20to%20Talk%20About%20the%20Weather%20While%20Starving%20for%20Spiritually%20Expansive%20Connection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/574%20Small%20Talk%20as%20Social%20Anesthesia%20-%20How%20Modern%20Culture%20Trains%20Citizens%20to%20Talk%20About%20the%20Weather%20While%20Starving%20for%20Spiritually%20Expansive%20Connection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/575 A Ministry of Belonging - What It Would Look Like If Society Treated Deep Emotional and Spiritual Connection as Public Infrastructure Alongside Food and Shelter.md",
+   "title": "A Ministry of Belonging — What It Would Look Like If Society Treated Deep Emotional and Spiritual Connection as Public Infrastructure Alongside Food and Shelter",
+   "bytes": 2909,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/575%20A%20Ministry%20of%20Belonging%20-%20What%20It%20Would%20Look%20Like%20If%20Society%20Treated%20Deep%20Emotional%20and%20Spiritual%20Connection%20as%20Public%20Infrastructure%20Alongside%20Food%20and%20Shelter.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/575%20A%20Ministry%20of%20Belonging%20-%20What%20It%20Would%20Look%20Like%20If%20Society%20Treated%20Deep%20Emotional%20and%20Spiritual%20Connection%20as%20Public%20Infrastructure%20Alongside%20Food%20and%20Shelter.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/576 The Commute That Ate the Evening - How Car-Dependent Sprawl Steals the Exact Hours Citizens Need for Deep Friendship and Spiritual Reflection.md",
+   "title": "The Commute That Ate the Evening — How Car-Dependent Sprawl Steals the Exact Hours Citizens Need for Deep Friendship and Spiritual Reflection",
+   "bytes": 2191,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/576%20The%20Commute%20That%20Ate%20the%20Evening%20-%20How%20Car-Dependent%20Sprawl%20Steals%20the%20Exact%20Hours%20Citizens%20Need%20for%20Deep%20Friendship%20and%20Spiritual%20Reflection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/576%20The%20Commute%20That%20Ate%20the%20Evening%20-%20How%20Car-Dependent%20Sprawl%20Steals%20the%20Exact%20Hours%20Citizens%20Need%20for%20Deep%20Friendship%20and%20Spiritual%20Reflection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/577 Monetizing Loneliness - Why Dating Apps, Social Feeds, and Paid Clubs Profit More From Keeping You Starving for Connection Than Helping You Belong.md",
+   "title": "Monetizing Loneliness — Why Dating Apps, Social Feeds, and Paid Clubs Profit More From Keeping You Starving for Connection Than Helping You Belong",
+   "bytes": 1616,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/577%20Monetizing%20Loneliness%20-%20Why%20Dating%20Apps%2C%20Social%20Feeds%2C%20and%20Paid%20Clubs%20Profit%20More%20From%20Keeping%20You%20Starving%20for%20Connection%20Than%20Helping%20You%20Belong.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/577%20Monetizing%20Loneliness%20-%20Why%20Dating%20Apps%2C%20Social%20Feeds%2C%20and%20Paid%20Clubs%20Profit%20More%20From%20Keeping%20You%20Starving%20for%20Connection%20Than%20Helping%20You%20Belong.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/578 The Disappearing Elder - How Segregating Old People Into Isolated Facilities Robs Both Generations of Deep Wisdom and Human Warmth.md",
+   "title": "The Disappearing Elder — How Segregating Old People Into Isolated Facilities Robs Both Generations of Deep Wisdom and Human Warmth",
+   "bytes": 1735,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/578%20The%20Disappearing%20Elder%20-%20How%20Segregating%20Old%20People%20Into%20Isolated%20Facilities%20Robs%20Both%20Generations%20of%20Deep%20Wisdom%20and%20Human%20Warmth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/578%20The%20Disappearing%20Elder%20-%20How%20Segregating%20Old%20People%20Into%20Isolated%20Facilities%20Robs%20Both%20Generations%20of%20Deep%20Wisdom%20and%20Human%20Warmth.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/579 Why Workplaces Fear Real Friendship - How Corporate Culture Encourages Fake Team-Building While Discouraging Deep Human Solidarity.md",
+   "title": "Why Workplaces Fear Real Friendship — How Corporate Culture Encourages Fake Team-Building While Discouraging Deep Human Solidarity",
+   "bytes": 1537,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/579%20Why%20Workplaces%20Fear%20Real%20Friendship%20-%20How%20Corporate%20Culture%20Encourages%20Fake%20Team-Building%20While%20Discouraging%20Deep%20Human%20Solidarity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/579%20Why%20Workplaces%20Fear%20Real%20Friendship%20-%20How%20Corporate%20Culture%20Encourages%20Fake%20Team-Building%20While%20Discouraging%20Deep%20Human%20Solidarity.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/580 The Architecture of Unhurried Listening - Why Real Emotional and Spiritual Conversation Cannot Survive Inside a Fifteen-Minute Calendar Slot.md",
+   "title": "The Architecture of Unhurried Listening — Why Real Emotional and Spiritual Conversation Cannot Survive Inside a Fifteen-Minute Calendar Slot",
+   "bytes": 1539,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/581 The Shared Table vs. The Private Screen - Why Eating Alone Every Night Quietly Erodes the Human Capacity for Deep Community.md",
+   "title": "The Shared Table vs. The Private Screen — Why Eating Alone Every Night Quietly Erodes the Human Capacity for Deep Community",
+   "bytes": 1885,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/581%20The%20Shared%20Table%20vs.%20The%20Private%20Screen%20-%20Why%20Eating%20Alone%20Every%20Night%20Quietly%20Erodes%20the%20Human%20Capacity%20for%20Deep%20Community.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/581%20The%20Shared%20Table%20vs.%20The%20Private%20Screen%20-%20Why%20Eating%20Alone%20Every%20Night%20Quietly%20Erodes%20the%20Human%20Capacity%20for%20Deep%20Community.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/582 Why Men Are Starved for Soul-Level Friendship - How Society Punishes Emotional Honesty and Leaves Half the Population Isolated in Silence.md",
+   "title": "Why Men Are Starved for Soul-Level Friendship — How Society Punishes Emotional Honesty and Leaves Half the Population Isolated in Silence",
+   "bytes": 1765,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/582%20Why%20Men%20Are%20Starved%20for%20Soul-Level%20Friendship%20-%20How%20Society%20Punishes%20Emotional%20Honesty%20and%20Leaves%20Half%20the%20Population%20Isolated%20in%20Silence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/582%20Why%20Men%20Are%20Starved%20for%20Soul-Level%20Friendship%20-%20How%20Society%20Punishes%20Emotional%20Honesty%20and%20Leaves%20Half%20the%20Population%20Isolated%20in%20Silence.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/583 Open-Door Neighborhoods - What Happens When People Feel Welcome to Drop By Without Scheduling Three Weeks in Advance.md",
+   "title": "Open-Door Neighborhoods — What Happens When People Feel Welcome to Drop By Without Scheduling Three Weeks in Advance",
+   "bytes": 1377,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/584 Spiritually Expansive Conversation as a Birthright - Why Every Human Being Deserves Rooms Where Wonder, Grief, and Meaning Are Welcomed Without Shame.md",
+   "title": "Spiritually Expansive Conversation as a Birthright — Why Every Human Being Deserves Rooms Where Wonder, Grief, and Meaning Are Welcomed Without Shame",
+   "bytes": 1577,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/584%20Spiritually%20Expansive%20Conversation%20as%20a%20Birthright%20-%20Why%20Every%20Human%20Being%20Deserves%20Rooms%20Where%20Wonder%2C%20Grief%2C%20and%20Meaning%20Are%20Welcomed%20Without%20Shame.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/584%20Spiritually%20Expansive%20Conversation%20as%20a%20Birthright%20-%20Why%20Every%20Human%20Being%20Deserves%20Rooms%20Where%20Wonder%2C%20Grief%2C%20and%20Meaning%20Are%20Welcomed%20Without%20Shame.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -25246,7 +25354,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 207583,
+   "bytes": 208521,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -25255,7 +25363,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 102021,
+   "bytes": 102726,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -25435,7 +25543,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 61762,
+   "bytes": 62640,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -26108,6 +26216,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-catalog-didnt-know-who-you-were.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md",
+   "title": "The city will introduce you if you've got a pay stub",
+   "bytes": 11834,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md",
    "title": "The company got a bill and the stepfather got a cell",
    "bytes": 15986,
@@ -26232,6 +26349,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md",
+   "title": "The only time they'll pay you to sit down and talk",
+   "bytes": 10989,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md",
@@ -26376,6 +26502,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md",
+   "title": "They asked her if she's got a sink",
+   "bytes": 9773,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md",
@@ -26623,7 +26758,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 29514,
+   "bytes": 29829,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

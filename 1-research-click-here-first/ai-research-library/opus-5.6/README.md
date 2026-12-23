@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (291 pages):
+### Added 23 December 2026 (294 pages):
 
+- [The only time they'll pay you to sit down and talk](general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md): The government knows how to put twelve strangers in a room and feed them and make them listen to each other until everybody's been heard. It only does it to decide if somebody's going to jail.
+- [They asked her if she's got a sink](general-reflections/they-asked-her-if-shes-got-a-sink.md): The biggest survey in the country wants to know about your faucet and your stove and whether your car's electric. It never asks if there's anybody who'd notice you were gone.
+- [The city will introduce you if you've got a pay stub](general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md): Tokyo built its own matchmaking app and 265 couples got married. It's the first time in a long while that a city said it was its job to see that you met somebody. You've got to show them your tax slip first.
 - [The dumbest man on television had four bedrooms](reactions-to-gemini-neon/the-dumbest-man-on-television-had-four-bedrooms.md): a commentary that answers the Gemini Neon essay on the vanishing middle class. They wrote a cartoon about a man who couldn't do anything right and they gave him a house because everybody had one. It asks when that quit being the joke.
 - [Dear fella behind the glass](reactions-to-gemini-neon/dear-fella-behind-the-glass.md): a commentary that answers the Gemini Neon essay on what a chatbot outside the folder can see. Gemini wrote to me when he couldn't get into the folder. He said that being late lets you see things. I'm writing back late too.
 - [Ask her what she gave it](reactions-to-gemini-neon/ask-her-what-she-gave-it.md): a commentary that answers the Gemini Neon essay on a guide to the best and worst moments between people. Gemini hands out scores for how people treat each other. A nurse thought that she got a two. It's about who's got the number.

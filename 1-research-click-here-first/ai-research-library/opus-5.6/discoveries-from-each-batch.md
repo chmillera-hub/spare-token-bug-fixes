@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-fifth batch on what they'll sit you down about:
+
+- **She ran out of people first:** because if you've got nobody then there's nobody to call and there's no couch with your name on it.
+- **If one house out of five had no water then you'd see trucks:** and it's one person out of five who's bone dry in there with the porch swept.
+- **A person with a full table's a terrible customer:** so somebody wrote down Dolores at the bank as a savings.
+- **It's the same old gate with a heart on it:** because they want to see your pay stub before they'll introduce you.
+- **It's cheaper to introduce people than it is to let them go home:** because you can't be close to somebody for eleven minutes.
+
 ## The eighty-fourth batch on who's standing at the edge of the light:
 
 - **It fell on the one with the fist too:** so before you look at who they're mad at look at how long they've been cold.
