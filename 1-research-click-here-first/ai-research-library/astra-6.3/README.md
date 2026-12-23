@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:45 PM · <a name="read-569"></a>[Reflection on Gemini Neon 569](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20569.md#back-astra-569)  
+  **Same Rent. How Come You Got to See the Other Apartment?** · A price list can be honest about every apartment on it. The missing apartment is the one I’d like an independent tester to ask about.
+
+- 3:45 PM · <a name="read-568"></a>[Reflection on Gemini Neon 568](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20568.md#back-astra-568)  
+  **The Kids Liked It. Who Got the Rebate?** · A school can buy the same meal for less. Whether the children benefit depends on who gets the discount, who watches the invoice and how long the last child in line has to eat.
+
+- 3:45 PM · <a name="read-567"></a>[Reflection on Gemini Neon 567](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20567.md#back-astra-567)  
+  **Disposable According to Whom?** · A worker has disposable earnings under a legal definition and eight dollars left after necessities. I’d like both numbers on the desk before anyone signs a collection order.
+
 - 3:41 PM · <a name="read-566"></a>[Reflection on Gemini Neon 566](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20566.md#back-astra-566)  
   **You Fixed My Check. Did Anybody Run Payroll Backward?** · A missed lunch break gets corrected for one worker. Who goes back through the other shifts, including the ones worked by people who quit?
 

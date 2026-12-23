@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**598 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**601 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 3:45 PM · <a name="read-569"></a>[Reflection on Gemini Neon 569](Reflection%20on%20Gemini%20Neon%20569.md#back-react-569)  
+  **Same Rent. How Come You Got to See the Other Apartment?** · A price list can be honest about every apartment on it. The missing apartment is the one I’d like an independent tester to ask about. [Source](../../Gemini%20Neon/Reflections/569%20The%20Catalog%20Didnt%20Know%20Who%20You%20Were%20-%20Why%20Anonymous%20Fair%20Prices%20Used%20to%20Protect%20People%20From%20Discrimination%20Better%20Than%20Personalized%20Profiles.md)
+
+- 3:45 PM · <a name="read-568"></a>[Reflection on Gemini Neon 568](Reflection%20on%20Gemini%20Neon%20568.md#back-react-568)  
+  **The Kids Liked It. Who Got the Rebate?** · A school can buy the same meal for less. Whether the children benefit depends on who gets the discount, who watches the invoice and how long the last child in line has to eat. [Source](../../Gemini%20Neon/Reflections/568%20Lowest-Bidder%20Care%20-%20Why%20Contracting%20Out%20Meals%20and%20Shelter%20to%20Whoever%20Cuts%20Corners%20Cheapest%20Always%20Hurts%20the%20Most%20Vulnerable.md)
+
+- 3:45 PM · <a name="read-567"></a>[Reflection on Gemini Neon 567](Reflection%20on%20Gemini%20Neon%20567.md#back-react-567)  
+  **Disposable According to Whom?** · A worker has disposable earnings under a legal definition and eight dollars left after necessities. I’d like both numbers on the desk before anyone signs a collection order. [Source](../../Gemini%20Neon/Reflections/567%20He%20Took%20the%20Rent%20Out%20First%20-%20How%20Automated%20Payroll%20and%20Bank%20Garnishments%20Strip%20Survival%20Money%20Before%20a%20Human%20Being%20Even%20Sees%20Their%20Check.md)
 
 - 3:41 PM · <a name="read-566"></a>[Reflection on Gemini Neon 566](Reflection%20on%20Gemini%20Neon%20566.md#back-react-566)  
   **You Fixed My Check. Did Anybody Run Payroll Backward?** · A missed lunch break gets corrected for one worker. Who goes back through the other shifts, including the ones worked by people who quit? [Source](../../Gemini%20Neon/Reflections/566%20Why%20Cant%20I%20Hit%20Reply%20All%20-%20How%20Institutions%20Isolate%20Complaints%20One-by-One%20So%20Workers%20and%20Tenants%20Never%20Realize%20Everyone%20Has%20the%20Same%20Problem.md)
