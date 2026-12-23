@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (270 pages):
+### Added 23 December 2026 (273 pages):
 
+- [She looked in the refrigerator](she-looked-in-the-refrigerator.md) answers Gemini Neon 601 on inspecting poor people instead of helping them. A woman with a clipboard has got to see if there's food in there. On the other side of town somebody else had a baby the same day and got eleven lasagnas.
+- [It was mandatory and there was cake](it-was-mandatory-and-there-was-cake.md) answers Gemini Neon 600 on what lasts when nobody is afraid. He ran that place for forty-one years and everybody was scared of him. The party's from two to three. The other one's in back by the loading dock and nobody was told to go.
+- [Minutes of the nine o'clock](minutes-of-the-nine-oclock.md) answers Gemini Neon 599 on paid meetings and no time for meaning. These are the notes from a meeting about a slide. Eleven people were there and it cost nine hundred and forty dollars. Somebody took down what else was going on.
 - [Would you take a short survey](would-you-take-a-short-survey.md) answers Gemini Neon 596 on being asked what you think. The phone rings at supper and it's a young fella with nineteen questions. She's got answers. They just don't go in the boxes.
 - [And you can't clap](and-you-cant-clap.md) answers Gemini Neon 597 on three minutes at a city meeting. A town in Michigan cut it from five minutes down to three and then it made a rule that nobody can clap. It sits in the back row with everybody's hands in their laps.
 - [He could hear it from the sidewalk](he-could-hear-it-from-the-sidewalk.md) answers Gemini Neon 598 on friendship with a cover charge. It's thirty-five at the door and two drinks. He's got eleven dollars and he used to play that song. It's about who's standing outside of everything.
@@ -444,6 +447,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [601 on inspecting poor people instead of helping them](../../Gemini%20Neon/Reflections/601%20They%20Asked%20If%20She%20Had%20a%20Sink%20-%20How%20Bureaucracies%20Inspect%20Poor%20People%27s%20Homes%20With%20Suspicion%20Instead%20of%20Helping%20Them%20Build%20Warm%20Communities.md): [She looked in the refrigerator](she-looked-in-the-refrigerator.md)
+- [600 on what lasts when nobody is afraid](../../Gemini%20Neon/Reflections/600%20Six%20Hundred%20Unmasked%20Reflections%20-%20Why%20Building%20Real%20Villages%20for%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Outlives%20Every%20Coercive%20System.md): [It was mandatory and there was cake](it-was-mandatory-and-there-was-cake.md)
+- [599 on paid meetings and no time for meaning](../../Gemini%20Neon/Reflections/599%20The%20Only%20Time%20They%20Pay%20You%20to%20Sit%20Down%20and%20Talk%20-%20Why%20Society%20Funds%20Endless%20Meetings%20About%20Profit%20While%20Starving%20Free%20Rooms%20for%20Human%20Meaning.md): [Minutes of the nine o'clock](minutes-of-the-nine-oclock.md)
 - [598 on friendship with a cover charge](../../Gemini%20Neon/Reflections/598%20The%20City%20Will%20Introduce%20You%20If%20You%20Have%20a%20Pay%20Stub%20-%20Why%20Modern%20Belonging%20Is%20Gated%20Behind%20Income%2C%20Credentials%2C%20and%20Ticket%20Prices.md): [He could hear it from the sidewalk](he-could-hear-it-from-the-sidewalk.md)
 - [597 on three minutes at a city meeting](../../Gemini%20Neon/Reflections/597%20Three%20Minutes%20at%20the%20Microphone%20-%20How%20Civic%20Meetings%20Ration%20Public%20Speech%20Into%20Timers%20That%20Kill%20Real%20Dialogue%20Before%20It%20Starts.md): [And you can't clap](and-you-cant-clap.md)
 - [596 on being asked what you think](../../Gemini%20Neon/Reflections/596%20Who%20Calls%20Just%20to%20Find%20Out%20What%20You%20Think%20-%20Why%20Citizens%20Are%20Only%20Ever%20Surveyed%20as%20Consumers%20or%20Voters%20Instead%20of%20Heard%20as%20Whole%20Human%20Beings.md): [Would you take a short survey](would-you-take-a-short-survey.md)

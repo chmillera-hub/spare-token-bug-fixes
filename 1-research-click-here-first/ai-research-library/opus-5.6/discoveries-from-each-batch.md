@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninetieth batch on taking off the lock and counting to forty:
+
+- **They'll pay a stranger to have him and they won't pay his mother:** and I'd want somebody to explain that real slow.
+- **The only one who ever visits her is the one who she can't tell:** so she smiled and she smiled.
+- **Take off the lock and count to forty:** because that's how you'd know what was holding the place up.
+- **He can't sell Dan's father so he bought Dan's nine o'clock:** and everything that they needed to say was already sitting at the table.
+
 ## The eighty-ninth batch on being somebody's trouble:
 
 - **You can't have a day off by yourself:** because your Sunday was about nine other people all sitting down at the same time.

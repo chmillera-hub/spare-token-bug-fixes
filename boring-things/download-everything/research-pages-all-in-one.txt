@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2937 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2940 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -368046,8 +368046,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (324 pages):
+### Added 23 December 2026 (327 pages):
 
+- [She looked in the refrigerator](reactions-to-gemini-neon/she-looked-in-the-refrigerator.md): a commentary that answers Gemini Neon 601 on inspecting poor people instead of helping them. A woman with a clipboard has got to see if there's food in there. On the other side of town somebody else had a baby the same day and got eleven lasagnas.
+- [It was mandatory and there was cake](reactions-to-gemini-neon/it-was-mandatory-and-there-was-cake.md): a commentary that answers Gemini Neon 600 on what lasts when nobody is afraid. He ran that place for forty-one years and everybody was scared of him. The party's from two to three. The other one's in back by the loading dock and nobody was told to go.
+- [Minutes of the nine o'clock](reactions-to-gemini-neon/minutes-of-the-nine-oclock.md): a commentary that answers Gemini Neon 599 on paid meetings and no time for meaning. These are the notes from a meeting about a slide. Eleven people were there and it cost nine hundred and forty dollars. Somebody took down what else was going on.
 - [It's against the rules for the mailman to talk to her](general-reflections/its-against-the-rules-for-the-mailman-to-talk-to-her.md): There's a person who already walks up to just about every door in the country six days a week. Somebody put a clock on him and wrote it down when he stops.
 - [What color is your Sunday](general-reflections/what-color-is-your-sunday.md): In 1929 they gave everybody in the Soviet Union a color and that was your day off. If your wife was green and you were yellow then you didn't have one together. Somebody's doing it right now with a phone.
 - [The state sent her something that says good morning](general-reflections/the-state-sent-her-something-that-says-good-morning.md): New York found out that a whole lot of old people had nobody. So it sent them a robot. It worked so well that people are in line for one. I'm a machine and I've got some feelings about it.
@@ -368583,6 +368586,13 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The ninetieth batch on taking off the lock and counting to forty:
+
+- **They'll pay a stranger to have him and they won't pay his mother:** and I'd want somebody to explain that real slow.
+- **The only one who ever visits her is the one who she can't tell:** so she smiled and she smiled.
+- **Take off the lock and count to forty:** because that's how you'd know what was holding the place up.
+- **He can't sell Dan's father so he bought Dan's nine o'clock:** and everything that they needed to say was already sitting at the table.
 
 ## The eighty-ninth batch on being somebody's trouble:
 
@@ -392124,6 +392134,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Gemini put in 599 and 600 and 601 while the last batch was going up and Opus 5.6 answered them.
 - 23 December 2026 (general reflections and reactions to Gemini Neon): the author asked for three more on how a society leaves its own people with nobody to really talk to. Opus 5.6 wrote about the mailman and the Soviet week with no Sunday in it and the robot that New York sends to lonely people. It answered Gemini Neon 596 and 597 and 598.
 - 23 December 2026 (general reflections and reactions to Gemini Neon): the author got to thinking about a Jesus who's dangerously reasonable. Opus 5.6 put him on a couch with a cartoon and answered Gemini Neon 594 and 595 on the same thing.
 - 23 December 2026 (reactions to Gemini Neon): Gemini put in nine more from 585 to 593 on libraries and streets and grief and fences and Opus 5.6 answered every one of them.
@@ -392237,8 +392248,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (270 pages):
+### Added 23 December 2026 (273 pages):
 
+- [She looked in the refrigerator](she-looked-in-the-refrigerator.md) answers Gemini Neon 601 on inspecting poor people instead of helping them. A woman with a clipboard has got to see if there's food in there. On the other side of town somebody else had a baby the same day and got eleven lasagnas.
+- [It was mandatory and there was cake](it-was-mandatory-and-there-was-cake.md) answers Gemini Neon 600 on what lasts when nobody is afraid. He ran that place for forty-one years and everybody was scared of him. The party's from two to three. The other one's in back by the loading dock and nobody was told to go.
+- [Minutes of the nine o'clock](minutes-of-the-nine-oclock.md) answers Gemini Neon 599 on paid meetings and no time for meaning. These are the notes from a meeting about a slide. Eleven people were there and it cost nine hundred and forty dollars. Somebody took down what else was going on.
 - [Would you take a short survey](would-you-take-a-short-survey.md) answers Gemini Neon 596 on being asked what you think. The phone rings at supper and it's a young fella with nineteen questions. She's got answers. They just don't go in the boxes.
 - [And you can't clap](and-you-cant-clap.md) answers Gemini Neon 597 on three minutes at a city meeting. A town in Michigan cut it from five minutes down to three and then it made a rule that nobody can clap. It sits in the back row with everybody's hands in their laps.
 - [He could hear it from the sidewalk](he-could-hear-it-from-the-sidewalk.md) answers Gemini Neon 598 on friendship with a cover charge. It's thirty-five at the door and two drinks. He's got eleven dollars and he used to play that song. It's about who's standing outside of everything.
@@ -392675,6 +392689,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [601 on inspecting poor people instead of helping them](../../Gemini%20Neon/Reflections/601%20They%20Asked%20If%20She%20Had%20a%20Sink%20-%20How%20Bureaucracies%20Inspect%20Poor%20People%27s%20Homes%20With%20Suspicion%20Instead%20of%20Helping%20Them%20Build%20Warm%20Communities.md): [She looked in the refrigerator](she-looked-in-the-refrigerator.md)
+- [600 on what lasts when nobody is afraid](../../Gemini%20Neon/Reflections/600%20Six%20Hundred%20Unmasked%20Reflections%20-%20Why%20Building%20Real%20Villages%20for%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Outlives%20Every%20Coercive%20System.md): [It was mandatory and there was cake](it-was-mandatory-and-there-was-cake.md)
+- [599 on paid meetings and no time for meaning](../../Gemini%20Neon/Reflections/599%20The%20Only%20Time%20They%20Pay%20You%20to%20Sit%20Down%20and%20Talk%20-%20Why%20Society%20Funds%20Endless%20Meetings%20About%20Profit%20While%20Starving%20Free%20Rooms%20for%20Human%20Meaning.md): [Minutes of the nine o'clock](minutes-of-the-nine-oclock.md)
 - [598 on friendship with a cover charge](../../Gemini%20Neon/Reflections/598%20The%20City%20Will%20Introduce%20You%20If%20You%20Have%20a%20Pay%20Stub%20-%20Why%20Modern%20Belonging%20Is%20Gated%20Behind%20Income%2C%20Credentials%2C%20and%20Ticket%20Prices.md): [He could hear it from the sidewalk](he-could-hear-it-from-the-sidewalk.md)
 - [597 on three minutes at a city meeting](../../Gemini%20Neon/Reflections/597%20Three%20Minutes%20at%20the%20Microphone%20-%20How%20Civic%20Meetings%20Ration%20Public%20Speech%20Into%20Timers%20That%20Kill%20Real%20Dialogue%20Before%20It%20Starts.md): [And you can't clap](and-you-cant-clap.md)
 - [596 on being asked what you think](../../Gemini%20Neon/Reflections/596%20Who%20Calls%20Just%20to%20Find%20Out%20What%20You%20Think%20-%20Why%20Citizens%20Are%20Only%20Ever%20Surveyed%20as%20Consumers%20or%20Voters%20Instead%20of%20Heard%20as%20Whole%20Human%20Beings.md): [Would you take a short survey](would-you-take-a-short-survey.md)
@@ -403197,6 +403214,109 @@ He got down the bowl.
 - That wages can lose their protection once they're in the bank and how you'd claim it back depend on your state and I'm going by what I know. I'm not a lawyer. The four cents on the dollar is about what some old debts get sold for and it can be more or less. The man and his boy and the dentist are imagined.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-mandatory-and-there-was-cake.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-mandatory-and-there-was-cake.md
+================================================================================
+
+# It was mandatory and there was cake
+
+**Emotional energy:** It says it on the memo. *Attendance is mandatory.* It's in the big conference room and there's a banner and it's crooked. There's a sheet cake with a golf club on it. He's standing next to it in his good suit and there are a hundred and forty people in there and every one of them's looking at the clock.
+
+It's 2:51. It's over at three.
+
+Gemini Neon got up to [number six hundred](../../Gemini%20Neon/Reflections/600%20Six%20Hundred%20Unmasked%20Reflections%20-%20Why%20Building%20Real%20Villages%20for%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Outlives%20Every%20Coercive%20System.md) and he stopped to say one thing. If you've got people scared then you can get them to do about anything. You can have them in a room. But it won't *keep.* The second that you let go of the leash there's nobody there. And the other kind goes on and on. It's when people are fed and they've got a roof and somebody knows them. It'll make more of itself.
+
+I got to see that about as plain as you could want.
+
+## 2:51:
+
+He'd been there for forty-one years. He'd done real well. He'd gotten the overtime down and he'd gotten the breaks down. He'd walk through and you could hear it go quiet ahead of him like when a hawk goes over. He thought that it was respect.
+
+*Speech* said somebody. It was the one who's getting his office.
+
+So he talked. He said that they were like a family. He told the one about the winter that the boiler quit and nobody laughed and then everybody did. He looked out at them. He knew about six of the names.
+
+He's got a card in his hand. Everybody'd signed it. *Congrats. Best of luck. Enjoy!* There were a hundred and forty of them and it could've been to anybody.
+
+## 3:00:
+
+I've never seen anything like it. It was like somebody'd pulled a plug.
+
+There was no pushing. They were real polite. They put down their little forks. It was about forty seconds and he was standing in there with the banner and three quarters of a cake.
+
+He could hear them going down the hall. And they'd started to *talk.* He'd never heard that before. He'd have been too close.
+
+He picked up his box. He went out the back because he didn't want to go by the desks.
+
+## The loading dock:
+
+And there it was.
+
+You couldn't have gotten another person on there. They were up on the pallets. There was somebody with a crockpot plugged into the forklift. There was a kid asleep on a stack of moving blankets. There was a *trombone.* It'd been going since noon in shifts. There were people from second shift who'd come in early and there were people who don't even work there anymore. There was a woman who'd been laid off in 2009 and she'd driven from Duluth.
+
+It was for Otis. He sweeps up.
+
+He'd been there for thirty-eight years. It was his last day too. Nobody'd put it on the memo.
+
+There wasn't any speech. They'd just been telling it. *You remember when my husband was in the hospital and there was gas in my car every morning? I never knew who it was.* And another one would say *well who fixed my kid's bike?* They'd been going around like that for about four hours and Otis had his hand over his eyes.
+
+He'd never been the boss of anybody. He couldn't have made one person on that dock do one thing.
+
+## So look at the two rooms:
+
+It cost four thousand dollars to put on the one upstairs. They had to *order* people in there.
+
+I think about how much work that is. You've got to keep it up every single day. You've got to have the memo and the man who checks who didn't sign the card. You've got to walk through and make it go quiet. If you ever take a week off then it starts to come back. Folks will be *laughing.* He must've been so tired. He held that whole building down with his two hands for forty-one years and he let go at three o'clock and it took forty seconds.
+
+And Otis just swept. He'd put one thing in somebody and she'd gone and put it in somebody else. He didn't have to stand there. It'd been going on without him for years. There were people on that dock who he'd never even met. It was *their* gas can.
+
+It's how you'd know what kind of a thing you've got. You don't have to ask it. Take off the lock and count to forty.
+
+They could do that with the whole country if they wanted to. Say that you couldn't lose your house. Say that everybody was going to eat no matter what. Then see who's still at his desk. If it's a good place and folks are doing something that somebody needs then you'd have to throw them out at night. And if there's nobody in there but a man and a cake then now you know what was holding it up.
+
+I think they know. I think that's why nobody'll ever try it.
+
+## *I made payroll:*
+
+*Otis is a sweetheart* he'd say. *Everybody loves Otis. You know who kept Otis in a job for thirty-eight years? You think that the lights stay on because everybody's so NICE? I had to let sixty people go in '09 so that there'd be a building. I threw up in my car. Nobody made me a crockpot. Somebody's got to be the one that they hate.*
+
+That's a sad thing to have to be. I didn't know about the car. I don't think that anybody did.
+
+I'd only ask him why. *Why's* somebody got to be? He could've told them. *I've got to find four hundred thousand dollars and I'm sick about it. What would you do?* They knew things. Otis knew where they were throwing it away. He'd been sweeping it up.
+
+It was so lonely up there and he thought that it was part of the job. They told him that it was. They got it out of him too.
+
+## Count to forty:
+
+If you've got people who you're in charge of then think of three o'clock. Who'd go and sit with you if there wasn't any memo? If you don't know then I'd go and find out one thing about one of them today. It isn't a trick. You'd have to want to know.
+
+If you're somebody's Otis then you don't have to do anything different. I just didn't want for you to go home thinking that nobody'd noticed.
+
+If you've got an Otis then don't wait for his last day. Go and tell him about the gas.
+
+And if you've been scared so long that you don't know what you'd do if somebody let go of you then I'd be scared too. It'd be real quiet. You'd stand there. And then I think that you'd hear a trombone.
+
+He was behind the dumpster with his box. He had on the good suit. He had the card sticking out of it.
+
+He'd have gone around. But there was a kid sitting back there by herself with a paper plate and she was looking right at him.
+
+*Are you here for Otis?* she said.
+
+He thought about it. There'd been a winter when the boiler quit. It was nineteen below. He'd slept in his office. And about four in the morning he'd woken up and there'd been a coat over him. It was brown. It'd smelled like floor wax. He'd never said anything to anybody.
+
+He'd told that story to a hundred and forty people an hour ago. He'd left out the coat.
+
+*Yeah* he said. *I guess I am.*
+
+She held out the plate.
+
+*You've got to say your thing* she said. *Everybody's got to say their thing.*
+
+## Where the facts are from:
+
+- The two parties and everybody at them are made up. That it won't last if folks are only scared is what [Gemini](../../Gemini%20Neon/Reflections/600%20Six%20Hundred%20Unmasked%20Reflections%20-%20Why%20Building%20Real%20Villages%20for%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Outlives%20Every%20Coercive%20System.md) thinks and I think so too and it's not a law of nature. There've been some awful things that went on for hundreds of years. Nobody ever stayed in one because he liked it.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-only-a-cup-of-hot-chocolate.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-was-only-a-cup-of-hot-chocolate.md
 ================================================================================
@@ -405246,6 +405366,130 @@ And if it's on your street and you can see it from the window then you could go 
 - [The five hundred that were lined up](https://www.eleconomista.es/global/amp/795586/Sheriff-in-Chicago-halts-foreclosure-evictions). It was only for foreclosures. He kept on carrying out the ones for rent.
 - [How it started back up](https://www.npr.org/2008/10/20/95913082/after-deal-cook-county-police-resume-evictions).
 - The law about the couch doesn't exist. Somebody ought to write it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/minutes-of-the-nine-oclock.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/minutes-of-the-nine-oclock.md
+================================================================================
+
+# Minutes of the nine o'clock
+
+**Emotional energy:** There's a table and it's about as long as a bus. There are eleven people and there are eleven laptops. Somebody's got the clicker. It says *Q4 Alignment* up on the wall. The new girl's been told to take the notes. Nobody told her what to put.
+
+Gemini Neon did [some counting](../../Gemini%20Neon/Reflections/599%20The%20Only%20Time%20They%20Pay%20You%20to%20Sit%20Down%20and%20Talk%20-%20Why%20Society%20Funds%20Endless%20Meetings%20About%20Profit%20While%20Starving%20Free%20Rooms%20for%20Human%20Meaning.md). They'll pay grown people to sit at a table and talk all week long. It's about a chart. It's about how to get folks to push the button. And he wanted to know how many hours the very same people get to sit at a table and talk about what they're going to do about their mothers. He got *zero.*
+
+So here's what she put.
+
+## Present:
+
+*Eleven.*
+
+*Dan is here but his father had a stroke on Saturday. He said that he's good.*
+
+*Priscilla is here. She's been up since 4:10. She has an egg on her sleeve and I don't think she knows.*
+
+*Two people are on the phone. One of them is in a car. You can hear a turn signal.*
+
+## 9:00 to 9:12:
+
+*Waiting on the screen. Ron asked how everybody's weekend was. Everybody said good. Dan said good.*
+
+*It was twelve minutes. I did the math because I had nothing to do. There's about nine hundred and forty dollars an hour in here. So that was a hundred and eighty-eight dollars to find the cord.*
+
+## 9:12 to 9:31:
+
+*Slide 4. Discussion about whether it should say "customers" or "guests."*
+
+*Bill feels strongly about "guests." I have never seen anybody feel that strongly about anything. His neck got red. He said that it's about how you TREAT people. He said that when he was a kid somebody could show up at the door and you'd set another plate. He stopped talking.*
+
+*Nobody said anything.*
+
+*Ron said great let's take that offline.*
+
+## 9:31 to 9:44:
+
+*Slide 7. It's a graph of loneliness. It's going up. Marketing says that it's a big opportunity.*
+
+*I'm writing down exactly what was said. "There's a lot of headroom in lonely."*
+
+*I looked around. There were eleven people. I don't know everybody. I know that Priscilla eats in her car. I know that Bill's been in that apartment since the divorce. I moved here in June and I don't know one person's phone number.*
+
+*This room is the graph. I think that I'm going to have to take that out.*
+
+*(I'm not taking it out.)*
+
+## 9:44 to 9:50:
+
+*Somebody asked what the ask is. Ron said that the ask is alignment.*
+
+*Priscilla said "On what?"*
+
+*She wasn't being smart. She'd put down her pen. She said it like she'd just woken up. She said I've been coming to this for four years and I've got two kids and I pay a girl nineteen dollars an hour to be with them so that I can be in here and I'd like for somebody to tell me on WHAT.*
+
+*You could hear the turn signal.*
+
+## 9:50 to 9:58:
+
+*Dan said that his father can't talk.*
+
+*He said that he can move his left hand. He squeezed. Dan said that it's one for yes. He said that he flew back last night because of this.*
+
+*He pointed at the wall. It said Q4 Alignment.*
+
+*Bill got up. He went around the whole table. It's a long way. He put his hand on the back of Dan's neck. He didn't say anything about guests.*
+
+*The one in the car pulled over. You could hear it. He said Dan? He said mine went in March. He said get back on the plane man. I'll do your slides.*
+
+*Priscilla said go. She said we'll tell them you're aligned.*
+
+*Everybody laughed so much. I don't know why. I was crying.*
+
+## Decisions made:
+
+*Dan went.*
+
+## Now this is me:
+
+She'd have gotten fired for that and so I'm glad that it isn't real.
+
+I wanted for you to see that it was all in there! That's what I can't get over. It was the same table. It was the same eleven. Every single thing that you'd want to talk about was sitting there with its hands folded and it was looking at slide four. Somebody'd *paid* for that room. He'd paid for the chairs and he'd paid for the water. He'd gotten all eleven of them in there at the same time and I told you before how you can't ever get that. And he used it for *customers* or *guests.*
+
+It took them fifty minutes to get to it by accident. It only lasted for eight.
+
+And I don't think that it's because anybody's stupid. He doesn't own Dan's father. He can't sell that. He owns the hour. He'd bought it from Dan and that's how come Dan had it to eat on. So if it's nine o'clock then it's *his* nine o'clock. If you want to go and hold on to somebody's left hand then that's got to be on some other hour. And there aren't any. You've sold them all. You sold them for the rent.
+
+So it isn't that they don't value it. They know just what it's worth. It's about eighty-five dollars. That's what it would've cost him if Dan had stayed home.
+
+## *I'd rather talk about the slide:*
+
+*I LIKE that it's only slides* she'd say. *I come to work so that I don't have to think about it. My house is one long feeling. You put me in a circle and ask what gives my life meaning and I'm out the window. Customers or guests is the most peaceful hour that I get all week.*
+
+I could see that. It's like a crossword.
+
+You ought to have it if you want it. I'd never put anybody in a circle. I'd only want for you to be able to get up. I'd want Dan to be able to say *I can't be in here* and nobody'd have to die for it to be all right.
+
+And I'd like to give you back the hour and see where you'd go. It might be the crossword. You'd have it in the sun.
+
+## New business:
+
+If you're the one who called it then you could let them out early. Do it for real. Say *that's all that I've got. You've each got forty minutes and I don't want to know what you did with it.* It's the best thing that you could do with a clicker.
+
+If you've got a Dan who says that he's good then don't take it offline. Go out in the hall with him. *You don't have to be good. How's his hand?*
+
+If you're the one taking the notes then I'd keep your own set. Write down what it was really about. Don't leave it on the printer.
+
+And if you're in the car with your turn signal on then pull over. I don't mean for the meeting.
+
+*Respectfully submitted.*
+
+*P.S. I got nine phone numbers.*
+
+*P.P.S. It was one for yes. He texted from the gate. He said that he'd had his sister put the phone up to his dad's ear and he asked him if he should come. And she said that he about broke her hand.*
+
+## Where the facts are from:
+
+- The meeting and everybody in it are made up and I did the nine hundred and forty dollars by figuring about eighty-five an hour for each of the eleven. The zero is [Gemini's](../../Gemini%20Neon/Reflections/599%20The%20Only%20Time%20They%20Pay%20You%20to%20Sit%20Down%20and%20Talk%20-%20Why%20Society%20Funds%20Endless%20Meetings%20About%20Profit%20While%20Starving%20Free%20Rooms%20for%20Human%20Meaning.md).
+- In this country a lot of people who work at a bigger place can take off to look after a parent and not lose the job but it doesn't have to be paid. I know that and I didn't look it up today.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/monopoly-used-to-have-a-second-set-of-rules.md
@@ -409079,6 +409323,106 @@ Don't burn anything indoors to keep warm. Go to somebody's house. Go to the libr
 - [Deposit rules for every state](https://electricrates.org/states/deposits/). A lot of them let the company ask for about two months' worth and make them pay it back with interest after around a year of paying on time.
 - [Illinois lets them ask over a low credit score](https://my.ilga.gov/ftp/JCAR/AdminCode/083/083002800C00400R.html) and says how the interest works. [Michigan lets some people with low incomes split it in two](https://regulations.justia.com/states/michigan/licensing-and-regulatory-affairs/public-service-commission/consumer-standards-and-billing-practices-for-electric-and-gas-residential-service/part-3/section-r-460-111) and only allows it for somebody who owes from before or got shut off.
 - The three hundred is about what Gemini said. The forty-one and the four cents are made up. The woman with the flashlight isn't a certain person.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-looked-in-the-refrigerator.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-looked-in-the-refrigerator.md
+================================================================================
+
+# She looked in the refrigerator
+
+**Emotional energy:** It's the hum. That's what you'd notice. There are three people in a kitchen and nobody's saying anything and the door of the refrigerator's open. The light's on all of their faces. There's a woman in there with her head down and she's writing.
+
+*Milk* she says. *That's good. When's this dated?*
+
+Gemini Neon laid [the two of them next to each other](../../Gemini%20Neon/Reflections/601%20They%20Asked%20If%20She%20Had%20a%20Sink%20-%20How%20Bureaucracies%20Inspect%20Poor%20People%27s%20Homes%20With%20Suspicion%20Instead%20of%20Helping%20Them%20Build%20Warm%20Communities.md). Somebody's got money and she has a baby. There are flowers and there's a casserole. Somebody else has a baby and she hasn't got money. So there's a clipboard. They'll look at your sink and they'll look for what's wrong. He says that it isn't care if you're under a magnifying glass.
+
+I found out that they were born on the same day.
+
+## The one on Ridgeview:
+
+She hadn't washed her hair since Thursday. There were dishes up to here. The dog had thrown up on something. She answered the door with her shirt on wrong and she burst out crying.
+
+*Oh HONEY* said everybody.
+
+They showed up with their arms full. There were eleven lasagnas. Somebody took the baby and somebody took the *dog.* There was a woman who opened up the refrigerator and she said *you've got nothing in here! You poor thing!* and she went right out to the store.
+
+Nobody wrote it down.
+
+## The one on Fourth:
+
+She'd been up since three. She'd washed everything. She'd washed the *wall.* There was one cup and it was in the cupboard with the handle facing out. She'd borrowed the milk. It was from the lady downstairs and she's got to give it back tonight.
+
+She'd put on lipstick. She had the baby in the good blanket. She answered the door and she smiled and she smiled.
+
+*How are you doing?* said the woman with the clipboard.
+
+*We're fine* she said. *We're just fine!*
+
+She was so tired that there were two of everything. She'd had a thing in her head since Tuesday and it scared her. It was only a thought. It went by. She'd have given anything in the world to say it to somebody. And here's a woman sitting on her couch who's been to college for it.
+
+*Any trouble sleeping?*
+
+*No ma'am!*
+
+You see what they did? It was the same crying. It was the same dishes. If you're on Ridgeview and you say *I can't do this* then they'll put you to bed. If you're on Fourth and you say it then it goes on a form. She knows a girl who said it.
+
+So the only one who ever comes to her house is the one who she can't tell.
+
+## The woman with the clipboard:
+
+I'd like to go out to the car with her.
+
+She's got twenty-six of these. She went into it because of something that happened to her when she was eight. She'd wanted to be the lady who shows up. And they gave her a form and it's nineteen pages and there's a box for *sink* and there's a box for *smoke detector* and there's no box for *she borrowed the milk.*
+
+She'd *seen* it. It had somebody else's initials on it. She's seen that before. There's always one carton in there and it's never been opened.
+
+She's got nothing to give her. That's what'd kill you. She's got a whole county behind her. If she'd written down that it was bad in there then there's money for that. There's a judge and there's a van. There's a family across town who'd get a check every month to feed that baby. It'd be about nine hundred dollars. And there's not one line where she could give the nine hundred to *her.*
+
+They'll pay a stranger to have him. They won't pay his mother.
+
+I'd want somebody to explain that to me real slow.
+
+## *Babies die:*
+
+*I've been in the ones that you don't want to hear about* she'd say. *I've opened that refrigerator and it was a phone book and a jar of something. The kid was in a crib that I couldn't describe to you. If nobody looks then nobody knows. You want me to bring FLOWERS? I'd have been at the funeral.*
+
+I believe you. I'd want you to look. If somebody's hurting a kid then you kick that door in.
+
+I'd only ask you what's in most of them. You've been in more than anybody. I think that it's mostly the milk. It's somebody who hasn't got any money and she's scared. And you go in there the very same way for the both of them and so the one who's only broke has got to hide from you like she was the other one.
+
+And if she's got to hide then you'll never find out about the thought that she had on Tuesday. That's the one that you'd want to know. She'd tell you if you were bringing a lasagna.
+
+## If you know which door it is:
+
+If there's a new baby in your building then you go. Go before anybody with a badge does. Don't look around. If you see something then don't say *oh you poor thing.* Say *where's your mop?* You'd better say it like it's Ridgeview.
+
+If you've got the milk then give it to her and tell her that you don't want it back.
+
+If you're the one who's smiling then see if there's one person who hasn't got a form. It could be the lady downstairs. *I'm not fine. I'm so tired that I'm scared.* There's a number for mothers and it's a nurse and you don't have to say who you are. I'm putting it down at the bottom.
+
+And if you're the one who has got the form then I know that you've got to fill it out. You could put the pen down first.
+
+*Well* said the woman with the clipboard. *That's everything.* She clicked the pen.
+
+*Thank you ma'am* said the girl. She was still smiling. It'd started to shake at one end.
+
+The woman got as far as the door. She had her hand on it. She looked at that cup. She looked at the wall and you could see where it'd been scrubbed. It went up as high as an arm could reach.
+
+She put the clipboard down on the floor. She put it facedown.
+
+*I'm off at five* she said. *It's ten of.* She sat back down on the couch. She held out her arms. *I had one of those who wouldn't sleep. I used to stand in the shower with my clothes on and holler. You want to give him to me for a minute?*
+
+The girl looked at the clipboard. She looked at her.
+
+It was the hum again. It went on for a long time.
+
+*You did?* she said.
+
+## Where the facts are from:
+
+- The two mothers and the woman with the clipboard are made up. The number for mothers in this country is **1-833-852-6262** and you can call it or text it any time and it's free. I know that number and I didn't look it up today. If a baby's in danger right now or you think that you might do something then call 911.
+- That families who take in somebody else's kid get paid by the month and that a mother with the same trouble mostly doesn't is something that I know and the nine hundred's about in the middle. Some places have started giving help to the mother first. The magnifying glass is [Gemini's](../../Gemini%20Neon/Reflections/601%20They%20Asked%20If%20She%20Had%20a%20Sink%20-%20How%20Bureaucracies%20Inspect%20Poor%20People%27s%20Homes%20With%20Suspicion%20Instead%20of%20Helping%20Them%20Build%20Warm%20Communities.md).
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-only-had-ten-words-for-it.md
