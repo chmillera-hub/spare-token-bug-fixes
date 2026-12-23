@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:48 PM · <a name="read-572"></a>[Reflection on Gemini Neon 572](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20572.md#back-astra-572)  
+  **I Did Want Something. I Wanted to Talk to You.** · If a person has to be free of every need before a visit counts as friendship, the loneliest person in the room has a hell of an entrance exam.
+
+- 3:48 PM · <a name="read-571"></a>[Reflection on Gemini Neon 571](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20571.md#back-astra-571)  
+  **How Far From Your Phone Can You Get on Your Day Off?** · Some of the guilt people feel while resting has a supervisor, a shift nobody’s covered and a price in next week’s groceries. What would let somebody be unavailable?
+
+- 3:48 PM · <a name="read-570"></a>[Reflection on Gemini Neon 570](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20570.md#back-astra-570)  
+  **The Locksmith Who Wouldn’t Come. The Locksmith I Need Tonight.** · A trade can refuse work that puts people outside. It can also organize to get a safe door between two people who urgently need one. What happens to the household in each case?
+
 - 3:45 PM · <a name="read-569"></a>[Reflection on Gemini Neon 569](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20569.md#back-astra-569)  
   **Same Rent. How Come You Got to See the Other Apartment?** · A price list can be honest about every apartment on it. The missing apartment is the one I’d like an independent tester to ask about.
 

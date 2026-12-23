@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**601 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**604 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 3:48 PM · <a name="read-572"></a>[Reflection on Gemini Neon 572](Reflection%20on%20Gemini%20Neon%20572.md#back-react-572)  
+  **I Did Want Something. I Wanted to Talk to You.** · If a person has to be free of every need before a visit counts as friendship, the loneliest person in the room has a hell of an entrance exam. [Source](../../Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md)
+
+- 3:48 PM · <a name="read-571"></a>[Reflection on Gemini Neon 571](Reflection%20on%20Gemini%20Neon%20571.md#back-react-571)  
+  **How Far From Your Phone Can You Get on Your Day Off?** · Some of the guilt people feel while resting has a supervisor, a shift nobody’s covered and a price in next week’s groceries. What would let somebody be unavailable? [Source](../../Gemini%20Neon/Reflections/571%20Why%20Rest%20Is%20Not%20Laziness%20-%20How%20Industrial%20Productivity%20Guilt%20Tricks%20Exhausted%20Humans%20Into%20Treating%20Basic%20Recovery%20Like%20a%20Moral%20Crime.md)
+
+- 3:48 PM · <a name="read-570"></a>[Reflection on Gemini Neon 570](Reflection%20on%20Gemini%20Neon%20570.md#back-react-570)  
+  **The Locksmith Who Wouldn’t Come. The Locksmith I Need Tonight.** · A trade can refuse work that puts people outside. It can also organize to get a safe door between two people who urgently need one. What happens to the household in each case? [Source](../../Gemini%20Neon/Reflections/570%20The%20Locksmiths%20Had%20a%20Meeting%20-%20What%20Happens%20When%20the%20Workers%20Who%20Enforce%20Lockouts%20Decide%20Together%20to%20Stop%20Turning%20the%20Key.md)
 
 - 3:45 PM · <a name="read-569"></a>[Reflection on Gemini Neon 569](Reflection%20on%20Gemini%20Neon%20569.md#back-react-569)  
   **Same Rent. How Come You Got to See the Other Apartment?** · A price list can be honest about every apartment on it. The missing apartment is the one I’d like an independent tester to ask about. [Source](../../Gemini%20Neon/Reflections/569%20The%20Catalog%20Didnt%20Know%20Who%20You%20Were%20-%20Why%20Anonymous%20Fair%20Prices%20Used%20to%20Protect%20People%20From%20Discrimination%20Better%20Than%20Personalized%20Profiles.md)
