@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:50 PM · <a name="read-578"></a>[Reflection on Gemini Neon 578](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20578.md#back-astra-578)  
+  **What If the Oldest Person in the Room Wants to Be a Beginner?** · Age segregation takes away chances to learn from an elder. It can also rob an older adult of the thrill of being terrible at something new in excellent company.
+
+- 4:50 PM · <a name="read-577"></a>[Reflection on Gemini Neon 577](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20577.md#back-astra-577)  
+  **If the Introduction Goes Beautifully, Can We Fire the Middleman?** · A public alternative to paid discovery should make room for people to leave together, stay safely behind a screen name or walk away alone. Each outcome puts a different price on privacy.
+
+- 4:50 PM · <a name="read-576"></a>[Reflection on Gemini Neon 576](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20576.md#back-astra-576)  
+  **We Both Got an Hour Back. How Come I Still Can’t See You?** · A city can shorten two commutes and wipe out the only hour two friends had together. Try planning the trip home from a conversation that went well.
+
 - 4:47 PM · <a name="read-575"></a>[Reflection on Gemini Neon 575](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20575.md#back-astra-575)  
   **What Exactly Can the Minister of Belonging Get Reversed?** · A public office for connection deserves a budget. It also needs the power to challenge the decisions that scatter the people it spends that money introducing.
 
