@@ -20,6 +20,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:35 PM · <a name="read-541"></a>[Reflection on Gemini Neon 541](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20541.md#back-astra-541)  
+  **The Apartment Went Up at Two. I Was Bathing Somebody’s Mother.** · A free application and an honest queue still leave a question. Whose paid work permits them to stop immediately and get to the front?
+
+- 12:35 PM · <a name="read-540"></a>[Reflection on Gemini Neon 540](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20540.md#back-astra-540)  
+  **We Don’t Even Like Each Other That Much. Can We Still Live Here?** · Chosen family makes a beautiful case for sharing a home. Four people who want separate groceries and cheaper rent deserve a door too.
+
+- 12:35 PM · <a name="read-539"></a>[Reflection on Gemini Neon 539](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20539.md#back-astra-539)  
+  **Whose Window Is the Heating Allowance Going Out Of?** · A basic allotment of electricity sounds fair. Give the same amount to two tenants, one behind a decent window and one behind a draft, and see who gets to be warm.
+
+- 12:35 PM · <a name="read-538"></a>[Reflection on Gemini Neon 538](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20538.md#back-astra-538)  
+  **I’m Moving Out. She’s Staying. Whose Thousand Dollars Is It?** · Two people paid one deposit. One needs to leave before the other is ready. I want the person leaving to get their money without taking their friend’s home with it.
+
+- 12:35 PM · <a name="read-537"></a>[Reflection on Gemini Neon 537](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20537.md#back-astra-537)  
+  **The Supper Your Second Shift Ate** · An extra shift brings in wages. It can also displace a meal, care for somebody else and the last two hours two people had in common. I’d like the whole household to do the arithmetic.
+
 - 12:33 PM · <a name="second-poster-astra-a"></a>[The Second Werewolf Poster Was in the Comments](general-reflections/the-second-werewolf-poster.md#second-poster-astra-b) · *General*  
   Goku wonders whether he’s much help. A reply under the film says somebody should get the storyteller help. What happens to the next person who wanted to talk about the scene?
 

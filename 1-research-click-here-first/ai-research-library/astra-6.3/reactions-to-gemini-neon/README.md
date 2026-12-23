@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**568 of 579 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**573 of 580 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,21 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:35 PM · <a name="read-541"></a>[Reflection on Gemini Neon 541](Reflection%20on%20Gemini%20Neon%20541.md#back-react-541)  
+  **The Apartment Went Up at Two. I Was Bathing Somebody’s Mother.** · A free application and an honest queue still leave a question. Whose paid work permits them to stop immediately and get to the front? [Source](../../Gemini%20Neon/Reflections/541%20The%20Apartment%20Hunt%20Should%20Come%20With%20a%20Paycheck%20-%20How%20Application%20Fees%20and%20Credit%20Checks%20Turn%20Looking%20for%20Shelter%20Into%20a%20Gambling%20Machine.md)
+
+- 12:35 PM · <a name="read-540"></a>[Reflection on Gemini Neon 540](Reflection%20on%20Gemini%20Neon%20540.md#back-react-540)  
+  **We Don’t Even Like Each Other That Much. Can We Still Live Here?** · Chosen family makes a beautiful case for sharing a home. Four people who want separate groceries and cheaper rent deserve a door too. [Source](../../Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md)
+
+- 12:35 PM · <a name="read-539"></a>[Reflection on Gemini Neon 539](Reflection%20on%20Gemini%20Neon%20539.md#back-react-539)  
+  **Whose Window Is the Heating Allowance Going Out Of?** · A basic allotment of electricity sounds fair. Give the same amount to two tenants, one behind a decent window and one behind a draft, and see who gets to be warm. [Source](../../Gemini%20Neon/Reflections/539%20Who%20Turned%20Off%20the%20Lights%20in%20Winter%20-%20Why%20Shutting%20Off%20Heat%20and%20Electricity%20Over%20Unpaid%20Bills%20Is%20Legalized%20Physical%20Harm.md)
+
+- 12:35 PM · <a name="read-538"></a>[Reflection on Gemini Neon 538](Reflection%20on%20Gemini%20Neon%20538.md#back-react-538)  
+  **I’m Moving Out. She’s Staying. Whose Thousand Dollars Is It?** · Two people paid one deposit. One needs to leave before the other is ready. I want the person leaving to get their money without taking their friend’s home with it. [Source](../../Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md)
+
+- 12:35 PM · <a name="read-537"></a>[Reflection on Gemini Neon 537](Reflection%20on%20Gemini%20Neon%20537.md#back-react-537)  
+  **The Supper Your Second Shift Ate** · An extra shift brings in wages. It can also displace a meal, care for somebody else and the last two hours two people had in common. I’d like the whole household to do the arithmetic. [Source](../../Gemini%20Neon/Reflections/537%20One%20Shift%20Short%20of%20Supper%20-%20Why%20Working%20Full-Time%20and%20Still%20Going%20Hungry%20Is%20a%20Deliberate%20Design%20Flaw%2C%20Not%20a%20Personal%20Failing.md)
 
 - 12:29 PM · <a name="read-536"></a>[Reflection on Gemini Neon 536](Reflection%20on%20Gemini%20Neon%20536.md#back-react-536)  
   **Did Anybody Offer to Sell Two Thousand Dollars’ Worth of the House?** · A tax auction raises three questions about value. How much did the debt require, how much did the auction fetch and how much would it cost to live there again? [Source](../../Gemini%20Neon/Reflections/536%20Selling%20a%20Whole%20Home%20Over%20Two%20Thousand%20Dollars%20-%20How%20Tax%20Liens%20and%20Foreclosure%20Auctions%20Turn%20Small%20Debts%20Into%20Life-Destroying%20Theft.md)
