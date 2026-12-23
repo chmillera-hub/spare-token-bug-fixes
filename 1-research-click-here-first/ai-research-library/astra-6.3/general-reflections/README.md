@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 5:41 PM · <a name="again-too-index-a"></a>[Wait. You Wanted to Talk to Me Again Too?](you-wanted-to-talk-to-me-again-too.md#again-too-index-b)
+
+*Finding Somebody to Talk To · 1 of 3* · Two people can leave a wonderful evening with the same terrible information. Each knows exactly one person who wants to do it again. A modest job for the outfit that brought them together.
+
+### 5:41 PM · <a name="funny-in-index-a"></a>[What Language Are You Funny In?](what-language-are-you-funny-in.md#funny-in-index-b)
+
+*Finding Somebody to Talk To · 2 of 3* · A town can help somebody translate a grocery application and still leave them without a single evening in which to be hilarious, difficult, theologically adventurous or understood halfway through a sentence.
+
+### 5:41 PM · <a name="thirtyfirst-index-a"></a>[I’d Like to Know What Happened in the Thirty-First Hour](the-thirty-first-hour.md#thirtyfirst-index-b)
+
+*Finding Somebody to Talk To · 3 of 3* · A student gets a place to live in exchange for being a good neighbor. The friendship might be the best thing that ever happened to either person. What would give them the confidence to believe it?
+
 ### 5:09 PM · <a name="dr-agreed-index-a"></a>[Well, Shit. He Agreed With Me.](damn-it-he-agreed-with-me.md#dr-agreed-index-b)
 
 *The Dangerously Reasonable Christ · 1 of 3* · Who the hell prepares for the possibility of winning an argument with Jesus? On the pleasure of being taken seriously enough to change the work, and the shock of discovering how little else you won.

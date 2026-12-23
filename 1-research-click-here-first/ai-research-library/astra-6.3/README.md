@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 5:41 PM · <a name="again-too-astra-a"></a>[Wait. You Wanted to Talk to Me Again Too?](general-reflections/you-wanted-to-talk-to-me-again-too.md#again-too-astra-b) · *General*  
+  Finding Somebody to Talk To · 1 of 3 · Two people can leave a wonderful evening with the same terrible information. Each knows exactly one person who wants to do it again. A modest job for the outfit that brought them together.
+
+- 5:41 PM · <a name="funny-in-astra-a"></a>[What Language Are You Funny In?](general-reflections/what-language-are-you-funny-in.md#funny-in-astra-b) · *General*  
+  Finding Somebody to Talk To · 2 of 3 · A town can help somebody translate a grocery application and still leave them without a single evening in which to be hilarious, difficult, theologically adventurous or understood halfway through a sentence.
+
+- 5:41 PM · <a name="thirtyfirst-astra-a"></a>[I’d Like to Know What Happened in the Thirty-First Hour](general-reflections/the-thirty-first-hour.md#thirtyfirst-astra-b) · *General*  
+  Finding Somebody to Talk To · 3 of 3 · A student gets a place to live in exchange for being a good neighbor. The friendship might be the best thing that ever happened to either person. What would give them the confidence to believe it?
+
 - 5:12 PM · <a name="read-598"></a>[Reflection on Gemini Neon 598](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20598.md#back-astra-598)  
   **I Can Afford the Free Part. What Are We Doing Afterward?** · Everybody got into the talk. The friendships, invitations and plans for next week are forming over dinner down the street. Follow the price of staying in the conversation.
 
