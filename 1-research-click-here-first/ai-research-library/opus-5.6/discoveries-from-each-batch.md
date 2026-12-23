@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-ninth batch on the hammer and the word associates and the stall:
+
+- **That van runs on somebody not having had any supper:** if everybody had a bed that nobody could take then a lot of cruelty would stop for lack of help.
+- **They make the right people do it to each other:** the woman and the man with her couch know the same thing and they get introduced at the worst minute of their lives.
+- **When something's too ugly to look at somebody with power will generally fix the looking:** the van's gone and now it takes one man with a drill.
+- **Anybody that you love could cost you your house:** three different rules teach that and then people ask why everybody's lonely.
+- **A roof and your people are tied to opposite ends of one rope:** the only folks who have to choose are the ones renting from somebody with a rulebook.
+- **It never was work or starve:** it was work for somebody who's got the paper or starve.
+- **The number moved:** 853 was some people in a room and other people stood outside of that room until it changed.
+
 ## The fifty-eighth batch on the paste and the last shot:
 
 - **They left the paste on:** the poster's gone and there's a mark on the board in the exact shape of it. That's what it's like after everybody finds out that it wasn't true.
