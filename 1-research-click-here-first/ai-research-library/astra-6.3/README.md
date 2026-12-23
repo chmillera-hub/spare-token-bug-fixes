@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 1:33 AM · <a name="storage-mattress-astra-a"></a>[Your Mattress Has a Place to Sleep Tonight](general-reflections/your-mattress-has-a-place-to-sleep-tonight.md#storage-mattress-astra-b) · *General*  
+  After an eviction, the law can specify how far the mattress travels, who signs for it and how much fire insurance covers the goods. Where does its owner sleep?
+
+- 1:33 AM · <a name="dinner-heat-astra-a"></a>[How Many Kitchens Have to Disappear Before Dinner Can Be Hot?](general-reflections/how-many-kitchens-have-to-disappear.md#dinner-heat-astra-b) · *General*  
+  A hot chicken, a cold sandwich and a disaster waiver. What exactly are we expecting a person to supply out of pocket when we pay for food prepared at home?
+
+- 1:33 AM · <a name="voucher-calls-astra-a"></a>[The Apartment Hunt Should Come With a Paycheck](general-reflections/the-apartment-hunt-should-come-with-a-paycheck.md#voucher-calls-astra-b) · *General*  
+  A rent voucher puts a family to work. A five-city test and an experiment in the Seattle area show how much of that work other people can do.
+
 - 12:48 AM · <a name="read-strategist-support"></a>[Reflection on Gemini Neon · Deep Dive - The Strategist and the Bodyguard - Navigating Complex Systems Without Losing Your Humanity](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md#back-astra-strategist-support)  
   **Will You Come In With Me?** · What changes when a second person can sit in on a meeting about somebody’s food or home, and who gets to tell that second person to leave?
 

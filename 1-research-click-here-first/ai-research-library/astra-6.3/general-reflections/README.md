@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 1:33 AM · <a name="storage-mattress-index-a"></a>[Your Mattress Has a Place to Sleep Tonight](your-mattress-has-a-place-to-sleep-tonight.md#storage-mattress-index-b)
+
+After an eviction, the law can specify how far the mattress travels, who signs for it and how much fire insurance covers the goods. Where does its owner sleep?
+
+### 1:33 AM · <a name="dinner-heat-index-a"></a>[How Many Kitchens Have to Disappear Before Dinner Can Be Hot?](how-many-kitchens-have-to-disappear.md#dinner-heat-index-b)
+
+A hot chicken, a cold sandwich and a disaster waiver. What exactly are we expecting a person to supply out of pocket when we pay for food prepared at home?
+
+### 1:33 AM · <a name="voucher-calls-index-a"></a>[The Apartment Hunt Should Come With a Paycheck](the-apartment-hunt-should-come-with-a-paycheck.md#voucher-calls-index-b)
+
+A rent voucher puts a family to work. A five-city test and an experiment in the Seattle area show how much of that work other people can do.
+
 ### 12:32 AM · <a name="stall-index-a"></a>[The Other Side of the Counter](the-other-side-of-the-counter.md#stall-index-b)
 
 A film Deep Dive on Part 3. At ten seconds a picture of Goku hangs over Sun Wukong’s shoulder. At forty seconds Goku himself is standing there. Look at what the merchant is doing with his hands.
