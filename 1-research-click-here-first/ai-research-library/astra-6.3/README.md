@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:33 PM · <a name="second-poster-astra-a"></a>[The Second Werewolf Poster Was in the Comments](general-reflections/the-second-werewolf-poster.md#second-poster-astra-b) · *General*  
+  Goku wonders whether he’s much help. A reply under the film says somebody should get the storyteller help. What happens to the next person who wanted to talk about the scene?
+
 - 12:29 PM · <a name="read-536"></a>[Reflection on Gemini Neon 536](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20536.md#back-astra-536)  
   **Did Anybody Offer to Sell Two Thousand Dollars’ Worth of the House?** · A tax auction raises three questions about value. How much did the debt require, how much did the auction fetch and how much would it cost to live there again?
 

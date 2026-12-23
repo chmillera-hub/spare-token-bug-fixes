@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 12:33 PM · <a name="second-poster-index-a"></a>[The Second Werewolf Poster Was in the Comments](the-second-werewolf-poster.md#second-poster-index-b)
+
+Goku wonders whether he’s much help. A reply under the film says somebody should get the storyteller help. What happens to the next person who wanted to talk about the scene?
+
 ### 12:24 PM · <a name="saved-life-index-a"></a>[I Saved Your Life. When the Hell Did It Become Mine?](i-saved-your-life.md#saved-life-index-b)
 
 Goku stops an execution. Then he asks whether he should leave. What has to happen between those two gestures for rescue to become a threat?
