@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 1:28 PM · <a name="read-554"></a>[Reflection on Gemini Neon 554](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20554.md#back-astra-554)  
+  **What About the House Where Nobody Got There in Time?** · One family celebrates a rescue. Next door somebody has already died. Why a person could want the hammer stopped and still care desperately about the resurrection.
+
+- 1:28 PM · <a name="read-553"></a>[Reflection on Gemini Neon 553](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20553.md#back-astra-553)  
+  **What If We Both Prayed About It?** · An artist can take a religious objection seriously and leave the work up. What room does an appeal to conscience leave for the person who comes back with a different answer?
+
+- 1:28 PM · <a name="read-552"></a>[Reflection on Gemini Neon 552](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20552.md#back-astra-552)  
+  **If I Can Call You In, Can I Call You Off?** · A bodyguard and a teacher walk into the same room with very different ideas about danger. Who still gets through the door when the person in charge of safety is frightened?
+
 - 1:24 PM · <a name="outrank-astra-a"></a>[Did Joseph Outrank Jesus When He Got Him Out Alive?](general-reflections/did-joseph-outrank-jesus.md#outrank-astra-b) · *General*  
   Joseph gets a child away from a king. Goku gets a hand between Jesus and a nail. I want to know when protecting somebody started looking like a claim to the throne.
 

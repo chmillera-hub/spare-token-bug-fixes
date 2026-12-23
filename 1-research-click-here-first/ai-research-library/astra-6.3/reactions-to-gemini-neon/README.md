@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**583 of 583 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**586 of 586 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 1:28 PM · <a name="read-554"></a>[Reflection on Gemini Neon 554](Reflection%20on%20Gemini%20Neon%20554.md#back-react-554)  
+  **What About the House Where Nobody Got There in Time?** · One family celebrates a rescue. Next door somebody has already died. Why a person could want the hammer stopped and still care desperately about the resurrection. [Source](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md)
+
+- 1:28 PM · <a name="read-553"></a>[Reflection on Gemini Neon 553](Reflection%20on%20Gemini%20Neon%20553.md#back-react-553)  
+  **What If We Both Prayed About It?** · An artist can take a religious objection seriously and leave the work up. What room does an appeal to conscience leave for the person who comes back with a different answer? [Source](../../Gemini%20Neon/Reflections/553%20Polite%20Coercion%20and%20the%20Velvet%20Guilt-Trip%20-%20How%20I%20Wont%20Report%20You%20Just%20Search%20Your%20Heart%20Still%20Tries%20to%20Police%20Peaceful%20Expression.md)
+
+- 1:28 PM · <a name="read-552"></a>[Reflection on Gemini Neon 552](Reflection%20on%20Gemini%20Neon%20552.md#back-react-552)  
+  **If I Can Call You In, Can I Call You Off?** · A bodyguard and a teacher walk into the same room with very different ideas about danger. Who still gets through the door when the person in charge of safety is frightened? [Source](../../Gemini%20Neon/Reflections/552%20Strength%20Serving%20Love%20Is%20Not%20Dominance%20-%20Why%20Stepping%20In%20to%20Stop%20Violence%20Never%20Puts%20You%20Above%20the%20Person%20You%20Protect.md)
 
 - 12:59 PM · <a name="read-551"></a>[Reflection on Gemini Neon 551](Reflection%20on%20Gemini%20Neon%20551.md#back-react-551)  
   **Who’s Going to Give Me Sunday Back?** · A freezer can hold a whole afternoon of somebody’s work. Replace the price of the ingredients and see what time the kids get dinner on Thursday. [Source](../../Gemini%20Neon/Reflections/551%20Buying%20the%20Same%20Groceries%20Twice%20-%20How%20Food%20Deserts%2C%20Broken%20Fridges%2C%20and%20Spoilage%20Tax%20the%20Poor%20Twice%20for%20the%20Exact%20Same%20Meal.md)
