@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-seventh batch on the wrong guy and the poster:
+
+- **A poster can't aim:** somebody drew it for one person and it's out there with a thousand people who are watching for fur.
+- **There's a trap in I'm not him:** it says that it'd be all right if he was. And the one who is on the poster can hear it.
+- **Jesus never says that they've got the wrong guy:** if he did then he'd be helping them aim.
+- **They had to wreck the poster to throw it:** first it was a nail and then a spear and then silence and now it's paper and every hand on the street's empty.
+- **If he'd left then the posters would've stayed:** the same crowd would've found the merchant and nobody would've walked up behind him.
+- **That was lunch rush:** nobody laid a hand on him and he's the one who doesn't eat. Good news ought to have lunch in it.
+- **There's no such thing as a poster of one guy:** nobody's face belongs to only him.
+
 ## The fifty-sixth batch on a video that cost two-fifty:
 
 - **So what's rent:** that's the first good question somebody in 2020 would ask after he saw what two dollars and fifty cents can make now.

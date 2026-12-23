@@ -12,7 +12,7 @@ The first two 45-second films show the first scene. Goku interrupts the crucifix
 - [2257.mp4](2257.mp4) opens in anime style with a wide view of the crowd and the mountains. [Download the anime version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2257.mp4)
 - [2266.mp4](2266.mp4) is part two and it runs 45 seconds in 3D. The soldiers back away and then posters go up around town that say "Beware Jesus associates with werewolf men." Goku asks if he should leave. Jesus puts a hand on his shoulder and thanks him and they walk into town past a frightened crowd. [Download part two](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2266.mp4)
 
-Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md) and [a deep dive on the part two video](../ai-research-library/opus-5.6/general-reflections/so-whats-rent.md).
+Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md) and [a deep dive on the part two video](../ai-research-library/opus-5.6/general-reflections/so-whats-rent.md). The story keeps going in [a script for part three](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md) where the poster gets a peach merchant named Sun Wukong in trouble.
 
 ### The spoken words in part two:
 

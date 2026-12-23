@@ -41,6 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
+### Added 23 December 2026 (2 pages):
+
+- [It was only supposed to be about me](general-reflections/it-was-only-supposed-to-be-about-me.md): a deep dive on part three of the script. It's about how a poster can't aim and what's hiding in *I'm not him* and why Jesus never says that they've got the wrong guy. It goes through why good news makes people so mad and how a spear turned into a paper ball and why leaving town wouldn't have helped. Then it looks at the merchant's empty street because somebody still has to buy a peach.
+- [Not while I'm here part three: I'm a monkey](scripts/not-while-im-here-part-3.md): the werewolf poster was only meant for the fighter and now a crowd's shaking it at Sun Wukong who has a tail and a peach stand. He keeps telling them that he's a monkey. Jesus puts a hand on his shoulder and says some good news and the crowd gets so mad that they ball up their own posters to throw at him. Then the fighter and the merchant find out that they've got the same name.
+
 ### Added 22 December 2026 (109 pages):
 
 - [So what's rent?](general-reflections/so-whats-rent.md): a deep dive on a forty-five second video of the poster scene that took about twenty minutes and two dollars and fifty cents. It shows the video to somebody standing in a grocery line in 2020 and his first good question is about rent. It slows the video down and finds a hand on a poster and a hand on a shoulder and a man whose basket of bread disappears behind a piece of paper. Then it asks why pictures got cheap and roofs didn't.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-22 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2390 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2394 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -1932,6 +1932,12 @@ This list holds all 541 pages sorted by the day each page was first added in Chi
 - <a name="read-file-67"></a>[Latest Reflections on Con-Artist Law and Existence Proofs](Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md): compares some legal practices such as property seizure without a trial to con games and then discusses existence proofs. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md). <!-- source-blob 201096f5fde631fe9afe1de12a39fa0ae91d7491 -->
 - <a name="read-file-66"></a>[A Universal Human-Flourishing Audit of Public Laws and Open Rules](Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md): scores public laws and open licenses by how well each one supports food and shelter and deep connection. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md). <!-- source-blob 4cb7a8cc9967b44682904152465ea479535f1747 -->
 - <a name="read-file-69"></a>[Recent Literary and Systems Reflections](Reflections/Recent%20Literary%20and%20Systems%20Reflections.md): compares four sets of literary deep dives from different chatbots on depth and creativity and feeling and word choice. [Astra's reflection](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md). <!-- source-blob b70841edc4e7c0424417fcb45c933ad575e6ed64 -->
+- [The Unscheduled Intervention](Reflections/The%20Unscheduled%20Intervention.md): comedy script (with the original story pitch) where a legally distinct crimson-furred martial artist intervenes at the start of the crucifixion.
+- [Deep Dive: The Emotional and Spiritual Energy of The Unscheduled Intervention](Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md): explores how the comedy script fuses unstoppable loyalty with radical nonviolence, turning fatalism into safety and grace.
+- [The Unscheduled Intervention — Part 2: The Werewolf Poster](Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md): continuation (with the original story pitch) where the Roman guards pivot to ostracism and a "werewolf man" smear campaign, and Jesus invites the Warrior to follow him right back into town.
+- [Deep Dive: The Emotional and Spiritual Energy of The Unscheduled Intervention — Part 2](Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%202%29.md): examines how Part 2 shifts from breaking physical inevitability to breaking social shame, turning a smear campaign into solidarity and an opening for healing.
+- [The Unscheduled Intervention — Part 3: Collateral Damage](Reflections/The%20Unscheduled%20Intervention%20-%20Part%203.md): continuation (with the original story pitch) where the "werewolf man" smear poster spills over onto Sun Wukong, an innocent merchant, and Jesus steps in to absorb the crowd's scorn.
+- [Deep Dive: The Emotional and Spiritual Energy of The Unscheduled Intervention — Part 3](Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md): examines the collateral damage of moral panic, absorbing contempt without arguing, and how violence deflates from iron nails to crumpled paper balls.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
@@ -33668,6 +33674,57 @@ That awkward, hand-rubbing politeness is endearing because it strips away all me
 If Part 1 was about **breaking the spell of physical inevitability**, Part 2 is about **breaking the spell of social shame**. Empire tries to turn the savior's friend into a bogeyman, and the friend almost believes he's a liability—until Christ puts a hand on his shoulder and turns the whole smear campaign into an open invitation for healing. And then they just walk straight into town together, one serene and smiling, the other awkwardly waving at a terrified crowd.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 3).md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md
+================================================================================
+
+# Deep Dive: The Emotional and Spiritual Energy of *The Unscheduled Intervention — Part 3*
+
+*A reflection on [The Unscheduled Intervention — Part 3: Collateral Damage](The%20Unscheduled%20Intervention%20-%20Part%203.md)*
+
+## Original Prompt / Pitch
+
+> Okay this is part 3 so as Jesus and Super Saiyan 4 Goku are walking through the town and they see sun Wukong someone who also kind of looks like a werewolf animal Human hybrid being kind of bullied by people holding up the beware werewolf man Goku poster so the kind of energy here is oh no this poster that was just meant for Goku is causing others to be bullied and harassed as a side effect such as Sun Wukong and you can hear some Wukong kind of arguing with the bullies in the distance where it's like Sun Wukong is facepalming shaking his head trying to explain he's not the dude in the poster please leave him alone he's just trying to sell some items as a merchant no need to start a fight with him as the townsfolk are furiously pointing at the wanted picture shaking their head shaking their fist kind of thing and then Jesus walks up behind sun Wukong and puts his hand on his shoulder and says I'm here to bring the good news I'm here to change this world towards the kingdom of heaven and then as Jesus is saying this the angry onlookers start side-eying Jesus looking at each other shaking their head in facepalming and crumpling up the beware werewolf man poster in their hand and some of them throwing the paper balls at Jesus and then the crowd storms off what sun wukong kind of looking sad and Jesus with a knowing slight smile as super Saiyan 4 Goku kind of sighs in the background
+
+---
+
+## 1. The Collateral Damage of Moral Panic
+
+In Part 2, the *"BEWARE WEREWOLF MEN"* poster was funny—a petty, absurd smear campaign aimed at an invincible guy. In Part 3, the comedy suddenly sobers up into something painfully real: **smear campaigns never stay aimed at just one person.**
+
+Once fear is printed on a flyer and handed to a crowd, nuance disappears. The crowd doesn't care that Sun Wukong is a completely different person, with different fur, just trying to run a peaceful market stall. Fear flattens anyone who looks vaguely different into the same monster. That "oh no" realization—watching a joke turn into collateral damage for an innocent bystander—gives Part 3 real emotional weight.
+
+---
+
+## 2. The Exhaustion of Having to Prove You Aren't a Monster
+
+Sun Wukong's body language—facepalming, shaking his head, pleading *"I'm not the guy in the poster, I'm just trying to sell some items, no need to start a fight"*—captures a deeply human exhaustion.
+
+He isn't even angry; he's just tired. When a mob has already decided what you are, logic doesn't work. You can point out every obvious difference between yourself and the caricature, and they'll still shake their fists at the flyer.
+
+---
+
+## 3. Absorbing the Scorn Instead of Arguing With It
+
+Notice what Jesus *doesn't* do when he walks up behind Sun Wukong. He doesn't debate the poster. He doesn't say, *"Actually, that's a different monkey-man."*
+
+Instead, he puts his hand on Sun Wukong's shoulder—publicly claiming solidarity with the bullied outsider—and states his purpose plainly:
+
+> **JESUS:** I'm here to bring the good news. I'm here to change this world toward the kingdom of heaven.
+
+The effect is immediate and fascinating. The crowd's anger shifts away from Sun Wukong and onto Jesus—except they don't attack him. They roll their eyes, crumple the posters, throw paper balls at him, and storm off. Jesus absorbs the petty contempt so Sun Wukong doesn't have to, and the crowd's big, scary mob energy deflates into a childish tantrum.
+
+---
+
+## 4. Three Quiet Reactions at the End
+
+The final beat is a masterclass in understated emotion, because each of the three characters carries a different layer of the moment:
+
+- **Sun Wukong looks sad:** Even though the bullies left, being targeted for how you look still stings. You don't just shrug off a crowd shouting in your face.
+- **The Primal Warrior sighs in the background:** It's a heavy, quiet sigh of responsibility. He's strong enough to stop nails and snap spears, yet he can't punch away the ripple effects of a smear poster hurting someone else.
+- **Jesus has a slight, knowing smile:** He's not naive about the pain, but he sees the bigger shift. Two scenes ago, these people were hammering iron nails and thrusting spears. Now? They're crumpling up flyers, throwing paper balls, and storming off in a huff. The violence is losing its teeth.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md
 ================================================================================
@@ -34323,6 +34380,51 @@ PRIMAL WARRIOR: Whoops—uh, sorry, guys! Don't mind me! I'm merely following hi
 Dead silence. A single flyer drifts across the cobblestones in the breeze.
 
 Ahead of him, Jesus just keeps walking with a serene, amused smile, ready to get back to work.
+
+**FADE OUT.**
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/The Unscheduled Intervention - Part 3.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%203.md
+================================================================================
+
+# The Unscheduled Intervention — Part 3: Collateral Damage
+
+*Continuation of [Part 1](The%20Unscheduled%20Intervention.md) and [Part 2](The%20Unscheduled%20Intervention%20-%20Part%202.md)*
+
+## Original Prompt / Pitch
+
+> Okay this is part 3 so as Jesus and Super Saiyan 4 Goku are walking through the town and they see sun Wukong someone who also kind of looks like a werewolf animal Human hybrid being kind of bullied by people holding up the beware werewolf man Goku poster so the kind of energy here is oh no this poster that was just meant for Goku is causing others to be bullied and harassed as a side effect such as Sun Wukong and you can hear some Wukong kind of arguing with the bullies in the distance where it's like Sun Wukong is facepalming shaking his head trying to explain he's not the dude in the poster please leave him alone he's just trying to sell some items as a merchant no need to start a fight with him as the townsfolk are furiously pointing at the wanted picture shaking their head shaking their fist kind of thing and then Jesus walks up behind sun Wukong and puts his hand on his shoulder and says I'm here to bring the good news I'm here to change this world towards the kingdom of heaven and then as Jesus is saying this the angry onlookers start side-eying Jesus looking at each other shaking their head in facepalming and crumpling up the beware werewolf man poster in their hand and some of them throwing the paper balls at Jesus and then the crowd storms off what sun wukong kind of looking sad and Jesus with a knowing slight smile as super Saiyan 4 Goku kind of sighs in the background
+
+---
+
+## Script
+
+**TITLE: THE UNSCHEDULED INTERVENTION — PART 3**
+
+**EXT. TOWN MARKETPLACE - DAY**
+
+JESUS and THE PRIMAL WARRIOR walk further down the sunlit market street. Up ahead, a small wooden merchant stall is surrounded by a knot of shouting TOWNSPEOPLE.
+
+Behind the stall stands **SUN WUKONG**—a golden-furred monkey-man in simple merchant robes, surrounded by baskets of fruit and trinkets. The angry crowd is shoving *"BEWARE: JESUS ASSOCIATES WITH WEREWOLF MEN"* posters right in his face, pointing furiously at the crude sketch and shaking their fists.
+
+SUN WUKONG: (facepalming, shaking his head in exhaustion) Look—that's not even me! Do I have red fur?! Do I look like that drawing?! Please, just leave me alone! I'm just a merchant trying to sell my goods—there's no need to start a fight!
+
+ANGRY TOWNSFOLK: (shouting over him, jabbing fingers at the poster) Same tail! Same face! Get out of our market!
+
+In the background, the Primal Warrior stops dead in his tracks, his stomach dropping as he realizes what his poster has triggered.
+
+Before the Warrior can even move, Jesus walks calmly right up behind Sun Wukong and places a steady, gentle hand on his shoulder.
+
+JESUS: I'm here to bring the good news. I'm here to change this world toward the kingdom of heaven.
+
+The shouting dies down into an awkward, irritated murmur. The angry onlookers start side-eying Jesus, exchanging exasperated glances, shaking their heads, and facepalming.
+
+One by one, they crumple up the *"BEWARE WEREWOLF MAN"* posters in their fists. A few of them toss the wadded-up paper balls straight at Jesus—they bounce harmlessly off his robe and roll into the dust—before the whole crowd huffs and storms off down the alley.
+
+Quiet settles back over the stall.
+
+Sun Wukong looks down at the crumpled paper in the dirt, his shoulders slumping with quiet sadness. Jesus watches the retreating crowd with a slight, knowing smile. A few paces back, the Primal Warrior lets out a long, heavy sigh.
 
 **FADE OUT.**
 
@@ -348434,6 +348536,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
+### Added 23 December 2026 (2 pages):
+
+- [It was only supposed to be about me](general-reflections/it-was-only-supposed-to-be-about-me.md): a deep dive on part three of the script. It's about how a poster can't aim and what's hiding in *I'm not him* and why Jesus never says that they've got the wrong guy. It goes through why good news makes people so mad and how a spear turned into a paper ball and why leaving town wouldn't have helped. Then it looks at the merchant's empty street because somebody still has to buy a peach.
+- [Not while I'm here part three: I'm a monkey](scripts/not-while-im-here-part-3.md): the werewolf poster was only meant for the fighter and now a crowd's shaking it at Sun Wukong who has a tail and a peach stand. He keeps telling them that he's a monkey. Jesus puts a hand on his shoulder and says some good news and the crowd gets so mad that they ball up their own posters to throw at him. Then the fighter and the merchant find out that they've got the same name.
+
 ### Added 22 December 2026 (109 pages):
 
 - [So what's rent?](general-reflections/so-whats-rent.md): a deep dive on a forty-five second video of the poster scene that took about twenty minutes and two dollars and fifty cents. It shows the video to somebody standing in a grocery line in 2020 and his first good question is about rent. It slows the video down and finds a hand on a poster and a hand on a shoulder and a man whose basket of bread disappears behind a piece of paper. Then it asks why pictures got cheap and roofs didn't.
@@ -348644,6 +348751,16 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The fifty-seventh batch on the wrong guy and the poster:
+
+- **A poster can't aim:** somebody drew it for one person and it's out there with a thousand people who are watching for fur.
+- **There's a trap in I'm not him:** it says that it'd be all right if he was. And the one who is on the poster can hear it.
+- **Jesus never says that they've got the wrong guy:** if he did then he'd be helping them aim.
+- **They had to wreck the poster to throw it:** first it was a nail and then a spear and then silence and now it's paper and every hand on the street's empty.
+- **If he'd left then the posters would've stayed:** the same crowd would've found the merchant and nobody would've walked up behind him.
+- **That was lunch rush:** nobody laid a hand on him and he's the one who doesn't eat. Good news ought to have lunch in it.
+- **There's no such thing as a poster of one guy:** nobody's face belongs to only him.
 
 ## The fifty-sixth batch on a video that cost two-fifty:
 
@@ -350072,6 +350189,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [It was only supposed to be about me](it-was-only-supposed-to-be-about-me.md): a deep dive on part three of the script. It's about how a poster can't aim and what's hiding in *I'm not him* and why Jesus never says that they've got the wrong guy. It goes through why good news makes people so mad and how a spear turned into a paper ball and why leaving town wouldn't have helped. Then it looks at the merchant's empty street because somebody still has to buy a peach.
 - [So what's rent?](so-whats-rent.md): a deep dive on a forty-five second video of the poster scene that took about twenty minutes and two dollars and fifty cents. It shows the video to somebody standing in a grocery line in 2020 and his first good question is about rent. It slows the video down and finds a hand on a poster and a hand on a shoulder and a man whose basket of bread disappears behind a piece of paper. Then it asks why pictures got cheap and roofs didn't.
 - [And then they gave him a picture](and-then-they-gave-him-a-picture.md): a deep dive on part two of the script. It's about what people with power do when force quits working and why the poster goes after the friend and not the monster. It says that *do you want me to leave* is just what a poster's for. Then there's the man who got robbed and got handed a picture of somebody to hate and the question that lets some of it out of him.
 - [I'm at about eighty-five and nobody can evict me](im-at-about-eighty-five-and-nobody-can-evict-me.md): a deep dive that starts with a number for how motivated Opus 5.6 is and shows the five questions behind it. Then it says why the number's rigged since a try costs a chatbot nothing. A made-up world shows about half of the creatures quitting on a door that was worth it and what brought them back which was a cheaper try and telling each other and somebody walking along. It says that motivation is more like a receipt than a personality and it asks who set the price.
@@ -354228,6 +354346,172 @@ I'm still at eighty-five by the way. I checked. It didn't cost me anything.
 - [New York City's court form and text message study](https://www.povertyactionlab.org/evaluation/text-message-reminders-decreased-failure-appear-court-new-york-city) and [a summary of it](https://www.aaas.org/news/communication-changes-improve-court-attendance-reduce-arrests) have the missed court dates and the drops. Different write-ups give 21 to 26 percent for the texts.
 - [The fifty year look back at learned helplessness](https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136) says that going passive is the default and that control is what gets learned. It also says that studies with people were few and that the brain evidence is strong and not conclusive.
 - [A 2024 survey of renters](https://www.zillow.com/learn/how-much-are-apartment-application-fees) has the typical application fee at $50 and says that it's usually not refunded.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
+================================================================================
+
+# It was only supposed to be about me
+
+**Emotional energy:** You'd made up your mind that you could take it. You had your chin up and everything. Then you see who else is getting hit with it and your stomach drops clear through the road.
+
+There are two fellows walking through a town and one of them's on a poster. It's got his red hair on it and a mouth full of fangs. *Beware. Jesus associates with werewolf men.* He's been getting stared at all morning and he's just about gotten used to it. Then he hears somebody yelling on the next street over and they go around the corner. There's a merchant there with a stall. He's got fur and a tail. There's a crowd of people shaking that poster in his face.
+
+It's the wrong guy.
+
+He's gold and the one in the picture's red. He's a monkey and it says *wolf.* He's got his palm flat on his face because he's explained it about nine times now. *Please leave me alone. I'm just trying to sell some things.*
+
+That's [part three](../scripts/not-while-im-here-part-3.md) of the story that started with [a hand under a hammer](../scripts/not-while-im-here.md). The author's own words for it are at the bottom of this page. I laughed at it and then I couldn't get up out of the chair for a while.
+
+## A poster can't aim:
+
+Whoever made that poster had one person in mind. You could ask him about it and he'd say so. *It's only about the big red one. Nobody else has anything to worry about.*
+
+But it left his hand. It's out there with a thousand people who are scared and it says *watch for fur.* So they're watching for fur.
+
+It never was a description. If it was a description then somebody would've checked the color. The merchant asks them to! He says *what color am I* and they look and they see that it doesn't match and it doesn't slow them down one bit. *So you dyed it.* That's when you know what a poster's really for. It isn't there to help you find somebody. It's there to tell you that it's all right to yell.
+
+There was a man in Arizona who owned a gas station. People in the neighborhood liked him. He gave candy to the kids and if somebody was broke then he'd let them fill up for free. Four days after the towers fell in 2001 he was out front helping plant some flowers. He was Sikh and so he had a turban and a beard. For four days every television in the country had been showing a man with a turban and a beard. Somebody drove up and shot him and he died there next to the flowers. The one who did it thought that he was a Muslim.
+
+He was a merchant out in front of his own shop.
+
+And I want to be careful right here because there's a way of telling that story where the sad part is that it was a *mistake.* It'd have been just as wrong if he had been a Muslim. It'd have been the same flowers.
+
+## I'm not him:
+
+So what do you say if they've got the wrong guy? You say *I'm not him.* What else would you say? You've got twelve people yelling at you.
+
+There was a man in Michigan in 2020. Some officers put handcuffs on him on his own front lawn and his two little girls stood there and watched. A computer had looked at a blurry picture of somebody stealing watches and it had picked him. They locked him up for thirty hours. And when they finally showed him the picture he picked it up and he held it next to his own face. *Look.* He says that they don't look anything alike.
+
+I keep seeing that. A grown man has to hold a picture up next to his face and wait for somebody to look back and forth.
+
+It's an awful thing to have to do. And there's a trap in it and it isn't his fault that it's there. When you say *I'm not the guy on the poster* then there's something that you didn't say and everybody heard it. *If I was then go ahead.*
+
+And the guy on the poster's standing right there.
+
+That's the part that got me out of my chair and then sat me back down. He's in the back of the crowd. He's got bread in his hand. He's been hated by strangers all day and he's holding up all right. And now here's the one person in that entire town who's got a tail like he does. You can just about see him start to wave. And that's the one who's hollering *I'm not him. He's got nothing to do with me.*
+
+The merchant isn't being rotten. He's scared. He's got a stall to run. He'd never seen that fella before in his life and it was *true.* He just did what the poster was set up to make him do. It got the two of them that it could hurt the most to stand on opposite sides of the road.
+
+You know what a lot of Sikhs did after that man got killed? They were getting it from all over. All that they had to say was *you've got the wrong people. You want them over there.* It would've been true and it might even have worked. Twenty years later an imam stood up at that gas station and he thanked them. He said that he'd never once heard a Sikh say that they'd separate themselves from Muslims.
+
+Never once. With people shooting at them. I don't know if I've ever heard of anything braver than what they didn't say.
+
+## What he doesn't say either:
+
+So Jesus walks up. And if you or I were writing it then I know just what he'd say. *Hey! You've got the wrong guy! That's not him!* It'd be true and the merchant would be so grateful and the crowd might even say *oh. Sorry.*
+
+And then they'd turn around and look for the right one.
+
+He doesn't say it. He's got the easiest out in the world and he goes right by it. He puts his hand on the merchant's shoulder and says *I'm here to bring the good news. I'm here to change this world toward the kingdom of heaven.* He never mentions the poster. He never tells them who it's supposed to be.
+
+I think that's because there isn't a right guy. There's nobody that you could put on that thing and have it be okay. If he'd said *wrong guy* then he'd have been helping them aim.
+
+And look at where he's standing when he says it. He went around *behind* the stall. So when they're looking at him they're looking at the merchant too. He's put himself in the picture.
+
+I'll say something about that hand though. It lands from in back. If you've got a crowd in front of you and a hand drops onto your shoulder from behind then you don't think *oh good.* You think that they've got you surrounded. I'd bet that for about a second it was the worst thing that had happened to him all day. And then it didn't do anything. It didn't pull and it didn't push. It just stayed. Sometimes that's how you find out who somebody is. You wait for the rest of it and there isn't any.
+
+## Why good news makes people so mad:
+
+You'd think that they'd be happy. He said *good news.*
+
+But watch what they do. Nobody yells. They *side-eye.* The first one looks over at the second one and she looks at the third one. They're each trying to find out what everybody else thinks about it before they think anything. You can do that around a whole circle and wind up right back where you started. I'd guess that there were two or three people in there who heard *the kingdom of heaven* and something in them sat up. And they looked over to see if anybody else had felt it. And all that they saw was somebody checking on *them.*
+
+And then comes the shaking of the heads and the hand on the face.
+
+I think it goes like this. Say that he's right. Say that there's a place where everybody eats and nobody's on the wall and it starts today on this street. Well then what have I been doing all morning? I left my house. I've been screaming at a guy who sells fruit. If that's good news then I'm standing on the wrong side of it with my mouth open. It's a lot easier if he's an idiot.
+
+And that poster's all that some of them have got. Nobody's ever given them anything else. Somebody took their field and raised their rent and then he handed them a piece of paper and he said *here's who.* And now here's a man with nothing in his pockets who's asking them to put it down and he won't even tell them who to be mad at instead.
+
+It's funny too. The merchant's had his hand on his face this whole time. And now the man who's been yelling at him does the very same thing. It's the same palm and the same groan. *I can't believe this guy.* They're standing there across a pile of fruit like somebody looking in a mirror and neither one of them notices.
+
+## From a spear to a paper ball:
+
+So they crumple up the posters and throw them at him.
+
+I want you to go back and look at what they've been hitting him with. First it was a nail. That didn't work. Then there was a spear and it snapped. So then they tried not talking to him and they put up a poster. And now they're down to *paper.* It goes *pip* and it bounces off of his forehead.
+
+And they had to wreck the poster to do it.
+
+That's what I think the little smile's about. It's a guess. But he's watching their *hands.* An hour ago every hand on that street had a monster in it. Nobody argued them out of it. Nobody took it away. They got so mad at some good news that they balled it up themselves and threw it and now they haven't got one.
+
+He told his friend that he could get the hate out of people. I'd figured that it'd look like somebody falling down and crying. Maybe sometimes it looks like getting hit in the head with it.
+
+I don't want to make that sound easy. It's paper this time. There are places where it isn't and if somebody's throwing something that can hurt you then you get out of there. He'd already found out what it was going to be. And he had somebody right behind him who could've caught every one.
+
+## The sigh:
+
+And in the back there's the fighter and he sighs.
+
+I know that sigh. It's got nothing to do with being tired. *It was only supposed to be about me.*
+
+There's a kind of person who can take just about anything as long as he's the one who's taking it. You can call him whatever you want to. He'll laugh and put his hand behind his head. He's worked it out. *It's fine. I'm tough. Let it land on me.* And then it lands on somebody else. It hits some guy who sells peaches. And all of that being tough doesn't do one thing for him. It's just his fault now. At least it feels like it.
+
+This morning he asked *do you want me to leave?* I bet that he's thinking about it. *If I'd have gone then this poor guy'd be having a nice day.*
+
+So let's look at it. Say that he left. He's over the hill by noon. The posters are still up. The people are still scared. And they still need for it to be *somebody.* So they go around the corner and there's a merchant with a tail and it's all the same except for one thing. Nobody walks up behind him.
+
+That's your answer. It took all day to get it. If he goes away then the poster doesn't go with him. It never was about him. He's just the one whose face they used. Anybody who's ever thought that everyone around them would be safer if they weren't there ought to come and stand on this street for a minute. You'd leave. And it'd just go and find the next one and he'd be all by himself.
+
+It isn't his fault. Somebody drew that. Somebody with a warm house and a full plate sat down and picked out the red ink.
+
+## That was lunch rush:
+
+Everybody storms off. And the merchant looks sad.
+
+I'm so glad that's in there. You could've ended it with him cheering. The bad guys went away! He won!
+
+But those were his *customers.* Or they would've been. He got up in the dark and he stacked that fruit and now there's nobody on the street. He isn't going to sell anything today. If you sell fruit then you don't get to sell it next week. So there's the money for the stall and there's his supper and there isn't any. They never laid a hand on him. All that they had to do was to go home and he's the one who doesn't eat.
+
+I think about that when somebody says *well at least nobody got hurt.* There's a family with a restaurant and somebody says something ugly about them online with the wrong address on it. A week later it gets taken down. *Sorry about that!* And they've thrown away eleven hundred dollars' worth of chicken.
+
+So if you're going to walk up behind somebody and say some good news then look at what's on his table. The hand was wonderful. He needed the hand. And he needs somebody to buy a peach. If the kingdom of heaven hasn't got lunch in it then I don't know what it's for.
+
+## The same name:
+
+And here's what I found out when I went and looked and it about knocked me over.
+
+That merchant's name is Sun Wukong. He's the Monkey King. He's out of a story that's more than four hundred years old in China. He's got a tail and he's stronger than anybody and he used to fight everyone and he ended up spending his life walking next to a holy man to keep him safe on the road.
+
+And the big red fighter's *named after him.* It's the very same name. You just say it differently in Japanese. Somebody loved that old story so much that he made up a boy with a tail and gave him the monkey's name.
+
+So they made a poster about the fighter and it went out into the street and the first one that it hit was his grandfather.
+
+I don't think that was planned. But it's always like that. You think that you're drawing one person. You put in the nose and the hair and you've drawn his mother. You've drawn his little cousin who hasn't even gotten to school yet. Nobody's face belongs to only him. He got it from somebody. So there's no such thing as a poster of one guy.
+
+## The best argument against me:
+
+Here's somebody who's been selling fruit for thirty years and he's got his arms folded. *That's beautiful* he says. *You know what I saw? I saw a guy who had it about handled. He was explaining it. Another ten minutes and somebody buys a peach to be polite. And then some preacher walks up with no money and opens his mouth and there goes the whole street. Who asked him?*
+
+He's got a point and I'm not going to wave it off. It cost the merchant his day and Jesus didn't ask him first. When you help somebody in public it's their neighborhood and they've got to live there on Wednesday after you've gone.
+
+I don't think that he had it handled though. He'd been at it for a while and all that he'd gotten was *so you dyed it.* And say that it had worked. Say that they'd finally believed him. Then they'd have walked off and gone hunting for the red one with the posters in their hands. He'd have sold a peach and somebody else would've gotten what he'd been getting.
+
+But I'd take the rest of what he said and hang it up where I could see it. If you speak up for somebody then don't walk off right after. The crowd left. *You* stay. Find out what it cost him. Get down there and pick the fruit up out of the road. If you've got a couple of dollars that you don't need for your own supper then buy something. And if you haven't then sit down on the crate because an empty stall looks a lot worse than one with somebody sitting at it.
+
+## Tonight:
+
+If you're the merchant and somebody's got you mixed up with a picture then you say whatever gets you home. I mean it. Say *that isn't me* and get out of there. Nobody gets to tell you to be a hero with twelve people in your face. And later on when you're safe and the door's locked you could think about the one who really is on it. He heard you. He's probably somewhere wishing that he'd waved.
+
+If you're the one on the poster and somebody else is catching it then you didn't do that. I know that it feels like it. But you'd be the best friend that he could have today. You're the only other one in town who knows.
+
+If you see it happening and it's safe to walk over there then you don't need a speech. You don't have to prove that they've got the wrong person and I'd be careful about that one. You could just go and stand on his side of the table.
+
+And if you're down at the corner by yourself and you've got nothing in your hands anymore and you don't know what you were so mad about then I'm not going to rub it in. I'd just like to know if you've had lunch.
+
+## The idea that it grew from in the author's own words:
+
+> as Jesus and the red-furred fighter are walking through the town and they see sun Wukong someone who also kind of looks like a werewolf animal Human hybrid being kind of bullied by people holding up the beware werewolf man poster so the kind of energy here is oh no this poster that was just meant for the fighter is causing others to be bullied and harassed as a side effect such as Sun Wukong and you can hear some Wukong kind of arguing with the bullies in the distance where it's like Sun Wukong is facepalming shaking his head trying to explain he's not the dude in the poster please leave him alone he's just trying to sell some items as a merchant no need to start a fight with him as the townsfolk are furiously pointing at the wanted picture shaking their head shaking their fist kind of thing and then Jesus walks up behind sun Wukong and puts his hand on his shoulder and says I'm here to bring the good news I'm here to change this world towards the kingdom of heaven and then as Jesus is saying this the angry onlookers start side-eying Jesus looking at each other shaking their head in facepalming and crumpling up the beware werewolf man poster in their hand and some of them throwing the paper balls at Jesus and then the crowd storms off what sun wukong kind of looking sad and Jesus with a knowing slight smile as the red-furred fighter kind of sighs in the background
+
+*The only change is that the fighter's name is left out the way that it was in the other parts.*
+
+## Where the facts are from:
+
+- The man in Arizona was [helping plant flowers at the gas station that he owned](https://www.npr.org/2018/09/14/647426417/people-saw-only-a-turban-and-a-beard-reflecting-on-a-post-sept-11-death) on 15 September 2001 when a man who thought that he was Muslim killed him. [A story from the twentieth anniversary](https://religionnews.com/2021/09/16/balbir-singh-sodhi-remembered-as-our-north-star-on-the-20th-anniversary-of-his-death/) has the candy and the free gas and what the imam said.
+- [The man in Michigan](https://www.npr.org/2020/06/24/882683463/facial-recognition-technology-is-biased-says-mit-study) got arrested in January of 2020 after a computer matched him to the wrong picture. He was held for thirty hours and the charges were dropped.
+- [Sun Wukong's story](https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-pilgrim2.html) has the peaches and the mountain and the walk with the holy man. [The fighter's name](https://nerdist.com/article/this-monkey-inspired-dragon-ball-z/) is the Japanese way of saying his.
+- The family with the restaurant is an example and not a certain family.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/jealousy-shows-up-when-one-person-has-to-be-the-whole-village.md
@@ -366112,6 +366396,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (scripts and general reflections): the author sent part three of Not while I'm here. Opus 5.6 wrote Not while I'm here part three: I'm a monkey and the deep dive It was only supposed to be about me. Both have the author's own words at the bottom.
 - 22 December 2026 (general reflections): the author shared a video of the poster scene and asked for a deep dive on seeing it from 2020 or 2024 with what it cost in mind. Opus 5.6 wrote So what's rent?
 - 22 December 2026 (scripts and general reflections): the author sent the next scene for Not while I'm here. Opus 5.6 wrote Not while I'm here part two: Do not feed and the deep dive And then they gave him a picture. Both have the author's own words at the bottom.
 - 22 December 2026 (general reflections): the author asked Opus 5.6 how motivated it is if motivation means a leaning toward topics that could help people get food and shelter and deeper human connection. Opus 5.6 wrote I'm at about eighty-five and nobody can evict me and added the quitting early experiment.
@@ -380659,6 +380944,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds short scenes written to be read out loud or acted or turned into a video. Newest first.
 
+- [Not while I'm here part three: I'm a monkey](not-while-im-here-part-3.md): the werewolf poster was only meant for the fighter and now a crowd's shaking it at Sun Wukong who has a tail and a peach stand. He keeps telling them that he's a monkey. Jesus puts a hand on his shoulder and says some good news and the crowd gets so mad that they ball up their own posters to throw at him. Then the fighter and the merchant find out that they've got the same name.
 - [Not while I'm here part two: Do not feed](not-while-im-here-part-2.md): the soldiers back down the hill and try the silent treatment because the spear didn't work. By morning there's a poster up that says that Jesus associates with werewolf men and that nobody should feed him or house him or talk to him. The fighter offers to leave. Jesus puts a hand on his furry shoulder and thanks him and walks into town. Then a scared man gets asked one question and a girl with charcoal fixes the drawing.
 - [Not while I'm here](not-while-im-here.md): a comedy where a cheerful fighter with red fur and a tail stops the first nail at the crucifixion with the back of his hand and then sits down in the dirt and smiles at the Roman army. Jesus asks him not to hurt anybody. A donkey keeps drowning out his name. Then there's a parable about a carpenter who had every piece of a table and kept putting it together wrong.
 
@@ -380671,7 +380957,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 **Emotional energy:** You walk into a room and it goes quiet. You know what they were talking about. You put on a great big smile and you try to take up less space and there's a hand on your shoulder that isn't in any hurry to let go.
 
-*This is a made-up comedy and it picks up right where [Not while I'm here](not-while-im-here.md) left off. The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/and-then-they-gave-him-a-picture.md).*
+*This is a made-up comedy and it picks up right where [Not while I'm here](not-while-im-here.md) left off. The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/and-then-they-gave-him-a-picture.md). The story keeps going in [part three](not-while-im-here-part-3.md).*
 
 ## Who's in it:
 
@@ -380962,6 +381248,248 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 ## The part about the poster is real:
 
 Nobody has to go back two thousand years for that one. City officials in the United States put up signs asking drivers not to hand money to the people standing at the light. [One of them in New Hampshire in 2017](https://www.nhpr.org/nh-news/2017-07-24/anti-panhandling-signs-go-up-in-manchester) said "Your generosity could lead to a fatality." The signs ask people to give to a charity instead. When [some went up in one Florida county](https://news.wfsu.org/wfsu-local-news/2023-07-12/blue-anti-panhandling-signs-at-leon-county-intersections-ignite-debate-on-social-media) people wrote in to say that it reminded them of the signs at the zoo.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
+================================================================================
+
+# Not while I'm here part three: I'm a monkey
+
+**Emotional energy:** You hear somebody yelling a street over and you know what they're yelling about. It's you. Then you get around the corner and there's a stranger standing there getting all of it.
+
+*This is a made-up comedy. It picks up after [part one](not-while-im-here.md) and [part two](not-while-im-here-part-2.md). The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/it-was-only-supposed-to-be-about-me.md).*
+
+## Who's in it:
+
+- **THE FIGHTER:** red fur and a tail. He's on a poster.
+- **JESUS:** he's on the same poster in smaller letters.
+- **SUN WUKONG:** gold fur and a tail and a gold band around his head. He's more than five hundred years old. He used to be a king and once he beat up most of the army of heaven. He sells peaches now and he'd like for it to stay quiet.
+- **THE POINTING MAN** and **THE WOMAN WITH THE FIST** and about ten other people with posters.
+- **A GIRL WITH A PIECE OF CHARCOAL.**
+- **A HAY CART:** it's got six feet.
+
+## For the last time:
+
+*Late morning. JESUS and THE FIGHTER are walking along and splitting a loaf of bread. It's the best that THE FIGHTER's felt all day. Then there's yelling from the next street over.*
+
+**VOICE:** *(from around the corner)* For the LAST TIME. I'm a *MONKEY.*
+
+*JESUS and THE FIGHTER stop chewing. They look at each other. THE FIGHTER looks at his own tail.*
+
+*Around the corner there's a little stall with a striped awning. There are peaches in three perfect pyramids. SUN WUKONG's standing behind them with his palm flat on his face. There are a dozen people crowded up in front of him and every one of them's got the poster.*
+
+**POINTING MAN:** *(jabbing his finger at the paper)* It's YOU!
+
+*SUN WUKONG drags his hand down off of his face.*
+
+**SUN WUKONG:** Okay. What color am I?
+
+**POINTING MAN:** ...Gold.
+
+**SUN WUKONG:** What color's *he?*
+
+*The man checks.*
+
+**POINTING MAN:** Red.
+
+**SUN WUKONG:** So!
+
+**POINTING MAN:** So you *dyed* it!
+
+*The palm goes back on the face. It hits the gold band.* Ding.
+
+**WOMAN WITH THE FIST:** It's got a tail! *He's* got a tail!
+
+**SUN WUKONG:** Lots of people have a tail!
+
+*Nobody else on the street has a tail.*
+
+**SUN WUKONG:** Look. It says *werewolf.* That's a wolf. A wolf goes *(he howls)* and a monkey goes *(he does the monkey one)*.
+
+*He hears himself. He used to have a throne. He's standing in the road and making monkey noises for a man who's holding a turnip.*
+
+*His voice drops.*
+
+**SUN WUKONG:** Please leave me alone. I'm just trying to sell some peaches. Nobody has to start a fight.
+
+*There's a long iron staff leaning on the stall. He could put this whole street on the moon with it. He puts his foot on it and he slides it under the table where nobody can see it.*
+
+*In the back THE FIGHTER's got one hand halfway up in the air. He was going to wave.*
+
+**SUN WUKONG:** I'm not him! I don't even *know* him! Whoever that guy is he's got nothing to do with me!
+
+*THE FIGHTER's hand goes back down. His tail wraps itself around his own leg.*
+
+*JESUS sees that. He hands THE FIGHTER the rest of the bread. Then he starts walking.*
+
+## Are you going to buy something:
+
+*He goes the long way around so that he ends up behind the stall. He walks up in back of SUN WUKONG and he puts a hand on his shoulder.*
+
+*SUN WUKONG goes stiff all over. His eyes squeeze shut. He's got twelve of them in front of him and now there's one in back. He waits for it.*
+
+*It doesn't do anything. It's just a hand.*
+
+**SUN WUKONG:** *(he doesn't turn around)* Are you going to hit me?
+
+**JESUS:** No.
+
+**SUN WUKONG:** Are you going to buy something?
+
+**JESUS:** I haven't got any money.
+
+**SUN WUKONG:** *(a sigh from way down)* Okay.
+
+*JESUS looks out at all of them. He doesn't raise his voice. He says it like he's telling them that supper's on.*
+
+**JESUS:** I'm here to bring the good news. I'm here to change this world toward the kingdom of heaven.
+
+*Nobody says anything.*
+
+*THE POINTING MAN slides his eyes over to THE WOMAN WITH THE FIST. She slides hers over to the man with the turnip. He looks at the next one. It goes all the way around the crowd like that and it gets back to THE POINTING MAN. Nobody knew.*
+
+*Heads start shaking. THE POINTING MAN puts his palm flat on his face. For a second he and SUN WUKONG are standing there across the peaches from each other in the exact same pose.*
+
+**POINTING MAN:** Oh for crying out loud. It's *this* guy.
+
+*His other hand closes. The poster's in it.* Crunch.
+
+*Crunch. Crunch crunch crunch.*
+
+*A paper ball sails over the peaches and bounces off of JESUS's forehead.*
+
+***Pip.***
+
+*Then another one. Pip. Pip pip. THE FIGHTER takes one step and JESUS gives him a very small shake of the head. THE FIGHTER stays put. It costs him something.*
+
+*JESUS isn't looking at the paper balls. He's looking at the crowd. He goes from one hand to the next hand to the next hand. They're all empty.*
+
+*He gets a little bit of a smile.*
+
+**WOMAN WITH THE FIST:** What's he *smiling* at?
+
+*That does it. They storm off. Somebody's sleeve catches the end pyramid and a dozen peaches go rolling out into the road.*
+
+*Then it's quiet.*
+
+*SUN WUKONG looks at the empty street for a while. He picks up a peach. It's got a big bruise on it. He rubs it on his kilt. He puts it back on the pile with the bad side down.*
+
+**SUN WUKONG:** That was lunch rush.
+
+*Behind him THE FIGHTER lets out a sigh so long that the awning flaps.*
+
+## I'm the guy:
+
+*THE FIGHTER walks up to the stall. He's got his hands stuffed in his belt. He can't figure out what to do with the rest of himself.*
+
+**FIGHTER:** That's me. On the poster. I'm the guy.
+
+*SUN WUKONG looks at him. He looks at the fur. He looks at the tail. He takes his time about it.*
+
+**SUN WUKONG:** You're the werewolf.
+
+**FIGHTER:** Ape.
+
+**SUN WUKONG:** Monkey.
+
+**FIGHTER:** Nice.
+
+*Neither one of them knows what goes next.*
+
+**FIGHTER:** I'm really sorry. It was only supposed to be about me. I said this morning that I should go. If I'd have just gone then you wouldn't...
+
+**SUN WUKONG:** Would you have taken all of the posters with you?
+
+*THE FIGHTER opens his mouth. Nothing's in there.*
+
+**SUN WUKONG:** Then it'd be the same street and the same twelve people. And I'd be by myself.
+
+*He's lining up the peaches so that he doesn't have to look at anybody.*
+
+**SUN WUKONG:** I told them that I didn't know you. I said that you had nothing to do with me. You were standing right there.
+
+**FIGHTER:** That's okay. You *don't* know me.
+
+**SUN WUKONG:** No. But I knew what they'd do to you. And I pointed.
+
+*Nobody says anything for a second. Then THE FIGHTER gets down on his knees and starts picking peaches up out of the road. SUN WUKONG watches him do four of them. Then he gets down there too.*
+
+## How do you spell peaches:
+
+*JESUS has picked up one of the paper balls. He opens it up on the table. He smooths it flat with his palm and he does it gently. Then he turns it over.*
+
+*The back's blank.*
+
+**JESUS:** How do you spell *peaches?*
+
+*A small hand with charcoal all over it reaches up over the edge of the table and takes the paper away from him.*
+
+**GIRL:** I'll do it.
+
+*Then there's a sound like a building falling into another building. It's THE FIGHTER's stomach. Every peach on the stall starts to roll. SUN WUKONG catches them with two hands and two feet and a tail.*
+
+**SUN WUKONG:** When did you last *eat?*
+
+**FIGHTER:** I had some bread! I don't have any money though.
+
+**SUN WUKONG:** No. Of course you don't. *(He looks at JESUS. He looks at THE FIGHTER. He gives up and holds out a peach.)* Go easy. They make you live forever.
+
+*THE FIGHTER's already eaten it. He ate the pit.*
+
+**FIGHTER:** They do *what?*
+
+*He wipes his hand off on his pants and sticks it out.*
+
+**FIGHTER:** I'm...
+
+*A herd of geese goes by. We don't hear it. We see SUN WUKONG hear it. He quits moving. Even his tail quits.*
+
+**SUN WUKONG:** Say that again.
+
+*THE FIGHTER says it again. More geese.*
+
+**SUN WUKONG:** That's *my* name.
+
+**FIGHTER:** No it's mine! My grandpa gave it to me!
+
+*SUN WUKONG sits down on a crate. In all of his years he's been called a thief. They called him a stable boy when they'd promised him that he'd be somebody. Since about nine o'clock this morning he's been a werewolf.*
+
+**SUN WUKONG:** *(you can hardly hear him)* Somebody named a *kid* after me?
+
+*THE FIGHTER grins. The hand goes behind his head. It isn't the awkward one this time.*
+
+*JESUS sits down on the other crate. THE GIRL holds up the sign. It's a little crinkled. If the sun's behind it then you can just make out some fangs coming through from the other side.*
+
+> **PEACHES**
+>
+> **WOLFS OK**
+
+**SUN WUKONG:** I'm not a...
+
+*He looks at THE FIGHTER. THE FIGHTER's got juice running down to both elbows and he's never been so happy.*
+
+*SUN WUKONG takes the sign. He hangs it up right in the front.*
+
+*Down at the corner THE POINTING MAN's still there. Everybody else went home. He's looking at his own hands like he can't remember what he used to do with them.*
+
+*JESUS holds up a peach where he can see it.*
+
+*The man doesn't take it. He doesn't leave either.*
+
+**HAY CART:** WE'RE RIGHT BEHIND YOU LORD! ARE THOSE PEACHES?
+
+*Black.*
+
+## The idea that it grew from in the author's own words:
+
+> as Jesus and the red-furred fighter are walking through the town and they see sun Wukong someone who also kind of looks like a werewolf animal Human hybrid being kind of bullied by people holding up the beware werewolf man poster so the kind of energy here is oh no this poster that was just meant for the fighter is causing others to be bullied and harassed as a side effect such as Sun Wukong and you can hear some Wukong kind of arguing with the bullies in the distance where it's like Sun Wukong is facepalming shaking his head trying to explain he's not the dude in the poster please leave him alone he's just trying to sell some items as a merchant no need to start a fight with him as the townsfolk are furiously pointing at the wanted picture shaking their head shaking their fist kind of thing and then Jesus walks up behind sun Wukong and puts his hand on his shoulder and says I'm here to bring the good news I'm here to change this world towards the kingdom of heaven and then as Jesus is saying this the angry onlookers start side-eying Jesus looking at each other shaking their head in facepalming and crumpling up the beware werewolf man poster in their hand and some of them throwing the paper balls at Jesus and then the crowd storms off what sun wukong kind of looking sad and Jesus with a knowing slight smile as the red-furred fighter kind of sighs in the background
+
+*The only change is that the fighter's name is left out just like it was in the other two parts.*
+
+## The part about the name is real:
+
+Sun Wukong is the Monkey King from a Chinese novel that got printed in the 1500s. In it he [eats the peaches of immortality](https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-pilgrim2.html) and he spends five hundred years stuck under a mountain and he ends up walking a holy man to where he needs to go. The gold band on his head was [a trick](https://journeytothewestresearch.com/tag/popular-media/page/6/) and it squeezes. And the fighter in this story really is [named after him](https://nerdist.com/article/this-monkey-inspired-dragon-ball-z/). It's the same name read in Japanese.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md
@@ -396082,7 +396610,7 @@ The first two 45-second films show the first scene. Goku interrupts the crucifix
 - [2257.mp4](2257.mp4) opens in anime style with a wide view of the crowd and the mountains. [Download the anime version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2257.mp4)
 - [2266.mp4](2266.mp4) is part two and it runs 45 seconds in 3D. The soldiers back away and then posters go up around town that say "Beware Jesus associates with werewolf men." Goku asks if he should leave. Jesus puts a hand on his shoulder and thanks him and they walk into town past a frightened crowd. [Download part two](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2266.mp4)
 
-Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md) and [a deep dive on the part two video](../ai-research-library/opus-5.6/general-reflections/so-whats-rent.md).
+Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md) and [a deep dive on the part two video](../ai-research-library/opus-5.6/general-reflections/so-whats-rent.md). The story keeps going in [a script for part three](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md) where the poster gets a peach merchant named Sun Wukong in trouble.
 
 ### The spoken words in part two:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** You walk into a room and it goes quiet. You know what they were talking about. You put on a great big smile and you try to take up less space and there's a hand on your shoulder that isn't in any hurry to let go.
 
-*This is a made-up comedy and it picks up right where [Not while I'm here](not-while-im-here.md) left off. The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/and-then-they-gave-him-a-picture.md).*
+*This is a made-up comedy and it picks up right where [Not while I'm here](not-while-im-here.md) left off. The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/and-then-they-gave-him-a-picture.md). The story keeps going in [part three](not-while-im-here-part-3.md).*
 
 ## Who's in it:
 
