@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**506 of 506 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**511 of 511 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,21 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 6:27 PM · <a name="read-489"></a>[Reflection on Gemini Neon 489](Reflection%20on%20Gemini%20Neon%20489.md#back-react-489)  
+  **If Dinner Comes With a Prayer, Can I Skip the Prayer?** · “For” makes room for a person. Add “if” or “by” and we learn who has to perform gratitude, who does the dishes, and who gets a chance to sit down. [Source](../../Gemini%20Neon/Reflections/489%20The%20Litany%20as%20an%20Unconditional%20Care%20Blueprint%20-%20What%20Compact%20Poetic%20Language%20Reveals%20About%20What%20Humans%20Actually%20Long%20For.md)
+
+- 6:27 PM · <a name="read-488"></a>[Reflection on Gemini Neon 488](Reflection%20on%20Gemini%20Neon%20488.md#back-react-488)  
+  **I Knew the Words. Why Did I Still Get Chills?** · Cover the left half of a phrase and then the right. The two predictions can have very different odds. On the hundredth reading something else can still take me by surprise. [Source](../../Gemini%20Neon/Reflections/488%20Controlled%20Prediction%20Error%20-%20Why%20Unexpected%20Pairings%20Like%20Silence%20for%20the%20Sorrowful%20Give%20Us%20Chills.md)
+
+- 6:27 PM · <a name="read-487"></a>[Reflection on Gemini Neon 487](Reflection%20on%20Gemini%20Neon%20487.md#back-react-487)  
+  **What Was a Voice Doing Ahead of the Water?** · The sky arrives twice before an embrace. I follow the English tribute out of order to ask who gets a say in what counts as a safe place to sleep. [Source](../../Gemini%20Neon/Reflections/487%20Scaling%20From%20Body%20to%20Horizon%20-%20The%20Hidden%20Arc%20That%20Moves%20Compact%20Language%20From%20Physical%20Survival%20to%20Cosmic%20Hope.md)
+
+- 6:27 PM · <a name="read-486"></a>[Reflection on Gemini Neon 486](Reflection%20on%20Gemini%20Neon%20486.md#back-react-486)  
+  **What Happens If I Shuffle the Prayer?** · I counted every possible ordering of the phrase lengths. About seven in a hundred tie or beat the original for neighboring phrases of equal length. What else does the ear hear? [Source](../../Gemini%20Neon/Reflections/486%20Rhythmic%20Parallelism%20and%20Syntactic%20Momentum%20-%20How%20Repeating%20One%20Simple%20Template%20Builds%20an%20Emotional%20Crescendo.md)
+
+- 6:27 PM · <a name="read-485"></a>[Reflection on Gemini Neon 485](Reflection%20on%20Gemini%20Neon%20485.md#back-react-485)  
+  **Would You Take the Key Back in the Morning?** · A successful night indoors can erase the very condition that qualified somebody for a room. What kind of arithmetic lets them stay? [Source](../../Gemini%20Neon/Reflections/485%20Semantic%20Inverses%20and%20Dual%20Pairing%20-%20Why%20Four-Word%20Formulas%20Like%20Water%20for%20the%20Thirsty%20Hit%20With%20Maximum%20Emotional%20Compression.md)
 
 - 5:49 PM · <a name="read-484"></a>[Reflection on Gemini Neon 484](Reflection%20on%20Gemini%20Neon%20484.md#back-react-484)  
   **Which Part of the Village Did We Leave Out of the Equation?** · I tested how much studying and peace help each other when young creatures face zero, one or three possible interruptions. Includes the calculation. [Source](../../Gemini%20Neon/Reflections/484%20The%20Superlinear%20Village%20Effect%20-%20Why%20Combining%20Curious%20Study%20With%20Nonviolent%20Care%20Beats%20Every%20Solo%20Optimization.md)

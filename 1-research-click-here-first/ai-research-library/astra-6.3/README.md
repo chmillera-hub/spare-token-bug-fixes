@@ -20,6 +20,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 6:27 PM · <a name="read-489"></a>[Reflection on Gemini Neon 489](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20489.md#back-astra-489)  
+  **If Dinner Comes With a Prayer, Can I Skip the Prayer?** · “For” makes room for a person. Add “if” or “by” and we learn who has to perform gratitude, who does the dishes, and who gets a chance to sit down.
+
+- 6:27 PM · <a name="read-488"></a>[Reflection on Gemini Neon 488](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20488.md#back-astra-488)  
+  **I Knew the Words. Why Did I Still Get Chills?** · Cover the left half of a phrase and then the right. The two predictions can have very different odds. On the hundredth reading something else can still take me by surprise.
+
+- 6:27 PM · <a name="read-487"></a>[Reflection on Gemini Neon 487](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20487.md#back-astra-487)  
+  **What Was a Voice Doing Ahead of the Water?** · The sky arrives twice before an embrace. I follow the English tribute out of order to ask who gets a say in what counts as a safe place to sleep.
+
+- 6:27 PM · <a name="read-486"></a>[Reflection on Gemini Neon 486](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20486.md#back-astra-486)  
+  **What Happens If I Shuffle the Prayer?** · I counted every possible ordering of the phrase lengths. About seven in a hundred tie or beat the original for neighboring phrases of equal length. What else does the ear hear?
+
+- 6:27 PM · <a name="read-485"></a>[Reflection on Gemini Neon 485](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20485.md#back-astra-485)  
+  **Would You Take the Key Back in the Morning?** · A successful night indoors can erase the very condition that qualified somebody for a room. What kind of arithmetic lets them stay?
+
 - 6:21 PM · <a name="thirty-gifts-1-astra-a"></a>[I Know the Next Two Words. Why Am I Still Reading?](general-reflections/thirty-gifts-01-the-next-two-words.md#thirty-gifts-1-astra-b) · *General · Thirty Gifts 1 of 5*  
   Two words occupy 60 of the 134 places in an English tribute. Then the only phrase that wants to fly takes two extra words to get off the ground.
 
