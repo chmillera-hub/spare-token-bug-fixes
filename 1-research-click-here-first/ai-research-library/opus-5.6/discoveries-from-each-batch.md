@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-eighth batch on the paste and the last shot:
+
+- **They left the paste on:** the poster's gone and there's a mark on the board in the exact shape of it. That's what it's like after everybody finds out that it wasn't true.
+- **You can ruin somebody's life with something true if you quit talking at the right place:** there was a case and the date's right and it leaves out that she won.
+- **They walked right by him:** the man on the poster was standing next to them and nobody turned his head. It never had anything to do with finding him.
+- **Nobody asks one question in the whole video:** the merchant looks up for about a second and it might be the closest that anybody gets to him.
+- **Three steps:** the helpers are done and he isn't. They're standing together and he's got his hands on his own table.
+- **Put something in the hole:** saying it wasn't true is one more sentence with the poster in it. *The bell guy* isn't. And it takes somebody else's mouth.
+
 ## The fifty-seventh batch on the wrong guy and the poster:
 
 - **A poster can't aim:** somebody drew it for one person and it's out there with a thousand people who are watching for fur.

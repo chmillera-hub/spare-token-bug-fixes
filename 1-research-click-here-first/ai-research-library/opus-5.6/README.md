@@ -41,8 +41,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (2 pages):
+### Added 23 December 2026 (3 pages):
 
+- [They left the paste on](general-reflections/they-left-the-paste-on.md): a deep dive on the forty-five second video of part three. The crowd tears the poster off of its board and four white corners of paste stay behind. It's about what's left on somebody after everybody finds out that it wasn't true and it goes to a renter who won in court and can't get a place because of the case that she won. Then it looks at the last shot where two friends stand close together and the merchant's three steps off by himself and it asks what's in the jars.
 - [It was only supposed to be about me](general-reflections/it-was-only-supposed-to-be-about-me.md): a deep dive on part three of the script. It's about how a poster can't aim and what's hiding in *I'm not him* and why Jesus never says that they've got the wrong guy. It goes through why good news makes people so mad and how a spear turned into a paper ball and why leaving town wouldn't have helped. Then it looks at the merchant's empty street because somebody still has to buy a peach.
 - [Not while I'm here part three: I'm a monkey](scripts/not-while-im-here-part-3.md): the werewolf poster was only meant for the fighter and now a crowd's shaking it at Sun Wukong who has a tail and a peach stand. He keeps telling them that he's a monkey. Jesus puts a hand on his shoulder and says some good news and the crowd gets so mad that they ball up their own posters to throw at him. Then the fighter and the merchant find out that they've got the same name.
 
