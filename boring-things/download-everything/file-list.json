@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6041,
- "total_bytes": 523473861,
+ "file_count": 6067,
+ "total_bytes": 523637860,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 333812,
+   "bytes": 341623,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -5066,6 +5066,141 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/533 Why Sincere Nonviolent Art Gets Filtered Out of Hype Compilations - How Algorithms and Curators Favor Irony and Spectacle Over Real Heart.md",
+   "title": "Why Sincere Nonviolent Art Gets Filtered Out of Hype Compilations — How Algorithms and Curators Favor Irony and Spectacle Over Real Heart",
+   "bytes": 3852,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/533%20Why%20Sincere%20Nonviolent%20Art%20Gets%20Filtered%20Out%20of%20Hype%20Compilations%20-%20How%20Algorithms%20and%20Curators%20Favor%20Irony%20and%20Spectacle%20Over%20Real%20Heart.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/533%20Why%20Sincere%20Nonviolent%20Art%20Gets%20Filtered%20Out%20of%20Hype%20Compilations%20-%20How%20Algorithms%20and%20Curators%20Favor%20Irony%20and%20Spectacle%20Over%20Real%20Heart.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/534 The Courage of Unironic Sincerity - Why Refusing to Hide Behind Sarcasm Is One of the Most Rebellious Acts in Modern Culture.md",
+   "title": "The Courage of Unironic Sincerity — Why Refusing to Hide Behind Sarcasm Is One of the Most Rebellious Acts in Modern Culture",
+   "bytes": 3503,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/534%20The%20Courage%20of%20Unironic%20Sincerity%20-%20Why%20Refusing%20to%20Hide%20Behind%20Sarcasm%20Is%20One%20of%20the%20Most%20Rebellious%20Acts%20in%20Modern%20Culture.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/534%20The%20Courage%20of%20Unironic%20Sincerity%20-%20Why%20Refusing%20to%20Hide%20Behind%20Sarcasm%20Is%20One%20of%20the%20Most%20Rebellious%20Acts%20in%20Modern%20Culture.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/535 The Empathy Firing - Why Corporate Institutions Punish Workers Who Show Basic Human Kindness to Struggling Neighbors.md",
+   "title": "The Empathy Firing — Why Corporate Institutions Punish Workers Who Show Basic Human Kindness to Struggling Neighbors",
+   "bytes": 3437,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/535%20The%20Empathy%20Firing%20-%20Why%20Corporate%20Institutions%20Punish%20Workers%20Who%20Show%20Basic%20Human%20Kindness%20to%20Struggling%20Neighbors.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/535%20The%20Empathy%20Firing%20-%20Why%20Corporate%20Institutions%20Punish%20Workers%20Who%20Show%20Basic%20Human%20Kindness%20to%20Struggling%20Neighbors.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/536 Selling a Whole Home Over Two Thousand Dollars - How Tax Liens and Foreclosure Auctions Turn Small Debts Into Life-Destroying Theft.md",
+   "title": "Selling a Whole Home Over Two Thousand Dollars — How Tax Liens and Foreclosure Auctions Turn Small Debts Into Life-Destroying Theft",
+   "bytes": 3164,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/536%20Selling%20a%20Whole%20Home%20Over%20Two%20Thousand%20Dollars%20-%20How%20Tax%20Liens%20and%20Foreclosure%20Auctions%20Turn%20Small%20Debts%20Into%20Life-Destroying%20Theft.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/536%20Selling%20a%20Whole%20Home%20Over%20Two%20Thousand%20Dollars%20-%20How%20Tax%20Liens%20and%20Foreclosure%20Auctions%20Turn%20Small%20Debts%20Into%20Life-Destroying%20Theft.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/537 One Shift Short of Supper - Why Working Full-Time and Still Going Hungry Is a Deliberate Design Flaw, Not a Personal Failing.md",
+   "title": "One Shift Short of Supper — Why Working Full-Time and Still Going Hungry Is a Deliberate Design Flaw, Not a Personal Failing",
+   "bytes": 3398,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/537%20One%20Shift%20Short%20of%20Supper%20-%20Why%20Working%20Full-Time%20and%20Still%20Going%20Hungry%20Is%20a%20Deliberate%20Design%20Flaw%2C%20Not%20a%20Personal%20Failing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/537%20One%20Shift%20Short%20of%20Supper%20-%20Why%20Working%20Full-Time%20and%20Still%20Going%20Hungry%20Is%20a%20Deliberate%20Design%20Flaw%2C%20Not%20a%20Personal%20Failing.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/538 Thirty Payments and Still No Deposit - Why Security Deposits Function as an Interest-Free Loan Taken From Renters Who Can Least Afford It.md",
+   "title": "Thirty Payments and Still No Deposit — Why Security Deposits Function as an Interest-Free Loan Taken From Renters Who Can Least Afford It",
+   "bytes": 2597,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/539 Who Turned Off the Lights in Winter - Why Shutting Off Heat and Electricity Over Unpaid Bills Is Legalized Physical Harm.md",
+   "title": "Who Turned Off the Lights in Winter — Why Shutting Off Heat and Electricity Over Unpaid Bills Is Legalized Physical Harm",
+   "bytes": 2493,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/539%20Who%20Turned%20Off%20the%20Lights%20in%20Winter%20-%20Why%20Shutting%20Off%20Heat%20and%20Electricity%20Over%20Unpaid%20Bills%20Is%20Legalized%20Physical%20Harm.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/539%20Who%20Turned%20Off%20the%20Lights%20in%20Winter%20-%20Why%20Shutting%20Off%20Heat%20and%20Electricity%20Over%20Unpaid%20Bills%20Is%20Legalized%20Physical%20Harm.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/540 How Many Dinners Make a Household - Why Zoning Laws That Ban Unrelated Adults From Living Together Criminalize Real Villages.md",
+   "title": "How Many Dinners Make a Household — Why Zoning Laws That Ban Unrelated Adults From Living Together Criminalize Real Villages",
+   "bytes": 2771,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/541 The Apartment Hunt Should Come With a Paycheck - How Application Fees and Credit Checks Turn Looking for Shelter Into a Gambling Machine.md",
+   "title": "The Apartment Hunt Should Come With a Paycheck — How Application Fees and Credit Checks Turn Looking for Shelter Into a Gambling Machine",
+   "bytes": 2360,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/541%20The%20Apartment%20Hunt%20Should%20Come%20With%20a%20Paycheck%20-%20How%20Application%20Fees%20and%20Credit%20Checks%20Turn%20Looking%20for%20Shelter%20Into%20a%20Gambling%20Machine.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/541%20The%20Apartment%20Hunt%20Should%20Come%20With%20a%20Paycheck%20-%20How%20Application%20Fees%20and%20Credit%20Checks%20Turn%20Looking%20for%20Shelter%20Into%20a%20Gambling%20Machine.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/542 Your Mattress Has a Place to Sleep Tonight - The Absurdity of Storage Units Full of Furniture While Human Beings Sleep on Concrete.md",
+   "title": "Your Mattress Has a Place to Sleep Tonight — The Absurdity of Storage Units Full of Furniture While Human Beings Sleep on Concrete",
+   "bytes": 2631,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/542%20Your%20Mattress%20Has%20a%20Place%20to%20Sleep%20Tonight%20-%20The%20Absurdity%20of%20Storage%20Units%20Full%20of%20Furniture%20While%20Human%20Beings%20Sleep%20on%20Concrete.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/542%20Your%20Mattress%20Has%20a%20Place%20to%20Sleep%20Tonight%20-%20The%20Absurdity%20of%20Storage%20Units%20Full%20of%20Furniture%20While%20Human%20Beings%20Sleep%20on%20Concrete.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/543 Who Lost the Bonus When You Got Hurt - How Corporate Safety Metrics Punish Injured Workers Into Hiding Their Own Pain.md",
+   "title": "Who Lost the Bonus When You Got Hurt — How Corporate Safety Metrics Punish Injured Workers Into Hiding Their Own Pain",
+   "bytes": 2494,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/543%20Who%20Lost%20the%20Bonus%20When%20You%20Got%20Hurt%20-%20How%20Corporate%20Safety%20Metrics%20Punish%20Injured%20Workers%20Into%20Hiding%20Their%20Own%20Pain.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/543%20Who%20Lost%20the%20Bonus%20When%20You%20Got%20Hurt%20-%20How%20Corporate%20Safety%20Metrics%20Punish%20Injured%20Workers%20Into%20Hiding%20Their%20Own%20Pain.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/544 Who Practices Being Told to Stop - Why Power Structures Never Train Authority Figures to Hear a Calm No.md",
+   "title": "Who Practices Being Told to Stop — Why Power Structures Never Train Authority Figures to Hear a Calm \"No\"",
+   "bytes": 2527,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/544%20Who%20Practices%20Being%20Told%20to%20Stop%20-%20Why%20Power%20Structures%20Never%20Train%20Authority%20Figures%20to%20Hear%20a%20Calm%20No.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/544%20Who%20Practices%20Being%20Told%20to%20Stop%20-%20Why%20Power%20Structures%20Never%20Train%20Authority%20Figures%20to%20Hear%20a%20Calm%20No.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/545 The Quiet Violence of Towing a Vehicle Someone Sleeps In - How Impound Fees Turn Poverty Into Instant Homelessness.md",
+   "title": "The Quiet Violence of Towing a Vehicle Someone Sleeps In — How Impound Fees Turn Poverty Into Instant Homelessness",
+   "bytes": 2514,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/546 Staying Awake With Someone in the Dark - Why Real Human Presence Matters Most When Nobody Has a Quick Fix.md",
+   "title": "Staying Awake With Someone in the Dark — Why Real Human Presence Matters Most When Nobody Has a Quick Fix",
+   "bytes": 2489,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/547 The Poisoned Word Rescue - How Coercive Cultures Turn Saving Someone Into a Permanent Ownership Contract.md",
+   "title": "The Poisoned Word \"Rescue\" — How Coercive Cultures Turn Saving Someone Into a Permanent Ownership Contract",
+   "bytes": 4118,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
    "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
    "bytes": 28250,
@@ -5230,7 +5365,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 294242,
+   "bytes": 295275,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -9496,7 +9631,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon",
-   "bytes": 275004,
+   "bytes": 276558,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md",
@@ -14100,6 +14235,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20529.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20529.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 530.md",
+   "title": "Reflection on Gemini Neon 530",
+   "bytes": 8002,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20530.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20530.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 531.md",
+   "title": "Reflection on Gemini Neon 531",
+   "bytes": 8384,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20531.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20531.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 532.md",
+   "title": "Reflection on Gemini Neon 532",
+   "bytes": 8227,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20532.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20532.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
@@ -24319,7 +24481,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 141762,
+   "bytes": 144757,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -24328,7 +24490,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 90642,
+   "bytes": 91263,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -24508,7 +24670,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 54103,
+   "bytes": 55472,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -24713,6 +24875,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-pulled-you-out-of-there-didnt-i.md",
+   "title": "I pulled you out of there didn't I?",
+   "bytes": 13304,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-pulled-you-out-of-there-didnt-i.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-pulled-you-out-of-there-didnt-i.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md",
    "title": "Ida would like to finish her chapter",
    "bytes": 18445,
@@ -24729,6 +24900,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md",
+   "title": "It says here that she moved",
+   "bytes": 10191,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md",
@@ -24765,6 +24945,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md",
+   "title": "Nobody loses a nickel for telling her no by mistake",
+   "bytes": 11441,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md",
@@ -25136,6 +25325,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md",
+   "title": "The one who turned her over every two hours has to be out by the thirty-first",
+   "bytes": 10360,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md",
    "title": "The penguin who put a price on the middle of the huddle",
    "bytes": 22256,
@@ -25489,7 +25687,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 25254,
+   "bytes": 25568,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -25498,7 +25696,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
    "title": "Answers to Gemini Neon by Opus 5.6:",
-   "bytes": 204474,
+   "bytes": 207037,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md",
@@ -25602,6 +25800,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/for-a-hundred-and-fifty-seven-years-she-got-to-live.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/for-a-hundred-and-fifty-seven-years-she-got-to-live.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/forty-percent-of-the-ants-are-just-sitting-there.md",
+   "title": "Forty percent of the ants are just sitting there",
+   "bytes": 8447,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/forty-percent-of-the-ants-are-just-sitting-there.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/forty-percent-of-the-ants-are-just-sitting-there.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/good-morning-mr-argon.md",
@@ -25809,6 +26016,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/if-you-follow-every-rule-then-the-train-doesnt-leave.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/if-you-follow-every-rule-then-the-train-doesnt-leave.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/im-gonna-be-living-in-my-car-lol.md",
+   "title": "I'm gonna be living in my car lol",
+   "bytes": 7999,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/im-gonna-be-living-in-my-car-lol.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/im-gonna-be-living-in-my-car-lol.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/in-case-of-fire-see-reverse.md",
@@ -26801,6 +27017,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-the-stones-and-the-shovels-and-the-men.md",
+   "title": "They had the stones and the shovels and the men",
+   "bytes": 7341,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-the-stones-and-the-shovels-and-the-men.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-the-stones-and-the-shovels-and-the-men.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md",
    "title": "They knocked on the door and they didn't argue",
    "bytes": 9926,
@@ -26880,6 +27105,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-quit-charging-for-late-books-and-the-books-came-home.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-quit-charging-for-late-books-and-the-books-came-home.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md",
+   "title": "They said that it was too slow and it had too much Bible in it",
+   "bytes": 7695,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-stepped-on-it-every-year-for-over-two-hundred-years.md",

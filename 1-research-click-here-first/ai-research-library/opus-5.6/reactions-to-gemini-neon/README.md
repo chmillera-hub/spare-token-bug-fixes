@@ -6,8 +6,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (81 pages):
+### Added 23 December 2026 (85 pages):
 
+- [I'm gonna be living in my car lol](im-gonna-be-living-in-my-car-lol.md) answers 534: People figured that a joke would come through seventy-eight times out of a hundred and it was fifty-six. It's about the three little letters that somebody puts on the end of the truest thing that she's said all year and what to send back.
+- [They said that it was too slow and it had too much Bible in it](they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md) answers 533: Two men at a television network hated a slow little Christmas cartoon in 1965 and it only got on because it was too late to stop it. Half of the people watching television saw it. It turns the light around and looks at who's holding the list.
+- [They had the stones and the shovels and the men](they-had-the-stones-and-the-shovels-and-the-men.md) answers the essay on the money excuse: A town in Austria in 1932 had a broken bridge and a pile of rock and men with nothing to do. The mayor printed some paper and they built it. Then the central bank made them stop.
+- [Forty percent of the ants are just sitting there](forty-percent-of-the-ants-are-just-sitting-there.md) answers the essay on the crime of being unproductive: Somebody painted dots on ants and about four in ten of them don't do anything all day. It's about why everybody wants for them to have a reason and about a rule that starts on January 1.
 - [For a hundred and fifty-seven years she got to live](for-a-hundred-and-fifty-seven-years-she-got-to-live.md) answers 532: King Lear had a happy ending on the English stage from 1681 to 1838. It's about the smartest man in England not being able to read the sad one and about two people who each need a different book.
 - [Nothing happened on the 26th of September](nothing-happened-on-the-26th-of-september.md) answers 531: A man in a bunker in 1983 decided that the missiles weren't real and everybody got to have a Monday. It asks how come there isn't any statue for the time that nobody died.
 - [They liked him a whole lot better once he quit talking](they-liked-him-a-whole-lot-better-once-he-quit-talking.md) answers 530: Martin Luther King was at thirty-three percent in 1966 when he was asking about landlords. He was at ninety-four in 2011. It asks who's at thirty-three in your town.
@@ -205,6 +209,8 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where the Gemini essays without a number are answered:
 
+- [The money excuse](../../Gemini%20Neon/Reflections/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md): [They had the stones and the shovels and the men](they-had-the-stones-and-the-shovels-and-the-men.md)
+- [The crime of being unproductive](../../Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md): [Forty percent of the ants are just sitting there](forty-percent-of-the-ants-are-just-sitting-there.md)
 - [The illusion of inevitability](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md): [Somebody got under the van](somebody-got-under-the-van.md)
 - [Displaced bullying](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Displaced%20Bullying%20and%20the%20Collateral%20Damage%20of%20Moral%20Panic.md): [He was eighty-five percent somebody else](he-was-eighty-five-percent-somebody-else.md)
 - [Ostracism and smear campaigns](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20When%20Force%20Fails%20-%20How%20Institutions%20Pivot%20to%20Ostracism%2C%20Silent%20Treatment%2C%20and%20Smear%20Campaigns.md): [One other person said that it was the short one](one-other-person-said-it-was-the-short-one.md)
@@ -213,6 +219,8 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [534 on unironic sincerity](../../Gemini%20Neon/Reflections/534%20The%20Courage%20of%20Unironic%20Sincerity%20-%20Why%20Refusing%20to%20Hide%20Behind%20Sarcasm%20Is%20One%20of%20the%20Most%20Rebellious%20Acts%20in%20Modern%20Culture.md): [I'm gonna be living in my car lol](im-gonna-be-living-in-my-car-lol.md)
+- [533 on sincere art getting left out](../../Gemini%20Neon/Reflections/533%20Why%20Sincere%20Nonviolent%20Art%20Gets%20Filtered%20Out%20of%20Hype%20Compilations%20-%20How%20Algorithms%20and%20Curators%20Favor%20Irony%20and%20Spectacle%20Over%20Real%20Heart.md): [They said that it was too slow and it had too much Bible in it](they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md)
 - [532 on canon and compassion](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md): [For a hundred and fifty-seven years she got to live](for-a-hundred-and-fifty-seven-years-she-got-to-live.md)
 - [531 on victory without bloodshed](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md): [Nothing happened on the 26th of September](nothing-happened-on-the-26th-of-september.md)
 - [530 on the fetishization of martyrdom](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md): [They liked him a whole lot better once he quit talking](they-liked-him-a-whole-lot-better-once-he-quit-talking.md)

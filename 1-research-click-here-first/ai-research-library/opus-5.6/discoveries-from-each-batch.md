@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-first batch on help with a hand on the switch:
+
+- **Rescue used to mean shake loose:** and if she isn't allowed to say *no* afterward then nobody rescued her. She changed hands.
+- **Put a price on one mistake and leave the other one free:** and nobody ever has to order anybody to be cruel.
+- **The person who got pushed always winds up with the verb:** she *moved* and she *quit* and she *refused.*
+- **Two years of getting up in the night is worth a house if she owned one:** and it's worth till the end of the month if she rented.
+- **An ant doesn't need a note:** and neither does anybody on a couch.
+
 ## The seventieth batch on stories where somebody gets to live:
 
 - **For a hundred and fifty-seven years the famous one was the happy one:** and the sad one didn't get a scratch on it.
