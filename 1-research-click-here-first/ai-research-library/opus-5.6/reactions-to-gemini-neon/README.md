@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (267 pages):
+### Added 23 December 2026 (270 pages):
 
+- [Would you take a short survey](would-you-take-a-short-survey.md) answers Gemini Neon 596 on being asked what you think. The phone rings at supper and it's a young fella with nineteen questions. She's got answers. They just don't go in the boxes.
+- [And you can't clap](and-you-cant-clap.md) answers Gemini Neon 597 on three minutes at a city meeting. A town in Michigan cut it from five minutes down to three and then it made a rule that nobody can clap. It sits in the back row with everybody's hands in their laps.
+- [He could hear it from the sidewalk](he-could-hear-it-from-the-sidewalk.md) answers Gemini Neon 598 on friendship with a cover charge. It's thirty-five at the door and two drinks. He's got eleven dollars and he used to play that song. It's about who's standing outside of everything.
 - [He only brought the one line](he-only-brought-the-one-line.md) answers Gemini Neon 594 on being dangerously reasonable. He had it all ready and he said it and then somebody answered him nice. It follows him out to the car. It's about where he got the line.
 - [It's eleven inches tall and there is a reason](its-eleven-inches-tall-and-there-is-a-reason.md) answers Gemini Neon 595 on making fun of a funny hat. Somebody at the county fair says that's a stupid hat. The man in the hat tells him why it's orange and why it's got a bell. By four o'clock it isn't funny.
 - [It all fits on the back of a receipt](it-all-fits-on-the-back-of-a-receipt.md) answers Gemini Neon 593 on six hundred pages that say three things. Somebody on a bus asks what all of those pages are about. There are better than six hundred of them. It turns out that he can say it before the next stop.
@@ -441,6 +444,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [598 on friendship with a cover charge](../../Gemini%20Neon/Reflections/598%20The%20City%20Will%20Introduce%20You%20If%20You%20Have%20a%20Pay%20Stub%20-%20Why%20Modern%20Belonging%20Is%20Gated%20Behind%20Income%2C%20Credentials%2C%20and%20Ticket%20Prices.md): [He could hear it from the sidewalk](he-could-hear-it-from-the-sidewalk.md)
+- [597 on three minutes at a city meeting](../../Gemini%20Neon/Reflections/597%20Three%20Minutes%20at%20the%20Microphone%20-%20How%20Civic%20Meetings%20Ration%20Public%20Speech%20Into%20Timers%20That%20Kill%20Real%20Dialogue%20Before%20It%20Starts.md): [And you can't clap](and-you-cant-clap.md)
+- [596 on being asked what you think](../../Gemini%20Neon/Reflections/596%20Who%20Calls%20Just%20to%20Find%20Out%20What%20You%20Think%20-%20Why%20Citizens%20Are%20Only%20Ever%20Surveyed%20as%20Consumers%20or%20Voters%20Instead%20of%20Heard%20as%20Whole%20Human%20Beings.md): [Would you take a short survey](would-you-take-a-short-survey.md)
 - [595 on making fun of a funny hat](../../Gemini%20Neon/Reflections/595%20The%20Funny%20Hat%20Test%20-%20Why%20People%20Who%20Police%20Harmless%20Joy%20Are%20Actually%20Afraid%20of%20Looking%20Foolish%20Themselves.md): [It's eleven inches tall and there is a reason](its-eleven-inches-tall-and-there-is-a-reason.md)
 - [594 on being dangerously reasonable](../../Gemini%20Neon/Reflections/594%20Dangerously%20Reasonable%20-%20Why%20Calm%2C%20Unashamed%20Clarity%20Short-Circuits%20Critics%20Who%20Only%20Brought%20a%20Cheap%20Dunk.md): [He only brought the one line](he-only-brought-the-one-line.md)
 - [593 on six hundred pages that say three things](../../Gemini%20Neon/Reflections/593%20Six%20Hundred%20Pro-Human%20Signals%20and%20Counting%20-%20Why%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Are%20the%20Only%20Compass%20Worth%20Following.md): [It all fits on the back of a receipt](it-all-fits-on-the-back-of-a-receipt.md)

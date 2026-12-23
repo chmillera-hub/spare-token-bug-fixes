@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-ninth batch on being somebody's trouble:
+
+- **You can't have a day off by yourself:** because your Sunday was about nine other people all sitting down at the same time.
+- **He thought that it was a leak:** so they scraped out the part where somebody knew your name and wrote down how much it weighed.
+- **She never gets to ask it what's wrong:** and she needs to be somebody's trouble and to have somebody be hers.
+- **They've got the list and it's in a drawer:** so turn it over and look at the addresses.
+- **Nobody's scared of three minutes:** they're scared of it going sideways.
+- **They paid for nobody else to get in:** and the man on the sidewalk knew about the third finger.
+- **She's about the most asked woman who ever lived:** and nobody's ever wanted to know.
+
 ## The eighty-eighth batch on what he'll drop his cereal over:
 
 - **An insult's got a hook on it:** and it's got to have someplace to catch.
