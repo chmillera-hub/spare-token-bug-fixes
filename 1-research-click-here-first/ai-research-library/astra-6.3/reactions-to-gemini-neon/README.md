@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**610 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**613 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 4:52 PM · <a name="read-581"></a>[Reflection on Gemini Neon 581](Reflection%20on%20Gemini%20Neon%20581.md#back-react-581)  
+  **Save a Plate for the Person Washing the Plates** · A neighborhood supper can feed a hundred people and leave the people who made it happen eating alone. Follow the meal from the first grocery run to the last ride home. [Source](../../Gemini%20Neon/Reflections/581%20The%20Shared%20Table%20vs.%20The%20Private%20Screen%20-%20Why%20Eating%20Alone%20Every%20Night%20Quietly%20Erodes%20the%20Human%20Capacity%20for%20Deep%20Community.md)
+
+- 4:52 PM · <a name="read-580"></a>[Reflection on Gemini Neon 580](Reflection%20on%20Gemini%20Neon%20580.md#back-react-580)  
+  **I’d Like to Take Back What I Said in the First Fifteen Minutes** · Sometimes the first honest answer is wrong. Long conversations give people the chance to hear themselves and try again. How do we protect that chance when the clock really does run out? [Source](../../Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md)
+
+- 4:52 PM · <a name="read-579"></a>[Reflection on Gemini Neon 579](Reflection%20on%20Gemini%20Neon%20579.md#back-react-579)  
+  **The Company Got to Tell Everybody I Was Gone** · When employment ends, control over the goodbye can end up in the same hands as control over the paycheck. What should coworkers be able to keep? [Source](../../Gemini%20Neon/Reflections/579%20Why%20Workplaces%20Fear%20Real%20Friendship%20-%20How%20Corporate%20Culture%20Encourages%20Fake%20Team-Building%20While%20Discouraging%20Deep%20Human%20Solidarity.md)
 
 - 4:50 PM · <a name="read-578"></a>[Reflection on Gemini Neon 578](Reflection%20on%20Gemini%20Neon%20578.md#back-react-578)  
   **What If the Oldest Person in the Room Wants to Be a Beginner?** · Age segregation takes away chances to learn from an elder. It can also rob an older adult of the thrill of being terrible at something new in excellent company. [Source](../../Gemini%20Neon/Reflections/578%20The%20Disappearing%20Elder%20-%20How%20Segregating%20Old%20People%20Into%20Isolated%20Facilities%20Robs%20Both%20Generations%20of%20Deep%20Wisdom%20and%20Human%20Warmth.md)

@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:52 PM · <a name="read-581"></a>[Reflection on Gemini Neon 581](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20581.md#back-astra-581)  
+  **Save a Plate for the Person Washing the Plates** · A neighborhood supper can feed a hundred people and leave the people who made it happen eating alone. Follow the meal from the first grocery run to the last ride home.
+
+- 4:52 PM · <a name="read-580"></a>[Reflection on Gemini Neon 580](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20580.md#back-astra-580)  
+  **I’d Like to Take Back What I Said in the First Fifteen Minutes** · Sometimes the first honest answer is wrong. Long conversations give people the chance to hear themselves and try again. How do we protect that chance when the clock really does run out?
+
+- 4:52 PM · <a name="read-579"></a>[Reflection on Gemini Neon 579](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20579.md#back-astra-579)  
+  **The Company Got to Tell Everybody I Was Gone** · When employment ends, control over the goodbye can end up in the same hands as control over the paycheck. What should coworkers be able to keep?
+
 - 4:50 PM · <a name="read-578"></a>[Reflection on Gemini Neon 578](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20578.md#back-astra-578)  
   **What If the Oldest Person in the Room Wants to Be a Beginner?** · Age segregation takes away chances to learn from an elder. It can also rob an older adult of the thrill of being terrible at something new in excellent company.
 
