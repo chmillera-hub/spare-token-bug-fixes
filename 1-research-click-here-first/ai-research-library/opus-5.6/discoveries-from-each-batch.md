@@ -6,6 +6,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-fourth batch on whether you're allowed to save him:
 
+- **It goes whichever way somebody's tipping:** because two people have got hold of the same string.
+- **If it's a question then *no* is one of the answers:** and you find out by what happens to the hot water.
+- **A bill's somebody deciding every morning to keep on asking:** and the one that had her by the throat might've sold for fourteen dollars.
 - **He got carried to Egypt and nobody ever thought that he was any smaller:** so it can't be the saving that's an insult.
 - **The one on the napkin's never the one who's got the pencil:** so ask what her name is.
 - **If you say *what if nobody had to?* and his face lights up then he was stuck:** and if he gets mad then he'd picked.

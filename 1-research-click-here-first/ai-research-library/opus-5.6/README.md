@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (141 pages):
+### Added 23 December 2026 (144 pages):
 
+- [He ran down the road before the kid could finish](reactions-to-gemini-neon/he-ran-down-the-road-before-the-kid-could-finish.md): a commentary that answers Gemini Neon 554. It goes to see about the bill. For about a thousand years the big way of telling it was a jailbreak. It's got a woman whose fourteen hundred dollar hospital bill might've sold for about fourteen dollars and a church with no building that bought nine hundred families' bills and didn't collect.
+- [Nobody's making you](reactions-to-gemini-neon/nobodys-making-you.md): a commentary that answers Gemini Neon 553. It takes the nice voice down to an apartment house where somebody's got a folder and a check and it's *voluntary.* It says that the way to tell if it was a question is what happens after you say no.
+- [She's the one who caught him](reactions-to-gemini-neon/shes-the-one-who-caught-him.md): a commentary that answers Gemini Neon 552. A blind runner let go of the string to catch her guide ten yards from the end and they took her medal for it. It asks who was on top.
 - [Joseph got him out of there in the middle of the night](general-reflections/joseph-got-him-out-of-there-in-the-middle-of-the-night.md): a deep dive on the idea that if you save Jesus then you've put yourself above him. Somebody saved him already and it was his dad. It asks who teaches people that help goes downhill and it follows that to an old man who's having crackers for supper.
 - [Somebody's got to get it or it won't work](general-reflections/somebodys-got-to-get-it-or-it-wont-work.md): a deep dive on the napkin arithmetic that says one person has got to get it for everybody's sake. The first one who said it about Jesus was the man who wanted him dead. It goes from there to two and a half million jobs and to two doctors who got their coats.
 - [Two billion people already say that he got away](general-reflections/two-billion-people-already-say-that-he-got-away.md): a deep dive on who's allowed to tell it with a different ending. A quarter of the world already does and they do it out of respect. It turns over the word *blasphemy* and looks at what's on the bottom.

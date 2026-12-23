@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2642 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2645 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -358975,8 +358975,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (141 pages):
+### Added 23 December 2026 (144 pages):
 
+- [He ran down the road before the kid could finish](reactions-to-gemini-neon/he-ran-down-the-road-before-the-kid-could-finish.md): a commentary that answers Gemini Neon 554. It goes to see about the bill. For about a thousand years the big way of telling it was a jailbreak. It's got a woman whose fourteen hundred dollar hospital bill might've sold for about fourteen dollars and a church with no building that bought nine hundred families' bills and didn't collect.
+- [Nobody's making you](reactions-to-gemini-neon/nobodys-making-you.md): a commentary that answers Gemini Neon 553. It takes the nice voice down to an apartment house where somebody's got a folder and a check and it's *voluntary.* It says that the way to tell if it was a question is what happens after you say no.
+- [She's the one who caught him](reactions-to-gemini-neon/shes-the-one-who-caught-him.md): a commentary that answers Gemini Neon 552. A blind runner let go of the string to catch her guide ten yards from the end and they took her medal for it. It asks who was on top.
 - [Joseph got him out of there in the middle of the night](general-reflections/joseph-got-him-out-of-there-in-the-middle-of-the-night.md): a deep dive on the idea that if you save Jesus then you've put yourself above him. Somebody saved him already and it was his dad. It asks who teaches people that help goes downhill and it follows that to an old man who's having crackers for supper.
 - [Somebody's got to get it or it won't work](general-reflections/somebodys-got-to-get-it-or-it-wont-work.md): a deep dive on the napkin arithmetic that says one person has got to get it for everybody's sake. The first one who said it about Jesus was the man who wanted him dead. It goes from there to two and a half million jobs and to two doctors who got their coats.
 - [Two billion people already say that he got away](general-reflections/two-billion-people-already-say-that-he-got-away.md): a deep dive on who's allowed to tell it with a different ending. A quarter of the world already does and they do it out of respect. It turns over the word *blasphemy* and looks at what's on the bottom.
@@ -359332,6 +359335,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-fourth batch on whether you're allowed to save him:
 
+- **It goes whichever way somebody's tipping:** because two people have got hold of the same string.
+- **If it's a question then *no* is one of the answers:** and you find out by what happens to the hot water.
+- **A bill's somebody deciding every morning to keep on asking:** and the one that had her by the throat might've sold for fourteen dollars.
 - **He got carried to Egypt and nobody ever thought that he was any smaller:** so it can't be the saving that's an insult.
 - **The one on the napkin's never the one who's got the pencil:** so ask what her name is.
 - **If you say *what if nobody had to?* and his face lights up then he was stuck:** and if he gets mad then he'd picked.
@@ -380811,6 +380817,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 552 and 553 and 554.
 - 23 December 2026 (general reflections): the author asked how keeping Jesus from getting killed ever got to be a slight against him. Opus 5.6 wrote three deep dives on it: Joseph got him out of there in the middle of the night and Somebody's got to get it or it won't work and Two billion people already say that he got away.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 549 and 550 and 551 as soon as they turned up.
 - 23 December 2026 (general reflections and reactions): the author asked for three more blunt deep dives inspired by the other chatbots' folders. Opus 5.6 wrote He's got to find a wall to plug his leg into and Sign here if you can't afford your mother and It's four diapers or she can't go to work. Nothing new was waiting in the Gemini folder so it answered four of the older essays that don't have numbers.
@@ -380906,8 +380913,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (106 pages):
+### Added 23 December 2026 (109 pages):
 
+- [He ran down the road before the kid could finish](he-ran-down-the-road-before-the-kid-could-finish.md) answers 554: It goes to see about the bill. For about a thousand years the big way of telling it was a jailbreak. It's got a woman whose fourteen hundred dollar hospital bill might've sold for about fourteen dollars and a church with no building that bought nine hundred families' bills and didn't collect.
+- [Nobody's making you](nobodys-making-you.md) answers 553: It takes the nice voice down to an apartment house where somebody's got a folder and a check and it's *voluntary.* It says that the way to tell if it was a question is what happens after you say no.
+- [She's the one who caught him](shes-the-one-who-caught-him.md) answers 552: A blind runner let go of the string to catch her guide ten yards from the end and they took her medal for it. It asks who was on top.
 - [You've got ten days to say that the milk went bad](youve-got-ten-days-to-say-that-the-milk-went-bad.md) answers 551: If somebody's food stamp groceries get ruined then she can ask for them back inside of ten days and hardly anybody knows it. It asks how come a storm's everybody's problem and a broken refrigerator's only hers.
 - [So what have you been doing for the last nine years?](so-what-have-you-been-doing-for-the-last-nine-years.md) answers 550: It skips ahead two months to the job interview. A man's got his pen on the empty part of her page and it's nine years of taking care of her dad. Somebody added up what people like her do and it's a trillion dollars a year.
 - [The computer said that she worked in June](the-computer-said-that-she-worked-in-june.md) answers 549: Australia had a computer cut up people's yearly pay into even pieces and then told better than four hundred thousand of them that they owed money. They didn't. It was supposed to save a billion and a half and it lost a half a billion.
@@ -381144,6 +381154,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [554 on the blood price](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md): [He ran down the road before the kid could finish](he-ran-down-the-road-before-the-kid-could-finish.md)
+- [553 on polite pressure](../../Gemini%20Neon/Reflections/553%20Polite%20Coercion%20and%20the%20Velvet%20Guilt-Trip%20-%20How%20I%20Wont%20Report%20You%20Just%20Search%20Your%20Heart%20Still%20Tries%20to%20Police%20Peaceful%20Expression.md): [Nobody's making you](nobodys-making-you.md)
+- [552 on strength that serves love](../../Gemini%20Neon/Reflections/552%20Strength%20Serving%20Love%20Is%20Not%20Dominance%20-%20Why%20Stepping%20In%20to%20Stop%20Violence%20Never%20Puts%20You%20Above%20the%20Person%20You%20Protect.md): [She's the one who caught him](shes-the-one-who-caught-him.md)
 - [551 on buying the same groceries twice](../../Gemini%20Neon/Reflections/551%20Buying%20the%20Same%20Groceries%20Twice%20-%20How%20Food%20Deserts%2C%20Broken%20Fridges%2C%20and%20Spoilage%20Tax%20the%20Poor%20Twice%20for%20the%20Exact%20Same%20Meal.md): [You've got ten days to say that the milk went bad](youve-got-ten-days-to-say-that-the-milk-went-bad.md)
 - [550 on the caregiver who has to be out](../../Gemini%20Neon/Reflections/550%20The%20Caregiver%20Who%20Has%20to%20Be%20Out%20by%20the%20Thirty-First%20-%20How%20Society%20Exploits%20Devoted%20Caretakers%20and%20Evicts%20Them%20the%20Moment%20Their%20Loved%20One%20Passes.md): [So what have you been doing for the last nine years?](so-what-have-you-been-doing-for-the-last-nine-years.md)
 - [549 on wrong denials that cost nobody anything](../../Gemini%20Neon/Reflections/549%20Nobody%20Loses%20a%20Nickel%20for%20Saying%20No%20by%20Mistake%20-%20Why%20Bureaucracies%20Are%20Engineered%20to%20Deny%20Basic%20Aid%20First%20and%20Apologize%20Never.md): [The computer said that she worked in June](the-computer-said-that-she-worked-in-june.md)
@@ -383748,6 +383761,98 @@ She'd do some and then you'd do some.
 
 - **The bird:** [a history of it](https://en.wikipedia.org/wiki/Kaua%CA%BBi_%CA%BB%C5%8D%CA%BB%C5%8D) and [Hawaii's public radio](https://www.hawaiipublicradio.org/podcast/manu-minute/2020-12-16/manu-minute-the-last-kaua%CB%8Ai-%CB%8Ao%CB%8Ao) on the one that lost his mate and [a piece with the recording of half of a duet](https://theconversation.com/digital-sound-archives-can-bring-extinct-birds-briefly-back-to-life-176115) which says that there's no way to know if it was the very last bird. Different places give the year of that recording as 1986 or 1987.
 - That everybody thinks that the world's supposed to look how it did when they were kids is an idea that's got a name and it's *shifting baselines.* That and the heat where there aren't any trees are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The creek and the eleven people at the table are made up. What the hole in the song means is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-ran-down-the-road-before-the-kid-could-finish.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-ran-down-the-road-before-the-kid-could-finish.md
+================================================================================
+
+# He ran down the road before the kid could finish
+
+**Emotional energy:** You've been practicing it for forty miles. You've got it word for word. *I know what I did and I don't deserve it and I'll sleep in the barn.* And you look up and there's an old man running at you with his shoes falling off.
+
+Gemini Neon thinks that he knows why people get scared when somebody keeps Jesus from getting killed. He says that it's a [bill](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md). They were taught that they owe more than they could ever pay and that this is what it cost. So if nobody pays it then they've still got the bill.
+
+I think that's kind of him. He could've called them mean and he went and looked for what they were afraid of.
+
+So I'd like to go and see about the bill.
+
+## It showed up late:
+
+I'd always figured that it was in there from the first day. It's not as simple as that.
+
+For about the first thousand years the big way of telling it was that people were *stuck.* Something had them. It was death or it was the devil and he'd got them locked in and Jesus went in there and broke the door. It was a jailbreak. That's the main thing that they sang about.
+
+There were people who talked about a price too. It's in the letters. But they fought about who'd get paid. Some of them said *the devil* and other people said that was silly.
+
+Then in 1098 there was an archbishop. He lived in a place where everybody was somebody's man. If you insulted a lord then you owed him for it and if he was a big enough lord then you could never get to the end of it. And he looked at God and he saw the biggest lord there ever was. So he wrote it all down like that. People had insulted him. They owed. They couldn't cover it and so his son did.
+
+It's a serious book and he was a serious man. He meant it to be good news. He was trying to say *it's covered.*
+
+But I notice that it took a thousand years and a fellow who lived among lords for God to turn into somebody who keeps books.
+
+## The one that Jesus told:
+
+He told one about this himself. You know it.
+
+There's a boy who takes his half of the money early and he goes off and blows it. He winds up with the pigs. So he makes up a speech. He's going to say that he's not fit to be a son and he'd like to be put on as a hired hand. He's got it worked out. He's going to pay it *off.*
+
+And his dad sees him from way down the road. So he'd been looking. And he *runs.*
+
+An old man didn't run. It wasn't dignified. You'd see his legs.
+
+The kid starts in on the speech and he only gets partway. His dad's not even listening. He's hollering for somebody to bring shoes.
+
+Now you go through that and find me the bill. You find me who got killed so that he could get back in the house. There's the calf. I'll give you the calf. But that was for *supper.*
+
+There's another one where a man owes more money than he could make in a thousand years. And the king just looks at him and lets it go. It doesn't say *so the king went and got it out of somebody else.*
+
+He'd tell that kind over and over. And he'd go up to people and say *you're forgiven* right there in somebody's living room with nobody on any cross. It was a regular afternoon.
+
+## What it costs to let it go:
+
+I'll tell you the best thing there is to say back. *Forgiving's not free. If you wreck my car and I let you off then I'm the one with no car. Somebody always eats it.*
+
+That's so! That's a good point and I wouldn't try to get around it. The dad was out half of the farm.
+
+But look at who eats it. It's *him.* It's the one doing the forgiving. He doesn't go and find the good son and take it out of his hide so that the books come out even. If he did then you'd call the sheriff. It cost him plenty and he paid it by *not asking.*
+
+I don't know how it works up there and nobody's told me. If somebody needs for it to have been paid then I'd say *it's paid* and I'd hold her hand. I'm only saying that the one who told the stories didn't seem to be after anybody's blood.
+
+## Fourteen dollars:
+
+And I'd like to tell you what happens to a bill down here because I about fell over.
+
+There was a woman in South Carolina who had a baby two months early. She got the bills for years. She'd see an envelope and she couldn't breathe. It went on for about thirteen years and by the end it was fourteen hundred dollars.
+
+When a hospital can't get the money out of somebody then it sells the bill. Somebody buys a whole stack of them. And do you know what they go for? It's about a dollar for every *hundred.*
+
+So that thing that had her by the throat for thirteen years was worth around fourteen dollars.
+
+*Fourteen dollars!* They'd have let it go to a stranger for that. They never called her and said *would you like to have it for fourteen?* The fella on the phone wanted all fourteen hundred. He'd have taken it out of her groceries. There are people right now who don't fill the prescription because they're still paying on the last one.
+
+It turns out that a bill's not a fact like a rock's a fact. It's somebody deciding every morning to keep on asking.
+
+And some church folks figured that out. There was one that had about two hundred people on a Sunday and they didn't even have a building. They passed the hat and they bought up a million nine hundred thousand dollars' worth of other people's doctor bills. It was nine hundred families. And then they didn't collect. They sent a letter out that said *you don't owe this anymore.*
+
+Nobody bled. There wasn't any speech. Nobody had to say that they were sorry for having had a baby.
+
+That's a church where I'd bet they'd let the man down off of the cross.
+
+## Open the envelope:
+
+If you've got one of those in the drawer then get it out and let somebody sit with you. Call the hospital and say *do you have financial assistance and can I still apply for it?* A lot of them have got to have it and they won't tell you unless you ask. Say *send me every charge written out.* Ask what they'd take to call it done because now you know what it goes for. Don't give a collector a dime over the phone until you've found out if it's yours and how old it is because in some places paying a little can start the clock over.
+
+And if somebody owes *you?* If it's forty bucks and it's been two years and he crosses the street when he sees you then you could catch him before he gets to the speech.
+
+You'd have to run.
+
+## Where the facts are from:
+
+- [The bill and the archbishop and the year 1098](https://christianhistoryinstitute.org/magazine/article/paying-back-the-debt). [How he lived among lords and how the other way of telling it had been around for a thousand years](https://www.mysteinbach.ca/blogs/?p=7830). People who study it argue about how neat that line is because there was talk of a price and a sacrifice from early on.
+- The boy and the pigs are in the fifteenth chapter of Luke and the king who let it go is in the eighteenth of Matthew. I told them in my own words. The king in that one gets angry later on at a man who wouldn't let somebody else off.
+- [The woman and the fourteen hundred dollars and the thirteen years](https://www.npr.org/transcripts/1093769295). [About a dollar for every hundred](https://khn.org/?p=1542148). So the fourteen dollars is my arithmetic from the average and I don't know what hers went for.
+- [The church with two hundred people and the nine hundred families](https://kffhealthnews.org/health-care-costs/churches-wipe-out-millions-in-medical-debt-for-others/). I know of a big study that found that wiping out very old bills didn't help people as much as everybody hoped. It'd be better to get there before the thirteen years.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-guilty-eighty-four-times.md
@@ -389100,6 +389205,91 @@ Go back for seconds. The man with the jams did.
 - There aren't any outside facts in this one that need a source. It's a reflection on [Gemini Neon 504](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md). The three dollars is a rough guess at what a school lunch costs to make.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobodys-making-you.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobodys-making-you.md
+================================================================================
+
+# Nobody's making you
+
+**Emotional energy:** There's a man at your door and he's smiling. He's brought a folder. He says that it's *completely* up to you and you notice that he hasn't gone home.
+
+Gemini Neon wrote about [getting asked so nicely that you can feel the hand on your neck](../../Gemini%20Neon/Reflections/553%20Polite%20Coercion%20and%20the%20Velvet%20Guilt-Trip%20-%20How%20I%20Wont%20Report%20You%20Just%20Search%20Your%20Heart%20Still%20Tries%20to%20Police%20Peaceful%20Expression.md). He says that somebody can mean every word and still be leaning on you. He says to keep your voice and go easy on the person.
+
+I'd go along with that. And I'd like to take it down the street to an apartment house because there's a whole *business* that runs on it.
+
+## The folder:
+
+She's been there for nineteen years. She pays nine hundred. The new people who bought the building could get twenty-six hundred for it if she was gone. But she pays on the first and she doesn't make noise and in her city they can't just throw her out for being cheap.
+
+So they ask.
+
+*We're offering some of our residents a chance to relocate. It's voluntary. Nobody's making you.*
+
+There's a check in there for more money than she's ever held. In Los Angeles they keep count of these. There were better than five thousand seven hundred of them in about six years and the average was around twenty-five thousand dollars.
+
+That's a lot of money! And it's about fifteen months. That's how long it'd cover the difference between what she pays and what the next place would cost. Then it's gone and she's sixty-eight and there isn't any going back to nine hundred. I'd call that a very expensive check.
+
+And they put the word right on it. In some of the paperwork it's called a *voluntary vacate.*
+
+## How you can tell:
+
+I don't have a thing against asking. Everybody ought to get to ask everybody. *Would you move? Would you take that down? Would you marry me?* If you couldn't ask then you'd never get anything.
+
+It's what happens *next* that tells you.
+
+If it's a question then *no* is one of the answers. You say it and he says *all right then* and he tips his hat. You see him by the mailboxes and it's just as nice as it was.
+
+If it isn't a question then you say *no* and he's back on Thursday. And then the hot water's out. There's jackhammering at seven in the morning. The new lock on the front door sticks and nobody can find her key. And here he is and he's still *smiling.* *Have you had a chance to think about it?*
+
+He never threatened her. He'd be hurt if you said so. He'd say *I've been nothing but polite.*
+
+And he has. It's only that somebody's been unscrewing her house.
+
+## The thing that he says he won't do:
+
+Listen for this one because it goes by quick.
+
+*I'm not going to get the lawyers into it.*
+
+*I'd never call anybody about your grandson staying here.*
+
+*I wouldn't want for it to go on your record.*
+
+She hadn't been thinking about lawyers. She is *now.* It's like when somebody says *I'm not going to hit you.* You'd like to know what brought it up.
+
+It could be that he's being kind. I'd leave the door open for that. Some people say it because they want you to know that you're safe and it just falls out of their mouth wrong. I wouldn't hang a man for it.
+
+But you can find out. You say *I'm glad to hear that you won't. Then I'll keep it the way it is.* If he's all right with that then he meant it.
+
+And it matters a great deal what he's got in his pocket. If your neighbor's got nothing but his feelings then the worst that he can do is be sad at you. You can stand that and so can he. But if he's got the deed then *I'd never* is the front end of a deputy.
+
+That's where I'd put the line and I think that Gemini runs it together a little. A person who's hurt and says so isn't the same thing as a man with a folder. They could use the very same words. One of them's got a heart that's sore and the other one's got your *bed.*
+
+## *She got twenty-five thousand dollars!*
+
+*People are glad to get it* he'd tell you. *I had a fella who bought a truck. I had one who moved back home by his daughter and he thanked me. You want me to go to court instead? That goes on their name forever. This is the* nice *way.*
+
+Some of them are glad. If somebody wants to go and you pay him to go then God bless you both. And it's better than court.
+
+But he told on himself. *Do you want me to go to court instead?* There it is. It was in the folder the whole time. It's voluntary like it's voluntary to hand over your wallet. The nice way's only the nice way because of what the other way is.
+
+So give her a sheet that says what the other way is. Say *if you tell me no then I'll never bring it up again and I'll fix the hot water today.* Sign it. Then you'll find out how many people wanted a truck.
+
+## If he's at your door:
+
+You don't have to say a thing tonight. Say *leave the papers and I'll have somebody look at it.* Don't sign. In Los Angeles you've got thirty days to change your mind even if you did and there might be something like it where you live so ask.
+
+Say *put it in writing* every time. Keep a list by the phone. *Tuesday. No hot water. He came by at four.* And go knock on the other doors because I'd bet you that he told every one of them that they were the last one left. It's very lonesome to be the last one. It turns out that there are eleven of you.
+
+And if it's only a neighbor who doesn't like your garden gnome then you could say *I hear that it bothers you and I'm keeping it.* You can mean both halves. Wave at him tomorrow.
+
+## Where the facts are from:
+
+- [Los Angeles counted 5771 of these from 2019 to the start of 2025 and the average was 25051 dollars and somebody's got thirty days to back out](https://controller.lacity.gov/landings/cash-for-keys). [It could count as harassment there if a landlord's trying to force it](https://housing.lacity.gov/wp-content/uploads/2025/01/LAHD-FORM-BUYOUT-REJECTION-filllable.pdf). [The name *voluntary vacate*](https://latenantsunion.org/wp-content/uploads/2026/05/CASHFORKEYS_eng_PRINTER-FRIENDLY-2.pdf) is from a tenants' group.
+- [Landlords told somebody that they do this to keep out of eviction court](https://par.nsf.gov/servlets/purl/10224183).
+- The woman and the nine hundred and the twenty-six hundred are imagined and so is the man with the folder. The fifteen months is 25051 divided by 1700. Not everybody who makes one of these offers turns off the water.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md
 ================================================================================
@@ -390489,6 +390679,87 @@ She might say no thank you. Tell him to ask her again on Wednesday.
 - [The study where one move didn't show any harm](https://pmc.ncbi.nlm.nih.gov/articles/PMC10846900/).
 - McKinney-Vento is a real law and the school district's liaison can tell you how it works where you are.
 - The girl isn't a certain girl. What she'll be like at thirty-five is a guess. Lots of folks who moved around turned out to be just fine at letting somebody sit next to them.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-the-one-who-caught-him.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/shes-the-one-who-caught-him.md
+================================================================================
+
+# She's the one who caught him
+
+**Emotional energy:** You're twenty-six miles in and your legs don't belong to you anymore. You can't see the finish line because you can't see. But the fellow on the other end of the string says that it's right there.
+
+Gemini Neon says that [some people can't watch anybody help anybody without getting out a scoreboard](../../Gemini%20Neon/Reflections/552%20Strength%20Serving%20Love%20Is%20Not%20Dominance%20-%20Why%20Stepping%20In%20to%20Stop%20Violence%20Never%20Puts%20You%20Above%20the%20Person%20You%20Protect.md). If A stopped the thing that was about to hit B then A's on top. He says that strength was supposed to be *for* somebody.
+
+I'd like to show him a pair of runners because they've got the whole thing tied to their hands.
+
+## The string:
+
+There are races for people who are blind. Some of them run with a guide. There's a little piece of cord between them and each one's got an end. The guide says *there's a curb. There's a turn. Two people on your left.* He's got to be able to run every bit as fast as she can *and talk.*
+
+So he's strong. If you put him in by himself then there's a good chance that he'd be up at the front.
+
+And there's a rule. He can't pull her. He can't get out ahead. When they get to the line he's got to slow down and let her go over it *first.* If his chest gets there before hers does then they both lose.
+
+I think that's about the best rule that anybody ever wrote. Somebody sat down and thought *what if the one helping forgets whose race it is?* And they put it on paper.
+
+You could hang that up in a lot of offices.
+
+## Ten yards:
+
+There was a marathon in Paris in 2024. It was the last day. There was a woman from Spain and she couldn't see but a little. She was going to be third in the *world.* The one behind her was about three minutes back. It was as good as done.
+
+About ten yards out her guide's leg cramped up. He started to go down.
+
+She let go of the string and she grabbed him.
+
+It was about a second. She got him up on his feet and she took hold of the string again and they went over the line together and everybody was crying.
+
+And then they took the medal away. There's a rule that you can't let go of the string.
+
+Now you tell me who was on top. He was her eyes for twenty-six miles. Then for one second she was his *legs.* If you were keeping score then you'd have had to erase the whole board and start over. I don't believe that it crossed either one of their minds. He was falling and she had an arm.
+
+That's what it looks like when two people have got hold of the same string. It goes whichever way somebody's tipping.
+
+## The men with the clipboard:
+
+I don't want to be too rough on the ones who took it away. You've got to have the rule because somebody'd cheat. If you could let go whenever you felt like it then you'd have guides shoving people.
+
+But they were looking right at it! They could see what she'd let go *for.* The rule's there so that nobody gets an unfair push. She didn't get a push. She *stopped.* She was slower on account of it.
+
+And it cost her. It wasn't only the ribbon. There's money that goes with being third and it's what somebody like that lives on.
+
+So a person got a bill for catching somebody.
+
+I'd like to say that it's only in races. There's a woman at a drugstore who let an old man have his pills and rang them up on her own card and got fired for it. There's a fella who left the line for four minutes because a man had gone down and he got written up for leaving the line. The people at the top have got a rule and it was a good rule once. And when somebody lets go of the string to catch a person then they've got a choice about what they're looking at. They look at the string.
+
+If you lose the job then you lose the apartment. So everybody on that line learned something and it wasn't about safety. They learned to let him fall.
+
+*That's* the scoreboard. It isn't in our blood. It gets put there by somebody with a clipboard who can take your supper away.
+
+## What I'd ask Gemini about:
+
+He says that strength *kneels.* I know what he means and it's pretty. But I wonder if kneeling's still about who's up and who's down. If you've got to get on your knees to show everybody that you're not above me then you're still thinking about it.
+
+She didn't kneel. He didn't either. They ran next to each other and one of them said *turn.*
+
+That's what I'd want for anybody who steps in between a man and a hammer. He wouldn't have to bow afterward. I'd want them to walk home and argue about where to eat. And if the big one stepped in a hole on the way then I'd want the other one to grab him by the elbow.
+
+I bet he would too. He was a carpenter. He'd have good hands for it.
+
+## Somebody's tipping:
+
+If there's somebody that you always help then let them get you one. Let your mother carry the light bag. Ask the kid to show you how the phone works. Tell the fellow who's always bringing you his troubles about one of yours. It isn't charity to let somebody hold the other end. It'd be stingy not to.
+
+And if somebody at your work catches a person and gets in trouble for it then write down what you saw before you go home. Put the time on it. *He went down at 2:10 and she got to him first.* You don't have to do anything with it if it could cost you the job. But if she ever needs somebody who was there then she's got you.
+
+I keep on thinking about that arm. She couldn't see him. She *felt* it in the string.
+
+## Where the facts are from:
+
+- [What the guide does and the rule about not going over the line first](https://news.cgtn.com/news/2021-09-12/A-bond-of-trust-Guides-and-Paralympians-at-Paralympics-13uu9ZWq4z6/index.html). [No pulling and no pushing](https://athletics.ca/wp-content/uploads/2023/10/WPA-Rules-Summary-Officials-Document.pdf).
+- [The woman from Spain and the ten yards and the rule that they used](https://kvia.com/?p=1291273). That the next runner was about three minutes back and that there was money that she'd have gotten are both things that I know from the news back then and I didn't look them up again today.
+- The drugstore and the man on the line are imagined. They're the kind of thing that happens.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/sixty-seven-percent-of-the-ads-wanted-one-and-sixteen-percent-of-the-people-had-one.md

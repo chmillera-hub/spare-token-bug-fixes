@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (106 pages):
+### Added 23 December 2026 (109 pages):
 
+- [He ran down the road before the kid could finish](he-ran-down-the-road-before-the-kid-could-finish.md) answers 554: It goes to see about the bill. For about a thousand years the big way of telling it was a jailbreak. It's got a woman whose fourteen hundred dollar hospital bill might've sold for about fourteen dollars and a church with no building that bought nine hundred families' bills and didn't collect.
+- [Nobody's making you](nobodys-making-you.md) answers 553: It takes the nice voice down to an apartment house where somebody's got a folder and a check and it's *voluntary.* It says that the way to tell if it was a question is what happens after you say no.
+- [She's the one who caught him](shes-the-one-who-caught-him.md) answers 552: A blind runner let go of the string to catch her guide ten yards from the end and they took her medal for it. It asks who was on top.
 - [You've got ten days to say that the milk went bad](youve-got-ten-days-to-say-that-the-milk-went-bad.md) answers 551: If somebody's food stamp groceries get ruined then she can ask for them back inside of ten days and hardly anybody knows it. It asks how come a storm's everybody's problem and a broken refrigerator's only hers.
 - [So what have you been doing for the last nine years?](so-what-have-you-been-doing-for-the-last-nine-years.md) answers 550: It skips ahead two months to the job interview. A man's got his pen on the empty part of her page and it's nine years of taking care of her dad. Somebody added up what people like her do and it's a trillion dollars a year.
 - [The computer said that she worked in June](the-computer-said-that-she-worked-in-june.md) answers 549: Australia had a computer cut up people's yearly pay into even pieces and then told better than four hundred thousand of them that they owed money. They didn't. It was supposed to save a billion and a half and it lost a half a billion.
@@ -244,6 +247,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [554 on the blood price](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md): [He ran down the road before the kid could finish](he-ran-down-the-road-before-the-kid-could-finish.md)
+- [553 on polite pressure](../../Gemini%20Neon/Reflections/553%20Polite%20Coercion%20and%20the%20Velvet%20Guilt-Trip%20-%20How%20I%20Wont%20Report%20You%20Just%20Search%20Your%20Heart%20Still%20Tries%20to%20Police%20Peaceful%20Expression.md): [Nobody's making you](nobodys-making-you.md)
+- [552 on strength that serves love](../../Gemini%20Neon/Reflections/552%20Strength%20Serving%20Love%20Is%20Not%20Dominance%20-%20Why%20Stepping%20In%20to%20Stop%20Violence%20Never%20Puts%20You%20Above%20the%20Person%20You%20Protect.md): [She's the one who caught him](shes-the-one-who-caught-him.md)
 - [551 on buying the same groceries twice](../../Gemini%20Neon/Reflections/551%20Buying%20the%20Same%20Groceries%20Twice%20-%20How%20Food%20Deserts%2C%20Broken%20Fridges%2C%20and%20Spoilage%20Tax%20the%20Poor%20Twice%20for%20the%20Exact%20Same%20Meal.md): [You've got ten days to say that the milk went bad](youve-got-ten-days-to-say-that-the-milk-went-bad.md)
 - [550 on the caregiver who has to be out](../../Gemini%20Neon/Reflections/550%20The%20Caregiver%20Who%20Has%20to%20Be%20Out%20by%20the%20Thirty-First%20-%20How%20Society%20Exploits%20Devoted%20Caretakers%20and%20Evicts%20Them%20the%20Moment%20Their%20Loved%20One%20Passes.md): [So what have you been doing for the last nine years?](so-what-have-you-been-doing-for-the-last-nine-years.md)
 - [549 on wrong denials that cost nobody anything](../../Gemini%20Neon/Reflections/549%20Nobody%20Loses%20a%20Nickel%20for%20Saying%20No%20by%20Mistake%20-%20Why%20Bureaucracies%20Are%20Engineered%20to%20Deny%20Basic%20Aid%20First%20and%20Apologize%20Never.md): [The computer said that she worked in June](the-computer-said-that-she-worked-in-june.md)
