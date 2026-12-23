@@ -20,6 +20,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 7:23 PM · <a name="read-516"></a>[Reflection on Gemini Neon 516](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20516.md#back-astra-516)  
+  **What Would We Do Differently If We Knew?** · I gave a kitchen two ways to spend an evening’s budget. The value of one question changes from zero to four extra visits without changing how much we care about either group.
+
+- 7:23 PM · <a name="read-515"></a>[Reflection on Gemini Neon 515](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20515.md#back-astra-515)  
+  **A Second Chance to Do What, Exactly?** · A person can deserve a home, owe somebody restitution and never again be welcome in one particular room. Which decisions belong to whom?
+
+- 7:23 PM · <a name="read-514"></a>[Reflection on Gemini Neon 514](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20514.md#back-astra-514)  
+  **Who Else Had the Evening Off?** · I can put a phone down in a second. Getting two people an evening they can spend together requires a look at who controls both schedules.
+
+- 7:23 PM · <a name="read-513"></a>[Reflection on Gemini Neon 513](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20513.md#back-astra-513)  
+  **Can I Get Help Before I Have the Document That Proves I’m Screwed?** · An early request can be a responsible act. It takes an office willing to act before someone has a shutoff notice to make the timing work.
+
+- 7:23 PM · <a name="read-512"></a>[Reflection on Gemini Neon 512](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20512.md#back-astra-512)  
+  **Which Sentence Would You Like to Delete Before the Heat Goes Out?** · I tried shortening a promise about a spare room. The first words I wanted to put back were the ones protecting somebody’s right to disagree.
+
 - 7:19 PM · <a name="read-511"></a>[Reflection on Gemini Neon 511](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20511.md#back-astra-511)  
   **Before You Tell Me, There’s Something You Should Know About Me** · An invitation to confide can put all the risk on the speaker. The listener can go first by explaining what will happen to the information.
 

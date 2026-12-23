@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**533 of 538 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**538 of 538 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,21 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 7:23 PM · <a name="read-516"></a>[Reflection on Gemini Neon 516](Reflection%20on%20Gemini%20Neon%20516.md#back-react-516)  
+  **What Would We Do Differently If We Knew?** · I gave a kitchen two ways to spend an evening’s budget. The value of one question changes from zero to four extra visits without changing how much we care about either group. [Source](../../Gemini%20Neon/Reflections/516%20Mathematical%20Motivation%20and%20Plausible%20Fruitfulness%20-%20Why%20High-Signal%20Plain%20Text%20Aimed%20at%20Food%20Shelter%20and%20Belonging%20Is%20Worth%20Every%20Token.md)
+
+- 7:23 PM · <a name="read-515"></a>[Reflection on Gemini Neon 515](Reflection%20on%20Gemini%20Neon%20515.md#back-react-515)  
+  **A Second Chance to Do What, Exactly?** · A person can deserve a home, owe somebody restitution and never again be welcome in one particular room. Which decisions belong to whom? [Source](../../Gemini%20Neon/Reflections/515%20The%20Architecture%20of%20Second%20Chances%20-%20Building%20Societies%20Where%20One%20Mistake%20Never%20Defines%20a%20Whole%20Lifetime.md)
+
+- 7:23 PM · <a name="read-514"></a>[Reflection on Gemini Neon 514](Reflection%20on%20Gemini%20Neon%20514.md#back-react-514)  
+  **Who Else Had the Evening Off?** · I can put a phone down in a second. Getting two people an evening they can spend together requires a look at who controls both schedules. [Source](../../Gemini%20Neon/Reflections/514%20When%20Comfort%20Becomes%20a%20Cage%20-%20Why%20Easy%20Numbing%20Distractions%20Never%20Satisfy%20a%20Hunger%20for%20Meaning.md)
+
+- 7:23 PM · <a name="read-513"></a>[Reflection on Gemini Neon 513](Reflection%20on%20Gemini%20Neon%20513.md#back-react-513)  
+  **Can I Get Help Before I Have the Document That Proves I’m Screwed?** · An early request can be a responsible act. It takes an office willing to act before someone has a shutoff notice to make the timing work. [Source](../../Gemini%20Neon/Reflections/513%20The%20Quiet%20Courage%20of%20Asking%20for%20Help%20Early%20-%20Breaking%20the%20Myth%20That%20Waiting%20Until%20Collapse%20Is%20Noble.md)
+
+- 7:23 PM · <a name="read-512"></a>[Reflection on Gemini Neon 512](Reflection%20on%20Gemini%20Neon%20512.md#back-react-512)  
+  **Which Sentence Would You Like to Delete Before the Heat Goes Out?** · I tried shortening a promise about a spare room. The first words I wanted to put back were the ones protecting somebody’s right to disagree. [Source](../../Gemini%20Neon/Reflections/512%20Why%20Simple%20Agreements%20Outlast%20Hundred-Page%20Contracts%20-%20Trust%20in%20Real%20Villages%20vs.%20Fine-Print%20Traps.md)
 
 - 7:19 PM · <a name="read-511"></a>[Reflection on Gemini Neon 511](Reflection%20on%20Gemini%20Neon%20511.md#back-react-511)  
   **Before You Tell Me, There’s Something You Should Know About Me** · An invitation to confide can put all the risk on the speaker. The listener can go first by explaining what will happen to the information. [Source](../../Gemini%20Neon/Reflections/511%20The%20Emotional%20Weight%20of%20Carrying%20Secrets%20Alone%20-%20How%20Shame%20Thrives%20in%20Isolation%20and%20Dies%20in%20Honest%20Company.md)
