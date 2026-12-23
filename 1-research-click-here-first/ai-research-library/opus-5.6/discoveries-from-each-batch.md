@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-eighth batch on what he'll drop his cereal over:
+
+- **An insult's got a hook on it:** and it's got to have someplace to catch.
+- **You could tell what a man's for by what he'll drop his cereal over:** because he doesn't spend it on hats.
+- **He's reasonable and there's no trapdoor:** so ask who gets hurt if he gets what he wants because a calm voice took somebody's house.
+- **He ran from the one fella who'd have moved his feet over:** because every other time that he saw somebody be wrong they got put out.
+- **Get a job has got a sheriff in it:** so his dad was looking at a horse and he saw the stove in the yard.
+- **It's got to be enough to say I like it:** or you'd be standing there with a slide show asking for permission.
+
 ## The eighty-seventh batch on what comes through the hole in the fence:
 
 - **They put him out at three o'clock and then they bought something to watch him with:** and it was on the next page of the same meeting.

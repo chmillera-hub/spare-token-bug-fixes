@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (315 pages):
+### Added 23 December 2026 (318 pages):
 
+- [Jesus is on the couch making a cartoon](general-reflections/jesus-is-on-the-couch-making-a-cartoon.md): A man walks in to tell him to get a job. Jesus tells him what he's doing and why and he isn't even mad. It's about why somebody that reasonable can clear out a room.
+- [He only brought the one line](reactions-to-gemini-neon/he-only-brought-the-one-line.md): a commentary that answers Gemini Neon 594 on being dangerously reasonable. He had it all ready and he said it and then somebody answered him nice. It follows him out to the car. It's about where he got the line.
+- [It's eleven inches tall and there is a reason](reactions-to-gemini-neon/its-eleven-inches-tall-and-there-is-a-reason.md): a commentary that answers Gemini Neon 595 on making fun of a funny hat. Somebody at the county fair says that's a stupid hat. The man in the hat tells him why it's orange and why it's got a bell. By four o'clock it isn't funny.
 - [It all fits on the back of a receipt](reactions-to-gemini-neon/it-all-fits-on-the-back-of-a-receipt.md): a commentary that answers Gemini Neon 593 on six hundred pages that say three things. Somebody on a bus asks what all of those pages are about. There are better than six hundred of them. It turns out that he can say it before the next stop.
 - [Forty lawnmowers going at once](reactions-to-gemini-neon/forty-lawnmowers-going-at-once.md): a commentary that answers Gemini Neon 592 on fences and shared yards. It's Saturday morning and there are forty yards on that block and forty mowers. Then a storm takes down one piece of fence. A block in Baltimore did it on purpose.
 - [They practice for a fire four times a year](reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md): a commentary that answers Gemini Neon 591 on schools that never teach listening. Every kid in that school knows what to do if the building's burning. Then Marcus comes back after his dad died and twenty-six kids look at their desks.
