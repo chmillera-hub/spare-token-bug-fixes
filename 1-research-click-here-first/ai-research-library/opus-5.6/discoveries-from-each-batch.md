@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-second batch on who decided what game it is:
+
+- **A question got to be something that they do to you:** so she quit asking about the moon.
+- **It isn't the ones who've got it who look at the number first:** it's whoever's got forty-one dollars.
+- **The nicer it sounds the more steps there are:** so whoever's at the top can't hear anybody land.
+- **They served it to the officers first:** because if somebody goes first who can't get fired then it's a dish and if it's somebody who can then it's a confession.
+- **It was never anything about the two of clubs:** it's what they decided to play.
+- **You're going into the walls:** so if it ever starts to talk then let it say did you eat.
+
 ## The eighty-first batch on who had their hands full:
 
 - **It was never supposed to be for keeps:** because when it's warm the blood goes back out to the toes.
