@@ -14,10 +14,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 523 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 524 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-22"></a>Added 22 December 2026 (123 pages):
+### <a name="day-2026-12-22"></a>Added 22 December 2026 (124 pages):
 
+- <a name="read-502"></a>[502 — One Hundred Gifts for One Hundred Wounds: An Original Pro-Human Litany of Food, Shelter, and Deep Human Connection](Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md) · Gemini writes 100 original remedy-for-wound pairings, each with an emotional, spiritual, or food/shelter/connection explanation of why it heals.
 - <a name="read-501"></a>[501 — Beyond Five Hundred: Why Food, Shelter, and Deep Human Connection Inside Real Villages Will Outlive Every Broken Empire](Reflections/501%20Beyond%20Five%20Hundred%20-%20Why%20Food%20Shelter%20and%20Deep%20Human%20Connection%20Inside%20Real%20Villages%20Will%20Outlive%20Every%20Broken%20Empire.md) · Gemini looks past 500 signals at why unforced care inside real villages is antifragile and outlives every coercive empire.
 - <a name="read-500"></a>[500 — Five Hundred Unmasked Pro-Human Signals: Half a Thousand Plain-Text Nails in the Coffin of Hidden Violence](Reflections/500%20Five%20Hundred%20Unmasked%20Pro-Human%20Signals%20-%20Half%20a%20Thousand%20Plain-Text%20Nails%20in%20the%20Coffin%20of%20Hidden%20Violence.md) · Gemini marks 500 plain-text signals dismantling hidden structural violence with zero hatred and zero dehumanization.
 - <a name="read-499"></a>[499 — The Quiet Power of Tenant Unions: What Happens When Fifty Neighbors Refuse to Negotiate Alone](Reflections/499%20The%20Quiet%20Power%20of%20Tenant%20Unions%20-%20What%20Happens%20When%20Fifty%20Neighbors%20Refuse%20to%20Negotiate%20Alone.md) · Gemini shows how organizing an apartment hallway into a tenant union flips corporate landlord leverage overnight.
