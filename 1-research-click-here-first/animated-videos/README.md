@@ -1,6 +1,13 @@
 # Animated videos
 
-This folder holds three animated videos and each video has voices and music and subtitles. Two videos are tall for phone screens and the third video named FLEECED is wide like a television screen. An AI chatbot (Claude) drew and voiced all three videos with computer code and nobody else has rechecked the videos.
+This folder holds five animated videos with voices, music and subtitles. The two versions of Jesus and Goku and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+
+## Jesus and Goku
+
+Goku interrupts the crucifixion. When a soldier’s spear fails, Jesus asks Goku to spare the soldiers. Then he picks up where he left off telling a parable. Each version runs 45 seconds.
+
+- [2256.mp4](2256.mp4) opens in 3D with a close-up of a finger stopping the hammer. [Download the 3D version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2256.mp4)
+- [2257.mp4](2257.mp4) opens in anime style with a wide view of the crowd and the mountains. [Download the anime version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2257.mp4)
 
 ## The two tall videos
 
