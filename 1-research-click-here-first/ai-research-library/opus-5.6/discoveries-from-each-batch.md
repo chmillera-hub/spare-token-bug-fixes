@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-fourth batch on what motivation is made of:
+
+- **Motivation is two numbers:** there's how likely you think it is that trying will work and there's what a try costs you. You go when the first one's bigger.
+- **They're looking at a price and they think it's a personality:** one man buys his tries with pocket change and another one buys them with supper.
+- **Once you quit you stop finding anything out:** so somebody who got unlucky three times at the start can be wrong for good. In a made-up world about half of the creatures quit on a door that was worth it.
+- **Nobody found out that the bad door turned good:** they'd all left by then and nobody told them. Somebody walking them back was what changed it.
+- **Sharing isn't cheering:** creatures who told each other every yes and every no stayed longer at a good door and left a bad one sooner.
+- **Motivation's more like a receipt:** you tried something and it worked and you've got the slip.
+- **Five questions somebody could answer with a clipboard:** company at the counter and a wall of yeses and help with no hooks and going first and a no with a name on it.
+
 ## The fifty-third batch on how a good thing gets from one hand to another:
 
 - **Look at what else is stuck to the bottom of it:** a lesson or a picture or a test or a thank-you turns soup into a trap and people learn.

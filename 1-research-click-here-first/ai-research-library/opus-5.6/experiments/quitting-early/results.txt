@@ -1,0 +1,46 @@
+20000 creatures and 200 turns each
+
+A door worth trying: opens 30 times in 100 and a try costs 0.20
+alone                                                              still trying  49.9%   opened  31.1   left over   10.4
+a try costs half as much (0.10)                                    still trying  93.4%   opened  56.3   left over   37.6
+a try costs a bit more (0.25)                                      still trying  23.2%   opened  16.2   left over    2.7
+five who tell each other                                           still trying  69.4%   opened  41.9   left over   14.0
+twenty who tell each other                                         still trying  87.3%   opened  52.5   left over   17.5
+alone but somebody walks them there every 10 turns after they stop still trying  91.5%   opened  50.1   left over   17.5
+alone but somebody walks them there every 50 turns after they stop still trying  78.6%   opened  38.4   left over   13.1
+
+A door not worth trying: opens 10 times in 100 and a try costs 0.20
+alone                                                              still trying   0.0%   opened   0.6   left over   -0.6
+five who tell each other                                           still trying   0.0%   opened   0.2   left over   -0.2
+twenty who tell each other                                         still trying   0.0%   opened   0.1   left over   -0.1
+
+A bad door that turns good at turn 100 (10 in 100 and then 30 in 100)
+alone                                                              still trying   0.0%   opened   0.6   left over   -0.6
+five who tell each other                                           still trying   0.0%   opened   0.2   left over   -0.2
+alone and walked there every 10 turns                              still trying  37.2%   opened   9.6   left over    4.3
+
+Same good door with a different first guess
+starts hopeful (like 3 yes and 1 no already)                       still trying  92.2%   opened  56.0   left over   18.7
+starts burned (like 1 yes and 3 no already)                        still trying  20.3%   opened  12.8   left over    4.3
+
+The same good door with five different sets of dice (alone / five who tell each other)
+   49.4% 68.1%
+   48.9% 67.9%
+   49.6% 69.3%
+   49.3% 68.3%
+   49.5% 67.8%
+
+A pep talk with nothing else changed (starts like 3 yes and 1 no)
+on the good door                                                   still trying  92.2%   opened  56.0   left over   18.7
+on the bad door                                                    still trying   0.0%   opened   2.2   left over   -2.2
+on the bad door with no pep talk                                   still trying   0.0%   opened   0.6   left over   -0.6
+
+Does the exact cost matter? (same good door and alone / five who tell each other)
+   cost 0.15  78.0% 80.3%
+   cost 0.18  65.8% 73.5%
+   cost 0.19  61.5% 67.9%
+   cost 0.21  47.9% 66.8%
+   cost 0.22  44.5% 62.7%
+
+How soon do the quitters on the good door quit? (alone)
+   50.2% quit   34.0% quit after three straight no's   half of all quitters are gone by try 3
