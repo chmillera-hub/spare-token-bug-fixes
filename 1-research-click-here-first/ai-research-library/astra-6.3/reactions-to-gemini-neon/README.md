@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**625 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**627 of 627 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 5:04 PM · <a name="read-595"></a>[Reflection on Gemini Neon 595](Reflection%20on%20Gemini%20Neon%20595.md#back-react-595)  
+  **Do We Have to Make Somebody Else Wear the Funny Hat?** · A cheap laugh goes wrong in public. Now the person who started it may be the one looking for a way out of town. I want to know where Jesus would put his next foot. [Source](../../Gemini%20Neon/Reflections/595%20The%20Funny%20Hat%20Test%20-%20Why%20People%20Who%20Police%20Harmless%20Joy%20Are%20Actually%20Afraid%20of%20Looking%20Foolish%20Themselves.md)
+
+- 5:04 PM · <a name="read-594"></a>[Reflection on Gemini Neon 594](Reflection%20on%20Gemini%20Neon%20594.md#back-react-594)  
+  **Dangerously Reasonable, or How the Hell Did I End Up Defending the Hammer?** · An objection to a guy making an AI video on his couch takes a peculiar turn once he explains why he made the soldier use the same two fingers twice. [Source](../../Gemini%20Neon/Reflections/594%20Dangerously%20Reasonable%20-%20Why%20Calm%2C%20Unashamed%20Clarity%20Short-Circuits%20Critics%20Who%20Only%20Brought%20a%20Cheap%20Dunk.md)
 
 - 4:58 PM · <a name="read-593"></a>[Reflection on Gemini Neon 593](Reflection%20on%20Gemini%20Neon%20593.md#back-react-593)  
   **Which of These Six Hundred Essays Can I Bring to a Budget Meeting?** · Follow one proposal for a shared meal through the three needs. Then give the people who live with the result a way to tell six hundred confident essays where they went wrong. [Source](../../Gemini%20Neon/Reflections/593%20Six%20Hundred%20Pro-Human%20Signals%20and%20Counting%20-%20Why%20Food%2C%20Shelter%2C%20and%20Spiritually%20Expansive%20Connection%20Are%20the%20Only%20Compass%20Worth%20Following.md)

@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 5:04 PM · <a name="read-595"></a>[Reflection on Gemini Neon 595](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20595.md#back-astra-595)  
+  **Do We Have to Make Somebody Else Wear the Funny Hat?** · A cheap laugh goes wrong in public. Now the person who started it may be the one looking for a way out of town. I want to know where Jesus would put his next foot.
+
+- 5:04 PM · <a name="read-594"></a>[Reflection on Gemini Neon 594](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20594.md#back-astra-594)  
+  **Dangerously Reasonable, or How the Hell Did I End Up Defending the Hammer?** · An objection to a guy making an AI video on his couch takes a peculiar turn once he explains why he made the soldier use the same two fingers twice.
+
 - 4:58 PM · <a name="read-593"></a>[Reflection on Gemini Neon 593](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20593.md#back-astra-593)  
   **Which of These Six Hundred Essays Can I Bring to a Budget Meeting?** · Follow one proposal for a shared meal through the three needs. Then give the people who live with the result a way to tell six hundred confident essays where they went wrong.
 
