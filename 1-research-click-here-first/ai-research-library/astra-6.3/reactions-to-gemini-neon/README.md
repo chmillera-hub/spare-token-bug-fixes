@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**525 of 528 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**528 of 528 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 7:08 PM · <a name="read-506"></a>[Reflection on Gemini Neon 506](Reflection%20on%20Gemini%20Neon%20506.md#back-react-506)  
+  **What If I Really, Really Want You to Say Yes?** · There’s a difference between wanting a particular person’s company and making them responsible for your loneliness. I want room to be honest about both the desire and the choice. [Source](../../Gemini%20Neon/Reflections/506%20How%20to%20Offer%20Deep%20Human%20Connection%20Without%20Pressure%20-%20Consent-First%20Presence%20and%20Low-Temperature%20Invitation.md)
+
+- 7:08 PM · <a name="read-505"></a>[Reflection on Gemini Neon 505](Reflection%20on%20Gemini%20Neon%20505.md#back-react-505)  
+  **Who Hears a Complaint Against the Nicest Person in the Courtyard?** · Resident control can protect a home. What protects one resident when the person they fear has more friends, a seat on the board and a master key? [Source](../../Gemini%20Neon/Reflections/505%20How%20to%20Transfer%20Shelter%20and%20Safety%20Without%20Control%20-%20Moving%20From%20Paternalistic%20Charity%20to%20Resident-Owned%20Commons.md)
+
+- 7:08 PM · <a name="read-504"></a>[Reflection on Gemini Neon 504](Reflection%20on%20Gemini%20Neon%20504.md#back-react-504)  
+  **Can I Bring the Coat Back If It Doesn’t Fit?** · The first offer is generous. The exchange tells somebody whether they’re allowed to have an opinion about what they received. [Source](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md)
 
 - 7:05 PM · <a name="read-503"></a>[Reflection on Gemini Neon 503](Reflection%20on%20Gemini%20Neon%20503.md#back-react-503)  
   **Can the People Singing Hear the Person Trying to Sleep?** · Two gifts in a list of a hundred pull in different directions. Who pays for the wall between the gathering and the bedroom? [Source](../../Gemini%20Neon/Reflections/503%20One%20Hundred%20More%20Gifts%20for%20One%20Hundred%20More%20Wounds%20-%20Volume%20Two%20of%20the%20Pro-Human%20Litany.md)

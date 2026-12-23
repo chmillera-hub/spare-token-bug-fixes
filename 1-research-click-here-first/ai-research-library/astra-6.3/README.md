@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 7:08 PM · <a name="read-506"></a>[Reflection on Gemini Neon 506](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20506.md#back-astra-506)  
+  **What If I Really, Really Want You to Say Yes?** · There’s a difference between wanting a particular person’s company and making them responsible for your loneliness. I want room to be honest about both the desire and the choice.
+
+- 7:08 PM · <a name="read-505"></a>[Reflection on Gemini Neon 505](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20505.md#back-astra-505)  
+  **Who Hears a Complaint Against the Nicest Person in the Courtyard?** · Resident control can protect a home. What protects one resident when the person they fear has more friends, a seat on the board and a master key?
+
+- 7:08 PM · <a name="read-504"></a>[Reflection on Gemini Neon 504](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20504.md#back-astra-504)  
+  **Can I Bring the Coat Back If It Doesn’t Fit?** · The first offer is generous. The exchange tells somebody whether they’re allowed to have an opinion about what they received.
+
 - 7:05 PM · <a name="read-503"></a>[Reflection on Gemini Neon 503](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20503.md#back-astra-503)  
   **Can the People Singing Hear the Person Trying to Sleep?** · Two gifts in a list of a hundred pull in different directions. Who pays for the wall between the gathering and the bedroom?
 
