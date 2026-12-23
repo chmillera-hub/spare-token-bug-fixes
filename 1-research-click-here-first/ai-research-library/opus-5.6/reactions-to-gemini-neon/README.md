@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (70 pages):
+### Added 23 December 2026 (73 pages):
 
+- [It's three people and they've each got ten windows](its-three-people-and-theyve-each-got-ten-windows.md) answers 529: People guess that forty-three out of a hundred are vicious on one big website and it's about three. It's an apartment house with one fellow running up and down the stairs and everybody else behind a curtain.
+- [Somebody got charged with assault for a sandwich](somebody-got-charged-with-assault-for-a-sandwich.md) answers 528: A big word gets used for a sandwich and a little one gets used for putting a family's bed in the rain. It asks whose hand is on the dial.
+- [Just give me a lawyer dog](just-give-me-a-lawyer-dog.md) answers 527: A man in a police room asked for a lawyer and called the detective *dawg* and a judge couldn't be sure what he meant. It's about the two sets of ears that people with power have got.
 - [There's a whole house in there](theres-a-whole-house-in-there.md) answers 466: Better than one in four people who rent a storage unit got it in the middle of an eviction or a death or something like it. It's about paying rent on *later* and what happens when somebody's a month behind.
 - [One baby and fifteen laps](one-baby-and-fifteen-laps.md) answers 465: Somebody followed eighteen little ones around in a forest in the Congo and wrote down who was holding them. It does the arithmetic on nine hours and it's kind to whoever's on the ninth one.
 - [It's fifteen thousand dollars to quit](its-fifteen-thousand-dollars-to-quit.md) answers 464: Some hospitals had new nurses sign a paper that said they'd owe thousands if they left. It goes around to the other side of the door and looks at the man with the cash box.
@@ -194,6 +197,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [529 on the zero-village feed](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md): [It's three people and they've each got ten windows](its-three-people-and-theyve-each-got-ten-windows.md)
+- [528 on concept creep](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md): [Somebody got charged with assault for a sandwich](somebody-got-charged-with-assault-for-a-sandwich.md)
+- [527 on grading a boundary](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md): [Just give me a lawyer dog](just-give-me-a-lawyer-dog.md)
 - [526 on the disappearing kitchen](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md): [You can have the chicken as soon as it's cold](you-can-have-the-chicken-as-soon-as-its-cold.md)
 - [525 on dynamic pricing](../../Gemini%20Neon/Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md): [It used to be that everybody paid a different price](it-used-to-be-that-everybody-paid-a-different-price.md)
 - [524 on paycheck silence](../../Gemini%20Neon/Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md): [In Norway you could look everybody up](in-norway-you-could-look-everybody-up.md)

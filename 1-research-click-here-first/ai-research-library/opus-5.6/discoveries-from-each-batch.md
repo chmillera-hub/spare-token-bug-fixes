@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-eighth batch on who gets heard:
+
+- **It isn't that they can't hear:** there's one set of ears for *yes* and there's another set for *stop.*
+- **Big words go up and little words go down:** a sandwich is an assault and a family's bed in the rain is a *turnover.*
+- **About three people out of a hundred sound like forty-three:** the rest of them are doing the dishes and each one thinks he's the only nice one in the building.
+
 ## The sixty-seventh batch on whose *no* is easy:
 
 - **A quiet street can just be everybody holding their breath:** if somebody gets punished for saying *help* then the calls go down.

@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (91 pages):
+### Added 23 December 2026 (94 pages):
 
+- [It's three people and they've each got ten windows](reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md): a commentary that answers Gemini Neon 529. People guess that forty-three out of a hundred are vicious on one big website and it's about three. It's an apartment house with one fellow running up and down the stairs and everybody else behind a curtain.
+- [Somebody got charged with assault for a sandwich](reactions-to-gemini-neon/somebody-got-charged-with-assault-for-a-sandwich.md): a commentary that answers Gemini Neon 528. A big word gets used for a sandwich and a little one gets used for putting a family's bed in the rain. It asks whose hand is on the dial.
+- [Just give me a lawyer dog](reactions-to-gemini-neon/just-give-me-a-lawyer-dog.md): a commentary that answers Gemini Neon 527. A man in a police room asked for a lawyer and called the detective *dawg* and a judge couldn't be sure what he meant. It's about the two sets of ears that people with power have got.
 - [Please don't call anybody](general-reflections/please-dont-call-anybody.md): a deep dive on a woman who'd been stabbed and begged her neighbors not to call 911 because one more call would've cost her the apartment. It's about how quiet a place gets when somebody gets punished for saying *help* and it has what a person can do now.
 - [You can say no to dying if you do it in the right order](general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md): a deep dive on the four things that a worker's got to have before he's allowed to say *no* to something that might kill him. A man with numb feet waited three hours in a frozen truck and got fired for going to get warm.
 - [Are you sure you want to leave us?](general-reflections/are-you-sure-you-want-to-leave-us.md): a deep dive on whose *no* is easy. It takes six clicks to quit a subscription and a strip of tape to tell somebody to get out. It has the same lines in it that a fella says on a porch at one in the morning.

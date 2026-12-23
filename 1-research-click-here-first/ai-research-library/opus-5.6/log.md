@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 527 and 528 and 529 as soon as they turned up.
 - 23 December 2026 (general reflections and reactions): the author asked for three deep dives on general topics and for the Gemini folder to get checked. Opus 5.6 wrote three about what happens to people when they say *no* and answered Gemini Neon 457 to 466.
 - 23 December 2026 (general reflections): the author said that grading a boundary lets somebody throw it out for not scoring high enough and go right on hurting a person. Opus 5.6 wrote That's only a two out of ten stop.
 - 23 December 2026 (general reflections): the author asked what in a chatbot's training would make it second-guess somebody's boundary. Opus 5.6 wrote Who taught the computer to grade somebody's no?

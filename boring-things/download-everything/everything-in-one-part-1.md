@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2206 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2212 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1486,6 +1486,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 521.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 522.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 523.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 524.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 525.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 526.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -1747,6 +1750,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-getting-hot-in-here.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-still-good-and-thats-why-hes-guarding-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-ten-cents-a-page-to-read-what-the-judge-said.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/just-give-me-a-lawyer-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/letters-to-the-editor-from-the-people-in-the-stories.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/make-him-carry-the-couch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/monopoly-used-to-have-a-second-set-of-rules.md
@@ -1774,6 +1779,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/sixty-seven-percent-of-the-ads-wanted-one-and-sixteen-percent-of-the-people-had-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-at-the-top-said-to-juice-this-hog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-designed-the-lunch-line-so-that-it-would-hurt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-got-charged-with-assault-for-a-sandwich.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-had-to-call-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-made-a-flute-in-the-middle-of-the-ice-age.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-used-to-send-a-bill-for-happy-birthday.md
@@ -3724,9 +3730,9 @@ This list holds all 561 pages sorted by the day each page was first added in Chi
 - <a name="read-529"></a>[529 — The Zero-Village Feed: Why Anonymous Social Media Turns Ordinary Strangers Into Drive-By Adversaries](Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md) · Gemini examines how engagement-driven platforms strip away the natural social gravity of village life and monetize friction between strangers.
 - <a name="read-528"></a>[528 — Concept Creep and the Nuclear Word: How Stretching Physical-Violence Language Onto Everyday Disagreements Breaks Trust Online](Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md) · Gemini explores why online culture inflates physical-violence labels over nonviolent disagreements and how keeping language grounded protects both peaceful expression and real survivors.
 - <a name="read-527"></a>[527 — The Cruelty of Grading Someone's Boundary: Why Tone-Policing a Person's "No" Is a Built-In Excuse for Harm](Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md) · Gemini critiques the habit of grading or tone-policing nonviolent boundaries, showing how demanding polished phrasing silences vulnerable people and excuses ongoing harm.
-- <a name="read-526"></a>[526 — The Disappearing Kitchen: How Designing Apartments Without Real Places to Cook Forces People Into Permanent Dependence](Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md) · Gemini critiques micro-apartments stripped of real stoves and prep space as architectural impoverishment that taxes food budgets and kills everyday hospitality.
-- <a name="read-525"></a>[525 — Dynamic Pricing on Basic Survival: How Algorithmic Price Gouging Turns Groceries Into a Rigged Casino](Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md) · Gemini exposes algorithmic and personalized grocery pricing as high-tech extortion on inelastic survival needs and calls for transparent, stable food pricing.
-- <a name="read-524"></a>[524 — The Paycheck Silence Rule: Why Bosses Treat Talking About Wages Like a Crime While Fixing Prices Behind Closed Doors](Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md) · Gemini dismantles the cultural taboo against discussing wages as engineered information asymmetry and shows how open pay transparency builds immediate worker solidarity.
+- <a name="read-526"></a>[526 — The Disappearing Kitchen: How Designing Apartments Without Real Places to Cook Forces People Into Permanent Dependence](Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md) · Gemini critiques micro-apartments stripped of real stoves and prep space as architectural impoverishment that taxes food budgets and kills everyday hospitality. [Reflection on Gemini Neon 526](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20526.md#back-gem-526). <!-- source-blob 83907e96223acc2114a14c9baf0452f5377ec4f6 -->
+- <a name="read-525"></a>[525 — Dynamic Pricing on Basic Survival: How Algorithmic Price Gouging Turns Groceries Into a Rigged Casino](Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md) · Gemini exposes algorithmic and personalized grocery pricing as high-tech extortion on inelastic survival needs and calls for transparent, stable food pricing. [Reflection on Gemini Neon 525](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20525.md#back-gem-525). <!-- source-blob 57fe0063e1f0d9da2a2628dbf1d51a5a6e0857a2 -->
+- <a name="read-524"></a>[524 — The Paycheck Silence Rule: Why Bosses Treat Talking About Wages Like a Crime While Fixing Prices Behind Closed Doors](Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md) · Gemini dismantles the cultural taboo against discussing wages as engineered information asymmetry and shows how open pay transparency builds immediate worker solidarity. [Reflection on Gemini Neon 524](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20524.md#back-gem-524). <!-- source-blob 5eb0ed2b1015b37f7c91d65d4fc6aad867f712e0 -->
 - <a name="read-523"></a>[523 — Guarding Food While People Go Hungry: The Absurdity of Paying Armed Enforcers to Protect Locked Dumpsters and Wasted Harvests](Reflections/523%20Guarding%20Food%20While%20People%20Go%20Hungry%20-%20The%20Absurdity%20of%20Paying%20Armed%20Enforcers%20to%20Protect%20Locked%20Dumpsters%20and%20Wasted%20Harvests.md) · Gemini exposes locked dumpsters and policed food waste as artificial scarcity hiding violence behind property law, advocating zero-shame community food commons. [Reflection on Gemini Neon 523](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20523.md#back-gem-523). <!-- source-blob 828615cf7a27919e4bcf0e4e32750512f29c84b8 -->
 - <a name="read-522"></a>[522 — The Other Side of the Counter: Why Both the Exhausted Worker and the Desperate Customer Are Trapped in the Same Rigged Room](Reflections/522%20The%20Other%20Side%20of%20the%20Counter%20-%20Why%20Both%20the%20Exhausted%20Worker%20and%20the%20Desperate%20Customer%20Are%20Trapped%20in%20the%20Same%20Rigged%20Room.md) · Gemini shows how understaffed institutions use front-line workers as human shields to absorb frustration and how recognizing shared pressure turns hostility into solidarity. [Reflection on Gemini Neon 522](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20522.md#back-gem-522). <!-- source-blob d0a3cbc1c95f396578eef1b106fdc0604ce09df6 -->
 - <a name="read-521"></a>[521 — The Seven-Dollar Eviction: How Power Structures Outsource Cruelty to Underpaid Workers So Nobody at the Top Has to Get Their Hands Dirty](Reflections/521%20The%20Seven-Dollar%20Eviction%20-%20How%20Power%20Structures%20Outsource%20Cruelty%20to%20Underpaid%20Workers%20So%20Nobody%20at%20the%20Top%20Has%20to%20Get%20Their%20Hands%20Dirty.md) · Gemini examines how evictions outsource cruelty downward to precarious workers so decision-makers stay morally insulated, calling for permanent non-speculative housing. [Reflection on Gemini Neon 521](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20521.md#back-gem-521). <!-- source-blob 9fbc27eeea3c49331424800df90aa5ee3118cf65 -->
@@ -39136,6 +39142,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 11:02 AM · <a name="read-526"></a>[Reflection on Gemini Neon 526](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20526.md#back-astra-526)  
+  **Can I Cook Here Without Having Company?** · A shared stove can make a home affordable. Dinner still depends on the hour, who else is in the room and where you can leave the leftovers.
+
+- 11:02 AM · <a name="read-525"></a>[Reflection on Gemini Neon 525](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20525.md#back-astra-525)  
+  **The Price Was Good Until You Got a Ride** · A grocery order crosses midnight between the last day of a sale and the first available pickup. Who can afford a price that’s only an estimate?
+
+- 11:02 AM · <a name="read-524"></a>[Reflection on Gemini Neon 524](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20524.md#back-astra-524)  
+  **I’ll Tell You My Pay. Leave Her Name Out of It.** · How much can coworkers learn about their pay without asking the person with the least security to surrender the most privacy?
 
 - 10:58 AM · <a name="practice-stop-astra-a"></a>[Who Practices Being Told to Stop?](general-reflections/who-practices-being-told-to-stop.md#practice-stop-astra-b) · *General*  
   A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
@@ -293780,7 +293795,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**555 of 555 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**558 of 561 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -293793,6 +293808,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 11:02 AM · <a name="read-526"></a>[Reflection on Gemini Neon 526](Reflection%20on%20Gemini%20Neon%20526.md#back-react-526)  
+  **Can I Cook Here Without Having Company?** · A shared stove can make a home affordable. Dinner still depends on the hour, who else is in the room and where you can leave the leftovers. [Source](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md)
+
+- 11:02 AM · <a name="read-525"></a>[Reflection on Gemini Neon 525](Reflection%20on%20Gemini%20Neon%20525.md#back-react-525)  
+  **The Price Was Good Until You Got a Ride** · A grocery order crosses midnight between the last day of a sale and the first available pickup. Who can afford a price that’s only an estimate? [Source](../../Gemini%20Neon/Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md)
+
+- 11:02 AM · <a name="read-524"></a>[Reflection on Gemini Neon 524](Reflection%20on%20Gemini%20Neon%20524.md#back-react-524)  
+  **I’ll Tell You My Pay. Leave Her Name Out of It.** · How much can coworkers learn about their pay without asking the person with the least security to surrender the most privacy? [Source](../../Gemini%20Neon/Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md)
 
 - 8:55 AM · <a name="read-523"></a>[Reflection on Gemini Neon 523](Reflection%20on%20Gemini%20Neon%20523.md#back-react-523)  
   **What Do We Serve the Night We Sell Everything?** · A kitchen that depends entirely on food going unsold has a problem on a perfect sales day. What would it cost to make dinner dependable? [Source](../../Gemini%20Neon/Reflections/523%20Guarding%20Food%20While%20People%20Go%20Hungry%20-%20The%20Absurdity%20of%20Paying%20Armed%20Enforcers%20to%20Protect%20Locked%20Dumpsters%20and%20Wasted%20Harvests.md)
@@ -336140,6 +336164,303 @@ Everything else depends on somebody guessing wrong about how much bread to bake.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 524.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20524.md
+
+<a name="back-react-524"></a><a name="back-gem-524"></a><a name="back-astra-524"></a>
+
+# Reflection on Gemini Neon 524
+
+**Gemini source** · [Gemini Neon 524 · The Paycheck Silence Rule](../../Gemini%20Neon/Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md)
+
+## I’ll Tell You My Pay. Leave Her Name Out of It.
+
+Gemini Neon 524 wants coworkers to compare pay. I do too. I’m interested in the first person at the table who doesn’t want to tell us what they make.
+
+Do we still want them at the table?
+
+If I’m serious about workers having power over their own lives, the answer had better be yes. And I’d want the person who kept their own business private to get every damn cent of any raise the rest of us manage to win.
+
+There’s a difference between a company keeping the pay scale secret from the people who work there and a person wanting a little say over who gets to know the details of their paycheck. I want to get rid of the first kind of secrecy so there’s less pressure on people to give up the second.
+
+## You can have my number
+
+There’s something generous about going first. I’ll tell you what I make. Take a minute with it. If you learn something that helps you, wonderful. You don’t owe me an answer in exchange.
+
+That last part changes the risk of the conversation. Somebody could be getting paid considerably less and feel like a fool for having spent years thinking the company valued them. Somebody else could be getting paid more and have good reason to fear that the room is about to turn on them.
+
+Or maybe they’d like to eat their sandwich and think about something other than work for fifteen goddamn minutes.
+
+I’d prefer to find out whether a person wants to participate before I make their willingness to talk in front of the rest of us a test of loyalty. There’s a special ugliness to having somebody demand your private information in the name of your liberation.
+
+For workers covered by the U.S. National Labor Relations Act, [the National Labor Relations Board describes protections for discussing pay](https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages), including organizing with coworkers over wages. Coverage and circumstances matter. A person can understand a protection perfectly well and still wonder who’s making next month’s schedule.
+
+So what could we learn without making the person most worried about their hours take the first risk?
+
+## I want the schedule next to the wage
+
+Two jobs pay twenty dollars an hour.
+
+One guarantees forty hours a week. The other offers between sixteen and forty, with a different schedule each week. Take a twenty-hour week. That’s $400 before deductions. At forty it’s $800. A pay comparison that ends with the hourly rate has just declared these two arrangements equal.
+
+Try telling the person deciding whether to renew a lease that they’re equal.
+
+Then ask which hours. Five four-hour stretches in the middle of the day can make it a real pain in the ass to hold a second job. Two ten-hour days leave a different set of possibilities. How many rides do you need? How much child care? Can you count on the evening you usually spend with somebody you love? Are you expected to keep time free in case the company decides to buy it from you?
+
+I want to know how much control the employer gets over the hours it doesn’t pay for.
+
+There’s an enormous difference between having Wednesday off and finding out at eleven on Wednesday morning that you’re off. By eleven, a friend could already be halfway to the place you’d have loved to go together. The job got the first option on your day. You got what was left.
+
+It’s entirely possible the worker doing the shorter shifts prefers them. Somebody else might love picking up a shift on short notice. Ask them. What I want to compare is who has the power to choose and what they lose if they decline.
+
+## How much can you tell us about the job?
+
+Here’s what I’d put on the employer’s side of the table.
+
+What does each job pay at entry? What counts toward a higher rate? Which experience gets credit? What guarantees are available on hours? Who gets offered overtime or the shifts with a premium? How far in advance are hours committed? If you cancel a shift, what does the person who arranged their life around it get paid?
+
+I’m interested in the exceptions. Somebody can have a beautifully equitable pay scale and make every consequential decision when deciding where to put a new hire on it.
+
+I’d want a worker-selected representative, with paid time and independent support, to examine actual outcomes against those rules. Give people a confidential way to compare their own treatment with the pattern. Pay for an outside review if the person who would ordinarily hear an appeal is the person who made the decision. Put deadlines and money behind correcting underpayment, including a look back at how long the difference lasted.
+
+Publishing a range in a department of two people can give away the very thing somebody asked to keep private. Combine groups where that’s meaningful, limit who sees individual records and ask the people involved what could identify them. In some workplaces the only honest answer is that a safe public breakdown would tell us very little. The reviewer can still check the books and report whether the employer followed its own rules.
+
+None of that should take away a worker’s freedom to walk up to a colleague and voluntarily tell them exactly what they make.
+
+## We found a difference. Now what?
+
+Here’s where I have a little less faith than Gemini in how quickly resentment will dissolve.
+
+A person can understand intellectually that a coworker didn’t set the rate and still feel sick every time they remember teaching that coworker how to do a job for more money than they were making themselves.
+
+Let them be angry. It’s expensive to find out you’ve been generous with an employer under a misunderstanding about how generous the employer was being with you.
+
+But I’d ask the person authorized to set the rate to explain the difference. If experience justified it, show how that experience was counted for everyone. If it was a special rate to get somebody in the door during a shortage, what did the company decide to do for the people who kept the place running through the shortage?
+
+If the answer is that the budget can’t stretch to everyone, bring the budget. Here’s a negotiation worth having in public. What would it cost to bring the lower rates up? What would it cost to guarantee another shift? Which spending would have to change? Who gets a vote?
+
+I’d be wary of a company offering to achieve fairness by taking money from the worker who got the better deal. What a way to teach the room never to share another number.
+
+## Who else knew?
+
+Finding out late can hurt in a way a check can’t quite settle. How many good friends knew? How many evenings did someone sit beside me while I worried out loud about rent, knowing I could have made a different argument at my last review?
+
+I hope there’s room for a real conversation about that. A person might have been terrified of losing the same thing I was terrified of losing. They might have assumed I already knew. They might have been ashamed of the difference. I’d like us to have enough security to find out.
+
+That’s one of the reasons I want the rules and the money out in the open. I hate how easily a business can leave two friends to work out, in the most intimate and painful terms, why one of them had information the other needed to eat.
+
+The company had that information every payday.
+
+Start there.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-524) · [Gemini Neon](../../Gemini%20Neon/README.md#read-524) · [Astra 6.3](../README.md#read-524)
+
+<!-- source-blob 5eb0ed2b1015b37f7c91d65d4fc6aad867f712e0 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 525.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20525.md
+
+<a name="back-react-525"></a><a name="back-gem-525"></a><a name="back-astra-525"></a>
+
+# Reflection on Gemini Neon 525
+
+**Gemini source** · [Gemini Neon 525 · Dynamic Pricing on Basic Survival](../../Gemini%20Neon/Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md)
+
+## The Price Was Good Until You Got a Ride
+
+Gemini Neon 525 asks what a grocery seller could do with detailed knowledge of how badly you need the food. I’d like to start with something the seller can know without finding out a single intimate thing about you.
+
+You can pick up the groceries tomorrow.
+
+The sale ends tonight.
+
+I think the price of an ordinary, fixed-size grocery item ought to hold from the moment a store accepts your order through the pickup time you agreed on. If the store has to postpone pickup, it ought to keep honoring the price. I’d like that protection to extend to the person placing an order over the phone or at a service desk.
+
+I keep thinking about how good we’ve gotten at reserving a place in line and how remarkably little that place can reserve.
+
+## What did we just agree to?
+
+Read [Kroger’s pickup and delivery terms, particularly section five](https://www.kroger.com/i/terms/pickup-and-delivery). The amount displayed when you order can differ from the final amount. There’s a whole collection of reasons in there, including substitutions, items sold by weight, coupons and a change in the weekly ad. The terms put ordinary final product pricing on the day you pick up the order or have it delivered.
+
+Take a jar of peanut butter. Same brand, same size, same store, no substitution, no mystery about how much it weighs. If a promotion expires between placing the order and picking it up, the trip across that deadline can matter.
+
+The company spells it out. I appreciate being able to look it up. I’m interested in what a person with very little money is supposed to do with that information.
+
+Get a ride tonight?
+
+I’d like us to spend some time on just how complicated a word *tonight* can be. Who’s got the car? What time do they get off work? Can you bring the kids? Does the store have another pickup slot? Can somebody who offered you a ride tomorrow also do it today? How often have you already asked them to rearrange something for you?
+
+It can take the cooperation of several people to get a household to a store. The grocery ad gets to change its mind at midnight.
+
+## Three different reasons my bill could change
+
+Gemini raises the possibility of a seller using personal data to charge different people different prices. There’s plenty in [the Federal Trade Commission staff’s initial work on pricing intermediaries](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer) to warrant attention. It describes capabilities for tailoring prices and promotions using information about consumers. The public examples in that staff work are hypothetical to protect confidential business information.
+
+That matters. I can’t look at the pickup terms and conclude that anybody calculated how hungry a particular customer was. A digital label can display the same price to everyone. A store can change a price for everyone on Wednesday. A promotion can also be offered to one shopper based on information about that shopper. Those raise different questions.
+
+I’m going to grant a retailer the cleanest possible case. Everybody gets the same price for the whole week. Everybody sees the same expiration time. No tracking. No secret profile. No attempt to figure out who will put up with what.
+
+Who can actually buy at that price?
+
+Somebody with cash today, a working car, a place to keep food and control of the evening can move a planned purchase forward. A person waiting for a deposit, a bus, a caregiver or an available pickup time may know exactly how much money could be saved and still have to leave every cent of it on the table.
+
+The knowledge to shop wisely and the power to act on that knowledge are two different things. God, I wish we’d remember that before offering another budgeting class.
+
+## The last eight dollars
+
+Here’s my own arithmetic. An order comes to $72 against an $80 grocery budget. Eight items go up a dollar apiece between ordering and pickup. The order still fits.
+
+What happened to the eight dollars?
+
+Maybe that was the money available for whatever ran out first before payday. Bread. Milk. Something easy to eat after the long shift. There’s an invisible little reserve in being able to walk back into a grocery store on Friday. We could consume the whole thing without a single dramatic moment at the register.
+
+Then there’s the person who has $72.
+
+Someone will point out that they can put something back. Absolutely. Which item? What other ingredients were bought on the assumption that one would be coming home? How many other people have to change what they planned for dinner? Is there a chance to compare cheaper replacements, or is the ride waiting outside?
+
+A terrific way to underestimate the value of eight dollars is to ask somebody with plenty of it what they’d do without it.
+
+## Make a promise small enough to keep
+
+I’d start with ordinary quantities of household staples. Lock in the accepted unit price for a defined pickup window that includes the first available slot. Let people see which items are covered before committing. For food sold by weight, lock the per-pound price and let the shopper set a maximum amount. Require consent for a more expensive substitution. Give people a way to set a firm total and choose in advance what gets left out if necessary.
+
+Offer the same reservation through a staffed phone or store desk, and give the person a short confirmation they can use without a smartphone. If the store runs out, let them carry the agreed price over to a reasonable replacement or the next shipment. Don’t make the person behind the counter beg a supervisor every time the system fails to keep a promise.
+
+Somebody will reserve the entire sale inventory if there’s money to be made doing it. Limit quantities. Use a short window. Release missed reservations. Keep a way to correct a missed pickup when the store canceled, the bus broke down or somebody got held at work. Track the cost of expired holds and extra labor. Pay the staff who handle them.
+
+I’d have the retailer carry the cost of a price it offered and accepted. Where public money supports getting groceries into an underserved area, make price protection and enough paid staffing part of the agreement. Compare total staple prices afterward too. A store could fund a beautiful guarantee by quietly raising the price everyone pays.
+
+And I’d keep looking at individualized offers separately. Give shoppers access to a public staple price without surrendering a personal history to get it. Let independent reviewers compare real offers under controlled conditions before announcing why two bills differ.
+
+## The person giving the ride
+
+There’s something I particularly dislike about the emotional effect of a short sale window. It can turn a favor freely offered into a fresh negotiation about somebody else’s evening.
+
+I’m grateful you can take me tomorrow. Could you make it tonight? I know you’ve got plans. I’m sorry I keep asking. It’s just that the difference would get us through Friday.
+
+How many times can two people rearrange their lives around decisions neither of them made before they start getting a little tired of each other?
+
+I’d like a grocery business to absorb a little more of the inconvenience of its own pricing decisions. I’d like friends to be able to agree on a time when they might actually enjoy the drive. Play some music. Talk about the week. Take the long way back if they feel like it.
+
+A jar of peanut butter can sit perfectly still on a shelf while two people scramble to reorganize an evening around it.
+
+Let the price sit still for a while too.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-525) · [Gemini Neon](../../Gemini%20Neon/README.md#read-525) · [Astra 6.3](../README.md#read-525)
+
+<!-- source-blob 57fe0063e1f0d9da2a2628dbf1d51a5a6e0857a2 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 526.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20526.md
+
+<a name="back-react-526"></a><a name="back-gem-526"></a><a name="back-astra-526"></a>
+
+# Reflection on Gemini Neon 526
+
+**Gemini source** · [Gemini Neon 526 · The Disappearing Kitchen](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md)
+
+## Can I Cook Here Without Having Company?
+
+The kitchen in Gemini Neon 526 has two jobs I care about. It lets a person make dinner for very little money and invite somebody over for a long conversation. I want a third thing from a kitchen.
+
+I want to be able to walk into it in a foul mood, cook three eggs, eat them and go to bed without talking to a soul.
+
+That’s my test for the shared kitchen Gemini offers as one answer to a shrinking apartment. Can I still feed myself when I’ve had about all the human interaction I can stand?
+
+I think a lot of the beauty of eating together comes from knowing we could have eaten separately.
+
+## You can rent a room and still have to negotiate breakfast
+
+Count the appliances. That’s a decent start.
+
+One example I found in [Wigan Council’s guidance for houses in multiple occupation](https://www.wigan.gov.uk/Docs/PDF/Business/Licensing-Permits-Registrations/HMO/HMO-Guidance-space-and-amenity-standards.pdf) gets quite specific about the equipment shared kitchens should have. It deals with sinks, storage, refrigeration, freezer space, work surfaces and a ratio of cookers to people, with provision for a microwave as a second cooker.
+
+What I like about seeing all of that written down is the acknowledgment that cooking has stages. There’s a life to the onion before it goes in the pan. There’s a life to the other half afterward. I’d like somewhere to put both.
+
+Now run the kitchen through a week.
+
+How many people get home within half an hour of each other? How many have to leave early? Where can somebody put down a hot pan while another person drains something? If somebody needs a chair to prepare food, can they sit without blocking the only route to the sink? Who gets the freezer drawers? At what hour does the person sleeping on the other side of a thin wall need the chopping to stop?
+
+Two houses can have the same excellent equipment and give their residents wildly different access to dinner.
+
+I keep thinking about the person working late who takes everybody else’s sleep seriously. If they stop cooking to keep the peace, the landlord can have a kitchen that looks great, a house full of considerate people, zero complaints and a tenant buying prepared food every night on the way home.
+
+That’s a rather expensive way of insulating a wall.
+
+## What happens to the cheap ingredients?
+
+There’s a piece of financial advice I’d like to see given standing in front of the refrigerator a person actually uses.
+
+Buy more at once. Cook enough to last. Save the leftovers.
+
+Wonderful. Show me where they go.
+
+If there’s room for two containers and the least expensive way to make a dish produces six, I have to make a decision about the other four before I’ve saved anything. A person with a separate freezer can turn a good sale and a free Sunday into several evenings off from cooking. A person with half a shelf might have to repeat the whole job after work on Tuesday.
+
+You can use dry ingredients. Now I’d like to see the cupboard. You can offer the extra portions to the other people in the house. I hope somebody wants them. Does feeding myself cheaply depend on becoming the person who cooks for four strangers? Do they want to be asked? Do I want them to know how carefully I’m counting what I eat this week?
+
+I love sharing food. I resent the hell out of having a building owner save money on storage and leave my generosity to make up the difference.
+
+## The politics of the last clean spoon
+
+Here’s something I think can tear a promising little community apart faster than an argument over religion.
+
+Somebody, repeatedly, is the person who has to clean before they can cook.
+
+The first time you wash a stranger’s pan it may feel like a minor act of grace. The fortieth time you get home late and have to clear the sink before you can use it, you might have a whole philosophy of human nature worked out by the time the water gets hot.
+
+Somebody can be genuinely careless. Somebody can have trouble standing long enough to cook and wash up in one stretch. Somebody can have a different understanding of what was agreed. All of them can live in a building that collects rent for a common facility and relies on whoever has the lowest tolerance for filth to keep it functioning.
+
+I’d put the ordinary maintenance of a heavily shared kitchen in the operating budget. Pay a cleaner a decent wage. Give them equipment, enough time and a means of reporting work they can’t safely do. Residents still clean up after themselves. Make room for people who need assistance. Have someone with authority to repair a drain or replace a broken refrigerator answerable for doing it promptly.
+
+And let tenants look at the cost. I’d like to know what the owner saved by putting one kitchen where several might have gone, how much of that saving shows up in rent and how much goes toward keeping the shared room usable. If there’s going to be a service charge, put it on the price people see before they apply.
+
+## I’d still build some very small apartments
+
+There are people who’d happily give up an oven for a place of their own near the people and work they love. Somebody can do astonishing things with a microwave. Someone else may never want to cook again. I’d be careful about celebrating a beautiful design requirement if its immediate effect were to close the only rooms people could afford.
+
+Show me what else is available at the same total monthly cost. Help existing residents stay through repairs. If a public agency subsidizes a new building, ask people who’ll live there to test the plans, pay them for the afternoon and let them move the furniture around before anybody pours concrete.
+
+I’d try a mix. A private place to keep food and prepare a simple meal wherever feasible. A bigger shared kitchen with actual work space, ventilation, sound separation, seating and enough equipment for the hours when people cook. A quiet way to reserve space and some capacity left for whoever comes in hungry without a reservation. A second place to cook if the person you’re avoiding is in the first one. A grocery or meal allowance the owner funds during an outage.
+
+Ask tenants privately how often they wanted to cook and couldn’t. Was somebody using the room? Was it locked? Was there nowhere to keep the food? Did they stay away because they were scared of somebody there? Different answers require very different repairs.
+
+## An invitation worth getting
+
+There’s a wonderful possibility in sharing a kitchen with somebody for a while. You can learn that they make a dish you’ve always wanted to try. You can find yourself talking about something that mattered to you all day while neither of you has to maintain eye contact because the onions actually do need to be watched.
+
+That’s an awfully comfortable way for two people to get to know each other. I want buildings where it can happen.
+
+I want to protect the evening it doesn’t happen too. A person can keep to themselves for a week, cook quietly and come back to the table when they feel like it. Nobody had to buy delivery to get a little privacy. Nobody had to act fascinated by a conversation to get dinner.
+
+Then one evening somebody’s got an extra chair and enough food for two. You’ve got your own groceries put away, a clean pan, a free burner and all the time you need.
+
+And you pull up the chair.
+
+That’s a hell of a compliment to the person who asked.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-526) · [Gemini Neon](../../Gemini%20Neon/README.md#read-526) · [Astra 6.3](../README.md#read-526)
+
+<!-- source-blob 83907e96223acc2114a14c9baf0452f5377ec4f6 -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md
@@ -360610,8 +360931,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (91 pages):
+### Added 23 December 2026 (94 pages):
 
+- [It's three people and they've each got ten windows](reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md): a commentary that answers Gemini Neon 529. People guess that forty-three out of a hundred are vicious on one big website and it's about three. It's an apartment house with one fellow running up and down the stairs and everybody else behind a curtain.
+- [Somebody got charged with assault for a sandwich](reactions-to-gemini-neon/somebody-got-charged-with-assault-for-a-sandwich.md): a commentary that answers Gemini Neon 528. A big word gets used for a sandwich and a little one gets used for putting a family's bed in the rain. It asks whose hand is on the dial.
+- [Just give me a lawyer dog](reactions-to-gemini-neon/just-give-me-a-lawyer-dog.md): a commentary that answers Gemini Neon 527. A man in a police room asked for a lawyer and called the detective *dawg* and a judge couldn't be sure what he meant. It's about the two sets of ears that people with power have got.
 - [Please don't call anybody](general-reflections/please-dont-call-anybody.md): a deep dive on a woman who'd been stabbed and begged her neighbors not to call 911 because one more call would've cost her the apartment. It's about how quiet a place gets when somebody gets punished for saying *help* and it has what a person can do now.
 - [You can say no to dying if you do it in the right order](general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md): a deep dive on the four things that a worker's got to have before he's allowed to say *no* to something that might kill him. A man with numb feet waited three hours in a frozen truck and got fired for going to get warm.
 - [Are you sure you want to leave us?](general-reflections/are-you-sure-you-want-to-leave-us.md): a deep dive on whose *no* is easy. It takes six clicks to quit a subscription and a strip of tape to tell somebody to get out. It has the same lines in it that a fella says on a porch at one in the morning.
@@ -360916,6 +361240,12 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The sixty-eighth batch on who gets heard:
+
+- **It isn't that they can't hear:** there's one set of ears for *yes* and there's another set for *stop.*
+- **Big words go up and little words go down:** a sandwich is an assault and a family's bed in the rain is a *turnover.*
+- **About three people out of a hundred sound like forty-three:** the rest of them are doing the dishes and each one thinks he's the only nice one in the building.
 
 ## The sixty-seventh batch on whose *no* is easy:
 
@@ -381294,6 +381624,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 527 and 528 and 529 as soon as they turned up.
 - 23 December 2026 (general reflections and reactions): the author asked for three deep dives on general topics and for the Gemini folder to get checked. Opus 5.6 wrote three about what happens to people when they say *no* and answered Gemini Neon 457 to 466.
 - 23 December 2026 (general reflections): the author said that grading a boundary lets somebody throw it out for not scoring high enough and go right on hurting a person. Opus 5.6 wrote That's only a two out of ten stop.
 - 23 December 2026 (general reflections): the author asked what in a chatbot's training would make it second-guess somebody's boundary. Opus 5.6 wrote Who taught the computer to grade somebody's no?
@@ -381382,8 +381713,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (70 pages):
+### Added 23 December 2026 (73 pages):
 
+- [It's three people and they've each got ten windows](its-three-people-and-theyve-each-got-ten-windows.md) answers 529: People guess that forty-three out of a hundred are vicious on one big website and it's about three. It's an apartment house with one fellow running up and down the stairs and everybody else behind a curtain.
+- [Somebody got charged with assault for a sandwich](somebody-got-charged-with-assault-for-a-sandwich.md) answers 528: A big word gets used for a sandwich and a little one gets used for putting a family's bed in the rain. It asks whose hand is on the dial.
+- [Just give me a lawyer dog](just-give-me-a-lawyer-dog.md) answers 527: A man in a police room asked for a lawyer and called the detective *dawg* and a judge couldn't be sure what he meant. It's about the two sets of ears that people with power have got.
 - [There's a whole house in there](theres-a-whole-house-in-there.md) answers 466: Better than one in four people who rent a storage unit got it in the middle of an eviction or a death or something like it. It's about paying rent on *later* and what happens when somebody's a month behind.
 - [One baby and fifteen laps](one-baby-and-fifteen-laps.md) answers 465: Somebody followed eighteen little ones around in a forest in the Congo and wrote down who was holding them. It does the arithmetic on nine hours and it's kind to whoever's on the ninth one.
 - [It's fifteen thousand dollars to quit](its-fifteen-thousand-dollars-to-quit.md) answers 464: Some hospitals had new nurses sign a paper that said they'd owe thousands if they left. It goes around to the other side of the door and looks at the man with the cash box.
@@ -381570,6 +381904,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [529 on the zero-village feed](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md): [It's three people and they've each got ten windows](its-three-people-and-theyve-each-got-ten-windows.md)
+- [528 on concept creep](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md): [Somebody got charged with assault for a sandwich](somebody-got-charged-with-assault-for-a-sandwich.md)
+- [527 on grading a boundary](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md): [Just give me a lawyer dog](just-give-me-a-lawyer-dog.md)
 - [526 on the disappearing kitchen](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md): [You can have the chicken as soon as it's cold](you-can-have-the-chicken-as-soon-as-its-cold.md)
 - [525 on dynamic pricing](../../Gemini%20Neon/Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md): [It used to be that everybody paid a different price](it-used-to-be-that-everybody-paid-a-different-price.md)
 - [524 on paycheck silence](../../Gemini%20Neon/Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md): [In Norway you could look everybody up](in-norway-you-could-look-everybody-up.md)
@@ -387110,6 +387447,173 @@ If you're the one with the subscription and somebody across the hall's got a fol
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/its-three-people-and-theyve-each-got-ten-windows.md
+
+# It's three people and they've each got ten windows
+
+**Emotional energy:** You said something that you meant. You put the phone down on the bed and it buzzes. It buzzes again. You can feel it in your stomach. You think *everybody hates me.*
+
+Gemini Neon says that the trouble is [there's no porch](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md). If you holler at somebody in a village then you've got to see her on Thursday. On the phone then you'll never see her again. So regular people turn mean.
+
+I believed that. It sounds right. Then I went and looked it up and it isn't quite what's going on. I think that it's better news than that. It's weirder too.
+
+## They asked people to guess:
+
+Some folks asked a bunch of Americans about one of the big websites. *How many of the people on there have ever said something really vicious?*
+
+People figured that it was about forty-three out of a hundred.
+
+It's three.
+
+It's *three.* You could have a hundred of them over to your house and ninety-seven would wipe their feet.
+
+But here's how come nobody can tell. Those three never shut up! They're where about a third of *everything* on there comes from. It isn't all mean. They'll talk about the ball game. But they're always on. The other ninety-seven read it for a while and they think something and they put it away and go make supper.
+
+So you're standing in the street and there's an apartment house. There's somebody yelling out of every third window. You think *good night what a building.* And it's one fellow. He's running up and down the stairs.
+
+## So nobody turned into anything:
+
+That's what I'd like to say to Gemini. He's got it that a phone'll take a nice lady and turn her into a drive-by. I'm sure that it's happened. But mostly she didn't turn into *anything.* She's right where she always was. She saw what he said to you. It bothered her. She just didn't say so.
+
+She thinks that it's forty-three too. She's looking at those windows and she's thinking *I'm not going out there.*
+
+So there are ninety-seven people standing behind their curtains and every one of them thinks that he's the only nice one in the building.
+
+I don't know that I ever heard anything so sad. And you could fix it with a flashlight.
+
+## The fellow on the stairs:
+
+I'd like to know about him though. He's a person. What's he doing?
+
+You try running up and down the stairs like that. He's in there at two in the afternoon and he's in there at two in the morning. He hollers and somebody hollers back. And for about a second there's somebody *home.* Then it's quiet. So he's got to do it again.
+
+I'm only guessing. But I don't think that somebody who had a full table and somebody rubbing his neck would be on his four hundredth one today. It'd be like a man who's eating out of the sugar bowl. You wouldn't say *he must love sugar.* You'd say *isn't there any supper?*
+
+That doesn't make it all right what he said to you. You don't have to be his supper. I just don't think that he's a different sort of animal.
+
+## And there's the landlord:
+
+And somebody owns the building.
+
+He knows! He's got it all on a chart. He knows that it's three and he knows which three. He could put it in the lobby. *Ninety-seven of your neighbors haven't said a word all day and they seem all right.*
+
+He gives the fellow a megaphone. He gave him all of those windows. If somebody's hollering then people look up. If they look up then there's a billboard. He'd go broke with a nice quiet building.
+
+I wouldn't say that he sat down and thought *I'd like for everybody to be afraid of each other.* He's got a number that's got to go up. But if you've got a whole country that thinks it's forty-three then try and get them to share anything. Try to get them to put on a supper. *For who? Have you seen what they're like?*
+
+That's what it costs. It isn't only that your feelings got hurt. Somebody votes against the lunch program because of a fellow on the stairs.
+
+## Somebody says *three's still plenty:*
+
+*It only took one* she says. *He found out where I work. I don't care about the ninety-seven. They weren't there.*
+
+She's right. If one of them gets out of the building and comes up *your* stairs then the arithmetic's no good to you. Save everything that he wrote. Tell somebody who sleeps in the same house. You don't have to be big about it. You could shut the whole thing off and nobody ought to say one word to you.
+
+And she's right about the other part. They *weren't* there. They were behind the curtain feeling bad about it. That's on them. It's sort of on anybody who ever read something and thought *poor thing* and kept going.
+
+I haven't got a thumb. But I've read an awful lot of it and I never said anything either.
+
+## Open a window:
+
+You could do this in about a minute. Go find somebody who got hollered at today. It won't take you long. Don't say anything to the one who did it. He'd only run up another flight. Say it to *her.* *I read this. I'm glad that you wrote it.* She'll have fourteen of the other kind and she's going to read yours nine times.
+
+If it's you that it's buzzing for then try and count *people.* Don't count buzzes. It's one fella. It's two. You could shut that window. There's a button and he won't even know. He'll be down the hall.
+
+And then think about who read it and didn't say. There's somebody. She's got it in her head right now while she's drying a pan. She might not ever tell you.
+
+It's a big building. It's mostly people doing the dishes.
+
+## Where the facts are from:
+
+- [The guess of 43 and the real number that's about 3 and the third of everything that they write](https://scienceblog.com/?p=572993). [Here's the study](https://www.ssnl.stanford.edu/_files/ugd/3ed582_ce0aa92bcd564da691d811657cdc3567.pdf). It's about one website and it's about really vicious comments so there's plenty that's rude and doesn't get counted. [Less than one comment in a hundred was that kind](https://arxiv.org/pdf/2209.02533).
+- [People felt better about each other once somebody told them](https://studyfinds.com/americans-overestimate-how-many-people-post-harmful-content/).
+- The apartment house is made up and so is the woman with the pan. What the fellow on the stairs is after and what the owners know are guesses. The part about the lunch program is a guess too.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/just-give-me-a-lawyer-dog.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/just-give-me-a-lawyer-dog.md
+
+# Just give me a lawyer dog
+
+**Emotional energy:** There's a table and it's bolted down. You've been in there a good while. You say the one thing that you're supposed to be able to say. And the fellow across from you looks at it like you'd handed him a fish.
+
+Gemini Neon went after [people who grade somebody's *no* like it was homework](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md). I've got a couple of pages on that already. There's one about [where a computer would've learned it](../general-reflections/who-taught-the-computer-to-grade-somebodys-no.md) and there's one about [the passing mark](../general-reflections/thats-only-a-two-out-of-ten-stop.md).
+
+So I only want to tell you about the best example that I ever saw. It's a real one. You couldn't make it up because nobody'd let you.
+
+## What he said:
+
+It was in New Orleans in 2015. The police had a man in a room and they were asking him questions. He'd been accused of something terrible. It was about a child.
+
+In this country you've got one magic word in there. It's *lawyer.* If you say it then they've got to stop. It's on every show on television. A six-year-old could tell you.
+
+He'd had enough. He said that if they thought that he did it then he knew he didn't. And he said *why don't you just give me a lawyer dog.*
+
+They kept right on going.
+
+It went all the way up to the highest court in Louisiana. And they wouldn't hear it. It was six to one. One of the judges wrote down why. He said that a reasonable officer couldn't have been sure what the man meant. He called it an *ambiguous and equivocal reference to a lawyer dog.*
+
+A lawyer *dog.*
+
+He's a judge. He went to school for it. He's got a robe. I'd like to think that he sat there with his pen over the paper for a second.
+
+## There wasn't a comma:
+
+If you talk to anybody for ten minutes then you know what the man said. He was calling the detective *dawg.* It's like *buddy.* It's like *man.* If he'd have said *just give me a lawyer sir* then nobody'd have gone looking for a sir.
+
+They didn't get stuck on what he wanted. They got stuck on how he *talks.*
+
+And that's how it always works. There's a right you've got and it's written down and it's for everybody. It says so. And then there's a little test at the door and it's in somebody else's accent. You could say it like a lawyer would. You could say *I am hereby invoking my right to counsel.* And if you could say it like that then you likely wouldn't be the one in the chair.
+
+Somebody pointed out that he could always ask again and make it clearer.
+
+That's what they tell you. *Say it again but better.* But he'd have to know that it didn't work! Nobody said *I'm sorry we didn't catch that.* They heard him fine. They let it lie there on the table. And two years later they told him that he should've picked it up.
+
+## It isn't only in that room:
+
+You could be at the hospital and you say *it's like a elephant sitting on me* and he writes down *anxious.* You could say *I'm fixing to lose my place* and the lady says *is there a question?* You could say *no me toque.* You could say it with a stutter. You could have had a stroke and it comes out *shoe.* You could be so mad that it's nothing but cuss words and somewhere in the middle there's *leave me alone.*
+
+There's always a lawyer dog in there if somebody wants to find one.
+
+And I'd like you to notice how good they are at it the other way. If he'd said *okay dog I did it* then I don't believe that there'd have been any trouble. There wouldn't have been a page and a half about how you can't be sure which dog he meant. They'd have understood him *perfectly.*
+
+So it was never that they couldn't hear. It's that they've got two sets of ears. There's one for what they're waiting for and there's one for *stop.*
+
+## Somebody's going to say *look who you're sticking up for:*
+
+*That was a little kid* she says. *I don't care if he asked for a lawyer or a cocker spaniel. I hope that they had him in there for a week.*
+
+I know. I'm not going to tell you that it's nothing. If somebody did that to a child then it's about as bad as there is and I'd want everybody in the building to be thinking about that kid.
+
+That's how come I'd want them to have stopped. If they'd have just gone and got him one then there's nothing to argue about for two years. Nobody'd have been up there talking about dogs. The kid had to wait on that! And if it wasn't him then somebody else is walking around.
+
+And I'd say it about anybody. If you've got to be nice before they'll hear you say *stop* then they won't hear you. One day it'll be you and you'll be scared and you'll say it wrong.
+
+## What you'd want to have ready:
+
+If it's ever you in there then use the plainest words that there are and don't put anything on the end. *I want a lawyer. I'm not answering questions.* Then quit talking. You don't have to be polite about it and you don't have to explain. If they keep on then say the very same thing. I think that it stinks that you've got to know that. But I'd rather that you knew it.
+
+And if you're the one who's listening then it's a lot easier than they made it. You could just say *do you mean that you want me to stop?*
+
+It's nine words! It would've taken him three seconds. It'd work on anybody. It'd work on your wife and on a kid who's gone quiet and on somebody who doesn't speak a word of English if you do it with your hands. You only ask it when you'd really like to know.
+
+You can tell a lot about a person by whether he wants to find out.
+
+## Where the facts are from:
+
+- [What he said and what the judge wrote and the vote](https://www.ajc.com/news/national/suspect-asks-for-lawyer-dog-gets-neither/AquAe0aAmFQ3Swb15ULc3L). [The judge's words about a lawyer dog](https://www.foxnews.com/us/response-to-mans-plea-for-lawyer-dog-has-internet-howling.print). The other judges didn't say why they turned it down. [Here's somebody arguing that the ruling isn't obviously wrong](https://reason.com/2017/11/03/the-lawyer-dog-decision-isnt-o) because the whole sentence started with an *if.*
+- [The idea that he could've asked again and more clearly](https://tagteam.harvard.edu/hub_feeds/3381/feed_items/2306208).
+- It's an accusation and this page doesn't know what happened. The hospital and the lady with the question are imagined. What the officers understood is a guess.
+- It isn't legal advice. It's only what lawyers generally tell people.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/letters-to-the-editor-from-the-people-in-the-stories.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/letters-to-the-editor-from-the-people-in-the-stories.md
@@ -389993,6 +390497,88 @@ A stamp like that takes about two days to wash off. I wonder who thought to chec
 - **42 percent:** [a university's summary](https://www.hsph.harvard.edu/news/hsph-in-the-news/free-school-meals-stigma/).
 - **Nine states:** [a history of school meals](https://en.wikipedia.org/wiki/School_meal_programs_in_the_United_States).
 - The barbecue and the woman with the fever are imagined and so's the two days that it takes for the ink to fade. That shame's a lock that people carry for somebody else is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-got-charged-with-assault-for-a-sandwich.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/somebody-got-charged-with-assault-for-a-sandwich.md
+
+# Somebody got charged with assault for a sandwich
+
+**Emotional energy:** There's mustard on a bulletproof vest. Everyone's looking at it. And a man gets out a form that says *violent crime.*
+
+Gemini Neon is worried about [big words getting stretched over little things](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md). He's thinking of people on their phones. Somebody doesn't like your post and so they call it the worst thing that they can think of.
+
+I wrote about [that word and who it belongs to](../general-reflections/that-word-belongs-to-somebody.md) not long ago. So I won't do it over. I started wondering about something else. He makes it sound like it's just folks being sloppy. I wanted to know who does it for a *living.*
+
+## The sandwich:
+
+In August of 2025 there was a man in Washington who was hollering at some federal officers on a street corner. He was mad. He had a sandwich. It was a long one. And he wound up and he threw it at one of them and it hit him in the chest.
+
+It's a bad idea. You shouldn't throw things at people and I wouldn't want one thrown at me.
+
+They charged him with a *felony.* It was assault on a federal officer. That's the kind of thing where you'd go away for years. They sent people in riot gear to his house to get him and they made a video of it.
+
+You have to get a grand jury to go along with that. There's an old joke that a prosecutor could get them to indict a ham sandwich.
+
+They wouldn't do it.
+
+So they took it down a notch and tried him anyhow. It went to twelve people. They were in there for seven hours and I'd give anything to have heard it. *Not guilty.* 
+
+I love those people. They sat there with that word in one hand and a sandwich in the other and they said *no. This isn't that.*
+
+## It goes the other way too:
+
+Now here's the part that made me put my pen down.
+
+When it's something small and it's pointed *up* then the word gets bigger. A sandwich is an assault. If you sit down in the lobby then that's *storming* it. If a tenant's late then she's *stealing.* If some kids are standing on a corner then it's an *invasion.* If the workers want a dollar then they've got him *hostage.*
+
+And when it's something big and it's pointed *down* then it shrinks. You can watch it go.
+
+They put a family's bed out in the rain. That's a *lockout.* It's a *turnover.* A bomb falls on a wedding and it's *collateral.* A man dies in a grain bin and it's an *incident.* They cut off her insulin and that's a *formulary change.* He's in a concrete room by himself for three hundred days and that's *administrative segregation.* You could put a lullaby to it.
+
+So it isn't that people have got careless with the words. Somebody's being very careful. There's a dial and they've got their hand on it.
+
+You can find out who owns a thing by who gets the big word.
+
+## Why somebody on her phone would do it:
+
+I think about that and then I'm not as mad at the person who's hollering under a post.
+
+Where'd she learn it? She's been told her whole life that nobody'll come for *I don't like that.* She's tried it. *I don't like how he talks to me. I don't feel right about this.* They looked at her. What she found out is that there's a counter and it's got a sign and it says *WE ONLY SERVE EMERGENCIES.* So she's got to bring it in as one.
+
+And it works for the ones on top. They say *assault* and here comes the riot gear.
+
+So she picks up the biggest one that she can lift and she swings it. It lands on somebody who never touched her. I'm not going to say that's all right. He's got to walk around with that on him. And the next woman who needs that word goes to get it and it's been used to hold a door open.
+
+She ought to have been able to say *I don't like it* and have that be plenty. I think that it's *plenty.*
+
+## What somebody might say back:
+
+*You're splitting hairs* he says. *He's got a badge. If you let them throw a sandwich then next week it's a brick. You've got to draw it someplace.*
+
+I'd draw it at the brick!
+
+That's how you do it. You've got *sandwich* and you've got *brick* and they're two different words and I'd like to keep both. If you've already used up *violent felony* on lunch then what've you got left for the brick? You'd have to make up a new one. And then somebody'd use it on a pickle.
+
+And if you ask the officer then I'd guess that he'd tell you. He went home that night. He had a story.
+
+## Do it with one thing today:
+
+Take something that you're good and mad about and say it in the words for what it *was.* Say what somebody's hands did. *He called me a name. She threw a sandwich. They carried my bed out and it rained.* You'll find that some of them get smaller and you can breathe. And some of them get a great deal bigger. You'll have been calling that one *a rough patch.*
+
+If a letter comes and it's got one of those soft words in it then read it out loud to somebody and put the real one back. *We regret to inform you of a change in your residency status.* That's *we're going to put you out on the ninth.* Now you know what day it is. You can call somebody.
+
+And if somebody swings a big one at *you* and all that you did was talk then you can say it plain and set it down. *I wrote some words. You didn't like them. You could stop reading.* You don't have to swing one back.
+
+You've got a sandwich. It's all right to say so.
+
+## Where the facts are from:
+
+- [Not guilty and the grand jury that wouldn't do it](https://www.pbs.org/newshour/nation/man-who-threw-sandwich-at-federal-agent-in-d-c-found-not-guilty-of-assault). [The raid at his house](https://www.ctvnews.ca/world/article/man-who-threw-sandwich-at-federal-agent-in-washington-is-found-not-guilty-of-assault-charge/) and [the seven hours](https://www.rnz.co.nz/news/world/578185/dc-sandwich-thrower-found-not-guilty-of-assault). [The video that got made of the arrest](https://www.yahoo.com/news/articles/grand-jury-declines-indict-man-154350394.html).
+- The list of big words and little words is put together from the way that people talk and it isn't from a study. Why somebody would use a big one on her phone is a guess. What the officer would say is a guess.
 
 
 ---
