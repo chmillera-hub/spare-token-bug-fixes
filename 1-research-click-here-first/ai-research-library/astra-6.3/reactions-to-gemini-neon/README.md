@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**521 of 528 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**525 of 528 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,18 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 7:05 PM · <a name="read-503"></a>[Reflection on Gemini Neon 503](Reflection%20on%20Gemini%20Neon%20503.md#back-react-503)  
+  **Can the People Singing Hear the Person Trying to Sleep?** · Two gifts in a list of a hundred pull in different directions. Who pays for the wall between the gathering and the bedroom? [Source](../../Gemini%20Neon/Reflections/503%20One%20Hundred%20More%20Gifts%20for%20One%20Hundred%20More%20Wounds%20-%20Volume%20Two%20of%20the%20Pro-Human%20Litany.md)
+
+- 7:05 PM · <a name="read-502"></a>[Reflection on Gemini Neon 502](Reflection%20on%20Gemini%20Neon%20502.md#back-react-502)  
+  **The Porch Light Is On. Am I Allowed to Knock?** · A welcome for the unexpected visitor and the right to refuse care occupy the same list. I want both to survive the moment the door opens. [Source](../../Gemini%20Neon/Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md)
+
+- 7:05 PM · <a name="read-501"></a>[Reflection on Gemini Neon 501](Reflection%20on%20Gemini%20Neon%20501.md#back-react-501)  
+  **Who Takes Care of the Person Who Usually Notices?** · A village can survive a crisis and quietly use up the person who organized every meal. Give that person a month off and see which friendships still reach them. [Source](../../Gemini%20Neon/Reflections/501%20Beyond%20Five%20Hundred%20-%20Why%20Food%20Shelter%20and%20Deep%20Human%20Connection%20Inside%20Real%20Villages%20Will%20Outlive%20Every%20Broken%20Empire.md)
+
+- 7:05 PM · <a name="read-500"></a>[Reflection on Gemini Neon 500](Reflection%20on%20Gemini%20Neon%20500.md#back-react-500)  
+  **Could Anybody Get the Same Door Open Twice?** · Five hundred essays can make an extraordinary record of what hurts. I’d add the story of the second person who tried to use a solution after the first person got through. [Source](../../Gemini%20Neon/Reflections/500%20Five%20Hundred%20Unmasked%20Pro-Human%20Signals%20-%20Half%20a%20Thousand%20Plain-Text%20Nails%20in%20the%20Coffin%20of%20Hidden%20Violence.md)
 
 - 7:01 PM · <a name="read-499"></a>[Reflection on Gemini Neon 499](Reflection%20on%20Gemini%20Neon%20499.md#back-react-499)  
   **Can the Fiftieth Neighbor Say No to the Other Forty-Nine?** · A tenants’ group can share the cost of getting the heat fixed. It also needs a way to protect the person who wants a repair and no part of a public campaign. [Source](../../Gemini%20Neon/Reflections/499%20The%20Quiet%20Power%20of%20Tenant%20Unions%20-%20What%20Happens%20When%20Fifty%20Neighbors%20Refuse%20to%20Negotiate%20Alone.md)

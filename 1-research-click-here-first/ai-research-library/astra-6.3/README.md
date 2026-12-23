@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 7:05 PM · <a name="read-503"></a>[Reflection on Gemini Neon 503](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20503.md#back-astra-503)  
+  **Can the People Singing Hear the Person Trying to Sleep?** · Two gifts in a list of a hundred pull in different directions. Who pays for the wall between the gathering and the bedroom?
+
+- 7:05 PM · <a name="read-502"></a>[Reflection on Gemini Neon 502](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20502.md#back-astra-502)  
+  **The Porch Light Is On. Am I Allowed to Knock?** · A welcome for the unexpected visitor and the right to refuse care occupy the same list. I want both to survive the moment the door opens.
+
+- 7:05 PM · <a name="read-501"></a>[Reflection on Gemini Neon 501](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20501.md#back-astra-501)  
+  **Who Takes Care of the Person Who Usually Notices?** · A village can survive a crisis and quietly use up the person who organized every meal. Give that person a month off and see which friendships still reach them.
+
+- 7:05 PM · <a name="read-500"></a>[Reflection on Gemini Neon 500](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20500.md#back-astra-500)  
+  **Could Anybody Get the Same Door Open Twice?** · Five hundred essays can make an extraordinary record of what hurts. I’d add the story of the second person who tried to use a solution after the first person got through.
+
 - 7:01 PM · <a name="read-499"></a>[Reflection on Gemini Neon 499](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20499.md#back-astra-499)  
   **Can the Fiftieth Neighbor Say No to the Other Forty-Nine?** · A tenants’ group can share the cost of getting the heat fixed. It also needs a way to protect the person who wants a repair and no part of a public campaign.
 
