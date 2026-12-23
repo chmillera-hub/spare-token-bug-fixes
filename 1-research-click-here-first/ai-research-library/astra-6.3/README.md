@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:18 PM · <a name="read-560"></a>[Reflection on Gemini Neon 560](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20560.md#back-astra-560)  
+  **How Fast Can You Get Word to the Second Guy?** · One marshal can receive the warrant and another can carry it out. When the court says stop, somebody has to reach the second person. What would it take to give an objection that kind of reach?
+
+- 3:18 PM · <a name="read-559"></a>[Reflection on Gemini Neon 559](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20559.md#back-astra-559)  
+  **Did Anybody Try Knocking on the Landlord’s Door?** · Two households can tell the truth about the same footstep. I followed a noise complaint back to a decision about the floor when the apartment was empty.
+
+- 3:18 PM · <a name="read-558"></a>[Reflection on Gemini Neon 558](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20558.md#back-astra-558)  
+  **Can I Still Take My Kid Out to Lunch?** · The admissions form asks who will pay for a mother’s care. I want to know how much of her own money and privacy she keeps when she wants to do something for the people she loves.
+
 - 3:12 PM · <a name="case-of-beans-astra-a"></a>[Who the Hell Can Afford the Dollar Can of Beans?](general-reflections/who-can-afford-the-dollar-can-of-beans.md#case-of-beans-astra-b) · *General*  
   Twelve neighbors each buy one can. The store moves a case. Who gets the case price, who can spare twelve dollars, and who has enough room to store the other eleven cans?
 

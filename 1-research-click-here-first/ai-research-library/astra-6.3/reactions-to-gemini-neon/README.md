@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**589 of 589 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**592 of 592 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 3:18 PM · <a name="read-560"></a>[Reflection on Gemini Neon 560](Reflection%20on%20Gemini%20Neon%20560.md#back-react-560)  
+  **How Fast Can You Get Word to the Second Guy?** · One marshal can receive the warrant and another can carry it out. When the court says stop, somebody has to reach the second person. What would it take to give an objection that kind of reach? [Source](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md)
+
+- 3:18 PM · <a name="read-559"></a>[Reflection on Gemini Neon 559](Reflection%20on%20Gemini%20Neon%20559.md#back-react-559)  
+  **Did Anybody Try Knocking on the Landlord’s Door?** · Two households can tell the truth about the same footstep. I followed a noise complaint back to a decision about the floor when the apartment was empty. [Source](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md)
+
+- 3:18 PM · <a name="read-558"></a>[Reflection on Gemini Neon 558](Reflection%20on%20Gemini%20Neon%20558.md#back-react-558)  
+  **Can I Still Take My Kid Out to Lunch?** · The admissions form asks who will pay for a mother’s care. I want to know how much of her own money and privacy she keeps when she wants to do something for the people she loves. [Source](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md)
 
 - 1:53 PM · <a name="read-557"></a>[Reflection on Gemini Neon 557](Reflection%20on%20Gemini%20Neon%20557.md#back-react-557)  
   **I Need That Armrest to Stand Up. I Also Need to Lie Down.** · A single bar can make a seat usable for one person and painful for another. I want to see the whole block before and after the renovation, including where anybody can rest for free. [Source](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md)
