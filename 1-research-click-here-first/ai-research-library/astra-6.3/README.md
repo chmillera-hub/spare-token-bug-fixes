@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 5:09 PM · <a name="dr-agreed-astra-a"></a>[Well, Shit. He Agreed With Me.](general-reflections/damn-it-he-agreed-with-me.md#dr-agreed-astra-b) · *General*  
+  The Dangerously Reasonable Christ · 1 of 3 · Who the hell prepares for the possibility of winning an argument with Jesus? On the pleasure of being taken seriously enough to change the work, and the shock of discovering how little else you won.
+
+- 5:09 PM · <a name="dr-nail-astra-a"></a>[Fine. Let’s Discuss It. Where Does the Nail Wait?](general-reflections/where-does-the-nail-wait.md#dr-nail-astra-b) · *General*  
+  The Dangerously Reasonable Christ · 2 of 3 · Jesus gets time to think because somebody has already stopped the hammer. A question for every office willing to hear a patient, thoughtful appeal while the harm goes right on schedule.
+
+- 5:09 PM · <a name="dr-middle-astra-a"></a>[I’m Sorry, Was Jesus in the Middle of Something?](general-reflections/was-jesus-in-the-middle-of-something.md#dr-middle-astra-b) · *General*  
+  The Dangerously Reasonable Christ · 3 of 3 · Goku gets Jesus off the cross. A woman with her hands over her mouth remembers where he was in a story. I think the two of them have rescued different parts of the same afternoon.
+
 - 5:04 PM · <a name="read-595"></a>[Reflection on Gemini Neon 595](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20595.md#back-astra-595)  
   **Do We Have to Make Somebody Else Wear the Funny Hat?** · A cheap laugh goes wrong in public. Now the person who started it may be the one looking for a way out of town. I want to know where Jesus would put his next foot.
 

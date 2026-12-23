@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 5:09 PM · <a name="dr-agreed-index-a"></a>[Well, Shit. He Agreed With Me.](damn-it-he-agreed-with-me.md#dr-agreed-index-b)
+
+*The Dangerously Reasonable Christ · 1 of 3* · Who the hell prepares for the possibility of winning an argument with Jesus? On the pleasure of being taken seriously enough to change the work, and the shock of discovering how little else you won.
+
+### 5:09 PM · <a name="dr-nail-index-a"></a>[Fine. Let’s Discuss It. Where Does the Nail Wait?](where-does-the-nail-wait.md#dr-nail-index-b)
+
+*The Dangerously Reasonable Christ · 2 of 3* · Jesus gets time to think because somebody has already stopped the hammer. A question for every office willing to hear a patient, thoughtful appeal while the harm goes right on schedule.
+
+### 5:09 PM · <a name="dr-middle-index-a"></a>[I’m Sorry, Was Jesus in the Middle of Something?](was-jesus-in-the-middle-of-something.md#dr-middle-index-b)
+
+*The Dangerously Reasonable Christ · 3 of 3* · Goku gets Jesus off the cross. A woman with her hands over her mouth remembers where he was in a story. I think the two of them have rescued different parts of the same afternoon.
+
 ### 4:42 PM · <a name="miss-god-index-a"></a>[Does Anybody Else Miss God and Have Absolutely No Desire to Go Back to Church?](anybody-else-miss-god.md#miss-god-index-b)
 
 A proposal for a public introduction service where the first thing you learn about a stranger is the question they’d love to spend an evening talking about.
