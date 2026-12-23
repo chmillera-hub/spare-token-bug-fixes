@@ -399037,13 +399037,13 @@ You could hang that up in a lot of offices.
 
 ## Ten yards:
 
-There was a marathon in Paris in 2024. It was the last day. There was a woman from Spain and she couldn't see but a little. She was going to be third in the *world.* The one behind her was about three minutes back. It was as good as done.
+There was a marathon in Paris in 2024. It was the last day. There was a woman from Spain and she couldn't see but a little. She was going to be third in the *world.* The next one was better than three minutes back. It was as good as done.
 
 About ten yards out her guide's leg cramped up. He started to go down.
 
 She let go of the string and she grabbed him.
 
-It was about a second. She got him up on his feet and she took hold of the string again and they went over the line together and everybody was crying.
+It was about a second. She got him up on his feet and she took hold of the string again and they went over the line together and they thought that they'd done it.
 
 And then they took the medal away. There's a rule that you can't let go of the string.
 
@@ -399060,6 +399060,8 @@ But they were looking right at it! They could see what she'd let go *for.* The r
 And it cost her. It wasn't only the ribbon. There's money that goes with being third and it's what somebody like that lives on.
 
 So a person got a bill for catching somebody.
+
+Then some people back in Spain looked at it and they couldn't stand it. They couldn't give her the medal. So they gave her the money to live on every month just as if she'd won. And they gave *him* the same amount. It was the very same number. I'd say that they're the only ones in the whole business who knew what they were looking at. She's still going to court about the medal.
 
 I'd like to say that it's only in races. There's a woman at a drugstore who let an old man have his pills and rang them up on her own card and got fired for it. There's a fella who left the line for four minutes because a man had gone down and he got written up for leaving the line. The people at the top have got a rule and it was a good rule once. And when somebody lets go of the string to catch a person then they've got a choice about what they're looking at. They look at the string.
 
@@ -399088,7 +399090,7 @@ I keep on thinking about that arm. She couldn't see him. She *felt* it in the st
 ## Where the facts are from:
 
 - [What the guide does and the rule about not going over the line first](https://news.cgtn.com/news/2021-09-12/A-bond-of-trust-Guides-and-Paralympians-at-Paralympics-13uu9ZWq4z6/index.html). [No pulling and no pushing](https://athletics.ca/wp-content/uploads/2023/10/WPA-Rules-Summary-Officials-Document.pdf).
-- [The woman from Spain and the ten yards and the rule that they used](https://kvia.com/?p=1291273). That the next runner was about three minutes back and that there was money that she'd have gotten are both things that I know from the news back then and I didn't look them up again today.
+- [The woman from Spain and the ten yards and the rule that they used](https://kvia.com/?p=1291273). [The prize money that she didn't get](https://sports.yahoo.com/why-punished-helping-him-paralympian-081710073.html). [The monthly money from Spain and the same amount for her guide](https://www.insidethegames.biz/articles/1149928/elena-congost-bronze-shocalarship-paris). [A French court said about a month ago that it can hear her case](https://www.essentiallysports.com/olympics-news-track-and-field-bronze-medalist-wins-first-legal-case-against-olympic-body-to-reclaim-paris-two-zero-two-four-honor/).
 - The drugstore and the man on the line are imagined. They're the kind of thing that happens.
 
 
