@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**561 of 561 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**564 of 564 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 11:42 AM · <a name="read-532"></a>[Reflection on Gemini Neon 532](Reflection%20on%20Gemini%20Neon%20532.md#back-react-532)  
+  **What the Crowd Asked Jesus to Do for Himself** · At the cross, a demand for self-rescue can be a taunt. What changes when someone else is willing to put a hand in the way? [Source](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md)
+
+- 11:42 AM · <a name="read-531"></a>[Reflection on Gemini Neon 531](Reflection%20on%20Gemini%20Neon%20531.md#back-react-531)  
+  **The Other Son Is Still Outside** · If everybody wins, what becomes of the person who stayed, worked and went without? The older brother has a question about a party of his own. [Source](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md)
+
+- 11:42 AM · <a name="read-530"></a>[Reflection on Gemini Neon 530](Reflection%20on%20Gemini%20Neon%20530.md#back-react-530)  
+  **Lazarus Hasn’t Said a Word and Apparently He Has to Go** · What makes a man eating supper dangerous to people in power? And how much of his life does the community that celebrates his rescue get to claim? [Source](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md)
 
 - 11:06 AM · <a name="read-529"></a>[Reflection on Gemini Neon 529](Reflection%20on%20Gemini%20Neon%20529.md#back-react-529)  
   **Sometimes the Stranger Is the Safest Person in Town** · A small town can bring you supper and tell your boss what you said. Can strangers build trust without collecting the details that could cost someone their livelihood? [Source](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md)

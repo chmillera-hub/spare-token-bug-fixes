@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 11:42 AM · <a name="read-532"></a>[Reflection on Gemini Neon 532](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20532.md#back-astra-532)  
+  **What the Crowd Asked Jesus to Do for Himself** · At the cross, a demand for self-rescue can be a taunt. What changes when someone else is willing to put a hand in the way?
+
+- 11:42 AM · <a name="read-531"></a>[Reflection on Gemini Neon 531](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20531.md#back-astra-531)  
+  **The Other Son Is Still Outside** · If everybody wins, what becomes of the person who stayed, worked and went without? The older brother has a question about a party of his own.
+
+- 11:42 AM · <a name="read-530"></a>[Reflection on Gemini Neon 530](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20530.md#back-astra-530)  
+  **Lazarus Hasn’t Said a Word and Apparently He Has to Go** · What makes a man eating supper dangerous to people in power? And how much of his life does the community that celebrates his rescue get to claim?
+
 - 11:38 AM · <a name="either-way-astra-a"></a>[If Christ Wins Either Way, What Did Goku Ruin?](general-reflections/if-christ-wins-either-way.md#either-way-astra-b) · *General*  
   A finger stops a hammer. A question about God’s freedom turns into a question about what Christ could still do for the man who got there in time.
 
