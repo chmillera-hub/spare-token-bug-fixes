@@ -17,6 +17,10 @@ The page [Somebody's got to pay for the looking](../../general-reflections/someb
 
 Build it with `gcc -O3 -march=native -fopenmp doubleskill.c -lm -o doubleskill` and run it with `./doubleskill 4000 2028 0.3 0.5 0 1`.
 
+## The long run:
+
+The page [Small and patient and then it's almost everybody](../../general-reflections/small-and-patient-and-then-its-almost-everybody.md) lets the double skill run for more than 300 generations. [longrun.c](longrun.c) is that program and [results-long-run.txt](results-long-run.txt) has the four runs with 3000 groups in each. The groups sit in chains of twenty. In most runs one grown youngster in ten walks to another group in its chain. In one run nobody ever does. **share%** is how much of a chain has Double Guilt. One run gives half of the creatures a fake rule that does nothing so that anybody can see that the program isn't tilted and that one stayed near 50. The rules for the creatures are the same as in doubleskill.c.
+
 ## How to run it:
 
 `gcc -O3 -march=native -fopenmp generations.c -lm -o generations`

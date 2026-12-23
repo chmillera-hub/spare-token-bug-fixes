@@ -4,6 +4,26 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-first batch on five words in a doorway:
+
+- **A short line feels like something that you remembered:** you had to jump the gap yourself so you're the one who built it.
+- **A letter that's all bridge and no picture hides the deadline:** and the woman who misses it thinks that she's stupid.
+- **Everybody covers a hundred percent and doesn't land on a soul:** a narrow line could've missed you so it feels like a hand on your shoulder.
+- **A list with or in it is a net and a list with and in it is a sieve:** ten rules that each let nine in ten through leave about 35 in a hundred.
+- **Ask by who:** evicted and underpaid have got a person folded up inside of them.
+- **If a man did it on a Tuesday then he could do something else on a Wednesday:** putting him back in the sentence is hopeful.
+- **When the verb would cost money then the verb's gone:** so ask who's doing it and what day.
+- **A stomach gets full and nobody ever fills up a direction:** help that stops at zero tells somebody that all he is is a hole.
+- **Some gifts are a taking away:** like the dishes done with your back to her and nobody talking.
+
+## The fiftieth batch on three hundred generations:
+
+- **A small edge gets added on top of itself:** 54 percent after nine generations and 87 after three hundred and thirty-three.
+- **A good thing needs time and a road:** cut off from each other the groups got stuck at 69 percent and most of them died out.
+- **Something can be better at keeping people alive and lose right here:** more than a third of the time it was nearly gone when it had started out rare.
+- **There's no day when it's finished:** the ones who took and didn't give never went away.
+- **People can hand it across a table:** nobody has to wait for a baby to grow up.
+
 ## The forty-ninth batch on a cupboard and a bag of beans and who pays for the looking:
 
 - **Guilt can be one skill that does two jobs:** the way that you find to eat without hurting anybody is the same way that you feed a baby.
