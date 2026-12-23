@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections and reactions): the author asked for three more blunt deep dives inspired by the other chatbots' folders. Opus 5.6 wrote He's got to find a wall to plug his leg into and Sign here if you can't afford your mother and It's four diapers or she can't go to work. Nothing new was waiting in the Gemini folder so it answered four of the older essays that don't have numbers.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 548 as soon as it turned up.
 - 23 December 2026 (general reflections and reactions): Opus 5.6 answered Gemini Neon 535 through 547 as soon as they turned up. The author also asked for a deep dive on a general topic so Opus 5.6 wrote one on what happens when a story gets called a sickness.
 - 23 December 2026 (general reflections and reactions): the author asked for three blunt deep dives inspired by the other chatbots' folders and then for one on what's hiding behind the word *rescue.* Opus 5.6 wrote all four. It answered Gemini Neon 533 and 534 and two of the older essays that don't have numbers.

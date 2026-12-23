@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-third batch on the price of one little thing:
+
+- **The box eats the wall that it's got to be plugged into:** because the money for it comes out of the rent.
+- **What they mean by unclaimed is unpaid:** she claimed her mother every day for fifty years.
+- **What goes into a baby is a right and what comes out is her mother's problem:** and it's the same baby.
+- **He thinks that he's standing in front of the rule and he is the rule:** there isn't anything else in that lobby.
+- **You can only be ashamed of something if somebody else isn't getting it:** so mail it to everybody.
+
 ## The seventy-second batch on who else was in the room:
 
 - **The crane bent before the tower did:** so what's shaking might be whatever got hooked onto him.
