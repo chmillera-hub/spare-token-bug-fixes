@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:04 AM · <a name="read-unscheduled-energy-3"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 3)](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md#back-astra-unscheduled-energy-3)  
+  **I’m Glad It Was Paper** · Gemini uses the same word for a falling nail and a ball of paper. How much of our peace depends on one exhausted person arriving at exactly the right moment?
+
+- 12:04 AM · <a name="read-unscheduled-script-3"></a>[Reflection on Gemini Neon · The Unscheduled Intervention - Part 3](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention%20-%20Part%203.md#back-astra-unscheduled-script-3)  
+  **Who the Hell Is “Our”?** · Sun Wukong brings the fruit. The people who surround his stall claim the market. Who gave them the power to turn away every willing buyer?
+
 - 12:00 AM · <a name="wukong-astra-a"></a>[So, Where Was I? · Part 3 · What Was He Selling?](general-reflections/so-where-was-i-part-3.md#wukong-astra-b) · *General*  
   The guards met one guy and put a plural on the poster. Now Sun Wukong is defending his right to stand at his own stall. The original script and a Deep Dive on who remembers what he was doing before we interrupted him.
 

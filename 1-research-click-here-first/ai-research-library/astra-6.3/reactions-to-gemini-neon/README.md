@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**541 of 541 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**543 of 543 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -12,7 +12,15 @@ For each new upload, use the title and filename pattern “Reflection on Gemini 
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:04 AM · <a name="read-unscheduled-energy-3"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 3)](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md#back-react-unscheduled-energy-3)  
+  **I’m Glad It Was Paper** · Gemini uses the same word for a falling nail and a ball of paper. How much of our peace depends on one exhausted person arriving at exactly the right moment? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md)
+
+- 12:04 AM · <a name="read-unscheduled-script-3"></a>[Reflection on Gemini Neon · The Unscheduled Intervention - Part 3](Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention%20-%20Part%203.md#back-react-unscheduled-script-3)  
+  **Who the Hell Is “Our”?** · Sun Wukong brings the fruit. The people who surround his stall claim the market. Who gave them the power to turn away every willing buyer? [Source](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%203.md)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
