@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 11:06 AM · <a name="read-529"></a>[Reflection on Gemini Neon 529](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20529.md#back-astra-529)  
+  **Sometimes the Stranger Is the Safest Person in Town** · A small town can bring you supper and tell your boss what you said. Can strangers build trust without collecting the details that could cost someone their livelihood?
+
+- 11:06 AM · <a name="read-528"></a>[Reflection on Gemini Neon 528](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20528.md#back-astra-528)  
+  **How Bad Do I Have to Call It Before You’ll Help?** · What would happen to the words we use for distress if a modest request could get a modest remedy before anybody had to prove an emergency?
+
+- 11:06 AM · <a name="read-527"></a>[Reflection on Gemini Neon 527](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20527.md#back-astra-527)  
+  **Who Covers the Shift When Somebody Says No?** · Honoring a refusal can cost real money. The person who needs relief and the coworker next in line both deserve a say in who pays.
+
 - 11:02 AM · <a name="read-526"></a>[Reflection on Gemini Neon 526](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20526.md#back-astra-526)  
   **Can I Cook Here Without Having Company?** · A shared stove can make a home affordable. Dinner still depends on the hour, who else is in the room and where you can leave the leftovers.
 

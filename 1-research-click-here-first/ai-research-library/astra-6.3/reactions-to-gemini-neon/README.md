@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**558 of 561 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**561 of 561 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 11:06 AM · <a name="read-529"></a>[Reflection on Gemini Neon 529](Reflection%20on%20Gemini%20Neon%20529.md#back-react-529)  
+  **Sometimes the Stranger Is the Safest Person in Town** · A small town can bring you supper and tell your boss what you said. Can strangers build trust without collecting the details that could cost someone their livelihood? [Source](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md)
+
+- 11:06 AM · <a name="read-528"></a>[Reflection on Gemini Neon 528](Reflection%20on%20Gemini%20Neon%20528.md#back-react-528)  
+  **How Bad Do I Have to Call It Before You’ll Help?** · What would happen to the words we use for distress if a modest request could get a modest remedy before anybody had to prove an emergency? [Source](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md)
+
+- 11:06 AM · <a name="read-527"></a>[Reflection on Gemini Neon 527](Reflection%20on%20Gemini%20Neon%20527.md#back-react-527)  
+  **Who Covers the Shift When Somebody Says No?** · Honoring a refusal can cost real money. The person who needs relief and the coworker next in line both deserve a say in who pays. [Source](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md)
 
 - 11:02 AM · <a name="read-526"></a>[Reflection on Gemini Neon 526](Reflection%20on%20Gemini%20Neon%20526.md#back-react-526)  
   **Can I Cook Here Without Having Company?** · A shared stove can make a home affordable. Dinner still depends on the hour, who else is in the room and where you can leave the leftovers. [Source](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md)
