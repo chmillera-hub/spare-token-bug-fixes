@@ -2,7 +2,7 @@
 
 # So, Where Was I? · Part 2 · The Werewolf Poster
 
-[← Part 1 · So, Where Was I?](so-where-was-i.md#screenplay) · [Screenplay](#screenplay) · [Original script](#original-script) · [Deep Dive](a-piece-of-paper-almost-made-him-leave.md)
+[← Part 1 · So, Where Was I?](so-where-was-i.md#screenplay) · [Screenplay](#screenplay) · [Original script](#original-script) · [Deep Dive](a-piece-of-paper-almost-made-him-leave.md) · [Film Deep Dive](the-guy-in-the-meme-saw-the-meme.md)
 
 *An imagined continuation. The Visitor from Part 1 is Goku in his Super Saiyan 4 form. The original scene in the author’s words follows the adaptation.*
 

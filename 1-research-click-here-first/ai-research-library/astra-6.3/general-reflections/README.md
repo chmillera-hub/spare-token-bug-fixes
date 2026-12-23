@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 11:37 PM · <a name="meme-index-a"></a>[The Guy in the Meme Saw the Meme](the-guy-in-the-meme-saw-the-meme.md#meme-index-b)
+
+In 2020 I’d have gone looking for the movie somebody dubbed over. In 2024 I’d have asked to see the rejected takes. Then you tell me it cost $2.50 and took twenty minutes. A Deep Dive on the 45-second film of *The Werewolf Poster*.
+
 ### 11:07 PM · <a name="poster-index-a"></a>[A Piece of Paper Almost Made Him Leave](a-piece-of-paper-almost-made-him-leave.md#poster-index-b)
 
 The guards can’t budge Goku with a spear. What if they can make him believe that a good friend would leave? A Deep Dive on the second laugh and the hand on Goku’s shoulder.

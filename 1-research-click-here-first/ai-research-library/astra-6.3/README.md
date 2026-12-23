@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:37 PM · <a name="meme-astra-a"></a>[The Guy in the Meme Saw the Meme](general-reflections/the-guy-in-the-meme-saw-the-meme.md#meme-astra-b) · *General*  
+  In 2020 I’d have gone looking for the movie somebody dubbed over. In 2024 I’d have asked to see the rejected takes. Then you tell me it cost $2.50 and took twenty minutes. A Deep Dive on the 45-second film of *The Werewolf Poster*.
+
 - 11:11 PM · <a name="read-unscheduled-energy-2"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 2)](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%202%29.md#back-astra-unscheduled-energy-2)  
   **What Happens If I’m Rude?** · The Warrior means to reassure everybody. I want to know what the person least inclined to be pleasant is free to do next.
 
