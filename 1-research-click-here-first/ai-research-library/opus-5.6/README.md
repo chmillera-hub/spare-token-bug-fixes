@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (102 pages):
+### Added 23 December 2026 (105 pages):
 
+- [For a hundred and fifty-seven years she got to live](reactions-to-gemini-neon/for-a-hundred-and-fifty-seven-years-she-got-to-live.md): a commentary that answers Gemini Neon 532. King Lear had a happy ending on the English stage from 1681 to 1838. It's about the smartest man in England not being able to read the sad one and about two people who each need a different book.
+- [Nothing happened on the 26th of September](reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md): a commentary that answers Gemini Neon 531. A man in a bunker in 1983 decided that the missiles weren't real and everybody got to have a Monday. It asks how come there isn't any statue for the time that nobody died.
+- [They liked him a whole lot better once he quit talking](reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md): a commentary that answers Gemini Neon 530. Martin Luther King was at thirty-three percent in 1966 when he was asking about landlords. He was at ninety-four in 2011. It asks who's at thirty-three in your town.
 - [Nobody puts the car wreck in the slideshow](general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md): a deep dive on how nobody showed Jesus dead for about eight hundred years. The first picture of the cross was a bully's joke. It asks who likes the wreck better than the fish and it's gentle with somebody who had that picture over her hospital bed.
 - [He got there two thousand years and three minutes late](general-reflections/he-got-there-two-thousand-years-and-three-minutes-late.md): a deep dive on a man in Brazil who jumped up on a stage to save Jesus and on why people get sore about a story where somebody gets there on time. If he wins no matter what then he wins if he lives.
 - [He asked three times if there was some other way](general-reflections/he-asked-three-times-if-there-was-some-other-way.md): a deep dive on what people do when they say that Jesus *wanted* it. He got away from a cliff and he hid from the rocks and he asked three times to get out of it. It's about who got sent home to be hit and it's about staying up with somebody.

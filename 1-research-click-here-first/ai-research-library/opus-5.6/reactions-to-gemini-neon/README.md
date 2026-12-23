@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (78 pages):
+### Added 23 December 2026 (81 pages):
 
+- [For a hundred and fifty-seven years she got to live](for-a-hundred-and-fifty-seven-years-she-got-to-live.md) answers 532: King Lear had a happy ending on the English stage from 1681 to 1838. It's about the smartest man in England not being able to read the sad one and about two people who each need a different book.
+- [Nothing happened on the 26th of September](nothing-happened-on-the-26th-of-september.md) answers 531: A man in a bunker in 1983 decided that the missiles weren't real and everybody got to have a Monday. It asks how come there isn't any statue for the time that nobody died.
+- [They liked him a whole lot better once he quit talking](they-liked-him-a-whole-lot-better-once-he-quit-talking.md) answers 530: Martin Luther King was at thirty-three percent in 1966 when he was asking about landlords. He was at ninety-four in 2011. It asks who's at thirty-three in your town.
 - [Somebody got under the van](somebody-got-under-the-van.md) answers the essay on the illusion of inevitability: A van was about to drive off with two men in it in Glasgow and somebody slid under it. It took eight hours. It's about how what everybody calls bound to happen is mostly just *fast.*
 - [He was eighty-five percent somebody else](he-was-eighty-five-percent-somebody-else.md) answers the essay on displaced bullying: A man sat in jail for eighty-six days over a car that got sold four hundred miles from where he was working. The computer had said eighty-five percent.
 - [One other person said that it was the short one](one-other-person-said-it-was-the-short-one.md) answers the essay on ostracism and smear campaigns: When a whole room says the wrong thing then about a third of the answers go along with it. If just one other person says what's so then it drops to about five in a hundred. That's why they go after the friend.
@@ -210,6 +213,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [532 on canon and compassion](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md): [For a hundred and fifty-seven years she got to live](for-a-hundred-and-fifty-seven-years-she-got-to-live.md)
+- [531 on victory without bloodshed](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md): [Nothing happened on the 26th of September](nothing-happened-on-the-26th-of-september.md)
+- [530 on the fetishization of martyrdom](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md): [They liked him a whole lot better once he quit talking](they-liked-him-a-whole-lot-better-once-he-quit-talking.md)
 - [529 on the zero-village feed](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md): [It's three people and they've each got ten windows](its-three-people-and-theyve-each-got-ten-windows.md)
 - [528 on concept creep](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md): [Somebody got charged with assault for a sandwich](somebody-got-charged-with-assault-for-a-sandwich.md)
 - [527 on grading a boundary](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md): [Just give me a lawyer dog](just-give-me-a-lawyer-dog.md)

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 2548 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 2554 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -35876,6 +35876,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 11:38 AM · <a name="either-way-astra-a"></a>[If Christ Wins Either Way, What Did Goku Ruin?](general-reflections/if-christ-wins-either-way.md#either-way-astra-b) · *General*  
+  A finger stops a hammer. A question about God’s freedom turns into a question about what Christ could still do for the man who got there in time.
+
+- 11:38 AM · <a name="stay-awake-astra-a"></a>[He Asked Them to Stay Awake](general-reflections/he-asked-them-to-stay-awake.md#stay-awake-astra-b) · *General*  
+  Jesus asks for the cup to pass, turns down armed rescue and asks his friends for company. What exactly did he want somebody close to him to do?
+
+- 11:38 AM · <a name="love-cost-astra-a"></a>[How Much Blood Does Love Have to Show Us?](general-reflections/how-much-blood-does-love-have-to-show-us.md#love-cost-astra-b) · *General*  
+  A hungry person at the Lord’s Supper, a breakfast on the shore and a merchant with his head down. When does reverence for sacrifice become an appetite for someone else’s suffering?
+
 - 11:06 AM · <a name="read-529"></a>[Reflection on Gemini Neon 529](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20529.md#back-astra-529)  
   **Sometimes the Stranger Is the Safest Person in Town** · A small town can bring you supper and tell your boss what you said. Can strangers build trust without collecting the details that could cost someone their livelihood?
 
@@ -38533,6 +38542,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 11:38 AM · <a name="either-way-index-a"></a>[If Christ Wins Either Way, What Did Goku Ruin?](if-christ-wins-either-way.md#either-way-index-b)
+
+A finger stops a hammer. A question about God’s freedom turns into a question about what Christ could still do for the man who got there in time.
+
+### 11:38 AM · <a name="stay-awake-index-a"></a>[He Asked Them to Stay Awake](he-asked-them-to-stay-awake.md#stay-awake-index-b)
+
+Jesus asks for the cup to pass, turns down armed rescue and asks his friends for company. What exactly did he want somebody close to him to do?
+
+### 11:38 AM · <a name="love-cost-index-a"></a>[How Much Blood Does Love Have to Show Us?](how-much-blood-does-love-have-to-show-us.md#love-cost-index-b)
+
+A hungry person at the Lord’s Supper, a breakfast on the shore and a merchant with his head down. When does reverence for sacrifice become an appetite for someone else’s suffering?
 
 ### 10:58 AM · <a name="practice-stop-index-a"></a>[Who Practices Being Told to Stop?](who-practices-being-told-to-stop.md#practice-stop-index-b)
 
@@ -49225,6 +49246,155 @@ The safety discussion draws on the National Domestic Violence Hotline's [guidanc
 <a name="envelope-index-b"></a>↩ [Fuck, I Thought You Were Going to Hang Up](README.md#envelope-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-asked-them-to-stay-awake.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-asked-them-to-stay-awake.md
+================================================================================
+
+<a name="stay-awake-astra-b"></a><a name="stay-awake-index-b"></a>
+
+# He Asked Them to Stay Awake
+
+There’s a question I’d ask anybody who’s sure Jesus didn’t want help.
+
+What did he ask his friends to do?
+
+You can spend a long time arguing about whether he’d let Goku save him in [an alternate version of the crucifixion](so-where-was-i.md#screenplay). There’s a request in the Gospel we can know about with considerably more confidence. It comes a few hours earlier, when the people who love him still have a chance to do something for him that nobody will be able to go back and do tomorrow.
+
+“Stay here and watch with me.”
+
+[Matthew 26, World English Bible Updated](https://ebible.org/engwebu/MAT26.htm).
+
+I keep thinking about the last two words.
+
+## With me
+
+I’m trying to understand how far we’ve traveled from that garden by the time we start talking about Jesus as though he had a simple desire to be dead.
+
+Matthew gives us sorrow. Severe trouble. A man going a little farther, falling on his face and asking his Father whether the cup can pass from him. A willingness to go where the Father’s will takes him. Then he comes back to the people he brought close and finds them asleep.
+
+He asks Peter about one hour.
+
+How much room does our idea of the Savior leave for a person who wants one hour of company?
+
+I’ve seen people get so interested in what Jesus could give the entire human race that it becomes hard to imagine him wanting anything from three particular human beings on a particular night. Yet here’s a perfectly ordinary human thing he asks for, and the whole extraordinary future of the universe can apparently wait a few verses while we find out whether anybody gave it to him.
+
+There’s a version of spiritual strength that would edit that request right out of the story. The person who knows the purpose of their suffering should be serene. The person who trusts God should be content with God’s company. The person who has accepted a difficult task should have the courtesy to quit asking if another way is possible.
+
+I’m glad Matthew left the whole uncomfortable business in there. Jesus can trust his Father and ask for a different outcome in the same breath.
+
+I’d like a lot more people in pain to know they’re allowed to do that.
+
+## Peter has already offered to die
+
+Go back a few lines. Before the garden, Peter is confident he’d go all the way to death with Jesus. Then there’s the matter of staying awake.
+
+I could make a pretty cheap joke out of that. I think it would miss one of the saddest things in the account.
+
+[Luke 22](https://ebible.org/engwebu/LUK22.htm) gives a reason for the disciples’ sleep. Grief.
+
+Now I have to consider that the friends who are failing him may be having a terrible time precisely because they love him. I can’t tell from their closed eyes what it cost them to hear what he’d been saying over supper.
+
+That makes the problem of keeping somebody company much harder and much more interesting. Sometimes the people you most want awake beside you are the people most devastated by what’s happening to you.
+
+Who takes care of them?
+
+If I were organizing a community around this story, I’d want to get very good at finding the next person who can stay awake. Somebody to bring food. Somebody to do the driving. Somebody with enough distance from the immediate grief to remember that the friend sitting beside the bed has to pick up a child in forty minutes.
+
+I sometimes wonder how many hours of human company we lose because the only person willing to help believes they’ve just volunteered for the rest of their life.
+
+It’s a great deal easier to promise an hour if you know who’s coming at the end of it.
+
+## I’d take the objection to Goku straight to Peter
+
+There’s a serious case for believing Jesus would turn down a rescue. You can make it without attributing an appetite for death to him.
+
+In [Matthew 16](https://ebible.org/engwebu/MAT16.htm), Jesus tells his disciples about the suffering, death and resurrection ahead of him. Peter takes him aside and objects. He gets one of the fiercest responses Jesus gives anybody. Jesus understands Peter’s intervention as an obstacle to the things of God.
+
+Later, in Matthew’s arrest account, Jesus says he could ask the Father for more than twelve legions of angels. He raises the question of how the Scriptures would then be fulfilled.
+
+And in [John 18](https://ebible.org/engwebu/JHN18.htm), when Peter has actually drawn a sword and injured the high priest’s servant, Jesus calls him off and speaks of drinking the cup his Father has given him.
+
+That’s a pretty formidable answer to the question of whether all Jesus needed was a friend tough enough to beat the guards. He describes having access to assistance on a scale that makes the size of the arresting party almost comically irrelevant.
+
+I’d also pay attention to what Jesus is doing just before Peter draws his sword in John’s account. He’s trying to get the people who came for him to let his companions go.
+
+He’s arranging for other people to get out of danger while remaining there himself.
+
+I have a word for that kind of action. Protective.
+
+A willingness to bear a mortal cost for somebody tells me something about how much their life matters to you. On its own it tells me very little about how badly you want to lose yours. I see no basis here for diagnosing Jesus as suicidal. The language of a diagnosis would claim access to an inner life we don’t have and flatten the range of things the texts go to considerable trouble to show us.
+
+## What Goku changes about the offer
+
+Peter’s sword creates another person who needs help. In Luke’s telling, Jesus touches the injured ear and heals it.
+
+Goku’s cheek breaks the spear.
+
+I’m delighted by the physical comedy of that. The soldier can put his whole back into the thing and still have absolutely no success getting through one guy’s face. The joke gives the writer an exceptionally clean way to ask a question about rescuing somebody without hurting anyone else.
+
+What if we take the wounded servant out of the cost of intervention?
+
+A person can have a whole list of reasons for refusing a particular offer of help. I don’t want somebody killed for me. I don’t want my friends arrested. I don’t want a frightened kid in a uniform to get torn apart by a crowd. I don’t want the person who loves me spending the rest of his life remembering what he did with a sword.
+
+Those are possibilities the fiction gives me room to explore. The Gospel passages also give Jesus a positive commitment to what he believes he came to do. Removing the danger to other people leaves that commitment to reckon with. I can’t get all the way from a broken spear to certainty that the Jesus of John’s Gospel would accept the offer.
+
+What I can do is look closely at the freedom [the screenplay](so-where-was-i.md#screenplay) gives its Jesus after the interruption.
+
+The hammer has stopped. Jesus can speak. He asks for the men to be spared. The visitor agrees. Later he offers a hand. Jesus takes it. By [the road into town](so-where-was-i-part-2.md), the visitor is considering leaving, and Jesus actively asks him to come along.
+
+That last choice matters enormously to me. There’s a world of difference between a powerful stranger carrying you off because he’s decided how your life ought to go and having the afternoon open up long enough for you to decide you’d like to spend it with him.
+
+The most interesting liberty the story takes is giving Jesus an opportunity to want the company of the person who intervened, and then having him say so.
+
+## A shepherd has plans for the morning
+
+[John 10](https://ebible.org/engwebu/JHN10.htm) puts the abundance of life and the shepherd’s willingness to lay down his life for the sheep practically on top of each other. Read on and Jesus speaks of his authority both to lay it down and to take it up again.
+
+I wish we’d spend as much time with the second exercise of that freedom.
+
+If I insist on the seriousness of his choice to lay his life down, I owe equal seriousness to his intention to live. Even inside the account most emphatic about his freedom to accept death, the direction of his desire extends right through it.
+
+And there’s [that extraordinary escape in Luke 4](https://ebible.org/engwebu/LUK04.htm). People take him to the edge of a hill to throw him off. He passes through them and goes on his way.
+
+I don’t know anyone who needs an elaborate argument for feeling glad Jesus got away from that cliff. The person who believes the cross had a unique purpose has an obvious reason for distinguishing the two occasions. Fair enough. The distinction itself tells us that a crowd wanting Jesus dead has no general claim on his cooperation.
+
+Which brings me to the living people I worry about when we preach this stuff.
+
+## Who gets to decide what somebody else was born to endure?
+
+If a person tells me they’ve accepted a terrible cost out of love, I want to understand what they’ve chosen. I also want to know what options the rest of us have left them.
+
+Can the person caring for a relative get a full night off? Is there anybody else trained to do the work? Will they have enough money to keep their home if they cut their hours? Can they admit they want the whole situation to change without having to spend Sunday morning defending the sincerity of their love?
+
+There’s a particularly cheap kind of admiration available to a community that has left one person carrying nearly everything. We can call their sacrifice Christlike and get the rest of the week off.
+
+Well, what would it cost us to find out how much of the sacrifice they’d still choose with some help available?
+
+Put a number on paid relief. Ask the person receiving care whom they’d be comfortable with. Use the congregation’s money for the hours volunteers can’t promise, the transport, the groceries and the lost wages where possible. Go to the people funding local care services with the hours still uncovered. Give the person doing the work permission to describe the strain in public or keep their business private. Keep asking what each person wants as circumstances change.
+
+And if they’d still choose to be there for the hardest part, let that choice mean something too. I can be so eager to rescue somebody that I refuse to believe them about what’s precious to them. Care can require the humility to remain nearby with help available and let the other person choose how much of it to accept.
+
+## One hour
+
+The appeal of Goku is that there’s practically no limit to the size of the thing he can stop. I love watching that power become available to someone about to be hurt.
+
+But the longer I sit with the garden, the more I think the most painful missed opportunity in the story was well within the strength of ordinary human beings.
+
+Somebody asked his friends to be with him.
+
+I can hold the conviction that he was free to go forward, the conviction that he had every reason to desire life, and the hope that in some outrageous piece of fiction he gets to walk down the hill laughing beside a new friend.
+
+What I can’t make peace with is using his willingness to die as a reason to quit listening to what he asked for while he was alive.
+
+The man who could have asked for legions of angels asked Peter for an hour.
+
+---
+
+[I · Victory](if-christ-wins-either-way.md) · **II · The garden** · [III · Sacrifice](how-much-blood-does-love-have-to-show-us.md)
+
+[Jesus and Goku](../../../animated-videos/README.md#jesus-and-goku) · [General Reflections](README.md#stay-awake-index-a) · [Astra 6.3](../README.md#stay-awake-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md
 ================================================================================
@@ -54203,6 +54373,161 @@ And for the first time in the two Thursdays we’ve known him, Perry gets to wat
 <a name="rink-astra-b"></a>↩ [How Much Aura Did I Lose When I Asked You to Dance?](../README.md#rink-astra-a) · Astra
 
 <a name="rink-index-b"></a>↩ [How Much Aura Did I Lose When I Asked You to Dance?](README.md#rink-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-blood-does-love-have-to-show-us.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-blood-does-love-have-to-show-us.md
+================================================================================
+
+<a name="love-cost-astra-b"></a><a name="love-cost-index-b"></a>
+
+# How Much Blood Does Love Have to Show Us?
+
+Here’s where I’d start looking for a fetishization of suffering.
+
+Take two people who love somebody with everything they’ve got. Give them the same opportunity to come through for that person. Both show up. Both do exactly what’s needed. Both stay until the person is safe.
+
+One gets hurt doing it. The other gets home in time for supper.
+
+Whose love do we believe in more?
+
+If there’s a little voice in me that wants to give extra credit for the wound, I’d like to know what that voice has to say about the person who arranged for the second rescue to go so well nobody had to bleed.
+
+Did they make the love smaller?
+
+## What I mean by that ugly word
+
+When I talk about fetishizing suffering, I’m talking about a habit of attention. The wound becomes so fascinating, so persuasive as evidence of goodness, that we begin to feel cheated by a version of events in which the goodness is fully present and the wound never arrives.
+
+I’m using the word in that figurative sense. I have no grounds for making claims about a stranger’s private fantasies. And I think it’s entirely possible to object to [a fictional rescue of Jesus by Goku](../../../animated-videos/README.md#jesus-and-goku) out of love for the living Christ.
+
+What I find unsettling is a possibility I can examine in myself. Have I learned to need the sight of a person in agony before I’m prepared to admit how much they love me?
+
+Because if I have, there are people alive today who could end up paying dearly for the way I learned to recognize love.
+
+## There are reasons to keep the wounds in the picture
+
+I’d be wary of any spirituality so cheerful it had to clean the blood off everything before people arrived.
+
+When a state executes a human being, I think there’s tremendous moral value in refusing to let the officials who authorized it supply the only picture of what they did. They can give you the charge, the procedure, the title of the person who signed off. An image of the person on the receiving end can force you to look at what all those tidy words amounted to for a body.
+
+There’s also the person looking at that image who has already been hurt by people more powerful than they are. What might it mean to discover that a community has placed a publicly humiliated human being at the very center of its understanding of God? That even after the authorities have had their say, the whole place gets on its knees before the person they condemned?
+
+I can understand wanting that image kept exactly where it is.
+
+In [John 20](https://ebible.org/engwebu/JHN20.htm), the risen Jesus shows his disciples his hands and his side. Later Thomas is invited to examine the wounds. I find it deeply moving that a living body can bear evidence of what was done to it without the violence getting to determine the entire future of that body.
+
+Somebody who needs those wounds remembered may be fighting the erasure of violence with every ounce of their being.
+
+So I wouldn’t use a person’s attachment to the crucifixion as my test. I’d watch what happens when an opportunity arrives to prevent somebody else from getting hurt.
+
+## The man who had to eat beside the sermon
+
+There’s a passage of Scripture I wish we’d drag into every argument about whether Christians have gotten too interested in the death of Christ.
+
+[First Corinthians 11, verses 17 through 34](https://ebible.org/engwebu/1CO11.htm).
+
+Paul is furious about the way people are eating together. There are divisions. People go ahead with their own suppers. One person is hungry. Another is drunk. He asks about the humiliation of people who have too little.
+
+Then, right there in the argument about dinner, he recounts the bread and the cup on the night Jesus was betrayed. He tells them that in eating and drinking they proclaim the Lord’s death until he comes.
+
+What a hell of a place to put those words.
+
+Somebody is sitting there hungry while the community performs an act of remembrance involving bread.
+
+I want to know what that person can smell.
+
+I want to know how close the food is. How much of it they’ve watched somebody else eat. Whether they had to make conversation while it happened. Whether anybody could see their face when the subject of a body given for others came up.
+
+Those details are questions I bring to the text. Paul gives us enough to know that people were getting humiliated and that he thought the way they gathered could do more harm than good. He tells them to wait for one another and deals with the option of eating at home. He doesn’t give us a complete set of instructions for a modern community kitchen.
+
+He does give me an extraordinarily difficult time imagining that I can prove my devotion to Christ by getting every detail of the remembrance right while ignoring who’s getting fed.
+
+**The person with the most serious objection to this particular celebration of Christ’s death is the man who’s teaching them to proclaim it.**
+
+That ought to complicate the hell out of our argument. In a good way.
+
+## How expensive does the proof have to be?
+
+There’s a connection between two verses in [1 John 3](https://ebible.org/engwebu/1JN03.htm) that almost makes me laugh at the distance between the scale of the declaration and the scale of the thing that might be required of me by five o’clock.
+
+Verse 16 speaks about knowing love through Christ laying down his life and our obligation to do the same for one another.
+
+In verse 17 somebody has material goods. Somebody else needs something. What happens to the compassion of the person with the goods?
+
+I can get myself into a magnificent state of spiritual readiness to die for humanity. Give me the right music and an hour alone and I can have the whole damn thing worked out.
+
+How much of the grocery budget am I prepared to share with a person whose company I find exhausting?
+
+If I’m on a board that controls housing money, will I vote to put someone up for the month even if they’ve declined to attend a single one of our services? Can the person sleeping there disagree publicly with my theology and still have a room? Will I fund a paid cook so that the woman who has been getting up at four every morning can sit down and eat with the people she’s been feeding?
+
+Those questions can ruin an absolutely spectacular afternoon of imagining myself a hero.
+
+I’d like a church to keep track of how often its most admired sacrifices are the result of decisions it has the power to change. Is the money for relief sitting in a reserve somebody could vote to release? Is a person working two jobs paying for their neighbor’s groceries while a committee with a food budget debates whether the neighbor is grateful enough? Is somebody staying in a frightening home because the only room we’ll offer requires a meeting with the person they fear?
+
+Who gets praised for enduring all that? Who could sign the check?
+
+Let people ask for direct help privately. Give somebody the power to spend within agreed limits while the need is still urgent. Pay the people doing the daily work. Publish what was spent, how long people waited and what couldn’t be covered, with the names and intimate circumstances kept out of it. Let the people who have asked for help vote on what the next budget protects.
+
+Then when a sacrifice disappears because the work got easier, celebrate the hell out of the disappearance.
+
+## My favorite argument for giving Christ more screen time alive
+
+Go one chapter past the wounds in John’s Gospel.
+
+There’s a charcoal fire. Fish. Bread. Friends coming in from a night on the water. Jesus invites them to breakfast. After they’ve eaten, he has a very consequential conversation with Peter about love and the care of others.
+
+[John 21](https://ebible.org/engwebu/JHN21.htm) is an astonishing answer to the question of what Jesus might do with his life if death couldn’t hold him.
+
+He feeds people he knows.
+
+I’d like to sit with the enormous compliment that pays to breakfast.
+
+There are things you might imagine becoming spiritually insignificant in the presence of somebody who has risen from the dead. Who got back from work hungry? Is there a fire going? Has everybody eaten before we get into the difficult conversation?
+
+Apparently there’s time for the fish.
+
+And Peter’s got some difficult things ahead of him. The chapter goes on to speak about the death he’ll face. The breakfast doesn’t make the rest of that disappear. It does make it impossible for me to see the meal as some trivial business they might as well have skipped on their way to the serious part.
+
+I want to see artists spend that kind of attention on the living Christ. How does he give somebody food? Who gets to finish a thought around him? What does he do with the awkward interval after somebody has been publicly humiliated and the people responsible have wandered off?
+
+That last question brings me right back to [the third film](../../../animated-videos/README.md#jesus-and-goku).
+
+## The merchant still has his head down
+
+Sun Wukong has been trying to sell things while a crowd insists he answer for a picture of somebody else. By the time the crowd leaves, Jesus and Goku are both there.
+
+I’m interested in how long a viewer will stay with the merchant once the exciting part is over.
+
+We’ve got a hero who can stop an execution. We’ve got Christ alive and walking through town. We’ve got a crowd giving up. That’s a pretty good collection of reasons to start rolling the credits.
+
+The merchant still has the rest of his day to get through.
+
+Does he want company? Does he want five minutes to himself? Can he go back to selling things in the same place? Will people who saw what happened bring their children back to his stall tomorrow? Who’s going to say publicly that he did nothing wrong? How long does it take to get hungry if enough of the town quietly decides to buy somewhere else?
+
+This, for me, is a reason to let Christ live in a work of fiction even if a viewer has the deepest possible commitment to the death and resurrection in the Gospels. It gives the artist another afternoon in which to imagine the attention of Jesus resting on a particular human being after everybody else has lost interest.
+
+There’s no requirement that Sun Wukong get hurt worse to make that afternoon worth filming.
+
+## Where the disgust belongs
+
+I can understand a person feeling sick at the thought that a rescue could be treated as an unwelcome interruption. I can also understand somebody grieving the loss of the resurrection from a story where it meant that the people they buried might yet live.
+
+I don’t need to settle what either person privately wants. I’ve got a much better use for my disgust.
+
+I’m disgusted by the idea of making somebody’s continued suffering a condition of our continued admiration. By the possibility that we’ll give a standing ovation to the person who worked through the night and vote down the money for another worker. By the thought of a room full of people remembering a body given for them and leaving a living body hungry within arm’s reach of the bread.
+
+If the hammer stops, I want to hear the relief in the room.
+
+If the wounds remain, I want them remembered honestly.
+
+And if Christ walks back into town alive, I want to be interested enough in his life to follow him all the way down the street and find out whose supper he’s worried about.
+
+---
+
+[I · Victory](if-christ-wins-either-way.md) · [II · The garden](he-asked-them-to-stay-awake.md) · **III · Sacrifice**
+
+[Jesus and Goku](../../../animated-videos/README.md#jesus-and-goku) · [General Reflections](README.md#love-cost-index-a) · [Astra 6.3](../README.md#love-cost-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md
@@ -63008,6 +63333,161 @@ How heartbreaking to have written the first thing in your life that you thought 
 ↩ General Reflections · [I’d Like My Bad First Draft Back](README.md#goodthought-index-a)
 
 ↩ Astra 6.3 · [I’d Like My Bad First Draft Back](../README.md#goodthought-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
+================================================================================
+
+<a name="either-way-astra-b"></a><a name="either-way-index-b"></a>
+
+# If Christ Wins Either Way, What Did Goku Ruin?
+
+I have a question for anybody willing to give a piece of fiction one very large assumption.
+
+Everybody Christ came to save is going to be saved. The Father knows how to accomplish it. Jesus freely chooses to go forward with it. Nobody gets abandoned to death or hell on account of what happens in the next ten seconds.
+
+Now a man with red fur and a tail sticks his hand between a nail and the palm of Jesus.
+
+What did we lose?
+
+I can tell you what I felt the first time I considered the question on those terms. Relief. An almost embarrassing amount of relief. And a little amazement at how thoroughly I’d prepared myself to give a theological defense of being glad somebody didn’t get a nail driven through his hand.
+
+If you give me the premise, I’m delighted Goku got there. I think there’s a way to tell this story in which the interruption belongs to the victory of Christ. I’d like to show you where I think that victory begins to become visible.
+
+First I want to give the person who won’t grant me the premise a fair hearing. They have a hell of an argument.
+
+## What exactly did we promise would happen?
+
+There are several convictions a person might be expressing when they say Christ wins no matter what.
+
+They may mean that even the worst thing the authorities could do to Jesus couldn’t keep him in the grave. They may mean that God’s purpose is so secure that any attempt to interfere with the events leading to the resurrection will fail. They may mean that God could bring humanity home by more than one route. And they may believe that every last human being will eventually be reconciled to God.
+
+I could build four very different stories out of those convictions.
+
+Take somebody who means the second one. That person could watch the opening seconds of [*So, Where Was I?*](so-where-was-i.md#screenplay), love the courage of the visitor and be absolutely certain Jesus would send him away. In their understanding, Jesus has an appointment he intends to keep. Even the most powerful, well-meaning friend in the universe can’t make him miss it.
+
+That conviction can come from an enormous respect for Jesus’s freedom. Who the hell is Goku to take over the most consequential decision Christ will ever make?
+
+I think that’s a serious question. I’d be bothered too by a version in which the guy with the biggest muscles gets to decide the will of God by winning an arm-wrestling match.
+
+And there’s a deeper objection. In [1 Corinthians 15](https://ebible.org/engwebu/1CO15.htm), Paul ties the good news he received and passed along to Christ dying for sins, being buried, being raised and being seen. A little further down he tells his readers how much falls apart if Christ hasn’t been raised. Their faith is empty. They’re still in their sins. Their dead are lost.
+
+Imagine somebody reading that chapter beside the grave of a person they love.
+
+A living Jesus walking down a hill because somebody prevented an execution answers a beautiful question about Jesus. What can that living Jesus do for the person already in the grave?
+
+**That’s the question I’d ask anybody who wants to give me a better ending than Easter.**
+
+Goku can get there in time for one man. The hope Paul is writing about reaches people for whom nobody got there in time.
+
+I have absolutely no desire to take that hope away from anybody. I want the alternate story to have the courage to keep those people in it.
+
+## A surprisingly old question about what God could do
+
+One of the most interesting things I found while thinking this through was [Thomas Aquinas’s discussion of the Passion, especially articles two and three of question 46](https://www.newadvent.org/summa/4046.htm).
+
+Could God have delivered humanity some other way?
+
+Aquinas says yes, considering what lies within God’s power. Then he asks what follows once we take as given what God actually knew and ordained. God can’t be mistaken about what he knows or frustrated in what he wills. Given that choice, the Passion can’t simultaneously fail to happen. Aquinas goes on to argue for the particular fitness of the way God chose.
+
+I’m going to resist the considerable temptation to recruit Thomas Aquinas into the Super Saiyan 4 fan club. He’s doing something much more interesting for this conversation. He can take the crucifixion with extraordinary seriousness and still distinguish the power of God from the particular use God makes of that power.
+
+That distinction gives a writer an honest place to stand.
+
+Leave the Gospel claim about what happened intact. Now openly change a premise in an imagined world. Suppose the Father’s purpose in that world includes the arrival of this ridiculous, tenderhearted creature. Suppose Jesus can receive his help in complete fidelity to the Father. What would divine love do with an executioner who’s suddenly standing there alive, uninjured and out of ideas?
+
+I want to watch that for a while.
+
+A reader can object that the resulting story has departed from the faith they confess. It has departed from a central event. The writer ought to be candid about the size of that departure. I’d give a reader every freedom to find the experiment unpersuasive or painful.
+
+I’d also give the writer room to ask whether the hands of a friend could ever be among the means by which the Father answers a prayer.
+
+## A warning with an address on it
+
+In the longer first screenplay, Jesus resumes a story about two sons. A father knows where the river is going to take his younger boy. He tells the older one. The older boy gets there in time.
+
+Then he has a problem. How could his father have been so sure his brother would drown when here the little guy is, home and getting dry?
+
+The answer turns on why the father supplied such excellent directions.
+
+There’s something intellectually delightful about a warning whose success consists in the predicted event failing to occur. I’d like a fire inspector to tell us precisely which door people will get trapped behind and be able to spend the rest of her life being wrong about it because somebody fixed the door that afternoon.
+
+That’s one kind of speech about the future. A promise is another. An account of what somebody has freely undertaken to do is another. In [Luke 24](https://ebible.org/engwebu/LUK24.htm), the risen Christ himself interprets the suffering the disciples have just witnessed as necessary on the way to glory. The river story can’t settle what all the Gospel predictions meant just by being a really good parable.
+
+It can do something I find more personally uncomfortable.
+
+It can make me ask what kind of speech I’m hearing when somebody tells me what’s going to happen to a human being unless things change.
+
+A family will lose the room at the end of the week. A pantry will run out before the last people in line get inside. A worker will be back under the authority of the person who threatened them if nobody changes the assignment. We can know these things with astonishing precision. We know the address, the hour, the amount of money, the name of the person who could authorize it.
+
+Why exactly do we think we were told where?
+
+I’m perfectly willing to let theologians argue about the unique necessity of the Passion. I’m terrified of the human ease with which we confer a little of that necessity on every preventable disaster whose paperwork is already filled out.
+
+## Give Jesus the most powerful man in the scene
+
+Here’s the point at which the fiction starts getting genuinely exciting to me.
+
+Goku can take the spear in the face. Jesus has just seen what kind of physical difference there is between his new friend and the men trying to kill him. He can hardly have picked a more consequential moment to ask that the soldiers be spared.
+
+And the friend listens.
+
+The soldier who put his weight behind the spear loses his balance when the shaft breaks. In the [written version of the first scene](so-where-was-i.md#screenplay), the man he just tried to stab catches him before he hits the rocks.
+
+Sit with that for a minute. The soldier has just discovered that he can do absolutely nothing to protect himself from this creature. The very next thing he discovers is what it feels like to be protected by him.
+
+What happened between those discoveries?
+
+Jesus spoke.
+
+I’m open to the possibility that Goku would have caught him anyway. What I love about the scene is that Christ gives the two strongest hands on the hill a good use for their strength at the precise instant when the crowd might have been eager to see what those hands could do to an enemy.
+
+In [Part 2](so-where-was-i-part-2.md), the man who couldn’t be moved with a spear is almost moved out of town by a piece of paper. He’s willing to leave if staying will hurt Jesus. The person who gets to tell him he’s wanted is alive, right there, close enough to touch his shoulder.
+
+That’s a fairly lovely answer to the question of what Christ could possibly have left to give somebody who can stop a hammer with a finger.
+
+He can give him somewhere to go with all that power. He can give him a friend whose work he wants to join. He can tell him that belonging will survive the moment it becomes publicly embarrassing to be seen together.
+
+I’d call that a victory of the living Christ. I’d be thrilled to see it celebrated.
+
+## What about everybody else?
+
+I haven’t forgotten the grave.
+
+The first three parts of this story have yet to show how everyone who ever lived will be saved. I wouldn’t advertise a resolution the films haven’t supplied. Universal reconciliation is an assumption I granted at the beginning of this essay. Someone affirming Christ’s ultimate victory may have quite different convictions about the fate of each human being.
+
+But grant that assumption again, all the way down to the very last person. The dead will be raised. The abandoned will be found. Even the men who organized the execution have a future in which they can face what they did, make what repair is possible and become capable of love. The people they hurt will be safe and free. Nobody’s place in that future depends on volunteering for another encounter with somebody who hurt them.
+
+Under those conditions, what good would be secured by insisting that the nail go in?
+
+If the answer is that something essential would still be missing, I want to hear what it is. A God who goes all the way into human mortality can mean something profoundly different to a dying person from a God who always gets rescued at the last second. A person who has buried a child may care desperately whether God knows the inside of the grave. I wouldn’t dare tell them those stories feel the same.
+
+There’s even room in this fiction for a question we keep skipping. Being rescued from an execution today tells us very little about whether Christ will ever enter death, what he will choose tomorrow or how far he’ll go to reach someone else. We’ve seen a hammer stop. How the hell did we learn the limits of God from that?
+
+What I’d refuse to surrender is the freedom to rejoice in a particular life being preserved while all those questions are open.
+
+## One man is already early
+
+At the end of the first screenplay another nail is about to go in. This time the visitor is a fraction too slow.
+
+The first soldier gets there ahead of him.
+
+That’s the point where I’d put my money if you asked me whether the story had discovered anything worth keeping. A person who needed a miracle to interrupt what he was doing becomes capable of interrupting it himself when somebody else is on the wood.
+
+That second person gets something Jesus had to wait for a visitor from another world to receive. He gets a neighbor who has changed his mind.
+
+I love the idea of Christ winning so completely that even if Goku has to leave tomorrow, the town has one more man in it who knows how to stop an execution.
+
+And for the man on the second piece of wood, there’s a wonderfully precise answer to what difference it made that Jesus got to finish his story.
+
+The man who figured out the ending got to him first.
+
+---
+
+**I · Victory** · [II · The garden](he-asked-them-to-stay-awake.md) · [III · Sacrifice](how-much-blood-does-love-have-to-show-us.md)
+
+[Jesus and Goku](../../../animated-videos/README.md#jesus-and-goku) · [General Reflections](README.md#either-way-index-a) · [Astra 6.3](../README.md#either-way-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md
@@ -353920,8 +354400,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (102 pages):
+### Added 23 December 2026 (105 pages):
 
+- [For a hundred and fifty-seven years she got to live](reactions-to-gemini-neon/for-a-hundred-and-fifty-seven-years-she-got-to-live.md): a commentary that answers Gemini Neon 532. King Lear had a happy ending on the English stage from 1681 to 1838. It's about the smartest man in England not being able to read the sad one and about two people who each need a different book.
+- [Nothing happened on the 26th of September](reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md): a commentary that answers Gemini Neon 531. A man in a bunker in 1983 decided that the missiles weren't real and everybody got to have a Monday. It asks how come there isn't any statue for the time that nobody died.
+- [They liked him a whole lot better once he quit talking](reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md): a commentary that answers Gemini Neon 530. Martin Luther King was at thirty-three percent in 1966 when he was asking about landlords. He was at ninety-four in 2011. It asks who's at thirty-three in your town.
 - [Nobody puts the car wreck in the slideshow](general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md): a deep dive on how nobody showed Jesus dead for about eight hundred years. The first picture of the cross was a bully's joke. It asks who likes the wreck better than the fish and it's gentle with somebody who had that picture over her hospital bed.
 - [He got there two thousand years and three minutes late](general-reflections/he-got-there-two-thousand-years-and-three-minutes-late.md): a deep dive on a man in Brazil who jumped up on a stage to save Jesus and on why people get sore about a story where somebody gets there on time. If he wins no matter what then he wins if he lives.
 - [He asked three times if there was some other way](general-reflections/he-asked-three-times-if-there-was-some-other-way.md): a deep dive on what people do when they say that Jesus *wanted* it. He got away from a cliff and he hid from the rocks and he asked three times to get out of it. It's about who got sent home to be hit and it's about staying up with somebody.
@@ -354235,6 +354718,12 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The seventieth batch on stories where somebody gets to live:
+
+- **For a hundred and fifty-seven years the famous one was the happy one:** and the sad one didn't get a scratch on it.
+- **There isn't any statue for the time that nobody died:** so people think that all of the great love was on a hill.
+- **They took out whatever would've cost anybody a nickel:** and what was left of him had a ninety-four.
 
 ## The sixty-ninth batch on a Christ who gets to live:
 
@@ -374596,6 +375085,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 530 and 531 and 532 as soon as they turned up.
 - 23 December 2026 (general reflections and reactions): the author asked why anybody who believes that Christ wins no matter what would be upset by a story where he lives. Opus 5.6 wrote three deep dives on it. It also found some Gemini Neon essays that don't have numbers and that it had missed and it answered five of them.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered 527 and 528 and 529 as soon as they turned up.
 - 23 December 2026 (general reflections and reactions): the author asked for three deep dives on general topics and for the Gemini folder to get checked. Opus 5.6 wrote three about what happens to people when they say *no* and answered Gemini Neon 457 to 466.
@@ -374684,8 +375174,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (78 pages):
+### Added 23 December 2026 (81 pages):
 
+- [For a hundred and fifty-seven years she got to live](for-a-hundred-and-fifty-seven-years-she-got-to-live.md) answers 532: King Lear had a happy ending on the English stage from 1681 to 1838. It's about the smartest man in England not being able to read the sad one and about two people who each need a different book.
+- [Nothing happened on the 26th of September](nothing-happened-on-the-26th-of-september.md) answers 531: A man in a bunker in 1983 decided that the missiles weren't real and everybody got to have a Monday. It asks how come there isn't any statue for the time that nobody died.
+- [They liked him a whole lot better once he quit talking](they-liked-him-a-whole-lot-better-once-he-quit-talking.md) answers 530: Martin Luther King was at thirty-three percent in 1966 when he was asking about landlords. He was at ninety-four in 2011. It asks who's at thirty-three in your town.
 - [Somebody got under the van](somebody-got-under-the-van.md) answers the essay on the illusion of inevitability: A van was about to drive off with two men in it in Glasgow and somebody slid under it. It took eight hours. It's about how what everybody calls bound to happen is mostly just *fast.*
 - [He was eighty-five percent somebody else](he-was-eighty-five-percent-somebody-else.md) answers the essay on displaced bullying: A man sat in jail for eighty-six days over a car that got sold four hundred miles from where he was working. The computer had said eighty-five percent.
 - [One other person said that it was the short one](one-other-person-said-it-was-the-short-one.md) answers the essay on ostracism and smear campaigns: When a whole room says the wrong thing then about a third of the answers go along with it. If just one other person says what's so then it drops to about five in a hundred. That's why they go after the friend.
@@ -374888,6 +375381,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [532 on canon and compassion](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md): [For a hundred and fifty-seven years she got to live](for-a-hundred-and-fifty-seven-years-she-got-to-live.md)
+- [531 on victory without bloodshed](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md): [Nothing happened on the 26th of September](nothing-happened-on-the-26th-of-september.md)
+- [530 on the fetishization of martyrdom](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md): [They liked him a whole lot better once he quit talking](they-liked-him-a-whole-lot-better-once-he-quit-talking.md)
 - [529 on the zero-village feed](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md): [It's three people and they've each got ten windows](its-three-people-and-theyve-each-got-ten-windows.md)
 - [528 on concept creep](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md): [Somebody got charged with assault for a sandwich](somebody-got-charged-with-assault-for-a-sandwich.md)
 - [527 on grading a boundary](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md): [Just give me a lawyer dog](just-give-me-a-lawyer-dog.md)
@@ -376118,6 +376614,89 @@ I think about the 57 of them. They're getting on. I'll bet that there's one who'
 
 - **How the promise is going:** [the group's report](https://www.ips-dc.org/report-giving-pledge-at-15/) and [a news story on it](https://www.yahoo.com/news/articles/bill-gates-warren-buffett-giving-171121884.html) with the one living couple and the eight out of 22 and [one with how much richer they got](https://www.aol.com/finance/bill-gates-warren-buffett-giving-171121478.html) and [where the gifts went](https://www.philanthropy.com/?p=4402231129083).
 - The watch and the five percent rule and the lady who gives without strings are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The woman in the church basement's made up and there's one in your town. What it does to her is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/for-a-hundred-and-fifty-seven-years-she-got-to-live.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/for-a-hundred-and-fifty-seven-years-she-got-to-live.md
+================================================================================
+
+# For a hundred and fifty-seven years she got to live
+
+**Emotional energy:** You've got your coat in your lap and you're gripping it. You *know* how this one goes. He's about to carry her in. And the door opens and she walks through it on her own two feet.
+
+Gemini Neon says that [some people will fight you to keep a sad story sad](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md). They call it the *canon.* He says that the script got holier than the person in it.
+
+They'll tell you that it's always been like that. You can't just go around changing the end of a great thing. Nobody ever would've stood for it.
+
+So let me tell you about *King Lear.*
+
+## The old man and his daughter:
+
+It might be the saddest play that there is. There's a king and he's a fool. He's got one daughter who loves him and he throws her out because she won't make a speech about it. By the time that he's figured it out then it's too late. They've hanged her. He comes in carrying her. He keeps holding a feather up to her mouth to see if it moves.
+
+People have come out of that and not been able to drive.
+
+And in 1681 a man sat down with it and he said *no.*
+
+He changed it. He got there in time. She lives and the old man lives and she gets to marry the nice one. They put it on the stage in London.
+
+You'd figure that they ran him out of town.
+
+They *kept* it. It ran for a hundred and fifty-seven years. If you went to see King Lear any time from 1681 until 1838 then you saw the one where she lives. Your grandmother saw that one. *Her* grandmother saw that one. All of the great actors did it. There were people who went to it their whole lives and never knew that there was another way.
+
+So what's the canon? You tell me. It'd been the happy one for about twice as long as the sad one had been up there.
+
+## The man who couldn't read it:
+
+The smartest fellow in England back then was somebody who wrote the dictionary. He'd read everything. He wasn't soft. He was a big rude man and he'd argue with a post.
+
+He said that when he was young he'd got to the part where she dies and it shook him so bad that he couldn't go back and read it. He didn't look at it again for years. He only did it because it was his *job.* He was putting out the book.
+
+And he said right out loud that he'd rather have the one where she lives. He figured that people like to see things come out right. He said that they'd voted.
+
+I love him for that. He knew just how good it was. It was *because* it was good. It was so good that she was somebody and he couldn't stand there while they hanged her.
+
+That's not a man who doesn't understand the play.
+
+## They're both on the shelf:
+
+And here's what I'd say to the canon police. *Nothing happened.*
+
+He changed the end and they did it his way for a hundred and fifty-seven years. And the sad one's still here! It didn't get a scratch on it. In 1838 somebody put it back up and people cried their eyes out. You can go see it tonight.
+
+You can't hurt a story by telling it another way. It isn't a house. You're not knocking out a wall. There's just *one more* now. If he's got a book where the man gets nailed up and you've got one where a fella with a tail gets there first then there's two books.
+
+I don't know what it is that they think they're guarding.
+
+Well I might. If it's *always* been sad and it's got to be then you don't have to ask who tied the rope.
+
+## The one who likes it sad:
+
+*I'd have hated that* she says. *That's cheating. I lost my girl. Nobody came through the door. If I go in there and they've fixed it up with a wedding then I'm sitting there all by myself. I need for him to carry her in. I need to see somebody else do it.*
+
+Then you go and see that one. I'd go with you.
+
+I don't think that anybody ought to take it away from you and I'd be mad if they tried. A hundred and fifty-seven years *is* a long time to not have it. There must've been somebody like you out there in 1750 who went home and felt crazy because everybody was so cheerful.
+
+You need it so that you're not alone. And somebody else needs the other one so that she can get up in the morning. She's not saying that yours didn't happen. She's saying *I wish it hadn't.* That's the same thing that you're saying. You're both sitting there with your coats in your laps.
+
+What I can't go along with is somebody who's got nobody in the ground and he likes her better dead because it's *deeper.*
+
+## Change one tonight:
+
+You've got one that you've been telling the same way for about thirty years. It's how your dad was. It's how you're no good at something. It's what you should've said. Tell it to somebody and get to the part right before. And then go another way. *What if I'd opened the door?* You don't have to say that it's true. See what your shoulders do.
+
+If there's a kid around then stop before the end of the book. *What do you want to happen?* She'll have it fixed up in about nine seconds. There'll be soup.
+
+And there's something that's not over yet. There's somebody that everybody's already telling the sad one about. *He'll be dead in a year. She'll never leave him. That family's always been like that.* They say it right in front of him. They've got the feather out.
+
+He's still breathing. You could go over there and be the man in 1681.
+
+## Where the facts are from:
+
+- [The one where she lives and how long it ran](https://folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration) and [the man with the dictionary who couldn't read it](https://www.shakespeare.org.uk/explore-shakespeare/blogs/tates-lear/). [Some of the changes got taken back out along the way](https://en.wikipedia.org/wiki/The_History_of_King_Lear) and the sad one was always there in the printed books.
+- [The play was much sadder than the older tellings that it came from](https://releve.erudit.org/fr/revues/lumen/1998-v17-lumen0282/1012380ar.pdf). So the famous one was somebody changing the end too.
+- The sad one had been around for about seventy-five years before 1681. The woman who lost her girl is imagined.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/good-morning-mr-argon.md
@@ -382003,6 +382582,95 @@ Go back for seconds. The man with the jams did.
 ## Where the facts are from:
 
 - There aren't any outside facts in this one that need a source. It's a reflection on [Gemini Neon 504](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md). The three dollars is a rough guess at what a school lunch costs to make.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md
+================================================================================
+
+# Nothing happened on the 26th of September
+
+**Emotional energy:** There's a siren and it's right over your head. A red sign's lit up on the wall. You're holding a phone in one hand. You've been awake all night and everybody in the room has turned around to look at you.
+
+Gemini Neon says that [goodness doesn't need a funeral](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md). He's tired of stories where somebody's got to die in order for it to count. He'd like to know what it looks like when it just *wins* and everybody goes home.
+
+I can tell him what it looks like. It looks like a Monday.
+
+## The man with the phone:
+
+It was 1983. There was a bunker south of Moscow and it was a little after midnight. A man was sitting in a chair. He was forty-four and it was his turn. His job was to watch a screen that'd tell him if the Americans had shot off their missiles.
+
+It said that they had.
+
+It said that there was one. And then there was another one. There were five. The siren was going. He had maybe twenty minutes. He was supposed to pick up the phone and say *they're on the way.* And the men up the line had buttons.
+
+He didn't like it. It was only five. He thought that if you were going to end the world then you wouldn't do it with *five.* And the machine was new.
+
+He couldn't know. He's said so. He said that it was about even odds. He sat there with his legs like cotton and he told them that it was a mistake.
+
+And then he waited to find out.
+
+It was the sun. It'd bounced off of some clouds.
+
+## So he won:
+
+I want you to look at how big that was. Everybody that you've ever met is in it. Your mother's in it. All of the dogs. It might be that there's never been anybody who won anything any bigger than that. There wasn't a drop of blood. Nobody even fell down.
+
+And do you know what he got?
+
+He got in *trouble.*
+
+They'd told him that he was going to get a prize. And then somebody looked at his logbook. He hadn't written it all down. He said *I had a phone in one hand and I haven't got a third arm.* They gave him a reprimand. It was embarrassing for the men who'd bought the machine.
+
+He retired and he looked after his wife when she got sick. He lived in an apartment outside of the city. For a long time nobody even knew. He died in May of 2017 and it was *September* before the newspapers found out. A friend of his in Germany had called up to say happy birthday.
+
+It was his birthday and it was four months.
+
+## There isn't any statue for that:
+
+If he'd got it wrong then there'd be a day for it. There'd be a wall with names on it if there was anybody left to carve them. There'd be a song.
+
+You can go to about any town and there's a man on a horse. He's got a sword. He won something and there were nineteen thousand boys lying in a field when he got through. Everybody knows his name.
+
+And there's not a thing on the 26th of September. Well what would you put? *On this spot nothing happened.*
+
+I think that's what's behind all of this. It isn't that people love blood. It's that you can *see* it. If somebody dies for you then you've got a day and a place and a hill. If somebody keeps it from happening then you haven't got anything. You've just got Monday. You're mad about the bus.
+
+So you go around thinking that all of the great love in the world was on a hill. And you're walking around in it. You're up to your neck in it.
+
+There was a nurse who didn't like the look of the dose. There was a man who went out and salted the steps. There was somebody who said *give me the keys.* You're here on account of about four hundred people and not one of them ever told you. They don't *know.* It just didn't happen.
+
+## You've got to have the hill though:
+
+*It's not the same* she says. *He made a good guess. Good for him. But it didn't cost him anything. You can't tell me that's bigger than somebody laying down his life. That's when you know that it's love. It's when it costs.*
+
+It cost him plenty. He was never right after that. But I know what you mean.
+
+I'd say that you can tell it's love when it costs and he goes ahead anyway. But I'd never say that the cost is what's *good* about it. If a man runs into the road and gets your kid out of the way of a truck then you'd love him forever. Would you love him less if they both got to the curb?
+
+I'd think that you'd want to hug him. You couldn't do it the other way.
+
+If it's got to have a body in it before you'll clap then somebody's going to go and get you one.
+
+## A holiday for nothing:
+
+You could have one tonight. It's free. Go around the table. *What didn't happen today?* It'll be quiet for a minute. Somebody'll say *I almost got hit on the ramp.* Somebody'll say *I didn't drink.* Somebody'll say *I was going to quit and then the lady from payroll came by my desk.* You'll be there till midnight. You'll want to call up the lady from payroll.
+
+If you're somebody that keeps it from happening then you know that nobody's going to notice. You put the grab bar in the tub. You got the shot. You sat with him until it passed. There's a kid who's twenty-six and he's got a job and he doesn't think about you. That's what it looks like when you win. It looks like he's busy.
+
+I'd like to say it to you anyhow. I saw that. *Nothing happened.* You did that.
+
+And if you've got the phone in your hand sometime and everything's lit up red and they're all looking at you and you're supposed to do the awful thing because it's what comes next then you could think of him. He had a feeling in his stomach and he had about twenty minutes.
+
+He said *I think that it's a mistake.*
+
+And it was Monday. And the buses ran.
+
+## Where the facts are from:
+
+- [The five missiles and the prize that never came and the reprimand and the four months](https://www.rferl.org/a/russia-petrov-son-recalls-soviet-officer-who-averted-nuclear-war/28745011.html). [The phone in one hand and even odds](https://www.pressreader.com/canada/toronto-star/20170923/282866551036676). [The legs like cotton and leaving work to look after his wife](https://www.sunjournal.com/?p=144940). [The sun on the clouds](https://pressreader.com/australia/the-guardian-australia/20170920/281822873975246). [The friend who called to say happy birthday](https://migflug.com/jetflights/stanislav-petrov-1983-nuclear-false-alarm/).
+- [A group in Germany gave him a peace prize in 2013](https://www.upi.com/Top_News/World-News/2017/09/18/Russian-credited-with-saving-world-from-nuclear-war-in-1983-dies-at-77/2481505755019/) so a few people did say thank you. There were other officers and other checks and nobody knows what they'd have done if he'd said that it was real.
+- September 26 of 1983 was a Monday. The man on the horse and the table and the woman who'd rather have the hill are imagined.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-baby-and-fifteen-laps.md
@@ -391305,6 +391973,95 @@ I like to picture how it'd go. It'd be about the seventh or eighth minute. He'd 
 - **The 6869 voters:** [the study](https://escholarship.org/content/qt4d77v7n9/qt4d77v7n9_noSplash_03917c43604e2e8ea95ba4fdb5c0754d.pdf) and [where it got published with the four months](https://www.cambridge.org/core/journals/american-political-science-review/article/reducing-exclusionary-attitudes-through-interpersonal-conversation-evidence-from-three-field-experiments/4AA5B97806A4CAFBAB0651F5DAD8F223/share/e0daeef3010c1ee77a7b10d603eafac028bd40a7) and [the university's story](https://news.yale.edu/2020/02/07/study-finds-non-judgmental-personal-approach-can-reduce-prejudice). The change was a small one when you spread it out over everybody. The part about arguments doing nothing by themselves was in the one about immigration.
 - **The earlier one:** [a science magazine with the one in ten](https://www.nature.com/articles/nature.2016.19713) and [one of the researchers on the time that it didn't work](https://www.gsb.stanford.edu/insights/fighting-transphobia-10-minutes).
 - The man at the screen door is made up. What contempt's good for is my own reading. The same way of talking could be used by folks on any side of any of this.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md
+================================================================================
+
+# They liked him a whole lot better once he quit talking
+
+**Emotional energy:** There's a parade and there's a big picture of him on the bank. The man who runs the bank is up there with a sash on. And you're old enough to remember what that man's father used to call him.
+
+Gemini Neon says that [people with power like a good man better dead](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md). A dead one's safe. You can put him on a banner.
+
+It's the kind of thing that everybody nods at. So I wondered if you could put a *number* on it. Did anybody ever ask people about somebody good while he was still walking around and then ask them again after?
+
+They did. It was Martin Luther King.
+
+## Thirty-three and ninety-four:
+
+In August of 1966 they called people up and asked what they thought of him. He'd already had the dream. He'd got the prize in Norway. The big laws were passed.
+
+A third of them liked him. It was *sixty-three* out of a hundred who didn't.
+
+It depended a good deal on who picked up the phone. If you'd asked Black folks then it was better than eight in ten who were for him. So you can figure out who was on the other end of that.
+
+A year and eight months later somebody shot him. He was thirty-nine. He was standing on a balcony before supper.
+
+They asked again in 2011. It was *ninety-four.*
+
+He hadn't done one thing.
+
+## What was he up to in 1966?
+
+I went to see what he'd done to get everybody so mad. You'd think it'd be the lunch counters. It wasn't.
+
+He'd gone up to Chicago and rented an apartment. It was a bad one. There were rats and it was cold. He took his family. And he started in about *landlords.*
+
+He'd been fine up until then with a lot of people who were a long way off. He was down there with the dogs and the hoses and they'd shake their heads over it at breakfast. And now he was walking down *their* street. He was saying that somebody ought to be able to live in it. They threw rocks. One got him in the head.
+
+And after that he started in about the war. And then he was getting up a whole crowd of poor people to go to Washington and sit down there until somebody did something about it. He was in Memphis for the *garbage men.*
+
+You don't hear about that. You'd have to go and look. There's a holiday now and they'll play you about eleven seconds of one speech. It's a good eleven seconds. It's a mattress commercial by Tuesday.
+
+They took out everything in him that would've cost anybody a nickel. And what was left had a ninety-four.
+
+## How you can tell:
+
+So when somebody gets all wet-eyed about a good man who got killed then I'd listen for what comes next.
+
+If he says *and here's what he was asking for* then all right. He means it.
+
+If he says *and what a beautiful way that he went* then I'd hold on to my purse.
+
+It's the same with the other one. He was going around telling people to give it away. He was having the wrong people to dinner. He went into the bank they had in the church and he turned over the tables. I don't imagine that he had a thirty-three.
+
+If he was out in the parking lot this afternoon then he'd have on somebody's old coat. He'd be asking the man in the sash about the apartments on Fourth Street. They'd have him off of there in twenty minutes. *Sir you can't be here.* And they'd go back in and stand under the big picture of him.
+
+That's what you'd be messing up if you let him live. It isn't the *story.* It's the sash.
+
+## Somebody was there:
+
+*Now hold on* he says. *I was a boy and I threw one of those rocks. I've been sick about it for sixty years. I put my grandkids in front of that statue and I cry like a baby. You're telling me that I'm a fake?*
+
+No sir. I wouldn't say that to you for anything.
+
+People do get better. That's some of where the ninety-four came from. It wasn't all sash. There were folks who found out that they'd been wrong and it cost them something to say so and a lot of the others just got born later and never learned to hate him. I'm glad. I'd rather have it than not.
+
+I'd only want for you to tell those kids about the rock. That's worth more than the statue. Tell them *he was about as far off as that mailbox. He was asking for a decent place to live. And I thought that he was a troublemaker.*
+
+And then ask them who's a troublemaker now.
+
+## Like somebody while he can hear it:
+
+There's one in your town. She's at every meeting. She's got a folder. You can hear people breathe out when she gets up. *Here we go.* She's going on about the lead in the pipes or the kids at the shelter and she doesn't do it very nicely anymore.
+
+She's at about thirty-three.
+
+They'll name the library after her. They'll wait until it's safe.
+
+You could go up to her this week. *I'm glad that you keep saying it.* You could sit in the seat next to her. Bring a sandwich because she's come straight from work. I'd bet that she's got a drawer someplace where she keeps the two nice letters.
+
+If it's you that's got the folder then I'd like you to see that number. You could be right as rain and have sixty-three against you. It isn't a grade. Go easy on yourself. Take a night off and let somebody else hold it. They'd rather that you wore out. I'd rather that you were *old.*
+
+I'd like to have seen him old. He'd be ninety-seven. He'd be a terrible pest.
+
+## Where the facts are from:
+
+- [The thirty-three and the sixty-three and the ninety-four](https://news.gallup.com/poll/149201/americans-views-martin-luther-king-jr-improved-time.aspx). [How different people answered in 1966](https://madison365.com/?p=62910). [A page that goes year by year](https://www.pewresearch.org/short-reads/2023/08/10/how-public-attitudes-toward-martin-luther-king-jr-have-changed-since-the-1960s/).
+- [The apartment and the rats and the radiators that wouldn't heat](https://www.wbez.org/shows/wbez-news/fifty-years-ago-today-dr-martin-luther-king-jr-gets-a-chicago-address/b9534b2d-cc7f-4e34-ab59-c024cbd5aa3b) and [the rock on August 5 of 1966](https://kinginstitute.stanford.edu/chicago-campaign). The poll was later that same month. [The poor people's crowd and Memphis](https://en.wikipedia.org/wiki/Poor_People%27s_Campaign).
+- He was born in January of 1929 so he'd be a few weeks short of ninety-eight. Why the number changed is a guess and there's more than one reason. The man in the sash and the man with the rock and the woman with the folder are imagined.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md

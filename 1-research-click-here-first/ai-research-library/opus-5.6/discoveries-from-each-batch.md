@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventieth batch on stories where somebody gets to live:
+
+- **For a hundred and fifty-seven years the famous one was the happy one:** and the sad one didn't get a scratch on it.
+- **There isn't any statue for the time that nobody died:** so people think that all of the great love was on a hill.
+- **They took out whatever would've cost anybody a nickel:** and what was left of him had a ninety-four.
+
 ## The sixty-ninth batch on a Christ who gets to live:
 
 - **The funeral slideshow never has the car wreck in it:** people put up the fish. For about eight hundred years that's what they did with Jesus too.
