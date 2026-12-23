@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 1:24 PM · <a name="outrank-index-a"></a>[Did Joseph Outrank Jesus When He Got Him Out Alive?](did-joseph-outrank-jesus.md#outrank-index-b)
+
+Joseph gets a child away from a king. Goku gets a hand between Jesus and a nail. I want to know when protecting somebody started looking like a claim to the throne.
+
+### 1:24 PM · <a name="early-repent-index-a"></a>[How Early Is a Roman Soldier Allowed to Repent?](how-early-can-a-soldier-repent.md#early-repent-index-b)
+
+Jesus can offer his life. The soldier still has a decision to make about his own hands. A message delivered to Pilate and the second nail in the screenplay put that decision uncomfortably close.
+
+### 1:24 PM · <a name="get-there-index-a"></a>[How Late Do I Have to Get There Before I’m Allowed to Love Him?](how-late-do-i-have-to-get-there.md#get-there-index-b)
+
+Nicodemus brings spices for a burial. Earlier he tries to get Jesus a hearing. Between those gestures lies a question about what an artist can do with the ending of a sacred story.
+
 ### 12:54 PM · <a name="empty-card-index-a"></a>[Can I Eat the Replacement Card?](can-i-eat-the-replacement-card.md#empty-card-index-b)
 
 A benefits office can believe every word of a theft report and still leave the family short of groceries. Who decided the household with the least money could afford to absorb the loss?

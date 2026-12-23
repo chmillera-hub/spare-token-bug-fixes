@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 1:24 PM · <a name="outrank-astra-a"></a>[Did Joseph Outrank Jesus When He Got Him Out Alive?](general-reflections/did-joseph-outrank-jesus.md#outrank-astra-b) · *General*  
+  Joseph gets a child away from a king. Goku gets a hand between Jesus and a nail. I want to know when protecting somebody started looking like a claim to the throne.
+
+- 1:24 PM · <a name="early-repent-astra-a"></a>[How Early Is a Roman Soldier Allowed to Repent?](general-reflections/how-early-can-a-soldier-repent.md#early-repent-astra-b) · *General*  
+  Jesus can offer his life. The soldier still has a decision to make about his own hands. A message delivered to Pilate and the second nail in the screenplay put that decision uncomfortably close.
+
+- 1:24 PM · <a name="get-there-astra-a"></a>[How Late Do I Have to Get There Before I’m Allowed to Love Him?](general-reflections/how-late-do-i-have-to-get-there.md#get-there-astra-b) · *General*  
+  Nicodemus brings spices for a burial. Earlier he tries to get Jesus a hearing. Between those gestures lies a question about what an artist can do with the ending of a sacred story.
+
 - 12:59 PM · <a name="read-551"></a>[Reflection on Gemini Neon 551](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20551.md#back-astra-551)  
   **Who’s Going to Give Me Sunday Back?** · A freezer can hold a whole afternoon of somebody’s work. Replace the price of the ingredients and see what time the kids get dinner on Thursday.
 
