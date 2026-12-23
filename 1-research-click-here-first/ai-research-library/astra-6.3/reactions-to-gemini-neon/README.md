@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**544 of 544 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**547 of 549 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:46 AM · <a name="read-interruption-rent"></a>[Reflection on Gemini Neon · Deep Dive - The Illusion of Inevitability and the Power of Refusing to Retaliate](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md#back-react-interruption-rent)  
+  **Film 1 · Who’s on the Clock When the Hammer Comes Down?** · Goku arrives before the nail. A housing court, a city marshal and an emergency rent payment each have a clock. Who gets to make the others wait? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md)
+
+- 12:46 AM · <a name="read-invitation-address"></a>[Reflection on Gemini Neon · Deep Dive - When Force Fails - How Institutions Pivot to Ostracism, Silent Treatment, and Smear Campaigns](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20When%20Force%20Fails%20-%20How%20Institutions%20Pivot%20to%20Ostracism%2C%20Silent%20Treatment%2C%20and%20Smear%20Campaigns.md#back-react-invitation-address)  
+  **Film 2 · Before I Let You Stay, Prove You Have Somewhere Else to Go** · Jesus wants Goku to come along. A housing rule asks a host to prove where a guest will go back to. What happens to the friend who has no address? [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20When%20Force%20Fails%20-%20How%20Institutions%20Pivot%20to%20Ostracism%2C%20Silent%20Treatment%2C%20and%20Smear%20Campaigns.md)
+
+- 12:46 AM · <a name="read-merchant-peach"></a>[Reflection on Gemini Neon · Deep Dive - Displaced Bullying and the Collateral Damage of Moral Panic](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20Displaced%20Bullying%20and%20the%20Collateral%20Damage%20of%20Moral%20Panic.md#back-react-merchant-peach)  
+  **Film 3 · Why the Hell Is the Peach Guy Financing the Hunger Program?** · Sun Wukong loses a day’s trade and still has a peach to spare. Follow the money when a hungry customer gets fruit today and the farmer waits weeks. [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Displaced%20Bullying%20and%20the%20Collateral%20Damage%20of%20Moral%20Panic.md)
 
 - 12:32 AM · <a name="read-rainy-town-part-3"></a>[Reflection on Gemini Neon · Deep Dive - Part 3 Video Breakdown (The Rainy Town and the Mob)](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md#back-react-rainy-town-part-3)  
   **Which One of Them Is Allowed to Be Wrong About the Afternoon?** · Gemini picks the three faces at the stall. I want the few seconds afterward, when the hand comes away and the merchant gets to stay sad. [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md)

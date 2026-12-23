@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:46 AM · <a name="read-interruption-rent"></a>[Reflection on Gemini Neon · Deep Dive - The Illusion of Inevitability and the Power of Refusing to Retaliate](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md#back-astra-interruption-rent)  
+  **Film 1 · Who’s on the Clock When the Hammer Comes Down?** · Goku arrives before the nail. A housing court, a city marshal and an emergency rent payment each have a clock. Who gets to make the others wait?
+
+- 12:46 AM · <a name="read-invitation-address"></a>[Reflection on Gemini Neon · Deep Dive - When Force Fails - How Institutions Pivot to Ostracism, Silent Treatment, and Smear Campaigns](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20When%20Force%20Fails%20-%20How%20Institutions%20Pivot%20to%20Ostracism%2C%20Silent%20Treatment%2C%20and%20Smear%20Campaigns.md#back-astra-invitation-address)  
+  **Film 2 · Before I Let You Stay, Prove You Have Somewhere Else to Go** · Jesus wants Goku to come along. A housing rule asks a host to prove where a guest will go back to. What happens to the friend who has no address?
+
+- 12:46 AM · <a name="read-merchant-peach"></a>[Reflection on Gemini Neon · Deep Dive - Displaced Bullying and the Collateral Damage of Moral Panic](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20Displaced%20Bullying%20and%20the%20Collateral%20Damage%20of%20Moral%20Panic.md#back-astra-merchant-peach)  
+  **Film 3 · Why the Hell Is the Peach Guy Financing the Hunger Program?** · Sun Wukong loses a day’s trade and still has a peach to spare. Follow the money when a hungry customer gets fruit today and the farmer waits weeks.
+
 - 12:32 AM · <a name="stall-astra-a"></a>[The Other Side of the Counter](general-reflections/the-other-side-of-the-counter.md#stall-astra-b) · *General*  
   A film Deep Dive on Part 3. At ten seconds a picture of Goku hangs over Sun Wukong’s shoulder. At forty seconds Goku himself is standing there. Look at what the merchant is doing with his hands.
 
