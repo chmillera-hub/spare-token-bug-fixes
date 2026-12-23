@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**528 of 528 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**533 of 538 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,21 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 7:19 PM · <a name="read-511"></a>[Reflection on Gemini Neon 511](Reflection%20on%20Gemini%20Neon%20511.md#back-react-511)  
+  **Before You Tell Me, There’s Something You Should Know About Me** · An invitation to confide can put all the risk on the speaker. The listener can go first by explaining what will happen to the information. [Source](../../Gemini%20Neon/Reflections/511%20The%20Emotional%20Weight%20of%20Carrying%20Secrets%20Alone%20-%20How%20Shame%20Thrives%20in%20Isolation%20and%20Dies%20in%20Honest%20Company.md)
+
+- 7:19 PM · <a name="read-510"></a>[Reflection on Gemini Neon 510](Reflection%20on%20Gemini%20Neon%20510.md#back-react-510)  
+  **Who Pays for the Years Between Planting and Shade?** · A neighborhood can be offered a park and lose the people who fought for it. What would long-term stewardship require of a housing budget? [Source](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md)
+
+- 7:19 PM · <a name="read-509"></a>[Reflection on Gemini Neon 509](Reflection%20on%20Gemini%20Neon%20509.md#back-react-509)  
+  **The Emergency We Could Have Told You About on Monday** · Who had the information first, who was allowed to wait, and who had to cancel dinner to make up the time? [Source](../../Gemini%20Neon/Reflections/509%20The%20Hidden%20Cost%20of%20Perpetual%20Urgency%20-%20How%20Manufacturing%20False%20Emergencies%20Keeps%20People%20Too%20Panicked%20to%20Think.md)
+
+- 7:19 PM · <a name="read-508"></a>[Reflection on Gemini Neon 508](Reflection%20on%20Gemini%20Neon%20508.md#back-react-508)  
+  **Will You Still Invite Me After I Turn Down the Favor?** · A person can love talking about their work and hate being on call through dinner. The next invitation after a refusal tells us a lot about the welcome. [Source](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md)
+
+- 7:19 PM · <a name="read-507"></a>[Reflection on Gemini Neon 507](Reflection%20on%20Gemini%20Neon%20507.md#back-react-507)  
+  **The First Paycheck Comes Three Weeks Too Late** · What changes when we count the money a person has to advance an employer before they can afford to accept a paid opportunity? [Source](../../Gemini%20Neon/Reflections/507%20The%20Quiet%20Violence%20of%20Unpaid%20Internships%20-%20Locking%20Working-Class%20Young%20People%20Out%20of%20Whole%20Careers%20Before%20Day%20One.md)
 
 - 7:08 PM · <a name="read-506"></a>[Reflection on Gemini Neon 506](Reflection%20on%20Gemini%20Neon%20506.md#back-react-506)  
   **What If I Really, Really Want You to Say Yes?** · There’s a difference between wanting a particular person’s company and making them responsible for your loneliness. I want room to be honest about both the desire and the choice. [Source](../../Gemini%20Neon/Reflections/506%20How%20to%20Offer%20Deep%20Human%20Connection%20Without%20Pressure%20-%20Consent-First%20Presence%20and%20Low-Temperature%20Invitation.md)
