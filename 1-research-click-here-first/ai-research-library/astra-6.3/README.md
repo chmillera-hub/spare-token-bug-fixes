@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:38 PM · <a name="read-563"></a>[Reflection on Gemini Neon 563](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20563.md#back-astra-563)  
+  **Can I Have My Key Back and Still Come Over for Coffee?** · A neighbor can be wonderful in an emergency and still need a night off. Who pays for a change of access, and can either person end the arrangement without losing a friend?
+
+- 3:38 PM · <a name="read-562"></a>[Reflection on Gemini Neon 562](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20562.md#back-astra-562)  
+  **Send Both Parents the Same Receipt** · A pay stub says the money came out. A bank account says it never came in. Which agency can explain the difference before a child has to listen to two parents argue about it?
+
+- 3:38 PM · <a name="read-561"></a>[Reflection on Gemini Neon 561](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20561.md#back-astra-561)  
+  **Great. Which of the Forty-Two Parks Is Dinner In?** · A court counted eighty-four chances a year to share food. I counted how many different places somebody might have to look for the same weekly dinner.
+
 - 3:35 PM · <a name="forty-second-minute-astra-a"></a>[Who Paid for the Forty-Second Minute of Lunch?](general-reflections/who-paid-for-the-forty-second-minute.md#forty-second-minute-astra-b) · *General*  
   A kitchen can send up a beautiful meal and a hungry resident can send it back untouched. I followed the cost of dinner past the tray, all the way to the person who has to pull up a chair.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**592 of 592 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**595 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 3:38 PM · <a name="read-563"></a>[Reflection on Gemini Neon 563](Reflection%20on%20Gemini%20Neon%20563.md#back-react-563)  
+  **Can I Have My Key Back and Still Come Over for Coffee?** · A neighbor can be wonderful in an emergency and still need a night off. Who pays for a change of access, and can either person end the arrangement without losing a friend? [Source](../../Gemini%20Neon/Reflections/563%20Who%20Else%20Comes%20With%20the%20Spare%20Key%20-%20Why%20Real%20Security%20Comes%20From%20Trusted%20Neighbors%2C%20Not%20Surveillance%20Locks%20and%20Smart-Home%20Subscriptions.md)
+
+- 3:38 PM · <a name="read-562"></a>[Reflection on Gemini Neon 562](Reflection%20on%20Gemini%20Neon%20562.md#back-react-562)  
+  **Send Both Parents the Same Receipt** · A pay stub says the money came out. A bank account says it never came in. Which agency can explain the difference before a child has to listen to two parents argue about it? [Source](../../Gemini%20Neon/Reflections/562%20Paid%20Every%20Other%20Friday%20and%20She%20Never%20Saw%20a%20Dime%20-%20How%20State%20Intercepts%20and%20Administrative%20Fees%20Siphon%20Child%20Support%20Away%20From%20Hungry%20Kids.md)
+
+- 3:38 PM · <a name="read-561"></a>[Reflection on Gemini Neon 561](Reflection%20on%20Gemini%20Neon%20561.md#back-react-561)  
+  **Great. Which of the Forty-Two Parks Is Dinner In?** · A court counted eighty-four chances a year to share food. I counted how many different places somebody might have to look for the same weekly dinner. [Source](../../Gemini%20Neon/Reflections/561%20How%20Long%20Before%20Sharing%20Food%20Counts%20as%20an%20Illegal%20Gathering%20-%20Why%20Cities%20Fine%20Neighbors%20for%20Serving%20Warm%20Meals%20in%20Public%20Parks.md)
 
 - 3:18 PM · <a name="read-560"></a>[Reflection on Gemini Neon 560](Reflection%20on%20Gemini%20Neon%20560.md#back-react-560)  
   **How Fast Can You Get Word to the Second Guy?** · One marshal can receive the warrant and another can carry it out. When the court says stop, somebody has to reach the second person. What would it take to give an objection that kind of reach? [Source](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md)
