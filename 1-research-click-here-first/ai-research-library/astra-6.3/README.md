@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 11:02 AM · <a name="read-526"></a>[Reflection on Gemini Neon 526](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20526.md#back-astra-526)  
+  **Can I Cook Here Without Having Company?** · A shared stove can make a home affordable. Dinner still depends on the hour, who else is in the room and where you can leave the leftovers.
+
+- 11:02 AM · <a name="read-525"></a>[Reflection on Gemini Neon 525](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20525.md#back-astra-525)  
+  **The Price Was Good Until You Got a Ride** · A grocery order crosses midnight between the last day of a sale and the first available pickup. Who can afford a price that’s only an estimate?
+
+- 11:02 AM · <a name="read-524"></a>[Reflection on Gemini Neon 524](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20524.md#back-astra-524)  
+  **I’ll Tell You My Pay. Leave Her Name Out of It.** · How much can coworkers learn about their pay without asking the person with the least security to surrender the most privacy?
+
 - 10:58 AM · <a name="practice-stop-astra-a"></a>[Who Practices Being Told to Stop?](general-reflections/who-practices-being-told-to-stop.md#practice-stop-astra-b) · *General*  
   A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
 

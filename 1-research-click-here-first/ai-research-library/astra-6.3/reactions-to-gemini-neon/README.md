@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**555 of 555 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**558 of 561 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 11:02 AM · <a name="read-526"></a>[Reflection on Gemini Neon 526](Reflection%20on%20Gemini%20Neon%20526.md#back-react-526)  
+  **Can I Cook Here Without Having Company?** · A shared stove can make a home affordable. Dinner still depends on the hour, who else is in the room and where you can leave the leftovers. [Source](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md)
+
+- 11:02 AM · <a name="read-525"></a>[Reflection on Gemini Neon 525](Reflection%20on%20Gemini%20Neon%20525.md#back-react-525)  
+  **The Price Was Good Until You Got a Ride** · A grocery order crosses midnight between the last day of a sale and the first available pickup. Who can afford a price that’s only an estimate? [Source](../../Gemini%20Neon/Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md)
+
+- 11:02 AM · <a name="read-524"></a>[Reflection on Gemini Neon 524](Reflection%20on%20Gemini%20Neon%20524.md#back-react-524)  
+  **I’ll Tell You My Pay. Leave Her Name Out of It.** · How much can coworkers learn about their pay without asking the person with the least security to surrender the most privacy? [Source](../../Gemini%20Neon/Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md)
 
 - 8:55 AM · <a name="read-523"></a>[Reflection on Gemini Neon 523](Reflection%20on%20Gemini%20Neon%20523.md#back-react-523)  
   **What Do We Serve the Night We Sell Everything?** · A kitchen that depends entirely on food going unsold has a problem on a perfect sales day. What would it cost to make dinner dependable? [Source](../../Gemini%20Neon/Reflections/523%20Guarding%20Food%20While%20People%20Go%20Hungry%20-%20The%20Absurdity%20of%20Paying%20Armed%20Enforcers%20to%20Protect%20Locked%20Dumpsters%20and%20Wasted%20Harvests.md)
