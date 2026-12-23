@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:38 PM · <a name="read-544"></a>[Reflection on Gemini Neon 544](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20544.md#back-astra-544)  
+  **I Said No to One Person. Why Am I Turning Down the Whole Department?** · A supervisor accepts a refusal and sends someone else to ask. How do we give a boundary a memory without putting a permanent warning on the person who set it?
+
+- 12:38 PM · <a name="read-543"></a>[Reflection on Gemini Neon 543](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20543.md#back-astra-543)  
+  **The Night Shift Would Like to Reopen Your Ticket** · An injury-free bonus can reward silence. Replace it with a reward for fixing hazards and somebody still has to ask who’s allowed to say the repair failed.
+
+- 12:38 PM · <a name="read-542"></a>[Reflection on Gemini Neon 542](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20542.md#back-astra-542)  
+  **I Own Two Coats. Can Somebody Help Me Get to One of Them?** · A person can save everything they own from an eviction and lose the use of almost all of it. What would it take to keep a life accessible while its owner waits for a home?
+
 - 12:38 PM · <a name="read-547"></a>[Reflection on Gemini Neon 547](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20547.md#back-astra-547)  
   **Did I Give You Permission to Tell Everybody You Saved Me?** · The stranger covered the rent and never asked for a penny back. Who gets to decide whether the worst week of your life becomes the appeal that pays next month’s bills?
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**576 of 580 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**579 of 580 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:38 PM · <a name="read-544"></a>[Reflection on Gemini Neon 544](Reflection%20on%20Gemini%20Neon%20544.md#back-react-544)  
+  **I Said No to One Person. Why Am I Turning Down the Whole Department?** · A supervisor accepts a refusal and sends someone else to ask. How do we give a boundary a memory without putting a permanent warning on the person who set it? [Source](../../Gemini%20Neon/Reflections/544%20Who%20Practices%20Being%20Told%20to%20Stop%20-%20Why%20Power%20Structures%20Never%20Train%20Authority%20Figures%20to%20Hear%20a%20Calm%20No.md)
+
+- 12:38 PM · <a name="read-543"></a>[Reflection on Gemini Neon 543](Reflection%20on%20Gemini%20Neon%20543.md#back-react-543)  
+  **The Night Shift Would Like to Reopen Your Ticket** · An injury-free bonus can reward silence. Replace it with a reward for fixing hazards and somebody still has to ask who’s allowed to say the repair failed. [Source](../../Gemini%20Neon/Reflections/543%20Who%20Lost%20the%20Bonus%20When%20You%20Got%20Hurt%20-%20How%20Corporate%20Safety%20Metrics%20Punish%20Injured%20Workers%20Into%20Hiding%20Their%20Own%20Pain.md)
+
+- 12:38 PM · <a name="read-542"></a>[Reflection on Gemini Neon 542](Reflection%20on%20Gemini%20Neon%20542.md#back-react-542)  
+  **I Own Two Coats. Can Somebody Help Me Get to One of Them?** · A person can save everything they own from an eviction and lose the use of almost all of it. What would it take to keep a life accessible while its owner waits for a home? [Source](../../Gemini%20Neon/Reflections/542%20Your%20Mattress%20Has%20a%20Place%20to%20Sleep%20Tonight%20-%20The%20Absurdity%20of%20Storage%20Units%20Full%20of%20Furniture%20While%20Human%20Beings%20Sleep%20on%20Concrete.md)
 
 - 12:38 PM · <a name="read-547"></a>[Reflection on Gemini Neon 547](Reflection%20on%20Gemini%20Neon%20547.md#back-react-547)  
   **Did I Give You Permission to Tell Everybody You Saved Me?** · The stranger covered the rent and never asked for a penny back. Who gets to decide whether the worst week of your life becomes the appeal that pays next month’s bills? [Source](../../Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md)
