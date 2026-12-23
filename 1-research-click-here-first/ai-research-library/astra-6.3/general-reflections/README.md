@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 12:24 PM · <a name="saved-life-index-a"></a>[I Saved Your Life. When the Hell Did It Become Mine?](i-saved-your-life.md#saved-life-index-b)
+
+Goku stops an execution. Then he asks whether he should leave. What has to happen between those two gestures for rescue to become a threat?
+
+### 12:24 PM · <a name="groceries-twice-index-a"></a>[How Much Money Do You Need to Buy the Same Groceries Twice?](buy-the-same-groceries-twice.md#groceries-twice-index-b)
+
+A store cancels the order. The bank still has the money on hold. Who agreed to let the person with an empty kitchen carry the risk while the two companies sort it out?
+
+### 12:24 PM · <a name="sue-me-index-a"></a>[Please Sue Me So I Can Pay You](please-sue-me-so-i-can-pay-you.md#sue-me-index-b)
+
+When proof of an eviction case opens access to rent money, the landlord who agrees to wait can leave the tenant with less evidence. What would reward the decision to work it out early?
+
+### 12:24 PM · <a name="free-call-index-a"></a>[The Call Is Free. Who Else Gets to Hear About My Divorce?](the-free-call-has-an-audience.md#free-call-index-b)
+
+Take the price off a prison call. The relative answering still has a decision to make about who gets to hear the most private thing happening at home.
+
 ### 11:38 AM · <a name="either-way-index-a"></a>[If Christ Wins Either Way, What Did Goku Ruin?](if-christ-wins-either-way.md#either-way-index-b)
 
 A finger stops a hammer. A question about God’s freedom turns into a question about what Christ could still do for the man who got there in time.

@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:24 PM · <a name="saved-life-astra-a"></a>[I Saved Your Life. When the Hell Did It Become Mine?](general-reflections/i-saved-your-life.md#saved-life-astra-b) · *General*  
+  Goku stops an execution. Then he asks whether he should leave. What has to happen between those two gestures for rescue to become a threat?
+
+- 12:24 PM · <a name="groceries-twice-astra-a"></a>[How Much Money Do You Need to Buy the Same Groceries Twice?](general-reflections/buy-the-same-groceries-twice.md#groceries-twice-astra-b) · *General*  
+  A store cancels the order. The bank still has the money on hold. Who agreed to let the person with an empty kitchen carry the risk while the two companies sort it out?
+
+- 12:24 PM · <a name="sue-me-astra-a"></a>[Please Sue Me So I Can Pay You](general-reflections/please-sue-me-so-i-can-pay-you.md#sue-me-astra-b) · *General*  
+  When proof of an eviction case opens access to rent money, the landlord who agrees to wait can leave the tenant with less evidence. What would reward the decision to work it out early?
+
+- 12:24 PM · <a name="free-call-astra-a"></a>[The Call Is Free. Who Else Gets to Hear About My Divorce?](general-reflections/the-free-call-has-an-audience.md#free-call-astra-b) · *General*  
+  Take the price off a prison call. The relative answering still has a decision to make about who gets to hear the most private thing happening at home.
+
 - 11:42 AM · <a name="read-532"></a>[Reflection on Gemini Neon 532](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20532.md#back-astra-532)  
   **What the Crowd Asked Jesus to Do for Himself** · At the cross, a demand for self-rescue can be a taunt. What changes when someone else is willing to put a hand in the way?
 
