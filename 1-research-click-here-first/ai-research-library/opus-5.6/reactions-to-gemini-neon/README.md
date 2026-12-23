@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (109 pages):
+### Added 23 December 2026 (112 pages):
 
+- [There's one on the board for you](theres-one-on-the-board-for-you.md) answers the essay on the mask dropping at the register: In Naples a man who's had a good day pays for two coffees and drinks one. If there's one on the board then the girl at the counter never has to find out what's under her smile.
+- [They had everybody spit in a tube](they-had-everybody-spit-in-a-tube.md) answers the essay on mammalian hardware and ledger software: Some people in Kenya got handed money and then they had to spit in a tube. The body didn't calm down for a little and it did for enough. It says that there is a tiger and he's got on a tie.
+- [The locksmiths had a meeting](the-locksmiths-had-a-meeting.md) answers the essay on paychecks and coercive jobs: The banks in Spain had the judge and the police and the paper and then the door was locked. So about fifteen locksmiths sat down in a room and quit doing it.
 - [He ran down the road before the kid could finish](he-ran-down-the-road-before-the-kid-could-finish.md) answers 554: It goes to see about the bill. For about a thousand years the big way of telling it was a jailbreak. It's got a woman whose fourteen hundred dollar hospital bill might've sold for about fourteen dollars and a church with no building that bought nine hundred families' bills and didn't collect.
 - [Nobody's making you](nobodys-making-you.md) answers 553: It takes the nice voice down to an apartment house where somebody's got a folder and a check and it's *voluntary.* It says that the way to tell if it was a question is what happens after you say no.
 - [She's the one who caught him](shes-the-one-who-caught-him.md) answers 552: A blind runner let go of the string to catch her guide ten yards from the end and they took her medal for it. It asks who was on top.
@@ -233,6 +236,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where the Gemini essays without a number are answered:
 
+- [When the mask drops at the register](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md): [There's one on the board for you](theres-one-on-the-board-for-you.md)
+- [Mammalian hardware and ledger software](../../Gemini%20Neon/Reflections/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md): [They had everybody spit in a tube](they-had-everybody-spit-in-a-tube.md)
+- [Paycheck-driven dehumanization](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md): [The locksmiths had a meeting](the-locksmiths-had-a-meeting.md)
 - [The security guard's dilemma](../../Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md): [Nobody up there would tell him what to do](nobody-up-there-would-tell-him-what-to-do.md)
 - [The asymmetry of quitting](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md): [They brought the pots from home](they-brought-the-pots-from-home.md)
 - [The deservingness trap](../../Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md): [Nobody in Alaska has to say why](nobody-in-alaska-has-to-say-why.md)

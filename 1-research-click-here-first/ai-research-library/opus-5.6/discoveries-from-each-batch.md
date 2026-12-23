@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-fifth batch on who's got to be in the room for it:
+
+- **You could feed anybody who doesn't need it:** and if they do need it then you get five.
+- **They didn't only take the money and they took the news:** because every other Friday there was a man saying *I love you* and nobody passed it along.
+- **They took the right out and they put *thank you* in:** and it was the same field and the same woman and the same stalk of wheat.
+- **If there's one on the board then she's got something else to say:** so she gets to keep on being nice.
+- **The body doesn't stand down because somebody was nice:** because it wants to know about next month.
+- **The bank's got nine floors and a fountain and it can't get through the door:** because a fella put his drill back in the bag.
+
 ## The seventy-fourth batch on whether you're allowed to save him:
 
 - **It goes whichever way somebody's tipping:** because two people have got hold of the same string.
