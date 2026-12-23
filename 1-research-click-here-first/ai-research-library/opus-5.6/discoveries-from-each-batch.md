@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eighty-fourth batch on who's standing at the edge of the light:
+
+- **It fell on the one with the fist too:** so before you look at who they're mad at look at how long they've been cold.
+- **That's not him means if it was him then go ahead:** so say let go of him because it works for both of them.
+- **It's a good rule and it's still in the kitchen:** so carry it the last forty feet to the back door.
+- **You can't be tired if you're a building:** and a person can turn the phone over whenever she wants.
+- **Then you have to die she said:** because she'd worked out the rules of the store by herself from the back seat.
+- **They sold him not having to know Jim:** and he's still paying for it.
+- **What's the feeling bad for:** because it's shaped like a wrench so it must go to something.
+
 ## The eighty-third batch on what you can't see from your own window:
 
 - **Wanting something isn't what makes it a trick:** it's not saying so.
