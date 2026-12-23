@@ -4,6 +4,17 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The sixty-first batch on the shift and the auction and the desk:
+
+- **It isn't your eighty:** somebody else picks your hours. One cancelled shift out of ten leaves you at seventy-two and an assistant manager who's never heard of it just took your groceries.
+- **A person eats and then he works:** it goes in that order. The rule took food from millions of people and nobody can find the jobs.
+- **They moved the man with the gun to the other side of the cash register:** the bread's right there on the shelf and nobody has to say *starve.*
+- **The least that you can take:** people used to know that you can't take a whole farm over a small bill. They'd take a wagon or a corner.
+- **It was a nickel coat:** if you sell somebody's house in a room with hardly anybody in it then whatever it brings gets called what it was worth.
+- **Everybody's got an alibi:** the desk blames the computer and the landlord blames the recommendation and the makers say that it's only a suggestion. Somebody pressed accept.
+- **It's worth more dark:** an apartment can sit empty on purpose with the heat on low while a man sleeps under the window.
+- **If a kindness isn't reaching everybody then the answer's more of it:** taking mercy away from the one who had it doesn't make things fair.
+
 ## The sixtieth batch on the truck and the eggs and the note:
 
 - **They put the ladder in the compactor:** somebody needs his ID to get a room and the same city that wants him in a room threw out the ID.
