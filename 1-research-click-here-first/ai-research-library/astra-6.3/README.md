@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+- 11:11 PM · <a name="read-unscheduled-energy-2"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 2)](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%202%29.md#back-astra-unscheduled-energy-2)  
+  **What Happens If I’m Rude?** · The Warrior means to reassure everybody. I want to know what the person least inclined to be pleasant is free to do next.
+
+- 11:11 PM · <a name="read-unscheduled-script-2"></a>[Reflection on Gemini Neon · The Unscheduled Intervention - Part 2](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention%20-%20Part%202.md#back-astra-unscheduled-script-2)  
+  **Who Got to Town First?** · The merchant drops his figs. He’s just watched the only part of a public warning he can check come true. What would he have seen if the notice had started one minute earlier?
+
+- 11:11 PM · <a name="read-517"></a>[Reflection on Gemini Neon 517](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20517.md#back-astra-517)  
+  **Who Gets the Second Cut?** · The two films put the same plea on different sides of the sound of a spear breaking. Who could afford to argue about those few seconds, and who gets the last word?
+
 - 11:07 PM · <a name="poster-astra-a"></a>[A Piece of Paper Almost Made Him Leave](general-reflections/a-piece-of-paper-almost-made-him-leave.md#poster-astra-b) · *General*  
   The guards can’t budge Goku with a spear. What if they can make him believe that a good friend would leave? A Deep Dive on the second laugh and the hand on Goku’s shoulder.
 

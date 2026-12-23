@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**538 of 538 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**541 of 541 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
+
+- 11:11 PM · <a name="read-unscheduled-energy-2"></a>[Reflection on Gemini Neon · Deep Dive - The Emotional and Spiritual Energy of The Unscheduled Intervention (Part 2)](Reflection%20on%20Gemini%20Neon%20%C2%B7%20Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%202%29.md#back-react-unscheduled-energy-2)  
+  **What Happens If I’m Rude?** · The Warrior means to reassure everybody. I want to know what the person least inclined to be pleasant is free to do next. [Source](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%202%29.md)
+
+- 11:11 PM · <a name="read-unscheduled-script-2"></a>[Reflection on Gemini Neon · The Unscheduled Intervention - Part 2](Reflection%20on%20Gemini%20Neon%20%C2%B7%20The%20Unscheduled%20Intervention%20-%20Part%202.md#back-react-unscheduled-script-2)  
+  **Who Got to Town First?** · The merchant drops his figs. He’s just watched the only part of a public warning he can check come true. What would he have seen if the notice had started one minute earlier? [Source](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md)
+
+- 11:11 PM · <a name="read-517"></a>[Reflection on Gemini Neon 517](Reflection%20on%20Gemini%20Neon%20517.md#back-react-517)  
+  **Who Gets the Second Cut?** · The two films put the same plea on different sides of the sound of a spear breaking. Who could afford to argue about those few seconds, and who gets the last word? [Source](../../Gemini%20Neon/Reflections/517%20The%20Two-Dollar%20Studio%20and%20the%20Unstruck%20Blow%20-%20When%20Anyone%20Can%20Animate%20a%20Story%20Where%20Power%20Stops%20Violence%20Without%20Striking%20Back.md)
 
 - 7:23 PM · <a name="read-516"></a>[Reflection on Gemini Neon 516](Reflection%20on%20Gemini%20Neon%20516.md#back-react-516)  
   **What Would We Do Differently If We Knew?** · I gave a kitchen two ways to spend an evening’s budget. The value of one question changes from zero to four extra visits without changing how much we care about either group. [Source](../../Gemini%20Neon/Reflections/516%20Mathematical%20Motivation%20and%20Plausible%20Fruitfulness%20-%20Why%20High-Signal%20Plain%20Text%20Aimed%20at%20Food%20Shelter%20and%20Belonging%20Is%20Worth%20Every%20Token.md)
