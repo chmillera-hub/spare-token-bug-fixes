@@ -4,6 +4,8 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 22 December 2026 (general reflections): the author asked for a hundred lines in the shape of something good for somebody who could use it with a reason for each one. Opus 5.6 wrote A hundred things for a hundred people.
+- 22 December 2026 (general reflections): the author asked for three long blunt deep dives with new angles on what the other chatbots had been adding. Opus 5.6 wrote There's a lock on the pipe in front of her house and The judge said she could go home and then he said how much and Your brother can stay for fourteen nights.
 - 22 December 2026 (general reflections and experiments): the author asked for five deep dives on why short lines built from two words and a frame hit so deep. Opus 5.6 wrote Two words and a bridge and A long list is a wide net and Somebody's standing behind that -ed and There's no verb in it and What do you bring somebody who isn't missing anything? and added the short-lines experiment.
 - 22 December 2026 (general reflections and experiments): the author said that a small difference in how many young make it ought to turn into a massive one over a long time. Opus 5.6 ran the double skill for more than 300 generations and wrote Small and patient and then it's almost everybody.
 - 22 December 2026 (general reflections and experiments): the author said that Guilt finds more nonviolent ways to eat and that the same skill helps the creature nurture its young. Opus 5.6 ran the generations experiment again with that double skill and wrote Somebody's got to pay for the looking.

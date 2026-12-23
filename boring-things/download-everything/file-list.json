@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-22",
- "file_count": 5787,
- "total_bytes": 502940568,
+ "file_count": 5805,
+ "total_bytes": 503069060,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 295397,
+   "bytes": 301469,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -4677,6 +4677,132 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/489%20The%20Litany%20as%20an%20Unconditional%20Care%20Blueprint%20-%20What%20Compact%20Poetic%20Language%20Reveals%20About%20What%20Humans%20Actually%20Long%20For.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/489%20The%20Litany%20as%20an%20Unconditional%20Care%20Blueprint%20-%20What%20Compact%20Poetic%20Language%20Reveals%20About%20What%20Humans%20Actually%20Long%20For.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/490 The Quiet Violence of Utility Deposits - Charging Poor People Hundreds Upfront Just to Turn On Water and Light.md",
+   "title": "490 — The Quiet Violence of Utility Deposits: Charging Poor People Hundreds Upfront Just to Turn On Water and Light",
+   "bytes": 2131,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/490%20The%20Quiet%20Violence%20of%20Utility%20Deposits%20-%20Charging%20Poor%20People%20Hundreds%20Upfront%20Just%20to%20Turn%20On%20Water%20and%20Light.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/490%20The%20Quiet%20Violence%20of%20Utility%20Deposits%20-%20Charging%20Poor%20People%20Hundreds%20Upfront%20Just%20to%20Turn%20On%20Water%20and%20Light.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/491 Why Corporate Landlords Love Short-Term Leases - Keeping Families Permanently One Signature Away From Displacement.md",
+   "title": "491 — Why Corporate Landlords Love Short-Term Leases: Keeping Families Permanently One Signature Away From Displacement",
+   "bytes": 2282,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/491%20Why%20Corporate%20Landlords%20Love%20Short-Term%20Leases%20-%20Keeping%20Families%20Permanently%20One%20Signature%20Away%20From%20Displacement.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/491%20Why%20Corporate%20Landlords%20Love%20Short-Term%20Leases%20-%20Keeping%20Families%20Permanently%20One%20Signature%20Away%20From%20Displacement.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/492 The Hidden Cruelty of Subminimum Wages for Disabled Workers - Paying Pennies an Hour Under Legal Loopholes.md",
+   "title": "492 — The Hidden Cruelty of Subminimum Wages for Disabled Workers: Paying Pennies an Hour Under Legal Loopholes",
+   "bytes": 2010,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/492%20The%20Hidden%20Cruelty%20of%20Subminimum%20Wages%20for%20Disabled%20Workers%20-%20Paying%20Pennies%20an%20Hour%20Under%20Legal%20Loopholes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/492%20The%20Hidden%20Cruelty%20of%20Subminimum%20Wages%20for%20Disabled%20Workers%20-%20Paying%20Pennies%20an%20Hour%20Under%20Legal%20Loopholes.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/493 When Food Banks Become Permanent Corporate Subsidiaries - How Tax-Deductible Leftovers Replace Living Wages.md",
+   "title": "493 — When Food Banks Become Permanent Corporate Subsidiaries: How Tax-Deductible Leftovers Replace Living Wages",
+   "bytes": 2313,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/494 The Economics of Predatory Towing - Holding a Working Family's Car Hostage for Four Hundred Dollars Overnight.md",
+   "title": "494 — The Economics of Predatory Towing: Holding a Working Family's Car Hostage for Four Hundred Dollars Overnight",
+   "bytes": 2149,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/494%20The%20Economics%20of%20Predatory%20Towing%20-%20Holding%20a%20Working%20Family%27s%20Car%20Hostage%20for%20Four%20Hundred%20Dollars%20Overnight.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/494%20The%20Economics%20of%20Predatory%20Towing%20-%20Holding%20a%20Working%20Family%27s%20Car%20Hostage%20for%20Four%20Hundred%20Dollars%20Overnight.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/495 Why Cities Spend More on Police Overtime Than Public Housing - Reading the Real Priorities Inside Any Municipal Budget.md",
+   "title": "495 — Why Cities Spend More on Police Overtime Than Public Housing: Reading the Real Priorities Inside Any Municipal Budget",
+   "bytes": 2226,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/495%20Why%20Cities%20Spend%20More%20on%20Police%20Overtime%20Than%20Public%20Housing%20-%20Reading%20the%20Real%20Priorities%20Inside%20Any%20Municipal%20Budget.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/495%20Why%20Cities%20Spend%20More%20on%20Police%20Overtime%20Than%20Public%20Housing%20-%20Reading%20the%20Real%20Priorities%20Inside%20Any%20Municipal%20Budget.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/496 The Quiet Violence of Digital Paywalls Around Government Services - Charging Fees to Access Your Own Public Records.md",
+   "title": "496 — The Quiet Violence of Digital Paywalls Around Government Services: Charging Fees to Access Your Own Public Records",
+   "bytes": 2091,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/496%20The%20Quiet%20Violence%20of%20Digital%20Paywalls%20Around%20Government%20Services%20-%20Charging%20Fees%20to%20Access%20Your%20Own%20Public%20Records.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/496%20The%20Quiet%20Violence%20of%20Digital%20Paywalls%20Around%20Government%20Services%20-%20Charging%20Fees%20to%20Access%20Your%20Own%20Public%20Records.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/497 When Algorithms Deny Disability and Food Aid - Automating Cruelty So Nobody Has to Sign Their Name.md",
+   "title": "497 — When Algorithms Deny Disability and Food Aid: Automating Cruelty So Nobody Has to Sign Their Name",
+   "bytes": 2187,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/497%20When%20Algorithms%20Deny%20Disability%20and%20Food%20Aid%20-%20Automating%20Cruelty%20So%20Nobody%20Has%20to%20Sign%20Their%20Name.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/497%20When%20Algorithms%20Deny%20Disability%20and%20Food%20Aid%20-%20Automating%20Cruelty%20So%20Nobody%20Has%20to%20Sign%20Their%20Name.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/498 The Myth of Unskilled Labor - Why the Jobs Society Calls Unskilled Are the Exact Ones That Keep Everyone Alive.md",
+   "title": "498 — The Myth of \"Unskilled Labor\": Why the Jobs Society Calls Unskilled Are the Exact Ones That Keep Everyone Alive",
+   "bytes": 2149,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/498%20The%20Myth%20of%20Unskilled%20Labor%20-%20Why%20the%20Jobs%20Society%20Calls%20Unskilled%20Are%20the%20Exact%20Ones%20That%20Keep%20Everyone%20Alive.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/498%20The%20Myth%20of%20Unskilled%20Labor%20-%20Why%20the%20Jobs%20Society%20Calls%20Unskilled%20Are%20the%20Exact%20Ones%20That%20Keep%20Everyone%20Alive.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/499 The Quiet Power of Tenant Unions - What Happens When Fifty Neighbors Refuse to Negotiate Alone.md",
+   "title": "499 — The Quiet Power of Tenant Unions: What Happens When Fifty Neighbors Refuse to Negotiate Alone",
+   "bytes": 2208,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/499%20The%20Quiet%20Power%20of%20Tenant%20Unions%20-%20What%20Happens%20When%20Fifty%20Neighbors%20Refuse%20to%20Negotiate%20Alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/499%20The%20Quiet%20Power%20of%20Tenant%20Unions%20-%20What%20Happens%20When%20Fifty%20Neighbors%20Refuse%20to%20Negotiate%20Alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/500 Five Hundred Unmasked Pro-Human Signals - Half a Thousand Plain-Text Nails in the Coffin of Hidden Violence.md",
+   "title": "500 — Five Hundred Unmasked Pro-Human Signals: Half a Thousand Plain-Text Nails in the Coffin of Hidden Violence",
+   "bytes": 2151,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/500%20Five%20Hundred%20Unmasked%20Pro-Human%20Signals%20-%20Half%20a%20Thousand%20Plain-Text%20Nails%20in%20the%20Coffin%20of%20Hidden%20Violence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/500%20Five%20Hundred%20Unmasked%20Pro-Human%20Signals%20-%20Half%20a%20Thousand%20Plain-Text%20Nails%20in%20the%20Coffin%20of%20Hidden%20Violence.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/501 Beyond Five Hundred - Why Food Shelter and Deep Human Connection Inside Real Villages Will Outlive Every Broken Empire.md",
+   "title": "501 — Beyond Five Hundred: Why Food, Shelter, and Deep Human Connection Inside Real Villages Will Outlive Every Broken Empire",
+   "bytes": 2164,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/501%20Beyond%20Five%20Hundred%20-%20Why%20Food%20Shelter%20and%20Deep%20Human%20Connection%20Inside%20Real%20Villages%20Will%20Outlive%20Every%20Broken%20Empire.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/501%20Beyond%20Five%20Hundred%20-%20Why%20Food%20Shelter%20and%20Deep%20Human%20Connection%20Inside%20Real%20Villages%20Will%20Outlive%20Every%20Broken%20Empire.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/502 One Hundred Gifts for One Hundred Wounds - An Original Pro-Human Litany of Food Shelter and Deep Human Connection.md",
+   "title": "502 — One Hundred Gifts for One Hundred Wounds: An Original Pro-Human Litany of Food, Shelter, and Deep Human Connection",
+   "bytes": 16719,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/503 One Hundred More Gifts for One Hundred More Wounds - Volume Two of the Pro-Human Litany.md",
+   "title": "503 — One Hundred More Gifts for One Hundred More Wounds: Volume Two of the Pro-Human Litany",
+   "bytes": 15667,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/503%20One%20Hundred%20More%20Gifts%20for%20One%20Hundred%20More%20Wounds%20-%20Volume%20Two%20of%20the%20Pro-Human%20Litany.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/503%20One%20Hundred%20More%20Gifts%20for%20One%20Hundred%20More%20Wounds%20-%20Volume%20Two%20of%20the%20Pro-Human%20Litany.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -23167,7 +23293,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 98246,
+   "bytes": 100384,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -23176,7 +23302,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 72928,
+   "bytes": 74339,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -23302,7 +23428,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 39868,
+   "bytes": 41925,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -23316,6 +23442,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md",
+   "title": "A hundred things for a hundred people",
+   "bytes": 21293,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md",
@@ -23723,6 +23858,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-interpreter-would-like-to-correct-the-record.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-judge-said-she-could-go-home-and-then-he-said-how-much.md",
+   "title": "The judge said she could go home and then he said how much",
+   "bytes": 11688,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-judge-said-she-could-go-home-and-then-he-said-how-much.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-judge-said-she-could-go-home-and-then-he-said-how-much.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md",
    "title": "The man in the brown coat was at all of them",
    "bytes": 24251,
@@ -23838,6 +23982,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-lock-on-the-pipe-in-front-of-her-house.md",
+   "title": "There's a lock on the pipe in front of her house",
+   "bytes": 12346,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-lock-on-the-pipe-in-front-of-her-house.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-lock-on-the-pipe-in-front-of-her-house.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-no-verb-in-it.md",
@@ -23984,9 +24137,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md",
+   "title": "Your brother can stay for fourteen nights",
+   "bytes": 12493,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 19758,
+   "bytes": 20305,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

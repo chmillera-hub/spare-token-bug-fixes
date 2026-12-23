@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifty-second batch on a valve and a number and a couch and a very long table:
+
+- **Everybody's got to pay turned out to mean everybody who hasn't got a lawyer:** the golf courses owed more than she did and the grass got watered.
+- **Nobody hit her because it looked like an envelope:** the gun was at the bottom of it the whole time and she's the only one who got to see that far down.
+- **A person can be lonely over a toilet that won't flush:** the first thing that being broke teaches you is not to tell anybody.
+- **People pay a bill that they can pay:** so the lock isn't about the money.
+- **The judge decided that he isn't dangerous and then he put a price on it:** so there's a person in a cage who nobody with any power thinks needs to be there.
+- **A dollar figure never protected a woman from anybody:** it opens for the one with money and stays shut for the one from the bus station.
+- **You can't tell somebody to swim and drain the pool:** the same city hall that says to reach out has a drawer with a rule about how many people you can reach.
+- **If people wanted to be that alone then nobody would need a law.**
+- **Hardly anything that people need from each other costs much:** the expensive ones are the ones that somebody's charging for.
+- **Being out of somebody who knows you is what people are the most ashamed of:** and it's about the most common thing in the world to be out of.
+
 ## The fifty-first batch on five words in a doorway:
 
 - **A short line feels like something that you remembered:** you had to jump the gap yourself so you're the one who built it.
