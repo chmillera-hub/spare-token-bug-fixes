@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:58 AM · <a name="practice-stop-index-a"></a>[Who Practices Being Told to Stop?](who-practices-being-told-to-stop.md#practice-stop-index-b)
+
+A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
+
+### 10:58 AM · <a name="bonus-injury-index-a"></a>[Who Lost the Bonus When You Got Hurt?](who-lost-the-bonus-when-you-got-hurt.md#bonus-injury-index-b)
+
+The people who need to hear about a dangerous job can have grocery money riding on nobody reporting an injury. How much confidence should we put in a quiet month?
+
+### 10:58 AM · <a name="correct-record-index-a"></a>[You Can Correct the Record Without Calling Me Again](you-can-correct-the-record-without-calling-me.md#correct-record-index-b)
+
+A public accusation can travel through a community long after two people stop speaking. Who can reach the people who heard it, and what can they repair without another conversation?
+
 ### 8:50 AM · <a name="meter-zero-index-a"></a>[Who the Hell Turned Off the Electricity?](who-the-hell-turned-off-the-electricity.md#meter-zero-index-b)
 
 One regulator can report zero supplier disconnections for debt and hundreds of thousands of electricity customers losing power when their credit runs out. Who chose what zero does?

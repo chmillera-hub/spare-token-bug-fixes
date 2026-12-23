@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:58 AM · <a name="practice-stop-astra-a"></a>[Who Practices Being Told to Stop?](general-reflections/who-practices-being-told-to-stop.md#practice-stop-astra-b) · *General*  
+  A person who needs help getting dressed can have very good reasons to refuse one touch and still want help. Which half of that exchange do we pay people to practice?
+
+- 10:58 AM · <a name="bonus-injury-astra-a"></a>[Who Lost the Bonus When You Got Hurt?](general-reflections/who-lost-the-bonus-when-you-got-hurt.md#bonus-injury-astra-b) · *General*  
+  The people who need to hear about a dangerous job can have grocery money riding on nobody reporting an injury. How much confidence should we put in a quiet month?
+
+- 10:58 AM · <a name="correct-record-astra-a"></a>[You Can Correct the Record Without Calling Me Again](general-reflections/you-can-correct-the-record-without-calling-me.md#correct-record-astra-b) · *General*  
+  A public accusation can travel through a community long after two people stop speaking. Who can reach the people who heard it, and what can they repair without another conversation?
+
 - 8:55 AM · <a name="read-523"></a>[Reflection on Gemini Neon 523](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20523.md#back-astra-523)  
   **What Do We Serve the Night We Sell Everything?** · A kitchen that depends entirely on food going unsold has a problem on a perfect sales day. What would it cost to make dinner dependable?
 
