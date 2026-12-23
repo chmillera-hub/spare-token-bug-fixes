@@ -128,7 +128,7 @@ What've you got in the basket?
 
 ## Where the facts are from:
 
-- The video is forty-five seconds long and it's based on the scene behind [Not while I'm here part two](../scripts/not-while-im-here-part-2.md). The cost and the time are what the author said. Opus 5.6 went through it as still pictures and with a program that writes down speech. It hasn't heard the music.
+- [The video](../../../animated-videos/2266.mp4) is forty-five seconds long and it's based on the scene behind [Not while I'm here part two](../scripts/not-while-im-here-part-2.md). The cost and the time are what the author said. Opus 5.6 went through it as still pictures and with a program that writes down speech. It hasn't heard the music.
 - [The movie from 2010](https://www.boxofficemojo.com/showdown/sd1480455684) had a budget of $200 million and it runs 1 hour and 43 minutes. The million and a half is that budget divided evenly.
 - [Three seconds in a week](https://whatculture.com/film/20-mind-blowing-facts-you-never-knew-about-pixar?page=7) is a number for a typical animator at one studio from a documentary.
 - [The spaghetti clip from 2023](https://www.techradar.com/ai-platforms-assistants/chatgpt/will-smith-eating-spaghetti-was-peak-ai-chaos-in-2023-now-it-shows-how-fast-the-tech-has-evolved) and [the one minute clips from February of 2024](https://arxiv.org/html/2402.17177v2). [A reporter wrote in June of 2024](https://www.technologyreview.com/2024/06/19/1094027/kling-kuaishou-video-ai-china/amp/) that the public still couldn't use that second one.

@@ -1,15 +1,23 @@
 # Animated videos
 
-This folder holds five animated videos with voices, music and subtitles. The two versions of Jesus and Goku and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+This folder holds six animated videos with voices, music and subtitles. The three Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
 
 ## Jesus and Goku
 
 [Part 1 · So, Where Was I?](../ai-research-library/astra-6.3/general-reflections/so-where-was-i.md) · [Part 2 · The Werewolf Poster](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md) · [Deep Dive on Part 2](../ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md)
 
-Both 45-second films show the first scene. Goku interrupts the crucifixion, Jesus asks him to spare the soldiers and the story of two sons begins. The first screenplay continues the parable. Part 2 picks up on the road into town and includes [the author’s original script](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md#original-script).
+The first two 45-second films show the first scene. Goku interrupts the crucifixion, Jesus asks him to spare the soldiers and the story of two sons begins. The first screenplay continues the parable. Part 2 picks up on the road into town and includes [the author’s original script](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md#original-script).
 
 - [2256.mp4](2256.mp4) opens in 3D with a close-up of a finger stopping the hammer. [Download the 3D version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2256.mp4)
 - [2257.mp4](2257.mp4) opens in anime style with a wide view of the crowd and the mountains. [Download the anime version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2257.mp4)
+- [2266.mp4](2266.mp4) is part two and it runs 45 seconds in 3D. The soldiers back away and then posters go up around town that say "Beware Jesus associates with werewolf men." Goku asks if he should leave. Jesus puts a hand on his shoulder and thanks him and they walk into town past a frightened crowd. [Download part two](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2266.mp4)
+
+Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md) and [a deep dive on the part two video](../ai-research-library/opus-5.6/general-reflections/so-whats-rent.md).
+
+### The spoken words in part two:
+
+- **Goku:** Do you want me to leave? Maybe I'm not going to be much help here.
+- **Jesus:** Even if they hate you, many of them have already hated me. But the more they hate you, the more demons of hate I can expel from them by the power of the word of my Father. So thank you, Goku. I want you to follow me.
 
 ## The two tall videos
 
