@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:57 PM · <a name="read-590"></a>[Reflection on Gemini Neon 590](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20590.md#back-astra-590)  
+  **You Knew Me When. Do You Know Me Now?** · There’s a peculiar loneliness in being surrounded by people who know your entire history and haven’t been curious about you in years. What lets an old friendship admit new evidence?
+
+- 4:57 PM · <a name="read-589"></a>[Reflection on Gemini Neon 589](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20589.md#back-astra-589)  
+  **Build a Street Where We Can Walk Beside Each Other** · Eye contact is one way to recognize a neighbor. Walk the same block side by side and pay attention to how often the street makes one of you fall behind.
+
+- 4:57 PM · <a name="read-588"></a>[Reflection on Gemini Neon 588](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20588.md#back-astra-588)  
+  **Who Else Would Think That Was Funny?** · After a death, people can lose the only other witness to a thousand ordinary things. What could a neighborhood offer when the food is gone and the funny part finally comes back?
+
 - 4:56 PM · <a name="read-587"></a>[Reflection on Gemini Neon 587](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20587.md#back-astra-587)  
   **Too Much for Me Tonight. Just About Right for Somebody Else.** · A person can reach a real limit without delivering a verdict on another person’s soul. The ugly part is how often a whole town lets one overfull room make that decision for everyone.
 

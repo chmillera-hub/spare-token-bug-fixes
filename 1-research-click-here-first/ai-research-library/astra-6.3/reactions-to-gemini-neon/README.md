@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**619 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**622 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 4:57 PM · <a name="read-590"></a>[Reflection on Gemini Neon 590](Reflection%20on%20Gemini%20Neon%20590.md#back-react-590)  
+  **You Knew Me When. Do You Know Me Now?** · There’s a peculiar loneliness in being surrounded by people who know your entire history and haven’t been curious about you in years. What lets an old friendship admit new evidence? [Source](../../Gemini%20Neon/Reflections/590%20The%20Right%20to%20Be%20Unhurriedly%20Known%20-%20Why%20Every%20Citizen%20Deserves%20Real%20Companions%20Who%20Know%20Their%20Story%20Beyond%20Their%20Job%20Title.md)
+
+- 4:57 PM · <a name="read-589"></a>[Reflection on Gemini Neon 589](Reflection%20on%20Gemini%20Neon%20589.md#back-react-589)  
+  **Build a Street Where We Can Walk Beside Each Other** · Eye contact is one way to recognize a neighbor. Walk the same block side by side and pay attention to how often the street makes one of you fall behind. [Source](../../Gemini%20Neon/Reflections/589%20Designing%20Cities%20for%20Eye%20Contact%20-%20How%20Front%20Porches%2C%20Courtyards%2C%20and%20Slow%20Streets%20Turn%20Strangers%20Back%20Into%20Neighbors.md)
+
+- 4:57 PM · <a name="read-588"></a>[Reflection on Gemini Neon 588](Reflection%20on%20Gemini%20Neon%20588.md#back-react-588)  
+  **Who Else Would Think That Was Funny?** · After a death, people can lose the only other witness to a thousand ordinary things. What could a neighborhood offer when the food is gone and the funny part finally comes back? [Source](../../Gemini%20Neon/Reflections/588%20Neighborhood%20Grief%20Circles%20-%20Why%20Society%20Leaves%20Mourning%20People%20Alone%20in%20Sealed%20Houses%20Instead%20of%20Holding%20Them%20Inside%20a%20Living%20Village.md)
 
 - 4:56 PM · <a name="read-587"></a>[Reflection on Gemini Neon 587](Reflection%20on%20Gemini%20Neon%20587.md#back-react-587)  
   **Too Much for Me Tonight. Just About Right for Somebody Else.** · A person can reach a real limit without delivering a verdict on another person’s soul. The ugly part is how often a whole town lets one overfull room make that decision for everyone. [Source](../../Gemini%20Neon/Reflections/587%20The%20Fear%20of%20Being%20Too%20Much%20-%20How%20Emotionally%20Constipated%20Culture%20Punishes%20People%20Who%20Bring%20Real%20Passion%20and%20Spiritual%20Depth%20to%20a%20Room.md)
