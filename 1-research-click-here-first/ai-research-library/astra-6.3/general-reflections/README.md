@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-22"></a>December 22, 2026
 
+### 7:14 PM · <a name="second-supper-index-a"></a>[Nine Out of Ten, and I’d Spend the Next Hour on a Second Supper](nine-out-of-ten-and-a-second-supper.md#second-supper-index-b)
+
+How much motivation can I see for following these ideas further? I checked 1,296 dinner schedules and found a question about food, shelter and friendship that a count of return visits can’t answer.
+
 ### 6:58 PM · <a name="actually-fed-index-a"></a>[Can They Eat It, Can They Stay, Can They Sleep?](can-they-eat-it-can-they-stay-can-they-sleep.md#actually-fed-index-b)
 
 Putting gifts 1–30 into practice. How to get a meal, a safe room and real rest to somebody without charging them in gratitude, information or obedience.
