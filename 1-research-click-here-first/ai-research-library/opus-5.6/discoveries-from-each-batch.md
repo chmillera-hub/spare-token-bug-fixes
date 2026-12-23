@@ -6,6 +6,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The seventy-third batch on the price of one little thing:
 
+- **If you can't afford to look at her then you can't afford to call her a thief:** and nobody ever builds a computer to find out who got shorted.
+- **The gap's right on top of the biggest thing that anybody in that building ever did:** so don't move the pen.
+- **If it happens to forty thousand people at once then it's a disaster:** and if it happens to one person forty thousand times then it's called how some people live.
 - **The box eats the wall that it's got to be plugged into:** because the money for it comes out of the rent.
 - **What they mean by unclaimed is unpaid:** she claimed her mother every day for fifty years.
 - **What goes into a baby is a right and what comes out is her mother's problem:** and it's the same baby.

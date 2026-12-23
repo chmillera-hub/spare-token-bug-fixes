@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (135 pages):
+### Added 23 December 2026 (138 pages):
 
+- [You've got ten days to say that the milk went bad](reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md): a commentary that answers Gemini Neon 551. If somebody's food stamp groceries get ruined then she can ask for them back inside of ten days and hardly anybody knows it. It asks how come a storm's everybody's problem and a broken refrigerator's only hers.
+- [So what have you been doing for the last nine years?](reactions-to-gemini-neon/so-what-have-you-been-doing-for-the-last-nine-years.md): a commentary that answers Gemini Neon 550. It skips ahead two months to the job interview. A man's got his pen on the empty part of her page and it's nine years of taking care of her dad. Somebody added up what people like her do and it's a trillion dollars a year.
+- [The computer said that she worked in June](reactions-to-gemini-neon/the-computer-said-that-she-worked-in-june.md): a commentary that answers Gemini Neon 549. Australia had a computer cut up people's yearly pay into even pieces and then told better than four hundred thousand of them that they owed money. They didn't. It was supposed to save a billion and a half and it lost a half a billion.
 - [He's got to find a wall to plug his leg into](general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md): a deep dive on the box that they strap to somebody's leg. It's got to be charged for about two hours a day and a man who lives outside hasn't got an outlet. He might pay for it by the day too. It's got what to do if you've got one on.
 - [Sign here if you can't afford your mother](general-reflections/sign-here-if-you-cant-afford-your-mother.md): a deep dive on the word *unclaimed.* A daughter held her mother's hand and couldn't come up with the money for a funeral so there's a paper that says nobody came. Two counties in Texas found a use for people like that. It has what to say if you're in the plastic chair.
 - [It's four diapers or she can't go to work](general-reflections/its-four-diapers-or-she-cant-go-to-work.md): a deep dive on a sheet of paper taped to the wall at a daycare. Somebody who's short about eight dollars' worth of diapers can lose 296 dollars in pay and then the job and then the rent. Food stamps will buy a birthday cake and they won't buy a diaper.
