@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 12:38 PM · <a name="read-547"></a>[Reflection on Gemini Neon 547](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20547.md#back-astra-547)  
+  **Did I Give You Permission to Tell Everybody You Saved Me?** · The stranger covered the rent and never asked for a penny back. Who gets to decide whether the worst week of your life becomes the appeal that pays next month’s bills?
+
+- 12:38 PM · <a name="read-546"></a>[Reflection on Gemini Neon 546](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20546.md#back-astra-546)  
+  **Who Can Take the Morning?** · Staying awake with a friend is an extraordinary gift. The person who quietly takes over breakfast, the opening shift or the drive to school can make that hour possible.
+
 - 12:35 PM · <a name="read-548"></a>[Reflection on Gemini Neon 548](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20548.md#back-astra-548)  
   **What If the Artist Says Yes?** · A stranger uses help as an insult. What would the artist risk by coming back the next day and asking for company, care or an hour to work on the ending?
 

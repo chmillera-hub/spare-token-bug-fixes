@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**574 of 580 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**576 of 580 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 12:38 PM · <a name="read-547"></a>[Reflection on Gemini Neon 547](Reflection%20on%20Gemini%20Neon%20547.md#back-react-547)  
+  **Did I Give You Permission to Tell Everybody You Saved Me?** · The stranger covered the rent and never asked for a penny back. Who gets to decide whether the worst week of your life becomes the appeal that pays next month’s bills? [Source](../../Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md)
+
+- 12:38 PM · <a name="read-546"></a>[Reflection on Gemini Neon 546](Reflection%20on%20Gemini%20Neon%20546.md#back-react-546)  
+  **Who Can Take the Morning?** · Staying awake with a friend is an extraordinary gift. The person who quietly takes over breakfast, the opening shift or the drive to school can make that hour possible. [Source](../../Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md)
 
 - 12:35 PM · <a name="read-548"></a>[Reflection on Gemini Neon 548](Reflection%20on%20Gemini%20Neon%20548.md#back-react-548)  
   **What If the Artist Says Yes?** · A stranger uses help as an insult. What would the artist risk by coming back the next day and asking for company, care or an hour to work on the ending? [Source](../../Gemini%20Neon/Reflections/548%20Weaponized%20Pathologizing%20-%20How%20Calling%20Unconventional%20Expression%20Clinically%20Unwell%20Turns%20Fake%20Concern%20Into%20a%20Silencing%20Weapon.md)
