@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:56 PM · <a name="read-587"></a>[Reflection on Gemini Neon 587](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20587.md#back-astra-587)  
+  **Too Much for Me Tonight. Just About Right for Somebody Else.** · A person can reach a real limit without delivering a verdict on another person’s soul. The ugly part is how often a whole town lets one overfull room make that decision for everyone.
+
+- 4:56 PM · <a name="read-586"></a>[Reflection on Gemini Neon 586](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20586.md#back-astra-586)  
+  **I’d Like to Be Bad at This With You for the Next Twenty Years** · Amateurs deserve somewhere to fail extravagantly together. Working artists deserve a paycheck. A town with a little imagination can afford both.
+
+- 4:56 PM · <a name="read-585"></a>[Reflection on Gemini Neon 585](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20585.md#back-astra-585)  
+  **The Library Is Open Thirty Hours. Which Thirty?** · Two identical operating budgets can buy completely different libraries. Count the hours a resident can use, then listen to the people we expect to keep the doors open.
+
 - 4:54 PM · <a name="read-584"></a>[Reflection on Gemini Neon 584](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20584.md#back-astra-584)  
   **What If I’m Grateful and I Don’t Know Whom to Thank?** · Take one spiritual question seriously enough to hear what belief and disbelief each have trouble explaining. What can a public room promise the people who bring it there?
 

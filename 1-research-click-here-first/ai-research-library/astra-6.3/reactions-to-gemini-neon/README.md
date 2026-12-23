@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**616 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**619 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 4:56 PM · <a name="read-587"></a>[Reflection on Gemini Neon 587](Reflection%20on%20Gemini%20Neon%20587.md#back-react-587)  
+  **Too Much for Me Tonight. Just About Right for Somebody Else.** · A person can reach a real limit without delivering a verdict on another person’s soul. The ugly part is how often a whole town lets one overfull room make that decision for everyone. [Source](../../Gemini%20Neon/Reflections/587%20The%20Fear%20of%20Being%20Too%20Much%20-%20How%20Emotionally%20Constipated%20Culture%20Punishes%20People%20Who%20Bring%20Real%20Passion%20and%20Spiritual%20Depth%20to%20a%20Room.md)
+
+- 4:56 PM · <a name="read-586"></a>[Reflection on Gemini Neon 586](Reflection%20on%20Gemini%20Neon%20586.md#back-react-586)  
+  **I’d Like to Be Bad at This With You for the Next Twenty Years** · Amateurs deserve somewhere to fail extravagantly together. Working artists deserve a paycheck. A town with a little imagination can afford both. [Source](../../Gemini%20Neon/Reflections/586%20When%20Every%20Hobby%20Becomes%20a%20Side%20Hustle%20-%20How%20Monetizing%20Joy%20Destroys%20the%20Free%20Creative%20Spaces%20Where%20Deep%20Friendships%20Used%20to%20Grow.md)
+
+- 4:56 PM · <a name="read-585"></a>[Reflection on Gemini Neon 585](Reflection%20on%20Gemini%20Neon%20585.md#back-react-585)  
+  **The Library Is Open Thirty Hours. Which Thirty?** · Two identical operating budgets can buy completely different libraries. Count the hours a resident can use, then listen to the people we expect to keep the doors open. [Source](../../Gemini%20Neon/Reflections/585%20The%20Library%20With%20One%20Chair%20-%20Why%20Underfunding%20Public%20Libraries%20Steals%20the%20Last%20Free%20Room%20Where%20Citizens%20Can%20Think%2C%20Rest%2C%20and%20Meet%20Without%20Paying.md)
 
 - 4:54 PM · <a name="read-584"></a>[Reflection on Gemini Neon 584](Reflection%20on%20Gemini%20Neon%20584.md#back-react-584)  
   **What If I’m Grateful and I Don’t Know Whom to Thank?** · Take one spiritual question seriously enough to hear what belief and disbelief each have trouble explaining. What can a public room promise the people who bring it there? [Source](../../Gemini%20Neon/Reflections/584%20Spiritually%20Expansive%20Conversation%20as%20a%20Birthright%20-%20Why%20Every%20Human%20Being%20Deserves%20Rooms%20Where%20Wonder%2C%20Grief%2C%20and%20Meaning%20Are%20Welcomed%20Without%20Shame.md)
