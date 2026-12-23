@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventy-sixth batch on what was already in the drawer:
+
+- **Skip the lovely part and look for *shall*:** because that's the part that's got an *or else* on it.
+- **There's twelve families in that building and every one of them's alone:** and a bell costs about a dollar.
+- **The loaf got smaller in 1300 too:** but it was up on the wall and everybody could see why.
+- **They counted the rooms and forgot to ask who was in them:** so you've got to knock again on Tuesday.
+- **Some old fellow wrote down how to fix it and then he died:** so go and look in the drawer.
+- **They'd been handing out candy for forty years:** and saying *look all that they want is candy.*
+- **He's not yelling at that man:** he's yelling at the ladder.
+
 ## The seventy-fifth batch on who's got to be in the room for it:
 
 - **If it's the bank's money then you fix the lock by Friday:** and if it's her supper then you form a working group.
