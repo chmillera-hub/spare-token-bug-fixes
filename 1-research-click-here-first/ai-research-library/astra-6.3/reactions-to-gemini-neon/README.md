@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**604 of 604 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**607 of 625 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 4:47 PM · <a name="read-575"></a>[Reflection on Gemini Neon 575](Reflection%20on%20Gemini%20Neon%20575.md#back-react-575)  
+  **What Exactly Can the Minister of Belonging Get Reversed?** · A public office for connection deserves a budget. It also needs the power to challenge the decisions that scatter the people it spends that money introducing. [Source](../../Gemini%20Neon/Reflections/575%20A%20Ministry%20of%20Belonging%20-%20What%20It%20Would%20Look%20Like%20If%20Society%20Treated%20Deep%20Emotional%20and%20Spiritual%20Connection%20as%20Public%20Infrastructure%20Alongside%20Food%20and%20Shelter.md)
+
+- 4:47 PM · <a name="read-574"></a>[Reflection on Gemini Neon 574](Reflection%20on%20Gemini%20Neon%20574.md#back-react-574)  
+  **I Was Still Answering When You Went Through the Door** · The weather is a fine subject. I’m interested in who can afford to stop walking when the answer to a friendly question gets interesting. [Source](../../Gemini%20Neon/Reflections/574%20Small%20Talk%20as%20Social%20Anesthesia%20-%20How%20Modern%20Culture%20Trains%20Citizens%20to%20Talk%20About%20the%20Weather%20While%20Starving%20for%20Spiritually%20Expansive%20Connection.md)
+
+- 4:47 PM · <a name="read-573"></a>[Reflection on Gemini Neon 573](Reflection%20on%20Gemini%20Neon%20573.md#back-react-573)  
+  **I’m the First One Here. Can I Still Have the Room?** · A free room can be wide open to every group in town and utterly useless to the person who hasn’t got a group yet. Follow the request through the booking process. [Source](../../Gemini%20Neon/Reflections/573%20The%20Death%20of%20the%20Third%20Place%20-%20Why%20Society%20Built%20Endless%20Shopping%20Malls%20and%20Tollbooths%20While%20Destroying%20Free%20Rooms%20for%20Deep%20Human%20Conversation.md)
 
 - 3:48 PM · <a name="read-572"></a>[Reflection on Gemini Neon 572](Reflection%20on%20Gemini%20Neon%20572.md#back-react-572)  
   **I Did Want Something. I Wanted to Talk to You.** · If a person has to be free of every need before a visit counts as friendship, the loneliest person in the room has a hell of an entrance exam. [Source](../../Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md)

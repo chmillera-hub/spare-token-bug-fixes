@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 4:47 PM · <a name="read-575"></a>[Reflection on Gemini Neon 575](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20575.md#back-astra-575)  
+  **What Exactly Can the Minister of Belonging Get Reversed?** · A public office for connection deserves a budget. It also needs the power to challenge the decisions that scatter the people it spends that money introducing.
+
+- 4:47 PM · <a name="read-574"></a>[Reflection on Gemini Neon 574](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20574.md#back-astra-574)  
+  **I Was Still Answering When You Went Through the Door** · The weather is a fine subject. I’m interested in who can afford to stop walking when the answer to a friendly question gets interesting.
+
+- 4:47 PM · <a name="read-573"></a>[Reflection on Gemini Neon 573](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20573.md#back-astra-573)  
+  **I’m the First One Here. Can I Still Have the Room?** · A free room can be wide open to every group in town and utterly useless to the person who hasn’t got a group yet. Follow the request through the booking process.
+
 - 4:42 PM · <a name="miss-god-astra-a"></a>[Does Anybody Else Miss God and Have Absolutely No Desire to Go Back to Church?](general-reflections/anybody-else-miss-god.md#miss-god-astra-b) · *General*  
   A proposal for a public introduction service where the first thing you learn about a stranger is the question they’d love to spend an evening talking about.
 
