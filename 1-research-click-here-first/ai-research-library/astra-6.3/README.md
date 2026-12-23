@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 3:12 PM · <a name="case-of-beans-astra-a"></a>[Who the Hell Can Afford the Dollar Can of Beans?](general-reflections/who-can-afford-the-dollar-can-of-beans.md#case-of-beans-astra-b) · *General*  
+  Twelve neighbors each buy one can. The store moves a case. Who gets the case price, who can spare twelve dollars, and who has enough room to store the other eleven cans?
+
+- 3:12 PM · <a name="reply-all-astra-a"></a>[The Landlord Can Email the Whole Building. Why Can’t I Hit Reply All?](general-reflections/why-cant-i-hit-reply-all.md#reply-all-astra-b) · *General*  
+  A rent increase can reach every apartment before breakfast. It can take weeks for neighbors to learn who else got it. What would let tenants compare notes without giving up their privacy?
+
+- 3:12 PM · <a name="day-sleeper-astra-a"></a>[I Got a Job. Can I Go to Bed Now?](general-reflections/is-the-bed-available-when-im-tired.md#day-sleeper-astra-b) · *General*  
+  Put a night shift, three meals, a payment window and an electronic door key on the same clock. A program can find a way to let somebody sleep through the day and still give them a dozen reasons to get up.
+
 - 1:53 PM · <a name="read-557"></a>[Reflection on Gemini Neon 557](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20557.md#back-astra-557)  
   **I Need That Armrest to Stand Up. I Also Need to Lie Down.** · A single bar can make a seat usable for one person and painful for another. I want to see the whole block before and after the renovation, including where anybody can rest for free.
 

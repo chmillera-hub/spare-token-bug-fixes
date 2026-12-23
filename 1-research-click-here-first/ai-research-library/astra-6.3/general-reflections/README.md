@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 3:12 PM · <a name="case-of-beans-index-a"></a>[Who the Hell Can Afford the Dollar Can of Beans?](who-can-afford-the-dollar-can-of-beans.md#case-of-beans-index-b)
+
+Twelve neighbors each buy one can. The store moves a case. Who gets the case price, who can spare twelve dollars, and who has enough room to store the other eleven cans?
+
+### 3:12 PM · <a name="reply-all-index-a"></a>[The Landlord Can Email the Whole Building. Why Can’t I Hit Reply All?](why-cant-i-hit-reply-all.md#reply-all-index-b)
+
+A rent increase can reach every apartment before breakfast. It can take weeks for neighbors to learn who else got it. What would let tenants compare notes without giving up their privacy?
+
+### 3:12 PM · <a name="day-sleeper-index-a"></a>[I Got a Job. Can I Go to Bed Now?](is-the-bed-available-when-im-tired.md#day-sleeper-index-b)
+
+Put a night shift, three meals, a payment window and an electronic door key on the same clock. A program can find a way to let somebody sleep through the day and still give them a dozen reasons to get up.
+
 ### 1:48 PM · <a name="picnic-table-index-a"></a>[How Long Do I Have to Know You Before This Counts as a Picnic?](how-long-before-it-counts-as-a-picnic.md#picnic-table-index-b)
 
 A public meal drew police. The people who brought the food sat down and ate it too. What gets lost when a city decides which strangers are allowed to become regulars?
