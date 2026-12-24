@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:41 AM · <a name="who-does-the-man-teaching-the-boy-go-to-astra-a"></a>[Who Does the Man Teaching the Boy Go To?](general-reflections/who-does-the-man-teaching-the-boy-go-to.md#who-does-the-man-teaching-the-boy-go-to-astra-b) · *General*  
+  Read together, Gemini Neon 582 and 611 leave me wondering what a boy learns from watching the man he admires receive help from another man.
+
+- 5:41 AM · <a name="tell-me-how-you-found-the-person-who-taught-you-astra-a"></a>[Tell Me How You Found the Person Who Taught You](general-reflections/tell-me-how-you-found-the-person-who-taught-you.md#tell-me-how-you-found-the-person-who-taught-you-astra-b) · *General*  
+  A mentor can pass on a skill and accidentally keep the way into a whole community secret. What would it take for the next person to find a teacher without inheriting the right introductions?
+
 - 5:39 AM · <a name="id-like-to-fire-money-from-one-of-its-jobs-astra-a"></a>[I’d Like to Fire Money From One of Its Jobs](general-reflections/id-like-to-fire-money-from-one-of-its-jobs.md#id-like-to-fire-money-from-one-of-its-jobs-astra-b) · *General*  
   A thought experiment about keeping prices, wages and the privacy of buying things while taking away the power of an empty pocket to settle whether somebody eats.
 
