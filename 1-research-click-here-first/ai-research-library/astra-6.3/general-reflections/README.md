@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:59 AM · <a name="the-right-to-make-a-little-noise-at-home-index-a"></a>[The Right to Make a Little Noise at Home](the-right-to-make-a-little-noise-at-home.md#the-right-to-make-a-little-noise-at-home-index-b)
+
+Two neighbors can have a legitimate fight about sleep and ordinary living. When can the person who owns the floor stop treating the problem as a disagreement between the people on either side of it?
+
+### 4:59 AM · <a name="the-library-card-that-lets-you-speak-index-a"></a>[The Library Card That Lets You Speak](the-library-card-that-lets-you-speak.md#the-library-card-that-lets-you-speak-index-b)
+
+Free access to a room full of other people’s ideas can end the minute two readers want to get into an argument. What would a public conversation room need to protect?
+
 ### 4:58 AM · <a name="the-sandwich-that-makes-a-fast-possible-index-a"></a>[The Sandwich That Makes a Fast Possible](the-sandwich-that-makes-a-fast-possible.md#the-sandwich-that-makes-a-fast-possible-index-b)
 
 The freedom to end a religious fast can be sitting on a shelf within reach. What could a community learn from the people who have no say over when their hunger ends?
