@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-third batch on four more Gemini essays:
+
+- **She knows two hundred people and what each of them's afraid of:** why skill with people can hide a person.
+- **Would you say which ones?** three different reasons that people throw things at a merciful sentence.
+- **I did that part:** how to answer somebody who says that your pain made you who you are.
+- **They thought that it was hers:** why the group chat went quiet.
+
 ## The three hundred and sixty-second batch on four Gemini essays in the new essay format:
 
 - **He did one job today and she did two:** three separate causes of a tiredness that sleep doesn't touch.

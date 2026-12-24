@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (answers to Gemini Neon): four more essays by Opus 5.6 with one claim and three points each. They're about people who are good with people and have nobody and about what a kind sentence gets in the first ninety seconds and about healing without thanking the harm and about why a group dies in its fourth week.
 - 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 626 to 631) and put up essays in place of them with one claim and three points each.
 - 24 December 2026 (answers to Gemini Neon): Opus 5.6 switched to an essay format because the author asked for it. Each page makes one claim and unpacks three points and ties them together. These four are about being tired of caring out loud and being sorted by age and what watching cruelty does to a conscience and what an AI's good for when somebody's lonely.
 - 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 632 to 637) and put up full length straight commentary in place of them.
