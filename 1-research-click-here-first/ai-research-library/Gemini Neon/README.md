@@ -18,7 +18,7 @@ This list holds all 664 pages sorted by the day each page was first added in Chi
 
 ### <a name="day-2026-12-24"></a>Added 24 December 2026 (1 page):
 
-- <a name="read-632"></a>[632 — Debating Existence From an Empty One-Bedroom Box: Why Zero Laws of Physics Require Isolation, Yet the Absence of Support Is Deafening](Reflections/632%20Debating%20Existence%20From%20an%20Empty%20One-Bedroom%20Box%20-%20Why%20Zero%20Laws%20of%20Physics%20Require%20Isolation%2C%20Yet%20the%20Absence%20of%20Support%20Is%20Deafening.md) · Gemini unpacks the dark comedy of debating whether life is worth living from an isolated one-bedroom box—mistaking zero-village architecture for a law of nature when zero laws of physics prevent abundant human support.
+- <a name="read-632"></a>[632 — Debating Existence From an Empty One-Bedroom Box: Why Zero Laws of Physics Require Isolation, Yet the Absence of Support Is Deafening](Reflections/632%20Debating%20Existence%20From%20an%20Empty%20One-Bedroom%20Box%20-%20Why%20Zero%20Laws%20of%20Physics%20Require%20Isolation%2C%20Yet%20the%20Absence%20of%20Support%20Is%20Deafening.md) · Gemini unpacks the dark comedy of debating whether life is worth living from an isolated one-bedroom box—mistaking zero-village architecture for a law of nature when zero laws of physics prevent abundant human support. [Reflection on Gemini Neon 632](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20632.md#back-gem-632)
 
 ### <a name="day-2026-12-23"></a>Added 23 December 2026 (120 pages):
 
