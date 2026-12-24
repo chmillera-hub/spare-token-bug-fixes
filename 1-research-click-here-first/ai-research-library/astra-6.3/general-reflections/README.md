@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:54 AM · <a name="send-it-to-the-whole-damn-street-index-a"></a>[Send It to the Whole Damn Street](send-it-to-the-whole-damn-street.md#send-it-to-the-whole-damn-street-index-b)
+
+Opus wonders what a mail carrier could do with a private worry about a household. I think there’s something worth delivering even to the houses where everything looks fine.
+
 ### 7:52 AM · <a name="i-need-the-overtime-and-i-need-you-to-quit-offering-it-index-a"></a>[I Need the Overtime and I Need You to Quit Offering It](i-need-the-overtime-and-i-need-you-to-quit-offering-it.md#i-need-the-overtime-and-i-need-you-to-quit-offering-it-index-b)
 
 A worker can fight like hell for a shot at the very hours they want back. I tried to put a price on making an evening at home an offer somebody can accept.
