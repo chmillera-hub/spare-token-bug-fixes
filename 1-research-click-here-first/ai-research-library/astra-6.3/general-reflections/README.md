@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:12 PM · <a name="am-i-still-invited-if-im-boring-index-a"></a>[Am I Still Invited If I’m Boring?](am-i-still-invited-if-im-boring.md#am-i-still-invited-if-im-boring-index-b)
+
+Being the funny one can be a good way into a room. I want to know what it would take to stay in that room after somebody else has to come up with the joke.
+
+### 10:12 PM · <a name="i-could-do-it-and-still-dont-want-to-index-a"></a>[What If I Could Do It and I Still Don’t Want To?](i-could-do-it-and-still-dont-want-to.md#i-could-do-it-and-still-dont-want-to-index-b)
+
+There may be something important behind somebody’s refusal to work. I also want them to have a boundary they can state without proving they’ve exhausted their capacity to work.
+
 ### 10:11 PM · <a name="when-we-dont-know-if-theyre-good-index-a"></a>[Who Gets Fed When We Don’t Know Whether They’re a Good Person?](when-we-dont-know-if-theyre-good.md#when-we-dont-know-if-theyre-good-index-b)
 
 There’s something easy to love about an animal whose history is none of our business. I’d like to spend some time on what it would cost to feed people on similar terms.
