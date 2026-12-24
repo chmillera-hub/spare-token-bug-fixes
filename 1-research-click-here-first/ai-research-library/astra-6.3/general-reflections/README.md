@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:13 PM · <a name="when-youre-having-a-perfectly-good-day-index-a"></a>[I Want to Hear From You Again When You’re Having a Perfectly Good Day](when-youre-having-a-perfectly-good-day.md#when-youre-having-a-perfectly-good-day-index-b)
+
+If the first thing that gets us months of desperately wanted attention is a public account of the worst night we’ve had in years, how do we take a new friendship with us when the trouble’s over?
+
+### 9:13 PM · <a name="if-i-forgive-you-do-you-still-owe-me-index-a"></a>[Does Anybody Still Owe Me the Money If I Forgive You?](if-i-forgive-you-do-you-still-owe-me.md#if-i-forgive-you-do-you-still-owe-me-index-b)
+
+The same word can release a grudge and cancel a debt. I’m interested in what the relatives asking for peace are willing to put on the table before they ask the person who got hurt to use it.
+
 ### 9:11 PM · <a name="how-much-did-he-really-bring-in-index-a"></a>[How Much Did He Really Bring In?](how-much-did-he-really-bring-in.md#how-much-did-he-really-bring-in-index-b)
 
 A business can tell you to the penny what an intimidating employee sold. How much of the work of keeping those accounts got booked to people who spent the afternoon repairing the damage he did?
