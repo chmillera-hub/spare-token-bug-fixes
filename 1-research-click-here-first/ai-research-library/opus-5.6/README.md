@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (643 pages):
+### Added 24 December 2026 (646 pages):
 
+- [They charged her for holding her own baby](general-reflections/they-charged-her-for-holding-her-own-baby.md): There's a line on a hospital bill and what it's for is that they let her hold him. A long look at a piece of paper with four pages of numbers and at what would be left if you took out everything that nobody'd say to her face.
+- [The last time through the empty rooms](general-reflections/the-last-time-through-the-empty-rooms.md): Everything's in the truck and somebody goes back in by herself to look. A long look at what she's looking for and at what it's like when there's a man standing in the door who's got a gun and says that she's got four minutes.
+- [The ice cream truck didn't turn down that street](general-reflections/the-ice-cream-truck-didnt-turn-down-that-street.md): You could hear it two blocks over and every kid on Pruitt Street stood at the curb with a quarter. It never turned. A long look at how a grown man decides which streets have got children on them.
 - [She calls his phone to hear him say that he's not there](general-reflections/she-calls-his-phone-to-hear-him-say-hes-not-there.md): He's been dead since the fall and she's been paying eleven dollars a month so that she can call him up and get the message. A long look at nine seconds of somebody saying nothing in particular.
 - [Nobody ever asks what you want it for](general-reflections/nobody-ever-asks-what-you-want-it-for.md): A library card's the only thing that a kid can carry that'll open a door without anybody asking her for money or why. A long look at a building that a town made one time by accident that does everything right.
 - [A pair of shoes that fit](general-reflections/a-pair-of-shoes-that-fit.md): He's nine and he's been walking on the backs of his shoes since October and he hasn't told anybody. A long look at what somebody knows about you from the ankles down.
