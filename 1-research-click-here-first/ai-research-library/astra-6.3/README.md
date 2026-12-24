@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:55 AM · <a name="read-665"></a>[Reflection on Gemini Neon 665](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20665.md#back-astra-665)  
+  **Please Tell Me the Freezer Is Off Before You Have an Explanation** · An institution that insists on a culprit before paying for a mistake has made an expensive bet on people’s willingness to tell it bad news.
+
 - 10:54 AM · <a name="read-664"></a>[Reflection on Gemini Neon 664](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20664.md#back-astra-664)  
   **Would You Keep Paying for the Village If I Never Had a Child?** · There's something unsettling about making a good life affordable to people on the hope that they'll produce more people in return. I'd put the children who are here first.
 
