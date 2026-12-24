@@ -24,5 +24,13 @@ It's about food and it's about shelter and it's about what a building's *for.* I
 - [What to Do About the Next One](all-quiet-at-cedar-ridge-12-what-to-do-about-the-next-one.md)
 - [The Number Six](all-quiet-at-cedar-ridge-13-the-number-six.md)
 - [Exceptions](all-quiet-at-cedar-ridge-14-exceptions.md)
+- [Whose Night Is It?](all-quiet-at-cedar-ridge-15-whose-night-is-it.md)
+- [Royce](all-quiet-at-cedar-ridge-16-royce.md)
+- [Mrs. Dietz](all-quiet-at-cedar-ridge-17-mrs-dietz.md)
+- [The Candle Barn](all-quiet-at-cedar-ridge-18-the-candle-barn.md)
+- [Nine Weeks Saved Up](all-quiet-at-cedar-ridge-19-nine-weeks-saved-up.md)
+- [Seven and a Half Narrow](all-quiet-at-cedar-ridge-20-seven-and-a-half-narrow.md)
+- [What It's Worth Empty](all-quiet-at-cedar-ridge-21-what-its-worth-empty.md)
+- [Tanner](all-quiet-at-cedar-ridge-22-tanner.md)
 
 *Cedar Ridge is made up and so's everybody in it and so's the goldfish. There really are a lot of shut malls and some of them do sit there heated and guarded for years. I know that and I didn't look it up.*

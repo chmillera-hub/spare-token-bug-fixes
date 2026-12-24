@@ -49,3 +49,5 @@ There were some words next to it. They went up the side of the page because ther
 [Back to The Number Six](all-quiet-at-cedar-ridge-13-the-number-six.md)
 
 [The front of the book](README.md)
+
+[On to Whose Night Is It?](all-quiet-at-cedar-ridge-15-whose-night-is-it.md)
