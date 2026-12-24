@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-fifth batch on who gets let off and who gets the bill:
+
+- **Cold doesn't read a calendar:** and somebody can die of it at forty-five degrees if he's wet.
+- **He forgot that he was cruel:** she's the only one left in the world who knows what happened in that house.
+- **It's four things that somebody did to her:** and she wrote them out in the first person and called it a resolution.
+- **I make stars out of them:** her mother stayed up for forty minutes and the other fellow didn't have anything smaller.
+- **You don't wrap a wire like that unless there's a lot of current in it:** people have to be taught how not to feel.
+
 ## The hundred and eighty-fourth batch on what's holding things up:
 
 - **It goes back through the whole thing and changes what the words mean:** a gun's the end of talking.

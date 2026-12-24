@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (283 pages):
+### Added 24 December 2026 (288 pages):
 
+- [They close it on the first of April](general-reflections/they-close-it-on-the-first-of-april.md): A good many winter shelters shut on a date that's printed on a calendar whether it's snowing or not. A look at who decided when being cold stops and where the people go that morning.
+- [He forgot that he was cruel](general-reflections/he-forgot-that-he-was-cruel.md): Her father was a terror for forty years and now he's got dementia and he's a sweet old man who thinks she's lovely. A look at what somebody's supposed to do with a debt when the one who owes it can't remember it.
+- [New year and new you said the man who owns the gym](general-reflections/new-year-new-you-said-the-man-with-the-gym.md): Every January a hundred million people are told that what's the matter with their lives is them. A look at a list that's got everything on it except for what would help.
+- [The tooth fairy pays twenty dollars on the hill](general-reflections/the-tooth-fairy-pays-twenty-dollars-on-the-hill.md): Two second graders compare what was under their pillows and one of them works out that magic goes by zip code. A look at the first time that a child finds out what she's thought to be worth.
+- [You just yawned didn't you?](general-reflections/you-just-yawned-didnt-you.md): One person on a bus yawns and it goes all the way to the back. A look at how far people are already inside of each other and what somebody'd have to do to turn that off.
 - [Twelve Sermons from Behind the Soup](novels/twelve-sermons-from-behind-the-soup/README.md): a novel in twelve sermons by Lorraine the cook and there's one about a ladle and one about a lock and one about a chair with nobody in it.
 - [What a gun does to a conversation](general-reflections/what-a-gun-does-to-a-conversation.md): It doesn't have to be fired and it doesn't have to be touched because as soon as it's in the room then every sentence has got a different meaning. A look at how many ordinary conversations have got one in them that nobody mentions.
 - [Nonviolent doesn't mean nice](general-reflections/nonviolent-doesnt-mean-nice.md): Some of the least violent people who ever lived were about as pleasant as a rock in a shoe. A look at how being nonviolent got mixed up with being quiet and who that's good for.
