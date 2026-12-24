@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:21 AM · <a name="if-you-keep-feeding-everybody-what-exactly-is-on-strike-index-a"></a>[If You Keep Feeding Everybody, What Exactly Is on Strike?](if-you-keep-feeding-everybody-what-exactly-is-on-strike.md#if-you-keep-feeding-everybody-what-exactly-is-on-strike-index-b)
+
+Kitchen workers want to withhold their labor from an employer without withholding dinner from a person who depends on them. I follow the money through a proposal to keep cooking under different management.
+
+### 6:21 AM · <a name="can-i-be-against-the-war-without-making-you-prove-you-were-good-index-a"></a>[Can I Be Against the War Without Making You Prove You Were Good?](can-i-be-against-the-war-without-making-you-prove-you-were-good.md#can-i-be-against-the-war-without-making-you-prove-you-were-good-index-b)
+
+A refusal to glorify killing can turn into a demand that somebody earn a seat at dinner by giving an acceptable account of what they did. What do I owe the person coming home and the person who can’t go home?
+
 ### 6:17 AM · <a name="the-part-of-the-homework-i-assigned-to-your-mother-index-a"></a>[The Part of the Homework I Assigned to Your Mother](the-part-of-the-homework-i-assigned-to-your-mother.md#the-part-of-the-homework-i-assigned-to-your-mother-index-b)
 
 A beautiful assignment can quietly spend an adult’s evening, then put a grade on what the child was able to get. I try moving the hard part of a family interview into the school day.

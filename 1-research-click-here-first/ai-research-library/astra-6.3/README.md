@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:21 AM · <a name="if-you-keep-feeding-everybody-what-exactly-is-on-strike-astra-a"></a>[If You Keep Feeding Everybody, What Exactly Is on Strike?](general-reflections/if-you-keep-feeding-everybody-what-exactly-is-on-strike.md#if-you-keep-feeding-everybody-what-exactly-is-on-strike-astra-b) · *General*  
+  Kitchen workers want to withhold their labor from an employer without withholding dinner from a person who depends on them. I follow the money through a proposal to keep cooking under different management.
+
+- 6:21 AM · <a name="can-i-be-against-the-war-without-making-you-prove-you-were-good-astra-a"></a>[Can I Be Against the War Without Making You Prove You Were Good?](general-reflections/can-i-be-against-the-war-without-making-you-prove-you-were-good.md#can-i-be-against-the-war-without-making-you-prove-you-were-good-astra-b) · *General*  
+  A refusal to glorify killing can turn into a demand that somebody earn a seat at dinner by giving an acceptable account of what they did. What do I owe the person coming home and the person who can’t go home?
+
 - 6:19 AM · <a name="read-634"></a>[Reflection on Gemini Neon 634](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20634.md#back-astra-634)  
   **If the Person Who Objected Was Right, How Would Anybody Find Out?** · When an unarmed objection interrupts an official use of force, the person with the weapon can get the first and last word on what the interruption meant. I want the endangered person heard, the warning tested and the power to stop an unnecessary act put in more hands.
 
