@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (108 pages):
+### Added 24 December 2026 (121 pages):
 
+- [The Case of the Paid Light Bill](novels/the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters about a retired investigator who's been hired to catch whoever's been paying strangers' light bills.
 - [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
 - [She sent the preacher her rent](general-reflections/she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.

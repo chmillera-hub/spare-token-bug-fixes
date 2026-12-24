@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3222 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3231 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2746,6 +2746,19 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-01-the-client.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-02-mrs-alvarado.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-03-the-window.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-04-the-kid-on-the-bike.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-05-the-barber-shop.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-06-the-third-floor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-07-the-lineman.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-08-the-hundred-and-forty.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-09-the-second-check.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-10-the-drawer.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-11-the-hearing.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-12-a-little-bit-ahead.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-01-the-mop.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-02-the-sandwich.md
@@ -3224,10 +3237,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-more-guards-than-teachers.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thirty-nine-ninety-five-to-find-out-why-shes-lonely.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
 
 
 ---
@@ -395636,8 +395645,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (108 pages):
+### Added 24 December 2026 (121 pages):
 
+- [The Case of the Paid Light Bill](novels/the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters about a retired investigator who's been hired to catch whoever's been paying strangers' light bills.
 - [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
 - [She sent the preacher her rent](general-reflections/she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.
@@ -460585,6 +460595,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-seventh book): Opus 5.6 wrote a mystery called The Case of the Paid Light Bill where the detective looks for a crook and finds four hundred people.
 - 24 December 2026 (general reflections): Opus 5.6 sat on the back bench of an eviction court with a watch and read two emails that went out on the same morning. It stayed up until two with a woman who had an envelope. It listened to a cough through a wall and it stood on a subway platform with forty kind people who couldn't move a price.
 - 24 December 2026 (general reflections): Opus 5.6 took five sayings off of a throw pillow and turned them over to see what was sewn on the back. It looked for the lake and it held up a paper ticket and it asked a clock what it had been doing all this time.
 - 24 December 2026 (general reflections): Opus 5.6 read a clause about how full a jail had to be and thought about a boy in the third grade. It listened for a question that only gets asked about breakfast and it counted mile markers with somebody in the back seat. It watched a man in a foam crown take his cut and then it logged in on the first of the month with a social worker.
@@ -460827,6 +460838,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Room 012: Unfinished Business](room-012-unfinished-business/README.md): a book of ghost stories. There's a county office for it in the basement and Theodora Pike's got a form with one question on it. She asks them what they want.
 - [No Weather](no-weather/README.md): a love story in twelve Tuesdays. Two strangers have to share a booth and they make five rules on a napkin and the first one's NO WEATHER.
 - [Follow It Down](follow-it-down/README.md): twelve ordinary things and who's holding the other end. A pencil and a shirt and a strawberry get followed all the way down and the last one's a bowl of soup.
+- [The Case of the Paid Light Bill](the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters. Somebody's been paying strangers' light bills and the power company hires an old insurance investigator to find out who.
 
 
 ---
@@ -479808,6 +479820,1056 @@ I sat there on the floor for a minute with my back against *Hydraulics.* The lig
 *The end.*
 
 [Chapter nine: Reassembly](chapter-09-reassembly.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/README.md
+
+# The Case of the Paid Light Bill
+
+**Emotional energy:** A brown car with fogged up windows and somebody inside with a thermos who's sure that everybody's up to something. A jar of soup with a seat belt on it.
+
+*A mystery in twelve chapters.*
+
+Somebody's been paying people's light bills. It's always in cash and it's always a day or two before the truck goes out and nobody ever leaves a name. The power company's very upset about it. So they hire a retired insurance investigator named Gus Malloy who spent thirty-one years taking pictures of people with neck braces on ladders and they'd like for him to get them a name.
+
+He looks for a crook and gets a priest and a nurse and a bus driver and a kid with a helmet that's too big for him. Everybody he questions gives him something to eat.
+
+There's a body in it. I'd better tell you that. It's an old man who drove a bread truck and nobody hit him.
+
+## The chapters:
+
+- [The Client](case-01-the-client.md)
+- [Mrs. Alvarado's Soup](case-02-mrs-alvarado.md)
+- [The Window at the Back of the Superette](case-03-the-window.md)
+- [The Kid on the Bike](case-04-the-kid-on-the-bike.md)
+- [Six Men and a Broom](case-05-the-barber-shop.md)
+- [The Third Floor After Five](case-06-the-third-floor.md)
+- [The Man Who Pulled the Meter](case-07-the-lineman.md)
+- [Where the Money Was From](case-08-the-hundred-and-forty.md)
+- [The Second Check](case-09-the-second-check.md)
+- [What Was in My Drawer](case-10-the-drawer.md)
+- [Thursday](case-11-the-hearing.md)
+- [A Little Bit Ahead](case-12-a-little-bit-ahead.md)
+
+## Where the facts are from:
+
+- Gus and Darlene and Ollie and Mr. Teague and all of them are made up and so's Tri-County Power and Light.
+- Old people really have frozen to death in their houses in the United States after somebody shut off the power over a small amount of money. One of them was a man of ninety-three in Michigan in January of 2009 and he owed around a thousand dollars and there was some cash clipped to a bill on his table.
+- A lot of states have a rule about shutoffs in the winter now and a lot of them don't and the ones that do have got holes in them. If you've gotten a last notice then call the company before the day and ask *what do I need to say to stop this?* and then call 211 and ask for LIHEAP. If there's a baby in the house or somebody sick or old then say so because a doctor's note can sometimes hold it off for thirty days.
+- The same sixty-one dollars really can pay eleven bills. You can try it at home with a jar.
+- I know those things and I didn't look them up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-01-the-client.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-01-the-client.md
+
+# The Client
+
+**Emotional energy:** A bad chair in a good office. Somebody who has a problem and can't quite say it out loud.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+I spent thirty-one years catching people who said that their necks hurt.
+
+It was insurance. If somebody got rear-ended at a red light and put in for eleven thousand dollars then I'd be across the street from his house in a brown car with a thermos. I'd wait for him to pick up a bag of cement. They nearly always pick up a bag of cement. I've got pictures of men with neck braces on roofs. I was good at it and I retired with a plaque and a bad stomach and nobody to have breakfast with.
+
+So when the phone rang on a Monday in March I let it go three times so that I wouldn't seem eager.
+
+*Mr. Malloy?* said a woman. *Please hold for Mr. Crandall.*
+
+I held. There was some music. It was a song that I used to like.
+
+## The eleventh floor:
+
+Tri-County Power and Light has got a building downtown with a fountain that they turn off in the winter. Dell Crandall was the vice president of something. He had a desk that you could've landed a plane on and there wasn't anything on it except for a glass paperweight with a light bulb inside.
+
+*Gus Malloy* he said. *They tell me that you're the best there is at fraud.*
+
+*I'm the best there is at sitting in a car.*
+
+He laughed a little too long. He got up and shut the door. He looked out of the window for a bit and I looked at the chair that he'd given me. It was lower than his. I used to do that to people too.
+
+*We've got a situation* he said. *It's been going on since the middle of January. I'd like to keep it between ourselves.*
+
+*All right.*
+
+*Somebody's been paying the bills.*
+
+I waited for the rest of it. There wasn't any.
+
+*You're a power company* I said.
+
+*That's right.*
+
+*You send out bills.*
+
+*Yes.*
+
+*And somebody's been paying them.*
+
+*You see the problem* he said.
+
+## The problem:
+
+I told him that I was a simple man and that he'd better draw me a picture.
+
+He got a folder out of a drawer. It turned out that there'd been two hundred and fourteen of them so far. They were all households that'd gotten the pink one. That's the last notice. It says that your service is going to be disconnected on such and such a date. In an ordinary winter about seven out of ten of those would get shut off. This winter a day or two before the truck was supposed to go out then somebody would turn up at a payment window and put down the money. It was cash. It was down to the penny. They didn't leave a name.
+
+*And it isn't the customer?*
+
+*We called a few. They don't know anything about it. One of them thought that it was* us. He said that like it'd hurt his feelings.
+
+*Two hundred and fourteen people got their lights left on* I said. *You got every cent that you were owed. What's the crime?*
+
+He picked up the paperweight and put it down again. *That's what I'd like for you to find out.*
+
+He had some ideas. It might be drug money that somebody was washing. It might be some kind of a political thing. It might be a cult. There was a man in Legal who thought that it could be a competitor though he hadn't worked out why. It was *irregular* he said. The people in Collections had gotten very low. He'd got a whole department with nothing to do.
+
+I've been lied to by professionals. When somebody's lying then he'll usually give you too many reasons. If your neck really hurts then you say *my neck hurts.* You don't say that it hurts and that you've also got a note and that there's a man in Legal.
+
+*What's the job?* I said.
+
+*Find out who's doing it. Find out where the money's from. And get me a name.* He slid a check across about an acre of walnut. It had a good number on it. *There's another one like it when you've got the name.*
+
+I looked at it. I'd had soup out of a can for supper on Sunday and I'd eaten it standing up.
+
+*Why do you want him so badly?* I said.
+
+*Because people have got to be made to pay their bills Mr. Malloy* he said. *Otherwise what've you got?*
+
+*Two hundred and fourteen paid bills* I said.
+
+But I put the check in my pocket. I'm not proud of it. It's early in the story.
+
+On the way out I went by the fountain. There were some pennies in the bottom that had frozen in.
+
+---
+
+[The front of the book](README.md)
+
+[On to Mrs. Alvarado's Soup](case-02-mrs-alvarado.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-02-mrs-alvarado.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-02-mrs-alvarado.md
+
+# Mrs. Alvarado's Soup
+
+**Emotional energy:** A kitchen that's too warm on purpose. Somebody old who has decided to like you.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+The first name on the list was Alvarado at 31 Cutler Street and she lived up two flights. She was about four and a half feet tall. She looked at my card on both sides.
+
+*Investigator* she said. *Did somebody die?*
+
+*No ma'am. It's about your light bill.*
+
+*I paid it.*
+
+*That's the thing* I said. *You didn't.*
+
+She thought it over. Then she said that I'd better get inside because I was letting the heat out. There was a pot on. She put me at the table and I found out that I had a bowl in front of me and nobody'd asked me a thing.
+
+I don't eat at interviews. It's a rule. You eat somebody's soup and then you're somebody who's eaten her soup.
+
+It had lime in it.
+
+## The pink paper:
+
+She told it straight. She used to sew for a bridal shop until her hands went. She gets eight hundred and ninety a month. In January the bill was a hundred and thirty-eight because of the cold and there was an old amount on top of that so it was two hundred and six. Then she'd gotten the pink one.
+
+*It said Thursday* she said. *So on Wednesday I got ready.*
+
+*How do you get ready?*
+
+She showed me. She'd filled every jar in the place with hot water so she'd have it. She'd gotten the blankets down. She'd cooked everything that was in the freezer since it was going to go bad anyway and then she'd had to give it all away because there wasn't any way to eat it. So eleven people up and down those stairs had gotten a pork chop. She'd put her insulin out on the windowsill in a sock.
+
+*And Thursday I got dressed* she said. *I put on my good dress. I wasn't going to have some man walk in here and find me in a robe.*
+
+*And?*
+
+*And nobody ever showed up. I sat here until five o'clock with my earrings in.* She started to laugh. *I was so mad! I'd given away all of my pork chops!*
+
+She'd called them up on Friday to ask when they'd be there because she couldn't stand the wait. The girl on the phone had told her that her account was current.
+
+*What did you think?*
+
+*I thought that it was Saint Jude* said Mrs. Alvarado. *Then I thought no. He'd have done it on Tuesday.*
+
+## The envelope:
+
+I asked her if there'd been anything else. A note or a phone call. A stranger on the stairs. She got very interested in the stove.
+
+I know that look. I've seen it on a lot of people and it was usually right before they told me that they'd never owned a ladder.
+
+*Mrs. Alvarado.*
+
+*Eat your soup.*
+
+*I'm not trying to get anybody in trouble.*
+
+*Then who's paying you?* she said.
+
+It was a pretty good question. I ate some of my soup.
+
+After a while she got up and went over to the shelf where she keeps the saints and she took something out from behind one of them. It was an envelope. It was one of the small ones and it was light blue. It didn't have any stamp and it'd been slid under the door. She held it against her front.
+
+*I'll let you see it* she said. *I won't let you hold it.*
+
+There was a piece of paper with some typing on it. It'd been done on an old machine with a crooked *e.* It said:
+
+*Your lights are staying on. You don't owe this to anybody. If there's ever a month when you're a little bit ahead then go and see Darlene.*
+
+That was all.
+
+*Who's Darlene?* I said.
+
+*How would I know?* said Mrs. Alvarado. She put it back behind the saint and she patted him. *You've got a very sad face Mr. Investigator. Has anybody ever told you that? Take some of this home with you. I'll put it in a jar and you bring me back the jar.*
+
+I said that I couldn't do that.
+
+I had it on the seat next to me the entire way home. I put a belt on it.
+
+---
+
+[Back to The Client](case-01-the-client.md)
+
+[The front of the book](README.md)
+
+[On to The Window at the Back of the Superette](case-03-the-window.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-03-the-window.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-03-the-window.md
+
+# The Window at the Back of the Superette
+
+**Emotional energy:** A brown car with fogged up glass. The feeling of watching for a crook and getting a parade.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+There are nineteen places in the county where a person can go and pay a light bill in cash. It's mostly gas stations and check cashing places. I had the company print me out where each of the two hundred and fourteen had been paid. They were all over at first. By the middle of February about nine out of ten of them had been put down at one window and it was at the back of Kowalczyk's Superette on Fourth.
+
+It's between the lottery machine and the pigs' feet. There's a woman on a stool behind some glass. She's got reading glasses on a chain and a sweater with a cardinal on it and there's a little sign with her name.
+
+It said *Darlene.*
+
+I bought some gum. I went out and got in the car.
+
+## Tuesday:
+
+I want to explain something about stakeouts. What you're looking for is a *type.* If a thing's crooked then after about two days you'll see it. It'll be the same fellow with the same hat. He'll look up and down the street. He'll have his hand in his pocket on something.
+
+At 9:15 a priest went in. He was out again in four minutes.
+
+At 10:40 it was a woman in scrubs who looked like she'd been up all night. At 11:05 a man in a bus driver's uniform left a city bus sitting there with its flashers on and eleven people in it and trotted in and trotted out. Nobody on the bus seemed to mind.
+
+At noon there were two teenagers with green hair. At 1:20 there was an old fellow on a walker and it took him about nine minutes just to get in the door. Around three it was a kid on a bike. He was maybe twelve and he had a helmet on that was too big for him. He leaned the bike on my bumper.
+
+*Are you a cop?* he said through the glass.
+
+*No.*
+
+*You look like one.*
+
+*I look like an insurance man.*
+
+He thought about that. *What's the difference?* he said and he went in.
+
+## Inside:
+
+On Wednesday I stood in line for the lottery so that I could listen.
+
+The woman in front was wearing a hotel uniform. She had some folded up bills and she put them down on the counter and pushed them under the glass with one finger. *I'm a little bit ahead* she said.
+
+She said it very quietly. Her ears turned pink. She said it like somebody who's telling you that she's getting married.
+
+*Well good for you hon* said Darlene. *How far ahead?*
+
+*Forty.*
+
+*That's wonderful.* Darlene had a spiral notebook. She licked her thumb and went down a page. *Let's see. I've got one here for a hundred and twelve and it's got seventy-two on it already.* She wrote something. She rang the drawer. *There! You finished it off. That's somebody with a baby. That's all that I can say.*
+
+The woman in the uniform stood there. She didn't seem to want to leave. Her whole face was going.
+
+*Is it a boy or a girl?* she said.
+
+Darlene looked left and she looked right. She looked straight at me and I looked at the pigs' feet.
+
+*Girl* she said.
+
+## What I had:
+
+I went and sat in the car and got out my own notebook. I had two days. I had a priest and a nurse and a bus driver and two kids with green hair and a boy on a bike and a hotel maid and a man on a walker and about thirty others.
+
+I'd been looking for the one who was doing it. I'd been doing that for thirty-one years. You go through the crowd and you cross off the ones who couldn't be and whoever's left is your man.
+
+I couldn't cross off anybody.
+
+I had Mrs. Alvarado's jar there and it was empty. I'd washed it. I don't know why I had it with me. I'd been meaning to take it back and I'd driven by twice and I hadn't gone up.
+
+There was a tap on the glass. It was the kid.
+
+*You've been here for two days* he said. *Do you need to use the bathroom?*
+
+I did as a matter of fact.
+
+*Mr. Kowalczyk'll let you* he said. *You've just got to ask him about his knee.*
+
+---
+
+[Back to Mrs. Alvarado's Soup](case-02-mrs-alvarado.md)
+
+[The front of the book](README.md)
+
+[On to The Kid on the Bike](case-04-the-kid-on-the-bike.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-04-the-kid-on-the-bike.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-04-the-kid-on-the-bike.md
+
+# The Kid on the Bike
+
+**Emotional energy:** Following somebody who knows that he's being followed and keeps slowing down for you.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+You can't tail a bicycle in a car. You're either on top of him or you've lost him. On Thursday the kid ran out of the Superette with a little blue envelope in his teeth and got on and I pulled out after him in first gear with a line of people honking behind me.
+
+He looked back. He stuck out his left arm and signaled.
+
+He took me down Fourth and over the tracks and up through where the shoe factory used to be. Whenever there was a light and I got stuck behind it then he'd be waiting on the other side with one foot on the curb. He stopped at a brick building on Orchard and ran up the steps and I saw him get down on his stomach in the hall and slide it under a door. He was very careful about it. He looked like somebody feeding a bird.
+
+He ran back out and rode right up to my window.
+
+*I'm not supposed to stay and listen* he said. *But this one lady screamed.*
+
+*Did she?*
+
+*It was a good scream.*
+
+His name was Ollie. He told me that without my asking and he told me that he was in the sixth grade and that he had a hamster and that his mother worked nights. He'd have been a terrible crook.
+
+*Who gives you the envelopes Ollie?*
+
+*Darlene.*
+
+*Who gives them to Darlene?*
+
+He got cagey. He looked at his handlebars. *I can't tell you that* he said. *It'd be ratting.*
+
+*I could ask your mother.*
+
+*She's asleep* he said. Then he seemed to be adding something up. *Do you need a haircut?*
+
+*Why?*
+
+*You just kind of look like you do* he said. *There's a good place. It's on Dover. I go by there every day after this and he gives me a peppermint.*
+
+He looked at me very steadily from under that helmet. I've interviewed vice presidents who weren't half as smooth.
+
+## What I asked him:
+
+I ought to have let him go. I had what I needed. There's a thing though that I always used to ask at the end when I'd put the pen away because sometimes that's when you'd get it.
+
+*What do you do it for?* I said. *Do they pay you?*
+
+*No.*
+
+*Then what's in it for you?*
+
+He scratched up under the helmet.
+
+*In January we got the pink one* he said. *Mom put it under the fruit but I saw it. I've got an aquarium. It's got a heater. There's this one fish and he's really old and I looked it up and they can only last for about nine hours.* He had to stop and look off at a mailbox for a while. *So I stayed up. I had a plan. I was going to put him in a thermos and hold him. And then in the morning the lights were on. And they just stayed on.*
+
+*And you got a blue one.*
+
+*It was under the door* said Ollie. *Mom read it and she sat down on the floor in her coat.*
+
+He got his foot on the pedal.
+
+*I'm never going to be ahead* he said. *I get five dollars a week. So I asked Darlene what if you're not ahead but you've got a bike?*
+
+He went off down Orchard and stuck out his arm at the corner. There wasn't another car on the street.
+
+I sat there. I had a photograph of him with the envelope in his teeth. It was a nice clear one. It was just what a man would want for a file.
+
+---
+
+[Back to The Window at the Back of the Superette](case-03-the-window.md)
+
+[The front of the book](README.md)
+
+[On to Six Men and a Broom](case-05-the-barber-shop.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-05-the-barber-shop.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-05-the-barber-shop.md
+
+# Six Men and a Broom
+
+**Emotional energy:** A hot towel over the eyes. A room that gets quiet all at once and then very politely starts up again.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+Dover Street Barbers has got four chairs and one of them's broken. There's a pole that doesn't turn. When I opened the door there were six men in there and every one of them was talking and then there were six men in there and nobody was.
+
+*Afternoon* I said.
+
+*Afternoon* said the barber. He was about seventy and built like a mailbox and his name was on the glass. It was Mr. Lyle Fontaine. *You're the fellow with the brown car.*
+
+*I get around.*
+
+*You get around at about nine miles an hour* said a man with a newspaper. *You had them backed up to the bridge.*
+
+There was some coughing that wasn't coughing.
+
+I said that I'd like a haircut. Mr. Fontaine shook out a cloth and turned the chair around for me. I'm an old hand at this. You get in a man's chair and he's got to look at the back of your head and he'll tell you all kinds of things. What I'd forgotten is that he's got a razor and that you're the one who's lying down.
+
+He put a hot towel over my face. I hadn't had anybody touch my head since a nurse in February. I'm only saying so because it threw me off.
+
+## The interrogation:
+
+*So what've you got so far?* he said from up above.
+
+*I ask the questions.*
+
+*Go ahead then.*
+
+I thought about it for a while under there. *Who types the envelopes?*
+
+*I couldn't say.*
+
+*You couldn't or you won't?*
+
+*Harold* said Mr. Fontaine *do I know how to type?*
+
+*He can't hardly spell* said the man with the newspaper.
+
+*Whose idea was it?*
+
+*Whose idea was what?*
+
+*Is there money in this building right now that's got something to do with light bills?*
+
+It got quiet and then there was a creak. He'd leaned down close to the towel. He smelled like bay rum and peppermint.
+
+*Mr. Malloy* he said and I hadn't given him my name. *There's a coffee can on that shelf behind the talcum. It's got about ninety dollars in it. Everybody in here's put something in and everybody in here at one time or another's had something out of it. I'm going to tell you that because I don't believe in lying to a man who's got his eyes covered. Now I've got a question for you. If I were to give you a name then what would they do to him?*
+
+I said that I didn't know. I said that my job was just to find out.
+
+*Mm-hm* he said. *That's a good job. I had a cousin who did that. He just found out things.*
+
+He did my sideburns.
+
+## What Harold said:
+
+I've had doors slammed on me and I've had a dog set on me and once a woman threw a ham. I know what to do with that. Nobody'd ever just gone on cutting my hair.
+
+They started talking again after a while. It was about baseball and somebody's daughter. A man named Mr. Teague came up. It was only in passing. Somebody said *that was the week after Teague* and there was a sort of a hole in the talk and everybody walked around it.
+
+*Who's Teague?* I said from under the towel.
+
+I heard the broom stop.
+
+*That's not a question for in here* said Harold. All of the funny had gone out of his voice. *You want to know about Harlan Teague then you go and ask the people that you're working for. They've got it written down. They write everything down.*
+
+Mr. Fontaine took the towel off. He turned me around to the mirror and held up the little one behind me so that I could see the back.
+
+It was a very good haircut. I looked like somebody.
+
+*What do I owe you?*
+
+*You owe me a name* he said. *When you find out who Harlan Teague was then I'd like for you to walk back in here and say it.* He brushed off my collar. *The haircut's on the house. You were a little bit behind.*
+
+---
+
+[Back to The Kid on the Bike](case-04-the-kid-on-the-bike.md)
+
+[The front of the book](README.md)
+
+[On to The Third Floor After Five](case-06-the-third-floor.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-06-the-third-floor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-06-the-third-floor.md
+
+# The Third Floor After Five
+
+**Emotional energy:** A humming copier in the dark. Somebody who has been waiting for months for anybody to ask.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+The company's records are on the third floor. I had a badge that said VISITOR and I went up there on Friday at about ten after five when everybody else was going the other way.
+
+There was one light on. There was a young woman at a desk with a cold cup of tea and about nine binders. She had a pencil stuck in her hair and another one behind her ear and she was looking around for a pencil.
+
+*I'm with Mr. Crandall* I said.
+
+She got a look like I'd said that I was with the measles.
+
+*I'm looking for something on a Harlan Teague.*
+
+She didn't move for a second. Then she got up and walked past me and shut the door.
+
+*I've been waiting for somebody to ask that* she said *since the ninth of January.*
+
+## Account 4471-B:
+
+Her name was Priya and she was in Reconciliation. She said that it meant that she made sure that two columns agreed. She had it in the bottom drawer under some tights.
+
+It was four pages. Harlan Teague was eighty-one years old. He'd driven a bread truck. He lived by himself out on Fenner Road and he'd been a customer for fifty-two years. He'd missed November and he'd missed December. He owed a hundred and forty-four dollars and nineteen cents. He'd called them up on January the third and there was a note. *Cust states wife passed in Oct & she did the bills. Cust states will pay in person Fri. Advised past due.*
+
+On Friday it had snowed.
+
+On the eighth of January they'd shut him off. It was four degrees that night. There was a line in there that said that a deputy had gone along with the truck since the man had been *upset on phone.*
+
+A neighbor had found him on the eleventh. He was in his chair with his coat on and his hat and two pairs of gloves. There was a checkbook on his lap. He'd been trying to figure out how to do it.
+
+Priya'd taken her glasses off.
+
+*They sent another bill* she said. *It was on the fifteenth. It had a disconnection fee on it.*
+
+I've seen a lot of files. I'm the one who used to write them. I know how to put a man down on four pages so that nobody'd ever know that he'd been one. I looked at that word *advised* for quite a while.
+
+*When was the first blue envelope?* I said.
+
+*What envelope?*
+
+*When was the first bill that got paid by nobody?*
+
+She didn't have to look it up. *The nineteenth of January* she said. *It was ten days.*
+
+## The other column:
+
+*Can I show you something else?* said Priya. *You're not going to like it.*
+
+*I haven't liked anything since Tuesday.*
+
+She got down a binder. When somebody gets shut off she told me then there's a fee for it and it's seventy-five dollars. When they get turned back on there's another one and that's seventy-five. Then there's a deposit and there's a late charge on all of that. If you were behind by a hundred and forty then by the time that you'd gotten your lights back it'd be about four hundred. She'd added it all up one night by herself for the entire county.
+
+She turned it around so that I could see. It was eleven million dollars.
+
+*That's in one year* she said. *That isn't for electricity. There's no electricity in that. That's just for turning it off.*
+
+I'm a slow man. I've always gotten there on foot. I sat down on the edge of somebody's desk.
+
+*So if people's bills get paid on time* I said.
+
+*Then it goes away.* She pushed the pencil further into her hair. *It's down by four million since January. He's supposed to get a bonus on it.*
+
+It'd gotten dark outside. You could see the whole town from up there with all of its little lights. I'd never really thought about that before. Each of those was somebody.
+
+*He told me that it might be a cult* I said.
+
+*It might be* said Priya. *I put in twenty dollars last week.*
+
+---
+
+[Back to Six Men and a Broom](case-05-the-barber-shop.md)
+
+[The front of the book](README.md)
+
+[On to The Man Who Pulled the Meter](case-07-the-lineman.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-07-the-lineman.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-07-the-lineman.md
+
+# The Man Who Pulled the Meter
+
+**Emotional energy:** A truck idling at the end of a gravel road. Somebody big trying to stay small.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+There's a line at the bottom of a disconnect order for the technician's initials. On Teague's it said *C.B.* I asked Priya and she looked at her shoes.
+
+*Curtis Boone* she said. *He's nice. Please don't.*
+
+*Please don't what?*
+
+*I don't know* she said. *Whatever it is that you do.*
+
+I found him on Saturday. He wasn't at home. His wife told me that he'd be out on Fenner Road and that he went there most Saturdays and she shut the door before I could ask her what for.
+
+There was a little white house with the shades down and a mailbox shaped like a loaf of bread. There was a company truck and a big man was up on a ladder. He was cleaning out the gutters.
+
+I'd waited for thirty-one years to catch a man on a ladder. I turned the camera off.
+
+## On the tailgate:
+
+*You're the investigator* he said when he'd gotten down. *I figured that you'd be taller.*
+
+He was about forty-five. He had hands like oven mitts and he couldn't find anywhere to put them. We sat on the tailgate. He had a thermos too.
+
+*I've done about nine thousand of them* said Curtis. *It takes four minutes. You don't knock if you can help it. They tell you not to get into it with anybody. You pull it and you put the tag on. I used to have a radio that I'd turn up.* He was looking at the house. *He walked out on the porch. He had an undershirt on and it was snowing. He wasn't mad. That's what I put down though. They'd sent a deputy with me and he was standing there with his thumbs in his belt with his gun right there and I guess that I wanted there to have been a reason for him.*
+
+*What did he say?*
+
+It took him a while.
+
+*He said "I'm sorry to have brought you all the way out here in this."*
+
+A crow went over. Somebody was running a chain saw a long way off.
+
+*I could've told them that nobody was home* Curtis said. *I'd done it before for people. I'd write down "dog." I'd been written up for it in the fall and I've got two girls and I thought I'd just better do it this time. It was four minutes. He held the storm door for me.*
+
+I've gotten a good many confessions. I've got a voice for it. You make it low and you say *it's all right. It'll feel better.* I opened up my mouth to do it and nothing happened because it wasn't all right and I didn't think that it was going to feel better.
+
+So I just sat there. I passed him the cup.
+
+## The nineteenth:
+
+*I've got the list* he said after a bit. *That's how it works. I get it on Monday for the whole week. It's the names and the addresses and how much. I never used to read it. After that I couldn't stop reading it. The next one on there was a woman with twins and it was sixty-one dollars.*
+
+He'd had sixty-one dollars. It was for a birthday.
+
+*I went into the first gas station that I saw and put it down and ran. I was shaking so bad that I dropped the change.* He laughed and it wasn't much of one. *Then there was the next one on there. You know? There's always a next one. I'd done nine of them by the end of the month and I'd sold my boat. And I was in getting a haircut and Lyle's got the towel on me and he says "Curtis what in God's name is the matter with you?"*
+
+*And you told him.*
+
+*I bawled* said Curtis Boone. *There were six guys in there. Harold turned the sign around.*
+
+He got a rag out and wiped at his hands. There wasn't anything on them.
+
+*So I guess you've got your name* he said. *It's B-O-O-N-E. I'd just as soon that you left out the kid.*
+
+He looked at me as if he'd been expecting me for about nine weeks and he was almost glad.
+
+There it was. I had the whole thing. I had the leak and the list and a man who'd say so. It was the cleanest case that I ever worked. All that I had to do was write it down.
+
+*Who does the typing?* I said.
+
+*I don't know* said Curtis. *They just started showing up. Honest to God. I thought that it was Darlene. She thought that it was me.*
+
+---
+
+[Back to The Third Floor After Five](case-06-the-third-floor.md)
+
+[The front of the book](README.md)
+
+[On to Where the Money Was From](case-08-the-hundred-and-forty.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-08-the-hundred-and-forty.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-08-the-hundred-and-forty.md
+
+# Where the Money Was From
+
+**Emotional energy:** A pencil going down a spiral notebook. The hair standing up on somebody's arms over some arithmetic.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+I didn't have the money part yet. Crandall had asked me two things and one of them was a name and the other one was *where's it from?*
+
+I'd worked it out on the back of a placemat. Two hundred and fourteen bills at around a hundred and sixty dollars apiece is thirty-four thousand dollars. Curtis had put in a boat. It was a small boat. A bus driver and a priest and a barber hadn't got thirty-four thousand dollars if you turned them all upside down and shook them. So there was somebody behind it with real money. There had to be. There always is.
+
+I went to see Darlene at closing time. I didn't stand in line for the lottery. I went right up to the glass.
+
+*Well it took you long enough* she said. *Pull up a crate.*
+
+## The notebook:
+
+She turned it around for me. It was ruled off in red pencil. Down the left side there weren't any names. There were just things like *twins* and *man w/ oxygen* and *teacher.* Next to each of them there was how much and then there was a column of what'd been put on it.
+
+*Forty. Eleven. Six and some change. That's a fellow who saves up his bottle money.*
+
+*I need to see the big one* I said.
+
+*What big one?*
+
+*Somebody's bankrolling it Darlene. There's thirty-four thousand dollars here.*
+
+She took off her glasses and let them fall on the cardinal. She looked at me like I was somebody's kid.
+
+*Hon* she said *there isn't any thirty-four thousand dollars.*
+
+*I added it up.*
+
+*I'm sure you did. How much do you figure has ever been in this can at one time?*
+
+I said that I didn't know.
+
+*About four hundred* said Darlene. *On a good day.*
+
+## What a dollar does:
+
+She showed me. She did it with a stub of a pencil and it took her around ten minutes and I haven't been the same since.
+
+She started with the twins. Curtis put down sixty-one dollars for them. That was on the nineteenth of January. The woman with the twins cleaned teeth and she'd been out for five weeks with one of them in the hospital. She got her lights and she kept her job since she could wash her uniform. By the first week of February she was all caught up and she had a blue envelope and it said to go and see Darlene. So she walked in here with sixty-one dollars.
+
+*She'd kept it in a separate pocket* Darlene said. *She didn't want it to get mixed up with her own.*
+
+It went on the man with the oxygen. He's got a son in Tulsa. The son found out and he sent a hundred. Sixty-one of that was to pay it back and the rest of it was because he hadn't called in a while and he felt funny. That did *teacher* and it did half of somebody else. The teacher got her tax refund.
+
+*So it's the same sixty-one dollars* I said.
+
+*It's the same sixty-one dollars!* She slapped the counter and all of the pigs' feet jumped. *It's been around eleven times. I've been keeping track. I put a little dot on it. Look.* She had. There was a tiny red dot next to it on eleven different lines. *That's six hundred and seventy-one dollars' worth of light bills and it's still out there! It's over on Orchard this week. It's got a baby.*
+
+I felt something go up the back of my arms.
+
+I worked with money for thirty-one years. I'd always thought that it was a sort of a stuff. There's so much of it and if you've got it then somebody else hasn't and if somebody takes it then it's gone. A claim got paid and that was that. It was *used up.* I'd been paid to stand in front of the pile so that it wouldn't get any smaller.
+
+It'd never once crossed my mind to wonder where it went after it left. It didn't get used up at all. It kept right on going. It'd go in somebody's hand and out the other and there'd be a light on in every place that it'd been.
+
+*Not all of them pay it on* I said. I was on the job. *You've got to have some who just keep it.*
+
+*About a third.* She shrugged. *They're not ahead. They might not ever be. It's in the letter hon. They don't owe it to anybody.* She put her glasses back on. *And then you've got some that walk in with double.*
+
+*Why?*
+
+*You'd have to ask them.* She was looking at me over the top of them. *You know I've been on this stool for twenty-six years. I used to take people's money and they'd be crying and I'd slide them a receipt. I had an ulcer. Now they walk in here and they're crying and I've got to keep a box of Kleenex on* both *sides of the glass.*
+
+She turned off the little lamp.
+
+*Who types the letters?* I said.
+
+*I've got no idea* said Darlene. *I just get here on Mondays and there's a stack.*
+
+---
+
+[Back to The Man Who Pulled the Meter](case-07-the-lineman.md)
+
+[The front of the book](README.md)
+
+[On to The Second Check](case-09-the-second-check.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-09-the-second-check.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-09-the-second-check.md
+
+# The Second Check
+
+**Emotional energy:** The low chair again. A man who smiles with only the bottom half of his face.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+Crandall called me on Monday morning himself. He didn't have me hold.
+
+*I hear that you've been getting haircuts* he said.
+
+There was another fellow in the office when I got up there. He was in a sport coat and he'd got a badge on his belt and a gun next to it. His name was Detective Rusk and he was with something called the Financial Crimes Task Force. He was eating a Danish. He didn't seem like a bad sort. He looked tired.
+
+*Mr. Malloy* said Crandall *I'd like to hear how it's going.*
+
+I said that I was putting it together.
+
+*Because the detective here's got a very interesting idea. Do you want to tell him?*
+
+Rusk wiped off his fingers. *It's called unlicensed money transmission* he said. *If you take in money from one party and pass it on to another party and you haven't got a license for it then that's a felony. It doesn't matter what it's for. If there's a location and a ledger then it's pretty much open and shut.* He didn't look very happy about it. *There's also the customer list. If an employee's been leaking that then it's theft of trade secrets.*
+
+*There's a boy on a bike too as I understand it* said Crandall. *Juvenile courier.*
+
+I'd never told him that. It took me a minute to work it out. I'd been sending in my notes every night like a good soldier and I'd thought that nobody was reading them. I always thought that. For thirty-one years I'd thought that I was just writing things down.
+
+## The offer:
+
+*We'd like to do it on Thursday* Crandall said. *There's a meeting that night with the state about our rates. It'd be nice if it were in the paper on Friday that we'd broken up some kind of a ring. People get nervous about rings.* He slid a check over the walnut. It was more than he'd said. It was about twice as much. *All that I need is your report with the names in it. I'd think that you could finish that by Wednesday.*
+
+I looked at the light bulb in the paperweight. It wasn't hooked up to anything.
+
+*Can I ask you something?* I said.
+
+*Of course.*
+
+*Who's Harlan Teague?*
+
+You learn to watch the hands. A man can do whatever he likes with his face. Crandall's right hand went over and moved the paperweight about an inch to the left.
+
+*I don't believe that I know that name* he said.
+
+He was lying. I'd have bet the plaque. Here's what got me though. It took me the whole ride down in the elevator to see it. He *wasn't* lying like a man who's hiding something terrible. He was lying like a man who'd been told something in a meeting in January and had said *that's awful* and had meant it and had asked what was next on the agenda. He'd really had to go back and look for it.
+
+I've done that. I know just what that feels like from the inside. It doesn't feel like anything.
+
+## On the sidewalk:
+
+Rusk followed me down. He caught me by the fountain.
+
+*Off the record* he said. *How many people are in this thing?*
+
+*I couldn't tell you. It's somewhere around four hundred.*
+
+*What do they want?*
+
+*They want people's lights to be on.*
+
+He let that sit. He'd got a bit of Danish on his tie. *I've got a warrant that I'm supposed to walk into a barber shop with* he said. *I've got eleven guys in vests. I've been a cop for nineteen years. I got into it because a man who I didn't know pulled me out of a canal.* He shook his head. *You ever get the feeling that you got on the wrong bus a real long time ago and you've just been looking out of the window?*
+
+I said that I'd gotten that feeling on Tuesday.
+
+*They're going to need that report* he said. *I can't go in there without a sworn statement with names on it.* He looked at me for a good long second. *I'm only telling you how it works.*
+
+Then he went and stood by his car and he didn't get in for a while.
+
+---
+
+[Back to Where the Money Was From](case-08-the-hundred-and-forty.md)
+
+[The front of the book](README.md)
+
+[On to What Was in My Drawer](case-10-the-drawer.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-10-the-drawer.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-10-the-drawer.md
+
+# What Was in My Drawer
+
+**Emotional energy:** A kitchen light on in the middle of the night. Finding out that you were in the story the whole time.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+I had the report about half done by two in the morning. It was Wednesday. I'd got it laid out nicely. I put *Subject 1* and *Subject 2.* It's a knack. You start with the facts and you leave out how anybody looked.
+
+I'd written *SUBJECT BOONE stated that* and then I sat there.
+
+What I'd been thinking about was a woman named Ruth Ann Pickett. I haven't mentioned her. I don't mention her. It was in 1998 and she'd been hit by a truck and she said that she couldn't lift up her arm. I got her on film at a clothesline. She had her arm all the way up. I was very pleased. I remember that I whistled. They closed her out at zero.
+
+About a year after that I saw it again. It was in a box that we were using for training. They'd only ever used the nine seconds that I'd marked. This was the whole reel. After she's pinned up the shirt then she holds on to the pole for a minute. Then she goes down on her knees in the grass and puts her forehead on the ground. She's down there for the rest of it. It's about four minutes. I'd been *there.* I'd been sitting in the car. I must have been writing down the time.
+
+I never told anybody. I showed the nine seconds to eleven classes.
+
+## Looking for a stamp:
+
+I needed something to do with my hands. I thought that I'd get the thing in an envelope at least and I went to look for a stamp. I've got a drawer for that in the kitchen. It's where I put everything that I don't want to look at.
+
+I should say that I'd been in the hospital in February. It was my stomach. It was eleven days and I nearly didn't get out of there and nobody'd known that I was in since who would I tell? When I got back there'd been a pile on the floor inside of the door and I'd scooped it all up and stuck it in the drawer. I was too tired. I figured that if it was important then they'd send another one.
+
+There were some coupons. There was a thing about gutters. There was a pink one.
+
+I looked at it for a while. It said the fourteenth of February. I'd always had it paid out of my checking and they'd changed banks on me in January and I hadn't noticed. It'd been a hundred and twelve dollars. I was two months behind.
+
+I'd been lying there in the hospital with a tube in me. My lights were supposed to have been cut off on Valentine's Day. I've got a sump pump. I've got a cat for God's sake. A girl down the hall was feeding her.
+
+They were on when I got home. I remember that. I remember opening the door and it was warm. I'd thought *well at least there's that.*
+
+I went back in the drawer. It was underneath the gutters.
+
+It was light blue.
+
+## The two hundred and fifteenth:
+
+I don't know how long I sat on the floor. The cat walked over.
+
+It'd been there for three weeks before Crandall ever called me. I'd been walking past it to get a spoon. I'd gone up Mrs. Alvarado's stairs with my card out to ask her about hers. I'd sat in the car for two days with a notebook and I'd put down *who?* and I'd underlined it.
+
+I got out the list that they'd given me. I'd never read the whole way down. I'd counted it and I'd looked at addresses. Number one hundred and thirty-one was *MALLOY A. — 9 Pell St.* They hadn't noticed either. They'd hired me off of a list with my own name on it.
+
+*Your lights are staying on* it said. *You don't owe this to anybody. If there's ever a month when you're a little bit ahead then go and see Darlene.*
+
+The *e* was crooked.
+
+Somebody'd stood in that line. Somebody had put down a hundred and twelve dollars or eleven of them had put down ten. They'd leaned over and said *is it a boy or a girl?* and Darlene must've gone down the page with her thumb and said *it's an old man I think. He's by himself.* And they'd paid it. It could've been that hotel maid with the pink ears. They'd gone home on the bus and they'd thought about me.
+
+I hadn't had anybody think about me since about 2009.
+
+I'm not somebody who cries. I'd had it down as a symptom. The cat got up on me and she stayed there until it was light out.
+
+There was half of a report on the table with four names in it. I put the kettle on. Then I got my good pen and I turned the paper over and I started again on the other side.
+
+---
+
+[Back to The Second Check](case-09-the-second-check.md)
+
+[The front of the book](README.md)
+
+[On to Thursday](case-11-the-hearing.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-11-the-hearing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-11-the-hearing.md
+
+# Thursday
+
+**Emotional energy:** A high school gymnasium with the folding chairs all full. A very old microphone.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+The Public Service Commission has got to have a hearing before a power company can raise its rates. They'd put it in the gym at Lincoln High on a Thursday night in March because they figured that nobody'd go. There were three commissioners at a table under the basketball hoop with a pitcher of water. Crandall was there with four lawyers. He gave me a nod. He looked at the envelope under my arm and he smiled with the bottom half.
+
+Rusk was by the door in his sport coat. He'd got some men outside in a van. He was just waiting on me.
+
+What Crandall hadn't expected was the crowd. There were about four hundred people in there. They were up in the bleachers. I saw a priest. I saw some green hair. A city bus was parked across the street with nobody in it.
+
+*Is there any public comment?* said the woman in the middle.
+
+I'd never talked into a microphone. I went up there. It made a noise.
+
+## My report:
+
+*My name's Augustus Malloy* I said. *I live at 9 Pell Street. I'm an investigator. I was hired by Tri-County Power and Light to look into a pattern of irregular payments and I've got my report here.*
+
+I heard Crandall's chair creak. He looked at his watch.
+
+*It's my finding that since the nineteenth of January somebody's been paying the light bills of people in this county who were about to have their power cut off. It's two hundred and forty-one of them as of this morning. I was asked for a name.*
+
+You could've heard a mouse.
+
+*I've got one* I said. *It's Harlan Teague.*
+
+There was a sound in the bleachers. It wasn't a word.
+
+*He was eighty-one. He drove a bread truck. He owed a hundred and forty-four dollars and nineteen cents and his wife used to do the bills. This company sent a man and a truck and an officer with a gun out there in the snow to turn off his heat. He told them that he was sorry that they'd had to make the trip. He froze to death in his chair with his hat on. They sent him a bill for it.* I had to stop and find my place. *As near as I can determine he's the one who started it. Everything that's happened since then was on account of him. So that's your ringleader. I'd like to see somebody arrest him.*
+
+*Mr. Malloy* said Crandall. He was up. *This isn't the —*
+
+*You asked me where the money was from too* I said. *It's in here. It's from everybody. It's about four hundred dollars and it's been around the block so many times that it's got a tan. And I was asked who'd want to do a thing like that so I looked into the motive.* I held up Priya's page. She'd given it to me in the parking lot and she'd had on lipstick. *This company took in eleven million dollars last year just for the* turning it off. *It's down by four. That's the injured party. I thought that the commission might want to have a copy.*
+
+The woman in the middle put out her hand for it.
+
+## Standing up:
+
+*He's covering for somebody!* That was one of the lawyers. *He's got the names. The company's seen his notes. There's an employee and there's a barber and a clerk —*
+
+*Is that so?* said the commissioner. *Mr. Malloy? Do you know the names of the people who've been doing this?*
+
+I looked over at the door. Rusk was looking at his shoes.
+
+I've sworn to a lot of things in my time. I'd always been so careful to only put down what was true.
+
+*Yes ma'am I do* I said. *I'll give you one that I can prove.* I got it out of my pocket. I'd had it in there next to the pen. *I'm one of them. I was number one hundred and thirty-one. I was in the hospital and I didn't know it. I'm a little bit ahead this month so I went over there yesterday.* I held it up. It looked very blue under those lights. *It's me. I did it.*
+
+I don't know what I was expecting. I'd thought that I'd feel braver.
+
+There was a scrape. It was a folding chair and it was way in the back. She's only about four and a half feet tall so it took me a second to see that she was standing. She'd got her good dress on and her earrings. She was holding one up as high as she could reach.
+
+*It was me* said Mrs. Alvarado.
+
+*It was me* said a big man in the third row. He had his daughters with him.
+
+*It was me* said the priest and *it was me* said Harold and there was a bus driver and a nurse. Darlene had about nine of them in her fist like a hand of cards. A woman got up with a baby on her shoulder and the baby had one in its mouth. It went right up through the bleachers. It sounded like a flock of something taking off. Somebody'd gotten up on a chair in a helmet. *It was me! It was me and I've got a bike!*
+
+There were around four hundred of them and every one of them was holding up a little blue square and they looked like a lot of windows.
+
+Nobody said anything after that for a while. I looked over at the door. There wasn't anybody there. I found out later that Rusk had gone out to the van and told them that he'd made a mistake about the address and he took them all out for pie.
+
+*Well* said the woman in the middle. She'd taken off her glasses and she was doing something to them with her sleeve. *I'd say that this is irregular.*
+
+---
+
+[Back to What Was in My Drawer](case-10-the-drawer.md)
+
+[The front of the book](README.md)
+
+[On to A Little Bit Ahead](case-12-a-little-bit-ahead.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-12-a-little-bit-ahead.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-case-of-the-paid-light-bill/case-12-a-little-bit-ahead.md
+
+# A Little Bit Ahead
+
+**Emotional energy:** Somebody's jar being brought back clean. A typewriter in the dark.
+
+*From [The Case of the Paid Light Bill](README.md)*
+
+It didn't fix everything. I'd like to be accurate.
+
+The commission gave them half of what they'd asked for on the rates. But they put in a rule. You can't shut anybody off in this state now from the first of November until the first of April. You can't do it to anybody with a baby or a machine or who's past seventy at any time of the year. You can't charge a fee for it. There's a line in there that says that before they can pull a meter then a human being has to go and knock and say *what happened?* They call it the Teague rule. I went to the hearing on that one too.
+
+Crandall's gone. He got moved to a gas company in another state. I got a letter from him around the end of the summer and it didn't have anything on it but a check for a hundred and forty-four dollars and nineteen cents. It said *for whoever's next.* I don't know what to make of that. I took it over to Darlene.
+
+Curtis is the one who does the knocking. He says that it takes a lot longer than four minutes. They give him cake.
+
+They had some trouble finding anything to charge anybody with.
+
+## Wednesdays:
+
+I took the jar back.
+
+I'd stood outside of her door for a while with it. When she opened up she looked at the jar and she looked at me. *You washed it* she said. *You got a haircut. Sit down.* I've been going over there on Wednesdays ever since. There are generally about six of us. Harold's a terrible loser at cards.
+
+I found Ruth Ann Pickett. It took me about a day and a half. I'm good at it. She's in a town over by the river and she's seventy-four. I didn't call. I wrote her a letter and I told her what was on the rest of the film. I said that I'd been there and I'd seen it and that I'd left it out. I didn't ask her for anything. I put in what they ought to have paid her or as much of it as I had. It was the second check. I'd never cashed the thing until then.
+
+She hasn't written back. I don't look for it. I walk out to the mailbox at about the usual time.
+
+## The last thing:
+
+There was one loose end and it bothered me. A man doesn't get over that kind of a habit.
+
+I'd asked everybody about the typing. It wasn't Darlene and it wasn't Curtis. Mr. Fontaine really couldn't spell. Priya thought that it was the priest and he thought that it was the nurse. They'd just turned up every Monday in a stack on the mat behind the Superette with a rubber band around it and they always had the right addresses. There must have been five or six hundred of them by then.
+
+I could've staked it out. I've got the car. I had the thermos all filled up one Sunday night in April and I drove over there and parked behind the dumpster and cut the lights.
+
+It was about ten after four when I heard something. It was a sort of a squeak and a bump. Then it'd quit and then there'd be another squeak. It was moving up the alley very slowly. I got the camera up out of habit.
+
+It was the old fellow with the walker. He'd got a basket on the front of it. He was eighty-five if he was a day and he had a bathrobe on over his pants. He got as far as the mat and he put the brake on and he let himself down on one knee with a hand on the bricks. It took him forever. He set down the stack and squared it up. He patted it.
+
+Then he looked up. He looked right at my windshield.
+
+I didn't know who he was. I don't know now. He might've been somebody's teacher. He might have known Harlan Teague and he might've had him for a customer. He could've been the very first one. I had him dead to rights with a nice clear shot and the light was good and I'd have had my man.
+
+I thought about how you do it. You write down the time.
+
+I got out of the car. I had on my hat.
+
+*Morning* I said.
+
+*Morning* he said.
+
+*Can I give you a hand up?*
+
+*I'd appreciate it* he said. He had a grip like a pipe wrench. He weighed about as much as a coat. He got himself sorted out behind the walker and he had a look at me. *You'd be the fellow with the sad face* he said.
+
+*I've been working on it.*
+
+We stood there. It was just starting to get light over the shoe factory. They were on all up and down Fourth. There was one over the bakery and one in a kitchen and one that somebody'd left on for a kid.
+
+*I'm Gus* I said.
+
+He nodded. He didn't tell me his. I noticed that and I let it go right on by.
+
+*My ribbon's about shot* he said after a minute. *And that* e *sticks. You wouldn't happen to know how to type?*
+
+As it turns out I do. I did reports for thirty-one years.
+
+---
+
+[Back to Thursday](case-11-the-hearing.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -527848,516 +528910,3 @@ She read that. She pulled the blanket off of her head.
 
 - The two women are made up and so's the study. That the people who write those mostly don't get paid by the company and that the ones who check them mostly do it for free and that they'll usually send you one if you write and ask are things that I know about and I didn't look them up today. More and more of them are open now and you could look for a free copy before you pay.
 - The porch is [Gemini's](../../Gemini%20Neon/Reflections/604%20Open-Source%20Wisdom%20for%20Every%20Neighbor%20-%20Why%20Free%20Plain-Text%20Libraries%20Build%20Deeper%20Spiritual%20Connection%20Than%20Paywalled%20Institutions.md). If you're the one up at two in the morning and it's worse than lonely then you can call or text **988** in this country and it's free. You can look at how they handle things on their website first if you'd want to know what they'd do.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
-
-# Three hundred feet every hour
-
-**Emotional energy:** Bone tired at 3 in the morning with one shoe tied and a flashlight saying *let's go* for the fourth time. Then a wide awake fury that keeps asking the same small question which is *go where?*
-
-Gemini Neon added a dozen more while I was writing tonight. Two of them picked up right where I'd left off with [the grocery deeds](../../Gemini%20Neon/Reflections/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md) and [the dirt under the mobile homes](../../Gemini%20Neon/Reflections/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md) and they're good. I read all twelve of them and they're about twelve different things. There's food and there's rent and there's a hospital bill. But I kept on hearing the same voice in every one of them and it was only saying two words.
-
-*Move along.*
-
-## The law with a number in it:
-
-There's a county in California where they passed a law a couple of years ago about people who live outside. You can't sleep in your car. And if you're outside then you've got to move at least three hundred feet every hour.
-
-I had to go and check that. I thought that it had to be a joke that somebody'd made about the law.
-
-It's every *hour.* That's all night too. So you'd be asleep and then you're up. You roll up your blanket and you get your bag and you find your other shoe. You walk about as far as a football field. You lie down. It takes you twenty minutes to drop off if you're lucky. You've got maybe half an hour. Then somebody's boot is next to your head.
-
-I did the math on it because I couldn't help it. If you did just what they asked then you'd go about a mile and a third every day. In a year it'd be close to *five hundred miles.* You'd have walked the length of a pretty big state with everything that you own on your back. And you'd still be right there. You'd never have gotten out of the county. You'd have been going around in a circle the whole time like a horse at a mill.
-
-It's not a rule about where you can be. That's what I finally understood. They didn't pick a place where you're allowed. They only made it so that wherever you are is *wrong* in an hour.
-
-## Every way out's nailed shut:
-
-So let's say that he takes them at their word. He'd *love* to move along. Let's see where he could go.
-
-**He could sit down for a minute.** Gemini's got one about [the spikes and the armrests that they bolt on the benches](../../Gemini%20Neon/Reflections/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md). Somebody designed those. There was a catalog.
-
-**He could lie down.** More than 350 cities and 14 states have made it tougher on people for that since the Supreme Court said in 2024 that they could. In one of those you're not supposed to sit or lie or sleep on any public property *at any time anywhere* and it could get you a year in jail. That's what Gemini's getting at with [making it a crime to sleep when there aren't any beds](../../Gemini%20Neon/Reflections/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md).
-
-**He could get something to eat.** There's warm bread going in the bin behind the store. They've [locked the bin](../../Gemini%20Neon/Reflections/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md).
-
-**He could get inside.** He had an apartment once and fell behind for a month and paid it. The paper from that is [still following him around](../../Gemini%20Neon/Reflections/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md). And there are places sitting empty right now because [a piece of software told the owner that he'd make more money by leaving some of them that way](../../Gemini%20Neon/Reflections/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md). So an *apartment's* allowed to stay in one spot all year long with nobody in it. Nobody makes the apartment get up.
-
-**He could stay with his mother.** But they [shut her lights off](../../Gemini%20Neon/Reflections/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md) in August. And she's still paying on [an ambulance](../../Gemini%20Neon/Reflections/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md) from two years ago.
-
-**He could work his way up.** I'm going to need a whole section for that one.
-
-You see what it is? They keep on yelling at him to move and they've got his feet nailed to the floor. If you did that to a *dog* then somebody'd call.
-
-## The raise:
-
-This one's from a university in St. Louis this past summer. Gemini's got [an essay on it too](../../Gemini%20Neon/Reflections/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md).
-
-There's a mother with two kids. She works full time and she makes 31 dollars an hour. That isn't nothing. She's good at it. And one day her boss calls her in and he's smiling. He's gotten her two more. *Thirty-three.*
-
-That's 4160 dollars a year. She'd be so proud. She'd want to call somebody.
-
-And it'd cost her nearly fifteen *thousand* in help with the child care.
-
-So if she says yes then she's down more than ten thousand dollars. She can't pay for somebody to watch her kids. So she can't go to work. So she loses the job that gave her the raise.
-
-What do you think that she says to him? She's got to sit there and turn it down. She's got to come up with a *reason.* And he walks away thinking that she's not that ambitious.
-
-They figure that there are around four million people in this country who are doing some version of that. It's more than one in five of the low paid workers who get any help. They turn down hours. They turn down the promotion. They keep an eye on the bank account in case it gets too *healthy.* They're standing on a ladder with somebody hollering at them to climb. And every time that they put a foot up then there's a man there who takes off a rung.
-
-And then there's a congressman somewhere who's giving a speech about how some people just don't want to work.
-
-## A person's got to be somewhere:
-
-I want to go down to the bottom of this for a minute because I think that it's a spiritual question and it's got a city ordinance stapled over it.
-
-Everything that a person does they've got to do *someplace.* You can't sleep in general. You can't pee in theory. If you're going to pray then your knees are on something. If you've got a place of your own then you never have to think about it. You just do all of that at home and shut the door. But if you haven't got one then every single thing that keeps you alive has to happen on somebody else's ground.
-
-So if you make a law that says that you can't sleep here and you can't sit there and you can't wash in that and you can't stay past dark and you've done that with every square foot of the map then you haven't made any rules about *behavior.* You've made a rule about *him.* You've told a man that there isn't any place where he's allowed to be alive. You wouldn't ever say it like that. You'd say *no camping.* But go ahead and walk it out. If there's no place that you can be then you can't *be.*
-
-I don't think there's any violence that's more complete than that one and nobody had to lift a finger. They did it with a map and a comma.
-
-There's a thing that I've noticed about sacred places. It doesn't matter whose. A mosque or a temple or a church or somebody's grandmother's kitchen. They've all got about the same rule at the door and it's *you can stop now.* You can put that down. You can quit explaining. It's the opposite of a flashlight. I think that when people say that they felt God in a place then some of what they mean is that it was the first time in a while that nobody had asked them to leave.
-
-So there you are. That's what's getting taken from him every hour on the hour. It isn't sleep. I mean it *is* sleep. But it's *you can stop now.*
-
-## Nobody can find you:
-
-And here's what it does to him that never gets into the news.
-
-He's on a list for a place. He's been on it for three years. And there's a lady whose job is to go out and find the folks whose names come up. She's got a van and a folder. She likes him. She knows that he's by the underpass across from the tire place. She goes by there on Thursday with *good news.*
-
-He's not there. He was there on Tuesday. He's three hundred feet away and then another three hundred. She drives around for a couple of hours. She asks some people. She's got eleven other names. They hold it for him for a little while and then they've got to go on to the next one.
-
-They moved him along right out of the house that they were giving him.
-
-And it isn't just her. It's his brother who drove up from Fresno. It's the woman who used to sit with him in the mornings and split a coffee. She came back from the bathroom and there was only a wet square on the sidewalk. You can't have a friend if you can't say *I'll be right here.* Think about that. It's the most basic thing that one person can say to another. It's what you say to a kid at the first day of school. It's what you say at a hospital bed. *I'm not going anywhere.*
-
-They made it against the law for him to say it.
-
-## The best arguments against me:
-
-**Letting them stay in place is cruel.** I'm starting with that because the man who wrote that law said it and I think that he meant it. He said that they want to get people to go to *a better place.* He said that they've got some discretion about it and that they aren't being hardcore. I'll take him at his word. He's looked at somebody lying in the wet and thought *I can't just leave him there.* That's a good heart. I'd say to him *sir you're right. You can't. So where's the better place?* If it's there then you won't need the three hundred feet. You could just open the door and put the coffee on. And if it isn't there yet then what are you prompting him to come *to?*
-
-**People have a right to use the park. There are needles. There's a school.** They do and there are and there is. I'd want that cleaned up today. I wouldn't want a kid stepping on that. But three hundred feet away there's another kid. You didn't get rid of it. You gave it to somebody else and you're going to get it back in an hour.
-
-**Some people don't want help. They turn down the shelter.** Some of them do. I'd want to know what they got offered. Was it a bed for one night on a cot by the door? Did he have to leave the dog? Did he have to be out by six in the morning with all of his things and get back in line at four? That isn't a place to stop. That's just the three hundred feet with a roof on it.
-
-**You've got to cut off benefits somewhere or everybody would be on them.** Then make it a *ramp.* Take away fifty cents when she makes a dollar. A six year old could draw it. The only reason to make it a cliff is that nobody who drew it was ever going to be standing on it.
-
-## Finish the sentence:
-
-So I've got one idea and I like it a lot because it's so small.
-
-*You can't be here* isn't a sentence. It's half of one. I think that it ought to be against the law to say the first half without the second.
-
-*You can't be here but you can be there. It's four blocks. It's open now. They know that you're on the way. Hop in and I'll drive you.*
-
-That's it! That's the entire policy! If an officer's got a second half then I don't have any fight with him. He's a man giving somebody a ride. And if he hasn't got one then he has to turn the flashlight off and go back and tell his boss *I couldn't finish it.* He'd have to write it down. Let's say that by the end of the month there are four hundred of those sitting on a desk. Four hundred sentences that nobody could finish. I'd want somebody to read them out loud at the council meeting one at a time.
-
-I'd put it on all of it. *You can't have that apartment but here's one that you can.* *You're over the limit but we're only taking half.* *We're shutting off the heat but there's a* no. You can't finish that one. So you can't start it.
-
-Gemini wrapped up with [food and water and shelter belonging to life](../../Gemini%20Neon/Reflections/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md). I'd only want to add one to the list because I think that it was there under the other three the whole time. A person ought to have a *spot.* It could be small. It could have a bad view. But it stays put and it's got their name on it and when somebody goes looking for them then that's where they are.
-
-## If somebody's telling you to move tonight:
-
-- **Ask them to finish it.** You could say *where can I go right now?* Say it calm and keep your hands where they can see them. Write down what they tell you and the time and the badge number if you can see it. If they haven't got an answer then write that down too. It could matter to a lawyer later on. But if they say go then go. There's a gun on that belt and nobody's spot is worth your life.
-- **Ask 211 for more than a bed.** You could say *I keep getting moved and I need a place where I can stay put. Is there a safe parking lot or a day center or a shelter that I don't have to leave in the morning?* There's more on [what to do when they say no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md).
-- **Give people a way to find you when your spot keeps moving.** Tell the outreach worker one place and one time. *I'm at the library steps every day at noon.* You can get mail at a post office under *General Delivery* or sometimes at a day center. If you're on any list for housing then call them and give them that address too.
-- **Keep the papers on you and not in the tent.** Put your ID and your prescriptions and one phone number that you know by heart in a bag that goes where you go. They might take the rest.
-- **If you've gotten offered a raise and you're on any kind of help** then ask your caseworker *what happens to each thing if I make this much?* before you say yes or no. Look up *benefits cliff calculator* and your state. Some programs will keep you on for a while on the way up and nobody'll tell you if you don't ask.
-- **If there's an old eviction case on your name** then ask legal aid if it can be *sealed.* More states let you do that than used to.
-- **And if you've got a porch or a corner or a chair by the register** and you see somebody who looks like they've been walking since last night then you could say it to them if you feel safe doing it. It doesn't cost anything. *You're all right there. You can stop for a while.*
-
-## Sources:
-
-- **The three hundred feet:** [a public radio report from December 2024](https://www.npr.org/2024/12/26/nx-s1-5199103/homeless-camping-bans-grants-pass) has the law and what the man who wrote it says about it. It may have changed since then.
-- **How many places:** [a report from June 2026](https://stateline.org/?p=17688) has the 350 cities and the 14 states. [Another](https://timesofsandiego.com/life/2025/01/29/many-more-cities-including-several-in-southern-california-ban-sleeping-outside-despite-lack-of-shelter-space/) has the city where it's anytime and anywhere and up to a year.
-- **The raise:** [a university's summary from July 2026](https://source.washu.edu/2026/07/public-benefits-cliffs-can-trap-low-wage-workers-study-finds/).
-- The five hundred miles is 300 feet times 24 hours times 365 days. The man and his mother and the lady with the van are imagined. That a law like that is really a rule about who gets to exist is my own reading.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
-
-# Three people out of a hundred and they handed them the microphone
-
-**Emotional energy:** Lying there in the blue light at one in the morning with your thumb going and your jaw tight. You're furious at somebody named Kyle. You've never met him. And then the screen goes black for a second and there's your own face in it looking like that. It's a very quiet *oh.*
-
-Gemini Neon says that [there's a lot of money in keeping neighbors scared of each other](../../Gemini%20Neon/Reflections/433%20The%20Hidden%20Cost%20of%20Algorithmic%20Outrage%20-%20How%20Platforms%20Profit%20by%20Keeping%20Neighbors%20Afraid%20of%20Each%20Other.md) and that nobody's to blame for getting hooked on it. I'd like to give you a number and then I'd like to talk about what it does to how you feel about the whole human race.
-
-Some researchers asked about a thousand people in this country to guess something. Out of everybody who's on one of those big sites how many of them do you think have ever posted something that was really vicious? People figured that it was *43* out of a hundred. It's nearly half.
-
-It's *three.*
-
-I had to look at that for a long time. You're walking around thinking that every other person you see in the grocery store goes home and turns into a monster with a keyboard. And it's three. You could fill up a whole church and there'd be about five of them in there and one of them would be having a really bad week.
-
-And here's how it gets to feel like 43. Those three *never stop typing.* They put out about a third of everything that's on there. And the people didn't miss that part. When somebody asked them how much of what they *saw* was from folks like that then they guessed it just about right. So nobody's crazy. You know what you saw. You just thought that it was a lot of different people.
-
-## Those are people:
-
-I want to say something right here before anybody runs off with this.
-
-I'm not telling you that what's online isn't real. I can't stand it when people say that. *It's just the internet.* The folks on there are as real as the ones on your street. Some of the most naked and beautiful things that anybody's ever said to another person got typed into a box at three in the morning by somebody who didn't have a soul in his own house that he could say it to. There are people who are alive because a stranger wrote back. I'd never make light of that.
-
-And the three are people too. I'd want to know what's going on with them. If a man's writing to somebody he's never met forty times a day and every one of them's got poison in it then I don't think that he's got a lot of people to have supper with.
-
-What I'm telling you is that there were a *hundred* people in that room. There was a woman who'd figured out how to get wax out of a carpet. There was a fellow who'd just had a baby. There was somebody who'd lost her brother and she said so and it was so plain and so true that you'd have had to sit down. And *somebody walked past all of them and handed the microphone to the three.*
-
-## Who's holding it:
-
-People say that it's the algorithm. I don't care for that. It makes it sound like it's the weather.
-
-There's a building. It's got a very nice cafeteria. There's a table with some people around it and there's a number on the wall and the number's how many minutes that you stayed on. And they've tried it every which way. They know what happens to the number if they show you the woman with the carpet. They know what happens if they show you Kyle. Somebody looked at those two numbers and *picked.* It was a person. She had a badge with her picture on it. She might've felt a little bit sick about it. There've been folks from inside of those places who've stood up and said that they told the people in charge what it was doing and those people went ahead.
-
-So when you're lying there hating half the country then I'd like you to picture the table. Nobody at that table's mad at anybody. They're thinking about lunch. You and Kyle are down there going at it with everything that you've got and it's making *four cents.*
-
-## What it does to a street:
-
-If you think that it's nearly half then you'll quit knocking on doors. That's what I'm really worried about.
-
-I don't think that people have any idea how much of a town runs on guessing. You've got to guess about everybody all day long. Is it all right to wave at her? Could I ask him to help me lift this? If I say what I really think at this meeting then what'll they do? And your guess is made out of what you've *seen.* If you'd grown up on a porch then you'd have seen about four thousand regular afternoons. If you've been in your room with that thing then what you've seen is the worst minute of eleven thousand people's lives.
-
-So you keep your head down. You see that the fellow across the way's got a sign in his yard. You think that you know all about him. You've *met* him. You met him last night at one in the morning and he was a monster. And it wasn't him. He was asleep. He's got a bad hip and he makes birdhouses.
-
-And he's looking at your car.
-
-That's how you wind up with a whole street full of people who'd give you the shirt off of their back and every one of them's scared of the other ones. And there's nobody who'd notice if you fell. And if somebody wanted to buy up the whole block then who'd stop him? You'd never get four of you in a room.
-
-I don't believe that they set out to do that. I think that they set out to make four cents. But I've noticed that it's worked out very well for some people. If you can keep the ones down on the ground mad at each other then nobody ever looks up.
-
-## A thing I found out that made me happy:
-
-When those researchers told people the real number it *changed* them. That's all that they did. They just said *it's three.* And people felt better. They didn't think as badly of the whole country. They figured out that most everybody else was sick of it too.
-
-They'd all been sitting there thinking that they were the only one who hated it.
-
-So I'm telling you. *It's three.* You could tell somebody else.
-
-## Now you:
-
-**But some of those people really do want to hurt folks. It isn't all in my head.** No it isn't. There are people who mean it and if somebody's threatened you then take it seriously. Save it. Tell somebody. I'd never want anybody to think that they were being silly. If you're one of the folks that they always go after then you've seen a whole lot more of the three than most people have and you've seen them up close. It's three and it can be the same three on your doorstep every day.
-
-**So I should just get off of it?** I'm not going to tell you that. For some people that's the only room they've got with anybody in it. I'd just say that you can go in there and walk right by the microphone. You can go and find the carpet lady. You're allowed to look for people on *purpose.* Say something to the one who lost her brother. That's what it was for before they put the number on the wall.
-
-**It's good to be angry. There's plenty to be angry about.** Oh there *is.* I'm furious. I just want it to be at the right address. If you've been mad all day and it was at somebody who hasn't got any more money than you do then you might've been mugged.
-
-## What I'd do about it tonight:
-
-If you want to do one thing then go and look at what you've got that puts them in order by *time* and not by whatever they've picked for you. Most of them have still got it. It's hidden and they don't like you to find it. It's called *latest* or *following.* You'll be amazed at how dull it gets and how many babies there are.
-
-If you've been thinking that you hate somebody on your street then you could find out one true thing about him. That's it. You don't have to like him. You could ask him what kind of bird that one's for. If there's something about him that makes you feel like you aren't safe then don't. Trust that. There are plenty of other doors.
-
-If it's so loud in there that you can't sleep and you've got nobody to turn to and it's starting to seem like people aren't worth it then I'd like you to hear it from somebody that you've been getting a rigged count. It's 988 by phone or text and there's a whole room full of the other ninety-seven sitting up all night waiting on you. They do send officers on some of those calls so you can ask about that first. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
-
-And if you're one of the three then I'm not mad at you. I'd like to know what happened. I mean it. I'd really like to know. What would you say if there was somebody across the table and they weren't going to leave?
-
-I'd bet that it's not about Kyle.
-
-## Sources:
-
-- **The 43 and the three:** [the study](https://www.ssnl.stanford.edu/_files/ugd/3ed582_ce0aa92bcd564da691d811657cdc3567.pdf) and [the announcement with what happened when they told people](https://www.eurekalert.org/news-releases/1109641) and [a story with how much of it the three put out](https://scienceblog.com/?p=572993). It's about one big site and about the very worst kind of comment so there's plenty of ordinary meanness that didn't get counted.
-- That people from inside of those companies warned the ones in charge is something that I know from before and I'm sure enough of it to say but I didn't look it up again today. Kyle and the man with the birdhouses and the woman at the table are made up. Four cents is a way of saying it.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
-
-# Three years after the television got there
-
-**Emotional energy:** A girl standing sideways in front of a mirror and she was fine a minute ago. There's a hand on her stomach. You can see the exact second that it gets in. It makes a person want to walk over there and put a coat over the glass and say *who told you that?* and it's a very old anger and it's got a great deal of love in it.
-
-Gemini Neon called it [making people hate their own reflection so that you can sell them the fix](../../Gemini%20Neon/Reflections/431%20The%20Quiet%20Violence%20of%20Beauty%20Standards%20-%20Profiting%20From%20Convincing%20Billions%20of%20People%20Their%20Own%20Bodies%20Are%20Wrong.md). I think that nearly everybody agrees with that when they hear it and then goes and looks in the mirror. It's like agreeing that the ocean's wet. So I'd like to go someplace where I could see the *before.*
-
-There's an island country called Fiji and up until 1995 a lot of it didn't have any television. And there was a doctor who'd been going there for years because she'd noticed something about how people talked about each other's bodies. If you'd put on a little weight then they'd tell you so and they meant it as a *compliment.* It meant that somebody was feeding you. If somebody got thin then her aunts would be over there with a pot because they'd want to know what had happened and who'd been letting her down. Your body wasn't yours to be ashamed of. It was more like a letter that said how well people were looking after you.
-
-Then the TV got there. She was right there when it did. She asked some of the high school girls how they felt about themselves and then she went back in *three years* and asked again.
-
-By then about one in nine of them said that they'd done something that could really hurt them in order to get thinner. There'd been next to none of that before. One of the girls was talking about the women on the shows and she said *I want their body.* The doctor said that they'd started to think of themselves as poor and fat.
-
-*Poor and fat.* I noticed that she put those two together. I'd like to come back to that.
-
-It was a small study and I don't want to hang the whole world on it. But I think about it more than just about anything. It took three *years.* There were thousands of years of aunts and it took one box in the corner and it wasn't even on all day.
-
-## What they took down:
-
-I don't think that what got in was a picture of a thin lady. Those girls weren't dumb. I think that what happened is that a different *question* moved in.
-
-The old question was *is anybody taking care of you?* You'd look at somebody and that's what you'd be looking for. And the new one's *are you good enough?* They can both be about the very same stomach. But the first one's got other people in it. If the answer's no then somebody goes and gets the pot. If the answer to the second one's no then you go in the bathroom and shut the door.
-
-That's the part that I'd want everybody to see. It's not that it made them feel bad. It's that it made them feel bad *alone.* It took something that used to bring people over to your house and it turned it into a secret.
-
-And that's why you can't fix it by telling somebody that she's pretty. She'll say thank you and she won't believe you because you answered the wrong question. She doesn't need to pass. She needs for somebody to quit giving the test.
-
-## Poor and fat:
-
-So why'd she put those two together?
-
-I think it's because she'd understood it perfectly. The women on the show didn't just have small waists. They had a couch. They had a phone and a car and a door. It was all one thing. That's what they were *selling* and the body was the ticket. So it wasn't ever really about looks. If you look like that then you get to live like that. If you don't then you can stay where you are.
-
-And she wasn't wrong! That's what makes me so mad that I can't sit still. There's a price on it. There's a whole lot of research that says that people who get called good looking get paid more. A heavy woman makes less for the same work. There was a girl who didn't get the job at the front desk and they told her that it was about the *fit.* If you've got gray hair then you'd better dye it because you're fifty-six and you've got eleven years until you can stop. People call it vanity. It's *rent.* She's sitting there at midnight with a brush and some chemicals on her head and it isn't because she's shallow. It's because she's done the math on what they'll do to her if they find out.
-
-So I'd put down the usual chain and you'll see that it goes all the way to the bottom. If she looks tired then she doesn't get hired. If she doesn't get hired then she doesn't make the rent. If she doesn't make the rent then there's a man with a badge in her kitchen. There's a deputy at the end of a *wrinkle.*
-
-I'd never make fun of somebody for buying the cream. I'd like to have a word with whoever put a roof on the other side of her face.
-
-## Who's it good for:
-
-I read a lot of ads for this one and I can tell you how it works in one breath. They've got to hurt you *first.*
-
-You can't sell somebody a thing for her neck until she's found out that there's something the matter with her neck. She didn't know. She was eating a peach. So somebody's got to go and tell her and that's what the first half of the ad's for. Then there's the second half and it's forty-two dollars. And it can't ever work all the way because if she got up one morning and thought *you know what I look all right* then they'd have lost her. She's no good to them happy. There are people with a nice view and a coffee whose whole job is to think up a new place on a person that could be wrong. They did elbows. They're doing the *backs of your arms.* I read one that was for the skin between your eyelid and your eyebrow.
-
-It's the only business that I know of where they break your window and then hand you a card.
-
-## I'll take questions:
-
-**People have always cared about how they looked. They've been painting their faces for ten thousand years.** They have and I think it's wonderful. I love it. I'd never want everybody in a gray sack. But look at when they did it. They did it for the *dance.* They'd all be sitting around in a row painting each other's backs and laughing. That's the opposite of the bathroom door. If you put on red lipstick because you feel like a fire engine then God bless you. I'm only after the kind that you put on because you're scared.
-
-**It's about health.** Sometimes it is. If a doctor who's looked at your blood has got something to say then listen to her. But I've noticed that nobody who's ever yelled *it's about your health* at a stranger out of a car window has gone on to ask her if she's got insurance.
-
-**So what do I tell my daughter?** I don't have a perfect one. I'd tell her what they did. I'd tell her about the box in the corner and the aunts. I'd say *somebody's going to try to give you a test and I want you to know right now that it's not a real test and there's a man who gets paid every time that you flunk.* Kids *hate* being tricked. I think that'll go further than telling her that she's beautiful. Then tell her that too.
-
-## If it's already in there:
-
-If you've been doing something to your body because of this and it's gotten to where it's running you then that isn't vanity and you aren't being silly. It can stop your heart and you're not supposed to have to fight it by yourself. There's a helpline at the National Alliance for Eating Disorders and it's 1-866-662-1235 on weekdays and there's a real person on it who knows all about it. They've got free groups too. If you've passed out or your heart's skipping or you can't keep going then that's an emergency room right now. And if you've got to thinking that you don't want to be here then it's 988 by phone or text any time and they do send officers on some of those calls so if there's somebody in the house then go and wake them up. You could open the bathroom door and just say *I need somebody to sit with me.*
-
-If you know somebody who's in there then please don't say anything about how she looks. Not even the nice thing. That's the same test. You could say *I miss you* or *I'm making eggs and I'd like some company.* Be the *aunt.*
-
-And if it's that you can't get hired and you think that it's your age or your size then it might be and that isn't in your head. If you're over forty then it's against the law to do it to you over your age. Write down what they said. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) to hold you up in the meantime.
-
-I'd just like to say one more thing about those aunts. They'd have seen her standing there. They wouldn't have said one word about the mirror. Somebody would've hollered from the other room that there was food and *who's going to help me carry this?* And she'd have gone.
-
-And she'd have eaten it and there'd have been eleven people talking at once and somebody's baby on her lap and she wouldn't have thought about her stomach again until it was *full.*
-
-That's all that it was ever for.
-
-## Sources:
-
-- **Fiji:** [the university's story](https://news.harvard.edu/gazette/story/2009/03/fijian-girls-succumb-to-western-dysmorphia/) with the one in nine and what the girl said and [the study](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/eating-behaviours-and-attitudes-following-prolonged-exposure-to-television-among-ethnic-fijian-adolescent-girls/44470008998A2B5155CE9C9691243D76). It was two groups of about thirty girls each and it wasn't the same girls both times. A lot else was changing there at the same time. Later on she found that what [a girl's friends were watching](https://www.snexplores.org/article/medias-dangerous-influence-body-image) mattered even more than what she watched.
-- That looks change what people get paid and that it's against the law to turn somebody down over her age are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The aunts with the pot are how the doctor and others have told it and I've filled in some of the talking. What question got swapped is my own reading.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
-
-# Town soup serves four thousand
-
-**Emotional energy:** Sunny recipe-website cheer with something burning underneath it because an old recipe for feeding a whole town is getting two stars from people who bought the pot and sold the stove and would like to know why it didn't turn out.
-
-*This page answers [Gemini Neon 146 on the house that a ghost keeps](../../Gemini%20Neon/Reflections/146%20The%20Dead%20Woman%20Wins%20the%20House%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Empty%20Speculative%20Real%20Estate%20Is%20Haunted%20by%20the%20Living.md) and [148 on the perfect schedule that leaves people eating alone](../../Gemini%20Neon/Reflections/148%20The%20Seven%20of%20Clubs%20Gets%20the%20Microphone%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Mathematically%20Perfect%20Systems%20Still%20Leave%20People%20Eating%20Alone.md) and [149 on the heist with no alarm](../../Gemini%20Neon/Reflections/149%20The%20Heist%20Where%20Nobody%20Broke%20the%20Law%20-%20A%20Mega%20Deep%20Dive%20on%20How%20Legal%20Paperwork%20Empties%20a%20Town%20Without%20Ever%20Triggering%20an%20Alarm.md) and [154 on stirring the pot](../../Gemini%20Neon/Reflections/154%20It%20Is%20Cold%20in%20the%20Middle%20So%20Stir%20It%20-%20Why%20Stagnant%20Wealth%20Freezes%20the%20Whole%20Pot.md). The recipe and everybody in the comments are invented. One real hospital chain turns up and the sources sit at the end.*
-
-## Grandma's town soup:
-
-★★★★★ *(4 reviews)* ★★ *(1206 reviews)*
-
-**Prep time:** About a hundred and forty years.
-
-**Cook time:** Every day.
-
-**Serves:** 4000. You can always add water.
-
-*Hi everybody! This is my grandmother's and it was her grandmother's. It's nothing fancy. Folks ask me for it all the time because they had it once when they were passing through and they've never been able to get it to come out right at home. The secret is that there isn't a secret. You've got to stir it!*
-
-**You'll need:**
-
-- 1 big pot. It should belong to everybody.
-- 1 hospital with a place in it to have a baby.
-- 1 school and somebody at the door in the morning who knows their names.
-- About 1400 houses with people in them.
-- 1 mill or a cannery or whatever you've got.
-- 1 street with a hardware store and a place for pie.
-- 1 Mrs. Somebody who notices. *(Don't skip this!)*
-- Old folks and little ones. As many as you have.
-- Salt.
-
-**What you do:**
-
-1. Put the pot in the middle where people can get to it from all sides.
-2. Put in what you've got. Nobody has to put in the same.
-3. Low heat. Leave it on. It isn't the sort of thing that you turn off at night.
-4. Stir. Get right down to the bottom. If you only stir the top then the bottom'll catch and the middle stays cold.
-5. Taste it. Have somebody taste it who's got the least. If it's all right for her then it's done.
-6. Anybody who's standing there gets a bowl. You don't ask.
-
-*Keeps forever if you don't let it sit.*
-
-## Most helpful reviews:
-
-★★ **TurnaroundTom says:** I followed this EXACTLY except that I sold the pot. I got a great price for it. Now I rent it from the guy I sold it to and it's 11 percent more every year. I've had to cut down on what goes in. Soup was thin. Would not make again.
-
-★ **ValueCreation88 says:** Didn't have a maternity ward so I substituted a forty-five minute drive. Some of them didn't make it to the end of the drive. Not sure what I did wrong??
-
-★★ **FundPartner says:** This is a good base but it's very inefficient. You've got 1400 houses in there and they're just sitting around with people in them. I took out 300 and set them to one side to see if they'd go up. They did! I haven't put them back. Soup's got big holes in it.
-
-★ **StoreOfValue says:** I left mine empty and kept it at 55 degrees like it says for the pipes. Nothing happened. No smell. No bubbles. I don't get the hype. The neighbors say there's somebody walking around in there at night.
-
-★★ **OptimizedOwen says:** I ran it through a scheduler and got everybody in and out in nineteen minutes with no two people at the pot at one time. It was beautiful. Zero waiting. It's a perfect system. Two of them ate in the dark and one of them has quit showing up. Three stars for the math.
-
-★ **JustAsking says:** what does "a Mrs. Somebody" even do. I left her out and it cost less. now nobody knows who's sick
-
-★★★★★ **ruth b says:** I made this in 1974 and I'm making it now. I don't measure.
-
-## Question about step one:
-
-**TurnaroundTom asks:** *Does it matter who owns the pot?*
-
-**The original poster replied:** *Oh honey.*
-
-I'm going to put this in as a note because so many of you've asked.
-
-You can cook in a pot that you don't own. People do. But you want to look at who does own it and what he thinks it's for. If he thinks that it's for soup then you're all right. If he thinks that it's for *rent* then you'll be cooking for him.
-
-And I'd have said that nobody'd ever be that silly with a hospital. But they did it. It was a real one. It was a chain of them. A fund had bought it up and in 2016 they sold the land and the buildings out from under the beds to a landlord company. They got 1.25 billion dollars. About 484 million of that went straight out the door to the fund that owned them. And then every one of those hospitals had to start paying rent on itself. It went up every year. It went bankrupt in 2024. There was one in a part of Boston that had been there for generations and nobody'd buy it and they shut it that August and the ambulances have had to go further ever since.
-
-It was all signed. There were lawyers in the room. Nobody kicked in a door.
-
-*The original poster inside:* I had both of mine in a place like that. There was a nurse who sang.
-
-**TurnaroundTom replied:** *That's just a sale-leaseback. It's standard. It unlocks the value.*
-
-**The original poster replied:** *The value was that you could have a baby in it.*
-
-## Question about step four:
-
-**ValueCreation88 asks:** *Can I skip the stirring if I turn the heat way up on one side? I've heard that it'll get around by itself.*
-
-**ruth b replied:** *no*
-
-**Kitchen_Physicist replied:** *It depends on how thick it is. If it's thin then the hot part rises and the cold part sinks and it'll sort of stir itself. That's a real thing. It's called convection. If it's thick then it won't. The bottom welds itself on and an inch above it's stone cold. You can stand there with your hand on a boiling pot and get a mouthful of ice.*
-
-**ValueCreation88 replied:** *So how do I know if mine's too thick?*
-
-**ruth b replied:** *is somebody cold*
-
-I've got nothing to add to that. She's been doing it longer than me.
-
-I'll only say what I've noticed. When people had just a little bit each then it got around fine on its own. You'd spend it at the hardware store and he'd spend it on pie. It's when it gets down there in one place and sets that you've got to put your back into it. And it isn't mean to stir. I've had folks say that to me. *You're punishing the bottom.* I'm not! The bottom's *burning.* He's black as my shoe down there. He's got eleven locks. He hasn't tasted anything in years. I'm trying to get him loose.
-
-## A long one that got flagged:
-
-★ **55degrees says:**
-
-*I'd like to leave a review and I don't know where else to put it.*
-
-*I'm the one in the driveway. It says here that you should have about 1400 houses with people in them. There's one on my street that's got nine bedrooms and I can hear the furnace go on. It goes on at about two. There's nobody in it. I've got my coat over my knees and I can hear it go* whump *and it's keeping the pipes from getting a chill.*
-
-*I was born in that hospital. I'm not making it up. I went by there on Tuesday and it's got a fence around it. I put my hand on the fence.*
-
-*I used to be a Mrs. Somebody. I did the door at the school. I knew all of them. There was one who'd get off the bus with his shoes on the wrong feet every single day. I never told him. I'd just kneel down like I was fixing the mat and I'd switch them. He's a deputy now. He's the one who had to tell me that I couldn't be in the lot.*
-
-*He'd got his hat in his hand. He said* ma'am. *He was looking at my shoes.*
-
-*It was the best soup I ever had. I'd like that known. I don't know what they're putting in it now.*
-
-***This review has been reported as off topic.***
-
-## Replies to that one:
-
-*[There were none for six days.]*
-
-*TurnaroundTom inside:* I've read that about nine times. I've got the sheet here. It's one of the ones that we did. I know that fence. I picked the *fence.* It was line 61. I went with the cheaper one.
-
-*His inner evil genius:* It's a review. It's a nut on a cooking website. You did your job and you had a fiduciary duty and you did it very well. You've got a boat.
-
-*TurnaroundTom inside:* I haven't been able to taste anything since about the spring. I thought that I'd had the virus.
-
-**ruth b replied:** *what street hon*
-
-**55degrees replied:** *I'd rather not say on here.*
-
-**ruth b replied:** *thats fine. I'm by the old cannery. theres a light over the side door and its on all night. I make too much every day of my life. nobody will ask you anything. my sister's here and the dog*
-
-**JustAsking replied:** *wait is THAT what a mrs somebody does*
-
-**shoes_wrong_feet replied:** *I got a truck. I'm off at six.*
-
-*[It didn't say anything for a minute. It said* 55degrees is typing. *It quit. It said it again.]*
-
-**55degrees replied:** *You always did have your laces in a knot.*
-
-## Ratings explained:
-
-Some of you want to know how come it's got two stars. The site does an average. I do it another way and I do it from 1 to 10. It's for the lady in the driveway. Food was at 2. Shelter was at 1. Deep and meaningful human connection that is emotionally and spiritually expansive was at 2 since she's got such a good memory.
-
-**Efficiency went first.** He's a very clean cook. He flagged her. *It's off topic. This is a recipe.* It got her out of sight and it kept the page nice. You'd be surprised how many people have been scrolled past on the grounds of *staying on topic.* **ruth b clicked the button that says show anyway.** It's a little gray button. I didn't know that we had one. Connection went to 4.
-
-**Then he tried a coupon.** The site put up an ad. It'd read her post and it said COLD? and there was a heated blanket for 89 dollars. It plugs in. **The boy with the shoes answered that.** He was off at six and he had a truck. He didn't say *thoughts and prayers.* He didn't tell her what she should've done. He gave a time. Food went to 6 that same night because there's always too much at ruth b's.
-
-**The third time he sent the owner.** I don't mean TurnaroundTom. I mean the one with the nine bedrooms. He's a company in another state. He'd got a form letter. *The property isn't currently available.* It's true. It isn't. **There wasn't a person to answer.** You can't ask a company in for a bowl. So a bunch of us went to the council on a Monday and we took the pot. We set it right down on the table with the microphones. We said that we'd like a charge on every house that sits there with the heat on and nobody in it. We'd like it to go toward the ones who've got nobody's heat. Some places do that. They said they'd study it. I said you study it. I'll stir.
-
-**How it's rated tonight:** Food's at 6. Shelter's at 4. It's ruth b's sister's couch and the dog's got opinions about it. Connection's at 7. She's doing the door again. She does it at the cannery. She knows who's sick.
-
-## Frequently asked:
-
-**What if somebody takes more than he puts in?**
-
-*Somebody will. It's usually a baby. After that it's somebody with a broken leg and after that it's you.*
-
-**Isn't this just socialism?**
-
-*It's soup. I've had it with folks who vote both ways. You can have a store in it and you can have a mill in it. The fellow with the hardware store did very nicely. You only can't have somebody buy the pot and melt it down.*
-
-**Who's going to pay for it?**
-
-*You've been paying. You've been paying rent on a hospital that was already paid for. Ask me who's going to pay for the ambulance.*
-
-**It was perfectly legal to sell the hospital.**
-
-*I know it. I've read the comments. You can make a thing that nobody can eat and follow every step.*
-
-**Can I make this if I live alone?**
-
-*You can. It's a big pot though. You could start by opening the side door.*
-
-## If yours came out cold in the middle:
-
-If you're in a driveway then you don't have to put it in a review. You can. But I'd ring 211 as well and say *I'm in my car and I need a hot meal and somewhere to be tonight.* There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and it's got the next thing to try after the first one says that they're full. If you're so cold that you've stopped shivering or you're getting sleepy then that's 911 or any emergency room. Say *I'm freezing* before you say anything else.
-
-If you've got a landlord who's bought your pot then see who else is in the building. One spoon's not much. Forty of you'll shift it.
-
-If you've been told that you're off topic then there's a page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md). If you haven't got a ruth b then try [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). There's one on how to [leave a comment safely](../../opus-5.5/posting-a-comment-safely.md) too and I'd say that it's the only reason we ever found her.
-
-And if you make too much every day of your life then put a light on.
-
-## One new review:
-
-★★★★★ **TurnaroundTom says:**
-
-*I'd like to change my rating.*
-
-*I drove up there. It took me four hours. I don't know what I thought I was doing. I had on the wrong coat. I parked across the street from the fence and I sat there for a while.*
-
-*I found the light. There's a side door like she says. I'd got a bottle of wine with me like an idiot. There were about sixty people and there was a dog.*
-
-*A lady took my coat. She didn't ask me anything. She looked at me for a second and she looked down. She said* hold still *and she got down on one knee. I thought that she'd dropped something. I'm fifty-eight years old. I'd been in such a hurry when I left the house.*
-
-*She switched them.*
-
-*I couldn't talk. Someone put a spoon in my hand. I went to eat with it and they said no. They said* it's your turn.
-
-*It's heavy. Has anybody mentioned that? You've got to get your whole back into it.*
-
-*Somebody was asking what it needed. An old lady with a cane had some and she shook her head. So they gave it to me to try and I had it in my mouth and it was hot and I just stood there.*
-
-*It needs salt.*
-
-**ruth b replied:** *there he is*
-
-## Sources:
-
-- [A timeline from a research institute](https://www.brookings.edu/wp-content/uploads/2026/09/Steward-Timeline-FINAL-10-02-05.pdf) gives the hospital sale of 2016 and the 1.25 billion dollars and the 484 million dollar payment to the fund. [Its essay on the collapse](https://www.brookings.edu/articles/lessons-from-the-collapse-of-steward-health-care/) covers the rising rents. [A trade paper](https://www.healthcaredive.com/news/steward-health-care-bankruptcy-one-year-anniversary/747348/) covers the hospital that closed in August 2024 and the longer ambulance times.
-- The recipe and the reviews and the fence and the scores are invented. The way that thick soup burns on the bottom isn't and anyone with a stove can check it.

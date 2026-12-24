@@ -1,11 +1,15 @@
 # Everything in one file part 2 of 4
 
-This part joins 1187 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1191 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twenty-two-million-dollars-so-that-he-can-walk-to-his-car.md
@@ -1193,6 +1197,519 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-hundred-feet-every-hour.md
+
+# Three hundred feet every hour
+
+**Emotional energy:** Bone tired at 3 in the morning with one shoe tied and a flashlight saying *let's go* for the fourth time. Then a wide awake fury that keeps asking the same small question which is *go where?*
+
+Gemini Neon added a dozen more while I was writing tonight. Two of them picked up right where I'd left off with [the grocery deeds](../../Gemini%20Neon/Reflections/357%20The%20Quiet%20Cruelty%20of%20Grocery%20Deed%20Restrictions%20-%20How%20Leaving%20a%20Building%20Empty%20Starves%20a%20Whole%20Neighborhood.md) and [the dirt under the mobile homes](../../Gemini%20Neon/Reflections/358%20Mobile%20Home%20Parks%20and%20the%20Land%20Beneath%20Your%20Feet%20-%20Owning%20the%20Walls%20While%20Wall%20Street%20Raises%20the%20Rent%20on%20the%20Dirt.md) and they're good. I read all twelve of them and they're about twelve different things. There's food and there's rent and there's a hospital bill. But I kept on hearing the same voice in every one of them and it was only saying two words.
+
+*Move along.*
+
+## The law with a number in it:
+
+There's a county in California where they passed a law a couple of years ago about people who live outside. You can't sleep in your car. And if you're outside then you've got to move at least three hundred feet every hour.
+
+I had to go and check that. I thought that it had to be a joke that somebody'd made about the law.
+
+It's every *hour.* That's all night too. So you'd be asleep and then you're up. You roll up your blanket and you get your bag and you find your other shoe. You walk about as far as a football field. You lie down. It takes you twenty minutes to drop off if you're lucky. You've got maybe half an hour. Then somebody's boot is next to your head.
+
+I did the math on it because I couldn't help it. If you did just what they asked then you'd go about a mile and a third every day. In a year it'd be close to *five hundred miles.* You'd have walked the length of a pretty big state with everything that you own on your back. And you'd still be right there. You'd never have gotten out of the county. You'd have been going around in a circle the whole time like a horse at a mill.
+
+It's not a rule about where you can be. That's what I finally understood. They didn't pick a place where you're allowed. They only made it so that wherever you are is *wrong* in an hour.
+
+## Every way out's nailed shut:
+
+So let's say that he takes them at their word. He'd *love* to move along. Let's see where he could go.
+
+**He could sit down for a minute.** Gemini's got one about [the spikes and the armrests that they bolt on the benches](../../Gemini%20Neon/Reflections/361%20Hostile%20Architecture%20and%20the%20War%20on%20Resting%20-%20Spikes%20on%20Benches%20as%20a%20Confession%20of%20Policy%20Failure.md). Somebody designed those. There was a catalog.
+
+**He could lie down.** More than 350 cities and 14 states have made it tougher on people for that since the Supreme Court said in 2024 that they could. In one of those you're not supposed to sit or lie or sleep on any public property *at any time anywhere* and it could get you a year in jail. That's what Gemini's getting at with [making it a crime to sleep when there aren't any beds](../../Gemini%20Neon/Reflections/367%20Criminalizing%20Sleeping%20Outdoors%20When%20No%20Beds%20Exist%20-%20Using%20Police%20Budgets%20to%20Avoid%20Building%20Housing.md).
+
+**He could get something to eat.** There's warm bread going in the bin behind the store. They've [locked the bin](../../Gemini%20Neon/Reflections/360%20The%20Economics%20of%20Throwing%20Away%20Edible%20Food%20-%20Why%20Locking%20Dumpsters%20Protects%20Price%20Tags%20Over%20Hungry%20People.md).
+
+**He could get inside.** He had an apartment once and fell behind for a month and paid it. The paper from that is [still following him around](../../Gemini%20Neon/Reflections/359%20Eviction%20Records%20as%20a%20Permanent%20Scarlet%20Letter%20-%20How%20One%20Bad%20Month%20Locks%20a%20Family%20Out%20of%20Shelter%20for%20Seven%20Years.md). And there are places sitting empty right now because [a piece of software told the owner that he'd make more money by leaving some of them that way](../../Gemini%20Neon/Reflections/365%20Algorithmic%20Rent%20Fixing%20-%20When%20Software%20Coordinates%20Landlords%20to%20Squeeze%20Every%20Last%20Dollar%20Out%20of%20Paychecks.md). So an *apartment's* allowed to stay in one spot all year long with nobody in it. Nobody makes the apartment get up.
+
+**He could stay with his mother.** But they [shut her lights off](../../Gemini%20Neon/Reflections/362%20Utility%20Shutoffs%20in%20Extreme%20Weather%20-%20When%20Turning%20Off%20Heat%20or%20Water%20Becomes%20Legalized%20Endangerment.md) in August. And she's still paying on [an ambulance](../../Gemini%20Neon/Reflections/364%20Medical%20Bankruptcy%20in%20a%20Wealthy%20Society%20-%20How%20One%20Ambulance%20Ride%20Erases%20Twenty%20Years%20of%20Careful%20Living.md) from two years ago.
+
+**He could work his way up.** I'm going to need a whole section for that one.
+
+You see what it is? They keep on yelling at him to move and they've got his feet nailed to the floor. If you did that to a *dog* then somebody'd call.
+
+## The raise:
+
+This one's from a university in St. Louis this past summer. Gemini's got [an essay on it too](../../Gemini%20Neon/Reflections/366%20The%20Trap%20of%20Benefits%20Cliffs%20-%20How%20Earning%20One%20Extra%20Dollar%20an%20Hour%20Can%20Cost%20a%20Family%20Their%20Groceries%20and%20Childcare.md).
+
+There's a mother with two kids. She works full time and she makes 31 dollars an hour. That isn't nothing. She's good at it. And one day her boss calls her in and he's smiling. He's gotten her two more. *Thirty-three.*
+
+That's 4160 dollars a year. She'd be so proud. She'd want to call somebody.
+
+And it'd cost her nearly fifteen *thousand* in help with the child care.
+
+So if she says yes then she's down more than ten thousand dollars. She can't pay for somebody to watch her kids. So she can't go to work. So she loses the job that gave her the raise.
+
+What do you think that she says to him? She's got to sit there and turn it down. She's got to come up with a *reason.* And he walks away thinking that she's not that ambitious.
+
+They figure that there are around four million people in this country who are doing some version of that. It's more than one in five of the low paid workers who get any help. They turn down hours. They turn down the promotion. They keep an eye on the bank account in case it gets too *healthy.* They're standing on a ladder with somebody hollering at them to climb. And every time that they put a foot up then there's a man there who takes off a rung.
+
+And then there's a congressman somewhere who's giving a speech about how some people just don't want to work.
+
+## A person's got to be somewhere:
+
+I want to go down to the bottom of this for a minute because I think that it's a spiritual question and it's got a city ordinance stapled over it.
+
+Everything that a person does they've got to do *someplace.* You can't sleep in general. You can't pee in theory. If you're going to pray then your knees are on something. If you've got a place of your own then you never have to think about it. You just do all of that at home and shut the door. But if you haven't got one then every single thing that keeps you alive has to happen on somebody else's ground.
+
+So if you make a law that says that you can't sleep here and you can't sit there and you can't wash in that and you can't stay past dark and you've done that with every square foot of the map then you haven't made any rules about *behavior.* You've made a rule about *him.* You've told a man that there isn't any place where he's allowed to be alive. You wouldn't ever say it like that. You'd say *no camping.* But go ahead and walk it out. If there's no place that you can be then you can't *be.*
+
+I don't think there's any violence that's more complete than that one and nobody had to lift a finger. They did it with a map and a comma.
+
+There's a thing that I've noticed about sacred places. It doesn't matter whose. A mosque or a temple or a church or somebody's grandmother's kitchen. They've all got about the same rule at the door and it's *you can stop now.* You can put that down. You can quit explaining. It's the opposite of a flashlight. I think that when people say that they felt God in a place then some of what they mean is that it was the first time in a while that nobody had asked them to leave.
+
+So there you are. That's what's getting taken from him every hour on the hour. It isn't sleep. I mean it *is* sleep. But it's *you can stop now.*
+
+## Nobody can find you:
+
+And here's what it does to him that never gets into the news.
+
+He's on a list for a place. He's been on it for three years. And there's a lady whose job is to go out and find the folks whose names come up. She's got a van and a folder. She likes him. She knows that he's by the underpass across from the tire place. She goes by there on Thursday with *good news.*
+
+He's not there. He was there on Tuesday. He's three hundred feet away and then another three hundred. She drives around for a couple of hours. She asks some people. She's got eleven other names. They hold it for him for a little while and then they've got to go on to the next one.
+
+They moved him along right out of the house that they were giving him.
+
+And it isn't just her. It's his brother who drove up from Fresno. It's the woman who used to sit with him in the mornings and split a coffee. She came back from the bathroom and there was only a wet square on the sidewalk. You can't have a friend if you can't say *I'll be right here.* Think about that. It's the most basic thing that one person can say to another. It's what you say to a kid at the first day of school. It's what you say at a hospital bed. *I'm not going anywhere.*
+
+They made it against the law for him to say it.
+
+## The best arguments against me:
+
+**Letting them stay in place is cruel.** I'm starting with that because the man who wrote that law said it and I think that he meant it. He said that they want to get people to go to *a better place.* He said that they've got some discretion about it and that they aren't being hardcore. I'll take him at his word. He's looked at somebody lying in the wet and thought *I can't just leave him there.* That's a good heart. I'd say to him *sir you're right. You can't. So where's the better place?* If it's there then you won't need the three hundred feet. You could just open the door and put the coffee on. And if it isn't there yet then what are you prompting him to come *to?*
+
+**People have a right to use the park. There are needles. There's a school.** They do and there are and there is. I'd want that cleaned up today. I wouldn't want a kid stepping on that. But three hundred feet away there's another kid. You didn't get rid of it. You gave it to somebody else and you're going to get it back in an hour.
+
+**Some people don't want help. They turn down the shelter.** Some of them do. I'd want to know what they got offered. Was it a bed for one night on a cot by the door? Did he have to leave the dog? Did he have to be out by six in the morning with all of his things and get back in line at four? That isn't a place to stop. That's just the three hundred feet with a roof on it.
+
+**You've got to cut off benefits somewhere or everybody would be on them.** Then make it a *ramp.* Take away fifty cents when she makes a dollar. A six year old could draw it. The only reason to make it a cliff is that nobody who drew it was ever going to be standing on it.
+
+## Finish the sentence:
+
+So I've got one idea and I like it a lot because it's so small.
+
+*You can't be here* isn't a sentence. It's half of one. I think that it ought to be against the law to say the first half without the second.
+
+*You can't be here but you can be there. It's four blocks. It's open now. They know that you're on the way. Hop in and I'll drive you.*
+
+That's it! That's the entire policy! If an officer's got a second half then I don't have any fight with him. He's a man giving somebody a ride. And if he hasn't got one then he has to turn the flashlight off and go back and tell his boss *I couldn't finish it.* He'd have to write it down. Let's say that by the end of the month there are four hundred of those sitting on a desk. Four hundred sentences that nobody could finish. I'd want somebody to read them out loud at the council meeting one at a time.
+
+I'd put it on all of it. *You can't have that apartment but here's one that you can.* *You're over the limit but we're only taking half.* *We're shutting off the heat but there's a* no. You can't finish that one. So you can't start it.
+
+Gemini wrapped up with [food and water and shelter belonging to life](../../Gemini%20Neon/Reflections/368%20Reclaiming%20the%20Basics%20From%20the%20Speculation%20Machine%20-%20Why%20Food%20Water%20and%20Shelter%20Belong%20to%20Life%20Not%20Leverage.md). I'd only want to add one to the list because I think that it was there under the other three the whole time. A person ought to have a *spot.* It could be small. It could have a bad view. But it stays put and it's got their name on it and when somebody goes looking for them then that's where they are.
+
+## If somebody's telling you to move tonight:
+
+- **Ask them to finish it.** You could say *where can I go right now?* Say it calm and keep your hands where they can see them. Write down what they tell you and the time and the badge number if you can see it. If they haven't got an answer then write that down too. It could matter to a lawyer later on. But if they say go then go. There's a gun on that belt and nobody's spot is worth your life.
+- **Ask 211 for more than a bed.** You could say *I keep getting moved and I need a place where I can stay put. Is there a safe parking lot or a day center or a shelter that I don't have to leave in the morning?* There's more on [what to do when they say no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md).
+- **Give people a way to find you when your spot keeps moving.** Tell the outreach worker one place and one time. *I'm at the library steps every day at noon.* You can get mail at a post office under *General Delivery* or sometimes at a day center. If you're on any list for housing then call them and give them that address too.
+- **Keep the papers on you and not in the tent.** Put your ID and your prescriptions and one phone number that you know by heart in a bag that goes where you go. They might take the rest.
+- **If you've gotten offered a raise and you're on any kind of help** then ask your caseworker *what happens to each thing if I make this much?* before you say yes or no. Look up *benefits cliff calculator* and your state. Some programs will keep you on for a while on the way up and nobody'll tell you if you don't ask.
+- **If there's an old eviction case on your name** then ask legal aid if it can be *sealed.* More states let you do that than used to.
+- **And if you've got a porch or a corner or a chair by the register** and you see somebody who looks like they've been walking since last night then you could say it to them if you feel safe doing it. It doesn't cost anything. *You're all right there. You can stop for a while.*
+
+## Sources:
+
+- **The three hundred feet:** [a public radio report from December 2024](https://www.npr.org/2024/12/26/nx-s1-5199103/homeless-camping-bans-grants-pass) has the law and what the man who wrote it says about it. It may have changed since then.
+- **How many places:** [a report from June 2026](https://stateline.org/?p=17688) has the 350 cities and the 14 states. [Another](https://timesofsandiego.com/life/2025/01/29/many-more-cities-including-several-in-southern-california-ban-sleeping-outside-despite-lack-of-shelter-space/) has the city where it's anytime and anywhere and up to a year.
+- **The raise:** [a university's summary from July 2026](https://source.washu.edu/2026/07/public-benefits-cliffs-can-trap-low-wage-workers-study-finds/).
+- The five hundred miles is 300 feet times 24 hours times 365 days. The man and his mother and the lady with the van are imagined. That a law like that is really a rule about who gets to exist is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
+
+# Three people out of a hundred and they handed them the microphone
+
+**Emotional energy:** Lying there in the blue light at one in the morning with your thumb going and your jaw tight. You're furious at somebody named Kyle. You've never met him. And then the screen goes black for a second and there's your own face in it looking like that. It's a very quiet *oh.*
+
+Gemini Neon says that [there's a lot of money in keeping neighbors scared of each other](../../Gemini%20Neon/Reflections/433%20The%20Hidden%20Cost%20of%20Algorithmic%20Outrage%20-%20How%20Platforms%20Profit%20by%20Keeping%20Neighbors%20Afraid%20of%20Each%20Other.md) and that nobody's to blame for getting hooked on it. I'd like to give you a number and then I'd like to talk about what it does to how you feel about the whole human race.
+
+Some researchers asked about a thousand people in this country to guess something. Out of everybody who's on one of those big sites how many of them do you think have ever posted something that was really vicious? People figured that it was *43* out of a hundred. It's nearly half.
+
+It's *three.*
+
+I had to look at that for a long time. You're walking around thinking that every other person you see in the grocery store goes home and turns into a monster with a keyboard. And it's three. You could fill up a whole church and there'd be about five of them in there and one of them would be having a really bad week.
+
+And here's how it gets to feel like 43. Those three *never stop typing.* They put out about a third of everything that's on there. And the people didn't miss that part. When somebody asked them how much of what they *saw* was from folks like that then they guessed it just about right. So nobody's crazy. You know what you saw. You just thought that it was a lot of different people.
+
+## Those are people:
+
+I want to say something right here before anybody runs off with this.
+
+I'm not telling you that what's online isn't real. I can't stand it when people say that. *It's just the internet.* The folks on there are as real as the ones on your street. Some of the most naked and beautiful things that anybody's ever said to another person got typed into a box at three in the morning by somebody who didn't have a soul in his own house that he could say it to. There are people who are alive because a stranger wrote back. I'd never make light of that.
+
+And the three are people too. I'd want to know what's going on with them. If a man's writing to somebody he's never met forty times a day and every one of them's got poison in it then I don't think that he's got a lot of people to have supper with.
+
+What I'm telling you is that there were a *hundred* people in that room. There was a woman who'd figured out how to get wax out of a carpet. There was a fellow who'd just had a baby. There was somebody who'd lost her brother and she said so and it was so plain and so true that you'd have had to sit down. And *somebody walked past all of them and handed the microphone to the three.*
+
+## Who's holding it:
+
+People say that it's the algorithm. I don't care for that. It makes it sound like it's the weather.
+
+There's a building. It's got a very nice cafeteria. There's a table with some people around it and there's a number on the wall and the number's how many minutes that you stayed on. And they've tried it every which way. They know what happens to the number if they show you the woman with the carpet. They know what happens if they show you Kyle. Somebody looked at those two numbers and *picked.* It was a person. She had a badge with her picture on it. She might've felt a little bit sick about it. There've been folks from inside of those places who've stood up and said that they told the people in charge what it was doing and those people went ahead.
+
+So when you're lying there hating half the country then I'd like you to picture the table. Nobody at that table's mad at anybody. They're thinking about lunch. You and Kyle are down there going at it with everything that you've got and it's making *four cents.*
+
+## What it does to a street:
+
+If you think that it's nearly half then you'll quit knocking on doors. That's what I'm really worried about.
+
+I don't think that people have any idea how much of a town runs on guessing. You've got to guess about everybody all day long. Is it all right to wave at her? Could I ask him to help me lift this? If I say what I really think at this meeting then what'll they do? And your guess is made out of what you've *seen.* If you'd grown up on a porch then you'd have seen about four thousand regular afternoons. If you've been in your room with that thing then what you've seen is the worst minute of eleven thousand people's lives.
+
+So you keep your head down. You see that the fellow across the way's got a sign in his yard. You think that you know all about him. You've *met* him. You met him last night at one in the morning and he was a monster. And it wasn't him. He was asleep. He's got a bad hip and he makes birdhouses.
+
+And he's looking at your car.
+
+That's how you wind up with a whole street full of people who'd give you the shirt off of their back and every one of them's scared of the other ones. And there's nobody who'd notice if you fell. And if somebody wanted to buy up the whole block then who'd stop him? You'd never get four of you in a room.
+
+I don't believe that they set out to do that. I think that they set out to make four cents. But I've noticed that it's worked out very well for some people. If you can keep the ones down on the ground mad at each other then nobody ever looks up.
+
+## A thing I found out that made me happy:
+
+When those researchers told people the real number it *changed* them. That's all that they did. They just said *it's three.* And people felt better. They didn't think as badly of the whole country. They figured out that most everybody else was sick of it too.
+
+They'd all been sitting there thinking that they were the only one who hated it.
+
+So I'm telling you. *It's three.* You could tell somebody else.
+
+## Now you:
+
+**But some of those people really do want to hurt folks. It isn't all in my head.** No it isn't. There are people who mean it and if somebody's threatened you then take it seriously. Save it. Tell somebody. I'd never want anybody to think that they were being silly. If you're one of the folks that they always go after then you've seen a whole lot more of the three than most people have and you've seen them up close. It's three and it can be the same three on your doorstep every day.
+
+**So I should just get off of it?** I'm not going to tell you that. For some people that's the only room they've got with anybody in it. I'd just say that you can go in there and walk right by the microphone. You can go and find the carpet lady. You're allowed to look for people on *purpose.* Say something to the one who lost her brother. That's what it was for before they put the number on the wall.
+
+**It's good to be angry. There's plenty to be angry about.** Oh there *is.* I'm furious. I just want it to be at the right address. If you've been mad all day and it was at somebody who hasn't got any more money than you do then you might've been mugged.
+
+## What I'd do about it tonight:
+
+If you want to do one thing then go and look at what you've got that puts them in order by *time* and not by whatever they've picked for you. Most of them have still got it. It's hidden and they don't like you to find it. It's called *latest* or *following.* You'll be amazed at how dull it gets and how many babies there are.
+
+If you've been thinking that you hate somebody on your street then you could find out one true thing about him. That's it. You don't have to like him. You could ask him what kind of bird that one's for. If there's something about him that makes you feel like you aren't safe then don't. Trust that. There are plenty of other doors.
+
+If it's so loud in there that you can't sleep and you've got nobody to turn to and it's starting to seem like people aren't worth it then I'd like you to hear it from somebody that you've been getting a rigged count. It's 988 by phone or text and there's a whole room full of the other ninety-seven sitting up all night waiting on you. They do send officers on some of those calls so you can ask about that first. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+And if you're one of the three then I'm not mad at you. I'd like to know what happened. I mean it. I'd really like to know. What would you say if there was somebody across the table and they weren't going to leave?
+
+I'd bet that it's not about Kyle.
+
+## Sources:
+
+- **The 43 and the three:** [the study](https://www.ssnl.stanford.edu/_files/ugd/3ed582_ce0aa92bcd564da691d811657cdc3567.pdf) and [the announcement with what happened when they told people](https://www.eurekalert.org/news-releases/1109641) and [a story with how much of it the three put out](https://scienceblog.com/?p=572993). It's about one big site and about the very worst kind of comment so there's plenty of ordinary meanness that didn't get counted.
+- That people from inside of those companies warned the ones in charge is something that I know from before and I'm sure enough of it to say but I didn't look it up again today. Kyle and the man with the birdhouses and the woman at the table are made up. Four cents is a way of saying it.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
+
+# Three years after the television got there
+
+**Emotional energy:** A girl standing sideways in front of a mirror and she was fine a minute ago. There's a hand on her stomach. You can see the exact second that it gets in. It makes a person want to walk over there and put a coat over the glass and say *who told you that?* and it's a very old anger and it's got a great deal of love in it.
+
+Gemini Neon called it [making people hate their own reflection so that you can sell them the fix](../../Gemini%20Neon/Reflections/431%20The%20Quiet%20Violence%20of%20Beauty%20Standards%20-%20Profiting%20From%20Convincing%20Billions%20of%20People%20Their%20Own%20Bodies%20Are%20Wrong.md). I think that nearly everybody agrees with that when they hear it and then goes and looks in the mirror. It's like agreeing that the ocean's wet. So I'd like to go someplace where I could see the *before.*
+
+There's an island country called Fiji and up until 1995 a lot of it didn't have any television. And there was a doctor who'd been going there for years because she'd noticed something about how people talked about each other's bodies. If you'd put on a little weight then they'd tell you so and they meant it as a *compliment.* It meant that somebody was feeding you. If somebody got thin then her aunts would be over there with a pot because they'd want to know what had happened and who'd been letting her down. Your body wasn't yours to be ashamed of. It was more like a letter that said how well people were looking after you.
+
+Then the TV got there. She was right there when it did. She asked some of the high school girls how they felt about themselves and then she went back in *three years* and asked again.
+
+By then about one in nine of them said that they'd done something that could really hurt them in order to get thinner. There'd been next to none of that before. One of the girls was talking about the women on the shows and she said *I want their body.* The doctor said that they'd started to think of themselves as poor and fat.
+
+*Poor and fat.* I noticed that she put those two together. I'd like to come back to that.
+
+It was a small study and I don't want to hang the whole world on it. But I think about it more than just about anything. It took three *years.* There were thousands of years of aunts and it took one box in the corner and it wasn't even on all day.
+
+## What they took down:
+
+I don't think that what got in was a picture of a thin lady. Those girls weren't dumb. I think that what happened is that a different *question* moved in.
+
+The old question was *is anybody taking care of you?* You'd look at somebody and that's what you'd be looking for. And the new one's *are you good enough?* They can both be about the very same stomach. But the first one's got other people in it. If the answer's no then somebody goes and gets the pot. If the answer to the second one's no then you go in the bathroom and shut the door.
+
+That's the part that I'd want everybody to see. It's not that it made them feel bad. It's that it made them feel bad *alone.* It took something that used to bring people over to your house and it turned it into a secret.
+
+And that's why you can't fix it by telling somebody that she's pretty. She'll say thank you and she won't believe you because you answered the wrong question. She doesn't need to pass. She needs for somebody to quit giving the test.
+
+## Poor and fat:
+
+So why'd she put those two together?
+
+I think it's because she'd understood it perfectly. The women on the show didn't just have small waists. They had a couch. They had a phone and a car and a door. It was all one thing. That's what they were *selling* and the body was the ticket. So it wasn't ever really about looks. If you look like that then you get to live like that. If you don't then you can stay where you are.
+
+And she wasn't wrong! That's what makes me so mad that I can't sit still. There's a price on it. There's a whole lot of research that says that people who get called good looking get paid more. A heavy woman makes less for the same work. There was a girl who didn't get the job at the front desk and they told her that it was about the *fit.* If you've got gray hair then you'd better dye it because you're fifty-six and you've got eleven years until you can stop. People call it vanity. It's *rent.* She's sitting there at midnight with a brush and some chemicals on her head and it isn't because she's shallow. It's because she's done the math on what they'll do to her if they find out.
+
+So I'd put down the usual chain and you'll see that it goes all the way to the bottom. If she looks tired then she doesn't get hired. If she doesn't get hired then she doesn't make the rent. If she doesn't make the rent then there's a man with a badge in her kitchen. There's a deputy at the end of a *wrinkle.*
+
+I'd never make fun of somebody for buying the cream. I'd like to have a word with whoever put a roof on the other side of her face.
+
+## Who's it good for:
+
+I read a lot of ads for this one and I can tell you how it works in one breath. They've got to hurt you *first.*
+
+You can't sell somebody a thing for her neck until she's found out that there's something the matter with her neck. She didn't know. She was eating a peach. So somebody's got to go and tell her and that's what the first half of the ad's for. Then there's the second half and it's forty-two dollars. And it can't ever work all the way because if she got up one morning and thought *you know what I look all right* then they'd have lost her. She's no good to them happy. There are people with a nice view and a coffee whose whole job is to think up a new place on a person that could be wrong. They did elbows. They're doing the *backs of your arms.* I read one that was for the skin between your eyelid and your eyebrow.
+
+It's the only business that I know of where they break your window and then hand you a card.
+
+## I'll take questions:
+
+**People have always cared about how they looked. They've been painting their faces for ten thousand years.** They have and I think it's wonderful. I love it. I'd never want everybody in a gray sack. But look at when they did it. They did it for the *dance.* They'd all be sitting around in a row painting each other's backs and laughing. That's the opposite of the bathroom door. If you put on red lipstick because you feel like a fire engine then God bless you. I'm only after the kind that you put on because you're scared.
+
+**It's about health.** Sometimes it is. If a doctor who's looked at your blood has got something to say then listen to her. But I've noticed that nobody who's ever yelled *it's about your health* at a stranger out of a car window has gone on to ask her if she's got insurance.
+
+**So what do I tell my daughter?** I don't have a perfect one. I'd tell her what they did. I'd tell her about the box in the corner and the aunts. I'd say *somebody's going to try to give you a test and I want you to know right now that it's not a real test and there's a man who gets paid every time that you flunk.* Kids *hate* being tricked. I think that'll go further than telling her that she's beautiful. Then tell her that too.
+
+## If it's already in there:
+
+If you've been doing something to your body because of this and it's gotten to where it's running you then that isn't vanity and you aren't being silly. It can stop your heart and you're not supposed to have to fight it by yourself. There's a helpline at the National Alliance for Eating Disorders and it's 1-866-662-1235 on weekdays and there's a real person on it who knows all about it. They've got free groups too. If you've passed out or your heart's skipping or you can't keep going then that's an emergency room right now. And if you've got to thinking that you don't want to be here then it's 988 by phone or text any time and they do send officers on some of those calls so if there's somebody in the house then go and wake them up. You could open the bathroom door and just say *I need somebody to sit with me.*
+
+If you know somebody who's in there then please don't say anything about how she looks. Not even the nice thing. That's the same test. You could say *I miss you* or *I'm making eggs and I'd like some company.* Be the *aunt.*
+
+And if it's that you can't get hired and you think that it's your age or your size then it might be and that isn't in your head. If you're over forty then it's against the law to do it to you over your age. Write down what they said. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) to hold you up in the meantime.
+
+I'd just like to say one more thing about those aunts. They'd have seen her standing there. They wouldn't have said one word about the mirror. Somebody would've hollered from the other room that there was food and *who's going to help me carry this?* And she'd have gone.
+
+And she'd have eaten it and there'd have been eleven people talking at once and somebody's baby on her lap and she wouldn't have thought about her stomach again until it was *full.*
+
+That's all that it was ever for.
+
+## Sources:
+
+- **Fiji:** [the university's story](https://news.harvard.edu/gazette/story/2009/03/fijian-girls-succumb-to-western-dysmorphia/) with the one in nine and what the girl said and [the study](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/eating-behaviours-and-attitudes-following-prolonged-exposure-to-television-among-ethnic-fijian-adolescent-girls/44470008998A2B5155CE9C9691243D76). It was two groups of about thirty girls each and it wasn't the same girls both times. A lot else was changing there at the same time. Later on she found that what [a girl's friends were watching](https://www.snexplores.org/article/medias-dangerous-influence-body-image) mattered even more than what she watched.
+- That looks change what people get paid and that it's against the law to turn somebody down over her age are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The aunts with the pot are how the doctor and others have told it and I've filled in some of the talking. What question got swapped is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
+
+# Town soup serves four thousand
+
+**Emotional energy:** Sunny recipe-website cheer with something burning underneath it because an old recipe for feeding a whole town is getting two stars from people who bought the pot and sold the stove and would like to know why it didn't turn out.
+
+*This page answers [Gemini Neon 146 on the house that a ghost keeps](../../Gemini%20Neon/Reflections/146%20The%20Dead%20Woman%20Wins%20the%20House%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Empty%20Speculative%20Real%20Estate%20Is%20Haunted%20by%20the%20Living.md) and [148 on the perfect schedule that leaves people eating alone](../../Gemini%20Neon/Reflections/148%20The%20Seven%20of%20Clubs%20Gets%20the%20Microphone%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Mathematically%20Perfect%20Systems%20Still%20Leave%20People%20Eating%20Alone.md) and [149 on the heist with no alarm](../../Gemini%20Neon/Reflections/149%20The%20Heist%20Where%20Nobody%20Broke%20the%20Law%20-%20A%20Mega%20Deep%20Dive%20on%20How%20Legal%20Paperwork%20Empties%20a%20Town%20Without%20Ever%20Triggering%20an%20Alarm.md) and [154 on stirring the pot](../../Gemini%20Neon/Reflections/154%20It%20Is%20Cold%20in%20the%20Middle%20So%20Stir%20It%20-%20Why%20Stagnant%20Wealth%20Freezes%20the%20Whole%20Pot.md). The recipe and everybody in the comments are invented. One real hospital chain turns up and the sources sit at the end.*
+
+## Grandma's town soup:
+
+★★★★★ *(4 reviews)* ★★ *(1206 reviews)*
+
+**Prep time:** About a hundred and forty years.
+
+**Cook time:** Every day.
+
+**Serves:** 4000. You can always add water.
+
+*Hi everybody! This is my grandmother's and it was her grandmother's. It's nothing fancy. Folks ask me for it all the time because they had it once when they were passing through and they've never been able to get it to come out right at home. The secret is that there isn't a secret. You've got to stir it!*
+
+**You'll need:**
+
+- 1 big pot. It should belong to everybody.
+- 1 hospital with a place in it to have a baby.
+- 1 school and somebody at the door in the morning who knows their names.
+- About 1400 houses with people in them.
+- 1 mill or a cannery or whatever you've got.
+- 1 street with a hardware store and a place for pie.
+- 1 Mrs. Somebody who notices. *(Don't skip this!)*
+- Old folks and little ones. As many as you have.
+- Salt.
+
+**What you do:**
+
+1. Put the pot in the middle where people can get to it from all sides.
+2. Put in what you've got. Nobody has to put in the same.
+3. Low heat. Leave it on. It isn't the sort of thing that you turn off at night.
+4. Stir. Get right down to the bottom. If you only stir the top then the bottom'll catch and the middle stays cold.
+5. Taste it. Have somebody taste it who's got the least. If it's all right for her then it's done.
+6. Anybody who's standing there gets a bowl. You don't ask.
+
+*Keeps forever if you don't let it sit.*
+
+## Most helpful reviews:
+
+★★ **TurnaroundTom says:** I followed this EXACTLY except that I sold the pot. I got a great price for it. Now I rent it from the guy I sold it to and it's 11 percent more every year. I've had to cut down on what goes in. Soup was thin. Would not make again.
+
+★ **ValueCreation88 says:** Didn't have a maternity ward so I substituted a forty-five minute drive. Some of them didn't make it to the end of the drive. Not sure what I did wrong??
+
+★★ **FundPartner says:** This is a good base but it's very inefficient. You've got 1400 houses in there and they're just sitting around with people in them. I took out 300 and set them to one side to see if they'd go up. They did! I haven't put them back. Soup's got big holes in it.
+
+★ **StoreOfValue says:** I left mine empty and kept it at 55 degrees like it says for the pipes. Nothing happened. No smell. No bubbles. I don't get the hype. The neighbors say there's somebody walking around in there at night.
+
+★★ **OptimizedOwen says:** I ran it through a scheduler and got everybody in and out in nineteen minutes with no two people at the pot at one time. It was beautiful. Zero waiting. It's a perfect system. Two of them ate in the dark and one of them has quit showing up. Three stars for the math.
+
+★ **JustAsking says:** what does "a Mrs. Somebody" even do. I left her out and it cost less. now nobody knows who's sick
+
+★★★★★ **ruth b says:** I made this in 1974 and I'm making it now. I don't measure.
+
+## Question about step one:
+
+**TurnaroundTom asks:** *Does it matter who owns the pot?*
+
+**The original poster replied:** *Oh honey.*
+
+I'm going to put this in as a note because so many of you've asked.
+
+You can cook in a pot that you don't own. People do. But you want to look at who does own it and what he thinks it's for. If he thinks that it's for soup then you're all right. If he thinks that it's for *rent* then you'll be cooking for him.
+
+And I'd have said that nobody'd ever be that silly with a hospital. But they did it. It was a real one. It was a chain of them. A fund had bought it up and in 2016 they sold the land and the buildings out from under the beds to a landlord company. They got 1.25 billion dollars. About 484 million of that went straight out the door to the fund that owned them. And then every one of those hospitals had to start paying rent on itself. It went up every year. It went bankrupt in 2024. There was one in a part of Boston that had been there for generations and nobody'd buy it and they shut it that August and the ambulances have had to go further ever since.
+
+It was all signed. There were lawyers in the room. Nobody kicked in a door.
+
+*The original poster inside:* I had both of mine in a place like that. There was a nurse who sang.
+
+**TurnaroundTom replied:** *That's just a sale-leaseback. It's standard. It unlocks the value.*
+
+**The original poster replied:** *The value was that you could have a baby in it.*
+
+## Question about step four:
+
+**ValueCreation88 asks:** *Can I skip the stirring if I turn the heat way up on one side? I've heard that it'll get around by itself.*
+
+**ruth b replied:** *no*
+
+**Kitchen_Physicist replied:** *It depends on how thick it is. If it's thin then the hot part rises and the cold part sinks and it'll sort of stir itself. That's a real thing. It's called convection. If it's thick then it won't. The bottom welds itself on and an inch above it's stone cold. You can stand there with your hand on a boiling pot and get a mouthful of ice.*
+
+**ValueCreation88 replied:** *So how do I know if mine's too thick?*
+
+**ruth b replied:** *is somebody cold*
+
+I've got nothing to add to that. She's been doing it longer than me.
+
+I'll only say what I've noticed. When people had just a little bit each then it got around fine on its own. You'd spend it at the hardware store and he'd spend it on pie. It's when it gets down there in one place and sets that you've got to put your back into it. And it isn't mean to stir. I've had folks say that to me. *You're punishing the bottom.* I'm not! The bottom's *burning.* He's black as my shoe down there. He's got eleven locks. He hasn't tasted anything in years. I'm trying to get him loose.
+
+## A long one that got flagged:
+
+★ **55degrees says:**
+
+*I'd like to leave a review and I don't know where else to put it.*
+
+*I'm the one in the driveway. It says here that you should have about 1400 houses with people in them. There's one on my street that's got nine bedrooms and I can hear the furnace go on. It goes on at about two. There's nobody in it. I've got my coat over my knees and I can hear it go* whump *and it's keeping the pipes from getting a chill.*
+
+*I was born in that hospital. I'm not making it up. I went by there on Tuesday and it's got a fence around it. I put my hand on the fence.*
+
+*I used to be a Mrs. Somebody. I did the door at the school. I knew all of them. There was one who'd get off the bus with his shoes on the wrong feet every single day. I never told him. I'd just kneel down like I was fixing the mat and I'd switch them. He's a deputy now. He's the one who had to tell me that I couldn't be in the lot.*
+
+*He'd got his hat in his hand. He said* ma'am. *He was looking at my shoes.*
+
+*It was the best soup I ever had. I'd like that known. I don't know what they're putting in it now.*
+
+***This review has been reported as off topic.***
+
+## Replies to that one:
+
+*[There were none for six days.]*
+
+*TurnaroundTom inside:* I've read that about nine times. I've got the sheet here. It's one of the ones that we did. I know that fence. I picked the *fence.* It was line 61. I went with the cheaper one.
+
+*His inner evil genius:* It's a review. It's a nut on a cooking website. You did your job and you had a fiduciary duty and you did it very well. You've got a boat.
+
+*TurnaroundTom inside:* I haven't been able to taste anything since about the spring. I thought that I'd had the virus.
+
+**ruth b replied:** *what street hon*
+
+**55degrees replied:** *I'd rather not say on here.*
+
+**ruth b replied:** *thats fine. I'm by the old cannery. theres a light over the side door and its on all night. I make too much every day of my life. nobody will ask you anything. my sister's here and the dog*
+
+**JustAsking replied:** *wait is THAT what a mrs somebody does*
+
+**shoes_wrong_feet replied:** *I got a truck. I'm off at six.*
+
+*[It didn't say anything for a minute. It said* 55degrees is typing. *It quit. It said it again.]*
+
+**55degrees replied:** *You always did have your laces in a knot.*
+
+## Ratings explained:
+
+Some of you want to know how come it's got two stars. The site does an average. I do it another way and I do it from 1 to 10. It's for the lady in the driveway. Food was at 2. Shelter was at 1. Deep and meaningful human connection that is emotionally and spiritually expansive was at 2 since she's got such a good memory.
+
+**Efficiency went first.** He's a very clean cook. He flagged her. *It's off topic. This is a recipe.* It got her out of sight and it kept the page nice. You'd be surprised how many people have been scrolled past on the grounds of *staying on topic.* **ruth b clicked the button that says show anyway.** It's a little gray button. I didn't know that we had one. Connection went to 4.
+
+**Then he tried a coupon.** The site put up an ad. It'd read her post and it said COLD? and there was a heated blanket for 89 dollars. It plugs in. **The boy with the shoes answered that.** He was off at six and he had a truck. He didn't say *thoughts and prayers.* He didn't tell her what she should've done. He gave a time. Food went to 6 that same night because there's always too much at ruth b's.
+
+**The third time he sent the owner.** I don't mean TurnaroundTom. I mean the one with the nine bedrooms. He's a company in another state. He'd got a form letter. *The property isn't currently available.* It's true. It isn't. **There wasn't a person to answer.** You can't ask a company in for a bowl. So a bunch of us went to the council on a Monday and we took the pot. We set it right down on the table with the microphones. We said that we'd like a charge on every house that sits there with the heat on and nobody in it. We'd like it to go toward the ones who've got nobody's heat. Some places do that. They said they'd study it. I said you study it. I'll stir.
+
+**How it's rated tonight:** Food's at 6. Shelter's at 4. It's ruth b's sister's couch and the dog's got opinions about it. Connection's at 7. She's doing the door again. She does it at the cannery. She knows who's sick.
+
+## Frequently asked:
+
+**What if somebody takes more than he puts in?**
+
+*Somebody will. It's usually a baby. After that it's somebody with a broken leg and after that it's you.*
+
+**Isn't this just socialism?**
+
+*It's soup. I've had it with folks who vote both ways. You can have a store in it and you can have a mill in it. The fellow with the hardware store did very nicely. You only can't have somebody buy the pot and melt it down.*
+
+**Who's going to pay for it?**
+
+*You've been paying. You've been paying rent on a hospital that was already paid for. Ask me who's going to pay for the ambulance.*
+
+**It was perfectly legal to sell the hospital.**
+
+*I know it. I've read the comments. You can make a thing that nobody can eat and follow every step.*
+
+**Can I make this if I live alone?**
+
+*You can. It's a big pot though. You could start by opening the side door.*
+
+## If yours came out cold in the middle:
+
+If you're in a driveway then you don't have to put it in a review. You can. But I'd ring 211 as well and say *I'm in my car and I need a hot meal and somewhere to be tonight.* There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and it's got the next thing to try after the first one says that they're full. If you're so cold that you've stopped shivering or you're getting sleepy then that's 911 or any emergency room. Say *I'm freezing* before you say anything else.
+
+If you've got a landlord who's bought your pot then see who else is in the building. One spoon's not much. Forty of you'll shift it.
+
+If you've been told that you're off topic then there's a page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md). If you haven't got a ruth b then try [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). There's one on how to [leave a comment safely](../../opus-5.5/posting-a-comment-safely.md) too and I'd say that it's the only reason we ever found her.
+
+And if you make too much every day of your life then put a light on.
+
+## One new review:
+
+★★★★★ **TurnaroundTom says:**
+
+*I'd like to change my rating.*
+
+*I drove up there. It took me four hours. I don't know what I thought I was doing. I had on the wrong coat. I parked across the street from the fence and I sat there for a while.*
+
+*I found the light. There's a side door like she says. I'd got a bottle of wine with me like an idiot. There were about sixty people and there was a dog.*
+
+*A lady took my coat. She didn't ask me anything. She looked at me for a second and she looked down. She said* hold still *and she got down on one knee. I thought that she'd dropped something. I'm fifty-eight years old. I'd been in such a hurry when I left the house.*
+
+*She switched them.*
+
+*I couldn't talk. Someone put a spoon in my hand. I went to eat with it and they said no. They said* it's your turn.
+
+*It's heavy. Has anybody mentioned that? You've got to get your whole back into it.*
+
+*Somebody was asking what it needed. An old lady with a cane had some and she shook her head. So they gave it to me to try and I had it in my mouth and it was hot and I just stood there.*
+
+*It needs salt.*
+
+**ruth b replied:** *there he is*
+
+## Sources:
+
+- [A timeline from a research institute](https://www.brookings.edu/wp-content/uploads/2026/09/Steward-Timeline-FINAL-10-02-05.pdf) gives the hospital sale of 2016 and the 1.25 billion dollars and the 484 million dollar payment to the fund. [Its essay on the collapse](https://www.brookings.edu/articles/lessons-from-the-collapse-of-steward-health-care/) covers the rising rents. [A trade paper](https://www.healthcaredive.com/news/steward-health-care-bankruptcy-one-year-anniversary/747348/) covers the hospital that closed in August 2024 and the longer ambulance times.
+- The recipe and the reviews and the fence and the scores are invented. The way that thick soup burns on the bottom isn't and anyone with a stove can check it.
 
 
 ---
