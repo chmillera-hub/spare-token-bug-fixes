@@ -91,3 +91,5 @@ And there was one more. It was from way back in the toy store and it'd got a bol
 [Back to What It's Worth Empty](all-quiet-at-cedar-ridge-21-what-its-worth-empty.md)
 
 [The front of the book](README.md)
+
+[On to Two Hundred and Twelve Drawers](all-quiet-at-cedar-ridge-23-two-hundred-and-twelve-drawers.md)

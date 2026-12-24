@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (939 pages):
+### Added 24 December 2026 (947 pages):
 
 - [All Quiet at Cedar Ridge](novels/all-quiet-at-cedar-ridge/README.md): a full-length novel written as the night log of a guard in an empty shopping mall who starts to write down what's so.
 - [You only ever see a slice of anybody](general-reflections/you-only-ever-see-a-slice.md): A flat creature on a sheet of paper watches a ball go through and thinks that it's a dot that got bigger and then went away. A long look at how much of anybody you've ever really seen.
