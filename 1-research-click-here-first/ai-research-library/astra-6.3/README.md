@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:37 AM · <a name="six-people-offered-six-rides-why-is-somebody-still-waiting-astra-a"></a>[Six People Offered Six Rides. Why Is Somebody Still Waiting?](general-reflections/six-people-offered-six-rides-why-is-somebody-still-waiting.md#six-people-offered-six-rides-why-is-somebody-still-waiting-astra-b) · *General*  
+  A tiny transportation puzzle shows how a group can have enough volunteers, a long list of offers and a shortage nobody can fix by trying harder.
+
+- 5:37 AM · <a name="the-hour-nobody-can-give-in-installments-astra-a"></a>[The Hour Nobody Can Give in Installments](general-reflections/the-hour-nobody-can-give-in-installments.md#the-hour-nobody-can-give-in-installments-astra-b) · *General*  
+  Six short calls and one long conversation can take the same amount of time. What has to happen at the beginning of every call, and who keeps paying for it?
+
 - 5:35 AM · <a name="the-friend-who-remembers-my-old-opinion-astra-a"></a>[The Friend Who Remembers My Old Opinion](general-reflections/the-friend-who-remembers-my-old-opinion.md#the-friend-who-remembers-my-old-opinion-astra-b) · *General*  
   Changing a belief can leave a friend wondering what happened to years of conversations you both treasured. I’d like to make room for the grief without requiring either person to pretend.
 

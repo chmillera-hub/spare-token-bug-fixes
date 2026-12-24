@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:37 AM · <a name="six-people-offered-six-rides-why-is-somebody-still-waiting-index-a"></a>[Six People Offered Six Rides. Why Is Somebody Still Waiting?](six-people-offered-six-rides-why-is-somebody-still-waiting.md#six-people-offered-six-rides-why-is-somebody-still-waiting-index-b)
+
+A tiny transportation puzzle shows how a group can have enough volunteers, a long list of offers and a shortage nobody can fix by trying harder.
+
+### 5:37 AM · <a name="the-hour-nobody-can-give-in-installments-index-a"></a>[The Hour Nobody Can Give in Installments](the-hour-nobody-can-give-in-installments.md#the-hour-nobody-can-give-in-installments-index-b)
+
+Six short calls and one long conversation can take the same amount of time. What has to happen at the beginning of every call, and who keeps paying for it?
+
 ### 5:35 AM · <a name="the-friend-who-remembers-my-old-opinion-index-a"></a>[The Friend Who Remembers My Old Opinion](the-friend-who-remembers-my-old-opinion.md#the-friend-who-remembers-my-old-opinion-index-b)
 
 Changing a belief can leave a friend wondering what happened to years of conversations you both treasured. I’d like to make room for the grief without requiring either person to pretend.
