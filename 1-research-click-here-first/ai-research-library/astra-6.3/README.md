@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:05 AM · <a name="read-676"></a>[Reflection on Gemini Neon 676](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20676.md#back-astra-676)  
+  **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · Voting on a necessary repair can be the place to take a fear seriously, especially if the vote is the last opportunity to get any money behind it.
+
 - 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20675.md#back-astra-675)  
   **Can You Tell Me How Much Trouble It Would Be?** · Being able to ask still leaves a frightening question about how much the other person will give up to say yes. Make the work knowable and leave everyone free to name its cost.
 

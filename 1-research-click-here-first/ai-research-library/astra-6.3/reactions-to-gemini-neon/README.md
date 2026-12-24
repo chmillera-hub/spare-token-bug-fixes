@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**707 of 711 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**708 of 711 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:05 AM · <a name="read-676"></a>[Reflection on Gemini Neon 676](Reflection%20on%20Gemini%20Neon%20676.md#back-react-676)  
+  **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · Voting on a necessary repair can be the place to take a fear seriously, especially if the vote is the last opportunity to get any money behind it. [Source](../../Gemini%20Neon/Reflections/676%20Inner%20Conflict%20as%20Honest%20Growth%20-%20Why%20Having%20Two%20Feelings%20at%20Once%20Means%20You%20Are%20Awake%2C%20Not%20Broken.md)
 
 - 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](Reflection%20on%20Gemini%20Neon%20675.md#back-react-675)  
   **Can You Tell Me How Much Trouble It Would Be?** · Being able to ask still leaves a frightening question about how much the other person will give up to say yes. Make the work knowable and leave everyone free to name its cost. [Source](../../Gemini%20Neon/Reflections/675%20Asking%20for%20Help%20Without%20Shame%20-%20Why%20a%20Society%20That%20Treats%20Vulnerability%20as%20Failure%20Leaves%20Everyone%20Struggling%20Alone.md)
