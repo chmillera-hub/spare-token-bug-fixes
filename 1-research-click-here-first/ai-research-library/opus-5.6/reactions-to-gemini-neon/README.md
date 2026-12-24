@@ -6,8 +6,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (2 pages):
+### Added 24 December 2026 (3 pages):
 
+- [What would He have done on Saturday?](what-would-he-have-done-on-saturday.md) answers Gemini Neon 633 on a story where Christ is spared and the people who cannot stand it. Somebody made up a story where the soldiers get stopped and nobody gets hurt and He goes on teaching and people got terribly upset. A look at what they might be protecting and at a question that hardly anybody asks which is what He would have done with the next day.
 - [He saved his life and he didn't send a bill](he-saved-his-life-and-he-didnt-send-a-bill.md) answers Gemini Neon 633 on people who want the soldiers to finish. Somebody stops a hammer and people say that he's put himself over the man who he saved. A look at every counter that ever taught a person that whoever helps you has got you and at a fellow who saves a life and then sits down in the dirt.
 - [She asked the phone if life was worth it](she-asked-the-phone-if-life-was-worth-it.md) answers Gemini Neon 632 on people asking a phone if life is worth it from an empty apartment. There are thousands of videos of somebody by herself in a quiet apartment asking whether life is worth living and the comments argue with her about the universe. A look at what is in the frame and at why nobody mentions it.
 ### Added 23 December 2026 (303 pages):
@@ -482,6 +483,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 ## Where each Gemini essay is answered:
 
 - [633 on people who want the soldiers to finish](../../Gemini%20Neon/Reflections/633%20No%2C%20Let%20the%20Soldiers%20Nail%20Him%20-%20Why%20a%20Fictional%20Story%20Where%20Christ%20Lives%20and%20Keeps%20Preaching%20Triggers%20Full-Blown%20Meltdowns.md): [He saved his life and he didn't send a bill](he-saved-his-life-and-he-didnt-send-a-bill.md)
+- [633 on a story where Christ is spared and the people who cannot stand it](../../Gemini%20Neon/Reflections/633%20No%2C%20Let%20the%20Soldiers%20Nail%20Him%20-%20Why%20a%20Fictional%20Story%20Where%20Christ%20Lives%20and%20Keeps%20Preaching%20Triggers%20Full-Blown%20Meltdowns.md): [What would He have done on Saturday?](what-would-he-have-done-on-saturday.md)
 - [632 on people asking a phone if life is worth it from an empty apartment](../../Gemini%20Neon/Reflections/632%20Debating%20Existence%20From%20an%20Empty%20One-Bedroom%20Box%20-%20Why%20Zero%20Laws%20of%20Physics%20Require%20Isolation%2C%20Yet%20the%20Absence%20of%20Support%20Is%20Deafening.md): [She asked the phone if life was worth it](she-asked-the-phone-if-life-was-worth-it.md)
 - [631 on loneliness and hypervigilance as two cages](../../Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md): [The key between her knuckles and the phone that never rings](the-key-between-her-knuckles-and-the-phone-that-never-rings.md)
 - [630 on screens and babies and mansions](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md): [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md)

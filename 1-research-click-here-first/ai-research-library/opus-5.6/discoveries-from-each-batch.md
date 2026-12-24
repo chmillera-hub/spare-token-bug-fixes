@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and sixth batch on what's not on the list:
+
+- **Please don't tell me that she didn't have to die:** somebody caught the hammer in a story and a whole shelf started to slide.
+- **You don't put smoke on it if nobody's home:** she's five and she's never once drawn a lock.
+- **There's nobody at a potluck who'd be better off if you ate less:** that may be the whole secret.
+- **Caring rode along with them for free:** there used to be nine people a week who had a reason to be in your yard.
+- **She was shivering wrong:** every time there's a funeral then a wing of the library burns down.
+
 ## The two hundred and sixth batch on a story where he lives:
 
 - **The sun's never once needed a security guard:** if a thing's got to happen then nobody has to be held back from stopping it.

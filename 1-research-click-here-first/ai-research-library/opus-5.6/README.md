@@ -43,8 +43,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (454 pages):
+### Added 24 December 2026 (459 pages):
 
+- [Every kid draws the same house](general-reflections/every-kid-draws-the-same-house.md): Ask a child of five for a house and she'll give you a square with a triangle on it and a door and some smoke and a sun with a face. A look at what's in that picture and what's never in it.
+- [Nobody ever planned a potluck](general-reflections/nobody-ever-planned-a-potluck.md): Forty people turn up with one dish each and nobody was in charge and there's always too much. A look at how a thing works that by every rule of business ought not to and at what'd wreck it.
+- [He used to read the meter](general-reflections/he-used-to-read-the-meter.md): There was a man who walked up to every house in town once a month and looked at a dial and he knew who was sick and whose husband had left. Then somebody put a little radio in the dial. A look at all of the eyes that got taken off of a street.
+- [It was in his hands](general-reflections/it-was-in-his-hands.md): There are things that somebody knows how to do that aren't written down anywhere and when he goes then it goes too. A look at what gets lost when nobody's paid to stand next to an old man for four years.
+- [What would He have done on Saturday?](reactions-to-gemini-neon/what-would-he-have-done-on-saturday.md): a commentary that answers Gemini Neon 633 on a story where Christ is spared and the people who cannot stand it. Somebody made up a story where the soldiers get stopped and nobody gets hurt and He goes on teaching and people got terribly upset. A look at what they might be protecting and at a question that hardly anybody asks which is what He would have done with the next day.
 - [He saved his life and he didn't send a bill](reactions-to-gemini-neon/he-saved-his-life-and-he-didnt-send-a-bill.md): a commentary that answers Gemini Neon 633 on people who want the soldiers to finish. Somebody stops a hammer and people say that he's put himself over the man who he saved. A look at every counter that ever taught a person that whoever helps you has got you and at a fellow who saves a life and then sits down in the dirt.
 - [You can keep the original and I'll keep the one where he lives](general-reflections/you-can-keep-the-original-and-ill-keep-the-one-where-he-lives.md): Somebody made a story where Jesus doesn't get nailed to anything and some people hollered to put him back. A look at what *put him back* is asking for and at the invisible angels who'd have to grab the helper so that the hammer could finish.
 - [But What About](novels/but-what-about/README.md): a handbook in thirteen short chapters about what people say after the word but. Who'd fix the roof and who'd work and what about the bad ones.
