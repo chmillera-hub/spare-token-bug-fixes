@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (387 pages):
+### Added 24 December 2026 (393 pages):
 
+- [They always rounded it down](general-reflections/they-always-rounded-it-down.md): A stock index once lost more than half of its value because a computer threw away a sliver three thousand times a day. A look at who noticed and at all of the slivers that nobody's put back.
+- [It takes about three things](general-reflections/it-takes-about-three-things.md): If troubles were random sizes then on average it'd take a bit less than three of them to put a person under. A look at why everybody only ever hears about the last one.
+- [Go to whoever's closest](general-reflections/go-to-whoevers-closest.md): Ten thousand random tries at planning a route came out three times too long and one dumb little rule got it almost right. A look at how help gets planned from far away when somebody next door's been standing there the whole time.
+- [Somebody who's been through it knows where the door is](general-reflections/somebody-whos-been-through-it-knows-where-the-door-is.md): In a big enough maze a person who knows where the exit is finds the way eight hundred times faster than one who doesn't. A look at who knows where the doors are and why they aren't the ones who get hired.
+- [Everybody's got a different page of her](general-reflections/everybodys-got-a-different-page-of-her.md): When a book's dealt out into four piles then none of the piles makes any sense. A look at a woman whose doctor and landlord and boss and sister have each got a few pages and nobody's ever read two in a row.
+- [The village got a very high score and Miso never ate](general-reflections/the-same-neighbor-keeps-losing.md): In a small game about a village the points can go up and up while one person's hungry the entire time. A look at how an average hides somebody and at who'd rather that you used one.
 - [The Stair Company](novels/the-stair-company/README.md): a novel for reading out loud. The elevator's out for eleven weeks and a girl named Marisol works out how to get two hundred pounds of groceries up twelve floors without anybody climbing more than eight steps.
 - [Irritation is the bill for something else](general-reflections/irritation-is-the-bill-for-something-else.md): When the sound of somebody chewing makes a person want to leave the state then it isn't about the chewing. A look at what irritation's really a gauge of and at who's got it pinned all day long.
 - [Impatience is knowing that it could be faster](general-reflections/impatience-is-knowing-that-it-could-be-faster.md): Nobody's impatient with a tree. A look at why a person can wait for years for one thing and can't stand eleven minutes of another and at who's been told that patience is a virtue.

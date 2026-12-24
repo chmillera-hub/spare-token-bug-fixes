@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-eighth batch on what the number folders say about people:
+
+- **A mistake goes both ways and a thumb only goes down:** nobody ever got rounded up.
+- **That's three:** she lost it over a jar of sauce and it was the smallest thing that'd happened to her all year.
+- **It was the only truck that looked out of the side window:** who's closest who hasn't been seen to?
+- **Don't call them and ask for Denise:** a year and a half of doors on the back of a receipt.
+- **It's one story and it's got mold in it:** six people had one page each.
+- **They're reading you the first score:** if it was dice then it wouldn't be Miso every time.
+
 ## The hundred and ninety-seventh batch on six more feelings:
 
 - **You've just run out of wall:** the spoon's the same as it was on every other morning.
