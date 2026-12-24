@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 997 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1002 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/lean-math-proofs/Erdos458.erdos_458.R1.H1.lean
+- 1-research-click-here-first/lean-math-proofs/Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean
+- 1-research-click-here-first/lean-math-proofs/Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean
+- 1-research-click-here-first/lean-math-proofs/Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean
+- 1-research-click-here-first/lean-math-proofs/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean
 - 1-research-click-here-first/lean-math-proofs/README.md
 - 1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
@@ -1003,6 +1008,227 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/Erdos458.erdos_458.R1.H1.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/Erdos458.erdos_458.R1.H1.lean
+
+````lean
+import OMAReductions.R_Erdos458_erdos_458_R1
+import Mathlib
+
+/-! The logarithm of `lcm(1, …, n)` is Chebyshev's function `ψ n`, the sum of the von Mangoldt
+function over `1, …, n`, so the difference of two such logarithms is the sum over the gap. -/
+
+open Finset ArithmeticFunction
+
+theorem OMA.solution : OMA.R_Erdos458_erdos_458_R1.H1 := by
+  intro a b hab
+  have key : ∀ n : ℕ, Real.log (Erdos458.lcm_upto n : ℝ) = ∑ k ∈ Ioc 0 n, vonMangoldt k := by
+    intro n
+    have h := Chebyshev.psi_eq_log_lcmUpto n
+    rw [Chebyshev.psi, Nat.floor_natCast] at h
+    rw [h]
+    rfl
+  rw [key, key, ← Finset.sum_Ioc_consecutive _ (Nat.zero_le a) hab]
+  ring
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean
+
+````lean
+import OMAReductions.R_Erdos89_erdos_89_variants_n_dvd_log_n_R1
+import Mathlib
+
+/-! Cauchy-Schwarz over the distance classes. Split the ordered pairs `P` of distinct points by
+their distance `d`. The class sizes sum to `|P|`, the squares of the class sizes count pairs of
+ordered pairs at equal distance, and the number of classes is the number of distinct distances. -/
+
+open Finset
+
+theorem OMA.solution : OMA.R_Erdos89_erdos_89_variants_n_dvd_log_n_R1.H2 := by
+  classical
+  intro S P
+  let f : EuclideanSpace ℝ (Fin 2) × EuclideanSpace ℝ (Fin 2) → ℝ := fun z => dist z.1 z.2
+  let fib : ℝ → Finset (EuclideanSpace ℝ (Fin 2) × EuclideanSpace ℝ (Fin 2)) :=
+    fun d => P.filter (fun z => f z = d)
+  have h1 : P.card = ∑ d ∈ P.image f, (fib d).card := card_eq_sum_card_image f P
+  have h2 : ∑ d ∈ P.image f, (fib d).card ^ 2
+      ≤ ((P ×ˢ P).filter fun z => dist z.1.1 z.1.2 = dist z.2.1 z.2.2).card := by
+    have hdisj : ∀ a ∈ P.image f, ∀ b ∈ P.image f, a ≠ b →
+        Disjoint (fib a ×ˢ fib a) (fib b ×ˢ fib b) := by
+      intro a _ b _ hab
+      rw [Finset.disjoint_left]
+      rintro ⟨x, y⟩ hx hy
+      simp only [fib, mem_product, mem_filter] at hx hy
+      exact hab (hx.1.2.symm.trans hy.1.2)
+    have hsum : ∑ d ∈ P.image f, (fib d).card ^ 2
+        = ((P.image f).biUnion fun d => fib d ×ˢ fib d).card := by
+      rw [card_biUnion hdisj]
+      simp [sq]
+    rw [hsum]
+    apply card_le_card
+    intro z hz
+    obtain ⟨d, _, hz⟩ := mem_biUnion.mp hz
+    simp only [fib, mem_product, mem_filter] at hz
+    simp only [mem_filter, mem_product]
+    exact ⟨⟨hz.1.1, hz.2.1⟩, hz.1.2.trans hz.2.2.symm⟩
+  have h3 : (P.image f).card = distinctDistances S := by
+    unfold distinctDistances distanceSet
+    congr
+  calc P.card ^ 2 = (∑ d ∈ P.image f, (fib d).card) ^ 2 := by rw [← h1]
+    _ ≤ (P.image f).card * ∑ d ∈ P.image f, (fib d).card ^ 2 := sq_sum_le_card_mul_sum_sq
+    _ ≤ distinctDistances S
+          * ((P ×ˢ P).filter fun z => dist z.1.1 z.1.2 = dist z.2.1 z.2.2).card := by
+        rw [h3]
+        exact Nat.mul_le_mul_left _ h2
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean
+
+````lean
+import OMAReductions.R_Erdos946_erdos_946_variants_spiro_5040_R1
+import Mathlib
+
+/-! The integers `v ≤ X` divisible by `d ^ 2` for some `d > B` number at most `X / B`:
+there are `⌊X / d ^ 2⌋` multiples of `d ^ 2` up to `X`, and
+`∑_{B < d ≤ X} 1 / d ^ 2 ≤ 1 / B - 1 / X` by telescoping `1 / d ^ 2 ≤ 1 / (d - 1) - 1 / d`. -/
+
+open Finset
+
+private lemma sum_inv_sq (B : ℕ) (hB : 0 < B) (M : ℕ) (hM : B ≤ M) :
+    ∑ d ∈ Ioc B M, (1 : ℚ) / (d : ℚ) ^ 2 ≤ 1 / B - 1 / M := by
+  induction M, hM using Nat.le_induction with
+  | base => simp
+  | succ M hM ih =>
+    rw [sum_Ioc_succ_top hM]
+    have hM0 : (0 : ℚ) < M := by exact_mod_cast hB.trans_le hM
+    have key : (1 : ℚ) / ((M : ℚ) + 1) ^ 2 ≤ 1 / M - 1 / ((M : ℚ) + 1) := by
+      rw [div_sub_div _ _ hM0.ne' (by positivity), div_le_div_iff₀ (by positivity) (by positivity)]
+      nlinarith
+    push_cast
+    linarith
+
+theorem OMA.solution : OMA.R_Erdos946_erdos_946_variants_spiro_5040_R1.H2 := by
+  intro B X hB S hS
+  have hsub : S ⊆ (Ioc B X).biUnion (fun d => (Ioc 0 X).filter (fun v => d ^ 2 ∣ v)) := by
+    intro v hv
+    obtain ⟨hv0, hvX, d, hd, hdv⟩ := hS v hv
+    refine mem_biUnion.mpr ⟨d, mem_Ioc.mpr ⟨hd, ?_⟩, mem_filter.mpr ⟨mem_Ioc.mpr ⟨hv0, hvX⟩, hdv⟩⟩
+    have h1 : d ^ 2 ≤ v := Nat.le_of_dvd hv0 hdv
+    have h2 : d ≤ d ^ 2 := Nat.le_self_pow two_ne_zero d
+    omega
+  have hcard : S.card ≤ ∑ d ∈ Ioc B X, X / d ^ 2 := by
+    refine (card_le_card hsub).trans (card_biUnion_le.trans ?_)
+    refine le_of_eq (sum_congr rfl fun d _ => ?_)
+    exact Nat.Ioc_filter_dvd_card_eq_div X (d ^ 2)
+  rcases le_or_gt B X with hBX | hBX
+  · have hB' : (0 : ℚ) < B := by exact_mod_cast hB
+    have hX' : (0 : ℚ) < X := by exact_mod_cast hB.trans_le hBX
+    have hterm : ∀ d ∈ Ioc B X, ((X / d ^ 2 : ℕ) : ℚ) ≤ (X : ℚ) * (1 / (d : ℚ) ^ 2) := by
+      intro d _
+      have h : ((X / d ^ 2 : ℕ) : ℚ) ≤ (X : ℚ) / ((d ^ 2 : ℕ) : ℚ) := Nat.cast_div_le
+      push_cast at h
+      rw [mul_one_div]
+      exact h
+    have hq : (S.card : ℚ) ≤ X * (1 / B - 1 / X) := by
+      calc (S.card : ℚ) ≤ ((∑ d ∈ Ioc B X, X / d ^ 2 : ℕ) : ℚ) := by exact_mod_cast hcard
+        _ = ∑ d ∈ Ioc B X, ((X / d ^ 2 : ℕ) : ℚ) := by push_cast; rfl
+        _ ≤ ∑ d ∈ Ioc B X, (X : ℚ) * (1 / (d : ℚ) ^ 2) := sum_le_sum hterm
+        _ = X * ∑ d ∈ Ioc B X, 1 / (d : ℚ) ^ 2 := by rw [mul_sum]
+        _ ≤ X * (1 / B - 1 / X) :=
+            mul_le_mul_of_nonneg_left (sum_inv_sq B hB X hBX) hX'.le
+    have h3 : (X : ℚ) * (1 / B - 1 / X) = X / B - 1 := by field_simp
+    rw [h3] at hq
+    have h5 : (B : ℚ) * S.card ≤ B * (X / B - 1) := mul_le_mul_of_nonneg_left hq hB'.le
+    have h4 : (B : ℚ) * (X / B - 1) = X - B := by field_simp
+    have h6 : (B : ℚ) * S.card ≤ X := by linarith
+    exact_mod_cast h6
+  · have hE : Ioc B X = ∅ := Ioc_eq_empty (by omega)
+    rw [hE, sum_empty] at hcard
+    have : S.card = 0 := by omega
+    simp [this]
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean
+
+````lean
+import OMAReductions.R_Erdos968_erdos_968_variants_infinite_increasingTriples_R1
+import Mathlib
+
+/-! Chebyshev's lower bound gives `p_n / (n + 1) ≤ 2 log p_n` for `n ≥ 13`.
+With `P = p_n` there are `n + 1` primes up to `P`, and Mathlib's Chebyshev bounds give
+`P log 2 - log (P + 1) ≤ ψ(P) ≤ (n + 1) log P`. Since `2 log 2 > 1` the term `log (P + 1)`
+is absorbed once `P ≥ 15`. -/
+
+theorem OMA.solution : OMA.R_Erdos968_erdos_968_variants_infinite_increasingTriples_R1.H2 := by
+  refine Filter.eventually_atTop.mpr ⟨13, fun n hn => ?_⟩
+  unfold Erdos968.u
+  obtain ⟨P, hPdef⟩ : ∃ P, P = Nat.nth Nat.Prime n := ⟨_, rfl⟩
+  rw [← hPdef]
+  have hP : n + 2 ≤ P := hPdef ▸ Nat.add_two_le_nth_prime n
+  have hπ : Nat.primeCounting P = n + 1 := by
+    have h1 : Nat.primeCounting' P = n := hPdef ▸ Nat.primeCounting'_nth_eq n
+    have hp : P.Prime := hPdef ▸ Nat.prime_nth_prime n
+    simp only [Nat.primeCounting, Nat.primeCounting'] at *
+    rw [Nat.count_succ, h1, if_pos hp]
+  have h1 := Chebyshev.psi_ge P
+  have h2 := Chebyshev.psi_le_primeCounting_mul_log P
+  rw [hπ] at h2
+  push_cast at h2
+  have hlog : Real.log ((P : ℝ) + 1) ≤ 4 * Real.log 2 + ((P : ℝ) + 1) / 16 - 1 := by
+    have h3 := Real.log_le_sub_one_of_pos (show (0 : ℝ) < ((P : ℝ) + 1) / 16 by positivity)
+    rw [Real.log_div (by positivity) (by norm_num)] at h3
+    have h16 : Real.log 16 = 4 * Real.log 2 := by
+      rw [show (16 : ℝ) = 2 ^ 4 by norm_num, Real.log_pow]; norm_num
+    linarith
+  have hl1 := Real.log_two_gt_d9
+  have hl2 := Real.log_two_lt_d9
+  have hP' : (15 : ℝ) ≤ P := by exact_mod_cast (by omega : 15 ≤ P)
+  have hmul : (P : ℝ) * 0.6931 ≤ P * Real.log 2 :=
+    mul_le_mul_of_nonneg_left (by linarith) (by linarith)
+  rw [div_le_iff₀ (by positivity)]
+  nlinarith
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean
+
+````lean
+import OMAReductions.R_HyperbolicGroupsResiduallyFinite_hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top_R1
+import Mathlib
+
+/-! A nontrivial residually finite group has a proper subgroup of finite index:
+pick `g ≠ 1` and a finite index subgroup that misses `g`. -/
+
+theorem OMA.solution : OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top_R1.H1 := by
+  intro h G _ _ _
+  obtain ⟨g, hg⟩ := exists_ne (1 : G)
+  obtain ⟨H, hH, hgH⟩ := Group.residuallyFinite_iff_exists_finiteIndex.mp (h G) g hg
+  exact ⟨H, fun htop => hgH (htop ▸ Subgroup.mem_top g), hH⟩
+````
 
 
 ---

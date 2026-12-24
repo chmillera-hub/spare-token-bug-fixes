@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-second batch on the part that doesn't get said:
+
+- **If the or else is a lot bigger than the why then it's a giant:** a rule that loves you has the two of them about the same size.
+- **Watch everybody else's shoulders:** if they go up then he's only got a stick.
+- **What I need the most isn't a yes:** it's for her to be able to say no and be completely all right.
+- **It isn't the marble that's heavy:** it's the leaning.
+- **A man doesn't holler at an empty house:** so I think that he's praying.
+
 ## The hundred and twenty-first batch on who comes back:
 
 - **The human part starts at but she's back there:** the go is only nature.

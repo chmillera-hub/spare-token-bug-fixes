@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Because I said so has a second half](because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
+- [The highest person in the room](the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.
+- [If you can't say no to me then I don't know what your yes is](if-you-cant-say-no-to-me.md): Somebody said yes to him and he's lying awake about it. He's finally asked himself what would've happened if she'd said no.
+- [What a secret weighs](what-a-secret-weighs.md): It's about the size of a marble and she's had it in her mouth for thirty years. She's learned how to talk around it.
+- [How to sit with somebody who's mad at God](how-to-sit-with-somebody-whos-mad-at-god.md): He's standing in a hospital chapel throwing hymnals. A lady comes in to dust. She doesn't tell him to stop.
 - [A game where nobody loses dinner](a-game-where-nobody-loses-dinner.md): A whole card game with rules that a person can play tonight with a regular deck. The only one who can lose is Winter.
 - [What eleven degrees does by the hour](what-eleven-degrees-does-by-the-hour.md): They call it an eviction. It's got a case number. Here's what it is from ten at night until six in the morning on the inside of a coat.
 - [The one who waited for the one who was slow](the-one-who-waited-for-the-one-who-was-slow.md): Somebody had to be the first. There's a long line of animals who kept walking and then there was one who turned around.

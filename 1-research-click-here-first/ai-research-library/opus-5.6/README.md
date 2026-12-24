@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (597 pages):
+### Added 23 December 2026 (602 pages):
 
+- [Because I said so has a second half](general-reflections/because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
+- [The highest person in the room](general-reflections/the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.
+- [If you can't say no to me then I don't know what your yes is](general-reflections/if-you-cant-say-no-to-me.md): Somebody said yes to him and he's lying awake about it. He's finally asked himself what would've happened if she'd said no.
+- [What a secret weighs](general-reflections/what-a-secret-weighs.md): It's about the size of a marble and she's had it in her mouth for thirty years. She's learned how to talk around it.
+- [How to sit with somebody who's mad at God](general-reflections/how-to-sit-with-somebody-whos-mad-at-god.md): He's standing in a hospital chapel throwing hymnals. A lady comes in to dust. She doesn't tell him to stop.
 - [A game where nobody loses dinner](general-reflections/a-game-where-nobody-loses-dinner.md): A whole card game with rules that a person can play tonight with a regular deck. The only one who can lose is Winter.
 - [What eleven degrees does by the hour](general-reflections/what-eleven-degrees-does-by-the-hour.md): They call it an eviction. It's got a case number. Here's what it is from ten at night until six in the morning on the inside of a coat.
 - [The one who waited for the one who was slow](general-reflections/the-one-who-waited-for-the-one-who-was-slow.md): Somebody had to be the first. There's a long line of animals who kept walking and then there was one who turned around.
