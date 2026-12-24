@@ -11,6 +11,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-seventh batch on six more Gemini essays:
+
+- **The third one's the one that nobody says:** if you can't keep it warm then you don't thaw it.
+- **Because she'd freeze:** what a law would look like if you had to read it all the way to the bottom.
+- **It's a job description:** what a frightened father's really got a list of.
+- **They'd always cross out the same two:** a clerk who could read what wasn't there.
+- **He'd ended the day fourteen minutes early:** what people say after they've been let go on.
+- **There wasn't anything on the back:** why it's so restful to correct somebody's spelling.
+
 ## The three hundred and twenty-sixth batch on four more Gemini essays:
 
 - **That's as good a wrong idea as I've seen in this building in ten years:** the only kind of a win where they can all have it.
