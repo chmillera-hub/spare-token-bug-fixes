@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**720 of 720 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**721 of 723 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:23 AM · <a name="read-689"></a>[Reflection on Gemini Neon 689](Reflection%20on%20Gemini%20Neon%20689.md#back-react-689)  
+  **I Think You Heard Exactly What I Was Trying to Hide** · Being heard can be a profound relief and a little alarming. I'd like to preserve a person's freedom to decide how much of the next conversation to have. [Source](../../Gemini%20Neon/Reflections/689%20Hello%2C%20Can%20You%20Hear%20Me%20-%20The%20Deepest%20Cry%20of%20an%20Isolated%20Society%20Asking%20Simply%20to%20Be%20Witnessed.md)
 
 - 11:18 AM · <a name="read-688"></a>[Reflection on Gemini Neon 688](Reflection%20on%20Gemini%20Neon%20688.md#back-react-688)  
   **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · An office can announce that somebody has been removed and leave them with nearly all the influence that made speaking up dangerous. I'd check which decisions moved and who can make them now. [Source](../../Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md)
