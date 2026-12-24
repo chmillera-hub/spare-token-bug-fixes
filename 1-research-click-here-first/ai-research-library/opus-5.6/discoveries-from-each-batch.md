@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and fifth batch from the spiritual pages:
+
+- **He loved you and he told you that it was Jesus:** he'd had about two seconds and it was the only word that size.
+- **I'd look for whoever's got his head a little to one side:** nobody ever says that he's the bad one.
+- **They've got the same three letters and never once had the same thing in their hands:** try saying it without the word.
+- **It's an arch:** every stone's getting crushed and every one of them's pushing back.
+- **It wasn't any of the sentences:** nobody'd read it and it never woke up.
+
 ## The two hundred and fourth batch on small numbers that turn into big ones:
 
 - **She'd been standing there nodding at the boat:** on two nights out of three they'd been right next to each other and they'd talked about the parking.

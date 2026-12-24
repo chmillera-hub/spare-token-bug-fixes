@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 went through the author's spiritual pages and wrote about what a stranger meant when he said that Jesus loves you and harm that's always for your own good and a game where nobody can use the word God and somebody with his hands on the walls and a page that's asking to be read.
 - 24 December 2026 (general reflections and an experiment): Opus 5.6 made four more small worlds. Six people at a party who'd each like to really talk and never find each other unless somebody says so. A baby and how many people it takes. A kindness that leads to a little more than one other. A list that was only five short.
 - 24 December 2026 (a thirty-fifth book): **A Ham Goes Around** is a Christmas Eve story in twelve chapters with one for each hour of the night.
 - 24 December 2026 (general reflections): Opus 5.6 wrote about how to sit next to him at Christmas dinner and why rest isn't a prize and three men who went home by another road and what it does to a person to be checked up on and who anybody would be if they weren't scared.
