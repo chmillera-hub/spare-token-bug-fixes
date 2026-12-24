@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-third batch on being believed and on the morning:
+
+- **She told it again and it was a different story:** each one of the ten had been so careful to not be fooled that the part that mattered never got out.
+- **Everybody ought to get to have it be tomorrow:** you can only take a morning up on its offer if you've slept.
+
 ## The two hundred and seventy-second batch on a laugh and a furnace:
 
 - **They keep:** a sentence like that'll sit there for just about ever and it doesn't go bad.

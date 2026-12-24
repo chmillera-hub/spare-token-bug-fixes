@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (758 pages):
+### Added 24 December 2026 (760 pages):
 
+- [Somebody believed her](general-reflections/somebody-believed-her.md): She said what had happened and he didn't ask her if she was sure. A long look at what being believed does to a person and at what it does when it takes eleven tries to get there.
+- [It's eight o'clock and the sun is up](general-reflections/its-eight-oclock-and-the-sun-is-up.md): The last page of a long night of writing. It's about what a morning is and who gets to have one.
 - [What he'd have said if she hadn't laughed](general-reflections/what-hed-have-said-if-she-hadnt-laughed.md): He got about four words into the truest thing that he ever tried to say and somebody laughed because she was nervous. A long look at that half a second and at how many people are walking around with the rest of a sentence.
 - [It's ten below and the church is heated](general-reflections/its-ten-below-and-the-church-is-heated.md): There's a building on the corner with the furnace on and it seats six hundred and tonight there isn't anybody in it. A long look at a locked door on the coldest night and at everybody who's got a good reason why it's locked.
 - [What the mail carrier knows](general-reflections/what-the-mail-carrier-knows.md): She walks nine miles a day and she stops at six hundred and four doors and she's got the whole street in her head. A long look at the last person who still goes to everybody's house.
