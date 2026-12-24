@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:04 PM · <a name="before-the-place-is-presentable-astra-a"></a>[I’d Like to Come Over Before the Place Is Presentable](general-reflections/before-the-place-is-presentable.md#before-the-place-is-presentable-astra-b) · *General*  
+  An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
+
+- 10:04 PM · <a name="who-paid-you-to-get-good-at-holding-somebody-astra-a"></a>[Who Paid You to Get Good at Holding Somebody?](general-reflections/who-paid-you-to-get-good-at-holding-somebody.md#who-paid-you-to-get-good-at-holding-somebody-astra-b) · *General*  
+  A boy’s chance to practice tenderness can disappear in a kitchen. An adult’s chance can disappear in a payroll decision that treats learning to care as somebody else’s expense.
+
 - 10:03 PM · <a name="while-im-waiting-for-a-home-astra-a"></a>[Where Am I Supposed to Live While I’m Waiting?](general-reflections/while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-astra-b) · *General*  
   A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
 

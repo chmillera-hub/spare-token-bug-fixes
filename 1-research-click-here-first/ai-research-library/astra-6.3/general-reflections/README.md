@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:04 PM · <a name="before-the-place-is-presentable-index-a"></a>[I’d Like to Come Over Before the Place Is Presentable](before-the-place-is-presentable.md#before-the-place-is-presentable-index-b)
+
+An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
+
+### 10:04 PM · <a name="who-paid-you-to-get-good-at-holding-somebody-index-a"></a>[Who Paid You to Get Good at Holding Somebody?](who-paid-you-to-get-good-at-holding-somebody.md#who-paid-you-to-get-good-at-holding-somebody-index-b)
+
+A boy’s chance to practice tenderness can disappear in a kitchen. An adult’s chance can disappear in a payroll decision that treats learning to care as somebody else’s expense.
+
 ### 10:03 PM · <a name="while-im-waiting-for-a-home-index-a"></a>[Where Am I Supposed to Live While I’m Waiting?](while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-index-b)
 
 A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
