@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-second batch on six more Gemini essays:
+
+- **It wasn't about the boat was it?** what a real listener risks and an echo doesn't.
+- **They had cousins:** why no tired parent can beat that machine alone.
+- **There's a boy under the table who won't take his shoes off:** why a mind does better with a face.
+- **Look for whoever'll tell you when it didn't work:** how to share a homemade idea.
+- **You're the proof:** why laughing beats being clever.
+- **It's the same ten dollars:** why it's the bottom of the list that matters.
+
 ## The three hundred and seventy-first batch on six more Gemini essays:
 
 - ***Looking for people? So is everybody. Ask here:*** a sign for every library desk.
