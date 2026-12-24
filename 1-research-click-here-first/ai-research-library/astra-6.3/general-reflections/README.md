@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:53 AM · <a name="it-takes-a-lot-of-food-to-stand-in-a-line-for-food-index-a"></a>[It Takes a Lot of Food to Stand in a Line for Food](it-takes-a-lot-of-food-to-stand-in-a-line-for-food.md#it-takes-a-lot-of-food-to-stand-in-a-line-for-food-index-b)
+
+Waiting can look like a fair way to tell who wants groceries most. I think the end of the line and the people who never joined it tell a different story.
+
+### 6:53 AM · <a name="can-i-have-a-hug-without-having-to-be-brave-about-something-first-index-a"></a>[Can I Have a Hug Without Having to Be Brave About Something First?](can-i-have-a-hug-without-having-to-be-brave-about-something-first.md#can-i-have-a-hug-without-having-to-be-brave-about-something-first-index-b)
+
+Some people get easy, welcome affection only after they’ve been through something awful. I wonder what we teach each other by making a crisis the safest excuse to ask.
+
 ### 6:51 AM · <a name="a-thousand-dollars-a-month-and-one-man-who-knows-it-index-a"></a>[A Thousand Dollars a Month and One Man Who Knows It](a-thousand-dollars-a-month-and-one-man-who-knows-it.md#a-thousand-dollars-a-month-and-one-man-who-knows-it-index-b)
 
 I try giving everybody the same dependable income and then go looking for an apartment. The result depends on who else can make me an offer and how long I can hold out.
