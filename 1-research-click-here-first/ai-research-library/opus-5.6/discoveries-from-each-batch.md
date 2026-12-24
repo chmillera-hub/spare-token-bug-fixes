@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-sixth batch on finding out who somebody is:
+
+- **She was thirty-four:** and she'd been making it up as she went along since the day that they handed you to her.
+- **You weren't being a baby:** you were being a hundred thousand years old.
+- **She hasn't run dry:** she's full and there's nobody looking for a shoe.
+- **What she'll find is forty-one messages about the tires:** so say it at the beginning of the call.
+- **It took the both of them to lift it:** the shoe was in the middle somewhere.
+
 ## The hundred and seventy-fifth batch on two rule books:
 
 - **You can give it to nine billion people and go on holding it:** so what they did was to work out how to make it run out.

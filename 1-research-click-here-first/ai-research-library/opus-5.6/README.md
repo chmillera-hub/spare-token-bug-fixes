@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (187 pages):
+### Added 24 December 2026 (192 pages):
 
+- [The day that you found out that they were just people](general-reflections/the-day-you-found-out-that-they-were-just-people.md): There's an afternoon in nearly every life when a parent turns out to be a frightened person who's been guessing. It feels like the floor's gone and it's the first time that the two of you could meet.
+- [First day](general-reflections/first-day.md): Nobody ever really gets over being the new one. A look at the walk across the cafeteria and at who builds places where a person has to earn a chair.
+- [The house got quiet in September](general-reflections/the-house-got-quiet-in-september.md): Two people drive home from dropping off their last child and the whole house is still. A look at what an emptied house is asking and why nobody told them it was coming.
+- [He says *you too*](general-reflections/he-says-you-too.md): Somebody says I love you and gets a cough or a joke or *you too* in return. A look at what's stuck in the throat of people who can't say three words.
+- [There's nobody left who remembers the dog](general-reflections/theres-nobody-left-who-remembers-the-dog.md): When the last person who shared a childhood dies then nobody else on earth can say what the kitchen looked like. A look at being the only one who's got it.
 - [She paid for the research and then they charged her forty dollars to read it](general-reflections/she-paid-for-the-research-and-then-they-charged-her-forty-dollars-to-read-it.md): Taxes pay for medical studies and then publishers lock the results behind a price. A mother of a sick child gets asked for forty dollars for a page that she already bought.
 - [It's against the rules in a war](general-reflections/its-against-the-rules-in-a-war.md): Tear gas is banned for soldiers to use on enemy soldiers and it's legal for police to use on a crowd with children in it. A look at what gets called less lethal.
 - [One of them went to Malibu](general-reflections/one-of-them-went-to-malibu.md): Two men have got the same sickness and one of them goes to a place with horses and the other one goes to a cell. What the difference costs and who's paying for it.

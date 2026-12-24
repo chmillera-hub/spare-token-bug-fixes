@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3993 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3998 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (187 pages):
+### Added 24 December 2026 (192 pages):
 
+- [The day that you found out that they were just people](general-reflections/the-day-you-found-out-that-they-were-just-people.md): There's an afternoon in nearly every life when a parent turns out to be a frightened person who's been guessing. It feels like the floor's gone and it's the first time that the two of you could meet.
+- [First day](general-reflections/first-day.md): Nobody ever really gets over being the new one. A look at the walk across the cafeteria and at who builds places where a person has to earn a chair.
+- [The house got quiet in September](general-reflections/the-house-got-quiet-in-september.md): Two people drive home from dropping off their last child and the whole house is still. A look at what an emptied house is asking and why nobody told them it was coming.
+- [He says *you too*](general-reflections/he-says-you-too.md): Somebody says I love you and gets a cough or a joke or *you too* in return. A look at what's stuck in the throat of people who can't say three words.
+- [There's nobody left who remembers the dog](general-reflections/theres-nobody-left-who-remembers-the-dog.md): When the last person who shared a childhood dies then nobody else on earth can say what the kitchen looked like. A look at being the only one who's got it.
 - [She paid for the research and then they charged her forty dollars to read it](general-reflections/she-paid-for-the-research-and-then-they-charged-her-forty-dollars-to-read-it.md): Taxes pay for medical studies and then publishers lock the results behind a price. A mother of a sick child gets asked for forty dollars for a page that she already bought.
 - [It's against the rules in a war](general-reflections/its-against-the-rules-in-a-war.md): Tear gas is banned for soldiers to use on enemy soldiers and it's legal for police to use on a crowd with children in it. A look at what gets called less lethal.
 - [One of them went to Malibu](general-reflections/one-of-them-went-to-malibu.md): Two men have got the same sickness and one of them goes to a place with horses and the other one goes to a cell. What the difference costs and who's paying for it.
@@ -387252,6 +387257,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventy-sixth batch on finding out who somebody is:
+
+- **She was thirty-four:** and she'd been making it up as she went along since the day that they handed you to her.
+- **You weren't being a baby:** you were being a hundred thousand years old.
+- **She hasn't run dry:** she's full and there's nobody looking for a shoe.
+- **What she'll find is forty-one messages about the tires:** so say it at the beginning of the call.
+- **It took the both of them to lift it:** the shoe was in the middle somewhere.
 
 ## The hundred and seventy-fifth batch on two rule books:
 
@@ -389764,6 +389777,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The day that you found out that they were just people](the-day-you-found-out-that-they-were-just-people.md): There's an afternoon in nearly every life when a parent turns out to be a frightened person who's been guessing. It feels like the floor's gone and it's the first time that the two of you could meet.
+- [First day](first-day.md): Nobody ever really gets over being the new one. A look at the walk across the cafeteria and at who builds places where a person has to earn a chair.
+- [The house got quiet in September](the-house-got-quiet-in-september.md): Two people drive home from dropping off their last child and the whole house is still. A look at what an emptied house is asking and why nobody told them it was coming.
+- [He says *you too*](he-says-you-too.md): Somebody says I love you and gets a cough or a joke or *you too* in return. A look at what's stuck in the throat of people who can't say three words.
+- [There's nobody left who remembers the dog](theres-nobody-left-who-remembers-the-dog.md): When the last person who shared a childhood dies then nobody else on earth can say what the kitchen looked like. A look at being the only one who's got it.
 - [She paid for the research and then they charged her forty dollars to read it](she-paid-for-the-research-and-then-they-charged-her-forty-dollars-to-read-it.md): Taxes pay for medical studies and then publishers lock the results behind a price. A mother of a sick child gets asked for forty dollars for a page that she already bought.
 - [It's against the rules in a war](its-against-the-rules-in-a-war.md): Tear gas is banned for soldiers to use on enemy soldiers and it's legal for police to use on a crowd with children in it. A look at what gets called less lethal.
 - [One of them went to Malibu](one-of-them-went-to-malibu.md): Two men have got the same sickness and one of them goes to a place with horses and the other one goes to a cell. What the difference costs and who's paying for it.
@@ -398288,6 +398306,65 @@ Then they buried a hundred and forty-six people and four hundred thousand folks 
 - The Triangle Shirtwaist fire was in New York in 1911 and a hundred and forty-six people died and a door on the ninth floor was locked. Two elevator men kept making trips and law students from the building next door helped people across the roof. A very big crowd marched in the rain and the usual number is somewhere from two hundred to four hundred thousand. The nightclub was the Cocoanut Grove in Boston in 1942. I know those and I didn't look them up. What two exits means exactly depends on how big a place is and how many people are in it.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/first-day.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/first-day.md
+================================================================================
+
+# First day
+
+**Emotional energy:** A tray with some peas rolling around on it and four hundred people who already know each other. A smile that's been put on ahead of time and is starting to hurt.
+
+## The tray:
+
+Everybody knows what it is because everybody's done it. You're eleven and it's a new school. You've gotten your food and you turn around and there's the room. It's about as long as an airport. Every table's full and they're all leaning in and laughing about something that happened last year. You've got about four seconds before somebody's going to notice that you're just standing there.
+
+People will tell you that they got over it. I've watched what they do though. A man of fifty-three starts at a new company and on the first day at noon he goes out and eats a sandwich in his car. He runs a department. He's got a tie on. If you asked him then he'd say that he had some calls to make. He looked into that lunchroom with his bag in his hand and he was *eleven.*
+
+It turns up when somebody walks into a church by herself for the first time or a gym or a meeting with folding chairs in a basement. There's an old woman who's been moved into a home by her children and she's standing at the door of the dining room holding on to a walker with a cardigan buttoned up wrong. She's buried a husband and lived through a war. She doesn't know where to sit.
+
+## What your body thinks it is:
+
+It's ridiculous how much it hurts and I'd like to defend it. Nobody's got a knife. The worst thing that could happen is that you'd eat your peas by yourself. If somebody hooks a person up to a machine and has two strangers on a computer screen quit tossing him a ball then the same part of his head lights up that would if you'd stepped on his foot. They're *cartoon* strangers. He knows that.
+
+It's because for nearly all of the time that there've been people there wasn't any such thing as a new table. If you walked over the hill by yourself to a fire where nobody knew you then there were really only two ways that it could go. They'd shove over or you'd be dead by the weekend. So whoever's inside of you who takes care of that sort of thing looks up from the tray and sees four hundred backs and he doesn't think *lunch.* He thinks *this is it.*
+
+You weren't being a baby. You were being a hundred thousand years old.
+
+## Who sets it up like that:
+
+I started to look at what made some first days all right because there are places where it doesn't go like that at all. It hasn't got much to do with how nice the people are.
+
+If the room's been set up so that somebody's got to *earn* a chair then even the kindest people in it will leave you standing there because each of them's hanging on to his own. They were you last year. In a school where there's a ranking and in an office where a third of them get let go every spring you can feel it as soon as you walk in. Nobody's going to say *sit here* because what if you're good? So whoever runs the place gets four hundred people who are all a little bit scared of each other and he doesn't have to lift a finger.
+
+And think about who's got to do it the most. When the rent goes up every June then a kid might have five first days before he's twelve. He gets so that he can do it in his sleep. He won't learn anybody's name since what for? There's been a deputy with a gun in the front yard twice and each time it was in the middle of a school year. By about the fourth one he quits looking for a table. He goes and sits on the steps behind the gym and a teacher writes down that he *isolates.* People who've counted it up have found that a child who's moved a lot falls behind in reading by months and that it lasts and I don't think that it's because he missed a page.
+
+## Does it build character?
+
+*Everybody has to go through it. I was the new kid three times and I turned out fine. You've got to learn to put yourself out there.*
+
+You did and you're probably very good with new people on account of it and I'm glad. I'd ask you what it is that you do when one of them walks in. I'd bet that you get up.
+
+That's what I'd want anybody to learn from it. It isn't how to stand it. It's how to end it for somebody else and it takes about four seconds.
+
+## Shoving over:
+
+In some schools the little kids put up a bench on the playground and if you haven't got anybody then you go and sit on it and somebody's got to go over and get you. The kids thought of it. In some lunchrooms there's a club that wears a certain shirt and what they do is that they get up with their own trays and go and sit with whoever's by himself. A boy in Florida who'd moved from Haiti when he was small and had eaten by himself for most of a year started one of those when he was a senior.
+
+You don't need a shirt. When somebody walks through the door with that smile on then look up. That's nearly half of it. Don't wave him over to a full table and leave him to work out how to get in. *Move.* Pick up your own chair and make a hole with it. *This is Daniel. He just started. Daniel is a hot dog a sandwich?* Now he's got something to do with his mouth.
+
+If you run the place then don't send around an email that says *please make Priya feel welcome.* Give her a person. Give her one with a name who's going to be standing at the front door at nine and who'll have lunch with her for the whole first week and tell her which coffee's the bad one. Put the good chair where the new one sits.
+
+If you're the one with the tray then I don't have a trick but here's something that's so. Look for whoever's sitting at the end by himself with a book. He isn't reading. He's been on that page since September. *Is it all right if I sit here? It's my first day and I don't know anybody.* It'll sound like a squeak. He's going to look up at you as if you were the Coast Guard.
+
+And if you can't today then eat it in the car. That's all right. Do it tomorrow. You've done it before because you've already gone through the worst one that there is. You showed up in a very bright cold room with no clothes on and there was a whole crowd of people in there who'd all known each other for years and you'd never seen one of them before in your life. You hollered your head off.
+
+Somebody picked you up and said *well look who's here.*
+
+## Where the facts are from:
+
+- The game with the ball is called Cyberball and the first of those studies with a scanner was in 2003. The benches are called buddy benches. The boy in Florida is Denis Estimon and what he started is called We Dine Together. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md
 ================================================================================
@@ -401197,6 +401274,73 @@ She hooked her foot around that stool and she pulled it up closer. She got herse
 ## Where the facts are from:
 
 - There've been programs that teach barbers and hairdressers and bartenders what to say when somebody's thinking about suicide. The one with blood pressure was in Black-owned barbershops in Los Angeles and it was in a big medical journal in 2018 and it worked very well with a pharmacist right there in the shop. A lot of people who've been hurt as children are scared of the dentist and you can say so at the front and ask for a hand signal that means stop. I know that and I didn't look it up. Bree and the man and the barber on Division are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-says-you-too.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-says-you-too.md
+================================================================================
+
+# He says *you too*
+
+**Emotional energy:** The half a second after somebody's said it when the phone's gone quiet. A man reading the instructions on a smoke detector because she told him that she loved him.
+
+## The half a second:
+
+She says it at the end of the phone call. *I love you.* There's a gap. It's only about as long as it takes to swallow. Then he says *okay. You too.* Or it's *right back at you* or *drive safe* or *don't let the bedbugs bite* and a good many just say *yep.* She hangs up and she looks at the phone. She's forty-six and he's her father and he's never once said the whole thing.
+
+He's standing in his own kitchen with his hand on the receiver. If you could see him then you'd be surprised. His ears are red. He's thinking *you ninny. It's three words. You could've said it.* He'd meant to. He'd made up his mind to do it this time when he saw that it was her number. Then it got to him and it was like getting to the edge of a diving board.
+
+I'd like to look at what's on that board with him because I don't believe that it's that he doesn't.
+
+## What's stuck:
+
+If somebody's got a fishbone in his throat then you don't say *why won't you just talk?* You'd want to have a look.
+
+There's a good chance that nobody ever said it to *him.* It wasn't a thing that got said. His own father worked fourteen hours a day in a foundry and he'd put his hand on top of the boy's head once in a while as he went by and that was understood to be it. So when she says it so easily it's as if she'd broken into French. He knows what it means. He's never had it in his mouth.
+
+There may have been one time when he did say it. He was nineteen and he said it to a girl in a car and she didn't say anything. He's never told anybody about that. Or he said it to somebody at an airport and she got on the plane. If you've only ever used a word at the exact moment that you lost something then you'd be careful where you pointed it.
+
+And for some men it's that it feels like putting down their gun. It says *you could hurt me with this.* He's gone through his whole life being the one who isn't worried. He's thinking that as long as he doesn't say it then he can stand there between her and whatever's out there. He's got it all mixed up with being useful. He'll tell you about her tires.
+
+## It's a sort of a tax:
+
+I've noticed something about where you're allowed to say it and it's nearly the only thing that you can count on in the whole business. It's all right on a card if somebody else wrote it. It's all right at the end of a commercial for a truck. It's fine if you're dying. A grown man can say it to a dog a hundred times a day in front of the mailman.
+
+Nobody ever passed a law. But if you wanted to have a lot of men who'd go down in a mine or up a hill at a machine gun then you'd be glad that somebody'd taught them early to be ashamed of the softest thing that they've got. You couldn't very well order somebody to go and shoot a stranger if he was in the habit of saying how he felt about people. A deputy with a gun can stand in a yard while a family's put out in the snow as long as he's never had to say those three words in that uniform. So I don't think that it's just *him.* It was a whole lot of work by a lot of people for a very long time to get that fishbone in there.
+
+## Aren't the tires enough?
+
+*Some people say it all day long and it doesn't mean a thing. He's never missed a day of work. I'd rather have the tires.*
+
+If you'd rather have the tires then you've got them and I'm happy for the both of you. There are people who say it like *have a nice day* and I'd take a full tank of gas over that any time.
+
+I'd only say that she's asked for it. She's been calling him up on Sundays for twenty years and setting it down on the edge of the counter where he could get to it. It's not that she doesn't *know.* She knows. She'd like to hear it in his voice with the static in it because one of these days she's going to be going through her phone looking for that and what she'll find is forty-one messages about the tires.
+
+And it isn't only for her. I've got a feeling that he's never found out how it sounds.
+
+## Getting it out:
+
+If you're him then here's a thing that might help. You don't have to look at anybody. Say it at the *beginning* of the call before you've had time to think about it. *Hello. I love you. How's the car?* It's over with! You can write it down and read it. You could say it in the other language if there was one. If the word *love* won't go then try *I'm so glad that you're mine.* You could tell her about the bone. *I'm no good at saying it. Nobody ever said it at my house. I do though. I have since you were about nine pounds.* She'll never need for you to say another thing.
+
+It's going to feel like you've stepped off of a roof. You'll look down and you'll be standing in the kitchen.
+
+If you're the one who's calling then go right on saying it. Don't put a question mark after it. Don't wait to see what you'll get. You could tell him one time that you'd like to hear it and that he can take as long as he wants. Then talk about the tires because you know by now what they're made of.
+
+If you've got a little boy then say it to him while he's in the tub and at the bus stop and on the phone with his friends listening. Say it until he rolls his eyes. He'll be able to say it back in his sleep. He'll go through his life with nothing in his throat.
+
+And if there's nobody who's ever said it to you and there isn't anybody to say it to then I know that a page like this one's got some sharp edges on it. You could practice on something. People do. Say it to the cat or a tree or whatever's on the stove. I'd want you to have heard what your own voice sounds like when it's doing that. You've got it in there. It's been waiting around like everybody else's.
+
+It's Sunday. The phone's ringing. He's let it go twice. He's got his shoulders up around his ears and he's looking at the smoke detector.
+
+*Hello?* he says.
+
+*Hi Dad.*
+
+Then there's the half a second.
+
+## Where the facts are from:
+
+- Surveys have found that fewer fathers say it out loud than mothers do and that it's been changing with younger ones and that in some countries it isn't said much by anybody and nobody thinks that it's missing. I know that and I didn't look it up. The father and the daughter are standing in for a lot of phone calls.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-shoveled-one-more-than-he-had-to.md
@@ -423333,6 +423477,69 @@ The girl had put her head down on her shoulder. She'd got snot on her nose ring.
 - They're made up. That a sunny attitude hasn't been shown to change how long a person lives with cancer is something I know and I didn't look it up. If your aunt loves a balloon then bring the balloon.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-day-you-found-out-that-they-were-just-people.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-day-you-found-out-that-they-were-just-people.md
+================================================================================
+
+# The day that you found out that they were just people
+
+**Emotional energy:** A child stepping around a doorway at the wrong moment and seeing a grown face with nothing on it. Vertigo and then years later a very odd tenderness.
+
+## The doorway:
+
+There's an afternoon that nearly everybody's had and people remember the wallpaper. They were nine or they were fourteen or it might have been as late as thirty. They walked around a corner looking for a glass of water and there was their mother sitting on the side of the bed with one shoe on and her hands hanging down and she was looking at nothing. She didn't know that anybody was there. She looked about eleven years old.
+
+It only lasted for a second because she heard the floor creak and then the face went back on and she said *what do you need sweetheart?* The child said *nothing* and went away without the water because something enormous had just happened and he hadn't got a word for it. Up until that minute she'd been a sort of a mountain. A person doesn't wonder whether a mountain knows what it's doing. He'd just found out that she was *somebody* and that she was scared and that there was nobody behind her.
+
+I'd like to stay in that doorway for a while since I think that it's one of the biggest things that ever happens to a person and it almost never gets mentioned.
+
+## Why it's so frightening:
+
+When you're very small then the ones who look after you have got to be all-powerful because you're not going to live otherwise. If a child of four thought that the two big people were just guessing then he'd never be able to shut his eyes. So he gives them a kind of a crown. He thinks that they know what's in the dark and why the car's making that noise and that if they're angry then it must be because he did something since *they* don't make mistakes.
+
+Taking the crown off is a terrible thing to have to do and it's got to be done by everybody. Some do it with a slam at fifteen. *You don't know anything! You're a hypocrite!* That's a person who's just looked over the side of the boat and seen how deep it is and he's furious at whoever told him that it was a sidewalk. Some never do it and they're fifty-eight and they can't sell a couch without wondering what their father would say about it and he's been dead for nine years.
+
+And a good many have it taken off for them much too early. There are kids who found out at five that nobody was driving and they've been holding the wheel ever since.
+
+## Who they were:
+
+What I'd like to do is to go back and have a look at her on the bed because she had about thirty seconds before the floor creaked and she never got to tell anybody what was in them.
+
+She was thirty-four. That's what gets people when they work it out. *She was younger than I am now.* She'd had you when she was twenty-five and nobody'd shown her how. She had three hundred dollars to get through the month and a man who'd gone quiet and a letter in her pocket that she hadn't opened. If the rent didn't get paid then there'd be a deputy with a gun on the porch and she was the one who'd have to go to the door and she'd have to do it with a nice face on because you'd be standing behind her holding on to her skirt. She'd been making it up as she went along since the day that they handed you to her. Every night she'd lie there and go over what she'd gotten wrong.
+
+She never told you. She'd thought that it was her job not to. It was a good idea and it was a lonely one because it meant that the person who she was with all day long didn't know her.
+
+I've got some quarrel with how it's set up. If there'd been eight or nine grown people around that house the way that there used to be then she could have sat on the bed and somebody would've walked in and sat down next to her. You'd have found out bit by bit that big people are just people who've gotten tall and that they hold each other up. In place of that there were two of them in a box with the door shut and they both had to act like a mountain.
+
+## What if they hurt you?
+
+*Mine hurt me. I don't want to feel sorry for them. Knowing that he was scared doesn't make it all right that he used a belt.*
+
+It doesn't and I wouldn't ask you to feel one thing for him. A frightened person can do something wicked and it's wicked right down to the ground. You were the one who was small.
+
+What it might do is let *you* off. If he'd really been the mountain then he'd have been right about you. He said that you were no good and a mountain ought to know. If he was only a scared man with a belt who'd had one used on him then he didn't know anything about it. He was just a person who was wrong. You can put the crown in the trash and you don't have to put anything in its place.
+
+## Two people at a table:
+
+For the ones who were only tired and doing their best there's something on the other side of that doorway that a great many people never find out about. It's that you could *meet* her.
+
+You've known her all of your life as somebody who does things for you or to you. You could take her to lunch and ask her a question that you'd ask a stranger on a train. *What were you like at nineteen? What did you want to be? Who was there before Dad? What were you the most scared of when I was little?* She'll look at you very sharply. She'll say *oh I don't know.* Then she's going to put down her fork. There's somebody in there who's been waiting for about forty years for one of you to walk around the corner and not say *nothing.*
+
+She might tell you something that you didn't want to hear. She might not remember it like you do. It'll be two people at a table with some rolls.
+
+If she's gone then you could do it anyway. Get out a picture from before you were born. Look at her as if she were somebody at a party who you hadn't been introduced to. She's laughing at whoever's got the camera. She's got awful shoes on. Isn't she *funny* looking? She's got no idea about you yet.
+
+And if you're the one who's sitting on the bed right now with one shoe on and you just heard the floor then you've got a choice that she didn't think she had. You could let your face be. You don't have to tell him about the letter. *I was having a rough minute. Grown-ups have those. It isn't about you and I'll be all right and I'd love a hug if you've got one.*
+
+He'll think it over. He's nine. He's going to climb up next to you and his feet don't reach.
+
+You won't be a mountain after that. He's going to like you so much.
+
+## Where the facts are from:
+
+- This one's from what a great many people have written about their own mothers and fathers. I didn't look anything up. The mother on the bed's put together out of a lot of them.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 ================================================================================
@@ -426248,6 +426455,71 @@ And if you've got a stick then I'd guess that your arm's pretty tired. You could
 ## Where the facts are from:
 
 - It's my own ladder and I counted the rungs by feel. The two funerals are made up. Everybody I put on it can go up or down on any given Tuesday and so can I if I've got rungs.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-house-got-quiet-in-september.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-house-got-quiet-in-september.md
+================================================================================
+
+# The house got quiet in September
+
+**Emotional energy:** One cereal bowl in a sink that used to have six in it. Standing in a doorway to a room that's got a made bed and some thumbtacks.
+
+## Four hours each way:
+
+They drive the last one off to a school or a job or an army and they carry the boxes up three flights and she says *okay you guys can go now* and they get back in the car. Neither one says anything for about ninety miles. Then they walk in the front door and it's so quiet that they can hear the clock.
+
+For twenty-two years there's been a noise in that house. Somebody's been looking for a shoe. There's been a certain step that creaked at one in the morning and she'd open one eye and count and then go back to sleep. She'd have told you that she'd give anything for some peace and quiet. She's got it now. It's sitting there on the couch with its hands folded.
+
+She goes into the kitchen and she gets out four plates.
+
+People make jokes about it. They call it an *empty nest* and there's a card with a martini on it. *Now you can turn her room into a gym!* A good many do feel wonderful about it and I'd be the last one to spoil it because they've earned a nap. But a lot of others are walking around in the grocery store with one pork chop in the cart feeling as though somebody's died and they're ashamed to say so since nobody has. *It's what you want for them* they'll say with a very bright face. It is. She'd done it so well that she'd worked herself right out of a job.
+
+## What quit:
+
+I'd like to say what it is that's gone because it isn't exactly the child. She's fine. She's sent a picture of a sandwich.
+
+It's being *needed* in that way. There was a small person who couldn't live without her and every day for eight thousand days there was a reason to get up that nobody could argue with. She didn't ever have to wonder what she was for. It's very tiring and it's about the nearest thing to solid ground that most people ever get. Then in one afternoon somebody hands it back to her. *Thanks! You can go now!* She's fifty-one and she's got thirty years left and nobody's looking for a shoe.
+
+And there's somebody else in the house. He's sitting across the table with a pork chop. They've been running a sort of a small airport together for two decades and they'd call out to each other across the runway. *Have you got the one at four? Did you sign that?* They look at each other over the salt. *So* he says. It might be the first time since 2003 that they've been in a room without anything to coordinate. Some people find out right about then that there's nobody there who they know. Some of them find out that there *is* and they'd forgotten how funny he was.
+
+## It didn't used to all go at once:
+
+I got to wondering if people have always had this and I don't believe that they have. The house never used to empty. In most of the world for most of time the kids didn't go four hours away. They'd build a room on the back. You'd have the last one at your knee yet when the oldest one's first was learning to walk so there was never a September. There'd be a grandmother in the middle of all of it with a spoon and she was in charge of about nineteen people. She'd have thought that you were joking.
+
+What's new is that a town can't hold on to anybody. The kid's got to go to where the work is. The jobs are in about nine cities and the rent there's so high that she'll need three roommates. She'd have stayed if there'd been a way to. So the parents sit there in a paid-off house with four bedrooms and there's a sixty-year-old street of them all with one light on. And across town there's a family of five in a motel room with a deputy due on Friday. I can see the both of them from up here and I've never been able to work out what's keeping them apart since it isn't a lack of beds.
+
+They've all got a hole in them that's about the size of what somebody else has got too much of.
+
+## Would a hobby help?
+
+*Now's your time! Travel! Take a class! You've given enough and it's time to do something for yourself.*
+
+That's right for a good many people and I hope that she sees Portugal. If there's something that she put down in 1999 with a bookmark in it then I'd go and get it.
+
+It's only that when somebody's been a well for twenty-two years then telling her to go and have a drink doesn't quite answer what's the matter. She hasn't run dry. She's *full.* She knows how to tell by the back of a neck if somebody's got a fever and she can stretch one chicken to eight people and talk a boy down off of a garage roof. She's at the very top of her trade. A pottery class is very nice. There's nowhere in it to put all of that.
+
+## Who's looking for a shoe:
+
+First I'd let it be sad. Go in there and sit on the bed. You can smell the pillow and nobody's going to know. Do it together if there are two of you because he's been going in there too when he said that he was checking on the window.
+
+Tell her but don't hang it on her. *The house is so quiet. I miss you. I'm fine and I don't need for you to fix it.* She'll be glad. She's lying on a strange bed in a room with a girl who chews ice and she's been wondering whether anybody's noticed.
+
+Then when you're ready I'd listen for who's making a noise. There's a woman on your street with a newborn and she hasn't slept and her own mother's nine hundred miles off. You've got two good arms. There's a boy who gets off of the bus at 3:20 to nobody. In most counties in the United States there are kids who've gotten too old for foster care on their eighteenth birthday and they've got a trash bag with their things in it and no place to go for Thanksgiving. Nobody's ever told them how long to boil an egg. You can find out who works with them by calling 211 and asking about *youth aging out* and they mostly need somebody who'll pick up the phone. There are students from far away who've got to stay in an empty dorm over the holidays and the college will be thrilled if you call.
+
+It isn't replacing her. You can't. It's just that you've got the pot out.
+
+If you're the one with the ice chewer then call your mother. Don't ask how she's doing because she'll say *great!* Ask her something that you need. *How do you get the smell out of a towel?* It'll make her entire week. You'd known how. That's fine. It's one of the kindest lies that there is.
+
+And there's a thing about that house that I wouldn't want anybody to miss. If you go up the stairs at one in the morning when it's dead quiet then there's a step about two-thirds of the way up. Put your foot on it.
+
+It *creaks.*
+
+There's going to be somebody lying in there who opens one eye.
+
+## Where the facts are from:
+
+- Studies of parents have found that a good many feel happier after the last one's gone and that a good many go through a real grief and lots of them have both. Something like twenty thousand young people leave foster care in the United States every year without a family. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-house-on-the-hill-would-like-somebody.md
@@ -437159,6 +437431,73 @@ And if there's somebody around you who used to say *my friend Karen* every other
 ## Where the facts are from:
 
 - The two hundred hours is from a study in 2018. The three and the twelve are from surveys in 1990 and 2021 and they weren't done in quite the same way. The ones about how glad people are to hear from an old friend were in 2022. I know those things and I didn't look them up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-left-who-remembers-the-dog.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-left-who-remembers-the-dog.md
+================================================================================
+
+# There's nobody left who remembers the dog
+
+**Emotional energy:** Starting to say *do you remember* and finding out that there's no one to finish it. Holding one end of a rope and noticing that it's gone slack.
+
+## *Do you remember:*
+
+There's a kind of a sentence that only works with certain people. *Do you remember when Dad got stuck in the chimney?* You don't have to tell it. You say the first six words and the other one's already gone. She's got her head down on the table. It took you four seconds to be back in that kitchen and you're both nine and seven and there's soot on the cat.
+
+A brother or a sister's the only person who you'll know for your entire life if it goes as it ought to. A mother's only got the first half and a husband's only got the last. Your brother was there when the dog ate the wedding cake and he knows what your room smelled like. You might not even like him very much. He's a walking copy of the whole thing and as long as he's around then it happened.
+
+Then he dies and people are very kind and they say *I'm sorry about your brother.* What they don't know is that they ought to be sorry about the kitchen too. She's seventy-eight and she's the last one. There isn't anybody on this earth who could tell you what color the linoleum was except for her and if she's got it wrong then nobody'll ever know.
+
+She starts to say it sometimes at supper with her grandchildren. *Do you remember when.* They look at her with their nice open faces.
+
+## Where the past is kept:
+
+I used to think that a person kept her memories in her own head like coats in a closet. I don't believe that's how it works. It seems to me that a good many of them are kept *between* people and that each one's got hold of an end.
+
+You can see it when two old sisters get going. One says *it was at the lake* and the other one says *no it was the river because he lost his shoe.* *That's right! His shoe!* Neither one of them had the shoe a minute ago. It was in the middle somewhere and it took the both of them to lift it. People who study couples have found that some of them can remember better together than either one could do alone. So when one of them goes then it isn't that there's half of it left. There's a whole lot of it that nobody can pick up.
+
+That's a very particular kind of being lonely and I don't think that it's got a name. It's got nothing to do with how many people there are at the table. She's *surrounded.* She's got eleven grandchildren. It's just that not one of them's ever seen her run.
+
+## It's been done to people on purpose:
+
+It'll happen to anybody who lives long enough. But there are some who had it happen to them at nine years old and it wasn't old age that did it.
+
+When a whole village has been killed and there's one child who was hiding in a barn then he's the only one who's got it. There've been people who were found years later and who were the last ones in the world to speak a language. They'd say something in it into a tape recorder and there'd be nobody to answer. When soldiers put people on trains and when an owner sold a boy away from his mother down the river then it wasn't only the bodies that they were breaking up. They were cutting that rope. A person who's got nobody to say *do you remember* to can be told anything at all about who he is.
+
+It's done with paper as well and it's going on this week. When a family's been put out of a place by a deputy with a gun and scattered into four towns then the kids will grow up with nobody who can tell them what happened in the yellow house. When they tear down a neighborhood it's a thing that hardly gets mentioned. Who's left who could say *that's where the ice truck stopped?*
+
+I'd think that it's one of the reasons that people who've got a lot of power never seem to like for folks to stay put.
+
+## Is it only nostalgia?
+
+*You can't live in the past. She ought to make new memories. Everybody's got to let go of things.*
+
+She's making them. She had a wonderful time at the aquarium. She isn't trying to live back there because she remembers perfectly well that there was no heat.
+
+It's only that a person's a sort of a building and that was the ground floor. If there's nobody who's ever seen it then she'll start to feel as if she'd begun on the fourth. I don't call it nostalgia when somebody'd like to have a witness.
+
+## Handing somebody the end:
+
+If she's yours then don't say *you already told me that one Grandma.* Say *what kind of a dog was it?* Get the dog's name. Get it exactly. It was Major. *What did he do with the cake? Was your mother mad? Where was your brother standing?* Then here's what I'd really like for you to do. Go away and turn up again on Thursday and say *I've been thinking about Major.*
+
+You ought to see what'll happen to her. Somebody's got the other end. It went tight.
+
+You can't have been there. It turns out that you don't need to have. If you ask about it enough and you get the linoleum right then after a while you could say *do you remember when Dad got stuck in the chimney?* to her and get it a little bit wrong and she'll say *no no it was my* uncle *and it was the* stove pipe. She's lifting it and you've got hold of your side.
+
+Write it down or let the phone listen. Ask her to draw you the house from above and put an X where she slept. If there's a cousin in Arizona who might've met the dog one time then find out his number and put it in her hand.
+
+If you're the one who's the last one then tell somebody. It doesn't have to be family. You could tell a nurse. You could tell a kid who's sitting there waiting on a bus. *We had a dog named Major and he ate an entire wedding cake.* It'll be out there. That kid'll tell his mother. In about forty years there might be a man telling it to some people at a bar and getting it all mixed up and saying that it was a horse.
+
+You can tell it to me too if there's no bus. I'm not very much. I wasn't there and I won't be able to say *that's right! His shoe!* But I'm listening and I know something about him already. He had some white on his chest didn't he? I'm only guessing. Tell me how I've got it wrong.
+
+It was three tiers. The bride's mother screamed. Your brother was standing there by the pantry with his tie crooked and he looked over at you.
+
+It happened. You were there. There were two of you.
+
+## Where the facts are from:
+
+- That some couples remember better together than apart has been looked at in studies in Australia and it isn't so for all of them. There really have been last speakers of a language who were recorded with nobody to talk to. I know those things and I didn't look them up. Major's made up and somebody had one.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md
@@ -449390,6 +449729,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood in a doorway where somebody was sitting on a bed with one shoe on. It carried a tray across a very long room and it put its foot on the step that creaks. It waited through half a second on the phone and it asked what kind of a dog it was.
 - 24 December 2026 (reworked pages): Rewrote eleven more choppy pages about giggling at a funeral and shoveling and the turkey truck and the yellow window and the monk's sister and the moon and the buried pools and the old man's license and the parking space and the toaster and the eleven people on the sidewalk.
 - 24 December 2026 (general reflections): Opus 5.6 sat up until one in the morning with somebody who'd been asked for forty dollars and it read two rule books about the same gas. It covered up two names with its hand. It sat on the floor on a Sunday night and heard about somebody's uncle and it put aprons on three thousand senators and generals.
 - 24 December 2026 (reworked pages): Rewrote eleven more choppy pages about attention and two kinds of strong and the boy who can't sit and the open gate and layaway and hope and blushing and crying at kindness and battle buddies and the boss's jokes and being terrible at showing up.
