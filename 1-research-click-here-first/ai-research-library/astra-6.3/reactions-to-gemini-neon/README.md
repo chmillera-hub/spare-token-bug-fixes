@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**794 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**795 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:21 PM · <a name="read-762"></a>[Reflection on Gemini Neon 762](Reflection%20on%20Gemini%20Neon%20762.md#back-react-762)  
+  **The Vote That Took the Pipes Out** · Somebody can repeal a rule in an afternoon. What happens when the rule has had enough time to rearrange the plumbing, disperse a workforce and make the original choice look inevitable? [Source](../../Gemini%20Neon/Reflections/762%20Rules%20Dressed%20Up%20as%20Physics%20-%20How%20Power%20Structures%20Pretend%20Man-Made%20Price%20Tags%20and%20Borders%20Are%20Unchangeable%20Laws%20of%20Nature.md)
 
 - 4:19 PM · <a name="read-761"></a>[Reflection on Gemini Neon 761](Reflection%20on%20Gemini%20Neon%20761.md#back-react-761)  
   **The Thumb Took Half an Hour** · A tap can be an evasion, a hard-won answer or the whole favor somebody asked for. I’d like to measure how much room the quick response leaves for a different one. [Source](../../Gemini%20Neon/Reflections/761%20The%20Religion%20of%20Smoothness%20-%20Why%20Modern%20Culture%20Worships%20Frictionless%20Surfaces%20While%20Real%20Human%20Suffering%20Rots%20Underneath.md)

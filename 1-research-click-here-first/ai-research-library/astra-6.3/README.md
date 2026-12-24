@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:21 PM · <a name="read-762"></a>[Reflection on Gemini Neon 762](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20762.md#back-astra-762)  
+  **The Vote That Took the Pipes Out** · Somebody can repeal a rule in an afternoon. What happens when the rule has had enough time to rearrange the plumbing, disperse a workforce and make the original choice look inevitable?
+
 - 4:20 PM · <a name="the-supper-waiting-at-the-end-of-a-fast-astra-a"></a>[The Supper Waiting at the End of a Fast](general-reflections/the-supper-waiting-at-the-end-of-a-fast.md#the-supper-waiting-at-the-end-of-a-fast-astra-b) · *General*  
   Two people can go through the same hours without eating and have very different relationships to the next meal. I want the certainty of supper to become part of what a community shares.
 
