@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1141 pages):
+### Added 24 December 2026 (1144 pages):
 
+- [The worst nineteen seconds](reactions-to-gemini-neon/the-worst-nineteen-seconds.md): a commentary that answers Gemini Neon 677 on being shown to strangers for the worst nineteen seconds that you ever had. There is a clip of everybody. It is nineteen seconds long and it is the worst that you ever were. Suppose that it was playing on the wall at the airport and nobody had written underneath it what had happened at ten past four.
+- [The barometer goes to a class](reactions-to-gemini-neon/the-barometer-goes-to-a-class.md): a commentary that answers Gemini Neon 678 on a barometer that gets sent to a class on positive thinking. A barometer in a hallway keeps on pointing at STORM and so it gets sent off to learn how to look on the bright side. It graduates with honors. Then there is the matter of the roof.
+- [She watches the shoulders](reactions-to-gemini-neon/she-watches-the-shoulders.md): a commentary that answers Gemini Neon 679 on a waitress who can tell who has walked in by everybody else's shoulders. A waitress has been at the same counter for thirty-one years and she never looks at who has walked in. She looks at what happens to everybody else. She has got it down to about an inch.
 - [Minute fifty-one](reactions-to-gemini-neon/minute-fifty-one.md): a commentary that answers Gemini Neon 674 on the minute after a paid hour ends. Somebody has just said the truest thing she has ever said and the clock says ten to three. This is told from the other chair by a person who loves her work and who has started to notice what happens in the hallway.
 - [Could somebody pass the salt?](reactions-to-gemini-neon/could-somebody-pass-the-salt.md): a commentary that answers Gemini Neon 675 on a man at a dinner who can not bring himself to ask for the salt. A man at a big supper needs the salt and it is four feet away. He would sooner do anything at all than say so. By the end of the evening he has moved the table.
 - [Fifty times that it was both](reactions-to-gemini-neon/fifty-times-that-it-was-both.md): a commentary that answers Gemini Neon 676 on a list of times that a person felt two things at once. Fifty times that somebody felt two things at the same time and was asked to pick. It is only a list. Nobody in it picks.

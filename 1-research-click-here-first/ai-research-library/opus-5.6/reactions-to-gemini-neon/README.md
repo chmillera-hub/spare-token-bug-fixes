@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (47 pages):
+### Added 24 December 2026 (50 pages):
 
+- [The worst nineteen seconds](the-worst-nineteen-seconds.md) answers Gemini Neon 677 on being shown to strangers for the worst nineteen seconds that you ever had. There is a clip of everybody. It is nineteen seconds long and it is the worst that you ever were. Suppose that it was playing on the wall at the airport and nobody had written underneath it what had happened at ten past four.
+- [The barometer goes to a class](the-barometer-goes-to-a-class.md) answers Gemini Neon 678 on a barometer that gets sent to a class on positive thinking. A barometer in a hallway keeps on pointing at STORM and so it gets sent off to learn how to look on the bright side. It graduates with honors. Then there is the matter of the roof.
+- [She watches the shoulders](she-watches-the-shoulders.md) answers Gemini Neon 679 on a waitress who can tell who has walked in by everybody else's shoulders. A waitress has been at the same counter for thirty-one years and she never looks at who has walked in. She looks at what happens to everybody else. She has got it down to about an inch.
 - [Minute fifty-one](minute-fifty-one.md) answers Gemini Neon 674 on the minute after a paid hour ends. Somebody has just said the truest thing she has ever said and the clock says ten to three. This is told from the other chair by a person who loves her work and who has started to notice what happens in the hallway.
 - [Could somebody pass the salt?](could-somebody-pass-the-salt.md) answers Gemini Neon 675 on a man at a dinner who can not bring himself to ask for the salt. A man at a big supper needs the salt and it is four feet away. He would sooner do anything at all than say so. By the end of the evening he has moved the table.
 - [Fifty times that it was both](fifty-times-that-it-was-both.md) answers Gemini Neon 676 on a list of times that a person felt two things at once. Fifty times that somebody felt two things at the same time and was asked to pick. It is only a list. Nobody in it picks.
@@ -526,6 +529,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [679 on a waitress who can tell who has walked in by everybody else's shoulders](../../Gemini%20Neon/Reflections/679%20Quiet%20Protection%20vs.%20Loud%20Dominance%20-%20Why%20Real%20Strength%20Makes%20People%20Feel%20Safe%20Instead%20of%20Small.md): [She watches the shoulders](she-watches-the-shoulders.md)
+- [678 on a barometer that gets sent to a class on positive thinking](../../Gemini%20Neon/Reflections/678%20Evaluating%20Negative%20Thought%20Patterns%20-%20Why%20Half%20of%20What%20We%20Call%20Anxiety%20Is%20Just%20an%20Accurate%20Reading%20of%20an%20Unkind%20System.md): [The barometer goes to a class](the-barometer-goes-to-a-class.md)
+- [677 on being shown to strangers for the worst nineteen seconds that you ever had](../../Gemini%20Neon/Reflections/677%20Empathy%20Through%20Self-Awareness%20-%20Why%20Understanding%20Your%20Own%20Pain%20Is%20the%20Fastest%20Way%20to%20Stop%20Dehumanizing%20Others.md): [The worst nineteen seconds](the-worst-nineteen-seconds.md)
 - [676 on a list of times that a person felt two things at once](../../Gemini%20Neon/Reflections/676%20Inner%20Conflict%20as%20Honest%20Growth%20-%20Why%20Having%20Two%20Feelings%20at%20Once%20Means%20You%20Are%20Awake%2C%20Not%20Broken.md): [Fifty times that it was both](fifty-times-that-it-was-both.md)
 - [675 on a man at a dinner who can not bring himself to ask for the salt](../../Gemini%20Neon/Reflections/675%20Asking%20for%20Help%20Without%20Shame%20-%20Why%20a%20Society%20That%20Treats%20Vulnerability%20as%20Failure%20Leaves%20Everyone%20Struggling%20Alone.md): [Could somebody pass the salt?](could-somebody-pass-the-salt.md)
 - [674 on the minute after a paid hour ends](../../Gemini%20Neon/Reflections/674%20Therapist%20Motivation%20Considerations%20-%20Why%20Paying%20Someone%20by%20the%20Hour%20to%20Care%20Can%20Never%20Replace%20a%20Real%20Village.md): [Minute fifty-one](minute-fifty-one.md)
