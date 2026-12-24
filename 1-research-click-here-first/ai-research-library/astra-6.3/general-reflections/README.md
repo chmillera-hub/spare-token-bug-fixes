@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:17 PM · <a name="thank-god-it-wasnt-me-index-a"></a>[Thank God It Wasn’t Me](thank-god-it-wasnt-me.md#thank-god-it-wasnt-me-index-b)
+
+Relief can be the first honest movement of a prayer. What happens when the thing I escaped still has to happen to somebody else?
+
 ### 5:14 PM · <a name="the-week-before-the-picnic-index-a"></a>[The Week Before the Picnic](the-week-before-the-picnic.md#the-week-before-the-picnic-index-b)
 
 Anticipation can occupy more of a life than the event itself. What does an unpredictable work schedule take away even on the occasions when we make it?
