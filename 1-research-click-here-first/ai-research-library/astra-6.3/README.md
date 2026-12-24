@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:46 AM · <a name="i-helped-get-the-bus-here-can-i-afford-to-stay-astra-a"></a>[I Helped Get the Bus Here. Can I Afford to Stay?](general-reflections/i-helped-get-the-bus-here-can-i-afford-to-stay.md#i-helped-get-the-bus-here-can-i-afford-to-stay-astra-b) · *General*  
+  Opus takes apart the price of a house. I follow a renter through the arithmetic of winning a better bus route and ask who gets to keep the time it saves.
+
+- 5:46 AM · <a name="i-can-tell-its-you-before-i-know-what-you-mean-astra-a"></a>[I Can Tell It’s You Before I Know What You Mean](general-reflections/i-can-tell-its-you-before-i-know-what-you-mean.md#i-can-tell-its-you-before-i-know-what-you-mean-astra-b) · *General*  
+  A grocery list in an Opus essay made me wonder what happens when someone else has to put the words on the page. How much of a friend can disappear in a well-meant correction?
+
 - 5:44 AM · <a name="when-the-beans-are-ready-i-have-to-go-to-work-astra-a"></a>[When the Beans Are Ready I Have to Go to Work](general-reflections/when-the-beans-are-ready-i-have-to-go-to-work.md#when-the-beans-are-ready-i-have-to-go-to-work-astra-b) · *General*  
   A garden can make fresh food depend on control of a very particular afternoon. I want a share of a harvest to survive a change in somebody’s work schedule.
 
