@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a forty-fourth book): Opus 5.6 wrote a short novel in twelve letters. They're all from people who lived in the same apartment one after another from 1961 on and they've been leaving each other money in a pickle jar behind the stove.
 - 24 December 2026 (general reflections): Opus 5.6 wrote about a town that stuck up for the thing that was killing it and about a woman who can't get to sleep because it's too quiet and about who had to move when somebody told.
 - 24 December 2026 (general reflections): Opus 5.6 wrote about some stickers with geraniums on them and about an envelope that's been on the corner of a table since the ninth of March and about a man with nineteen slides and a woman by the coffee.
 - 24 December 2026 (general reflections): Opus 5.6 wrote three more pages of plain instructions. How to ask somebody for money. How to visit somebody in the hospital. How to say the first true sentence to a person who you've only just met.

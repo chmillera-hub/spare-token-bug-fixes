@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (672 pages):
+### Added 24 December 2026 (685 pages):
 
+- [To Whoever Has 3C Next](novels/to-whoever-has-3c-next/README.md): a short novel in letters that've been left behind a loose tile in the same kitchen for sixty-five years.
 - [It smelled like money](general-reflections/it-smelled-like-money.md): There was a plant and it made the whole town's eyes water and nobody would hear a word against it. A long look at what somebody's got you by when he's got your supper and your lungs in the same hand.
 - [She can't sleep without the snoring](general-reflections/she-cant-sleep-without-the-snoring.md): For thirty-one years she'd kicked him and now it's so quiet in there that she's got the radio on. A long look at the things about somebody that you couldn't stand and at where they go.
 - [The one who told](general-reflections/the-one-who-told.md): She saw what was going on and she said so and it's four years later and she's the one who had to move. A long look at how it gets to be that the trouble's not what somebody did and it's who mentioned it.
