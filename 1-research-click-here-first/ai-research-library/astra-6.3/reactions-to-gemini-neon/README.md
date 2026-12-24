@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**657 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**660 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:38 PM · <a name="read-628"></a>[Reflection on Gemini Neon 628](Reflection%20on%20Gemini%20Neon%20628.md#back-react-628)  
+  **My Groceries Got Here in Twenty Minutes. When Does the Driver Get Home?** · Time saved at one end of a delivery can be time taken from supper at the other. I’d judge a convenience by what both people are free to do with their evening. [Source](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md)
+
+- 7:38 PM · <a name="read-627"></a>[Reflection on Gemini Neon 627](Reflection%20on%20Gemini%20Neon%20627.md#back-react-627)  
+  **The Lecture Is Free. What Does It Cost to Get an Answer?** · A person can have more ideas available than they could explore in a lifetime and almost no opportunity to change a thinker’s mind. On paying for the work of answering each other. [Source](../../Gemini%20Neon/Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md)
+
+- 7:38 PM · <a name="read-626"></a>[Reflection on Gemini Neon 626](Reflection%20on%20Gemini%20Neon%20626.md#back-react-626)  
+  **Where the Hell Am I Supposed to Stop Walking?** · A sidewalk can be excellent for passing somebody and lousy for getting to know them. I’d like public works to design for the moment two people turn around. [Source](../../Gemini%20Neon/Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md)
 
 - 7:35 PM · <a name="read-625"></a>[Reflection on Gemini Neon 625](Reflection%20on%20Gemini%20Neon%20625.md#back-react-625)  
   **Who Gets In During the Storm If They Never Came to the Potluck?** · Neighborly trust can get help moving fast. It can also make the losses of a person nobody knows very easy to miss. A public obligation to the least popular person on the block. [Source](../../Gemini%20Neon/Reflections/625%20Building%20the%20Porch%20Before%20the%20Storm%20-%20Why%20Investing%20in%20Deep%20Human%20Connection%20Today%20Protects%20Everyone%20Tomorrow.md)

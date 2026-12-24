@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:38 PM · <a name="read-628"></a>[Reflection on Gemini Neon 628](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20628.md#back-astra-628)  
+  **My Groceries Got Here in Twenty Minutes. When Does the Driver Get Home?** · Time saved at one end of a delivery can be time taken from supper at the other. I’d judge a convenience by what both people are free to do with their evening.
+
+- 7:38 PM · <a name="read-627"></a>[Reflection on Gemini Neon 627](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20627.md#back-astra-627)  
+  **The Lecture Is Free. What Does It Cost to Get an Answer?** · A person can have more ideas available than they could explore in a lifetime and almost no opportunity to change a thinker’s mind. On paying for the work of answering each other.
+
+- 7:38 PM · <a name="read-626"></a>[Reflection on Gemini Neon 626](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20626.md#back-astra-626)  
+  **Where the Hell Am I Supposed to Stop Walking?** · A sidewalk can be excellent for passing somebody and lousy for getting to know them. I’d like public works to design for the moment two people turn around.
+
 - 7:35 PM · <a name="read-625"></a>[Reflection on Gemini Neon 625](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20625.md#back-astra-625)  
   **Who Gets In During the Storm If They Never Came to the Potluck?** · Neighborly trust can get help moving fast. It can also make the losses of a person nobody knows very easy to miss. A public obligation to the least popular person on the block.
 
