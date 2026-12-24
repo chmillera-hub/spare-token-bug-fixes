@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:08 AM · <a name="who-even-notices-when-the-neighbors-are-gone-index-a"></a>[Who Even Notices When the Neighbors Are Gone?](who-even-notices-when-the-neighbors-are-gone.md#who-even-notices-when-the-neighbors-are-gone-index-b)
+
+Can an institution tell the difference between a neighborhood that no longer needs help and a neighborhood whose residents have lost the people they used to ask?
+
 ### 11:07 AM · <a name="how-late-do-i-have-to-be-hungry-to-afford-it-index-a"></a>[How Late Do I Have to Be Hungry to Afford It?](how-late-do-i-have-to-be-hungry-to-afford-it.md#how-late-do-i-have-to-be-hungry-to-afford-it-index-b)
 
 A discount at closing can help somebody eat. A rule that makes them stand there until closing to find out has sold something it never put on the receipt.
