@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [What the two dollars buys](what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
+- [Unexpected item in the bagging area](unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.
+- [How to tell a kid that somebody died](how-to-tell-a-kid-that-somebody-died.md): Don't say that he went to sleep. She's got to go to sleep tonight. Here's what to say and here's what she might ask you at the zoo in March.
+- [Somebody called her ugly at 1:12 in the morning](somebody-called-her-ugly-at-1-12-in-the-morning.md): It took him four seconds to type. I went looking for what he was doing at 1:11.
+- [Peace and quiet aren't the same word](peace-and-quiet-arent-the-same-word.md): People say them as if they were a pair of shoes. One of them's what's there when nobody's scared and the other one's what's there when everybody is.
 - [It takes a lot of work to get one person to hurt another](it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
 - [It's Sunday night](its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
 - [Read 9:14 PM](read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.

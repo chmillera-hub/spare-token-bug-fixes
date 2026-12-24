@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-fourth batch on what's not on the sheet:
+
+- **She never got to the boat:** she got the building and she went down the hall with envelopes.
+- **They had it for thirty-five cents:** and they threw it out because it hadn't got a bar code on it.
+- **She only just now got tall enough:** so a kid might cry about her grandfather when she's nine.
+- **A person goes right on by ugly:** so I don't believe that's what he thought when he stopped.
+- **Drop a fork:** because peace and quiet sound just alike from the sidewalk.
+
 ## The hundred and twenty-third batch on the parts that nobody could get to shut up:
 
 - **If violence was human nature then he'd come home feeling terrific:** and he's in the garage at three in the morning.
