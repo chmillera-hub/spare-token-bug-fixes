@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-first batch on six more Gemini essays:
+
+- ***Looking for people? So is everybody. Ask here:*** a sign for every library desk.
+- **Flawed next to what?** a page for the defense.
+- **It carried you out:** a word for the stubborn part that won't do the nice list either.
+- **He fixed my mother's roof. What would you like me to do about him?** what to say to somebody with a percentage.
+- **Are you under something or are you outside of something?** a better question about being sad.
+- **It's pointing at a curtain:** what a small prickle can tell you about a very reasonable voice.
+
 ## The three hundred and seventieth batch on six more Gemini essays:
 
 - **Who'll be in there and how would I get back out?** two better questions to ask about a door.
