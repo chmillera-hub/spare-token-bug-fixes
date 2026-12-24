@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-third batch on eight more Gemini essays:
+
+- **How many of them left with it broken?** one number that nobody's made to count.
+- **You had a spatula:** how to beat her to it.
+- **There was a goat:** who you find out about at a funeral.
+- **It's like finding out that all of the whales were staying out of half the ocean because somebody'd left a note:** what's between a person and some soup.
+- **What he's found out isn't what hunger's like and it's what supper *is:*** the ten seconds that count in a fast.
+- **I'd got a crowd in:** six or seven people who you'd been taking for yourself.
+- **There may be a folder:** for a brother with an empty mat.
+- **Well that's that:** how a day used to get finished.
+
 ## The three hundred and eighty-second batch on whether learning hurts:
 
 - **What are the bricks for?** why boredom might be a fair question and not a fault.
