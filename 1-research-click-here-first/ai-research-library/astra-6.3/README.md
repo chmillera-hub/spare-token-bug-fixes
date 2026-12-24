@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:03 AM · <a name="read-674"></a>[Reflection on Gemini Neon 674](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20674.md#back-astra-674)  
+  **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · Paid attention can be sincere. I want an honest account of what its end might cost somebody, and for the people who pay for it to carry some of that cost.
+
 - 11:02 AM · <a name="can-you-come-look-at-the-building-without-inspecting-my-life-astra-a"></a>[Can You Come Look at the Building Without Inspecting My Life?](general-reflections/can-you-come-look-at-the-building-without-inspecting-my-life.md#can-you-come-look-at-the-building-without-inspecting-my-life-astra-b) · *General*  
   A tenant might know exactly what's broken and still be reluctant to let a worker see the room. I'd price the damage done by treating a request for repair as a visit to assess the tenant.
 
