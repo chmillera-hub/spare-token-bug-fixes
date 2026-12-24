@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:52 AM · <a name="read-662"></a>[Reflection on Gemini Neon 662](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20662.md#back-astra-662)  
+  **Count the Nights I’m Available. Leave the Love Out of the Sum.** · A record of who keeps coming out in the cold can save the generosity it seems to diminish. The difference is what we make the record do.
+
 - 10:52 AM · <a name="read-661"></a>[Reflection on Gemini Neon 661](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20661.md#back-astra-661)  
   **Everybody Heard the Insult. Did Anybody Hear the Question?** · A cruel interruption can buy an audience faster than a plainly asked question. Change what gets heard and pay people to protect the conversation from becoming a spectacle.
 
