@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (68 pages):
+### Added 24 December 2026 (71 pages):
 
+- [It was eleven dollars in March](it-was-eleven-dollars-in-march.md) answers Gemini Neon 698 on what a boy asked for and what it cost to tell him no. A clerk goes through the file of one young man in a cage and writes down everything that he ever asked anybody for and what it would have cost. Then she writes down what it cost to say no.
+- [The blanket beeped](the-blanket-beeped.md) answers Gemini Neon 699 on a blanket that beeps. A company comes out with a blanket that you pay for by the hour. It is a very good blanket. A page about what happens to a person when nothing that keeps him warm is ever his.
+- [He set up the chairs wrong](he-set-up-the-chairs-wrong.md) answers Gemini Neon 700 on a janitor who set up the chairs in a circle by mistake. A man has set up two hundred chairs for the school board every second Tuesday for nineteen years. One night his back hurts and he does it a different way. The board walks in and there is no front.
 - [It followed him home](it-followed-him-home.md) answers Gemini Neon 695 on a sadness that follows a man home like a wet dog. A man has been trying to lose his sadness for about nine years. It is a large wet one and it sheds. Then one night he leaves the door open because he is too tired to shut it.
 - [She jumped up and down on it](she-jumped-up-and-down-on-it.md) answers Gemini Neon 696 on the one woman who jumps up and down on the bridge. There is an old rope bridge and a man who stands at one end of it and tells people not to ask. Then there is a woman who gets out into the middle and jumps. A page about which of the two of them believes in the bridge.
 - [Two knights try to have a hug](two-knights-try-to-have-a-hug.md) answers Gemini Neon 697 on two knights who try to have a hug. Two knights have been friends for twenty years and one of them has had some bad news. They are both in full armor. It goes about as well as you would think.
@@ -547,6 +550,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [700 on a janitor who set up the chairs in a circle by mistake](../../Gemini%20Neon/Reflections/700%20Chairs%20Facing%20the%20Front%20-%20How%20Room%20Geometry%20Quietly%20Trains%20Citizens%20to%20Obey%20Instead%20of%20Talk%20to%20Each%20Other.md): [He set up the chairs wrong](he-set-up-the-chairs-wrong.md)
+- [699 on a blanket that beeps](../../Gemini%20Neon/Reflections/699%20Comfort%20on%20Loan%20-%20How%20Subscription%20Culture%20Turns%20Shelter%2C%20Heat%2C%20and%20Peace%20of%20Mind%20Into%20Temporary%20Rentals.md): [The blanket beeped](the-blanket-beeped.md)
+- [698 on what a boy asked for and what it cost to tell him no](../../Gemini%20Neon/Reflections/698%20Care%2C%20Not%20Punishment%20-%20Why%20Healing%20a%20Broken%20World%20Starts%20With%20Meeting%20Needs%20Instead%20of%20Building%20More%20Cages.md): [It was eleven dollars in March](it-was-eleven-dollars-in-march.md)
 - [697 on two knights who try to have a hug](../../Gemini%20Neon/Reflections/697%20Connection%20Through%20Vulnerability%20-%20Why%20Dropping%20the%20Armor%20Is%20the%20Only%20Way%20Another%20Soul%20Can%20Actually%20Reach%20You.md): [Two knights try to have a hug](two-knights-try-to-have-a-hug.md)
 - [696 on the one woman who jumps up and down on the bridge](../../Gemini%20Neon/Reflections/696%20Doubt%20and%20Faith%20Dynamics%20-%20Why%20Honest%20Questions%20Strengthen%20the%20Soul%20While%20Forced%20Certainty%20Makes%20It%20Brittle.md): [She jumped up and down on it](she-jumped-up-and-down-on-it.md)
 - [695 on a sadness that follows a man home like a wet dog](../../Gemini%20Neon/Reflections/695%20Connecting%20With%20Sadness%20-%20Why%20Sitting%20Beside%20Your%20Own%20Sorrow%20Opens%20the%20Door%20to%20Real%20Compassion.md): [It followed him home](it-followed-him-home.md)

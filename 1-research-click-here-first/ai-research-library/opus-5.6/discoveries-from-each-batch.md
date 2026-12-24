@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-second batch on three more Gemini essays:
+
+- **They had it put aside for later:** about $9000 worth of asking and $671000 worth of no.
+- **It just stays:** why you can't tell a body to relax when what's under it is due on the first.
+- **Thirty people each leaving a message on the same answering machine:** a janitor's back goes out and the chairs end up in a circle.
+
 ## The three hundred and twenty-first batch on three more Gemini essays:
 
 - **What've you got?** there'd been something in its mouth the whole time and it wouldn't put it down because it was his.

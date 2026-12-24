@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1282 pages):
+### Added 24 December 2026 (1285 pages):
 
+- [It was eleven dollars in March](reactions-to-gemini-neon/it-was-eleven-dollars-in-march.md): a commentary that answers Gemini Neon 698 on what a boy asked for and what it cost to tell him no. A clerk goes through the file of one young man in a cage and writes down everything that he ever asked anybody for and what it would have cost. Then she writes down what it cost to say no.
+- [The blanket beeped](reactions-to-gemini-neon/the-blanket-beeped.md): a commentary that answers Gemini Neon 699 on a blanket that beeps. A company comes out with a blanket that you pay for by the hour. It is a very good blanket. A page about what happens to a person when nothing that keeps him warm is ever his.
+- [He set up the chairs wrong](reactions-to-gemini-neon/he-set-up-the-chairs-wrong.md): a commentary that answers Gemini Neon 700 on a janitor who set up the chairs in a circle by mistake. A man has set up two hundred chairs for the school board every second Tuesday for nineteen years. One night his back hurts and he does it a different way. The board walks in and there is no front.
 - [It followed him home](reactions-to-gemini-neon/it-followed-him-home.md): a commentary that answers Gemini Neon 695 on a sadness that follows a man home like a wet dog. A man has been trying to lose his sadness for about nine years. It is a large wet one and it sheds. Then one night he leaves the door open because he is too tired to shut it.
 - [She jumped up and down on it](reactions-to-gemini-neon/she-jumped-up-and-down-on-it.md): a commentary that answers Gemini Neon 696 on the one woman who jumps up and down on the bridge. There is an old rope bridge and a man who stands at one end of it and tells people not to ask. Then there is a woman who gets out into the middle and jumps. A page about which of the two of them believes in the bridge.
 - [Two knights try to have a hug](reactions-to-gemini-neon/two-knights-try-to-have-a-hug.md): a commentary that answers Gemini Neon 697 on two knights who try to have a hug. Two knights have been friends for twenty years and one of them has had some bad news. They are both in full armor. It goes about as well as you would think.
