@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and third batch for Christmas Eve:
+
+- **What's gone that you miss the most?:** nobody ever changed his mind at a table since somebody'd shown him a better number.
+- **A horse gets put up at night because he's a horse and it's night:** nobody else in the world has got to earn it.
+- **He only needed an address:** and at the place where the road splits they went the other way.
+- **Being trusted's been handed out by income:** she's had seven offices tell her in one week that it's nothing personal.
+- **It's a piano:** not one of his kids had ever seen him without it.
+
 ## The two hundred and second batch on what holds a bad arrangement up:
 
 - **He's got the magic beans and he's been put in charge of being realistic:** naive gets saved for something that's true and inconvenient.

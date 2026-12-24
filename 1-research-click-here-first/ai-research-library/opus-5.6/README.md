@@ -43,8 +43,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (411 pages):
+### Added 24 December 2026 (416 pages):
 
+- [How to sit next to him at Christmas dinner](general-reflections/how-to-sit-next-to-him-at-christmas-dinner.md): Somebody at the table's going to say something tomorrow that makes your ears ring. A look at what never works and at what a person could do in place of it without giving up one inch of what she believes.
+- [Rest isn't a prize](general-reflections/rest-isnt-a-prize.md): People say that they've earned a rest and a mule would think that was a very strange thing to say. A look at how lying down got turned into something that you've got to qualify for.
+- [They went home by another road](general-reflections/the-men-who-saw-it-went-home-a-different-way.md): There's an old story about some travelers who were asked by a king to report back and tell him where the baby was. They had a dream and took another road. A look at what happens to a tyrant when the people who he's counting on just don't call.
+- [What it does to a person to be checked up on](general-reflections/what-its-like-to-be-checked-up-on.md): There are people who've been asked to prove it so many times that they've started to feel like liars. A look at what being doubted does to an honest person and at who's never been asked for a receipt.
+- [Who'd you be if you weren't scared?](general-reflections/who-would-you-be-if-nobody-was-scared.md): A question for an ordinary evening. If being afraid of the rent and the boss and the hospital just stopped one night for everybody then what would be left of what people call their personality?
 - [Who calls it naive?](general-reflections/who-calls-it-naive.md): If somebody says that people ought to be fed and nobody ought to be put out in the snow then she'll be told that she's naive. A look at what that word's protecting and at who's really been believing in fairy tales.
 - [Nobody thinks that he's rich](general-reflections/nobody-thinks-that-hes-rich.md): Ask a man with four houses if he's rich and he'll tell you about somebody with nine. A look at why nobody's ever found the rich and at what happens when a whole country's looking up at the next floor.
 - [People who are by themselves are easier to boss](general-reflections/people-who-are-by-themselves-are-easier-to-boss.md): One person with a complaint is a problem employee and forty with the same one are a meeting. A look at why nearly every arrangement that keeps people down starts by getting them away from each other.
