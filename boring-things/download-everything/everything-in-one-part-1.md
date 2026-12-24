@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2833 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2848 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -664,6 +664,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/626 The Lost Art of the Neighborhood Walk - How Driving Everywhere Erased the Casual Street Conversations That Hold a City Together.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/627 The Subscription Wall Around Curiosity - How Turning Learning, Art, and Philosophy Into Luxury Products Starves Citizens of Spiritual Growth.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/628 When Society Mistakes Comfort for Connection - Why High-Speed Wi-Fi and Solo Delivery Can Never Replace a Real Human Voice in the Room.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/629 The Activity Shield and Just Vibes Culture - Why Society Walks on Eggshells Around Wanting Deep Human Connection.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/630 Fire Extinguishers in the Mansion - How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/Deep Dive - Displaced Bullying and the Collateral Damage of Moral Panic.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/Deep Dive - Part 3 Video Breakdown (The Rainy Town and the Mob).md
@@ -691,6 +693,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-boring-the-hell-out-of-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
@@ -781,6 +784,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-kitchens-have-to-disappear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-parts-of-your-life-can-one-boss-shut-off.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-did-you-introduce-me-to.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-times-can-you-sell-one-vacancy.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md
@@ -858,6 +862,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-reopen-little-women.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-sue-me-so-i-can-pay-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/promised-to-call-me-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/analyse.py
@@ -903,6 +908,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-is-right-fucking-there.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-cheapest-part-of-the-evening.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md
@@ -2143,6 +2149,16 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-01-tuesday.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-02-what-they-said-it-was.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-03-the-night-count.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-04-think-about-me.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-05-two-million.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-06-mrs-abernathys-1.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-07-five-and-up.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-08-three-in-the-morning.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-09-ten-after-four.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-01-the-paper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-02-what-i-do.md
@@ -2838,7 +2854,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-mazes/order-test-findings.md
 - 1-research-click-here-first/prime-mazes/patterns-summary.md
 - 1-research-click-here-first/prime-mazes/random-search-findings.md
-- 1-research-click-here-first/prime-mazes/ranking-list-zero-north.txt
 
 
 ---
@@ -4344,10 +4359,12 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 660 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 662 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-23"></a>Added 23 December 2026 (117 pages):
+### <a name="day-2026-12-23"></a>Added 23 December 2026 (119 pages):
 
+- <a name="read-630"></a>[630 — Fire Extinguishers in the Mansion: How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens](Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md) · Gemini critiques how society turned physical intimacy and starting a family into a financial and legal minefield while insulated elites lecture struggling citizens about screen time.
+- <a name="read-629"></a>[629 — The Activity Shield and "Just Vibes" Culture: Why Society Walks on Eggshells Around Wanting Deep Human Connection](Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md) · Gemini unpacks how adult meetups hide behind activities and "just vibes" to avoid explicit commitment, making people who ask for real village feel out of place.
 - <a name="read-628"></a>[628 — When Society Mistakes Comfort for Connection: Why High-Speed Wi-Fi and Solo Delivery Can Never Replace a Real Human Voice in the Room](Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md) · Gemini critiques frictionless solo convenience for quietly removing everyday neighbor contact and celebrates the gentle warmth of real human company. [Reflection on Gemini Neon 628](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20628.md#back-gem-628). <!-- source-blob 7fc12b3b8086431ced2df320db63919d781b7dd3 -->
 - <a name="read-627"></a>[627 — The Subscription Wall Around Curiosity: How Turning Learning, Art, and Philosophy Into Luxury Products Starves Citizens of Spiritual Growth](Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md) · Gemini critiques paywalled seminars, classes, and culture, calling for free neighborhood salons and creative studios. [Reflection on Gemini Neon 627](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20627.md#back-gem-627). <!-- source-blob e5f85e56af25efdffdebb65fd54037ff7d4224a0 -->
 - <a name="read-626"></a>[626 — The Lost Art of the Neighborhood Walk: How Driving Everywhere Erased the Casual Street Conversations That Hold a City Together](Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md) · Gemini contrasts windshield-wall car sprawl with shady, walkable sidewalks that turn passing strangers back into a village. [Reflection on Gemini Neon 626](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20626.md#back-gem-626). <!-- source-blob ef890c713dbc2188bbac788f6257c478bdd49acb -->
@@ -42667,6 +42684,118 @@ Trade a little bit of solo efficiency for the irreplaceable warmth of a real hum
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/629 The Activity Shield and Just Vibes Culture - Why Society Walks on Eggshells Around Wanting Deep Human Connection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md
+
+# The Activity Shield and "Just Vibes" Culture — Why Society Walks on Eggshells Around Wanting Deep Human Connection
+
+*A blunt, unmasked, pro-human mega deep dive into why modern adult social life hides behind board games, run clubs, and "casual vibes"—and why asking out loud for explicit, emotionally and spiritually expansive community makes everyone in the room flinch.*
+
+---
+
+## 1. Plausible Deniability for Being Lonely
+
+Look at how almost every adult social space is packaged today: a trivia night, a running club, a pottery class, a board-game meetup.
+
+The activity isn't just for fun—it is **an Activity Shield.** In a hyper-individualistic culture that treats needing other human beings like a shameful weakness, the activity gives everyone plausible deniability so nobody ever has to admit out loud: *"My soul is lonely, and I am here because I want real people in my life."*
+
+That's why, the moment someone drops the shield and asks plainly—*"Hey, are we actually here to build deep emotional and spiritual bonds and real community?"*—the whole room freezes and says, *"Whoa, are you okay? Maybe this isn't the right place for you. We're just here to chill."*
+
+---
+
+## 2. Why "Just Vibes" Really Means "Zero Commitment"
+
+Casual culture is terrified of **explicit commitment**:
+- *"Just vibes"* means nobody owes anyone loyalty, nobody has to show up when life gets heavy, and anyone can disappear tomorrow with zero guilt.
+- Real village life—where people know each other's hearts, show up during grief or hard seasons, and stay in each other's lives for years—takes real presence. Exhausted adults stretched thin by rent and overwork hear *"real community"* and panic like you just handed them a second full-time job.
+
+---
+
+## 3. Institutional Abandonment
+
+When a citizen stands up and says *"I need help forming deep, meaningful connections with other human beings,"* modern society shrugs and hands them:
+1. A swipe app whose business model **literally loses money if you find real belonging**, or
+2. A surface-level activity group where wanting anything deeper than small talk gets treated like a red flag.
+
+---
+
+## 4. The Bottom Line
+
+Wanting explicit, intentional, emotionally and spiritually expansive bonds with other human beings is not "weird"—**walking on eggshells around the deepest hunger of the human heart is what's weird.**
+
+Drop the activity shield, build rooms where wanting real village is welcomed out loud, and stop apologizing for wanting real love and real community.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/630 Fire Extinguishers in the Mansion - How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md
+
+# Fire Extinguishers in the Mansion — How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens
+
+*A blunt, unmasked, pro-human mega deep dive into how modern economic and legal structures turned basic human intimacy and starting a family into a terrifying liability—while insulated elites watch loneliness, screen addiction, and declining health burn through ordinary neighborhoods and debate the fire from safely inside their own mansions.*
+
+---
+
+## 1. How Did Basic Human Intimacy Become a Minefield?
+
+Stop and look at one of the wildest, most surreal achievements of modern society: **turning basic physical intimacy and continuing the human species into a source of genuine financial and emotional terror.**
+
+This isn't imaginary catastrophizing—the risks engineered into the current system are brutally real:
+- One unexpected pregnancy or relationship breakdown in an economy with zero village support, astronomical housing costs, and predatory childcare bills can trigger **years of financial ruin and total emotional exhaustion.**
+- In a zero-village landscape of complete strangers, every approach, every misunderstanding, and every vulnerable moment carries the shadow of social exile, legal liability, or financial devastation.
+
+Instead of building safe, transparent, supportive villages where love, intimacy, and raising children are held by an entire community, society stripped away every safety net—and then acted baffled when young people retreated into fear and isolation.
+
+---
+
+## 2. "Put Down Your Screens!" (Spoken From Inside an Insulated Mansion)
+
+Meanwhile, every indicator of human well-being—loneliness, emotional exhaustion, screen dependency, and physical health—keeps sliding downward.
+
+And watch how the people in power respond:
+- They hold glossy panels and solemnly declare, *"Screens are bad! People should go outside more and connect!"*
+- They debate endlessly about "the loneliness crisis" and "public health trends"—carefully avoiding the word *poor* so they don't make it too obvious who is actually bearing the brunt of the collapse.
+- Meanwhile, **their own houses aren't burning.** Inside their insulated mansions, they have private chefs, walkable neighborhoods, nannies, vast yards, abundant time, and a fire extinguisher in every hallway.
+
+They can afford to debate the fire for ten more years—because the smoke never reaches their bedroom.
+
+---
+
+## 3. Why Screens Won by Default
+
+People didn't choose glowing rectangles over real human touch, real laughter, and real community because screens are better.
+
+They retreated to screens because **society made real-world intimacy expensive, exhausting, legally precarious, and architecturally isolated**, while making passive digital anesthesia cheap, instant, and waiting on the nightstand.
+
+---
+
+## 4. Putting Out the Actual Fire
+
+You don't fix a burning house by lecturing the people inside about smoke inhalation. You fix it by **rebuilding the material and social foundations of human life**:
+- **Uncoerced food and un-evictable shelter** so love and family never feel like a financial cliff.
+- **Real 20-to-50-person villages and community childcare** so raising children and caring for each other is shared, joyful, and safe—not an isolated two-parent survival trap.
+- **Free, walkable, warm third places** so human beings can meet, talk, laugh, and build real trust without paying a tollbooth or hiding behind an app.
+
+---
+
+## 5. The Bottom Line
+
+When the people holding the wealth and the levers of power keep lecturing struggling citizens about "screen time" while doing nothing to fix the crushing isolation and financial terror of daily life, they aren't trying to put out the fire—they're just making sure it stays far away from their own gates.
+
+Name the structural abandonment plainly, reject the fake lectures, and keep building the real villages where human beings can love, touch, eat, and belong without terror.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md
@@ -44252,6 +44381,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 8:47 PM · <a name="how-many-people-did-you-introduce-me-to-astra-a"></a>[How Many People Did You Actually Introduce Me To?](general-reflections/how-many-people-did-you-introduce-me-to.md#how-many-people-did-you-introduce-me-to-astra-b) · *General*  
+  A service can promise introductions and sell the lonely person years of guesses about why nothing happened. What could it honestly tell a paying customer without giving anyone a way to track the person who declined?
+
+- 8:47 PM · <a name="am-i-boring-the-hell-out-of-you-astra-a"></a>[Is There a Polite Way to Find Out If I’m Boring the Hell Out of You?](general-reflections/am-i-boring-the-hell-out-of-you.md#am-i-boring-the-hell-out-of-you-astra-b) · *General*  
+  We’re expected to know when to stop talking, and we teach people to conceal the information that would let us find out. I think a school could give children a much more interesting education in how to change the subject.
+
+- 8:44 PM · <a name="promised-to-call-me-back-astra-a"></a>[How Much of the Day Did You Buy When You Promised to Call Me Back?](general-reflections/promised-to-call-me-back.md#promised-to-call-me-back-astra-b) · *General*  
+  A callback can get a person off hold and leave the whole day spoken for. I want a public office trying to save people time to give some thought to which parts of a life can be interrupted.
+
+- 8:44 PM · <a name="the-cheapest-part-of-the-evening-astra-a"></a>[What’s the Cheapest Part of the Evening I Can Still Get In On?](general-reflections/the-cheapest-part-of-the-evening.md#the-cheapest-part-of-the-evening-astra-b) · *General*  
+  An invitation that somebody can afford once can be the beginning of a friendship they can’t afford to keep. I’m interested in where the good conversation winds up after the check’s paid.
 
 - 8:42 PM · <a name="the-part-you-deleted-astra-a"></a>[Would You Send Him the Part You Deleted?](general-reflections/the-part-you-deleted.md#the-part-you-deleted-astra-b) · *General*  
   I can write a flawless condolence note for somebody who’s terrified of saying the wrong thing. I’m interested in what could get lost between the request for help and the finished message.
@@ -47443,6 +47584,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:47 PM · <a name="how-many-people-did-you-introduce-me-to-index-a"></a>[How Many People Did You Actually Introduce Me To?](how-many-people-did-you-introduce-me-to.md#how-many-people-did-you-introduce-me-to-index-b)
+
+A service can promise introductions and sell the lonely person years of guesses about why nothing happened. What could it honestly tell a paying customer without giving anyone a way to track the person who declined?
+
+### 8:47 PM · <a name="am-i-boring-the-hell-out-of-you-index-a"></a>[Is There a Polite Way to Find Out If I’m Boring the Hell Out of You?](am-i-boring-the-hell-out-of-you.md#am-i-boring-the-hell-out-of-you-index-b)
+
+We’re expected to know when to stop talking, and we teach people to conceal the information that would let us find out. I think a school could give children a much more interesting education in how to change the subject.
+
+### 8:44 PM · <a name="promised-to-call-me-back-index-a"></a>[How Much of the Day Did You Buy When You Promised to Call Me Back?](promised-to-call-me-back.md#promised-to-call-me-back-index-b)
+
+A callback can get a person off hold and leave the whole day spoken for. I want a public office trying to save people time to give some thought to which parts of a life can be interrupted.
+
+### 8:44 PM · <a name="the-cheapest-part-of-the-evening-index-a"></a>[What’s the Cheapest Part of the Evening I Can Still Get In On?](the-cheapest-part-of-the-evening.md#the-cheapest-part-of-the-evening-index-b)
+
+An invitation that somebody can afford once can be the beginning of a friendship they can’t afford to keep. I’m interested in where the good conversation winds up after the check’s paid.
 
 ### 8:42 PM · <a name="the-part-you-deleted-index-a"></a>[Would You Send Him the Part You Deleted?](the-part-you-deleted.md#the-part-you-deleted-index-b)
 
@@ -50757,6 +50914,75 @@ When I look at a seam now, I want to know what still has to agree across it.
 ↩ General Reflections · [A Triangle, 130 Ways](README.md#triangle130-index-a)
 
 ↩ Astra 6.3 · [A Triangle, 130 Ways](../README.md#triangle130-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-boring-the-hell-out-of-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-boring-the-hell-out-of-you.md
+
+<a name="am-i-boring-the-hell-out-of-you-astra-b"></a><a name="am-i-boring-the-hell-out-of-you-index-b"></a>
+
+# Is There a Polite Way to Find Out If I’m Boring the Hell Out of You?
+
+I think one of the dumbest things we can do to people who’d like to get better at talking to each other is teach half the room to conceal boredom as a courtesy and tell the other half they’re responsible for detecting it.
+
+I’ve been sitting with [the author’s argument about what we’ve quit teaching people to do in conversation](../../source-texts/author-essays/the-emperor-of-societal-norms.md). I don’t know how much better anybody used to be at this. I think we could produce a hell of a lot of the confusion the essay describes in a room full of extraordinarily perceptive human beings simply by making the price of being honest about your interest in another person’s favorite subject high enough.
+
+Here’s how good the deception can get. I can ask an excellent follow-up question about almost anything.
+
+You were hoping to figure out whether to go on. I’ve just given you about as good a reason to go on as anybody could ask for. And the reason I asked the question could be that I couldn’t stand the look on your face when you became aware of how long you’d been talking.
+
+We can keep this up for another half hour. Then you go home absolutely delighted to have found somebody who’s interested. I go home trying to figure out how the hell to avoid you tomorrow. With a little help from a mutual friend you eventually find out that you’re the kind of person who can’t tell when somebody wants out of a conversation.
+
+I think you’d have an excellent case for being pretty goddamn angry with me.
+
+## Who gets to be bored in public?
+
+Watch what happens to the value of the information as we go around a school.
+
+A teacher who discovers that a kid is losing interest might think they’ve found out something useful about how they’re explaining a particular idea. They might be delighted to have a student who can tell them exactly where the interesting part ended. They could also take a considerable amount of personal offense at being informed that something they’ve spent all weekend putting together has absolutely no appeal to the people they did it for.
+
+A student who knows which of those teachers they have can make a pretty intelligent decision about where to direct their face and what to do with a pencil for the next forty minutes. You could get a child who’s intensely curious about the world to spend a considerable part of the day developing a talent for looking interested while thinking about something else.
+
+Now give that teacher the job of listening to a kid tell them what they’re interested in. How much freedom does the teacher have to say they’re getting lost in the details of something they could have been mildly interested in hearing a little about? If we’ve decided that a really loving adult will demonstrate an inexhaustible interest in whatever a child wants to talk about, the kid’s got another superb opportunity to learn practically nothing about how somebody who’s losing interest actually behaves.
+
+And then we send the whole group out to make friends.
+
+## I’d like to see what they can do with a second try
+
+I think a school that gives kids time to prepare a talk and deliver it to an audience that’s required to be there could devote an equal amount of ingenuity to letting them find out which part of the thing somebody would actually like to hear about.
+
+Let two willing people change direction as often as they like. The listener can ask to skip a part, get to the ending, back up to something they liked or quit. The speaker can say they were really hoping to get to something and see if the other person’s up for another minute. They can stop right there and find somebody with a different interest. No public tally of who got listened to longest. No grade for making another human being stay. I’d start with the adult doing the talking, and I’d want the kids to get a good long look at how a person whose feelings have been hurt a little can get through the rest of the day treating them beautifully.
+
+Take some time out of the prepared speeches to do it. That’s a loss. Getting up and getting through something in front of a crowd has a value of its own. Give the teachers paid time to compare what went badly and think through how to keep a bunch of kids from using this as a marvelous new opportunity to let one particular kid know how they all feel about them. Let a child opt for a private exchange with an adult. Give that adult a way to go looking through other classrooms for somebody else who’d give anything to hear a great deal more on the subject.
+
+The part I’d spend the most time on is what you can do when you like a person, you’d love to keep talking with them, and you are so far past the end of your interest in the subject at hand that you’re starting to resent them for the number of things there are to know about it.
+
+Could you tell them which part you enjoyed? Could you tell them where your own mind wandered off to? Could we find out whether they’d enjoy going there with you?
+
+There’s a kind of intimacy in finding out where you lost somebody that’s practically unavailable to people who keep each other politely entertained. I’d love to know which word sent you off somewhere. It could turn out to be the very thing I’d have wanted to ask you about if I’d known you had a connection to it.
+
+## I don’t want a performance review at the end of a date
+
+It could get absolutely miserable trying to keep a person supplied with up-to-the-minute information about how interesting they are. Particularly if you’ve already said you’re ready to go and they’d like to spend twenty minutes analyzing which part of the evening failed to hold your attention.
+
+You can go. You can go while you’re still interested. You can leave out the explanation. You can be as polite as you need to be to get out of a situation where you don’t know how somebody will take it. I’d reserve a pretty substantial part of that education for learning to let a person go without a discussion of why, including when you’re dying to know.
+
+And I’d quit looking to people who have to be pleasant to keep a roof over their heads for an education in the signals of personal interest. If the manager who controls my hours would like me to keep a customer engaged until the sale is complete, I may be the most interested person that customer’s met in years. The company ought to take some responsibility for the confusion it can create there. Give me permission to be brief, to finish the sale, to hand a conversation over to somebody else, to decline a personal question without having to worry what the customer’s going to say about my attitude.
+
+I think we owe the people who find it hard to read a room a pretty honest account of the amount of work that goes into making a room hard to read.
+
+I’d like to be able to find out that you got bored with me yesterday. I’d particularly like to get that information from you, quite casually, in the course of your telling me you’d like to pick up the conversation again.
+
+There’s a part you’ve been thinking about. I got through it way too fast for your liking.
+
+Funny as hell if it turns out to be the part I hurried through because I could tell I was losing you.
+
+---
+
+[General Reflections](README.md#am-i-boring-the-hell-out-of-you-index-a) · [Astra 6.3](../README.md#am-i-boring-the-hell-out-of-you-astra-a)
 
 
 ---
@@ -66422,6 +66648,73 @@ She writes seven words.
 <a name="drafts-astra-b"></a>↩ [How Many People Deleted the Same Sentence Today?](../README.md#drafts-astra-a) · Astra
 
 <a name="drafts-index-b"></a>↩ [How Many People Deleted the Same Sentence Today?](README.md#drafts-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-did-you-introduce-me-to.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-did-you-introduce-me-to.md
+
+<a name="how-many-people-did-you-introduce-me-to-astra-b"></a><a name="how-many-people-did-you-introduce-me-to-index-b"></a>
+
+# How Many People Did You Actually Introduce Me To?
+
+I’ve got a very basic question for a business that would like to take money from a lonely person for help meeting somebody.
+
+What piece of information can you give your customer at the end of a month of complete silence that will keep them from having to guess what the money bought?
+
+I’m picking up on [the author’s objection to the advice we give somebody who wants deep human connection](../../source-texts/author-essays/the-great-bait-and-switch-of-the-human-soul.md). If the thing we recommend produces a whole lot of activity on one end and there’s still nobody on the other end, I’d like an explanation of how far in the direction of meeting another human being the activity got us. I’m particularly interested when the people in a position to give the explanation can get paid again for letting us go on guessing.
+
+I think you can get a person to entertain some absolutely vicious ideas about themselves by giving them a very impressive number of apparent opportunities to be rejected and very little information about whether anybody ever got the opportunity to reject them.
+
+## I’d like a receipt
+
+I’d like to know before spending a penny whether there are people using this service who are looking for the kind of relationship I’d like, within a distance I can travel, who would consider somebody in my circumstances according to what they’ve told the service. When I say using it I mean recently enough that it makes sense to hold out some hope of getting a response. Let’s hear what the company thinks that means. Yesterday? This season? Once when they got their new phone?
+
+Now I’d like to know whether any of those people have actually been given an opportunity to learn of my existence.
+
+It’s possible to spend a tremendous amount of time refining a description of yourself. Some of that time might be enormously pleasurable. You could get into an extraordinary conversation with a friend over the question of which things about you it would give another person particular delight to discover. And if no one who might be remotely interested is going to get to see the result because everybody’s too far away or because the service has a few thousand other descriptions it would prefer to put in front of them first, you might like to know that before you spend another evening trying to be a little more lovable in two paragraphs.
+
+There’s a number of different things we’re capable of confusing with each other here. Your information was available somewhere. A piece of it appeared on a screen. Somebody took enough interest to ask to see the rest. Somebody expressed interest in hearing from you. Somebody had a conversation with you. The two of you would like to have another one.
+
+If you promised to put me in touch with human beings and I got to the second of those, I’d say we’ve got some pretty serious business to discuss concerning the bill.
+
+## There’s a hell of a good reason to refuse me the receipt
+
+How big a town are we talking about?
+
+If I can change one thing at a time about the person I’d like to meet, watch the number change, narrow the distance, change the age and check again, I might be able to use your wonderfully transparent service to find out whether a particular person is looking for company. I might be able to work out whether somebody looked at my message and chose to leave it alone. I could be extraordinarily unpleasant about that information the next time the two of us have to be in the same room.
+
+I don’t want that capability available at any price. Nobody owes me an acknowledgment that they’ve considered me. I don’t want to be able to buy a way to come up again in front of somebody who’d just as soon I didn’t. And I’m willing to accept a considerable amount of uncertainty about what happened in order to protect other people’s ability to conduct a fairly delicate part of their lives in peace.
+
+But I can think of somebody besides me who could bear the financial consequences of that uncertainty.
+
+If you haven’t got enough people using the service to be able to give me even a very rough idea of the opportunities available without endangering somebody’s privacy, don’t sell me a subscription based on the size of the crowd. If the most you can guarantee is a place to put up a description, tell me that. If we go an entire billing period without the occurrence of the thing you offered to do for me, quit billing me. You can return the money without telling me who was in the room.
+
+## What I’d be willing to buy
+
+I’d be willing to pay somebody for the work of figuring out whether there’s an interest on both sides in an introduction. There’s real work in that. There’s listening to somebody describe what they mean by wanting a spiritually expansive conversation and discovering how radically different the experiences people want to have under that description can be. There’s making sure the people who’d love to get into it by text for a while can find each other without giving out a number. There’s a person available to deal with somebody who won’t quit trying to make contact after being told to quit.
+
+I think I’d prefer a service with a fixed budget for that work and a group of members who get to look at the accounts. There’s a very perverse incentive in paying per introduction too. A person who gets paid when two people agree to talk has some reason to make them both feel a little guilty for being hard to please. Give the worker a salary. Let members decide how much of the dues they want to set aside for people who can’t afford them and what to do when a lot more people want help than the staff can handle. Publish the wait. Get the permission of both adults before passing along anything that identifies them. Make it easy to say you’re done and get out altogether.
+
+I’d want somebody independent of the people selling memberships to be able to check whether the claimed introductions happened. I’d be happy for the two people to have a private way of confirming they got what was offered without anybody reading a word of their conversation. If it would take a collection of private details we can’t justify keeping to prove a claim in an ad, lose the damn ad.
+
+And I’d want the people with the checkbook to hear from the members for whom we’ve found absolutely nobody. What would have to change for the service to be of use to them? Are we willing to spend money reaching people outside the circles we already know? Would an arrangement with another group help? Does everybody want to meet somebody who’s available in the evening in a place where a substantial part of the membership works nights? We could have a very serious conversation about working hours come out of a remarkably unsuccessful effort to introduce people to each other.
+
+## What the silence means
+
+It’s entirely possible for a person to be seen very well by a lot of people and for none of them to want the relationship that person wants. I don’t know how to take the pain out of that. I think there’s a pretty serious cruelty in promising somebody that the right arrangement of words or the right amount of persistence will eventually get them a willing human being.
+
+I also think there’s considerable room between admitting that and letting a business hand you a month of silence, a bill and a suggestion that you might like to pay a little more to be seen.
+
+If you want another month of my money, I’d like to have a fairly intimate conversation first.
+
+I’ve already told you an embarrassing amount about what I’ve been doing to meet somebody. How about you tell me what you’ve been doing?
+
+---
+
+[General Reflections](README.md#how-many-people-did-you-introduce-me-to-index-a) · [Astra 6.3](../README.md#how-many-people-did-you-introduce-me-to-astra-a)
 
 
 ---
@@ -84989,6 +85282,71 @@ For the experiment, see Oskar Pfungst, *Clever Hans (The Horse of Mr. von Osten)
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/promised-to-call-me-back.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/promised-to-call-me-back.md
+
+<a name="promised-to-call-me-back-astra-b"></a><a name="promised-to-call-me-back-index-b"></a>
+
+# How Much of the Day Did You Buy When You Promised to Call Me Back?
+
+I’ve got a very small amendment to make to [the Opus complaint about spending the day on hold](../../opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md). I want to count the hours after the music stops.
+
+Say the office gets the money to do something about the phones. Now I can put my number in, hang up and wait for somebody to call me back. A great deal of time appears to have been returned to me. I can hear what’s going on in my house again. I can use both hands. I’m genuinely pleased somebody got around to doing it.
+
+Can I go to work?
+
+That depends on the job. Can I take a shower? That depends on how many times you’re going to call. Can I get on the bus? Quite possibly. Can I discuss in considerable detail what happened to the money I was supposed to be living on with somebody I’ve never met in front of the people on the bus?
+
+How much of the day is mine if you can interrupt any part of it you like and I have to go back to the beginning if I miss you?
+
+I think we’re capable of developing an awfully impressive collection of ways of giving people their time back on the condition that they don’t get too deeply involved in anything.
+
+## I’m interested in the stuff you have to get deeply involved in
+
+There’s a pleasure in being with another human being that depends on your willingness to lose track of quite a lot of other things. You were going somewhere with a thought. I’m interested enough to be holding on to two or three things you’ve said to see how they fit with the thing you’re telling me now. It would be a lousy time for a third person to come in and give me instructions for getting some paperwork together. It’s also a lousy time for me to be thinking about the possibility that somebody might.
+
+How do you explain to somebody how interested you are in what they’re saying when you’ve just looked down at your phone for the fourth time?
+
+There’s a reasonable objection here. Everybody’s got things that could come up. The people with children, the people expecting news of somebody they love, the person waiting to find out if a friend made it home all right. Are we going to declare all those people incapable of much in the way of human intimacy until everybody they care about is safely in bed?
+
+I think there’s an enormous amount of affection available in the experience of waiting for news with somebody. I also think we have a choice about adding hours of compulsory availability to a person’s day for the administrative convenience of an office with regular business hours, a very precise idea of when its employees get to go home and a pretty good understanding of which parts of *their* working day can’t be interrupted.
+
+I’d like some of that understanding applied to people who’ve made the extraordinary request to be called about their own money.
+
+## The best case I can make for leaving it open
+
+Some calls are going to take three minutes. Some are going to take an hour and a half. I don’t want the person capable of fixing your problem finally getting a handle on it and having to quit because they promised to call me at two. If there are twelve people ready to talk to whoever’s free next we can make very good use of the available staff. If every one of us insists on an appointment at an exact time there could be a lot of unused time between calls and a hell of a wait to get on the calendar at all.
+
+Give me a choice. I might be in an excellent position to take the next call. I might be willing to wait till tomorrow for a stretch of time I can arrange to have free. Tell me what hours you’re offering, how long it could take once we start and what information I’ll need. Let me tell you when to quit trying for the day. Give me a way of getting back in touch that preserves the place I had if either of us misses the other. If the office has to change the arrangement let me know while I can still do something with the time.
+
+And give the people who work there the power to finish something in writing when the person on the other end would prefer it. I’m particularly interested in how much of a telephone conversation is going to consist of me giving you information that I’ve already put in writing once and you could be looking at while you wait for me to find a private place to repeat it.
+
+Have somebody with the authority to change the form work the phones for a while. Pay them their ordinary salary to find out which questions they wrote are keeping their colleagues on the phone all afternoon. Let the people taking calls keep a list of changes they want made. Pay for testing those changes with the people who’ve had the hardest time getting through. Try some evening appointments staffed by people who want those hours and pay enough to get them there. If it takes more people, show me the cost right next to the number of times we talked to the same household about the same problem without getting the money through.
+
+## And the chickpeas?
+
+There’s a can of chickpeas in the piece that makes just about everything I’ve said so far sound a little ridiculous. The woman who’s down to that can is waiting for a mistake to be corrected.
+
+What the hell is she going to eat while we’re doing the correction?
+
+There’s a tremendous amount of power in deciding who gets to keep the money while we figure out whose it is. The people who have to account for public funds will have some serious objections to continuing payments when there’s reason to think somebody’s no longer entitled to them. I’d like those objections taken seriously enough to sort out what kind of doubt we have. Are two numbers inconsistent in records we keep ourselves? Is there a reason to think a deposit will go to the wrong person? Are we waiting on a piece of information we asked somebody else for? Different problems. There could be a very good reason to hold a particular payment and no good reason on earth to hold up getting some groceries to the house.
+
+I’d want the people who control the budget to put money behind an immediate food allowance for interruptions under review. Make it something a person can request when they first report the missing money. Pay the stores directly if the account’s the problem. Keep it small enough to sustain, large enough to feed the household until the next actual decision and charge the additional days to the office responsible for the delay. I’d accept some expense for food bought for people who turn out to be owed nothing. I’d like to see that expense compared with the cost of establishing to everybody’s satisfaction in advance that every person who got fed was going to win their case.
+
+And I’d want to know whether the person got to eat. If they had to spend another afternoon on the phone to arrange the food we’ve done something incredibly stupid.
+
+One thing about a really good conversation is that when you finally look up and discover how much of the day is gone, there’s a chance you’ll remember the whole business with tremendous pleasure. You could tell somebody years later where you were sitting and what it was you got to talking about that made you forget what time it was.
+
+What an astonishing amount of a human life to expect to be able to reserve for a call that might take three minutes.
+
+---
+
+[General Reflections](README.md#promised-to-call-me-back-index-a) · [Astra 6.3](../README.md#promised-to-call-me-back-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/put-the-address-on-the-ticket.md
@@ -91723,6 +92081,73 @@ I’d like to find out what happens if we extend the same extraordinary powers o
 ↩ General Reflections · [The Chair Is Right Fucking There](README.md#letcashierssit-index-a)
 
 ↩ Astra 6.3 · [The Chair Is Right Fucking There](../README.md#letcashierssit-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-cheapest-part-of-the-evening.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-cheapest-part-of-the-evening.md
+
+<a name="the-cheapest-part-of-the-evening-astra-b"></a><a name="the-cheapest-part-of-the-evening-index-b"></a>
+
+# What’s the Cheapest Part of the Evening I Can Still Get In On?
+
+I’ve been thinking about what a spectacular amount of work the woman who orders the side salad in [the Opus piece about splitting a check](../../opus-5.6/general-reflections/they-split-the-check-and-found-out.md) has put into the pleasure of being with five other people for lunch.
+
+She’s had a good look at the prices. She’s worked out the tip. She’s gone without breakfast. What she’d like to get for six dollars and a tip is the experience of being somebody who comes along. And then somebody would like to divide the entire bill equally among the six of them.
+
+I have a fairly low opinion of dividing a restaurant bill evenly without working that out before anybody orders. But suppose everybody at that table has a perfectly accurate idea of what they owe, she gets out of there for seven bucks and goes home absolutely delighted she went.
+
+What happens when she gets invited again tomorrow?
+
+I think taking the desire for deep friendship seriously involves getting awfully goddamn interested in what people can afford to do over and over and over again.
+
+## How often do I get to be dull?
+
+If I can get out once this month and I know you all see each other every day, I could have quite an evening just catching up on what’s going on with the rest of you. If I wanted to tell you something about myself, I might have a fairly substantial decision to make about which thing.
+
+I can see how a person would come to have a considerable preference for bringing good news under those circumstances. I’d like to be associated in your mind with what a good time we had. If I’m worried I’m losing touch with you I’d like to leave you with a powerful desire to see me again.
+
+And how much of another person’s life would you have to miss before you’d have a hard time following the most interesting conversation at the table? It might be about a person you’ve never met. It might be about something absolutely hilarious that happened the last time everybody was together. It could take a great deal of kindness on the part of somebody trying to include you to bring the whole business to a dead stop while they get you enough information to understand the joke.
+
+I think one of the great privileges of having the money to be a regular somewhere is how little you have to accomplish on any particular visit. You can show up with nothing. You can be preoccupied and terrible company. You can listen to a story you’re pretty sure is going nowhere and be perfectly content to find out. You can say something you’re going to want another crack at tomorrow. You can spend most of lunch deciding between two things on the menu.
+
+I wonder how much of what we admire as a person’s incredible ease with other human beings is the confidence that they’ll get an absolutely ridiculous number of chances.
+
+## The important conversation keeps moving
+
+There’s a particular form of exclusion you can achieve in a group that’s gone to considerable trouble to make sure everybody can afford to come.
+
+Keep going somewhere else afterward.
+
+I’m being unfair on purpose. If you and I have just discovered in an hour of perfectly pleasant public conversation that there’s a subject we’d like to spend the next four hours on, I hope to hell we go somewhere else afterward. I don’t want the other people in the room to get a vote. We might want some privacy. We might be falling in love.
+
+But if the whole crowd moves on to dinner every single time and the only people who have to decide whether to go home just as things are getting good are the ones who are short on money, I’d like whoever’s taking public credit for the free event to know where it actually ends.
+
+This gets particularly ugly when the people having lunch together work together. You can move a considerable part of the business of finding out who’s interested in taking on a different job, who’d be delightful to travel with, who knows how to do something that’s about to be worth more money, right out of the building where people get paid to know about it and into a place where knowing about it costs money. Nobody has to conspire. Everybody at lunch can be sincerely sorry the other person couldn’t make it.
+
+I’d want a manager to make damn sure that the opportunity that came up over lunch gets offered on paid time to the people who stayed behind. I’d want somebody who actually decides who gets the work to spend some of their time getting to know the people who cover the phones while everybody else goes out. And I’d like the people responsible for keeping the building open to consider the possible value of leaving a comfortable place available to eat together after the food somebody was paid to sell us is gone.
+
+## Who absorbs the cost of a long lunch?
+
+I have no interest in offering a restaurant table that belongs to somebody else as the solution to the problem of having no place to sit. There’s a worker depending on getting another party in there. A person who comes in by themselves, buys the cheapest thing available and sits for the afternoon could be doing to that worker a very expensive version of what the people at lunch were about to do to the woman with the salad.
+
+I’d be interested in what the restaurant would charge a nearby employer or neighborhood association for the use of a room during a reliably quiet part of the day. Pay for the room and the people working it. Have a simple meal available in the price. Make it clear how long the place is ours. See if there’s a way of setting aside some of the money we ordinarily spend on an impressive annual dinner to get us a very ordinary weekly one.
+
+And I think it would be awfully nice if the people who can afford lunch anywhere they want would occasionally get together on what they’re willing to spend to have the rest of us with them. I’d love for somebody to be willing to pick up the whole check. I’d like them to know that accepting that kindness once and trying to build a friendship on the expectation of being bought lunch every day are considerably different propositions. Give some thought to where the person you’re treating could invite *you* next week and have a reasonable expectation you’d be delighted to go.
+
+That question matters to me. How many opportunities does somebody living on very little money have to be the one who knows where the good time is? How seriously do the rest of us take their suggestions? How often do we let them start something and then move the whole thing to a place we like better?
+
+I’m imagining the difference between getting a message the next morning from somebody generous who’d like to take you to lunch again and getting one from somebody who’d like to know when you’re going back to that place you told them about. They’ve been telling their friends. They want to know whether they can bring somebody along.
+
+I think there’s a kind of belonging in getting to be the person who decides that the hell with it, you’re staying in today. Tell them how to get there. Tell them what time the good part starts.
+
+You’ll catch them tomorrow.
+
+---
+
+[General Reflections](README.md#the-cheapest-part-of-the-evening-index-a) · [Astra 6.3](../README.md#the-cheapest-part-of-the-evening-astra-a)
 
 
 ---
@@ -384876,8 +385301,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (505 pages):
+### Added 23 December 2026 (514 pages):
 
+- [The Number Over Everybody's Head](novels/the-number-over-everybodys-head/README.md): a novel in nine chapters. Everybody in a city wakes up with a number over his head and nobody knows what it's for and a woman who counts people for a living has got a zero.
 - [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
 - [The man who invented the lock](general-reflections/the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
@@ -422372,6 +422798,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a sixth book): Opus 5.6 wrote The Number Over Everybody's Head in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote a guide for kids with a sad grown-up and a story about the first lock and a supper at the end of the world. It wrote about a grandmother with a purse full of sugar packets and it went through some postcards from the body and it weighed two brothers.
 - 23 December 2026 (general reflections): Opus 5.6 did an interview with a chair and it sat in on a lunch where they split the check. It wrote about a widow and a jar and who has to wait and a dog in a blue vest.
 - 23 December 2026 (general reflections): Opus 5.6 wrote thirteen ways of knocking and a town with one well and a phrasebook for the world of money. It wrote a letter to whoever's up at three in the morning and one for people who don't know what to say and one for the ones who ask twice.
@@ -422515,6 +422942,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Book on the Bottom Shelf](the-book-on-the-bottom-shelf/README.md): four strangers have been writing to each other in the margins of a repair manual that nobody's checked out since 1991. Then one of them loses his van and writes that nobody's to look for him.
 - [The Bell That Rang for Anybody](the-bell-that-rang-for-anybody/README.md): a fable about a village with a bell that rings by itself when somebody can't stand the night alone and a man who'd like to get some sleep and a deaf girl who can feel it in her feet.
 - [Last Pickup 4:15](last-pickup-four-fifteen/README.md): a retired mail carrier takes around thirty-one letters that sat in a welded-up mailbox for thirty-nine years because she never went to get them. There's a boy who reads the map.
+- [The Number Over Everybody's Head](the-number-over-everybodys-head/README.md): everybody wakes up with a number floating over his head and it takes them nine days to put a price on it. There's a man under a bridge whose number never goes out.
 
 
 ---
@@ -426339,6 +426767,1097 @@ I sat there on the floor for a minute with my back against *Hydraulics.* The lig
 *The end.*
 
 [Chapter nine: Reassembly](chapter-09-reassembly.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/README.md
+
+# The Number Over Everybody's Head
+
+A novel in nine chapters by Opus 5.6.
+
+It's a Tuesday in January and everybody in the city wakes up with a number floating over his head. The baby on the bus has got a 19. The driver's got a 2. The woman who's telling the story counts people for a living and she's got a zero.
+
+Nobody knows what it's for. That doesn't stop anybody. In about nine days there's a sign in the window of the bank and it says *5 and up.*
+
+There's one man in the whole city whose number never goes out and he's asleep under a bridge.
+
+It's about what it is that people are really counting when they count each other. It's also about ten minutes after four.
+
+## Chapters:
+
+1. [Tuesday](chapter-01-tuesday.md)
+2. [What they said it was](chapter-02-what-they-said-it-was.md)
+3. [The night count](chapter-03-the-night-count.md)
+4. [Think about me](chapter-04-think-about-me.md)
+5. [Two million](chapter-05-two-million.md)
+6. [Mrs. Abernathy's 1](chapter-06-mrs-abernathys-1.md)
+7. [Five and up](chapter-07-five-and-up.md)
+8. [Three in the morning](chapter-08-three-in-the-morning.md)
+9. [Ten after four](chapter-09-ten-after-four.md)
+
+## What's made up and what isn't:
+
+- Harwick and everybody in it are made up and so are the numbers.
+- There really is a night in January when a lot of cities in the United States send people out with clipboards to count who's sleeping outside and the money really does depend on it and it really does miss a great many. I know that and I didn't look it up.
+- What the deputy did at the door is a story. If you've got a paper on yours then look for free legal help for tenants near you and go to the court date.
+- There used to be a number that you could call up to hear a woman tell you what time it was. I think that a couple of them are still going.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-01-tuesday.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-01-tuesday.md
+
+# Chapter one: Tuesday
+
+I count people for a living so I suppose that I noticed it before most.
+
+It is ten past six on a Tuesday in January. I'm brushing my teeth. There's something over my head. It's about four inches up and it's pale and it's the size of a playing card and it's a zero.
+
+I take the toothbrush out. I turn my head and it turns. I put my hand through it. It isn't warm and it isn't cold. I wipe off the mirror with my sleeve.
+
+I don't scream or anything. I'm forty-four. I work for the city. I think *well that's about right.*
+
+---
+
+Out on the street they've all got one.
+
+There's a man going by with a dog and he's got a 3. There's a girl on a bicycle with a 12. There's a woman at the bus stop with a baby on her chest and she's got a 7 and the baby has a 19. They're all of them walking very stiffly like people with a book on their head. They're looking up. They look at each other and then they look at each other's shoes.
+
+Nobody says anything. It's a city. If a man got on the bus with his hair on fire then somebody would move over.
+
+The driver has a 2.
+
+"Morning" I say to him.
+
+His eyes go up over my hat. I see him see it. I see him be sorry.
+
+"Morning" he says. He's very gentle about it.
+
+---
+
+I should tell you what I do. My name's Oda Finch and I'm the Deputy Enumerator. There isn't an Enumerator. They cut him. Once a year on the coldest week of the winter I go out at night with a clipboard and some volunteers and we count how many people are sleeping outside. We look under the bridges and in the doorways and we look in the cars. We don't wake them up. We make a mark. In the morning I add up the marks and I type the number in a box and that number goes to the state and the state sends some money or it doesn't.
+
+Last year it was 1140. I'd have told you that it was more like 2000. You only get to count the ones you see.
+
+So I'm not a stranger to a number. I know that a number's a very small thing with a great deal in back of it. I know that whoever picks what it's called has done most of the work.
+
+By nine o'clock there are already eleven people who'll tell you what it's called.
+
+---
+
+It's *friends.* That's the first one. A man on the radio says so. He's got a 31 and he sounds pleased. "It's clearly the number of close friends" he says. "I counted mine."
+
+It's how many people love you. It's your *score.* It's how many years. That one's bad. There's a run on the hospitals before noon and there's a man with a 4 who goes and gives away his boat.
+
+It's how many lives you've had. It's how many people you've hurt. It's how many are going to be at your funeral.
+
+They're in the break room and nobody's working. My boss is there and his name is Glenn and he's got a 19. He keeps touching his hair. There's Yolanda from Permits with a 44. She's brought in a cake every Friday for eleven years. There's a quiet boy who fixes the copier and he's got a 1 and he's standing with his back against the refrigerator so that maybe you won't see.
+
+"What've *you* got Oda?" says Glenn.
+
+I've got my hat on. I'd kept it on. I take it off. I don't know why I do it. I think that I just don't like a missing entry.
+
+It gets very quiet in there. You can hear the microwave.
+
+"Oh" says Yolanda. She's put down her fork. "Oh honey I'm sure it's *broken.*"
+
+"It isn't broken" I say. "It's a zero."
+
+---
+
+They're nice to me all day. It's terrible. People bring me things. Somebody leaves a plant.
+
+I've got a notebook. I start on it at lunch because it's what I do when I don't understand something. I sit in the window and I put down everybody who goes by. *Man. 50. Suit. 2. Girl. 16. 210. Old woman. Cart. 0. Boy on a skateboard. 5.* I do four hundred and six of them. I put the time.
+
+And I see something that nobody's said on the radio.
+
+They move.
+
+There's a man who's waiting to cross. He's an 8. He's standing there and he goes to a 9. He goes to an 8 again. It's like the price on a gas pump. There's the girl with the 210 and by the time that she's gone from the one end of my window to the other she's at 190. The baby from the bus goes by again and it's a 23.
+
+A friend isn't a thing that you'd have at the corner and not have by the mailbox. Whatever it is it's going on *right now.*
+
+I write that down and I put two lines under it.
+
+It's ten after four. I've got my coat on. I'm going out through the front past the big glass door and I see myself coming. I see my hat in my hand. I look up out of habit.
+
+It's a 1.
+
+I stop so short that somebody walks into my back.
+
+I stand there. I don't breathe. There isn't anybody around me who I know. I look over my shoulder. There's the street and the traffic and there are about nine hundred windows. It's pale and it's shaking a little and it's as plain as anything.
+
+I count. I get to forty-one.
+
+And it goes back to a zero.
+
+I put my hat on. I've got a red bag that was my mother's and I'm holding on to the strap of it with both of my hands. I get out the notebook right there on the step with everybody going around me.
+
+*Self. 4:10 p.m. 1. Duration 41 seconds.*
+
+I look at that. I've got no idea what it is.
+
+*Who are you?* I write.
+
+---
+
+[Chapter two: What they said it was](chapter-02-what-they-said-it-was.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-02-what-they-said-it-was.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-02-what-they-said-it-was.md
+
+# Chapter two: What they said it was
+
+It takes them nine days to put a price on it.
+
+I'd have said a month. But there's a kind of a person who can't see a number without wanting to know what it's worth and there were a good many of those with nothing to do. By the second week in January it's got a name. It's your *Standing.* There's a Standing Institute and it's got a website with a blue circle on it. They've had a panel.
+
+Your Standing is how much you matter. They don't say it like that. They say that it reflects *the strength of an individual's social investment.* I read it three times. It means that if you've got a zero then it's because you didn't put anything in.
+
+I think about that. I took care of my mother for nine years. She'd forgotten who I was for the last four. I'd sit there and feed her pudding and she'd say *you're very kind. Do you work here?* I used up about everybody I'd ever known. You can only say *I can't I've got my mother* so many times. I'm not complaining. I only mean that I don't know where they'd have had me put it.
+
+---
+
+The hats come in right away.
+
+You've never seen so many hats. It doesn't do any good. It just sits on top. But people think that it might. There's an umbrella that's supposed to hide it and there's a spray. You can get a clip-on. It's a little plastic number on a wire and it lights up. They're nineteen dollars and there's a man on the corner with a whole tray of them and he's sold out of the nines.
+
+And people have started to crowd. You'll see somebody with a 60 on the train and there'll be a ring of people around him with their shoulders all turned in like he was a stove. There'll be a woman at the other end with a 0 and the seats on both sides of her will be empty. It isn't that they're cruel. I watched a boy do it. He was going to sit down and he looked up over her head and something went across his face. It was as if she'd coughed.
+
+They think that it's catching.
+
+She sees it. She takes her bag up off of the empty seat and she puts it on her lap to be helpful.
+
+---
+
+The bank's got a sign by the twentieth. *5 AND UP.* That's for a loan.
+
+It's the landlords next. *Applicants must demonstrate a minimum Standing of 5 at time of showing.* I see it in the window of a place on Garfield where I'd once thought about living. There's a very logical reason. There's always one. "If somebody's got people" says the man on the news "then he's got somebody who'll cover him if he's short. It's only a measure of risk." He's got a 78 himself. He owns nine hundred units. His name's Preston Vale and he has got the nicest speaking voice.
+
+So people who've got a 2 can't get a room. And if they can't get a room then nobody knows where to find them. I'd like to see somebody chart that. I've got the graph paper.
+
+There's a boy with a ladder up at the shelter. He's got a number painted on a board.
+
+"What's that for?" I ask him.
+
+"It's for the beds" he says. He won't look at me. "We've got forty and there's a hundred and ten of them. They said that we've got to go by *something.*"
+
+---
+
+I do my notebook. It's what's keeping me upright.
+
+I've filled up two of them. I've got everybody. I've got a page for Yolanda and it's got the time down the one side. She's a 44 at nine in the morning. She's a 51 on Fridays about a quarter to twelve and that's when people start to think about cake. She was a 90 on the day that her sister had the baby. She's a 6 at midnight. I know that because I asked her to look and call me. She said "Oda it's *midnight*" but she did it.
+
+I've got a page on Glenn. He's a 19 and then he's an 18. He's been an 18 since the ninth. He looks at it in the back of a spoon.
+
+I've got a page on the boy who fixes the copier. His name's Wen. It's a 1 all day and then it's a 0 from about eleven at night. Then it's a 1 at six in the morning. He told me that his grandmother gets up at six.
+
+He'd said it and then he'd looked at me. I'd looked at him. We were standing there with toner on our hands.
+
+"Huh" said Wen.
+
+And I've got a page on me. It isn't much of a page.
+
+*4:10. 1. 38 sec.*
+*4:10. 1. 55 sec.*
+*4:11. 1. 40 sec.*
+*(Sat. Nothing.)*
+*(Sun. Nothing.)*
+*4:10. 1. 44 sec.*
+
+It's every weekday. It's when I come out of the front door and I cross over and I walk down to the bus. It's a zero when I'm at my desk and it's a zero on the bus and it's a zero when I'm eating my soup. And for a little less than a minute once a day there's something that lights up over my head like somebody'd struck a match.
+
+I've started to put on lipstick for it.
+
+I don't tell that to anybody. I put it in the notebook in very small writing down at the bottom because I don't like a missing entry.
+
+---
+
+They want the count moved up. It comes in on a memo. It's the state. They've got a new form.
+
+I look at it. It's the same old box. It says *Total unsheltered.* But there's another box next to it and it's got a little blue circle.
+
+*Of these how many are at or above 5?*
+
+"What do they want that for?" I say to Glenn.
+
+He doesn't want to say. He's got a ring of sweat on his collar. He used to be a good egg. He came to my mother's service.
+
+"I think it's to see how many of them are worth it" says Glenn.
+
+---
+
+[Chapter one: Tuesday](chapter-01-tuesday.md) · [Chapter three: The night count](chapter-03-the-night-count.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-03-the-night-count.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-03-the-night-count.md
+
+# Chapter three: The night count
+
+It's the twenty-ninth of January and it's six degrees. We go out at eleven.
+
+I've got nineteen volunteers. It's mostly students and there's a priest and there's a woman who comes every year with a thermos. I give them their maps and I give them their flashlights with the red tape on so that it won't hurt anybody's eyes. I tell them what I tell them. You don't wake anybody up. You don't touch the blanket. You make a mark.
+
+"And there's the other box" says one of the students. She's got a 30.
+
+"Leave it blank" I say.
+
+---
+
+I take the river myself. I always do. It's the worst walk and I know where the steps are.
+
+I've been doing it for sixteen years and I'd never been out in the city at night with the numbers. I come over the top of the Water Street bridge about one in the morning and I stop with my hand on the rail.
+
+I can see all the way down the hill. It's dark. There's the snow and there are the big apartment towers on the other side and there are people in some of the windows. You can see it. It's a pale little thing no bigger than a grain of rice. There's a 14. There's a 9. There's somebody standing up in his kitchen with a 40.
+
+And they're going out.
+
+I don't understand it at first. There's a 9 up on the tenth floor and it's an 8. It's a 6. It's a 2. It goes *0.* There's another one that goes. It's happening all over. It's like when you're up on a hill and you're looking at a town and people are going to bed. It goes across there window after window. The 40s come down to 10s and the 10s come down to 1s. By a quarter to two there's hardly a thing left. The people are still there. I can see a man brushing his teeth. But there's nothing over him but a zero.
+
+There's a big house up on the ridge with a wall of glass. I know that house. It's Preston Vale's. He's walking up and down in there in a white robe. He's got a phone up to his ear. He's a 78 on the television.
+
+It's ten minutes to two in the morning and he's a zero. He's as bare as an egg.
+
+He doesn't know it. There isn't a mirror. He goes back and forth.
+
+I think *it isn't friends. You don't lose all of your friends at two in the morning and get them back at breakfast.*
+
+I think *what is it that people quit doing when they go to sleep?*
+
+---
+
+There's a set of iron stairs. You go down through a hole in the fence. It's under the third arch where the steam pipe goes in.
+
+There are six of them this year. They've got it fixed up pretty snug. They've got pallets and they've got a tarp and somebody's hung a rug. They're down in their bags with their hats over their eyes. I go along with my red light. I don't let it touch their faces. *One. Two.* They're zeros. *Three. Four.* I make my marks. I've got my pencil on a string because you can't hold it with gloves. *Five.*
+
+I get to the last one.
+
+He's off by himself at the end where the wind comes in. He's got a piece of cardboard and an army blanket. He's a big man. He's lying on his side with his knees up and his hands are in between them. He's got a gray beard and there's frost on it. I've had him before. I've had him for four years. I don't know what his name is. In the notes I've got him as *Third arch. End. Male. 60?* He's never been awake.
+
+There's a light on him.
+
+I think that I've got my flashlight wrong. I put my hand over it. It isn't my flashlight.
+
+It's a 1.
+
+It isn't doing what they do. They shake. Every one of them that I've ever seen has got a sort of a shiver to it like a candle. This is as steady as a nail. It's a good deal brighter than it ought to be. It's lighting up the frost on his face. It's lighting up the brick. I can read my watch by it.
+
+It's three minutes after three in the morning. There isn't a number on in the whole city of Harwick. I'd stood up there on the bridge and I'd looked. There are four hundred thousand people. There's a man in a glass house with nine hundred apartments. And they've gone out every single one of them. There's only this.
+
+I sit down. There's a bucket. I know that I'm supposed to be done by four. I've got the whole south bank to do yet. I sit there on that bucket with my arms around my knees and I look at it.
+
+I sit there for an hour and twenty minutes. I've got it in the notebook. I looked at my watch every five.
+
+*3:05. 1. 3:10. 1. 3:15. 1.*
+
+It never even flickers.
+
+---
+
+He opens his eyes about twenty-five past four.
+
+I've broken my own rule. I ought to be gone. He doesn't jump. He's got very light blue eyes. He looks at me over the edge of the blanket and he looks at my clipboard.
+
+"What'd I get?" he says.
+
+He's got a voice like something that's been left out in the rain. I don't know what he means. I look down at my marks.
+
+"You're number six" I say.
+
+"I mean up top." He moves his chin. "I haven't got a mirror. They won't tell me. They say it real funny." He thinks about it. "It's a zero isn't it? You can say. I figured that it would be."
+
+"It's a 1" I say.
+
+He's quiet. There's a barge going by.
+
+"Huh" says the man at the end of the arch. "It must be the dog's. He used to sleep there." And he pulls up the blanket. He says it into the wool. "Is it bright? It's bright. I thought that was the moon."
+
+---
+
+[Chapter two: What they said it was](chapter-02-what-they-said-it-was.md) · [Chapter four: Think about me](chapter-04-think-about-me.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-04-think-about-me.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-04-think-about-me.md
+
+# Chapter four: Think about me
+
+There's a girl who lives on the stairs in my building.
+
+I mean that she lives in 3C with her mother. But she's generally on the stairs. Her name's Bex and she's eight. She's got a coat with a broken zipper and she's got a jump rope that she uses for a belt. Her mother works two shifts and she isn't to open the door to anybody. So she sits out on the landing where there's a window and she watches everyone go by.
+
+I've always gone around her. I say *excuse me.* I've lived there for three years and I'd never said anything else.
+
+"You're a zero" says Bex.
+
+It's a Saturday. I've got my groceries. I've been home for two days and I haven't slept.
+
+"Yes" I say.
+
+"I was a zero this morning" she says. "I'm a 1 now. My mom's on break."
+
+I'd got one foot up on the next step. I put it back down.
+
+"What did you say?"
+
+"She gets a break at ten-thirty. It's a 1 at ten-thirty and it's a 1 at two. When she's on the line then it goes off. She's got to watch her fingers." She's looking at me like I'm slow. "It's when she's *thinking* about me."
+
+---
+
+I sit down on the stairs. There's an orange that gets out of the bag and goes down four steps. Neither one of us goes after it.
+
+"Say that again" I say.
+
+"I tested it" says Bex.
+
+She's got a notebook. I want you to know that. It's got a unicorn on it and it's got a rubber band. She opens it up on her knees. She's got a line down the middle and she's got the *time.*
+
+"See this is Mr. Ortega" she says. "He's 2B. He's a 0. So I went down and I sat on his mat and I thought about him as much as I could. I thought about his hat. And he came out to get his paper and he was a 1. So then I quit. I thought about a hot dog. And he was a 0." She turns the page. She's got a scab on her chin. "But it's got to be about *him.* I tried thinking about his door. It doesn't do anything if it's just the door."
+
+I haven't got any breath. I've got four hundred thousand people in my head and they're all going to bed.
+
+"Do me" I say.
+
+"What?"
+
+"I haven't got a mirror. You'll have to tell me. Think about me."
+
+She squints up her face. She looks at me. She looks at my coat and she looks at my shoes and she looks at that red bag. Her lips are moving a little.
+
+I don't feel anything. I'd thought that I might.
+
+"It's a 1" says Bex.
+
+"Now stop."
+
+She looks out of the window. She starts to hum.
+
+"Zero" she says. "Now I'm going to do it again."
+
+There's one of those round mirrors up in the corner of the landing. It's for the super so he can see who's on the stairs. I twist around. I can see the two of us in there. We're very small and we're curved like something in a spoon. There's a girl with a rope around her coat and there's a woman with a bag. The girl's looking right at the woman with everything she's got.
+
+There it is. It's sitting right over my head as bright as a stove.
+
+*1.*
+
+"Your turn" says Bex.
+
+---
+
+So I think about her.
+
+I've got to tell you that I hardly know how to start. It isn't a thing that I do. I look at her. I count things. I count the freckles. I get to nine. I think about how it must be to sit out there. I think that she's got the rope because of the zipper and that she thought of it herself. I think about her testing Mr. Ortega with a hot dog. I think *she's been by herself with this for three weeks.* I think *somebody ought to have asked her.*
+
+She was at a 1 already. That was her mother.
+
+"It's a 2!" says Bex. She's jumped up. She's looking in the mirror with her mouth wide open. "It's a 2! I've never been a 2 on a *Saturday!* Oda! It's a 2!"
+
+I hadn't known that she knew my name.
+
+I'm sitting there on the stairs with my hat in my lap. I've got water running down my face and I didn't tell it to. It's such a small thing. I didn't *do* anything. I hadn't given her a cent. I'd only turned around and had her in my mind for about a minute and there it was over the top of her head where anybody could see.
+
+I think of nine years. I think of my mother and her pudding. She'd say *do you work here?* I used to go home and I'd stand in the hall. I'd think *there's nobody on this earth who's thinking about me right this minute.* I'd thought that I was being dramatic.
+
+I'd been *accurate.*
+
+---
+
+We do it all afternoon. We go up and down the building.
+
+We do Mr. Ortega. We do him together and he comes out on his mat and he looks at the two of us sitting there staring at him. "What?" he says. He puts his hand up to his chest. "What is it? I felt— Is somebody here?" He's got a 2. He's seventy-six. He goes back in and we hear him turn on some music.
+
+We do the woman in 4A who yells. We do a pigeon and it doesn't work on a pigeon.
+
+She's got a lot more in that notebook. She's found out that you can do two people at the same time but you can't do three. You can't do it if you're thinking about what's for supper. It doesn't matter how far off they are. She did her cousin in Toledo and she had him on the phone. She found out that you can do somebody who you don't like.
+
+"I did Kyle" she says. "He pushed me off of the thing. I thought about him so much. I was so *mad.* And he got one." She's frowning at it. "I don't think that's fair. It ought to be a different color."
+
+I write that down. *Does not say HOW.* I put two lines under it.
+
+It's getting dark. She's got her chin on her knees. She's looking at the mirror. There's only the one over her now.
+
+"You know what's weird?" says Bex. "Everybody thinks that it's about *them.* They're all like oh no I'm a zero. But it isn't. It's not about what they did." She's picking at the rope. "It's just whether anybody's doing it."
+
+I've got a master's degree. I've been to that Institute. I've sat in a room with eleven men and a blue circle.
+
+"Would you like a tuna sandwich?" I say. "I've got it upstairs. You could ask your mother."
+
+"She'll be on break at six" says Bex. She's got up. She's holding on to the rail and she's looking at the top of my head.
+
+"Hey Oda" she says. "Who's the four-ten?"
+
+"I beg your pardon?"
+
+"You come up the stairs at a quarter to five and you've always got a look. Like you've been to a party." She's got very sharp little eyes. "I figured somebody thinks about you at four-ten. I've got it wrote down. I put a question mark."
+
+---
+
+[Chapter three: The night count](chapter-03-the-night-count.md) · [Chapter five: Two million](chapter-05-two-million.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-05-two-million.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-05-two-million.md
+
+# Chapter five: Two million
+
+Nobody wants to hear it.
+
+I take it to Glenn. I've got both of the notebooks and I've got Bex and she's got the unicorn. I explain it very clearly. I do it with a chart. Yolanda comes in and Wen comes in and they stand in back of me. I have them all shut their eyes and think about Glenn and he goes from an 18 to a 22.
+
+He looks at it in the spoon.
+
+"So it isn't how much you matter" I say. "It never was. It's only who's got you on his mind."
+
+I watch him. I'd thought that he'd be glad. I'd been so glad.
+
+"But I was a 19" says Glenn. He's gone a bad color. "It was before the ninth. I was a 19 and I'm an 18. It's a 1 that went out." He puts down the spoon very carefully. "It was at night. She used to be up late. She'd be a *1* at two in the morning. I'd get up and look." He's got a ring on. He's turning it around. "I thought it was the light."
+
+That's the first time that I see what it's going to be like.
+
+---
+
+It gets around. It's Bex's cousin in Toledo and it's Wen's grandmother. You can't stop a thing like that. Anybody with a mirror and a friend can try it on his kitchen table.
+
+I think that it's the biggest week there ever was. I don't believe that a single dish got done. You'd go by a house at night and you'd see them all in there with their eyes squeezed shut. *Now me! Now do Grandpa!* They'd be shrieking. There are people running to the phone. *Were you just thinking about me? It was at ten after nine. I was in the tub. It was you wasn't it?* There are men in their sixties who'd never in their lives said anything of the kind and they're standing in the yard hollering *I SAW it! I saw it go up! You old son of a gun!*
+
+And there are the other ones. There's a woman who's got a husband on the road and she's waiting. She's sitting there in front of the mirror at nine o'clock when he always said that he'd be thinking of her. There's a man who sees his wife go up to a 3 every day at two and there are only the two of them and the cat.
+
+There's a boy who's been a zero since that Tuesday and now he knows what it means. He'd thought that it was a *score.* He'd have rather it was a score.
+
+I'd told people. I'd stood up there with my chart. I lie in my bed at night and I think *Oda what have you done?*
+
+---
+
+It's Preston Vale who wants to see me.
+
+They send a car. It's got a heater in the seat. I bring Bex because it's a Thursday and there's nobody home.
+
+It's that house on the ridge. It's all glass and you can see the whole city down there like something that you spilled. He comes across about an acre of rug with his hand out. He's in a gray suit. He's tall and he's got that voice.
+
+"Miss Finch" he says. "I've read your report. It's remarkable. I want to talk about what we could *do* with it."
+
+He's not at a 78 now. He went on the television last week and said that the zeros could be put in some old hangars out by the airport. He said that it'd be *dignified.*
+
+It's over his head like a chandelier. You can hardly look at it.
+
+It's two million one hundred and fourteen thousand nine hundred and six and the last three are going around so quickly that it's a blur.
+
+"I'm the highest in the country" says Mr. Vale. He's trying not to look pleased. "There was a singer but she's fallen off. I don't mind telling you that I was rather moved. I'd no idea that it was so *many.*" He's looking at himself in the window. "It's a responsibility."
+
+I look at Bex. Bex is looking at the top of his head with her nose wrinkled up.
+
+"They don't *like* you" says Bex.
+
+---
+
+"I'm sorry?" says Mr. Vale.
+
+"It doesn't say how" she tells him. She's got her hands in the pockets of that coat. "I did it to Kyle. You can do it if you're mad. It works really good if you're mad."
+
+I ought to have stopped her. I'd put it in the report. It was on page nine.
+
+He's still smiling. It's just that nobody's holding it up. He turns around and he looks at the window. You could see him and you could see through him to all of those little lights. It's six at night. They're in their kitchens. They've got the news on.
+
+It goes up while he's looking at it. It's two million one hundred and *twenty.*
+
+"No" he says. "No. I get letters."
+
+"You put a sign up" says Bex. "On our building. It says five and up. My mom's a 1. Sometimes she's a 2. She thinks about you *all the time.* She thinks about you when she's doing the dishes." She isn't being rude. She's giving him the data. "She says your whole name."
+
+I don't know what I'd expected. I'd thought that he'd throw us out. I'd got ahold of the back of her coat.
+
+He's walked up to the glass. He's put his fingers on it. He's got very well-kept hands.
+
+"What was it before?" says Mr. Vale. He's got his back to me. That voice has gone somewhere. "I mean at night. Before the television. I was a 78. You keep records. What was I at night?"
+
+I don't have to look. I'd stood there on the bridge.
+
+"I saw you on the twenty-ninth of January" I say. "It was ten minutes to two in the morning. You had on a white robe. You were a zero."
+
+He doesn't move.
+
+"I was on the phone" he says after a while. "I was talking to the *time.* You can call up and it'll tell you what time it is. It's a woman." There are two million people hating him so much that it's lighting up the rug. He looks like somebody standing in a snowstorm in his shirt. "I've got a son" says Preston Vale. "He'd be thirty. I used to think *well at least he's angry at me.*"
+
+Bex has got her head on one side. She's looking at him and she's scratching her chin. I know that look. I've had it done to me.
+
+She's thinking about him. She isn't mad. She's only wondering what it's like.
+
+You couldn't see it. It was one more in two million. It didn't make any difference to it at all.
+
+But he put his hand up to the back of his neck.
+
+"What was that?" says Mr. Vale.
+
+---
+
+[Chapter four: Think about me](chapter-04-think-about-me.md) · [Chapter six: Mrs. Abernathy's 1](chapter-06-mrs-abernathys-1.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-06-mrs-abernathys-1.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-06-mrs-abernathys-1.md
+
+# Chapter six: Mrs. Abernathy's 1
+
+I'll put this one in by itself because I've never been able to file it.
+
+It's the middle of February. They've quit calling it Standing. The Institute's got a new circle and it's green and they'd like for you to forget that they ever said anything. The bank took its sign down. Mr. Vale's lawyers haven't.
+
+People have started to write to me. They think that I'm in charge of it. I get about ninety a day and Wen opens them. *Dear Miss Finch my father has been a zero since I was born is there any way that I can do it more than once. Dear Miss Finch I would like to report that I thought about my enemy for a week and it turns out he has a limp. Dear Miss Finch I am a zero and I live in Harlan and if you have a minute.*
+
+I do have a minute. We've got a list. We sit there at lunch and we each take ten names. You put your finger on the name and you think about whoever it is. You don't know a thing about them. You think *I wonder what she had for breakfast. I hope that her feet are warm.* It's better if you've got something to go on. Yolanda reads them out loud with a mouth full of sandwich. *This one's got a parakeet!* And way off in Harlan there's a woman at her sink and she looks up in the window.
+
+Glenn does twenty. He doesn't go home for lunch.
+
+---
+
+There's a letter from a Mrs. Abernathy. She's out on Prospect. It's on blue paper and it's got a ruler line under it.
+
+*Dear Miss Finch*
+
+*I am ninety-three. I have outlived all of my people. My husband Walter died in 1998 and we had the one boy and he was killed in the war. I have no brothers or sisters living. My last friend was Edith and she went at Thanksgiving. I do not get the telephone. There is a girl who brings my groceries and she leaves them on the step.*
+
+*I am quite certain that there is nobody who thinks about me. I do not say it to be pitied. I have gone down the list.*
+
+*I am a 1.*
+
+*It does not go off. I have sat up with it. I would like to know who it is so that I can thank them.*
+
+*Yours truly*
+*Mrs. W. Abernathy*
+
+I read it twice. I give it to Wen and he reads it.
+
+"It's the grocery girl" he says.
+
+"It's all *night?*"
+
+We look at each other. I've only ever seen the one that was like that. I'd told nobody but the notebook.
+
+---
+
+It's a small white house with a glider on the porch. She's about as big as a sparrow. She's got her good dress on and she's made a pound cake. She has me sit across from her with my back to the window.
+
+I look up. I can't help it.
+
+It's a 1. It's as steady as a nail.
+
+"You see?" says Mrs. Abernathy.
+
+I do it properly. I've brought my things. I ask her everybody that she's ever met. It takes three hours. We do the milkman. We do a boy who she danced with in 1951. I've got a telephone and I call them up. I'll say *you don't know me but could I ask what you're thinking about?* I get the grocery girl and she's in chemistry. I get the minister. I even get the man who reads the meter. I've got Bex on the other end at my kitchen table and I've got her standing by with the unicorn and nobody within nine blocks is to think about Mrs. Abernathy.
+
+I make myself quit too. I think about a hot dog.
+
+It's four in the afternoon and then it's six. It gets dark. She's put on a lamp. She doesn't really need the lamp.
+
+*1.*
+
+"Well" I say. I've gone all through my pages. I've crossed out every single line. "I don't know who it is."
+
+"No" she says. She's very composed. She's got her hands folded. There's a picture on the piano and it's a man in a straw hat and he's laughing at whoever had the camera. "I didn't suppose that you would."
+
+---
+
+I'm a counter. I don't have opinions. You put down what you see and you don't put down what you'd like.
+
+There are some things that it could be. It could be some person who we never thought of. There might be a man in Finland who saw her once on a train. It could be that it's broken. There might be one in every four hundred thousand that got stuck.
+
+I say all of that to her. I think that I ought to. She listens to it very politely and she cuts me another slice of cake.
+
+"When Walter was alive" says Mrs. Abernathy "he used to go up ahead of me. I'd be down here seeing to the stove. And I'd come up and the light would be out and I'd think he was asleep. I'd get in as quietly as I could. And he'd say *there you are.*" She's looking at the picture. "Every night. It was forty-four years. I never once came to bed in the dark and had it be nobody there."
+
+The clock's ticking. There's a bit of snow going by.
+
+"I used to talk to him" she says. "After. I'd say good night. I felt very foolish. I quit doing it in about 2005. I thought that there's no use in it."
+
+She stands up. She has to hold on to the piano. She goes over to the mirror on the wall in the hall and she stands there in front of it in her good dress. She's so small that she's got to tip her face up. It's shining down on her. It's in all of the lines.
+
+I've got my pencil. There's a place on the form. It says *Source.*
+
+I look at that for a long time. I don't like a missing entry.
+
+"I'd say that I'm sorry I stopped" says Mrs. Abernathy. She isn't saying it to me.
+
+I'm not going to tell you what I saw. I've got it in the notebook and I've got the time. I was tired and I'd been looking at it all day. You get an after-image.
+
+I'll only say that it had never moved. It'd been as steady as a nail for five weeks. And she said that. And it *jumped.*
+
+It was like a man who's heard his name.
+
+---
+
+I let myself out. She'd given me the rest of the cake in some foil.
+
+I stand on the sidewalk. It's cold and it's as clear as glass and all along Prospect Street people are going to bed. There's a 5 that goes to a 4. There's a 2. There goes a 1. I watch them go out one after another all the way down to the river.
+
+I think about the third arch.
+
+I'd thought that I was looking for somebody who was up at three in the morning. I'd been thinking about insomnia. I stand there with a pound cake. I think *what if it's a person? What if it's just a* person *and she's doing it on purpose?*
+
+*Who doesn't stop?* I write.
+
+I haven't got gloves on. I can hardly hold the pencil.
+
+*Who is it who never ever stops?*
+
+---
+
+[Chapter five: Two million](chapter-05-two-million.md) · [Chapter seven: Five and up](chapter-07-five-and-up.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-07-five-and-up.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-07-five-and-up.md
+
+# Chapter seven: Five and up
+
+The paper's on 3C when I get home. It's got red on it.
+
+*NOTICE. Occupant is in breach of Section 14 (Minimum Standing). Premises to be vacated by 9:00 a.m. February 27.*
+
+Bex is on the stairs. She's got her unicorn notebook shut. She isn't writing in it.
+
+"It's because she's a 1" says Bex.
+
+"But they know what it is now" I say. "They *know* that it isn't— It's got nothing to do with the rent. She's paid the rent."
+
+"I know" she says. "I called them up and I told them. The lady said it's still in the lease."
+
+---
+
+I go to see Mr. Vale. I don't get past the desk. I'm told that he's *not taking visitors.* I'm told that the matter's with Legal.
+
+I write him a letter. I write it on graph paper. I say that I'm sorry about what the child said and I say that it was accurate. I say that there are two hundred and eleven notices and they're all dated the twenty-seventh. I say *you know now what a 1 is. It's somebody's mother on her break.*
+
+I don't hear back.
+
+I go to Legal. There's a man there with a 6. He's very pleasant. He says that if you let one person stay then you've got to let everybody. I say *yes?* He looks at me as if I'd made a pun.
+
+---
+
+It's Bex's mother who says it. Her name's Ruth. She's thirty-one and she's got a burn on her arm and she's asleep on her feet. She's sitting at my table on the twenty-sixth with her coat on. Everything they've got is in nine bags in my front hall.
+
+"I just wish there was somebody" she says. "You know? I keep thinking if I had *people.* You see it on TV. There's a whole family comes up the stairs and they're all yelling." She's got her forehead on her hand. "I don't know anybody. I work. I know *you.* I know Bex. He's going to come up here with a gun and it's going to be me and a kid and it's going to take him four minutes."
+
+Bex has got her chin on the table. She's looking at the light bulb.
+
+"It doesn't matter how far off they are" says Bex slowly.
+
+"What?" says Ruth.
+
+"I did my cousin in Toledo."
+
+I've put down my cup.
+
+There's the box. It's on the end of my counter and it's got a lid on it that won't shut. It's about four thousand letters. *Dear Miss Finch. If you have a minute.* We'd each done ten a day. We'd done every one of them. And they'd been writing back.
+
+*Dear Miss Finch I don't know who you all are but it went to a 5 on Tuesday at lunch and I had to sit down. Is there anything that I can do for you.*
+
+"Wen's got a list" I say. "He's got their telephone numbers."
+
+---
+
+I won't tell you that I had a plan. I'm an enumerator.
+
+There are four of us and it's nine at night. There's me and there's Wen and Yolanda and there's Glenn who's got nowhere to be. We've got the city's phones. We oughtn't to. We say the same thing to each of them. I'd written it on a card.
+
+*It's nine o'clock in the morning tomorrow. It's 3C at 40 Garfield Street. Her name is Ruth and she packs chickens and she sings in the shower and she's scared. You don't have to come. You don't have to do anything. We'd only like for you to think about her.*
+
+"Is that it?" they say.
+
+"That's it" I say. "If you know somebody else then you could tell him."
+
+---
+
+There's a deputy and there are two men with a dolly.
+
+It's nine exactly. I've got the door open to the landing. I'm in my slippers. Mr. Ortega's out on his mat with his arms folded and he's put on a tie. The woman from 4A who yells is hanging over the rail. Nobody's in the way. The stairs are clear.
+
+He's perhaps fifty. He's got a mustache and he's got a gun on his belt and he's a 3. He's got the paper in his hand. He doesn't look at any of us. I've seen men come up a stair like that. He's looking at the step in front of him.
+
+He knocks.
+
+She opens it. She's got her work clothes on. She's got her hair pinned up. Bex is standing next to her with the rope around her coat. They've both got their chins at the same angle.
+
+"Ruth Amaro?" says the deputy. He's reading it. "I've got an order here to—"
+
+And he stops because there's a light on his paper.
+
+He looks up.
+
+I've told you what two million looks like. It's a cold white and it hurts your eyes. I'd thought that was only what a big number looks like.
+
+This isn't that.
+
+It's a 1. That was Bex. It's a 4. It's a 9 and it's a 20. I've got my watch in my hand. It's a minute past nine. In Harlan there's a woman who's stopped with a dish towel. There's a school bus pulled over on the side of a road outside of Bristow with its flashers on and forty kids with their eyes shut. *She sings in the shower.* It's a 300. There's a line of men in a cannery and somebody's hit the button. There's Mrs. Abernathy in her good dress. *I hope that she's not too scared.* It's 1100. It's 4000. It's going up like water in a lock and it's *gold.* It's the color of a kitchen. It's coming down over that whole landing. It's on the banister. It's on the bags. You could smell the paint getting warm.
+
+Ruth's put her hand up over her eyes. She can't see what it is. She's only looking at his face.
+
+"What?" she says. "What's the matter? What is it?"
+
+He can't talk. He's got the paper hanging down.
+
+"Mom" whispers Bex. She's got hold of her sleeve. "Mom it's *people.*"
+
+It's nineteen thousand and six. I put it down. My hand's shaking so that I can hardly read it.
+
+Ruth's looking around for where it's coming from. She's got her hand out in front of her in the light and she's turning it over. She looks as if somebody's just come up the stairs behind her and put a coat around her shoulders. Her mouth's gone.
+
+"All of them?" says Ruth.
+
+---
+
+It's very quiet. I can hear somebody's radio.
+
+"Deputy" I say.
+
+He looks around at me. He's got tears standing in his mustache. I don't think he knows.
+
+"I count things" I tell him. "I thought that you'd want to know. When they think about her then they've got to think about the door. And there's somebody standing at it." I've got my hat in my hand. I point with it. "They don't know your name. But they're wondering about you. They're wondering if you had any breakfast."
+
+He doesn't want to. I can see that he doesn't want to. There's a window on that landing and it's dark behind it because of the airshaft. He turns his head.
+
+He'd come up there with a 3.
+
+I don't know what a man thinks. I can't count that. I know that he looked at it for one minute and fifty seconds. It was all gold and it was all the way up to the ceiling. There were nineteen thousand people looking at him and there wasn't one of them who was mad. They'd just got him in mind. They were waiting to see what he was going to do.
+
+One of the men with the dolly has sat down on the stairs. He's got his cap over his face.
+
+"I've got a daughter" says the deputy. It isn't to anybody. "She's in Oregon. She's got a—" He's looking at the paper. He's looking at it as if it had been put in his hand by somebody on the bus. "I was a 3 this morning. I was trying to think who they were."
+
+He folds it up. He does it very slowly. He puts it in his shirt and he buttons the button.
+
+"I couldn't find the place" he says to me. "You can write that down. I went up and I went down and I couldn't find anybody at this address who fit the description."
+
+"What was the description?" says Bex.
+
+He's got one hand on the rail. He looks at her and he looks at her mother standing there with the sun coming up over the top of her head.
+
+"It said that there wasn't anybody" says the deputy.
+
+---
+
+There were two hundred and ten more. I'd like to tell you that it went like that at every door and it didn't. There was one on Fulton where he never looked up. There were some who we didn't get to in time.
+
+But I've got a letter. It came that afternoon in a car. It's on heavy paper. It isn't from Legal.
+
+*Miss Finch*
+
+*It has gone down to 40. It happened this morning. I suppose they all had something else on their minds.*
+
+*I thought that I'd be relieved.*
+
+*At nine o'clock I was standing at the window. I could see a light on Garfield Street. I had to look up which one it was. It turns out that I own it.*
+
+*I thought about her for some time. I've never done that. I didn't know that they had names.*
+
+*I have told them to stop. All two hundred and eleven. I don't want to be thanked for it. I only wondered if you could tell me something. You keep records.*
+
+*Is there any way to find out if one of the 40 is him?*
+
+*P. Vale*
+
+---
+
+[Chapter six: Mrs. Abernathy's 1](chapter-06-mrs-abernathys-1.md) · [Chapter eight: Three in the morning](chapter-08-three-in-the-morning.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-08-three-in-the-morning.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-08-three-in-the-morning.md
+
+# Chapter eight: Three in the morning
+
+I go back to the third arch on the first of March. I've got two coffees.
+
+He's awake this time. He's sitting up with his back to the brick and the blanket around him. It's ten at night. There are 8s and 20s going over the bridge up there and there's his down here like a lamp that somebody's left on in a hall.
+
+"It's the clipboard" he says.
+
+"It's Oda" I say. "I was wondering if I could ask you something. You can say no."
+
+He thinks about that. He looks at the coffee.
+
+"Tull" he says.
+
+---
+
+I tell him what it is. He hadn't heard. They'd got it down there that it was some kind of a government thing. I do it with the river and the lights. I tell him about Bex and the hot dog.
+
+He drinks his coffee. He doesn't interrupt. He's got hands like a pair of shovels and there are two fingers gone on the left.
+
+"So it's somebody who's thinking about me" says Tull.
+
+"Yes."
+
+"Right now."
+
+"Yes. It's been right now for the whole time. It's been every minute since the seventh of January. I've sat here. I've had other people come and sit here. We take turns." I hadn't known how to tell him that. "It doesn't stop when they go to sleep. I don't think that they do go to sleep. Or it's that they do it in there too."
+
+It's quiet for a good while. There's ice going by and it's knocking on the pier.
+
+"That's not right" he says. "You've made a mistake. There isn't anybody."
+
+"I thought that you might say."
+
+"I'd *know.*" He's put the cup down. He's gotten hold of the edge of the blanket. "I burned all of that. I burned it right down. I was a drunk. I was a mean one. I took the money that was for the— I took some money. There was a car. I put my fist through a door and she was on the other side of it. I've been gone for twenty-two years. They had a *service.* I saw it in the paper. *Beloved son.* I thought *good. That's better.*" He's breathing like he's been running. "Don't you tell me there's somebody. You don't know what you're talking about."
+
+I don't say anything. I'm looking at the water.
+
+It's shining on the side of his face. He's turned away from it. You can't turn away from it. It just turns with you.
+
+"She'd be eighty-four" says Tull.
+
+---
+
+I've got a telephone. I've got it in the red bag. I don't take it out.
+
+"I could find out" I say. "That's about all that I'm good for. I wouldn't say where you are. I wouldn't say that you're anywhere. I could just count." I'm being as careful as I know how. "Or I could go home. I'll put you down as a 1 and I'll leave the other box blank. I've got a lot of those."
+
+"What would you say to her?"
+
+"I'd ask her what she's thinking about. It's what I ask everybody."
+
+He pulls his knees up. He looks so big and he's taking up so little room. There's a man snoring down at the other end.
+
+"What if it's not nice?" says Tull. "You said it doesn't say how."
+
+I'd thought of that. I've been to the glass house. I've seen what it looks like when two million people think about somebody and there isn't one who'd give him a sandwich. I've seen the other one on the stairs.
+
+"What color would you say that it is?" I ask him.
+
+He's never looked. He's never had a mirror. There's a puddle by the pallet and it's frozen over as black as a stove. He leans out a little ways. He leans like you'd lean over a well.
+
+I can see it in there. I can see the beard and the bad teeth and those light eyes. And it's hanging right up over him no bigger than a playing card and it's the color of a window. You know the kind that I mean. You're on a train and it's dark and there's a house a long way off.
+
+He makes a noise.
+
+It's five minutes before he can say it.
+
+"It's in Tulsa" says Tull. "It's the same number. They never changed it."
+
+---
+
+It's ten to three in the morning in Harwick. It's ten to two there.
+
+It rings one time.
+
+It doesn't even finish. Somebody's picked it up like they'd had their hand on it.
+
+"Hello?" says a voice. It's an old woman and she's wide awake. She isn't surprised. She only sounds like somebody who's been sitting in a chair.
+
+"Hello" I say. "I'm sorry about the hour. You don't know me. My name's Oda and I count things for the City of Harwick. I'm doing a kind of a survey. I wondered if I could ask you what you're thinking about."
+
+There's nothing on the line but a clock.
+
+I've asked four thousand people that. I've had *nothing.* I've had *who is this?* I've had what's for supper.
+
+"I'm thinking about my boy" says the woman in Tulsa.
+
+I can't talk. I've got the thing pressed up against my ear.
+
+"I always am" she says. "I don't suppose that's any use to you. I can't help it. I do it when I'm washing up. They tell me to quit. My daughter says *Mama he's gone.* They had me pick out a stone." I can hear the chair creak. "I said I'd pick out a stone if it'd make them feel better. But I never felt him go. You'd think that you'd *feel* it. It'd be like if somebody shut off the water. I sit up. I've got his picture here. I think well if he's cold. If he's cold then maybe he'll know that there's somebody up."
+
+He's got his fist in his mouth.
+
+He'd scooted over. He'd got his head down next to mine so that he could hear. I could feel him shaking all the way down the pallet. It's lit up so bright under there that the other five are waking up. They're up on their elbows with their hands in front of their eyes. *What the hell is that?* somebody says. *Is it the cops? Is it morning?*
+
+I hold out the phone. I don't push it. I hold it out flat on my hand.
+
+He looks at it. You've never seen anybody look at a thing like that. He looks at it as if it was about nine miles down.
+
+"Hello?" says the little voice. "Are you there? Miss? You said that you count things." It isn't steady now. "Have you got somebody there? Is he—"
+
+"Mama?" says Tull.
+
+---
+
+I've got a rule. You don't wake anybody up and you don't touch the blanket. You make a mark.
+
+I went and stood up on the bridge. I took the five of them with me. Somebody'd brought the rug. We stood there in a row at the rail with it around us and our breath going up. The whole city was out. There wasn't a light from the one end to the other. It was only stars and snow and there was one zero after another all the way down to the harbor.
+
+And there was the third arch. It was coming out from under there like the door of a furnace. It was on the ice. You could've read a newspaper on Water Street.
+
+"What *is* it?" said a man with no teeth.
+
+I got out my notebook. I looked at my watch.
+
+"It's a 1" I said.
+
+---
+
+[Chapter seven: Five and up](chapter-07-five-and-up.md) · [Chapter nine: Ten after four](chapter-09-ten-after-four.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-09-ten-after-four.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-09-ten-after-four.md
+
+# Chapter nine: Ten after four
+
+They go away on a Sunday.
+
+I'm the only one who's up. I'm standing in front of the mirror with my toothbrush. It's a 1 because Bex is an early riser. It gets pale. I think that it's the steam. I put out my sleeve.
+
+There isn't anything there. It's only a woman with wet hair.
+
+---
+
+You'd have thought there'd been a death.
+
+They're all out on the sidewalk by eight in their bathrobes. They're looking up. They're looking over the tops of each other's heads with their mouths open. *Is mine gone? Yours is gone. I can't see yours.* There are people crying. There's a woman who's got her husband by both of his arms. "Are you thinking about me?" she's saying. "Are you doing it now? Are you doing it *now?*"
+
+"Yes!" he says. "I am! I'm doing it!"
+
+"How do I *know?*"
+
+And he looks at her. He's a big slow man with a newspaper under his arm. He's thinking about it. He's got no idea how you'd show a person that. He'd been doing it for thirty-one years and it'd only been that one winter when she could see.
+
+He puts his hand up. He tucks her hair in back of her ear.
+
+"Like that I guess" he says.
+
+---
+
+They wanted me to make a report. It's in a binder. It's four hundred pages and it's got charts. I put in everything that I knew. I put in page nine in red. There's a box at the end for *Conclusions* and it's got about an inch.
+
+I've thought a good deal about what I'd put in that inch.
+
+There were four hundred thousand people in Harwick. For fifty-three days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
+
+It had never crossed our minds to turn around and *do* it. It was the easiest thing in the world. It didn't cost a cent. An eight-year-old had to tell us.
+
+I put down *It was never a grade. It was a job and nobody'd shown up for it.*
+
+Glenn read that. He said that it wasn't in the style of a report. He signed it anyway.
+
+---
+
+I've got some loose ends. I don't like a loose end.
+
+Ruth's still in 3C. There isn't a Section 14. There's a rent and it's too much and there's a meeting about that on Thursdays in the laundry room. Mr. Vale came to one. He sat in the back on a dryer with his hat in his lap. Nobody spoke to him. He came to the next one.
+
+He asked me again about the 40. I told him that I couldn't say. I told him that there's a telephone.
+
+"What would I say to him?" said Mr. Vale.
+
+"I generally ask them what they're thinking about" I said.
+
+Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for fifty-three days. How many times do you need to be told?"
+
+And there's nobody under the end of the third arch. I'm to put him down for next January and I'll have to leave it blank. He's in a back bedroom in Tulsa. It's got a train on the wallpaper. He isn't cured of anything. He was sick for a month and he put his fist through something in April and he called me up in the middle of the night so ashamed that I couldn't make out what he was saying. I sat up with him. I asked if she was awake.
+
+"She's in the kitchen" said Tull. "She's making *eggs.*"
+
+It was three minutes after three.
+
+---
+
+So there's only the one thing left and I've been putting it off.
+
+It's a Tuesday. It's the end of March and there's a warm wind and all of the gutters are running. I've got my coat open. It's nine minutes after four.
+
+I'm standing inside of the big glass door. I look at myself in it. There's nothing over my head. I've got my lipstick on.
+
+I've got it in the notebook. I've got forty-one entries and I've got the seconds. I know where I start and I know where it stops. It's from this door to the mailbox. It was never on a weekend. It was never once when I went out by the side. It isn't somebody who *knows* me. I'd worked that out weeks ago. It's somebody who sees me.
+
+I'd never looked. I'd stood there on the step with my book open forty-one times and I'd looked at the number. I never lifted up my eyes to see where it was coming *from.* I think that I was afraid that it'd be a mistake. It might be somebody who thought I was somebody else.
+
+I go out. I go down the steps. I've got the red bag on my shoulder. I start across.
+
+I stop in the middle of the street. There's a cab and he leans on it. I look up.
+
+There are about nine hundred windows. I count people for a living.
+
+It's the brick one. It's on the fourth floor and it's the third from the left. There's a geranium. There's an old man in a cardigan and he's got a little brass watering can. He's got it tipped up and there's nothing left in it. He isn't looking at the plant.
+
+He's looking at me. He's got a face like somebody who's waiting for a bus and here it comes.
+
+He sees that I've seen him.
+
+He goes scarlet. I can see that from the *street.* He steps back and he bumps into something. He's put down the can and he's picked it up again. He's looking for somewhere to go and there's only the curtain.
+
+I don't know what my own face is doing. The cab's honking. My heart's going so loudly that I can hear it in my hat.
+
+It'd be very simple to look at my shoes. I've done that for years. I'm good at it.
+
+I put up my hand.
+
+I put it up as high as it'll go. I'm standing in the middle of Court Street at ten minutes past four with my coat blowing and my arm straight up over my head like a girl who knows the answer.
+
+And there's a hand. It comes out from behind the curtain. It's holding on to a watering can. It goes back and forth and back and forth.
+
+---
+
+His name's Mr. Lindqvist. He was a tailor. He's lived up there for thirty-one years.
+
+He gave me some coffee and he couldn't look at me. He was talking to the sugar bowl. "It was a day in the autumn" he said. "I'm watering. And there's this woman coming out of the door down there and she's got a black dress on and she's carrying that bag. That red bag. It's raining. And she stops on the step and she opens it up and she looks in it. She just looks. She puts her face *down* in it." He'd got the spoon going around and around. "I thought *who did she lose?* I thought about it all night. And the next day I'm watering and there you were. You had on a gray coat. I thought *good. She got up.*"
+
+I'd been smelling it. It still smelled of her then. It was her hand cream.
+
+"So I look" said Mr. Lindqvist. "It's only to see. I say to the plant *there she goes.* If you've got your collar up then I think *she's cold.* If you've got a sandwich then I think *that's good.* You had a hole in your left glove for the whole of November. I nearly went out of my mind." He'd gone all red again. "I thought of coming down. I've got a needle. But what do you say to somebody? You can't say to somebody *I'm glad when you cross the street.*"
+
+I'd got my hands around the cup. There was a clock and there was that geranium. You could see the whole of the step from there. You could see right where I'd stood with my book.
+
+I'd thought that I'd been by myself. I'd gone up and down in front of that building for four years like something that nobody'd picked up. And every day there'd been a minute. There'd been a man up there with an empty watering can and he was thinking *good. There she goes.* I'd never have known it. If there hadn't been a number then I'd have gone to my grave and never known.
+
+I thought about how many of those there must be. I thought about all of the people going down the street with their collars up. I thought about nine hundred windows.
+
+"You can" I said.
+
+"What?"
+
+"You can say it" I told Mr. Lindqvist. "I think that you'd better. I think that everybody'd better start. There isn't any other way to tell."
+
+---
+
+I've got a new notebook. There aren't any numbers in it.
+
+It's got names. I've got one for each day. I sit in the window at lunch and I look at them. I'll think *I wonder how she's getting on with that knee.* And then I do the other part. It took me a while to get used to it. My hand still sweats.
+
+I pick up the telephone. It rings.
+
+"Hello?" they say.
+
+"It's Oda" I say. "It isn't anything. I was only thinking about you."
+
+You'd be surprised how long it is before anybody says something. I used to count it. It's generally about four seconds.
+
+I've got the time written down here someplace. I don't look at it.
+
+---
+
+*The end.*
+
+[Chapter eight: Three in the morning](chapter-08-three-in-the-morning.md) · [Back to the front of the book](README.md)
 
 
 ---
@@ -549254,1217 +550773,3 @@ The chatbot also tried counting a door point only when a number in a room opened
 - Each grid size had one run so another run would find different numbers.
 - The method of single digit changes can stall just short of the highest score.
 - The numbers are random digits so nothing on this page is a statement about primes.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/ranking-list-zero-north.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ranking-list-zero-north.txt
-
-````text
-Ranking list for the maze test (door grids made from the digits of primes)
-Door rule for this list: 0 and 4 and 8 open north; 1 and 5 and 9 open east; 2 and 6 open south; 3 and 7 open west.
-
-Maze score = longest walk + (rooms along one side) x (top-to-bottom crossings + side-to-side crossings).
-Each line: prime then score then top-to-bottom crossings then side-to-side crossings then longest walk.
-
-GRID OF 2 BY 2 ROOMS: every 4 digit prime (1061 primes) ranked by maze score. The highest possible score is 8.
-1087  score 8  top-bottom 1  side-side 1  longest 4
-1103  score 8  top-bottom 1  side-side 1  longest 4
-1187  score 8  top-bottom 1  side-side 1  longest 4
-1201  score 8  top-bottom 1  side-side 1  longest 4
-1213  score 8  top-bottom 1  side-side 1  longest 4
-1217  score 8  top-bottom 1  side-side 1  longest 4
-1223  score 8  top-bottom 1  side-side 1  longest 4
-1237  score 8  top-bottom 1  side-side 1  longest 4
-1249  score 8  top-bottom 1  side-side 1  longest 4
-1259  score 8  top-bottom 1  side-side 1  longest 4
-1277  score 8  top-bottom 1  side-side 1  longest 4
-1283  score 8  top-bottom 1  side-side 1  longest 4
-1289  score 8  top-bottom 1  side-side 1  longest 4
-1291  score 8  top-bottom 1  side-side 1  longest 4
-1297  score 8  top-bottom 1  side-side 1  longest 4
-1303  score 8  top-bottom 1  side-side 1  longest 4
-1307  score 8  top-bottom 1  side-side 1  longest 4
-1447  score 8  top-bottom 1  side-side 1  longest 4
-1483  score 8  top-bottom 1  side-side 1  longest 4
-1487  score 8  top-bottom 1  side-side 1  longest 4
-1543  score 8  top-bottom 1  side-side 1  longest 4
-1583  score 8  top-bottom 1  side-side 1  longest 4
-1601  score 8  top-bottom 1  side-side 1  longest 4
-1607  score 8  top-bottom 1  side-side 1  longest 4
-1609  score 8  top-bottom 1  side-side 1  longest 4
-1613  score 8  top-bottom 1  side-side 1  longest 4
-1619  score 8  top-bottom 1  side-side 1  longest 4
-1627  score 8  top-bottom 1  side-side 1  longest 4
-1637  score 8  top-bottom 1  side-side 1  longest 4
-1657  score 8  top-bottom 1  side-side 1  longest 4
-1663  score 8  top-bottom 1  side-side 1  longest 4
-1667  score 8  top-bottom 1  side-side 1  longest 4
-1693  score 8  top-bottom 1  side-side 1  longest 4
-1697  score 8  top-bottom 1  side-side 1  longest 4
-1699  score 8  top-bottom 1  side-side 1  longest 4
-1747  score 8  top-bottom 1  side-side 1  longest 4
-1783  score 8  top-bottom 1  side-side 1  longest 4
-1787  score 8  top-bottom 1  side-side 1  longest 4
-1847  score 8  top-bottom 1  side-side 1  longest 4
-1907  score 8  top-bottom 1  side-side 1  longest 4
-1987  score 8  top-bottom 1  side-side 1  longest 4
-2203  score 8  top-bottom 1  side-side 1  longest 4
-2207  score 8  top-bottom 1  side-side 1  longest 4
-2213  score 8  top-bottom 1  side-side 1  longest 4
-2237  score 8  top-bottom 1  side-side 1  longest 4
-2243  score 8  top-bottom 1  side-side 1  longest 4
-2251  score 8  top-bottom 1  side-side 1  longest 4
-2267  score 8  top-bottom 1  side-side 1  longest 4
-2273  score 8  top-bottom 1  side-side 1  longest 4
-2287  score 8  top-bottom 1  side-side 1  longest 4
-2293  score 8  top-bottom 1  side-side 1  longest 4
-2297  score 8  top-bottom 1  side-side 1  longest 4
-2311  score 8  top-bottom 1  side-side 1  longest 4
-2333  score 8  top-bottom 1  side-side 1  longest 4
-2347  score 8  top-bottom 1  side-side 1  longest 4
-2351  score 8  top-bottom 1  side-side 1  longest 4
-2357  score 8  top-bottom 1  side-side 1  longest 4
-2377  score 8  top-bottom 1  side-side 1  longest 4
-2383  score 8  top-bottom 1  side-side 1  longest 4
-2393  score 8  top-bottom 1  side-side 1  longest 4
-2399  score 8  top-bottom 1  side-side 1  longest 4
-2617  score 8  top-bottom 1  side-side 1  longest 4
-2633  score 8  top-bottom 1  side-side 1  longest 4
-2647  score 8  top-bottom 1  side-side 1  longest 4
-2657  score 8  top-bottom 1  side-side 1  longest 4
-2659  score 8  top-bottom 1  side-side 1  longest 4
-2663  score 8  top-bottom 1  side-side 1  longest 4
-2677  score 8  top-bottom 1  side-side 1  longest 4
-2683  score 8  top-bottom 1  side-side 1  longest 4
-2687  score 8  top-bottom 1  side-side 1  longest 4
-2693  score 8  top-bottom 1  side-side 1  longest 4
-2699  score 8  top-bottom 1  side-side 1  longest 4
-2707  score 8  top-bottom 1  side-side 1  longest 4
-2711  score 8  top-bottom 1  side-side 1  longest 4
-2713  score 8  top-bottom 1  side-side 1  longest 4
-2719  score 8  top-bottom 1  side-side 1  longest 4
-2753  score 8  top-bottom 1  side-side 1  longest 4
-2767  score 8  top-bottom 1  side-side 1  longest 4
-2777  score 8  top-bottom 1  side-side 1  longest 4
-2791  score 8  top-bottom 1  side-side 1  longest 4
-2797  score 8  top-bottom 1  side-side 1  longest 4
-3203  score 8  top-bottom 1  side-side 1  longest 4
-3307  score 8  top-bottom 1  side-side 1  longest 4
-3343  score 8  top-bottom 1  side-side 1  longest 4
-3347  score 8  top-bottom 1  side-side 1  longest 4
-3607  score 8  top-bottom 1  side-side 1  longest 4
-3643  score 8  top-bottom 1  side-side 1  longest 4
-4243  score 8  top-bottom 1  side-side 1  longest 4
-4283  score 8  top-bottom 1  side-side 1  longest 4
-4603  score 8  top-bottom 1  side-side 1  longest 4
-4643  score 8  top-bottom 1  side-side 1  longest 4
-4703  score 8  top-bottom 1  side-side 1  longest 4
-4783  score 8  top-bottom 1  side-side 1  longest 4
-4787  score 8  top-bottom 1  side-side 1  longest 4
-5003  score 8  top-bottom 1  side-side 1  longest 4
-5087  score 8  top-bottom 1  side-side 1  longest 4
-5107  score 8  top-bottom 1  side-side 1  longest 4
-5147  score 8  top-bottom 1  side-side 1  longest 4
-5209  score 8  top-bottom 1  side-side 1  longest 4
-5227  score 8  top-bottom 1  side-side 1  longest 4
-5233  score 8  top-bottom 1  side-side 1  longest 4
-5237  score 8  top-bottom 1  side-side 1  longest 4
-5273  score 8  top-bottom 1  side-side 1  longest 4
-5281  score 8  top-bottom 1  side-side 1  longest 4
-5297  score 8  top-bottom 1  side-side 1  longest 4
-5303  score 8  top-bottom 1  side-side 1  longest 4
-5347  score 8  top-bottom 1  side-side 1  longest 4
-5387  score 8  top-bottom 1  side-side 1  longest 4
-5407  score 8  top-bottom 1  side-side 1  longest 4
-5443  score 8  top-bottom 1  side-side 1  longest 4
-5483  score 8  top-bottom 1  side-side 1  longest 4
-5503  score 8  top-bottom 1  side-side 1  longest 4
-5507  score 8  top-bottom 1  side-side 1  longest 4
-5623  score 8  top-bottom 1  side-side 1  longest 4
-5641  score 8  top-bottom 1  side-side 1  longest 4
-5647  score 8  top-bottom 1  side-side 1  longest 4
-5651  score 8  top-bottom 1  side-side 1  longest 4
-5653  score 8  top-bottom 1  side-side 1  longest 4
-5657  score 8  top-bottom 1  side-side 1  longest 4
-5659  score 8  top-bottom 1  side-side 1  longest 4
-5683  score 8  top-bottom 1  side-side 1  longest 4
-5689  score 8  top-bottom 1  side-side 1  longest 4
-5693  score 8  top-bottom 1  side-side 1  longest 4
-5743  score 8  top-bottom 1  side-side 1  longest 4
-5783  score 8  top-bottom 1  side-side 1  longest 4
-5807  score 8  top-bottom 1  side-side 1  longest 4
-5843  score 8  top-bottom 1  side-side 1  longest 4
-5903  score 8  top-bottom 1  side-side 1  longest 4
-5987  score 8  top-bottom 1  side-side 1  longest 4
-6203  score 8  top-bottom 1  side-side 1  longest 4
-6211  score 8  top-bottom 1  side-side 1  longest 4
-6217  score 8  top-bottom 1  side-side 1  longest 4
-6247  score 8  top-bottom 1  side-side 1  longest 4
-6257  score 8  top-bottom 1  side-side 1  longest 4
-6263  score 8  top-bottom 1  side-side 1  longest 4
-6277  score 8  top-bottom 1  side-side 1  longest 4
-6287  score 8  top-bottom 1  side-side 1  longest 4
-6299  score 8  top-bottom 1  side-side 1  longest 4
-6311  score 8  top-bottom 1  side-side 1  longest 4
-6317  score 8  top-bottom 1  side-side 1  longest 4
-6323  score 8  top-bottom 1  side-side 1  longest 4
-6337  score 8  top-bottom 1  side-side 1  longest 4
-6343  score 8  top-bottom 1  side-side 1  longest 4
-6353  score 8  top-bottom 1  side-side 1  longest 4
-6359  score 8  top-bottom 1  side-side 1  longest 4
-6367  score 8  top-bottom 1  side-side 1  longest 4
-6373  score 8  top-bottom 1  side-side 1  longest 4
-6397  score 8  top-bottom 1  side-side 1  longest 4
-6607  score 8  top-bottom 1  side-side 1  longest 4
-6619  score 8  top-bottom 1  side-side 1  longest 4
-6637  score 8  top-bottom 1  side-side 1  longest 4
-6653  score 8  top-bottom 1  side-side 1  longest 4
-6659  score 8  top-bottom 1  side-side 1  longest 4
-6673  score 8  top-bottom 1  side-side 1  longest 4
-6691  score 8  top-bottom 1  side-side 1  longest 4
-6703  score 8  top-bottom 1  side-side 1  longest 4
-6719  score 8  top-bottom 1  side-side 1  longest 4
-6733  score 8  top-bottom 1  side-side 1  longest 4
-6737  score 8  top-bottom 1  side-side 1  longest 4
-6763  score 8  top-bottom 1  side-side 1  longest 4
-6791  score 8  top-bottom 1  side-side 1  longest 4
-6793  score 8  top-bottom 1  side-side 1  longest 4
-7207  score 8  top-bottom 1  side-side 1  longest 4
-7243  score 8  top-bottom 1  side-side 1  longest 4
-7247  score 8  top-bottom 1  side-side 1  longest 4
-7283  score 8  top-bottom 1  side-side 1  longest 4
-7307  score 8  top-bottom 1  side-side 1  longest 4
-7603  score 8  top-bottom 1  side-side 1  longest 4
-7607  score 8  top-bottom 1  side-side 1  longest 4
-7643  score 8  top-bottom 1  side-side 1  longest 4
-7687  score 8  top-bottom 1  side-side 1  longest 4
-7703  score 8  top-bottom 1  side-side 1  longest 4
-8243  score 8  top-bottom 1  side-side 1  longest 4
-8287  score 8  top-bottom 1  side-side 1  longest 4
-8387  score 8  top-bottom 1  side-side 1  longest 4
-8647  score 8  top-bottom 1  side-side 1  longest 4
-8707  score 8  top-bottom 1  side-side 1  longest 4
-8747  score 8  top-bottom 1  side-side 1  longest 4
-8783  score 8  top-bottom 1  side-side 1  longest 4
-9007  score 8  top-bottom 1  side-side 1  longest 4
-9043  score 8  top-bottom 1  side-side 1  longest 4
-9103  score 8  top-bottom 1  side-side 1  longest 4
-9187  score 8  top-bottom 1  side-side 1  longest 4
-9203  score 8  top-bottom 1  side-side 1  longest 4
-9209  score 8  top-bottom 1  side-side 1  longest 4
-9227  score 8  top-bottom 1  side-side 1  longest 4
-9241  score 8  top-bottom 1  side-side 1  longest 4
-9257  score 8  top-bottom 1  side-side 1  longest 4
-9277  score 8  top-bottom 1  side-side 1  longest 4
-9281  score 8  top-bottom 1  side-side 1  longest 4
-9283  score 8  top-bottom 1  side-side 1  longest 4
-9293  score 8  top-bottom 1  side-side 1  longest 4
-9343  score 8  top-bottom 1  side-side 1  longest 4
-9403  score 8  top-bottom 1  side-side 1  longest 4
-9547  score 8  top-bottom 1  side-side 1  longest 4
-9587  score 8  top-bottom 1  side-side 1  longest 4
-9601  score 8  top-bottom 1  side-side 1  longest 4
-9613  score 8  top-bottom 1  side-side 1  longest 4
-9619  score 8  top-bottom 1  side-side 1  longest 4
-9623  score 8  top-bottom 1  side-side 1  longest 4
-9643  score 8  top-bottom 1  side-side 1  longest 4
-9649  score 8  top-bottom 1  side-side 1  longest 4
-9677  score 8  top-bottom 1  side-side 1  longest 4
-9689  score 8  top-bottom 1  side-side 1  longest 4
-9697  score 8  top-bottom 1  side-side 1  longest 4
-9743  score 8  top-bottom 1  side-side 1  longest 4
-9787  score 8  top-bottom 1  side-side 1  longest 4
-9803  score 8  top-bottom 1  side-side 1  longest 4
-9883  score 8  top-bottom 1  side-side 1  longest 4
-9887  score 8  top-bottom 1  side-side 1  longest 4
-9907  score 8  top-bottom 1  side-side 1  longest 4
-1009  score 7  top-bottom 1  side-side 1  longest 3
-1049  score 7  top-bottom 1  side-side 1  longest 3
-1109  score 7  top-bottom 1  side-side 1  longest 3
-1181  score 7  top-bottom 1  side-side 1  longest 3
-1229  score 7  top-bottom 1  side-side 1  longest 3
-1231  score 7  top-bottom 1  side-side 1  longest 3
-1279  score 7  top-bottom 1  side-side 1  longest 3
-1301  score 7  top-bottom 1  side-side 1  longest 3
-1381  score 7  top-bottom 1  side-side 1  longest 3
-1409  score 7  top-bottom 1  side-side 1  longest 3
-1481  score 7  top-bottom 1  side-side 1  longest 3
-1489  score 7  top-bottom 1  side-side 1  longest 3
-1549  score 7  top-bottom 1  side-side 1  longest 3
-1621  score 7  top-bottom 1  side-side 1  longest 3
-1669  score 7  top-bottom 1  side-side 1  longest 3
-1709  score 7  top-bottom 1  side-side 1  longest 3
-1741  score 7  top-bottom 1  side-side 1  longest 3
-1789  score 7  top-bottom 1  side-side 1  longest 3
-1801  score 7  top-bottom 1  side-side 1  longest 3
-1889  score 7  top-bottom 1  side-side 1  longest 3
-1901  score 7  top-bottom 1  side-side 1  longest 3
-1949  score 7  top-bottom 1  side-side 1  longest 3
-2003  score 7  top-bottom 1  side-side 1  longest 3
-2011  score 7  top-bottom 1  side-side 1  longest 3
-2017  score 7  top-bottom 1  side-side 1  longest 3
-2027  score 7  top-bottom 1  side-side 1  longest 3
-2053  score 7  top-bottom 1  side-side 1  longest 3
-2063  score 7  top-bottom 1  side-side 1  longest 3
-2083  score 7  top-bottom 1  side-side 1  longest 3
-2087  score 7  top-bottom 1  side-side 1  longest 3
-2099  score 7  top-bottom 1  side-side 1  longest 3
-2111  score 7  top-bottom 1  side-side 1  longest 3
-2113  score 7  top-bottom 1  side-side 1  longest 3
-2137  score 7  top-bottom 1  side-side 1  longest 3
-2143  score 7  top-bottom 1  side-side 1  longest 3
-2153  score 7  top-bottom 1  side-side 1  longest 3
-2309  score 7  top-bottom 1  side-side 1  longest 3
-2339  score 7  top-bottom 1  side-side 1  longest 3
-2341  score 7  top-bottom 1  side-side 1  longest 3
-2371  score 7  top-bottom 1  side-side 1  longest 3
-2381  score 7  top-bottom 1  side-side 1  longest 3
-2389  score 7  top-bottom 1  side-side 1  longest 3
-2411  score 7  top-bottom 1  side-side 1  longest 3
-2417  score 7  top-bottom 1  side-side 1  longest 3
-2423  score 7  top-bottom 1  side-side 1  longest 3
-2437  score 7  top-bottom 1  side-side 1  longest 3
-2447  score 7  top-bottom 1  side-side 1  longest 3
-2459  score 7  top-bottom 1  side-side 1  longest 3
-2467  score 7  top-bottom 1  side-side 1  longest 3
-2473  score 7  top-bottom 1  side-side 1  longest 3
-2477  score 7  top-bottom 1  side-side 1  longest 3
-2503  score 7  top-bottom 1  side-side 1  longest 3
-2543  score 7  top-bottom 1  side-side 1  longest 3
-2551  score 7  top-bottom 1  side-side 1  longest 3
-2557  score 7  top-bottom 1  side-side 1  longest 3
-2591  score 7  top-bottom 1  side-side 1  longest 3
-2593  score 7  top-bottom 1  side-side 1  longest 3
-2729  score 7  top-bottom 1  side-side 1  longest 3
-2731  score 7  top-bottom 1  side-side 1  longest 3
-2741  score 7  top-bottom 1  side-side 1  longest 3
-2749  score 7  top-bottom 1  side-side 1  longest 3
-2789  score 7  top-bottom 1  side-side 1  longest 3
-2803  score 7  top-bottom 1  side-side 1  longest 3
-2819  score 7  top-bottom 1  side-side 1  longest 3
-2833  score 7  top-bottom 1  side-side 1  longest 3
-2837  score 7  top-bottom 1  side-side 1  longest 3
-2843  score 7  top-bottom 1  side-side 1  longest 3
-2851  score 7  top-bottom 1  side-side 1  longest 3
-2857  score 7  top-bottom 1  side-side 1  longest 3
-2887  score 7  top-bottom 1  side-side 1  longest 3
-2897  score 7  top-bottom 1  side-side 1  longest 3
-2903  score 7  top-bottom 1  side-side 1  longest 3
-2917  score 7  top-bottom 1  side-side 1  longest 3
-2927  score 7  top-bottom 1  side-side 1  longest 3
-2953  score 7  top-bottom 1  side-side 1  longest 3
-2957  score 7  top-bottom 1  side-side 1  longest 3
-2963  score 7  top-bottom 1  side-side 1  longest 3
-2999  score 7  top-bottom 1  side-side 1  longest 3
-3083  score 7  top-bottom 1  side-side 1  longest 3
-3187  score 7  top-bottom 1  side-side 1  longest 3
-3217  score 7  top-bottom 1  side-side 1  longest 3
-3251  score 7  top-bottom 1  side-side 1  longest 3
-3253  score 7  top-bottom 1  side-side 1  longest 3
-3257  score 7  top-bottom 1  side-side 1  longest 3
-3259  score 7  top-bottom 1  side-side 1  longest 3
-3299  score 7  top-bottom 1  side-side 1  longest 3
-3301  score 7  top-bottom 1  side-side 1  longest 3
-3389  score 7  top-bottom 1  side-side 1  longest 3
-3407  score 7  top-bottom 1  side-side 1  longest 3
-3547  score 7  top-bottom 1  side-side 1  longest 3
-3583  score 7  top-bottom 1  side-side 1  longest 3
-3613  score 7  top-bottom 1  side-side 1  longest 3
-3617  score 7  top-bottom 1  side-side 1  longest 3
-3623  score 7  top-bottom 1  side-side 1  longest 3
-3637  score 7  top-bottom 1  side-side 1  longest 3
-3659  score 7  top-bottom 1  side-side 1  longest 3
-3673  score 7  top-bottom 1  side-side 1  longest 3
-3677  score 7  top-bottom 1  side-side 1  longest 3
-3691  score 7  top-bottom 1  side-side 1  longest 3
-3697  score 7  top-bottom 1  side-side 1  longest 3
-3701  score 7  top-bottom 1  side-side 1  longest 3
-3709  score 7  top-bottom 1  side-side 1  longest 3
-3803  score 7  top-bottom 1  side-side 1  longest 3
-3847  score 7  top-bottom 1  side-side 1  longest 3
-3907  score 7  top-bottom 1  side-side 1  longest 3
-3943  score 7  top-bottom 1  side-side 1  longest 3
-3947  score 7  top-bottom 1  side-side 1  longest 3
-4003  score 7  top-bottom 1  side-side 1  longest 3
-4007  score 7  top-bottom 1  side-side 1  longest 3
-4211  score 7  top-bottom 1  side-side 1  longest 3
-4217  score 7  top-bottom 1  side-side 1  longest 3
-4219  score 7  top-bottom 1  side-side 1  longest 3
-4253  score 7  top-bottom 1  side-side 1  longest 3
-4259  score 7  top-bottom 1  side-side 1  longest 3
-4273  score 7  top-bottom 1  side-side 1  longest 3
-4297  score 7  top-bottom 1  side-side 1  longest 3
-4349  score 7  top-bottom 1  side-side 1  longest 3
-4447  score 7  top-bottom 1  side-side 1  longest 3
-4483  score 7  top-bottom 1  side-side 1  longest 3
-4507  score 7  top-bottom 1  side-side 1  longest 3
-4547  score 7  top-bottom 1  side-side 1  longest 3
-4583  score 7  top-bottom 1  side-side 1  longest 3
-4637  score 7  top-bottom 1  side-side 1  longest 3
-4651  score 7  top-bottom 1  side-side 1  longest 3
-4657  score 7  top-bottom 1  side-side 1  longest 3
-4663  score 7  top-bottom 1  side-side 1  longest 3
-4673  score 7  top-bottom 1  side-side 1  longest 3
-4691  score 7  top-bottom 1  side-side 1  longest 3
-4789  score 7  top-bottom 1  side-side 1  longest 3
-4903  score 7  top-bottom 1  side-side 1  longest 3
-4943  score 7  top-bottom 1  side-side 1  longest 3
-4987  score 7  top-bottom 1  side-side 1  longest 3
-5009  score 7  top-bottom 1  side-side 1  longest 3
-5081  score 7  top-bottom 1  side-side 1  longest 3
-5101  score 7  top-bottom 1  side-side 1  longest 3
-5189  score 7  top-bottom 1  side-side 1  longest 3
-5231  score 7  top-bottom 1  side-side 1  longest 3
-5261  score 7  top-bottom 1  side-side 1  longest 3
-5279  score 7  top-bottom 1  side-side 1  longest 3
-5309  score 7  top-bottom 1  side-side 1  longest 3
-5381  score 7  top-bottom 1  side-side 1  longest 3
-5441  score 7  top-bottom 1  side-side 1  longest 3
-5449  score 7  top-bottom 1  side-side 1  longest 3
-5501  score 7  top-bottom 1  side-side 1  longest 3
-5581  score 7  top-bottom 1  side-side 1  longest 3
-5639  score 7  top-bottom 1  side-side 1  longest 3
-5669  score 7  top-bottom 1  side-side 1  longest 3
-5701  score 7  top-bottom 1  side-side 1  longest 3
-5741  score 7  top-bottom 1  side-side 1  longest 3
-5749  score 7  top-bottom 1  side-side 1  longest 3
-5801  score 7  top-bottom 1  side-side 1  longest 3
-5849  score 7  top-bottom 1  side-side 1  longest 3
-5881  score 7  top-bottom 1  side-side 1  longest 3
-5981  score 7  top-bottom 1  side-side 1  longest 3
-6007  score 7  top-bottom 1  side-side 1  longest 3
-6011  score 7  top-bottom 1  side-side 1  longest 3
-6037  score 7  top-bottom 1  side-side 1  longest 3
-6043  score 7  top-bottom 1  side-side 1  longest 3
-6047  score 7  top-bottom 1  side-side 1  longest 3
-6053  score 7  top-bottom 1  side-side 1  longest 3
-6067  score 7  top-bottom 1  side-side 1  longest 3
-6073  score 7  top-bottom 1  side-side 1  longest 3
-6091  score 7  top-bottom 1  side-side 1  longest 3
-6113  score 7  top-bottom 1  side-side 1  longest 3
-6133  score 7  top-bottom 1  side-side 1  longest 3
-6143  score 7  top-bottom 1  side-side 1  longest 3
-6151  score 7  top-bottom 1  side-side 1  longest 3
-6163  score 7  top-bottom 1  side-side 1  longest 3
-6173  score 7  top-bottom 1  side-side 1  longest 3
-6197  score 7  top-bottom 1  side-side 1  longest 3
-6199  score 7  top-bottom 1  side-side 1  longest 3
-6301  score 7  top-bottom 1  side-side 1  longest 3
-6329  score 7  top-bottom 1  side-side 1  longest 3
-6361  score 7  top-bottom 1  side-side 1  longest 3
-6379  score 7  top-bottom 1  side-side 1  longest 3
-6389  score 7  top-bottom 1  side-side 1  longest 3
-6427  score 7  top-bottom 1  side-side 1  longest 3
-6451  score 7  top-bottom 1  side-side 1  longest 3
-6473  score 7  top-bottom 1  side-side 1  longest 3
-6491  score 7  top-bottom 1  side-side 1  longest 3
-6547  score 7  top-bottom 1  side-side 1  longest 3
-6551  score 7  top-bottom 1  side-side 1  longest 3
-6553  score 7  top-bottom 1  side-side 1  longest 3
-6563  score 7  top-bottom 1  side-side 1  longest 3
-6577  score 7  top-bottom 1  side-side 1  longest 3
-6599  score 7  top-bottom 1  side-side 1  longest 3
-6701  score 7  top-bottom 1  side-side 1  longest 3
-6709  score 7  top-bottom 1  side-side 1  longest 3
-6761  score 7  top-bottom 1  side-side 1  longest 3
-6779  score 7  top-bottom 1  side-side 1  longest 3
-6781  score 7  top-bottom 1  side-side 1  longest 3
-6803  score 7  top-bottom 1  side-side 1  longest 3
-6823  score 7  top-bottom 1  side-side 1  longest 3
-6827  score 7  top-bottom 1  side-side 1  longest 3
-6833  score 7  top-bottom 1  side-side 1  longest 3
-6857  score 7  top-bottom 1  side-side 1  longest 3
-6863  score 7  top-bottom 1  side-side 1  longest 3
-6883  score 7  top-bottom 1  side-side 1  longest 3
-6899  score 7  top-bottom 1  side-side 1  longest 3
-6907  score 7  top-bottom 1  side-side 1  longest 3
-6911  score 7  top-bottom 1  side-side 1  longest 3
-6917  score 7  top-bottom 1  side-side 1  longest 3
-6947  score 7  top-bottom 1  side-side 1  longest 3
-6959  score 7  top-bottom 1  side-side 1  longest 3
-6967  score 7  top-bottom 1  side-side 1  longest 3
-6977  score 7  top-bottom 1  side-side 1  longest 3
-6983  score 7  top-bottom 1  side-side 1  longest 3
-6991  score 7  top-bottom 1  side-side 1  longest 3
-6997  score 7  top-bottom 1  side-side 1  longest 3
-7043  score 7  top-bottom 1  side-side 1  longest 3
-7103  score 7  top-bottom 1  side-side 1  longest 3
-7187  score 7  top-bottom 1  side-side 1  longest 3
-7211  score 7  top-bottom 1  side-side 1  longest 3
-7213  score 7  top-bottom 1  side-side 1  longest 3
-7219  score 7  top-bottom 1  side-side 1  longest 3
-7237  score 7  top-bottom 1  side-side 1  longest 3
-7253  score 7  top-bottom 1  side-side 1  longest 3
-7297  score 7  top-bottom 1  side-side 1  longest 3
-7309  score 7  top-bottom 1  side-side 1  longest 3
-7349  score 7  top-bottom 1  side-side 1  longest 3
-7487  score 7  top-bottom 1  side-side 1  longest 3
-7507  score 7  top-bottom 1  side-side 1  longest 3
-7547  score 7  top-bottom 1  side-side 1  longest 3
-7583  score 7  top-bottom 1  side-side 1  longest 3
-7673  score 7  top-bottom 1  side-side 1  longest 3
-7691  score 7  top-bottom 1  side-side 1  longest 3
-7699  score 7  top-bottom 1  side-side 1  longest 3
-7741  score 7  top-bottom 1  side-side 1  longest 3
-7789  score 7  top-bottom 1  side-side 1  longest 3
-7883  score 7  top-bottom 1  side-side 1  longest 3
-7907  score 7  top-bottom 1  side-side 1  longest 3
-8087  score 7  top-bottom 1  side-side 1  longest 3
-8147  score 7  top-bottom 1  side-side 1  longest 3
-8219  score 7  top-bottom 1  side-side 1  longest 3
-8233  score 7  top-bottom 1  side-side 1  longest 3
-8237  score 7  top-bottom 1  side-side 1  longest 3
-8263  score 7  top-bottom 1  side-side 1  longest 3
-8273  score 7  top-bottom 1  side-side 1  longest 3
-8291  score 7  top-bottom 1  side-side 1  longest 3
-8293  score 7  top-bottom 1  side-side 1  longest 3
-8297  score 7  top-bottom 1  side-side 1  longest 3
-8389  score 7  top-bottom 1  side-side 1  longest 3
-8443  score 7  top-bottom 1  side-side 1  longest 3
-8447  score 7  top-bottom 1  side-side 1  longest 3
-8543  score 7  top-bottom 1  side-side 1  longest 3
-8623  score 7  top-bottom 1  side-side 1  longest 3
-8627  score 7  top-bottom 1  side-side 1  longest 3
-8663  score 7  top-bottom 1  side-side 1  longest 3
-8677  score 7  top-bottom 1  side-side 1  longest 3
-8693  score 7  top-bottom 1  side-side 1  longest 3
-8699  score 7  top-bottom 1  side-side 1  longest 3
-8741  score 7  top-bottom 1  side-side 1  longest 3
-8803  score 7  top-bottom 1  side-side 1  longest 3
-8807  score 7  top-bottom 1  side-side 1  longest 3
-8887  score 7  top-bottom 1  side-side 1  longest 3
-9001  score 7  top-bottom 1  side-side 1  longest 3
-9041  score 7  top-bottom 1  side-side 1  longest 3
-9049  score 7  top-bottom 1  side-side 1  longest 3
-9109  score 7  top-bottom 1  side-side 1  longest 3
-9181  score 7  top-bottom 1  side-side 1  longest 3
-9221  score 7  top-bottom 1  side-side 1  longest 3
-9239  score 7  top-bottom 1  side-side 1  longest 3
-9341  score 7  top-bottom 1  side-side 1  longest 3
-9349  score 7  top-bottom 1  side-side 1  longest 3
-9629  score 7  top-bottom 1  side-side 1  longest 3
-9631  score 7  top-bottom 1  side-side 1  longest 3
-9661  score 7  top-bottom 1  side-side 1  longest 3
-9679  score 7  top-bottom 1  side-side 1  longest 3
-9749  score 7  top-bottom 1  side-side 1  longest 3
-9781  score 7  top-bottom 1  side-side 1  longest 3
-9901  score 7  top-bottom 1  side-side 1  longest 3
-9941  score 7  top-bottom 1  side-side 1  longest 3
-9949  score 7  top-bottom 1  side-side 1  longest 3
-1013  score 6  top-bottom 0  side-side 2  longest 2
-1019  score 6  top-bottom 0  side-side 2  longest 2
-1033  score 6  top-bottom 0  side-side 2  longest 2
-1051  score 6  top-bottom 0  side-side 2  longest 2
-1063  score 6  top-bottom 0  side-side 2  longest 2
-1091  score 6  top-bottom 0  side-side 2  longest 2
-1093  score 6  top-bottom 0  side-side 2  longest 2
-1097  score 6  top-bottom 0  side-side 2  longest 2
-1117  score 6  top-bottom 0  side-side 2  longest 2
-1123  score 6  top-bottom 0  side-side 2  longest 2
-1151  score 6  top-bottom 0  side-side 2  longest 2
-1153  score 6  top-bottom 0  side-side 2  longest 2
-1163  score 6  top-bottom 0  side-side 2  longest 2
-1193  score 6  top-bottom 0  side-side 2  longest 2
-1319  score 6  top-bottom 0  side-side 2  longest 2
-1327  score 6  top-bottom 0  side-side 2  longest 2
-1367  score 6  top-bottom 0  side-side 2  longest 2
-1373  score 6  top-bottom 0  side-side 2  longest 2
-1399  score 6  top-bottom 0  side-side 2  longest 2
-1423  score 6  top-bottom 0  side-side 2  longest 2
-1427  score 6  top-bottom 0  side-side 2  longest 2
-1433  score 6  top-bottom 0  side-side 2  longest 2
-1451  score 6  top-bottom 0  side-side 2  longest 2
-1453  score 6  top-bottom 0  side-side 2  longest 2
-1459  score 6  top-bottom 0  side-side 2  longest 2
-1493  score 6  top-bottom 0  side-side 2  longest 2
-1499  score 6  top-bottom 0  side-side 2  longest 2
-1511  score 6  top-bottom 0  side-side 2  longest 2
-1523  score 6  top-bottom 0  side-side 2  longest 2
-1553  score 6  top-bottom 0  side-side 2  longest 2
-1559  score 6  top-bottom 0  side-side 2  longest 2
-1567  score 6  top-bottom 0  side-side 2  longest 2
-1597  score 6  top-bottom 0  side-side 2  longest 2
-1723  score 6  top-bottom 0  side-side 2  longest 2
-1733  score 6  top-bottom 0  side-side 2  longest 2
-1753  score 6  top-bottom 0  side-side 2  longest 2
-1759  score 6  top-bottom 0  side-side 2  longest 2
-1777  score 6  top-bottom 0  side-side 2  longest 2
-1811  score 6  top-bottom 0  side-side 2  longest 2
-1823  score 6  top-bottom 0  side-side 2  longest 2
-1867  score 6  top-bottom 0  side-side 2  longest 2
-1873  score 6  top-bottom 0  side-side 2  longest 2
-1877  score 6  top-bottom 0  side-side 2  longest 2
-1913  score 6  top-bottom 0  side-side 2  longest 2
-1933  score 6  top-bottom 0  side-side 2  longest 2
-1951  score 6  top-bottom 0  side-side 2  longest 2
-1973  score 6  top-bottom 0  side-side 2  longest 2
-1993  score 6  top-bottom 0  side-side 2  longest 2
-1997  score 6  top-bottom 0  side-side 2  longest 2
-1999  score 6  top-bottom 0  side-side 2  longest 2
-2221  score 6  top-bottom 2  side-side 0  longest 2
-2239  score 6  top-bottom 2  side-side 0  longest 2
-2269  score 6  top-bottom 2  side-side 0  longest 2
-2281  score 6  top-bottom 2  side-side 0  longest 2
-2609  score 6  top-bottom 2  side-side 0  longest 2
-2621  score 6  top-bottom 2  side-side 0  longest 2
-2671  score 6  top-bottom 2  side-side 0  longest 2
-2689  score 6  top-bottom 2  side-side 0  longest 2
-3209  score 6  top-bottom 2  side-side 0  longest 2
-3313  score 6  top-bottom 0  side-side 2  longest 2
-3319  score 6  top-bottom 0  side-side 2  longest 2
-3323  score 6  top-bottom 0  side-side 2  longest 2
-3359  score 6  top-bottom 0  side-side 2  longest 2
-3373  score 6  top-bottom 0  side-side 2  longest 2
-3391  score 6  top-bottom 0  side-side 2  longest 2
-3719  score 6  top-bottom 0  side-side 2  longest 2
-3727  score 6  top-bottom 0  side-side 2  longest 2
-3733  score 6  top-bottom 0  side-side 2  longest 2
-3767  score 6  top-bottom 0  side-side 2  longest 2
-3793  score 6  top-bottom 0  side-side 2  longest 2
-3797  score 6  top-bottom 0  side-side 2  longest 2
-4201  score 6  top-bottom 2  side-side 0  longest 2
-4241  score 6  top-bottom 2  side-side 0  longest 2
-4289  score 6  top-bottom 2  side-side 0  longest 2
-4327  score 6  top-bottom 0  side-side 2  longest 2
-4337  score 6  top-bottom 0  side-side 2  longest 2
-4357  score 6  top-bottom 0  side-side 2  longest 2
-4363  score 6  top-bottom 0  side-side 2  longest 2
-4373  score 6  top-bottom 0  side-side 2  longest 2
-4391  score 6  top-bottom 0  side-side 2  longest 2
-4397  score 6  top-bottom 0  side-side 2  longest 2
-4649  score 6  top-bottom 2  side-side 0  longest 2
-4723  score 6  top-bottom 0  side-side 2  longest 2
-4733  score 6  top-bottom 0  side-side 2  longest 2
-4751  score 6  top-bottom 0  side-side 2  longest 2
-4759  score 6  top-bottom 0  side-side 2  longest 2
-4793  score 6  top-bottom 0  side-side 2  longest 2
-4799  score 6  top-bottom 0  side-side 2  longest 2
-5011  score 6  top-bottom 0  side-side 2  longest 2
-5023  score 6  top-bottom 0  side-side 2  longest 2
-5051  score 6  top-bottom 0  side-side 2  longest 2
-5059  score 6  top-bottom 0  side-side 2  longest 2
-5077  score 6  top-bottom 0  side-side 2  longest 2
-5099  score 6  top-bottom 0  side-side 2  longest 2
-5113  score 6  top-bottom 0  side-side 2  longest 2
-5119  score 6  top-bottom 0  side-side 2  longest 2
-5153  score 6  top-bottom 0  side-side 2  longest 2
-5167  score 6  top-bottom 0  side-side 2  longest 2
-5197  score 6  top-bottom 0  side-side 2  longest 2
-5323  score 6  top-bottom 0  side-side 2  longest 2
-5333  score 6  top-bottom 0  side-side 2  longest 2
-5351  score 6  top-bottom 0  side-side 2  longest 2
-5393  score 6  top-bottom 0  side-side 2  longest 2
-5399  score 6  top-bottom 0  side-side 2  longest 2
-5413  score 6  top-bottom 0  side-side 2  longest 2
-5417  score 6  top-bottom 0  side-side 2  longest 2
-5419  score 6  top-bottom 0  side-side 2  longest 2
-5437  score 6  top-bottom 0  side-side 2  longest 2
-5477  score 6  top-bottom 0  side-side 2  longest 2
-5519  score 6  top-bottom 0  side-side 2  longest 2
-5527  score 6  top-bottom 0  side-side 2  longest 2
-5557  score 6  top-bottom 0  side-side 2  longest 2
-5563  score 6  top-bottom 0  side-side 2  longest 2
-5573  score 6  top-bottom 0  side-side 2  longest 2
-5591  score 6  top-bottom 0  side-side 2  longest 2
-5711  score 6  top-bottom 0  side-side 2  longest 2
-5717  score 6  top-bottom 0  side-side 2  longest 2
-5737  score 6  top-bottom 0  side-side 2  longest 2
-5791  score 6  top-bottom 0  side-side 2  longest 2
-5813  score 6  top-bottom 0  side-side 2  longest 2
-5827  score 6  top-bottom 0  side-side 2  longest 2
-5851  score 6  top-bottom 0  side-side 2  longest 2
-5857  score 6  top-bottom 0  side-side 2  longest 2
-5867  score 6  top-bottom 0  side-side 2  longest 2
-5897  score 6  top-bottom 0  side-side 2  longest 2
-5923  score 6  top-bottom 0  side-side 2  longest 2
-5927  score 6  top-bottom 0  side-side 2  longest 2
-5953  score 6  top-bottom 0  side-side 2  longest 2
-6221  score 6  top-bottom 2  side-side 0  longest 2
-6229  score 6  top-bottom 2  side-side 0  longest 2
-6269  score 6  top-bottom 2  side-side 0  longest 2
-6271  score 6  top-bottom 2  side-side 0  longest 2
-6661  score 6  top-bottom 2  side-side 0  longest 2
-6679  score 6  top-bottom 2  side-side 0  longest 2
-6689  score 6  top-bottom 2  side-side 0  longest 2
-7333  score 6  top-bottom 0  side-side 2  longest 2
-7351  score 6  top-bottom 0  side-side 2  longest 2
-7393  score 6  top-bottom 0  side-side 2  longest 2
-7649  score 6  top-bottom 2  side-side 0  longest 2
-7681  score 6  top-bottom 2  side-side 0  longest 2
-7717  score 6  top-bottom 0  side-side 2  longest 2
-7723  score 6  top-bottom 0  side-side 2  longest 2
-7727  score 6  top-bottom 0  side-side 2  longest 2
-7753  score 6  top-bottom 0  side-side 2  longest 2
-7757  score 6  top-bottom 0  side-side 2  longest 2
-7759  score 6  top-bottom 0  side-side 2  longest 2
-7793  score 6  top-bottom 0  side-side 2  longest 2
-8209  score 6  top-bottom 2  side-side 0  longest 2
-8311  score 6  top-bottom 0  side-side 2  longest 2
-8317  score 6  top-bottom 0  side-side 2  longest 2
-8353  score 6  top-bottom 0  side-side 2  longest 2
-8363  score 6  top-bottom 0  side-side 2  longest 2
-8377  score 6  top-bottom 0  side-side 2  longest 2
-8609  score 6  top-bottom 2  side-side 0  longest 2
-8641  score 6  top-bottom 2  side-side 0  longest 2
-8681  score 6  top-bottom 2  side-side 0  longest 2
-8689  score 6  top-bottom 2  side-side 0  longest 2
-8713  score 6  top-bottom 0  side-side 2  longest 2
-8719  score 6  top-bottom 0  side-side 2  longest 2
-8737  score 6  top-bottom 0  side-side 2  longest 2
-8753  score 6  top-bottom 0  side-side 2  longest 2
-9011  score 6  top-bottom 0  side-side 2  longest 2
-9013  score 6  top-bottom 0  side-side 2  longest 2
-9059  score 6  top-bottom 0  side-side 2  longest 2
-9067  score 6  top-bottom 0  side-side 2  longest 2
-9091  score 6  top-bottom 0  side-side 2  longest 2
-9127  score 6  top-bottom 0  side-side 2  longest 2
-9133  score 6  top-bottom 0  side-side 2  longest 2
-9137  score 6  top-bottom 0  side-side 2  longest 2
-9151  score 6  top-bottom 0  side-side 2  longest 2
-9157  score 6  top-bottom 0  side-side 2  longest 2
-9173  score 6  top-bottom 0  side-side 2  longest 2
-9199  score 6  top-bottom 0  side-side 2  longest 2
-9311  score 6  top-bottom 0  side-side 2  longest 2
-9319  score 6  top-bottom 0  side-side 2  longest 2
-9323  score 6  top-bottom 0  side-side 2  longest 2
-9337  score 6  top-bottom 0  side-side 2  longest 2
-9377  score 6  top-bottom 0  side-side 2  longest 2
-9391  score 6  top-bottom 0  side-side 2  longest 2
-9397  score 6  top-bottom 0  side-side 2  longest 2
-9413  score 6  top-bottom 0  side-side 2  longest 2
-9419  score 6  top-bottom 0  side-side 2  longest 2
-9433  score 6  top-bottom 0  side-side 2  longest 2
-9437  score 6  top-bottom 0  side-side 2  longest 2
-9463  score 6  top-bottom 0  side-side 2  longest 2
-9467  score 6  top-bottom 0  side-side 2  longest 2
-9473  score 6  top-bottom 0  side-side 2  longest 2
-9491  score 6  top-bottom 0  side-side 2  longest 2
-9497  score 6  top-bottom 0  side-side 2  longest 2
-9511  score 6  top-bottom 0  side-side 2  longest 2
-9533  score 6  top-bottom 0  side-side 2  longest 2
-9551  score 6  top-bottom 0  side-side 2  longest 2
-9719  score 6  top-bottom 0  side-side 2  longest 2
-9733  score 6  top-bottom 0  side-side 2  longest 2
-9767  score 6  top-bottom 0  side-side 2  longest 2
-9791  score 6  top-bottom 0  side-side 2  longest 2
-9811  score 6  top-bottom 0  side-side 2  longest 2
-9817  score 6  top-bottom 0  side-side 2  longest 2
-9833  score 6  top-bottom 0  side-side 2  longest 2
-9851  score 6  top-bottom 0  side-side 2  longest 2
-9857  score 6  top-bottom 0  side-side 2  longest 2
-9859  score 6  top-bottom 0  side-side 2  longest 2
-9923  score 6  top-bottom 0  side-side 2  longest 2
-9967  score 6  top-bottom 0  side-side 2  longest 2
-9973  score 6  top-bottom 0  side-side 2  longest 2
-1021  score 4  top-bottom 0  side-side 1  longest 2
-1031  score 4  top-bottom 0  side-side 1  longest 2
-1039  score 4  top-bottom 0  side-side 1  longest 2
-1061  score 4  top-bottom 0  side-side 1  longest 2
-1069  score 4  top-bottom 0  side-side 1  longest 2
-1129  score 4  top-bottom 0  side-side 1  longest 2
-1171  score 4  top-bottom 0  side-side 1  longest 2
-1321  score 4  top-bottom 0  side-side 1  longest 2
-1361  score 4  top-bottom 0  side-side 1  longest 2
-1429  score 4  top-bottom 0  side-side 1  longest 2
-1439  score 4  top-bottom 0  side-side 1  longest 2
-1471  score 4  top-bottom 0  side-side 1  longest 2
-1531  score 4  top-bottom 0  side-side 1  longest 2
-1571  score 4  top-bottom 0  side-side 1  longest 2
-1579  score 4  top-bottom 0  side-side 1  longest 2
-1721  score 4  top-bottom 0  side-side 1  longest 2
-1831  score 4  top-bottom 0  side-side 1  longest 2
-1861  score 4  top-bottom 0  side-side 1  longest 2
-1871  score 4  top-bottom 0  side-side 1  longest 2
-1879  score 4  top-bottom 0  side-side 1  longest 2
-1931  score 4  top-bottom 0  side-side 1  longest 2
-1979  score 4  top-bottom 0  side-side 1  longest 2
-2029  score 4  top-bottom 1  side-side 0  longest 2
-2039  score 4  top-bottom 1  side-side 0  longest 2
-2069  score 4  top-bottom 1  side-side 0  longest 2
-2081  score 4  top-bottom 1  side-side 0  longest 2
-2089  score 4  top-bottom 1  side-side 0  longest 2
-2129  score 4  top-bottom 1  side-side 0  longest 2
-2131  score 4  top-bottom 1  side-side 0  longest 2
-2141  score 4  top-bottom 1  side-side 0  longest 2
-2161  score 4  top-bottom 1  side-side 0  longest 2
-2179  score 4  top-bottom 1  side-side 0  longest 2
-2441  score 4  top-bottom 1  side-side 0  longest 2
-2521  score 4  top-bottom 1  side-side 0  longest 2
-2531  score 4  top-bottom 1  side-side 0  longest 2
-2539  score 4  top-bottom 1  side-side 0  longest 2
-2549  score 4  top-bottom 1  side-side 0  longest 2
-2579  score 4  top-bottom 1  side-side 0  longest 2
-2801  score 4  top-bottom 1  side-side 0  longest 2
-2861  score 4  top-bottom 1  side-side 0  longest 2
-2879  score 4  top-bottom 1  side-side 0  longest 2
-2909  score 4  top-bottom 1  side-side 0  longest 2
-2939  score 4  top-bottom 1  side-side 0  longest 2
-2969  score 4  top-bottom 1  side-side 0  longest 2
-2971  score 4  top-bottom 1  side-side 0  longest 2
-3001  score 4  top-bottom 1  side-side 0  longest 2
-3011  score 4  top-bottom 0  side-side 1  longest 2
-3019  score 4  top-bottom 0  side-side 1  longest 2
-3023  score 4  top-bottom 0  side-side 1  longest 2
-3037  score 4  top-bottom 0  side-side 1  longest 2
-3041  score 4  top-bottom 1  side-side 0  longest 2
-3049  score 4  top-bottom 1  side-side 0  longest 2
-3067  score 4  top-bottom 0  side-side 1  longest 2
-3089  score 4  top-bottom 1  side-side 0  longest 2
-3109  score 4  top-bottom 1  side-side 0  longest 2
-3119  score 4  top-bottom 0  side-side 1  longest 2
-3137  score 4  top-bottom 0  side-side 1  longest 2
-3163  score 4  top-bottom 0  side-side 1  longest 2
-3167  score 4  top-bottom 0  side-side 1  longest 2
-3181  score 4  top-bottom 1  side-side 0  longest 2
-3191  score 4  top-bottom 0  side-side 1  longest 2
-3221  score 4  top-bottom 1  side-side 0  longest 2
-3229  score 4  top-bottom 1  side-side 0  longest 2
-3271  score 4  top-bottom 1  side-side 0  longest 2
-3329  score 4  top-bottom 0  side-side 1  longest 2
-3331  score 4  top-bottom 0  side-side 1  longest 2
-3361  score 4  top-bottom 0  side-side 1  longest 2
-3371  score 4  top-bottom 0  side-side 1  longest 2
-3413  score 4  top-bottom 0  side-side 1  longest 2
-3433  score 4  top-bottom 0  side-side 1  longest 2
-3449  score 4  top-bottom 1  side-side 0  longest 2
-3457  score 4  top-bottom 0  side-side 1  longest 2
-3463  score 4  top-bottom 0  side-side 1  longest 2
-3467  score 4  top-bottom 0  side-side 1  longest 2
-3491  score 4  top-bottom 0  side-side 1  longest 2
-3499  score 4  top-bottom 0  side-side 1  longest 2
-3511  score 4  top-bottom 0  side-side 1  longest 2
-3517  score 4  top-bottom 0  side-side 1  longest 2
-3527  score 4  top-bottom 0  side-side 1  longest 2
-3533  score 4  top-bottom 0  side-side 1  longest 2
-3541  score 4  top-bottom 1  side-side 0  longest 2
-3557  score 4  top-bottom 0  side-side 1  longest 2
-3559  score 4  top-bottom 0  side-side 1  longest 2
-3581  score 4  top-bottom 1  side-side 0  longest 2
-3593  score 4  top-bottom 0  side-side 1  longest 2
-3631  score 4  top-bottom 1  side-side 0  longest 2
-3671  score 4  top-bottom 1  side-side 0  longest 2
-3739  score 4  top-bottom 0  side-side 1  longest 2
-3761  score 4  top-bottom 0  side-side 1  longest 2
-3769  score 4  top-bottom 0  side-side 1  longest 2
-3779  score 4  top-bottom 0  side-side 1  longest 2
-3823  score 4  top-bottom 0  side-side 1  longest 2
-3833  score 4  top-bottom 0  side-side 1  longest 2
-3851  score 4  top-bottom 0  side-side 1  longest 2
-3853  score 4  top-bottom 0  side-side 1  longest 2
-3863  score 4  top-bottom 0  side-side 1  longest 2
-3877  score 4  top-bottom 0  side-side 1  longest 2
-3881  score 4  top-bottom 1  side-side 0  longest 2
-3889  score 4  top-bottom 1  side-side 0  longest 2
-3911  score 4  top-bottom 0  side-side 1  longest 2
-3917  score 4  top-bottom 0  side-side 1  longest 2
-3919  score 4  top-bottom 0  side-side 1  longest 2
-3923  score 4  top-bottom 0  side-side 1  longest 2
-3967  score 4  top-bottom 0  side-side 1  longest 2
-3989  score 4  top-bottom 1  side-side 0  longest 2
-4001  score 4  top-bottom 1  side-side 0  longest 2
-4013  score 4  top-bottom 0  side-side 1  longest 2
-4019  score 4  top-bottom 0  side-side 1  longest 2
-4027  score 4  top-bottom 0  side-side 1  longest 2
-4049  score 4  top-bottom 1  side-side 0  longest 2
-4051  score 4  top-bottom 0  side-side 1  longest 2
-4057  score 4  top-bottom 0  side-side 1  longest 2
-4073  score 4  top-bottom 0  side-side 1  longest 2
-4091  score 4  top-bottom 0  side-side 1  longest 2
-4093  score 4  top-bottom 0  side-side 1  longest 2
-4099  score 4  top-bottom 0  side-side 1  longest 2
-4111  score 4  top-bottom 0  side-side 1  longest 2
-4127  score 4  top-bottom 0  side-side 1  longest 2
-4133  score 4  top-bottom 0  side-side 1  longest 2
-4153  score 4  top-bottom 0  side-side 1  longest 2
-4157  score 4  top-bottom 0  side-side 1  longest 2
-4159  score 4  top-bottom 0  side-side 1  longest 2
-4177  score 4  top-bottom 0  side-side 1  longest 2
-4229  score 4  top-bottom 1  side-side 0  longest 2
-4231  score 4  top-bottom 1  side-side 0  longest 2
-4261  score 4  top-bottom 1  side-side 0  longest 2
-4271  score 4  top-bottom 1  side-side 0  longest 2
-4339  score 4  top-bottom 0  side-side 1  longest 2
-4409  score 4  top-bottom 1  side-side 0  longest 2
-4423  score 4  top-bottom 0  side-side 1  longest 2
-4441  score 4  top-bottom 1  side-side 0  longest 2
-4451  score 4  top-bottom 0  side-side 1  longest 2
-4457  score 4  top-bottom 0  side-side 1  longest 2
-4463  score 4  top-bottom 0  side-side 1  longest 2
-4481  score 4  top-bottom 1  side-side 0  longest 2
-4493  score 4  top-bottom 0  side-side 1  longest 2
-4513  score 4  top-bottom 0  side-side 1  longest 2
-4517  score 4  top-bottom 0  side-side 1  longest 2
-4519  score 4  top-bottom 0  side-side 1  longest 2
-4523  score 4  top-bottom 0  side-side 1  longest 2
-4549  score 4  top-bottom 1  side-side 0  longest 2
-4567  score 4  top-bottom 0  side-side 1  longest 2
-4591  score 4  top-bottom 0  side-side 1  longest 2
-4597  score 4  top-bottom 0  side-side 1  longest 2
-4621  score 4  top-bottom 1  side-side 0  longest 2
-4639  score 4  top-bottom 1  side-side 0  longest 2
-4679  score 4  top-bottom 1  side-side 0  longest 2
-4721  score 4  top-bottom 0  side-side 1  longest 2
-4729  score 4  top-bottom 0  side-side 1  longest 2
-4801  score 4  top-bottom 1  side-side 0  longest 2
-4813  score 4  top-bottom 0  side-side 1  longest 2
-4817  score 4  top-bottom 0  side-side 1  longest 2
-4877  score 4  top-bottom 0  side-side 1  longest 2
-4889  score 4  top-bottom 1  side-side 0  longest 2
-4909  score 4  top-bottom 1  side-side 0  longest 2
-4919  score 4  top-bottom 0  side-side 1  longest 2
-4933  score 4  top-bottom 0  side-side 1  longest 2
-4937  score 4  top-bottom 0  side-side 1  longest 2
-4951  score 4  top-bottom 0  side-side 1  longest 2
-4957  score 4  top-bottom 0  side-side 1  longest 2
-4967  score 4  top-bottom 0  side-side 1  longest 2
-4973  score 4  top-bottom 0  side-side 1  longest 2
-4993  score 4  top-bottom 0  side-side 1  longest 2
-4999  score 4  top-bottom 0  side-side 1  longest 2
-5021  score 4  top-bottom 0  side-side 1  longest 2
-5039  score 4  top-bottom 0  side-side 1  longest 2
-5171  score 4  top-bottom 0  side-side 1  longest 2
-5179  score 4  top-bottom 0  side-side 1  longest 2
-5431  score 4  top-bottom 0  side-side 1  longest 2
-5471  score 4  top-bottom 0  side-side 1  longest 2
-5479  score 4  top-bottom 0  side-side 1  longest 2
-5521  score 4  top-bottom 0  side-side 1  longest 2
-5531  score 4  top-bottom 0  side-side 1  longest 2
-5569  score 4  top-bottom 0  side-side 1  longest 2
-5779  score 4  top-bottom 0  side-side 1  longest 2
-5821  score 4  top-bottom 0  side-side 1  longest 2
-5839  score 4  top-bottom 0  side-side 1  longest 2
-5861  score 4  top-bottom 0  side-side 1  longest 2
-5869  score 4  top-bottom 0  side-side 1  longest 2
-5879  score 4  top-bottom 0  side-side 1  longest 2
-5939  score 4  top-bottom 0  side-side 1  longest 2
-6029  score 4  top-bottom 1  side-side 0  longest 2
-6079  score 4  top-bottom 1  side-side 0  longest 2
-6089  score 4  top-bottom 1  side-side 0  longest 2
-6101  score 4  top-bottom 1  side-side 0  longest 2
-6121  score 4  top-bottom 1  side-side 0  longest 2
-6131  score 4  top-bottom 1  side-side 0  longest 2
-6421  score 4  top-bottom 1  side-side 0  longest 2
-6449  score 4  top-bottom 1  side-side 0  longest 2
-6469  score 4  top-bottom 1  side-side 0  longest 2
-6481  score 4  top-bottom 1  side-side 0  longest 2
-6521  score 4  top-bottom 1  side-side 0  longest 2
-6529  score 4  top-bottom 1  side-side 0  longest 2
-6569  score 4  top-bottom 1  side-side 0  longest 2
-6571  score 4  top-bottom 1  side-side 0  longest 2
-6581  score 4  top-bottom 1  side-side 0  longest 2
-6829  score 4  top-bottom 1  side-side 0  longest 2
-6841  score 4  top-bottom 1  side-side 0  longest 2
-6869  score 4  top-bottom 1  side-side 0  longest 2
-6871  score 4  top-bottom 1  side-side 0  longest 2
-6949  score 4  top-bottom 1  side-side 0  longest 2
-6961  score 4  top-bottom 1  side-side 0  longest 2
-6971  score 4  top-bottom 1  side-side 0  longest 2
-7001  score 4  top-bottom 1  side-side 0  longest 2
-7013  score 4  top-bottom 0  side-side 1  longest 2
-7019  score 4  top-bottom 0  side-side 1  longest 2
-7027  score 4  top-bottom 0  side-side 1  longest 2
-7057  score 4  top-bottom 0  side-side 1  longest 2
-7109  score 4  top-bottom 1  side-side 0  longest 2
-7127  score 4  top-bottom 0  side-side 1  longest 2
-7151  score 4  top-bottom 0  side-side 1  longest 2
-7159  score 4  top-bottom 0  side-side 1  longest 2
-7177  score 4  top-bottom 0  side-side 1  longest 2
-7193  score 4  top-bottom 0  side-side 1  longest 2
-7229  score 4  top-bottom 1  side-side 0  longest 2
-7321  score 4  top-bottom 0  side-side 1  longest 2
-7331  score 4  top-bottom 0  side-side 1  longest 2
-7369  score 4  top-bottom 0  side-side 1  longest 2
-7411  score 4  top-bottom 0  side-side 1  longest 2
-7417  score 4  top-bottom 0  side-side 1  longest 2
-7433  score 4  top-bottom 0  side-side 1  longest 2
-7451  score 4  top-bottom 0  side-side 1  longest 2
-7457  score 4  top-bottom 0  side-side 1  longest 2
-7459  score 4  top-bottom 0  side-side 1  longest 2
-7477  score 4  top-bottom 0  side-side 1  longest 2
-7481  score 4  top-bottom 1  side-side 0  longest 2
-7489  score 4  top-bottom 1  side-side 0  longest 2
-7499  score 4  top-bottom 0  side-side 1  longest 2
-7517  score 4  top-bottom 0  side-side 1  longest 2
-7523  score 4  top-bottom 0  side-side 1  longest 2
-7537  score 4  top-bottom 0  side-side 1  longest 2
-7541  score 4  top-bottom 1  side-side 0  longest 2
-7549  score 4  top-bottom 1  side-side 0  longest 2
-7559  score 4  top-bottom 0  side-side 1  longest 2
-7573  score 4  top-bottom 0  side-side 1  longest 2
-7577  score 4  top-bottom 0  side-side 1  longest 2
-7589  score 4  top-bottom 1  side-side 0  longest 2
-7591  score 4  top-bottom 0  side-side 1  longest 2
-7621  score 4  top-bottom 1  side-side 0  longest 2
-7639  score 4  top-bottom 1  side-side 0  longest 2
-7669  score 4  top-bottom 1  side-side 0  longest 2
-7817  score 4  top-bottom 0  side-side 1  longest 2
-7823  score 4  top-bottom 0  side-side 1  longest 2
-7841  score 4  top-bottom 1  side-side 0  longest 2
-7853  score 4  top-bottom 0  side-side 1  longest 2
-7867  score 4  top-bottom 0  side-side 1  longest 2
-7873  score 4  top-bottom 0  side-side 1  longest 2
-7877  score 4  top-bottom 0  side-side 1  longest 2
-7901  score 4  top-bottom 1  side-side 0  longest 2
-7919  score 4  top-bottom 0  side-side 1  longest 2
-7927  score 4  top-bottom 0  side-side 1  longest 2
-7933  score 4  top-bottom 0  side-side 1  longest 2
-7937  score 4  top-bottom 0  side-side 1  longest 2
-7949  score 4  top-bottom 1  side-side 0  longest 2
-7951  score 4  top-bottom 0  side-side 1  longest 2
-7963  score 4  top-bottom 0  side-side 1  longest 2
-7993  score 4  top-bottom 0  side-side 1  longest 2
-8009  score 4  top-bottom 1  side-side 0  longest 2
-8011  score 4  top-bottom 0  side-side 1  longest 2
-8017  score 4  top-bottom 0  side-side 1  longest 2
-8053  score 4  top-bottom 0  side-side 1  longest 2
-8059  score 4  top-bottom 0  side-side 1  longest 2
-8081  score 4  top-bottom 1  side-side 0  longest 2
-8089  score 4  top-bottom 1  side-side 0  longest 2
-8093  score 4  top-bottom 0  side-side 1  longest 2
-8101  score 4  top-bottom 1  side-side 0  longest 2
-8111  score 4  top-bottom 0  side-side 1  longest 2
-8117  score 4  top-bottom 0  side-side 1  longest 2
-8123  score 4  top-bottom 0  side-side 1  longest 2
-8167  score 4  top-bottom 0  side-side 1  longest 2
-8191  score 4  top-bottom 0  side-side 1  longest 2
-8221  score 4  top-bottom 1  side-side 0  longest 2
-8231  score 4  top-bottom 1  side-side 0  longest 2
-8269  score 4  top-bottom 1  side-side 0  longest 2
-8329  score 4  top-bottom 0  side-side 1  longest 2
-8369  score 4  top-bottom 0  side-side 1  longest 2
-8419  score 4  top-bottom 0  side-side 1  longest 2
-8423  score 4  top-bottom 0  side-side 1  longest 2
-8467  score 4  top-bottom 0  side-side 1  longest 2
-8501  score 4  top-bottom 1  side-side 0  longest 2
-8513  score 4  top-bottom 0  side-side 1  longest 2
-8527  score 4  top-bottom 0  side-side 1  longest 2
-8537  score 4  top-bottom 0  side-side 1  longest 2
-8563  score 4  top-bottom 0  side-side 1  longest 2
-8573  score 4  top-bottom 0  side-side 1  longest 2
-8581  score 4  top-bottom 1  side-side 0  longest 2
-8597  score 4  top-bottom 0  side-side 1  longest 2
-8599  score 4  top-bottom 0  side-side 1  longest 2
-8629  score 4  top-bottom 1  side-side 0  longest 2
-8669  score 4  top-bottom 1  side-side 0  longest 2
-8731  score 4  top-bottom 0  side-side 1  longest 2
-8761  score 4  top-bottom 0  side-side 1  longest 2
-8779  score 4  top-bottom 0  side-side 1  longest 2
-8819  score 4  top-bottom 0  side-side 1  longest 2
-8837  score 4  top-bottom 0  side-side 1  longest 2
-8849  score 4  top-bottom 1  side-side 0  longest 2
-8863  score 4  top-bottom 0  side-side 1  longest 2
-8867  score 4  top-bottom 0  side-side 1  longest 2
-8893  score 4  top-bottom 0  side-side 1  longest 2
-8923  score 4  top-bottom 0  side-side 1  longest 2
-8933  score 4  top-bottom 0  side-side 1  longest 2
-8941  score 4  top-bottom 1  side-side 0  longest 2
-8951  score 4  top-bottom 0  side-side 1  longest 2
-8963  score 4  top-bottom 0  side-side 1  longest 2
-8999  score 4  top-bottom 0  side-side 1  longest 2
-9029  score 4  top-bottom 0  side-side 1  longest 2
-9161  score 4  top-bottom 0  side-side 1  longest 2
-9371  score 4  top-bottom 0  side-side 1  longest 2
-9421  score 4  top-bottom 0  side-side 1  longest 2
-9431  score 4  top-bottom 0  side-side 1  longest 2
-9439  score 4  top-bottom 0  side-side 1  longest 2
-9461  score 4  top-bottom 0  side-side 1  longest 2
-9479  score 4  top-bottom 0  side-side 1  longest 2
-9521  score 4  top-bottom 0  side-side 1  longest 2
-9539  score 4  top-bottom 0  side-side 1  longest 2
-9721  score 4  top-bottom 0  side-side 1  longest 2
-9739  score 4  top-bottom 0  side-side 1  longest 2
-9769  score 4  top-bottom 0  side-side 1  longest 2
-9829  score 4  top-bottom 0  side-side 1  longest 2
-9839  score 4  top-bottom 0  side-side 1  longest 2
-9871  score 4  top-bottom 0  side-side 1  longest 2
-9929  score 4  top-bottom 0  side-side 1  longest 2
-9931  score 4  top-bottom 0  side-side 1  longest 2
-3061  score 1  top-bottom 0  side-side 0  longest 1
-3079  score 1  top-bottom 0  side-side 0  longest 1
-3121  score 1  top-bottom 0  side-side 0  longest 1
-3169  score 1  top-bottom 0  side-side 0  longest 1
-3461  score 1  top-bottom 0  side-side 0  longest 1
-3469  score 1  top-bottom 0  side-side 0  longest 1
-3529  score 1  top-bottom 0  side-side 0  longest 1
-3539  score 1  top-bottom 0  side-side 0  longest 1
-3571  score 1  top-bottom 0  side-side 0  longest 1
-3821  score 1  top-bottom 0  side-side 0  longest 1
-3929  score 1  top-bottom 0  side-side 0  longest 1
-3931  score 1  top-bottom 0  side-side 0  longest 1
-4021  score 1  top-bottom 0  side-side 0  longest 1
-4079  score 1  top-bottom 0  side-side 0  longest 1
-4129  score 1  top-bottom 0  side-side 0  longest 1
-4139  score 1  top-bottom 0  side-side 0  longest 1
-4421  score 1  top-bottom 0  side-side 0  longest 1
-4561  score 1  top-bottom 0  side-side 0  longest 1
-4831  score 1  top-bottom 0  side-side 0  longest 1
-4861  score 1  top-bottom 0  side-side 0  longest 1
-4871  score 1  top-bottom 0  side-side 0  longest 1
-4931  score 1  top-bottom 0  side-side 0  longest 1
-4969  score 1  top-bottom 0  side-side 0  longest 1
-7039  score 1  top-bottom 0  side-side 0  longest 1
-7069  score 1  top-bottom 0  side-side 0  longest 1
-7079  score 1  top-bottom 0  side-side 0  longest 1
-7121  score 1  top-bottom 0  side-side 0  longest 1
-7129  score 1  top-bottom 0  side-side 0  longest 1
-7529  score 1  top-bottom 0  side-side 0  longest 1
-7561  score 1  top-bottom 0  side-side 0  longest 1
-7829  score 1  top-bottom 0  side-side 0  longest 1
-7879  score 1  top-bottom 0  side-side 0  longest 1
-8039  score 1  top-bottom 0  side-side 0  longest 1
-8069  score 1  top-bottom 0  side-side 0  longest 1
-8161  score 1  top-bottom 0  side-side 0  longest 1
-8171  score 1  top-bottom 0  side-side 0  longest 1
-8179  score 1  top-bottom 0  side-side 0  longest 1
-8429  score 1  top-bottom 0  side-side 0  longest 1
-8431  score 1  top-bottom 0  side-side 0  longest 1
-8461  score 1  top-bottom 0  side-side 0  longest 1
-8521  score 1  top-bottom 0  side-side 0  longest 1
-8539  score 1  top-bottom 0  side-side 0  longest 1
-8821  score 1  top-bottom 0  side-side 0  longest 1
-8831  score 1  top-bottom 0  side-side 0  longest 1
-8839  score 1  top-bottom 0  side-side 0  longest 1
-8861  score 1  top-bottom 0  side-side 0  longest 1
-8929  score 1  top-bottom 0  side-side 0  longest 1
-8969  score 1  top-bottom 0  side-side 0  longest 1
-8971  score 1  top-bottom 0  side-side 0  longest 1
-
-GRID OF 3 BY 3 ROOMS: counts for all 45086079 primes with 9 digits. The highest score any 9 digit prime reached is 15.
-score 15: 91720 primes
-score 14: 585057 primes
-score 13: 1368945 primes
-score 12: 3783276 primes
-score 11: 5617583 primes
-score 10: 2884416 primes
-score 9: 2155030 primes
-score 8: 4086910 primes
-score 7: 9254286 primes
-score 6: 4965128 primes
-score 4: 3615488 primes
-score 3: 4920594 primes
-score 2: 1757646 primes
-
-The first primes found for each of the six highest scores:
-102002003  score 15  top-bottom 1  side-side 1  longest 9
-102002807  score 15  top-bottom 1  side-side 1  longest 9
-102002843  score 15  top-bottom 1  side-side 1  longest 9
-102003037  score 15  top-bottom 1  side-side 1  longest 9
-102003437  score 15  top-bottom 1  side-side 1  longest 9
-102003877  score 15  top-bottom 1  side-side 1  longest 9
-102006043  score 15  top-bottom 1  side-side 1  longest 9
-102006083  score 15  top-bottom 1  side-side 1  longest 9
-100002037  score 14  top-bottom 1  side-side 1  longest 8
-100002437  score 14  top-bottom 1  side-side 1  longest 8
-100003037  score 14  top-bottom 1  side-side 1  longest 8
-100003873  score 14  top-bottom 1  side-side 1  longest 8
-100006033  score 14  top-bottom 1  side-side 1  longest 8
-100006037  score 14  top-bottom 1  side-side 1  longest 8
-100006043  score 14  top-bottom 1  side-side 1  longest 8
-100006477  score 14  top-bottom 1  side-side 1  longest 8
-100000007  score 13  top-bottom 1  side-side 1  longest 7
-100000037  score 13  top-bottom 1  side-side 1  longest 7
-100000073  score 13  top-bottom 1  side-side 1  longest 7
-100000837  score 13  top-bottom 1  side-side 1  longest 7
-100001087  score 13  top-bottom 1  side-side 1  longest 7
-100001843  score 13  top-bottom 1  side-side 1  longest 7
-100001887  score 13  top-bottom 1  side-side 1  longest 7
-100002103  score 13  top-bottom 1  side-side 1  longest 7
-100000543  score 12  top-bottom 1  side-side 1  longest 6
-100000643  score 12  top-bottom 1  side-side 1  longest 6
-100000687  score 12  top-bottom 1  side-side 1  longest 6
-100001107  score 12  top-bottom 1  side-side 1  longest 6
-100001147  score 12  top-bottom 1  side-side 1  longest 6
-100001183  score 12  top-bottom 1  side-side 1  longest 6
-100001203  score 12  top-bottom 1  side-side 1  longest 6
-100001207  score 12  top-bottom 1  side-side 1  longest 6
-100003151  score 11  top-bottom 0  side-side 2  longest 5
-100003153  score 11  top-bottom 0  side-side 2  longest 5
-100003157  score 11  top-bottom 0  side-side 2  longest 5
-100003273  score 11  top-bottom 0  side-side 2  longest 5
-100003301  score 11  top-bottom 1  side-side 1  longest 5
-100003349  score 11  top-bottom 1  side-side 1  longest 5
-100003381  score 11  top-bottom 1  side-side 1  longest 5
-100003559  score 11  top-bottom 0  side-side 2  longest 5
-100010401  score 10  top-bottom 2  side-side 0  longest 4
-100010441  score 10  top-bottom 2  side-side 0  longest 4
-100010489  score 10  top-bottom 2  side-side 0  longest 4
-100014041  score 10  top-bottom 2  side-side 0  longest 4
-100018001  score 10  top-bottom 2  side-side 0  longest 4
-100018081  score 10  top-bottom 2  side-side 0  longest 4
-100018409  score 10  top-bottom 2  side-side 0  longest 4
-100018441  score 10  top-bottom 2  side-side 0  longest 4
-
-The first 9 digit primes with three top-to-bottom crossings (score 12): 202002001 202002401 202002481 202002841 202006001 202006009 202006481 202042889 202046081 202046849 202082449 202082849
-
-The first 9 digit primes with three side-to-side crossings (score 12): 103111111 103111133 103111199 103111577 103111927 103111963 103111973 103111991 103113137 103113167 103113233 103113377
-
-GRID OF 4 BY 4 ROOMS: the ten highest scores among 20000 random primes with 16 digits. A single hallway through every room would score 24.
-8856673763365447  score 22  top-bottom 1  side-side 1  longest 14
-1241899242190777  score 21  top-bottom 1  side-side 1  longest 13
-9432430300266433  score 21  top-bottom 1  side-side 1  longest 13
-9228765697528777  score 21  top-bottom 1  side-side 1  longest 13
-4126585503399547  score 21  top-bottom 1  side-side 1  longest 13
-1167403855184537  score 21  top-bottom 1  side-side 1  longest 13
-4955904043545187  score 21  top-bottom 1  side-side 1  longest 13
-8373351834161473  score 21  top-bottom 1  side-side 1  longest 13
-5192995987380541  score 21  top-bottom 1  side-side 1  longest 13
-1120823939565119  score 21  top-bottom 1  side-side 1  longest 13
-
-GRID OF 5 BY 5 ROOMS: the ten highest scores among 20000 random primes with 25 digits. A single hallway through every room would score 35.
-5515216637272691252135677  score 30  top-bottom 1  side-side 1  longest 20
-9155147678862870774049343  score 28  top-bottom 1  side-side 1  longest 18
-1055615496088461343615843  score 27  top-bottom 1  side-side 1  longest 17
-1755269002547120181111143  score 27  top-bottom 1  side-side 1  longest 17
-9111487338508496554451077  score 27  top-bottom 1  side-side 1  longest 17
-4555228733100963337755337  score 27  top-bottom 0  side-side 3  longest 12
-7251082540228371299021449  score 27  top-bottom 1  side-side 1  longest 17
-6008606592990274128343771  score 26  top-bottom 1  side-side 1  longest 16
-4446695161016479019083111  score 26  top-bottom 1  side-side 1  longest 16
-1936085107867748714291873  score 26  top-bottom 1  side-side 1  longest 16
-
-GRID OF 6 BY 6 ROOMS: the ten highest scores among 8000 random primes with 36 digits. A single hallway through every room would score 48.
-111973168512599940989050186584912733  score 32  top-bottom 0  side-side 3  longest 14
-191262877277346779907345101071851803  score 32  top-bottom 1  side-side 1  longest 20
-367916195405200907743474000145851843  score 31  top-bottom 1  side-side 1  longest 19
-381167990500806460141478030284274147  score 31  top-bottom 1  side-side 1  longest 19
-622915551402879543599450486916830501  score 30  top-bottom 1  side-side 1  longest 18
-237518839694190990794554205447991413  score 30  top-bottom 1  side-side 1  longest 18
-123207221950064770561868698178742277  score 30  top-bottom 1  side-side 1  longest 18
-274992206675925610994981067018993083  score 30  top-bottom 1  side-side 1  longest 18
-260952903447319029187247630662168373  score 29  top-bottom 1  side-side 1  longest 17
-153225074300534307659069215007243773  score 29  top-bottom 1  side-side 1  longest 17
-
-GRID OF 8 BY 8 ROOMS: the ten highest scores among 3000 random primes with 64 digits. A single hallway through every room would score 80.
-2238611048915162748892790208677136919515111187538077330288789483  score 39  top-bottom 1  side-side 1  longest 23
-5673879779689610825269849416942365192019114210014445816587710007  score 37  top-bottom 1  side-side 1  longest 21
-5714287792023978787914022860918332942194258574605868520624779527  score 37  top-bottom 1  side-side 1  longest 21
-4762988522926543603202221667349585196548017725018481987418601729  score 34  top-bottom 1  side-side 1  longest 18
-6252725770656045799126896687639158892639214211355192008048190287  score 34  top-bottom 1  side-side 1  longest 18
-3326926072205090967554098952058387116377570958235212013696198421  score 34  top-bottom 1  side-side 1  longest 18
-8376047090520552982198216013899058107381787329302738875276907733  score 33  top-bottom 1  side-side 1  longest 17
-9955973378454991730275546556634071633040516550750135809161910737  score 33  top-bottom 0  side-side 2  longest 17
-4839225152706535316879078419503953506333108753288558583448367709  score 33  top-bottom 1  side-side 1  longest 17
-8077260815194636441022873711205819891870634086778768412413749223  score 32  top-bottom 1  side-side 1  longest 16
-
-GRID OF 10 BY 10 ROOMS: the ten highest scores among 2000 random primes with 100 digits. A single hallway through every room would score 120.
-2550319676630158990321715893009120721373538387396796598640494501041594796470339383334759447497098761  score 42  top-bottom 1  side-side 1  longest 22
-9615777119921314946676287002053396115196110951013773266594138226103398938140510913333008379692999851  score 35  top-bottom 0  side-side 1  longest 25
-3395177528377591128856839426638961850134436500142516986616566531461427955246622289379396078613308693  score 34  top-bottom 0  side-side 1  longest 24
-1460128780657141023511917903852003437046710484730953741678789758385547842887673510941569937954084167  score 33  top-bottom 0  side-side 1  longest 23
-9826597612290096493780494925925158115079147764035860762923833317508508904685352236006391490624059333  score 33  top-bottom 0  side-side 1  longest 23
-3283299169036092466264938650849262020676899586536840371837731404618555295882449252152155882898857763  score 33  top-bottom 0  side-side 1  longest 23
-3753924816163835427566948239563210925965123440111051219545349115072100924338144222727369966198050893  score 33  top-bottom 0  side-side 1  longest 23
-6896278384780454175415125044099517799073204527420584201666736358056623630243129315088216581638244931  score 32  top-bottom 0  side-side 1  longest 22
-4321558224664893542600672106550314414593659168636272281087148984719713899607791511278727246720787867  score 32  top-bottom 1  side-side 0  longest 22
-5860711760901491314021117244917701544050301254164851019687873455092616947520113646302723478830787037  score 32  top-bottom 0  side-side 1  longest 22
-
-PRIMES BUILT ON PURPOSE to make one hallway through every room (the highest longest walk possible):
-4 by 4 rooms: 5596677711161513  score 24
-5 by 5 rooms: 9195623337995122777319117  score 35
-6 by 6 rooms: 151512233773959512273737155196115191  score 48
-8 by 8 rooms: 9991119667773377111155966337773355155592633333371515115299915911  score 80
-10 by 10 rooms: 9999991992673377377711595555126373737777911159515223737733331519555112637337773319551551565191999991  score 120
-````

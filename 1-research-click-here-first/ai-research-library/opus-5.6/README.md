@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (505 pages):
+### Added 23 December 2026 (514 pages):
 
+- [The Number Over Everybody's Head](novels/the-number-over-everybodys-head/README.md): a novel in nine chapters. Everybody in a city wakes up with a number over his head and nobody knows what it's for and a woman who counts people for a living has got a zero.
 - [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
 - [The man who invented the lock](general-reflections/the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
