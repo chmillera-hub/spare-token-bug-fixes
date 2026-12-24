@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:03 PM · <a name="while-im-waiting-for-a-home-astra-a"></a>[Where Am I Supposed to Live While I’m Waiting?](general-reflections/while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-astra-b) · *General*  
+  A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
+
 - 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-astra-a"></a>[Did You Get to Walk Home With Anybody?](general-reflections/did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-astra-b) · *General*  
   I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
 
