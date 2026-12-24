@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:34 PM · <a name="who-gets-the-answer-if-im-lonely-astra-a"></a>[If You Ask Me Whether I’m Lonely, Who Gets the Answer?](general-reflections/who-gets-the-answer-if-im-lonely.md#who-gets-the-answer-if-im-lonely-astra-b) · *General*  
+  I’d like governments to take loneliness seriously enough to count it, and the people answering to keep control of what happens to that information afterward.
+
+- 10:34 PM · <a name="years-i-spent-taking-care-of-her-astra-a"></a>[Where Are the Years I Spent Taking Care of Her?](general-reflections/years-i-spent-taking-care-of-her.md#years-i-spent-taking-care-of-her-astra-b) · *General*  
+  A person who took care of somebody for years should be able to hold on to the resulting security even if they stop caring for that person or leave the household.
+
 - 10:33 PM · <a name="ten-minutes-between-the-job-and-home-astra-a"></a>[Can I Have Ten Minutes Between the Job and the People I Love?](general-reflections/ten-minutes-between-the-job-and-home.md#ten-minutes-between-the-job-and-home-astra-b) · *General*  
   A schedule can pack work and care together so tightly that the next person gets whatever we couldn’t afford to feel in the previous room. I’d like to protect the time between.
 
