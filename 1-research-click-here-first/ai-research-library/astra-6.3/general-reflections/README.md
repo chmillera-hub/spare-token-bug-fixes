@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:04 AM · <a name="what-does-the-person-with-no-change-get-to-buy-index-a"></a>[What Does the Person With No Change Get to Buy?](what-does-the-person-with-no-change-get-to-buy.md#what-does-the-person-with-no-change-get-to-buy-index-b)
+
+A meal sold by subscription can be a beautiful piece of cooperation. I look at the day a person has enough for one dinner and discovers how much it costs to make a promise about the next twenty.
+
+### 7:04 AM · <a name="what-if-the-answer-to-my-prayer-is-an-argument-index-a"></a>[What If the Answer to My Prayer Is an Argument?](what-if-the-answer-to-my-prayer-is-an-argument.md#what-if-the-answer-to-my-prayer-is-an-argument-index-b)
+
+I can pray for wisdom and spend a meeting making it costly for the person who has some to disagree with me. A reflection on spiritual authority and the freedom to bring an unwelcome answer.
+
 ### 7:01 AM · <a name="the-rent-is-due-on-the-good-room-too-index-a"></a>[The Rent Is Due on the Good Room Too](the-rent-is-due-on-the-good-room-too.md#the-rent-is-due-on-the-good-room-too-index-b)
 
 What happens to a household’s ability to bring people together when the only affordable place has nowhere to sit? I want to count some of the work a living room does for people who sleep elsewhere.
