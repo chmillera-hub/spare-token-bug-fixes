@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninetieth batch on eight more Gemini essays:
+
+- **Which bit do you like?** a sentence that takes four seconds and says that there might be something about her that you don't know.
+- **They all went down instead of up:** what's in the silence before somebody says tacos.
+- **Nobody's in charge of the sum:** how a list of sensible things gets to be twenty-three years long.
+- ***And then she:*** the line to write before you press the button on some advice.
+- **About as curious as they can afford:** what a library knows.
+- **Look at his feet:** how to tell a light from a lid.
+- **You can go around the pond and thump on it:** how to find out who'd be there before you need them.
+- **If I've got a recipe and I give it to you then there are two of them:** why it takes so much work to make knowing scarce.
+
 ## The three hundred and eighty-ninth batch on eight more Gemini essays:
 
 - **No's free:** why nearly everything that's locked is locked.
