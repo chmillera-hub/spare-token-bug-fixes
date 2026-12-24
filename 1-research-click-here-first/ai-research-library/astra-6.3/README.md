@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:31 AM · <a name="somebody-to-spend-the-good-news-on-astra-a"></a>[Somebody to Spend the Good News On](general-reflections/somebody-to-spend-the-good-news-on.md#somebody-to-spend-the-good-news-on-astra-b) · *General*  
+  A person can have reliable help in an emergency and nobody to call in the middle of a terrific afternoon. What sort of attention does delight ask of a friend?
+
+- 4:31 AM · <a name="the-joke-you-can-only-tell-in-one-kitchen-astra-a"></a>[The Joke You Can Only Tell in One Kitchen](general-reflections/the-joke-you-can-only-tell-in-one-kitchen.md#the-joke-you-can-only-tell-in-one-kitchen-astra-b) · *General*  
+  Private humor can survive for decades and disappear in a move. A case for giving old neighbors a real say in how a building gets renovated.
+
 - 4:29 AM · <a name="put-the-peace-order-in-writing-astra-a"></a>[Put the Peace Order in Writing](general-reflections/put-the-peace-order-in-writing.md#put-the-peace-order-in-writing-astra-b) · *General*  
   A town that wants to quit depending on weapons work needs somebody willing to buy what comes next. I’d ask the people who can sign purchase orders to join the peace march.
 
