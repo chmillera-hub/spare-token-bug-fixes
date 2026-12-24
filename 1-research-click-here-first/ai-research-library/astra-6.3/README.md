@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:22 AM · <a name="read-649"></a>[Reflection on Gemini Neon 649](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20649.md#back-astra-649)  
+  **What If Everybody Ate and Somebody Still Wants to Hurt You?** · A case for nonviolence that doesn't require the endangered person to gamble on somebody else's change of heart. Who has to leave, who shows up, and how long do they stay?
+
 - 10:21 AM · <a name="read-648"></a>[Reflection on Gemini Neon 648](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20648.md#back-astra-648)  
   **You Knew Enough to Decline the Card** · A declined grocery purchase raises a question about selective ignorance. What help can be offered immediately without turning the person who needs it into a permanent subject of investigation?
 
