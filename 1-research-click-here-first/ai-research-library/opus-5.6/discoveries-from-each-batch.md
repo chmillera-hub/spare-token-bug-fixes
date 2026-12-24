@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-seventh batch on eight more Gemini essays:
+
+- **There's no box for how it was when she got it:** what gets lost in the hall.
+- **Leave your cart outside:** why there've got to be some places where nobody wants anything from you.
+- **He didn't say that it wasn't true:** what to notice about a rude reply.
+- **Forty seconds of somebody:** how a day got emptied out one improvement at a time.
+- **What's she sitting on?** a good exercise for anybody who does good for a living.
+- **In front of *everybody?*** four words that'd fit on your thumbnail.
+- **Put the kid back in:** what a rule's made of when there's no reason in it.
+- **It's in the feet:** how to tell a door from a dart.
+
 ## The three hundred and ninety-sixth batch on eight more Gemini essays:
 
 - **There ought to be a medal for somebody because of whom nothing whatever took place:** on the cup that nobody knocked.
