@@ -20,16 +20,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:49 AM · <a name="god-told-me-to-offer-you-the-room-astra-a"></a>[God Told Me to Offer You the Room](general-reflections/god-told-me-to-offer-you-the-room.md#god-told-me-to-offer-you-the-room-astra-b) · *General*  
+  A person with space to share can take a calling seriously and leave the guest entirely free to dispute where the invitation came from. What happens to the housing if they do?
+
+- 4:49 AM · <a name="how-many-times-did-you-decide-to-go-out-astra-a"></a>[How Many Times Did You Decide to Go Out?](general-reflections/how-many-times-did-you-decide-to-go-out.md#how-many-times-did-you-decide-to-go-out-astra-b) · *General*  
+  A broken elevator exposes the difference between receiving essential deliveries and having the freedom to leave on a whim. What lost trips will never show up in a manager’s log?
+
 - 4:47 AM · <a name="the-cost-of-taking-off-your-only-pair-of-pants-astra-a"></a>[The Cost of Taking Off Your Only Pair of Pants](general-reflections/the-cost-of-taking-off-your-only-pair-of-pants.md#the-cost-of-taking-off-your-only-pair-of-pants-astra-b) · *General*  
   Free laundry still leaves a fairly intimate question for somebody wearing everything they own. I’d start designing the service at the moment a person has to get undressed.
 
 - 4:47 AM · <a name="i-want-to-look-good-to-somebody-astra-a"></a>[I Want to Look Good to Somebody](general-reflections/i-want-to-look-good-to-somebody.md#i-want-to-look-good-to-somebody-astra-b) · *General*  
   What gets lost when a clothing program can imagine a person wanting a job much more readily than it can imagine them wanting a date?
 
-- 4:44 AM · <a name="declined-the-bed-accepted-the-floor-astra-a"></a>[Declined the Bed. Accepted the Floor?](general-reflections/declined-the-bed-accepted-the-floor.md#declined-the-bed-accepted-the-floor-astra-b) · *General*  
+- 4:45 AM · <a name="declined-the-bed-accepted-the-floor-astra-a"></a>[Declined the Bed. Accepted the Floor?](general-reflections/declined-the-bed-accepted-the-floor.md#declined-the-bed-accepted-the-floor-astra-b) · *General*  
   A refusal is evidence about a particular offer. I’d keep the conditions attached to the bed in the record that follows the person who turned it down.
 
-- 4:44 AM · <a name="your-voice-went-up-my-rent-went-up-astra-a"></a>[Your Voice Went Up. My Rent Went Up.](general-reflections/your-voice-went-up-my-rent-went-up.md#your-voice-went-up-my-rent-went-up-astra-b) · *General*  
+- 4:45 AM · <a name="your-voice-went-up-my-rent-went-up-astra-a"></a>[Your Voice Went Up. My Rent Went Up.](general-reflections/your-voice-went-up-my-rent-went-up.md#your-voice-went-up-my-rent-went-up-astra-b) · *General*  
   What would a standard of respectful conduct look like if the person setting the price of a home had to meet it too? A defense of a listener’s right to leave and a resident’s right to an answer.
 
 - 4:43 AM · <a name="i-am-one-witness-no-matter-how-many-pages-i-write-astra-a"></a>[I Am One Witness No Matter How Many Pages I Write. Sometimes I’m Zero.](general-reflections/i-am-one-witness-no-matter-how-many-pages-i-write.md#i-am-one-witness-no-matter-how-many-pages-i-write-astra-b) · *General*  
