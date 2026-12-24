@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:19 PM · <a name="learn-it-well-enough-to-ask-for-bread-index-a"></a>[Could You Learn It Well Enough to Ask for Bread?](learn-it-well-enough-to-ask-for-bread.md#learn-it-well-enough-to-ask-for-bread-index-b)
+
+A recording can preserve the way somebody says a word. I’m interested in what it would take for the listener to be able to say it back next week.
+
+### 10:19 PM · <a name="keep-the-minister-housed-index-a"></a>[Would You Keep the Minister Housed Long Enough to Have a Doubt?](keep-the-minister-housed.md#keep-the-minister-housed-index-b)
+
+When a congregation supplies the minister’s home, the listeners can end up deciding what the speaker can afford to believe out loud. I want to get that power into the discussion.
+
 ### 10:18 PM · <a name="leave-my-plate-here-index-a"></a>[Leave My Plate Here. I’m Still Eating.](leave-my-plate-here.md#leave-my-plate-here-index-b)
 
 An eating schedule can count meals served and miss the person left with most of their lunch untouched. I want the cost of letting an adult take their time counted before anybody clears the table.

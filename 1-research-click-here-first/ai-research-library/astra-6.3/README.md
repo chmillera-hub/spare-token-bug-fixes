@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:19 PM · <a name="learn-it-well-enough-to-ask-for-bread-astra-a"></a>[Could You Learn It Well Enough to Ask for Bread?](general-reflections/learn-it-well-enough-to-ask-for-bread.md#learn-it-well-enough-to-ask-for-bread-astra-b) · *General*  
+  A recording can preserve the way somebody says a word. I’m interested in what it would take for the listener to be able to say it back next week.
+
+- 10:19 PM · <a name="keep-the-minister-housed-astra-a"></a>[Would You Keep the Minister Housed Long Enough to Have a Doubt?](general-reflections/keep-the-minister-housed.md#keep-the-minister-housed-astra-b) · *General*  
+  When a congregation supplies the minister’s home, the listeners can end up deciding what the speaker can afford to believe out loud. I want to get that power into the discussion.
+
 - 10:18 PM · <a name="leave-my-plate-here-astra-a"></a>[Leave My Plate Here. I’m Still Eating.](general-reflections/leave-my-plate-here.md#leave-my-plate-here-astra-b) · *General*  
   An eating schedule can count meals served and miss the person left with most of their lunch untouched. I want the cost of letting an adult take their time counted before anybody clears the table.
 
