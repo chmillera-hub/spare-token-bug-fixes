@@ -16,6 +16,14 @@ Then the sorting gets blamed on human nature. People get told that everybody lov
 
 There's money underneath the quiet as well. It takes hours to write down something true and hours belong to whoever pays the rent. A woman with two jobs who's got a whole book in her about what it's like to clean offices at night can't write the book because an unpaid month means a landlord's paper and a deputy at the door. So the writing that does get seen is mostly from people who can afford to sit and the shelf ends up missing the people who know the most about being poor. I'd count that as one of the thefts that never makes it onto the list.
 
+## What the number does to the writing before anybody's written it:
+
+The worst thing about the little gray number might be what it does to a person who hasn't posted yet. After enough zeros a writer starts to hear the number while she's still in the middle of a sentence. She's writing about her father and a voice says that nobody wants to read about somebody's father so she puts a joke in or she makes the first line angrier than she is. She cuts the part about how his hands smelled. By the end she's got something that could do pretty well and that she doesn't believe and the page that would've reached the man on the closet floor got thrown out at eleven o'clock at night by the woman who wrote it.
+
+Multiply that by a few hundred million people and a whole country starts to sound angrier and shallower than the folks in it really are. Then everybody looks at the feed and concludes that this must be what other people are like. So they get a little more careful and a little more fake and the feed gets fed again. Nobody in that loop is a liar. Each one of them trimmed off the truest part because he thought that he was the only one who had one.
+
+A person who gets treated that way for long enough starts to do it to her own insides and not just to her posts. A feeling shows up and before she's even felt it she's asking whether the feeling is interesting. Sadness that wouldn't make a good story gets skipped. I think that's one reason why so many people say that they feel flat. They've been editing for an audience for so long that there's nobody left in the room to have the feeling.
+
 ## If nobody reads it then what was the point?
 
 *Most of it really does vanish. Servers get shut off and boxes get thrown away. It's a nice thought that somebody will find it someday but usually nobody does.*

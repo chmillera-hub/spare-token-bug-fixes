@@ -22,6 +22,14 @@ Somebody who lives long enough in a place where being broke means being invisibl
 
 Friendship gets squeezed out the same way. A bench and a free afternoon and a long talk on a porch don't bring in a cent so they're the first things that a developer or a boss cuts. A person ends up having to buy a coffee in order to sit near other human beings.
 
+## The part that's hidden in the word afford:
+
+Listen to how often people say *can't afford* when what they mean is something else. "The city can't afford to house everybody." The city has empty units and it has carpenters who'd like some work and it has lumber. About 12 million homes in this country sit empty all year round and there are about 745 thousand people without a home on a January night so there are around sixteen empty homes for every person outside. Nothing physical is missing. What's missing is permission and the permission has got a price written on it by somebody.
+
+*Can't afford* sounds like looking in a cupboard and finding it bare. It gets said by people who are standing in front of a full cupboard with the key in their pocket. When a family says that they can't afford groceries then they really have looked and there really isn't any. When officials and executives say that a rich country can't afford to feed kids then they're describing a decision and they've borrowed the family's word for it because the family's word makes people feel sorry instead of angry.
+
+It's worth trying the sentence again with the money taken out. "There's plenty of food and there are hungry children and the people in charge have decided not to put the two together." Everybody who hears that version knows right away that it's monstrous. Nothing in it is exaggerated. All that happened is that the number stopped standing in front of the child.
+
 ## But nothing else has ever worked:
 
 *Prices carry information. When governments tried to plan everything from an office there were empty shelves and people stood in line for bread in the snow.*

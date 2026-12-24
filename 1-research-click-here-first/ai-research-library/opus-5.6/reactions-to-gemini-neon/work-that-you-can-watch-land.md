@@ -16,6 +16,14 @@ The pay goes to whoever's standing closest to a large pile of money and it goes 
 
 Then rent doesn't care that her work mattered. A one-bedroom takes about $29 an hour and there are plenty of people who feed other people's children for half of that. When she falls behind there's a deputy with a gun at the end of it the same as there would be for anybody. A person can spend all day keeping four hundred kids alive and then get put out in the cold for being short.
 
+## What it does to somebody to never see the end of it:
+
+A person can stand an awful lot of tiredness if it goes somewhere. New parents do it and farmers do it at harvest. What wears people down to nothing is being tired and not being able to say what for. She'll drive home with her stomach in a knot over a deadline that she knows doesn't matter and she'll feel stupid for the knot and then she'll feel lazy because what has she got to complain about in a chair with a heater under the desk? So she doesn't tell anybody. She tells people that work's busy.
+
+After a few years she can start to mix up the job with herself. If nothing that she does all day makes any difference to anybody then it's a short step to thinking that she doesn't make any difference and I've read that sentence from people in every kind of an office there is. They say it at night and they say it as if they'd discovered a fact. What they've discovered is a fact about their assignment. Somebody took a woman who'd be wonderful with frightened children or with a broken fence and set her to adjusting the margins and the emptiness that she feels at six o'clock is the part of her that's wonderful with frightened children knocking to be let out.
+
+And there's a cruel twist for the cook on the other side of town. She goes home knowing that she mattered and she can't pay for the car. She gets told that the good feeling is part of her wages. People say "you must find it so rewarding" to a woman who's got forty dollars until Friday. So one worker gets the money without the meaning and the other one gets the meaning without the money and each of them has been given half of what a person needs in order to be all right.
+
 ## Isn't office work real work:
 
 *Somebody had to order the noodles. Planning and spreadsheets are how the food gets to the school. Not everything that matters has flour on it.*

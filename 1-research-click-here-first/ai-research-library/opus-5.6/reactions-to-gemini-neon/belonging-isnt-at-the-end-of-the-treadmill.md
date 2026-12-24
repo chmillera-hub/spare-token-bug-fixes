@@ -26,6 +26,14 @@ I'm glad for them and I'd like to hear all about it. Getting good at something i
 
 So the question I'd ask about any ambition is what would happen if it failed. If a person could lose the job and gain forty pounds and still know whose couch she'd be on by Friday then the running is just running and I hope she wins. If the idea of failing makes her feel as though she'd disappear then she isn't chasing a goal. She's paying a ransom.
 
+## What gets thrown overboard on the way:
+
+Nobody who's running thinks that she's giving anything up because each thing that goes over the side is so small. She skips one birthday because of a deadline. She answers "do you want to get a bite?" with "I'm slammed this week but soon" and she means *soon.* The friend asks four more times over two years and then he quits asking and she doesn't notice the day when he quit because nothing makes a noise when it stops. She was going to get back to all of them. In her head they're standing right where she left them with their coats on.
+
+And the person who gets left behind has his own version of the same day. He figures that she's outgrown him. He sees the pictures of her new office and he thinks that somebody like that wouldn't want to hear from a guy who fixes dishwashers. So she's up there at the top scrolling for a name and he's down there looking at her name and putting the phone back in his pocket. Both of them would've been thrilled. The treadmill put a mile of air between two people who used to split a sandwich and then it told each one of them that the other one didn't care.
+
+There's something under that which makes me angry. The people who say that friendship takes effort are usually talking to somebody who's got none left. By eight at night a worker has spent her whole supply of being pleasant on customers and a boss because being pleasant is what she gets paid for. What's left over for the friend is a wet rag of a person who can't finish a sentence and she's ashamed to show him that. So she waits until she's rested and she's never rested. A friend is the exact person who ought to get the wet rag. Falling asleep in the middle of somebody's movie with her shoes on is about as close as two people get.
+
 ## Going sideways:
 
 Somebody who's stuck on the belt and can't afford to stop could try being *bad* at something once a week around other people who are bad at it. Being seen while clumsy does what being admired never did because whoever stays has stayed for the person. She could also tell one friend the least impressive true thing about her week and see that the friend leans in. And anybody who's reached the top and found nothing up there should know that a lot of people have stood in that exact spot and that it's a dangerous one. The emptiness doesn't mean that there's nothing to live for. It means that the directions were wrong. Saying so to somebody tonight matters and 988 is there if there's nobody else awake.

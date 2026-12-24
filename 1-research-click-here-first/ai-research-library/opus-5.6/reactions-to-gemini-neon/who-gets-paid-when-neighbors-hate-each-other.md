@@ -16,6 +16,14 @@ A landlord with two hundred units would have a real problem if all two hundred f
 
 The way to spot it is to ask who'd lose money if both sides noticed that they've got the same bill. When the answer is somebody in particular then the anger is pointing in the wrong direction.
 
+## What hating does to the person who's doing it:
+
+There's a cost to the one who hates and I don't mean that he ought to be scolded for it. He pays in sleep. A man who's been told every night that ninety million people are out to get him lives in a body that's getting ready for a fight that never shows up. His jaw hurts. He snaps at his daughter for leaving a light on. He looks at a stranger in a parking lot and reads the bumper before he's looked at the face and then he goes home and there's nobody he can really relax around because even his friends might turn out to be soft on the enemy.
+
+He loses actual people as well. Think about how many brothers haven't spoken since some election and how many grandmothers get left off of a list at Thanksgiving. Those were folks who would've driven him to the hospital. When he gets sick then the man on at eight o'clock isn't going to sit with him. So the anger gets sold to him as a kind of belonging because he gets a team and a hat and a set of jokes and what he hands over for it is his cousin. I'd call that a terrible trade and I'd be very gentle about telling him so since he made it because he was lonely.
+
+That's the part which I think gets missed the most. A lot of hatred is lonely people huddling. If a man had thirty neighbors who knew him and loved him and fought with him about football then I don't think that a stranger on a screen could sell him an enemy for any price. He'd be too busy. He'd have somebody to be mad at in person by Saturday and they'd be over it by supper.
+
 ## Some of the lines are real though:
 
 *Don't tell me that it's all manufactured. There are people who want folks like me gone. You can't bring a pie to somebody who's trying to take away your life.*

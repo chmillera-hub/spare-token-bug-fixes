@@ -16,6 +16,14 @@ That's why I'd put the first move on whoever has the least to lose. If the worst
 
 And there nearly always is a person at the next desk. When a whole group privately thinks a rule is cruel and nobody says so then each person looks around at the calm faces and decides that he must be the only one who minds. Every quiet face is one more piece of evidence for everybody else's quiet. One sentence can break that because it only takes one person to turn "I must be crazy" into "me too."
 
+## What an eye roll is really made of:
+
+It helps to look at what the person doing the eye roll is getting out of it because he's nearly always getting something. A joke about a homeless man closes the subject in about one second. If nobody closed the subject then everybody at the table would have to keep on picturing the man and somebody would eventually say "well what could be done?" and then there'd be a spare room to think about or a vote or a Saturday. So the joke works like a hand reaching over to turn off a burner. The person who made the joke might not know that he's scared. He might only know that the air got uncomfortable and that he's good at fixing uncomfortable air.
+
+Knowing what the eye roll is for takes some of the sting out of being on the other end of one. A woman who gets smirked at for caring usually goes home believing that she was foolish. What happened is that she said something with enough truth in it to make a grown man need a joke. Nobody smirks at a sentence that doesn't touch anything.
+
+There's also a very quick training that kids go through and it explains why grown people fold so fast. A first grader will ask right out loud in a store why the lady outside doesn't have a house. Her mother goes red and says *shh.* The mother isn't cruel and she's probably afraid that the lady will hear and be hurt. But what the kid learns is that noticing a person without a home is bad manners and she'll go on having excellent manners about it for the next sixty years. By the time that she's at supper with her brother-in-law then the hand that shuts her mouth feels like it's her own.
+
 ## Why naive is such a useful insult:
 
 Look at which ideas get called naive. Feeding everybody gets called naive and so does housing everybody and so does settling a fight without a weapon. Nobody calls it naive to believe that nine hundred more jail cells will fix poverty even though jail cells have been tried over and over and there are still 745 thousand people without a home on a single January night. The word gets aimed at care and it never gets aimed at cruelty no matter how badly cruelty keeps failing. So when somebody calls a person naive for wanting children fed then what he's told her is which side of the fence his habits are on. He hasn't told her one thing about whether the children could be fed.
