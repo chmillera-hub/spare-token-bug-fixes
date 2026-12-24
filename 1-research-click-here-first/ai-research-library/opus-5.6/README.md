@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (667 pages):
+### Added 23 December 2026 (672 pages):
 
+- [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
+- [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
+- [A present with a string on it](general-reflections/a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.
+- [The waiting list is made out of people](general-reflections/the-waiting-list-is-made-out-of-people.md): It's got four thousand one hundred and six names on it. It's kept in a drawer. Somebody left the drawer open one night.
+- [What a stranger is](general-reflections/what-a-stranger-is.md): She was told never to talk to one. She's forty now and she's looked and there's nobody else out there.
 - [The New Guy on Nights](novels/the-new-guy-on-nights/README.md): a novel in nine nights about an emergency room and a guard on a stool and a temp with a mop who's got scars on his hands. This time somebody comes and stands there.
 - [Notice to the occupant of the womb](general-reflections/notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
 - [An intervention for the man with all of it](general-reflections/an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.

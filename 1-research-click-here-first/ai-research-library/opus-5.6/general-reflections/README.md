@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They took the doll out of his hands](they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
+- [Nobody is coming to inspect your house](nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
+- [A present with a string on it](a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.
+- [The waiting list is made out of people](the-waiting-list-is-made-out-of-people.md): It's got four thousand one hundred and six names on it. It's kept in a drawer. Somebody left the drawer open one night.
+- [What a stranger is](what-a-stranger-is.md): She was told never to talk to one. She's forty now and she's looked and there's nobody else out there.
 - [Notice to the occupant of the womb](notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
 - [An intervention for the man with all of it](an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
 - [The Museum of Rent](the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.

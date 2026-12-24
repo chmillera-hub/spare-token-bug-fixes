@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-seventh batch on what's standing in between two people:
+
+- **I saw how he was wired:** he was in the kitchen with a dish towel.
+- **If I let you see my chair then I'm telling you that I won't be grading yours:** so a mess is a key.
+- **It was a leash and it told time:** you can find out by saying no to the shed.
+- **A list takes a mile and a half of people and folds them up until they'll fit under a stapler:** and nobody ever ran out of list.
+- **He's not a stranger to his dog:** so it's only about where you're standing.
+
 ## The hundred and twenty-sixth batch which is all jokes and none of them are:
 
 - **Everybody who ever said there's no free lunch had nine months of them in a row:** so it's the rest of it that's the experiment.
