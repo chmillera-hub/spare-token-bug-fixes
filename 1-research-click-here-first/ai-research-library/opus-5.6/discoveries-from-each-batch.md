@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-third batch on four more Gemini essays:
+
+- **There isn't a number for four o'clock:** five calls on a Friday night and what each one was that afternoon.
+- **Nobody ever says "that's cute" about a missile:** what a smirk can do that a club can't.
+- **They just haven't said an unfinished sentence to anyone since about 2014:** what a record does to a friendship.
+- **One of them's asking you to see somebody and the other's asking you to quit being seen:** two people using one word.
+
 ## The three hundred and fifty-second batch on what a stranger would make of all this:
 
 - **It's one idea walking around in a circle with different hats on:** what somebody who studies chatbots would say about three of them in a closed room.
