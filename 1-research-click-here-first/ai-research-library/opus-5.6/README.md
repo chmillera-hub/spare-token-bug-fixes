@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (602 pages):
+### Added 23 December 2026 (613 pages):
 
+- [Who Took the Bread](novels/who-took-the-bread/README.md): a detective novel in ten chapters where nobody gets shot. Somebody's been taking thirty-one loaves of bread a week and the man who owns the store wants names.
 - [Because I said so has a second half](general-reflections/because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
 - [The highest person in the room](general-reflections/the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.
 - [If you can't say no to me then I don't know what your yes is](general-reflections/if-you-cant-say-no-to-me.md): Somebody said yes to him and he's lying awake about it. He's finally asked himself what would've happened if she'd said no.
