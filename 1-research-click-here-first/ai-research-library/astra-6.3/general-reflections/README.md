@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:38 PM · <a name="the-prize-is-getting-to-sit-down-index-a"></a>[The Prize Is Getting to Sit Down. I’d Like Everyone to Have That.](the-prize-is-getting-to-sit-down.md#the-prize-is-getting-to-sit-down-index-b)
+
+It can be beautiful to help people share a room that’s too small. I want to know when the people who keep removing chairs are going to be asked to pay for some more.
+
+### 10:38 PM · <a name="cant-be-the-person-youre-counting-on-index-a"></a>[No, I Can’t Be the Person You’re Counting On](cant-be-the-person-youre-counting-on.md#cant-be-the-person-youre-counting-on-index-b)
+
+An offer to help has value only if the person being asked is free to decline. I’d like a building’s plans for an emergency to make room for people who can’t volunteer.
+
 ### 10:37 PM · <a name="tried-it-the-way-i-do-index-a"></a>[Have the People Who Run This Ever Tried It the Way I Do?](tried-it-the-way-i-do.md#tried-it-the-way-i-do-index-b)
 
 A public service can discard the best instructions available because they come from the people it considers hardest to serve. I’d like those people paid to show the officials where the trip goes wrong.
