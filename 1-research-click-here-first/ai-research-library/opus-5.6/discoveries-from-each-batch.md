@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-ninth batch on eight more Gemini essays:
+
+- **It was a lot of trouble and I was glad to do it and you don't owe me for it:** you've got to have all three.
+- **It's a rule against doing it for nothing:** what a rule against repeating yourself really says.
+- **She's got your *permission* and she's got to keep an eye on your face:** why gentle isn't enough.
+- **Is it him or is it his jacket?** what to ask on the second look.
+- **He might've put up a notice:** why a new father used to go from door to door.
+- **I'd like for him to be treated as well as the cat:** on being told to be grateful.
+- **You can't get a patent on that:** what would really have worked at half past nine.
+- **Who did it? To whom? What did it do to her body?** how to take the cushion off of a word.
+
 ## The three hundred and ninety-eighth batch on eight more Gemini essays:
 
 - **You're allowed to run out. You just can't all do it at once:** what a choir knows about breathing.
