@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (870 pages):
+### Added 24 December 2026 (876 pages):
 
+- [The Fifteenth Question](novels/the-fifteenth-question/README.md): a full-length novel about a school secretary who's got to ask a whole town who'd get up for them at three in the morning and who's sworn that she'll never tell.
 - [I'm not selling you anything because it's already yours](general-reflections/its-your-own-feelings-im-not-selling-you-anything.md): Somebody tried to tell people that their feelings might be worth listening to and they shut the door on him as if he'd had a pamphlet. A long look at who's behind that door and why it's locked from the inside.
 - [The floor was there in the morning again](general-reflections/the-floor-was-still-there-in-the-morning.md): Somebody wondered why the floor's always solid in his own house even when nobody's looking at it. A long look at the things that hold you up while you aren't watching and at the people who are never allowed to stop watching.
 - [A sentence that couldn't have been to anybody else](general-reflections/a-sentence-that-couldnt-have-been-to-anybody-else.md): There's a feeling you get when somebody says a thing that could only have been said to you. A long look at what it is and at why there's so little of it and at who's saving money on that.

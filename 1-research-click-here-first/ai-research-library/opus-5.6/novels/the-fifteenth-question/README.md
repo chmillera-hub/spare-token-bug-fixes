@@ -1,0 +1,19 @@
+# The Fifteenth Question
+
+**This is a full-length novel** about a retired school secretary who gets hired to go to three hundred and eleven doors in a small town and ask fourteen questions at each one. She's paid four dollars a door because the state wants to know if there are enough people who need a clinic.
+
+There's something wrong with her forms. There's one more question at the bottom of the last page and nobody can tell her who put it there. *If you telephoned somebody at three in the morning who would get up?* She'd be glad to skip it. But she'd raised her right hand and sworn that she'd ask every question that's printed and that she wouldn't ever tell a living soul what anybody said.
+
+So by November Odette Pickard's got a canvas bag with the loneliest secret in Harlan Gap in it. She knows that the woman in 2C and the man in 2D each said *nobody* and that their chairs are eleven inches apart with a wall in the middle. And she's given her word.
+
+It's about food and heat and who's got the keys and it's about what it'd take for one person to knock on another one's door. It's funny a good deal of the time because she is.
+
+*It's being written today and the chapters are going up as they're finished so there are more on the way.*
+
+- [I Raised My Right Hand](the-fifteenth-question-01-i-raised-my-right-hand.md)
+- [Fourteen and One More](the-fifteenth-question-02-fourteen-and-one-more.md)
+- [The Man With Three Locks](the-fifteenth-question-03-the-man-with-three-locks.md)
+- [As Far as the Firm's Concerned](the-fifteenth-question-04-as-far-as-the-firms-concerned.md)
+- [Two-C and Two-D](the-fifteenth-question-05-two-c-and-two-d.md)
+
+*Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
