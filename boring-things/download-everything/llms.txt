@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3432 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 6919 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3439 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 6926 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -823,9 +823,11 @@
 - [I Can Explain That Look on Her Face](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md)
 - [I Can Have Yesterday Back to You by March](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md)
 - [I Can Still Ask Her](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md)
+- [I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md)
 - [I Didn’t Touch It](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md)
 - [I Heard “This” and Wrote “It”](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-heard-this-and-wrote-it.md)
 - [I Hope She Caught the Bus](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-hope-she-caught-the-bus.md)
+- [I Know Exactly What You Meant. That’s What Scares Me.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md)
 - [I Love Them, Too](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md)
 - [I Love You. The Truck’s Fine.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md)
 - [I Miss Having Somebody Who Thinks I’m Wrong](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md)
@@ -1914,6 +1916,7 @@
 - [A table for one by the kitchen door](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md)
 - [An alphabet for a street that knows your name](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md)
 - [An apology with the bones in](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-apology-with-the-bones-in.md)
+- [An intervention for the man with all of it](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md)
 - [And then they gave him a picture](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/and-then-they-gave-him-a-picture.md)
 - [Annual performance review of a mother](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md)
 - [Are you sure you want to leave us?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md)
@@ -2011,6 +2014,7 @@
 - [Nobody taught her how to pray so she just talked](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md)
 - [Nobody's got time to hear what you dreamed](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md)
 - [Notice of violation from your lawn](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md)
+- [Notice to the occupant of the womb](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md)
 - [One shift short of supper](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md)
 - [Open house at low tide](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md)
 - [Owner's manual for crying](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md)
@@ -2060,6 +2064,7 @@
 - [Somebody's standing behind that -ed](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-standing-behind-that-ed.md)
 - [Stone soup as told by the stone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stone-soup-as-told-by-the-stone.md)
 - [Stuck between four and five](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stuck-between-four-and-five.md)
+- [Tech support for a heart](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/tech-support-for-a-heart.md)
 - [Ten questions with a trapdoor in them](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md)
 - [Terms of service for a friend](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md)
 - [Thank you for being so low maintenance](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thank-you-for-being-so-low-maintenance.md)
@@ -2100,6 +2105,7 @@
 - [The man who invented the lock](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md)
 - [The mayor is a slime mold and everybody ate by Thursday](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md)
 - [The minister hasn't got anybody to tell](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md)
+- [The Museum of Rent](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md)
 - [The one who turned her over every two hours has to be out by the thirty-first](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md)
 - [The one who waited for the one who was slow](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md)
 - [The ones who ask twice](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md)
@@ -2109,6 +2115,7 @@
 - [The people in the leasing office had too much empathy](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-people-in-the-leasing-office-had-too-much-empathy.md)
 - [The people who pick the supper go without it](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-people-who-pick-the-supper-go-without-it.md)
 - [The person feeding somebody's mother can't afford dinner](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-person-feeding-somebodys-mother-cant-afford-dinner.md)
+- [The pigeons discuss the humans](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md)
 - [The plate went around the other way](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md)
 - [The price of lying down](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md)
 - [The rules of a house with eleven people in it](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md)

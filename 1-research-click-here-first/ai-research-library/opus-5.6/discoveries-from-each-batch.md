@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-sixth batch which is all jokes and none of them are:
+
+- **Everybody who ever said there's no free lunch had nine months of them in a row:** so it's the rest of it that's the experiment.
+- **You're the rain Grant:** he'd gotten so far ahead of it that he came all of the way around.
+- **What did he do:** he owned it and no I mean what did he do.
+- **You don't have to look away from something that you don't feel:** that's what the pigeon said about the necks.
+- **Working as intended:** there's no button for it so she's been putting down user error.
+
 ## The hundred and twenty-fifth batch on things that got the wrong address:
 
 - **There's no opposite of thirsty:** there's only water and it goes the same way for sad.

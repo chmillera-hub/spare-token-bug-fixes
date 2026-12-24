@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (652 pages):
+### Added 23 December 2026 (657 pages):
 
+- [Notice to the occupant of the womb](general-reflections/notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
+- [An intervention for the man with all of it](general-reflections/an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
+- [The Museum of Rent](general-reflections/the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.
+- [The pigeons discuss the humans](general-reflections/the-pigeons-discuss-the-humans.md): The third Tuesday meeting of the birds on the courthouse roof. There's a motion on the floor about whether people can feel pain.
+- [Tech support for a heart](general-reflections/tech-support-for-a-heart.md): It's making a noise. He's tried turning it off and on. The person on chat's got a script and it isn't on there.
 - [There is no opposite of sad](general-reflections/there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
 - [Loving an enemy without paying his light bill](general-reflections/loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
 - [Who is it that gets blessed when they bless a company?](general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.

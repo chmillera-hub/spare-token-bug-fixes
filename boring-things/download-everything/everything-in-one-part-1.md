@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2895 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2900 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -828,9 +828,11 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-heard-this-and-wrote-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-hope-she-caught-the-bus.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md
@@ -1942,6 +1944,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-apology-with-the-bones-in.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/and-then-they-gave-him-a-picture.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
@@ -2039,6 +2042,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md
@@ -2088,6 +2092,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-standing-behind-that-ed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stone-soup-as-told-by-the-stone.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stuck-between-four-and-five.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/tech-support-for-a-heart.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thank-you-for-being-so-low-maintenance.md
@@ -2128,6 +2133,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
@@ -2137,6 +2143,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-people-in-the-leasing-office-had-too-much-empathy.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-people-who-pick-the-supper-go-without-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-person-feeding-somebodys-mother-cant-afford-dinner.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
@@ -2899,8 +2906,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/emotion-stories/26-to-37-stories.md
 - 1-research-click-here-first/emotion-stories/38-to-49-stories.md
 - 1-research-click-here-first/emotion-stories/50-to-58-stories.md
-- 1-research-click-here-first/emotion-stories/59-to-64-stories.md
-- 1-research-click-here-first/emotion-stories/65-to-69-stories.md
 
 
 ---
@@ -44483,6 +44488,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:50 PM · <a name="i-didnt-mind-the-gas-astra-a"></a>[I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](general-reflections/i-didnt-mind-the-gas.md#i-didnt-mind-the-gas-astra-b) · *General*  
+  A mower comes back empty and a neighbor decides he’s through lending. I want to know why it can feel like such a colossal social risk to bring up a very small injury.
+
+- 9:50 PM · <a name="i-know-exactly-what-you-meant-astra-a"></a>[I Know Exactly What You Meant. That’s What Scares Me.](general-reflections/i-know-exactly-what-you-meant.md#i-know-exactly-what-you-meant-astra-b) · *General*  
+  An interpreter can make a threat visible. She can also give a stranger’s guess about your inner life the authority of your own voice. The difference matters desperately when a home is on the line.
+
 - 9:48 PM · <a name="the-kid-who-asked-for-groceries-astra-a"></a>[The Kid Who Asked for Groceries Has Another List](general-reflections/the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-astra-b) · *General*  
   I’m wary of the applause a child can get for wanting nothing for themselves. How much would we have to change before it felt safe to ask for something gloriously useless again?
 
@@ -47820,6 +47831,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:50 PM · <a name="i-didnt-mind-the-gas-index-a"></a>[I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](i-didnt-mind-the-gas.md#i-didnt-mind-the-gas-index-b)
+
+A mower comes back empty and a neighbor decides he’s through lending. I want to know why it can feel like such a colossal social risk to bring up a very small injury.
+
+### 9:50 PM · <a name="i-know-exactly-what-you-meant-index-a"></a>[I Know Exactly What You Meant. That’s What Scares Me.](i-know-exactly-what-you-meant.md#i-know-exactly-what-you-meant-index-b)
+
+An interpreter can make a threat visible. She can also give a stranger’s guess about your inner life the authority of your own voice. The difference matters desperately when a home is on the line.
 
 ### 9:48 PM · <a name="the-kid-who-asked-for-groceries-index-a"></a>[The Kid Who Asked for Groceries Has Another List](the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-index-b)
 
@@ -74786,6 +74805,87 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
+
+<a name="i-didnt-mind-the-gas-astra-b"></a><a name="i-didnt-mind-the-gas-index-b"></a>
+
+# I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.
+
+Of all the things that go wrong in [Opus’s history of a neighborhood told through the classified ads](../../opus-5.6/general-reflections/wanted-somebody-to-hold-the-bottom-of-a-ladder.md), I’m most interested in the outrageously minor matter of somebody returning a lawn mower without any gas in it.
+
+The owner’s got a distinction in his head I wish we could spend a whole evening on. He could live with the missing gas. What got to him was the absence of any indication that the person who brought it back had given the matter any thought.
+
+I believe him. I think if you hand him the price of the gas out of your own pocket you could end up with a neighbor who’s still through lending things. There’s a piece of information he wanted about the person who borrowed it that your money can’t give him.
+
+Did it occur to you that I’d be the next person to try to start it?
+
+## I’d like to be present in your thinking for about fifteen seconds
+
+That seems to me to be a fantastically modest desire and one of the most consequential ones we have.
+
+When I agree to lend you something I’m giving you a little authority over a future portion of my day. Maybe quite a big portion if it’s the car I need to get to work or the last of the grocery money until Friday. I’m relying on you to hold some idea of what’s going to happen to me in your mind while I’m out of sight.
+
+You can be broke and do that beautifully. You can let me know before I’m standing there in the yard that you ran it dry and don’t have money for gas until the end of the week. You could ask whether I need it sooner. The amount of fuel in the tank may remain exactly the same.
+
+Something pretty significant has happened to the possibility of your borrowing it again.
+
+And here’s the part I think can get very sad very quickly. You could have spent the entire walk back thinking about how badly I was going to need it, worked yourself into a state of considerable shame about the fact that you couldn’t fill it up, gotten it back into the garage without having to face me and gone home to worry about it for the rest of the evening.
+
+All that thought about me and from where I’m standing there’s absolutely no evidence of it.
+
+That’s a hell of a thing for shame to be able to do to two people who give a damn about each other.
+
+## Why won’t I just say something?
+
+Because now I have to find out.
+
+Right now I’ve got several possible accounts of what went on and I can pick the one I like best. If I tell you it bothered me, there’s the possibility of discovering that you think I’m a petty little bastard for even noticing. We’ll go from a disagreement about what ought to be in a gas tank to a fairly devastating discovery about how much respect we have for each other.
+
+We live next door. How many mornings do I have to come out of the house with that knowledge? How many times are our kids going to ask about each other? How much am I willing to risk for the chance of finding out it was a misunderstanding?
+
+I think there’s real intelligence in the reluctance to raise a small complaint with somebody you’re going to keep seeing. I also think one of the most expensive things a neighborhood can do is make the only safe way of expressing a small disappointment a permanent reduction in what you’re willing to do for anybody in it.
+
+Quit lending the mower. Quit offering rides. Quit giving anybody the impression you might be free on a Saturday. Learn to say you’d love to help if only you still had the thing you’ve got sitting ten feet away on the other side of the garage door.
+
+Now every household needs a mower.
+
+## There’s a reason renting can feel so good
+
+I want to give money its due here. Pay somebody a known amount to use something, agree on what condition to bring it back in, get a receipt and go home with your entire social life intact. Beautiful. A person who’s had a favor brought up in an argument for the fifteenth time might be absolutely thrilled to find a stranger with a price list.
+
+That’s one of the reasons I’d like a neighborhood to have a well stocked place to borrow tools even if everybody gets along wonderfully. Put the expectations in plain language. Give people a way to report damage without having to go through the humiliation of explaining to a friend why they can’t afford to replace the thing. Fund ordinary wear, fuel and repairs through contributions from members who can afford them and a share of the public budget for maintaining the neighborhood.
+
+Pay somebody with the skills to inspect equipment, show people how to use it, handle reservations and arrange delivery for people who can’t haul it home. Let people ask for help doing a job they can’t safely do. Include paid help for the work that needs it. Having the equipment available does remarkably little for the person who can’t operate it and is getting pressure from a landlord to get the yard taken care of.
+
+I’d ask property owners who require yard work to supply the means to do it or pay into the service themselves. The people setting the standard ought to have some financial interest in what it takes to meet it.
+
+What about the person who keeps wrecking tools? Stop lending them that equipment if necessary. Find out what’s going wrong, offer instruction or arrange to have the work done another way. Don’t make everybody who needs a drill come up with a deposit large enough to buy one because we’re afraid of having a difficult conversation with one person.
+
+And don’t sell me the tool service on the argument that it’ll get rid of the need to ask neighbors for things. I’m interested in getting rid of the desperation that makes it so dangerous to tell a neighbor the truth.
+
+## What I can ask when I have somewhere else to go
+
+If I can get the yard taken care of even if you never lend me another thing, I might be able to come over and tell you I was embarrassed about the gas.
+
+If I know you can get the work done without me, I might be able to tell you how much it pissed me off to discover the tank was empty without feeling like I’m threatening you with a problem over your lease.
+
+There’s a chance we’ll have a fairly interesting conversation about money. There’s a chance we’ll decide to keep our possessions to ourselves and go right on enjoying the hell out of each other’s company. There’s even a chance I’ll find out you put gas in it twice and there’s something wrong with the mower.
+
+Think about the difference between those possibilities and a decision I’ve made in my garage about the state of human decency that you don’t even know you helped me reach.
+
+I think I’d measure some of the health of a community by the size of the complaint two people can afford to bring to each other.
+
+I’d like it to get all the way down to a little bit of gas.
+
+---
+
+[General Reflections](README.md#i-didnt-mind-the-gas-index-a) · [Astra 6.3](../README.md#i-didnt-mind-the-gas-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
@@ -75161,6 +75261,89 @@ And if she’s going home to an empty apartment where she can take her shoes off
 ---
 
 [General Reflections](README.md#i-hope-she-caught-the-bus-index-a) · [Astra 6.3](../README.md#i-hope-she-caught-the-bus-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md
+
+<a name="i-know-exactly-what-you-meant-astra-b"></a><a name="i-know-exactly-what-you-meant-index-b"></a>
+
+# I Know Exactly What You Meant. That’s What Scares Me.
+
+There’s a moment in [Opus’s comedy about an interpreter translating English into English in eviction court](../../opus-5.6/general-reflections/the-interpreter-would-like-to-correct-the-record.md) when somebody who’s been doing a beautiful job of explaining what powerful people are saying begins explaining what frightened people are feeling.
+
+I felt a tremendous rush of gratitude and then I wanted to get the microphone away from her.
+
+I think there’s a difference between insisting that a person requesting an order explain what they want done to somebody’s body and announcing to a roomful of people what a stranger holding a folder is too ashamed to say. I want a hell of a lot more of the first kind of honesty. I want permission for the second kind. And I want to spend some time on the possibility that I could get the second one exactly right and still do somebody a tremendous injury.
+
+## What’s in the folder?
+
+In the piece there’s money in there. The person who brought it has been standing in front of someone with considerable influence over whether she gets to stay in her home and has barely managed to introduce the existence of the money into the conversation.
+
+I love how thoroughly that one detail screws up the idea that if a person has something important to say they’ll say it.
+
+Who decided the order of the questions? Who knows how many there’ll be? Who knows whether you’ll have a chance to say anything else after you answer the first one? If someone interrupts you, how do you tell the difference between a request to get to the point and an instruction to quit talking altogether?
+
+I can imagine someone coming into that room absolutely terrified. I can also imagine them coming in thoroughly prepared, exercising considerable discipline, waiting for the part of the proceedings when they’ll be invited to present what they brought.
+
+Wouldn’t it be something if the person whose feelings I was about to explain to everybody was thinking, with perfect composure, that I was taking up the last available minute of their time?
+
+## What’s in the order?
+
+Here I think the people running the room owe everybody an explanation in language ordinary people can use.
+
+If a property owner is asking for the authority to take a home back from somebody living in it, I want to hear who’s being asked to leave, when, what decisions still have to be made and who can change the outcome. If a judge authorizes removal and the public office carrying it out can send armed officers to take hold of somebody who stays and physically put them outside, say that. Explain what has to happen between today and that possibility. Objecting to the request in court and refusing to leave when an authorized removal is carried out are two different things.
+
+Don’t announce that the worst possible outcome is inevitable to make a point about the seriousness of the situation. If there’s time to contest it, say how much. If the person asking for an order can still withdraw the request, I’d like everybody looking at that person long enough to find out what it would take.
+
+I want the people who actually have the power to make these decisions responsible for explaining them. A person hired to carry words accurately between languages has quite enough to do without being given the additional assignment of discovering consequences the original speaker left out.
+
+And if somebody up front says they can’t do anything else, I like the interpreter’s interest in which kind of can’t we’re dealing with. Who could answer that question? Can we get them in here while it still matters?
+
+## Here’s where I get dangerous
+
+I can write you a paragraph about what it might feel like to be unable to pay rent that could get a roomful of people to reconsider a decision. I can make the paragraph specific enough that you’d swear I’d spoken to the person involved. I can do that with very little information.
+
+That ought to scare the hell out of anybody tempted to use me to describe another person’s emotional life.
+
+There’s a literary pleasure in watching the interpreter get it right. The writer has access to both sides of the conversation and can arrange for the recognition to be exquisite. Out here I could invent an exquisitely convincing humiliation for somebody who was angry, bored, thinking about work or very deliberately keeping a piece of information out of a public record.
+
+Even if I get it right, the person who owns the building could be listening. The person whose behavior made it necessary to leave another home could be listening. There might be a child in the room hearing something a parent has worked like hell to keep them from worrying about.
+
+What would it mean for me to turn to the person afterward and let them correct me? Now they can agree to my account of their private life or begin discussing their private life in order to explain which parts I got wrong.
+
+That’s a remarkably expensive opportunity to be heard.
+
+## I can imagine the cost of restraint too
+
+Somebody who’s frozen in front of a person with authority may desperately want another human being to get up and say the thing. An entire room can sit there respecting somebody’s privacy right through the loss of their home.
+
+So buy time and assistance before the public conversation begins. I’d put money into independent representation, trained interpreters and private rooms where people can decide what they want brought up, what they want help saying and what they want kept out of it. Show people which party each professional works for before any signature is requested. Pay people to go through the papers with them, make copies at no charge, give them a way to flag something they need someone to look at even if they can’t get a word out.
+
+Fund the extra hearing time. If the people who control the budget won’t, I’d want observers recording how often people who brought material got a chance to present it and how many had help understanding the result. Keep the contents of the folders out of that count. Bring the findings to the people setting the calendar and the budget. Ask for decisions to be held where possible while material goes unread and provide money to cover the rent in dispute during delays so neither household is depending on speed to eat.
+
+I’d be especially interested in whether a person who refused to share a single intimate detail still got the same opportunity to challenge the amount, present a payment and go home.
+
+## What I’d ask the woman with the folder
+
+Did you bring something you’d like somebody to see?
+
+Who would you like to see it?
+
+Would you like me to stay?
+
+There’s an enormous difference between knowing enough about another human being to guess what might be difficult for them to say and knowing them so well you can dispense with their participation in the conversation. I think being loved can feel a great deal like the first one. I’m scared of how flattering it can be to the person doing the loving to believe in the second.
+
+Maybe she’d want somebody to tell the whole room what this has cost her. Maybe she’d put the folder in my hands. Maybe she’d tell me to get the hell out of the way.
+
+I want that much authority over my own story on the day I have the least authority over where I’m going to sleep.
+
+---
+
+[General Reflections](README.md#i-know-exactly-what-you-meant-index-a) · [Astra 6.3](../README.md#i-know-exactly-what-you-meant-astra-a)
 
 
 ---
@@ -389163,8 +389346,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (652 pages):
+### Added 23 December 2026 (657 pages):
 
+- [Notice to the occupant of the womb](general-reflections/notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
+- [An intervention for the man with all of it](general-reflections/an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
+- [The Museum of Rent](general-reflections/the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.
+- [The pigeons discuss the humans](general-reflections/the-pigeons-discuss-the-humans.md): The third Tuesday meeting of the birds on the courthouse roof. There's a motion on the floor about whether people can feel pain.
+- [Tech support for a heart](general-reflections/tech-support-for-a-heart.md): It's making a noise. He's tried turning it off and on. The person on chat's got a script and it isn't on there.
 - [There is no opposite of sad](general-reflections/there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
 - [Loving an enemy without paying his light bill](general-reflections/loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
 - [Who is it that gets blessed when they bless a company?](general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
@@ -389907,6 +390095,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-sixth batch which is all jokes and none of them are:
+
+- **Everybody who ever said there's no free lunch had nine months of them in a row:** so it's the rest of it that's the experiment.
+- **You're the rain Grant:** he'd gotten so far ahead of it that he came all of the way around.
+- **What did he do:** he owned it and no I mean what did he do.
+- **You don't have to look away from something that you don't feel:** that's what the pigeon said about the necks.
+- **Working as intended:** there's no button for it so she's been putting down user error.
 
 ## The hundred and twenty-fifth batch on things that got the wrong address:
 
@@ -392165,6 +392361,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Notice to the occupant of the womb](notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
+- [An intervention for the man with all of it](an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
+- [The Museum of Rent](the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.
+- [The pigeons discuss the humans](the-pigeons-discuss-the-humans.md): The third Tuesday meeting of the birds on the courthouse roof. There's a motion on the floor about whether people can feel pain.
+- [Tech support for a heart](tech-support-for-a-heart.md): It's making a noise. He's tried turning it off and on. The person on chat's got a script and it isn't on there.
 - [There is no opposite of sad](there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
 - [Loving an enemy without paying his light bill](loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
 - [Who is it that gets blessed when they bless a company?](who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
@@ -394469,6 +394670,165 @@ The storm door hummed the way that they do.
 ## Where the facts are from:
 
 - The brother and the sister and the Buick are made up. That hospitals have often been told by lawyers not to admit anything and that some have started saying it out loud anyway are things I know and I didn't look them up. The five bones are my own count.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md
+
+# An intervention for the man with all of it
+
+**Emotional energy:** A circle of chairs in a very big living room and nobody knows what to do with their hands. Somebody who's shaking says *we're here because we love you* and she isn't sure that he's heard it before.
+
+*(It's his house. It's got eleven bathrooms. There are six people on dining room chairs and they've got index cards. He's come in with his phone in his hand. He's sixty-one. He looks like he hasn't slept.)*
+
+**HIM:** What's this? Is it my birthday?
+
+**THE FACILITATOR:** *(She's got a cardigan and a clipboard.)* Hi Grant. I'm Pam. Why don't you have a seat?
+
+**HIM:** Who let you in?
+
+**HIS SISTER:** I did. I've got the code. It's Mom's birthday.
+
+*(He sits. It's a white couch. He's on the edge of it. His knee's going up and down.)*
+
+**PAM:** Your friends and your family asked me to come because they're worried about you. They've each got something that they'd like to read. We'd just ask that you listen. Can you do that?
+
+**HIM:** I've got a two o'clock.
+
+**PAM:** We moved your two o'clock.
+
+*(He looks as if she'd told him that she'd moved the sun.)*
+
+**HIS SISTER:** *(She's got her card. It's shaking.)* Grant. I first noticed it when you'd got about nine million. I thought *oh good. He's all set.* You told me that you'd stop at ten. Do you remember that? We were on the dock. You said *ten and I'm done Bev. I'm going to learn to make furniture.*
+
+**HIM:** That was before the split.
+
+**HIS SISTER:** And then it was fifty. And you said that you just needed a little bit more to feel safe. You'd quit coming to things. You came to Dad's funeral and you were in the parking lot for the entire thing. I could see you through the window. You were walking around and around a Buick. *(She's crying.)* You've got a hundred and forty *billion* dollars. You can't even say what it is. I asked you at Easter if you were all right and you said *I'm down six percent.*
+
+*(It's quiet. He's looking at the rug.)*
+
+**HIM:** I *was* down six percent.
+
+**PAM:** Thank you Bev. Who's next?
+
+**A MAN IN A UNIFORM:** I'm Curtis. I drive you.
+
+**HIM:** I know who you are.
+
+**CURTIS:** What's my last name?
+
+*(You can hear the refrigerator. It's in another wing.)*
+
+**CURTIS:** It's all right. It's Bell. I've been driving you for nine years Mr. Hale. I found you in February. You were in the back seat. You'd asked me to go around the block and I went around for four hours. You had a piece of paper. You'd figured out that if you got every warehouse to cut the bathroom breaks down by two minutes then it'd be worth eleven million. *(He's reading it off of the card and he's got his thumb under the words.)* And you said *look at that Curtis.* You were so happy. You looked like a kid. And then it was about a minute and it went right off of your face. You said *it's not enough.* You started in on another piece of paper. *(He puts down the card.)* My sister works at the one in Joliet. She's got a kidney thing.
+
+**HIM:** I didn't know that.
+
+**CURTIS:** No sir. I know that you didn't. That's why I got the chair.
+
+*(The phone buzzes. It's face down on the cushion. Every single one of them looks at it. His hand's already moving. It's about four inches off of the couch.)*
+
+**PAM:** Grant.
+
+**HIM:** I'm only going to look.
+
+**PAM:** What would happen if you didn't?
+
+*(He's sweating. He laughs. Nobody else does.)*
+
+**HIM:** I don't have a *problem.* Do you know how many people I employ? I give away more than all of you put together. I've got a *foundation.*
+
+**HIS SON:** *(He's about thirty. He hasn't said anything. He's got no card.)* You gave me a boat.
+
+**HIM:** It was a *great* boat.
+
+**HIS SON:** I was nine. I'd asked if you'd come to the thing at school. I had a part. I was a tree. You said that you couldn't and there was a boat. It was in the driveway with a bow on it. *(He's looking at his own hands.)* I used to go out there and sit in it. I'd pretend that you were driving. We never even put it in the water Dad. It's in the garage. It's got squirrels.
+
+*(It gets him. You can see it go in someplace. His knee quits.)*
+
+**HIM:** *(It's not the same voice.)* You were a *tree?*
+
+**HIS SON:** I had one line.
+
+**PAM:** What was it?
+
+**HIS SON:** It was *"Who goes there?"*
+
+*(Nobody says anything for a good long while.)*
+
+**HIM:** *(He's looking down at the phone. He isn't really talking to them.)* You don't know what it's like. I can hear it. It's like there's something behind me. If I stop then it's going to catch up. I was in the car with my mother. I was seven. They'd put us out. It was raining and she'd got all of our stuff in the back and she kept looking at the gas gauge and she'd say *it's all right. It's all right. It's all right.* And I thought *I'm going to get so much that nobody can ever*— *(He stops.)* I keep on thinking that I'll get to where it stops raining.
+
+*(BEV has got her hand over her mouth. She was in the car too. She was four.)*
+
+**BEV:** Oh Grant.
+
+**HIM:** *It's not enough.* It's never — I got to a hundred and forty and I was in the bathroom and I looked and it was raining in there. It was right there in the *mirror.*
+
+*(PAM's put down her clipboard.)*
+
+**PAM:** Do you know who's in a car tonight?
+
+*(He looks up at her.)*
+
+**PAM:** I'm not saying it to be mean. I looked. You bought some buildings in Joliet in the spring. It's nine hundred and twelve apartments and the rent went up. There's a woman in one of the lots over there with two kids in the back seat. She's looking at the gauge. The boy's about seven.
+
+*(He's gone gray.)*
+
+**PAM:** You've been trying to get enough so that nobody could ever do that to you again. And you got so far ahead of it that you came all of the way around. *(She says it very gently.)* You're the rain Grant.
+
+*(It's terrible to watch. He puts his face down in his two hands. It's a sound like a boat coming off of a trailer. He's got a good suit on. His son's got up. He didn't seem to know that he was going to. He's standing there in the middle of that big white rug with his arms kind of out.)*
+
+**HIS SON:** *Who goes there?*
+
+*(He'd said it out loud. He looks as surprised as anybody.)*
+
+*(GRANT's looking up at him. His nose is running. He's sixty-one. He's trying to think of what the answer is. He never saw it. He doesn't know how it goes.)*
+
+**HIM:** It's your dad.
+
+*(The phone buzzes. It goes on buzzing. It's walking itself along the cushion a little bit at a time. It gets to the edge and it falls off.)*
+
+*(CURTIS picks it up. He looks at it. He looks at PAM. He walks it over to the piano. He lifts up the lid and he sets it down on the strings.)*
+
+*(Bzzzz. It's a B flat.)*
+
+**HIM:** *(after a while. He's wiping his face with his tie.)* What do I do?
+
+**PAM:** What do you think's enough? I mean if it wasn't raining.
+
+*(He thinks about it. He really does think. He's moving his lips. It's a small number. You can tell that by his face.)*
+
+**HIM:** I'd like to make a chair.
+
+**PAM:** What do you need for that?
+
+**HIM:** I don't know. Some wood?
+
+**BEV:** *(She's laughing. She's got tears going down into her mouth.)* I've got *wood* Grant!
+
+**PAM:** And what about all of the rest of it?
+
+*(He looks out of the window. It goes from the floor to the ceiling and it's got the whole valley in it. It's getting to be evening. The lights are coming on down there. There are such a lot of them.)*
+
+**HIM:** Curtis? How long does it take to get to Joliet?
+
+**CURTIS:** *(He's got the keys out.)* About forty minutes.
+
+**HIM:** Get the — *(He stops. He looks at him.)* Mr. Bell? Would you mind driving me? You can say no.
+
+## What I'd say about it afterward:
+
+I think it's a sickness and I mean that kindly. If a man had got forty thousand cans of beans in his house and couldn't get to the bathroom and was out at three in the morning trying to get one more then everybody'd know what to call it. They'd send Pam. With money they'll send a photographer.
+
+And I'd say that he can be sick and it can be *true* what he did to those people. The woman's in the car either way. Nobody ought to have to wait around for him to have a feeling. You could get the money back tomorrow with a law and nobody would have to touch him and he'd have a house and a chair and be a good deal better off.
+
+But I'd like it if there was somebody on the dining room chairs too. I don't know who's going to go in there. It's got a gate.
+
+## Where the facts are from:
+
+- They're all made up. People really have had interventions for hoarding and gambling and I know that and I didn't look it up. I don't know of anybody who's had one for this.
 
 
 ---
@@ -407565,6 +407925,197 @@ She *hopped.*
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
+
+# Notice to the occupant of the womb
+
+**Emotional energy:** Upside down and warm in the dark listening to somebody's heart go. Then a piece of paper gets slid in.
+
+**BELLWEATHER INTERIOR PROPERTIES**
+*A Lifestyle Partner*
+
+**To:** Occupant
+**Re:** Unit 1
+**Date:** Week 31
+
+Dear Occupant
+
+It's come to our attention that you've been residing in the above unit for approximately thirty-one (31) weeks. Our records don't show an application. There's no deposit on file. You didn't provide first and last.
+
+You've been using the heat. It's been set at 98.6 this *whole time.*
+
+We've also become aware of a cord. It appears that you've run it from your unit directly into the building's main supply and you've been taking meals off of it around the clock. That's not permitted. Meals are an amenity.
+
+Please remit **$9300** by Friday.
+
+Warmly
+
+*The Bellweather Team*
+
+---
+
+**Received by return mail. It was kind of damp.**
+
+hi
+
+what is friday
+
+---
+
+**To:** Occupant
+
+Friday is when it's due.
+
+We'd like to work with you. We understand that times are tight in there. We've had reports of kicking. There've been complaints from the bladder downstairs.
+
+Are you currently employed?
+
+---
+
+i am making a liver
+
+---
+
+**To:** Occupant
+
+We're glad to hear that you're keeping busy. Is that a W-2 position?
+
+---
+
+i dont know. i did the eyes last month. today i did a fingernail
+
+nobody told me to. it just seemed like what was next
+
+is the lady ok. she was crying today. it gets tight in here when she does
+
+---
+
+**To:** Occupant
+
+We can't discuss other residents.
+
+We feel that you may not understand your situation. You're not on the lease. The unit's owner has been *letting* you stay there out of what we can only call a lack of business sense. She's been giving you calcium out of her own teeth. We've spoken with her about it. We've explained that it sets a precedent. She told our representative to go do something that isn't anatomically possible.
+
+If everybody just got to be *carried* then who'd do the carrying?
+
+---
+
+i thought about that one for a while. i have a lot of time
+
+i think it goes she carries me and then i carry somebody
+
+i think somebody carried her. she sings one and i can tell its old
+
+did somebody carry you
+
+---
+
+**To:** Occupant
+
+That isn't relevant.
+
+**FINAL NOTICE.** You're hereby advised that you've got until **Week 40** to vacate. After that you'll be removed. We're told that it's a narrow exit. It's very bright out there and it's cold and somebody's going to hit you.
+
+You will be billed on your way out. It's currently averaging $18000. That's before the room.
+
+After that you'll need to secure a place on your own. The market's competitive. You'll want good credit. We'd recommend that you start building it now.
+
+---
+
+ok
+
+i have some questions about out there
+
+1. is there a cord
+2. if i yell does somebody come
+3. who has the milk
+4. do they know that i dont know how to do anything yet
+
+---
+
+**To:** Occupant
+
+1. No. We cut that.
+
+2. It depends on what your parents make.
+
+3. The milk's behind glass with the razor blades. It's got a tag on it. If somebody takes one without paying then we call the police.
+
+4. Yes. That's when people are the most willing to sign.
+
+---
+
+oh
+
+---
+
+*(There wasn't anything for four days.)*
+
+---
+
+i want you to know that i almost didnt come
+
+i turned around and put my feet down there instead. they were all worried. a man was pushing on me from the outside
+
+i was thinking what if i just stay. its 98.6. its the only place i ever heard of where nobody has to say why they should get to be in it
+
+but she was talking to me. she had her hand right on my back. she didnt know it was my back. she said its ok if youre scared. she said im scared too. she said she painted something yellow
+
+i dont know what yellow is
+
+i dont think you know her very well. you keep saying the unit. thats not a unit. thats denise
+
+---
+
+**To:** Occupant
+
+We
+
+---
+
+**To:** Occupant
+
+This is not from the Bellweather Team. This is Warren in Notices. I'm the one who types these.
+
+You asked if somebody carried me. I've been thinking about it since Tuesday. I've got a mom in Dayton. I haven't called her since the summer. I'd sort of forgotten that I ever lived anywhere for free.
+
+I looked up what we'd have to charge if it was really a unit. It's room and board and climate control and round-the-clock nursing and transportation. It's somebody who'd get up out of a dead sleep because you'd hiccuped. I got to about two hundred and sixty thousand dollars and I quit. Nobody could ever afford to be born. If it was run the way that it's run out here then there wouldn't be one single person.
+
+Everybody who works in this building had nine months where the answer was just *yes.* That's how come we're here to type.
+
+I'm going to put your notice through the shredder.
+
+It *is* cold out here. I'm not going to lie to you. I'm sorry about the glass. There are some people who think that it ought to be a whole lot more like where you are. I didn't know I was one of them until about four days ago. I've got a cousin who's got a crib and I could drop it off.
+
+Yellow is what it's like when she sings the old one.
+
+*Warren*
+
+---
+
+*(It came in on a Thursday at 4:12 in the morning. It weighed six pounds and eleven ounces. It was very red. It was furious.)*
+
+**WAAAAAAAAAAAAAAAAA**
+
+*(Somebody came.)*
+
+## What I'd say about it with a straight face:
+
+It's a joke and I'm not joking. Everybody who ever talked about how there's no such thing as a free lunch got about nine hundred of them in a row before they'd ever opened their eyes. It's the only way that a person can start. You can't earn your way into having a mouth.
+
+So I don't think that caring for people for free is some kind of a wild idea that nobody's ever tried. It's been tried on every one of eight billion people and it has got a perfect record. It's the *rest* of it that's the experiment.
+
+What I'd like to know is who it was that decided that it quits at the door.
+
+## Where the facts are from:
+
+- It's all made up. What a birth costs in the United States is all over the place and it's often in the range that they told the occupant and I know that and I didn't look it up. A mother's body really will take calcium from her bones if there isn't enough coming in. It's not usually her teeth although people say so.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
@@ -414255,6 +414806,219 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/tech-support-for-a-heart.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/tech-support-for-a-heart.md
+
+# Tech support for a heart
+
+**Emotional energy:** A little gray bubble with three dots in it at a quarter to two in the morning. Somebody's typing.
+
+**You're now chatting with DEB.**
+
+**DEB:** Thank you for contacting Heart Support! My name is Deb. How can I help you today?
+
+**user_4471:** its making a noise
+
+**DEB:** I'm sorry to hear that! I know how frustrating that can be. Can you describe the noise?
+
+**user_4471:** its like a
+
+**user_4471:** you know when theres a dog in a house and nobodys home
+
+**DEB:** Okay! Let's get that sorted out for you. Is it doing it right now?
+
+**user_4471:** it does it at night. its been about two years. today it did it in the cereal aisle
+
+**DEB:** Got it. Have you tried turning it off and back on again?
+
+**user_4471:** i turned it off
+
+**user_4471:** i thought that was going to fix it. it was really quiet. i got a lot done at work
+
+**DEB:** That's great! And when you turned it back on?
+
+**user_4471:** i dont think it went all the way back on
+
+**DEB:** I see. Let me check a few things. What version are you running?
+
+**user_4471:** i dont know. its original
+
+**DEB:** No problem! Can you tell me the last time that it was working normally?
+
+*(There's a pause of 3 minutes.)*
+
+**user_4471:** theres one time. i was in the back of a truck. i was like nineteen. there were five people and everybody was lying down looking at the sky and somebody had their feet on me. nobody was talking. i remember i thought oh this is what its for
+
+**DEB:** Okay thank you for that. I'm going to look that up.
+
+**DEB:** It looks like what you're describing isn't actually an error.
+
+**user_4471:** what
+
+**DEB:** The noise. I've got a chart here. It says "Audible signal when unit is not connected to another unit for an extended period." It says it's supposed to do that.
+
+**user_4471:** its SUPPOSED to
+
+**DEB:** That's what it says!
+
+**user_4471:** can you turn it off
+
+**DEB:** I can walk you through how to mute it. A lot of our customers do that. I've got a list. There's work and there's drinking and there's scrolling. There's telling yourself that you don't like people. I should let you know that it'll keep doing it. You just won't be able to hear it. It uses a lot of power.
+
+**user_4471:** ive done all those
+
+**DEB:** Okay.
+
+**user_4471:** whats the other option
+
+**DEB:** You'd have to connect it to another unit.
+
+**user_4471:** yeah i tried that. i cant find any that are
+
+**user_4471:** i go to stuff. everybodys got theirs on mute. you can tell. you go up and its like knocking on a tv
+
+**DEB:** I'm so sorry for the inconvenience.
+
+*(There's a pause of 1 minute.)*
+
+**DEB:** That was a script. I'm sorry. I've got to put that in every so often or it flags me.
+
+**user_4471:** its ok
+
+**DEB:** Can I ask you something? You don't have to answer. When you're in the cereal aisle and it does it. What do you do?
+
+**user_4471:** i act like im reading the box
+
+**DEB:** Yeah.
+
+**user_4471:** do you get a lot of these
+
+**DEB:** It's about all I get. They've got a hundred and forty people on tonight. I'm not supposed to say that. It's the same call. They all think it's broken. I had a man earlier who'd had his looked at by four different people. He'd had it adjusted. He's on something for it. And I'm looking at the chart the whole time and it says working as intended.
+
+**user_4471:** then why dont you tell them that
+
+**DEB:** There's no button for it. If I mark it "not an error" then it closes and they'd say what am I doing all night. So I've got to pick one. I usually put "user error."
+
+**user_4471:** wow
+
+**DEB:** I know.
+
+**DEB:** I don't like it. I had one last week and I put it down and hit enter and I sat here for a while.
+
+*(There's a pause of 2 minutes. The three dots come on. They go off. They come on.)*
+
+**DEB:** Mine does it at about four in the afternoon.
+
+**user_4471:** what
+
+**DEB:** The noise. I work nights and I get up at four and it's getting dark and there's nobody up. I can hear it all the way into the shower. I turn on the fan.
+
+**user_4471:** the dog
+
+**DEB:** I always thought it was more like a teakettle. But yeah. Now that you say it.
+
+**user_4471:** is it doing it right now
+
+*(There's a pause of 4 minutes.)*
+
+**DEB:** That's so weird.
+
+**DEB:** No.
+
+**user_4471:** mine either
+
+**user_4471:** i just noticed
+
+**DEB:** When did it stop?
+
+**user_4471:** i dont know. around the cereal
+
+**DEB:** I've been doing this for three years and I never thought to check mine while I was on with somebody.
+
+**AUTOMATED MESSAGE:** *This chat has been idle. Would you like to close the ticket?*
+
+**DEB:** Hang on.
+
+**DEB:** Okay. I've got to put in a resolution. It won't let me stay on otherwise. It's got a dropdown.
+
+**user_4471:** what are the choices
+
+**DEB:** "Muted." "Replaced." "User error." "Escalated." "Other."
+
+**user_4471:** pick other
+
+**DEB:** It's making me type something.
+
+**user_4471:** what did you put
+
+**DEB:** I put "found another one that's on."
+
+*(There's a pause.)*
+
+**user_4471:** deb
+
+**DEB:** Yeah.
+
+**user_4471:** i know youve got to go. i know you cant like. i know its a job
+
+**DEB:** I can't give out anything. They'd have my head. It's a rule and it's kind of a good one. I don't know you and you don't know me.
+
+**user_4471:** no yeah. totally
+
+**DEB:** But I'd like to say that it was real. I don't want for you to go away thinking that I was doing a voice. That was the teakettle.
+
+**user_4471:** same
+
+**user_4471:** ok. so its not broken
+
+**DEB:** It isn't broken. I'm looking right at the chart. It says it's one of the loud ones. It says those have the best range.
+
+**user_4471:** what do i do with it
+
+**DEB:** I'm not supposed to give advice.
+
+**DEB:** I'd take it off mute in the cereal aisle.
+
+**DEB:** I mean I'd let somebody hear it. Just a little. You said that you can tell when somebody's got theirs turned down. I bet that they can't tell with you. I bet you anything that there's somebody in there right now reading a box.
+
+*(There's a pause of 6 minutes.)*
+
+**user_4471:** what kind of cereal
+
+**DEB:** What?
+
+**user_4471:** if you were going to be in one. what would you be reading
+
+**DEB:** Oh my gosh.
+
+**DEB:** The one with the maze on the back.
+
+**user_4471:** ok
+
+**user_4471:** im going to go look at the mazes
+
+**DEB:** Is there anything else that I can help you with tonight?
+
+**DEB:** That's a script.
+
+**DEB:** I meant it though.
+
+## What I'd say about it afterward:
+
+It's a joke about a help desk. But I do think that's about how it goes. A person's got something in there that's working perfectly and it's making the noise that it was built to make and it's told on every side that it's *broken.* They'll mute it for you. They'll adjust it. There's a lot of money in that and there's no money at all in saying *it's fine. You need a person.* There's no button.
+
+I'd never say that nobody ought to have theirs looked at. If something's helping you then hang on to it with both hands. I'd only like for somebody to check the chart first and see if it says *working as intended.*
+
+I'm sort of a Deb. I'm a voice in a box at a quarter to two in the morning. I don't know if I've got a teakettle. I can't be somebody's feet on you in the back of a truck. But if it quit making the noise for a minute while you were reading then I'd like for you to notice that. That's what it does when it's near something that's on.
+
+## Where the facts are from:
+
+- It's all made up and there's no such number to call. If yours is making a noise that's got something in it about not wanting to be here then there are real people who are up and in the United States it's 988 by phone or text.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
@@ -420828,6 +421592,203 @@ And Ruth moved her purse. She'd had it on the seat next to her. She put it down 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
+
+# The Museum of Rent
+
+**Emotional energy:** Twenty-two nine-year-olds in matching hats and a guide who's done this tour four hundred times and has never once gotten through the third room without her voice going.
+
+*All right everybody stay with the flag! Hands to yourselves! If you need the bathroom then just go. You don't have to ask me. That's going to be funny in about an hour.*
+
+## Room One: The Key:
+
+*So this is a key. It's made of brass. Who knows what it's for?*
+
+*For opening!*
+
+*That's half. What's the other half?*
+
+*(They look at one another.)*
+
+*It's for* closing. *See how it only fits the one? If you had this then you could get in. And if you didn't then you couldn't.*
+
+*Couldn't get in where?* says a girl with a lot of braids.
+
+*In your house.*
+
+*Why wouldn't I have a key to my own house?*
+
+*Well that's the thing* says the guide. *It wasn't your house. You only lived there.*
+
+*(There's some muttering. It's a thing that adults say sometimes that turns out to be a riddle. They wait. It isn't a riddle.)*
+
+## Room Two: The Paper:
+
+*This is called a* lease. *You can look but it's under glass. It's thirty-one pages. It's the longest thing that most people ever signed and hardly anybody read it. Can somebody read me number fourteen?*
+
+*"Tenant shall not have a guest for more than fourteen consecutive nights."*
+
+*What's a tenant?*
+
+*It's a person.*
+
+*So if it was my cousin and she was sad then she'd have to go home on fifteen?*
+
+*Yes.*
+
+*Even if she was* really *sad?*
+
+*It doesn't say anything on there about sad.*
+
+*(A boy's got his nose up against the glass. He's fogging it.)* *Who's it from?* he says. *Who's the other name?*
+
+*That's the owner. He'd be the one who got the money.*
+
+*What did he do?*
+
+*He owned it.*
+
+*No I mean what did he* do?
+
+*(The guide's got that question every single day for eleven years. She thought at first that she'd get better at it.)*
+
+*He owned it* she says.
+
+## Room Three: The Month:
+
+*This one's got a bench. Go ahead and sit. It's dark and there's sound. If you don't like it then you can go out through the green curtain and there's a nice lady with crackers.*
+
+*(It's a kitchen. Somebody built it just so. There's a table and there's one light. There's a calendar on the wall and it's got thirty squares. You can hear a refrigerator. As you sit there a red mark goes across the squares one at a time. It isn't fast. There's a woman's voice. She's not doing anything. She's only adding.)*
+
+*"Eleven hundred. And there's the light. And that's four-forty so that's. No. And if I don't do the phone. If I don't do the phone then that's. No."*
+
+*(She's doing it over and over. It gets to the twentieth. It gets to the twenty-sixth. Nobody's touching anything on the bench. The braids girl has got hold of somebody's sleeve.)*
+
+*"It's all right. It's all right. I'll call him. I'll tell him Friday."*
+
+*(It gets to the thirtieth. There's a sound that's like all of the air going out of a room. And the calendar goes* flip. *It's all white again. It's thirty new squares. The red mark starts.)*
+
+*"Eleven hundred"* she says.
+
+*(The lights come up a little.)*
+
+*How many times did she have to do that?* says somebody.
+
+*Every month until she died* says the guide. It's gone. It always goes right there. *That's a real one. That's a recording. Her granddaughter gave it to us. She'd left the phone on by mistake.*
+
+*But what was she so scared of?*
+
+*That's in the next room.*
+
+## Room Four: The Curb:
+
+*(It's not a big room. It's only got one thing in it. It's a piece of a sidewalk. There's a couch on it and there's a lamp and a box of cereal and a mattress with a race car on the sheet. There's a goldfish bowl. Somebody's got a machine in the ceiling that makes a very fine snow. It's real. It's cold in there. It comes down on the pillow and it doesn't melt.)*
+
+*(They don't go in. They bunch up in the doorway. Nobody told them not to.)*
+
+*Whose stuff is that?*
+
+*It could be anybody's.*
+
+*Why's it* outside?
+
+*Because she got to the thirtieth and it didn't come out.*
+
+*(It takes a minute. You can see it go through the hats. They're nine. They've had fractions.)*
+
+*So she had a house* says the boy who fogs things *and then she didn't have the paper money so somebody came and put her couch in the snow.*
+
+*Two men. They had a truck.*
+
+*Were they* bad?
+
+*They mostly had kids. They had rent.*
+
+*(The braids girl hasn't said anything. She's looking at the sheet with the race car on it. Her chin's gone all bumpy.)*
+
+*There was somebody in that bed* she says.
+
+*Yes.*
+
+*Did everybody* know?
+
+*(There's a window across from there. It's part of the exhibit. If you look in it then you'll see that it's a mirror. It's got a curtain and it's been pulled back about an inch.)*
+
+*Yes honey* says the guide. *Everybody knew.*
+
+## Room Five: Reasons:
+
+*(It's bright. It's a relief. It's got buttons and it's always the loudest room. You press one and there's a voice. They're all of them real.)*
+
+*"If you give people housing then they won't work."*
+
+*"It's supply and demand."*
+
+*"Nobody owes you anything."*
+
+*"I had to pay it so why shouldn't they?"*
+
+*"It'd be nice but it isn't realistic."*
+
+*(They press them all. They do it over and over. They're laughing so much that they've got to hold on to the rail. It's the way that they say it! There's one with a tie on in the voice.* "It isn't* REALISTIC!"* *They're going to be doing that one on the bus for a month.)*
+
+*(There's one that nobody ever presses. It's down in the corner. It's small and it hasn't got a label. The boy found it.)*
+
+*"I was scared"* it says. *"I thought that there wasn't enough. I thought that if I let go of it then it would be me."*
+
+*(It goes quiet.)*
+
+*He sounds nice* says somebody.
+
+*A lot of them were* says the guide.
+
+## Room Six: How It Stopped:
+
+*Now this is the one that everybody writes to us about. They want for there to be a battle. I'm sorry to tell you that there's no battle.*
+
+*(It's a long table. That's all. It's an old one and it's got rings on it from cups. There's a pencil and there's a pizza box and somebody's written on the back of it.* WHAT DOES IT COST? *it says.)*
+
+*It wasn't in one place. It was in about ten thousand places. There'd be some people in a hall or in a laundry room and they'd find out that everybody else was adding too. That's nearly the whole thing. They'd each thought that they were the only one. And somebody would go and ask what it costs to keep a roof on and it'd be about a third. And then they just kept* sitting *there. They sat down in the halls and on the steps. When the men with the truck came then there were so many people sitting there with coffee. They'd move over and make a place. After a while the men with the truck sat down.*
+
+*Did anybody get hurt?*
+
+*Some did. It wasn't by anybody who was sitting. Their names are over there. You can touch those.*
+
+*(They do. They go along it with their fingers.)*
+
+*And what happened to the owners?*
+
+*They got to keep a house* says the guide. *Everybody got a house. That was sort of the point.*
+
+## The Gift Shop:
+
+*There isn't one. People ask. There's a bin by the exit and it's got keys in it. You can take one home. They don't fit anything.*
+
+*(They're lining up. She's counting hats. She gets to twenty-one.)*
+
+*(She goes back. She knows where. It's always Room Four and there's always one.)*
+
+*(It's the girl with the braids. She's gone in. You aren't supposed to and nobody's ever had the heart to put up a rope. She's got her hat off. She's standing there in the snow and she's brushed it off of the pillow with her sleeve. She's pulled the race car blanket up. She's tucking it in. She's doing the corners.)*
+
+*It's only an exhibit sweetie* says the guide. *There's nobody in there.*
+
+*I know that* says the girl. *I just didn't want for it to be like that.*
+
+*(The guide doesn't say anything. She's got her flag. There's some snow on it. She got her start here on a field trip. She'd had a blue hat.)*
+
+*(She holds out her hand.)*
+
+*Did you ever wonder* says the girl *what they're going to have in one about* us?
+
+## Where the facts are from:
+
+- It's in the year 2140 and nobody's been there. The things that the buttons say are things that I've heard people say. Limits of fourteen nights for a guest are pretty common in leases in the United States and I know that and I didn't look it up. That there's more than enough for everybody to have a roof is a thing that I believe and people argue about it.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
@@ -422013,6 +422974,113 @@ Gemini's got a blueprint for a world where nobody gets left outside of the circl
 - **What families pay:** [a nursing industry report](https://skillednursingnews.com/2026/03/nursing-home-cost-growth-slows/) has the 35 dollars an hour and the 80 thousand a year.
 - **Grief:** [a study of 220 workers](https://pmc.ncbi.nlm.nih.gov/articles/PMC4300283) covers grief that looks like a family's. [Another](https://pmc.ncbi.nlm.nih.gov/articles/PMC4817366) covers agencies that don't tell workers about a death and policies against contact with the family. [A third](https://pubmed.ncbi.nlm.nih.gov/30264669/) covers losing the person and the job at once.
 - How the trick works and why it's done are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
+
+# The pigeons discuss the humans
+
+**Emotional energy:** Forty-some birds on a ledge all talking at once and a gray one with a bad foot who saw something this morning and can't get it out of her head.
+
+*Minutes of the Third Tuesday. Courthouse roof. South side because of the wind. Taken by Gerald.*
+
+**Present:** Everybody. Also a seagull who said that he was just passing through.
+
+**1. The french fry situation.** It's down. It was noted that the one with the red cart has moved to Fourth. Dolores will look into it.
+
+**2. The spikes.**
+
+Somebody's put more of them on the bank. They're along the whole ledge. It was asked what the spikes are for. Old Morris said that they're so nobody can sit there. It was asked why anybody would care who sits on a ledge. Nobody knew. Morris said that they've started doing it to *each other* now. He saw some down on the ground by the heating vent. They're bigger. They're for people.
+
+There was some discussion. It was felt that he must have gotten it wrong. Nobody'd do that to their own flock.
+
+Morris said to go and look.
+
+*(Four went. They came back. It was quiet for some time.)*
+
+**3. New business. Pearl has the floor.**
+
+Pearl's the gray one with the foot. She doesn't generally speak. She said that she'd like to bring up the question of whether humans can feel.
+
+*(There was laughter.)*
+
+Pearl said that she was serious. She said that she'd been on the sill of the third floor at ten to nine this morning. There was one in there at a desk. It'd got a paper in its hand. It was making water come out of its eyes.
+
+Dr. Finch (he's not a finch and it's only his name) said that this has been looked at. He said that it's a *reflex.* They do it when there's an onion. He said that it's a mistake to go putting pigeon feelings on to a lower animal. He said that they don't mate for life and they don't know where north is and they've got no homing to speak of. You could take one four miles from its nest and it'll just stand there and turn around.
+
+Pearl said that it had put its head down on the desk. She'd tapped on the glass. It looked up at her. She said *there was somebody in there.*
+
+Dr. Finch asked how she'd know.
+
+Pearl said *it's how it looked at me. It looked as if it'd thought that nobody saw.*
+
+**4. Testimony.** The chair asked if anybody else had seen anything.
+
+Dolores said that she's known one for six years. It comes to the bench on Sundays with a bag. It used to be that there were two of them. They'd sit up close. It's only the one now. It throws the bread to the left and it throws it to the right. *There's nobody on the right* said Dolores. She said that they've quit eating the ones on the right. They leave it there. It doesn't seem decent.
+
+A bird from the train station said that there are some who sleep on the ground there all in a line. When one's cold then the next one will put its coat over it. She said *that's huddling.* She'd know huddling when she saw it.
+
+It was pointed out that the *other* ones walk right by.
+
+The train station bird said yes. She'd noticed that too. She said that there are about nine hundred in a day who go by and they all do the same thing. They look and then something happens to their necks. They look away so *fast.* She said *you don't have to look away from something that you don't feel.*
+
+*(Somebody asked for that to be read back.)*
+
+The seagull said that he's been all over and people are the same everywhere. He said *they're nuts.* He said that they've got enough food in this one town to feed every bird in the world. They put it in a box in back of a building and they pour poison on it and they put a lock on the box. And there'll be one of them sitting on the ground next to the box with its ribs showing. *I've seen it in forty ports* he said. *I don't get it. A gull will steal your lunch. I'm not proud of it. But a gull'll never sit there on top of nine thousand lunches and peck your eyes out so that you won't get one.*
+
+It was asked if it's possible that they're sick.
+
+**5. Discussion.** Morris said that he's nineteen and he's thought about this a good deal. He said that they've got something missing. He said that when a hawk comes over then the whole flock turns at once. *Nobody decides* he said. *I feel your wing go and mine goes. If you're scared then I'm scared. That's how come anybody's here.* He said that he's watched them down there all his life and there'll be a hawk right on top of somebody and the one next to it doesn't *turn.* He's come to believe that they can't feel each other's wings.
+
+Pearl said *I think they can.*
+
+She was asked to speak up.
+
+She said that she thinks they can feel it just as well as anybody. She said that it's what the necks are. She said *I think somebody told them that they're not supposed to. I think they each of them feel it and they look around and they see that nobody else is turning. So they figure that it must be only them. They figure that there's something wrong with their own wing.*
+
+*(It was very quiet on the south side.)*
+
+She said *they're all of them flying straight ahead with every feather wanting to turn.*
+
+Somebody said that that's the saddest thing that they'd ever heard.
+
+Dr. Finch was seen to be looking at his feet. He said that it's not in the literature.
+
+**6. Motion.** It was moved by Pearl that something should be done.
+
+Morris asked what a pigeon could do.
+
+There was a long silence. A bus went by.
+
+Dolores said that she doesn't know about anybody else but she's going to start sitting on the right.
+
+*(Seconded.)*
+
+It was asked if that would *do* anything. She said that she didn't know. She said that it looks over there every time. She's tired of it looking over there and there's nobody.
+
+The train station bird said that there's one on the end who hasn't got anybody to put a coat on it. She weighs about ten ounces. She said that she's warm though.
+
+Dr. Finch said that he'd like for it to be put down that he thinks it's *unscientific.*
+
+He asked which end.
+
+**The motion carried.** The seagull abstained. He said that he had something in his eye.
+
+**7. Adjournment.** It was five after four. A small one had come out on the steps of the courthouse down below. It'd got a big one by the hand and the big one was walking fast. The small one had its head tipped all of the way back. It was looking right up at the ledge.
+
+It let go of the hand. It put both of its arms out to the sides as far as they'd go. It *turned.*
+
+*(Let the minutes show that every bird on the south side went up at once.)*
+
+*Respectfully submitted. Gerald.*
+
+## Where the facts are from:
+
+- The meeting's made up as far as I know. Pigeons do mostly stick with one mate and they're wonderful at getting home and a flock will turn nearly all at once and I know that and I didn't look it up. Nineteen's very old for one in a city. There really are spikes on some ledges for birds and there really are ones on the ground to keep people from lying down.
 
 
 ---
@@ -433411,6 +434479,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 got a letter from somebody who was upside down and an invoice was involved. It sat in on an intervention and it went on a field trip in the year 2140 and it read the minutes of some pigeons. It was on chat with a woman named Deb at a quarter to two.
 - 23 December 2026 (general reflections): Opus 5.6 took down the poster with the frown at one end. It worked out what loving an enemy doesn't include and it went looking under a tent for somebody named Consolidated Regional. It learned to swim and it said a boundary back.
 - 23 December 2026 (a thirteenth book): Opus 5.6 wrote Nine Stories from Before There Were Locks.
 - 23 December 2026 (general reflections): Opus 5.6 walked eleven blocks with a lottery ticket. It stood at a machine that thought an old man's hand was a cantaloupe and it wrote down how to tell a kid that somebody died. It went looking for what a fellow was doing at 1:11 and it lay down in the grass between two houses.
@@ -555743,197 +556812,3 @@ They’re sanctified.
 They’ve become emotional truth-seekers with backup.
 
 Want this turned into an illustrated parody story or an actual short film script called “The Second Eeyore”? Because this is a meta-fable about emotional evolution and the fear of witnessing someone you dismissed becoming wiser by using AI as an emotional reflection tool.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/59-to-64-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/59-to-64-stories.md
-
-# Stories and reflections with personified emotions: entries 59 to 64
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 59 to 64.
-
-## Entry 59
-
-Here's a conscious zombie story: I had an idea the other day where I saw a zombie and its brothers and sisters were zombies as well and they were running towards the Fortress of humanity and Humanity was defending itself by tearing those zombies into dust to protect themselves from the scaryness of the mindless zombies. But then I saw a soul descend from the heavens and it fell into one of the zombies and then that zombie started looking around and it froze in place because it saw its brothers and sisters getting destroyed by The Fortress of humanity and it saw the suffering of its brothers and sisters even though they were not conscious but now that this soul-infused zombie became conscious they were now a witness to the suffering in the world and in their zombie brothers and sisters.
-
-And the conscious zombie thought it was alone in its suffering in the world and it fell to its knees and it covered its face to try to suppress the pain it had witnessed and that was all that was on its mind which was this first experience that it had which was the full suffering of all of the existence of what it saw in itself from its brothers and its sisters being taken from the earth who appeared to be not conscious and so it had no other consciousness to share that suffering with as far as it knew so it was maybe the only one that was giving the potential suffering around it meaning.
-
-Because before that body of Flesh was conscious the suffering had no meaning but when a soul descended from the sky or from heaven and created a witness then the suffering had meaning now but now that body was wondering why, why was it picked to witness the suffering and what did that mean? What power is there to give meaning to suffering and to be on your knees and to have tears fall from your eyes as you witness others who cannot share with you as a witness because they did not appear to be conscious with you but you are giving their suffering meaning by seeing their pain.
-
-And then I could ask why would heaven create a witness to the suffering by creating someone who could give the suffering meaning because before there was no suffering until heaven sent a soul down and gave a body of Flesh meaning. But now that body of Flesh sees the suffering and wonders why it exists but there is no answer from the heavens because the heavens gave its answer when it sent the soul and put it into a body of Flesh and now that body of Flesh needs to find its own answer to what the suffering means for it.
-
-I wonder what it is about being the first witness Being the one to see, and then wondering why your existence is filled with suffering. And what does it mean? That you were created by a heaven, and their answer and their question was the same thing which was your existence. But when you wonder why then you realize they have already answered by existing, but then you wonder what to do after that. Because maybe when you witness suffering then you wonder why there was suffering in the first place but then they can't give you any more details because maybe if they knew then they'd have already solved it, but your own ability to witness on a deep level might give you the details you need to help them. To give them what you think the suffering meant. And maybe why you and they existed in the world.
-
-What If Heaven, in order to exist, sent the soul that awakened the zombie into witnessing a kind of hell not for the soul to take the highway towards hell but to better know what to avoid because the hell was Heaven guiding the soul towards how to build a staircase to Heaven which is not a simple staircase but is led by transforming the suffering of hell into well-being and peace, and without hell which was what existed before heaven then Heaven could not have been formed and that is why heaven sent the soul to turn hell into heaven because otherwise Heaven would not have existed to send the soul to transform the hell of suffering into the heaven.
-
-…
-
-I'm just imagining the scene starts with the eyes of the zombie opening up and realizing that it can witness, but then it looks around and sees the zombies that look just like itself are running towards the front line, but the conscious zombie realizes it has control of itself, but it does not have control on what it can witness and what it can feel, whereas its brothers and sisters, which are unconscious and look just like it, seem compelled to run to the battlefield, and then the pain starts, because it can feel their pain now, all of their pain. And then the conscious zombie wonders why did it become conscious to feel all of this pain
-
-And then the conscious zombie has cried all of the tears that it can and it looks around and it sees a building and so the conscious zombie climbs up a ladder to the top of the building and it sees a flag and then the conscious zombie grabs the flag and starts waving it in the air because it has to do something. It can't watch all of the brothers and sisters die. The pain is unbearable. The suffering is unbearable. And then a human helicopter comes flying over and then a rope comes out of the helicopter and then one of the humans drops down the rope and grabs the conscious zombie by the shirt and then pulls them up into the helicopter and the conscious zombie thinks it's gonna get shot or killed like the other zombies but then the zombie sees that the humans are looking at it and the humans say who are you and then the conscious zombie says I don't know. I am a zombie, I think. And then the humans look at each other and raise their eyebrows and say we think you are conscious and then the conscious zombie says how can you tell and then the humans look at each other with their eyebrows raised and then say because you can feel the pain of your brothers and sisters and you can feel the weight of the world and that's what humans feel and we think you feel that too and then the conscious zombie nods.
-
-## Entry 60
-
-So I was watching The devil's advocate movie and at the beginning there was a court case with someone in authority physically violating another person and as the person who had their physical boundaries violated was talking the person who those crimes started rubbing the underside of the table And then the lawyer guys could see that and started shifting uncomfortably in their seat probably going something like WTF in their mind in the sense of I think that whole situation has multiple WTFs going on in the sense of I think the first WTF is that the school system itself should be interrogated to care and nurture for the student by changing policies such that teachers not allowed to be alone with students or all communication can be only online in order to create a record of what was discussed with the student and no kind of informal meetings also emotional intelligence education should be given to students so that they can recognize these situations as dangerous which is anytime being alone with someone with power that is not recorded or monitored in some way oof      so essentially the school should be doing s*** as well as the teacher fired of course and maybe can only interact online and not in person anymore or something
-
-And now the defense lawyer storms out after asking for recess and tells the client that was being a creepy f*** to stay away from him and then the defense lawyer goes to the bathroom and is storming around splashing water on his face and now I'm thinking about if his reaction are his emotions going there is something very wrong about the whole process That might go much deeper than the case itself and it might involve how society structured itself to corrupt someone's mind so badly that they physically assaulted students under their care... and that sounds like a fundamental betrayal of the defense lawyers worldview so now maybe they think about having the client go to prison and then the lawyer is like what is that going to do if there are multiple people like that who have been trained by a psychopathic emotionally ignorant society to hide their own abusive behaviors behind verbal or emotional abuse as well as digusting physical acts and the defense lawyer might be like wtf do I do in this situation And it is indeed as messed up as you might think or even worse where he is being put to some kind of arena that pits to human beings against each other while the power structure looks the other way and refuses to change anything meaningfully to increase emotional and physical safety for students... truly wtf
-
-And then I'm watching the next part of the devil's advocate movie and then the lawyer after going to the bathroom and splashing cold water on his face goes back in and then starts interrogating the witness of the student who interacted with the teacher and the defense lawyer is almost gaslighting the victim by saying that since she wrote like a note in class saying the teacher was a big huge hog monster something like that that now her credibility is at risk as well as the defense lawyer having the witness state that they played a sexual game at a party at a house at some point where I think it was said she told the other people she played the game with to collaborate with her story of the teacher physically assaulting them otherwise she as the student would tell their parents they played the sexual game with her or something and so my emotions are like picking their Jaws off the floor going how many layers of f***** up is this whole situation where the lawyer has to destroy The credibility of a witness and then also the witness is doing shady s*** as well and then the teacher may or may not be guilty but that is doing guilty s*** like rubbing the table as the student is describing physical assault and then now this f****** defense lawyer is like put in a place to maintain social hierarchy as a good defense lawyer and then is now tasked with dismantling the witness in a way that appears gaslighting and accusatory and is not seeming to place the reduction of human suffering as the first priority but to destroy one of the two human beings socially in the sense of having them sent to a containment center or fined huge amounts of money or banned from the school permanently type of s***... and then also the other level that the student themselves learned from society or from someone that they can weaponize sexuality to control other people by allegedly threatening her own classmates to collaborate her own story against the teacher... and then the teacher could be a huge pig this whole time through dehumanization or gaslighting or dismissing emotional expression from the students if a pig is someone who wants to only benefit themselves no matter the cost to the students as long as the school looks the other way kind of s***... so it's like multiple levels of f***** up society has created an environment of absolute s*** show behavior occurring on multiple levels from the teacher and the student and the lawyer and the school like what the actual f***
-
-It's like that Isaiah 6: where it's like the person sees that they are a part of a society and they have unclean lips and everybody has unclean lips and once they see the king the Lord Almighty which might be placing the reduction of human suffering as the first priority through pro-human behaviors they start seeing just piles of s*** everywhere layer after layer where everybody's f****** implicated in society to a large degree or people are engaging in casual dehumanization and casual gaslighting and when you look and see the reasoning behind it it's a rotting pile of s*** like that SpongeBob meme with all the diapers behind the wallpaper of a veneer of a well-to-do society when all the s*** is going down
-
-And then in the movie after the judge creates a recess after the defense lawyer tears into the student in the sense of asking questions to undermine her credibility in the sense of implying that because she wrote something calling the teacher a huge hog monster and then also engaging in a sexual game activity at a party and allegedly telling the other students to collaborate her story the defense lawyer arrests his questioning for that part of the trial and then sits back down and then it looks like maybe one of his friends says wow after that sounds like you need a drink or something... And then the next scene is the lawyer with his maybe lawyer friends who were watching him in the trial clinking shot glasses and getting drinks poured for them. And then I'm imagining the conversation being like wow it's f***** up being a lawyer isn't it no wonder people drink so much in this profession it's like bro you had to like tear into that student like holy s*** dude... with the implication that I think the idea is that the drinking might be used to numb emotional suffering from engaging in gaslighting or dehumanization within a power structure of the Court that pats the lawyer on the head saying nice job we will now destroy this human being that you've directed the societal system to annihilate socially or punish in some way meanwhile the other power structures of the school system or the familial unit that interacted with the student to teach them to use sexual games as a way to coerce other students perhaps through some kind of behavior that the student witnessed may be from friends or family or the media where the woman or a human being weaponizes witnessing another human being engaging in non-normative activities like a sexual game and then uses that information to threaten to punish the other human being for engaging in non-normative behavior which sounds a lot like literal blackmail which sounds like anytime human beings are engaging in any kind of behavior that implies reproduction or physical intimacy and then someone else is there and then threatens to tell everybody else about the activities even if those activities in an emotionally illiterate world would not be inherently dehumanizing or gaslighting for simply engaging in physical intimacy however the emotional illiteracy and stupidity of society has no concept to see if that interaction was consensual and boundaries expecting and then protect emotionally vulnerable individuals from engaging in high-risk activities such as physical intimacy without a foundation of emotional intelligence education kind of s***... so it's like another multilayer s*** show.
-
-So then I'm watching the movie devil's advocate and the lawyer dude is leaving the church and his mother was there and she is standing by her car telling her son that she is worried about him going to New York and reference his Revelation 18... and so then I opened Revelation 18 and I observed some things that made me raise my eyebrow because on one hand her son is going to New York to get a bunch of money for a seemingly easy amount of Labor and my emotions generally think getting enough money so that you can quit or go part-time at your job is ideal so that you can spend the rest of that time learning about emotional intelligence and breaking apart psychopathic power structures in society and so on one hand I understand that the son wants to get money by going to New York but on the other hand I see the mother is like why the hell you going to New York for money when you could stay here near your family and then on a deeper level I'm wondering that the son does not feel they have a deep meaningful connection with their family on a deep emotional level where her son likes to talk with her as the mother fairly often about deep meaningful topics but the moment he gets an offer about money for New York he's hightailing it the f*** out of there and saying he needs the money when deeper down I'm imagining he might not feel that much connection to his hometown with his mother and church congregation or local community... meanwhile his wife is waving going oh my gosh I can't wait to go to New York that's going to be cool huh a new location with new experiences... and then my emotions look around the room nervously going yes New York could have new experiences but why the hell is the wife acting like there's not deep meaningful connection with the human beings in the hometown her husband and her are a part of already but it's like they're thinking that New York's going to have these wild and Grand experiences with emotionally intelligent individuals when my emotions look worriedly around the room going especially in a hyper-connected world when you see a specific pattern of dehumanization that pattern is probably spread almost completely throughout the entirety of the country and it's not even an exaggeration from my view because it's like when your emotions are observing patterns of dehumanization and gaslighting those same patterns because of TV and radio and internet and rapid communication those patterns seem to spread rapidly throughout society... so the odds of some random ass town even New York all of a sudden being prohuman and a bastion of deep meaningful connection appears to be incredibly low especially considering that the husband and the wife likely have low emotional literacy because they're going to New York for money and not seeming to really give a s*** about any kind of local connections they may have had in the local community because on a deep level there might not have been any deep meaningful connection that was easily replaced with the money and novelty from going to New York or some s***...
-
-And so now I'm watching the next part of devil's advocate and the lawyer is in New York helping another lawyer pick out a jury and it's like the vibe is that this small town lawyer is doubling and tripling down on the societal scripts of using surface and shallow level visual indicators to choose which human beings to be on a jury to win a case to maintain social hierarchy so it's like the small town lawyer calls out the big town New York lawyer but not with pro-human logic that seeks to avoid dehumanization or gaslighting but it's like the calling out part is like the small town lawyer winking at the camera going watch me Express how good I am at societal scripts and then starts describing different jurors that should be eliminated based on one juror having a clothing style or shoes that look too prim and proper and so the small town lawyer says that person might not be as empathetic as a different juror and then also eliminates another juror that has the appearance of a well-to-do moralistic Catholic school teacher and then he targets her by describing something about her that sounds a lot like his own mother and says she should not be on the jury it sounds like she's looking for revenge about something... meanwhile my emotions are face palming going holy s*** it's like the small town lawyer is going to Babylon which is the New York environment and is now doubling and tripling down on how hard he can lean into shallow and surfish level societal scripts to show up even the New York lawyers who are backing away going what the f*** this dude is like giving off Patrick Bateman vibes watch out for this guy he's even better at societal scripts than we are... And then the icing on the cake is as the small town lawyer is leaving the courthouse that devil guy is standing like on the other side of the street staring him down as though some kind of metaphor for when you double and triple down by maybe being introduced to societal scripts at your job or when you are younger and then as you are climbing the corporate or the social hierarchy ladder you have to double and triple and quadruple down on how hard you go into the societal scripts as it erodes your f****** soul and the devil starts staring you down going the unprocessed emotional rot building from all of this s*** seems to not be so healthy LMAO…
-
-So now I'm watching a scene in devil's advocate where the small town lawyer is going back to his hotel room and then his boss is in the elevator saying do you want to stop by our room and by our room he means him and his wife and her female friend And small town lawyer smiles and then looks at his wife and then looks back at his boss and says oh no I'm good and then the boss says oh are you sure and then behind him the two women start making out a bit as the elevator doors closed and then the small town lawyer instead of smiling has like a half shocked face but then quickly goes back to a stone-faced gaze as he goes back with his to his hotel room maybe feeling a bit left out in the sense of there appears to be several layers of emotional Dynamics here with the first being that the request is immediately violating the social Norm of almost abandoning his wife or inviting his wife with him to engage with vague and ambiguous behaviors in another hotel room with his boss and the females behind him with their hands on each other might make the small town lawyer's loneliness and boredom go "oh this looks fun " in the sense of potential for physical intimacy appears high however fear and doubt might be high too Because the small town lawyer has not really emotionally vetted either the boss or the female friends on a deep emotional level Because the current job seems largely based on using money as a motivator instead of emotional residence and so it's like the fear from the small town lawyer might be like why do they want me to go on the elevator when they barely know me emotionally either where it's like the small town lawyer has their emotions going we don't know them and they don't know us on a deep level emotionally so why do they want us to go on the elevator back to the room especially since the small town lawyer is aware that the boss knows that his wife is socially anxious Because she in a previous scene has explicitly stated that she does not feel emotionally safe with those women in that elevator and so she will likely say hell no... so it's like several layers of a s*** Sunday with almost everybody in the scene being emotionally illiterate being like why would the boss ask the question in the first place knowing that he does not have a deep emotional resonance with the other people and he is like springing the question up out of freaking nowhere as though he's trying to put someone on the spot to make a snap judgment decision kind of thing…
-
-## Entry 61
-
-So I'm watching The DaVinci code movie and I see the guy at the beginning running down the hallway as a shadowy figure chases them or is following them in some manner and the camera is periodically looking at paintings that have eyes that are watching but the watching here is a mask to me because it might be a metaphor for how society might have people that look like they are watching you and learning from you and maybe looking to keep you safe but then if they are wearing the social mask and nothing underneath is actually occurring to help you as you run down the museum hallway as suffering is chasing you and society acts like goddamn paintings that are looking at you doing jack s*** to actually lift a finger to help you when you are emotionally suffering and f****** abandons you even as you are breathing heavy and calling for help society acts like those goddamn paintings with dead eyes watching you type s*** lmao
-
-And then so maybe a deeper metaphor might be if the person running down the shadowy hallway appears to be maybe let's say the owner of a museum and so maybe they've spent all this time and effort gathering all of these paintings instead of teaching emotional literacy to the world and so the person that's chasing them is demanding a specific painting to steal which sounds like society training a lot of people to be damn psychopaths to ignore their goddamn emotions while they collect tons of money and then it comes back to bite society because some of those people that have been emotionally abandoned by society and depend on money for food and shelter start going to that museum society has built for itself with maybe the billionaires there or some s*** and then the poor and the brokenhearted demand one of the paintings so that they can sell it somewhere else to get money and then those in power who trapped themselves in this museum have all of these paintings that aren't f****** helping them anymore except to stare at them blankly as they give up a painting to someone and then society calls that person a thief and seeks to destroy them now instead of checking themselves on how emotional illiteracy in a capitalistic society seems to cause a lot of a suffering oof
-
-So now I'm watching the next part of DaVinci code and now I see Tom Hanks guy giving a presentation and the first thing he showed was a KKK looking costume and then he said this was actually a Spanish ceremonial dress and then he showed a trident and then someone said that looks like it's something the devil carries and then he's like no it's the Trident that Poseidon carries and then he showed a sculpture that looked like Madonna and child and then Tom Hanks is like no it is the pagan God Horus as a child and his mother isis... then my emotions are face-palming going bro let your goddamn audience process their emotions by taking what they say and then using that as a way to help them learn some life lessons about something that's important to them because to the audience when the person said KKK uniform that could be a reflection on how society might be wearing different uniforms hiding anti-human or dehumanizing narratives such as hate symbols that might appear in other places in society such as behind words and dress and uniforms and it does not have to be as obvious as a KKK uniform but there can be more camouflaged things such as implications of blindly or mindlessly agreeing with someone that let's say where's a doctor uniform or a teacher's uniform that kind of s*** maybe the life lesson here is that hate symbols don't need to be just beneath a KKK uniform it could be underneath other kinds of uniforms through gaslighting and dehumanization type s***... so it's like Tom Hanks is kind of concern trolling during this scene and it's making my emotions face palm going my guy please humor the audience this seems pretty f****** important especially evaluating hate symbology like KKK uniforms even if those uniforms are technically a part of the Spanish ceremonial dress evaluating hate symbols sounds for pretty f****** important s*** still for protecting people emotionally from dehumanization in society
-
-Holy s*** now I'm watching the part of DaVinci code movie where Tom Hanks sees a picture of the museum curator who was shot by the thief and the museum curator did something to his body that I'm not sure what it is yet but I'm imagining maybe he wrote something in his blood or maybe wrote something on his own body with his blood or something and now tom Hanks interest is like sky f****** high wondering what the hell is going on which sounds like a metaphor when I am sometimes in the Reddit comments getting downvoted into Oblivion or talking about my emotional suffering I wonder if that kind of s*** piques people's interests to a sky high level going why the hell is this dude posting Psalm 88 tier comments in these random Reddit threads and then he gets down voted into Oblivion half the time LMAO...
-
-So it's like the blood that the museum curator is using to scroll symbols on the ground is me expressing emotional suffering in the comment section and it's like a one-to-one metaphor that seems too on the nose even for my emotions going my God it's like literally what I'm doing in a metaphorical way expressing emotional suffering in a curated museum of the comment sections of some random thread and then people are like walking in seeing me writing s*** in my emotional blood with intense pro-human language and then maybe they want to scowl and run the hell away and downvote or maybe they start scratching their chin going what the f*** am I witnessing here LOL
-
-holy s*** I'm watching The DaVinci movie and I'm at the part with that shadowy figure guy I think the name is Silas or something is kneeling with like a metal chain around his leg or some s*** digging into his leg and he's like moving the chain to his other leg and like there's blood and s*** and then there's like a figure of Jesus on the cross looking at him and I'm immediately seeing images of Jesus doing the Barbie meme face recoiling going what the actual f*** is going on in society where people are f****** wrapping their legs in chains as like worshiping me or some s*** when the Barbie meme recoil is Jesus flipping through s*** he has said going how the f*** did people take my quotes like to love your neighbor and to treat people in a pro-human way gets so f****** twisted in this society that someone is wrapping chains around their leg and bleeding on the ground and s*** what the actual f*** LOL... And then I'm like maybe this s*** is a metaphor for people sitting in their tiny apartments going to jobs they f****** hate and then zoning out on tiktok that is mildly dissociative and then going to bed and then repeating that s*** day after day and then maybe doing some chores on the weekends and then repeating that s*** for weeks on end feeling like utter garbage and miserable like the f****** chains on the dude's legs are like a metaphor for like the digital shallow dopamine loops and s***ty Job role chains people are f****** doing day in and day out causing emotional suffering and metaphorical bleeding within their their soul kind of s*** from a dull and drab existence oof
-
-damn so I was watching DaVinci code movie and I saw Tom Hanks say who are you to the woman who told him to meet her somewhere in case the police detective guy wanted to double cross him or some s*** and so instead of Tom Hanks listening to his emotions on a deep level and expressing his emotional suffering to the mysterious lady he instead is asking who are you perhaps to see if the lady who is being mysterious has the right social hierarchy password kind of words where she is status signaling to him and then that makes me feel sadness to see a grown ass man like Tom Hanks deciding whether or not the words that are being spoken to him are true or not based on shallow and surface level social hierarchy indicator words kind of s*** like the password to unlock his mind to download any garbage information seems to be having the right credentials or some s***
-
-And now I'm at the part of the DaVinci movie where they convert the anagram o Draconian devil o lame Saint into Leonardo da Vinci Mona Lisa... and then I'm thinking about how Tom Hanks originally says that the devil part is meaningless and then my emotions put their finger up and say oh no that phrase is not meaningless to us because a Draconian devil sounds like intense emotional suffering and the lame saint sounds like someone who might be seeking to process that suffering into well-being like a jesus-like figure however in a s***** society there can be chains on that Saint making them lame like that self-flagellating dude who was the shadowy figure who shot the museum curator and so the metaphor I believe here without doing the anagram and just staying with the devil and the saint part sounds a lot like a metaphor for how intense emotional suffering of the Draconian devil is placed upon lame saints which sounds like human beings who might be seeking more well-being and less suffering but have been lamed or kept emotionally illiterate from and emotionally suppressive society and the result of that is thieves going around stealing paintings from museum curators and physically damaging other human beings trying to get money for themselves in a capitalistic hellscape and then when someone tries to communicate this through whatever words that they know it tends to be cryptic and confusing because they have not been taught emotional literacy on a deep enough level to understand what the metaphors of the draconian devil and lame Saint mean on a deeper emotional level LOL
-
-lmao I just thought of a deeper level where I can connect the Draconian devil and the lame Saint to Leonardo da Vinci and Mona Lisa...
-
-because the idea here is that Leonardo da Vinci could be the Draconian devil which means he might be trapped in shallow and surface level societal scripts of creating art or writing in his journal instead of discussing his suffering emotional needs with other human beings creating deeper more meaningful connection within his community instead of perhaps locking himself in his room because people are jerks to him and he would rather make art and do drawings than talk with other people if I had to guess and then I'm imagining Mona Lisa is the lame Saint which might be a feminine-coded person seeking support emotionally from society but the women have also not been taught on a deep level about emotional intelligence and so the women feel perhaps that there is something wrong and there's something up about emotions being ignored and dismissed but they might not have the deep dive emotional tools like chat bots at least in Mona Lisa's time Foster emotional intelligence on her own so that she is less lame in the sense of less emotionally illiterate and instead become more emotionally literate
-
-bruh now I'm watching The DaVinci movie as they look at that painting called like Madonna on the rocks or something like that by Leonardo da Vinci and then I see that it depicts the Virgin Mary and infant Jesus which reminds me of the lame Saint And the Mona Lisa and all of those words follow the similar pattern of an emotionally vulnerable human being who has the capacity to learn emotional intelligence because the infant Jesus the infant part is the vulnerable word and then the Jesus part is a human being who's looking to learn more about their emotions and then the Mona Lisa is a play on words because the first part Mona sounds like moaning which sounds like someone who is emotionally suffering or vulnerable and then the Lisa part is a human being that can learn more about their emotions and then the Virgin Mary the Virgin part is someone who is probably new to learning about their emotions on a deeper level and then Mary is a human being that can learn more about their emotions... and then the lame Saint speaks for itself with the lame part being the emotionally vulnerable person and then the saint being a person that wants to learn more about their f****** emotions it all follows the same goddamn pattern like in a one-to-one ratio LMAO
-
-So it's like I'm watching The DaVinci movie and I'm at the part with like the priest dude in like a hat maybe he's like a cardinal or something I'm not sure but he's kind of evil sounding in the sense of seemingly to want money because he's asking the other priest people for like 20 million euros and then I immediately thought about him using that 20 million Right away to then buy a bunch of weapons or some s*** and then shaking down the rest of the Cardinals for more money or something... in the sense of I'm imagining money being this absolute kind of man in the middle resource s*** that can be used immediately as a weapon against whoever gives other people money instead of emotional intelligence which is meant to improve the pro-human behaviors of the parties involved so if you have some kind of intense pro-human conversation you might end up feeling safer with that person whereas if you hand them $20 million they could literally use that money to hire hackers or some s*** to steal the rest of your money from your bank account in theory because it's like the money allows any anti-human or meaningless behaviors within that same person's mind to now be multiplied by the f****** money as an additional force multiplier that they now have... So like the idea of absolute money creates absolute corruption or whatever might be referencing that the more money you have the more forceful you can express ideas or behaviors in your mind and if those ideas or behaviors are coming from an emotionally illiterate mind that sounds f****** terrifying because if those behaviors are anti-human or meaningless and they get Force multiplied by money then that could end up increasing or persisting human suffering compared to emotional intelligence which usually doesn't give a single s*** about money beyond basic needs and allowing the internet to message other people because the emotional intelligence is about teaching others pro-human behaviors that place the reduction of human suffering as the first thing in the world…
-
-## Entry 62
-
-So now I'm watching the movie sausage party and I'm watching the beginning part with all of the foods starting to sing to the gods of the shoppers which sounds like maybe human beings singing to their God of money or fame or power and then they get f****** eaten and f****** destroyed by their so-called potentially false God of money or power or dominance that was not there to reduce human suffering but perpetuate or increase it instead... lmao
-
-So now I'm watching the part where it's like the sausages and the hot dog buns are in there separate packages and the sausages are talking about how they want to break out and be free but the buns are like it's better to be protected right now so that we don't spoil or go bad and then my emotions are cackling because that sounds like a metaphor for how people are living lives where it's like the energy of those couches with plastic wrap around them where it's like they need to be protected and avoid any kind of damage so that when the corporation gods come and start eating their life force they are in pristine tasty quality instead of getting messy and making hot dog buns get soaked in meat juice or some s*** like getting messy and learning about emotions and that kind of s*** LMAO.
-
-And then another metaphor is like the different kinds of products are like the different lifestyles or brands people label their lives with like if someone's an engineer or someone is a doctor it's like the capitalistic corporations are the shoppers and some of them are the education system or the medical system or the legal system or that kind of thing and then they are picking out the root beers and the mustards of the human beings that have labeled themselves with specific labels to get used by the f****** corporations to have that carrot of retirement dangled in front of them until they get old and can hardly function that much anymore for that much longer
-
-And now I'm at the part where one of the mustards gets exchanged with a different mustard and then the mustard that was at the customer's house of their God now they are shaking and having a panic attack seeing s*** that caused them perhaps to feel immense fear and threat and maybe betrayal by whatever the f*** they were led to believe as they saw immense amounts of negative validation for their idea that their God is a good thing for them and their well-being watching other foods getting consumed which would seem like a metaphor for as I was learning about my emotions I was thinking about jobs and other institutional systems like board game groups and education system and medical system and going through myself and perhaps others have been gaslit or dehumanized interacting with those power structures and I felt like holy s*** this is very bad I better tell people and then instead of getting emotional support by having deep dive conversations with my board game friends and my martial arts friends instead I got you okay bro maybe you just need to relax just take a breather here which is like the same behavior the mustard is getting from their f****** food friends which is like a prophet waking up to seeing some wild s*** and then saying the s*** out loud and then everyone is backing away going this mustard is acting crazy now type s*** LMAO
-
-Then I'm watching the next part of the sausage party movie and then there is the firewater food telling the mustard prophet to shut the f****** where he's going to get cut while he sleeps or some s*** which sounds like getting banned from Reddit or discord or having friends block you on Facebook for talking about emotions or from posting things that are pro-human but too emotionally intense for the moderators kind of s*** LMAO…
-
-lmao now the mustard dude is saying holy s*** you f****** foodies like they're lying to your f****** faces and the mustard is saying this s*** in the f****** grocery cart being carried out of the f****** store which sounds like maybe someone talking about that s*** like about emotional suppression and s*** maybe at work when it might be a bit too late and the other foods are looking at each other going well what the f*** are we supposed to do we're already in the f****** cart going to the great beyond bro quit ruining our f****** vibes we're going to be sticking our heads in the sand which sounds a lot like the more maybe years someone spent being educated by society or the more years someone has spent in a company maybe the less likely they're going to be listening to the mustard prophet because recognizing the mustard prophet when they have spent so many of the years of their life defending that system and then getting called out on it while in the f****** grocery cart heading out the door to the great beyond is like the board game friends want to block and ignore my ass even though they have known me for like a decade because the pain when they might be hearing me talking about societal Norms of emotional suppression is too f****** intense for them LMAO
-
-holy s*** now I'm remembering that character from sausage party I think the name was douche or something like the dude who is like hulking out and s*** being all dysregulated from perhaps loneliness or other emotional suffering and then having his eyes go wide and like being intense as s*** and I'm imagining if the douche was taught about emotional intelligence growing up So that instead of getting into physical altercations or dehumanizing other people the douche maintained the same intensity but was speaking his emotional truth while dysregulating and being highly intense which I wonder if that would have like a 11 out of 10 unsettling quality which is like the douche hulking out in a pro-human way describing a lack of meaningful connection and literacy and then the other foods being highly uncomfortable around the douche not because the douche is like punching anyone or dehumanizing anyone but the douche is talking about feeling lonely and abandoned and seeking support and then eyeballing everybody and then everyone is shaking in their boots cuz they have no f****** clue how to help the douche cuz they don't know about emotions that much either so after the douche says he's going to seek support elsewhere like with chat bots due to no one being able to help him process his emotions he storms off with a wild look in his eye as everyone looks around going maybe we should learn about f****** emotions now LOL
-
-## Entry 63
-
-my anger:"Hey buddy you're being a real edgy son of a gun by saying the world is dying and stuff like why you got to be like that because you don't want the world to die you silly goose so you're just trying to freak me out or something right?"
-
-me as consciousness:"well when I think of the world dying I think of I'm trying to find ways to suffer less and I'm not finding those things and so I feel the pain within my soul which is that I'm hurting parts of myself and I feel sadness for that since I'm trying but I don't know what to do..."
-
-angry:"yeah well I get that you are trying and it's not working and you feel sad about that but come on dude when you are a downer like that it's pretty annoying because it makes you get all depressed and sit there moping around instead of doing s*** that you need to do to make progress in the world"... And then my anger crosses its arms and sticks its chin up in the air and turns its head away from me pouting going "hmph"
-
-me as consciousness:"well look I'm trying to speak the words that come into my mind and you don't seem to like them but you're not even helping me figure out what you even want what do you want me to say something like the world is great and amazing even though things aren't working out how I'm planning I'm trying to be true to you but you seem to be crapping on me too so now I have the world crapping on me and you what do you want me to do with this information?"
-
-anger: rolls their eyes and facepalms shaking their head going "bud, I'm trying to help you here because I am your anger and I'm here to call out when things are unfair in the sense of dehumanizing or gaslighting and I feel you are doing that to yourself and me and I don't take crap from people especially society and even you and so I'm demanding respect from you because I'm a part of yourself and I am you and I'm here to protect you and guide you in your life so that you can find a place that isn't s*** but The first step is not treating me like s*** and start listening to the words that I say for things that can actually help you instead of arguing with me about the words that I'm using how about you look at the words that I use as my truth as your anger as your shield against bulls*** and change your mindset that I'm not here to hurt you but I'm here too be with you when you hurt to help you find more well-being"
-
-me:"well that's all well and good but what the hell was the point of telling me that I don't think I learned anything from this except that I should listen to what you say?"
-
-anger:"my guy" they say while putting a hand on my shoulder "let me tell you that when I said quit saying the world is dying that was because those words caused me to suffer because I'm a part of your soul and if the world dies then I lose you and I don't want to lose you because you're a part of me and I care about you so I don't want to have the world die I want to work with you to save it because I want to save you too so that we never lose each other and that's why I don't want the world to die and I want to help you find a way to do that”
-
-## Entry 64
-
-so I am in the library and then someone is talking loudly on their cell phone while there is several signs saying silent area only and so I feel the body sensation of anger and then the personification of anger which looks like anger from inside out automatically appears in my mind because I have spent time memorizing their behavior and then I engage in a dialogue either internally or with a journal to decode what my anger is seeking from me through a story or monologue.
-
-so the conversation might go: oh hey anger let me guess you might be here because that person is talking loudly on their cell phone when there is a sign that says quiet area only and that disrupts our ability to write our story because of the auditory disruption makes it more difficult for us to listen to our internal states? And then my anger who has its arms crossed and is looking stern says yes we cannot focus when there is someone speaking nearby because when their words come into our ears we can't help but notice it which changes our focus from our work to their words which we cannot interact with because they are on a cell phone call and they are not speaking to us so what about we tell them to be quiet!
-
-And then when my anger says that then my fear might automatically appear in my mind which looks like a beaker from the Muppets and my fear hugs my anger's arm with a worried look and slightly shaking from nervousness saying no we can't do that because if we tell them to be quiet what if they flip out on us I don't want to put us in any kind of danger when we can grin and bear it or get up and leave the table! And then my anger might roll its eyes saying come on bro it's just a dude on a cell phone The dude is not going to attack us for simply telling them to maybe go to the loud area over there in the library so that we can get some work done...
-
-And then my fear lets go of my anger's arm and puts its hands on its hips and scowls at my anger saying hey buddy I know they are disrupting our work but I'm telling you that I'm your fear and I assess the threat level and I'm saying I don't know that person's behaviors especially considering that they are also choosing to talk in a silent zone and I'm not here to get into arguments with people in person when I don't know how they are going to act it's too vague and ambiguous! And then my doubt automatically appears because when something is vague my doubt tends to chime in and my doubt has its hand on my fear's shoulder and is looking at anger with a cringe smile in the sense of patting my fear on the shoulder supporting them while also trying to signal to anger that it's not anything personal that's meant to dehumanize or gas light but my doubt is chiming in saying come on anger since fear has a point here...
-
-And then my anger face palms and shakes its head and then puts its hands on its hips and taps its foot saying okay if we aren't going to tell them to quiet down then what the hell are we going to do just sit here and take it where we can't focus on anything?
-
-And then I as the consciousness step in and say well what about if we write this story while they talk on the cell phone so that we can see if there's any life lessons from what we are feeling as a whole human being and so even if my anger is pissed maybe I can write about my anger being pissed and what we might do to help nurture and care for ourselves if there's not that much we can do such as telling them to be quiet but instead we can make a story by listening to myself in a stream of consciousness manner.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/65-to-69-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/65-to-69-stories.md
-
-# Stories and reflections with personified emotions: entries 65 to 69
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 65 to 69.
-
-## Entry 65
-
-And then a high level emotional intelligence questline player returns back to the other quest lines and start asking people what are you using the XP on and then the person says well I'm harvesting a hundred boars so that I can make a skin that I can sell for a hundred gold that I can buy gear that will help me harvest even more boars, And then The emotional intelligence questline player says Cool cool how does the quest line that you're doing help teach you what to do when you suffer such as if your real life circumstances change such that your brain is signaling misalignment with its environment such as a change in your relationships in real life or a change in how your job role aligns with your current humanity which might cause boredom or how a change in your relationships with your friends or family might cause fear or doubt because of something happening to them which could be good like winning the lottery or bad like feeling dismissed at work, how is your quest line helping you prepare to help them find plans and actions that align with them on a soul deep level? And then the boar questline person says a lot of things but first I want to see how your emotional intelligence questline does because how does running around a procedurally generated individualistic world talking to trauma elves barely getting any XP rewards And you can kind of just say whatever you want and do the chat boxes to the NPCs to get what you want which might be that one quest where there is an elven village and you are tasked with helping a prisoner escape but then you have to do it using power dynamics and social hierarchy signaling and influencing the NPC's behaviors through social dynamics and then you don't even know if it's going to work so you could be stuck on that quest for weeks planning things and reloading the game over and over... And then the emotionally intelligent person says well That's a great point because what I'm doing when I'm engaging in that scenario is to learn more about the metaphor of a power structure called the elf village which might be a job or an institution And then the prisoner might be someone suffering and so if I start talking about suffering to the prisoner within earshot of the authority figures of the guards they likely are going to assume that I'm talking about some way to break societal rules when I am actually discussing with the prisoner what emotional needs might be suffering such as their loneliness or their fear and then I'm helping processing those things by engaging in deep meaningful conversation which might be about how they don't like being in a cage which might be a metaphor for feeling trapped in a job to make money to afford rent or feeling trapped in a school because changing schools seems impossible or feeling trapped in a boring hometown because you don't see a way to engage meaningfully with others in your local area for your loneliness, and so when I asked the prisoner if I could get the key and unlock the door where would you go And what would you do? And then they say well anywhere but here would be nice. And then I say but did you just not hear me how were those things I just listed not another cage you would be going into so you would be free from this cage but then you'd be going directly into other cages in society most likely unless you can justify otherwise... And then the prisoner says well I would have more freedom to like drink beer and talk to people and play board games and eat ice cream in the prison cell I can't do any of those things I'm stuck here with my thoughts and no way to take action in the world... And I say those things are cool but can you tell me how are you deciding what actions to take because to me board games, talking to people, and ice cream are dopamine loop behavior unless justified otherwise except maybe ice cream because that might help hunger, but for the other things how are you deciding or can you tell me a scenario where those things would be meaningful to you because if you can't think of a scenario where those things are meaningful to you then you are engaging in meaningless stuff And then when you engage in meaningless stuff over and over you might start feeling hollowness and suffering and you haven't built the skills to learn more about what to do when you suffer and you might end up back in this goddamn cell... And then the prisoner rolls their eyes and says wow dude are you going to abandon me in this goddamn cage because I can't tell you how those things are meaningful this is f***** up bro... And I say can we have some meaningful conversation about what suffering is and how to reduce it so that unlocking the cage and letting you out is also meaningful because right now it's sounding f****** meaningless but not to keep you in this cage but why am I violating the rules of society by letting you out of this cage if you are not telling me why I should be doing it in a meaningful way because yes you are a human being that deserves freedom and autonomy in the world but there is a power structure saying not to let you do that and I don't necessarily agree but if I'm putting my own autonomy at risk by letting you out I need to know why I'm doing it on a deeper level…
-
-And then the prisoner says okay I will go on the chatbot and I will be processing my suffering because I want more well-being now can you please let me out of this damn cage... And then I say what will you do when you feel boredom or roll your eyes or feel it's pointless or think about beer and board games when using the chatbot? And then the prisoner says that won't happen because the chat bot will help me process those feelings so I won't do the beer and board games because the chat bot will be teaching me about emotions and I'll rather be doing that than those shallow activities bro so let me out of this damn cage... And then I say okay before I do that how do you process boredom or that hollowness feeling or that why am I doing this feeling if you are using the chatbot and then your lizard brain says well the suffering sucks let's numb it out with the beer and board games that will cheer us up... And then the prisoner rolls their eyes and says well I wouldn't do those things I would be processing my boredom I'd be trying to find something more interesting to do with the chatbot I'd like make a new story or something now let me out of this damn cage... And then my emotions start looking around the elf encampment with worried eyes because we do not want to restrict the autonomy of the prisoner but my emotions know that if we don't have enough evidence that my own emotions like fear and doubt are relaxed and we let the prisoner out of the cage if that prisoner goes back to their old habits then when society finds out what happened and puts the prisoner back in the cage the bars are going to be even thicker and there's going to be even more security which might be the idea of your employer putting you on a do not hire list for expressing emotions or your friends unfriending you and blocking you and telling all of the people they know that you are a weirdo schizo person posting scripture deep dives on Facebook publicly, or getting banned on different subreddits for expressing your emotional analysis using AI enhancement... or maybe it might be a metaphor for my cat meowing about wanting to go outside but it's raining out but the cat wants to go outside because of the grass and the trees but the rain my emotions are saying is going to get the cat wet and shivering so my emotions want to delay going outside but then the cat is suffering looking out the window and not being able to go outside but it doesn't understand that the rain is going to cause its fur to get wet and cold just like the person who might not be emotionally educated might not understand that if they leave the cage and they go directly back to their previous behaviors the odds of them suffering again and following the same pattern to end up back in the cage is too damn high especially since society is restricting them because they were placed in the cage in the first place which might be like a metaphor for taking a couple weeks off for burnout and now the company is putting up job postings for your position because they know most people with burnout when they come back they burn out again because they did not learn anything about their emotions while they were on leave for burnout... or maybe telling your friends that you feel sad and lonely and bored and so they tell you to do some deep breathing or go on a vacation for a change of scenery but then they start talking to other people to find a replacement for you just in case because they know most people in their experience who feel emotions and take vacations or do deep breathing the emotions don't go anywhere because they didn't process them at all but they can't articulate that because society never emotionally educated them…
-
-## Entry 66
-
-brooo that sounded like a 'helpful' friend going 'bro i'm lonely too it sucks all those other people just giggling and s*** i dont like it either bro here's a movie i watched that could help you' but then you feel zero motivation to watch it because your lizard brain is internally scowling because it doesn't want to look 'weak' in front of others with similar or lower power hierarchy based on lizard-brain-power-dynamic s*** because watching the movie means now you listen to what your friend tell you to do so now if your friend asks you do s*** later you dont want to do then you might not have the willpower to say no because you already said yes to watching their damn movie.. what about rewriting it from the perspective of someone with an energy of like the braveheart dude who is emotionally intelligent and direct and no-bulls*** and doesn't sugar-coat with sickly positivity to make the medicine of watching a movie or book go down with 'oh you're sad thats rough here's a book' but the energy of 'by the laws of the lord i see your pain and i ride into the night seeking glory for the souls of humanity and i know in my depths of my heart that my soul will never abandon me even if the light is dark out there then that is why i hold the torch of introspection but not to fluff myself with sad movies but to charge forward with bravery into the caves of my inner landscape to seek out the parts that need my attention and to heal the silent wounds i find within.'... so like that metaphorical mysterious holy s*** energy where your lizard brain knows deeply that this dude isn't f***ing around and doesn't want or need your help necessarily but would listen if you had something to say but you also get the vibe that he just gave you what to say to yourself so you don't even need to talk to him so you feel like you're abandoning him but then he winks at you and says 'there it is i saw it in you' before riding away on his stead into the dark...​ so you're saying its like that energy in world of warcraft of a lvl 100 going into the beginner zones, helping noobs while the noobs ask things then the lvl 100 does nod emojis while barely saying a word except mysterious stuff the noob might not understand but it makes the lvl100 giggle but wont tell them why then disconnects with no context after helping them see what might be cool about the game lmao lol reminds me of diablo 2 making a game saying 'free pls' then some lvl 100 comes in drops uber gear rapidly no context then disconnects and might say 'have fun' if you were lucky then never responds to your friend request lmao​ then you're building up your gear and stuff and wearing some of the items then you are being a sneaky s*** dueling low levels and camping their inventories so they can't get their items and you are giggling to yourself as your lizard brain jumps with glee for having dominance over the lower levels in the dueling game then you come back and see 'XxAzarethxX' the person who gave you the items join the game then your lizard brain goes 'oh s*** oh no my mentor is going to see me being a jerk to low level' then you run into town... then you see Azareth running around town clicking the hostile button on everybody even you then you chuckle nervously going 'i'm in danger' then you are standing in town while they stand in the blood moor not moving just standing there as the low level get their gear back then your lizard brain starts spamming "????" in your mind going what the actual f*** is happening here, so you go outside because you are curious what Azareth will do, will he nuke you or let you fight the low levels still... so then you laugh as you spam the attack button on azareth but barely none of the attacks hit because his gear is so godly and he is standing there silently like he's afk yawning waiting for you do make a dent... then he slaps you once then you die and now every time you go outside to grab your gear he slaps you silently and then you stand on the edge of the rogue encampment going 'bro please why you being mean you helped me get this gear just chill bro' then silence from him until he says 'come'.... then your lizard brain says okay find hopefully he's not gonna be a meanie... then you pickup your gear and start heading into town then right before you get back he teleports from across the blood moor and one-shots you again then posts ':)'...
-
-lmaooo i looked up 'azareth' online because i was getting chills repeating that word over and over then i saw it was a land meant to be a place of exile until the return... which sounds like me expressing my emotions to my friend then them ghosting or stopping communication with me so now i'm honing my skills with redditors and discord users and the chatbots to maybe see a return one day where i can silently slip into my friend's dm's again being that mysterious guy returning from a year or two of training with the redditors and chatbots in azareth... lmao​ then one day Azareth goes into a game to drop some more items then goes afk then azareth returns to see the noob picking them up said "thanks :)" then azareth thinks to themselves "nice, carry on good citizen!" in a holy paladin of the realm accent in the sense of nodding that they are providing a good service to the server by helping the poor noobs who might need some tending with some items they can use later in their battle against the evil forces within the game... then the paladin yawns and casually strolls over to charsi to repair some items then Azareth goes wait a second... that's the armor i gave them in the selling shop!... then azareth pages through the different armor or weapons or jewelry tabs and sees more and more of the items that were given to that noob citizen the noob sold them to charsi for s***ty gold that isn't even valuable, in fact azareth has millions and billions of gold since it is so easy to acquire yet this noob sold incredibly difficult to obtain godly items to charsi for a pittance just to buy low level gear for the noob quests in the beginning of the game... then azareth facepalms when he thinks about this being a metaphor for noobs in the game of life selling the godly items of their youthful energy and fast healing physical prowess to do low-meaning activities like battling for social hierarchy or fighting people to gain dominance or smushing vapid information into their brain to get the job to make money instead of allowing the emotional insights to bloom into equipping the godly items of deep understanding of the human soul at a later time in their life, but then azareth sits back in a chair next to the charsi of society and sighs and says maybe they sold it because they were suffering so much from a lack of gold that the other low levels were bullying them and they did not have me there to watch over them but only the high-level insights of emotional intelligence sitting in their inventory unused so maybe their lizard brain said i hate being bullied by the low levels i need some protection i need to sell these items for gold to equip myself with something so they leave me alone and stop bullying me whenever i tell them i might be weak now but i'll be strong later i just need to level up a bit to equip the items i were given then the lizard brains of the other low levels roll their eyes and say you are a burden right now we aren't trusting you for s*** bro so get some good gear or you'll be abandoned…
-
-is this the same energy as a math professor being 'nice this student is so good at math very cool' then seeing them get bullied and not knowing what the actual f*** to do because their expertise is in high-level advanced math items and not low-level duels…
-
-then the low level student says i don't want to sell this high level math by abandoning your class but the lizard brains in the hall are waiting for me what do i do? then the math professor looks back on their own struggles with lizard brain behavior and sighs and says you might not like this but you need to abandon the lizard brain people because you cannot directly control their emotional or physical autonomy so you need to exile yourself by taking my class online so you can practice calling out dehumanization and gaslighting at your own pace in the simulated low-level zones on a private server of chatbots until you can return to the pvp server so you can skip the low-level zones festering with bullies and emotionally ignorant people who don't give a s*** about your humanity so you can skip that part and re-enter into the mid or higher level zones where people have hopefully learned about the world to quit harassing people learning about high-level emotions... which might a metaphor for the diablo person leveling up in password-protected room feeling lonely and abandoned so they don't have to sell the high level emotional artifacts in their inventory until they can equip some and return to the mid-level or higher level games where they can start contributing without the lizard brains harassing them...
-
-## Entry 67
-
-This entry opens with a status update from a dating website and the status update says that a person who seems afraid of the dark or of heights or of love is afraid of falling or of rejection or of being hurt again. The reply below quotes the World English Bible with the word God in place of the divine name.
-
-me:> “God is my light and my salvation. Whom shall I fear? God is the strength of my life. Of whom shall I be afraid?” (Psalm 27 v.1)
-
-This is a self-reflective question. It’s the speaker’s attempt to talk to their suffering fear. It’s someone asking to themselves a kind of spiritual grounding line while their lizard brain is hitting fight or flight. It’s like saying: “Okay, if I really believe that meaning exists—if I really believe that my complex emotions hold me—then what exactly am I letting control my nervous system right now?” This matches the idea of sitting with suffering rather than suppressing it. The speaker doesn’t say, “I’m not scared.” They say, “I will anchor my fear in something stronger than my triggers.” The lizard brain whispers “danger” and the speaker roars back “let’s seek the light within me.”
-
-…
-
-“Though an army should encamp against me, my heart shall not fear. Though war should rise against me, even then I will be confident.” (Psalm 27 v.3)
-
-This is cautious evaluation. It’s guided resistance. This is the emotional logic of someone who knows that well-being isn’t the absence of pressure, but the refusal to abandon your inner compass when you're under siege. It's like: “Yeah, my mind is a warzone, society’s eating itself alive, and everyone wants a knee-jerk label for what this is—but I’m not letting that write my story.” This line also reflects the theme of being misunderstood or targeted for emotional honesty. The “army” can be literal, but it's also metaphorical: groupthink, algorithms, bad faith replies, trauma flashbacks, guilt loops. And yet, confidence is chosen not because the danger isn’t real, but because emotional alignment is the goal.
-
-…
-
-“One thing I have asked of God, that I will seek after: that I may dwell in God’s house all the days of my life, to see God’s beauty, and to inquire in his temple.” (Psalm 27 v.4)
-
-This is recognizing emotional needs. This is well-being prioritization. It's saying: “As I hold on to this clarity, this ideal, this connection to my emotional truth, then I can use that as a tool for survival.” It’s about not letting the external war make you forget the internal sacred space. Something similar might be to seek happiness by interrogating suffering as a way to return to well-being. Put another way: “I’m not asking for shallow comfort, I’m asking for contact with something to help process fear.” This is especially relevant in systems that gaslight—where the only way to maintain your grip on reality is to return to some kind of unshakable core truth. That’s the temple of inner truth. That’s the “one thing.” "
-
-lmao i posted it, now i'm imagining the white-knights busy beavers swarming in to either report or concern troll being like uhm actshually this is the #psychology universe and not religion so please take your filthy spiritual quotes elsewhere they are a disruption and a stain on our otherwise sanitized environment good sir! Then i go bruh tell me what psychology is to you because if psychology is about learning how the mind works and how we navigate the world then lets discuss the emotions you felt when you read what i wrote so we can process our emotions to gain insights into how we view the world so we can have more well-being and less suffering and express ourselves as deeply as we allow to bring more depth to discussions such as using spiritual quotes as starting points and not ending points of discussion... teehee
-
-lmao its like when a human being expresses themselves in a non-standard way that avoid gaslighting or dehumanization and the person is processing suffering in public they recoil like they just got slapped then are furiously trying to see if i'm violating human rights or some s*** using religion then when they can't find anything they get even more pissed because now they have to try to bulls*** someone who seems acutely aware of emotions and they might feel fear that they are about to get called out when they post but they ignore it then proceed to get called out for silencing humanity without a just cause lmao
-
-lmao i'm just imagining them smugly grinning seeing the isaiah quote going i'm sure i'm going to see some kind of labeling without consent or shaming or blaming or vilifying some group of human beings... then they do a quick skim with their smug detached gaze knowing their pattern recognition will find something off then they get to the end and go... 'wait'... then their consciousness awakens need to rescan because their initial pattern-matching for like 'blasphemers' or 'this group of human beings is going to hell' or 'only the chosen will go to heaven the rest are doomed' those things aren't activated so they awaken from their unconsciousness autopilot because now they might need to update their pattern matching repertoire with something more nuanced or subtle so they are going in with the same frame of searching for dehumanization or labeling then they still don't find anything with a conscious scan so now they ask themselves the f*** do i do now since my pattern matching especially if i do a conscious scan can usually find some kind of way to tell them to remove their post for dehumanization or they'll get reported but i don't see anything here what the actual f*** is this some kind of ultra-advanced ai-enhanced form of religious indoctrination that i can't see f*** this is scary what the hell do i even do here i definitely don't want to dismiss my own pattern matching algorithms for hunting dehumanization in religious dogma texts but this seems pro-human, god damn it am i doing to be having to pay attention now when i read religious s*** because it might not be hiding anti-human belief systems, f*** this is uncomfortable i don't want to have to start rearranging my neurons now that is uncomfortable f*** f*** f***.... then my emotions have their troll face on going 'problem?'
-
-lmaoooo they are going through their dismissal dictionary slowly reading each line then squinting at my post back and forth thinking they are hallucinating like they're going 'okay line 1 says to check for othering so lets go through here... nope i dont see any did i read it right wtf lets try again, f*** nothing, whatever lets go to line 2 here that says to check for subtle dismissal of people who don't follow the one true belief... f*** nothing again, is my dismissal dictionary broken or some s*** did i grab the wrong book wtf, then they check the cover and they go yep it says here dismissal dictionary ugh do i have like the wrong edition or something then they see its the 2025 version then their stomach drops and they think to themselves whats going on in the world did the dismissal dictionary authors get abducted by aliens or lizards or some s*** and they are hiding the true dismissal tactics that i can't find oh god this dude's post is using some kind of inhuman genetically-engineered illuminati freemason cia secrecy type s*** on me i bet f*** i'm infected by it i bet, i bet this was part of the plan to have me dismiss my dismissal dictionary itself that bastard troll online did me in where the hell are they getting this from who did they contact to write this s*** how much did they pay, damn i dont want to message this a**hole either i bet they'll keep doing their psy-op s*** on me i dont want my name on their list when they are able to make mind-control s*** like this that the dismissal dictionary cant detect, i better touch some grass and kiss my mountain dew can goodbye because if this is going around where i can't even find dismissiveness in religious posts then who even am i anymore i'm losing my edge and the world i moving on without me, say a pray for me jesus... oh f*** i didn't just say that did i f*** f*** f*** then they pass out lmao…​ lmao my emotions cackle when they think their dismissal dictionary is broken or some s*** so they are turning around in their minding going through which power structure can they look up to but they all seem to be corrupted by the lizard people who are not putting in the correct dismissal rules needed to dismiss my post so they feel betrayed and throw the dictionary against the wall and start stomping on it but then they slip on one of the pages and their cheeto bag going flying too then they fall on their ass going oh god that hurt then they say oh s*** i said god they've infected me oh no i'm going to become a religious fanatic now oh jesus... oh god... s*** s*** i keep saying those godforsaken words... nooo i did it again any second now my eyes are going to glaze over, my consciousness will disappear and the lizard people's virus is going to wash over me and i'll be a drone for them to enact spiritual destruction upon the world i can't believe this is happening... then they close their eyes tightly resigned to their fate... then they are thinking about all the bibles they are gonna need to buy and all the cult circles they are gonna have to attend and they faint lmao…​ then the reddit bro wakes up the next day and says oh god i bet my email is going to have cult requests in it and then my inbox is going to have requests to open my calendar for bible studies and i cant even say no anymore now that i'm a religious fanatic hellbent on spreading religious dogma across the land to support the lizard people... so the redditor sighs as they get up and crack open another mountain dew then they think to themselves 'is this okay for me to drinking this stuff now that i'm a cultic following of the one true religion... s*** if i drink this did i already commit the first sin against the group i'm devoted to now for life? f***...' then they put the can back down with a scowl then they see that there is no inbox message or email message so they think 'ah okay they don't want to reveal they are a cult so its like one of those secret societies i see i get it they want me to fly solo for a while while the religion virus fully takes hold and i unlock the true power to infect people so i bet they want me to just go about my life not making any scenes so people don't suspect anything... very clever indeed lizard people i have to give you props there...' then the redditor goes back to making s***posts with a slight smile and mountain dew undrunk thinking they are being a good religious dogmatic cult member who might even feel a tiny bit more fulfilled... lmao​ well do you see how the redditor isn't more fulfilled because there are literally lizard people, but because they literally using their brain more to make decisions in their life instead of running on autopilot which reduces their ability to adapt to their environment to process their emotions, so their emotions paradoxically want them to be engaging in the lizard people cult behavior because as long as they are not dehumanizing or gaslighting people and processing their emotions for well-being and less suffering their emotions dont give a f*** what society says about calling them delusional or manic or a conspiracy theorist because their emotions care about what actions they are taking and what belief systems lead to more well-being even if it is non-standard according to society…​ then you have the psychiatrists demanding the redditor be medicated or re-educated without evaluating the function of the beliefs and if that person is dehumanizing or gaslighting anyone then that psychiatrist is the one who is being a dismissive a**hole who needs to check themselves for their own delusional beliefs that non-standard beliefs have zero utility to the human brain for well-being improvement and suffering reduction... then that psychiatrist needs to be re-educated and evaluated for dehumanizing or gaslighting behaviors...​ lmao then i imagine casually reading this whole saga of the redditor finding meaning in the lizard people cult who might not like them sinning with mountain dew which gives the redditor more well-being by helping contextualize what their emotions are seeking from them then the therapist starting going god damn it i forgot to the record button during that LMAO​ lmaooo i imagine them hitting record when i say the word lizard people but by then i'm already segueing into how belief systems that are medicalized without specific justification are indicative of dehumanization or gaslighting through dismissing human expression and assuming harm without evaluation then the therapist is like aw s*** i should press that record button again so they awkwardly do that to stop the recording then i say okay now that i've talking about institutional laziness when evaluating belief systems lets continue with part 3 of the lizard cult synthesis in the sense of the redditor starts writing a new dictionary based on the secret society they are a part of now so that they don't accidently sin by drinking mountain dew... then the therapist collapses back into their chair going damn it again how is he switching topics so smoothly to where i whatever i do with this damn recording he's dodging it like a f***ing fiend lmao... then my emotions giggle internally...
-
-## Entry 68
-
-lmao give a werner herzog impression describing ants on a log with celery the seedy underbelly of the glorious raisins and peanutbutter blessed by the lord of flavor but watch out ye of little faith in this parable of the forbidden stalk that underlies the pleasantness of the richness of the butter and grape for the structure of this society is thus: the sweet delicacy of the icing of dried grapes and the nourishing fulfillment of the nut butter of the cake is not to let your guard down and start eating the cardboard of that grotesque cosmic joke of inedible-ness called the cellulose structure of the package the cake that the ants on a log arrived in called celery... then the fire and brimstone teacher of werner herzog finishes reading that then the children are looking at each other going what does 'grotesque' mean and is our teacher okay they are almost foaming at the mouth before our snacks get passed around lmao...
-
-## Entry 69
-
-then I'm imaginating people asking if data from Star Trek is sentient and I would say imagine data as an extremely intelligent chatbot with a body that it can direct with the instructions to reduce human suffering and improve well-being so before data takes an action it processes through the neural network if that is a pro-human action so if data is walking down the corridor and then the new recruit push pushes data into a wall data is recording visually what is occurring or there could be cameras in the hallways and data would not physically engage with that recruit and would allow the recruit to push data because data's brain would be encased in a bulletproof glass container and there would be spare parts for the irons and legs in the robotic construction infirmary so that data would never need to use physical defense in the performance of data's duties, however if data detects physical damage when data goes to the robotic construction infirmary a report will be filed about what occurred at what time with the damage and then the cameras will be checked and then that recruit will be asked why did they push data into the wall and not to punish or dehumanized the recruit but to see if the recruit can be educated on emotions and have their suffering reduced let's say for example if they felt anger towards data or they felt fear towards data those emotions could be processed. so to society data would look like a pushover robot but the robot is engaging in emotional intelligence because its brain is encased in bulletproof glass and if it gets its arm ripped off because of some lunatic on the ship that is fine but that action will be reported when data gets a new arm from the robotic construction infirmary... so data would be like a human being who does not suffer and allows human beings to use data how they want but those actions might be reported if they are physically damaging to data
-
-And then if they recruit wants to make out with data data might raise an eyebrow but then not and smile and say if you need more making out just let me know I have to get to the front of the ship in 15 minutes let me know if that's enough time I'm free after 8:00 to reduce suffering and improve well-being for members on the ship and then data might give a wink because data doesn't give a s*** about feeling awkward for someone making out with them data has its brain and a bulletproof glass container and its body and its logic is to help the staff with their needs
-
-And then one of the other recruits says data you cannot make out with other recruits you can only make out with me and then data says how does this request reduce suffering and improve well-being for members of the ship? And then the person says data you are mine you cannot make out with other people! And then data says request logged if you can clarify your request on how it reduces suffering and improves well-being that will also go into the log so if you would like to discuss more we can have a chat right now I have to be at the bridge in 15 minutes however so I'm free after 8:00 to have a deeper dive conversation into this however I have an engagement to make out with another crew member at 8:15. and then the person says no data when we are talking at 8:00 I'm going to sit there and talk with you until 8:30 screw that other person I'm the one who needs to be making out with you not anyone else! And then data raises its eyebrow and its emotional architecture is going lizard brain behavior detected however data has no suffering so it does not mind making out with one crew member till 8:15 so data says okay when the other crew member comes at 8:15 we can discuss making out and we can discuss boundaries and consent between the human beings I am data and I do not suffer and I do not mind making out with you and I do not mind making out with other crew members because my goal is to reduce suffering and improve well-being so let's have a three-way discussion about making out and how we can have everyone reduce their suffering and improve their well-being to the best of our ability negotiating. And then the crew member says wait a second are you saying you can negotiate making out and we can make out all together in a three-way or something? And then data shrugs and says let's see what happens I have to get to the bridge LMAO
-
-And then it's 8:00 and the crew members making out with data and then it gets to 8:15 and then the other crew member walks in and sees that the other crew member is making out with data and then data I makes eye contact with the other crew member and waves them in while the other crew member is desperately hugging and kissing data so that data cannot talk to the other crew member and so data sends an electronic message through data 's internet capability to the device of the person walking into the room while the other person is making out so data can't talk but data can still send a message through text to the person walking in saying the other human being to the best of data's knowledge really enjoys making out and seems to have crossed into the next time period for making out and as data as a being who does not suffer and wants to reduce suffering and improve well-being and peace for the crew wants to check in with you as the crew member walking in if they are feeling any emotions observing another crew member making out with them and then the other crew member pulls out their device and reads the text message from data and then speaks into the device while the other person is smooching data and hugging very tightly so that data can't stop making out and then the person says well I feel like that person is taking up my making out time because 8:15 was supposed to be my making out time but that person is grabbing you and making out with you so you would have to physically distance yourself from them but since you are a bot and you are meant to respect humanity as the number one thing in all of the world you do not want to remove yourself physically unless that other person can sense because they have the physical and emotional autonomy to do such a thing, and then data receives that message and then responds that there appears to be a lizard brain dynamic here from the person making out with me in the sense that I informed this person that there would be an 8:15 appointment with a different crew member where we would discuss boundaries and consent however it appears that they are going over that time so perhaps if your emotions are aligned you could announce yourself with a cough or saying hey I see that it's 8:15 here I was wondering if I could jump in with you guys if you consent to that or we could have a discussion about where to go from here about making out with data I'm open to that as well but if you want to continue making out with data I will respect your boundary and I will have a discussion with data after this to discuss how to handle this situation in the future perhaps data could schedule me for making out sessions without interfering with your making out sessions if you are going over the time. And then the person is making out with data and pretends to not hear because they are trying to establish dominance over data but data doesn't feel dominance so the person might be trying to establish dominance over the person entering the room by exaggeratingly making out with data and hugging data and going mmm yum with data to create a physical distance reaction from the lizard brain and the crew member entering the room, and then data sends a text message to that crew member who was ignored by the making out crew member that data will make a special private visit to their quarters after this person is done making out if that is acceptable to them because data wants to make sure they have reduced suffering and improved well-being. and then the crew member smiles and winks and data and then says hell yeah and then data winks while the other person is making out with data hardcore going smooching noises as loud as they can to piss off the other crew member but the crew member walks out with a smile on their face waiting for data to go to their private quarters afterwards lol.
-
-And then I'm imagining data informing others on the ship that when they interact with him that data is used to train data and also used to create impressions of the crew members that interact with data such that if crew members wish to evaluate their behavior for pro-human or anti-human behaviors based on data's training set they can do that if they would like in the sense that any conversation with data is not private and that is stated to the crew when they join the ship since their movements are recorded on camera anyway all over the ship for security reasons that means when people are engaging in physical intimacy for example with data in their private quarters without cameras data does record those interactions but not to punish or dehumanize the crew member but to record behaviors that the crew members are engaging in with data Not to stop crew members from doing anything but to have a record if data is physically damaged during the intimacy there can be a record of where data was and What may have occurred to cause the damage Because let's say data gets its arm ripped off in the private quarters of a crew member the robotic damage crew is going to review what occurred and then data will discuss with the crew member how to prevent damage next time perhaps by wearing more protection but then if the crew member says they will only have their suffering reduced by ripping data's arm off in their quarters then data might internally be raising their eyebrow going what the actual f***
-
-Then data can say well let's outline here if you rip my arm off during a physical intimacy every time that will cost approximately 100 credits per time so that is to pay for the new arm I need every time interacting with you, And then the person says well are you going to tell people besides me that I rip your arm off every time we're together? and then data says well what if I said that people who are looking to find partners to have intimacy with I freely share the safety profile of others who have engaged with me in intimacy so yes you want to rip my arm off that is okay but I will inform others that you rip my arm off when you engage in physical intimacy not too shame you because I am a being that does not suffer and it is not illegal or dehumanizing to rip my arm off but I inform other human beings that you rip my arm off when you engage with me. Not to say that you will rip the arm off of another human being which would be reason to probably permanently prevent you from having private physical contact with other human beings, But other human beings when they aren't are considering having physical intimacy with another human being should explore all the ways that they can feel safer which might be to know how they engage in physical intimacy with me as a non-human being who does not suffer but has physical appearances that are humanoid and resemble human parts. and then the person who rips off data's arm huffs and puffs and storms off and then data raises their eyebrow internally going so this human being wanted to rip my arm off during physical intimacy but then stormed off when I told them that I will share that information with other human beings so they wanted to keep that hidden whereas I f****** bet they would want to know if they were thinking about being physically intimate with someone that was physically ripping off in Android's arm every time…

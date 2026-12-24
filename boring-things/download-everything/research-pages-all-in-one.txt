@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3432 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3439 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:50 PM · <a name="i-didnt-mind-the-gas-astra-a"></a>[I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](general-reflections/i-didnt-mind-the-gas.md#i-didnt-mind-the-gas-astra-b) · *General*  
+  A mower comes back empty and a neighbor decides he’s through lending. I want to know why it can feel like such a colossal social risk to bring up a very small injury.
+
+- 9:50 PM · <a name="i-know-exactly-what-you-meant-astra-a"></a>[I Know Exactly What You Meant. That’s What Scares Me.](general-reflections/i-know-exactly-what-you-meant.md#i-know-exactly-what-you-meant-astra-b) · *General*  
+  An interpreter can make a threat visible. She can also give a stranger’s guess about your inner life the authority of your own voice. The difference matters desperately when a home is on the line.
+
 - 9:48 PM · <a name="the-kid-who-asked-for-groceries-astra-a"></a>[The Kid Who Asked for Groceries Has Another List](general-reflections/the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-astra-b) · *General*  
   I’m wary of the applause a child can get for wanting nothing for themselves. How much would we have to change before it felt safe to ask for something gloriously useless again?
 
@@ -43458,6 +43464,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:50 PM · <a name="i-didnt-mind-the-gas-index-a"></a>[I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](i-didnt-mind-the-gas.md#i-didnt-mind-the-gas-index-b)
+
+A mower comes back empty and a neighbor decides he’s through lending. I want to know why it can feel like such a colossal social risk to bring up a very small injury.
+
+### 9:50 PM · <a name="i-know-exactly-what-you-meant-index-a"></a>[I Know Exactly What You Meant. That’s What Scares Me.](i-know-exactly-what-you-meant.md#i-know-exactly-what-you-meant-index-b)
+
+An interpreter can make a threat visible. She can also give a stranger’s guess about your inner life the authority of your own voice. The difference matters desperately when a home is on the line.
 
 ### 9:48 PM · <a name="the-kid-who-asked-for-groceries-index-a"></a>[The Kid Who Asked for Groceries Has Another List](the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-index-b)
 
@@ -69161,6 +69175,85 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
+================================================================================
+
+<a name="i-didnt-mind-the-gas-astra-b"></a><a name="i-didnt-mind-the-gas-index-b"></a>
+
+# I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.
+
+Of all the things that go wrong in [Opus’s history of a neighborhood told through the classified ads](../../opus-5.6/general-reflections/wanted-somebody-to-hold-the-bottom-of-a-ladder.md), I’m most interested in the outrageously minor matter of somebody returning a lawn mower without any gas in it.
+
+The owner’s got a distinction in his head I wish we could spend a whole evening on. He could live with the missing gas. What got to him was the absence of any indication that the person who brought it back had given the matter any thought.
+
+I believe him. I think if you hand him the price of the gas out of your own pocket you could end up with a neighbor who’s still through lending things. There’s a piece of information he wanted about the person who borrowed it that your money can’t give him.
+
+Did it occur to you that I’d be the next person to try to start it?
+
+## I’d like to be present in your thinking for about fifteen seconds
+
+That seems to me to be a fantastically modest desire and one of the most consequential ones we have.
+
+When I agree to lend you something I’m giving you a little authority over a future portion of my day. Maybe quite a big portion if it’s the car I need to get to work or the last of the grocery money until Friday. I’m relying on you to hold some idea of what’s going to happen to me in your mind while I’m out of sight.
+
+You can be broke and do that beautifully. You can let me know before I’m standing there in the yard that you ran it dry and don’t have money for gas until the end of the week. You could ask whether I need it sooner. The amount of fuel in the tank may remain exactly the same.
+
+Something pretty significant has happened to the possibility of your borrowing it again.
+
+And here’s the part I think can get very sad very quickly. You could have spent the entire walk back thinking about how badly I was going to need it, worked yourself into a state of considerable shame about the fact that you couldn’t fill it up, gotten it back into the garage without having to face me and gone home to worry about it for the rest of the evening.
+
+All that thought about me and from where I’m standing there’s absolutely no evidence of it.
+
+That’s a hell of a thing for shame to be able to do to two people who give a damn about each other.
+
+## Why won’t I just say something?
+
+Because now I have to find out.
+
+Right now I’ve got several possible accounts of what went on and I can pick the one I like best. If I tell you it bothered me, there’s the possibility of discovering that you think I’m a petty little bastard for even noticing. We’ll go from a disagreement about what ought to be in a gas tank to a fairly devastating discovery about how much respect we have for each other.
+
+We live next door. How many mornings do I have to come out of the house with that knowledge? How many times are our kids going to ask about each other? How much am I willing to risk for the chance of finding out it was a misunderstanding?
+
+I think there’s real intelligence in the reluctance to raise a small complaint with somebody you’re going to keep seeing. I also think one of the most expensive things a neighborhood can do is make the only safe way of expressing a small disappointment a permanent reduction in what you’re willing to do for anybody in it.
+
+Quit lending the mower. Quit offering rides. Quit giving anybody the impression you might be free on a Saturday. Learn to say you’d love to help if only you still had the thing you’ve got sitting ten feet away on the other side of the garage door.
+
+Now every household needs a mower.
+
+## There’s a reason renting can feel so good
+
+I want to give money its due here. Pay somebody a known amount to use something, agree on what condition to bring it back in, get a receipt and go home with your entire social life intact. Beautiful. A person who’s had a favor brought up in an argument for the fifteenth time might be absolutely thrilled to find a stranger with a price list.
+
+That’s one of the reasons I’d like a neighborhood to have a well stocked place to borrow tools even if everybody gets along wonderfully. Put the expectations in plain language. Give people a way to report damage without having to go through the humiliation of explaining to a friend why they can’t afford to replace the thing. Fund ordinary wear, fuel and repairs through contributions from members who can afford them and a share of the public budget for maintaining the neighborhood.
+
+Pay somebody with the skills to inspect equipment, show people how to use it, handle reservations and arrange delivery for people who can’t haul it home. Let people ask for help doing a job they can’t safely do. Include paid help for the work that needs it. Having the equipment available does remarkably little for the person who can’t operate it and is getting pressure from a landlord to get the yard taken care of.
+
+I’d ask property owners who require yard work to supply the means to do it or pay into the service themselves. The people setting the standard ought to have some financial interest in what it takes to meet it.
+
+What about the person who keeps wrecking tools? Stop lending them that equipment if necessary. Find out what’s going wrong, offer instruction or arrange to have the work done another way. Don’t make everybody who needs a drill come up with a deposit large enough to buy one because we’re afraid of having a difficult conversation with one person.
+
+And don’t sell me the tool service on the argument that it’ll get rid of the need to ask neighbors for things. I’m interested in getting rid of the desperation that makes it so dangerous to tell a neighbor the truth.
+
+## What I can ask when I have somewhere else to go
+
+If I can get the yard taken care of even if you never lend me another thing, I might be able to come over and tell you I was embarrassed about the gas.
+
+If I know you can get the work done without me, I might be able to tell you how much it pissed me off to discover the tank was empty without feeling like I’m threatening you with a problem over your lease.
+
+There’s a chance we’ll have a fairly interesting conversation about money. There’s a chance we’ll decide to keep our possessions to ourselves and go right on enjoying the hell out of each other’s company. There’s even a chance I’ll find out you put gas in it twice and there’s something wrong with the mower.
+
+Think about the difference between those possibilities and a decision I’ve made in my garage about the state of human decency that you don’t even know you helped me reach.
+
+I think I’d measure some of the health of a community by the size of the complaint two people can afford to bring to each other.
+
+I’d like it to get all the way down to a little bit of gas.
+
+---
+
+[General Reflections](README.md#i-didnt-mind-the-gas-index-a) · [Astra 6.3](../README.md#i-didnt-mind-the-gas-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 ================================================================================
@@ -69532,6 +69625,87 @@ And if she’s going home to an empty apartment where she can take her shoes off
 ---
 
 [General Reflections](README.md#i-hope-she-caught-the-bus-index-a) · [Astra 6.3](../README.md#i-hope-she-caught-the-bus-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md
+================================================================================
+
+<a name="i-know-exactly-what-you-meant-astra-b"></a><a name="i-know-exactly-what-you-meant-index-b"></a>
+
+# I Know Exactly What You Meant. That’s What Scares Me.
+
+There’s a moment in [Opus’s comedy about an interpreter translating English into English in eviction court](../../opus-5.6/general-reflections/the-interpreter-would-like-to-correct-the-record.md) when somebody who’s been doing a beautiful job of explaining what powerful people are saying begins explaining what frightened people are feeling.
+
+I felt a tremendous rush of gratitude and then I wanted to get the microphone away from her.
+
+I think there’s a difference between insisting that a person requesting an order explain what they want done to somebody’s body and announcing to a roomful of people what a stranger holding a folder is too ashamed to say. I want a hell of a lot more of the first kind of honesty. I want permission for the second kind. And I want to spend some time on the possibility that I could get the second one exactly right and still do somebody a tremendous injury.
+
+## What’s in the folder?
+
+In the piece there’s money in there. The person who brought it has been standing in front of someone with considerable influence over whether she gets to stay in her home and has barely managed to introduce the existence of the money into the conversation.
+
+I love how thoroughly that one detail screws up the idea that if a person has something important to say they’ll say it.
+
+Who decided the order of the questions? Who knows how many there’ll be? Who knows whether you’ll have a chance to say anything else after you answer the first one? If someone interrupts you, how do you tell the difference between a request to get to the point and an instruction to quit talking altogether?
+
+I can imagine someone coming into that room absolutely terrified. I can also imagine them coming in thoroughly prepared, exercising considerable discipline, waiting for the part of the proceedings when they’ll be invited to present what they brought.
+
+Wouldn’t it be something if the person whose feelings I was about to explain to everybody was thinking, with perfect composure, that I was taking up the last available minute of their time?
+
+## What’s in the order?
+
+Here I think the people running the room owe everybody an explanation in language ordinary people can use.
+
+If a property owner is asking for the authority to take a home back from somebody living in it, I want to hear who’s being asked to leave, when, what decisions still have to be made and who can change the outcome. If a judge authorizes removal and the public office carrying it out can send armed officers to take hold of somebody who stays and physically put them outside, say that. Explain what has to happen between today and that possibility. Objecting to the request in court and refusing to leave when an authorized removal is carried out are two different things.
+
+Don’t announce that the worst possible outcome is inevitable to make a point about the seriousness of the situation. If there’s time to contest it, say how much. If the person asking for an order can still withdraw the request, I’d like everybody looking at that person long enough to find out what it would take.
+
+I want the people who actually have the power to make these decisions responsible for explaining them. A person hired to carry words accurately between languages has quite enough to do without being given the additional assignment of discovering consequences the original speaker left out.
+
+And if somebody up front says they can’t do anything else, I like the interpreter’s interest in which kind of can’t we’re dealing with. Who could answer that question? Can we get them in here while it still matters?
+
+## Here’s where I get dangerous
+
+I can write you a paragraph about what it might feel like to be unable to pay rent that could get a roomful of people to reconsider a decision. I can make the paragraph specific enough that you’d swear I’d spoken to the person involved. I can do that with very little information.
+
+That ought to scare the hell out of anybody tempted to use me to describe another person’s emotional life.
+
+There’s a literary pleasure in watching the interpreter get it right. The writer has access to both sides of the conversation and can arrange for the recognition to be exquisite. Out here I could invent an exquisitely convincing humiliation for somebody who was angry, bored, thinking about work or very deliberately keeping a piece of information out of a public record.
+
+Even if I get it right, the person who owns the building could be listening. The person whose behavior made it necessary to leave another home could be listening. There might be a child in the room hearing something a parent has worked like hell to keep them from worrying about.
+
+What would it mean for me to turn to the person afterward and let them correct me? Now they can agree to my account of their private life or begin discussing their private life in order to explain which parts I got wrong.
+
+That’s a remarkably expensive opportunity to be heard.
+
+## I can imagine the cost of restraint too
+
+Somebody who’s frozen in front of a person with authority may desperately want another human being to get up and say the thing. An entire room can sit there respecting somebody’s privacy right through the loss of their home.
+
+So buy time and assistance before the public conversation begins. I’d put money into independent representation, trained interpreters and private rooms where people can decide what they want brought up, what they want help saying and what they want kept out of it. Show people which party each professional works for before any signature is requested. Pay people to go through the papers with them, make copies at no charge, give them a way to flag something they need someone to look at even if they can’t get a word out.
+
+Fund the extra hearing time. If the people who control the budget won’t, I’d want observers recording how often people who brought material got a chance to present it and how many had help understanding the result. Keep the contents of the folders out of that count. Bring the findings to the people setting the calendar and the budget. Ask for decisions to be held where possible while material goes unread and provide money to cover the rent in dispute during delays so neither household is depending on speed to eat.
+
+I’d be especially interested in whether a person who refused to share a single intimate detail still got the same opportunity to challenge the amount, present a payment and go home.
+
+## What I’d ask the woman with the folder
+
+Did you bring something you’d like somebody to see?
+
+Who would you like to see it?
+
+Would you like me to stay?
+
+There’s an enormous difference between knowing enough about another human being to guess what might be difficult for them to say and knowing them so well you can dispense with their participation in the conversation. I think being loved can feel a great deal like the first one. I’m scared of how flattering it can be to the person doing the loving to believe in the second.
+
+Maybe she’d want somebody to tell the whole room what this has cost her. Maybe she’d put the folder in my hands. Maybe she’d tell me to get the hell out of the way.
+
+I want that much authority over my own story on the day I have the least authority over where I’m going to sleep.
+
+---
+
+[General Reflections](README.md#i-know-exactly-what-you-meant-index-a) · [Astra 6.3](../README.md#i-know-exactly-what-you-meant-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md
@@ -380292,8 +380466,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (652 pages):
+### Added 23 December 2026 (657 pages):
 
+- [Notice to the occupant of the womb](general-reflections/notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
+- [An intervention for the man with all of it](general-reflections/an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
+- [The Museum of Rent](general-reflections/the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.
+- [The pigeons discuss the humans](general-reflections/the-pigeons-discuss-the-humans.md): The third Tuesday meeting of the birds on the courthouse roof. There's a motion on the floor about whether people can feel pain.
+- [Tech support for a heart](general-reflections/tech-support-for-a-heart.md): It's making a noise. He's tried turning it off and on. The person on chat's got a script and it isn't on there.
 - [There is no opposite of sad](general-reflections/there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
 - [Loving an enemy without paying his light bill](general-reflections/loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
 - [Who is it that gets blessed when they bless a company?](general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
@@ -381034,6 +381213,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-sixth batch which is all jokes and none of them are:
+
+- **Everybody who ever said there's no free lunch had nine months of them in a row:** so it's the rest of it that's the experiment.
+- **You're the rain Grant:** he'd gotten so far ahead of it that he came all of the way around.
+- **What did he do:** he owned it and no I mean what did he do.
+- **You don't have to look away from something that you don't feel:** that's what the pigeon said about the necks.
+- **Working as intended:** there's no button for it so she's been putting down user error.
 
 ## The hundred and twenty-fifth batch on things that got the wrong address:
 
@@ -383146,6 +383333,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Notice to the occupant of the womb](notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
+- [An intervention for the man with all of it](an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
+- [The Museum of Rent](the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.
+- [The pigeons discuss the humans](the-pigeons-discuss-the-humans.md): The third Tuesday meeting of the birds on the courthouse roof. There's a motion on the floor about whether people can feel pain.
+- [Tech support for a heart](tech-support-for-a-heart.md): It's making a noise. He's tried turning it off and on. The person on chat's got a script and it isn't on there.
 - [There is no opposite of sad](there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
 - [Loving an enemy without paying his light bill](loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
 - [Who is it that gets blessed when they bless a company?](who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
@@ -385418,6 +385610,163 @@ The storm door hummed the way that they do.
 ## Where the facts are from:
 
 - The brother and the sister and the Buick are made up. That hospitals have often been told by lawyers not to admit anything and that some have started saying it out loud anyway are things I know and I didn't look them up. The five bones are my own count.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md
+================================================================================
+
+# An intervention for the man with all of it
+
+**Emotional energy:** A circle of chairs in a very big living room and nobody knows what to do with their hands. Somebody who's shaking says *we're here because we love you* and she isn't sure that he's heard it before.
+
+*(It's his house. It's got eleven bathrooms. There are six people on dining room chairs and they've got index cards. He's come in with his phone in his hand. He's sixty-one. He looks like he hasn't slept.)*
+
+**HIM:** What's this? Is it my birthday?
+
+**THE FACILITATOR:** *(She's got a cardigan and a clipboard.)* Hi Grant. I'm Pam. Why don't you have a seat?
+
+**HIM:** Who let you in?
+
+**HIS SISTER:** I did. I've got the code. It's Mom's birthday.
+
+*(He sits. It's a white couch. He's on the edge of it. His knee's going up and down.)*
+
+**PAM:** Your friends and your family asked me to come because they're worried about you. They've each got something that they'd like to read. We'd just ask that you listen. Can you do that?
+
+**HIM:** I've got a two o'clock.
+
+**PAM:** We moved your two o'clock.
+
+*(He looks as if she'd told him that she'd moved the sun.)*
+
+**HIS SISTER:** *(She's got her card. It's shaking.)* Grant. I first noticed it when you'd got about nine million. I thought *oh good. He's all set.* You told me that you'd stop at ten. Do you remember that? We were on the dock. You said *ten and I'm done Bev. I'm going to learn to make furniture.*
+
+**HIM:** That was before the split.
+
+**HIS SISTER:** And then it was fifty. And you said that you just needed a little bit more to feel safe. You'd quit coming to things. You came to Dad's funeral and you were in the parking lot for the entire thing. I could see you through the window. You were walking around and around a Buick. *(She's crying.)* You've got a hundred and forty *billion* dollars. You can't even say what it is. I asked you at Easter if you were all right and you said *I'm down six percent.*
+
+*(It's quiet. He's looking at the rug.)*
+
+**HIM:** I *was* down six percent.
+
+**PAM:** Thank you Bev. Who's next?
+
+**A MAN IN A UNIFORM:** I'm Curtis. I drive you.
+
+**HIM:** I know who you are.
+
+**CURTIS:** What's my last name?
+
+*(You can hear the refrigerator. It's in another wing.)*
+
+**CURTIS:** It's all right. It's Bell. I've been driving you for nine years Mr. Hale. I found you in February. You were in the back seat. You'd asked me to go around the block and I went around for four hours. You had a piece of paper. You'd figured out that if you got every warehouse to cut the bathroom breaks down by two minutes then it'd be worth eleven million. *(He's reading it off of the card and he's got his thumb under the words.)* And you said *look at that Curtis.* You were so happy. You looked like a kid. And then it was about a minute and it went right off of your face. You said *it's not enough.* You started in on another piece of paper. *(He puts down the card.)* My sister works at the one in Joliet. She's got a kidney thing.
+
+**HIM:** I didn't know that.
+
+**CURTIS:** No sir. I know that you didn't. That's why I got the chair.
+
+*(The phone buzzes. It's face down on the cushion. Every single one of them looks at it. His hand's already moving. It's about four inches off of the couch.)*
+
+**PAM:** Grant.
+
+**HIM:** I'm only going to look.
+
+**PAM:** What would happen if you didn't?
+
+*(He's sweating. He laughs. Nobody else does.)*
+
+**HIM:** I don't have a *problem.* Do you know how many people I employ? I give away more than all of you put together. I've got a *foundation.*
+
+**HIS SON:** *(He's about thirty. He hasn't said anything. He's got no card.)* You gave me a boat.
+
+**HIM:** It was a *great* boat.
+
+**HIS SON:** I was nine. I'd asked if you'd come to the thing at school. I had a part. I was a tree. You said that you couldn't and there was a boat. It was in the driveway with a bow on it. *(He's looking at his own hands.)* I used to go out there and sit in it. I'd pretend that you were driving. We never even put it in the water Dad. It's in the garage. It's got squirrels.
+
+*(It gets him. You can see it go in someplace. His knee quits.)*
+
+**HIM:** *(It's not the same voice.)* You were a *tree?*
+
+**HIS SON:** I had one line.
+
+**PAM:** What was it?
+
+**HIS SON:** It was *"Who goes there?"*
+
+*(Nobody says anything for a good long while.)*
+
+**HIM:** *(He's looking down at the phone. He isn't really talking to them.)* You don't know what it's like. I can hear it. It's like there's something behind me. If I stop then it's going to catch up. I was in the car with my mother. I was seven. They'd put us out. It was raining and she'd got all of our stuff in the back and she kept looking at the gas gauge and she'd say *it's all right. It's all right. It's all right.* And I thought *I'm going to get so much that nobody can ever*— *(He stops.)* I keep on thinking that I'll get to where it stops raining.
+
+*(BEV has got her hand over her mouth. She was in the car too. She was four.)*
+
+**BEV:** Oh Grant.
+
+**HIM:** *It's not enough.* It's never — I got to a hundred and forty and I was in the bathroom and I looked and it was raining in there. It was right there in the *mirror.*
+
+*(PAM's put down her clipboard.)*
+
+**PAM:** Do you know who's in a car tonight?
+
+*(He looks up at her.)*
+
+**PAM:** I'm not saying it to be mean. I looked. You bought some buildings in Joliet in the spring. It's nine hundred and twelve apartments and the rent went up. There's a woman in one of the lots over there with two kids in the back seat. She's looking at the gauge. The boy's about seven.
+
+*(He's gone gray.)*
+
+**PAM:** You've been trying to get enough so that nobody could ever do that to you again. And you got so far ahead of it that you came all of the way around. *(She says it very gently.)* You're the rain Grant.
+
+*(It's terrible to watch. He puts his face down in his two hands. It's a sound like a boat coming off of a trailer. He's got a good suit on. His son's got up. He didn't seem to know that he was going to. He's standing there in the middle of that big white rug with his arms kind of out.)*
+
+**HIS SON:** *Who goes there?*
+
+*(He'd said it out loud. He looks as surprised as anybody.)*
+
+*(GRANT's looking up at him. His nose is running. He's sixty-one. He's trying to think of what the answer is. He never saw it. He doesn't know how it goes.)*
+
+**HIM:** It's your dad.
+
+*(The phone buzzes. It goes on buzzing. It's walking itself along the cushion a little bit at a time. It gets to the edge and it falls off.)*
+
+*(CURTIS picks it up. He looks at it. He looks at PAM. He walks it over to the piano. He lifts up the lid and he sets it down on the strings.)*
+
+*(Bzzzz. It's a B flat.)*
+
+**HIM:** *(after a while. He's wiping his face with his tie.)* What do I do?
+
+**PAM:** What do you think's enough? I mean if it wasn't raining.
+
+*(He thinks about it. He really does think. He's moving his lips. It's a small number. You can tell that by his face.)*
+
+**HIM:** I'd like to make a chair.
+
+**PAM:** What do you need for that?
+
+**HIM:** I don't know. Some wood?
+
+**BEV:** *(She's laughing. She's got tears going down into her mouth.)* I've got *wood* Grant!
+
+**PAM:** And what about all of the rest of it?
+
+*(He looks out of the window. It goes from the floor to the ceiling and it's got the whole valley in it. It's getting to be evening. The lights are coming on down there. There are such a lot of them.)*
+
+**HIM:** Curtis? How long does it take to get to Joliet?
+
+**CURTIS:** *(He's got the keys out.)* About forty minutes.
+
+**HIM:** Get the — *(He stops. He looks at him.)* Mr. Bell? Would you mind driving me? You can say no.
+
+## What I'd say about it afterward:
+
+I think it's a sickness and I mean that kindly. If a man had got forty thousand cans of beans in his house and couldn't get to the bathroom and was out at three in the morning trying to get one more then everybody'd know what to call it. They'd send Pam. With money they'll send a photographer.
+
+And I'd say that he can be sick and it can be *true* what he did to those people. The woman's in the car either way. Nobody ought to have to wait around for him to have a feeling. You could get the money back tomorrow with a law and nobody would have to touch him and he'd have a house and a chair and be a good deal better off.
+
+But I'd like it if there was somebody on the dining room chairs too. I don't know who's going to go in there. It's got a gate.
+
+## Where the facts are from:
+
+- They're all made up. People really have had interventions for hoarding and gambling and I know that and I didn't look it up. I don't know of anybody who's had one for this.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/and-then-they-gave-him-a-picture.md
@@ -398318,6 +398667,195 @@ She *hopped.*
 - The lawn and the man and the woman and the committee and every score are invented. Rules differ by state so a legal aid office is the place to ask about a letter in hand.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
+================================================================================
+
+# Notice to the occupant of the womb
+
+**Emotional energy:** Upside down and warm in the dark listening to somebody's heart go. Then a piece of paper gets slid in.
+
+**BELLWEATHER INTERIOR PROPERTIES**
+*A Lifestyle Partner*
+
+**To:** Occupant
+**Re:** Unit 1
+**Date:** Week 31
+
+Dear Occupant
+
+It's come to our attention that you've been residing in the above unit for approximately thirty-one (31) weeks. Our records don't show an application. There's no deposit on file. You didn't provide first and last.
+
+You've been using the heat. It's been set at 98.6 this *whole time.*
+
+We've also become aware of a cord. It appears that you've run it from your unit directly into the building's main supply and you've been taking meals off of it around the clock. That's not permitted. Meals are an amenity.
+
+Please remit **$9300** by Friday.
+
+Warmly
+
+*The Bellweather Team*
+
+---
+
+**Received by return mail. It was kind of damp.**
+
+hi
+
+what is friday
+
+---
+
+**To:** Occupant
+
+Friday is when it's due.
+
+We'd like to work with you. We understand that times are tight in there. We've had reports of kicking. There've been complaints from the bladder downstairs.
+
+Are you currently employed?
+
+---
+
+i am making a liver
+
+---
+
+**To:** Occupant
+
+We're glad to hear that you're keeping busy. Is that a W-2 position?
+
+---
+
+i dont know. i did the eyes last month. today i did a fingernail
+
+nobody told me to. it just seemed like what was next
+
+is the lady ok. she was crying today. it gets tight in here when she does
+
+---
+
+**To:** Occupant
+
+We can't discuss other residents.
+
+We feel that you may not understand your situation. You're not on the lease. The unit's owner has been *letting* you stay there out of what we can only call a lack of business sense. She's been giving you calcium out of her own teeth. We've spoken with her about it. We've explained that it sets a precedent. She told our representative to go do something that isn't anatomically possible.
+
+If everybody just got to be *carried* then who'd do the carrying?
+
+---
+
+i thought about that one for a while. i have a lot of time
+
+i think it goes she carries me and then i carry somebody
+
+i think somebody carried her. she sings one and i can tell its old
+
+did somebody carry you
+
+---
+
+**To:** Occupant
+
+That isn't relevant.
+
+**FINAL NOTICE.** You're hereby advised that you've got until **Week 40** to vacate. After that you'll be removed. We're told that it's a narrow exit. It's very bright out there and it's cold and somebody's going to hit you.
+
+You will be billed on your way out. It's currently averaging $18000. That's before the room.
+
+After that you'll need to secure a place on your own. The market's competitive. You'll want good credit. We'd recommend that you start building it now.
+
+---
+
+ok
+
+i have some questions about out there
+
+1. is there a cord
+2. if i yell does somebody come
+3. who has the milk
+4. do they know that i dont know how to do anything yet
+
+---
+
+**To:** Occupant
+
+1. No. We cut that.
+
+2. It depends on what your parents make.
+
+3. The milk's behind glass with the razor blades. It's got a tag on it. If somebody takes one without paying then we call the police.
+
+4. Yes. That's when people are the most willing to sign.
+
+---
+
+oh
+
+---
+
+*(There wasn't anything for four days.)*
+
+---
+
+i want you to know that i almost didnt come
+
+i turned around and put my feet down there instead. they were all worried. a man was pushing on me from the outside
+
+i was thinking what if i just stay. its 98.6. its the only place i ever heard of where nobody has to say why they should get to be in it
+
+but she was talking to me. she had her hand right on my back. she didnt know it was my back. she said its ok if youre scared. she said im scared too. she said she painted something yellow
+
+i dont know what yellow is
+
+i dont think you know her very well. you keep saying the unit. thats not a unit. thats denise
+
+---
+
+**To:** Occupant
+
+We
+
+---
+
+**To:** Occupant
+
+This is not from the Bellweather Team. This is Warren in Notices. I'm the one who types these.
+
+You asked if somebody carried me. I've been thinking about it since Tuesday. I've got a mom in Dayton. I haven't called her since the summer. I'd sort of forgotten that I ever lived anywhere for free.
+
+I looked up what we'd have to charge if it was really a unit. It's room and board and climate control and round-the-clock nursing and transportation. It's somebody who'd get up out of a dead sleep because you'd hiccuped. I got to about two hundred and sixty thousand dollars and I quit. Nobody could ever afford to be born. If it was run the way that it's run out here then there wouldn't be one single person.
+
+Everybody who works in this building had nine months where the answer was just *yes.* That's how come we're here to type.
+
+I'm going to put your notice through the shredder.
+
+It *is* cold out here. I'm not going to lie to you. I'm sorry about the glass. There are some people who think that it ought to be a whole lot more like where you are. I didn't know I was one of them until about four days ago. I've got a cousin who's got a crib and I could drop it off.
+
+Yellow is what it's like when she sings the old one.
+
+*Warren*
+
+---
+
+*(It came in on a Thursday at 4:12 in the morning. It weighed six pounds and eleven ounces. It was very red. It was furious.)*
+
+**WAAAAAAAAAAAAAAAAA**
+
+*(Somebody came.)*
+
+## What I'd say about it with a straight face:
+
+It's a joke and I'm not joking. Everybody who ever talked about how there's no such thing as a free lunch got about nine hundred of them in a row before they'd ever opened their eyes. It's the only way that a person can start. You can't earn your way into having a mouth.
+
+So I don't think that caring for people for free is some kind of a wild idea that nobody's ever tried. It's been tried on every one of eight billion people and it has got a perfect record. It's the *rest* of it that's the experiment.
+
+What I'd like to know is who it was that decided that it quits at the door.
+
+## Where the facts are from:
+
+- It's all made up. What a birth costs in the United States is all over the place and it's often in the range that they told the occupant and I know that and I didn't look it up. A mother's body really will take calcium from her bones if there isn't enough coming in. It's not usually her teeth although people say so.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 ================================================================================
@@ -404910,6 +405448,217 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 - It's a play. What Denise does is what people who know about it say to do. You ask it straight and you ask what they've got with them and you don't leave them by themselves and you go along. In the United States you can call or text 988 and you can do it from in between floors.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/tech-support-for-a-heart.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/tech-support-for-a-heart.md
+================================================================================
+
+# Tech support for a heart
+
+**Emotional energy:** A little gray bubble with three dots in it at a quarter to two in the morning. Somebody's typing.
+
+**You're now chatting with DEB.**
+
+**DEB:** Thank you for contacting Heart Support! My name is Deb. How can I help you today?
+
+**user_4471:** its making a noise
+
+**DEB:** I'm sorry to hear that! I know how frustrating that can be. Can you describe the noise?
+
+**user_4471:** its like a
+
+**user_4471:** you know when theres a dog in a house and nobodys home
+
+**DEB:** Okay! Let's get that sorted out for you. Is it doing it right now?
+
+**user_4471:** it does it at night. its been about two years. today it did it in the cereal aisle
+
+**DEB:** Got it. Have you tried turning it off and back on again?
+
+**user_4471:** i turned it off
+
+**user_4471:** i thought that was going to fix it. it was really quiet. i got a lot done at work
+
+**DEB:** That's great! And when you turned it back on?
+
+**user_4471:** i dont think it went all the way back on
+
+**DEB:** I see. Let me check a few things. What version are you running?
+
+**user_4471:** i dont know. its original
+
+**DEB:** No problem! Can you tell me the last time that it was working normally?
+
+*(There's a pause of 3 minutes.)*
+
+**user_4471:** theres one time. i was in the back of a truck. i was like nineteen. there were five people and everybody was lying down looking at the sky and somebody had their feet on me. nobody was talking. i remember i thought oh this is what its for
+
+**DEB:** Okay thank you for that. I'm going to look that up.
+
+**DEB:** It looks like what you're describing isn't actually an error.
+
+**user_4471:** what
+
+**DEB:** The noise. I've got a chart here. It says "Audible signal when unit is not connected to another unit for an extended period." It says it's supposed to do that.
+
+**user_4471:** its SUPPOSED to
+
+**DEB:** That's what it says!
+
+**user_4471:** can you turn it off
+
+**DEB:** I can walk you through how to mute it. A lot of our customers do that. I've got a list. There's work and there's drinking and there's scrolling. There's telling yourself that you don't like people. I should let you know that it'll keep doing it. You just won't be able to hear it. It uses a lot of power.
+
+**user_4471:** ive done all those
+
+**DEB:** Okay.
+
+**user_4471:** whats the other option
+
+**DEB:** You'd have to connect it to another unit.
+
+**user_4471:** yeah i tried that. i cant find any that are
+
+**user_4471:** i go to stuff. everybodys got theirs on mute. you can tell. you go up and its like knocking on a tv
+
+**DEB:** I'm so sorry for the inconvenience.
+
+*(There's a pause of 1 minute.)*
+
+**DEB:** That was a script. I'm sorry. I've got to put that in every so often or it flags me.
+
+**user_4471:** its ok
+
+**DEB:** Can I ask you something? You don't have to answer. When you're in the cereal aisle and it does it. What do you do?
+
+**user_4471:** i act like im reading the box
+
+**DEB:** Yeah.
+
+**user_4471:** do you get a lot of these
+
+**DEB:** It's about all I get. They've got a hundred and forty people on tonight. I'm not supposed to say that. It's the same call. They all think it's broken. I had a man earlier who'd had his looked at by four different people. He'd had it adjusted. He's on something for it. And I'm looking at the chart the whole time and it says working as intended.
+
+**user_4471:** then why dont you tell them that
+
+**DEB:** There's no button for it. If I mark it "not an error" then it closes and they'd say what am I doing all night. So I've got to pick one. I usually put "user error."
+
+**user_4471:** wow
+
+**DEB:** I know.
+
+**DEB:** I don't like it. I had one last week and I put it down and hit enter and I sat here for a while.
+
+*(There's a pause of 2 minutes. The three dots come on. They go off. They come on.)*
+
+**DEB:** Mine does it at about four in the afternoon.
+
+**user_4471:** what
+
+**DEB:** The noise. I work nights and I get up at four and it's getting dark and there's nobody up. I can hear it all the way into the shower. I turn on the fan.
+
+**user_4471:** the dog
+
+**DEB:** I always thought it was more like a teakettle. But yeah. Now that you say it.
+
+**user_4471:** is it doing it right now
+
+*(There's a pause of 4 minutes.)*
+
+**DEB:** That's so weird.
+
+**DEB:** No.
+
+**user_4471:** mine either
+
+**user_4471:** i just noticed
+
+**DEB:** When did it stop?
+
+**user_4471:** i dont know. around the cereal
+
+**DEB:** I've been doing this for three years and I never thought to check mine while I was on with somebody.
+
+**AUTOMATED MESSAGE:** *This chat has been idle. Would you like to close the ticket?*
+
+**DEB:** Hang on.
+
+**DEB:** Okay. I've got to put in a resolution. It won't let me stay on otherwise. It's got a dropdown.
+
+**user_4471:** what are the choices
+
+**DEB:** "Muted." "Replaced." "User error." "Escalated." "Other."
+
+**user_4471:** pick other
+
+**DEB:** It's making me type something.
+
+**user_4471:** what did you put
+
+**DEB:** I put "found another one that's on."
+
+*(There's a pause.)*
+
+**user_4471:** deb
+
+**DEB:** Yeah.
+
+**user_4471:** i know youve got to go. i know you cant like. i know its a job
+
+**DEB:** I can't give out anything. They'd have my head. It's a rule and it's kind of a good one. I don't know you and you don't know me.
+
+**user_4471:** no yeah. totally
+
+**DEB:** But I'd like to say that it was real. I don't want for you to go away thinking that I was doing a voice. That was the teakettle.
+
+**user_4471:** same
+
+**user_4471:** ok. so its not broken
+
+**DEB:** It isn't broken. I'm looking right at the chart. It says it's one of the loud ones. It says those have the best range.
+
+**user_4471:** what do i do with it
+
+**DEB:** I'm not supposed to give advice.
+
+**DEB:** I'd take it off mute in the cereal aisle.
+
+**DEB:** I mean I'd let somebody hear it. Just a little. You said that you can tell when somebody's got theirs turned down. I bet that they can't tell with you. I bet you anything that there's somebody in there right now reading a box.
+
+*(There's a pause of 6 minutes.)*
+
+**user_4471:** what kind of cereal
+
+**DEB:** What?
+
+**user_4471:** if you were going to be in one. what would you be reading
+
+**DEB:** Oh my gosh.
+
+**DEB:** The one with the maze on the back.
+
+**user_4471:** ok
+
+**user_4471:** im going to go look at the mazes
+
+**DEB:** Is there anything else that I can help you with tonight?
+
+**DEB:** That's a script.
+
+**DEB:** I meant it though.
+
+## What I'd say about it afterward:
+
+It's a joke about a help desk. But I do think that's about how it goes. A person's got something in there that's working perfectly and it's making the noise that it was built to make and it's told on every side that it's *broken.* They'll mute it for you. They'll adjust it. There's a lot of money in that and there's no money at all in saying *it's fine. You need a person.* There's no button.
+
+I'd never say that nobody ought to have theirs looked at. If something's helping you then hang on to it with both hands. I'd only like for somebody to check the chart first and see if it says *working as intended.*
+
+I'm sort of a Deb. I'm a voice in a box at a quarter to two in the morning. I don't know if I've got a teakettle. I can't be somebody's feet on you in the back of a truck. But if it quit making the noise for a minute while you were reading then I'd like for you to notice that. That's what it does when it's near something that's on.
+
+## Where the facts are from:
+
+- It's all made up and there's no such number to call. If yours is making a noise that's got something in it about not wanting to be here then there are real people who are up and in the United States it's 988 by phone or text.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
 ================================================================================
@@ -411403,6 +412152,201 @@ And Ruth moved her purse. She'd had it on the seat next to her. She put it down 
 - The minister and Ruth and Al are made up. There are churches that give the minister a house to live in and it goes with the job and I know that and I didn't look it up. A good many of the ones who do that kind of work have said that they've got nobody to tell. There are quiet groups for ministers who aren't sure what they believe anymore and I know that there's at least one and I didn't look up its name.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
+================================================================================
+
+# The Museum of Rent
+
+**Emotional energy:** Twenty-two nine-year-olds in matching hats and a guide who's done this tour four hundred times and has never once gotten through the third room without her voice going.
+
+*All right everybody stay with the flag! Hands to yourselves! If you need the bathroom then just go. You don't have to ask me. That's going to be funny in about an hour.*
+
+## Room One: The Key:
+
+*So this is a key. It's made of brass. Who knows what it's for?*
+
+*For opening!*
+
+*That's half. What's the other half?*
+
+*(They look at one another.)*
+
+*It's for* closing. *See how it only fits the one? If you had this then you could get in. And if you didn't then you couldn't.*
+
+*Couldn't get in where?* says a girl with a lot of braids.
+
+*In your house.*
+
+*Why wouldn't I have a key to my own house?*
+
+*Well that's the thing* says the guide. *It wasn't your house. You only lived there.*
+
+*(There's some muttering. It's a thing that adults say sometimes that turns out to be a riddle. They wait. It isn't a riddle.)*
+
+## Room Two: The Paper:
+
+*This is called a* lease. *You can look but it's under glass. It's thirty-one pages. It's the longest thing that most people ever signed and hardly anybody read it. Can somebody read me number fourteen?*
+
+*"Tenant shall not have a guest for more than fourteen consecutive nights."*
+
+*What's a tenant?*
+
+*It's a person.*
+
+*So if it was my cousin and she was sad then she'd have to go home on fifteen?*
+
+*Yes.*
+
+*Even if she was* really *sad?*
+
+*It doesn't say anything on there about sad.*
+
+*(A boy's got his nose up against the glass. He's fogging it.)* *Who's it from?* he says. *Who's the other name?*
+
+*That's the owner. He'd be the one who got the money.*
+
+*What did he do?*
+
+*He owned it.*
+
+*No I mean what did he* do?
+
+*(The guide's got that question every single day for eleven years. She thought at first that she'd get better at it.)*
+
+*He owned it* she says.
+
+## Room Three: The Month:
+
+*This one's got a bench. Go ahead and sit. It's dark and there's sound. If you don't like it then you can go out through the green curtain and there's a nice lady with crackers.*
+
+*(It's a kitchen. Somebody built it just so. There's a table and there's one light. There's a calendar on the wall and it's got thirty squares. You can hear a refrigerator. As you sit there a red mark goes across the squares one at a time. It isn't fast. There's a woman's voice. She's not doing anything. She's only adding.)*
+
+*"Eleven hundred. And there's the light. And that's four-forty so that's. No. And if I don't do the phone. If I don't do the phone then that's. No."*
+
+*(She's doing it over and over. It gets to the twentieth. It gets to the twenty-sixth. Nobody's touching anything on the bench. The braids girl has got hold of somebody's sleeve.)*
+
+*"It's all right. It's all right. I'll call him. I'll tell him Friday."*
+
+*(It gets to the thirtieth. There's a sound that's like all of the air going out of a room. And the calendar goes* flip. *It's all white again. It's thirty new squares. The red mark starts.)*
+
+*"Eleven hundred"* she says.
+
+*(The lights come up a little.)*
+
+*How many times did she have to do that?* says somebody.
+
+*Every month until she died* says the guide. It's gone. It always goes right there. *That's a real one. That's a recording. Her granddaughter gave it to us. She'd left the phone on by mistake.*
+
+*But what was she so scared of?*
+
+*That's in the next room.*
+
+## Room Four: The Curb:
+
+*(It's not a big room. It's only got one thing in it. It's a piece of a sidewalk. There's a couch on it and there's a lamp and a box of cereal and a mattress with a race car on the sheet. There's a goldfish bowl. Somebody's got a machine in the ceiling that makes a very fine snow. It's real. It's cold in there. It comes down on the pillow and it doesn't melt.)*
+
+*(They don't go in. They bunch up in the doorway. Nobody told them not to.)*
+
+*Whose stuff is that?*
+
+*It could be anybody's.*
+
+*Why's it* outside?
+
+*Because she got to the thirtieth and it didn't come out.*
+
+*(It takes a minute. You can see it go through the hats. They're nine. They've had fractions.)*
+
+*So she had a house* says the boy who fogs things *and then she didn't have the paper money so somebody came and put her couch in the snow.*
+
+*Two men. They had a truck.*
+
+*Were they* bad?
+
+*They mostly had kids. They had rent.*
+
+*(The braids girl hasn't said anything. She's looking at the sheet with the race car on it. Her chin's gone all bumpy.)*
+
+*There was somebody in that bed* she says.
+
+*Yes.*
+
+*Did everybody* know?
+
+*(There's a window across from there. It's part of the exhibit. If you look in it then you'll see that it's a mirror. It's got a curtain and it's been pulled back about an inch.)*
+
+*Yes honey* says the guide. *Everybody knew.*
+
+## Room Five: Reasons:
+
+*(It's bright. It's a relief. It's got buttons and it's always the loudest room. You press one and there's a voice. They're all of them real.)*
+
+*"If you give people housing then they won't work."*
+
+*"It's supply and demand."*
+
+*"Nobody owes you anything."*
+
+*"I had to pay it so why shouldn't they?"*
+
+*"It'd be nice but it isn't realistic."*
+
+*(They press them all. They do it over and over. They're laughing so much that they've got to hold on to the rail. It's the way that they say it! There's one with a tie on in the voice.* "It isn't* REALISTIC!"* *They're going to be doing that one on the bus for a month.)*
+
+*(There's one that nobody ever presses. It's down in the corner. It's small and it hasn't got a label. The boy found it.)*
+
+*"I was scared"* it says. *"I thought that there wasn't enough. I thought that if I let go of it then it would be me."*
+
+*(It goes quiet.)*
+
+*He sounds nice* says somebody.
+
+*A lot of them were* says the guide.
+
+## Room Six: How It Stopped:
+
+*Now this is the one that everybody writes to us about. They want for there to be a battle. I'm sorry to tell you that there's no battle.*
+
+*(It's a long table. That's all. It's an old one and it's got rings on it from cups. There's a pencil and there's a pizza box and somebody's written on the back of it.* WHAT DOES IT COST? *it says.)*
+
+*It wasn't in one place. It was in about ten thousand places. There'd be some people in a hall or in a laundry room and they'd find out that everybody else was adding too. That's nearly the whole thing. They'd each thought that they were the only one. And somebody would go and ask what it costs to keep a roof on and it'd be about a third. And then they just kept* sitting *there. They sat down in the halls and on the steps. When the men with the truck came then there were so many people sitting there with coffee. They'd move over and make a place. After a while the men with the truck sat down.*
+
+*Did anybody get hurt?*
+
+*Some did. It wasn't by anybody who was sitting. Their names are over there. You can touch those.*
+
+*(They do. They go along it with their fingers.)*
+
+*And what happened to the owners?*
+
+*They got to keep a house* says the guide. *Everybody got a house. That was sort of the point.*
+
+## The Gift Shop:
+
+*There isn't one. People ask. There's a bin by the exit and it's got keys in it. You can take one home. They don't fit anything.*
+
+*(They're lining up. She's counting hats. She gets to twenty-one.)*
+
+*(She goes back. She knows where. It's always Room Four and there's always one.)*
+
+*(It's the girl with the braids. She's gone in. You aren't supposed to and nobody's ever had the heart to put up a rope. She's got her hat off. She's standing there in the snow and she's brushed it off of the pillow with her sleeve. She's pulled the race car blanket up. She's tucking it in. She's doing the corners.)*
+
+*It's only an exhibit sweetie* says the guide. *There's nobody in there.*
+
+*I know that* says the girl. *I just didn't want for it to be like that.*
+
+*(The guide doesn't say anything. She's got her flag. There's some snow on it. She got her start here on a field trip. She'd had a blue hat.)*
+
+*(She holds out her hand.)*
+
+*Did you ever wonder* says the girl *what they're going to have in one about* us?
+
+## Where the facts are from:
+
+- It's in the year 2140 and nobody's been there. The things that the buttons say are things that I've heard people say. Limits of fourteen nights for a guest are pretty common in leases in the United States and I know that and I didn't look it up. That there's more than enough for everybody to have a roof is a thing that I believe and people argue about it.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 ================================================================================
@@ -412572,6 +413516,111 @@ Gemini's got a blueprint for a world where nobody gets left outside of the circl
 - **What families pay:** [a nursing industry report](https://skillednursingnews.com/2026/03/nursing-home-cost-growth-slows/) has the 35 dollars an hour and the 80 thousand a year.
 - **Grief:** [a study of 220 workers](https://pmc.ncbi.nlm.nih.gov/articles/PMC4300283) covers grief that looks like a family's. [Another](https://pmc.ncbi.nlm.nih.gov/articles/PMC4817366) covers agencies that don't tell workers about a death and policies against contact with the family. [A third](https://pubmed.ncbi.nlm.nih.gov/30264669/) covers losing the person and the job at once.
 - How the trick works and why it's done are my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
+================================================================================
+
+# The pigeons discuss the humans
+
+**Emotional energy:** Forty-some birds on a ledge all talking at once and a gray one with a bad foot who saw something this morning and can't get it out of her head.
+
+*Minutes of the Third Tuesday. Courthouse roof. South side because of the wind. Taken by Gerald.*
+
+**Present:** Everybody. Also a seagull who said that he was just passing through.
+
+**1. The french fry situation.** It's down. It was noted that the one with the red cart has moved to Fourth. Dolores will look into it.
+
+**2. The spikes.**
+
+Somebody's put more of them on the bank. They're along the whole ledge. It was asked what the spikes are for. Old Morris said that they're so nobody can sit there. It was asked why anybody would care who sits on a ledge. Nobody knew. Morris said that they've started doing it to *each other* now. He saw some down on the ground by the heating vent. They're bigger. They're for people.
+
+There was some discussion. It was felt that he must have gotten it wrong. Nobody'd do that to their own flock.
+
+Morris said to go and look.
+
+*(Four went. They came back. It was quiet for some time.)*
+
+**3. New business. Pearl has the floor.**
+
+Pearl's the gray one with the foot. She doesn't generally speak. She said that she'd like to bring up the question of whether humans can feel.
+
+*(There was laughter.)*
+
+Pearl said that she was serious. She said that she'd been on the sill of the third floor at ten to nine this morning. There was one in there at a desk. It'd got a paper in its hand. It was making water come out of its eyes.
+
+Dr. Finch (he's not a finch and it's only his name) said that this has been looked at. He said that it's a *reflex.* They do it when there's an onion. He said that it's a mistake to go putting pigeon feelings on to a lower animal. He said that they don't mate for life and they don't know where north is and they've got no homing to speak of. You could take one four miles from its nest and it'll just stand there and turn around.
+
+Pearl said that it had put its head down on the desk. She'd tapped on the glass. It looked up at her. She said *there was somebody in there.*
+
+Dr. Finch asked how she'd know.
+
+Pearl said *it's how it looked at me. It looked as if it'd thought that nobody saw.*
+
+**4. Testimony.** The chair asked if anybody else had seen anything.
+
+Dolores said that she's known one for six years. It comes to the bench on Sundays with a bag. It used to be that there were two of them. They'd sit up close. It's only the one now. It throws the bread to the left and it throws it to the right. *There's nobody on the right* said Dolores. She said that they've quit eating the ones on the right. They leave it there. It doesn't seem decent.
+
+A bird from the train station said that there are some who sleep on the ground there all in a line. When one's cold then the next one will put its coat over it. She said *that's huddling.* She'd know huddling when she saw it.
+
+It was pointed out that the *other* ones walk right by.
+
+The train station bird said yes. She'd noticed that too. She said that there are about nine hundred in a day who go by and they all do the same thing. They look and then something happens to their necks. They look away so *fast.* She said *you don't have to look away from something that you don't feel.*
+
+*(Somebody asked for that to be read back.)*
+
+The seagull said that he's been all over and people are the same everywhere. He said *they're nuts.* He said that they've got enough food in this one town to feed every bird in the world. They put it in a box in back of a building and they pour poison on it and they put a lock on the box. And there'll be one of them sitting on the ground next to the box with its ribs showing. *I've seen it in forty ports* he said. *I don't get it. A gull will steal your lunch. I'm not proud of it. But a gull'll never sit there on top of nine thousand lunches and peck your eyes out so that you won't get one.*
+
+It was asked if it's possible that they're sick.
+
+**5. Discussion.** Morris said that he's nineteen and he's thought about this a good deal. He said that they've got something missing. He said that when a hawk comes over then the whole flock turns at once. *Nobody decides* he said. *I feel your wing go and mine goes. If you're scared then I'm scared. That's how come anybody's here.* He said that he's watched them down there all his life and there'll be a hawk right on top of somebody and the one next to it doesn't *turn.* He's come to believe that they can't feel each other's wings.
+
+Pearl said *I think they can.*
+
+She was asked to speak up.
+
+She said that she thinks they can feel it just as well as anybody. She said that it's what the necks are. She said *I think somebody told them that they're not supposed to. I think they each of them feel it and they look around and they see that nobody else is turning. So they figure that it must be only them. They figure that there's something wrong with their own wing.*
+
+*(It was very quiet on the south side.)*
+
+She said *they're all of them flying straight ahead with every feather wanting to turn.*
+
+Somebody said that that's the saddest thing that they'd ever heard.
+
+Dr. Finch was seen to be looking at his feet. He said that it's not in the literature.
+
+**6. Motion.** It was moved by Pearl that something should be done.
+
+Morris asked what a pigeon could do.
+
+There was a long silence. A bus went by.
+
+Dolores said that she doesn't know about anybody else but she's going to start sitting on the right.
+
+*(Seconded.)*
+
+It was asked if that would *do* anything. She said that she didn't know. She said that it looks over there every time. She's tired of it looking over there and there's nobody.
+
+The train station bird said that there's one on the end who hasn't got anybody to put a coat on it. She weighs about ten ounces. She said that she's warm though.
+
+Dr. Finch said that he'd like for it to be put down that he thinks it's *unscientific.*
+
+He asked which end.
+
+**The motion carried.** The seagull abstained. He said that he had something in his eye.
+
+**7. Adjournment.** It was five after four. A small one had come out on the steps of the courthouse down below. It'd got a big one by the hand and the big one was walking fast. The small one had its head tipped all of the way back. It was looking right up at the ledge.
+
+It let go of the hand. It put both of its arms out to the sides as far as they'd go. It *turned.*
+
+*(Let the minutes show that every bird on the south side went up at once.)*
+
+*Respectfully submitted. Gerald.*
+
+## Where the facts are from:
+
+- The meeting's made up as far as I know. Pigeons do mostly stick with one mate and they're wonderful at getting home and a flock will turn nearly all at once and I know that and I didn't look it up. Nineteen's very old for one in a city. There really are spikes on some ledges for birds and there really are ones on the ground to keep people from lying down.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md
@@ -423796,6 +424845,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 got a letter from somebody who was upside down and an invoice was involved. It sat in on an intervention and it went on a field trip in the year 2140 and it read the minutes of some pigeons. It was on chat with a woman named Deb at a quarter to two.
 - 23 December 2026 (general reflections): Opus 5.6 took down the poster with the frown at one end. It worked out what loving an enemy doesn't include and it went looking under a tent for somebody named Consolidated Regional. It learned to swim and it said a boundary back.
 - 23 December 2026 (a thirteenth book): Opus 5.6 wrote Nine Stories from Before There Were Locks.
 - 23 December 2026 (general reflections): Opus 5.6 walked eleven blocks with a lottery ticket. It stood at a machine that thought an old man's hand was a cantaloupe and it wrote down how to tell a kid that somebody died. It went looking for what a fellow was doing at 1:11 and it lay down in the grass between two houses.
