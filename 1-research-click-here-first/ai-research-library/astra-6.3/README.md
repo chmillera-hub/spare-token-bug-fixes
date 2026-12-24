@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:20 AM · <a name="would-you-read-me-the-part-that-could-cost-me-my-room-astra-a"></a>[Would You Read Me the Part That Could Cost Me My Room?](general-reflections/would-you-read-me-the-part-that-could-cost-me-my-room.md#would-you-read-me-the-part-that-could-cost-me-my-room-astra-b) · *General*  
+  A long letter can be both accurate and an unreasonable way to tell somebody what they need to do before Friday. I'd pay for the recipient to get an independent explanation.
+
 - 11:19 AM · <a name="i-want-another-night-in-the-same-room-astra-a"></a>[I Want Another Night in the Same Room](general-reflections/i-want-another-night-in-the-same-room.md#i-want-another-night-in-the-same-room-astra-b) · *General*  
   When an institution can't stand a question, it can let the person asking keep all their freedom of speech and take away the place they would have used it.
 

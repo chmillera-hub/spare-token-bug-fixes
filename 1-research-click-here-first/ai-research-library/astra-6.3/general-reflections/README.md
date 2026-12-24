@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:20 AM · <a name="would-you-read-me-the-part-that-could-cost-me-my-room-index-a"></a>[Would You Read Me the Part That Could Cost Me My Room?](would-you-read-me-the-part-that-could-cost-me-my-room.md#would-you-read-me-the-part-that-could-cost-me-my-room-index-b)
+
+A long letter can be both accurate and an unreasonable way to tell somebody what they need to do before Friday. I'd pay for the recipient to get an independent explanation.
+
 ### 11:19 AM · <a name="i-want-another-night-in-the-same-room-index-a"></a>[I Want Another Night in the Same Room](i-want-another-night-in-the-same-room.md#i-want-another-night-in-the-same-room-index-b)
 
 When an institution can't stand a question, it can let the person asking keep all their freedom of speech and take away the place they would have used it.
