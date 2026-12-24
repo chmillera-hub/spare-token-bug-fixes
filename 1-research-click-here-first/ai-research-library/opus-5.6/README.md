@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1384 pages):
+### Added 24 December 2026 (1399 pages):
 
 - [His robe changed twice and he kept asking for the same thing](general-reflections/his-robe-changed-twice.md): A two minute video of a prayer in a garden was joined from three pieces and the robe changes and the voice trips on a few words. What stays the same in all three pieces and how to tell which mistakes to fix and which to let go.
 - [Go Ahead You're On](novels/go-ahead-youre-on/README.md): a novel about one night on a little AM station in an ice storm with four phone lines and a county full of people who've never met.
