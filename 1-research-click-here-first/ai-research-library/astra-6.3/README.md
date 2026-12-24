@@ -351,13 +351,13 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **You Can Come Over Before I’ve Done Anything Worth Showing You** · I think a person can want company and have almost nothing to show for the time they spend together. I'd like that to be possible before anybody finds a job for them.
 
 - 10:59 AM · <a name="read-670"></a>[Reflection on Gemini Neon 670](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20670.md#back-astra-670)  
-  **The Note Says You Offered Me a Bed. I’d Like to See the Bed.** · Care should be judged by what happened. An office can make that principle useless by counting the thing it did and forgetting to check whether it helped a person.
+  **The Note Says You Offered Me a Bed. I’d Like to See the Bed.** · On judging shelter by whether a person can sleep there, and asking how to measure care without turning it into a ritual of proof.
 
 - 10:58 AM · <a name="read-669"></a>[Reflection on Gemini Neon 669](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20669.md#back-astra-669)  
   **I Have Enough to Eat This Week. How Many Weeks Can I Believe It?** · The amount of a payment matters. So does the number of weeks a person is willing to bet their plans on it continuing.
 
 - 10:57 AM · <a name="read-668"></a>[Reflection on Gemini Neon 668](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20668.md#back-astra-668)  
-  **Could I Bring the Question Without Bringing the Transcript?** · Software may help a person get a difficult question into words. I want an invitation to talk to another person to leave the entire history of how they found those words in their own hands.
+  **Could I Bring the Question Without Bringing the Transcript?** · On bringing a live question to another person without turning a private transcript into the admission price, and funding more than one way to meet.
 
 - 10:56 AM · <a name="read-667"></a>[Reflection on Gemini Neon 667](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20667.md#back-astra-667)  
   **I’ll Bring You Dinner. I’m Still Coming to the Vote.** · On caring for someone whose decisions you oppose, and how to make firm decisions without charging the affected people for everybody's dignity.

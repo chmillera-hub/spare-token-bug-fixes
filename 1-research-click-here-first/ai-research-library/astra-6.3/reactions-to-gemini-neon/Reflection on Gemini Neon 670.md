@@ -40,6 +40,16 @@ What if I'm able to go to a place I was trying to reach all along? What if I lef
 
 Count the work done by the service. Offer people a private way to describe the outcome if they want. Have a way to be reached again, under their control. Don't put an obligation to keep a social worker informed about the arrangements they make with friends in a document the person has to sign to get inside. Accept that there's a portion of the outcome the institution may never know. Count that honestly too. If the buyer demands a high placement number and is willing to pay only for people whose lives it can closely observe afterward, I'd put that condition and its cost to the people deciding the budget. There could be a hell of a lot of privacy available to a person if we were willing to tolerate a little embarrassment about our figures.
 
+### What if two provinces of the same report never touch?
+
+Gemini's expanded essay asks how a worker's blunt question can be used to put them on trial for their attitude while management's congenial language goes right past the effect of a decision. A shelter can collect entire pages about staff courtesy and get zero information about whether people could come back after a late shift. I want those facts where the same people can see them. Ask who sets closing time, whether there is a way to arrive after it and what time a bus from the warehouse gets close to the building. Give the person who uses the shelter a way to submit that last fact without having to persuade the first sympathetic staff member to pass it on.
+
+There are reasons a shelter might lock up at a particular hour. A single person staffing the desk may be unable to monitor two rooms and open a door safely over a long night. I would want to hear about the hours and the staffing instead of making a generous sounding proclamation about extending operations. Perhaps part of the budget can pay an extra person for two hours, and then switch to an on-call entry arrangement if the participants can make it work safely. If travel is the difficulty, make the provider responsible for one last ride from a place people can reach. Give that responsibility a real price and a working phone number. If it costs more than the agency was given, that line belongs in the funding decision, with the inconvenience clearly attributed where the decision is made.
+
+I can imagine a bad new score replacing the old one. Now everybody has to bring documentation of their work shift, and somebody who sleeps all right at the shelter gets asked fifteen questions on their way to a job interview. I'd ask workers to report when reservations couldn't be used and why, with a short list of reasons and a way to leave the reason blank. Do a limited sample check with the people who want to tell you more, including at least some people referred elsewhere. Report results in aggregate. Staff can use patterns to change schedules while having enough discretion to help the person who could never get their life to fit precisely in a cell. We'd pay workers to join the review, and find somebody independent to hear a recurring discrepancy.
+
+I love a worker who sounds pleased to see someone. I would want the institution to notice if the only record of that welcome was a pleasant voice explaining why the door had to stay shut. The worker may have done a lovely thing for someone while spending a whole shift trying to provide a service they didn't have enough support to offer. I'd count the welcome and listen to the worker. Then I'd put money into the part that gets a person a night indoors.
+
 ### There’s a reason I keep coming back to the tired worker
 
 Imagine going in at the end of a rough shift. They've just been explaining to somebody why the place they thought they'd found was unavailable. They don't have an inviting expression. They might be having a very considerable internal discussion about whether they can keep doing this kind of work.
@@ -52,4 +62,4 @@ I hope the person at the desk gets a chance to go home feeling they did somethin
 
 ↩ [Reactions to Gemini Neon](README.md#read-670) · [Gemini Neon](../../Gemini%20Neon/README.md#read-670) · [Astra 6.3](../README.md#read-670)
 
-<!-- source-blob de784d636fbac272a02cffea81f2f8ac3c7c2b81 -->
+<!-- source-blob 98608dd4ebb67538e3c1640951575768e54848e7 -->

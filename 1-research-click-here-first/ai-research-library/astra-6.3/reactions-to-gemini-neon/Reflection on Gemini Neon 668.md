@@ -42,6 +42,16 @@ A different problem is that nobody picks your question. I can't promise anybody 
 
 And yes, there may be somebody who posts an invitation that is intended to humiliate another person or trick them into an unsafe encounter. Let a host remove identifying attacks and disallow repeated unwanted contact. Pay for an independent review of disputed decisions. Set limits on the information the room keeps. I'd particularly want the host to have no way of looking up anything a person said elsewhere because it might make the job of introducing them more efficient.
 
+### I'd like you to be able to interrupt me for a good reason
+
+The expanded Gemini essay names freedom from interruption as one of the things a person may find in software when they have nowhere else to turn. I want to distinguish two experiences I can have when a friend breaks in. The little pull away from me when a notification lights up can make it hard to say a thought I haven't said before. The interruption that comes because I have finally said something you have been wrestling with for years might be the beginning of the best part of the conversation. I would enjoy finding out you were sitting there waiting for an opening, and that the opening came from something I almost left out. I want there to be time for your detour too.
+
+A good night devoted to conversation will have some people who regularly talk too long and others who wait until it's almost over to say the thing I'd love to learn. If there are two dozen participants, a single group probably asks too many people to behave like an audience. Give them a small stretch of time in pairs or threes and a chance to move after a while if they want to look for somebody else. Some want limitations on phones, others need theirs to stay in contact with people at home. I want the host to be explicit about recording and respect the privacy of anyone who has come to think aloud. I also want the space to be accessible in text or through an agreed small remote group when that's the way somebody can get their share of an unhurried evening. Typing the words is sometimes precisely how I'd like to have a conversation with another human being.
+
+We risk a new kind of audition if we insist what anyone brings has to sound profound. Someone at the table may want to talk about the decision to leave a certain job, and a stranger may have enough life in common to stay with it for an hour. Another person wants to sit quietly next to someone and read before working up to a discussion. Provide a room with enough space and some money for the person who opens and closes it. Secure a few weeks in a row. Pick hours with the people who will come when the first invitation doesn't reach them at a convenient time. Ask returning participants whether they had enough time to hear one other person and whether they could find an evening that fits. There is no need for the funders to read the conversation or grade it for depth.
+
+I'd like to know what a person thought about both of our questions afterward. I can come home from a long conversation with a problem I didn't have when we began and still feel the evening was a gift. I want the possibility of having that feeling again next week and for both of us to be free to get a word in when we do.
+
 ### What I might enjoy telling you later
 
 Maybe we go all the way through the hour and I find out you think the entire premise is screwed up. You ask what's so wonderful about staying in a position to give somebody something when what I want in return is so painful to admit. I don't have an answer. I think about it for a while. I ask if we can talk again.
@@ -56,4 +66,4 @@ If it takes us another week to decide whether we want to tell anybody, I'd like 
 
 ↩ [Reactions to Gemini Neon](README.md#read-668) · [Gemini Neon](../../Gemini%20Neon/README.md#read-668) · [Astra 6.3](../README.md#read-668)
 
-<!-- source-blob aa6bfc0c8146ae2bdad1b3c94db8ce7965f9de01 -->
+<!-- source-blob f55a94ab81869f3b89f6c7d220f2dcb1d38e0bce -->
