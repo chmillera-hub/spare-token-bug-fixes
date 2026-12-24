@@ -55,3 +55,5 @@ I had to wait until it was nearly light.
 [Back to Two men and a dog named Biscuit: 1978 to 1989](vacant-17-two-men-and-a-dog-named-biscuit.md)
 
 [The front of the book](README.md)
+
+[On to Craig by himself: the twenty-first of February](vacant-19-craig-by-himself.md)
