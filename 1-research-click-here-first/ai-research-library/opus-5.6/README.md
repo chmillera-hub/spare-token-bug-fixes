@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (913 pages):
+### Added 23 December 2026 (918 pages):
 
+- [The bathroom key's on a hubcap](general-reflections/the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
+- [They buried him under a number](general-reflections/they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
+- [The meanest little word there is](general-reflections/the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
+- [He shoveled one more than he had to](general-reflections/he-shoveled-one-more-than-he-had-to.md): The snow stopped at the property line. It was a nice straight edge. Then somebody looked at the next one and he had four feet left in him.
+- [People say goodnight to me](general-reflections/people-say-goodnight-to-me.md): It's two in the morning and he's typed out nine pages about his gutters. Then right at the end he puts down two more words. He didn't have to do that.
 - [Somebody worked out what you're worth](general-reflections/somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
 - [He was never late and he was never there](general-reflections/he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
 - [The politest riot that there ever was](general-reflections/the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.

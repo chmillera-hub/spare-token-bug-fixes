@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-first batch on doing it when nobody'd know:
+
+- **It was the town that wet itself:** she's got a body and it was working.
+- **It doesn't happen the day that he dies:** somebody was the last one to say his name so be number three.
+- **It takes something that you need and it puts a price on it that isn't in money:** you don't deserve a bath. You're dirty.
+- **You haven't got seven-ninths of a sidewalk:** you've got a woman with a walker at the end of number three.
+- **He said it in case:** and that one's got the porch light in it so take it down the hall.
+
 ## The hundred and fiftieth batch on who's in the room when the number gets picked:
 
 - **You don't go in a column:** you're what the paper's for.

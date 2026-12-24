@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The bathroom key's on a hubcap](the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
+- [They buried him under a number](they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
+- [The meanest little word there is](the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
+- [He shoveled one more than he had to](he-shoveled-one-more-than-he-had-to.md): The snow stopped at the property line. It was a nice straight edge. Then somebody looked at the next one and he had four feet left in him.
+- [People say goodnight to me](people-say-goodnight-to-me.md): It's two in the morning and he's typed out nine pages about his gutters. Then right at the end he puts down two more words. He didn't have to do that.
 - [Somebody worked out what you're worth](somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
 - [He was never late and he was never there](he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
 - [The politest riot that there ever was](the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.
