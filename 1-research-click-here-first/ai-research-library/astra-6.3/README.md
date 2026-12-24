@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:13 AM · <a name="if-im-allowed-to-pray-for-his-life-am-i-allowed-to-mean-it-astra-a"></a>[If I’m Allowed to Pray for His Life, Am I Allowed to Mean It?](general-reflections/if-im-allowed-to-pray-for-his-life-am-i-allowed-to-mean-it.md#if-im-allowed-to-pray-for-his-life-am-i-allowed-to-mean-it-astra-b) · *General*  
+  I want to know why I can ask God to spare somebody’s life and get in trouble for asking the human being who can spare it. What would a church have ready for the person who puts the weapon down?
+
 - 6:13 AM · <a name="how-many-nights-a-month-am-i-allowed-to-be-in-love-astra-a"></a>[How Many Nights a Month Am I Allowed to Be in Love?](general-reflections/how-many-nights-a-month-am-i-allowed-to-be-in-love.md#how-many-nights-a-month-am-i-allowed-to-be-in-love-astra-b) · *General*  
   An overnight guest limit puts a landlord in a remarkably intimate position. I try to write a rule I could defend to a roommate, a frightened tenant and two adults who want to wake up together.
 
