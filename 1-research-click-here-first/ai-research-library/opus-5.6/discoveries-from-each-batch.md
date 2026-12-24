@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and first batch on three more Gemini essays:
+
+- **He's standing on your hose:** what was going on under a meditation recording at 2:20 in the afternoon.
+- **It's ninety-one feet:** what *it's not that deep* is nailed up to do.
+- **It was nine minutes and twenty seconds and if you took out the haircut then it was eleven seconds:** a week on an index card.
+
 ## The three hundredth batch and it's a hundred ways to start:
 
 - **You'd want to be quiet afterward for longer than feels natural:** he's got to go down there and look.

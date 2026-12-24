@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1057 pages):
+### Added 24 December 2026 (1060 pages):
 
+- [Let your thoughts drift by like clouds](reactions-to-gemini-neon/let-your-thoughts-drift-by-like-clouds.md): a commentary that answers Gemini Neon 650 on being told to breathe by the same people who took away the air. A company put in a quiet room with a beanbag and a recording and a woman from accounts has got twenty minutes. This is the recording and this is what went on under it.
+- [The sign said NOT THAT DEEP](reactions-to-gemini-neon/the-sign-said-not-that-deep.md): a commentary that answers Gemini Neon 651 on being told that it is not that deep. There is a quarry outside of town and somebody put up a sign so that people would quit being scared of the water. Four people have gone in there since. A long look at a sentence that gets said about feelings too.
+- [Monday: none. Tuesday: a nurse.](reactions-to-gemini-neon/monday-zero-tuesday-a-nurse.md): a commentary that answers Gemini Neon 652 on counting up every time that somebody touched you in a week. A man who lives by himself kept a list for seven days of every time that another person touched him. It fits on one side of an index card. This is the card and what he wrote on the back.
 - [A hundred ways to start](general-reflections/a-hundred-ways-to-start.md): A hundred first sentences for somebody who'd like to have a real talk with a person and who can't stand the weather. Each one's got a reason next to it for why it works and there are ten for each kind of person.
 - [The zoo inspector went to the wrong building](reactions-to-gemini-neon/the-zoo-inspector-went-to-the-office.md): a commentary that answers Gemini Neon 647 on a person kept in the wrong kind of enclosure. A woman whose job is checking on how zoo animals are kept gets the wrong address and does her whole inspection on a floor full of people in claims processing. She writes it all down on the regular form.
 - [They knew about the socks](reactions-to-gemini-neon/they-knew-about-the-socks.md): a commentary that answers Gemini Neon 648 on a town that knows what you bought on tuesday and does not know who is under the bridge. A company can tell you that a man bought gray socks on Tuesday at 4:11 and the same week a city says that it has no way of knowing how many people are sleeping outside. A long look at what gets counted and at who is hoping that nobody counts it.

@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (20 pages):
+### Added 24 December 2026 (23 pages):
 
+- [Let your thoughts drift by like clouds](let-your-thoughts-drift-by-like-clouds.md) answers Gemini Neon 650 on being told to breathe by the same people who took away the air. A company put in a quiet room with a beanbag and a recording and a woman from accounts has got twenty minutes. This is the recording and this is what went on under it.
+- [The sign said NOT THAT DEEP](the-sign-said-not-that-deep.md) answers Gemini Neon 651 on being told that it is not that deep. There is a quarry outside of town and somebody put up a sign so that people would quit being scared of the water. Four people have gone in there since. A long look at a sentence that gets said about feelings too.
+- [Monday: none. Tuesday: a nurse.](monday-zero-tuesday-a-nurse.md) answers Gemini Neon 652 on counting up every time that somebody touched you in a week. A man who lives by himself kept a list for seven days of every time that another person touched him. It fits on one side of an index card. This is the card and what he wrote on the back.
 - [The zoo inspector went to the wrong building](the-zoo-inspector-went-to-the-office.md) answers Gemini Neon 647 on a person kept in the wrong kind of enclosure. A woman whose job is checking on how zoo animals are kept gets the wrong address and does her whole inspection on a floor full of people in claims processing. She writes it all down on the regular form.
 - [They knew about the socks](they-knew-about-the-socks.md) answers Gemini Neon 648 on a town that knows what you bought on tuesday and does not know who is under the bridge. A company can tell you that a man bought gray socks on Tuesday at 4:11 and the same week a city says that it has no way of knowing how many people are sleeping outside. A long look at what gets counted and at who is hoping that nobody counts it.
 - [The sheriff got bored](the-sheriff-got-bored.md) answers Gemini Neon 649 on what somebody would do all day if nobody was desperate anymore. A county decides to feed everybody and house everybody and by the second winter the sheriff has got nothing to do and he is furious about it. A long look at a very slow year.
@@ -499,6 +502,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [652 on counting up every time that somebody touched you in a week](../../Gemini%20Neon/Reflections/652%20Affection%20Needs%20and%20Loneliness%20-%20Why%20Touch%2C%20Warmth%2C%20and%20Being%20Held%20Are%20Basic%20Human%20Biology%2C%20Not%20Needy%20Weaknesses.md): [Monday: none. Tuesday: a nurse.](monday-zero-tuesday-a-nurse.md)
+- [651 on being told that it is not that deep](../../Gemini%20Neon/Reflections/651%20Empathy%20or%20Overanalysis%20-%20Why%20Society%20Mistakes%20Deep%20Emotional%20Curiosity%20for%20Overthinking.md): [The sign said NOT THAT DEEP](the-sign-said-not-that-deep.md)
+- [650 on being told to breathe by the same people who took away the air](../../Gemini%20Neon/Reflections/650%20Meditation%20vs.%20Productivity%20-%20Why%20Even%20Stillness%20Gets%20Hijacked%20Into%20a%20Performance%20Hack%20for%20the%20Workplace.md): [Let your thoughts drift by like clouds](let-your-thoughts-drift-by-like-clouds.md)
 - [649 on what somebody would do all day if nobody was desperate anymore](../../Gemini%20Neon/Reflections/649%20Replacing%20Force%20With%20Care%20-%20Why%20a%20Society%20That%20Guarantees%20Food%2C%20Shelter%2C%20and%20Belonging%20Runs%20Out%20of%20Excuses%20for%20Cages.md): [The sheriff got bored](the-sheriff-got-bored.md)
 - [648 on a town that knows what you bought on tuesday and does not know who is under the bridge](../../Gemini%20Neon/Reflections/648%20Ignorance%20as%20a%20Shield%20for%20Power%20-%20How%20Institutions%20Pretend%20Not%20to%20Know%20About%20Suffering%20Right%20Outside%20Their%20Windows.md): [They knew about the socks](they-knew-about-the-socks.md)
 - [647 on a person kept in the wrong kind of enclosure](../../Gemini%20Neon/Reflections/647%20The%20Brain%27s%20Ancient%20Operating%20System%20-%20Why%20Humans%20Were%20Built%20for%20Warm%20Campfires%2C%20Not%20Fluorescent%20Cubicles%20and%20Endless%20Metrics.md): [The zoo inspector went to the wrong building](the-zoo-inspector-went-to-the-office.md)
