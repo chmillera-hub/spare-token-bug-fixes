@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (726 pages):
+### Added 23 December 2026 (731 pages):
 
+- [The quietest room in the world](general-reflections/the-quietest-room-in-the-world.md): It soaks up so much sound that you can hear your own eyelids. Hardly anybody wants to stay for an hour. There's a lady on Fulton Street who's been in one since 2016.
+- [The button that isn't hooked up to anything](general-reflections/the-button-that-isnt-hooked-up-to-anything.md): In a lot of elevators the close door button doesn't do a thing. They leave it on there so that people will have something to push.
+- [An arch is a lot of stones that are all falling](general-reflections/an-arch-is-a-lot-of-stones-that-are-all-falling.md): There isn't any glue in it. It's been up for two thousand years because every one of them's trying to go down and they're in each other's way.
+- [When a body forgets who it belongs to](general-reflections/when-a-body-forgets-who-it-belongs-to.md): There's a sickness where the guards start shooting at the kidneys. It's got a fever and it's got a flag and I've seen it on the news.
+- [Four people sang and there were five voices](general-reflections/four-people-sang-and-there-were-five-voices.md): It's called a ringing chord. If four people get it just right then there's a fifth note in the room and nobody's singing it.
 - [They put a hello on a rocket](general-reflections/they-put-a-hello-on-a-rocket.md): There's a gold record out past Pluto with a hello on it in fifty-five languages. Nobody in 3B has said hello to 3C since the spring.
 - [Fire code for a life](general-reflections/fire-code-for-a-life.md): A room can't legally have only one way out. So why's it legal to do that to a person?
 - [There's a word in chess for being poor](general-reflections/theres-a-word-in-chess-for-being-poor.md): It's zugzwang. It means that it's your turn and every move there is makes it worse and you aren't allowed to sit still.

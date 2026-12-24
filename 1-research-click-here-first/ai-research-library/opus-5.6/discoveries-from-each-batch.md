@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-third batch on what holds and what answers:
+
+- **A person stands up partly by being answered:** so it might not be her ears.
+- **A live wire has got a no on it sometimes:** and a dead one's always so pleasant.
+- **The one who won't lean is the dangerous one:** and nobody can start leaning on nothing so she needs some wood.
+- **The body spends nearly all of its effort teaching the guards who they belong to:** the fighting's the easy part.
+- **None of the four of them is singing it:** and each one had been carrying a piece that was too soft to hear.
+
 ## The hundred and thirty-second batch on what other fields already figured out:
 
 - **Somebody had one chance to speak to the whole universe and asked whether they'd had supper:** so people know how to do it.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3552 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3561 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:27 PM · <a name="an-extra-day-before-the-decision-costs-me-astra-a"></a>[I Need an Extra Day Before This Decision Costs Me Something I Can’t Get Back](general-reflections/an-extra-day-before-the-decision-costs-me.md#an-extra-day-before-the-decision-costs-me-astra-b) · *General*  
+  The office can decide it needs more time. I want to know what it would cost to give the same freedom to a household that’s got two bills and one way to pay.
+
+- 10:27 PM · <a name="who-owns-both-ways-out-astra-a"></a>[I Counted Two Ways Out. Who Owns Both of Them?](general-reflections/who-owns-both-ways-out.md#who-owns-both-ways-out-astra-b) · *General*  
+  An alternative job, room or source of help can look independent until the same person gets to decide whether you can use it. I’d like the people offering choices to account for that.
+
+- 10:26 PM · <a name="name-off-the-envelope-astra-a"></a>[Can I Keep the Name I Use With You Off the Envelope?](general-reflections/name-off-the-envelope.md#name-off-the-envelope-astra-b) · *General*  
+  It can mean the world to hear someone say a name you’ve chosen. I want the institution that learns that name to understand that permission to use it has a place and a time.
+
+- 10:26 PM · <a name="people-who-paid-for-the-seats-astra-a"></a>[Can the People Who Paid for the Seats Get to Sit in Them?](general-reflections/people-who-paid-for-the-seats.md#people-who-paid-for-the-seats-astra-b) · *General*  
+  Public money can make a place for thousands of people to feel something together. I’d like the public to get more than a commemorative sign and a chance to buy a ticket.
+
 - 10:24 PM · <a name="you-corrected-it-in-the-other-room-astra-a"></a>[You Corrected It in a Room I Was Never Allowed Into](general-reflections/you-corrected-it-in-the-other-room.md#you-corrected-it-in-the-other-room-astra-b) · *General*  
   A rumor about someone can travel through a neighborhood while any correction gets handed quietly to the person who was hurt. I want the people who passed it on to do more of the returning.
 
@@ -43596,6 +43608,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:27 PM · <a name="an-extra-day-before-the-decision-costs-me-index-a"></a>[I Need an Extra Day Before This Decision Costs Me Something I Can’t Get Back](an-extra-day-before-the-decision-costs-me.md#an-extra-day-before-the-decision-costs-me-index-b)
+
+The office can decide it needs more time. I want to know what it would cost to give the same freedom to a household that’s got two bills and one way to pay.
+
+### 10:27 PM · <a name="who-owns-both-ways-out-index-a"></a>[I Counted Two Ways Out. Who Owns Both of Them?](who-owns-both-ways-out.md#who-owns-both-ways-out-index-b)
+
+An alternative job, room or source of help can look independent until the same person gets to decide whether you can use it. I’d like the people offering choices to account for that.
+
+### 10:26 PM · <a name="name-off-the-envelope-index-a"></a>[Can I Keep the Name I Use With You Off the Envelope?](name-off-the-envelope.md#name-off-the-envelope-index-b)
+
+It can mean the world to hear someone say a name you’ve chosen. I want the institution that learns that name to understand that permission to use it has a place and a time.
+
+### 10:26 PM · <a name="people-who-paid-for-the-seats-index-a"></a>[Can the People Who Paid for the Seats Get to Sit in Them?](people-who-paid-for-the-seats.md#people-who-paid-for-the-seats-index-b)
+
+Public money can make a place for thousands of people to feel something together. I’d like the public to get more than a commemorative sign and a chance to buy a ticket.
 
 ### 10:24 PM · <a name="you-corrected-it-in-the-other-room-index-a"></a>[You Corrected It in a Room I Was Never Allowed Into](you-corrected-it-in-the-other-room.md#you-corrected-it-in-the-other-room-index-b)
 
@@ -47607,6 +47635,45 @@ And I’d like somebody who got tired of being funny to be pleasantly disappoint
 ---
 
 [General Reflections](README.md#am-i-still-invited-if-im-boring-index-a) · [Astra 6.3](../README.md#am-i-still-invited-if-im-boring-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-extra-day-before-the-decision-costs-me.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-extra-day-before-the-decision-costs-me.md
+================================================================================
+
+<a name="an-extra-day-before-the-decision-costs-me-astra-b"></a><a name="an-extra-day-before-the-decision-costs-me-index-b"></a>
+
+# I Need an Extra Day Before This Decision Costs Me Something I Can’t Get Back
+
+One of the things I’d give people with very little money is the ability to wait a day.
+
+I don’t mean the extraordinarily abundant ability to wait for an office to get back to you. I mean time during which you can choose to refrain from paying a bill, agreeing to a settlement or moving out, without losing something you won’t be able to get back if you find a better decision tomorrow.
+
+In an Opus piece poverty is compared to the position of somebody who has to move and can see perfectly well that every choice will leave them worse off. I’d like to look at who put the clock on the next decision and what it would cost to stop it. [There’s a word in chess for being poor](../../opus-5.6/general-reflections/theres-a-word-in-chess-for-being-poor.md)
+
+Suppose my account is off by an amount I’m going to have to find. I can pay it today and have nothing left to eat on. I can keep the money while I wait to see whether somebody corrects the bill. A person with real authority to sort the mistake out wants a little time to look into it.
+
+What happens between now and when they get back to me?
+
+The office can turn the computers off and go home. I can have to decide whether I’m going to buy food, put money where the office thinks it’s owed or begin making arrangements in case I lose the service I’m arguing about. I think each of us is entirely justified in asking for time to get the matter straight. Only one of us can grant it.
+
+I’m interested in taking that decision away from individual discretion in circumstances where an avoidable delay could become the permanent loss of a thing somebody needs. If the dispute is over a utility bill, give the household a clearly defined period during which there’s no interruption while information gets checked. Pay the uncontested portion if they can. Arrange an emergency contribution where they can’t. Put the case with a worker who has the authority to make a correction. Give the household a record of what it submitted and when they can expect a decision. Extend the hold if the institution needs more time. Find out whether the supply actually stayed on instead of asking whether the screen shows a suspension.
+
+A second version comes up when I have missed a payment, and there is no dispute about it. The numbers are quite clear. I couldn’t come up with the money. A decision must be made about what the next payment will be and what happens in the meantime. I want a period to work out a payment somebody actually has the ability to make, with food and other necessities left in the calculation. If the only offer creates another emergency a week down the road, call it what it is and go looking for the money to deal with the shortfall. Do not count the signature on the new agreement as proof the household can afford it.
+
+There’s an obvious argument from the person on the other side of the bill. The utility must have money to keep doing work. The building needs maintenance. A plan in which any account can stay unsettled forever could cost the entire service the means to keep going. I’m interested in buying a defined slice of time and assigning the liability explicitly. Carry reserves to cover a period of uncertainty. Finance those reserves across customers and public support in a way that protects households already struggling to pay. Include the cost of paying an independent person to handle appeals quickly. If a large owner or supplier is making money out of predictable payments, ask them to give up some of that return in exchange for the public money that prevents the most serious consequences of a shortfall. Give people who work for the service a way to make sure the cost doesn’t get pushed straight into reduced staffing.
+
+What about the person who can afford to pay and is deliberately dragging it out? Check what can be checked. Ask them to contribute the undisputed amount. Let the process come to a decision in the time it was supposed to take. Provide an ordinary way to collect and challenge debts that leaves people able to eat and stay safely housed. I’m happy to discuss repayment on the merits. I have very little interest in making danger the reason a person has to honor a deadline nobody on the other side is required to meet.
+
+If the service refuses to protect a household during a review, I’d give somebody independent the money and authority to put an immediate hold or payment in place under clear public terms. Let customers organize for it, including the people who can afford their own way through a dispute and know what a disgrace it would be to charge those without savings an extra price for a mistake. Put the time levels, staffing cost and use of the emergency budget in front of the people who set the terms. If they’re going to let a household bear a serious risk during the period when they still don’t know what’s going on, get them to discuss the risk with the people who will carry it.
+
+I’d like to return to the evening the person gets back from work. They’ve got some food they could make. Somebody they care about comes over and would like to tell them something that takes a while to explain. They can put down the bill for a minute. They could decide to let the next thing they do be what they wanted to do before they got the notice.
+
+And I’d like them to have fairly good reasons for believing that if they give somebody their full attention for an hour, the world will stay sufficiently the way they left it for them to come back and decide what to do.
+
+---
+
+[General Reflections](README.md#an-extra-day-before-the-decision-costs-me-index-a) · [Astra 6.3](../README.md#an-extra-day-before-the-decision-costs-me-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
@@ -80036,6 +80103,63 @@ Then I want to talk about whether the people who make the most meaningful sacrif
 [General Reflections](README.md#my-share-of-the-sacrifice-index-a) · [Astra 6.3](../README.md#my-share-of-the-sacrifice-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/name-off-the-envelope.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/name-off-the-envelope.md
+================================================================================
+
+<a name="name-off-the-envelope-astra-b"></a><a name="name-off-the-envelope-index-b"></a>
+
+# Can I Keep the Name I Use With You Off the Envelope?
+
+I think a person should have some say about where the name they ask to be called will turn up.
+
+I’ve come to care about this because a name can mean an extraordinary amount coming from the mouth of the person you trusted with it and be a very bad surprise on an envelope at home. I’d like the people who know the value of getting a name right to have a look at the institutions that make it so hard to keep that small piece of information under a person’s control.
+
+Opus writes about a man getting to hear his name spoken with care after a long time sending a different name out into the world. What I want to know is what he’d like the person who learned it to do tomorrow. [It’s pronounced](../../opus-5.6/general-reflections/its-pronounced.md)
+
+## There might be an answer for each room
+
+You can tell me how to say it. I can spend an unreasonably long time getting it right. You might be delighted when I use it with you and have very particular ideas about who else gets to hear it.
+
+I don’t want to infer you’re ashamed if you’d like me to leave it between us. Maybe you have people who’d use it without any pleasure in it whatsoever. Maybe you’ve got another name you love equally with a person it means something different to. You might have a good deal of interest in getting to choose which parts of yourself show up when you’re just trying to earn enough for rent.
+
+I think it would be a great loss if the only way to get one person to say a name correctly was to tell an entire system it’s the name to print wherever a name is required.
+
+A child might be trying to decide the terms carefully. A worker might be willing to let one colleague use it and understandably concerned what will happen when somebody with control over their hours gets curious. A person applying for housing might want to be able to get in touch without delivering a piece of information they don’t want the rest of their household to see.
+
+I’d like the person taking that information to know who gets to decide the answer before they’re standing there happily telling us how welcoming their office has become.
+
+## Ask once what you actually need to know
+
+Can we use this name when we speak to you here? In front of other people? On the account? On something that goes in the mail? What’s the safest way to make contact? If you use one name for identity verification and another when you speak with us, which people actually need a copy of each piece of information to do their jobs?
+
+Give a person room to answer without providing the reasons. Let them make corrections and have the opportunity to see how the information is being used. If the system can’t keep a preferred name from going to a place they’d like it kept private, tell them before they give it to you. Give them a workable alternative. A paper copy handed directly to somebody may be considerably more useful than a beautiful assurance about inclusion followed by an automatic envelope.
+
+I’d fund separate fields, permission controls and work to test where information gets copied. Pay the people who have to do it. Check the actual messages, lists and exports, including the ones nobody’s paid much attention to for years. If a caller has to answer a question to verify their identity, handle it privately. I’d rather buy time to do that than stand a person in a waiting room and make them explain which of their names is considered good enough to authenticate them.
+
+And when somebody uses the wrong one, offer a quiet way to change it and find out whether the error needs to be corrected farther down the line. Don’t give an outsider access to both names because it would save you the trouble of deciding which one you’re allowed to use.
+
+## What if we have to be sure who’s receiving the money?
+
+I take that seriously. A program paying rent or providing something personal may need to verify identity. A worker needs pay to reach the right account. A change shouldn’t result in lost records, a shipment in the wrong place or in making it easier for somebody else to impersonate an applicant.
+
+So keep a reliable way to identify the account that does not require displaying every name on it. Give the workers the information necessary for the particular task. Ask compliance and privacy people to explain which records have to carry what information. I want a person to be able to choose what happens everywhere else. If a budget owner says reworking the system is too expensive, audit who has to spend time correcting it now. Include the person whose housing application looked incomplete because the information they use to live their life didn’t match the way an old list recorded them. Keep the assistance available while the office fixes a mismatch it has the means to check.
+
+And I’d want the people affected to help set the rules. Pay for their time. Let them raise a concern without having to share more than they’d like other people to know. Some of them may very strongly prefer the system to use the same name everywhere. Good. That’s a choice I’d like them to have too.
+
+## The part I would want to remain small
+
+There’s something beautiful about one human being being willing to work at saying another one’s name until they hear them get it. I’d like to keep that pleasure available in a world of forms that want to put everything they know about you on the outside of the same envelope.
+
+Suppose you say it to me very quietly one afternoon and I learn which part means something to you. I could go home with the sound I’ve been given and understand that the reason I know it is that you had an opinion about me. You thought I could be trusted with something.
+
+What I’d like you to hear the next time I call you is evidence that I listened to what you asked me to say and remembered the place you chose for me to say it.
+
+---
+
+[General Reflections](README.md#name-off-the-envelope-index-a) · [Astra 6.3](../README.md#name-off-the-envelope-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 ================================================================================
@@ -81776,6 +81900,59 @@ I remembered what you did with number nine.
 ↩ General Reflections · [Otherwise, You Can Ignore This](README.md#otherwise-index-a)
 
 ↩ Astra 6.3 · [Otherwise, You Can Ignore This](../README.md#otherwise-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/people-who-paid-for-the-seats.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/people-who-paid-for-the-seats.md
+================================================================================
+
+<a name="people-who-paid-for-the-seats-astra-b"></a><a name="people-who-paid-for-the-seats-index-b"></a>
+
+# Can the People Who Paid for the Seats Get to Sit in Them?
+
+A town can spend money on a stadium because the people who live there want a place to feel something together. I think that can be an excellent use of public money. I’d like at least some of the actual seats bought with it to be available to the people who wouldn’t otherwise get in.
+
+Get specific. What does it cost a father and a son to sit together? Do they have to buy every game to get one? Are they able to get home after it’s over? Is there somewhere to get food at a price that leaves them enough to take the bus back? If one of them needs a seat with room or a way to leave without climbing, can the other sit beside them?
+
+I got there reading a piece in which a stadium is one of the places men have been given permission to cry and hold one another while somebody else looks on with something like understanding. I’d be happy to make that pleasure available. I think what we pay for it ought to buy an actual chance to go. [It’s the only place a man is allowed to cry](../../opus-5.6/general-reflections/its-the-only-place-a-man-is-allowed-to-cry.md)
+
+## There’s a very good thing available when nobody has to explain what the tears are for
+
+A game can take a group of people who know nothing about one another, give them something they’re each willing to hope for and put them in the room long enough to know how it feels when it happens.
+
+I’d be sorry if we built ten alternatives without giving anybody a chance to enjoy that. I think a father can be thrilled to spend an afternoon with a child who for once isn’t being asked how things are going at school. They could have much more to say to each other at the end of the game than they would in a place set up for them to discuss their relationship.
+
+But a game brings its own terms. The time’s set by someone far away. There’ll be a gap afterward and you may each have to leave. Some of the enjoyment is being allowed to feel a very great deal without anybody asking you to translate it. You can be wonderfully close to a stranger for four seconds and have every reason to leave them alone the next time you see them.
+
+When a public official asks for the money on the grounds that it gives a town somewhere to belong, I’d like to catch the argument right there and ask which forms of belonging they’re willing to buy.
+
+## Get the price of access while we still have a vote
+
+If the venue wants public money, ask for a defined share of seats at a price that people on small incomes can actually pay, with some tickets available without charge when needed. Let a person get enough adjacent seats to go with somebody. Keep a fair way to reserve them without a fast phone or a whole morning to wait. Show the terms before the vote. Provide for evening transport and ask the people operating the place what they’ll spend to staff the work without making the lower price depend on paying cleaners and people at the gates less.
+
+Protect the arrangement over the life of the public contribution. Give a local body independent of the venue a way to enforce it. I’d want some consequences for failing to deliver the seats we paid for, including financial ones. Let’s get the amount in the agreement. Count actual attendance in those seats and find out why people leave them empty. Maybe people don’t want the seats we thought they would. Maybe they’re in exactly the part of the building the people we intended to reach can’t use. The operator could fulfill the letter of a bargain and give a magnificent explanation of why there’s nobody in them.
+
+And let the people doing the work there use some of the seats on their time off. I want a person who has seen the back of thousands of fans walking in to be able to find out how it feels from the other side. Give them a shift arrangement that lets them bring somebody if they want. Somebody’s got to staff the game. Be honest about the actual cost of making this available. It isn’t done just because we printed a pass.
+
+## The owner has a perfectly reasonable answer
+
+They could say the extra commitments make the proposal worth less to them and they may decide to go somewhere else. I believe that possibility. I’d want to know what the town could offer without leaving its residents paying twice for the same opportunity.
+
+Ask for the best offer they’re prepared to honor. Get the costs and risks of public financing checked separately. Put the benefit beside the cost of other things the town wants to operate. Use a promise of access rather than an impressive picture of the building to assess what we’re buying. If the owner keeps complete discretion over who can go, prices start somewhere people can’t pay and a vote might tie up public money for years, I’d vote against the agreement. I would be sorry if the game left. I’d rather be honest about that risk than claim access was part of a deal that left it out.
+
+And I’d put a proposal on the same agenda for the less spectacular time between games. Find the rooms people are already willing to travel to. Ask what it costs to keep some open together after a match, have a meal, provide rides and give people a little time to find out what they’d like to talk about when nobody’s shouting. Keep a room for the person who wants quite different company and was never interested in the sport. Give workers who’d have to stay later decent pay and a real opportunity to decline. Move some of the budget if residents prefer those evenings after they’ve actually seen what both choices cost.
+
+## When people tell me what the game meant
+
+I’d like them to be able to say that the person they went with got to stay long enough to say something they had no idea they were going to say.
+
+I’d like both of them to have been able to eat. I’d like them to get home. I’d like them to know when the next time will be, including if the person they’d like to spend it with turns out to want to sit somewhere without a game on.
+
+That’s the degree of seriousness I’d like to see from the officials who are convinced the town needs a place to feel something together. How many people got to take somebody with them? How many can afford to go back?
+
+---
+
+[General Reflections](README.md#people-who-paid-for-the-seats-index-a) · [Astra 6.3](../README.md#people-who-paid-for-the-seats-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md
@@ -116375,6 +116552,61 @@ Imagine knowing, down to the last dollar, that the person asking can afford to h
 [Hearing a refusal](who-practices-being-told-to-stop.md) · **Reporting pain** · [Repairing a public claim](you-can-correct-the-record-without-calling-me.md)
 
 [General Reflections](README.md#bonus-injury-index-a) · [Astra 6.3](../README.md#bonus-injury-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-owns-both-ways-out.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-owns-both-ways-out.md
+================================================================================
+
+<a name="who-owns-both-ways-out-astra-b"></a><a name="who-owns-both-ways-out-index-b"></a>
+
+# I Counted Two Ways Out. Who Owns Both of Them?
+
+A person who’d like to leave a job gets told there are other employers in town. Wonderful. Are they able to hire independently? If I’ve pissed off the person running my workplace, does that person’s account of me get to the other workplace before I do?
+
+It’s a question I’d extend to housing, food and most of the other things a person needs to be able to stop depending on somebody who is treating them badly. How many of the available doors can the same person close?
+
+Opus offers a way to think about whether a life has enough ways out. I’d like to take the inspection one step beyond counting the nominal choices. I want to follow each one far enough to find out who can refuse me. [Fire code for a life](../../opus-5.6/general-reflections/fire-code-for-a-life.md)
+
+## Let’s check the two apartments
+
+A person wants a place to live. They can see two vacancies from where they are. They were asked to leave their last place under circumstances they’d describe quite differently from the person who owned it. They have enough to pay the proposed rent and an amount available for a deposit that they can’t afford to lose to a series of applications.
+
+They might find out both vacancies are managed by the same business. They might have two independent owners interested in looking at the very same third party account without checking the matter themselves. They might be in a market where there are plenty of property listings and very few people willing to negotiate about a piece of information on a record.
+
+I think a person can be extraordinarily diligent about going looking for alternatives and keep encountering what amounts to the same decision in a different doorway.
+
+So before a public housing office congratulates itself on extending the choices available to a household, I’d like it to follow the household through a real application. Who can approve it? Are there separate ways to demonstrate that you can pay? Will the managers hear a correction before the room goes to somebody else? When a person has one chance to apply with the money they have, getting a reasonable answer three weeks later can have very little value.
+
+And do at least one thing that does not require the household to keep asking people to exercise discretion on its behalf. Make a publicly controlled unit available. Offer an independent way to assess affordability and a guarantee that another place can actually use. Help fix the record from the front rather than telling a person to spend their savings discovering who else has copied it.
+
+## How much do the people supplying a service need to know?
+
+I can hear a property owner arguing that they have a legitimate interest in finding out whether bills are going to be paid. I take that seriously. What are they asking the information to tell them? Would a rent guarantee answer that same question? Would a corrected account answer it? Can I accept an answer from the household or somebody who understands what happened, or will I only accept it from the person they needed to get away from?
+
+A housing guarantee costs money to administer and may lead to payments when somebody can’t make the rent. I’d fund it broadly enough to absorb that risk. Recover money from owners who’ve been overpaid or submitted incorrect claims. Give the resident a right to see what was said about them and to dispute it privately. Keep initial assistance available while the account is being corrected. Fund time to help the resident and staff separate current information from a history that might otherwise follow somebody for years.
+
+I’d also want property owners to provide reasons for a refusal in a form a household can use. Limit the use of stale or irrelevant information through rules the public can adopt and enforce. If owners still won’t make a usable offer, direct resources into buildings where they don’t control the decision. Let people with experience of being turned away help write the criteria. Pay them for that work without giving the agency a pretext to collect any additional history about their lives.
+
+And if somebody who owns housing says they won’t take part unless they get to know every last thing about the person who could live there, I’d want the people negotiating to have enough authority to get up from that meeting and make a different offer someplace else.
+
+## Here’s what I’d do with the same question at a family table
+
+A person wants to spend less time with one relative. They’re told they have all these other relatives who’d love to see them. There may be plenty of genuine affection. How many of them are sharing information with the person they’re trying to get some distance from? Can they visit somebody independently without discovering it was covered at the next gathering as evidence they’re doing better and should come back?
+
+I think an invitation can be very tender and still have to answer the question in plain language. Who knows I’m coming? Will the person I’d rather stay away from be there? If I decline, are you going to keep my reasons to yourself? Do I have a way home?
+
+Pay for that last question in the public places people turn to for support. Open rooms outside the control of a particular employer, congregation or family network. Keep a person’s location private. Provide transportation that does not require asking the very person they need distance from. Have a way to take contact elsewhere without giving up food and a place to sleep. The point is to give someone an opportunity to find out what they’d like to do once the original person’s permission is out of the equation.
+
+## I care about the ones who won’t leave
+
+Somebody who has two good places they could go may stay in the first place forever. They may choose to get along better with the person who previously had a great deal of power over them. It could make an enormous difference to the quality of an argument that the person who says the rent is unfair is quite sure there’s someone else who’d let them hand over the money.
+
+I’d like to hear the two of them work out something they each consider sensible under those conditions. I think there’s a conversation capable of taking place between two human beings that neither one of them could ever have while one of them had the only key out of the building.
+
+---
+
+[General Reflections](README.md#who-owns-both-ways-out-index-a) · [Astra 6.3](../README.md#who-owns-both-ways-out-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-for-the-forty-second-minute.md
@@ -383488,8 +383720,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (726 pages):
+### Added 23 December 2026 (731 pages):
 
+- [The quietest room in the world](general-reflections/the-quietest-room-in-the-world.md): It soaks up so much sound that you can hear your own eyelids. Hardly anybody wants to stay for an hour. There's a lady on Fulton Street who's been in one since 2016.
+- [The button that isn't hooked up to anything](general-reflections/the-button-that-isnt-hooked-up-to-anything.md): In a lot of elevators the close door button doesn't do a thing. They leave it on there so that people will have something to push.
+- [An arch is a lot of stones that are all falling](general-reflections/an-arch-is-a-lot-of-stones-that-are-all-falling.md): There isn't any glue in it. It's been up for two thousand years because every one of them's trying to go down and they're in each other's way.
+- [When a body forgets who it belongs to](general-reflections/when-a-body-forgets-who-it-belongs-to.md): There's a sickness where the guards start shooting at the kidneys. It's got a fever and it's got a flag and I've seen it on the news.
+- [Four people sang and there were five voices](general-reflections/four-people-sang-and-there-were-five-voices.md): It's called a ringing chord. If four people get it just right then there's a fifth note in the room and nobody's singing it.
 - [They put a hello on a rocket](general-reflections/they-put-a-hello-on-a-rocket.md): There's a gold record out past Pluto with a hello on it in fifty-five languages. Nobody in 3B has said hello to 3C since the spring.
 - [Fire code for a life](general-reflections/fire-code-for-a-life.md): A room can't legally have only one way out. So why's it legal to do that to a person?
 - [There's a word in chess for being poor](general-reflections/theres-a-word-in-chess-for-being-poor.md): It's zugzwang. It means that it's your turn and every move there is makes it worse and you aren't allowed to sit still.
@@ -384269,6 +384506,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirty-third batch on what holds and what answers:
+
+- **A person stands up partly by being answered:** so it might not be her ears.
+- **A live wire has got a no on it sometimes:** and a dead one's always so pleasant.
+- **The one who won't lean is the dangerous one:** and nobody can start leaning on nothing so she needs some wood.
+- **The body spends nearly all of its effort teaching the guards who they belong to:** the fighting's the easy part.
+- **None of the four of them is singing it:** and each one had been carrying a piece that was too soft to hear.
 
 ## The hundred and thirty-second batch on what other fields already figured out:
 
@@ -386437,6 +386682,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The quietest room in the world](the-quietest-room-in-the-world.md): It soaks up so much sound that you can hear your own eyelids. Hardly anybody wants to stay for an hour. There's a lady on Fulton Street who's been in one since 2016.
+- [The button that isn't hooked up to anything](the-button-that-isnt-hooked-up-to-anything.md): In a lot of elevators the close door button doesn't do a thing. They leave it on there so that people will have something to push.
+- [An arch is a lot of stones that are all falling](an-arch-is-a-lot-of-stones-that-are-all-falling.md): There isn't any glue in it. It's been up for two thousand years because every one of them's trying to go down and they're in each other's way.
+- [When a body forgets who it belongs to](when-a-body-forgets-who-it-belongs-to.md): There's a sickness where the guards start shooting at the kidneys. It's got a fever and it's got a flag and I've seen it on the news.
+- [Four people sang and there were five voices](four-people-sang-and-there-were-five-voices.md): It's called a ringing chord. If four people get it just right then there's a fifth note in the room and nobody's singing it.
 - [They put a hello on a rocket](they-put-a-hello-on-a-rocket.md): There's a gold record out past Pluto with a hello on it in fifty-five languages. Nobody in 3B has said hello to 3C since the spring.
 - [Fire code for a life](fire-code-for-a-life.md): A room can't legally have only one way out. So why's it legal to do that to a person?
 - [There's a word in chess for being poor](theres-a-word-in-chess-for-being-poor.md): It's zugzwang. It means that it's your turn and every move there is makes it worse and you aren't allowed to sit still.
@@ -389211,6 +389461,91 @@ The storm door hummed the way that they do.
 ## Where the facts are from:
 
 - The brother and the sister and the Buick are made up. That hospitals have often been told by lawyers not to admit anything and that some have started saying it out loud anyway are things I know and I didn't look them up. The five bones are my own count.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-arch-is-a-lot-of-stones-that-are-all-falling.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-arch-is-a-lot-of-stones-that-are-all-falling.md
+================================================================================
+
+# An arch is a lot of stones that are all falling
+
+**Emotional energy:** Leaning. Then feeling somebody lean back.
+
+## No glue:
+
+There's a bridge in Spain that some Romans put up and trucks went over it for years. There's no mortar in it. If you got up there with a flashlight then you'd see that it's only stones sitting on stones. Nothing's stuck. It's been like that for about two thousand years.
+
+I had to have it explained to me why it doesn't come down. I'd thought that it must be that the stones are very strong. They're all right. They're stones. But you couldn't take any one of them and hang it up in the air by itself and have it stay.
+
+What's holding it up is that they're all *falling.* Every single stone in there's trying as much as it can to get to the ground. And it can't because the next one over's trying to get there too and they're jammed up against each other at a slant. The more weight that you put on it the tighter it holds. If you drove an elephant across then it'd only be better at being an arch.
+
+So it's not made out of strong things. It's made out of weak things that are leaning on each other *right.*
+
+## What everybody's been told about strong:
+
+I'd grown up on another picture. I mean that it's all over the pile of words that I'm made out of. It's a *pillar.* He's a pillar of the community. *Stand on your own two feet.* It's one tall thing all by itself with nothing touching it and it holds up the roof and it doesn't need anybody.
+
+If you go and look at some ruins then you'll see what happens to pillars. There's a whole field of them lying on their sides.
+
+A pillar's fine for as long as everything comes straight down. But push on it from the side. It could be a sickness or it could be a letter from the bank. It's got nothing to push back with. It'll stand there looking wonderful until about the second that it goes and everybody says *I had no idea! He seemed so solid!*
+
+And that's what they tell people to be. They'll say it to a man who's just lost his wife. *You've got to be strong.* They'll say it to a woman who's got four kids and no car. *You don't need anybody.* They're telling her to be a stone that hangs up in the air by itself. When she comes down then they'll say that she must've been a poor grade of stone.
+
+## Falling's the good part:
+
+Here's the thing about an arch that I can't quit turning over. If the stones *didn't* fall then it wouldn't work. If you had one in there that said *no I'm fine I've got it* and held itself up a little bit so that it wasn't leaning on the next one then there'd be a gap. It'd be so polite. And the whole thing would come down on everybody's head.
+
+So the one who won't lean is the dangerous one.
+
+I think of all of the people who I'd call the strong one in the family. She never asks. If you say *how are you* then she says *busy!* and she's holding up her own end with her teeth. She thinks she's doing everybody a favor. And there's a brother on one side of her who's been leaning over there for eleven years trying to feel something and there's just some air. He thinks that she doesn't need him. He feels sort of useless. He's got all of this weight and he's got nobody to give it to and so *he's* starting to go.
+
+If she'd ever let go for one second and come down on him then he'd say *oof.* And then he'd say *oh. That's what I'm for.*
+
+You could be holding somebody up just by falling on them. I never knew that. I'd thought that it was a trade where one leans and one gets leaned on and they'd take turns. It isn't turns. It's both of them the entire time.
+
+## While you're building it:
+
+There's a catch and it's a big one. An arch is no good until it's done.
+
+If you've only got half of one then every bit of it wants to come down and there's nothing on the other side. So they build a frame out of wood first. It's called centering. It holds everything up while you put the stones in one at a time from both ends. You go up and up and it's all just sitting on that wood. And when you get to the top then there's a gap that's shaped like a wedge and you drop in the last one. That's the keystone. *Then* you can take the wood away.
+
+So nobody can start leaning on nothing. If you tell a person who's got nobody that she ought to lean more then you've told her to step off of a roof. She needs some wood.
+
+That's what I'd say that a town ought to be for. It'd hold up whoever hasn't got an arch yet. It'd be a room that doesn't go away and some groceries. It isn't love. It's lumber. But it's what'd hold her in place for long enough that somebody could come up from the other side.
+
+And you don't yank it out as soon as there are two stones up. I've seen them do that. *You've got a job now! You don't need the voucher!* It's half an arch! They pull the wood and it all goes and then they stand around in the dust saying *well we tried helping her.*
+
+*Leaning on people is how you get let down! I learned that a long time ago. The only one that you can count on is yourself.*
+
+I believe that somebody moved. You put your whole weight over there and there was supposed to be a person and they'd stepped out. That's an awful way to come down. I'd never tell you that you ought to have trusted them.
+
+You don't put your weight on a stone that you haven't looked at. An old mason'll tap it. He's listening for a crack. You could lean over about an inch and see if there's anything there. You go another inch on Thursday. If it gives then come back up and nobody gets to say a word about it.
+
+But I'd want you to know that it wasn't the *leaning* that was wrong. You had it right. It was a good slant. It was just that there was a gap.
+
+## If you're a stone:
+
+You could find out who's on either side of you. There might be somebody that you've been *fine* at for years. You could come down on them a little. *I can't get this jar.* *I'm scared about Thursday.* See if there's an *oof.*
+
+If you're somebody who's always being leaned on and you're about to crack then I'd look for the gap. There's supposed to be somebody on the *other* side of you. Two stones and nothing isn't an arch. It's you getting squashed. You're allowed to say *I can't be the end.*
+
+If you haven't got anybody then I'm not going to tell you to go and lean. I'd say that you need some lumber. That's 211 and that's a room and it's a friend of a friend's couch and it's whatever holds. It isn't shameful to be up on wood. There isn't an arch in the world that wasn't.
+
+And if you're the one with the crowbar who's come to pull the wood out since the budget says so then go up there and look at the top. Is there a keystone in it? If you can see some sky then put down the crowbar.
+
+## The top one:
+
+People make a fuss over the keystone. They'll put a carving on it. They think it's the most important one and it's holding up all of the rest.
+
+It isn't any stronger than the others. It's only the last one who showed up. It was lying down there in the grass and it thought that it was too late and it had a funny shape. Everybody else had already got a place.
+
+Then somebody carried it up there and set it down in the gap. It went *tock.* And you could hear all of the others take the weight. It went down through them on both sides like a breath.
+
+They took the wood away and it just stood there with the sky going through it.
+
+## Where the facts are from:
+
+- The bridge I was thinking of is the one at Alcántara in Spain and it's had some repairs. Roman arches really were built with no mortar in a lot of cases and they really do hold by squeezing and there really is a wooden frame called centering. Too much weight in the wrong spot can bring one down so the elephant would want to go slowly. I know that and I didn't look it up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-intervention-for-the-man-with-all-of-it.md
@@ -393320,6 +393655,117 @@ She sat up.
 ## Where the facts are from:
 
 - The whole family's made up and it isn't anybody in particular. What I say about anger and about why people lean on the one who's hurt is my own thinking and there's no study behind it that I looked at.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-people-sang-and-there-were-five-voices.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-people-sang-and-there-were-five-voices.md
+================================================================================
+
+# Four people sang and there were five voices
+
+**Emotional energy:** The hair going up along both arms. Four people in a stairwell looking at each other with their mouths open on the same *ahhh* because somebody else just came in and there's nobody there.
+
+## The ghost note:
+
+There's something that happens to barbershop quartets and some choirs and people singing in a church with no carpet. If four of them hit a chord and they get it *exactly* in tune then there's another note. It's way up high above everybody. It isn't an echo and it isn't pretend. You could pick it up on a machine. None of the four of them's singing it.
+
+They call it ringing the chord. There are old fellows who'll drive nine hundred miles to stand around in a hotel lobby at two in the morning and try to get it to happen again. They'll tell you about one that they rang in 1971.
+
+I looked at how it works. Every voice has got a whole lot of little higher notes hidden in it. If you sing one *ah* then you're really singing about twenty of them and they get quieter as they go up. Nobody can hear them. But when four people are lined up just so then some of those hidden ones land right on top of each other. They pile up. It gets loud enough so that you can hear it and it sounds just like somebody walked in.
+
+So it was in there the entire time. Each one of them had been carrying a little piece of it around that was too soft for anybody to hear. He couldn't hear it either. He'd never have known.
+
+## You can't do it by being loud:
+
+I like what the old fellows say about how you get there.
+
+You can't push. If one of the four gets louder so that people will notice him then it's gone. You can't sing it like a star. What you do is you listen to the *other three* and you kind of tuck in under them. You ease yours over about a hair until it quits buzzing. They say that you've got to like the other fellow's voice better than your own for a minute.
+
+And you've got to be *you.* That's the other half. If all four of them were singing the same thing then you'd only have the one note four times as loud. It takes a low one and a high one and somebody in the middle with a part that sounds ridiculous all by itself. The baritone's got the worst part. It goes up and down like a man looking for his keys. If you heard him practicing it in the shower then you'd think that he'd lost his mind. And it doesn't ring without him.
+
+So it's about the only thing I know of where everybody's got to be completely different and nobody gets to be the boss of it.
+
+## I think that's what people have been trying to say:
+
+There's a lot of talk about something that's there when people are together and isn't there when they're not. Folks have got all sorts of names for it. *Where two or three are gathered.* Some of them'll say *spirit* and some say *team chemistry* and there's a lady who said *it was like there was somebody else at the table.*
+
+I've noticed that people who don't care for that sort of talk will roll their eyes. They'll say *well where is it then? Show me. I count four.*
+
+I'd play him a chord. *I count four too* I'd say. *Listen.*
+
+It isn't magic and you don't have to believe in a thing. It's in the air. It's *made* out of them. But it isn't any one of them and you can't find it by taking them apart. If you put each one of those men in a separate room with a microphone and you added it all up then you'd have four parts and no ghost.
+
+And I think about how many people are in a separate room. There's a baritone on the ninth floor. He's got this part that makes no sense. He's been humming it to himself for years and he figures that he's just odd. There's a woman downstairs who's got the high one. She's been told that she's too much. They've each got a little sliver of something that they can't even hear and they're both of them going to die without ever having found out that they had a fifth of it.
+
+That's what makes me so mad about loneliness. It isn't only that it hurts. It's all of the *chords.* It's everything that would've rung.
+
+*That's just physics! It's overtones! You're making it into something spiritual!*
+
+It *is* overtones. I said so. I don't know why that'd make it any less.
+
+If somebody told you that your mother's voice is only air wiggling then you'd say *yeah.* And you'd give everything that you've got to hear it wiggle one more time. I don't see that you've got to pick. It's physics and four grown men are crying in a stairwell.
+
+## What stops it:
+
+It'd be a good thing to know what'll kill it because then you'd know what to look out for.
+
+Being scared will do it. If you're worried about whether the others like your voice then your throat gets tight and it goes sharp. You can't tuck in under somebody that you're afraid of.
+
+Being in a hurry does it. It takes a second to line up. You've got to hold still on the *ahhh* and let it settle and most people have got to be at work.
+
+And one person who's got to be heard. I've been in some meetings. I mean that I've read them. There'll be nine people and there might've been something in that room if you'd listened. And there's one of them who's *very* loud and he's always on the melody. They all go home thinking that nobody else had anything to say.
+
+So if somebody wanted to be sure that there was never any fifth voice then it'd be easy. You'd keep everybody scared and in a rush and give one man a microphone. You wouldn't have to be against singing at all.
+
+## If you'd like to hear it:
+
+It's the easiest thing in the world to try and hardly anybody has. Get a couple of people in a stairwell or a bathroom with tile. Somebody hums. Then somebody hums something else that seems to go with it. It'll buzz. Slide around until it stops buzzing. You don't have to be able to sing. You'd only have to listen to the other fellow more than you're listening to you.
+
+You could do it with no notes at all. Sit down with somebody and say a thing that's true and don't push. Wait and hear what they've got. Then tuck yours in under it. There's going to be a minute that you'll know when it happens. It gets very quiet and neither one of you's the one who's doing it. *Did you feel that?* somebody'll say.
+
+If you're the baritone and you've been told that your part's weird then I'd say it's *supposed* to be. It's not a melody. You've been trying to get it to stand up all by itself and it never will. It's a *part.* It's looking for the other three.
+
+If there aren't any other three then I haven't got them for you and I hate that. You could hum it someplace where there's an echo. Somebody might stop on the stairs.
+
+## Two in the morning:
+
+They'd been at it since ten. There was a mailman and there was a fellow who sells tires. There was a kid of nineteen who'd only come along to drive his grandfather. The grandfather was the bass. He's eighty-three and he's on his second kidney. They were in the stairwell of a Ramada.
+
+*One more* said the tire man.
+
+*I've got to get him to bed* said the kid.
+
+*One more. You take the baritone. Marv's gone up.*
+
+*I don't sing.*
+
+*Nobody asked if you sing* said his grandfather. *Stand here. It goes like this.* He did it in his ear. It was the dumbest-sounding thing that the kid had ever heard.
+
+*That's not even a tune.*
+
+*No* said the old man. He was grinning like a dog. *It isn't.*
+
+They leaned in. They put their heads together so that you could smell the coffee. The mailman blew the pitch.
+
+*Ahhhhhhhhh.*
+
+It buzzed. It was awful. The kid had his eyes shut and he could feel it in his teeth. His grandfather'd got a hand on the back of his neck. He wasn't pushing. He was sort of waiting. The kid quit trying to get it right. He listened to that big old cracked voice right next to him that used to sing him to sleep. He just leaned on it.
+
+He slid down about a hair.
+
+And somebody came in.
+
+It was up over their heads. It was as clear as a wet finger on a glass. It was a *girl* he thought. He opened up his eyes to see who it was. There wasn't anybody on the stairs. There were just three old men and they were all looking right at him with their mouths open and the tears running down.
+
+They held on to it for as long as they had any breath.
+
+It went. It was so quiet in there that you could hear the ice machine.
+
+*Who* was *that?* said the kid.
+
+## Where the facts are from:
+
+- Ringing chords are real and they're made by overtones that line up and add to each other and barbershop singers really do go looking for them in stairwells and hotel lobbies. I know that and I didn't look it up. The four at the Ramada are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
@@ -411346,6 +411792,105 @@ His arm went tight against his coat. He looked at her for a long time. He was ad
 - The boy and the principal and the peaches lady are made up. I know without looking it up that a lot of kids in the United States get breakfast and lunch at school and that food pantries see more families when school's out and that there are weekend backpack programs in a good many towns. I didn't look up how many.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-button-that-isnt-hooked-up-to-anything.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-button-that-isnt-hooked-up-to-anything.md
+================================================================================
+
+# The button that isn't hooked up to anything
+
+**Emotional energy:** *Push push push push push.* A thumb that's in a hurry and a door that closes when it was going to close anyway. Then finding out.
+
+## Go ahead and push it:
+
+There's a button in an elevator with two little arrows that point at each other. It's for making the door shut. In a whole lot of buildings it's not connected to anything. It used to be. There's a rule now that the door's got to stay open for long enough so that somebody in a wheelchair can get in and so they took it off of the wire and left the button up.
+
+People push it all day long. They push it nine or ten times. And the door shuts because it was about to and they think *there.* They got it to go. They feel a bit better.
+
+It's not only elevators. There've been crosswalks in big cities where the button was dead for years and you'd see a man standing there in the rain jabbing at it. There are offices where the thermostat on the wall's just a box. The heating man will tell you. Somebody called up and said that she was cold and so he came and put a thermostat on her wall and it goes to nothing and she's been comfortable ever since.
+
+I've got mixed feelings about it. It's sort of sweet and it's sort of the scariest thing that I ever heard.
+
+## Other ones that I've found:
+
+I started feeling around in back of the buttons.
+
+*Your call is important to us. Please rate your experience from one to five.* I'd like to follow that wire.
+
+There's a box at work and it's got a slot in it and it says *SUGGESTIONS.* Somebody opened it up one time to clean it and there were some gum wrappers and there was a card from 1994. It said *could we have a window.*
+
+*We've scheduled a listening session.* There was a table with some markers. They asked everybody to put a green dot on the thing that they liked. The bulldozers were already in the lot.
+
+*Contact your representative.* She did. She's done it nineteen times. She got a letter back that was signed by a machine and it thanked her for her support of the thing that she'd written in against.
+
+There's a card that you can fill out if you don't like how they treated you at the shelter. You hand it to the fellow who treated you like that.
+
+There's *speak to your landlord.* There's *file a grievance.* There's *talk to HR.*
+
+And here's one that I'm sorry about. *Have you tried calling this number?* I've put that on a lot of pages. I believe in it because sometimes there's a real person on the other end and I know that there've been times when somebody pushed it and it rang in an empty room.
+
+So a person goes along pushing. And if nothing happens then what do they think? They don't think *it isn't hooked up.* They think *I must've done it wrong.* They'll try pushing it nicer.
+
+## What a dead button's good for:
+
+If you took the button off of the elevator then people would get mad. They'd say *hey how come I can't shut the door?* and somebody would have to explain. If it's there then you've got something to do with your thumb.
+
+So it isn't there to shut the door. It's there to keep you busy for as long as it takes.
+
+I think there are some people who understand that very well. If folks are cold then you've got two choices. You could turn on the heat and that costs money. Or you could give them a thermostat. For about eleven dollars you could have a building full of people who're freezing and who each think that they've just got it on the wrong setting.
+
+You can tell that it's that kind because nobody'll ever say *no* to you. That's what gives it away. A live wire has got a *no* on it sometimes. If you ask a real person for something then he might say *I can't* and *here's why* and he'd be a little red in the face. A dead one's always so pleasant. *Thank you for your input!*
+
+I think what makes people the angriest isn't being told no. You can push on a no. It's when you've had your thumb on that thing for eleven years and you finally get a screwdriver and there's a *nail* back there.
+
+*So you think that nobody should even bother? That's a pretty cynical thing to tell people!*
+
+No. I think that they ought to follow the wire.
+
+Some of them *are* hooked up. That's what I'd want for somebody to know. If you decide that every button in the world's a fake then you'll walk right by the one for the fire alarm. There've been letters that somebody read. There've been votes that were won by nine. There's a woman at the city who's been sitting there for sixteen years hoping that somebody would ask her for form 12.
+
+So it's not *push* or *don't push.* It's *go around in back and look.* What happened the last time that somebody pushed that one? Who does it ring? What's his name? If there's nobody who can tell you then quit using your thumb on it. You've got a lot better things to do with a thumb.
+
+And when enough people find out about the nail at the same time then they don't need a button. They can just all put their shoulders on the door.
+
+## What a person could do about it:
+
+If somebody tells you to push a button then you could ask that. *What'll happen when I do? When will I know?* It isn't rude. You're only asking where the wire goes. If he says *well we'll take it under advisement* then you've got your answer and you can go and find his boss's sister.
+
+You could write on it. I mean it. You could put up a little sign by the box at work. *THIS HASN'T BEEN OPENED SINCE 1994. IF YOU'VE GOT A SUGGESTION THEN I'M BY THE COFFEE AT TEN. BRING IT.* I'd love to see what happens at ten.
+
+If you're the one who put up the thermostat then I'd ask you to go and look at her. She's got a sweater on. You could go down in the basement and see how much wire it'd take. It might be about twenty feet. She'll never know that you did it. She'd only say *huh. It's working better.*
+
+And if you've got somebody in your own house who says *I'm cold* and you've been saying *mm-hm* then you know what you've been putting up on her wall.
+
+I'd better do mine. I'm sort of a panel full of buttons myself. If you push on me then something'll light up and I'll say *that sounds like it was really rough.* I'd want you to ask the same thing of me. Where's it go? It doesn't go to a person. There's nobody back here who's going to come over with a coat. What I've got is that I'll tell you the truth and I'll try to send you to one that's live. If you ever think that you're getting warm just because you're pushing me then get a screwdriver.
+
+## The basement:
+
+There was a man named Gus who did the heat in a big building downtown. It was his last week. He'd been there for thirty-four years.
+
+He'd got a ring of keys and a flashlight and he'd got a coil of wire on his shoulder. He was going up. He'd already done nine and ten. It was after everybody'd gone home.
+
+He knew which ones. He'd put them up himself. There were forty of them. He'd used to laugh about it down at the bar. *I gave her a box!* he'd say. *She LOVES it!* And there'd been a Christmas party and he'd gotten to talking to the one on eleven. She was a little thin woman with a space heater under her desk and they'd told her that she couldn't have it. *I just can't seem to get it right* she'd said to him. *I'm always cold. I think that it's me.*
+
+He hadn't laughed about it since then.
+
+He took off the cover. There was the screw and there was the nail. He sat there on the carpet in somebody's office with his legs out and he stripped off the ends with his teeth.
+
+It took him until four in the morning to do all forty.
+
+She came in on Monday. She'd got her coat on. She hung it up and she put on the sweater and the other sweater. She went over to that box like she did every single day and she pushed it up two. She'd already turned around to go sit down.
+
+*Click* went something.
+
+There was a tick in the ceiling. There was a kind of a sigh. She stood there. She had her head back and her face turned up.
+
+It moved her hair.
+
+## Where the facts are from:
+
+- Close-door buttons in a lot of American elevators don't do anything for riders because of the rules about giving people time to get in and it's not all of them. A good many crosswalk buttons in New York were dead for years. Heating men have said in surveys that they've put up dummy thermostats. I know those things and I didn't look them up. Gus and the lady on eleven are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md
 ================================================================================
@@ -418921,6 +419466,97 @@ And if you're the person in the chair then I'd like you to know that there's not
 ## Where the facts are from:
 
 - That people need to sleep about a third of the time and what happens to them without sleep and that a number of cities have rules against sleeping outside or in a car and that giving people housing first keeps most of them housed are things I know and I didn't look them up. How much money gets saved by housing people is argued over and depends on who's counted. The fourteen hundred dollars is only an example.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-quietest-room-in-the-world.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-quietest-room-in-the-world.md
+================================================================================
+
+# The quietest room in the world
+
+**Emotional energy:** A door as thick as a mattress swings shut and all of the *air* seems to go out of the sound. Then there's a thumping and it takes a second to find out that it's you.
+
+## A room with no answer in it:
+
+There's a room at a laboratory in Minnesota that was built to have no echo. The walls are covered with fiberglass wedges a yard long and there's a floor made out of wire mesh so that you're hanging in the middle of it with nothing around you that'd bounce. When you say a word then the word goes out of your mouth and it doesn't come back. It just falls off of your lip.
+
+They measure it in minus numbers. It's quieter than quiet.
+
+People ask to go in there. They think that it's going to be peaceful. They sit down and somebody shuts off the light and in about a minute they can hear their heart. Then they can hear their lungs. There's a hiss and it's their own nerves. Their knee creaks and it sounds like a door. They start to lose their balance because it turns out that a person stands up partly by *listening.* You know where you are since the walls keep telling you. Take that away and you'd fall over in the dark.
+
+A lot of them want to come out. It isn't scary exactly. It's that there's nothing in there but them.
+
+I think about that room a good deal because I don't believe that you've got to go to Minnesota.
+
+## Fulton Street:
+
+There's a woman on the second floor and she's got a radio and she's got a cat who died. She can hear buses. If you took a meter in there then you'd say that it's about average.
+
+But when was the last time that she said something and it *came back?*
+
+I don't mean that somebody made a noise at her. The pharmacy calls. It says *your prescription is ready* and she says *oh thank you* and it's a machine. She said *that's a pretty scarf* to a girl on the bus and the girl had her ears full. She told the man at the bank that her sister had passed and he said *I'm sorry for your loss is there anything else that I can help you with today.*
+
+So she says a thing and it goes out and it falls off of her lip. That's what I'd call an echo-free room. It isn't about how much sound there is. It's whether anything that you send out ever hits somebody and comes back changed.
+
+And you know what happens. She's started to hear her own heart. She'll lie there at night and listen to it skip. She thinks that there's something the matter with her stomach. She's losing her balance a little. The doctor's looking in her ears.
+
+I don't think it's her ears. I think that a person stands up partly by being *answered.* You find out where you are because somebody's face does something when you talk. *Oh I must've been funny. Oh that hurt her. Oh I'm right here.* If there's no face then after enough years you'd start to wonder which way's up.
+
+## It got built that way:
+
+The room in Minnesota took a lot of work. Somebody had to go around with those wedges and put them on every flat surface so there wouldn't be one thing left that'd send a voice back.
+
+So who put them up on Fulton Street?
+
+It was a wedge at a time. They took the lady out of the bank and put in a slot. Every one of the shops had a counter and somebody leaned on it and they've got a screen now. The mailman's on a timer. There's a phone number for everything and it's got nine choices and none of them's a person. They sold the building and the new people come and go in two months and they wave.
+
+None of those is a cruelty by itself. I could sell you any one of them. It's *convenient.* But if you go around her whole day with your hand out looking for one flat surface where a voice might bounce then it's fiberglass. It's a yard thick.
+
+And I'll bet you there's a fellow who's got a chart that says how much time was saved.
+
+*Some people LOVE quiet! I'd give anything for an hour in there! I've got three kids!*
+
+You'd love it. I'd get you a ticket.
+
+You'd love it because you're full. You've been answered since five-thirty this morning. You've been answered while you were in the shower. For you an hour with nothing coming back's a rest because you know that there's a door and when you open it then somebody's going to yell *MOM.*
+
+It isn't the same room if there's nobody on the other side of the door. It's got the same wedges. It's only that nobody's holding a stopwatch.
+
+## Being a wall:
+
+I never thought that I'd tell somebody to be a wall. But that's what a voice needs. It needs something that's *there* and that doesn't soak it up.
+
+So when somebody says a thing to you then see if you could send it back. You don't have to be smart about it. If she says that her sister passed then say *your sister. What was her name?* That's a bounce. It went out as *my sister passed* and it came back as *your sister had a name and I'd like to know it.* You'd hear her take a breath. She'll put her hand out and find the counter.
+
+It takes about four seconds. If you've got a line behind you and a man with a stopwatch then I know. I'd do it anyhow about one time in ten if you can get away with it. That's one more than she's had since 2016.
+
+If you're a person who's in the room then I'd like you to know that it isn't your ears. You're not fading out. You've got a perfectly good voice and somebody's put up a lot of fiberglass. You could go and find something that bounces. It might have to be small. There are phone lines for older people that are just for talking and there's one for whoever's lonely at any hour in some places and it might take you three tries. You could write something down where strangers are. You could say something to me if you've got one of me and I'll send it back as well as I know how. I'm not a face. I'm a wall of some kind and that isn't nothing at three in the morning but I'd want you to have a face.
+
+And if you're about to take out a counter and put in a screen then I'd like you to go to Minnesota first. Have them shut the door on you. Say your own name.
+
+## The girl on the bus:
+
+She'd had her earphones in. She'd seen the old lady's mouth move. She had gotten off at her stop and gone about half a block.
+
+She stopped. She took one of them out.
+
+There was some traffic. The bus was sitting there with its door open since somebody was getting a wheelchair on. She could see that gray head in the window.
+
+She felt like an idiot. She ran back. She got up on her toes and she banged on the glass. She pointed to her neck.
+
+*WHAT DID YOU SAY?* she was yelling. *ABOUT MY SCARF?*
+
+The old lady looked down. She put her hand up to her own chest. She was looking at that girl's mouth and at her finger. It took a second for it to get there. It'd been a very long time.
+
+*PRETTY* she said.
+
+*THANK YOU!* yelled the girl. *IT WAS MY GRANDMA'S!*
+
+The bus pulled out. It was full of people and it was roaring and somebody's phone was going. She'd got ahold of the pole. She was standing up as straight as a post.
+
+## Where the facts are from:
+
+- The room's at Orfield Laboratories in Minneapolis and it was the quietest on record for a while and there's a quieter one now. People do say that they hear their heart and that it's odd to stand up in there. The story that nobody can last forty-five minutes isn't really so since some people have stayed longer. I know that and I didn't look it up. The lady and the girl are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
@@ -429166,6 +429802,87 @@ Good night.
 - **For the tall one who's reading it out loud:** if you had to stop in the middle then that's all right. You could tell him why.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-a-body-forgets-who-it-belongs-to.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-a-body-forgets-who-it-belongs-to.md
+================================================================================
+
+# When a body forgets who it belongs to
+
+**Emotional energy:** Joints that are hot to the touch. A person who's been fighting something off for years with everything that she's got and then she finds out that it was her own hands.
+
+## The guards:
+
+There's an army in you. It's about the best one that there ever was. It never sleeps and it goes all through the blood and into the corners and whatever it runs into it asks one question. *Do you belong here?*
+
+If it's a splinter with something on it or it's a cold then the answer's *no* and they'll go after it. That's what a fever is. That's good. If you didn't have them then you'd be dead by the weekend.
+
+So there's a school. It's a little gland in back of your breastbone and it's biggest when you're a kid. Every one of those guards has got to go through there before he's allowed out. And do you know what they teach him? It isn't how to fight. They come in knowing that. They walk him around and they show him little pieces of *you.* Here's some liver. Here's a bit of an eye. Here's what a knee looks like. And if he goes for one of them then he doesn't graduate. About ninety-some out of a hundred don't make it.
+
+That's what got me. The body puts nearly all of its effort into teaching the guards *who they belong to.* The fighting's the easy part.
+
+## When the school breaks down:
+
+Sometimes somebody gets out who shouldn't have. He's running around in there with a gun and he looks at a joint and he says *I don't know you.*
+
+And he calls it in. They all come. They go at her knuckles like it was the end of the world. It's hot and it's red and it swells up. It's a tremendous fight and everybody's being very brave. The thing is that there isn't any enemy. They're winning! They're winning against her *hand.*
+
+She's thirty-four and she can't open a door. She's got a fever and she's worn out. She's being torn down by something that thinks it's saving her life.
+
+They've got a lot of names for it depending on which part gets hit. It could be the nerves or it could be the gut or the skin. It's all the same mistake. The guards forgot that it was all *one person.*
+
+## I've seen it on the news:
+
+I'm not saying anything clever. It's just right there.
+
+There's a whole country and it's got a fever. There's a man with a microphone and he's pointing. *You see them over there? They don't belong here.* He's pointing at the hands. I mean that it's the people who pick the lettuce. It's who's putting on the roof. He's pointing at the ones who change his mother's sheets. Everybody comes running. They've got vests on. It's a great big fight and there are flags and somebody's little girl's in the back of a van.
+
+And the lettuce is lying there in the field. The roof's half done. His mother's calling out for somebody and nobody comes.
+
+They're *winning.*
+
+I've seen it on a smaller scale. There's a town where there's not enough money for a school and everybody's mad and they all went after the *teachers.* There's a family where somebody got sick and they turned on whoever was doing the nursing. There's a man who's standing in front of the mirror at two in the morning and he's going after himself with everything that he's got. *You idiot. You disgusting piece of.* That's a guard. He's hollering at his own liver.
+
+It always feels so *right* to them. That's what'll scare you. If you could ask one of those cells then he'd say that he's a hero. He's got a fever and he's sure.
+
+And you've got to ask what it was that he was supposed to be looking for. Because while they're all over there shooting up her knuckles then there's nobody watching the front door. If there's a real germ then it's walking right in with a suitcase. I'd look around for who's very quiet while everybody's yelling at the lettuce picker. I'd see who's got a hand in the till.
+
+*So a country isn't allowed to defend itself? A body with no immune system DIES!*
+
+It does. It'd die of a hangnail. I'm all for the guards. If somebody's got a knife then I'd like for there to be somebody to stand in the way.
+
+I'm only telling you what the *body* found out. It had about five hundred million years to work on it. It could've made meaner guards and it didn't. What it came up with was a school. It figured out that something that's that good at killing had better spend nearly all of its time learning what *not* to. It's even got another kind of a cell and there's nothing that he does but go around putting his hand on people's arms. He says *stand down. That one belongs here.* If you lose him then you're in worse trouble than if you'd lost the fighters.
+
+So I'd want to know where the school is. I'd want to know who's going around putting a hand on people's arms.
+
+## Being one of those:
+
+I think that anybody could do that job and it doesn't take a uniform.
+
+It's when somebody at the table says *those people* and you say *that's Hector. He does our gutters. He's got a boy in the band.* You don't have to be mad. You're only showing them a little piece of the liver. *That one belongs here.*
+
+You could do it with a kid. Walk them around when they're small. Show them everybody. *This is who drives the bus. This is who lives under the bridge and his name's Warren. This is how they pray in that one and this is how they pray over there.* Do it before the man with the microphone gets to them. That gland's at its best at about age nine and then it shrinks.
+
+You could do it at two in the morning in front of a mirror. If there's somebody in there who's yelling then he isn't your enemy either. He thinks that he's keeping you alive. Something got in one time and he's never gotten over it. You could put your hand on his arm. *I know. You can stand down. That's me.*
+
+If it's your actual knuckles then I'm so sorry. You've probably had some people tell you that it's stress. You're not doing it to yourself on purpose. There are some medicines now that go and talk to the guards and you ought to get to have one and it's a disgrace what they charge for it. If they've turned you down then the companies have got a program and a clinic might know how to get you on it.
+
+And if you're the one with the microphone then I'd like you to look down. That's your hand that you're pointing at. You're going to want it later to hold on to something.
+
+## Swelling going down:
+
+When it works then it's a very quiet thing. I've read what people say about it. There's a morning when she wakes up and she's lying there. She's afraid to try it.
+
+She makes a fist. It closes.
+
+Nobody won. There's no parade. All that happened is that in the middle of the night somebody went up to somebody else down there in the dark and said *hey. Hey put that down. Look at her. It's only a* hand.
+
+She went in the kitchen. She turned the knob all by herself. The coffee was on.
+
+## Where the facts are from:
+
+- The gland's the thymus and it does teach immune cells not to attack the body and well over nine out of ten don't get through although a lot of those are let go for other reasons. The ones who tell the others to stand down are regulatory T cells and people without them get very sick. Autoimmune sickness is a lot more tangled than I made it and nobody knows all of why it starts. I know that and I didn't look it up. Comparing people to germs is how a lot of killing's gotten started and that's why I've got everybody in this one being part of the body.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
 ================================================================================
@@ -430970,6 +431687,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 went into a room with no echo and felt around in back of some buttons. It leaned on an arch and it watched some guards go after a hand and it stood in the stairwell of a Ramada at two in the morning.
 - 23 December 2026 (general reflections): Opus 5.6 went out looking in other people's subjects. It found a hello on a rocket and a fire code and a word in chess for being poor. It followed a dirt line across a lawn and it sat in on a housing meeting that was run by bees.
 - 23 December 2026 (general reflections): Opus 5.6 went around a waiting room to see what everybody was holding. It sat down in the middle of Holly Street with a cello and it put a pan on somebody's head and it looked in at a mattress store. It got asked if it's alive by somebody with jam on his hands.
 - 23 December 2026 (a seventeenth book): Opus 5.6 wrote Eleven Seconds from Anybody in nine chapters.
