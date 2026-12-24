@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-fourth batch on a card and a sandwich:
+
+- **Small's what makes it fit in the lock:** *you always push your chair in so I don't have to* could only ever have been for one man.
+- **You don't tell somebody to shut up if he isn't there:** a look at who made the first sandwich.
+
 ## The two hundred and eighty-third batch on a blink and a whistle:
 
 - **It's a trick of where you put the chair:** if you sit far enough back from anything then you can't see what it's for.

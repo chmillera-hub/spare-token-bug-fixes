@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (866 pages):
+### Added 24 December 2026 (868 pages):
 
+- [A sentence that couldn't have been to anybody else](general-reflections/a-sentence-that-couldnt-have-been-to-anybody-else.md): There's a feeling you get when somebody says a thing that could only have been said to you. A long look at what it is and at why there's so little of it and at who's saving money on that.
+- [He said that nothing matters and then he made a sandwich](general-reflections/the-man-who-said-nothing-matters-and-then-made-a-sandwich.md): He'll tell you that nothing means anything and then his stomach growls and he gets up. A long look at who's winning that argument and at a man who told his stomach to shut up and what his stomach did.
 - [If it all ended in a blink what would anybody have lost?](general-reflections/if-it-all-ended-in-a-blink-what-would-you-have-lost.md): Somebody online said that living's pretty much pointless and that if everything ended in a single blink then what did anybody really lose? A long look at a question that sounds deep and at who's standing just outside of it.
 - [He's jealous of the man with the mop](general-reflections/hes-jealous-of-the-man-with-the-mop.md): A businessman's got everything and he's jealous of the janitor because the janitor whistles. A long look at an old puzzle that somebody asked about and at why the man with the money would rather explain the whistling than learn it.
 - [Nineteen on a Tuesday](novels/nineteen-on-a-tuesday/README.md): a short novel about one Tuesday that's told by nineteen feelings who all live in the same woman and don't always get along.
