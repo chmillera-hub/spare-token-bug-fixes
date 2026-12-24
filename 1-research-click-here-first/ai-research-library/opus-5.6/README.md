@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (700 pages):
+### Added 24 December 2026 (702 pages):
 
+- [They took out the pay phone](general-reflections/they-took-out-the-pay-phone.md): If you've got no phone then you can't get a job or a doctor or a bed or your own mother. A long look at the last pay phone on Fourth Street and at how a thing goes from being handy to being the only door.
+- [The tree house had a rule](general-reflections/the-tree-house-had-a-rule.md): It said NO GROWNUPS on it in red paint and it was nine feet off of the ground. A long look at why every kid who's ever lived has tried to build a small room and at what she's got up there that you haven't.
 - [The store that ate the other store](general-reflections/the-store-that-ate-the-other-store.md): Everything's a dollar and a quarter and there's no apple in the building. A long look at the only store that's left in a good many small towns and at who decided that there'd be candy in it and no lettuce.
 - [Her first day as somebody else's teacher](general-reflections/her-first-day-as-somebody-elses-teacher.md): She's got no lesson plan and there are twenty-nine of them and they can smell it. A long look at the substitute and at how people treat somebody who isn't going to be there tomorrow.
 - [A hundred calls on a Saturday](general-reflections/a-hundred-calls-on-a-saturday.md): I sat down next to somebody who answers the emergency line in a middle-sized town and went through one hundred calls to see what people were really asking for. Then I tried to work out who ought to have gone. It's a long one.

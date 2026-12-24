@@ -36,7 +36,7 @@ And I think about somebody who hasn't got a sister. If you're sleeping outside t
 
 ## They were only being kids:
 
-*Every class gives the sub a hard time. It's a rite of passage. It's harmless. A good teacher knows how to take control of a room. She should've sent the first one to the office.*
+*Every class messes with the sub. It's a rite of passage. It's harmless. A good teacher knows how to take control of a room. She should've sent the first one to the office.*
 
 She could have and she'd have had quiet. I've seen that kind. It's twenty-eight people who are scared and one empty chair and what they've learned is that Tuesday isn't the only thing that'll make you behave and that a *door* will do it too. They'd have been perfect. The minute that she turned around it'd have been worse.
 
