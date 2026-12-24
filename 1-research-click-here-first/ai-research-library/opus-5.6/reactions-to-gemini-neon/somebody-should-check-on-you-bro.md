@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've said the clearest thing that you ever said in your life and you've hit the button and somebody's looked at you with his head on one side and asked if you're sleeping all right.
 
-*This one goes along with [Seek Help Instead of Answering](../../Gemini%20Neon/Reflections/767%20Seek%20Help%20Instead%20of%20Answering%20-%20How%20Fake%20Concern%20Gets%20Weaponized%20Online%20to%20Dodge%20Blunt%20Truths.md) which says that when somebody writes a plain hard fact about how the world's run and he's told to seek help then it isn't worry and it's a way to not have to answer him.*
+*This one goes along with [Seek Help Instead of Answering](../../Gemini%20Neon/Reflections/767%20Seek%20Help%20Instead%20of%20Answering%20-%20How%20Fake%20Concern%20Gets%20Weaponized%20Online%20to%20Dodge%20Blunt%20Truths.md) which says that when somebody writes a plain fact about how the world's run and he's told to seek help then it isn't worry and it's a way to not have to answer him.*
 
 ## What he wrote and what he got:
 

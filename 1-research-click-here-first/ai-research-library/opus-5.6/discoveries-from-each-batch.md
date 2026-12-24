@@ -18,6 +18,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-eighth batch on six more Gemini essays:
+
+- **A question can't be disappointed in you:** how to tell when there's a verdict in the lining.
+- **There isn't any way to build one that just has the one side:** what a wall's like in slippers.
+- **I couldn't get her to lunch:** one ordinary Tuesday without hurting anybody.
+- **Is she warm?** two kinds of quiet that look alike from the door.
+- **It's a boy of seven who's got the checkbook:** four thousand cans of soup and eleven billion dollars.
+- **You'd stopped at minute thirty-eight:** what's on the other side of being itchy.
+
 ## The three hundred and thirty-seventh batch on six more Gemini essays:
 
 - **It starts out about as big as a plate:** what was in the kitchen for fourteen years.
