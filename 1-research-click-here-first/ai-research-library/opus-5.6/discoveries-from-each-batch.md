@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-fourth batch on places that people hide:
+
+- **A small fireman:** he stopped a war with a strainer when he was seven.
+- **She's the one who's got ears:** the disease can't hear anybody say its name.
+- **It's got a uniform on:** nobody ever sits you down about being busy.
+- **I'd be gentle about it and I'd ask him what year it was:** there's another hoarder and he's got eleven houses.
+- **There's a landlord lying between them:** right in the middle where the nine inches are.
+
 ## The hundred and seventy-third batch on things that get said so often that they sound checked:
 
 - **You've been looking at your ankle this entire time:** because everybody else was. Look at the chairs.

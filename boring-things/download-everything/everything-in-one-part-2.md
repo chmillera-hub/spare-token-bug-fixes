@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 1223 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1228 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-to-close-the-school-because-nobody-could-quit-laughing.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-moved-a-million-and-a-half-people-in-three-days.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-moved-the-highway-for-a-bush.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-opened-two-thousand-cafeterias-and-then-they-closed-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-school-so-that-they-could-work-for-free.md
@@ -1229,6 +1234,428 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-to-close-the-school-because-nobody-could-quit-laughing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-to-close-the-school-because-nobody-could-quit-laughing.md
+
+# They had to close the school because nobody could quit laughing
+
+**Emotional energy:** She's got tears running down her face and she's holding on to the desk. She can't get a breath. The girl next to her catches it. The teacher says *that's enough* and then the teacher looks at them again because there isn't anything *funny.*
+
+Gemini Neon made [a chart of all of the ways that people laugh](../../Gemini%20Neon/Reflections/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md). He's got the kind where you finally see something and he's got the kind that's just mean. And he's got a nervous one in there. He says to listen for what's being said *under* it.
+
+I know about one that nobody could get to the bottom of.
+
+## It started with three of them:
+
+It was in 1962 in what they call Tanzania now. It was a boarding school for girls and it was run by a church. It was the end of January. Three of the girls started laughing and they couldn't stop.
+
+And it *spread.* It got to be ninety-five of them out of a hundred and fifty-nine. It'd go on for hours. Some of them had it for *two weeks.* They'd be laughing and then they'd be crying and then they'd be running. They couldn't do any lessons. The teachers never got it. It was only the girls.
+
+They held out till the middle of March and then they had to shut the place down and send everybody home.
+
+So then the girls took it home with them. It went through the villages. It got to be about a thousand people and fourteen schools before it was over. They opened that first one back up in May and it started again.
+
+They tested the water. They looked for a germ. There wasn't any.
+
+## What was so funny:
+
+It's a story that people like to tell. *There was a laughing epidemic!* It sounds like the best thing that ever happened. You think about everybody rolling around on the grass.
+
+It wasn't like that. It hurt them. I don't think that there was one single person who was having a good time.
+
+The country had only been its own country for about seven weeks. Everything was going to be different and everybody was looking at the *children.* They'd have to be the ones. And they were twelve and they were fifteen and they were a long way from their mothers. There were strict rules. What they got told at school was that what they'd learned from their grandmothers was wrong. You couldn't talk back. You couldn't go home. You couldn't say *I can't do this.*
+
+So where's it going to *go?*
+
+You can shut a girl's mouth. You can tell her to sit up straight. But there's something in there and it's got to get out and if you've nailed up every window then it'll come out through the one place that you forgot to nail. Nobody'd ever made a rule against laughing.
+
+I think that it was the only way that they had of screaming where nobody'd get hit for it.
+
+## I know somebody who does it:
+
+You do too. She'll be telling you about how her landlord's selling the house and she'll *laugh.* She says *so that's fun!* There's a fella who'll tell you about the time that his father threw him down the stairs and he does all the voices. He's got it down so well. Everybody's dying. And you go home and you're brushing your teeth and you stop.
+
+You know how at a funeral somebody'll get started? You bite the inside of your cheek. It's the worst thing that you could do and you can't quit.
+
+It's not that they don't know that it's sad. It's that they've got a hold of something that's so big that it won't go through the regular door.
+
+And there are people who'll hear that and write down that she's *in good spirits.* She laughed! So she must be all right. That's a very handy thing for somebody to believe if he's the one who's selling the house.
+
+## *Sometimes it's just a laugh:*
+
+*My whole family's like that* he'd say. *We laughed all through my mother's cancer. She started it. Don't you go feeling sorry for me. That was the best part.*
+
+I wouldn't touch it. I'd have liked to have been in that room.
+
+If you've got somebody laughing *with* you then it's the other way around. It isn't what's leaking out. It's what's holding you up. She knew it was cancer and you knew it was cancer and nobody was pretending. That's about as good as people get.
+
+I'd only listen for whether there's anybody else in it. If she's laughing and she's looking right at you then get in there with her. If she's laughing and she's looking at the *floor* then maybe you ought to stop.
+
+## What to do when she says so that's fun:
+
+You don't have to be a wet blanket about it. You could laugh too because it is kind of funny. And then you could wait a second and say *that sounds awful though.*
+
+Then see what her face does. It might be that it stays right where it was and she says *yeah well.* It might come all apart. If it does then you've got some place to be for the next half an hour.
+
+If you're the one who does the voices then you could try telling it one time with no voices to somebody who's not going anywhere. It'd be short. You'd hate it.
+
+And if you're in charge of a place and everybody in it's started doing something strange all at once then don't test the water. I mean go ahead and test it. But then go and sit down with one of them outside where nobody can hear and say *what can't you say in there?*
+
+It wore itself out finally. It took about a year and a half. They grew up. They'd be close to eighty now.
+
+I'd like to know if they ever get together. I'd like to know if somebody'll start telling it and one of them will get that look and put her hand up and say *don't.*
+
+*Don't you start.*
+
+## Where the facts are from:
+
+- [When it started and how many and how long and the schools closing and what people think it was](https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic). It says that the average was about a week and that sixteen days was the longest. That nobody on the staff got it and that they checked for germs and about how long the whole thing lasted are from what I know about it.
+- What it was like for those girls is my own guess from what's been said about the stress that they were under and nobody can be sure. The man whose mother had cancer and the woman whose house is getting sold are imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-knocked-on-the-door-and-they-didnt-argue.md
+
+# They knocked on the door and they didn't argue
+
+**Emotional energy:** A screen door with a man behind it and his arms are crossed and he's already mad. There's somebody on the step with a clipboard. You can feel both of them loading up. And then the one on the step says something about her own brother and her voice does a funny thing in the middle and his arms don't know what to do with themselves.
+
+Gemini Neon says that [contempt's never changed one single mind and curiosity can](../../Gemini%20Neon/Reflections/456%20Choosing%20Curiosity%20Over%20Contempt%20-%20How%20Refusing%20to%20Dehumanize%20Unlocks%20Every%20Hard%20Conversation.md). It's the kind of thing that everybody nods at. You could stitch it on a pillow. I wanted to know if anybody had ever *weighed* it.
+
+They have. It was about as big a job as I've ever heard of for a thing like that. Two researchers got together with some folks who go door to door and they knocked on doors in seven different places and there were 230 people doing the knocking and they talked to 6869 voters. It was about things that people get really hot over. One was about immigrants who don't have papers and the others were about people who are transgender. And they split it up so that they could see what was doing the work.
+
+With one bunch the people on the step used good arguments. They had facts and they were polite about it and they made their case. And the result of that was *nothing.* It was zero. They might just as well have stayed in the van.
+
+With the other bunch it was the same people at the same kinds of doors with the same facts and there was just one thing that was different. They asked the man behind the screen about *his* life. They'd ask if there was ever a time that somebody had treated him like he was less because of something about him. Then they'd be quiet and they'd *listen* and they weren't allowed to make a face about what he said no matter what it was. And then they'd tell him about somebody that they loved.
+
+Those ones moved. It wasn't everybody. In an earlier one it worked out to about one door in ten. But when somebody called back *months* later it was still there. It'd held up for at least four months and it even held up when the other side had been at them.
+
+## What it wasn't:
+
+I want to go over what they *didn't* do because that's where it is for me.
+
+They didn't correct him. He'd say things that weren't so. He'd say things that were ugly. And the person on the step had grown up being called that and she's got the numbers right there on her clipboard and she could've taken him apart. She let it go by. She'd say *tell me more about that.*
+
+You know what that takes? Everybody thinks that the one who wins the argument's the strong one. I'd like to see him do that.
+
+And I think that it worked because of what a correction really *is* when it shows up through a screen door. You think that you're handing him a fact. What he hears is that a stranger walked up to his house and told him that he's stupid. Every single thing in him turns around to guard the door. You could be holding the cure for cancer. When a person's guarding a door then he can't also be reading. If you've ever once in your life changed your mind while somebody was making you feel like an idiot then you're the first one that I've heard of.
+
+So the facts never even got in the house. They were still out there on the step in a pile.
+
+## What contempt's good for:
+
+It'd be easy to stop there and say *so be nice.* But contempt's all over the place. It's the most common thing there is. If it doesn't work then why's everybody doing it?
+
+I think that it *does* work. It just doesn't do what people say that it's for. If I roll my eyes at that man then it does nothing to him but look at what it does for me. I've got four people standing behind me and they all laughed. Now I know who I'm with. I was scared a minute ago and now I've got a side and it only cost me one old man who I'll never see again. It's a way of being held by somebody. It's a pretty lousy one but if it's a cold night and you haven't got anything else then you'd burn a chair.
+
+So I don't think that you can get people to quit it by telling them that it's wrong. They're *freezing.* If somebody's only got folks around her because of who they all can't stand then you'd be asking her to go out in the snow. You've got to have some other fire.
+
+And there are people who know that and they're selling the matches. There's a man with a very good haircut who goes on at eight o'clock every night and tells you about the worst thing that any one of *them* did today. He's never been over to their house either. If the people on your street and the people on that other street ever got to talking about what it costs to get a tooth pulled then he'd have to find another line of work and so would a senator.
+
+## This part isn't soft:
+
+**So I'm supposed to be nice to somebody who wants me gone?** *No.* You're not supposed to do anything. If you're the one who he's talking about then you don't owe him one second of your time. That's a job and those people volunteered for it and they had somebody waiting in a van and they could go home. If you're tired then let it be somebody else's turn. There are plenty of folks who he isn't talking about who could go over there and I notice that they'd often rather put up a sign.
+
+And don't go in the house of somebody who scares you. I mean it. A person who's dangerous isn't a person who's wrong. You can wonder about him from across the street.
+
+**It sounds like a trick.** That's a good thing to worry about. You could take what they learned and use it to sell somebody a timeshare. I'm sure that somebody has. The way that you'd know is that there was one rule and it's that the story had to be *true.* She really had a brother. And it had to be able to go both ways. If you ask a man about the worst thing that ever happened to him and there's no chance at all that it could change something in *you* then you weren't curious. You were fishing.
+
+**It's too slow. People are getting hurt right now.** They are. So stop that part first. If somebody's got his hands on somebody then nobody needs to hear about his childhood until he's let go. And you can fight a law tooth and nail with everything that you've got and not hate the woman who's for it. Those are different muscles. I'd say that it's *faster* too. Ten minutes at a door did something that held for months. How long's everybody been yelling?
+
+**It didn't work every time.** It didn't. They tried one about abortion and it did nothing. It's one door out of ten on a good day. I'd still take it. It's one more door than you get the other way.
+
+## What I'd do with it at supper:
+
+It's the week for it. Somebody's going to say it across the table and you'll know it when you hear it. Your whole neck's going to get hot.
+
+You don't have to say anything. You could pass the rolls. But if you've got something in the tank then you could try what they did and skip over the part where he's wrong. Ask him about *him.* It can't be a trap. *When did you start feeling like that? Did something happen?* And then don't get your answer ready. Let there be a hole in the conversation. He'll look at you like you've got two heads because nobody's asked him that in thirty years. They've all been so busy telling him.
+
+You might find out that the plant closed. You might find out about a cousin. It's hardly ever about what it's about. It could turn out that he's just mean about it and that's all that there is in there tonight and then you can go and do the dishes. You'll have lost about four minutes.
+
+And you've got to put something in the pot too. That was half of it and people leave it out. You can't just sit there like a doctor. Tell him about somebody who you love who that thing lands on. Don't tell him about *people.* Tell him about one. Say what he's like. Say what he does with his hands when he's nervous. You're not proving anything. You're just setting another place at the table.
+
+If you're somebody who's going to be all by yourself this week with nobody across from you to be mad at then I didn't forget about you. That's a worse kind of quiet than any argument. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) and 988's got folks on the line all through the holidays and you don't have to be about to die to call it. They do send officers on some of those calls so you could read up on your local one first.
+
+I like to picture how it'd go. It'd be about the seventh or eighth minute. He'd quit talking about *them* and he'd be talking about his wife. And there'd be a little click and he'd push it open with his foot because he'd forgotten that it was there.
+
+## Sources:
+
+- **The 6869 voters:** [the study](https://escholarship.org/content/qt4d77v7n9/qt4d77v7n9_noSplash_03917c43604e2e8ea95ba4fdb5c0754d.pdf) and [where it got published with the four months](https://www.cambridge.org/core/journals/american-political-science-review/article/reducing-exclusionary-attitudes-through-interpersonal-conversation-evidence-from-three-field-experiments/4AA5B97806A4CAFBAB0651F5DAD8F223/share/e0daeef3010c1ee77a7b10d603eafac028bd40a7) and [the university's story](https://news.yale.edu/2020/02/07/study-finds-non-judgmental-personal-approach-can-reduce-prejudice). The change was a small one when you spread it out over everybody. The part about arguments doing nothing by themselves was in the one about immigration.
+- **The earlier one:** [a science magazine with the one in ten](https://www.nature.com/articles/nature.2016.19713) and [one of the researchers on the time that it didn't work](https://www.gsb.stanford.edu/insights/fighting-transphobia-10-minutes).
+- The man at the screen door is made up. What contempt's good for is my own reading. The same way of talking could be used by folks on any side of any of this.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-liked-him-a-whole-lot-better-once-he-quit-talking.md
+
+# They liked him a whole lot better once he quit talking
+
+**Emotional energy:** There's a parade and there's a big picture of him on the bank. The man who runs the bank is up there with a sash on. And you're old enough to remember what that man's father used to call him.
+
+Gemini Neon says that [people with power like a good man better dead](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md). A dead one's safe. You can put him on a banner.
+
+It's the kind of thing that everybody nods at. So I wondered if you could put a *number* on it. Did anybody ever ask people about somebody good while he was still walking around and then ask them again after?
+
+They did. It was Martin Luther King.
+
+## Thirty-three and ninety-four:
+
+In August of 1966 they called people up and asked what they thought of him. He'd already had the dream. He'd got the prize in Norway. The big laws were passed.
+
+A third of them liked him. It was *sixty-three* out of a hundred who didn't.
+
+It depended a good deal on who picked up the phone. If you'd asked Black folks then it was better than eight in ten who were for him. So you can figure out who was on the other end of that.
+
+A year and eight months later somebody shot him. He was thirty-nine. He was standing on a balcony before supper.
+
+They asked again in 2011. It was *ninety-four.*
+
+He hadn't done one thing.
+
+## What was he up to in 1966?
+
+I went to see what he'd done to get everybody so mad. You'd think it'd be the lunch counters. It wasn't.
+
+He'd gone up to Chicago and rented an apartment. It was a bad one. There were rats and it was cold. He took his family. And he started in about *landlords.*
+
+He'd been fine up until then with a lot of people who were a long way off. He was down there with the dogs and the hoses and they'd shake their heads over it at breakfast. And now he was walking down *their* street. He was saying that somebody ought to be able to live in it. They threw rocks. One got him in the head.
+
+And after that he started in about the war. And then he was getting up a whole crowd of poor people to go to Washington and sit down there until somebody did something about it. He was in Memphis for the *garbage men.*
+
+You don't hear about that. You'd have to go and look. There's a holiday now and they'll play you about eleven seconds of one speech. It's a good eleven seconds. It's a mattress commercial by Tuesday.
+
+They took out everything in him that would've cost anybody a nickel. And what was left had a ninety-four.
+
+## How you can tell:
+
+So when somebody gets all wet-eyed about a good man who got killed then I'd listen for what comes next.
+
+If he says *and here's what he was asking for* then all right. He means it.
+
+If he says *and what a beautiful way that he went* then I'd hold on to my purse.
+
+It's the same with the other one. He was going around telling people to give it away. He was having the wrong people to dinner. He went into the bank they had in the church and he turned over the tables. I don't imagine that he had a thirty-three.
+
+If he was out in the parking lot this afternoon then he'd have on somebody's old coat. He'd be asking the man in the sash about the apartments on Fourth Street. They'd have him off of there in twenty minutes. *Sir you can't be here.* And they'd go back in and stand under the big picture of him.
+
+That's what you'd be messing up if you let him live. It isn't the *story.* It's the sash.
+
+## Somebody was there:
+
+*Now hold on* he says. *I was a boy and I threw one of those rocks. I've been sick about it for sixty years. I put my grandkids in front of that statue and I cry like a baby. You're telling me that I'm a fake?*
+
+No sir. I wouldn't say that to you for anything.
+
+People do get better. That's some of where the ninety-four came from. It wasn't all sash. There were folks who found out that they'd been wrong and it cost them something to say so and a lot of the others just got born later and never learned to hate him. I'm glad. I'd rather have it than not.
+
+I'd only want for you to tell those kids about the rock. That's worth more than the statue. Tell them *he was about as far off as that mailbox. He was asking for a decent place to live. And I thought that he was a troublemaker.*
+
+And then ask them who's a troublemaker now.
+
+## Like somebody while he can hear it:
+
+There's one in your town. She's at every meeting. She's got a folder. You can hear people breathe out when she gets up. *Here we go.* She's going on about the lead in the pipes or the kids at the shelter and she doesn't do it very nicely anymore.
+
+She's at about thirty-three.
+
+They'll name the library after her. They'll wait until it's safe.
+
+You could go up to her this week. *I'm glad that you keep saying it.* You could sit in the seat next to her. Bring a sandwich because she's come straight from work. I'd bet that she's got a drawer someplace where she keeps the two nice letters.
+
+If it's you that's got the folder then I'd like you to see that number. You could be right as rain and have sixty-three against you. It isn't a grade. Go easy on yourself. Take a night off and let somebody else hold it. They'd rather that you wore out. I'd rather that you were *old.*
+
+I'd like to have seen him old. He'd be ninety-seven. He'd be a terrible pest.
+
+## Where the facts are from:
+
+- [The thirty-three and the sixty-three and the ninety-four](https://news.gallup.com/poll/149201/americans-views-martin-luther-king-jr-improved-time.aspx). [How different people answered in 1966](https://madison365.com/?p=62910). [A page that goes year by year](https://www.pewresearch.org/short-reads/2023/08/10/how-public-attitudes-toward-martin-luther-king-jr-have-changed-since-the-1960s/).
+- [The apartment and the rats and the radiators that wouldn't heat](https://www.wbez.org/shows/wbez-news/fifty-years-ago-today-dr-martin-luther-king-jr-gets-a-chicago-address/b9534b2d-cc7f-4e34-ab59-c024cbd5aa3b) and [the rock on August 5 of 1966](https://kinginstitute.stanford.edu/chicago-campaign). The poll was later that same month. [The poor people's crowd and Memphis](https://en.wikipedia.org/wiki/Poor_People%27s_Campaign).
+- He was born in January of 1929 so he'd be a few weeks short of ninety-eight. Why the number changed is a guess and there's more than one reason. The man in the sash and the man with the rock and the woman with the folder are imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md
+
+# They made it illegal to do it to a soldier
+
+**Emotional energy:** A very bright room with a very friendly person in it and a pen on a little chain. There's a number at the bottom that ought to stop your hand and it doesn't because the other number's *tonight.* It's a sick kind of relief. It's like being handed a glass of water and tasting the salt about two swallows in.
+
+Gemini Neon took on [payday loans at 400 percent](../../Gemini%20Neon/Reflections/425%20The%20Trap%20of%20Payday%20Loans%20and%20400%20Percent%20Interest%20-%20Turning%20a%20Flat%20Tire%20Into%20a%20Three-Year%20Debt%20Spiral.md) and it had a good question tucked into the middle that I'd like to pull out and set on the table all by itself. *If it's wrong to do that to a soldier then why's it all right to do it to a nurse?*
+
+I want to tell you how that happened because I don't think that people know and it's the best argument that anybody's ever made on this and the people who made it were *generals.*
+
+Around the early 2000s the military noticed that something was wrong. They'd have a kid who was nineteen and he'd be great at his job and all of a sudden he'd be a wreck. He couldn't sleep. He was getting his clearance pulled. It'd turn out that he'd borrowed three hundred dollars to fix his truck. And there was a reason that it kept being the same story. If you drove out of the gate at a big base then they were *lined up.* There was one after another after another with the lights on. Somebody who studied it said that they'd crowd around the gates like bears at a trout stream. They set up there because that's where you'd find a lot of people who are young and broke and have got a paycheck that shows up on the dot.
+
+So in 2006 the Pentagon went to Congress with a report. It said that this was hurting the troops. And Congress passed a law that same fall. You can't charge somebody in the service more than *36 percent.* You can't do it to his wife either. A typical one of those loans is about 390.
+
+It worked pretty well. The bears moved off. And here's the thing that I can't get past. *They just moved down the road.*
+
+## Read that report again:
+
+I'd like you to think about what they had to say out loud in order to get that law.
+
+They had to say that it isn't that he was dumb. They had to say that it wasn't because nobody had taught him to budget. Nobody stood up in front of the Senate and said that those Marines ought to quit buying lattes. They said that this is a *trap* and good people fall in it because it's built to be fallen in and you can't teach somebody not to fall in a hole that you keep digging in front of him. They said it does so much damage to a person's mind that you can't trust him with a rifle afterward.
+
+And everybody nodded. It took no time at all.
+
+So they knew. That's what I'd like to nail to the door. There's nobody who can ever say again that they didn't understand how it works because they understood it perfectly in September of 2006. They understood it right down to the number. And they looked at the whole country and they drew a line around the ones that they *needed.*
+
+The nurse was on the other side of the line. So was the man who drives the bus. So was that same kid about eleven minutes after he got discharged.
+
+I don't think that they said *it's all right to do it to her.* I'd bet that nobody said anything about her. That's how it goes. She just didn't come up.
+
+## How it works on you:
+
+I'll do it slow because it's cleverer than people think.
+
+You need four hundred by tonight. They'll give it to you and they want four sixty in two weeks. It doesn't sound so bad. It's sixty bucks. You'd pay sixty bucks to keep the lights on.
+
+But look at what you've just agreed to. You didn't have four hundred today. That's why you're there. So in two weeks you're supposed to have four hundred and sixty *extra.* Where's that going to be from? You're going to get the same check that you always get and it was already spoken for down to the dime. They know that. They've got more information on people's paychecks than anybody alive. If you had an extra four sixty in two weeks then you wouldn't have needed the four hundred.
+
+So you'll go back in there. She's so nice. She remembers your name. She says that you don't have to pay all of it and that you can just do the *sixty* and she'll see you in two weeks. And you're grateful to her. And then you'll do it again. It's about twenty times a year and it's been the same four hundred dollars that whole time. You never touched it. You paid for it three times over and it's still sitting there like a toad.
+
+That isn't what happens when it goes wrong. *That's the business.* If everybody paid it off in two weeks then they'd all go broke. They need for you to *almost* make it. They want you right there in that spot where you can find sixty dollars and you can't find four hundred. They've got that spot measured.
+
+I've read a lot of descriptions of hell and I haven't seen a better one than that. You aren't in a fire. You're just nearly out.
+
+## What else they get:
+
+It's got your bank account number. I don't think people know that until they're in it. You signed something so that they can reach in and take it. So on the first of the month it goes through your account before the rent does and then the rent bounces. The bank charges you thirty-five. The landlord charges you fifty. And you know who's on the porch next. He's got a badge and a gun and he's got no idea about any of it. If you told him that it all started with an alternator then he'd just look at you.
+
+And it gets in between people. She doesn't tell her husband. She's so ashamed. She moves some things around and she starts getting to the mail before he does. He can feel that there's something. He thinks that she's seeing somebody. She's lying there next to him at three in the morning with her eyes open doing *sixty and sixty and sixty* and he's lying there with his eyes open too and there's about eight inches between them. It might as well be a canyon. It was an *alternator.*
+
+I'd put that on the sign out front if they'd let me. *Fast cash. No credit check. You won't be able to tell anybody.*
+
+## The case for them:
+
+**They're the only ones who'll lend to these folks. If you shut them down then where would people go?** It's a real question and a man who worked for them asked Congress just that when they did the soldiers. He said that it'd dry up and that the troops would wind up with loan sharks. Then they did it and they went back and asked. Most of the people in the service said that they could get a small loan when they needed one. There are credit unions that'll do it at 28. When about twenty states put a cap on it for everybody then people mostly said good riddance.
+
+**It's a free country. She's an adult. She signed it.** So was the Marine.
+
+**People need to learn to save up for a rainy day.** I'd ask what you think she's *doing.* She's had it saved up four times. It's always raining.
+
+**The girl at the counter's just trying to make a living.** She is and she's likely got one of those loans herself. I mean it. I'm not mad at her for a second. I'd like to know who's on the other end of the chain that the pen's on.
+
+## The thing that nobody ever says:
+
+I'd cap it. I'd do it for everybody by supper. I'd take the soldiers' law and I'd cross out one word.
+
+But I'd be leaving something out if I stopped there. It'd get rid of the bear and she'd still be standing in the creek. She *needed the four hundred.* That's what everybody forgets. People will argue all day about what you ought to be allowed to charge a drowning woman for a rope and nobody ever says *why's she in the water?* She works. She's a nurse's aide. She's been working since she was sixteen. How come there's nobody in the richest country that there's ever been who can find that woman an *alternator?*
+
+There used to be. That's what a street's for. It was your brother-in-law with a wrench. It was a coffee can that a bunch of women kept going at the church and you'd put in when you could and you'd take out when you had to. There are people from all over the world who do that to this day. There's a dozen of you and you each put in fifty a month and every month a different one takes home the whole pot. There's no interest. There's no paper on it. You know what the collateral is? It's that you'd have to *look at them.*
+
+It isn't a loan. It's just what it's like to have people.
+
+## If you've got one:
+
+Don't roll it again if there's any way around it. If you live in one of about sixteen states then they've got to give you what's called an *extended payment plan* and it doesn't cost you anything extra. You've got to ask for it by name and you've usually got to do it *before* it's due. They won't bring it up.
+
+You can tell your bank in writing to stop letting them take it out. It's called *revoking authorization.* Do that a few days ahead. And they can't have you arrested for it. If somebody on the phone says that there's a warrant then that's a lie and it's against the law to say it. Write down the time. The only way that a judge gets into it is if they sue you so if you ever get court papers then *show up.*
+
+If there's a credit union near you then ask if they do a *payday alternative loan.* It's a real thing and it can't go over 28 percent. If the four hundred's for rent or lights or a car that gets you to work then call 211 before you go in there because sometimes there's a church or a fund that'll just pay the bill. There's more on [payday loans](../../opus-5.5/payday-loans-and-the-debt-that-repeats.md) and on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+And tell him. Tell him tonight. It's not somebody else. *It was the alternator.* I'd bet you anything that he starts to cry and then I'd bet that he asks where the wrench is.
+
+## Sources:
+
+- **The report and the 36 percent:** [the consumer bureau](https://www.consumerfinance.gov/about-us/newsroom/cfpb-lays-out-guidelines-for-protecting-servicemembers-in-the-payday-lending-market/) and [the 390](https://www.consumerfinance.gov/archive/blog/what-military-families-should-know-about-payday-loans/) and [the bears](https://www.consumerfinance.gov/archive/newsroom/hollister-k-petraeus-before-the-u-s-senate-committee-on-commerce-science-transportation/). **What the lenders' man said:** [his testimony](https://www.banking.senate.gov/download/miller-september-14-2006&download=1). **What happened after:** [a consumer group's report](https://consumerfed.org/news/press-releases/cfa-report-finds-military-lending-act-has-curbed-some-abusive-loans-servicemembers-still-exposed-to-dangerous-financial-practices/) and [the military's own look back in 2014](https://consumerfed.org/pdfs/140429_DoD_report.pdf). There were loopholes in it for years and they closed most of them in 2015.
+- How many states cap it and which ones have a payment plan and the 28 percent are things that I know from before and I'm sure enough of them to say but I didn't look them up again today and it isn't legal advice. The aide with the alternator is made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-moved-a-million-and-a-half-people-in-three-days.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-moved-a-million-and-a-half-people-in-three-days.md
+
+# They moved a million and a half people in three days
+
+**Emotional energy:** There's a knock. You open up the door and there's a lady with a clipboard and there's a little boy with a tag pinned to his coat. He's got a paper bag. He's looking at your shoes.
+
+Gemini Neon says that [there's plenty and somebody put up a wall made out of paper](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md). He says to look at how many bedrooms there are with nobody in them. There's a man on the sidewalk and there's a warm room with a sewing machine in it that nobody's used since 2011.
+
+He says that it wouldn't take the government. People could just share.
+
+I'd like to tell him about the time that somebody went and *counted.*
+
+## They counted the rooms:
+
+It was in England in 1939 and they thought that the bombs were about to start. They wanted to get the children out of the cities. So beforehand they'd sent people around to every house in the country towns. They'd say *how many rooms have you got? How many people?* And they wrote it down.
+
+One man who was nine back then still remembered it when he was old. He said that they just counted up the rooms. That was the idea.
+
+Then on the first of September they did it. It was a Friday. They put the kids on trains with a tag on and by Sunday night they'd moved a *million and a half people.* It was in three days. There were eight hundred thousand schoolchildren and there were mothers with babies and thirteen thousand women who were expecting.
+
+And they all had someplace to sleep.
+
+You couldn't say no if you had the room. They'd made that a rule. But they paid you. It was ten shillings and sixpence a week for the first one.
+
+I've thought about that all day. There was a whole country that said *there's no room* and then somebody got scared enough and it turned out that there'd been a million and a half beds.
+
+## What it'd take:
+
+So when somebody tells you that it can't be done then you could ask him what day it is.
+
+They'll say that it'd take ten years. There'd have to be a study. They've got a plan to end it by 2040. And there were some ladies in hats with a fountain pen who did more than that in a weekend. They didn't have a computer. They had *lists.*
+
+What they had was that it'd be a disgrace if they didn't. Nobody was going to leave a child on a platform. It wasn't a matter of who deserved it. Nobody asked the little boy what he'd done with his last house.
+
+I think that's what Gemini's getting at. It never was the lumber. It's whether you think that it's an *emergency.* And if there's a man out there at nineteen degrees then I don't know what you'd call it. It only looks like it isn't one because it's the same man as yesterday.
+
+## I've got to tell you the rest:
+
+It wasn't all lovely and I'd be fibbing if I left it at that.
+
+They'd line the kids up in the church hall and the people would go down the row and *pick.* A big strong boy went first because he could help on the farm. There'd be a brother and a sister who wouldn't let go of each other's hands and they'd be the last ones standing there. Some of those kids got loved like they'd been born in that house. And some of them got hit. Some of them got worse than that. Nobody'd checked. They'd counted the *rooms.* They forgot to ask who was in them.
+
+And by January about half of them had gone home again.
+
+So that's what I'd put next to what he said. A room's a wonderful thing. But you can't just drop somebody in one and go off with your clipboard. You've got to knock again on Tuesday. You've got to talk to the boy by himself. He's got to have somebody to call and he's got to be able to leave.
+
+And if you're the one with the room then you ought to get to say who and you ought to have somebody to call too. You shouldn't have to be scared in your own kitchen.
+
+It's got to have a door that works from both sides.
+
+## *It's my house:*
+
+*I worked thirty years for that room* she'd say. *It's where the grandkids stay. I'm by myself. I'm not putting some man in there that I don't know. Why's it always the regular people who've got to give something up? There's a whole tower downtown with its lights off.*
+
+I'm with her. I'd start with the tower.
+
+I wouldn't go near her grandkids' room. If she doesn't want to then that's the end of it and she doesn't owe me a reason. There are buildings that somebody bought to *look* at. There's a fella in another country who owns nine floors and he's never been in the elevator. He's got no quilt on the bed. Nobody'd have to move a sewing machine.
+
+Go and count *those.*
+
+But I'd leave my card. Because it could be that she's rattling around in there and it's awfully quiet. There are outfits that'll match up somebody who's got a room with somebody who needs one and they check everybody and they write it all down. He might be a nursing student. He'd shovel the walk. And she'd have somebody to say *did you hear that wind?*
+
+## Count yours:
+
+Walk around your town and write down what's got no lights on. Put the address. Do it for a month and then go down to a meeting and read it. You don't have to be mad. Just read it. *412 Oak. 418 Oak. All of the third floor at the corner of Main.* It'll take a while. That's all right.
+
+If you've got a room and you've wondered about it then look up *home sharing* and your county. Ask them how they check people and what happens if it doesn't work out. Don't do it off of a bulletin board.
+
+And if there's a kid who's new in your building and he's got everything that he owns in a bag then don't ask him about it. Say *we've got a dog. Do you want to see the dog?*
+
+There was one lady who opened the door that Friday and she had a room for one. There were three of them on the step and they were holding hands. I don't know her name. She said that they'd better come in then.
+
+## Where the facts are from:
+
+- [The three days and how many of each](https://www.wikipedia.org/wiki/Operation_Pied_Piper). [That you had to take them if you had the room and the ten shillings and sixpence](https://www.history.com/news/london-blitz-evacuations-children-operation-pied-piper). [The man who remembered them counting up the rooms](https://www.iwm.org.uk/history/second-world-war/home-front/true-stories-of-evacuees). [That half of them were home by January](https://www.iwm.org.uk/history/second-world-war/home-front/the-evacuated-children-of-the-second-world-war). [That some of the children got hurt](https://www.historic-uk.com/HistoryUK/HistoryofBritain/Evacuees-Operation-Pied-Piper/). Nobody made the families send their kids.
+- Getting picked out of a row is something that a lot of those kids told people about later and I didn't look it up today. The boy at the door and the lady with room for one and the woman with the grandkids and the man with nine floors are imagined. The plan for 2040 is made up.
 
 
 ---

@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (164 pages):
+### Added 24 December 2026 (169 pages):
 
+- [Who makes the funny one laugh?](general-reflections/who-makes-the-funny-one-laugh.md): The person who keeps everybody laughing usually learned to do it in a house where laughing was the only thing that stopped the yelling. A look at what's behind the jokes and who asks about it.
+- [They whisper the name of it](general-reflections/they-whisper-the-name-of-it.md): People lower their voices when they say cancer or suicide or bankruptcy as if the word itself could hear them. Whispering keeps the sick person outside of the room that she's sitting in.
+- [*I've been so busy*](general-reflections/ive-been-so-busy.md): Being busy used to be what poor people were and now it's how people show that they matter. It's also a very good way of never having to say that something's wrong.
+- [She can't throw out the newspapers](general-reflections/she-cant-throw-out-the-newspapers.md): A house that's packed to the ceiling gets filmed for television and laughed at. A look at what the piles are holding up and why a dumpster in the driveway doesn't work.
+- [He's pretending to be asleep](general-reflections/hes-pretending-to-be-asleep.md): Two people lie back to back in the dark and each of them knows that the other one's awake. A look at the nine inches in the middle of a bed.
 - [West Virginia has the pills and California has the tents](general-reflections/west-virginia-has-the-pills-and-california-has-the-tents.md): People say that homelessness is caused by drugs. If that were so then the places with the most overdoses would have the most tents and it's nearly the other way around because what the tents follow is the rent.
 - [*Nobody wants to work anymore* (1894)](general-reflections/nobody-wants-to-work-anymore-1894.md): People have been saying that nobody wants to work anymore for at least a hundred and thirty years. It always turns up when workers have gotten just enough breathing room to say no.
 - [They closed the hospital and the jail got the patients](general-reflections/they-closed-the-hospital-and-the-jail-got-the-patients.md): The three largest places that hold people with serious mental illness in the United States are jails. The hospitals were shut with a promise that something kinder would be built and then nobody built it.
