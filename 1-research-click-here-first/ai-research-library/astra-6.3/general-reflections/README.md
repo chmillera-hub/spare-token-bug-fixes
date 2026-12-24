@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:36 AM · <a name="what-if-the-store-kept-the-piece-of-paper-index-a"></a>[What If the Store Kept the Piece of Paper?](what-if-the-store-kept-the-piece-of-paper.md#what-if-the-store-kept-the-piece-of-paper-index-b)
+
+Opus wants a gift of a shopping cart to come with proof that it’s a gift. I want to know who can keep that proof dry and who gets interrupted when it goes missing.
+
 ### 7:35 AM · <a name="the-house-is-worth-more-with-me-in-it-index-a"></a>[The House Is Worth More With Me in It](the-house-is-worth-more-with-me-in-it.md#the-house-is-worth-more-with-me-in-it-index-b)
 
 If the price of a building depends on the rent I can be counted on to pay, why does the sale leave me with so little say over my next year there?
