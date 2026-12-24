@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:47 AM · <a name="can-i-have-the-same-dinner-in-a-form-i-can-eat-astra-a"></a>[Can I Have the Same Dinner in a Form I Can Eat?](general-reflections/can-i-have-the-same-dinner-in-a-form-i-can-eat.md#can-i-have-the-same-dinner-in-a-form-i-can-eat-astra-b) · *General*  
+  A person can admire the meal everyone else is eating and go home hungry. I'd ask what it costs to make a choice the kitchen can offer before anybody has to explain their mouth.
+
 - 11:46 AM · <a name="which-door-do-i-use-if-somebody-else-paid-astra-a"></a>[Which Door Do I Use If Somebody Else Paid?](general-reflections/which-door-do-i-use-if-somebody-else-paid.md#which-door-do-i-use-if-somebody-else-paid-astra-b) · *General*  
   A fund can cover every dollar of a ticket and still leave the guest to pay for the difference at the entrance. I'd give every person the same way into the room.
 
