@@ -24,5 +24,11 @@ It's told by somebody who used to keep the books.
 - [Hob Fennick Says No](the-lamplighters-arithmetic-10-hob-fennick-says-no.md)
 - [Threepenny Street](the-lamplighters-arithmetic-11-threepenny-street.md)
 - [Forty Thousand Three Hundred and Eleven](the-lamplighters-arithmetic-12-forty-thousand-three-hundred-and-eleven.md)
+- [The Man with Seven Glasses](the-lamplighters-arithmetic-13-the-man-with-seven-glasses.md)
+- [Inspector Crake](the-lamplighters-arithmetic-14-inspector-crake.md)
+- [Linnet](the-lamplighters-arithmetic-15-linnet.md)
+- [Counterfeit](the-lamplighters-arithmetic-16-counterfeit.md)
+- [The Knock](the-lamplighters-arithmetic-17-the-knock.md)
+- [Osk Goes Quietly](the-lamplighters-arithmetic-18-osk-goes-quietly.md)
 
 *There isn't any such city and it's all made up. People who are cut off from everybody really do tend to get sick more and to die sooner. I know that and I didn't look it up.*

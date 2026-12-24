@@ -37,3 +37,5 @@ The man at the window didn't turn around.
 [Back to Threepenny Street](the-lamplighters-arithmetic-11-threepenny-street.md)
 
 [The front of the book](README.md)
+
+[On to The Man with Seven Glasses](the-lamplighters-arithmetic-13-the-man-with-seven-glasses.md)
