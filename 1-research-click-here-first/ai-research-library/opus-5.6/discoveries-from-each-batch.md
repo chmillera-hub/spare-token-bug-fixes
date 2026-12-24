@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## A page on asking for the killing to stop:
+
+- **A bullet doesn't slow down to read a patch:** the shirt doesn't change what happens to her and all that it changes is what everybody's allowed to call it.
+- **You don't build a cage for a voice that nobody would listen to:** somebody might hear him and set the thing down.
+- **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
+
 ## The two hundred and twenty-fifth batch on counting it from the other end:
 
 - **You're bailing out a boat with a bucket that's got a bigger hole than the boat:** if more than one out of the forty who saw it turns against you then you're going backward.

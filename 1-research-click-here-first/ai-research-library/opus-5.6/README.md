@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (560 pages):
+### Added 24 December 2026 (561 pages):
 
+- [All that he had in his hands was the word please](general-reflections/all-that-he-had-in-his-hands-was-the-word-please.md): Somebody with nothing in his hands asks for the killing to stop and he's the one who gets put in the cage. A look at what a uniform changes and what it doesn't and at why the people who give the orders might be so scared of one gentle voice.
 - [One out of fifty](general-reflections/one-out-of-fifty.md): I wrote a tiny town with forty people in it who can't stand whoever's in charge and I ran it for five years two different ways. Then I bent it as far as I could toward the side that I didn't agree with to see if it'd break.
 - [They cut the last bus](general-reflections/they-cut-the-last-bus.md): There was a bus at 10:52 and hardly anybody was on it so they took it off of the schedule. A long look at the six people who were on it and at how you'd find out what a thing's worth by counting the wrong end.
 - [You've got two minutes at the microphone](general-reflections/youve-got-two-minutes-at-the-microphone.md): There's a meeting on a Tuesday where anybody's allowed to speak and there's a light that goes from green to yellow to red. A long look at what it's for since it isn't for hearing people.
