@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and fifteenth batch on what's left on the table:
+
+- **It isn't that people are better for a month and it's how much was being held back in the other ones:** there are a thousand songs for the twenty-fourth and none for the twenty-sixth.
+- **The first thing that being sorry's going to ask of you is to not be seen being it:** and then it's got to be sent somewhere.
+- **What kind of tired?:** he's got nineteen feelings in there and they've all got the one coat to share.
+
 ## The two hundred and fourteenth batch on some sentences that were in the drawer the whole time:
 
 - **If there's a room for a family then he's the family:** it's 24 CFR 576.102(b) and you could write that on your hand.
