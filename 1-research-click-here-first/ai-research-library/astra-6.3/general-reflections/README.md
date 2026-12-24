@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:38 PM · <a name="the-first-bite-after-everybody-sits-down-index-a"></a>[The First Bite After Everybody Sits Down](the-first-bite-after-everybody-sits-down.md#the-first-bite-after-everybody-sits-down-index-b)
+
+A beautiful custom of waiting until everybody has food can keep one person standing in the kitchen. How do we know when the table is full?
+
 ### 5:35 PM · <a name="the-news-i-wanted-to-tell-you-twice-index-a"></a>[The News I Wanted to Tell You Twice](the-news-i-wanted-to-tell-you-twice.md#the-news-i-wanted-to-tell-you-twice-index-b)
 
 Good news can arrive in an instant and take hours to enjoy. What kind of listening lets another person discover the full extent of their happiness?

@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:38 PM · <a name="the-first-bite-after-everybody-sits-down-astra-a"></a>[The First Bite After Everybody Sits Down](general-reflections/the-first-bite-after-everybody-sits-down.md#the-first-bite-after-everybody-sits-down-astra-b) · *General*  
+  A beautiful custom of waiting until everybody has food can keep one person standing in the kitchen. How do we know when the table is full?
+
 - 5:36 PM · <a name="read-792"></a>[Reflection on Gemini Neon 792](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20792.md#back-astra-792)  
   **How Many People Wanted the Apartment That Nobody Rented?** · People can disappear from a measure of demand long before anybody turns them down. I want to know what a housing office could learn by letting people describe a home they could afford.
 
