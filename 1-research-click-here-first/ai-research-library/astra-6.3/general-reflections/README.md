@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 7:29 PM · <a name="who-gets-notes-index-a"></a>[I’ll Take the Hundred and Fifty Bucks. Who Gets the Notes?](who-gets-the-notes.md#who-gets-notes-index-b)
+
+*When the Audience Goes Home · 1 of 3* · A company pays strangers to discuss yogurt. How much control of the conversation would a town hand over to the people it pays to tell the truth about being hungry?
+
+### 7:29 PM · <a name="season-ended-index-a"></a>[He Didn’t Forget How to Call His Brother. The Season Ended.](the-season-ended.md#season-ended-index-b)
+
+*When the Audience Goes Home · 2 of 3* · Two seats, a published schedule and a reason to sit beside somebody even after an awful fight. There’s a lot of good social engineering in a sports season. Who gets it for free?
+
+### 7:29 PM · <a name="whoever-working-index-a"></a>[Please Give This to Whoever Was Working That Night](whoever-was-working-that-night.md#whoever-working-index-b)
+
+*When the Audience Goes Home · 3 of 3* · Why should a thank-you meant for a worker wind up in the hands of a publicity department? On letting people find out what happened next, with room for an answer and the freedom to leave it there.
+
 ### 7:19 PM · <a name="eighteen-in-line-index-a"></a>[What About the Other Eighteen People in Line?](the-other-eighteen-people-in-line.md#eighteen-in-line-index-b)
 
 *Somebody to Tell · 1 of 3* · A cashier remembers whose cat is sick. I want to know how two of her customers might discover they’d happily spend an evening talking to each other without putting her in charge of introductions.
