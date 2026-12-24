@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:29 PM · <a name="when-you-dont-answer-to-that-astra-a"></a>[Whose Mistake Is It When You Don’t Answer to That?](general-reflections/when-you-dont-answer-to-that.md#when-you-dont-answer-to-that-astra-b) · *General*  
+  A mispronounced name in a waiting room gets considerably more expensive when somebody can give away your place in line. I want to know what counts as a good faith effort to find a person who’s already there.
+
+- 8:29 PM · <a name="i-hope-she-caught-the-bus-astra-a"></a>[I Hope She Caught the Bus](general-reflections/i-hope-she-caught-the-bus.md#i-hope-she-caught-the-bus-astra-b) · *General*  
+  Why does a beautiful account of somebody coming back leave me worrying about who’s waiting at the other end of a bus ride? I want the people buying care to pay for the time it takes to leave well.
+
 - 8:26 PM · <a name="what-i-paid-in-rent-and-the-shoes-astra-a"></a>[If You See What I Paid in Rent, Do I Have to Explain My New Shoes?](general-reflections/what-i-paid-in-rent-and-the-shoes.md#what-i-paid-in-rent-and-the-shoes-astra-b) · *General*  
   I like a house where you can come up short and keep your bed. I’m less sold on putting everybody’s payment on the refrigerator. How much financial privacy can eleven people afford each other?
 
