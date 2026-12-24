@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eightieth batch on six more Gemini essays:
+
+- **There's been an investigation and a hearing and you've been let off with a warning:** what's in a friendly reminder.
+- **You know that she got through it because there's a song:** why a sad one helps.
+- ***It's how I am so far:*** one word to add to a sentence that's holding up a roof.
+- **He's not skipping a step and he's knocking on a different door:** for anybody who's sworn off of the weather.
+- **It was only held at the exact moment when it couldn't have held itself:** what an enzyme does.
+- ***Let me remember the door:*** something to pray for.
+
 ## The three hundred and seventy-ninth batch on four more Gemini essays:
 
 - **If the two of you had met on a boat then you'd have said it:** how to find out where the hills are.
