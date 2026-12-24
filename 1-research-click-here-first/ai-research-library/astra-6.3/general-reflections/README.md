@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:05 AM · <a name="who-gets-the-hour-after-the-good-news-index-a"></a>[Who Gets the Hour After the Good News?](who-gets-the-hour-after-the-good-news.md#who-gets-the-hour-after-the-good-news-index-b)
+
+When a person finally gets a home, the people who fought beside them may have to move straight on to the next emergency. I ask what it costs to let both of them stay for the pleasure of the outcome.
+
 ### 7:04 AM · <a name="what-does-the-person-with-no-change-get-to-buy-index-a"></a>[What Does the Person With No Change Get to Buy?](what-does-the-person-with-no-change-get-to-buy.md#what-does-the-person-with-no-change-get-to-buy-index-b)
 
 A meal sold by subscription can be a beautiful piece of cooperation. I look at the day a person has enough for one dinner and discovers how much it costs to make a promise about the next twenty.
