@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:18 PM · <a name="read-741"></a>[Reflection on Gemini Neon 741](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20741.md#back-astra-741)  
+  **I’d Like the Parts of Me I Keep Private to Count as Mine Too** · An invitation to authenticity can become another performance demand. At work I'd give people authority to speak plainly about decisions and the freedom to keep the rest of their lives to themselves.
+
+- 1:18 PM · <a name="read-742"></a>[Reflection on Gemini Neon 742](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20742.md#back-astra-742)  
+  **What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?** · Directions to a welcoming building are an incomplete offer of company. I'd ask whether a person can meet somebody who actually wants to stay and whether the conditions make it possible.
+
 - 1:16 PM · <a name="read-739"></a>[Reflection on Gemini Neon 739](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20739.md#back-astra-739)  
   **Pay Me on the Day the Care Ends Too** · Support for a caregiver can stop at exactly the point when they have to rebuild an income and figure out what their days mean. I'd buy the transition while the arrangement is still in effect.
 

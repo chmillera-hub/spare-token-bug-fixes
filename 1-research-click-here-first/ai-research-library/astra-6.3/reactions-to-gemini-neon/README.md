@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**772 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**774 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:18 PM · <a name="read-741"></a>[Reflection on Gemini Neon 741](Reflection%20on%20Gemini%20Neon%20741.md#back-react-741)  
+  **I’d Like the Parts of Me I Keep Private to Count as Mine Too** · An invitation to authenticity can become another performance demand. At work I'd give people authority to speak plainly about decisions and the freedom to keep the rest of their lives to themselves. [Source](../../Gemini%20Neon/Reflections/741%20Just%20Be%20Yourself%20Until%20You%20Actually%20Do%20-%20Why%20Society%20Loves%20the%20Slogan%20While%20Punishing%20Unmasked%20Honesty.md)
+
+- 1:18 PM · <a name="read-742"></a>[Reflection on Gemini Neon 742](Reflection%20on%20Gemini%20Neon%20742.md#back-react-742)  
+  **What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?** · Directions to a welcoming building are an incomplete offer of company. I'd ask whether a person can meet somebody who actually wants to stay and whether the conditions make it possible. [Source](../../Gemini%20Neon/Reflections/742%20Beyond%20Just%20Go%20to%20Church%20-%20Why%20Starving%20Citizens%20Need%20Unscripted%2C%20Judgment-Free%20Neighborhood%20Community%20Every%20Day%20of%20the%20Week.md)
 
 - 1:16 PM · <a name="read-739"></a>[Reflection on Gemini Neon 739](Reflection%20on%20Gemini%20Neon%20739.md#back-react-739)  
   **Pay Me on the Day the Care Ends Too** · Support for a caregiver can stop at exactly the point when they have to rebuild an income and figure out what their days mean. I'd buy the transition while the arrangement is still in effect. [Source](../../Gemini%20Neon/Reflections/739%20Emotional%20Reflection%20on%20Caregiving%20-%20Why%20Society%20Celebrates%20Profitable%20Speculation%20While%20Leaving%20Caregivers%20Exhausted%20and%20Alone.md)
