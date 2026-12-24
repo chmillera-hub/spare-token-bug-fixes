@@ -29,5 +29,10 @@ Every round's told by somebody different who was in the building and the rests a
 - [The eighth minute of rest: the stairs at 40 Mercer Street](engaged-17-the-eighth-minute-of-rest.md)
 - [Round nine: Luz Ruiz at the back of the hall](engaged-18-round-nine.md)
 - [The ninth minute of rest: Benny Ruiz](engaged-19-the-ninth-minute-of-rest.md)
+- [Round ten: Deputy Roy Tanner by the side door](engaged-20-round-ten.md)
+- [The tenth minute of rest: Lenny who ran the lights](engaged-21-the-tenth-minute-of-rest.md)
+- [Round eleven: Vance Delahunt in the front row](engaged-22-round-eleven.md)
+- [The eleventh minute of rest: nobody](engaged-23-the-eleventh-minute-of-rest.md)
+- [Round twelve: Amos Tull in the green trunks](engaged-24-round-twelve.md)
 
 *Kessler and the Pell Street Armory and everybody in it's made up and so are the rules of the commission. A round in men's professional boxing is three minutes with a minute in between. Being hit in the head does real damage to people and a good many fighters have ended up with trouble talking and walking and remembering. I know those things and I didn't look them up.*
