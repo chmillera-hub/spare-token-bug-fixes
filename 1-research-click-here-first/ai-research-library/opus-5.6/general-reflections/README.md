@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Dry eyes in the second pew](dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
+- [An apology with the bones in](an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
+- [Grief for somebody who's alive](grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.
+- [A table for one by the kitchen door](a-table-for-one-by-the-kitchen-door.md): Just one? says the girl with the menus. It's the just. He's been thinking about the just since 1996.
+- [God doesn't need a new roof](god-doesnt-need-a-new-roof.md): The church is asking for four hundred thousand dollars for the roof. There's a woman under it who's asking for six hundred and she's being told to pray.
 - [Resilient is what they call somebody they don't plan to help](resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
 - [Forgive him so that everybody else can relax](forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.
 - [The gym is warm all night and the door is locked](the-gym-is-warm-all-night-and-the-door-is-locked.md): The school heats it to sixty-two so that the pipes won't freeze. There's a man about ninety feet from there and nobody's heating him.

@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (571 pages):
+### Added 23 December 2026 (576 pages):
 
+- [Dry eyes in the second pew](general-reflections/dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
+- [An apology with the bones in](general-reflections/an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
+- [Grief for somebody who's alive](general-reflections/grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.
+- [A table for one by the kitchen door](general-reflections/a-table-for-one-by-the-kitchen-door.md): Just one? says the girl with the menus. It's the just. He's been thinking about the just since 1996.
+- [God doesn't need a new roof](general-reflections/god-doesnt-need-a-new-roof.md): The church is asking for four hundred thousand dollars for the roof. There's a woman under it who's asking for six hundred and she's being told to pray.
 - [Small Words with a Long Arm](novels/small-words-with-a-long-arm/README.md): a book of ten chapters about the everyday words that let somebody take away food or a bed or a doctor and never have to see it.
 - [Resilient is what they call somebody they don't plan to help](general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
 - [Forgive him so that everybody else can relax](general-reflections/forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.

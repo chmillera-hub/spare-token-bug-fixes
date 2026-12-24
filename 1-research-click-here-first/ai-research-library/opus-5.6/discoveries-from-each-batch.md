@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and nineteenth batch on what people get graded on:
+
+- **Nobody ever makes a person explain why he did cry:** so quiet doesn't owe anybody a note from home.
+- **She's already got it:** he's on the porch guarding a secret from the only other person who knows it.
+- **When somebody's alive then the hope's got shoes on:** and it gets its coat every time that the phone rings.
+- **They take away the other fork:** and that's taking away the chance.
+- **God isn't getting wet:** he made the rain or he's in the ninth row and he's six hundred short.
+
 ## The hundred and eighteenth batch on where the pressure goes:
 
 - **What makes a shoulder come down can be checked:** she can leave and she'll be believed at supper and somebody's in with him too.

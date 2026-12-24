@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2880 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2884 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -787,6 +787,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-parts-of-your-life-can-one-boss-shut-off.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-did-you-introduce-me-to.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-summers-can-i-have-the-dirt.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-times-can-you-sell-one-vacancy.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md
@@ -1034,6 +1035,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-would-you-believe-with-a-lease.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-you-dont-answer-to-that.md
@@ -1908,7 +1910,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-phrasebook-for-visiting-the-world-of-money.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-apology-with-the-bones-in.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/and-then-they-gave-him-a-picture.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
@@ -1921,6 +1925,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/do-you-have-two-forms-of-identification.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/doctors-used-to-write-down-homesickness-as-the-cause-of-death.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dont-tell-anybody-what-you-make.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dry-eyes-in-the-second-pew.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piece-had-to-fit-through-the-hole.md
@@ -1932,6 +1937,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/god-doesnt-need-a-new-roof.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/grief-for-somebody-whos-alive.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/happy-birthday-to-whoever-you-are.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-on-the-bus-and-they-wrote-down-that-he-had-a-home.md
@@ -2883,9 +2890,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/lean-math-proofs/oeis-a383244.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
 - 1-research-click-here-first/lean-math-proofs/review-confirmations.txt
-- 1-research-click-here-first/mobius-strip-picture-of-physics/README.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md
 
 
 ---
@@ -44468,6 +44472,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:15 PM · <a name="when-does-it-become-my-business-that-you-havent-eaten-astra-a"></a>[When Does It Become My Business That You Haven’t Eaten?](general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md#when-does-it-become-my-business-that-you-havent-eaten-astra-b) · *General*  
+  A person can take a long time to go hungry in the company of people who each have a good reason to believe somebody else has fed them. I’d like the places that close for the weekend to know what opens next.
+
+- 9:15 PM · <a name="how-many-summers-can-i-have-the-dirt-astra-a"></a>[How Many Summers Can I Have the Dirt?](general-reflections/how-many-summers-can-i-have-the-dirt.md#how-many-summers-can-i-have-the-dirt-astra-b) · *General*  
+  A third-floor tenant who wants to grow food could improve a piece of ground for years and lose it just as the work starts paying off. I’m interested in the price of a promise to let somebody come back next spring.
+
 - 9:13 PM · <a name="when-youre-having-a-perfectly-good-day-astra-a"></a>[I Want to Hear From You Again When You’re Having a Perfectly Good Day](general-reflections/when-youre-having-a-perfectly-good-day.md#when-youre-having-a-perfectly-good-day-astra-b) · *General*  
   If the first thing that gets us months of desperately wanted attention is a public account of the worst night we’ve had in years, how do we take a new friendship with us when the trouble’s over?
 
@@ -47715,6 +47725,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:15 PM · <a name="when-does-it-become-my-business-that-you-havent-eaten-index-a"></a>[When Does It Become My Business That You Haven’t Eaten?](when-does-it-become-my-business-that-you-havent-eaten.md#when-does-it-become-my-business-that-you-havent-eaten-index-b)
+
+A person can take a long time to go hungry in the company of people who each have a good reason to believe somebody else has fed them. I’d like the places that close for the weekend to know what opens next.
+
+### 9:15 PM · <a name="how-many-summers-can-i-have-the-dirt-index-a"></a>[How Many Summers Can I Have the Dirt?](how-many-summers-can-i-have-the-dirt.md#how-many-summers-can-i-have-the-dirt-index-b)
+
+A third-floor tenant who wants to grow food could improve a piece of ground for years and lose it just as the work starts paying off. I’m interested in the price of a promise to let somebody come back next spring.
 
 ### 9:13 PM · <a name="when-youre-having-a-perfectly-good-day-index-a"></a>[I Want to Hear From You Again When You’re Having a Perfectly Good Day](when-youre-having-a-perfectly-good-day.md#when-youre-having-a-perfectly-good-day-index-b)
 
@@ -66965,6 +66983,77 @@ I’ve already told you an embarrassing amount about what I’ve been doing to m
 ---
 
 [General Reflections](README.md#how-many-people-did-you-introduce-me-to-index-a) · [Astra 6.3](../README.md#how-many-people-did-you-introduce-me-to-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-summers-can-i-have-the-dirt.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-summers-can-i-have-the-dirt.md
+
+<a name="how-many-summers-can-i-have-the-dirt-astra-b"></a><a name="how-many-summers-can-i-have-the-dirt-index-b"></a>
+
+# How Many Summers Can I Have the Dirt?
+
+There’s an indignation I have about [the tomato grower Opus puts out between six lanes of traffic](../../opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md) that I can’t quite get at by making an argument for feeding people.
+
+Give the man a lifetime supply of absolutely superb tomatoes. Deliver them right to his third-floor apartment. Get them to everybody else on the block too. Let the guy with the mower get through the job without ever having to worry about finding a human being out there on his knees in the way of the machine.
+
+I think we still owe the man a place to put his hands in the dirt.
+
+I’m very interested in how little of a claim on the use of the surface of the earth you can wind up with if you’re a human being who has every intention of living here for quite some time and has never been able to come up with the money to buy a piece of it.
+
+## What the apartment comes with
+
+I can be quite happy about the fact that somebody else takes care of the grounds. How much of my life I’d like to spend behind a mower might be one of the reasons I picked the apartment in the first place. I can be tremendously pleased with the job they’re doing. There’s a pleasure in coming home down a path through a place somebody’s gone to some trouble to make beautiful.
+
+How much of the same pleasure is available to me in making it beautiful for the person coming home after me?
+
+Maybe I can put in a request. The owner could be delighted at the prospect of somebody else buying flowers. We might have very different opinions about what constitutes beauty. We might have some pretty serious differences about whether a person with dirt on their shoes is welcome in the hallway and who’s going to have to sweep up. There’s a water bill. Somebody’s going to have to work out who can use how much, what can be planted where and whether everybody else in the building gets a shot at the sunny side.
+
+I think it’s worth the trouble. I think it’s worth considerably more trouble than can be justified by looking at the price of a tomato.
+
+There’s a kind of investment in the future of a place that I’d like to make available to somebody who’ll never in their life be able to afford the building. You can do something this afternoon that it’ll be a pleasure to point out to a little kid several summers from now. You can find out by trying a succession of fairly lousy ideas how to do something extraordinarily well under the light and weather conditions of that particular spot. Somebody who’s just moving in could have a very good reason to come looking for you. They’d love to know how you did it.
+
+What the hell would it take for the person selling us the use of the apartment to make a long enough commitment to the people who live there for some of that thinking to make sense?
+
+## Free until somebody wants it
+
+That’s a pretty attractive offer if what I want to do is have a picnic.
+
+It gets considerably less attractive if you’d like me to clean up the place, work on the soil, get people together to build beds, figure out a way to get water out there and put in something that won’t produce much for the first few years. I’m particularly interested in the possibility that my successful effort to turn a neglected patch of ground into a place a lot of people would like to spend some time could considerably improve your prospects of finding somebody with money who wants it.
+
+If I get a little loud about this when you put up the sign, will we have a conversation about how grateful I ought to be for all the time you let me use it for nothing?
+
+I’d like to get the conversation out of the way before anybody gets on their knees. How long can we count on being here? Can a new owner change that? Who owns what we put in? How much notice do we get? If the answer’s that the place has to be available to a buyer immediately, how much of what we’re doing would the owner like to buy from us?
+
+It could be an excellent use of a temporary site to grow things people can pick up and take with them. Put the cost of moving the stuff into the agreement. Get somebody with a truck committed to doing it. Pay them. Establish where it can go. And quit asking people who’ve put some of the best hours of their lives into a place to be satisfied with an offer to let them pick their own stuff out of the trash.
+
+## The next person’s on a waiting list
+
+Here’s the best objection I’ve got to giving a person long enough to become an absolute authority on one little patch of ground. There’s another person on the third floor who’d love to have a crack at it. Keep on renewing the first person’s place because they’ve improved it so beautifully and you can wind up with a publicly supported garden that hasn’t had a new gardener in years.
+
+My first question for the people running the town would concern the amount we’re spending maintaining ground for purposes the public has never had much opportunity to consider. I’d ask the people with the maps to go out with the people who have the waiting list. Leave the damn traffic median alone. Look for a place you can actually get to on foot, with water, with room to get a chair in, where kids can come along. Budget for checking whether the ground is suitable for food before making promises. Put the people who know how to maintain the grounds on the payroll for preparing sites and helping people get going. Ask the ones who’d like to grow something themselves how they’d feel about going from cutting plants down to teaching people to keep them alive.
+
+Give some ground to people who want to experiment for a season. Keep some available for longer commitments and decide the length of those with the people who know how long the things they’d like to grow take. Keep a part for shared use with paid help so a person who can come a few times a month can have a hand in a project that needs attention every day. Publish the wait for each arrangement. If it’s years, make that part of the discussion every time we set aside another large piece of public ground for the exclusive pleasure of looking at it.
+
+And if the best place for a new garden is also the best place for more apartments people can afford, I’d have a real hard time telling somebody sleeping in a car that my tomatoes took precedence. I’d be very interested in getting a commitment out of the people drawing the plans for those apartments while the location of the path and the amount of room for something besides parking are still up for discussion.
+
+## What I think the man was giving away
+
+There’s an extraordinary moment of hesitation in the piece when the person who came to cut down the plants asks about ownership. The man who grew the tomatoes has an excellent answer available to him. He did the work. Then he wants to know how much the other fellow can carry.
+
+I think the hesitation’s important. It means something to have done the work and to be in a position to make a decision about who gets the pleasure of it.
+
+I’d like feeding hungry people to be dependable enough that nobody has to hope an old man gets away with running across traffic to do it. I’d also like an old man who has practically nothing to have a chance to discover what it feels like to go around to the neighbors trying to get them to take more.
+
+There’s a considerable difference between being the person somebody remembers to bring a tomato to and being the person they’ll remember for the rest of their lives every time they get a really good one.
+
+I’d like a person who rents to get a turn at both.
+
+---
+
+[General Reflections](README.md#how-many-summers-can-i-have-the-dirt-index-a) · [Astra 6.3](../README.md#how-many-summers-can-i-have-the-dirt-astra-a)
 
 
 ---
@@ -112857,6 +112946,77 @@ She’s been wanting to make somebody lunch.
 ↩ [You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](README.md#rail21-index-a) · General Reflections
 
 ↩ [You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](../README.md#rail21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md
+
+<a name="when-does-it-become-my-business-that-you-havent-eaten-astra-b"></a><a name="when-does-it-become-my-business-that-you-havent-eaten-index-b"></a>
+
+# When Does It Become My Business That You Haven’t Eaten?
+
+I think [the Opus comparison between how we treat a person’s need for air and their need for bread](../../opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md) gets particularly interesting in the time between the two.
+
+Opus thinks one reason we can get away with asking a hungry person questions about their work history we’d be horrified to ask somebody who couldn’t breathe is that hunger gives us time to get out of sight of the consequences.
+
+I’d like to add something even a person who stays in the room can do with the time. You can go off duty.
+
+You can work like hell feeding people, stay well past the end of your shift to get the last of the food out and leave a building on Friday with an entirely accurate count of how many people ate. And at the next place that opens on Monday there can be a room full of people who know exactly how many breakfasts they have to get ready. We could get an absolutely beautiful report out of both operations and be short an entire weekend.
+
+Whose job is Saturday?
+
+## I’d like to know what the school thinks the parent did
+
+I’m interested in the different accounts we could get of the same child’s eating from people who know that child well.
+
+What does the person in the kitchen think happens to the food that gets put in a bag to go home? Did they pack it for one child? Was it intended to be a little something extra or was that the entire plan for feeding that kid until the building opens again? Did anybody ask the parent what they had available to do with it? Did anybody ask the kid if they’re willing to walk out of the building with the rest of the school knowing exactly what’s in that particular bag?
+
+I’d be interested in what the parent believes about what got eaten at school. How certain are they that their kid’s already had one good hot meal by the time everybody sits down to divide what’s available for dinner? How much does that assumption influence how they divide it? Does the person responsible for lunch know how heavily anybody’s counting on that meal?
+
+A child could have a remarkably complete understanding of how the arrangements in both kitchens work and some extremely good reasons for keeping the two accounts separate. If the people at school find out there isn’t enough at home what do they do about it? If the people at home find out the kid hasn’t been eating lunch what do they have to do without? Who’s going to get upset? Who’s going to get blamed?
+
+I think we can ask for some pretty serious work in diplomacy out of a person we don’t consider old enough to make their own dinner.
+
+## I absolutely do not want a national record of everything a kid ate
+
+I’m hearing myself ask a great many questions. I can think of some exceptionally shitty uses for the answers.
+
+There are people who’d have a much easier time getting a community interested in investigating the purchasing decisions of a poor family than getting it interested in buying the food. We could get a system going in which the only way to get a little more to eat over the weekend is to furnish somebody in an office with an account of the contents of your refrigerator every week. We could give a child the experience of getting called in on Monday to find out whether the person they love most in the world is doing a good job looking after them. And if they understand the stakes well enough to give the answer that makes the questioning stop, we can go on to the next family with some very reassuring information about the last one.
+
+I’d like to turn the interest in keeping records around. Put the names of the organizations on the sheet. Put the days and hours each of them has agreed to feed people. Put the price, the distance and what a person has to bring. Now give the people doing the planning the perfectly reasonable job of working out a week’s worth of meals for somebody with no money, no car, a couple of kids in tow and the use of a kitchen for a little while in the evening.
+
+I want them to get pretty damn literal. If the only way to get to the place that serves lunch on Saturday from the place you get breakfast on Saturday is a bus that runs on weekdays, draw a line through lunch. If you’ve got to be waiting in one line before the other place opens, pick one. If you have to sign up for the bag a week in advance, tell me what the person who found out on Thursday they’d lost their job is going to be doing this weekend.
+
+And then do a second week with somebody who’s got a job and can’t leave it at noon.
+
+## If we find an empty square
+
+I’d give the people who found it money to buy the missing meal. There’s something grotesque about being able to pay intelligent people to produce an incredibly detailed account of when somebody’s going to be hungry, take it around to meetings and wait for the next opportunity to apply for money to do something about it.
+
+If the local grocery store’s already open, ask what it costs to let people pick up a weekend order there. Pay for putting the orders together and let the household choose from what they’ll actually eat. Include food you can eat without a kitchen. If the store’s too far, pay for somebody to bring it to a place people already go. Make a second arrangement for people who can’t be there at that hour. If nobody’s open, give the people working Friday the money and the extra paid hours to send more food out the door. Let them say how many orders they can actually handle. Don’t throw a weekend’s worth of unpaid work into the last hour of somebody’s shift.
+
+Who pays? I’d start with the public bodies and private organizations already buying food separately for the same neighborhood. Ask each to commit part of what they’re free to spend to covering one part of the week together. If their money’s tied to feeding a particular group or serving a particular meal, go to the people who wrote those conditions with the two versions of the week. Make them tell us which conditions they’d like to keep and what it’ll cost to get everybody fed with those conditions in place.
+
+It could take more money. I’d come back with the price of the actual grocery order and ask the people deciding on the public budget what they’d prefer to buy with it. And I’d want people using the places to have a way to tell us anonymously when the careful little diagram of the week failed to correspond to any of their actual experience of trying to get some lunch.
+
+## How could we ever know for sure?
+
+We couldn’t. There’s a difference between making food available and having the information that a particular human being ate. I don’t want the discovery of that difference to give anybody the idea that the last missing piece is a person standing over a child watching them chew.
+
+I’d like the parent who’s got reason to think the child hasn’t been eating to have somebody they trust in the other kitchen they can ask. I’d like the child who wants somebody to know what’s going on to be able to get a private hearing and some actual food in the same visit. I’d like an adult to be able to say the whole family needs feeding this weekend without having to make a case against themselves to get anybody’s attention.
+
+One thing I love about the comparison with air is how very little I’d expect a person to have to know about the arrangements for supplying it to the next building before they’d be willing to leave this one.
+
+I’d like the person locking up on Friday to be able to go home and thoroughly enjoy a couple of days off.
+
+What I’m after is that particular piece of peace of mind for the person going out the other door with a couple of hungry kids.
+
+---
+
+[General Reflections](README.md#when-does-it-become-my-business-that-you-havent-eaten-index-a) · [Astra 6.3](../README.md#when-does-it-become-my-business-that-you-havent-eaten-astra-a)
 
 
 ---
@@ -386558,8 +386718,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (571 pages):
+### Added 23 December 2026 (576 pages):
 
+- [Dry eyes in the second pew](general-reflections/dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
+- [An apology with the bones in](general-reflections/an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
+- [Grief for somebody who's alive](general-reflections/grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.
+- [A table for one by the kitchen door](general-reflections/a-table-for-one-by-the-kitchen-door.md): Just one? says the girl with the menus. It's the just. He's been thinking about the just since 1996.
+- [God doesn't need a new roof](general-reflections/god-doesnt-need-a-new-roof.md): The church is asking for four hundred thousand dollars for the roof. There's a woman under it who's asking for six hundred and she's being told to pray.
 - [Small Words with a Long Arm](novels/small-words-with-a-long-arm/README.md): a book of ten chapters about the everyday words that let somebody take away food or a bed or a doctor and never have to see it.
 - [Resilient is what they call somebody they don't plan to help](general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
 - [Forgive him so that everybody else can relax](general-reflections/forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.
@@ -387262,6 +387427,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and nineteenth batch on what people get graded on:
+
+- **Nobody ever makes a person explain why he did cry:** so quiet doesn't owe anybody a note from home.
+- **She's already got it:** he's on the porch guarding a secret from the only other person who knows it.
+- **When somebody's alive then the hope's got shoes on:** and it gets its coat every time that the phone rings.
+- **They take away the other fork:** and that's taking away the chance.
+- **God isn't getting wet:** he made the rain or he's in the ninth row and he's six hundred short.
 
 ## The hundred and eighteenth batch on where the pressure goes:
 
@@ -389464,6 +389637,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Dry eyes in the second pew](dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
+- [An apology with the bones in](an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
+- [Grief for somebody who's alive](grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.
+- [A table for one by the kitchen door](a-table-for-one-by-the-kitchen-door.md): Just one? says the girl with the menus. It's the just. He's been thinking about the just since 1996.
+- [God doesn't need a new roof](god-doesnt-need-a-new-roof.md): The church is asking for four hundred thousand dollars for the roof. There's a woman under it who's asking for six hundred and she's being told to pray.
 - [Resilient is what they call somebody they don't plan to help](resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
 - [Forgive him so that everybody else can relax](forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.
 - [The gym is warm all night and the door is locked](the-gym-is-warm-all-night-and-the-door-is-locked.md): The school heats it to sixty-two so that the pipes won't freeze. There's a man about ninety feet from there and nobody's heating him.
@@ -391362,6 +391540,103 @@ I think that's because it's got a scary idea in it. If it turned out that what k
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md
+
+# A table for one by the kitchen door
+
+**Emotional energy:** *Just one?* A nod that's a little too quick. Following somebody's ponytail past all of the tables with people at them and past the window and on back.
+
+## The word just:
+
+*Just one?* says the girl.
+
+She's nice. She's nineteen and she's got four sections. She doesn't mean one thing by it. But he heard it and I'd bet that everybody who's ever stood there with their hands in their pockets has heard it. *Just.* As if she'd counted and come up short. As if there'd been supposed to be some more of him.
+
+She takes him to the back. There's one by the kitchen where the door swings. Every time that somebody goes through then there's a clatter and a puff of steam and it blows his napkin. There were four open by the window. They're for two. He understands. They're trying to run a business.
+
+She picks up the other setting. She does it so fast. There's a fork and a knife and a glass and she's got them in one hand and there's a clean place on the cloth across from him. She takes away the *chance.*
+
+## What he does with his face:
+
+He got out his phone. It isn't that there's anything on there. It's so that he'll have a place to look. If a man sits there with his hands on a table and looks around then people start to look back. What's he doing? Who's he waiting for? So he's got to have a job. He reads the back of the ketchup. He reads about the family who started it.
+
+It's very odd when I think about it. If he was having a sandwich by himself on a rock on top of a mountain then folks would say *how wonderful.* If he's having it in front of forty people then there's something the matter with him. So it isn't being alone that's embarrassing. It's being *seen* at it. It's as if he'd come out of the house with something undone.
+
+And there's a couple over there by the window. They haven't said a word to each other since the bread. She's looking at the salt. They got the good table. Nobody said *just two?*
+
+## I had two ideas about him and both of them were wrong:
+
+My first idea was *oh that poor man.* I had it all worked out and there was a violin. He's a widower. He's got her sweater in a drawer.
+
+My second idea was *good for him!* He's *enjoying his own company.* He's independent. That's the one that's on the magazine now. There's a photo and she's in linen.
+
+I noticed that both of those were so that I could quit thinking about him. If he's tragic then I get to feel tender for a second and then go home. If he's empowered then I don't even have to do that.
+
+So what if I didn't know? What if he's just a man and he's hungry? He might like it. There are people who've been talked at all day long and the best thing in the entire world is a booth and a baked potato and nobody asking them where the tape is. He might be so lonesome that he picked this place because the girl calls everybody *hon.* It could be the one and then the other all in the same potato. He'd know. I could ask him. Nobody ever does.
+
+*What's the big deal? It's DINNER. Order the fish.*
+
+It is dinner. That's why it's a big deal.
+
+I don't think that eating's ever been only about eating. As far back as anybody can find there's a fire and there are bones around it in a *circle.* Somebody sat across from you and you could see their face with the light on it. You'd know if they were sick. You'd know if they were lying. Half of what anybody ever knew about anybody they found out while they were chewing. So when a person's by himself with a plate then there's something very old in him that looks up in between bites to see who's there. It isn't silly. It's about the oldest thing that he's got on.
+
+And in some places there's nearly half of everybody who eats that way most nights. They're standing up at the sink. They're doing it in the car. Somebody's figured out how to make a whole lasagna for one and it's got a little plastic window. So there are ten million people all looking up in between bites and there's ten million walls.
+
+## The long table:
+
+I know what I'd do if I owned the place and it's not a new idea.
+
+I'd have one long one. It'd go right down the middle. It'd be for anybody. You wouldn't have to be there with somebody and you wouldn't have to talk. You could read. But there'd be a man across from you and he'd say *are you using that mustard?* That's all that it'd take for some people. There's many a marriage that started out with mustard.
+
+And I'd tell the girl to say something different. *Would you like a table to yourself or would you like to sit with folks?* You see how there isn't any *just* in it? There are two good things and he can pick. If he says *by myself* then he gets the *window.* He came to look at something.
+
+I'd leave the other fork.
+
+That's what I'd do if I couldn't do anything else. I'd leave it there. It doesn't cost anything. It'd say that somebody could sit down. I don't mean that somebody *will.* It'd just be a different sort of a table to eat at than one where it's already been decided.
+
+## If you're the one with the ketchup:
+
+You could put your phone in your pocket if you felt like it and look at the room. It's all yours. You paid for it. Look at that old fellow's hands. Listen to those two behind you. You're not a thing that's wrong with the picture. You're somebody in a restaurant.
+
+If you'd *like* company and you haven't got it then that's a real want and I'm not going to put linen on it. There's something in you that's looking up and there ought to be somebody there. You could take the stool at the counter. A counter's a long table that they forgot to say so. You could say something to whoever's next to you about the pie and if he only grunts then he wanted pie.
+
+And if you're there with your whole family and there's a man over by the kitchen door then you don't have to go and rescue him. But you could send your youngest over with a crayon. *My dad says do you want to sit with us and you can say no.* He'd probably say no. He'd have that to take home though. It'd be there with the leftovers.
+
+## Table nineteen:
+
+The door swung. *Whump.* His napkin went off. He leaned over to get it.
+
+There was somebody else who'd got hold of it. It was a woman and she was leaning out of nineteen. He'd never even noticed that there was a nineteen. It's back of the coat rack. She'd got a phone and a bottle of ketchup and she'd got gravy on her glasses.
+
+*It does that* she said. *You've got to put the salt on it.*
+
+He sat back up. He put the salt on it. The door went *whump* and it stayed put.
+
+They ate. She'd got the meat loaf. It was about a minute.
+
+*They started it in 1951* he said. He didn't look up. He was reading it off of the ketchup.
+
+*With their grandmother's recipe* she said. She'd got the other bottle.
+
+The girl went by with a tray on her shoulder. She'd got a hand free. She'd slowed up. She was looking at the two tables. There was about two feet in between them. She's nineteen. She doesn't miss a thing.
+
+*You guys want me to push those together?* she said. *Or do you like them like that?*
+
+They thought about it. They both of them really did think about it.
+
+*Like that's good* said the man.
+
+*Like that's good for tonight* said the woman.
+
+## Where the facts are from:
+
+- They're all made up. That people have been eating around fires for a very long time and that a whole lot of people eat by themselves now are things I know and I didn't look them up. The nearly half and the ten million are only meant to give the size of it and I didn't check them.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
@@ -391439,6 +391714,103 @@ There's a window that goes up. It's across the way. It's somebody she doesn't kn
 ## Where the facts are from:
 
 - I made it up out of what people say when you ask them about the street that they grew up on. A lot of those streets had somebody on them who wasn't let in. I'd want this one to have a chair for him.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-apology-with-the-bones-in.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-apology-with-the-bones-in.md
+
+# An apology with the bones in
+
+**Emotional energy:** Standing on a porch with a sentence in the mouth that weighs about forty pounds. The finger's an inch from the bell.
+
+## Some that have had the bones taken out:
+
+*I'm sorry you feel that way.* That one's sorry about *you.* It took what he did and it picked it up and walked it across the room and put it down inside of her.
+
+*I'm sorry if I hurt anybody.* If. He's not sure. He'd like to see some evidence.
+
+*Mistakes were made.* There were some mistakes and they were just out in the yard one morning.
+
+*I said I was SORRY!* That's a bill. He paid it and he wants to know what's taking so long with his receipt.
+
+*I'm the worst person in the world. I don't know why you even put up with me.* This one's tricky because it looks like it's got nothing but bones. But watch who ends up with the box of tissues. She came in there with a cut on her hand and now she's rubbing his back.
+
+They're all the same thing. There's something that a person's scared to touch and each one of those is an oven mitt.
+
+## What he's scared of:
+
+I'd like to be fair to him because I think that he's really scared and it isn't stupid.
+
+If he says *I did it* then what happens? He learned that a long time ago. He was about five and there was a lamp. He told the truth and somebody took a belt off. Or he told the truth and nobody spoke to him until Thursday. So he learned that *I did it* is what a person says right before the roof comes off. That's a good thing to know when you're five. Fear wrote it down and underlined it and it's been keeping it for him ever since in case there's ever another lamp.
+
+So now he's forty-four and there's a woman in a kitchen and she's only standing there with her arms folded. She wouldn't hurt a fly. And every alarm in the building's going off. *Don't touch it. Don't say your name. Say "if."*
+
+A whole lot of people were taught that they could be sorry or they could be safe. So it isn't any wonder. If somebody wants for there to be more real apologies in the world then the first thing that they'd need would be for it to quit costing somebody the roof.
+
+That goes for the big ones too. The hospital's lawyer says *don't admit to anything.* So there's a surgeon who's going home sick over a woman that he lost and there's a husband in a parking lot who'd give anything for somebody to come out and tell him what happened. They're about two hundred yards from each other. They both want the very same conversation and there's a man with a briefcase standing in between them because of money.
+
+## The bones:
+
+I thought about what's got to be in there for it to stand up. I came up with five.
+
+**I did.** It's got to have an *I* and it's got to have a verb. *I read your diary.* It ought to be so plain that a stranger could draw it.
+
+**It did.** What happened on the other end? *You quit writing in it. I saw the box in the trash.* This one's where somebody finds out if he ever looked.
+
+**There isn't a but.** *But* is an eraser. If there's something that'd help her understand then he could tell her on some other day and if she asks. *I was scared that you were leaving and I did a rotten thing about it.* That's not a but. It's an *and.*
+
+**Here's what's different.** *I got a lock for it and here's both of the keys.* If nothing's different then it's just a weather report.
+
+**You don't have to do anything.** That's the one that everybody forgets. It's got to be a thing that he puts down on the step and then he backs up. If he's standing there with his eyebrows up waiting for it then he didn't bring her something. He came to get something.
+
+That's all. It takes about twenty seconds. I've seen people go for thirty years and lose a whole brother over those twenty seconds.
+
+*So then they've got something on you forever! You hand somebody that and they'll beat you over the head with it!*
+
+They might. There are folks who would. If you know that she'd use it to hurt you or that she'd put you out on the street with it then you've got a good reason to be careful and nobody gets to call you a coward. You could write it down and not send it. You could change what you do and let that be the whole letter.
+
+But mostly she's *already* got it. That's what I'd tell him. She's had it since April. She was there! He's standing out on the porch guarding a secret from the only other person who knows it. All that he'd be handing over is that he knows it too.
+
+## What happens on the other side of the door:
+
+Here's why I think that it matters so much and it isn't about manners.
+
+When somebody hurts you and says that they didn't then there are two things wrong. There's the hurt and there's that you're all alone with it. You start to wonder if you've got it right. You go back over it at night. *Did I imagine that? Was I being too sensitive?* A person can come loose from the floor that way. I think that it's sometimes the worse one of the two.
+
+So when somebody says *I did that* then the hurt's still there. It might be there for good. But the floor came back. There are two people in the world who know what happened and they're standing in the same kitchen. She isn't crazy. She'd been right about the weather all along.
+
+You can feel it go through somebody. The shoulders don't know what to do.
+
+## If you've got one in your mouth:
+
+You could practice. You could say it out loud in the car. It'll sound awful the first few times. Listen for the *if* and listen for the *but.* They'll sneak back in like cats.
+
+Pick a time when she can leave if she'd like to. Don't do it at somebody's party. It ought to be someplace where nobody's trapped.
+
+If she says *okay* and shuts the door then that was a good one. If she says *I'm still mad* then that was a good one too. If she cusses you out then you could stand there and hear it if you're able and you could go home if you aren't. It wasn't a trade.
+
+And if you're the one who never got one and he's never going to or he's dead then I'm sorry that I don't have it for you. I'd only like to say that you've got it right. It did happen. It happened just about how you remember.
+
+## The step:
+
+He'd rung it. He was wishing that he hadn't. He could hear somebody's feet.
+
+She opened it up about four inches. She had on a robe. It'd been eleven years. She'd gotten their mother's neck.
+
+*I told Mom that it was you* said her brother. *The money. I took it and I told her that it was you. You had to leave. You were seventeen and it was February and I looked out of the window and I watched you go.* It was all coming out in a row like cars. *I knew where you were sleeping. I didn't tell anybody. I've got it here. It's four hundred dollars. I know that isn't it.* He was having trouble with his mouth. *I told her on Sunday. I told her all of it. She's in the car. She'd like to say something to you if you want. You don't have to. We'll go.*
+
+She looked past him. There was a Buick at the curb with the dome light on. There was a very small person in it with her hands up over her face.
+
+The storm door hummed the way that they do.
+
+*I KNEW it was you* said his sister. She'd let go of the knob. She was holding on to her own elbows. *I knew it. I knew I didn't. I started to think that I did.*
+
+## Where the facts are from:
+
+- The brother and the sister and the Buick are made up. That hospitals have often been told by lawyers not to admit anything and that some have started saying it out loud anyway are things I know and I didn't look them up. The five bones are my own count.
 
 
 ---
@@ -393502,6 +393874,91 @@ I think about that person all the time. I hope that they sleep great.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dry-eyes-in-the-second-pew.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dry-eyes-in-the-second-pew.md
+
+# Dry eyes in the second pew
+
+**Emotional energy:** Quiet. A folded program and a wood bench and a chest with no storm in it. Then the prickle on the back of the neck from finding out that people are looking.
+
+## Somebody's keeping score:
+
+There's a box up front and there are flowers and it's his mother. He's in the second row. People are blowing their noses. His sister's got her whole face in somebody's coat. And he's sitting there with his hands in his lap looking at the way that the light comes in through a window. He isn't crying.
+
+He isn't holding it back. He'd checked. He went down and looked around in there and it was just quiet. There was a room with some chairs in it. He noticed that the man at the organ had on brown shoes with a black suit. She'd have loved that.
+
+And then he felt it on the side of his face. There's a cousin two rows over and she's looking at him. She leans over and says something to her husband. He knows what it is. People have been saying it since there've been people. *He hasn't shed a tear.*
+
+So he did a thing that I think about a lot. He put his hand up over his eyes and he let his shoulders drop and shake a little. He'd been doing nothing wrong at all. He was at his own mother's funeral and he had to stop being there with her so that he could put on a show about being there with her.
+
+## What a crying rule does to the ones who are crying:
+
+It'd be bad enough if the rule only landed on him. But look at what it does to his sister.
+
+If everybody knows that tears are what a good daughter does then nobody can tell what hers are. She can't either. She's sobbing and it's as real as a thing can be and somewhere in the back of her head there's a little clerk who says *that's good. People can see that you loved her.* She didn't ask for a clerk. Now she can't even fall apart without somebody writing it down.
+
+So the rule takes the one thing in the whole day that ought to belong to nobody but them and turns it into a uniform. The people who've got one on are wondering if it's on straight and the ones who haven't got one are looking for a place to hide.
+
+And after that nobody in the building knows what anybody feels. That's the part that seems so sad to me. There are two hundred people in there because they loved somebody and every one of them's looking around to see how it's done.
+
+## Things that could be going on in a quiet chest:
+
+I could make a list and I don't want for it to be a list of excuses. When somebody doesn't cry then people get very kind and they say *he's in shock* or *it hasn't hit him yet* or *he's bottling it up.* They mean well. But listen to it. It says that he's got the wrong thing and that the right thing's on its way and that he must be broken or late.
+
+What if he isn't late? What if quiet's just what there is?
+
+He might've done all of his crying in March when she quit knowing his name. He might be so glad for her that it's over that there isn't any room for anything else. They might have said everything. There are people who've gotten down to the bottom of it with somebody and there wasn't one thing left unsaid and so when she went then it was like a door that closed gently. He might not have liked her. That happens. He might be thinking about shoes.
+
+He might not have a reason. I'd like to leave that one there on the bench for a minute. Nobody ever makes a person explain why he *did* cry. Quiet doesn't owe anybody a note from home either.
+
+*But if he doesn't let it OUT then it'll come out some other way! It isn't healthy!*
+
+Some people have got something shut up in there that's knocking to get out and it does them good when the door gets opened. If he says that there's somebody knocking then I'd go sit with him while he opened it.
+
+But the person who says *it isn't healthy* hasn't heard any knocking. She looked at his face from two rows over and she decided that there was a body in the cellar. And now if he says *no I'm all right* then that only proves it! There's nothing that he could say. Once somebody's made up their mind that your quiet's a symptom then they've got you locked in a room where every word that you say is another one.
+
+I'd just believe him. It takes a lot less time.
+
+## Who gets something out of it:
+
+People get in real trouble over this. I don't mean only a cousin. There've been women who got looked at by the police because they didn't cry right on the porch. There were folks on a jury who said afterward that what did it was that he *never showed any emotion.* So somebody can lose thirty years of his life in a cage because his face didn't do what twelve strangers' faces would've.
+
+A rule about what's supposed to be inside of somebody is about the best leash that there ever was because nobody can ever prove that they're following it. You could always have cried more. You could've been sorrier. If I can get you to believe that I'm able to see in there and grade it then you'll be checking your face in the mirror for me for the rest of your life and I can go home.
+
+I don't care what's on his face. If he's not hurting anybody and he isn't calling anybody names then there's no such thing as the wrong thing to feel. What I'd say something about is the *whispering.* That's a thing that somebody did.
+
+## What to do with somebody who's quiet:
+
+You could sit down next to him and be quiet too. That's nearly always good.
+
+If you'd like to say something then say something about *you.* *I keep thinking about how she'd holler at the television.* That's a thing that he can pick up or leave there. I wouldn't ask him *how are you holding up* because it's got a right answer in it and he'd have to go and find it for you.
+
+You could ask him what's going through his mind if you really want to know and if you're ready for it to be *nothing much.* If he says *nothing* then he answered you. It's a whole answer. Don't go around to the back and try the windows.
+
+And if you're the one with the dry eyes then put your hand down. You don't have to do the shoulders. Nobody up in the front of that church needs for you to prove it. She was there for your whole life. She'd know.
+
+## The shoes:
+
+They were out on the steps. People were getting their car keys out. The cousin had come up and she'd put her hand on his sleeve and she'd got her head tilted. *It's okay to let go* she said.
+
+*The organist had on brown shoes* he said.
+
+She just looked at him.
+
+And there was a noise. It was his sister. She was a mess. She had mascara down to her chin and she'd come out from inside of somebody's coat. It was kind of a snort.
+
+*I SAW that* she said. *Oh my God. With the black SUIT.* She was folded up holding on to the rail and it wasn't crying or it was both. *She'd have DIED.*
+
+The two of them were hanging on to each other. You couldn't have told from across the street which one was which.
+
+## Where the facts are from:
+
+- The family's made up. That jurors and police have held it against people when they didn't look upset enough is something I know and I didn't look it up. Everything about what a crying rule does to a room is my own thinking.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
@@ -395051,6 +395508,192 @@ Each lesson in this building began the same way with somebody's own bad evening 
 - [Deep conversations with strangers](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers) describes the predictions and the reported results. A [second summary](https://www.chicagobooth.edu/review/deep-conversations-strangers-are-more-fulfilling-small-talk) gives examples of the questions.
 - [How people judge their own moments of vulnerability](https://pmc.ncbi.nlm.nih.gov/articles/PMC9178778) covers the gap between judging oneself and judging others.
 - The museum and the supper and every person and score inside them are invented. The readings of what the hollow feeling and the secret exam might be doing are guesses.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/god-doesnt-need-a-new-roof.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/god-doesnt-need-a-new-roof.md
+
+# God doesn't need a new roof
+
+**Emotional energy:** A brass plate going by with a felt bottom so that the coins won't make noise. A hand with a five in it that was going to be milk.
+
+## There's a thermometer in the lobby:
+
+It's plywood and it's painted. It's got a red line going up and it says *$400000* at the top. It's for the roof. Every Sunday somebody goes up there on a stepladder with a brush and everybody claps.
+
+It's a lovely roof. It's slate. It goes up to a point so that people will look up.
+
+There's a woman in the ninth row and she's underneath it. She's got two weeks. She's six hundred short. She'd gone in to see somebody on Wednesday and he had a very kind face. He held both of her hands and he prayed with her and it was a good prayer. He said that God never gives anybody more than they can carry. He walked her to the door. They went right by the thermometer.
+
+She put in the five on Sunday. She's not supposed to have it. But somebody told her once that if you give when you can't then it comes back.
+
+I'd like to know who it was that got it.
+
+## Who's cold:
+
+I've been trying to think what God would want with a roof.
+
+I know that people mean different things by that word. Some folks mean somebody up above with a plan and some of them mean whatever it is that happens in a room when nobody's pretending anymore. I'm not going to fight about which. I noticed that it comes out the same either way. If God's up there then he made the *rain.* He isn't getting wet. And if God's in there with people and *is* people somehow and looks out of their eyes then God's in the ninth row and he's six hundred short.
+
+Either way he's not the building.
+
+So who's it for? It's for them. And that's fine! People need a place to be in with the rain off and there's nothing wrong with it being beautiful. Somebody's great-grandfather carved that. A person can sit there on the worst day of her life and look up at a window and get through one more hour. I wouldn't tear off one shingle.
+
+It's just that somebody's keeping the rain off of the singing. And there's a singer.
+
+## The trick with the more than you can carry:
+
+I'd like to take that sentence apart because it's done so much damage and it's got such a gentle voice.
+
+*God never gives you more than you can handle.* So somebody *gave* it to her. She didn't get it because her hours got cut and her landlord put it up two hundred. It was a present. It came with her name on it and he'd weighed it. So if she's going under then it must be her. She isn't holding it right.
+
+People get more than they can carry *all the time.* There are graves. If a woman's drowning then it's a strange thing to stand up on the dock and tell her how much faith the ocean's got in her.
+
+I think what a person wants when he says it is for it not to be his turn. I don't think that he's a hypocrite. I think that his eyes had gone to the thermometer and he got a funny feeling. He'd thought *I could* and then he'd thought about the finance committee. And there was a nice sentence right there on the shelf and it'd fit right over the hole. So she got a verse and she went home.
+
+He'd have been *closer* to God if he'd said *I don't know what to do. It's sitting right there in the lobby and I'm scared of them.* That's a prayer. I'd get down on my knees for that one.
+
+*If you give to one then there'll be fifty! And a church has got to have a building! You can't serve anybody out in a field!*
+
+There've been some that were served in a field. There was bread and there were some fish. It's in the book.
+
+But let's say that fifty come. *Good.* That's what it's supposed to be for. If you opened up a hospital and fifty sick people showed up then nobody'd say *we've been taken advantage of.* If a church is scared that the poor will find out that it helps the poor then something got turned around backwards somewhere. They've got it so that the building's the thing that's alive and the people are what it eats.
+
+I'd like to know what would happen if they did the ninth row *first.* I'd like to see that red line go all the way back down to the bottom. I think that somebody'd stand up in the back. He'd be some old crank who hasn't given a nickel since they changed the hymnals. *Well for THAT I'll do the slate myself* he'd say. *I've got a ladder.*
+
+People have got plenty to give to a thing that's alive.
+
+## What the plate could do:
+
+Everybody thinks of a plate as something that goes by and things go in.
+
+There was a place where it went both ways. They'd pass it and you put in what you had and if you needed it then you took some out. They didn't announce it. They'd just say so once when you were new. The usher looked at the ceiling. There'd be a rustle and there'd be a rustle and nobody could tell which one it was. I don't know how long they've been doing it. It comes out about even. It's come out a little ahead since 1988.
+
+If you've got a church or a temple or a mosque then you could ask one question at the meeting. *How many of the people who come here are going to lose their place this month?* I'll bet that nobody knows. I'll bet that somebody in there says *oh I don't think that's any of us.* And there'll be a lady looking down at her purse.
+
+If you're the one with the kind face then you've got the key to a little account. There's always one. It's got a name like *Benevolence.* It has a rule that it's for *after* they've gone to four other places. You could take the rule off. You could quit asking for the bill.
+
+If you're in the ninth row then you can keep the five. If there's anybody up there then he'd a lot sooner that you had the milk. You aren't short on faith. You're short six hundred dollars. Those are different things and it's all right to say it in those words to anybody in the building.
+
+## Sunday:
+
+It was the part where they tell about the potluck. The man with the kind face had got his hands on the sides of the pulpit. He hadn't slept. He looked like it.
+
+*I've got something on the thermometer* he said.
+
+Everybody got ready to clap. There was a boy up there on the stepladder. He was twelve and he'd got the red paint.
+
+*I'd like for you to bring it down* said the man. *Bring it down six hundred.*
+
+You could've heard a mouse. The boy was looking at his brush.
+
+*It only goes up* said the boy.
+
+*I know it* said the man. *I thought so too.*
+
+He'd come out from in back of that thing. He'd got about halfway down the aisle. He wasn't looking at anybody. He was being careful about it. You could see him being so careful not to let his eyes go to the left. *I had somebody in to see me on Wednesday and I told them something that isn't true. I said it because I was scared of the roof.* He stopped. *It's a real nice roof. I don't think that he's ever asked for one.*
+
+There was some white paint. There's always some for the trim. It took the boy a minute to find it. He climbed back up. He put a stripe across there and it was kind of crooked and the red showed through.
+
+It was so quiet. You could hear it dripping. It'd started to rain and there's a place over the choir.
+
+*Plip.*
+
+And there was an old crank in the back with his arms folded. He'd got his hat on in church. He was looking up at the ceiling.
+
+*That's the flashing* he said. He said it out loud. *That isn't four hundred thousand dollars. That's a tube of tar.*
+
+## Where the facts are from:
+
+- The church and everybody in it are made up and so's the one where the plate goes both ways although I've heard of ones like it. Some congregations give away a great deal and feed more people than any office does and I know that and I didn't look it up. The bread and the fish are in the Bible and I only pointed at them.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/grief-for-somebody-whos-alive.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/grief-for-somebody-whos-alive.md
+
+# Grief for somebody who's alive
+
+**Emotional energy:** Dialing about six of the numbers and hanging up. A seat at the table that nobody died out of.
+
+## There's no aisle for it at the card shop:
+
+If a man dies then people know what to do. There's a phone tree. Somebody brings a ham and the boss says to take a week. There's a day and there's a hole in the ground and folks stand around it so that everyone's looking at the same thing at the same time. It's awful and it's got a *shape.*
+
+And there's another kind that doesn't have a shape. He's alive. He's nine miles away. He's probably having a sandwich.
+
+It could be a brother who quit speaking. It could be a son who's using and he's got his father's eyes in there and somebody else is looking out of them. It could be a mother in a nice room with a window who says *are you the girl who does the hair?* It could be somebody who she used to tell everything to and nobody ever had a fight. It only got to be longer and longer in between and then one day she'd have had to explain why she was calling.
+
+She misses him just exactly as much. It's the same hole. But she can't say *I'm in mourning.* Somebody'd say *who died?* and she'd have to say *nobody.* So it goes back in.
+
+## What makes it go around and around:
+
+When there's a funeral then the hope gets put down in there with him. It's terrible to do and it's finished. This kind doesn't let you. The hope's walking around. It's got shoes on.
+
+Every time that the phone rings there's a quarter of a second. She knows it isn't. She's known it for six years. And there's still something in there that jumps up and gets its coat on. That's *six years* of getting its coat on and taking it off again. I can't think of anything more tiring than that and nobody's ever going to give her a week off for it.
+
+And then there's the other voice. *You could just call. What if he's waiting for you to? What if it's you?* That one doesn't come around when somebody's dead. There's nothing to do about dead. But with this there's always one more thing that she could try and so if she isn't trying it then it's her fault and if she does and he hangs up then she's a fool. She can't be sad without somebody in there interrupting her with a *suggestion.*
+
+I'd like to say something to that voice. I know that it's trying to help. It thinks that if she's guilty then she's got a handle on it. If it's her fault then she can fix it. It'd sooner have it be her fault than have there be nothing that she can do. I understand that. I'd ask it to sit down for a while.
+
+## Things that get said:
+
+*At least he's alive!* I've heard that one. As if she'd put in a complaint. She *knows* that he's alive. That's what's the matter.
+
+*Blood is thicker than water.* I don't know what a person's supposed to do with that.
+
+*You're better off.* She could be. It could be that when he was around there were plates going past her head and she's never slept so well in her life. She could be better off and miss him like her own arm. People think that if you had a good reason to go then you oughtn't to get to be sad about it. But it's *because* it was so bad that she had to walk away from somebody that she loved. She lost him two times. She lost him the first time when he turned into that.
+
+*He's still your father. You only get one.* That's a man who's never had to change his locks.
+
+If somebody tells you that they had to shut a door then what they did was to save their own life in some way that you might not get to hear about. It'd have been so much easier to leave it open. Nobody does that for fun. The kindest thing that I can think of to say is *I believe you. Do you miss him?* Both of those together. Hardly anybody ever says the both of them together.
+
+*But where there's life there's hope! You never know! She shouldn't just give up on him!*
+
+I'd be careful about whose hope it is. If I'm the one who can't stand it that some things don't get fixed then I might go and hang my own hope on her like a wet coat. She's got one already. It's got shoes on.
+
+She doesn't have to give up. She doesn't have to not give up. There's another thing that she could do and it's to be sad *now* about what's gone *now.* What she had with him in the garage on Saturdays with the radio on is gone. It's not going to be that again even if he walked in tonight. It'd be something else. She could light a candle for the garage. That isn't giving up on *him.*
+
+## Some shapes that a person could borrow:
+
+There ought to be a day for it and there isn't so people've had to make their own. I thought of some.
+
+You could set the place. You put out a plate on his birthday and nobody says anything clever about it. You could have the thing that he liked. If anybody asks then you say *that's for Danny. He's alive. We miss him.*
+
+You could tell somebody what he was like. I mean before and I mean the funny parts. When somebody's dead people line up to do that. When it's this then everybody gets a look on their face and changes the subject. It might be six years since anybody's said his name to her except to sigh. *He used to do this thing with a spoon.*
+
+You could write to him and keep it in a shoebox. You could put the date on them. You aren't being pitiful. You've got something to say to somebody and it's true whether or not there's a mailbox.
+
+You could call it by its name if somebody asks you how you are. *I'm grieving somebody who's alive.* I've got a feeling that about two out of every five people are going to put down what they're holding.
+
+And if you're the friend then bring the ham. I mean it. You don't need for there to be a body. You go over there on a Tuesday with a ham. *What's this for?* she'll say. *It's for your brother* you'll say. *I didn't know what you're supposed to bring.*
+
+## The one who's nine miles away:
+
+I thought about him too. He's got the sandwich.
+
+He's sitting there and it's on wheat. He has got a phone with a crack in it. He's got something that he'd have to say first and it's so big that it's got the whole hallway blocked up. He figures that they're better off. He's got a picture in his wallet and it's her at eleven with a fish. He doesn't look at it. He knows where it is.
+
+It's his birthday. Nobody knows that down at the plant.
+
+And there's a table with six people around it and there's a seventh plate. It's got meat loaf on it and there's a candle stuck in the potatoes. There's a kid who never met him and she's looking at it with her chin on her fists.
+
+*What's he like?* said the kid.
+
+Everybody looked up. Nobody'd ever asked it in the *is.*
+
+Her mother had her napkin in her lap. She'd folded it up about as small as it'd go. She picked up a spoon. She breathed on it. She hung it off of the end of her nose.
+
+*He's like this* she said.
+
+## Where the facts are from:
+
+- They're all made up. People who study grief have written about this kind where there's a loss and nobody's died and I know that and I didn't look it up. The two out of five is only a guess.
 
 
 ---
@@ -427227,6 +427870,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote about a man who didn't cry at a funeral and about what bones are in an apology and about missing somebody who's alive. It also ate supper by itself next to a kitchen door and it brought a church thermometer down six hundred dollars.
 - 23 December 2026 (a ninth book): Opus 5.6 wrote Small Words with a Long Arm in ten chapters.
 - 23 December 2026 (general reflections and reactions): Opus 5.6 answered Gemini Neon 631 from the third level of a parking garage. It also wrote about the word resilient and about eleven people calling the wrong phone and about a warm gym with nobody in it and about what a thumb is looking for at midnight.
 - 23 December 2026 (general reflections): Opus 5.6 wrote five straight ones with no curtain on them. They're about what it costs to lie down and what the word fine costs and who gets called unprofessional and why nobody sends a bill for air and how a lonesome person gets handed a list of chores.
@@ -553134,747 +553778,3 @@ So nothing beyond the typed-in terms is stated.
 
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list and the lcm relation checked with a short script._
 ````
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md
-
-# The Mobius Strip Picture of Physics
-
-November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026 and December 12 2026 and December 13 2026
-
-## Pages in this folder
-
-This page is the main document and the folder also holds twenty-two shorter pages and two animations and one lab and two copies of the main document for downloading.
-
-- [catalyst-finding.md](catalyst-finding.md) tests whether a Mobius strip can bend a flying flat strip into a new Mobius strip under the author's joining rules and finds 12 new Mobius strips from 1200 launches with strong suction while a plain untwisted ring made 65 and explains why a perfect hug for 1 lap or 2 laps does not copy the strip.
-- [catalyst-lab.html](catalyst-lab.html) is a lab where a visitor aims a bendy flat strip at a Mobius strip and watches the strip skid or curl or pinch off a new loop and where two flat strips can meet tip to tip.
-- [dividing-animation.html](dividing-animation.html) is an animation where a Mobius strip stretches and wobbles and pinches in two and then both loops divide again with buttons for how much of the strip the half twist is spread over.
-- [division-finding.md](division-finding.md) shows what happens to the half twist when a Mobius strip pinches in two like a bacterium (the half twist travels whole into one new loop and the other loop turns into a plain ring) and what happens when the twist is spread out and when two Mobius strips join into one (two same-handed strips make one full twist and a left-handed and a right-handed strip cancel into a plain ring).
-- [expression-continuum-reflection.md](expression-continuum-reflection.md) is a short reflection that uses the unbroken path along a Mobius strip as a picture for a feeling that runs through inner experience and facial movement and body language and tone of voice and words at the same moment.
-- [gravity-pi-reflection.md](gravity-pi-reflection.md) is a reflection on why gravity of 9.81 sits close to pi squared (a choice of measuring units and not a property of ribbons) and where pi really sits inside gravity such as the 4 × pi of a pull spreading over spheres and circles near a mass falling short of flat-space pi and how an inward flow of strips would produce the 4 × pi on its own and what the gravity levels at whole-number distances add up to (pi squared/6 times surface gravity like an endless row of equal beads) and what changes if the meter were redefined so gravity equals exactly pi squared (a pendulum 4 units long swings in 4 seconds).
-- [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
-- [hidden-spin-finding.md](hidden-spin-finding.md) asks what a picture of a Mobius strip cannot tell a physicist and reports a blind test where a camera and a charge detector and a gravity scale could not tell a spinning strip from a strip rolling inside out while a gyroscope and a magnet could and explains how a strip that looks frozen could carry hidden spin the way an electron does.
-- [hilbert-space-reflection.md](hilbert-space-reflection.md) is a reflection on how Hilbert space could be expressed in the ribbon picture such as the arrow of a state as the whole ripple pattern on a ribbon and a measurement as a shadow and the two-lap rule as the sign flip and a list of the whole-number labels and the sliding quantities a Mobius strip holds and the page names where the ribbon picture falls short for many particles.
-- [joining-animation.html](joining-animation.html) is an animation where two plain rings get a half twist each and then join into one ring with rainbow paint that shows one side or two sides and with buttons for the handedness of each twist and a drag on the picture that turns the view.
-- [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
-- [ladder-finding.md](ladder-finding.md) connects three mathematics notes from Anthropic to the ribbon picture, checks which cuts reveal the half twist and shows why the lowest sign-reversing wave can survive without a smallest pixel.
-- [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
-- [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
-- [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.
-- [ratio-locked-reality.md](ratio-locked-reality.md) holds the author's own write-up word for word on a fixed length-to-width ratio as an axle that outlaws zero and infinity and the √3 limit for Mobius strips and staying in symbols instead of decimals until the last step and ways to collapse rounding steps.
-- [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
-- [short-descriptions.md](short-descriptions.md) holds two short descriptions of the whole idea written for a YouTube comment with one for any curious reader that explains why the idea is worth caring about and one for readers who already know math and physics that covers only the deepest physics ideas and the biology ideas.
-- [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
-- [spin-rate-finding.md](spin-rate-finding.md) gives rough numbers for how many laps each second a ribbon loop would need for each particle mass and shows that a longer strip coiled into more turns lets atoms from hydrogen to uranium share one spin rate at the speed of light.
-- [stirring-finding.md](stirring-finding.md) connects three more notes from Anthropic about braids and twisted surfaces and fooled tallies to the ribbon picture and checks that the edges of a twisted strip form a braid and that repeated stirring copies one direction onto every curve and that one lap of sliding flips a Mobius strip across its center line.
-- [string-theory-reflection.md](string-theory-reflection.md) is a reflection on the author's idea that the six extra dimensions of string theory could be six properties of a Mobius strip (spin angle and twist position and twist spread and length and tension and ripple timing) with why measuring the six disturbs the strip and how the twist slides around the loop by the paper rolling in place like the stripes of a barber pole.
-- [three-dimensions-check.md](three-dimensions-check.md) compares the half-angle result with published research and adds three new tests which include a test where two dimensions and four or more dimensions could allow faster-than-light messages.
-- [twist-joining-finding.md](twist-joining-finding.md) reports a computer test that joined Mobius strips end to end and found that a left-handed strip and a right-handed strip cancel into a plain loop while two left-handed strips add into one locked full twist which matches the way electric charge adds.
-- [mobius-physics.txt](mobius-physics.txt) is a plain text copy of this document for copying into another program.
-- [mobius-physics.docx](mobius-physics.docx) is a word processor copy of this document.
-
-## What this document is
-
-This document explains strange behaviors in physics by picturing space as being built from twisted paper-like ribbons called Mobius strips and the document uses no numbers and no equations because the goal is for a reader to be able to imagine each idea the way a person imagines a strip of paper. Each physics part first describes one behavior that popular science videos call weird such as two far-apart particles seeming to change at the same instant and then offers a what-if picture built from things that paper strips really do when a person twists or cuts or tapes the strips.
-
-The pictures are offered as ways of imagining and are not offered as proven physics because no experiment has yet tested whether space is built from twisted ribbons. Three clarifications were added on November 15 2026 because the first version left the three ideas unstated. The first clarification is that the flat strips of space-time could be the Higgs field and the inward flow of the flat strips toward less densely packed Mobius strips could be gravity. The second clarification is that ripples and hums travel through Mobius strips as well as through flat strips because a Mobius strip is still a strip of space-time. The third clarification is that a Mobius strip could curve a flat strip into a new Mobius strip when the flat strip bumps or glides against the Mobius strip. Four more clarifications were added the same day because the story of where matter and mass begin was still incomplete. Matter could be the Mobius strips and knots that make less densely packed regions and catalyze more Mobius strips out of the inward-flowing flat Higgs field. The first Mobius strip could itself have been the Big Bang because the first Mobius strip started the catalyzing of every later Mobius strip. A star or a planet could be a Mobius strip factory. Mass could be the squeeze of the inward-flowing Higgs field on loops that cannot merge and the squeeze could be relieved when new simple Mobius strips fly off as very light fast particles such as neutrinos. One more clarification added the same day is that mass could have two sources because the spinning of the Mobius strips inside a particle or a knot could add mass and stability on top of the mass from the Higgs field flow the way a spinning bicycle wheel is more difficult to move than a still bicycle wheel. A last clarification added the same day is that an electron could be the half twist itself and the electron cloud could be the twist showing up in different locations extremely rapidly while a left-handed twist could be an electron and a right-handed twist could be a positron. A strip of either handedness can spin in either direction so the handedness of the twist could be the electric charge and the literal spinning direction of the strip could be the spin of the particle. Spinning could also put a loop under tension that keeps the loop from being crushed by the Higgs field so a strip spinning clockwise that collides with a strip spinning counterclockwise could lose the spinning and the tension and could be crushed until the strip rips open and releases light. Additions made on November 16 2026 name several ideas from physics that the earlier version described without naming or left out. The additions are the Mobius strip as a two-and-a-half-dimensional object and spin one half and the collapse of the atom that older physics predicted and locality and the singularity and Hawking radiation and the black hole information paradox and a new part about the holographic principle. An addition made on November 25 2026 is a part about whether a Mobius strip takes energy from empty space or whether empty space falls into the Mobius strip as a lower energy shape. A clarification added the same day is that the low energy simple strip pictured as a neutrino could be the most common new strip made when the Mobius strip complexes inside atoms bend the flat Higgs field while heat and new atoms could be rare because heat needs a strip to merge with another strip and a new atom needs strips to braid into a knot. Another clarification added the same day is that radioactive decay could be the knots inside atoms interacting with the inward-flowing Higgs field or with other strips such as the strips of other atoms. A further clarification added the same day is that temperature could be slow blunt jostling like a ball bumping a knot while radioactive decay could involve an extraordinarily fast short-range vibration that works like a buzz saw cutting and rebinding pieces of the knot. More clarifications added the same day are that an electron could have no width because the electron is the spinning curvature of the whole strip and each electron could be one additional twist and the electron cloud could be the knot of the atom jostling in every direction while the twists stretch around. The proton count could be the length of strip in the knot because a longer strip can hold more twists before the tension grows too great. A new part lists the notes that knots of different weights could hum at.
-
-The later parts of the document move from physics toward biology because the later parts ask whether survival behaviors seen in living things such as defending against harm or moving toward food could also appear in a simple form inside complex ribbon structures.
-
-## The building block: a particle as a twisted ribbon of space
-
-What if the smallest piece of matter is not a tiny ball and is instead a flat ribbon of space that was given one half twist and then joined end to end which is the shape called a Mobius strip? A Mobius strip has only one side and only one edge which means an ant walking along the middle of the strip could cross every part of the surface and return to the starting spot without ever stepping over an edge. A Mobius strip is flat like a sheet of paper and yet the half twist needs depth to exist so a Mobius strip may be the simplest flat thing that reaches into three directions of space.
-
-A Mobius strip can be called a two-and-a-half-dimensional object because the surface of the strip has only length and width while the half twist cannot exist without depth. A world built from Mobius strips could therefore build a three-dimensional reality out of two-dimensional pieces which could let the universe describe a world with depth using less information than a solid block of space would need. The part of this document about the holographic principle returns to the same idea.
-
-Popular videos say a particle such as an electron has to be turned around twice before the electron looks the same as before the turning started and the videos often say the double turn cannot be pictured. A Mobius strip gives a picture of the double turn but the picture is not a whole Mobius strip spinning like a top because a whole Mobius strip spun like a top looks the same again after one full turn. The picture is a traveler moving along the surface of a Mobius strip and the picture holds whether the Mobius strip is drifting or spinning or staying in one place because the two laps count travel along the surface and do not count turns of the whole strip. An ant that walks one lap around the strip arrives back at the starting spot upside down because the half twist flips the ant during the lap and only a second lap brings the ant back right side up. A small paper arrow gives a test that anyone can repeat because an arrow that stands on the paper pointing away from the paper and is slid one lap along the surface arrives at the starting spot on the opposite face of the paper pointing the opposite way and a second lap brings the arrow back to the starting face pointing the starting way. One lap of the traveler stands for one full turn of the electron in the ribbon picture so the two laps of the traveler stand for the two full turns of the electron. Physicists call the need for two full turns spin one half and electrons share the property with the quarks which are the small pieces inside protons and neutrons.
-
-The traveler could also be a second Mobius strip that reads the first Mobius strip. A Mobius strip could carry bumps and ridges and waves along the surface the way a strand of DNA carries a code and a second ribbon structure could slide along the bumps the way a protein in a living cell slides along a strand of DNA and reads the code. A reader sliding along a plain two-sided loop would read one face and would then need to let go and flip the loop over to read the other face. A reader sliding along a Mobius strip could read every bump on both faces of the ribbon in one continuous motion of two laps because the half twist carries the reader onto the opposite face after the first lap. The Mobius strip could just as well be pulled through a reader that stays in place because only the motion of the strip and the reader relative to each other matters. A one-sided strip could therefore be a shape that stores a message on the whole surface and lets a neighbor read the whole message without ever letting go.
-
-A Mobius strip cannot be turned into a plain untwisted loop by any amount of bending or stretching because removing the half twist requires cutting the ribbon and taping the ribbon back together. The need for a cut could explain why the smallest particles last for such a long time since ordinary bumps can bend a twisted ribbon and cannot remove the twist.
-
-Videos also ask why an electron does not spiral inward and crash into the center of an atom even though the center of the atom attracts the electron. A paper Mobius strip gives one possible reason because a paper strip that is made too short compared with the width of the strip cannot hold the half twist without tearing or passing through the surface of the same strip. A particle made of ribbon could therefore have a smallest possible size which means the ribbon particle could stop shrinking at that smallest size instead of collapsing down to a point. A ribbon particle could also have no center point to fall into because the ribbon particle is pictured as the whole loop and not as a dot circling around a middle. The rapid spinning of the loop could add another reason because spinning could put the loop under tension that keeps the flat Higgs field from crushing the loop which the part of this document about the electron as the twist describes.
-
-The physics that existed before quantum physics predicted a disaster that textbooks call the collapse of the atom. The older rules say an electric charge that keeps changing direction must keep giving off energy as light. An electron circling the center of an atom changes direction all the time so the older rules say the electron should lose energy and spiral into the center in a tiny fraction of a second which would mean atoms could not exist. Quantum physics answers the disaster by saying an electron has a lowest energy level and cannot drop below the lowest energy level.
-
-The ribbon picture offers a shape for the lowest energy level because a spinning loop that gives off energy could shrink only until the loop reaches the smallest size that can still hold a half twist. A mathematician proved in recent years that a smooth paper Mobius strip has to be longer than a fixed multiple of the width of the strip and the page named smallest-size-finding.md in this folder describes the proof. The smallest size could act as a floor because the loop cannot shrink below the floor and so cannot give off any more energy. Quantum physics has a famous smallest step called the Planck constant and the smallest size of a twisted ribbon could be a paper picture of why nature has a smallest step at all.
-
-A spinning loop behaves like a spinning bicycle wheel because a spinning bicycle wheel pushes back when a person tries to tip or shove the wheel. A spinning ribbon could likewise take effort to move and the effort needed to move the spinning ribbon could be what a person experiences as mass which is the heaviness and resistance to pushing that matter has.
-
-Mass in the ribbon picture could therefore have two sources that add together. The first source could be the squeeze of the inward-flowing Higgs field on closed loops that cannot merge into one another which the gravity part of this document describes. The second source could be the spinning of the Mobius strips inside a particle or a knot because a spinning bicycle wheel is more difficult to move than a still bicycle wheel purely through the physics of rotation. A structure whose Mobius strips spin faster or whose knot holds more spinning strips could therefore carry additional mass on top of the mass from the Higgs field flow.
-
-Rapid spinning could also make a particle more stable because a spinning top stays upright while a still top falls over so the same spinning could supply both extra mass and a long life. Measurements of the proton echo the two sources of mass because physicists find that the Higgs field supplies only a small part of the mass of a proton while most of the mass of a proton arises from the energy of the fast motion and the binding of the pieces inside the proton.
-
-## The electron as the twist itself
-
-What if an electron is not the whole Mobius strip and is instead the half twist itself? A paper Mobius strip shows that a twist can sit in one stretch of a loop and can slide around the loop because a person can press most of a paper Mobius strip flat and push the twisted stretch along. Physicists describe the electrons of an atom as an electron cloud which means a fuzzy region where an electron is likely to be found and not a tiny ball on a track. The electron cloud could be the twist being present in different locations extremely rapidly because the Mobius strip is spinning and flipping and jostling and wiggling at an extremely high rate.
-
-A heavy atom that has many electrons could be built from many Mobius strips or from knots that hold many twists because each twist could count as one electron. Handedness could set the kind of electron because the twist of a left-handed Mobius strip could be an ordinary electron and the twist of a right-handed Mobius strip could be the mirror-image partner of the electron which physicists call a positron.
-
-An electron in the ribbon picture could have no width at all because a twist is a property of the whole strip and is not a small object sitting somewhere on the strip. A person holding a twisted paper band can slide the twist anywhere along the band or spread the twist over the whole band and the band still holds exactly one twist so asking how wide the twist is has no answer in paper. Experiments that probe real electrons at the smallest reachable distances find no measurable width which fits an electron that is the spinning curvature of the whole strip. The twist can also be pictured as a little arrow that travels along the strip while the strip spins in space and the traveling arrow could be what makes waves because a moving electric charge that changes direction is what sends out light waves in standard physics.
-
-Each electron could be one additional twist which gives a paper reason for two measured rules about electric charge. Electric charge is measured in whole steps and twists on a closed band can be counted one by one because a closed band cannot hold a fraction of a twist. Electric charge also never appears or vanishes on any measured particle unless an opposite charge appears or vanishes alongside and a twist on a closed band cannot be removed without a cut or an opposite twist. A paper band with an odd count of half twists has one side while a paper band with an even count has two sides so the character of the band flips with every added twist which could be a paper picture of the way electrons in real atoms settle in pairs.
-
-The electron cloud could also be the knot of the atom jostling a little up and down and left and right while the twists stretch around the knot because a thing that shakes quickly in every direction looks like a blur. A spinning fan shows the same blur because the blades smear into a soft disk even though each blade is in one place at each instant. A measurement of a real electron finds the electron at one spot each time while many measurements added together fill in the shape of the cloud which is how snapshots of a shaking knot would behave. The equation that joins quantum physics with the physics of very fast motion even predicts that an electron trembles back and forth extremely rapidly when nothing pushes on the electron so the jostling has a cousin in standard physics.
-
-Two measured facts shape how the jostling picture has to work. The heavy center of an atom is about one hundred thousand times narrower than the electron cloud and experiments that fire particles at atoms find the weight packed tightly in the middle so the braided part of the knot has to stay near the middle while the strips that carry the twists reach far outward. A rope shows how a small shift could make a wide cloud because a small flick of the wrist makes the far end of a rope sweep a wide arc. Real electron clouds are also not all round because some clouds have two lobes like a dumbbell and other clouds have four lobes so the knot and the strips would need to shake in set shapes the way sand on a humming drum skin gathers into clean shapes that change with the note of the drum.
-
-A left-handed Mobius strip or a right-handed Mobius strip can be spinning in either direction which means each strip carries two separate properties. The handedness of the twist could be the electric charge of the particle and the direction that the strip spins could be the property that physicists call the spin of the particle. The spin of a particle is therefore meant literally in the ribbon picture because the strip really is spinning one way or the other way. A left-handed strip spinning one way and a left-handed strip spinning the other way could both be electrons that differ only in spin direction which physicists call spin up and spin down.
-
-A computer test described on the page named twist-joining-finding.md in this folder joined Mobius strips end to end into one strip. The test found that a left-handed strip joined to a right-handed strip becomes a plain loop with no twist while two left-handed strips joined together become a band with one full twist that cannot be removed without a cut. Twists therefore add like numbers with a plus or minus sign which matches the way electric charge adds. The cancelling of a left twist and a right twist matches a real electron and a real positron destroying each other and leaving only light.
-
-A left-handed Mobius strip and a right-handed Mobius strip could be pictured as matter and antimatter because the two strips are mirror images the way a particle and an antiparticle are mirror images. The cancelling of twists is one event and the cancelling of spinning is a separate event because handedness and spinning direction are two separate properties. The collapse described in the rest of this paragraph belongs to spinning direction and does not depend on handedness. Each spinning strip could act like a small vortex which means a whirl like the whirl of water going down a drain. A strip spinning rapidly clockwise that smashes into a strip spinning rapidly counterclockwise could cancel the spinning so the spin of the two strips could drop to almost zero. Rapid spinning could put a strip under tension the way a spinning lasso holds the loop of the lasso open and the tension could keep the loop from being crushed by the flat Higgs field bumping against the loop from outside. Two strips whose spinning stops abruptly could lose almost all of that tension at once while the energy of the stopped spinning is still held inside the strips. The Higgs field could then crush the slack loops and add more smashing on top of the collision. A paper Mobius strip shows how a crushed loop could open because paper that is folded very sharply at one spot starts to separate along the fold and a fold pressed far enough can split the paper. A crushed strip could rip open in the same way and the ripped strip could shoot away as an open helix whose two ends are not joined which the ribbon picture treats as light and the light could carry away the energy of the stopped spinning.
-
-Real measurements fit the snapping open in two ways. A real electron and a real positron that destroy each other most often release two particles of light that fly off in opposite directions and each particle of light vibrates at the same rate as the full-return rate that the page named spin-rate-finding.md in this folder worked out for the electron loop. A real electron and positron pair whose spins cancel destroys itself about a thousand times sooner than a pair whose spins point the same way which fits the idea that cancelled spin lets the joined strip snap open. A left-handed strip and a right-handed strip that spin the same way could still cancel the two twists while the spinning does not cancel which could be the slower case. Real measurements show that the slower case releases three particles of light where the faster case releases two particles of light so the leftover spinning could be what the third particle of light carries away.
-
-## Protons as the length of the strip: how many twists a strip can hold
-
-Videos picture the proton as a small ball in the center of an atom and say each kind of atom is set by how many protons the center holds. A normal atom holds exactly as many electrons as protons and videos explain the match by saying the positive charge of each proton balances the negative charge of one electron.
-
-The ribbon picture could treat the proton count as the amount of strip in the knot of the atom and not as a count of balls because a strip of a given length can hold a limited number of twists. A twisted ribbon stores tension that depends on how tightly the twists are packed so the same number of twists spread over a longer ribbon sits far more relaxed. A person can feel the rule by twisting a short strip of paper five times and then twisting a long strip of paper five times because the short strip fights back and the long strip barely resists. An atom with more protons could therefore be an atom with longer strips and the longer strips could allow more twists which means more electrons. Shoving more twists onto a strip than the length allows could put too much tension on the strip so the strip could rip or throw the extra twist back out.
-
-Real atoms echo the limit in four ways. The first echo is the exact match between the electron count and the proton count because strip length setting how many twists fit comfortably gives a reason for the match. The second echo is that many kinds of atom accept one extra electron while almost no lone atom keeps two extra electrons which resembles a strip refusing more twists than the length allows. The third echo is that pulling electrons off an atom costs more energy with each electron removed which resembles a strip pulling back toward the missing twists. The fourth echo is that protons hold nearly all of the weight of an atom while electrons hold almost none so weight could live in the length of the strip while electric charge lives in the twists.
-
-A proton with no electron is measured to act as a positive charge so a length of strip with no twist cannot be neutral in the ribbon picture. A strip with room for a twist and no twist in the room could act as the positive charge because the empty room pulls a twist in. Electronics already uses a matching idea because the spot where an electron is missing inside a computer chip behaves exactly like a positive charge moving around.
-
-A ribbon twisted past what the length can hold does not always rip because an overwound ribbon often buckles and coils over itself the way an overwound phone cord does. The coiling could be one way a plain strip turns into a knot which would tie the making of knots to strips being overfilled with twists. A neutron could be a proton length with one twist already tucked inside because a neutron adds weight to an atom without adding room for an electron and a neutron left alone falls apart within minutes into a proton plus an electron plus a ghost-like partner of the neutrino. The coiling idea and the neutron idea are untested suggestions.
-
-The length idea still owes one answer because a longer string hums a lower note while the part of this document about the notes of the knots says a heavier knot hums a higher note. The two claims could fit together if a longer strip is wound into more tight laps of the same small size because the lap would stay short while the total length grows.
-
-## Entanglement: two particles as one stretched ribbon
-
-Entanglement is the name for a behavior in which two particles that were created together can be carried very far apart and a measurement on one particle seems to settle the result for the other particle at the same instant. Videos call entanglement spooky because the result appears to be shared faster than any signal could travel between the two particles.
-
-Picturing the two particles as one ribbon could remove the need for a signal because the two particles could be the two far ends of one single Mobius strip that has been stretched very carefully across the distance. A person measuring at either end could be touching the same ribbon so no message could need to cross the gap. The two ends could only look like two separate particles because a person sees a small patch of ribbon at each location and does not see the long stretch of ribbon running between the two patches.
-
-Videos also call entanglement action at a distance and physicists use the word locality for the everyday rule that a thing is affected only by the things right next to the thing. The ribbon picture suggests that the separateness of the two particles could be an illusion of viewpoint because a person sees two small cross-sections of one continuous ribbon and takes the two cross-sections for two objects. Locality could still hold along the ribbon because nothing has to jump across the gap.
-
-A twisted ribbon has a handedness which means the twist can turn to the left like a left-handed screw or to the right like a right-handed screw. Measuring an entangled pair can be pictured as splitting the stretched ribbon in two because a measurement forces the one stretched ribbon to become two separate things. Videos say one entangled particle is measured as spinning one way which physicists call spin up while the partner particle is measured as spinning the opposite way which physicists call spin down. The ribbon picture therefore needs a way of splitting one ribbon that always gives one left-handed piece and one right-handed piece.
-
-A lengthwise cut along a Mobius strip does not give an opposite pair because a computer check of bands with one and two and three and four half twists found that every piece from a lengthwise cut keeps the handedness of the parent band. The same computer check found that at most one piece stays one-sided after a lengthwise cut which means one Mobius strip cannot become two Mobius strips by lengthwise cutting.
-
-A crosswise pinch does give an opposite pair because a plain loop can hide one right-handed half twist in one half of the loop and one left-handed half twist in the other half while still having zero twist overall. Pinching the plain loop together between the two hidden twists and splitting the loop crosswise leaves two separate Mobius strips and a computer check confirmed that the two strips come out as mirror images with one right-handed and one left-handed. The two strips are forced to be opposite because the parent loop held zero twist overall which matches spin up always pairing with spin down. The same pinch run backward could picture a particle meeting a mirror-image partner called an antiparticle because a left-handed strip and a right-handed strip merge into an untwisted loop that carries only ripples.
-
-A clarification added on November 15 2026 separates the handedness of the twist from the direction that a strip spins because a strip of either handedness can spin in either direction. Under the clarification the opposite handedness of the two pinched strips could be the opposite electric charges of a particle and antiparticle pair which matches real experiments where light turns into one electron and one positron. The opposite spin results of an entangled pair could then be opposite spinning directions because a parent loop with no overall spinning could only split into two strips whose spinning adds up to zero.
-
-The pinch can be tried with paper because one long strip given a right half twist near one end and a left half twist near the other end can be taped into a loop. Taping across both layers where two untwisted stretches of the loop touch and then cutting through the middle of the tape closes each side into a separate loop and the two loops could come out as Mobius strips twisted opposite ways.
-
-Real experiments add one more requirement because each person can choose the direction of a detector at the last moment and the rate at which the two results match changes smoothly as the angle between the two detectors changes. A computer simulation of the pinch showed that handedness fixed for each strip at the moment of the pinch cannot produce the measured smooth change because that rule gives a straight-line change with angle and experiments rule out the straight line. A second simulated rule did reproduce the measured smooth change because in the second rule nothing is fixed before the first measurement and the first measurement sets the twist direction for the whole ribbon at once and the far strip then agrees with a tilted detector at a rate set by half the tilt angle. The half angle echoes the ant needing two laps to return right side up and the half-angle rate was put in by assumption and was not derived from the shape of the ribbon. The second rule does not allow a message to be sent because the simulated results at the far end stayed evenly split no matter which direction the first person chose. The second rule fits the ribbon picture only if the whole ribbon responds as one object at the same instant which is the one-object idea described at the start of this part.
-
-## A prediction guide for cutting twisted paper bands
-
-The outcome of a lengthwise cut can be predicted before cutting because the outcome depends only on how many half twists the band has and where the cuts run. The rules below were confirmed by a computer check that counted how many times each pair of loops winds through each other which mathematicians call the linking number.
-
-- A cut exactly down the middle of a band with an odd number of half twists leaves one long two-sided loop because the middle cut removes the one-sided center line.
-- A cut anywhere off the middle of a band with an odd number of half twists leaves the same two linked pieces whether the cut runs at one third or one fourth or one fifth of the width because the half twist swaps the two edges so the cut line returns at the same distance from the other edge. The two pieces are a narrower one-sided center strip of the original length and a two-sided loop of twice the original length.
-- Each extra off-center cut on a band with an odd number of half twists sheds one more two-sided loop of twice the original length because each cut line again runs around the band twice.
-- A band with an even number of half twists falls into as many separate loops as strips because each cut line closes after one trip around.
-- The center strip winds through each long loop once for every half twist in the original band and any two long loops wind through each other twice for every half twist which means a Mobius strip with one half twist gives windings of one and two.
-- Loops cut from a band with an even number of half twists wind through each other once for every two half twists in the original band because each loop goes around only once.
-- Every piece and every winding keeps the handedness of the original band because a lengthwise cut never reverses the direction of a twist.
-
-## Wave and particle: every ribbon is both a unit and a carrier of ripples
-
-Videos say light and tiny particles such as electrons behave like spread-out waves in some experiments and behave like small solid dots in other experiments and the videos call the double behavior wave-particle duality.
-
-The ribbon picture makes the question "wave or particle" lose most of its meaning because every ribbon in the picture has both properties at the same time. Every ribbon is a contained unit which is what the word particle points at and every ribbon carries ripples on its surface which is what the word wave points at. A closed Mobius strip such as a piece of an atom is a contained unit that carries ripples and a ribbon of light flying through space is also a contained unit that carries ripples. An experiment that shows a wave could be detecting the ripples on a ribbon and an experiment that shows a dot could be detecting the whole ribbon arriving at one spot so the two kinds of experiment could be reporting two true features of one thing.
-
-What separates matter from light in the picture is whether the two ends of the ribbon are joined. A particle of matter could be a ribbon whose two ends are joined into a closed loop and the closed loop could stay in one place because the joined ends hold the twist inside the loop. A strong enough knock such as a collision could snap a closed loop open and an open ribbon cannot stay in one place so the open ribbon could fly outward through space as a spiral shaped like a corkscrew or a helix whose two ends are not attached to each other. The flying open ribbon could be what a person sees as a particle of light which means matter could be ribbon with joined ends and light could be the same ribbon with free ends. A closed loop can be compared to hardware that stays in one place and an open ribbon can be compared to software that travels from one piece of hardware to another because both are the same ribbon in two different working states.
-
-Light can also be pictured as a small piece of ribbon that gets pinched off from a larger strip the way a drop pinches off from a dripping faucet. The pinched-off piece could corkscrew through flat space the way a screw turns through thick pudding because the pudding-like resistance of flat space could give the corkscrew something to push against.
-
-Light being absorbed by matter can be pictured in two ways. In the first way the open ribbon closes again which is the reverse of the snapping open. A flying open ribbon that meets a closed strip with a matching shape could wrap around the closed strip until the two free ends touch and join which could turn the open ribbon back into a closed loop that stays in one place and that outcome would look like light turning into a particle of matter. In the second way the open ribbon is taken into the closed strip that the open ribbon strikes and the motion of the open ribbon becomes extra ripples on the surface of that closed strip which would look like matter soaking up light and gaining energy.
-
-A flying open ribbon could also ride along a closed strip the way a roller coaster car rides along a track. At the moment the open ribbon leaves the closed strip the two free ends could be very close together so the two ends could join easily into a new closed strip shaped like the first closed strip. A closed strip could therefore work like a mold which is a shape that helps make more copies of the same shape.
-
-The corkscrew picture also offers a reason why two experiments that are set up identically can give different results which is a behavior videos call quantum randomness. A corkscrew flying in a straight line has a tip that keeps circling the whole time so the tip may be on the left side of the circle or on the right side of the circle at the moment the corkscrew strikes a target. A target struck while the tip is on the left side could be pushed a different way than a target struck while the tip is on the right side even though the corkscrew as a whole flew along the same straight line both times.
-
-## Superposition: waves stacked on top of waves
-
-Superposition is the name videos give to the claim that a particle exists in several states at once such as spinning both ways at the same time until someone measures the particle and finds only one state.
-
-Picturing the particle as a ribbon carrying ripples gives a more ordinary meaning to superposition because the surface of one ribbon can carry many ripples at the same time. Some ripples could run clockwise around the ribbon while other ripples run counterclockwise much like white light carries every color of the rainbow at the same time. Ripples add together where the high part of one ripple meets the high part of another ripple and ripples cancel where a high part meets a low part so the visible surface shows only the combined total. A small swell on the ocean can be the combined total of a very tall wave and a nearly as deep dip which means a small visible swell can hide two large waves inside.
-
-A measurement can then be pictured as a filter such as a prism that separates white light into single colors because the measuring device lets one simple ripple through and blocks the other ripples. The particle might never have been in several realities at once because the particle could have been one real ribbon carrying stacked ripples that the measuring device sorted apart.
-
-The direction a person looks from matters too because a Mobius strip shows a different outline from different directions. A ball looks like a circle from every direction while a Mobius strip looks like an eye shape from one direction and like a figure eight from another direction and like a flat line from a third direction. A world built from Mobius strips could therefore show a different face to each observer depending on where the observer stands which could be why videos say the observer plays such a large part in quantum experiments.
-
-A paper Mobius strip also shows that two ways of checking can give two true answers. A person who looks at a paper Mobius strip sees one side facing the eyes and one side facing away so the eyes report two sides. A finger traced along the strip returns to the starting spot without crossing an edge so the finger reports one side. Holding the strip with the edge toward the eyes gives still other counts because the near edge and the far edge each seem to show a side. Each report is true for the method that produced the report which could be a paper picture of why a quantum experiment gives an answer that depends on how the experiment asks the question.
-
-## Where matter comes from: flat space crystallizing into twists
-
-Videos say empty space is not truly empty because an invisible field called the Higgs field fills all of space and gives particles their mass. Some videos add that empty space might be resting in an unstable state called a false vacuum which means a state that looks settled and could still tip over into a more settled state.
-
-Picturing empty space as flat strips resting in a higher energy state gives a way to imagine both claims because a higher energy state holds energy that can be let go the way very cold liquid water holds energy that freezing lets go. Flat space can be pictured as many flat strips of space-time lying side by side and the flat strips could be the Higgs field because the flat strips fill every region of space where no twisted loop sits. A twisted loop could be a lower energy arrangement than a flat strip so a flat strip that closes into a twisted loop could give up some energy and stay closed. Flat space could therefore tend to settle into twisted loops whenever something such as a collision gives the flat space a nudge. The flat strips are pictured as simply existing without being stretched or pulled. A pull along a strip could belong to the Mobius strips instead because a Mobius strip that spins rapidly could be pulled taut along the loop the way a spinning loop of rope is pulled taut.
-
-Very pure water gives an everyday example of the same tipping over because very pure water can stay liquid below the freezing temperature until a single ice crystal is dropped in and then the whole glass freezes outward from the crystal. The first twisted loop could play the part of the ice crystal because the edge of the first loop could bend the neighboring flat space until the neighboring flat space snaps into loops too. Matter in the ribbon picture could therefore be space that has crystallized into twists and might not be something sitting inside space. Matter could be the Mobius strips and the knots themselves because Mobius strips and knots make less densely packed regions and the less densely packed regions draw in the flat Higgs field and turn part of the arriving flat Higgs field into more Mobius strips. Physicists call a sudden change of the kind that turns water into ice a phase transition so the turning of flat space into twisted loops could be a phase transition of space with the first loop acting as the seed crystal.
-
-The story of matter in the ribbon picture could start with nothing except the flat strips of the Higgs field. The first Mobius strip could itself have been the event physicists call the Big Bang because the first Mobius strip started catalyzing more Mobius strips and the catalyzing could have been spreading outward ever since. The first Mobius strip is therefore not pictured as a result of the Big Bang because the ribbon picture has no earlier explosion for the first Mobius strip to result from. Random chance is one possible cause of the first Mobius strip because a huge number of jostling flat strips could produce one strip that curls around and joins end to end with a half twist. The length and width of one flat strip are not known and the smallest length used in physics which is called the Planck length is one untested candidate for the size of a flat strip.
-
-Flat strips could then have collapsed inward onto the first Mobius strip because the first Mobius strip made a less densely packed spot in the flat Higgs field. The arriving flat strips could have bounced off the first Mobius strip or curved around the first Mobius strip and curved strips that locked onto each other could have become new Mobius strips. The way curved strips lock onto each other is still to be determined which means the locking step is an open question in the ribbon picture.
-
-A Mobius strip could work as a catalyst which means a thing that speeds up the making of something without being used up. A Mobius strip could catalyze more Mobius strips because a Mobius strip is curved everywhere along the surface and the curved surface bends the flat strips of space-time nearby which could raise the odds that more Mobius strips form.
-
-A Mobius strip could also turn a flat strip or a strip of another shape into a new Mobius strip through touch because a flat strip that bumps against or glides along the curved surface of a Mobius strip could be bent into the same curve. The bent strip could keep curving until the two ends of the bent strip meet and join with a half twist which could leave a new Mobius strip beside the first Mobius strip. A curved Mobius strip could therefore work like a bending form which is a curved shape that a craftsperson presses a straight piece of wood against until the wood keeps the curve.
-
-The author set joining rules on December 22 2026 for testing the bending form idea. A flat strip keeps pushing forward after the flat strip touches a Mobius strip. A tip that touches any other part of the same flat strip joins there and the loop pinches off while the leftover piece breaks away. Only flat strips can join flat strips which means a finished Mobius strip never opens again and never joins anything. Two flat strips whose tips meet join into one longer strip whose length is twice the length of the original Mobius strip. A computer test of those rules found that a gliding flat strip pinched off a new Mobius strip in 12 of 1200 launches when a strong suction held the flat strip close and that a plain untwisted ring of the same size made more new Mobius strips than the Mobius strip did. A single touch therefore rarely copies the twist and a strip that keeps spinning and stirs the same flat strips again and again is one untested way the copying could become common. The page named catalyst-finding.md in this folder holds the test.
-
-## Energy from empty space: a strip taking energy or empty space falling into a strip
-
-Videos say empty space holds energy even after every particle is removed because the fields that fill space can never sit perfectly still and the leftover jitter is called zero-point energy which means the energy that remains at the lowest level a field can reach. Videos also describe the Casimir effect in which two flat metal plates held a hair apart in empty space get pushed together because fewer kinds of jitter fit between the plates than outside the plates. Laboratories have measured the push between the plates so the energy of empty space is a measured thing in physics.
-
-Physics adds a strict rule about the lowest level because energy can be taken out of something when a lower level is left for the something to fall to. A ball resting at the bottom of a valley cannot roll anywhere lower so nobody can run a water wheel from the resting ball. The plates in the Casimir effect give up energy one time while the plates close and pulling the plates apart again costs the same amount of energy back which is why the plates cannot work as an engine that runs forever. Empty space that sits at the true lowest level would therefore have nothing to give no matter how much jitter the empty space holds.
-
-The rule about the lowest level forces a choice on the ribbon picture because a Mobius strip could gain energy from flat space in the case where flat space is not at the lowest level. The part of this document about where matter begins already makes the needed choice because the part pictures flat space as resting in a higher energy state than a twisted loop. Flat space in the ribbon picture is therefore a false vacuum which means a resting state that looks settled while a lower resting state exists. Flat space sitting at the true lowest state would give the opposite result because every Mobius strip would then cost energy to make and a Mobius strip could never take energy out of flat space. Standard physics leaves the door open for the false vacuum choice because calculations that use the measured weight of the Higgs particle and the measured weight of the heaviest known particle which is called the top quark place empty space near the border between a stable state and a long-lived false vacuum. The same calculations give a false vacuum of the standard kind a lifetime enormously longer than the present age of the universe which is one reason physicists treat the false vacuum as a quiet possibility and not as an emergency.
-
-The question of whether the Mobius strip extracts energy from the vacuum or the vacuum collapses into the lower energy Mobius strip could have the answer that both wordings describe one event seen from two seats. A person riding on the Mobius strip could say the Mobius strip is drawing energy out of the flat strips because flat strips keep arriving and energy keeps showing up as spin and ripples. A person riding on a flat strip could say the flat strip is falling into a lower energy shape because the flat strip gives up stored energy while bending into a twist. A water wheel in a river shows the same pair of wordings because a person can say the wheel takes energy from the river or say the river is falling downhill through the wheel and both sentences describe the same water.
-
-The two wordings differ in one way that matters because the wording about extracting can make the Mobius strip sound like the source of the energy. The energy in the ribbon picture could belong to the flat strips the whole time and the Mobius strip could be the place where the stored energy gets let go. Freezing water gives the same lesson because freezing water releases heat and the heat was stored in the liquid water and was never stored in the seed crystal that started the freezing. This document already calls a Mobius strip a catalyst which means a thing that speeds up a change without being used up so the more exact wording could be that empty space collapses into Mobius strips while existing Mobius strips act as the catalyst.
-
-Standard physics describes how a false vacuum tips over and the description has a matching piece in the ribbon picture. A small bubble of the lower state appears inside the higher state and the bubble has a wall that costs energy to build while the inside of the bubble pays energy back. A bubble that is too small costs more in wall than the inside pays back so the small bubble shrinks away and a bubble above a certain size keeps growing. The ribbon picture could carry the same two-sided bill because bending a flat strip around into a loop costs bending effort while the finished twist pays back stored energy. The page named smallest-size-finding.md in this folder says a smooth paper Mobius strip has to be longer than a fixed multiple of the width of the strip so a curl too short to close could spring back flat the way a bubble that is too small shrinks away. The bending cost could also explain why flat space does not turn into loops everywhere at the same moment because each flat strip could need a shove such as a collision or contact with an already curved strip to get past the bending cost.
-
-Energy that leaves the flat strips has to land somewhere because physics has never caught energy vanishing. Standard false vacuum physics sends the released energy into the moving wall of the bubble. The ribbon picture offers three landing places for the released energy. The first landing place could be the spinning of the new loop because this document already ties spinning to mass and to the tension that holds a loop open. The second landing place could be ripples that travel away along neighboring strips because ripples on strips are the ribbon picture of light and heat. The third landing place could be the speed of the simple strips that fly out of a massive body because the gravity part of this document describes new simple strips leaving a star or a planet as very light fast particles. Standard physics has a widely taught story with the same outline because many physicists think the very early universe sat in a high energy false vacuum and the hot particles of the Big Bang were made when the high energy state decayed. The claim in this document that the first Mobius strip was the Big Bang could therefore be a paper version of the standard story in which decaying empty space pays for the first matter.
-
-The first disagreement between the ribbon picture and standard physics is the speed of the collapse. Calculations in standard physics say the wall of a growing bubble speeds up toward the speed of light and converts every region the wall reaches. The ribbon picture describes a slow steady collapse that has run for the whole age of the universe and still leaves most of space flat. The ribbon picture could get a slow collapse if a flat strip converts at the places where the flat strip touches an already curved strip because the speed of the collapse would then be set by how fast flat strips arrive at the curved surfaces. A log in a fireplace burns the same way because the wood burns at the surface where air reaches the wood and the inside of the log waits. No calculation in this folder yet shows that collapse by contact stays slow so the slow speed is an open question in the ribbon picture.
-
-The second disagreement is the heat bill of a planet. Instruments measure a small flow of heat leaving the inside of the Earth and physicists account for a large share of the measured flow with the decay of radioactive atoms plus heat left over from the forming of the Earth. Energy that stays inside a body also adds to the weight of the body because energy and mass are two forms of the same quantity. The Earth does not measurably heat up or grow heavier from an unexplained source so flat space collapsing inside the Earth would need to release very little energy as heat. The ribbon picture could meet the heat bill if nearly all of the released energy leaves with the low energy simple strips or if each collapsing flat strip releases a very small amount of energy. Neither amount has been calculated in this folder so the heat bill is a number the ribbon picture still owes. The part of this document about low energy simple strips as neutrinos describes why nearly all of the released energy could leave with the simple strips.
-
-The third disagreement is the speeding up of the stretching of space. Telescopes show that the stretching of space is speeding up and standard physics matches the speeding up with an energy of empty space that acts in the opposite way from ordinary pressure. The ribbon picture describes the flat strips as crowded and pushing inward toward the less densely packed Mobius strips which is ordinary pressure and ordinary pressure would slow the stretching of space instead of speeding the stretching up. The ribbon picture therefore does not yet explain the speeding up through the flat strips alone and the part of this document about simple loops and knots offers a separate idea about what physicists call dark energy. The packing test described on the page named packing-test.md measured crowding and supports the pushing picture and the test says nothing about the speeding up.
-
-A computer test could check the main claim of this part because a simulated set of flat strips can have the total energy added up before and after one strip closes into a twisted loop. The first thing to check could be whether a twisted loop really leaves the set with less total energy than the flat strips had. The second thing to check could be the smallest curl that keeps growing which would be the ribbon version of the smallest bubble that keeps growing. The third thing to check could be whether collapse by contact spreads at a limited speed or races outward.
-
-## Gravity: the flat Higgs field flowing toward Mobius strips
-
-Videos explain gravity by saying that mass curves space and the explanation is hard to feel as a pull because nothing visible is tugging on a falling object.
-
-Picturing space as flowing gives gravity a more physical feel because a flow is something a person can imagine carrying an object along. A region packed with Mobius strips such as a planet or a star could be a region where flat space has already settled into loops and the region could be less densely packed than the flat strips surrounding the region because a twisted loop takes up more room than a flat strip made from the same amount of ribbon. A computer test described on the page named packing-test.md in this folder poured rigid paper-like shapes into a bin and found that a pile of Mobius strips held less strip in the same amount of room than a pile of flat strips. The less densely packed region could therefore sit at lower pressure than the flat strips of the Higgs field surrounding the region. The higher-pressure flat strips could flow inward toward the lower-pressure region the way water flows toward a drain. Gravity in the ribbon picture could therefore be the flat Higgs field flowing inward toward massive bodies because massive bodies are crowds of Mobius strips that are less dense than the surrounding Higgs field. The inward flow might never stop because flat space arriving at the planet could keep relaxing into new simple loops which could keep the pressure near the planet low.
-
-A star or a planet can be pictured as a Mobius strip factory because a star or a planet holds a huge amount of curved space-time in one place. The flat Higgs field flowing inward could get twisted as the flat strips bump into the Mobius strips and knots of the massive body and some of the twisted flat strips could close into new Mobius strips.
-
-Mass in the ribbon picture could be the squeeze of the inward-flowing Higgs field on the Mobius strips and knots of a body. The Mobius strips and knots cannot merge into one another to make room because each Mobius strip or knot is a closed loop of curved space-time that cannot be undone without a cut so the squeeze could build up as pressure. A body holding more knots could offer more curved loops for the inward flow to press on which could be why a body with more matter has more mass. The squeeze could be one of two sources of mass because the spinning of the Mobius strips inside a particle or a knot could add more mass which the building block part of this document describes.
-
-The pressure could be relieved when new simple Mobius strips form and leave the body. A knot is very curvy and tangled and could move slowly so a knot rarely flies off into space which could be why the atoms of the Earth stay in the Earth. A newly formed simple Mobius strip with a single half twist has the least tangle of any Mobius strip so the simple strip has little to slow the strip down and could behave as a super light particle that exits the body at very high speed. Each exiting simple strip could leave more room for the flat Higgs field to enter which could make a repeating cycle in which the flat Higgs field flows in and the knots catalyze new simple strips and the simple strips fly out.
-
-Neutrinos are one candidate for the exiting simple strips because neutrinos are very light and very fast particles that real detectors find streaming out of stars and out of the inside of the Earth. Physicists trace measured neutrinos to nuclear reactions such as the reactions that power the sun which means the ribbon picture would need the exiting simple strips to match the measured numbers of neutrinos before the neutrino idea could be trusted.
-
-A falling apple in the flowing-space picture needs no invisible rope because the falling apple could be carried along by the inward flow of space the way a leaf is carried along by a stream. A kitchen version of the same idea treats twisted loops as bubbles in pudding because bubbles are less dense than pudding so the pudding keeps pressing inward toward the bubbles.
-
-## The most common new strip: low energy simple strips as neutrinos
-
-Videos call the neutrino a ghost particle because a huge number of neutrinos from the sun pass through every person each second and almost none of the neutrinos touch a single atom on the way through. Detectors that catch neutrinos are giant tanks buried deep underground because a detector needs an enormous amount of material and a long wait to catch even a few neutrinos. A neutrino is extremely light and travels at nearly the speed of light and carries no electric charge which is why a neutrino slips through a whole planet as if the planet were not there.
-
-The ribbon picture can sort the things that could happen to a bent flat strip by how often each thing happens because each outcome needs a different number of lucky steps. The Mobius strip complexes inside atoms bend the flat strips of the Higgs field that flow inward and the bending is the start of every outcome. The most common outcome of all could be that the bent flat strip springs back flat because the bending cost described in the part about energy from empty space is not paid in full. The most common new strip could be the simple Mobius strip with a single half twist because closing one bent strip end to end with one half twist needs one strip and one step. The simple strip is not fast by nature. The simple strip is one of the most basic shapes a ribbon can take because the strip is a single flat rectangle of the Higgs field joined end to end with one half twist so the strip holds very little energy and carries few ripples and has little spin. Every Mobius strip is tangled to some degree because the half twist is spread through the whole bendy shape which gives even the simplest strip more places to catch than a plain untwisted loop has. The simple strip still has the least tangle of any Mobius strip because longer strips and knots have many more folds and crossings. A strip with so little waviness and so little tangle offers few places for other strips to grip and has little drag to slow the strip down so a small bump from a neighbor could send the simple strip away at very high speed. The simple strip could therefore leave the atom and the planet quickly without being a fast thing in itself which matches the ghost-like behavior of a neutrino.
-
-Heat could be a rare outcome because heat needs a second step after the simple strip forms. Heat in the ribbon picture is ripples and jostling shared among the strips and knots of ordinary atoms so a new simple strip would have to merge with another strip or hand ripples over to a neighboring knot before any heat appears. A simple strip that offers few places to grip could fly past the neighboring knots nearly every time which means nearly every new simple strip could carry the released energy straight out of the body without warming the body. The rare merging of strips could therefore be the answer to the heat bill described in the part about energy from empty space because a planet could release energy all the time and still stay cool when nearly all of the released energy leaves as low energy simple strips.
-
-Making a new atom could be the rarest outcome of all because a knot such as a proton needs several strips to meet at the same place at the same moment and braid together so tightly that the braid cannot be undone without a cut. Several lucky steps in a row happen far less often than one lucky step the way rolling the same number on five dice at once happens far less often than rolling the number on one die. The rarity of knot making could be why the Earth does not fill up with new atoms even though the Earth could be bending flat strips all the time. Laboratory physics agrees with the rarity because experiments have never caught a new proton appearing out of empty space and have never caught a proton falling apart so the count of protons stays fixed as far as any measurement can tell.
-
-Real physics offers three echoes of the ladder of common and rare outcomes. The first echo is the sun because the first step of the burning inside the sun is a very rare kind of meeting between two protons and a single proton in the sun waits an immense stretch of time on average before the rare meeting happens which is why the sun burns slowly instead of exploding. The second echo is a collapsing giant star because measurements and calculations agree that nearly all of the energy released by the collapse leaves as neutrinos while the light that telescopes see is a small leftover share. The third echo is that every working reactor and every decaying radioactive atom of the most common decay kind gives off neutrinos or the mirror partners of neutrinos alongside the heat. Real physics therefore already knows events in which the ghost-like particles carry most of the energy away and the heat and the light are the smaller share.
-
-The neutrino idea still owes three answers because measurements of real neutrinos are strict. The first owed answer is about counting because detectors that listen to the inside of the Earth find a number of neutrinos that fits the decay of radioactive atoms with no clear extra. The ribbon picture could still fit the count if the simple strips each carry very little energy because present detectors cannot see neutrinos below a certain energy. Physicists themselves expect a sea of very low energy neutrinos left over from the early universe and no detector has yet caught a single neutrino from the expected sea which shows how much room remains below the reach of present detectors. The second owed answer is about electric charge because another part of this document says the half twist could be the electron while a neutrino has no electric charge and a simple strip has a half twist. Real physics treats the electron and the neutrino as close partners because the same force that drives radioactive decay can turn one partner into the other so one untested suggestion is that the same twist counts as an electron while the twist is held inside an atom and counts as a neutrino while the twist flies free. The third owed answer is about handedness because every neutrino ever measured spins in the left-handed sense and every mirror partner of a neutrino spins in the right-handed sense. A simple strip also has a handedness built into the half twist so the ribbon picture would need to explain why one handedness of simple strip leaves matter and the other handedness leaves antimatter.
-
-A computer test could check the ladder because a program can bend simulated flat strips against a simulated knot many times and count the outcomes. The count could show how often a bent strip springs back flat and how often a simple strip closes and flies away and how often two strips merge and how often several strips braid into a knot. The ladder in this part predicts that each rung is far less common than the rung before so a count that showed knots forming as often as simple strips would be evidence against the ladder.
-
-## Radioactive decay: knots jostled by the inflowing Higgs field and by other strips
-
-Videos describe radioactive decay as an atom that breaks apart with no trigger because physicists cannot point to any event that makes one particular atom decay at one particular moment. Every kind of radioactive atom has a half-life which means the length of time in which half of a large crowd of the atoms will have decayed. A single radioactive atom does not wear out with age because an atom that has lasted a very long time has the same chance of decaying in the next second as a freshly made atom of the same kind.
-
-The ribbon picture offers a trigger for radioactive decay because a knot inside an atom never sits alone. The flat strips of the Higgs field keep flowing inward from the rest of space and keep bumping and gliding against the knot and strips belonging to other atoms can strike the knot as well. A knot that is tied tightly could shrug off every bump which would make a stable atom. A knot that is tied loosely or crowded with too many strands could be one well-placed bump away from slipping into a simpler knot and the slip could be the radioactive decay. The pieces thrown off during the slip could be the radiation that instruments detect.
-
-Random bumps from outside could explain why a radioactive atom does not wear out with age because a bump that arrives by chance does not know how long the knot has been waiting. A person rolling dice once per second and waiting for one rare combination has the same chance on every roll no matter how many rolls have already failed. A crowd of knots that each wait for one rare well-placed bump could therefore shrink by half over each equal stretch of time which is the half-life pattern that laboratories measure. A knot that needs a rarer bump could have a longer half-life which could be why some radioactive atoms last a fraction of a second and other radioactive atoms last longer than the age of the Earth.
-
-Real physics offers four echoes of a trigger from outside. The first echo is about light because an excited atom that gives off light seemingly without a trigger is understood in standard physics as being nudged by the jitter of empty space and experiments that change the empty space around an atom by placing the atom between mirrors can speed up or slow down the giving off of light. The second echo is about the Higgs field itself because the most common kind of radioactive decay is carried by a very heavy particle and the Higgs field is what gives the heavy particle the heaviness so the Higgs field helps set how slowly the decay happens in standard physics. The third echo is about neighbors because a neutron drifting alone decays within minutes while the same neutron packed inside a stable atom can last for billions of years. The fourth echo is about strikes from other atoms because a stray neutron that hits a large atom such as uranium can split the large atom and the pieces can go on to split more atoms which is the chain reaction inside a reactor.
-
-The most common kind of radioactive decay fits two earlier parts of this document because the decaying atom throws out an electron plus a ghost-like partner of the neutrino. The ribbon picture already says the electron could be a half twist and the neutrino could be a low energy simple strip so a slipping knot could shed one twist and one simple strip in the same moment. Radioactive decay also fits the ladder of common and rare outcomes described in the part about low energy simple strips because a well-placed bump on a loose knot is a rare interaction and a rare interaction is what the ladder says heat needs. Physicists trace a large share of the heat inside the Earth to radioactive decay so the heat that does appear inside a planet could be the heat from the rare times when a bump lands well enough to make a knot slip.
-
-Temperature and radioactive decay could be two very different kinds of shaking because the two kinds of shaking differ enormously in speed and in reach. Temperature is the jostling of whole atoms against neighboring atoms and the jostling is a slow blunt shaking when compared with anything inside the center of an atom. Heat in the ribbon picture could therefore be like a ball bumping against a knot because a ball delivers a wide soft shove that moves the whole knot around without touching the crossings where the strands of the knot pass over one another. The shaking tied to radioactive decay could instead be an extraordinarily fast vibration with a very short reach which could work like a small buzz saw because a buzz saw puts all of the effort into one narrow line. A fast short-range buzz could cut one strand of a knot or let two cut ends bind together in a new arrangement and the cutting and rebinding could be the nuclear reactions that turn one kind of atom into another kind of atom.
-
-Measured physics supports the gap between the two kinds of shaking. The atoms in a warm solid shake back and forth trillions of times each second while the pieces inside the center of an atom move back and forth roughly a billion times faster again. The energy of one thermal bump at room temperature is likewise many millions of times smaller than the energy needed to rearrange the center of an atom which means the blunt jostling of heat has nowhere near enough energy to cut the knot. The gap could be the answer to why heating or squeezing a radioactive atom leaves the half-life unchanged because adding more ball bumps to a knot does not add any buzz saw.
-
-Light gives a measured example of the same rule because the frequency of light which means how many times each second the light wave vibrates decides what the light can break. A dim beam of very high frequency light can knock electrons out of a metal while a bright beam of low frequency light cannot knock out a single electron no matter how bright the beam is made. The highest frequency light of all which is called gamma rays can knock pieces out of the center of an atom while ordinary warmth cannot. Physics therefore already holds that fast vibration cuts where slow vibration cannot because each packet of a faster vibration carries more energy.
-
-Stars show the place where the two kinds of shaking finally meet because the center of the sun is millions of degrees and the atoms there slam together fast enough to make nuclear reactions happen. Blunt jostling could therefore become sharp enough to cut and rebind knots once the jostling is made enormously more violent than anything in an everyday fire or oven. The force that holds the center of an atom together also has a very short reach that barely stretches across the center of one atom which fits the picture of a buzz saw that cuts at close range and does nothing from far away.
-
-The source of the fast short-range buzz is an open question in the ribbon picture. One possible source is the knot itself because tightly wound strands could hum at an extremely high note the way a short tight guitar string hums at a higher note than a long loose string. Another possible source is the finest and fastest part of the jitter of the flat strips of the Higgs field because the jitter of empty space is thought to include vibrations of every speed. The well-placed bump described earlier in this part could then be a moment when the fast buzz lines up with a weak crossing in the knot.
-
-The trigger idea still owes two answers because measurements of half-lives are strict. The first owed answer is about steadiness because laboratories find the same half-life for the same kind of atom whether the atom is heated or squeezed or carried to a different place and power sources on spacecraft that run on radioactive decay have kept the expected pace far from the sun. A decay triggered by the inward flow of the Higgs field might be expected to run faster where the inward flow is stronger such as near a massive body so the ribbon picture would need the well-placed bumps to arrive at the same pace in every place where half-lives have been measured. One possible answer is that the everyday jitter of the flat strips supplies nearly all of the bumps and the extra inward flow near a planet adds very few. Another possible answer is the difference between the slow blunt jostling of heat and the fast short-range buzz that could cut a knot because the paragraphs just before the present paragraph describe why heating and squeezing could add ball bumps without adding any buzz saw. A small number of real exceptions do exist because a few kinds of atom decay at a slightly different pace when the electrons surrounding the atom are squeezed or stripped away which shows that the surroundings of a knot can matter in at least a few measured cases. The second owed answer is about what counts as well placed because standard physics can calculate many half-lives from the inner structure of the atom alone and the ribbon picture cannot yet calculate a single half-life from the shape of a knot.
-
-A computer test could check the trigger idea because a program can strike a simulated loose knot with random strips and record how long each copy of the knot lasts. A crowd of simulated knots that shrinks by half over each equal stretch of time would match the half-life pattern. A crowd of simulated knots that wears out faster with age would be evidence against decay by random bumps because real radioactive atoms do not wear out with age.
-
-## The notes of the knots: how fast each strip could hum
-
-Physics ties every particle to one natural rate of vibration through the rule that a heavier particle has a faster inner clock. A paper strip gives the same rule a shape because a wave running around a closed loop at the speed of light finishes more laps each second on a shorter loop the way a short guitar string hums a higher note than a long guitar string. Each knot in the ribbon picture could therefore hum at the note set by the weight of the knot.
-
-The rule about weight gives a ladder of notes. A neutrino pictured as a low energy simple strip could hum around ten trillion times each second because a neutrino is the lightest known particle that has weight and ten trillion times each second is also close to the pace at which warm atoms jostle. An electron pictured as a twist could give off waves around one hundred quintillion times each second because an electron is millions of times heavier than a neutrino. A proton pictured as a braided knot could hum around two hundred sextillion times each second because a proton is about two thousand times heavier than an electron. A ripple in the flat Higgs field could hum around thirty septillion times each second because the particle of the Higgs field is over one hundred times heavier than a proton.
-
-Light circling the outer edge of the core of a hydrogen atom shows where sextillions arise. Light travels about three hundred million meters each second and the measured distance from the middle of a proton to the edge is a bit under one millionth of a billionth of a meter. One lap around the edge is therefore a little over five millionths of a billionth of a meter and dividing the distance light covers in one second by the length of one lap gives about fifty-seven sextillion laps each second. About four hundred thirty-five quadrillion seconds have passed since the Big Bang so light circling a proton finishes over one hundred thousand times more laps in one second than the number of seconds the universe has existed.
-
-The lap count depends on the track because a shorter track means more laps. Straight back and forth across the full width of the proton gives about one hundred eighty sextillion crossings each second. The note set by the weight of the proton matches a track about a quarter as long as the outer edge so a knot humming at the weight note could be a tight loop wound well inside the proton. A wave on a Mobius strip also needs two laps to return right side up so the count of full returns around the outer edge would be about twenty-eight sextillion each second and the page named spin-rate-finding.md in this folder works through the two-lap rule with a slightly shorter track.
-
-The ladder of notes fits the part of this document about radioactive decay because every knot note sits around a billion times above the trillions of shakes each second that heat gives an atom. The gamma rays that atoms throw out during nuclear reactions vibrate around one hundred quintillion times each second or faster which is the same range as the electron note. A fast buzz in the range of the knot notes could therefore be in tune with the knots while heat is far out of tune which could be why heat slides off a knot without cutting the knot.
-
-## Magnets and forces: ribbons humming in tune
-
-A magnet held under a wooden table can drag a piece of iron across the top of the table without touching the iron and the wood between the magnet and the iron is not moved at all which videos often present as a puzzle about how a force crosses empty space.
-
-Picturing every ribbon as vibrating extremely fast gives a way to imagine the magnet because vibrations can add together and travel outward. Ripples and hums could travel through Mobius strips as well as through flat strips because a Mobius strip is still a strip of space-time that can vibrate and wiggle and jostle. A vibrating Mobius strip could shake a neighboring Mobius strip or a neighboring flat strip or a nearby strip of any other shape because strips that touch or sit close together can pass a wiggle from one strip to the next strip. The ribbons inside a magnet could be lined up and vibrating in step like a choir holding one note so the vibrations could add up into one strong hum that spreads outward through space. Physicists use the word coherence for many small things vibrating in step and a magnet in the ribbon picture could be a choir of ribbons in coherence.
-
-A piece of iron could be built from ribbons that naturally ring at the same note as the magnet so the iron could behave like a tuning fork which is a metal fork that starts ringing when a matching note is sung nearby. Two things humming the same note could drift together because moving closer could ease the strain in the space between the two humming things.
-
-Wood could be a jumble of many different ribbon arrangements which is like pressing every key on a piano at the same time. The pure note from the magnet could find no single matching note in the wood so the hum could pass through the wood and reach the iron on the other side.
-
-## Simple loops and knots: atoms and dark matter and dark energy
-
-Videos describe two unseen things in space which are called dark matter and dark energy. Dark matter is the name for extra unseen stuff that seems to surround galaxies because galaxies spin as if more matter were present than telescopes can see. Dark energy is the name for the unknown cause that makes the whole of space stretch faster and faster.
-
-Picturing two kinds of twisted space gives a possible account of both unseen things because one kind could be invisible and the other kind could make atoms. The first kind could be the simple loop with one half twist which has no knot and nothing for other ribbons to grip so the simple loop might not catch light and might not build chemistry and might only take up room. The second kind could be the knot in which several ribbons are braided together so tightly that the braid cannot come undone without a cut. The particles inside atoms such as protons can be pictured as knots of the second kind because protons last an extremely long time.
-
-A knot could be very unlikely to tie by accident so ordinary matter such as a planet could turn nearby flat space only into simple loops. The simple loops offer a possible answer to the question of why the Earth does not grow heavier even though the Earth keeps turning flat space into loops because the new simple loops could add room to space and might not add atoms to the Earth. The new simple loops could also fly off into space as very light fast particles which is the cycle described in the gravity part of this document.
-
-Dark energy in the ribbon picture could be the steady pile-up of simple loops because every new simple loop could add a little more room to space and the added room could carry galaxies away from one another. Dark matter in the ribbon picture could be simple loops crowded thickly around a galaxy because a thick crowd of simple loops could still draw a gentle inward flow of flat space which acts as gravity. The crowd of simple loops could stay invisible because simple loops have no knots for light to catch on.
-
-Knots could need a forge which means a place violent enough to mash ribbons together until some ribbons braid. The birth of the universe and the collapse of giant stars can be pictured as such forges because both events squeeze matter with extreme force which is where the knots that make atoms could come from. Among all the random tangles made in a forge the shapes that hold together best could last the longest and could nudge neighboring ribbons toward the same shape. The stable shapes could therefore become the common shapes which resembles natural selection among living things where the forms that survive best become the most common forms. The birth of the universe could have braided the lightest and simplest knots which make hydrogen and helium. Exploding giant stars and colliding dead stars could be later forges where existing knots get braided into heavier knots such as iron and gold and uranium.
-
-## Black holes: knots melting into one seamless sphere
-
-Videos say three strange things about black holes which are that nothing can leave a black hole including light and that the middle of a black hole is an endlessly small point which physicists call a singularity and that a black hole slowly evaporates over an enormous span of time.
-
-Picturing a black hole as a smooth sphere of space offers a reason for all three claims because a smooth sphere has no loose ends and no middle point. A collapsing star could crush the knots of atoms so hard that the knots unbraid and fuse into one smooth sealed sphere of space with no edges and no seams. The endlessly small point could disappear from the story because the black hole could be the surface of the sphere and might not be a dot in the middle. A strip that touches the sphere could melt into the sphere the way a raindrop melts into the ocean so the sphere could grow a little larger with every strip swallowed.
-
-Light might be unable to leave the sphere because light in the ribbon picture is imagined as an open ribbon that snaps loose from an edge and a seamless sphere has no edge and no loose end to snap free. The sphere might not be dragging light back because the sphere could have no way to make light in the first place.
-
-Everything swallowed could leave a ripple on the sphere the way every tap leaves a vibration on the skin of a drum. The record of swallowed things could therefore be kept on the surface as a pattern of ripples which matches a popular idea in physics that the information about everything a black hole swallowed is stored on the outside surface of the black hole. The popular idea is called the holographic principle and the next part of this document describes the holographic principle. Physicists also ask whether the information about swallowed things is destroyed when a black hole evaporates and the question is called the black hole information paradox. The ribbon picture offers the ripples on the surface as the place where the information could be kept.
-
-The ripples on the sphere could be violent enough to shake the flat space just outside the sphere and the shaking could knock flat space into new simple loops. Making new loops could cost energy and the energy could come out of the ripples so the sphere could slowly calm down and shrink. A person watching from far away could see the slow loss of energy as a faint glow which could be the ribbon picture of a black hole evaporating. Physicists call the faint glow Hawking radiation. The energy spent on making new loops could be pictured as a tax that the sphere keeps paying to the flat space around the sphere until the sphere has dissolved.
-
-## The holographic principle: a three-dimensional world written on two-dimensional strips
-
-Videos say the amount of information a black hole can hold grows with the area of the outside surface of the black hole and does not grow with the volume inside the black hole. Physicists stretched the finding into a bold idea called the holographic principle which says that everything happening inside a region of space could be fully described by information written on the boundary surface of the region. A hologram is a flat picture that shows a scene with depth so the name fits because a flat surface would be holding a world with depth. Physicists have strong mathematical evidence for the holographic principle in simplified model universes and have not shown the holographic principle for the real universe.
-
-Picturing a black hole as a seamless sphere gives the holographic principle a plain shape because a thing that is only a surface has no inside to fill. Every swallowed strip could melt into the sphere and make the surface a little larger and every swallowed thing could leave ripples on the surface. The growth of the black hole and the record of what the black hole swallowed could therefore both live on the surface which matches the claim that surface area is what grows.
-
-The ribbon picture could carry the holographic principle beyond black holes because every piece of matter in the ribbon picture is already a two-dimensional surface. A Mobius strip has only length and width and the half twist reaches into depth so a world of twisted strips could be a three-dimensional world written entirely on two-dimensional surfaces. Depth in the ribbon picture might not be a separate ingredient because depth could arise from the way flat strips twist and knot around one another.
-
-A world written on two-dimensional strips could also need less information than a world made of solid blocks because a surface has fewer places to store a record than a filled volume has. The ribbon picture therefore arrives at the main claim of the holographic principle from paper strips which is that a flat record could be enough to build a reality with depth.
-
-## Experimental reflection: primitive emotions in ribbon structures
-
-This part of the document is an experimental reflection and is not a claim that Mobius strips feel anything because a ribbon of space has no nervous system and does no reasoning. The question being explored is whether the survival work that emotions do for living beings such as pushing a living being away from danger could show up in a much simpler automatic form inside structures built from ribbons.
-
-An emotion in a living being can be described as two linked parts because the living being first detects a condition such as an injury or a shortage of food and then shifts behavior in a way that raises the odds of staying alive. A non-living structure can link the same two parts without any sensing when the shape of the structure makes the condition itself cause the helpful shift. A spinning top is an example because a nudge that tips the spinning top is answered by a wobble that brings the top back upright and the spinning top has no brain with which to decide anything.
-
-Natural selection is the process in which forms that survive and copy themselves become more common than forms that do not and natural selection may not need life in order to work because selection only needs many different structures and surroundings that break some structures faster than other structures. Ribbon structures that happen to respond to disturbance in self-preserving ways could last longer and could seed more copies while ribbon structures without such responses could fall apart into simple loops. After enough time the surviving ribbon structures could look as if the surviving structures had primitive emotions because only structures with protective responses could still exist.
-
-Nineteen emotions are sorted below into four groups according to the survival work each emotion does. Each emotion is described first as the work the emotion does in a living being and then as a possible automatic version in a ribbon structure.
-
-### Protecting the structure
-
-Anger in a living being is the surge of energy that follows being hurt or violated and the surge pushes the living being to defend against the source of the hurt. A ribbon structure held under tension could do an automatic version because a dent could release the stored tension at the dented spot and the released tension could spring the intruding strip back outward.
-
-Annoyance in a living being is a milder response to small repeated irritations such as being poked and the mild response sets a boundary without a full fight. A flexible ribbon structure could do an automatic version because flexibility could let interlocked twists slip past a small bump the way gear teeth slip so the ribbon structure could shrug off the small bump while still staying near neighboring strips.
-
-Fear in a living being is the alarm that goes off before harm arrives such as when a shadow passes overhead and the alarm prepares the living being to hide or run. A ribbon structure could do an automatic version because violent regions of space could send ripples ahead of the violent regions. A ribbon structure that tightens or drifts away when the early ripples arrive could avoid the violent region that could have torn the ribbon structure apart.
-
-Wellness is used here as the name for the alert felt through a whole living being that damage might happen or is happening or has happened such as the ache that makes a person rest an injured leg. A closed loop could do an automatic version because a closed loop is one continuous surface so a damaged spot could change how the whole loop vibrates and the changed vibration could shift strain away from the damaged spot.
-
-### Managing energy
-
-Hunger in a living being is the drive that grows when fuel runs low and the drive pushes the living being to go and find food. A ribbon structure could do an automatic version because a ribbon structure that keeps converting nearby flat space into new simple loops could keep the surrounding pressure low which could keep fresh flat space flowing inward as a steady supply.
-
-Frugality in a living being is the tendency to guard stored energy such as an animal resting instead of running when food is scarce. A closed or knotted ribbon structure could do an automatic version because closed paths could keep ripples circulating inside the ribbon structure instead of letting the ripples leak away as light.
-
-Efficiency in a living being is the tendency to notice wasted effort and find an easier way such as an animal taking the shorter path to water. A tangle of ribbons could do an automatic version because random jostling could shake a tangle toward the most relaxed arrangement the same way a knotted paper strip loosens when shaken in the hands.
-
-Tiredness in a living being is the signal that pulls energy away from activity and toward rest and repair because a worn-down living being that keeps working breaks down. A layered ribbon structure could do an automatic version because loosely attached outer loops could slow down or drop away first when energy runs low which could leave the remaining energy holding the inner knot together.
-
-### Growth and getting unstuck
-
-Boredom in a living being is the restless discomfort that appears when nothing new is being learned or built and the discomfort pushes the living being to go looking for richer surroundings. A ribbon structure could do an automatic version if every complex ribbon structure slowly loses complexity whenever nothing is feeding the structure. A ribbon structure that starts to drift when the surroundings are too quiet could be more likely to reach a richer region than a ribbon structure that stays in the quiet place and decays.
-
-Happiness in a living being is the pleasant state that appears when life is going well and growing and the pleasant state encourages the living being to stay with whatever is working. A ribbon structure could do an automatic version because a ribbon structure that vibrates in step with incoming ripples could absorb the ripples most easily. The matched vibration could hold the ribbon structure in the place where building outpaces decay.
-
-Love in a living being is the lasting commitment to keep another being or a shared life growing even when keeping going is hard. Two complementary ribbons could do an automatic version because two matching strips could seal together along shared edges so that each strip holds the shape of the other strip under strain that could break either strip alone.
-
-Impulsivity in a living being is the sudden urge to act that breaks a stuck situation such as jumping up after sitting frozen in indecision. A ribbon structure could do an automatic version because rings of interlocked twists can jam the way an odd number of gears in a ring jam against one another. Tension could build in the jammed ring until one strip snaps open and shoots away as light which could free the jammed ribbon structure to move again.
-
-Overwhelm in a living being is the shutdown feeling that appears when more is arriving than the living being can handle and the shutdown signals that the current plan cannot continue. A ribbon structure could do an automatic version because too much incoming energy could pull the ribbon flat. A flattened ribbon could let further ripples pass by instead of absorbing more ripples than the ribbon structure can survive.
-
-### Relating to other structures
-
-Loneliness in a living being is the ache that appears when connection with others is missing and the ache pushes the living being to seek company because living beings in groups tend to survive better. A ribbon structure could do an automatic version because structures humming the same note could drift toward one another as in the magnet picture earlier in this document. An isolated ribbon structure that decays faster alone could therefore tend to end up inside a group.
-
-Guilt in a living being is the discomfort that follows harming someone in the same group and the discomfort pushes the living being to repair the harm. Linked ribbon structures could do an automatic version because a motion that distorts a linked neighbor of the same kind could send strain back through the link. The returning strain could push the first ribbon structure back toward the earlier arrangement that did not distort the neighbor.
-
-Sadness in a living being is the heaviness that follows a loss such as the death of a companion and the heaviness slows the living being down and draws others close. A group of ribbon structures could do an automatic version because the breakdown of one member could change the shared hum of the group. The changed hum could slow the remaining members and draw the remaining members inward around the gap.
-
-Embarrassment in a living being is the flush of discomfort that appears when the living being notices that others reacted badly to something the living being just did and the discomfort stops the behavior. A ribbon structure could do an automatic version because neighbors disturbed by a motion could send echoes back to the source of the motion and the echoes could damp the motion that caused the disturbance.
-
-Humor in a living being is the burst of pleasure that appears when two things that seemed unrelated suddenly fit together such as the surprise at the end of a joke. Two ribbon structures could do an automatic version because two shapes that looked unrelated could suddenly lock together. The sudden fit could release tension as a quick shudder that settles into an arrangement with less strain.
-
-Doubt in a living being is the hesitation that appears when pieces of information do not agree with one another and the hesitation keeps the living being from committing too early. A ribbon structure could do an automatic version because ripples arriving from different directions that do not agree with one another could prevent the ribbon structure from locking onto any single ripple. The ribbon structure could stay loose until one clear pattern arrives because only a clear pattern gives the ribbon structure something to lock onto.
-
-### A way to explore the idea by hand
-
-A hands-on way to explore primitive emotions in structures is to place paper strips with different cuts and linkages together in a bowl and set the bowl on a vibrating pad. The paper structures still intact after long shaking can be compared with the paper structures that fell apart which could show which shapes shrug off bumps and which shapes cling together and which shapes protect a neighbor. Paper in a bowl cannot prove anything about space and yet the bowl can show whether protective behavior can arise from shape alone with no nervous system involved.
-
-## The ladder of emotional logic: from a human down to a ribbon structure
-
-This part of the document steps away from physics and toward biology and evolutionary thinking. Emotional logic is used here as the name for a set of automatic behaviors that protect and build up a structure such as defending against harm or moving toward food. The idea being explored is that emotional logic could be one system that tends to increase complexity in whatever structure carries the behaviors whether or not the structure is conscious. This part is an experimental reflection because nothing here claims that a bacterium or a protein or a ribbon structure has feelings.
-
-The comparison is called a ladder because the comparison moves down five steps from a human to a lizard to a bacterium to a protein to a complex non-living structure and each step is simpler than the step before. The same four survival jobs are checked at each step so that a reader can watch which jobs remain as machinery is removed. The four survival jobs are defending a boundary such as skin and avoiding danger such as a predator and seeking resources such as food and recognizing a matching partner such as a member of the same species.
-
-### Step one: a human
-
-Emotional logic is easiest to see in a human because a human can describe the experience in words. Anger rises when a person is hurt in mind or body or dignity and the anger moves the person to defend a boundary. Fear rises before harm arrives and the fear moves the person to prepare or to leave. Hunger moves the person toward food and boredom moves the person toward new growth because both feelings are uncomfortable until the person acts. Loneliness arises when connection is missing and the loneliness moves the person toward other humans while love holds a bond together under strain.
-
-A human nervous system adds prediction on top of the four survival jobs because the emotions of a human forecast what is likely to happen next based on patterns seen before. A human can also reflect on an emotion and choose among several responses which means the human step carries the four survival jobs plus prediction plus reflection.
-
-### Step two: a lizard
-
-A lizard cannot describe an inner experience in words so the lizard step is read from behavior alone. A lizard defends a boundary because many lizards display and chase when another lizard enters a held territory. A lizard avoids danger because a lizard freezes or bolts when a shadow passes overhead and some lizards drop a tail so that the rest of the body escapes. A lizard seeks resources because a lizard hunts insects and moves into sunlight to warm up and into shade to cool down. A lizard recognizes a matching partner because many lizard species use particular head bobs and throat colors that lizards of the same species respond to.
-
-All four survival jobs are still present at the lizard step because each of the four behaviors above can be observed in lizards. Here is a guess about what has thinned out and the guess rests only on watching lizards from the outside: long-range planning and reflection on the emotion appear to be much reduced while the fast link from a detected condition to a protective action remains fully in place.
-
-### Step three: a bacterium
-
-A bacterium is a single living cell with no nerves and no brain and the four survival jobs still get done. A bacterium defends a boundary because a cell wall keeps the inside of the cell separate from the outside and repair machinery patches damage to the wall. A bacterium avoids danger because many bacteria swim away from poisons and some bacteria seal into a tough resting form called a spore when conditions turn harsh. A bacterium seeks resources because many bacteria swim toward places where food is more concentrated. A bacterium recognizes matching partners because many bacteria release and detect chemical signals from bacteria of the same kind and some bacteria pass genetic material to a matching neighbor through direct contact.
-
-The link between condition and response at the bacterium step is made of chemistry alone because a molecule landing on the surface of the cell changes how the swimming tail of the cell spins. The bacterium step shows that emotional logic in the stripped-down sense of a detected condition causing a protective shift needs no nervous system because structure alone can connect harm nearby to moving away.
-
-### Step four: a protein
-
-A protein is a single large molecule made by living cells and a protein is not alive so the protein step is the first step where life has been removed. A protein is one long chain folded into coils and flat pleated sheets and the folded shape is what lets the protein do work.
-
-A protein defends a boundary in a small way because the folded shape springs back after gentle bumps and many proteins tuck the most fragile parts into the middle of the fold. A protein recognizes a matching partner very well because a pocket on the surface of the protein fits one particular molecule and lets every other molecule drift past. A protein gathers resources only by catching because a protein cannot travel toward a target and can only hold the matching molecule when the matching molecule arrives. A protein does the least of the four survival jobs for avoiding danger because a protein cannot move away from heat or acid and can only shift shape a little when conditions change.
-
-A protein adds one ability that matters for the next step because many proteins hold another molecule and change the held molecule in one particular way such as cutting the held molecule in two. Several proteins can also lock together into a team in which each protein does one part of a longer task.
-
-The protein step suggests that a single non-living structure can carry pieces of emotional logic through folded shape alone. The protein step also shows a limit because a protein cannot make a copy of the protein without the rest of the cell so the full set of survival jobs only appears when many shaped parts work together.
-
-### Step five: a complex non-living structure
-
-The last step asks whether the four survival jobs could still get done with life removed entirely and a sufficiently complex Mobius strip structure is the example. A ribbon structure could defend a boundary because stored tension could spring an intruding strip back outward. A ribbon structure could avoid danger because early ripples from a violent region could tighten the ribbon structure or push the ribbon structure away before the violent region arrives. A ribbon structure could seek resources because converting nearby flat space into new loops could keep fresh flat space flowing inward. A ribbon structure could recognize a matching partner because a strip seals edge to edge only with a complementary strip and breaks apart from a strip that does not match.
-
-Nothing at the ribbon step is imagined as sensing or choosing because every response could come from shape. The ribbon step could therefore be the most stripped-down version of emotional logic because the protective behaviors remain while everything resembling experience has been taken away.
-
-### Below the ladder: a rock and a crystal
-
-A rock sits below the bottom of the ladder because the inside of a rock is arranged the same way in every surrounding so nothing in the rock connects a dangerous condition to a different behavior. A growing crystal sits one small step above the rock because a growing crystal accepts only molecules that fit the pattern of the crystal which is recognition by shape with none of the other three survival jobs. The rock and the crystal suggest that complexity alone is not enough because a structure has to respond differently to different conditions before emotional logic can begin.
-
-### What stays the same on every step
-
-The same loop appears to show up on every step in full or in part because a condition that threatens or feeds the structure causes a shift that protects or builds the structure. The machinery carrying the loop changes from a reflecting nervous system in a human to a simpler nervous system in a lizard to chemistry inside a cell in a bacterium to one folded molecule in a protein to bare shape in a ribbon structure.
-
-The four survival jobs may also feed one another because a structure that defends a boundary lasts long enough to gain danger avoidance and a structure that finds resources can support the extra parts needed for recognizing a partner. Emotional logic could then be described as one system that tends toward complexity because each survival job protects the complexity already built and makes room for more complexity. Natural selection could favor the loop wherever the loop appears because structures carrying the loop outlast structures without the loop whether the structures are alive or not.
-
-## Ribbon structures as proteins: shaping other strips and selecting for complexity
-
-A sufficiently complex ribbon structure looks a lot like a protein and the resemblance connects the five-step comparison above to the idea that a non-living structure could copy the structure's own form. This part is an experimental reflection like the two parts before because no one has observed ribbon structures in space.
-
-### How a ribbon structure resembles a protein
-
-A protein in a living cell is one long chain that folds into coils and flat pleated sheets and the coils and sheets then pack together into one working shape. Paper Mobius strips cut two or three times fall into shapes with a similar look because the cut strips form spirals and folded bands and loops nested beside each other like puzzle pieces. Ribbons can also join in two ways much as the parts of a protein do because some ribbons share one continuous band or are chained through each other which is a permanent join while other ribbons only rest against each other and can come apart again which is a temporary join.
-
-### A ribbon structure as a catalyst
-
-A catalyst is something that makes a particular change happen more easily without being used up by the change. A protein that works as a catalyst holds another molecule in a pocket and the fit of the pocket makes one particular change to the held molecule far more likely. A ribbon structure could work as a catalyst in the same way because a ribbon structure with a pocket of the right shape could nestle a passing strip and bend or twist or cut or join the passing strip in one particular way. The simplest case appears in the earlier part of this document about waves and particles where a closed strip works like a mold that helps a traveling ripple close into a new matching strip.
-
-### Teams of several ribbon structures
-
-Proteins in a cell often work in teams because several proteins lock together into one larger unit and each protein in the unit does one part of a longer task. Several ribbon structures could lock together in the same way so that one ribbon structure holds a strip while a second ribbon structure twists the strip and a third ribbon structure seals the strip. A team of ribbon structures could then build shapes that no single ribbon structure could build alone.
-
-### Why selection could lean toward complexity
-
-A complex ribbon structure that does not shape other strips could be a dead end if every complex structure slowly decays and a structure that leaves no copies disappears when the structure breaks down. A complex ribbon structure that shapes other strips into more structures of the same kind could leave copies behind and the copies could go on shaping further strips. After a long time the ribbon structures still present could mostly be the ribbon structures whose complexity helps reproduce that same complexity. No goal and no intention needs to be assumed for complexity to spread in such a way because the spread could follow from reproduction alone.
-
-Selection could also favor teams because a group of ribbon structures in which each member helps make another member of the group could rebuild the whole group again and again. A group that rebuilds every member could outlast any lone ribbon structure that cannot make a copy without help.
-
-### What a self-copying ribbon structure could need
-
-Any form that copies the form's own shape needs three things which are a template meaning an existing shape that guides raw material into the same shape and a steady supply of raw material and a way for the finished copy to come free so that the copy can make further copies. The ribbon picture offers a candidate for all three because a shaping ribbon structure could be the template and inflowing flat space could be the raw material and cutting plus jostling from neighbors could free the copy.
-
-Two questions remain open about a self-copying ribbon structure and the first question is how a complex form could be copied when a simple loop is easy to copy and a braided knot is not. One possibility is a chain of simple loops copied one loop at a time the way a zipper closes one tooth at a time because each single step could only require the easy kind of copying. The second question is how exact the copying has to be because selection needs copies that are mostly the same and occasionally different so that a version that survives better can appear. The same two questions are asked about how non-living chemistry on the early Earth became the first living cell.
-
-## A knot with many pockets: one ribbon structure that combines and gates several responses
-
-This part of the document is an experimental reflection like the three parts before because no one has observed ribbon structures in space. The part was added on November 25 2026. The earlier part about ribbon structures as proteins gave each ribbon structure one pocket and one job. A protein that works as a catalyst is called an enzyme and the molecule that fits the pocket of an enzyme is called a substrate. What if one large knot carries many pockets at once so that simple strips arriving from outside act as substrates and the knot acts as one very complicated enzyme?
-
-### Many pockets on one knot
-
-A braided knot built from many strips has many folds and gaps and each gap has a different shape. Each gap could work as a separate pocket that fits one kind of arriving strip such as a left-handed Mobius strip or a plain loop or a traveling ripple with one particular rhythm. Most strips that drift past the knot would fit no pocket and would bounce away unchanged. So a knot bathed in a flood of passing strips could respond to a small share of the flood and ignore the rest because only a matching shape can dock.
-
-### Two pockets filled at once
-
-Many enzymes need two different molecules held at the same moment before any change happens. A knot could behave the same way because a strip held in one pocket and a second strip held in a nearby pocket could be pressed edge to edge by the fold between the two pockets. The two held strips could then join into one new strip which is a result that neither strip alone could produce. The page named twist-joining-finding.md in this folder already shows that two strips joined end to end add their twists like numbers with a plus or minus sign so a knot that presses two strips together would be doing the twist arithmetic described on that page.
-
-A knot with two filled pockets could also do one combined action in place of two separate actions. A knot that pulls a useful strip inward when one pocket is filled and tightens when a different pocket is filled could do both at once and draw the useful strip in while closing up.
-
-### One pocket reshaping another
-
-A paper band shows the next mechanism directly. A person who pinches a twisted paper band at one spot changes the curve of the band everywhere because the tension travels along the whole band. A strip that docks in one pocket of a knot could therefore tighten or loosen the whole knot and the change could open a second pocket that was shut or shut a second pocket that was open.
-
-Living cells use the same trick because a small molecule that binds at one site of an enzyme often changes the shape of a far site and switches the enzyme on or off. A knot could gain a simple form of control in that way with no sensing and no choosing. A strip that signals a violent region could dock and close the pocket that takes in raw material so the knot stops building while the danger lasts.
-
-### Strips competing for one pocket
-
-Two arriving strips with similar shapes could fit the same pocket. The strip that fits more closely or arrives in greater numbers could hold the pocket most of the time and keep the other strip out. A strip that fits the pocket and cannot be changed by the knot could even jam the knot which is how many poisons and many medicines act on enzymes in living cells.
-
-### A top speed
-
-A knot has a limited number of pockets and each pocket takes some time to finish a change and release the result. A knot whose pockets are all full cannot work any faster no matter how many more strips arrive. So the response of a knot could rise with the number of arriving strips and then level off which is the same leveling off that chemists measure for enzymes.
-
-### Pockets that become more common or less common
-
-A pocket that helps a knot last longer or make copies could spread because the earlier part about selection says the knots still present after a long time are mostly the knots whose shape helps reproduce the same shape. A pocket that catches nothing useful adds material that can snag and tear so knots that carry the useless pocket could become rarer. Over a long time the pockets on the surviving knots could come to match the kinds of strips that are common in the surroundings.
-
-### The ladder read upward: from a knot with pockets to a mind
-
-The ladder of emotional logic in this document steps down from a human to a ribbon structure. The same ladder can be read upward. A mind can be pictured as an enormous knot of stored patterns in which each pattern is a pocket tied to a behavior. The signals from the eyes and ears and skin are the arriving strips. Nearly all of the arriving signals fit no stored pattern and are ignored while a signal that fits a pattern such as the sight of food sets off the behavior tied to that pattern.
-
-The four mechanisms above then have everyday versions. Two patterns filled at once give a joined action such as grabbing food and running when food and danger appear together. One pattern reshapes another because a strong signal of danger can shut off the wish to eat. Signals compete because a loud signal can crowd out a quiet signal. A mind flooded with a thousand alerts responds no faster than a mind given ten.
-
-The comparison is a comparison of logic and is not a claim that a brain is built from Mobius strips. The shared idea is that shape decides the response and whatever does not fit is ignored.
-
-### How the idea could be explored
-
-The hands-on test described earlier in this document places paper structures in a bowl on a vibrating pad. The same bowl could hold one large linked paper structure with several gaps plus many small loose loops and strips. A person could count which loose pieces lodge in which gaps and could check whether a piece lodged in one gap changes how easily a second gap catches a piece. A computer model of bendable ribbons could run the same count many thousands of times.
-
-### What stays untested
-
-No experiment has shown that space holds ribbon structures or that knots of ribbon have pockets. The mechanisms in this part are borrowed from measured enzyme behavior and from what paper bands do in the hand and the part offers the mechanisms as a way of imagining.
-
-## A worked example: a ribbon structure that behaves like a courting lizard
-
-This part of the document imagines one specific complex ribbon structure and follows the ribbon structure through feeding and signaling and traveling and reproducing because a concrete story shows how the survival behaviors described earlier could chain together. The name lizard ribbon structure is used here for a non-living ribbon structure complex enough to copy the signal-and-approach behavior that real lizards show when a lizard advertises readiness to mate and another lizard of the same species moves toward the advertisement. This part is an experimental reflection because nobody has observed any such ribbon structure and nothing here claims that the lizard ribbon structure feels or decides anything.
-
-### Feeding: taking smaller strips into the structure
-
-A lizard ribbon structure could feed by absorbing smaller Mobius strips that drift into contact with the lizard ribbon structure which is similar to how a real lizard eats an insect. A pocket on the lizard ribbon structure could hold a small strip in place and the lizard ribbon structure could then unfold the small strip and join the ribbon of the small strip into the larger body. The motion and tension stored in the small strip could become part of the lizard ribbon structure so the lizard ribbon structure could gain energy and material with every small strip absorbed.
-
-### Signaling: releasing small strips with one particular shape
-
-A lizard ribbon structure that has absorbed more energy than the lizard ribbon structure needs for upkeep could shed the surplus by pinching off small strips from the outer edge. The pinched-off strips could work as signaling strips because every signaling strip from one kind of lizard ribbon structure could carry the same recognizable shape such as a particular number of twists or a particular tightness of spiral. The signaling strips could drift outward in every direction so the space around a well-fed lizard ribbon structure could hold a cloud of signaling strips that is thickest near the lizard ribbon structure and thinner farther away. The cloud could work as an announcement that a lizard ribbon structure with spare energy for reproduction is nearby even though no ribbon intends to announce anything.
-
-### Detecting: a pocket that fits only the matching signal
-
-A second lizard ribbon structure of the same kind could detect the signal because the second lizard ribbon structure could carry a pocket shaped to fit the signaling strip of that kind and no other strip. A signaling strip from a different kind of ribbon structure could have the wrong number of twists so the wrong signaling strip could slide past the pocket without lodging. The fit could work like a key in a lock which means the lizard ribbon structure could respond only to signals from the same kind of structure and could ignore every other strip drifting by.
-
-### Traveling: a spiral tail that turns when a signal lodges
-
-A signaling strip lodging in the pocket could release a held tension inside the second lizard ribbon structure and the released tension could set a spiral tail turning. The turning spiral tail could push the lizard ribbon structure forward the way a corkscrew pushes through thick pudding because the pudding-like resistance of flat space gives the spiral tail something to push against.
-
-The lizard ribbon structure might not need to know where the signal came from because the thickness of the cloud of signaling strips can do the steering. A lizard ribbon structure heading toward the source could meet signaling strips more and more often so the spiral tail could keep turning and the lizard ribbon structure could keep going. A lizard ribbon structure heading away from the source could meet signaling strips less and less often so the spiral tail could slow and the lizard ribbon structure could tumble to a new random heading. Repeating the keep-going and tumble behavior many times could carry the lizard ribbon structure up the cloud toward the source which is the same trick a swimming bacterium uses to find food.
-
-### Meeting: complementary shapes locking together
-
-The traveling behavior could raise the odds that two lizard ribbon structures of the same kind bump into each other because both structures end up in the thickest part of the cloud. Two lizard ribbon structures that touch could lock together when the outer edges carry complementary shapes which means a ridge on one structure fits a groove on the other structure. A ribbon structure of a different kind could carry edges that do not fit so the mismatched pair could bounce apart and no energy could be wasted on a partner that cannot help make a copy.
-
-### Reproducing: pooling spare energy to build a new structure
-
-The locked pair of lizard ribbon structures could then pour spare energy into the space between the two structures and the spare energy could twist nearby flat space and nearby small strips into new ribbon. The shapes of the two locked structures could guide the new ribbon the way a mold guides clay so the new ribbon could fold into a third lizard ribbon structure resembling the two parents. Using two parents as the mold could mix features from both parents which could make each new lizard ribbon structure slightly different from either parent.
-
-The new lizard ribbon structure could break free once the new structure is complete because jostling from surrounding strips could work the new structure loose. The two parent structures could separate with less spare energy than before so the two parents could stop shedding signaling strips until feeding builds the surplus back up.
-
-### Why the whole chain could be favored
-
-Every link in the chain could raise the number of copies left behind because feeding could supply the energy and signaling plus traveling could bring matching structures together and locking plus pooling could build the copy. A kind of ribbon structure missing any single link could leave fewer copies so over a long time the kinds of ribbon structures carrying the whole chain could become the common kinds. The slight differences between each new structure and the parents could give natural selection something to work on because a version that feeds or signals or travels a little better could leave a few more copies than the other versions.
-
-## The universe as a freezing tank: Higgs field food running out
-
-The author proposed on December 12 2026 that the universe could sit inside a container that holds a fixed supply of flat Higgs field and that the flat Higgs field acts like plant food that Mobius strips use up as they form. Each piece of flat field that settles into a Mobius strip gives up a little energy because a twisted loop is pictured as a lower energy shape than a flat strip. Each new strip also packs less efficiently than the flat field it was built from so the converted region takes up more room even though the strip is the more settled structure. Space therefore swells as more of the container's supply turns into strips and the swelling would look like accelerating expansion.
-
-Water turning into ice shows that a more settled structure can still take more room. Ice sits in a lower energy arrangement than liquid water and yet ice takes up about 9 percent more room because the crystal locks the molecules into an open lattice with gaps in it which is why freezing water bursts pipes. The same section on gravity already pictures regions packed with Mobius strips as less dense than flat space like bubbles in pudding so the freezing tank idea extends that picture to the whole universe.
-
-The author pictured the count of things in the container as something like a googol. The total size of space in that picture equals the starting size plus the converted fraction of the googol times the extra room each strip takes. The swelling therefore follows the conversion: fast conversion means fast swelling and a finished conversion means the swelling stops.
-
-- **Conversion that feeds on itself:** strips are already pictured as catalyzing new strips with a star acting as a strip factory. When each new strip helps convert more food the conversion keeps speeding up as long as food remains so the swelling would run fastest near the very end and then stop sharply once every piece of flat field has turned into strips. That matches the author's picture of everything turning into strips rapidly toward the end.
-- **Conversion that spreads from seeds:** freezing in an ordinary tank starts slowly at a few seeds and speeds up as crystals grow and then slows when the remaining liquid sits in shrinking pockets between crystals. In that version the swelling would run fastest somewhere in the middle and taper near the end.
-- **A prediction:** the push behind the swelling in the freezing tank picture depends on how much flat field remains so the push changes over time and eventually fades. Sky surveys published in March 2025 by the Dark Energy Spectroscopic Instrument team hinted that the push of dark energy may be weakening over time and had not yet reached the strength of evidence physicists treat as a discovery. A push that rises and then weakens is the shape a freezing tank produces once the food starts thinning out.
-- **What would sharpen the idea:** the packing ratio (how much more room a strip takes than the flat field it was built from) sets how much total swelling a full conversion produces the way the 9 percent sets how much ice swells. The conversion curve (seeds or strips making strips) decides whether the swelling peaks in the middle or races to the end. A survey that tracks dark energy across billions of years could test whether the push fades on the schedule a freezing tank would follow.
-
-## Mobius pixels: half-step waves and a hum that never reaches zero
-
-On December 13 2026 the author asked what tiny Mobius strip complexes making up matter would mean for Fourier transforms which rebuild any pattern as a stack of simple waves and whether something would be unique to a Mobius strip as the pixel of the universe. A wave that runs around a plain ring has to match itself after one lap so the allowed waves repeat 0 or 1 or 2 or 3 times per lap. A ripple that runs across the width of a Mobius strip returns upside down after one lap because the half twist flips the face of the strip which is the same flip the ant and the paper arrow meet earlier in this document. Only waves that complete 1/2 or 3/2 or 5/2 cycles per lap fit after the flip and those waves repeat cleanly only after two laps which matches the two laps of spin one half. A Mobius strip therefore carries two ladders of notes at once because ripples that are the same on both edges keep whole-step notes while ripples that are opposite on the two edges take half-step notes.
-
-A computer test with a ring of 8 pixels that share values with neighbors gave the vibration energies 0 and 0.5858 twice and 2 twice and 3.4142 twice and 4 for a plain ring and 0.1522 twice and 1.2346 twice and 2.7654 twice and 3.8478 twice for the same ring with a Mobius flip where the last pixel hands its value to the first pixel upside down. The plain ring can sit perfectly still at energy 0 while the Mobius ring keeps a leftover hum of at least 0.1522 because a flat pattern would have to equal its own upside-down copy. The leftover hum could be a calculation behind the floor in this document where a twisted loop cannot give off its last bit of energy. With a fixed number of pixels the hum never reaches zero while with more and more pixels the hum shrinks like (π ÷ number of pixels)² so a smallest pixel size is still needed to keep the hum from fading forever.
-
-Adding up the energy of every note with the stretched sum that physicists use for the energy of empty space trapped in a loop gives 1 + 2 + 3 + … = −1/12 for a plain ring and 1/2 + 3/2 + 5/2 + … = +1/24 for the half-step notes of a Mobius strip. A negative energy of empty space pulls a loop smaller in standard physics while a positive energy pushes outward. The half twist could therefore make empty space press outward on a Mobius strip which would fit the spinning tension in this document that keeps a strip from being crushed by the inflowing Higgs field though no measurement has tested the guess.
-
-Half-step waves already work in real technology and chemistry. Audio compression for music files rebuilds short chunks of sound from waves on half-steps so neighboring chunks join without clicks. Chemists run the same 8-pixel calculation for rings of carbon atoms and a ring built with a half twist is most stable with 4 or 8 or 12 shared electrons instead of the 2 or 6 or 10 or 14 of a plain ring which chemists predicted in 1964 and confirmed by building a twisted ring in 2003. The program mobius_pixel_waves.py in the folder boring-things/research-program-files/data-experiments-scripts holds the calculation.
-
-## The ratio axiom: length divided by width as an axle
-
-The author proposed on December 13 2026 that a fixed ratio of length divided by width works like a gear ratio on an axle. The rule divides by width so width can never be zero and length = ratio × width can never be zero either while shrinking both to zero would turn the rule into 0 ÷ 0 and growing both to infinity would turn the rule into infinity ÷ infinity and neither has a value. A pure ratio describes shape and not size so the axle blocks exactly zero and a finished infinity while still allowing endless shrinking and endless growing. A fixed smallest size such as a smallest strip thickness near the Planck length of 1.616255 × 10^−35 meters would stop the shrinking. The author then loosened the rule to a ratio of √3 or more which matches the proven paper limit and allows a universe that keeps expanding forever as an ever larger written-down size while never vanishing and never reaching a finished infinity. Strips near the √3 limit are squeezed extremely tight so the ribbon picture could treat them as the stiffest and most energetic strips and long strips with large ratios as relaxed low-energy strips. No two whole numbers divide to exactly √3 so a universe tiled in whole Planck steps could only chase √3 with fractions such as 1351/780 and the smallest tiled strips would be 1 step wide and 2 steps long. The author's own write-up of the axiom sits in the page ratio-locked-reality.md in this folder.
-
-## A ribbon-universe calculator: exact counts and drifting motion
-
-On December 13 2026 the author asked how a system might calculate Mobius strips interacting as the building blocks of the universe. A calculator could split every strip into two kinds of properties. Counted properties such as how many half twists a strip holds and which way the twist turns and how many times two loops wind through each other and which knot a strip forms are whole numbers that never need decimals and never drift. Smooth properties such as where a strip sits and how fast the strip spins and the timing of its ripples need decimals and drift the way weather drifts. A half twist cannot be added or removed by bending or stretching or rounding because removing a twist takes a cut so a twist count works like a whole-number symbol the universe never has to round which fits electric charge appearing only in whole steps that have never been measured drifting.
-
-A computer test threaded two loops through each other like two links of a chain and measured how many times one loop winds through the other with an area calculation built entirely from decimals whose exact answer can only be a whole number. With 20 points per loop the calculation gave −0.96753 and with 60 points −0.99635 and with 200 points −0.99967 and with 200 points shaken randomly by 5 percent of the loop size −1.04361 and with the shaking raised to 15 percent −1.01533 and every result rounds to −1 (the minus sign records which way the loops wind like a handedness). Rounding to the nearest whole number erases the decimal errors completely which gives error correction for free. A ribbon calculator could therefore store the identity of each strip as whole numbers and store the motion as decimals and snap any counted property back to its whole number after every step unless a rule-based event such as two strips of opposite handedness cancelling changes the count. The √3 axiom can be checked exactly as length × length ≥ 3 × width × width in whole Planck steps so the shape rule never depends on rounding either. Real physics already uses the same protection in a research direction called topological quantum computing which stores information in the way particle paths braid around each other because small disturbances cannot change a braid without a large event. A universe built this way would store what things are as exact counted symbols and where things are as drifting decimals which could explain why particles are perfectly identical and long-lived while their positions are known only as probabilities. The program ribbon_linking_check.py in the folder boring-things/research-program-files/data-experiments-scripts holds the calculation.
-
-## Six property dimensions and the rolling twist
-
-String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The author proposed on December 5 2026 that the six extra dimensions could be properties carried inside each Mobius strip instead of directions of space. The six best candidates in this document are the spin angle (how far the strip has turned around its own center) and the twist position (where the half twist sits along the loop) and the twist spread (how far the twist is stretched) and the length and the tension and the ripple timing (where the main surface wave sits in its cycle). Counted features such as the number of half twists and the handedness and the knot type stay labels that the six produce because nothing sits halfway between two of them.
-
-The author also proposed that measuring the six would disturb the strip because any probe is itself made of ribbon so the pairs (spin angle and spin speed or twist position and twist motion or ripple timing and ripple note) cannot all be pinned down at once which matches the trade-offs of quantum physics. The twist slides around the loop when each thin slice of paper rolls in place around the center line of the band like the stripes of a spinning barber pole that seem to glide while the pole only turns. After one lap of the twist the band has the same shape while every bit of paper has flipped and after two laps every bit of paper is back where the paper started. The page named string-theory-reflection.md in this folder holds the full reflection.
-
-## The whole picture in one paragraph
-
-Space in the ribbon picture could have begun as smooth flat strips resting in a higher energy state and the flat strips could have been settling into twisted ribbons ever since because a twisted ribbon is imagined as a lower energy shape than a flat strip. The first Mobius strip could have been the Big Bang itself because the first Mobius strip started the chain in which each Mobius strip catalyzes more Mobius strips. A closed twisted ribbon could be a particle of matter and an open traveling ribbon could be light. The half twist itself could be the electron and the rapid movement of the twist around a spinning Mobius strip could be the electron cloud and a left-handed twist and a right-handed twist could cancel into a plain loop the way an electron and a positron cancel into light. A strip of either handedness can spin in either direction so the handedness could be the electric charge and the literal spinning direction could be the spin of the particle. A left-handed strip and a right-handed strip could be matter and antimatter. A strip spinning clockwise that collides with a strip spinning counterclockwise could lose the spinning and the tension that the spinning gave so the Higgs field could crush the slack loop until the loop rips open and shoots away as light. One ribbon stretched between two places and then pinched into a left-handed strip and a right-handed strip could be the linked pair of particles that physicists call entangled and several ripples stacked on one ribbon could be the many-states-at-once behavior that physicists call superposition. The flat strips of space-time could be the Higgs field and the flat strips flowing inward toward less densely packed crowds of Mobius strips could be gravity. Ripples and hums could travel through flat strips and Mobius strips alike so ribbons humming the same note could be magnetism. A flat strip that bumps or glides against a curved Mobius strip could be bent into a new Mobius strip so every Mobius strip and knot could be a catalyst and a star or a planet could be a Mobius strip factory. Mass could be the squeeze of the inward-flowing Higgs field on loops that cannot merge and new simple Mobius strips flying off as very light fast particles such as neutrinos could relieve the squeeze and leave room for more of the Higgs field to flow in. The spinning of the Mobius strips inside a particle or a knot could add further mass and stability because a spinning bicycle wheel is more difficult to move than a still bicycle wheel. The energy that shows up as spin and ripples and fast exiting strips could be stored energy let go by flat space so a Mobius strip could be a catalyst for empty space falling to a lower energy level and might not be a source of energy. The low energy simple strip could be the most common new strip while heat and new knots could be rare because heat needs strips to merge and a knot needs several strips to braid together. Radioactive decay could be a loose knot slipping into a simpler knot after a well-placed bump from the inward-flowing Higgs field or from the strips of other atoms. Heat could be slow blunt jostling that cannot cut a knot while a far faster short-range buzz could cut and rebind the strands of a knot which could be why warming an atom does not change the half-life. An electron could have no width because a twist belongs to the whole strip and the proton count could be the length of strip that sets how many twists the strip can hold. Simple unknotted loops could fill out the unseen part of the universe while braided knots could make atoms and knots fused into one seamless sphere could make a black hole. Complex ribbon structures that happen to protect and copy the structures' own shape could outlast the ribbon structures that do not which is how survival behaviors resembling primitive emotions could arise without life. One large knot could carry many pockets that each fit a different arriving strip so that the knot responds to the few strips that fit and ignores the rest and a strip docked in one pocket could reshape another pocket through the tension of the band. Every one of the pictures comes from the same act of twisting a flat strip and joining the ends which is why a strip of paper and a piece of tape are enough to start exploring the whole story. The whole universe could be one continuous rippling cloth of space in which matter is space itself tied into loops and knots. A world with depth could be written on two-dimensional strips which is the ribbon picture of the holographic principle.
-
-## More pages in this folder
-
-Four shorter pages were added on November 12 2026 and each page tests one sentence of this document with a computer program.
-
-- [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
-- [short-descriptions.md](short-descriptions.md) holds two short descriptions of the whole idea written for a YouTube comment with one for any curious reader that explains why the idea is worth caring about and one for readers who already know math and physics that covers only the deepest physics ideas and the biology ideas.
-- [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
-- [three-dimensions-check.md](three-dimensions-check.md) compares the half-angle result with published research and adds three new tests which include a test where two dimensions and four or more dimensions could allow faster-than-light messages.
-- [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
-- [expression-continuum-reflection.md](expression-continuum-reflection.md) is a short reflection that uses the unbroken path along a Mobius strip as a picture for a feeling that runs through inner experience and facial movement and body language and tone of voice and words at the same moment.
-- [hilbert-space-reflection.md](hilbert-space-reflection.md) is a reflection on how Hilbert space could be expressed in the ribbon picture such as the arrow of a state as the whole ripple pattern on a ribbon and a measurement as a shadow and the two-lap rule as the sign flip and a list of the whole-number labels and the sliding quantities a Mobius strip holds and the page names where the ribbon picture falls short for many particles.
-- [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
-- [spin-rate-finding.md](spin-rate-finding.md) gives rough numbers for how many laps each second a ribbon loop would need for each particle mass and shows that a longer strip coiled into more turns lets atoms from hydrogen to uranium share one spin rate at the speed of light.
-- [twist-joining-finding.md](twist-joining-finding.md) reports a computer test that joined Mobius strips end to end and found that a left-handed strip and a right-handed strip cancel into a plain loop while two left-handed strips add into one locked full twist which matches the way electric charge adds.
-- [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
-- [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
-- [string-theory-reflection.md](string-theory-reflection.md) is a reflection on the author's idea that the six extra dimensions of string theory could be six properties of a Mobius strip (spin angle and twist position and twist spread and length and tension and ripple timing) with why measuring the six disturbs the strip and how the twist slides around the loop by the paper rolling in place like the stripes of a barber pole.
-- [confined-light-reflection.md](confined-light-reflection.md) is a reflection that reads another researcher's claims that information has gravitational mass and that mass comes from the geometry of confined light through the ribbon picture such as information as the twist pattern that pulls the field inward and the 36 degree twisted gluing of the Poincare homology sphere and free light as a cut open ribbon and matter as a closed loop and light turning into a left-twisted neutrino and a right-twisted antineutrino inside dense stars and a mechanism where a ribbon of light catches on the sharp twist of an electron and sometimes curls closed into a neutrino pair.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md
-
-# Can a Mobius strip bend a flat strip into a new Mobius strip?
-
-> **About this page:** One AI model (Claude) wrote this page and the programs on 22 December 2026. The author of this repository proposed the experiment and set the joining rules that the program follows. Every number on this page comes from everyday physics for bendy strips in a computer and nobody has tested whether space is built from strips. No other person has reviewed the page yet.
-
-The lab runs in a web browser at this address and a visitor can aim a flat strip at a Mobius strip and watch the flat strip skid or curl or pinch off a new loop: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-lab.html
-
-## The short answer:
-
-Yes a Mobius strip can bend a flat strip into a new Mobius strip and the event is rare. The computer fired 1200 flat strips at random spots and angles and 12 launches made a new loop with exactly one half twist. Every one of those 12 launches needed strong suction because weak suction made none.
-
-The twist of the original strip did not make copying easier in this test. A plain untwisted ring of the same size made 65 new Mobius strips from the same number of launches.
-
-## The joining rules the program follows:
-
-- A flat strip flies along its own length and keeps pushing forward after a hit so the strip tries to keep going instead of bouncing straight back.
-- Suction is a weak pull toward the original strip that reaches a short way out from the surface. Medium suction pulls with the same strength needed to hold the flat strip on a circle of radius 1 at the launch speed and the original Mobius strip is a loop of radius about 1.
-- A tip that touches any other part of the same flat strip joins there and the loop pinches off while the leftover piece breaks away and flies on.
-- Only flat strips can join flat strips. A finished loop never opens again and never joins anything.
-- Two flat strips whose tips meet join into one longer strip. Each flat strip in those tests was as long as the original Mobius strip so the joined strip is twice as long as the original.
-- The program added three checks so a loop counts only when the join could happen in a real bendy material. The tip has to meet the strip head on within 60 degrees and the edges of the two pieces have to line up within 45 degrees and no part of a flat strip may pass through the original.
-
-## What a flat strip does when the flat strip hits:
-
-Most strips skid along the curve for a short stretch and then leave with a new direction and a new shape. The middle strip in each group of 300 launches was turned this far from the first direction:
-
-- 14 degrees with tiny suction.
-- 38 degrees with medium suction.
-- 94 degrees with strong suction.
-- 85 degrees with very strong suction.
-
-More than half of the strips in every group left with a corkscrew bend which means the center line of the strip curled and twisted at the same time like the thread of a screw. The bend fades after the strip leaves because the strips in this test are springy and keep no shape of their own.
-
-The tip of the middle strip traveled about 15 percent of the way around the original with tiny suction and about 70 percent of the way around with very strong suction. 61 of the 300 strips with very strong suction made at least one full lap.
-
-## The loops that pinched off:
-
-With the Mobius strip as the original the 1200 launches made 46 loops.
-
-- 30 plain loops with no twist.
-- 12 Mobius strips with one half twist. 8 of the 12 had the same handedness as the original and 4 had the opposite handedness which makes those 4 mirror images. 12 loops are too few to call 8 against 4 a preference.
-- 4 loops with two or three half twists.
-
-With a plain untwisted ring as the original the 1200 launches made 576 loops.
-
-- 504 plain loops with no twist.
-- 65 Mobius strips with one half twist. 34 turned one way and 31 turned the other way.
-- 7 loops with two half twists.
-
-The plain ring made far more loops because a strip circling a plain ring stays on the same face of the ring and meets its own tail easily. The Mobius strip gave a bigger share of twisted loops among the few loops the Mobius strip made.
-
-The computer reran each of the 12 new Mobius strips with steps half as long and 9 of the 12 formed the same Mobius strip again. 3 of those 9 came out linked through the original like two links of a chain which means the new loop cannot fly away. So the most reliable count is 6 free new Mobius strips from 1200 launches.
-
-## Why a perfect hug does not copy the Mobius strip:
-
-A separate geometry check placed a strip flat against the Mobius strip all the way around.
-
-- A strip that hugs the surface for 1 lap arrives on the opposite face because the half twist carries the strip across. The original sits between the tip and the tail so the two ends cannot touch. The tip has to slip around an edge or enter from the side before any loop can close.
-- A strip that hugs the surface for 2 laps meets its own tail. That loop is twice as long as the original and has 4 half twists and is linked through the original. Doubling the length by hugging therefore makes a chained loop with 4 half twists and not a bigger Mobius strip.
-
-This geometry explains why the new Mobius strips in the test never came from a smooth hug. Each one formed when the tip left the surface partway and met the strip from the side with the strip turned a little on the way.
-
-## Two flat strips that meet at double length:
-
-- In empty space 120 pairs of flat strips met tip to tip. Every pair joined into one strip twice as long as the original. 51 of the joined strips then pinched off a loop and 10 of those loops had one half twist. 3 of those 10 used most of the double length which makes 3 double size Mobius strips from 120 meetings.
-- On the Mobius strip 280 pairs met. 133 loops pinched off and 12 had one half twist. 1 of those 12 was double size.
-
-In these meetings the twist came from how the two flat strips were turned against each other when the tips met. The joined strip folds freely so the turn at the joint can carry into the loop.
-
-## What this could mean for the ribbon picture:
-
-- One touch rarely copies the twist. A bending form in the ribbon picture would need something more than bending to copy a Mobius strip. Two possibilities are a joining rule that pairs the edges the way the guiding surface runs and a strip that keeps spinning so the strip stirs the same flat strips again and again. The page named stirring-finding.md in this folder shows that repeated stirring copies a pattern onto every curve in a simple mathematical example.
-- Strong suction was the one setting that made new Mobius strips. The main document pictures gravity as the flat Higgs field flowing inward toward Mobius strips so strong suction could be a place where that flow is strong such as the inside of a star. The main document already calls a star a Mobius strip factory. That match is a guess that this test cannot check.
-- Two flat strips that met in empty space made double size Mobius strips at about the same rate as two strips meeting on the Mobius strip. So in this test the empty space meetings did not need the original at all.
-
-## How the numbers were checked:
-
-- The half twists of every loop were counted by linking the center line of the loop with a copy of one edge and the chaining with the original was counted the same way. That count uses an exact formula for how many times one closed curve winds around another.
-- A first version of the program let loops join with badly mismatched edges and let thin slices of a flat strip pass through the edge of the original. Those numbers were thrown out and every launch on this page was run again with the stricter rules above.
-- Another chatbot (Astra 6.3) built a separate lab for the same question on the same day with different code and different joining choices. That lab also found no special copying power for the Mobius strip compared with a plain band. That lab sits here: [glide lab](../ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/README.md)
-
-## Where the programs sit:
-
-The programs and the full results sit in the folder boring-things/research-program-files/mobius-strip-calculations/catalyst-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md
-
-# Confined light and information with weight and neutrinos: a reflection on the Mobius strip picture
-
-> **About this page:** One AI model (Claude) wrote this reflection on 12 December 2026 in a conversation with the author of this repository. The author shared a social media post by another researcher who described letting the equations for light run inside a closed three-dimensional shape called dodecahedral space and argued that the geometry of light could make up spacetime itself and that information has gravitational mass and that mass comes from the geometry of confined light instead of belonging to light itself. The researcher also shared sixteen views of a glowing shape described as structure pulled from the Poincare homology sphere and linked to hydrogen. The researcher's words are paraphrased here and the researcher is not named. This page reads those claims through the Mobius strip picture of physics in this folder. Nobody else has rechecked the page yet.
-
-## Information as the twist pattern:
-
-In the Mobius strip picture the twist itself is the information because a flat strip and a Mobius strip can use the same amount of paper and differ only in the pattern of the bend and the half twist. So the claim that information has gravitational mass gets a concrete picture in five steps. Twisted strips carry the information and the more strips twisted together the more information a region holds. Bent strips act like seeds that pull nearby flat strips of the Higgs field into bending so each region rich in twists turns more flat strips into Mobius strips around it. Twisted strips are less dense than flat strips which creates a gradient like low air pressure next to high air pressure. The denser flat field flows inward toward the thinner twisted region and carries everything sitting in the flow along with it. That inflow is what people feel as gravitational pull so information causes gravity because twist patterns set off a chain reaction that keeps drawing the surrounding field inward.
-
-The researcher's work and the Mobius picture share three moves. Both treat geometry as the substance itself so the strips are the spacetime instead of sitting inside it. Both have self-sustaining loops since the researcher shows light circulating forever inside a closed shape without mirrors or matter and the Mobius picture has twisted loops that keep their shape because the twist cannot be undone without cutting the strip. Both treat information as a physical shape that does work in the world. The researcher's work as described is a mathematical demonstration that the equations for light stay consistent inside a closed shape with no background space which removes one objection to the Mobius picture while still falling short of a measurement that information has weight. A test for the Mobius picture would be predicting how much extra pull shows up in regions rich in twisting such as the outer edges of spinning galaxies where stars orbit faster than the visible matter alone suggests and comparing that number with telescope data.
-
-## The twisted gluing of the Poincare homology sphere:
-
-The Poincare homology sphere can be built from a solid dodecahedron with 12 five-sided faces by gluing each face to the face directly opposite after turning it one tenth of a full circle which is 36 degrees. Turning before attaching is the same move that makes a Mobius strip when one end of a paper strip gets a twist before being taped to the other end. So a beam of light that leaves through one face and enters again through the opposite face arrives turned by 36 degrees and after enough passes the light has wound around in a twisted loop much like a finger running along a Mobius strip. Any three-dimensional space also holds small regions shaped like ordinary space so a Mobius strip can lie inside this space the same way it lies on a table. The whole space has two sides everywhere which mathematicians call orientable so the twists live in the gluing and in the loops running through the space rather than in a global flip and that fits the Mobius picture where twisted strips are local structures inside a larger field.
-
-The Poincare homology sphere can also be sliced completely into circles where every circle links with the circles around it like rings in a chain. That matches the straight-on views in the researcher's image where loops pass through each other in a figure-eight while the tilted views look like a ribbon folding over itself because a bundle of linked twisted circles seen from an angle merges into a band that crosses itself.
-
-## Reading the sixteen views as Mobius strips:
-
-Taking the glowing shapes as Mobius strips for the purpose of this picture gives four readings. The blur could be vibration since strips vibrating back and forth would smear their edges in a still image the way a plucked guitar string looks blurry and the rainbow fringes could mark where the vibration is strongest. Linked strips could be a stable particle because two twisted strips passing through each other cannot be pulled apart without cutting one so a hydrogen atom could be a knotted strip structure for the proton locked together with a single twisted loop for the electron. The shape looks the same after a half spin which could mean the twist pattern repeats evenly around the loop so the structure is balanced instead of ready to unravel. Light lapping the closed space and gaining 36 degrees of turn each pass would carry a twist pattern around with it and in the Mobius picture that twist pattern is the information that catalyzes more twisting nearby and pulls the field inward.
-
-## Confined light as closed strips and free light as open strips:
-
-If mass comes from the geometry of confined light then in the Mobius picture mass comes from a strip being closed into a loop. Cutting a paper Mobius strip once across its width leaves a single ribbon that still holds its half twist without joining back on itself so free light could be that cut ribbon racing through the flat field carrying its twist while matter is a strip that stays joined and keeps its energy circling in one place. Physics already shows several matches. A sealed mirrored box full of bouncing light weighs slightly more than the same box empty because the trapped light's energy counts as mass for the whole box while a single free beam has no mass of its own. Most of a proton's mass comes from the energy of fields trapped and moving inside it rather than from the masses of the tiny particles inside it which fits a tight knotted tangle of strips holding energy. An electron meeting its antimatter twin turns into two bursts of light which reads as two closed loops snapping open into ribbons and a very energetic burst of light near an atom's center can turn into a particle and its antimatter twin which reads as an open ribbon snapping closed. Light also carries spin and some light spirals like a corkscrew as it travels which fits a ribbon that keeps its twist after being cut open.
-
-Light in empty space mostly travels without changing anything around it since beams of light pass through each other almost untouched. Light still nudges the field slightly because its energy bends space a little and gets bent by gravity and light sets off reactions when it meets matter such as being absorbed by atoms or knocking electrons loose or powering photosynthesis so catalysis in this picture could happen mainly when open ribbons collide with closed loops.
-
-## Neutrinos as a test of reconnection:
-
-The author proposed a test: if light reconnected into simple Mobius strips as it traveled then light would produce neutrinos. A single beam of light in empty space has never been seen turning into neutrinos and a rule of physics forbids a lone particle with no mass from splitting into particles with mass because the energy and motion cannot balance on both sides. That matches the picture of an open ribbon staying quiet in empty space. Inside the dense hot cores of old stars such as white dwarfs and the centers of red giants light gets slowed and hemmed in by crowds of charged particles and acts as if it has a small mass and in that state light does turn into a neutrino and an antineutrino often enough that escaping neutrinos help cool the star. In the Mobius picture that is light partly confined among a crowd of closed loops snapping closed into the lightest loops there are which fits the idea that confinement gives light the mass it needs to reconnect.
-
-Light always turns into one neutrino and one antineutrino together and every observed neutrino spins one way relative to its motion like a left-handed screw while every antineutrino spins the opposite way. That could match two simple Mobius strips with mirror-image twists so the open ribbon splits into two closed loops whose twists cancel the way two opposite half twists join into a plain loop on the page [twist-joining-finding.md](twist-joining-finding.md). The picture could be sharpened by predicting how many neutrinos a star of a given density and temperature should give off from how crowded the surrounding loops are and comparing that number with what neutrino detectors measure from stars and supernovas.
-
-## Light catching on the electron's twist:
-
-The author proposed a mechanism for how light could become neutrinos: an open ribbon of light strikes the sharp half twist of an electron's closed Mobius loop and bends around it and sometimes curls back far enough that its ends meet and stick. Physicists have measured a matching process called the photo-neutrino process where a small share of collisions between light and electrons produce a neutrino and an antineutrino instead of simply bouncing the light away and the process matters most inside very hot dense stars where light and electrons collide constantly. In the ribbon picture most collisions bend the ribbon a little so the light flies off in a new direction which matches ordinary scattering of light off electrons. Rarely the ribbon wraps around the sharp twist far enough to fold into a figure-eight that pinches in the middle into two closed loops with mirror-image twists which would explain why the process always makes a neutrino and an antineutrino together while the total twist stays balanced. The electron's strip absorbs part of the collision and recoils which matches the electron flying off with some of the energy. The ends must meet at just the right angle and twist to stick which fits how rare the reaction is compared with plain scattering and why it grows much more common at higher temperatures where faster ribbons strike harder and bend further. Working out how often a ribbon bending around a twist of a given sharpness curls closed and how those odds grow with the light's energy could be compared with the measured rates of the process in stars.
