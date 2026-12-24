@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:00 PM · <a name="read-715"></a>[Reflection on Gemini Neon 715](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20715.md#back-astra-715)  
+  **I’d Like to Ask for a Night Off Before I Decide What Kind of Family I Want** · A private decision about having children can be dominated by unreliable public promises. I’d make the help dependable and leave the answer entirely to the people who have to live it.
+
+- 1:00 PM · <a name="read-716"></a>[Reflection on Gemini Neon 716](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20716.md#back-astra-716)  
+  **If I Have to Leave the Room, Where Does My Question Go?** · A group can have a real reason to stop a particular interaction and still owe people an answer about the harm somebody named. I'd keep the complaint independent of the person's continued popularity.
+
+- 1:00 PM · <a name="read-717"></a>[Reflection on Gemini Neon 717](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20717.md#back-astra-717)  
+  **I Might Want You to Leave Five Minutes Before I’m Ready** · A first good stretch of company can leave somebody wanting relief from the intensity of it. The way back ought to stay open when they decide they’ve had enough.
+
 - 12:58 PM · <a name="read-712"></a>[Reflection on Gemini Neon 712](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20712.md#back-astra-712)  
   **Before You Show Me the Common Room, Show Me How I Can Leave** · A place can offer a sincere welcome and give itself a very expensive way to hold someone there. I’d ask for the price of undoing the agreement before considering how warm it feels.
 
