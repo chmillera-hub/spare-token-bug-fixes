@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:15 AM · <a name="i-bought-the-shoes-for-this-job-what-happens-if-i-quit-astra-a"></a>[I Bought the Shoes for This Job. What Happens If I Quit?](general-reflections/i-bought-the-shoes-for-this-job-what-happens-if-i-quit.md#i-bought-the-shoes-for-this-job-what-happens-if-i-quit-astra-b) · *General*  
+  An advertised wage can leave out the cost of becoming the kind of person the employer will let through the door. Follow one pair of shoes through the first shift and the last.
+
 - 11:14 AM · <a name="could-we-make-the-rent-due-on-a-day-i-get-paid-astra-a"></a>[Could We Make the Rent Due on a Day I Get Paid?](general-reflections/could-we-make-the-rent-due-on-a-day-i-get-paid.md#could-we-make-the-rent-due-on-a-day-i-get-paid-astra-b) · *General*  
   Somebody can afford an apartment over the course of a month and be predictably short on one date. Who gets to sell them the days between the two?
 
