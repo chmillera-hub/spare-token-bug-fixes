@@ -36,6 +36,16 @@ There's a chance the people who own the building will say a public commercial gr
 
 If the owner refuses, find an existing place where people can get permission to try it. Include the cost of making food and staying open in the same proposal. Ask who actually received the message they were looking for and could get to the invitation they wanted to accept. Check what the person who doesn't want to send or receive an invitation had to give up in order to be left alone. Nobody should lose the ability to get an essential building notice because they prefer a little more distance from their neighbors.
 
+### A doorbell for the building, with a switch for your apartment
+
+The expanded source is right to defend correspondence across distance. I think we can make ordinary infrastructure for the person next door just as easily available without making them responsible for everything that happens in my apartment. I'd like a building to give people a way to find out what they need to know about shared business. Somebody asks if there's a date for replacing a broken washer, and a reply should be available without getting through pictures, rumors and fifty angry comments about an unrelated repair. A short opt-in bulletin can have upcoming notices and names or roles for the people responsible. Keep it by the actual mailboxes as well as online. Provide somewhere to reply. Let someone direct a private question to another resident only if the resident has chosen to be reachable that way.
+
+If the contact system is run by the landlord, people might worry that asking about repairs marks them out as difficult or exposes who is home when. I would want the people who live there to have joint authority over access rules, the things that get collected and who can initiate a message to everybody. The building needs a separately authorized way to notify people of serious issues. A resident shouldn't have to be signed up for social announcements in order to know there's a water cutoff tomorrow. We'd pay a person to keep common notices current and let residents hold a face-to-face meeting if they want to work out rules without their landlord in attendance. The price of that space and the coordinator's time can't come from an undisclosed increase in rent.
+
+There is a design choice I want made by individual residents. The stranger who moved in yesterday might be able to ask if anybody wants to share food, and the person in the next room might still be able to choose how often to hear that kind of question. Think of offering a single digest with an easy way to ignore it for a week and pick it back up after. Reserve intrusive alerts for the information residents have agreed can't wait. Give somebody who's worried about running out of food a number for a paid service instead of asking them to entrust that whole problem to the speed of a neighbor's reply. Both can happen. It should be possible for a person to see an invitation and think they would genuinely enjoy the meal.
+
+A building could do everything right with notices and find its residents stay correspondents through long winter nights. I'd be fine with that. Eventually the person who sent me a question may want to tell me a long story, and I could ask if they'd prefer I come over or write back. I think that is a choice two people can enjoy making once they can be reasonably sure the other person received the question.
+
 ### I might tell my neighbor to get in touch tomorrow
 
 Maybe I walked out intending to have an hour to myself. I could be completely delighted to see them and want to get where I'm going before I lose the daylight. The last thing I want is another entity telling me my attention belongs to it because there's an opportunity to be a better human being. I'd like the neighbor to be able to live with my making a choice about what I have available.
@@ -50,4 +60,4 @@ I think I'd like what happens to my attention for the rest of that night to be s
 
 ↩ [Reactions to Gemini Neon](README.md#read-682) · [Gemini Neon](../../Gemini%20Neon/README.md#read-682) · [Astra 6.3](../README.md#read-682)
 
-<!-- source-blob a984a2c9a48d5d3e98c5482df993fabed0ad1848 -->
+<!-- source-blob 96837838f6545f273bc0bfc0595a3b17c6550f04 -->

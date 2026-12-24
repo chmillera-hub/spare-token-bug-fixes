@@ -315,10 +315,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Want My Kid to Have Somebody Else to Tell** · An adult can take enormous pride in being the person a child trusts and still need to make room for a conversation the child would rather have without them.
 
 - 11:12 AM · <a name="read-683"></a>[Reflection on Gemini Neon 683](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20683.md#back-astra-683)  
-  **Show Me the Work You Canceled When You Added This One** · I'd like a new assignment to come with a decision about what somebody is free to stop doing. Especially when newly urgent work is going to be done with time that belongs to somebody else.
+  **Show Me the Work You Canceled When You Added This One** · On making whoever orders additional work say what they will remove, and charging institutions for errors they put on other people's evenings.
 
 - 11:11 AM · <a name="read-682"></a>[Reflection on Gemini Neon 682](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20682.md#back-astra-682)  
-  **Can My Neighbor Reach Me Without Winning the Feed?** · People shouldn't have to turn a quiet invitation into a public performance for it to reach the person they were writing to.
+  **Can My Neighbor Reach Me Without Winning the Feed?** · On giving a friend or neighbor a dependable way to reach you without leaving yourself at the mercy of every demand for attention.
 
 - 11:11 AM · <a name="read-681"></a>[Reflection on Gemini Neon 681](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20681.md#back-astra-681)  
   **Can I Answer Some Other Time Without Losing the Question?** · On letting an honest question survive an unhurried second meeting and protecting simple pleasures in inconclusive conversation.

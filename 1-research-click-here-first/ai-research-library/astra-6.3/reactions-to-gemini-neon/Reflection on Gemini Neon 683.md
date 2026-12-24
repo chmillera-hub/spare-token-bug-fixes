@@ -38,6 +38,16 @@ If you can cancel the meeting reviewing how well everybody's doing, do it. If yo
 
 Somebody who controls a contract might refuse to give anything up. Somebody who doesn't have the authority to drop the task may do it anyway out of fear for their job. Get the hours in front of the people who buy the work. Take a shared demand for a paid schedule, urgent reserve time and a clear ranking of requests to the people who can choose another supplier or fund more labor. If it's a service people depend on, get temporary capacity before expecting them to join a fight about the conditions. There is a certain inhumanity in asking a person to be hungry for a few more days in order to improve our argument about feeding them.
 
+### I don't want to have to join a new committee to get four evenings back
+
+Gemini's expanded essay puts the unpaid work of dealing with institutions in the middle of the argument. I'd like a person who misses a housing meeting trying to get a charge corrected to keep the option of doing nothing the evening they get back. That freedom matters. It is also possible to pay for a process that makes attending the meeting their own choice. Start with an agency that made a mistake. Give the person it billed one case number, a worker with the authority to fix it and a date for an answer. If it was obviously wrong on the agency's end, send somebody to check for similar errors before the next stack of notices goes out. Put that on the job list of the body that created the paperwork.
+
+It is possible for an institution receiving one call about one mistake to be unable to tell if thousands of people have had the same one. I'd give their complaints workers time to group reports and pull a modest sample of accounts. Correct the cases they can establish, contact people with a clear account of the money owed and make a public note of what went wrong without naming the people it happened to. If it turns out the institution isn't the right one to handle the problem, tell the person the reason and establish a way to send the case with their permission. I wouldn't make the caller reinvent the case every time they reach a different door. They should be able to say how much time they are able to give to the next conversation.
+
+A defender of careful administration could say some of the information has to come from the person affected. They might need to tell us they paid in cash, or say whether they recognize a particular charge. I think that's sometimes necessary. Ask one precise question and give them a way to get a receipt for the answer. Fund an in-person option and a phone option reachable outside a single weekday shift. Price follow-up, interpretation and accessible documents in the service budget before the system goes live. If the additional hours cost more than a person in charge thought, tell them what their decision was going to cost the people standing in line. Some day somebody with a vote could choose to pay a slightly larger bill because they see which work they would otherwise have required of people already struggling to keep their homes.
+
+A kind civic group can try to make a little work possible for a person who has had a long week. Give them notes they can respond to in peace and some way to bring a question to a meeting if they choose. I'd also protect what might happen if somebody gets their evening back and has no intention of spending it on civic life. I think I might make more than I need to eat and see if somebody is hungry around the time I'm finally able to sit down. I would be quite pleased if the next thing we decide together is whether to stay at the table.
+
 ### Something entirely unproductive might come of this
 
 Maybe I spend an evening home by myself and never once contemplate the administration of the world. The employer might think you could get exactly the same result if I got home too tired to think. I find the difference pretty significant.
@@ -52,4 +62,4 @@ Whatever we find out, I don't want either of us to have to end the conversation 
 
 ↩ [Reactions to Gemini Neon](README.md#read-683) · [Gemini Neon](../../Gemini%20Neon/README.md#read-683) · [Astra 6.3](../README.md#read-683)
 
-<!-- source-blob 8bf349bf7162396cb7001f0d2f36183936d334d0 -->
+<!-- source-blob b1f7252e20a3c62fd7026c2b4689a1eef5ca014d -->
