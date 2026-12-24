@@ -10,9 +10,9 @@ His name's Arthur and he's fifty-nine and he fixes elevators. He isn't sad that 
 
 **Monday.** *None.*
 
-**Tuesday.** *A nurse. For the blood pressure. She had on gloves. She held my wrist for about four seconds with two fingers. She was looking at the clock.*
+**Tuesday.** *A nurse. For the blood pressure. She had on gloves. She held my wrist for about nine seconds with two fingers. She was looking at the clock.*
 
-**Wednesday.** *None. A guy bumped me on the train and he said sorry. I don't know if I should count that. I'm counting it.*
+**Wednesday.** *None. A guy bumped me on the train and he said sorry. One second. I don't know if I should count that. I'm counting it.*
 
 **Thursday.** *The girl at the deli gave me my change. Tips of three fingers. One second. Her hands were cold.*
 
@@ -24,7 +24,7 @@ He'd written something more there and he'd crossed it out and then he'd written 
 
 **Sunday.** *None. I put my hand on the dog next door.*
 
-He added it up because he can't help it. It was nine minutes and twenty seconds and if you took out the haircut then it was eleven seconds.
+He added it up because he can't help it. It was nine minutes and eleven seconds and if you took out the haircut then it was eleven seconds.
 
 ## What's on the back:
 
