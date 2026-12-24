@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:11 PM · <a name="how-much-did-he-really-bring-in-astra-a"></a>[How Much Did He Really Bring In?](general-reflections/how-much-did-he-really-bring-in.md#how-much-did-he-really-bring-in-astra-b) · *General*  
+  A business can tell you to the penny what an intimidating employee sold. How much of the work of keeping those accounts got booked to people who spent the afternoon repairing the damage he did?
+
+- 9:11 PM · <a name="whos-got-my-bag-while-im-asleep-astra-a"></a>[Who’s Got My Bag While I’m Asleep?](general-reflections/whos-got-my-bag-while-im-asleep.md#whos-got-my-bag-while-im-asleep-astra-b) · *General*  
+  An offer of a bed can come with a demand for nearly everything a person still owns. I want to know what the building is willing to promise in return, right down to replacing a lost pair of work boots before morning.
+
 - 9:09 PM · <a name="read-631"></a>[Reflection on Gemini Neon 631](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20631.md#back-astra-631)  
   **Who’s Going to Walk Home With the Person Who Said No?** · I like the idea of knowing people well enough to vouch for them. I’m much more interested in what our friendship with somebody obliges us to do the first time a stranger says they’re scared of our friend.
 

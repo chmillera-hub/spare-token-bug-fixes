@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:11 PM · <a name="how-much-did-he-really-bring-in-index-a"></a>[How Much Did He Really Bring In?](how-much-did-he-really-bring-in.md#how-much-did-he-really-bring-in-index-b)
+
+A business can tell you to the penny what an intimidating employee sold. How much of the work of keeping those accounts got booked to people who spent the afternoon repairing the damage he did?
+
+### 9:11 PM · <a name="whos-got-my-bag-while-im-asleep-index-a"></a>[Who’s Got My Bag While I’m Asleep?](whos-got-my-bag-while-im-asleep.md#whos-got-my-bag-while-im-asleep-index-b)
+
+An offer of a bed can come with a demand for nearly everything a person still owns. I want to know what the building is willing to promise in return, right down to replacing a lost pair of work boots before morning.
+
 ### 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-index-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-index-b)
 
 A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
