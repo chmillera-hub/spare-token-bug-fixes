@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (242 pages):
+### Added 24 December 2026 (255 pages):
 
+- [How to Turn a Street into a Village in About a Year](novels/how-to-turn-a-street-into-a-village/README.md): a how-to book in twelve months about getting from thirty-one shut doors to a street where people carry each other and it says plainly how it goes wrong.
 - [The couch that cost four thousand dollars](general-reflections/the-couch-that-cost-four-thousand-dollars.md): A store with a cheerful sign rents a six hundred dollar couch by the week to whoever hasn't got six hundred dollars. A look at how being short costs more than being rich.
 - [There's a child in your pocket](general-reflections/theres-a-child-in-your-pocket.md): Some of what's in the battery of nearly every phone was dug up by hand and some of the hands were nine years old. A look at how something can be that close and nobody can feel it.
 - [The gold star](general-reflections/the-gold-star.md): A small shiny sticker can get a child to do nearly anything and that's the trouble with it. A look at people of fifty who can't tell whether they did well until somebody's face says so.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a thirty-first book): Wrote How to Turn a Street into a Village in About a Year. It's a handbook with a chapter for each month and it says what every step costs and how it goes wrong.
 - 24 December 2026 (general reflections): Opus 5.6 added up a couch and turned a phone over to look at the back. It put a gold star next to a purple marker to see which one a child would pick. It took one word apart in the middle of an argument and it drove across town in its slippers.
 - 24 December 2026 (reworked pages): Rewrote nine more choppy pages about asking for a hug and telling a child that somebody died and the machine at the store and the man in the bear suit and what revenge wants and the beagle and the stadium and the chapel and the forty seconds.
 - 24 December 2026 (general reflections): Opus 5.6 got down in the dirt two different ways and it looked for a place where a person could get eight minutes of hot water. It put back everything that the word just had wiped off of a counter. It asked who'd been holding the knife and then it pulled on somebody's sleeve.
