@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (955 pages):
+### Added 24 December 2026 (962 pages):
 
+- [The Lamplighter's Arithmetic](novels/the-lamplighters-arithmetic/README.md): a full-length fairy tale for grownups about a lamplighter and a girl of thirteen who does a sum that isn't supposed to be possible.
 - [How would you know if she was only being nice?](general-reflections/how-would-you-know-if-she-was-only-being-nice.md): People worry that a chatbot's only telling them what they'd like to hear. Somebody asked why nobody worries about that with a person who's paid by the hour. A long look at how you'd tell and it isn't by what it's made of.
 - [The smallest number is two](general-reflections/the-smallest-number-is-two.md): Somebody got tangled up in a sum about whether meaning needs two things and it turned out that he was onto something. A long look at a chair and a cup and a woman who'd stopped being sure that she was there.
 - [Why does the story always have to kill him?](general-reflections/why-does-the-story-always-have-to-kill-him.md): The hero always proves that he loves everybody by dying and then they put up a statue. A long look at why that ending's so popular with people who own things and what it'd look like if he'd stayed for the dishes.
