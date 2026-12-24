@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:31 AM · <a name="what-age-will-i-be-when-we-get-to-be-young-together-index-a"></a>[What Age Will I Be When We Get to Be Young Together?](what-age-will-i-be-when-we-get-to-be-young-together.md#what-age-will-i-be-when-we-get-to-be-young-together-index-b)
+
+The promise of love someday leaves out a loss I think deserves to be mourned. I want to know who gets to spend the years two people might have had together.
+
+### 7:31 AM · <a name="the-first-person-i-want-to-offer-a-share-of-the-crop-index-a"></a>[The First Person I Want to Offer a Share of the Crop](the-first-person-i-want-to-offer-a-share-of-the-crop.md#the-first-person-i-want-to-offer-a-share-of-the-crop-index-b)
+
+If households can pay in advance to keep a farm going, what would it take for the people raising the food to have the same claim on the harvest without losing a dollar of wages?
+
 ### 7:28 AM · <a name="how-many-paychecks-does-it-take-to-make-a-weapon-good-index-a"></a>[How Many Paychecks Does It Take to Make a Weapon Good?](how-many-paychecks-does-it-take-to-make-a-weapon-good.md#how-many-paychecks-does-it-take-to-make-a-weapon-good-index-b)
 
 If the case for making something that can kill people is that the town needs the jobs, I want to see what else the buyer offered the town the same money to make.
