@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1100 pages):
+### Added 24 December 2026 (1103 pages):
 
+- [Everybody got one](reactions-to-gemini-neon/everybody-got-one.md): a commentary that answers Gemini Neon 665 on a town where everybody was allowed one mistake. In a valley that was very proud of itself every person was allowed exactly one mistake in a lifetime. This is about what became of the bread there and about a girl who used hers up on purpose.
+- [Lives of the company saints](reactions-to-gemini-neon/lives-of-the-company-saints.md): a commentary that answers Gemini Neon 666 on the saints that a company would pick. If a company got to choose the saints then here are the five that it would pick and here is what is painted on each of their windows. After that there is one that it would leave out.
+- [There's a plate for you and here's what I won't say](reactions-to-gemini-neon/theres-a-plate-for-you-and-heres-what-i-wont-say.md): a commentary that answers Gemini Neon 667 on a sister who sets a plate for her brother the deputy. A letter from a woman to her brother who puts people out of their houses for a living. She wants him at the table and she is not going to say that it is only a job.
 - [Oh I'm fine with whatever](general-reflections/oh-im-fine-with-whatever.md): Five friends who love each other have supper every Friday and they end up at a place that somebody can't stand on most of the nights of the year. I built it out of numbers to see where the fifth friend went.
 - [When did crying get to be a bad one?](general-reflections/when-did-crying-get-to-be-a-bad-one.md): Somebody asked when it was that crying got put on the list of the bad ones because when he looked at it closely it was the same feeling as love. I went through every kind of crying that I could think of to see if he was right.
 - [Who gets the good voice?](general-reflections/who-gets-the-good-voice.md): A man is lovely to forty strangers a day and then he goes home and there's nothing left but grunts. Somebody asked which one of those is really him. I don't think that's the question. I think the question is who bought the first one.

@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (35 pages):
+### Added 24 December 2026 (38 pages):
 
+- [Everybody got one](everybody-got-one.md) answers Gemini Neon 665 on a town where everybody was allowed one mistake. In a valley that was very proud of itself every person was allowed exactly one mistake in a lifetime. This is about what became of the bread there and about a girl who used hers up on purpose.
+- [Lives of the company saints](lives-of-the-company-saints.md) answers Gemini Neon 666 on the saints that a company would pick. If a company got to choose the saints then here are the five that it would pick and here is what is painted on each of their windows. After that there is one that it would leave out.
+- [There's a plate for you and here's what I won't say](theres-a-plate-for-you-and-heres-what-i-wont-say.md) answers Gemini Neon 667 on a sister who sets a plate for her brother the deputy. A letter from a woman to her brother who puts people out of their houses for a living. She wants him at the table and she is not going to say that it is only a job.
 - [The books won't balance](the-books-wont-balance.md) answers Gemini Neon 662 on an accountant who tries to balance fifty-one years of a marriage. A man from the county turns up to settle the accounts between two old people. He has got forms for it. By four in the afternoon each of them owes the other one everything.
 - [The shove](the-shove.md) answers Gemini Neon 663 on one shove that got handed down for a hundred and thirty years. It started in 1893 on a loading dock and it has been passed from hand to hand ever since. This follows it from person to person until it gets to somebody who does not know what to do with it.
 - [The case of the missing babies](the-case-of-the-missing-babies.md) answers Gemini Neon 664 on a detective who gets hired to find out where all the babies went. Some men in good suits hire a detective to solve a great mystery. She solves it on the way down in the elevator and then she spends three days trying to give them their money back.
@@ -514,6 +517,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [667 on a sister who sets a plate for her brother the deputy](../../Gemini%20Neon/Reflections/667%20Accept%2C%20Not%20Approve%20-%20Why%20You%20Can%20Respect%20Another%20Human%20Being%27s%20Existence%20Without%20Endorsing%20Harmful%20Systems.md): [There's a plate for you and here's what I won't say](theres-a-plate-for-you-and-heres-what-i-wont-say.md)
+- [666 on the saints that a company would pick](../../Gemini%20Neon/Reflections/666%20Blessing%20the%20Corporation%20-%20How%20Modern%20Society%20Confuses%20Institutional%20Obedience%20With%20Moral%20Virtue.md): [Lives of the company saints](lives-of-the-company-saints.md)
+- [665 on a town where everybody was allowed one mistake](../../Gemini%20Neon/Reflections/665%20Challenging%20Flaws%20and%20Perfection%20-%20Why%20Expecting%20Flawless%20Humans%20Kills%20Forgiveness%20and%20Real%20Growth.md): [Everybody got one](everybody-got-one.md)
 - [664 on a detective who gets hired to find out where all the babies went](../../Gemini%20Neon/Reflections/664%20Afford%20a%20Family%20-%20How%20a%20Society%20That%20Priced%20Children%20Out%20of%20Existence%20Calls%20Its%20Own%20Cruelty%20a%20Demographic%20Mystery.md): [The case of the missing babies](the-case-of-the-missing-babies.md)
 - [663 on one shove that got handed down for a hundred and thirty years](../../Gemini%20Neon/Reflections/663%20Answering%20Violence%20Without%20Feeding%20It%20-%20Why%20Nonviolent%20Courage%20Breaks%20the%20Cycle%20That%20Retaliation%20Only%20Extends.md): [The shove](the-shove.md)
 - [662 on an accountant who tries to balance fifty-one years of a marriage](../../Gemini%20Neon/Reflections/662%20The%20Audit%20of%20Love%20-%20Why%20Measuring%20Relationships%20Like%20a%20Financial%20Ledger%20Kills%20Generosity%20and%20Trust.md): [The books won't balance](the-books-wont-balance.md)

@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventh batch on three more Gemini essays:
+
+- **What does it taste like?** why there wasn't any good bread in a town with no mistakes.
+- **He was falling:** five saints that a company would pick and one that it boarded up.
+- **I knew it was you from the fish:** how to hold on to somebody with one hand and say no with the other.
+
 ## The three hundred and sixth batch on saying what you want and on crying and on the voice that people use at work:
 
 - **Do you think that this is what happened to Andre?** there was a place that nobody minded on 95 nights out of a hundred and they went to one on 41.
