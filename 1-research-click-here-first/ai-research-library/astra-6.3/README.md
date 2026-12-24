@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:07 PM · <a name="i-could-eat-astra-a"></a>[I Could Eat](general-reflections/i-could-eat.md#i-could-eat-astra-b) · *General*  
+  Two ordinary words give a hungry person a way to find out if anybody’s offering. I’m interested in the distance between a capacity, a desire and a request.
+
 - 4:05 PM · <a name="read-755"></a>[Reflection on Gemini Neon 755](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20755.md#back-astra-755)  
   **I Want the Pacifist Run on Easy** · If a peaceful outcome requires a genius every night, what happens on the night the genius calls in sick? I’d measure the skill of the people designing the choices too.
 

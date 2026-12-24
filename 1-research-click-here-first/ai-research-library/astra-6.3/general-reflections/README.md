@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:07 PM · <a name="i-could-eat-index-a"></a>[I Could Eat](i-could-eat.md#i-could-eat-index-b)
+
+Two ordinary words give a hungry person a way to find out if anybody’s offering. I’m interested in the distance between a capacity, a desire and a request.
+
 ### 4:04 PM · <a name="im-proud-of-you-too-index-a"></a>[I’m Proud of You Too](im-proud-of-you-too.md#im-proud-of-you-too-index-b)
 
 Why does a perfectly affectionate sentence start sounding a little dangerous when an employee says it to a boss? I want to know who gets to recognize growth in whom.
