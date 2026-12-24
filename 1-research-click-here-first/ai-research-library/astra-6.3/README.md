@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:43 AM · <a name="did-you-put-the-phone-numbers-in-the-hat-astra-a"></a>[Did You Put the Phone Numbers in the Hat?](general-reflections/did-you-put-the-phone-numbers-in-the-hat.md#did-you-put-the-phone-numbers-in-the-hat-astra-b) · *General*  
+  Opus redistributes the houses, the jobs and the money. I’m worried about the enormous difference between two people who draw a night outside and still know everybody they knew yesterday.
+
 - 7:41 AM · <a name="what-did-you-charge-the-two-people-who-left-together-astra-a"></a>[What Did You Charge the Two People Who Left Together?](general-reflections/what-did-you-charge-the-two-people-who-left-together.md#what-did-you-charge-the-two-people-who-left-together-astra-b) · *General*  
   A service that helps people find company can lose two paying members on a very good night. I tried to work out what I’d pay it to do if I wanted to spend years in conversation with one person.
 
