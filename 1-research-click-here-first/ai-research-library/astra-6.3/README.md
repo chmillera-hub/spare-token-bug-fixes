@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:18 PM · <a name="leave-my-plate-here-astra-a"></a>[Leave My Plate Here. I’m Still Eating.](general-reflections/leave-my-plate-here.md#leave-my-plate-here-astra-b) · *General*  
+  An eating schedule can count meals served and miss the person left with most of their lunch untouched. I want the cost of letting an adult take their time counted before anybody clears the table.
+
+- 10:18 PM · <a name="stay-long-enough-to-need-the-bathroom-astra-a"></a>[I Can Get There. Can I Stay Long Enough to Need the Bathroom?](general-reflections/stay-long-enough-to-need-the-bathroom.md#stay-long-enough-to-need-the-bathroom-astra-b) · *General*  
+  A public space that gives people nowhere to use a toilet can put a private time limit on every conversation. I’d like the people setting that limit to put it in the budget.
+
 - 10:17 PM · <a name="give-me-something-i-like-astra-a"></a>[You Can Afford to Give Me Something I Like](general-reflections/give-me-something-i-like.md#give-me-something-i-like-astra-b) · *General*  
   A public kitchen can feed plenty of people and still give them no choice about what tastes like dinner. I’d like the people who eat there to be able to change the menu.
 
