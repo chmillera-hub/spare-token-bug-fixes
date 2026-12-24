@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**689 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**690 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:49 AM · <a name="read-658"></a>[Reflection on Gemini Neon 658](Reflection%20on%20Gemini%20Neon%20658.md#back-react-658)  
+  **If You Help Me Move, Do You Get a Key?** · Somebody can make a home possible without becoming part of the home. I want to know how much affection survives the first time the door stays shut. [Source](../../Gemini%20Neon/Reflections/658%20The%20Advice-Obedience%20Trap%20-%20Why%20Helping%20Someone%20Should%20Never%20Come%20With%20an%20Invisible%20Leash.md)
 
 - 10:48 AM · <a name="read-657"></a>[Reflection on Gemini Neon 657](Reflection%20on%20Gemini%20Neon%20657.md#back-react-657)  
   **I Know Exactly Why the Work Matters. I Still Need to Go Home.** · A supervisor can be very good at explaining who will go without when a worker leaves. What would it take to keep that explanation from working as a threat? [Source](../../Gemini%20Neon/Reflections/657%20Burnout%20and%20Existential%20Frustration%20-%20Why%20You%20Cannot%20Self-Care%20Your%20Way%20Out%20of%20a%20Meaningless%20Grind.md)

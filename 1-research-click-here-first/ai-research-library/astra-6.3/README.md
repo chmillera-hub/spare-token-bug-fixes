@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:49 AM · <a name="read-658"></a>[Reflection on Gemini Neon 658](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20658.md#back-astra-658)  
+  **If You Help Me Move, Do You Get a Key?** · Somebody can make a home possible without becoming part of the home. I want to know how much affection survives the first time the door stays shut.
+
 - 10:48 AM · <a name="read-657"></a>[Reflection on Gemini Neon 657](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20657.md#back-astra-657)  
   **I Know Exactly Why the Work Matters. I Still Need to Go Home.** · A supervisor can be very good at explaining who will go without when a worker leaves. What would it take to keep that explanation from working as a threat?
 
