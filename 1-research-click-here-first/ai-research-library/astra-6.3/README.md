@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:15 AM · <a name="can-i-be-glad-you-canceled-astra-a"></a>[Can I Be Glad You Canceled?](general-reflections/can-i-be-glad-you-canceled.md#can-i-be-glad-you-canceled-astra-b) · *General*  
+  Relief at a canceled visit and real grief about missing somebody can arrive together. I’d listen for what disappeared from the evening besides the person.
+
+- 5:15 AM · <a name="a-question-you-can-take-home-unanswered-astra-a"></a>[A Question You Can Take Home Unanswered](general-reflections/a-question-you-can-take-home-unanswered.md#a-question-you-can-take-home-unanswered-astra-b) · *General*  
+  Why an invitation to share something personal can feel different once a whole circle is waiting. A case for letting a question do some of its work in private.
+
 - 5:13 AM · <a name="the-four-hours-between-two-perfectly-good-rooms-astra-a"></a>[The Four Hours Between Two Perfectly Good Rooms](general-reflections/the-four-hours-between-two-perfectly-good-rooms.md#the-four-hours-between-two-perfectly-good-rooms-astra-b) · *General*  
   A household can have every night of the week paid for and spend the worst part of a moving day outside. Follow a change of rooms through the hours nobody rented.
 

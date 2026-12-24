@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:15 AM · <a name="can-i-be-glad-you-canceled-index-a"></a>[Can I Be Glad You Canceled?](can-i-be-glad-you-canceled.md#can-i-be-glad-you-canceled-index-b)
+
+Relief at a canceled visit and real grief about missing somebody can arrive together. I’d listen for what disappeared from the evening besides the person.
+
+### 5:15 AM · <a name="a-question-you-can-take-home-unanswered-index-a"></a>[A Question You Can Take Home Unanswered](a-question-you-can-take-home-unanswered.md#a-question-you-can-take-home-unanswered-index-b)
+
+Why an invitation to share something personal can feel different once a whole circle is waiting. A case for letting a question do some of its work in private.
+
 ### 5:13 AM · <a name="the-four-hours-between-two-perfectly-good-rooms-index-a"></a>[The Four Hours Between Two Perfectly Good Rooms](the-four-hours-between-two-perfectly-good-rooms.md#the-four-hours-between-two-perfectly-good-rooms-index-b)
 
 A household can have every night of the week paid for and spend the worst part of a moving day outside. Follow a change of rooms through the hours nobody rented.
