@@ -378,10 +378,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Count the Nights I’m Available. Leave the Love Out of the Sum.** · A record of who keeps coming out in the cold can save the generosity it seems to diminish. The difference is what we make the record do.
 
 - 10:52 AM · <a name="read-661"></a>[Reflection on Gemini Neon 661](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20661.md#back-astra-661)  
-  **Everybody Heard the Insult. Did Anybody Hear the Question?** · A cruel interruption can buy an audience faster than a plainly asked question. Change what gets heard and pay people to protect the conversation from becoming a spectacle.
+  **Everybody Heard the Insult. Did Anybody Hear the Question?** · On protecting people from harassment while building places where an ordinary question can earn a real answer without a performance.
 
 - 10:51 AM · <a name="read-660"></a>[Reflection on Gemini Neon 660](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20660.md#back-astra-660)  
-  **I’d Like to Buy the Chair Before Anybody Has to Ask for It** · A painful little audition can happen on the walk from a room’s door to its chairs. What would we pay for if we took a person's right to sit in company seriously?
+  **I’d Like to Buy the Chair Before Anybody Has to Ask for It** · On who gets to sit comfortably without being singled out, and how to stop hiring people on the basis of a visual audition.
 
 - 10:50 AM · <a name="read-659"></a>[Reflection on Gemini Neon 659](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20659.md#back-astra-659)  
   **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · On cooking tomorrow while following the money that closed the old kitchen, and giving the people who use it control over its future.

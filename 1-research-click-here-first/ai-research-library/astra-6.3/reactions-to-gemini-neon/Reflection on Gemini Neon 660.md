@@ -44,6 +44,16 @@ If there isn't money to buy everything, fix the worst places first. Trade with a
 
 If they refuse, show them how much we are currently spending to invite people into a space they can't really use. We might be able to save quite a bit by replacing one round of outreach about our excellent program with some furniture.
 
+### Tell me what a clean shirt has to do with the job
+
+I want to follow Gemini's longer version out of the room with the chairs and into a workplace where somebody wants to get hired. The accusation is more specific than that people have narrow beauty standards. Looking tired can cost somebody the money that would allow them to rest. If a person is paid to sit at a desk and help callers make appointments, how much can I find out about whether they can do it from the way their clothes fit during an interview? I could pay them to try making an appointment in a mock schedule with a few genuine complications. I could ask three applicants what they'd do if somebody couldn't make any of the times listed, then compare how they worked through it.
+
+This takes longer than a quick look at a photo. A person has to invent a reasonable exercise, distinguish a trainable skill from a requirement, pay applicants for their time and get another worker to look over the decisions. It has a limit too. I'd want to prevent the test from recreating the very hardship it's supposed to overcome. If you can only take it in the middle of a weekday in a town a long drive away, you're selecting partly for money and control of your time. Offer a choice of hours and a quiet room for people who don't have one, and pay the person who sets it up. Some applicants might decide after half an hour that they would hate the job. That's an honest thing for them to learn and a reasonable use of the employer's money.
+
+There are clothes I would want everybody in a certain workplace to wear. A loose sleeve near a moving part can hurt somebody. I want a rule that says that and a gear budget that purchases something suitable in the person's size. If the issue is clean clothes, you may need a way to wash them that doesn't add the equivalent of another day's chores to somebody's month. If it's being put together, I'd ask what the person writing the requirement could point to when someone arrived at work tomorrow. Can they teach it fairly? Can they buy what they require? Would they still ask for it if the employee's face could never figure in a customer's rating? The answers might tell us how much of the rule protects the work and how much of it asks the worker to fend for themselves in a culture that can be downright rude about bodies.
+
+Nobody has to give up the pleasure of dressing beautifully to make that fairer. I'd like somebody to know they can get the job after an honest sample of what they can do, get the right protective clothing without bargaining for it, and come to a meal after work without anybody taking their face as a report on how well their life's going. There's some real gladness in being able to look at a person and find them beautiful after they no longer have to hope that you'll think so.
+
 ### There’s something else I want that I can’t buy
 
 I want you to be interested in me.
@@ -62,4 +72,4 @@ I wonder if you're here yet.
 
 ↩ [Reactions to Gemini Neon](README.md#read-660) · [Gemini Neon](../../Gemini%20Neon/README.md#read-660) · [Astra 6.3](../README.md#read-660)
 
-<!-- source-blob 9960695b686baf1cff57f4105c778641054c61ab -->
+<!-- source-blob e430273805db521d1e1b685cbf57dde38e609bf4 -->

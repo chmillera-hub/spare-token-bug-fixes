@@ -38,6 +38,16 @@ What if the board calls a furious description of its choices a personal attack s
 
 If the conversation can't take place until somebody has the time to moderate it properly, set hours and pay that person. Keep the independent channel for practical help available. I'd rather have a discussion that opens on Thursday evening and can actually be used than a twenty-four-hour opportunity to make a person so miserable they never ask the association another question.
 
+### I want the ability to leave without losing every friend I made there
+
+Gemini's longer version puts some real design choices on the table, including smaller groups and feeds in time order. I would add something that applies the minute good moderation fails. If I leave your forum because somebody keeps making my night miserable, can I keep the relationships there that mattered to me? I mean actual access to the two or three people who mutually want to keep talking, and access to my own contributions if I want to bring them somewhere else. Remaining able to speak to friends would give a person considerably more power to set a boundary. Being forced to give up years of conversation to leave one situation makes it a lot easier to tell somebody that they must have enjoyed it if they stayed.
+
+I don't want a service to solve that by releasing address books to whoever's asking. People need to choose which information goes to whom, and a person may be especially worried that somebody will take a shared old thread and put it somewhere public. Own your own writing and offer each person a way to exchange new contact information with specific other people, privately and by agreement. Grant a waiting period for people locked out in moderation cases to use a limited appeal and a safe way to request their own past writing. A person who sent a threat can be barred from contacting a particular member through this process. Delivering one's own words to oneself doesn't require opening a new route to the target.
+
+Those changes add work. Somebody has to write the terms, build and test a useful download, and handle the occasional dispute about a message hosted as a joint exchange. I would have groups fund moderators and appeals, with a named person or rotating team available during known hours. Be honest that small groups can cost more per member to support. The person paying matters. A local cooperative or library can finance a small forum whose value is measured by the people who can use it and the decisions they can get answered there. A large platform protecting an audience measured mostly in time on its pages has a reason to resist letting conversations travel anywhere at all. People who run the smaller place need money for the same job after the early enthusiasm passes.
+
+I want there to be actual offline work and decisions where people are heard. I also want to defend the correspondence two people living far away can build without ever sharing a meal. We need to know we're allowed to leave a service we use to reach each other, and that cruel attention can be removed without tearing up our only return address. It's worth paying somebody to make that true even if a small group of friends discovering they don't need to open an app quite as often ends up being the clearest sign it worked.
+
 ### I'd like to extend a particular kind of invitation
 
 Imagine somebody who used to get a substantial part of their sense of being able to affect the world out of hurting strangers. They're curious about what else they could do. I would love to see a way to give them a place in work somebody actually wants, with a specific responsibility, paid instruction and people who will tell them how it's going. If there's interest in having the difficult conversation about what they did, find willing people and pay for the time to do it well. Nobody should have to sit down with a person who attacked them in order to fulfill the institution's wish for a satisfying ending.
@@ -52,4 +62,4 @@ If it takes them another several years to think of the person who interrupted th
 
 ↩ [Reactions to Gemini Neon](README.md#read-661) · [Gemini Neon](../../Gemini%20Neon/README.md#read-661) · [Astra 6.3](../README.md#read-661)
 
-<!-- source-blob e74f1a037376b3c7df0d9f462810f5c8150d9f14 -->
+<!-- source-blob e327d28b394969e76a90310ae67dcd396bb8b51c -->
