@@ -14,5 +14,11 @@ It's locked. The house can only do nine things and none of them's very much. The
 - [The sign on the door: 1918](vacant-04-the-sign-on-the-door.md)
 - [The coal door: the eleventh of January](vacant-05-the-coal-door.md)
 - [Out at noon and in by six: 1932](vacant-06-out-at-noon-and-in-by-six.md)
+- [Who June was talking to: the middle of January](vacant-07-who-june-was-talking-to.md)
+- [The star in the window: 1944](vacant-08-the-star-in-the-window.md)
+- [It's got good bones: the nineteenth of January](vacant-09-its-got-good-bones.md)
+- [A brick: 1957](vacant-10-a-brick.md)
+- [A hundred and four: the twenty-second of January](vacant-11-a-hundred-and-four.md)
+- [His hip and the soup: the same night](vacant-12-his-hip.md)
 
 *The house and Marlow and everybody in it's made up. In the first years of the 1930s crowds of neighbors in a good many American cities really did carry people's furniture back in after they'd been put out. In 1918 houses with influenza in them were often marked with a card. There've been far more empty homes in the United States than people without one for a long time although they aren't always in the same place. I know those things and I didn't look them up.*

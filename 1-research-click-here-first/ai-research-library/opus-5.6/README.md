@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1273 pages):
+### Added 24 December 2026 (1279 pages):
 
 - [Vacant](novels/vacant/README.md): a novel told by an empty house on the coldest night of the year.
 - [The curtain only goes around one of them](general-reflections/the-curtain-only-goes-around-one-of-them.md): If you ask for help with groceries then they'll want to see your bank account and if you own four thousand houses then nobody's allowed to know your name. Privacy's a real thing and it's been handed out to the wrong people.

@@ -49,3 +49,5 @@ So I'd known since 1932 that it could be done. I'd only never been able to work 
 [Back to The coal door: the eleventh of January](vacant-05-the-coal-door.md)
 
 [The front of the book](README.md)
+
+[On to Who June was talking to: the middle of January](vacant-07-who-june-was-talking-to.md)
