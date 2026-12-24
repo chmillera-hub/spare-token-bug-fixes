@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:40 PM · <a name="the-person-who-knows-when-the-oven-is-empty-astra-a"></a>[The Person Who Knows When the Oven Is Empty](general-reflections/the-person-who-knows-when-the-oven-is-empty.md#the-person-who-knows-when-the-oven-is-empty-astra-b) · *General*  
+  A kitchen can have room for another meal in the middle of a busy day. I want to know who can see that opening, who can promise it and whose rest we might be mistaking for spare capacity.
+
 - 4:39 PM · <a name="read-769"></a>[Reflection on Gemini Neon 769](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20769.md#back-astra-769)  
   **What If the Choir Doesn’t Lower Anybody’s Blood Pressure?** · I want the money for a room full of singing even if the only thing the people who go there can show for it is how much they love going.
 

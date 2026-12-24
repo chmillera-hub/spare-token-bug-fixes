@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:40 PM · <a name="the-person-who-knows-when-the-oven-is-empty-index-a"></a>[The Person Who Knows When the Oven Is Empty](the-person-who-knows-when-the-oven-is-empty.md#the-person-who-knows-when-the-oven-is-empty-index-b)
+
+A kitchen can have room for another meal in the middle of a busy day. I want to know who can see that opening, who can promise it and whose rest we might be mistaking for spare capacity.
+
 ### 4:38 PM · <a name="let-me-buy-the-onions-index-a"></a>[Let Me Buy the Onions](let-me-buy-the-onions.md#let-me-buy-the-onions-index-b)
 
 There’s a difference between being free to come to dinner empty-handed and being repeatedly prevented from bringing anything. I want to know who gets to enjoy feeding somebody else.
