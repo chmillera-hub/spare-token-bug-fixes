@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:27 AM · <a name="i-can-walk-there-i-cant-carry-it-back-index-a"></a>[I Can Walk There. I Can’t Carry It Back.](i-can-walk-there-i-cant-carry-it-back.md#i-can-walk-there-i-cant-carry-it-back-index-b)
+
+Buying food can require a person to do two very different things with their body. Why should getting the first one done be evidence they ought to be able to do the second?
+
 ### 11:26 AM · <a name="can-i-keep-the-message-without-keeping-the-phone-plan-index-a"></a>[Can I Keep the Message Without Keeping the Phone Plan?](can-i-keep-the-message-without-keeping-the-phone-plan.md#can-i-keep-the-message-without-keeping-the-phone-plan-index-b)
 
 A person planning how to pay the bills after a death might be paying for one more thing without knowing it. I'd like them to be able to save a voice without buying another month of service.
