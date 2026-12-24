@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (265 pages):
+### Added 24 December 2026 (270 pages):
 
+- [What a gun does to a conversation](general-reflections/what-a-gun-does-to-a-conversation.md): It doesn't have to be fired and it doesn't have to be touched because as soon as it's in the room then every sentence has got a different meaning. A look at how many ordinary conversations have got one in them that nobody mentions.
+- [Nonviolent doesn't mean nice](general-reflections/nonviolent-doesnt-mean-nice.md): Some of the least violent people who ever lived were about as pleasant as a rock in a shoe. A look at how being nonviolent got mixed up with being quiet and who that's good for.
+- [Suppose that nobody could ever be put out](general-reflections/suppose-that-nobody-could-ever-be-put-out.md): One small rule gets changed on a Monday and it's that nobody's ever to be removed from where she sleeps by somebody with a gun. A walk through what'd happen by the end of the week and what'd happen in ten years.
+- [Why didn't she just leave?](general-reflections/why-didnt-she-just-leave.md): It's the first question that anybody asks about a woman who's being hurt at home and it's got the wrong person in it. A look at what leaving costs and who's holding the door shut from the outside.
+- [The young elephants quit when the old ones got there](general-reflections/the-young-elephants-quit-when-the-old-ones-got-there.md): A herd of young bulls who'd seen their families shot started killing rhinoceroses and nothing worked until somebody trucked in some grown ones. A look at what boys are short of and what gets sent to them in place of it.
 - [Tell the committee about your worst day](general-reflections/tell-the-committee-about-your-worst-day.md): A girl of seventeen can get her tuition paid if she writes six hundred and fifty words about her worst day and does it well enough. A look at who has to bleed to go to college and who gets to write about sailing.
 - [She's left the porch light on since 1994](general-reflections/shes-left-the-porch-light-on-since-1994.md): When somebody goes missing then there's no funeral and there's no body and there's no day that it's over. A look at the people who can't be told either way and at who gets looked for.
 - [She opened every window in January](general-reflections/she-opened-every-window-in-january.md): Half of the people alive will go through it and nobody warned her. A look at the change of life and at why a woman who's suddenly furious might be seeing something for the first time.

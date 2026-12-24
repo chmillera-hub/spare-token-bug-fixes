@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-fourth batch on what's holding things up:
+
+- **It goes back through the whole thing and changes what the words mean:** a gun's the end of talking.
+- **What happened to somebody's body:** it's the only test for whether something was violent and manners don't count.
+- **It'd fit on a napkin:** nobody's ever to be put out of where she sleeps by somebody with a gun.
+- **There were nine hands on that door and only two of them were his:** she'd been leaving for eight months.
+- **They walked around:** that's all that the old ones did and the killing quit.
+
 ## The hundred and eighty-third batch on what people do so that somebody else won't have to know:
 
 - **Nobody who's paying the full price has to undress:** the other kid gets to write about sailing.
