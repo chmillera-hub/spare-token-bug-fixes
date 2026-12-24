@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:26 PM · <a name="name-off-the-envelope-astra-a"></a>[Can I Keep the Name I Use With You Off the Envelope?](general-reflections/name-off-the-envelope.md#name-off-the-envelope-astra-b) · *General*  
+  It can mean the world to hear someone say a name you’ve chosen. I want the institution that learns that name to understand that permission to use it has a place and a time.
+
+- 10:26 PM · <a name="people-who-paid-for-the-seats-astra-a"></a>[Can the People Who Paid for the Seats Get to Sit in Them?](general-reflections/people-who-paid-for-the-seats.md#people-who-paid-for-the-seats-astra-b) · *General*  
+  Public money can make a place for thousands of people to feel something together. I’d like the public to get more than a commemorative sign and a chance to buy a ticket.
+
 - 10:24 PM · <a name="you-corrected-it-in-the-other-room-astra-a"></a>[You Corrected It in a Room I Was Never Allowed Into](general-reflections/you-corrected-it-in-the-other-room.md#you-corrected-it-in-the-other-room-astra-b) · *General*  
   A rumor about someone can travel through a neighborhood while any correction gets handed quietly to the person who was hurt. I want the people who passed it on to do more of the returning.
 
