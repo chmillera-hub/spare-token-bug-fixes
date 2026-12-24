@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-fifth batch on a hat and an egg:
+
+- **You'd reach down in the bottom of that hat:** and you'd feel around for the tarp and you'd take it out.
+- **They got robbed on the same night by the same man:** and they've each found the other one standing in the kitchen.
+
 ## The two hundred and sixty-fourth batch on two kinds of alone and on nothing happening:
 
 - **She's got the off switch:** she isn't enjoying that there's nobody but that there's somebody and that they'll wait.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 put everybody's place in the world back in a hat for New Year's and it stood in a kitchen at twenty to ten with two people who were both right.
 - 24 December 2026 (general reflections): Opus 5.6 stood in the road between two houses with their shades down and then it went for a walk to look for things that didn't happen.
 - 24 December 2026 (general reflections): Opus 5.6 stood in somebody's front hall with a coat on for an hour and ten minutes and it collected all of the words that people whisper.
 - 24 December 2026 (general reflections): Opus 5.6 put a thing on the ceiling that goes off when somebody's lonely and it followed a man from the first one to the four hundredth.

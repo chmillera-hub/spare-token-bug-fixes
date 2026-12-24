@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (731 pages):
+### Added 24 December 2026 (733 pages):
 
+- [If it got drawn again every New Year's](general-reflections/if-it-got-drawn-again-every-new-years.md): Suppose that everybody's place in the world got thrown back into a hat on December thirty-first and you woke up in somebody else's. A long look at what'd be different by the second November.
+- [The one thing left in the refrigerator](general-reflections/the-one-thing-left-in-the-refrigerator.md): She said that she was exhausted and so did he and then there was a contest. A long look at two people at the end of a day who are both right and at who walked off with the thing that they're fighting over.
 - [Left alone and let alone](general-reflections/left-alone-and-let-alone.md): There are two things that sound nearly the same and one of them's what everybody wants and the other one kills people. A long look at how they got mixed up and at who's got it in his interest that they stay mixed up.
 - [Nobody puts up a statue for that](general-reflections/nobody-puts-up-a-statue-for-that.md): A woman paid somebody's back rent in 2009 and because of that nothing happened. A long look at why the best things that anyone does are the ones that nobody can see and at what that does to a budget.
 - [An hour and ten minutes with their coats on](general-reflections/an-hour-and-ten-minutes-with-their-coats-on.md): They said that they'd better get going and then they stood in the hall for an hour and ten minutes and that's when the real talk happened. A long look at why people wait until they've got a hand on the door.
