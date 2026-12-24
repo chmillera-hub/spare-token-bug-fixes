@@ -1,103 +1,57 @@
-# The bathroom key's on a hubcap
+# The bathroom key is on a hubcap
 
-**Emotional energy:** Legs crossed. A sweat on the upper lip. She's trying to walk like somebody who isn't thinking about it. *RESTROOMS FOR CUSTOMERS ONLY.*
+**Emotional energy:** Crossed legs and a cold sweat and a sign that says CUSTOMERS ONLY. The special misery of having to ask a teenager for permission.
 
-## Everybody's got to:
+## The one thing that everybody has in common:
 
-There's about one thing that every single person on this earth's got in common and nobody'll talk about it. The Pope's got to. The prettiest girl in your class has got to. It's about six times a day.
+Every person on the earth has to go about six times a day. The Pope does and so does whoever owns the building. If somebody were planning a city from the beginning then a place to go would be on the first page right after a road and a well because without it there's going to be a mess in about four hours.
 
-So I thought that you'd have a place for it. I figured that if you were going to build a city then you'd do that *first.* You'd put in a road and a well and a place to go.
+A person can walk for fourteen blocks through the middle of the richest city in the United States and find a machine that sells cupcakes and nowhere at all to pee. By one count there are about eight public toilets for every hundred thousand people in the country. Iceland has more than fifty.
 
-There's an ad with a lizard on it. There's a machine that'll sell you a cupcake. You could go fourteen blocks in the middle of the biggest town in this country and there's nowhere that a person's allowed to pee.
+It wasn't always that way. American cities built public restrooms a hundred years ago and some of them had marble and brass and an attendant. There were pay toilets too with a dime slot on the door. In the 1970s some students started a campaign against those because urinals were free and stalls weren't and so women were being charged for something that men weren't. They were right and they won. Then cities ran short on money and locked up the free ones and never built anything to take the place of the ones that had cost a dime. So a fight for fairness ended up with fair for everybody because now there weren't any.
 
-They *had* them. They were beautiful. They had tile and brass. Then there was some money trouble in the seventies and they locked them up. There'd been a kind that you had to put a dime in. Some students got mad about that and they were right. It wasn't fair to women. They got it outlawed. So then there weren't any with a dime and nobody ever put in the free ones either.
+## Who holds the key:
 
-There are about eight for every hundred thousand people. Iceland's got fifty-six.
+Since the city won't do it the job falls to whoever's got a business. So a person has to go into a coffee shop and spend four dollars and get a code off of the bottom of a receipt. Or the key's at a gas station and it's been wired to a hubcap or a two-foot piece of pipe so that nobody will walk off with it.
 
-## So who's got a key:
+I think about that hubcap a lot. A grown woman has to carry a hubcap across a parking lot in front of everybody and it might as well have a bell on it. Somebody behind a counter who's nineteen and makes ten dollars an hour has been put in charge of deciding if she looks like a customer. He didn't ask for that. His manager told him who to say no to and didn't say it in so many words.
 
-You go in a coffee shop. You've got to buy something. It's four dollars. It's *four dollars to pee.* There's a number on the bottom of the receipt.
+In 2018 two Black men sat down in a coffee shop in Philadelphia to wait for somebody and one of them asked to use the bathroom. A manager said that it was for paying customers and called the police a couple of minutes later. Officers took the two of them out in handcuffs and they were held for hours. A white woman who was there said that she'd been sitting for a long time without buying anything and nobody had said a word to her. The company closed eight thousand stores for an afternoon of training and opened its bathrooms to everybody. A few years later the executives changed their minds.
 
-Or it's at a gas station and you ask the man. He looks at you. He takes his time. He reaches down under there and it's on a *hubcap.* It's chained to a hubcap or it's a cinder block. It's so that you won't walk off with it. You've got to carry that across the whole parking lot in front of everybody. *CLANG CLANG.* She's got to go! Everybody look!
+So there's a gun at the end of this one too. It was called in over a bathroom.
 
-If you look all right then you can walk into a hotel. You just go in like you know somebody. You go past the desk and you turn left. I've heard people laugh about that. *Oh I just act like I belong!*
+## Getting arrested for having a bladder:
 
-What's that look like though? It's a coat. It's how your hair is. It's what color you are. There were two men in Philadelphia and they were waiting on a friend at a coffee place. One of them asked if he could use it. He hadn't bought anything yet. It was about two minutes later that somebody called the police. They took them out in *handcuffs.* They were in there for hours. It was all on account of he'd had to go.
+Now think about somebody who's outside all day. The shelter lets out at six and the library opens at ten. Every shop has a sign up. At some point a body will not take any more instructions so he goes behind a dumpster because he's trying to be decent about it.
 
-So it's not a key. It's a look that she gives you. If you're the wrong one then she says *it's out of order.*
+That's a crime. It's a ticket that he can't pay and a ticket that he can't pay turns into a warrant and a warrant turns into a jail cell. In some states people have ended up on a sex offender list for peeing outdoors and once a person's on it then he can't live near a school or a park and most landlords won't have him. So he's homeless *because* he peed since he was homeless.
 
-## Out there:
+And then a resident steps in something on the sidewalk and says that those people are animals. I'd like for that resident to be mad. It's disgusting and nobody ought to have to clean it off of a stroller wheel. I'd only ask them to look up from the sidewalk at who locked the door. An animal is exactly what a person's being treated like when nobody will tell him where he's allowed to go.
 
-Now you haven't got a house.
+In 2017 there was an outbreak of hepatitis in San Diego and about twenty people died from it and it was mostly people without homes. It spreads when people can't wash their hands. The city had been warned for years that there weren't enough toilets. After the deaths officials brought in handwashing stations and portable toilets inside of a few weeks. So it was always possible in a few weeks.
 
-You've been awake since four. You've been holding it since six. You know every one that there is. You've got a map in your head like a sailor. *The library's at ten. There's a park and it's open till dusk. There's a man at the burger place on Tuesdays who'll let you if his boss is out.* You don't drink any water. It's ninety-one degrees and you're not drinking water because you don't know where you'll be.
+It isn't only people who are outside. Bus drivers and delivery drivers plan their entire day around it and some of them carry a bottle. Women who are pregnant and old men and anybody with a bad gut will turn down an invitation because they don't know where the bathroom will be. A lot of old people quit going downtown and their kids think that they've gotten antisocial. They've gotten a prostate.
 
-That's how come people get those infections. It gets in the kidneys. There's a woman with a bus route and she's got the same thing. There's a fellow with a delivery van and he's got a *bottle.* The company said that they'd never heard of any bottle. They'd got to take that back.
+## Won't somebody wreck it?
 
-There's a woman and it's that week. She's got a paper towel.
+*Public bathrooms turn into places for drugs. Somebody overdoses in there or trashes it and then the city's got to pay to fix it. That's why they closed them.*
 
-So then you can't hold it. You're in back of a dumpster. You've got your face turned to the bricks as if that'd make you somebody else. And there's a flashlight. *Hey!* It's a ticket. In some places it goes down as the kind where you've got to be on a *list.* You'd be on there with people who hurt children. You went behind a tree.
+It does happen and the workers who've got to clean it up deserve a lot better than what they're paid. A shop worker shouldn't have to find somebody on the floor.
 
-*It's disgusting what they do in the streets!* a lady told the news. *There's human waste on the sidewalk! They're animals!*
+But cities have worked it out. The kind that lasts is the kind with a person in it. Some places hire an attendant and the damage nearly stops because somebody's there to say *good morning* and to notice if a door's been closed too long. San Francisco has paid people who were getting back on their feet to do that job. Portland came up with a steel booth with open slats at the top and bottom that can be hosed out and that isn't a cozy spot for anybody to stay in. In Germany and England some towns pay cafes a little each month to let anybody walk in and use theirs and there's a sticker on the window. It costs a small fraction of a new building.
 
-There is. It's awful. I wouldn't want to step in it either.
+And if somebody uses drugs in a bathroom then it's because he hasn't got a room. Locking the bathroom doesn't put him in one. It puts him in a stairwell where nobody'll find him in time.
 
-She was standing right in front of a door. It was behind her in the shot. It had a sign on it.
+## A sticker on the window:
 
-*If you let anybody in then they'll do drugs in there! They'll wreck it. I had to close mine!*
+A shop owner who can stand it could put up a card that says that the restroom's for anybody and no purchase is needed. Some who've done it say that people often buy something out of gratitude. An owner who's alone at night with a register might not feel safe doing it and nobody ought to push.
 
-They might. I believe that you had to mop something up that nobody ought to have to. You weren't getting paid enough for it.
+Somebody could ask at a council meeting where people are supposed to go between ten at night and six in the morning. It's a wonderful question for a public meeting because every person on the council will have to go before the meeting's over. They'll be using the one down the hall that's locked to the public at five.
 
-There's a town in Oregon and they thought about that. They made one so tough that you could hose it. It's out on the sidewalk. It's got slats at the bottom so that you can see if there's somebody on the floor. It's got no mirror and the sink's on the outside so that nobody'll move in. It isn't pretty. It's just *there.* It's open all night. It costs about as much as a car. They've put them in all over.
+If you're out there and you've got to go then hospitals and courthouses and libraries and big hotels are the best bets and it helps to walk in as if you've been there before. There are phone apps with maps that other people have made. In some states a person with Crohn's or something like it has a legal right to use an employee bathroom in a shop and there's a card that says so. If somebody says no then the red face belongs on them. You asked for the most ordinary thing in the world.
 
-It isn't rocket science. It's a hole with a door on it. There were Romans who had it figured out. They'd sit there forty in a row and *chat.*
-
-## The hubcap:
-
-If you've got a place then you could take the sign down. I'd be so proud of you. You could put up another one. *YES YOU CAN.* There are some cities where they'll pay a shop to do that. They pay for the paper and the cleaner. It's cheaper than building one. You'd get a sticker with a smile on it.
-
-If you can't then you could take the hubcap off. You could hand it to him like you'd hand a man a key.
-
-If you're a customer and there's somebody at the counter and she's getting the look then you could be with her. *She's with me.* That's all. You don't even have to turn around. She'll be so surprised. You could get her a coffee or you could just let her go. She's in kind of a hurry.
-
-If you're on the city council then I know that nobody ever ran on this. Nobody ever got up and said *read my lips.* I think you'd win. There isn't a voter in that room who isn't thinking about where it is.
-
-If you've been behind the dumpster then nobody ever ought to have made you be. You didn't have an accident. You've got a body. It's working. It was doing just what it's supposed to. It was the *town* that wet itself.
-
-You could look up *refuge restrooms* or a library or a hospital. A hospital's always got one in the lobby. You walk in like you're going to see your sister. A police station's got one in some places and you've got to ask. I'd write them down for the next person.
-
-## CLANG:
-
-She was sixty-three. She'd got a cart. She'd stopped outside of the station and she was fixing her hair in the window. She'd got a comb. She'd put her scarf over the place on her coat.
-
-She went in. She stood up very straight.
-
-*Excuse me* she said. *Might I use the restroom please?*
-
-He was about twenty. He'd got a name tag and it said TRAINEE. He was looking at a sign and it was taped up right there next to the register. It was for him. *DO NOT GIVE KEY TO BUMS.* It was in his boss's printing.
-
-She'd seen it. She could read it from there. She didn't move anything on her face.
-
-*I'd be happy to buy something* said the woman. She'd got her hand open. It was a quarter and some pennies. *I could get a gum.*
-
-He was looking at her hand. It was shaking. It wasn't from being old. She'd got her knees pressed together under that coat and she was smiling at him.
-
-His grandma did that. She'd hold it for the whole Mass sooner than get up in front of people.
-
-He reached down. *CLANG.* It was a wheel cover off of a Buick. It was about as big as a pizza. There was a chain.
-
-He looked at it. He looked across that whole bright parking lot. There were four cars at the pumps.
-
-He'd got a pair of cutters under there for the zip ties.
-
-*Snick.*
-
-It hit the floor. It went around and around on its edge like a big silver plate and it took forever to lie down.
-
-He held it out. It was just a key. It was little. He had it flat on his palm.
-
-*It sticks* he told her. *You've got to pull it toward you and then turn. The light's on the outside.* He'd gone red. *Take as long as you want ma'am. There's nobody waiting.*
+And the student behind the counter could just lose the hubcap. *It's in the back on the left.* That's all that anybody's ever wanted to hear.
 
 ## Where the facts are from:
 
-- The eight per hundred thousand in the United States and the fifty-six in Iceland are from a count in 2021. The students were called CEPTIA and it stood for the Committee to End Pay Toilets in America and by the end of the 1970s most of them were gone. The two men were in Philadelphia in April of 2018 and the company changed its rule after that. The one that you can hose is called the Portland Loo and it runs around a hundred thousand dollars and a good bit more with the pipes. Paying shops to share is called a comfort partnership. Peeing outdoors has put people on a sex offender list in some states. I know those things and I didn't look them up. The trainee and the woman with the cart are made up.
+- The count of toilets is from 2021. The students' group was called the Committee to End Pay Toilets in America. The coffee company was Starbucks and it changed its open bathroom rule in early 2025. The steel booth is the Portland Loo. The outbreak was hepatitis A. I know those things and I didn't look them up.

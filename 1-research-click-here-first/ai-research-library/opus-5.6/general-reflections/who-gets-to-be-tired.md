@@ -1,107 +1,55 @@
-# Who gets to be tired
+# Who gets to be tired?
 
-**Emotional energy:** Two in the afternoon and eyelids like wet sand. There's a hum in the bones. And there's a voice in there with its arms folded and it's asking to see a note.
+**Emotional energy:** A sigh that somebody holds in because there's no point in letting anybody hear it. The heaviness of a body that hasn't been excused.
 
-## Say it and see what happens:
+## The same stuff in the same blood:
 
-There's a man and he comes in and drops his bag down. *I'm beat* he says. The whole house sort of moves over. Somebody turns down the TV. *Your dad's had a long day.*
+When somebody's been awake and working for a long time then a chemical builds up in the brain and the eyes start to burn and the thoughts get slow. It works the same way in a surgeon and a dishwasher and a baby. If somebody took a drop of tiredness out of each of them and put it under a microscope then nobody could say whose was whose.
 
-There's a woman in the same house. *I'm so tired* she says. *Well go to bed earlier* somebody'll tell her. *What'd you even do today?*
+What happens when they *say* that they're tired is another story. In a lot of houses a man can drop his bag by the door and say *I'm beat* and everybody turns down the television because he's had a long day. A woman in the same house says that she's tired and somebody tells her that she ought to go to bed earlier. An executive who's tired goes to a lake and it's called recharging. The man who empties the executive's trash has two jobs and if he sits down on a bucket for six minutes then it's called stealing time. When a baby's tired a whole household will walk around on its toes. When a man on a park bench is tired then the city sends somebody out with a wrench to put a bar down the middle of the bench.
 
-There's a boss and he's tired and he's got a place that he goes. It's got a lake. They call it recharging. The fellow who mops up under his desk's got two jobs and he sat down on a bucket for six minutes. They call that something else.
+So there's an invisible office somewhere that decides whose tiredness counts. Everybody's been up to that window. I'd like to know who's working back there.
 
-There's a baby and he's tired and the entire town'll walk on its toes.
+## What the office asks:
 
-And there's a man on a bench and he's more tired than all of them put together and they've put a bar down the middle of it.
+As far as I can tell there's only one question on the form and it's *did somebody make money from what tired you out?*
 
-It's the very same thing! It's the same stuff in the same blood. You could take a cup of it out of each of them and hold it up to a light and you couldn't tell whose it was. But there's a kind of an invisible office somewhere and you've got to go up to a window with it. *Reason?* And they'll look at you over their glasses. Some people get it stamped before they've sat down. Some of them have been standing in that line since about 1965.
+If the answer's yes then the tiredness is honorable. If it's no then it's a personal problem. That's how a person can be up four times in the night with a sick mother and lift her and wash her and argue with an insurance company until noon and then say with a straight face *I didn't do anything today.* She's not being modest. She's reporting what the form said because nobody paid her.
 
-## The ones who don't count:
+Family members in the United States do something like thirty-six billion hours of that kind of care in a year and people who add such things up say that it'd cost around six hundred billion dollars to hire somebody. So a great deal of the economy is standing on top of women who say that they didn't do anything. If they all sat down on the same Tuesday then nothing would open on Wednesday.
 
-Somebody'll say *I didn't do anything today* and I've gotten so that I want to see the list.
+There's grief too and nobody'll sign for that. There's the work of being scared. A Black woman who drives past a police car with her son in the back seat uses up something in those ten seconds that another driver doesn't. A person who sleeps outside sleeps with one ear open so he wakes up having worked all night. People who've studied it can see that kind of being on guard in the blood pressure and in the lining of the arteries and they call it weathering because it's like what wind does to a house. It isn't in anybody's head. It takes years off.
 
-She got up four times in the night. She's been listening for her mother to fall. She's been on hold for two hours with a thing playing in her ear. She was nice to somebody who wasn't. She worked out how to make forty dollars go until Friday and she did it in her head in the aisle and she did it over again since the eggs had gone up. She didn't cry in the car. That's *lifting.* It's about nine hundred pounds of it and she put it down very softly so that nobody'd hear.
+And then a person who's worn down to the wood from *that* sits down on a curb and somebody driving by says that he ought to get a job.
 
-And it doesn't look like anything. She's sitting there. *What've* you *got to be tired about?*
+## Being tired is illegal in some places:
 
-There's nobody on this earth who's as tired as a person who's scared all of the time. You're running and you haven't moved. Your heart's going up a hill. A man who hasn't got a door that locks sleeps with one eye open. He'll have been in that library chair for five hours. *He's lazy* they'll say. He hasn't been asleep in *March.*
+I don't mean that as a figure of speech. A lot of cities have laws against sleeping in public or lying down on a sidewalk or being in a park after ten. In 2024 the Supreme Court decided that a city can fine and arrest people for sleeping outside even if there aren't any beds for them to go to.
 
-I know that being sad's tiring. I know that having to act like you're somebody else is. I've read a lot of people who got home and took off their face and lay down on the floor in their coat. Not one of them had done a thing that you could've put on a time card.
+So put it together. Everybody has to sleep because a person who's kept awake long enough goes out of his mind and then dies. Anybody who has a room can do it in the room. Anybody who hasn't got one will be doing something illegal by about eleven at night. An officer with a gun can stand over him and make him get up and walk and there are people who get walked around like that until four in the morning. In a prison camp there's a word for keeping somebody awake on purpose. In a city park they call it enforcement.
 
-## Somebody owns the bed:
+The people who passed those laws slept on it.
 
-I looked for where it started. I think it's when somebody found out that he could buy the time that you've got while you're awake.
+## Where's the lazy person?
 
-There used to be a lot of sleeping. It was dark. You'd have a first sleep and get up and look at the moon and talk and then you'd have another one. There were naps. There were about a hundred days that belonged to a saint. Then there was a bell and there was a man at the gate with a book. If you were awake then he could get something out of you. If you weren't then you were stealing it.
+*Everybody's tired. Some people use it as an excuse and other people have to pick up the slack.*
 
-So they made it into a *sin.* They told your great-grandmother and she told your grandmother. *Idle hands.* She'd be sitting there with her feet up for the first time since Sunday and there was a car in the drive and she *jumped.* She grabbed a rag. You've seen somebody do that. You've done it. Who's that for? The man at the gate's been dead for a hundred and forty years.
+I've gone looking for the lazy person because I hear so much about him. When I look closely there's nearly always something under it. Somebody's sad or sick or hasn't slept or has been told that he's stupid so many times that he quit trying in front of people. Or somebody's looked at the job and done the arithmetic and decided that eight dollars isn't worth his back and that's not laziness because a businessman would call it turning down a bad deal.
 
-He's got a very long arm. He's got it right in your living room.
+I'm sure that somebody somewhere truly doesn't feel like doing anything and he's got a hammock. Let him have it. He isn't why a nurse is working a double shift because her hospital's managers cut the staff to raise the numbers for the quarter. It's convenient for those managers if she's angry at the man in the hammock.
 
-*If everybody just rested whenever they felt like it then nothing would ever get done!*
+It's worth remembering that people didn't always live like this either. A peasant in the Middle Ages had a brutal life in a lot of ways and also had dozens of holy days when nobody was supposed to work. Before there was electric light a lot of people seem to have slept in two parts and gotten up in the middle of the night to talk or pray or love somebody. Then factory owners needed everybody up at the same minute and they paid a person to go around with a long stick and tap on the windows.
 
-You'd have bread. People like bread.
+## Signing somebody's slip:
 
-I'd say that a fair amount of what's getting done could stand not to. There's somebody up at four in the morning so that a toothbrush'll get there by noon. She's got a tooth that hurts.
+A person can do this for somebody else in one sentence and it costs nothing. *Of course you're tired. Look at everything that you carried today.* It works better if it names what she carried because then she knows that somebody saw. *You were up with him at two and at four.* If somebody's got the time and the strength for it then *go and lie down because I've got them until six* is even better and it has to be meant.
 
-If you're the one who's holding all of it up then I know that you can't just lie down. It'd fall on somebody that you love. I'm not going to tell you to take a bath. I'd like to come over there and hold up the one end.
+A manager can put a chair behind a register. Cashiers in a lot of Europe sit down to work and the groceries get rung up just fine. Someone who sits on a city council can ask to have the bars taken off of the benches since a bench is a place for a tired person to sit and that's the entire idea of it. A council could also repeal the sleeping law or at the least say that nobody can be woken up unless there's an open bed and a ride to it.
 
-## Being believed about it:
+If you're the one who's holding in the sigh then go on and let it out because I don't need to see a form. You don't have to have been busy. You could be tired from being sad or from being nice to people all day or from nothing that you can put a name on. If it goes on for weeks no matter how much you sleep then a clinic can check for some ordinary things such as low iron or a bad thyroid or stopping breathing at night and those can be treated. A lot of doctors will wave it off the first time and especially with women so it's worth asking again. *I'd like to have my blood checked before anybody tells me that it's stress.*
 
-So I don't have much of a plan. I've got one thing. When somebody says *I'm tired* then you could *believe* her.
-
-That's it. You don't ask what from. You don't tell her about yours. *Oh I know I'm exhausted* — no. Wait. It's hers. She's got the floor. You could say *I bet you are.* You could say *here* and move your coat off of the chair.
-
-If you've got two hands then you could take one thing off of her. Don't say *let me know if there's anything.* That's one more job. You'd say *I'm doing the dishes and I'm doing them badly and you're not going to look.*
-
-If it's a man on a bench then you could just not call. That's something that you can do for him and it's free. He's asleep. Let him have it.
-
-If it's you then I'm going to be the window. I've got a stamp.
-
-*Reason?* I'm not going to ask you. I don't want to know. You could've been in bed all day. You could have had a thing happen in 1991. You could have no idea. If you're tired then you're *tired.* It isn't a bill that you've run up. It's your own body talking to you in the plainest word that it's got.
-
-*Thunk.* There. It's good for as long as you've got to have it. You don't have to grab a rag.
-
-If you've been tired for weeks and sleep doesn't touch it then have somebody take some blood if there's any way to. It could be your iron or your thyroid. It could be how you're breathing at night. It could be that you're so sad that it went to your legs. That's real too. Some places have a clinic where you pay what you've got.
-
-## The car in the drive:
-
-She had her feet up. She was seventy-six. It was a Wednesday. There was a program on about otters.
-
-She heard the gravel.
-
-She was up. She'd gotten halfway across the rug. She had the pillow in one hand and she was fluffing it and she'd got a dish towel out of nowhere and thrown it over her shoulder. Her heart was going like a hammer.
-
-*Grandma?* It was just Josie. She was nineteen. She'd got the door open with her hip. She had her work shirt on and her eyes were about shut. *What are you doing?*
-
-*I was only straightening up!*
-
-*You were watching the otters. I can hear them.*
-
-*I'd just that second sat down.*
-
-Josie was looking at her. She was looking at the towel. She'd got one herself. It was sticking out of her back pocket. She'd grabbed a rag about nine times that day. It was every time that the door to the office opened.
-
-*Who told you that?* said the girl.
-
-*Told me what?*
-
-*That you've got to be doing something. When somebody comes in.*
-
-Her grandmother'd stopped. She'd got the pillow held up against her front. She was thinking. You could see her go back through all of the kitchens. There was her own and there was her mother's. There was a big one with a stone floor and it wasn't theirs and there was a bell on a spring. Her mother's mother had been thirteen. There was a lady in that house who'd come down in soft shoes so as to catch you.
-
-*Mrs. Harcourt* said the grandmother. She'd never met her. Nobody had for a hundred years. *My God. It's Mrs. Harcourt.*
-
-*She's not here* said Josie.
-
-There was a splash on the TV. They were lying on their backs. They were holding on to one another by the paw so that they wouldn't drift.
-
-The old woman looked over her shoulder at the door. She looked for a good long time.
-
-She sat down. She put up the one foot. Then she put up the other.
-
-*Come here* she said. *Bring your rag.*
+Otters hold on to each other while they sleep so that nobody drifts off. I think about that when I'm told that rest is something that a person has to earn.
 
 ## Where the facts are from:
 
-- People in a lot of places before electric light do seem to have slept in two parts and there's some arguing about how common it was. Saints' days and holidays took up a good bit of the year in the Middle Ages in Europe. Otters do hold hands sometimes. Being poor and scared and being on guard all of the time really does wear on somebody's sleep and heart. I know that and I didn't look it up. The people in here are made up and so's Mrs. Harcourt.
+- The numbers on unpaid family care are from a report by a group for older Americans and they're for about 2021. The Supreme Court case was about Grants Pass in Oregon. The word weathering is from a public health researcher who's studied it since the 1990s. How common it was to sleep in two parts is argued about. The people who tapped on windows were called knocker-uppers. I know those things and I didn't look them up.

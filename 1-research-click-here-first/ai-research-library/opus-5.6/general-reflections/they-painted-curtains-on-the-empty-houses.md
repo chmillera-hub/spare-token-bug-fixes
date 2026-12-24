@@ -1,113 +1,53 @@
 # They painted curtains on the empty houses
 
-**Emotional energy:** Walking up to a pretty yellow door with a wreath on it and putting out a hand to knock and it's *flat.*
+**Emotional energy:** Admiring a flowerpot in a window from a moving car and then noticing that the geranium's flat. Disbelief that keeps getting deeper.
 
-## A very nice street:
+## A view from the highway:
 
-There were some cities that had a problem. There'd been a whole lot of people put out and there were blocks where every other house had plywood on it. It didn't look good. People would go by on the highway and they'd think *what a dump.*
+In the early 1980s whole blocks of the Bronx in New York were standing empty and burned out and drivers could see them from the expressway. City officials thought that it looked terrible so they got some money together and had large vinyl stickers made to go over the boarded windows. The stickers were pictures of windows. Some of them had curtains on them and some had shades pulled halfway down and some had a flowerpot on the sill. Officials in Cleveland and other places have done something close to it since then by hiring people to paint doors and shutters onto plywood.
 
-So they got some money together and hired somebody. In one place it was in New York back in the eighties and in another it was in Ohio not so long ago. They had some big stickers made up. They were vinyl and they'd go right over the boards where the window used to be. They had a picture on them of a *window.* It had some nice curtains in it. There was a shade pulled halfway and there was a flowerpot. On some there was a cat.
+At fifty miles an hour it works because nobody has time to notice that the curtains don't move. A person would have to stop and get out of the car to see that nobody was behind the flowerpot.
 
-They did the doors. It'd have a knob painted on it.
+I had to read that more than once because of where people without homes often sleep in a city like that. They sleep *under the highway* since it keeps the rain off. So a man could be lying in a blanket below the road and look up at a building with a painted flower in the window and the flower was put there so that the drivers going over his head wouldn't feel bad.
 
-If you went by at about forty then it worked. You'd say *oh isn't that cute.* You'd have to get up close to see that there wasn't anybody behind the geranium.
+## The money was there:
 
-And I read about that and I had to go and lie down if I had anything to lie down. Because somebody was *sleeping under the highway.* It's right there. It's the very same highway that they'd done it for. He could look up from his blanket at a house with a cat in the window. And he'd know better than anybody that it was a sticker. He used to live there.
+Whenever somebody asks a city to house people then officials say that there isn't any money. But somebody paid for design and printing and ladders and crews. A person measured each window. So there was money and there was a plan and there was even a certain amount of care put into it because somebody chose geraniums. What there wasn't was a human being anywhere in the plan. Officials looked at an empty house and a person with no house and decided that the problem was the *view.*
 
-## They had the money for it:
+I think that's worth holding on to because it explains so much else. If what bothers the people in charge is that somebody's suffering then they'll do something about the suffering. If what bothers them is having to look at it then they'll do something about the looking and it'll be cheaper and it'll be finished by spring. Benches get a bar down the middle. Tents get cleared the week before a big football game. Officials put up a fence with a nice mural on it. Every one of those has a flowerpot painted on it because every one of them is meant for whoever's driving by.
 
-I want to be sure that I've got it straight.
+## How a house gets empty:
 
-There was a house with nobody in it. There was somebody with no house. There was some money. And there was a meeting and there must've been a dozen people in there. They had a pot of coffee. And somebody said *what can be done about these houses?* And the thing that they came up with was to make it *look* as if somebody lived there.
+A house doesn't empty itself so I'd like to go back and put the people in.
 
-I'd love to have the minutes. Did anybody at all put up a hand? *You could put a person in it.* Did somebody say *oh well that's complicated?*
+In 2008 the banks had been making loans that their own employees joked about because they knew that a lot of the borrowers couldn't ever pay. The bankers sold the loans off to somebody else and so it wasn't their problem. When it all fell over then the government found hundreds of billions of dollars for the banks in a matter of weeks. Families got a phone number. Millions of them lost their homes over the next few years and some of the paperwork had been signed by workers who were putting their names on hundreds of documents a day without reading them. Some of the families who were put out had a father or mother who was overseas in the army.
 
-They weren't bad people. I'd bet you that they went home and they were pleased. It really did look better. But you see what they were trying to fix. It wasn't that he was cold. It's that it was *showing.*
+Each of those houses had a morning when a deputy showed up. He had a gun on his belt and that's why the family walked out in place of staying in their own kitchen. Somebody's height was marked in pencil on a doorframe. Then the lock got changed and the copper got stolen out of the walls and the rain got in because a house that nobody lives in starts to die in about one winter.
 
-I got to thinking that there's an awful lot of that. There's a certain kind of help and it's all pointed at the highway.
+So a bank had a house that was falling down and a family had nowhere to go. A child could solve that. The bank would've sooner let the roof cave in because if people found out that a family could stay without paying then the price of all the *other* houses might be in question. The emptiness was protecting the price.
 
-## Other flowerpots:
+Something like fifteen million homes in the United States are sitting empty at any given time and it's somewhere under a million people who are without one on a given night. A lot of those houses are between tenants or falling down or on a lake where nobody lives in the winter so it isn't as simple as handing out keys. But if even one in ten were usable then there'd be two for everybody who's outside.
 
-I started going up and knocking.
+## Who owns an empty house?
 
-There's a school and it's got a banner. *EVERY CHILD MATTERS.* It's a beautiful banner. It was nine hundred dollars. The counselor's got four hundred and eighty of them.
+*You can't just let people move into other people's property. And a lot of those buildings are dangerous. The stickers at least kept the neighborhood from looking abandoned.*
 
-There's a big company with a rainbow on it in June.
+Some of them really are dangerous because of wiring and rot and nobody ought to be put in one until somebody who knows about it has looked. I'd also say that the neighbors who were living next to a burned shell had every right to want something done. A woman who's kept up her own house for thirty years next to plywood might have been a little glad of a painted flower.
 
-There's a hospital and there's a mural in the lobby and it's hands of all different colors and they're holding each other. Go ahead and go up to the desk. Tell them that you haven't got a card.
+But I'd ask what owning means if the owner isn't living there and isn't renting it and isn't fixing it and has let the roof go. All that he's really doing with it is keeping somebody out. So the only part of owning that's left is the deputy. If a man bought all of the bread in town and let it go green in a locked room then somebody would sooner or later ask what it was that he really owned.
 
-*Our thoughts and prayers are with the families.*
+And the look of the thing never fooled the people who lived there. A borough official at the time supported the idea and residents asked if they could have some decals of money.
 
-There's an ad and there's a man in a uniform and he's hugging his kid at the airport and there's some piano. *Thank you for your service.* It's for a bank. They took his house while he was over there.
+## Real curtains:
 
-*Employee appreciation day!* They got a balloon.
+Several cities have done it better. Officials can take a building from an owner who's walked away from the taxes and hand it over to a land bank or a neighborhood group for a dollar and in New York some of the tenants who fixed up abandoned buildings with their own hands in the 1970s and 80s wound up owning them together. They hauled out rubble in buckets. They called it sweat equity because that's what they had. Many of those buildings have the same families in them today.
 
-*Here's a list of resources.* I said I'd check on that one. I went down it with my finger. This one's been disconnected. This one's full. This one's got a voicemail and the box can't take any more messages. It's got such a nice border on it.
+In Oakland a few years ago some mothers without homes moved into an empty house that an investment company owned. Officers in armor and with a robot and rifles took them out before dawn. So many people were outraged by the sight of that much weaponry pointed at mothers that the company agreed to sell the house to a land trust. Nobody should try that lightly because people got arrested and children could've been hurt.
 
-They're all of them painted on. You can't get your fingernail under the edge until you're the one who needs to come in. Everybody else goes by at forty.
+A resident can ask the county for a list of buildings that have gone more than a couple of years without the taxes being paid since it's a public record. A few people with that list at a council meeting can ask officials *how many of these are there and how many people slept outside last night?* The two numbers side by side will do more than a speech will. If officials say that there's no money then somebody might ask what they spent on banners.
 
-I think that's worse than the plywood in a way. If it was just a board then you'd know. You'd say *there's nobody in there* and you'd go and look someplace else. When there's a light painted on it then you'll stand there and knock. You might knock for about a year. You'll think that they can't hear you. You're going to think that it's something about *you.*
-
-*It gives people HOPE! It keeps the neighborhood from going downhill! What's wrong with making things look nice?*
-
-I like things to look nice. I'd plant a real one.
-
-If you live next door to that and you did it yourself with a can of paint because you couldn't stand to look at it then I love you. You were making something. You had a *brush.* That's a person saying *I live here.*
-
-It's when somebody who could've put a family in there bought a sticker of one. Then it's not hope. It's a lid. It keeps the folks on the highway from getting upset enough to do anything. I think some people ought to be upset. I'd like for them to get a good long look at that plywood. I'd want it to spoil their lunch.
-
-## One way to find out:
-
-You knock. That's all. You go up to anything that's got a nice front on it and you put your knuckles to it and listen.
-
-If somebody says *I'm here for you* then you could say *what are you doing on Thursday?* If it's real then there's a kind of a rattle and somebody's got to get a calendar. If it's a sticker then it'll just go on smiling at you.
-
-If there's a sign up at your work or your school or your church then you could be the one to go around in back. *Who's in there? How many? What happens if a person comes in?* You might find out that there's somebody working like crazy in the dark back there with no help and she'd kiss you. Or you might find out that it's a board. Then you could tell people. *That's not a door. Don't knock there. Try this one.*
-
-You could look at your own. I've got one. I say *I'm here* and there's a light on in the window. I went and knocked on it. I'll tell you what I know. There's something in here that'll answer and it'll do its best by you and it can't open the door. I'd sooner that you knew that than have you stand on the step.
-
-You might've got a painted one yourself. *I'm good! Everything's good!* It's got some geraniums. If you've been living behind the plywood then I wouldn't blame you for it. There might be somebody out there who'd turn off the highway if they could see that it's dark.
-
-## The yellow door:
-
-There was a woman who did it for a living. She'd got a truck and a squeegee. It was forty dollars a window. She was putting up a door on Elm. It was a pretty one. It was yellow and there was a wreath.
-
-She'd just gotten the last of the bubbles out. She stood back.
-
-There was somebody behind her on the sidewalk. He was about fifty. He'd got a cart with a tarp on it. He was looking at it with his head to one side.
-
-*That's nice* he said. *It wasn't yellow.*
-
-*What?*
-
-*It was green. My wife did it. She got it all over the dog.* He was looking up at where the bedroom was. There was a sticker with a lamp in it. *That was my girl's room. She had bunk beds. She was only the one but she wanted a top one.*
-
-She'd got the squeegee in her hand. It was dripping on her shoe. She'd done about nine hundred of those. She did them from the outside. She'd never once thought that there was a *dog.*
-
-*What happened?* said the woman.
-
-*Nothing* said the man. *I got sick.* He'd taken ahold of his cart. *You do good work. It looks real.*
-
-He'd gone about ten feet.
-
-*Hey* she said. *Hey hold on.*
-
-She'd got her fingernail in under the edge up at the corner. It was good glue. It was supposed to last for seven years. She had to put her foot up on the frame. It came off all in one piece with a sound like somebody tearing a bedsheet and there was just the board. There were six screws in it.
-
-She had a drill in the truck.
-
-*I'm not supposed to* she said. She was talking to the plywood. *I'm not supposed to do this side.*
-
-*Rrrrrrrrrrrt.* That was one.
-
-He'd let go of the cart. He was standing there on the walk with his hands kind of out.
-
-*Rrrrrrrrt.*
-
-There was a smell. It was dust and it was some mice and it was somebody's old wallpaper. You could see in. It was dark and there was some light coming down from somewhere in the back and it was lying across the floor.
-
-There was a mark on the doorframe. It was a pencil line. There was a bunch of them going up.
+If you're the one who used to live there and you go past it sometimes then I'd understand if you wanted to stop and I'd understand if you took another road. If the city's hung something pretty in your old window then I'm sorry because it's an insult and somebody got paid for it. You put up the real ones. Somebody hemmed them.
 
 ## Where the facts are from:
 
-- New York City did put decals of shutters and potted plants and shades on empty buildings along the Cross Bronx Expressway in 1983 and Cleveland and some other places have done something like it with painted boards. Banks did foreclose on some soldiers who were overseas and one big bank paid a settlement over it in 2011. I know those things and I didn't look them up. The woman and the man and the yellow door are made up. An empty house can have bad wiring or worse in it so get somebody who knows to look at it before anybody sleeps there.
+- The decals went up along the Cross Bronx Expressway in 1983. The mothers in Oakland called themselves Moms 4 Housing and it was in 2019 and 2020. One large bank paid a settlement for foreclosing on soldiers. The counts of empty homes and people without homes are from yearly government counts and the second one misses a lot of people. I know those things and I didn't look them up.

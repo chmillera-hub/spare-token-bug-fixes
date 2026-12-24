@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7343,
- "total_bytes": 532776595,
+ "total_bytes": 532773067,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 311151,
+   "bytes": 311283,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 133029,
+   "bytes": 133161,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -30133,7 +30133,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-said-a-word-at-the-hearing.md",
    "title": "She said a word at the hearing",
-   "bytes": 8386,
+   "bytes": 7382,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-said-a-word-at-the-hearing.md",
@@ -30492,8 +30492,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-bathroom-key-is-on-a-hubcap.md",
-   "title": "The bathroom key's on a hubcap",
-   "bytes": 8462,
+   "title": "The bathroom key is on a hubcap",
+   "bytes": 7543,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-bathroom-key-is-on-a-hubcap.md",
@@ -30736,7 +30736,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-hand-stamp.md",
    "title": "The hand stamp",
-   "bytes": 8093,
+   "bytes": 7429,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-hand-stamp.md",
@@ -31582,7 +31582,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md",
    "title": "They counted the spoons",
-   "bytes": 7613,
+   "bytes": 7680,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md",
@@ -31717,7 +31717,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md",
    "title": "They painted curtains on the empty houses",
-   "bytes": 8487,
+   "bytes": 7585,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md",
@@ -32301,8 +32301,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md",
-   "title": "Who gets to be tired",
-   "bytes": 8122,
+   "title": "Who gets to be tired?",
+   "bytes": 7484,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md",
@@ -32455,7 +32455,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 54013,
+   "bytes": 54281,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

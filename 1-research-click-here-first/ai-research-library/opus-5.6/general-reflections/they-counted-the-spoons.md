@@ -1,91 +1,55 @@
 # They counted the spoons
 
-**Emotional energy:** A woman's going out through a pair of glass doors with her coat held shut in the front. Her heart's going a mile a minute. There's a warm spot against her ribs.
+**Emotional energy:** The guilty little weight of a pudding cup in a coat pocket. Laughter at a chart and then something sinking in the chest.
 
-## The Spoon Problem:
+## A meeting about silverware:
 
-I want to tell you about a place. I'm making it up and I've put it together out of about nine real ones.
+Suppose that the managers of a large hospital find out that the cafeteria's losing about four thousand spoons a year. I've made this hospital up but I've put it together out of a lot of real ones and I'd bet that anybody who's worked for a large outfit has sat in on the meeting.
 
-It was a big hospital and it had a cafeteria. Somebody down in purchasing was going through the numbers. *Do you know that this place loses four thousand spoons a year?* So they had a meeting about it.
+Somebody from security calls it theft and wants a camera. Somebody else suggests plastic. A third person has seen a place where the spoon's attached to a chain. They end up doing the camera and the plastic and putting a guard by the door because nobody in the room wants to be the one who said that it didn't matter. It costs sixty thousand dollars. The spoons quit leaving and a manager makes up a chart with a line that goes down and gets congratulated.
 
-There was a man there from security. He said that it was theft. He'd put up a camera and he'd get a sign made. SILVERWARE IS PROPERTY OF. There was a woman who said that you could go to plastic. Somebody'd seen a system where the spoon's on a chain. They got into the cost of the chain.
+Suppose that a night nurse has been keeping track of something else in a notebook. More of the older patients who get sent home on a Friday have been back in a bed by Wednesday and they're thinner. She finally asks one of them and the old woman's embarrassed about it. She says that she used to put a pudding and a roll and a spoon in her purse whenever she had an appointment because there wasn't much at home.
 
-They did it. It was the camera and the plastic *and* there was a fellow who stood by the door. It came to about sixty thousand dollars. And the spoons quit going out. Somebody made up a chart. It had a nice line on it.
+So the spoons were never the problem. The spoons were the only sign that the hospital ever got that its patients were hungry and the managers spent sixty thousand dollars on putting out the sign. A pudding's about sixty cents. They could've bought a hundred thousand of them.
 
-It was about a year before anybody noticed something else. The night nurse on Six had been keeping track of it on her own time in a little book. There'd been a lot more people who'd come *back.* They'd get sent home on a Friday and they'd be in again by Wednesday. She couldn't figure it out. They were the older ones mostly. They were thin.
+## What gets a chart:
 
-So she asked one.
+Nobody at that table was cruel. What went wrong is that the spoons were on somebody's list and the old woman's supper wasn't on anybody's.
 
-*Well* said the lady. *I used to take the pudding.*
+I see that in nearly every large organization that I know about. A thing that leaves the building gets counted because it belongs to the institution. A thing that a person's missing when she arrives doesn't get counted because it only belongs to her. So the managers can tell you to the penny what's walking out of the door and they can't tell you that a third of the people walking in haven't had breakfast. If somebody asks then they'll say that it's outside of their department and they're right and that's what's so chilling about it.
 
-## The pudding:
+It goes well past spoons. Officials pay investigators to find people who are getting a hundred dollars too much in food help and hardly anybody's paid to find the people who qualify and aren't getting any. A state can tell how many people cheated because it's gone looking. It can't tell how many starved a little because nobody asked. Transit agencies have spent more on catching fare jumpers than the fares came to. When a person sees that often enough then he starts to suspect that the money was never the point because the money doesn't add up. The point is that somebody might be getting something without having been *allowed* to.
 
-You see she'd come down on her last day in there. She'd get herself a tray. It was three dollars. She'd eat the roll and she'd put the pudding in her coat. It was a good heavy cup. You'd put the spoon in there with it since you didn't always know where you'd be when you ate it. There was a bus bench that got the sun.
+## Being watched for a roll:
 
-She'd get about four of them. It'd get her through to when her check came.
+*Stealing is stealing. If everybody took a spoon then there'd be nothing left. If she needed food then she should have said something.*
 
-And all of them were doing it. There was a whole *army* of old people going out of there with pudding under their coats and nobody'd ever said a word about it to anybody. They were ashamed. They'd have told you that they were only going out for some air.
+I understand why somebody would say it because there really are people who take what they don't need. Some of them have a corner office.
 
-Then there was a fellow at the door and he'd look at your coat.
+But I'd like to look at *she should have said something* because it leaves so much out. Who would she have said it to? She'd have had to tell a stranger with a badge that at seventy-eight she couldn't afford to eat. She'd raised children. She used to bring a casserole to other people. And if she'd said it to the wrong person then somebody might've written down that she couldn't take care of herself and she's afraid of where they'd send her. That isn't a silly fear because it happens. So she put a roll in her purse and felt like a thief all the way home on the bus and I'd guess that the feeling cost her more than the roll was worth.
 
-*Four thousand* said the nurse. She was sitting there with her pencil. It wasn't a spoon problem. Somebody'd had a number on a piece of paper for *years* that said just exactly how many hungry people were walking out of the front door of a hospital. They'd had it down to the spoon. And they'd looked at that and they'd said *thieves.*
+Then a guard goes up by the door. A guard's a person who can call the police and the police carry guns. So what had been a sad small secret about a pudding was now something that she could be put in handcuffs for. She quit taking the roll. On the chart that shows up as a success.
 
-## It's always something:
+An organization can make nearly anything about a hungry person go away by making her too scared to show it.
 
-I bet that you could go into any building there is and find the spoon. There's something that's always going missing or it's always getting broken. Somebody's mad about it. There's a sign.
+## The one who followed a spoon:
 
-A library was losing toilet paper. A school had kids who stole the *ketchup.* There was a store where they'd find diapers opened up in the restroom with one gone out of the pack. There's a laundromat with a fellow and a sock. There's an office where somebody keeps on turning off the smoke alarm in the stairwell on Three.
+What I like about the nurse with the notebook is that she did the simplest thing that there is. Everybody else asked *how can this be stopped?* and she asked *where's it going?*
 
-There's a teacher and she's got a boy who's late every single day. She'd got it all written down. *Tardy tardy tardy.* It's a whole page. It's got the minutes on it. And if you laid it down next to a bus schedule and his little sister's kindergarten then you'd see that he's *walking* her. He's getting there eleven minutes late because that's how long it takes.
+That second question almost always leads to a kitchen. If somebody's stealing diapers then there's a baby. If toilet paper's disappearing out of a school bathroom then somebody's home hasn't got any. When milk goes missing from a break room it might be a jerk and it might be the new guy whose first check isn't for three weeks. Some store managers have learned to look at *what* is being taken because nobody steals baby formula for a thrill.
 
-She'd had it the entire time. It was in her own handwriting.
+A few hospitals have done the sensible thing and put in a room with shelves where a doctor can send a patient home with groceries as easily as with pills. Some of those have measured what happens and people with diabetes did better. It isn't magic because some of the studies haven't found much of a change. But the old woman gets to walk out past the door with a bag that has her name on it and nobody needs to be ashamed and that's worth something whether or not it moves a line on a chart.
 
-People will count it and they'll chart it and they'll buy a camera and they'll put it on a chain. And I think that there's only about one question in the world that'd be worth asking and it's *what are you using it for?*
+## Leaving the lid off:
 
-*Stealing's stealing! If you start letting people off because they've got a sad story then where does it end?*
+If a person's got any say over a break room or a front desk or a waiting room then a basket with a sign can do a lot. The sign matters because people have been trained to look for the catch. *Take two. Take one for later. Nobody's counting.* It has to be put somewhere that a person can reach it without being looked at. Granola bars run about thirty cents each and the basket will be empty some days and that's how somebody can tell that it's working.
 
-It'd end with her having some lunch.
+An older neighbor who won't admit to anything might accept something that sounds like a favor to the giver. *I made way too much of this and I can't stand to throw it out.* It might be true if somebody planned it that way. If she says no then she says no because it's her kitchen.
 
-I know. I do hear it. If somebody's taking things out of your shop and you're going broke then you've got kids too. You're allowed to want your spoons. If you put up a camera and you slept better then I wouldn't come in there and preach. A lady with a corner store's in a whole different boat than a place with a parking garage.
+Somebody at the next meeting where a chart goes up could ask *where was it going?* It's a boring question and it's got a way of making a room go quiet.
 
-I'd only say that he spent sixty thousand on it. There's a pencil. You could do it on a napkin. It'd have bought about a *hundred* thousand puddings.
-
-They'd sooner pay twenty times over to stop it than give it to her once. I've seen that so often that I've quit thinking it's a mistake in the arithmetic. I think there's somebody who can't stand the idea of her walking out of there with it. He'd rather burn it down.
-
-## You could go and ask:
-
-If you've got a spoon problem then you could look at who's the last one that you'd ask. She'll know. It's the one on nights. It's the janitor. It's the fellow who empties the cans.
-
-And then you could put up a different kind of sign. I heard about a place that did. They'd put a little refrigerator down by the door. *TAKE ONE FOR LATER.* That's all it says. There's a basket of spoons on top of it and they're real. It's got to be right by the door. It can't be at a desk. If she's got to go up to somebody and *say* so then she'd sooner die and I mean that she really might.
-
-They lost about nine hundred spoons that year. Nobody had a meeting.
-
-There's a thing that a school did with a closet. There's a church with a cupboard out by the sidewalk. It hasn't got a lock. You'd be amazed at how nobody ever backs up a truck.
-
-If you're the one with it in your coat then I want to tell you something. You aren't a thief. You hadn't got anything in the house and you were in a building that was full of food and you had to go by a man with a camera to get your supper. I'd say that it's that building that ought to have its coat held shut.
-
-And you could tell one person. You could tell the one on nights. She's got a little book.
-
-In the United States you could also call 211. If you're sixty or over then ask about meals that come to the house. You can say *I'm asking for somebody.* They won't mind who it's for.
-
-## By the door:
-
-They'd put it in on a Monday. It was a little brown one from somebody's dorm. It buzzed.
-
-The nurse was going off. It was seven in the morning. She'd stopped to do up her coat and she was sort of watching it out of the corner of her eye.
-
-There was an old man. He'd got a cane. He was about as big around as the cane was. He'd seen it. He went by it. He looked at the ceiling. He got as far as the doors and they went *whoosh* and he was standing there in the wind and he turned himself around as if he'd forgotten his hat.
-
-He read the sign. He looked over one shoulder and he looked over the other. He opened it up. There was a light on in it.
-
-He took one. He got it halfway into his coat before he stopped.
-
-He was looking down at it. He was looking at his own hand. It had been doing that for so long. It didn't know any other way to carry a thing.
-
-He took it back out.
-
-He held it in front of him with the spoon standing up in it. It was butterscotch. He walked out of those doors with it right out there in front of God and everybody like a man who was carrying a candle.
+And if you're the one with the roll in your purse then I'd like to say this as plainly as I can. You were hungry and there was food. A person who wraps up a roll in a napkin to have it later is planning ahead and that's something that hungry people are always being told they don't do. In the United States there's food help for older people that's gotten easier to apply for in a lot of states and most of the ones who qualify haven't signed up because somebody made them feel the way that you felt on the bus. The number for finding a meal or a box of groceries is 211 and for people over sixty there's an elder care line at 1-800-677-1116. The person might be rushed and there might be a waiting list for the meals that get delivered. If a doctor asks whether you've got any trouble getting food at home then *yes* is a medical answer. Say yes. The nurse is hoping that you will because she's been keeping a notebook.
 
 ## Where the facts are from:
 
-- The hospital's made up like I said. People do get sent home from hospitals without enough to eat and going back in sooner is more common for older people who aren't eating well and some hospitals have put in food shelves on account of it. Little free pantries and take-one refrigerators are real. I know that and I didn't look it up. At sixty cents each a hundred thousand puddings would be sixty thousand dollars.
+- About half of older Americans who qualify for food stamps have been signed up in past counts and that's lower than for other ages. New York's transit system has been criticized for spending more on fare police than was being lost by some counts. The results from hospital food programs have been mixed. I know those things and I didn't look them up.

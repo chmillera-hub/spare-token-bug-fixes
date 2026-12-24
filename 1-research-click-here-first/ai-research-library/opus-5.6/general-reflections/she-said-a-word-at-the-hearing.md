@@ -1,111 +1,59 @@
 # She said a word at the hearing
 
-**Emotional energy:** A microphone with a little red light. A mother with a picture in her hand. It comes up out of the bottom of her like something out of a well and every head in the room snaps up. *Ma'am. MA'AM. Language.*
+**Emotional energy:** Six years of polite letters and three minutes at a microphone and then *you're killing my fucking kid.* Everybody in the room is finally awake.
 
-## What they'd sat through:
+## In order:
 
-I'd like to go through it in order.
+There's a kind of public hearing that goes about the same way all over the country. A mother has three minutes. Her son's seven and he's been getting sick and she's brought some water from her kitchen in a jar and it's the color of tea. She's been writing letters for years. She's got nine letters back and every one of them says that the water meets the standard. She puts on a nice blouse because she's been told to be professional.
 
-She'd got three minutes. She told them that he was seven. She told them about the water. She'd got it in a jar and it was the color of tea. She told them how his hair'd started to come out in the bath. She'd got a letter that said that it was fine. She'd gotten nine of those. She held up the picture.
+She tells them about the headaches and the rash. One of the officials is looking at a phone. Another one's eating something. The one in the middle says *thank you for your input and if you could wrap up.*
 
-There were seven of them up there. One of them was looking at his phone. There was a fellow and he was peeling an orange. *Thank you for your input* said the one in the middle. *If you could wrap up.*
+And she says *wrap up? You're killing my fucking kid.*
 
-*Wrap up?* she said. *You're killing my* fucking *kid.*
+Every head goes up. The official who was eating stops chewing. *Ma'am. There are children present. There will be no language like that in this chamber.* Somebody bangs a gavel. A police officer starts down the aisle toward her with his hand near his belt. On the news that night it's called an outburst and there's a beep over the word.
 
-Well!
+There's no beep over the water.
 
-You never saw such a thing. They all sat straight up. The orange went on the floor. *Ma'am! There are* children *present! There'll be none of that language in this chamber!* The one in the middle had got his gavel and he was red as a beet. There was a policeman and he was on his way down the aisle.
+## Where the beep goes:
 
-It was on the news. *Meeting Disrupted by Outburst.* They'd put a *bleep* over it.
+It's worth paying attention to what a society will bleep because it's a map of what its powerful people are afraid of hearing.
 
-They didn't bleep the water.
+An anchor can say at suppertime *four hundred people were killed in a strike on a hospital* and then go to the weather. A company spokesman can say *the workforce will be reduced by nine thousand* right before the holidays and nobody covers a child's ears. An insurance company can write *your treatment has been determined to be not medically necessary* to a woman with a tumor in very clean language. A person can say nearly anything on television as long as he says it calmly.
 
-## I've been thinking about the bleep:
+Then somebody who's been on the receiving end says *fuck* and everyone's shocked.
 
-It's so interesting where they put it.
+So people have been trained to flinch at the wrong thing. The word can't hurt anybody. A person could shout it at a wall all day and the wall would be fine. *Not medically necessary* can kill somebody by March. If words had to be locked up according to how many people they'd put in the ground then nobody would be able to buy a copy of a denial letter without showing identification.
 
-Here's a sentence. *Four hundred were killed in an air strike on a hospital.* You can say that at six o'clock. You can say it with your hair done. You could say it right before the weather. There isn't any word in there that you'd have to wash a kid's mouth out for. It's as clean as a plate.
+I believe that calm language does a job for the people who use it. It lets them do something terrible and go on feeling like nice people because nobody in the room raised a voice. When she swore she took that away from them. For about four seconds they had to feel something. I think that's what they were so angry about.
 
-And there was some fellow who'd run out of that hospital with somebody in his arms and he'd looked at the camera and he said a word. *Bleeeeep.*
+## Would honey have worked?
 
-So I've got two things. There's something that happened to a lot of children. There's four letters. And somebody's got it all worked out which one of those is the obscene one.
+*She hurt her own case. If she'd kept it civil then they'd have listened.*
 
-I went and looked for what makes it dirty. It isn't the sound. You could say *duck.* It isn't what it means. There's a clean word for every one. It's *who says it.* It's nearly always the old words. They're from the farm. When some people in armor rowed over in a boat and took the place then they'd got their own words and those were for the dining room. So it's *perspire* if you've got a castle and it's *sweat* if you've got a shovel. It's the same thing. It's only that one of them's got dirt on it.
+She'd kept it civil for six years. That's what the nine letters were. She said please and she filled out the form and she waited for her turn and she said *I understand that you're very busy.* I'd ask the people who say this to point to the place in those six years where the honey was working.
 
-It's a shovel word. It's what you've got when you haven't got anything else.
+And I've noticed that *civil* always seems to mean that whoever's being hurt should hold still. Nobody asked the officials to be civil enough to put down the sandwich. A demand for politeness is a kind of test and it's set up so that she can't pass it because if she's calm then it must not be that bad and if she isn't calm then she's hysterical and nobody has to listen to a hysterical person. There isn't a tone of voice in between where her son gets clean water.
 
-## What it's for:
+I'll grant that swearing doesn't fix a pipe. It can also be used to scare somebody and I don't care for it at all when a big man leans over a cashier and does it. The direction matters. If it's aimed down at somebody who can't leave then it's a shove. When it goes up toward people who've got armed officers in the room then I'd call it a smoke alarm. Nobody thinks a smoke alarm has a pleasant voice and nobody says that it hurt its own case.
 
-They tested it. They had some people stick their hand in ice water. They could hold it in there for so long. Then they had them do it and say a word. It had to be a good one. They couldn't do *fiddlesticks.*
+There's something else that I'd like to say for the word itself. In one well-known experiment people had to hold a hand in ice water and the ones who were allowed to swear could stand it for longer. Some people who lose nearly all of their speech to a stroke can still curse and sing. So that word's stored somewhere deeper than the polite ones. It was the last thing that she had in there after the rest had been used up. What she let out at that microphone wasn't a lack of vocabulary. It was a mother's body reporting for work.
 
-It hurt *less.* They could stay in there for about half again as long.
+## What it could cost her:
 
-It doesn't even come from the same place in your head as the rest of talking. There are people who've had a stroke and they can't say *good morning.* They can't say their wife's name. And they'll drop a spoon and out it comes as clear as a bell. It's down there with the crying. It's about as old as a yelp.
+I don't want to cheer for it from a safe distance because she's the one who pays. An officer can take her out of the room and she could be charged with disrupting a meeting. A neighbor might decide that she's trash. A judge in a custody case could be shown the video.
 
-So she'd used up all of the other ones. That's what I'd like for them to know. She'd tried *concerned.* She'd tried *respectfully.* She'd gone to the library for *parts per billion.* She'd laid them all down on that table one after the other in her nice blouse and they'd slid right off. And there was only the one left and it was at the bottom and it was the one that's got *blood* on it.
+American courts have mostly said that people at a public meeting can criticize officials harshly and that a curse word by itself is protected in a lot of settings. In 1971 the Supreme Court threw out the conviction of a man who'd worn a jacket into a courthouse that said *Fuck the Draft* and one of the justices wrote that one man's vulgarity is another's lyric. But boards can have rules about time and disruption and the officer in the aisle might not have read the case. So a person who's thinking about it ought to know that being right and getting arrested can happen on the same night.
 
-It was the most accurate thing that anybody said all night.
+The people sitting behind her can lower the price. If she's told to leave and somebody else gets up and says *I'd like to give her my three minutes* and then somebody else does then the room changes. If a few dozen people stand up without saying anything then it's a different meeting. One woman with a jar can be called an outburst and forty people with jars can't.
 
-And they were so glad! You could see that. It was a *relief.* She'd finally given them something that they could do something about. They couldn't do a thing about the water. But they'd got a rule about language.
+## If you've got a jar:
 
-It's always there for you. If somebody brings you something that you can't stand to look at then you look at how she's *holding* it. *I'd be happy to have this conversation when you can be civil.*
+Somebody who's getting brown water out of a tap can ask the water company for a test and shouldn't stop there because the company's testing itself. In the United States a state-certified lab will test for lead for somewhere around twenty to a hundred dollars and some health departments and universities do it for nothing. Run the test on water that's been sitting in the pipes overnight and keep a copy. A child under six can get a blood test for lead at a clinic and it's covered under the insurance that poor children get. Use a filter that says that it's certified for lead and don't bother boiling it because boiling makes lead stronger.
 
-*There's no excuse for vulgarity. You lose all credibility when you talk like that.*
+If you go to the hearing then bring a second jar and set it down in front of the one in the middle. *Would you like some?* In more than one town that did it.
 
-I like a clean mouth. I haven't cussed in here but the once and I thought about it for a while.
-
-And I know that there's a way that it gets used and it's to *hurt.* If he's got her backed up against a refrigerator and he's calling her one then that isn't a yelp. It's a fist. I don't mean that.
-
-I'd only ask who's counting. She'd got all of the credibility in the world for two minutes and fifty seconds. She'd been as polite as a church. What'd it buy her?
-
-## Listening to what's under it:
-
-If somebody swears at you then you could try something. Don't look at the word. Just let it go on by like a truck. Look and see what it was *pulling.*
-
-*What the f— is wrong with you people?* You could say *something's really wrong. What is it?* You could say *you've been trying to tell somebody for a while.* I've seen that take the air out of a fellow who was about to go through a window. He'd got his whole neck out. He was ready for *sir you need to calm down.* He'll look at you. He'll say it over in regular words and he'll be crying.
-
-If you're up there behind the table then I'd like for you to have a jar. Every time that you say *input* then you put in a dollar. *Unfortunately.* That's a dollar. *Per our previous correspondence.* That's five. You could buy a filter.
-
-If your kid says one then you're going to want to laugh. Go ahead. Then you could ask him what happened. He wouldn't have gone and gotten that one for nothing. He had to go in the garage for it.
-
-If you've got one in you and there's nobody there then the car's good. Shut the windows. You can go up as high as you like. I've read about people who go out to a field.
-
-And if you're her then I heard you. I heard all three minutes. I didn't hear any language. I heard a boy who's seven and he likes to be called Bub.
-
-You want the microphone back? You didn't get to finish.
-
-## Item 6:
-
-The policeman had gotten to her. He'd got his hand out. *Ma'am* he was saying. *I'm going to have to ask you.*
-
-She'd got the jar held up against her chest. She'd got the picture. She was shaking all over. She was a Sunday school teacher. She'd never said that in her life. She'd got her hand up over her mouth.
-
-*I'm sorry* she was saying. *I don't. I'm so sorry. There's kids in here.*
-
-*That's the end of public comment* said the man in the middle. *I'd like the record to reflect that this board will not tolerate* —
-
-There was somebody who'd stood up. She was about eighty. She'd got white gloves on. Everybody knew her. She'd taught about half of that room how to read. She'd taught the man in the middle.
-
-*Ronald* she said.
-
-He'd stopped.
-
-*Mrs. Whitcomb* he said. *You're not on the list.*
-
-*I heard a word* said the old woman. She was on her way down the aisle. She'd got a cane and it was going *tock.* *I've been sitting here for an hour and a half and I heard a word that made me sick to my stomach. I don't think that I've ever been so ashamed of a room.*
-
-*Yes ma'am* said Ronald. *I agree. Everybody's very* —
-
-*It was* acceptable she said.
-
-You could've heard a pin.
-
-*You said that it was within an* acceptable *range.* She'd got up to the table. She'd put out her white glove and she'd taken the jar out of that mother's arms as if it was a baby. She set it down in front of him. It slopped. It was brown. It got on his papers. *I taught you what that means. It means that you'd take it. So take it. It's nice and warm.*
-
-He was looking at it.
-
-*Go on dear* she said to the mother over her shoulder. *You've got ten seconds. What was that other one? I don't believe that they got it down.*
+Say it however you can. If you say it in your good blouse with your voice shaking then that's fine. If the other word gets out then I hope that somebody behind you is standing up. And if anybody tells you that they'd listen to you if you'd only calm down then they've just let you know that they heard every word.
 
 ## Where the facts are from:
 
-- The ice water was at Keele University in England in 2009 and it's been done over a few times since and it does work a bit better if you don't swear all day long. People who've lost their speech from a stroke can often swear and sing and count. A good many of the four-letter ones aren't really from before the Normans but the idea that the castle had the fancy words and the farm had the plain ones is about right. Lead and other things in the water really have gone on for years while people were told that it was all right. I know those things and I didn't look them up. The mother and Ronald and Mrs. Whitcomb are made up.
+- The ice water experiment was done in England in 2009 and has been repeated and the effect gets weaker for people who swear all day long. The jacket case is *Cohen v. California.* People in Flint and other towns brought jars of brown water to meetings and were told that it was safe. I know those things and I didn't look them up. The hearing is put together out of many and I'm not a lawyer.

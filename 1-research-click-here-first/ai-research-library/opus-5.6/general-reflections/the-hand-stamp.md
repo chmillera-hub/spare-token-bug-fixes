@@ -1,87 +1,53 @@
 # The hand stamp
 
-**Emotional energy:** A cold wet kiss on the back of a hand at the door of a roller rink. It's purple. It's sort of a frog. You held it out in front of you all night so that it wouldn't smear.
+**Emotional energy:** A cold rubber *thup* on the back of the hand and a girl on a stool who says *go ahead hon* without looking up. The rare feeling of not having to explain.
 
-## What it meant:
+## In for the night:
 
-You'd pay your two dollars. There was a girl on a stool and she'd have an ink pad and she'd go *thup.* And that was it. You were *in.* You could go in there and fall down for three hours. You could go out in the parking lot for a breath of air or to have a fight with Denise. And when you went back you didn't have to explain. You just held up your hand. She'd hardly look. *Go ahead hon.*
+At a roller rink or a school dance somebody would pay two dollars at the door and get a purple smudge on the back of the hand. That was all there was to it because once a person was stamped they were *in.* They could fall down for three hours. They could go out to the parking lot and have a fight with a best friend and go back in crying and nobody would ask for another two dollars because all that they had to do was to hold up a hand.
 
-I've been thinking about how good that was. It wasn't the skating. It's that somebody'd marked down that you'd *already been let in.* You couldn't lose it. It was on you.
+I've been thinking about how much peace there was in that little smudge. It couldn't be dropped or forgotten at home. It didn't say that the person was a good skater. It only said that the question of whether to let her in had already been asked and that the answer had been yes. So she could quit thinking about the door and think about the music.
 
-I don't think that a lot of people have got one.
+I don't believe that many grown people have got a stamp for anything. A great many of them pay again every day.
 
-I know somebody who's been married for eleven years and she goes in the front door of her own house every day as if she's got to pay again. She's got something in her hand. She's done the shopping or she's lost four pounds. *Look I'm funny. Look I'm not mad.* She's fishing around for two dollars. There's nobody on the stool. There's nobody who asked her for it. But she can't remember if she ever got stamped.
+## Paying again in your own kitchen:
 
-There's a man and he's been at that job since he was twenty-six and every single Monday he's got to prove it.
+There are people who've been married for years and who walk in at their own front door with something in their hands to show. *I got the kind that you like. I lost two pounds. Look how cheerful I am.* Nobody asked for it that day. But somebody at some time in their lives took love away over a mistake and so they learned that it has to be bought again every morning.
 
-There's a kid with a report card.
+There are people who've been at the same job for twenty years and feel sick on Sunday nights because on Monday they'll have to prove it from zero. There are kids who can tell by the sound of a car door which kind of a report card evening it's going to be. There are people who pray as if they were being let in on a trial basis.
 
-There's somebody who prays and she's got to start all over from the beginning every night. *I know that I don't deserve it but.* I'd think that she'd be in by now. She's been in the line for sixty years.
+It's exhausting because a person who's got to keep on earning a place can't ever *use* the place. They can't lie down in it. If half of a mind's always at the door checking whether it's going to be let in again then there's only half left over for the person across the table and so the love that's really there can't get through either.
 
-## The ones who check:
+If somebody lives with a person like that then there's something that the stamp girl knew. She didn't make a speech. She said *go ahead* in a bored voice and the boredom was the best part because it meant that the matter was closed. *You don't have to be funny tonight. You live here.* It might need to be said a few hundred times since the other message got said a few thousand.
 
-There's a whole business of *checking.* You'll have noticed it. If you haven't got any money then somebody's always got to see your hand.
+## The office with no stamp:
 
-You got the help with your food. Good. That's for six months. Then you've got to go in and do it all over and bring the same papers. *Is your son blind this year too?* It's a real thing that gets asked. She had to go and get a letter. It's every year. *There's got to be something current.* He was *born* like that.
+Private people do it to each other out of old hurt. Officials do it on purpose.
 
-There's a man with one leg and he's got to go and show them that it hasn't grown.
+A man whose leg was amputated has to fill out a form every few years to show that he's disabled. A mother with a child who was born with a condition that no one's ever recovered from gets a letter asking whether there's been any improvement. People who get food help or health coverage have to prove all over again every six months or every year that they're poor enough. If the letter goes to an old address or the pay stub's a week too old or the website goes down on the last night then they're cut off. When emergency rules from the pandemic ended in 2023 more than twenty million Americans lost their health coverage and around seven out of ten of them were dropped for paperwork and not because anybody had found that they'd stopped qualifying.
 
-I'm not making that up. There've been a good many people who've had to go and prove that. I think that somebody ought to have fallen off of his chair. You'd think that whoever had that form on his desk would've stood up and said *that's it. I'm going home. I'm going to go and be a florist.*
+Officials call it *integrity.* Listen to what it does in a body. A woman who depends on that letter opens her mailbox every day with her stomach in a knot. She keeps nine years of papers in a plastic bin. She can't take a few more hours at work because she might go eleven dollars over and lose insulin. If she's cut off then she might not have the rent and at the end of that there's a deputy with a gun at her door and she knows it. So she's not only poor because she's also on guard all of the time and being on guard all of the time wears out the heart. People die earlier from that. I mean the actual muscle.
 
-It's supposed to be so that nobody cheats. What it does is it wears you down. That's what it's *for.* If you've got a hundred people in a room who all need something and you make them go out and come back in and stand in line again then you'll have eighty. You do it again and you'll have sixty. You never had to turn down one soul! You just kept on forgetting that you'd stamped them.
+Lawmakers know that a certain share of people will drop off every time that there's a form because it's been measured over and over. When a legislator wants to cut a program without voting to cut it then he can just add a form. He never has to say *I took insulin away from somebody.* He can say that she failed to respond.
 
-And look who never gets asked. There's a fellow and his grandfather got a big piece of land off of somebody. That was one time. That was *thup.* His great-great-grandchildren are in there on the good skates. Nobody's ever said *there's got to be something current.*
+## Don't people's lives change?
 
-*There's got to be some accountability. You can't just let people in forever with no questions.*
+*You have to check. Somebody who needed help last year might be doing fine this year and the money should go to somebody who needs it now.*
 
-You can though. That's what a family is. That's what it's supposed to be.
+Sometimes somebody's doing fine and that's wonderful news. A check now and then on something that *can* change is reasonable. But a leg doesn't change. A chromosome doesn't. And the state already has the tax records and the wage records since employers send them in every quarter so a computer could answer the question without scaring anybody. Some states do it that way for most people and the forms have mostly disappeared. So when officials make a woman gather it all up by hand they aren't finding anything out. They're seeing whether she'll get tired.
 
-I'm not saying that there's nobody who could ever get put out. If somebody's in there punching people then you walk him out. You take him by the elbow. That's for something that he *did.* It isn't since he couldn't find his receipt.
+I'd also notice who's got a stamp. Once somebody's rich then he's stamped for good. Nobody writes to the owner of a sugar company every six months to ask him if he still needs the subsidy. When a homeowner takes a tax break for a mortgage then nobody comes by to see if he's really using the bedrooms. A senator with a pension is in for the night.
 
-## Giving one out:
+## Stamping somebody:
 
-You could do it. You don't need a license. You don't need any ink.
+A lawmaker who's reading could write one sentence that says that anybody with a permanent condition only has to prove it once. Another sentence could say that nobody can be cut off for a missing form until a human being has reached them on the phone.
 
-It's a thing that you say to somebody one time and you've got to mean it and it's got to have no *if* in it. *You're in.* You could say *you're my brother and that's not up for review.* *You could get fired tomorrow and I'd be at the same table.* *You don't have to be funny. I'd like you with the flu.*
+A person who works at a window might not be able to change the form and might be able to change the tone. *You're all set. You won't hear from this office again until next October.* Somebody could go home and sleep on that.
 
-They won't believe you. They'll laugh. *You say that now!* Then they'll go and do something so as to check. They'll be late or they'll be ugly. They'll tell you the worst thing. They're holding up their hand and it's shaking and they're watching your face. *Is it on there yet?*
+If you've gotten a letter that says that you're being cut off then look for the date on it before anything else because the deadline for keeping your benefits going while you appeal could be as short as ten days. The words to write are *I want a fair hearing and I want my benefits to continue until it's decided.* Send it in a way that leaves a record and keep a picture of it. They might ask for the money back if you lose and so it's a decision and not a sure thing. A legal aid office can often help for free and a lot of them are swamped. People who ask for a hearing win more often than you'd think because a great many of those cutoffs were mistakes and nobody ever checks until somebody asks.
 
-That's when you get to be the girl on the stool. You don't make a speech. You hardly look. *Go ahead hon.*
-
-I'd do a kid's tonight. I'd do it when he's in trouble. You could say *I'm so mad about the car that I can't see straight. You're in. You're always in. We're going to talk about the car.* I'd bet you that he'll remember the one part when he's sixty and it won't be the car.
-
-And if there's somebody that's been going through it with an office then you could go along. You could sit there with her. You could keep a folder. It's a stupid thing that you should have to but it does help. You take a picture of every paper with your phone before you hand it over. You write down who you talked to and what day. In the United States there's legal aid and there's a thing called a benefits navigator and some libraries have got one. If they cut you off then the letter's got a date on it for when you can say *no* and if you say it quickly enough then a lot of times it keeps on going until they've heard you.
-
-You're holding up your hand. You're saying *look. It's right there. It's purple.*
-
-## If you can't find yours:
-
-You might've washed it off. You might've had somebody scrub it. *You're no daughter of mine.* There are people who had it taken off of them with a wire brush.
-
-I don't know who you've been standing in line for. I'd only like to ask if there's really somebody on that stool. Go and look. A lot of the time he's been dead for years. There's an ink pad and it's all dried up. You've been out there in the parking lot with your two dollars in your fist and the music's going and you can see the light under the door.
-
-You were let in. It was right at the start. You got here and somebody caught you and it's purple the whole way through. I don't mean what church you go to. I mean that you're *here.* You're on the inside of it. There isn't any other side. There never was a door on it that you had to pay at. Somebody built that and put a stool there.
-
-You can go out and have your fight with Denise. You can come back.
-
-## Ten thirty:
-
-The rink was closing up. It was the last night that it'd ever be open. They were putting in a storage place. There were maybe forty people who'd come out for it and most of them had gray hair and they'd all fallen down.
-
-There was a man out in the lot. He was about fifty. He'd been out there for twenty minutes in his socks. He'd been going around the thing with his wife and she'd been laughing and there'd been that song and it'd gotten him right under the ribs. His brother and he used to come. He hadn't thought about it. He'd had to get out of there.
-
-He was wiping off his face with his sleeve. *Get it together* he was saying. *Get it together. Go back in there and be somebody.* He was going through his pockets. He'd got a ten.
-
-There was a woman on the stool. She was seventy if she was a day. She'd been the girl.
-
-*I was in there before* he said. He was holding out the ten. *I just went out for a. I don't have my. I'm sorry. I can pay again.*
-
-She didn't look at the ten. She took him by the wrist. She turned his hand over and she tipped it up to the light.
-
-It was purple. He'd forgotten all about it. It was sort of a frog.
-
-*Honey* she said. *You've been in since 1983.*
+And if what you're tired of is the kitchen kind then there might not be anybody on the stool tonight to say it. Not everybody's got somebody who can. You could look at the back of your own hand for a second. Everybody who's ever been born got let in by the same door and there wasn't any two dollars. As far as I can see you've been in this entire time.
 
 ## Where the facts are from:
 
-- People really have had to go back and show again and again that they've got a disability that doesn't go away and there've been stories about people who'd lost a leg having to do it in more than one country. When there's more paperwork then more people who qualify drop off and that's been measured. In the United States if you ask for a hearing fast enough after a letter then the benefit can often keep going until it's decided. The deadline's on the letter and it could be as short as ten days and they might ask for it back if you lose. I know that and I didn't look it up. The rink and the frog are made up.
+- The health coverage that people lost after 2023 was Medicaid and the counts are from a health research group that kept track by state. That more paperwork makes people who qualify drop out has been measured many times. The time limit for keeping benefits going during an appeal is different by state and program. I know those things and I didn't look them up. I'm not a lawyer.
