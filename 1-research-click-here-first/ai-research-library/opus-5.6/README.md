@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (154 pages):
+### Added 24 December 2026 (159 pages):
 
+- [Three calls and she's out](general-reflections/three-calls-and-shes-out.md): In hundreds of American towns a woman can be evicted for calling the police too many times about the man who's hitting her because the law counts the calls and not the bruises.
+- [The busiest little building in Delaware](general-reflections/the-busiest-little-building-in-delaware.md): One small brick building has been the legal address of nearly three hundred thousand companies. It has no desks for them because the whole point is that nobody's home.
+- [He gave it away and he's still got it](general-reflections/he-gave-it-away-and-hes-still-got-it.md): A rich man can put a hundred million dollars in a charity account and get the tax break this year and never give a cent of it to anybody because there's no law that says when.
+- [He kept the deposit over a nail hole](general-reflections/he-kept-the-deposit-over-a-nail-hole.md): A security deposit is a month's pay that a landlord holds on to and gets to be the judge of whether to give back. It's how a lot of families lose the only savings that they ever had.
+- [The date on the lid doesn't mean anything](general-reflections/the-date-on-the-lid-doesnt-mean-anything.md): Billions of dollars worth of good food gets thrown out every year because of a date that a company made up and that isn't about safety. Meanwhile there's a lock on the bin.
 - [There's no word for it when a friend leaves](general-reflections/theres-no-word-for-when-a-friend-leaves.md): When a marriage ends there are lawyers and casseroles. When a friendship of nineteen years ends there's nothing and nobody even asks.
 - [He's forty-one and he's back in his old bedroom](general-reflections/hes-forty-one-and-hes-in-his-old-bedroom.md): Moving back in with parents gets talked about as a failure to launch. For most of human history it was called living with your family.
 - [The other one who turned left](general-reflections/the-other-one-who-turned-left.md): Nearly everybody's got another life that they carry around where they married the other one or got on the train. A look at what regret's asking for and who took some of those choices away.

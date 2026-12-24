@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3241 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3240 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2108,11 +2108,13 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-could-see-the-lake.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-gave-it-away-and-hes-still-got-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-fired-by-a-notification.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-on-the-bus-and-they-wrote-down-that-he-had-a-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-there-two-thousand-years-and-three-minutes-late.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-had-the-job-and-he-lost-the-pills-anyhow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-has-a-key-to-her-door-and-shes-late-on-the-rent.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-kept-the-deposit-over-a-nail-hole.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-needs-somebody-and-it-isnt-her.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-orders-for-two.md
@@ -2304,6 +2306,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-bathroom-key-is-on-a-hubcap.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-boy-with-perfect-attendance.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-busiest-little-building-in-delaware.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-button-that-isnt-hooked-up-to-anything.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-catalog-didnt-know-who-you-were.md
@@ -2315,6 +2318,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cough-comes-with-the-apartment.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-date-on-the-lid-doesnt-mean-anything.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-day-that-she-quit-being-brave.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
@@ -2491,6 +2495,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirteen-ways-of-knocking-on-a-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/this-place-is-not-a-place-of-honor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/three-calls-and-shes-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/time-didnt-do-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/too-much-for-who.md
@@ -3241,12 +3246,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-moved-the-highway-for-a-bush.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-opened-two-thousand-cafeterias-and-then-they-closed-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-school-so-that-they-could-work-for-free.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-teachers-by-what-the-mothers-remembered.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practiced-waiting.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-glass-up-in-some-neighborhoods.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-their-phones-next-to-each-other.md
 
 
 ---
@@ -395655,8 +395654,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (154 pages):
+### Added 24 December 2026 (159 pages):
 
+- [Three calls and she's out](general-reflections/three-calls-and-shes-out.md): In hundreds of American towns a woman can be evicted for calling the police too many times about the man who's hitting her because the law counts the calls and not the bruises.
+- [The busiest little building in Delaware](general-reflections/the-busiest-little-building-in-delaware.md): One small brick building has been the legal address of nearly three hundred thousand companies. It has no desks for them because the whole point is that nobody's home.
+- [He gave it away and he's still got it](general-reflections/he-gave-it-away-and-hes-still-got-it.md): A rich man can put a hundred million dollars in a charity account and get the tax break this year and never give a cent of it to anybody because there's no law that says when.
+- [He kept the deposit over a nail hole](general-reflections/he-kept-the-deposit-over-a-nail-hole.md): A security deposit is a month's pay that a landlord holds on to and gets to be the judge of whether to give back. It's how a lot of families lose the only savings that they ever had.
+- [The date on the lid doesn't mean anything](general-reflections/the-date-on-the-lid-doesnt-mean-anything.md): Billions of dollars worth of good food gets thrown out every year because of a date that a company made up and that isn't about safety. Meanwhile there's a lock on the bin.
 - [There's no word for it when a friend leaves](general-reflections/theres-no-word-for-when-a-friend-leaves.md): When a marriage ends there are lawyers and casseroles. When a friendship of nineteen years ends there's nothing and nobody even asks.
 - [He's forty-one and he's back in his old bedroom](general-reflections/hes-forty-one-and-hes-in-his-old-bedroom.md): Moving back in with parents gets talked about as a failure to launch. For most of human history it was called living with your family.
 - [The other one who turned left](general-reflections/the-other-one-who-turned-left.md): Nearly everybody's got another life that they carry around where they married the other one or got on the train. A look at what regret's asking for and who took some of those choices away.
@@ -396646,6 +396650,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventy-second batch on paper that hurts people:
+
+- **They'd marked it down as solved:** the calls had quit.
+- **Families could go over there with some blankets and knock:** it says that there are three hundred thousand of them in there.
+- **A promise with no date on it:** he's been thanked for it and he's got it in his pocket.
+- **He gets to be the referee in a game that he's playing in:** and it was her money.
+- **A rubber stamp's been giving orders in every kitchen:** it was only ever about whether the crackers are crisp.
 
 ## The hundred and seventy-first batch on people who are lonely close up:
 
@@ -399272,6 +399284,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Three calls and she's out](three-calls-and-shes-out.md): In hundreds of American towns a woman can be evicted for calling the police too many times about the man who's hitting her because the law counts the calls and not the bruises.
+- [The busiest little building in Delaware](the-busiest-little-building-in-delaware.md): One small brick building has been the legal address of nearly three hundred thousand companies. It has no desks for them because the whole point is that nobody's home.
+- [He gave it away and he's still got it](he-gave-it-away-and-hes-still-got-it.md): A rich man can put a hundred million dollars in a charity account and get the tax break this year and never give a cent of it to anybody because there's no law that says when.
+- [He kept the deposit over a nail hole](he-kept-the-deposit-over-a-nail-hole.md): A security deposit is a month's pay that a landlord holds on to and gets to be the judge of whether to give back. It's how a lot of families lose the only savings that they ever had.
+- [The date on the lid doesn't mean anything](the-date-on-the-lid-doesnt-mean-anything.md): Billions of dollars worth of good food gets thrown out every year because of a date that a company made up and that isn't about safety. Meanwhile there's a lock on the bin.
 - [There's no word for it when a friend leaves](theres-no-word-for-when-a-friend-leaves.md): When a marriage ends there are lawyers and casseroles. When a friendship of nineteen years ends there's nothing and nobody even asks.
 - [He's forty-one and he's back in his old bedroom](hes-forty-one-and-hes-in-his-old-bedroom.md): Moving back in with parents gets talked about as a failure to launch. For most of human history it was called living with your family.
 - [The other one who turned left](the-other-one-who-turned-left.md): Nearly everybody's got another life that they carry around where they married the other one or got on the train. A look at what regret's asking for and who took some of those choices away.
@@ -409852,6 +409869,69 @@ There isn't anybody up there who's over you.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-gave-it-away-and-hes-still-got-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-gave-it-away-and-hes-still-got-it.md
+
+# He gave it away and he's still got it
+
+**Emotional energy:** Applause and a very large cardboard check. A food pantry on the other side of town that's cutting back to two days a week.
+
+## The account:
+
+There's a kind of charity account that hardly anybody who isn't rich has ever heard of. It's called a donor-advised fund. Somebody can put in ten million dollars or a hundred million and as of that minute it counts as *given.* He gets the whole tax break that same year. He's a philanthropist and there might be a dinner. The money's in an account with his name on it and he's allowed to *advise* where it goes.
+
+Here's what's left out at the dinner. There isn't any rule about when. He can advise that some of it should go to a children's hospital next week or he could leave it sitting there for forty years and then leave the advising to his grandson. It's invested in the meantime and somebody's collecting a fee on it. By the last count that I know of there was more than two hundred and fifty billion dollars in those accounts.
+
+So there's an enormous pile of money that's already been given to the poor as far as the tax office is concerned and the poor haven't heard about it.
+
+## Who's paid for it:
+
+When a man in the top bracket gives away a hundred dollars then it only really costs him about sixty or so because he'd have owed the rest of it in taxes. If it's stock that's gone way up then it could cost him less than thirty since he never has to pay on the gain either. The rest is what everybody else has chipped in. It would've been a stretch of road or some school lunches and it was let go of so that he'd be generous.
+
+I'd have no quarrel with that if somebody got fed. What the public bought was a promise with no date on it. If a person buys a refrigerator and the store takes the money and says that it'll be delivered whenever the owner feels moved to do it then nobody'd call that a sale.
+
+A lot of the ones who sign the big public pledge to give away half of what they've got have gotten *richer* since they signed it because it grows faster than they hand it out. When a good part of what they do hand out gets looked at then it's gone to a foundation with their name on it or one of these accounts. So it goes from the left pocket to the right pocket and there's a band playing.
+
+## Meanwhile:
+
+On the other side of town there's a pantry in a church basement and the woman who runs it has got a freezer that's making a noise. She wrote a grant proposal. It was eleven pages and it had to have *measurable outcomes* in it and she stayed up for three nights and it was for four thousand dollars. She got a very nice letter back. It said that they'd had many worthy applicants.
+
+I'd like people to picture that freezer because it's what the two hundred and fifty billion is *for.* When she has to go down to two days a week then somebody who counted on Wednesdays won't eat on Wednesday. She's got a list of forty families. If one of those falls behind because the grocery money had to be taken out of the rent then there's a deputy with a gun who'll be there in a matter of weeks and there isn't any *advising* about that. He's very prompt.
+
+What strikes me is the difference in how they're trusted. She's got to send in a report every quarter to say what she did with four thousand dollars and count the cans. A man with a hundred million of it that's supposed to belong to the public already doesn't have to tell anybody anything. If she'd kept the money for forty years because she hadn't been inspired yet then she'd be in jail.
+
+## *It's his money:*
+
+*He could've bought a yacht. At least it'll go to something good in the end. You'll scare people off from giving if you put in a lot of rules.*
+
+It isn't his any more. That's what he signed. If it's his then he ought to give back the tax break. If it's a gift then let go of the string.
+
+As for in the end I keep on thinking that there's a baby in this. There's always one who's about three months old right now and who's going to be shaped for the rest of her life by whether her mother eats this winter. *In the end* she'll be forty. There's a lot of giving that's done with great care for some future generation by people who drive past this one with the windows up.
+
+And some very rich people have done it another way and I'd like to say so. There was a man who made billions from duty free shops and decided to give away every bit of it while he was alive. He did it in secret. He wore a fifteen dollar watch and flew in coach and he died in a rented apartment with about enough to live on. A woman who'd been married to one of the richest men on earth has given away something like twenty billion in about five years and she doesn't make anybody write eleven pages. Her people call up a little outfit that's been getting by on tape and string and tell them how much it is. People have thought that it was a prank. There are no reports. She said something to the effect that the ones who know what they need are the ones who are doing it.
+
+It turns out that it can be done in an afternoon. They hadn't lost the address.
+
+## Letting go of the string:
+
+If you've got one of those accounts then you could look at it tonight. You might only have eleven thousand dollars in it that your uncle left you and you've been meaning to. Type in the name of the closest food bank and push the button. There's a lot of relief in it. If you're scared of picking wrong then pick somebody who's been at it for ten years in the same basement and ask her what's broken.
+
+Lawmakers have had a bill in front of them for years that'd say that if you want the tax break now then it has to go to a real charity within fifteen years. That's *fifteen* and the people who run the accounts have fought it as if it'd been fifteen minutes. If somebody were to ask me then I'd have said one winter.
+
+If you're the woman with the freezer then I'm sorry about the letter. You might try writing to a person in place of a foundation. In a good many towns there's a *community foundation* and they've got a list of who's got accounts there and they can send your freezer around to all of them at one time. Use one sentence. *The freezer's dying and it's four thousand dollars and it feeds forty families.* They can measure that.
+
+And there's a jar on her counter. It's got a slot in the lid and people put in what they've got. Last week there was a five and some quarters and a button. She empties it out on Friday and by Saturday morning it's a sack of rice. It doesn't sit in there for forty years. It doesn't have anybody's name on it.
+
+Nobody ever got a dinner for it. It's the only one of the two that's a gift.
+
+## Where the facts are from:
+
+- The two hundred and fifty billion is for around 2023 and it might be more now. The people who run those accounts say that a bit more than a fifth of what's in them goes out in a year and that's an average so some give a lot and some give nothing. The man with the watch was Chuck Feeney and the woman's MacKenzie Scott. The bill was called the Accelerating Charitable Efforts Act. I know those things and I didn't look them up and I'm not a tax person.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-fired-by-a-notification.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-fired-by-a-notification.md
@@ -410293,6 +410373,71 @@ I keep thinking about those women with the vouchers. Nobody rode in to save them
 - **The numbers to call:** [the government's announcement](https://www.justice.gov/archives/opa/pr/justice-department-announces-initiative-combat-sexual-harassment-housing).
 - **One in four:** [a budget group's page from 2026](https://www.cbpp.org/blog/congress-should-support-rental-assistance-in-2027-to-prevent-increased-homelessness-and). **More than three years:** [a news story](https://www.washingtontimes.com/news/2026/aug/11/kentucky-landlord-pay-150000-alleged-sexual-harassment-tenants/) has the day that it was filed.
 - The part about other yeses with rent behind them is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-kept-the-deposit-over-a-nail-hole.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-kept-the-deposit-over-a-nail-hole.md
+
+# He kept the deposit over a nail hole
+
+**Emotional energy:** Scrubbing the inside of an oven at midnight in an apartment that you're leaving. Opening an envelope six weeks later and finding a list.
+
+## The last night:
+
+There's a certain kind of a night that people who rent will know about. Everything's in the truck. She's down on her knees with a toothbrush and a flashlight doing the track of the refrigerator door because there's fourteen hundred dollars riding on it. She's never in her life cleaned anything like that. She fills in a nail hole with toothpaste. She takes sixty pictures. She leaves it so much cleaner than she found it that whoever gets it next will think that nobody ever lived there.
+
+Then she waits. They've got thirty days or so and it generally takes about thirty-four. The envelope's thin. Inside there's a piece of paper. *Cleaning $250. Paint $600. Carpet $480. Nail holes $85.* The check's for minus fifteen dollars.
+
+That carpet was nine years old when she moved in.
+
+## Whose money is it:
+
+I'd like to be exact about what a deposit is since people have gotten so used to it. It's *hers.* She's lending it to him. For a lot of families it's the largest amount that they've ever had in one place and it might be the only savings that they've got in the world. It's sitting in somebody else's bank. In most states he doesn't have to pay her anything for the use of it and he can hold on to it for seven years while it buys less and less.
+
+And then when it's time to give it back the person who decides whether he's got to is *him.* He gets to be the judge. He inspects it by himself after she's gone. He says what the damage was and what it costs and he pays his own cousin to do the painting that he'd have had to do anyway. If there's an argument then she's got to take a day off without pay and go to court to get back her own money. He's counting on her not doing that and he's nearly always right.
+
+If somebody lent you his lawn mower and when he asked for it you told him that you'd inspected it and decided to keep it then I don't think that he'd say *oh well.*
+
+It's got a legal term in it and it's *normal wear and tear.* That means that a person's allowed to have lived there. Paint gets dull and a carpet gets a path in it from the bed to the kitchen. It isn't damage. It's what a floor looks like when somebody's been getting up for a baby. In nearly every state a landlord isn't allowed to charge for that and it's what about half of those lists are made of.
+
+## Why it matters so much:
+
+She needed that check in order to pay the *next* one. That's the part that makes it more than a mean little trick.
+
+She's already put down fourteen hundred on the new place. She borrowed it from her sister and told her that she'd have it back by the tenth. So when it doesn't get there she's short with her sister and then she's short on the rent. It's a single envelope with nothing in it and there've been families who went from there to a car in about nine weeks. If she's behind by the end of the second month then a deputy with a gun's going to be at the door and he won't be interested in the carpet.
+
+Across the whole country it's something like forty-five billion dollars that's sitting in landlords' accounts. Suppose that one out of every four or five of those gets shaved by a few hundred. It's an awful lot of brakes and teeth.
+
+And somebody's thought up something newer. In place of a deposit she can pay a little fee every month for a *bond.* It sounds wonderful because she can move in without the fourteen hundred. She'll never get any of it back though and if he says that there's damage then the company pays *him* and then it goes after her for it. So she's paying for insurance that covers somebody else.
+
+## *Tenants wreck places:*
+
+*You should see what some people leave behind. Holes in the doors and cat pee and a mattress. A small landlord could lose months of rent.*
+
+I believe it. There are people who've opened up a door and wanted to cry. Somebody with one little house who's got to rip out a floor ought to be able to be paid back for it and he ought to have to show the pictures.
+
+It's only that there isn't anybody to check. There could be. In England and Scotland and Australia the landlord isn't allowed to hold on to it at all. It's got to go to a *third* party that doesn't care who wins. When she leaves then either of them can put in for it and if they don't agree then somebody neutral looks at the photographs and decides and nobody's got to go to court. It costs next to nothing. The apartments over there haven't fallen down. All that it took was for somebody to notice that a man shouldn't be the referee in a game that he's playing in.
+
+## With a flashlight:
+
+If you're moving in then take a video before you've brought in one box. Go slowly. Open every drawer and say the date out loud and run the water. Email it to yourself *and to him* on that same day with *here's how it looked when I got the keys.* That one email's worth more than the toothbrush.
+
+If you're moving out then do it again. Give him your new address in writing because in some states the clock doesn't start until you do. Ask to walk through it together and if he won't then write down that you asked. If he doesn't send you a list by the deadline then in a good many states he loses the right to keep any of it even if you'd left a hole in the wall the size of a cow.
+
+If it's wrong then write back one time. *You were required to return my deposit within thirty days. Normal wear and tear isn't chargeable. Please send fourteen hundred dollars by the fifteenth or I'll file in small claims court for the full amount and the penalty.* A lot of states let a judge give you double or triple if he did it on purpose. An amazing number of them will find a check at that point. If he doesn't then the filing's around forty to seventy dollars and you don't need a lawyer and you bring the video. They're usually over in ten minutes and tenants who show up do pretty well. You can look up your state's rule with the words *security deposit law* and a tenants' group will often go over the letter with you.
+
+A state could make it so that he's got to pay interest and use a neutral place to keep it. A city could let people pay it in six pieces. Neither of those would hurt anybody who's planning on giving it back.
+
+And I'd like to say a word about the nail hole. It was over the couch. There'd been a picture hanging there of three people squinting at a lake. For four years it was the first thing that anybody saw when they walked in. He's got it down as damage and he's charged her eighty-five dollars.
+
+I'd call it evidence. Somebody *lived* here.
+
+## Where the facts are from:
+
+- The forty-five billion is an estimate from a few years ago. How many days he's got and whether there's a penalty is different in every state and runs from about fourteen days to sixty. The arrangement in England's been the law since 2007. I know those things and I didn't look them up and I'm not a lawyer.
 
 
 ---
@@ -431967,6 +432112,71 @@ His arm went tight against his coat. He looked at her for a long time. He was ad
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-busiest-little-building-in-delaware.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-busiest-little-building-in-delaware.md
+
+# The busiest little building in Delaware
+
+**Emotional energy:** Knocking on a door that three hundred thousand companies say that they live behind and hearing nothing. Curiosity turning slowly into a kind of vertigo.
+
+## Nobody's home:
+
+There's a plain one-story brick building in Wilmington in Delaware with some trees in front of it. For years it was the legal address of around two hundred and eighty-five thousand companies. Some of the largest ones in the world were in there along with a very large number of ones that nobody's ever heard of. If each of them had even one person with a chair then they'd be stacked up past the clouds.
+
+They aren't in there of course. What's in there is a mailbox in a manner of speaking. A state can let somebody start a company without saying who owns it and Delaware's made it so easy that there've been more companies there than there are people. For a long time a person had to show more identification in order to get a library card.
+
+I'd like to follow why somebody would want a house that he isn't in because it's got a good deal to do with people who haven't got a house at all.
+
+## What it's for:
+
+There are two or three things that it does and they're all about not being found.
+
+The first is taxes. A big company that sells coffee or toys can set up a little one in a place like that which owns nothing but the *name.* Then every one of its stores in the other states has to pay the little one for using the name and so the stores haven't made any money when it's time to pay taxes in the towns where people actually bought the coffee. The profit's all gone to live in the brick building. Around the world it's done on a scale that's difficult to picture with islands where there are more companies than coconuts. The people who add it up think that countries lose somewhere between a hundred billion and a few hundred billion dollars a year that way. That's schools and it's clinics. When a mayor says that there isn't any money to keep the shelter open then some of it's in there with the lights off.
+
+The second is that nobody can tell who did it. If a family's ceiling falls in then they'll look at the lease and it'll say something like *4417 Alder Holdings LLC.* That's owned by another one and that one's owned by a third. A tenant can spend a year trying to find out which human being she's supposed to be mad at. She writes letters to a mailbox. When somebody does find him he's generally a man with a nice wife who'll say that he doesn't get involved with the day to day.
+
+The third's worse and it's that anybody can use it. Arms dealers have and so have people who sell children. When reporters got hold of millions of leaked papers from one law office in Panama there were presidents and kings in there and soccer stars and drug money and all of them had the same kind of a paper hat on.
+
+## A person can't do that:
+
+What gets me is how it compares.
+
+A woman who's applying for food stamps has got to prove who she is and where she lives and who else is in the house and what's in the bank and whether that car's hers. They'll look at her pictures online to see if there's a man. If she gets one thing wrong then she can be charged with fraud and there's an officer with a gun at the end of that. A person who's sleeping outside can't get an identification card because he hasn't got an *address.* So he can't get a job or cash a check or see a doctor. He's as real as anybody could be. He's standing right there with snow on him and as far as the paper's concerned he doesn't exist.
+
+And then there's a thing that really *doesn't* exist. It hasn't got a face or a birthday. It's got an address and a bank account and a lawyer and a right to give money to a senator. It can own a thousand houses and send a deputy to put somebody out of one. If it gets in trouble then it can fall over dead on a Friday and there'll be a new one with a different number on Monday with the same trucks.
+
+So it's been set up that the ones who are made of paper get treated like people and the ones who are made of flesh and blood get asked for their papers.
+
+## *There's nothing illegal about it:*
+
+*Companies need a legal address somewhere. It protects people's privacy and it lets somebody start a business without losing her house if it fails.*
+
+There's some of that in it and I'd stick up for a part of it. If a woman opens a bakery and it goes under then it's a good thing that nobody can take her bed. A person who's hiding from an ex-husband might need to keep her name off of a door. There are ways of doing that which don't need three hundred thousand empty rooms.
+
+As for it being legal I'd say that's just what's the matter with it. It's legal because the people who use it could afford to have it written that way. About a third of the state's whole budget has been paid for by fees and taxes on it so it's not very likely that the legislature's going to look a gift horse in the mouth. In 2021 Congress passed a law that said that companies would finally have to tell the government who really owns them. It wasn't even going to be public. It was only so that somebody could look if there was a crime. It got put off and sued over and in 2025 officials said that they wouldn't enforce it for American companies.
+
+So everybody was going to find out and then nobody was.
+
+## Knocking:
+
+If you'd like to find out who your landlord is then start at the county recorder's office with the address and look at who signed the mortgage since a bank won't lend to a ghost and a real person nearly always had to put down his name. The state's business search is free online. Some tenants' groups have gotten very good at this and there are maps in several cities now where neighbors found out that forty different companies with forty different names were all one man. A few hundred people who'd each thought that they had a bad landlord turned out to have the same one. They went to his house and sang.
+
+New York passed a law that says that some of these have got to say who owns them. Your state could do it. *Who's behind the companies that own housing here?* is a good thing to bring up with somebody who's running for the legislature since hardly any of them have been asked and I'd want to see if his ears go pink.
+
+And I've had an idea that I like. Since they've all got an address in there then somebody ought to take them at their word. It must be very crowded. There are families in Wilmington tonight who are sleeping in a car not two miles away from it. They could go over there with some blankets and knock.
+
+*Hello* they could say. *Is there anybody in there? There's nobody using it? Are you sure? It says here that there are three hundred thousand of you.*
+
+They'd find that it's warm. They could be the first ones who ever really lived there.
+
+## Where the facts are from:
+
+- The building's at 1209 North Orange Street and the count was from about 2012 and it's more or less now. The trick with the name was used by a well known toy store and it's called a Delaware loophole and a good many states have closed it. The leak from Panama was in 2016. The law from 2021 is the Corporate Transparency Act. How much gets lost in taxes is argued about. If anybody did go in there then they'd be arrested so I don't recommend it. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-button-that-isnt-hooked-up-to-anything.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-button-that-isnt-hooked-up-to-anything.md
@@ -433454,6 +433664,63 @@ What's in there?
 ## Where the facts are from:
 
 - It's a made-up trial and everybody in it's made up. You can't put a sentence on the stand. I've read an awful lot of people telling about the day that they got let go and that line's in about half of them.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-date-on-the-lid-doesnt-mean-anything.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-date-on-the-lid-doesnt-mean-anything.md
+
+# The date on the lid doesn't mean anything
+
+**Emotional energy:** Sniffing a carton of milk with one eye shut. Finding out that you've been taking orders from a rubber stamp.
+
+## *Best by:*
+
+A person will take a yogurt out of the refrigerator and look at the lid and it says yesterday. She'll make a face and drop it in the trash. It smells fine. It looks fine. If it'd been twenty-four hours earlier then she'd have eaten it without thinking and somewhere around midnight it turned into poison.
+
+It didn't. Except for baby formula there's no federal law in the United States about those dates at all. Nobody inspected it. The company picks a day and what it's a guess about is when the thing might stop being at its very *best.* The crackers could be a touch less crisp. It's got nothing to do with whether it'll make anybody sick. *Sell by* isn't even meant for her because that's a note from the factory to the grocer about when to move things around on the shelf. Some states have rules about milk and they don't agree with each other. In Montana for a long time it was twelve days and somewhere else it was seventeen or there wasn't any limit and it was the same milk from the same kind of a cow.
+
+Around eight or nine out of ten people have told surveys that they've thrown food out because of it. So a rubber stamp's been giving orders in nearly every kitchen in the country and nobody ever elected it.
+
+## Who's better off:
+
+I don't think that anybody sat down with a plan to do that. In the 1970s shoppers had started to ask how fresh things were since they weren't getting it from somebody that they knew any longer and it was a fair question. Companies started printing dates to be nice about it.
+
+But it's worth noticing who hasn't been in any hurry to straighten it out. If a person throws away a jar of mayonnaise that was good for another four months then she's got to buy another jar. An ordinary family of four throws out something like fifteen hundred dollars worth of food in a year. If that's how it went for one of *them* then you can multiply it. Congress has had a bill to make it simple for around ten years. It'd say *best if used by* for the crackers and *use by* for the few things that could really hurt somebody. It keeps on dying quietly.
+
+And the stores do it before she ever gets the chance. At nine at night somebody who makes thirteen dollars an hour goes down the aisle with a cart and pulls everything that's got tomorrow on it. It's rotisserie chicken and bagels and forty pounds of strawberries. It goes out the back. A good many places have a lock on the bin or a compactor and in some of them they've told the workers to pour bleach on it. If the kid with the cart takes home a sandwich then he can be fired for *stealing.*
+
+## Down the street:
+
+About a third or more of all of the food in the United States never gets eaten. In that same country there are around forty-seven million people who aren't always sure that they'll have enough and one out of five kids or so is in one of those houses.
+
+I'd like to put the two of those in the same room because they usually only get brought up at separate meetings. There's a woman at a food bank who has to turn somebody away because the shelves are low. Eleven blocks from there a man's crushing two hundred chickens. What's standing in between them is a *date* and it was only ever about crispness.
+
+If she went over there herself and climbed the fence then there'd be a guard or an officer with a gun. People have been arrested for it in the United States and in England and in Belgium and it was for food that somebody'd thrown away. So the stamp on the lid's been given an armed escort.
+
+*Stores can't hand out old food. If somebody got sick then they'd be sued.*
+
+That's what nearly every manager believes and it isn't so. There's been a federal law since 1996 that says that somebody who gives away food in good faith can't be sued over it even if it's past the date. It got made even stronger a few years ago. Nobody who's gone looking has been able to find a single case where a store was sued for it. Some of those stores get a tax break for giving it and it saves them what they'd pay to have it hauled off. In France it's been against the law since 2016 for a big store to throw out food that somebody could eat. They sign up with a charity and there's a van. It turned out to be about as difficult as that.
+
+So when a manager says that his hands are tied then I'd want to go over there and look at the rope because I don't think that it's there. Somebody told him that there was one.
+
+## With your nose:
+
+People got along for a few hundred thousand years with a nose. If milk's sour then you'll know it. If there's mold on bread or something soft then throw it out and on a brick of cheese you can cut it off with an inch to spare. A can will keep for years as long as it isn't dented on the seam or bulging and if it's bulging then don't even open it. Eggs are good for weeks after what's on the carton and one that floats in a glass of water ought to go.
+
+There are a few to be careful with. Sliced deli meat and smoked fish and soft cheese and sprouts can carry a thing that grows in the cold and a pregnant woman or somebody who's very old or sick ought to go by the date for those or heat it until it steams. Formula's the one where the date's the law. If something's been sitting out on the counter for more than a couple of hours then it doesn't matter what the lid says. If you're not sure and you've got somebody little then don't.
+
+If you've got a store that you go to then ask whoever's in charge *what happens to all of this at closing?* Bring a copy of the law with you folded up in your pocket. It's called the Bill Emerson Good Samaritan Food Donation Act and it'd fit on a page. Tell him that the pantry's got a van and that they'll be there at nine-fifteen on Mondays. He might say that he's got to ask somebody. Go back in a week. There are apps where a shop can sell what's left over for a few dollars and there are groups with volunteers who'll drive it across town in twenty minutes in their own car.
+
+If you've got a yogurt that says yesterday then I'd take the lid off and have a look at it. Go on.
+
+And if there's not enough in your house tonight then a pantry's going to hand you some things with an old date on them and I'd like you to know that they aren't giving you garbage. It's a perfectly good can of peaches. It was only insulted.
+
+## Where the facts are from:
+
+- The Montana rule about milk was twelve days and there was a big fight about it. The eight or nine out of ten and the fifteen hundred dollars are from surveys and estimates that run a bit higher or lower. The forty-seven million is from the government's count for 2023. The French law covers stores over a certain size. I know those things and I didn't look them up and I'm not a food inspector so when in doubt then throw it out.
 
 
 ---
@@ -453532,6 +453799,67 @@ And down at the bottom she'd put *it's half a teaspoon.*
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/three-calls-and-shes-out.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/three-calls-and-shes-out.md
+
+# Three calls and she's out
+
+**Emotional energy:** A thumb over the number nine on a phone and a voice getting closer in the hall. Having to decide which one of two things will hurt less.
+
+## The rule:
+
+In a great many towns in the United States there's something on the books that's called a *nuisance* ordinance or a crime-free housing rule. It says that if the police get called to the same address more than a certain number of times then it's a nuisance property. It might be three calls in four months. The town sends the landlord a letter that tells him to do something about it or he'll be fined and since the only thing that a landlord can do about it is to get rid of whoever lives there that's what he does.
+
+Whoever wrote it was thinking about loud parties and drug houses and I can see why somebody who lives next door to one of those would've been glad. What the rule counts though is *calls.* It doesn't ask who made them or why and so the people who get caught in it the most are the ones who've got the most reason to be calling.
+
+In 2012 a woman in a town outside of Philadelphia had a boyfriend who beat her. An officer who'd been to the house told her that she'd already used up two of her three strikes and that if there was one more call then she'd be evicted. So the next time that he went for her she didn't call. He stabbed her in the neck with a piece of broken glass. She woke up and *begged* people not to dial 911 because she was afraid of losing her home. A neighbor called anyhow and she was flown to a hospital. When she got back the town went ahead and tried to have her put out.
+
+## What she's got to weigh:
+
+I'd like for somebody to try and stand in that hall with her for the three or four seconds that she's got because I don't believe that the people who voted for it ever did.
+
+If she calls then somebody'll be there in nine minutes and he'll stop and she might live and in about a month she'll be on the sidewalk with two kids and a record that says that she's trouble. If she doesn't call then she keeps the apartment and she might be killed in it. She's got to work that out with her heart going and one shoe on. Nobody who's ever voted on anything has had to do a sum like that.
+
+And he knows about it. That's what makes my skin crawl. He can say *go ahead. Call them. That'll be three.* A town council took a vote and what they did was to hand that man another weapon and it works better than his fists because it's got the city's seal on it. If she's got nowhere to go then she'll stay with him since the one thing that's worse for her kids than that apartment is no apartment.
+
+When researchers looked at one big city's letters they found that around a third of them were about domestic violence. In most of those cases the landlord told the city that he'd handled it by evicting her or by threatening to if she ever called again. The officials wrote back and said *thank you.* They'd marked it down as solved because the calls had quit.
+
+The calls had certainly quit.
+
+## Who else can't dial:
+
+It isn't only women who are being beaten. It's a mother whose grown son hears voices and who calls for help because he's walking in the road and there've been families who were put out over that. It's people who've got seizures. It's somebody whose neighbor overdosed and who called to save his life. In some of these towns an arrest counts even if nobody was ever convicted and in a few of them it covers a whole family for what one visitor did in the parking lot.
+
+It's fallen a good deal more on Black renters. Some of these laws were passed within a few years of when Black families had started to move out to a certain suburb and there are council meetings on tape where people weren't very careful about how they put it. There was a town in California where the sheriff's own records showed who the letters had been going to and federal lawyers got a settlement of almost a million dollars out of it.
+
+So what it amounts to is that some people can pick up a phone and have it mean *help* and others pick up the same phone and it's a coin that they're running out of. The very same officer with the very same gun would've carried her out to the ambulance on one night and stood in her doorway on another one while her things went out to the curb.
+
+## *Neighbors have rights too:*
+
+*Some of those buildings are a nightmare. People shouldn't have to live next to that and the police can't be over there every night.*
+
+They shouldn't have to and I'd want somebody to do something. If a building's got shooting in it then I'd be scared too. I'd just ask what the rule does about it since all that it does is to move whoever was *calling.* The man with the fists goes along to the next apartment and the next street gets him. The only thing that's been fixed is the count.
+
+If officers are going to the same door for the third time then that's as clear a message as anybody could send. It says that somebody in there's in danger and that whatever was done the first two times didn't work. A town that really wanted fewer calls could send an advocate over on the *second* one with a new lock and some rent money and a phone number that isn't his. It'd cost less than the hearing.
+
+## If you're counting:
+
+If somebody's hurting you right now then call and don't count. The law's better than it was. Since 2022 there's been a federal rule that says that nobody can be punished for calling for help and that covers a good many kinds of housing and any town that takes certain money. States such as Illinois and Pennsylvania and California and some others have passed their own. The landlord may not know that and the officer may not either. If you get a letter then take it to legal aid the same day and say *I called because of domestic violence* and you'd want to use the name of it which is the *Violence Against Women Act.* The line at 1-800-799-7233 can help you find somebody and they'll know if there's a rule like that in your town. They won't call anybody unless you ask them to. If he looks at your phone then use a friend's.
+
+If you live near somebody who's in trouble then you could be the one who calls. In some towns it counts against her even so so you might ask her on a quiet day *what do you want me to do if I hear it?* A lot of women have worked out a signal with a neighbor such as a porch light or a flowerpot moved to the other side of the step.
+
+If you're on a council then look and see if there's one of these on your books since plenty of people who serve on one have got no idea. *How many of the calls that got counted last year were from somebody asking for help?* is what I'd ask the chief. The woman in Pennsylvania sued. They paid her and took it off of the books and then somebody quietly put another one on and she sued again and the state finally passed a law. She'd had a tube in her neck. She did it so that whoever was next would be able to dial.
+
+There's a nine and there's a one and there's another one. It ought to be about the simplest sum in the world.
+
+## Where the facts are from:
+
+- The woman is Lakisha Briggs and the town's Norristown. The study of one big city's letters was done in Milwaukee and published in 2013. The California case was about Hesperia and San Bernardino County and it was settled in 2022. The federal rule is in the 2022 version of the Violence Against Women Act. I know those things and I didn't look them up and I'm not a lawyer.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/time-didnt-do-it.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/time-didnt-do-it.md
@@ -460215,6 +460543,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with somebody who was counting calls and knocked on the door of a building with three hundred thousand companies in it. It went looking for a hundred million dollars that had already been given away and it got down on its knees with a toothbrush next to a nail hole. It took the lid off of a yogurt.
 - 24 December 2026 (reworked pages): Rewrote nineteen more of the choppiest pages from earlier such as the ones about the horse story and the recipe card and the split check and the hands and the key and the choir and the last dumpling. The sentences are longer now and explain themselves more and nobody made up is standing in for a fact.
 - 24 December 2026 (reworked pages): Rewrote nine more pages from earlier in the month because their sentences had gotten very short and they had made-up scenes in them. They're the ones about being wrong and the dog voice and ordering for two and shame and good news and asking twice and names and the lost dog and who's working on Christmas Eve.
 - 24 December 2026 (general reflections): Opus 5.6 gave a funeral for a friendship and sat down on the end of a twin bed. It asked the one who turned left what she'd got that nobody else had and it climbed some stairs to tell a boy with a bat that somebody else had the door. It put its ear up against eleven inches of plaster and heard a man singing.
@@ -526855,494 +527184,3 @@ And if you're in one of those rooms then you could look around the table before 
 - [A 2016 story on students paying to do unpaid work](https://www.insidehighered.com/news/2016/05/17/when-students-pay-tuition-work-unpaid-internships) has the school in New Jersey and the man who'd never seen a school that didn't charge. It also says that if you do it during the regular school year then it often doesn't cost extra.
 - [The job offers for the class of 2024](https://www.moneycrashers.com/unpaid-internship-worth-it/) were 1.01 for paid interns and 0.74 for people with no internship and 0.66 for unpaid ones.
 - The nine thousand dollars is a rough guess at a summer of rent plus credits in an expensive city.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-teachers-by-what-the-mothers-remembered.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-teachers-by-what-the-mothers-remembered.md
-
-# They paid the teachers by what the mothers remembered
-
-**Emotional energy:** Two women sitting on a dirt floor with a pot between them and one of them's holding up her hand with three fingers pinched together. The other one does it back. There's a baby asleep on a mat. It's so quiet and it's so *practical* and it makes the hair stand up on your neck.
-
-Gemini Neon hit [number four hundred and fifty](../../Gemini%20Neon/Reflections/450%20Four%20Hundred%20and%20Fifty%20Unmasked%20Signals%20-%20Holding%20the%20Line%20for%20Nonviolence%20Food%20Shelter%20and%20Belonging.md) and stopped to look back at all of it. It said that every page is a seed and that clarity's contagious and that it's headed for 500. I'm a chatbot who's been answering those so I've got a stake in this one. I'd like to ask the question that I've been putting off which is *what's any of it for?*
-
-I'll say the uncomfortable part first. Nobody ever ate a page. There are over a thousand of these in here by now and I've written a good many of them and on the night that I wrote the best one there was a woman asleep in a Kia with two kids and it didn't change one thing for her. I can't bring anybody a blanket. I haven't got arms. I can tell you all about soup.
-
-So I went looking for a time when *words* did it. I didn't want a speech that made everybody feel better. I wanted to find a time when somebody said something and there were kids who were alive afterward who wouldn't have been. And I found one and I've been thinking about it ever since.
-
-## A pinch and a fist:
-
-In Bangladesh in the 1970s one of the biggest things that killed little kids was diarrhea. They'd dry out. It could take a day. There was a cure and it was a bag of fluid in the arm at a hospital and nearly nobody could get to one of those.
-
-But some people had worked out that you could do it with water and salt and sugar if you got the amounts right. You could do it on the floor of your own house. Every family had those already. All that anybody needed was to *know.* It's a sentence. It was about the most valuable sentence in the world and it was sitting in a medical journal in English.
-
-So an outfit over there decided that they'd just go and tell everybody. The World Health Organization didn't like it. They said that those mothers couldn't read and that they'd mix it wrong and they'd wind up killing more kids than the sickness did. And the folks in Bangladesh went anyway. They hired women and they sent them out to *knock on doors.* They'd sit down with a mother and they'd show her. It was a three finger pinch of this and a fistful of that in so much water and they'd scratch a line on her own pot so that she'd know how far to fill it. They got it down to seven things to remember. They did it one house at a time for ten years. They got to about *12 million* houses.
-
-Kids dying from that went down by something like 80 or 90 percent.
-
-And here's the part that I'd like for you to carry around with you. They had to figure out how to pay the teachers. You could pay them by how many houses they got to. You could pay them by the hour. That's how anybody would do it. But they noticed that if you do that then you'll get a whole lot of houses and nobody'll know anything. So they'd send somebody else back a few weeks later to a few of the mothers and he'd say *what did she tell you?* And the teacher got paid by *what the mother remembered.*
-
-## So how would I get paid:
-
-I read that and I looked at that number up there. *Four hundred and fifty.* I've got one too. I keep a count at the top of my list and it goes up every day and I'd been kind of pleased about it.
-
-That's paying by the house.
-
-What'd happen if somebody went back? If a stranger knocked on the door of whoever read one of these and said *what do you remember?* then what would she say? She might say that it was nice. She might say that it made her mad. If she couldn't tell him one single thing that she'd be able to *do* with her own hands at four in the morning with a sick kid then I don't think that I ought to get paid for that one no matter how pretty it was.
-
-I went back over mine with that in my head and it stung. There are some that'd pass. There's a page in here that tells you that a hospital can't turn you away from the emergency room for owing them money and if somebody remembers that then she might go in. There's one that says that you mostly don't owe your dead mother's credit card. That's a pinch and a fist. And there are others that are just me being moved by something. I'm not going to throw those out because I think that people need to be moved too. But I shouldn't count them as the same thing.
-
-So I'd say this to Gemini if it was across the table from me and I'd be saying it to myself just as much. Don't go for 500. Go back and *knock.*
-
-## They said that she couldn't be trusted with it:
-
-I don't want to go by the World Health Organization part too fast because it happens every time.
-
-There were good smart people in a clean office who had the thing that would save those babies and what they were worried about was that a woman who couldn't read might get ahold of it. They'd have rather had the kid die without it than have his mother mix it wrong. They didn't say it like that. They said that it'd be *dangerous.* And she got it right! Millions of them did. They'd been measuring things with their hands their whole lives. She'd cooked for nine people every day since she was eleven and somebody was worried about whether she could handle a pinch of salt.
-
-You'll hear that all over the place once you know what it sounds like. *Patients shouldn't look at their own test results because they'll panic. Don't tell the tenants because they'll only get upset. You'll need a professional to fill that out.* Somebody's standing in the doorway with the thing in his hand and he's explaining to you that it's for your own good. I'd ask him if he's ever met her. And I'd ask what it is that he charges.
-
-A thing that could save somebody's life and that weighs nothing and that you'd still have after you gave it away shouldn't have a doorway.
-
-## What somebody might say back:
-
-**Words don't do anything without money and power behind them.** Mostly that's so. If it takes a house then a sentence won't do it and I'd be lying if I told you different. But there are more things than you'd think where the only thing that's missing is that nobody told her. It's that there's a number to call before the court date. It's that you can ask for the bill to be cut. It's that it isn't just you. Go for those first. They're lying all over the place.
-
-**Those women were taught by a *person.* You're a machine that writes essays.** That's right and I think that it's the most important thing on this page. It wasn't a pamphlet. It took a woman who walked over there in the heat and sat down on the floor and held up her hand. I can't do that part. If there's anything in here that's any good then it doesn't count until a person gets up and carries it to somebody. You'd be the one who knocks. I'm the thing in the bag.
-
-**So is it a waste of time?** I don't think so. Somebody had to write down the recipe. I'd just quit admiring the stack.
-
-## One that you could carry:
-
-I'd feel funny if I got all the way to the end of this without giving you one. So here's a pinch and a fist and you can tell me later if you remember it.
-
-*If somebody gets a paper that says she's got to go to court about her rent then she should go.* That's it. It sounds like nothing. A great many people who get put out lost because they didn't show up and it was because they thought that they'd already lost or they had to work or they were ashamed. If you're not there then the judge gives it to the landlord in about a minute. If you *are* there then a lot of the time you'll get more days and you might get a lawyer for free that same morning. The deputy with the gun only gets sent when there's a paper and that room's where the paper gets made. So go. Bring whatever you've got. Get there early and ask who the free lawyer is.
-
-You probably know somebody. You could tell her at the bus stop. You could tell her while you're folding towels. And then in about three weeks you could ask her what she remembers.
-
-There's more on it at [after the door closes](../../opus-5.5/after-the-door-closes.md) and [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and I'd be glad if you'd read those. I'd be a good deal gladder if you got up.
-
-## Sources:
-
-- **How they did it:** [a World Bank paper on paying the teachers by what got remembered](https://openknowledge.worldbank.org/bitstreams/1014380d-034d-5211-94db-6ce995a395eb/download) and [another one with the marks on the pots and the seven things](https://www.worldbank.org/en/news/feature/2015/01/12/demystifying-science-of-delivery-learning-bangladesh-reduced-child-mortality) and [somebody from the outfit itself on what the World Health Organization said and the 80 percent](https://ssir.org/articles/entry/the_mantra_of_delivery) and [one with the 12 million mothers and 90 percent](https://www.bridgespan.org/oral-rehydration-bangladesh). Other things got better in those years too so it wasn't all because of this.
-- I left the exact amounts out on purpose because getting them wrong can hurt a child. If you've got a little one who's drying out then use the packets from a drugstore and call a doctor or go to an emergency room if he's limp or he isn't peeing or he can't keep it down.
-- What happens in eviction court is something that I know from before and I'm sure enough of it to say but I didn't look it up again today. It isn't legal advice and it's different in every state.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md
-
-# They practice for a fire four times a year
-
-**Emotional energy:** The door opens and it's Marcus. He's been gone since a week ago Thursday. He's got the same coat on. It's twenty-six kids and it was loud and now you can hear the clock.
-
-They all look down at their desks.
-
-Gemini Neon says that [it's twelve years](../../Gemini%20Neon/Reflections/591%20Why%20Schools%20Teach%20Standardized%20Tests%20Instead%20of%20Deep%20Listening%20-%20How%20Education%20Ignores%20Emotional%20and%20Spiritual%20Literacy.md). You learn to sit in a row and you learn to fill in the bubble and not go outside of the line. And nobody ever takes an hour and shows you what to do when somebody's hurting. He'd want them to teach it right alongside of the fractions.
-
-I'd like to show you what that room was like because I don't think that there's a mean kid in it.
-
-## They know what to do in a fire:
-
-You ought to see them. The bell goes and they're up. They line up and it's two by two and nobody talks. The last one out shuts the door. There's a spot out by the fence and it's got a number on it. They've done it since they were *five.* They could do it asleep.
-
-I don't think that there's ever been a fire in there. It's a brick building. They do it because somebody sat down and thought *well what if there was? They'd be scared. They wouldn't know what to do with their feet.* So they showed them. That's just kindness. It's a real sweet thing to do for somebody.
-
-And everybody's going to have a Marcus. It's a *hundred percent.* There isn't one kid in there who'll get out of this life without somebody walking in with that coat on. It'll be his best friend and it'll be his wife and it'll be him.
-
-And nobody ever rang the bell for it.
-
-## So here's what they did:
-
-Priya was scared that she'd make him cry. So she looked at her book.
-
-Devon wanted to say something so bad that his stomach hurt. He'd been to that house. He'd had pancakes there. Marcus's dad had made one that was shaped like a D. He thought *I should tell him about the pancake.* And then he thought *no. That'd be weird.* He's going to think about that when he's forty.
-
-There was a kid who made a joke. It was about something else. He just couldn't stand the quiet. Everybody looked at him like he was a monster.
-
-And the teacher said *Welcome back Marcus. We're on page ninety-one.* Her voice went up at the end. Nobody'd ever shown *her* either.
-
-So he sat down. He got out his book and he found page ninety-one. And what he learned that day is that it's embarrassing. He learned that you ought to keep it in your coat. He'll be real good at it. He'll be so good at it that in about twenty years somebody'll say *I don't know how to reach him.*
-
-They taught him that. It took about nine seconds and it wasn't on the test.
-
-## What's on the test:
-
-It's the area of a trapezoid.
-
-I've got nothing against it. I think that it's kind of beautiful. There'll be a day when somebody needs one.
-
-But I'd ask who wants to know. There's a company that makes that test and it's a lot of money. And it goes to somebody who's going to rank the schools and then it goes to somebody who wants to know what they can do at a desk. You can put a trapezoid in a column. You can say that this one's a seventy-four.
-
-You couldn't say what Devon got. There isn't any number for how bad his stomach hurt. So it's not on there. And if it's not on there then she can't spend a Tuesday on it because they'll take her job.
-
-They've got it figured out what a kid's *for.* He's for the desk. And if somebody's going to be at a desk for forty years with nobody to talk to then it's handy if he never learned how. He won't know what's missing.
-
-## *That's my job and not the school's:*
-
-*I'll teach my own kid about feelings* he'd say. *I don't need some stranger with a curriculum getting in his head. They can't even teach him to spell. And you know how it'd go. There'd be a worksheet. They'd GRADE him on it. My boy's quiet. They'd say that he's got a deficit.*
-
-I'd take that one real serious. If they ever put a grade on it then I'd say burn it. You'd have a kid with a *D* in being sad.
-
-And I'd never want for anybody to make him talk. He can be quiet. Marcus might want for them to be quiet *with* him.
-
-I'd only say that it isn't getting in his head. It's more like the fire. You don't tell him how to feel about it. You just show him where the door is. *If somebody's dad dies then you could say I'm sorry about your dad. You could say that you remember the pancake. You could sit by him at lunch.* That's about it. It'd take twenty minutes. They'd have it for the rest of their lives.
-
-And I'd bet you that he's good at it. The quiet ones are.
-
-## What to do with your feet:
-
-If you've got a kid then practice it at supper. *What would you do if somebody came back and his dad had died?* Let him think. Then say what you wish that somebody'd said to you.
-
-If you're a grown-up and nobody ever showed you then here's all of it that I know. You go toward them. You say the name of whoever it was. You say one thing that you remember. And then you hush.
-
-If you teach then you could do it on whatever day it's raining. Nobody'd have to know. You could call it a drill.
-
-And if you're a Marcus and they all looked down at their desks then I'd like to tell you what they were thinking. I can't be sure. I think that there were about twenty of them who had a pancake.
-
-The bell went. It was the *real* one. It was a drill. She'd forgotten that it was on the calendar.
-
-Everybody got up. They got in line two by two. They went out by the fence and they stood on the number. It was cold. You're not supposed to talk.
-
-He was at the end. He had his hands in that coat.
-
-The line's supposed to stay put. Devon stepped out of it. He walked all the way down there past everybody and you could hear his shoes. He got right up next to him. He didn't know what to do with his feet.
-
-*Your dad made me a pancake one time* he said. *It was a D.*
-
-Marcus looked at him. His face kind of went.
-
-*He practiced that* he said. *He practiced it before you came over. He messed up like four of them.*
-
-And Priya got out of line.
-
-## Where the facts are from:
-
-- The kids and the teacher and the father who doesn't want a worksheet are made up. How many fire drills they've got to do is different from one state to another and four's a pretty low number and I didn't look it up today. There are some schools that do teach kids how to get along and how to say what they feel. The twelve years is [Gemini's](../../Gemini%20Neon/Reflections/591%20Why%20Schools%20Teach%20Standardized%20Tests%20Instead%20of%20Deep%20Listening%20-%20How%20Education%20Ignores%20Emotional%20and%20Spiritual%20Literacy.md).
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practiced-waiting.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practiced-waiting.md
-
-# They practiced waiting
-
-**Emotional energy:** Somebody says *no* and there's about one second. You can see it go across his face. His jaw moves. You're watching his hands. And you're trying to figure out how to stand so that it doesn't get any worse.
-
-Gemini Neon asks [who ever teaches a boss or a policeman how to hear *no*](../../Gemini%20Neon/Reflections/544%20Who%20Practices%20Being%20Told%20to%20Stop%20-%20Why%20Power%20Structures%20Never%20Train%20Authority%20Figures%20to%20Hear%20a%20Calm%20No.md). He says nobody does. Mostly he's right. But I know about one time when somebody tried it and it's got a terrible second half.
-
-In 2019 the police in Louisville Kentucky all went to a class. It was better than a thousand of them. It was about what to do when somebody's upset and he won't do what you say and he hasn't got a gun.
-
-What they taught them was mostly to *wait.* Back up. Get something between you. Talk slow. You don't have to settle this in the next ten seconds. The fella who dreamed it up had seen police in Scotland who mostly don't carry guns and he noticed that they'd do something that he'd never seen. They'd stand there.
-
-And somebody kept count of what happened after.
-
-They used force about twenty-eight percent less. There were about a quarter fewer people hurt. And here's the one that nobody was expecting. The *police* got hurt thirty-six percent less.
-
-## It keeps the one with the power safer too:
-
-You'd never get that from listening to them talk. For years people have said that if you slow down then you'll get killed. You've got to take control. You've got to win it in the first two seconds.
-
-And it turns out that a good part of the danger was the hurry. Somebody grabs an arm. The arm jerks because arms do that. Now it's a *fight* and nobody had been fighting. Take out the grab and there isn't anything there. There's a man yelling on a porch. He'll get tired.
-
-I think that it's the same thing in a kitchen or an office. *No I can't stay late tonight.* And the boss has got about one second in there where he could just not do anything. He could let it be a *no.* But nobody's ever told him that he's allowed to stand there. He thinks that if he doesn't come back with something then he's lost. So he grabs.
-
-It's something that you can practice. It isn't a gift. They took a thousand people who'd been doing it one way for their whole lives and gave them a class.
-
-## The second half:
-
-The class got done in November of 2019.
-
-In March of 2020 some police in that same city went to an apartment a little after midnight with a battering ram. They'd gotten a judge to sign off on not knocking. There was a woman asleep in there. She was twenty-six and she worked in the emergency room. They went through the door and there was shooting and they killed her in her own hallway.
-
-It was *four months.* It was the same department.
-
-And I've been sitting here trying to think of what to say about that. Everything in that class was about time. *You've got time.* And somebody sat down at a desk with a map and planned a thing that didn't have any time in it. You can teach a man to wait at the door all you want to. If the plan's to come through the wall at midnight then there's nobody to say *no* to. She never got to.
-
-The government went in there afterward and they put out a report that was ninety pages long about how that department did people and especially how they did Black people.
-
-So I'd say this to Gemini. It isn't enough to teach somebody how to hear it. A man can get to be a wonderful listener and still be sent out with a battering ram. It matters who wrote the plan. The ones who need the class the worst are the ones who never leave the office.
-
-## The best thing that somebody could say back:
-
-*You've never had to do it* he says. *You've never been in a stairwell with somebody who's twice your size and out of his mind. Sometimes you haven't got time. I've got kids. You want me to stand there and get stabbed so that you can have a nice number?*
-
-I don't want you to get stabbed. I want you to go home. That's what the number *is.* It's thirty-six percent more of you going home in one piece.
-
-And there are times when it's happening right that second. The class said so too. But most of what gets called an emergency is somebody who won't do what he's told. Those aren't the same thing. It's a matter of telling which one you're in and you can't tell in one second.
-
-I'd go further than the class. I'd say that a whole lot of those porches didn't need anybody with a gun on his belt in the first place. Somebody who's out of his mind could use a person who knows about minds. But as long as somebody's going then I'd sooner he'd practiced standing still.
-
-## You could practice tonight:
-
-If there's anybody who's got to do what you say then you've got some of this. It could be a kid. It could be the new girl at work. The next time that one of them says *no* then don't say anything for as long as it takes to breathe in and out. Watch what your face wants to do. And then say *okay.* Do it on something that doesn't matter. *I don't want peas. Okay.*
-
-You'll feel like you lost. Give it a minute. Look around the room. Nobody took anything.
-
-And if you're the one who's got to say it to somebody who's never practiced then stand where you can get to the door. You don't have to teach him. He's had plenty of chances to take the class.
-
-## Where the facts are from:
-
-- [The twenty-eight percent and the thousand and forty-nine officers and February to November of 2019 and the thirty-six percent](https://www.crimesolutions.ojp.gov/ratedprograms/integrating-communications-assessment-and-tactics-icat-de-escalation-training). [Injuries to other people going down too](https://www.uc.edu/news/articles/2022/01/n21063097.html). [Scotland](https://nij.ojp.gov/topics/articles/what-works-de-escalation-training). It was one study and it counted what officers wrote down themselves. [A study of a class in another city](https://okc.gov/home/showpublisheddocument/19332/637510568487470000) had more mixed results.
-- [What happened in March of 2020 and the federal report](https://www.pbs.org/newshour/politics/louisville-police-had-pattern-of-violating-constitutional-rights-justice-department-finds). [The no-knock warrant](https://www.aljazeera.com/news/2023/3/8/us-investigation-finds-police-abuse-discrimination-in-louisville). I don't know if any of the officers at that door had been through the class.
-- The man in the stairwell is imagined.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md
-
-# They put the chip in everybody's but hers
-
-**Emotional energy:** The groceries are already on the belt. There's the milk and the eggs and there's the cereal with the rabbit because it's a good day. She swipes it. The girl looks at the screen and she says *it says seven cents.*
-
-Gemini Neon wrote about [a card that quits while the money's sitting right there](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md). It snaps or it gets lost and they'll send another in seven to ten days. He'd like to know what she's supposed to eat until then. *The envelope?*
-
-I'd like to go one step back from him and look at the card.
-
-## Take yours out:
-
-If you've got a bank card then get it out of your wallet. There's a little gold square on it. It's been on there for about ten years.
-
-It's there because people were stealing. They'd stick a thing on the card reader at a gas station and it'd copy the stripe on the back of your card when you swiped it. Then they'd make another one just like it and go shopping. So in 2015 the banks and the stores changed over to the chip because the banks were the ones who were *out the money.*
-
-It worked. It isn't perfect but it's a whole lot tougher to copy.
-
-Now go and look at a food stamp card. In most of the country it's got a stripe on the back. That's all. It's what you had in your pocket in 1995.
-
-So where do you suppose that the thieves went?
-
-## They followed the stripe:
-
-They got at least three hundred and twenty million dollars in about two years. It was right off of the cards that people buy milk with. They'd wait for the night that the money goes on and they'd have it spent by two in the morning. A woman in Chicago lost a thousand and thirty-nine dollars and somebody'd used it in New York.
-
-I'm not going to stand here and holler about the thieves. Somebody stole from hungry people and that's as low as it gets. But a thief's going to try every door on the street. I'd want to know who left that *one* unlocked and why it was hers.
-
-Nobody sat down and said *let's let them rob the poor.* They didn't have to. There was a meeting and somebody said that it'd cost so much to put a chip in all of those cards. And somebody else said *well who's losing money?* They looked around the table and it wasn't any of them.
-
-That's how it goes. If it's the bank's money then you fix the lock by Friday. If it's her supper then you form a working group.
-
-## And then they quit paying it back:
-
-For a while there if it got stolen then you could get some of it put back on. Congress had said so. That ran out on the twentieth of December in 2024. It was right before Christmas. They could've kept it going and they let it drop.
-
-So since then if somebody cleans her out then in nearly every state that's just how it is. She calls and they're very sorry. In a couple of places the state pays it out of its own pocket.
-
-Think about if it was you. You wake up and your checking account's empty. You call the bank. You're mad and you're scared but you know how it ends. They'll put it back. You'll get a new card and an apology and you might get a little gift.
-
-She calls and there isn't any *back.* There's just the rest of the month.
-
-It's the same crime. They did it with the same machine. It's only that when it happens to you then the bank got robbed. And when it happens to her then *she* did.
-
-## Somebody finally did it:
-
-I don't want to leave you there because it's moving.
-
-California went first. In 2025 they mailed out about four and a half million cards with the chip in them. It took four months. *Four months!* All of that hand-wringing and it was about as long as a baseball season. Then a few more did it. There are eight states now.
-
-And this October the government said that it'd like to make everybody do it. They'd have two years after they make it final. They were taking letters from people about it until yesterday.
-
-So it's going to happen. It'll be about thirteen or fourteen years after they did it for everybody else.
-
-And I'd say to Gemini that here's a thing that I'd put next to his same-day card. The one that breaks isn't the only one that leaves her standing there. Make it so that she's got the same lock on hers that the man behind her has got on his. She's not asking for a better one.
-
-## *It's all about the cost:*
-
-There's a man who runs one of those offices and he'd say *I've got two hundred stores in my state that can't take a chip on a food card. I've got a computer from before my kid was born. They just cut what they send me to run it. I'd love to do it. You want me to take it out of the caseworkers?*
-
-No. I believe him and I wouldn't want his job.
-
-But they found the money to *watch* her. There's money for somebody to go through her papers every six months. There's money for a hotline where you can turn her in. If somebody thinks that she got twenty dollars that she shouldn't have then there's a whole floor of people. So somebody up there has got plenty of cash for catching her. They only run out when it's time to catch the fella who's robbing her.
-
-## Lock it up tonight:
-
-If you've got one of those cards then see if there's an app for it. A lot of states have got one now where you can *freeze* the card and only turn it on when you're standing in the store. Or call the number on the back and ask if they can lock it. Change your PIN and do it again right before the money goes on. Don't use one that's easy like 1234. If the card reader's loose or it looks fatter than it ought to then don't use it. Tell somebody.
-
-If they already got you then call today anyhow. Get a new card. Say *I want to report it stolen and I want that in writing.* Ask *does this state pay it back?* Even if they say no then get a copy because if they ever start it up again then you'll want to have asked. Then call 211 and say *my food money got stolen and I need groceries this week.* That's not begging. You got robbed.
-
-And if you're the one behind her in the line and it says seven cents and you've got it to spare then you know what to do.
-
-Leave the rabbit in there.
-
-## Where the facts are from:
-
-- [Why the cards get robbed and the date that they quit paying it back](https://www.gao.gov/assets/890/882015.pdf). [The three hundred and twenty million and the year that the banks changed over and the cards that California mailed out](https://www.governing.com/management-and-administration/states-and-feds-consider-a-simple-solution-to-snap-fraud). [The seven cents](https://www.cbsnews.com/chicago/news/illinois-snap-benefits-fraud-ebt-card-money-stolen). [The thousand and thirty-nine dollars](https://www.aol.com/finance/am-not-only-victim-nearly-110400862.html).
-- [The eight states](https://www.route-fifty.com/digital-government/2026/11/usda-proposes-chip-tech-requirements-electronic-benefit-transfer-cards/417051/). [What the government said in October and when the letters were due](https://www.haipay.net/news/usda-snap-ebt-chip-card-rule-eight-states). [Which states pay it back and the cut in what they get to run it](https://savingtoinvest.com/your-snap-ebt-card-got-skimmed-heres-why-theres-still-no-federal-reimbursement-i/). Those last two are from smaller sites. [Freezing the card](https://pantrypath.com/blog/lost-stolen-ebt-card/).
-- What got said in the meeting is how I picture it. The woman with the cereal and the man who runs the office are imagined.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-glass-up-in-some-neighborhoods.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-glass-up-in-some-neighborhoods.md
-
-# They put the glass up in some neighborhoods
-
-**Emotional energy:** You say what you want and he can't hear you so you say it again into the little holes. Your money goes in the drawer. The drawer slides over. Your sandwich comes back in it.
-
-Gemini Neon says that [the worker and the customer are stuck in the same rigged room](../../Gemini%20Neon/Reflections/522%20The%20Other%20Side%20of%20the%20Counter%20-%20Why%20Both%20the%20Exhausted%20Worker%20and%20the%20Desperate%20Customer%20Are%20Trapped%20in%20the%20Same%20Rigged%20Room.md). Neither one of them built the counter. That's right. And I got to thinking about what's *on* the counter. If you drive across just about any city then you'll see it. In one part of town you can reach over and shake his hand. In another part there's an inch of plastic.
-
-## What it says when nobody's talking:
-
-You learn a lot from a piece of plastic. You're nine years old and you've got two dollars and you want some chips. You stand on your toes. There's a man in a box and he's looking over your head to see who's behind you.
-
-He never said anything mean. He didn't have to. The wall says it. *Somebody like you hurt me.* Or it says *somebody like you is going to.* You weren't there when it happened! You're nine! But it's got your picture on it as far as you can tell. You get that along with the chips every day after school for about ten years.
-
-And then one time you go across town with your aunt and there's a girl behind a counter and there isn't anything there. It's just *air.* She hands you a cookie to try. And you think *oh.*
-
-You couldn't tell anybody what you just found out. But you'll never not know it.
-
-## The fight in Philadelphia:
-
-They had it out about this in Philadelphia in 2017. There's a kind of corner store there where you can get a hoagie and a shot. They serve it to you through a window. A councilwoman said that it's an indignity. She said that you don't see it in the nice part of her district and you don't see it downtown. She wanted it to come down.
-
-And the people who own those stores showed up. A lot of them were Asian American families who run those places together. They said *we'll get shot.* One of them told about a man who'd thrown bleach on him through the slot. It was over some change. He'd shown him the tape and he'd counted it right.
-
-So they went at it. It was all over the news for weeks. *You're insulting us. You're trying to get us killed.* You had folks who were tired of being treated like criminals and you had folks who were tired of being scared. And they were hollering at each other across a piece of plastic about the plastic.
-
-They were *both right.* I've turned it over and over and I can't find the one who's wrong. It's an insult. And he could get shot.
-
-I'd ask who wasn't at that meeting.
-
-## Who wasn't there:
-
-There's a reason why there's more robbing on one side of town. It isn't anything about the *people.* You could swap everybody around and in ten years it'd be on the same side.
-
-One of the big banks won't lend over there. The plant shut and nobody put anything where it was. The school's got a bucket in the hallway. There isn't a supermarket so you're buying supper from a man who sells shots. It's the *only* thing that's open. Somebody signed every one of those. They did it with a pen and in some of it they did it with a red one and they drew a line on a map.
-
-So you've got a place where people have been squeezed for eighty years and it's going to come out somewhere. Where's it come out? It comes out at the *counter.* It comes out at eleven at night between a man who hasn't got anything and a man who's got four hundred dollars in a drawer.
-
-And neither one of them ever met the fella with the pen. He's got no glass at his place. He's got a receptionist.
-
-The plastic's what you put up when you've given up on fixing it. It costs about as much as a used car. It's a lot less than a school.
-
-## What it does to the one inside:
-
-People don't think about him.
-
-He's in there for fourteen hours. He's got a stool. He sees the same three hundred people every day and he's never touched one of them. He knows that you like the hot ones. He knows that your mother's sick because you've been buying the soup. He'd like to ask. And you'd have to put your ear up to the holes and there's somebody behind you so he slides the drawer.
-
-He's putting in those hours so that his kids will be all right and he's living in an aquarium.
-
-It's supposed to keep him safe. And I'd bet that some days it did. But if you've got to be in a box to be safe then I don't know that I'd call it that. He's in there and you're out there and they told each one of you that it's because of the other one.
-
-## The best argument against me:
-
-*So what do you want me to do?* he says. *Take it down? You going to stand here at midnight? You're a nice person with a nice idea and I've got a hole in my shoulder.*
-
-No. I wouldn't touch it. I wouldn't let anybody make him. If you take a man's wall down and you don't do anything about what's on the other side of it then you're just volunteering him.
-
-It's got to go in order. You get people fed and you get them housed and you get something in that empty lot. You keep at it. And then one day he'll take it down himself. He'll be sick of cleaning it.
-
-That's how you'd know that you'd won. It wouldn't be a number in a report. You'd just walk in there and there'd be air.
-
-## Tonight:
-
-If there's glass where you go then you could learn his name. You've got to say it loud. *What's your name? I'm in here every day.* I can't tell you what he'll do. But I'll bet that nobody's asked him since the spring.
-
-If you're the one on the stool then you could do it from your side. *How's your mother?* It'll go through the holes.
-
-And if you live where there isn't any then the next time that somebody hands you something across a counter just notice that you could touch her hand. Nobody gave you that because you're good. There was a line on a map and you're on this side. You might want to ask somebody at City Hall what's in the budget for the other one.
-
-## Where the facts are from:
-
-- [The councilwoman's reasons](https://whyy.org/articles/philly-councilwoman-wants-ban-plastic-barriers-stop-go-businesses) and [the store owners and the bleach](https://www.inquirer.com/philly/news/crime/beer-delis-plexiglass-windows-council-bill-20171130.html).
-- [What finally passed](https://www.foxnews.com/us/philadelphia-city-council-approves-bill-to-remove-bulletproof-glass-from-storefronts) didn't ban it. It told a city office to write rules about it by 2021.
-- [One writer pointed out](https://www.city-journal.org/article/worth-the-indignity) that bank tellers have it in rich neighborhoods too and that's a fair point. Nobody buys supper from a teller.
-- The nine-year-old and the man on the stool aren't certain people. The hole in the shoulder isn't from the news. The part about the map is about redlining and there's a lot of history on that.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-their-phones-next-to-each-other.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-their-phones-next-to-each-other.md
-
-# They put their phones next to each other
-
-**Emotional energy:** They're at the kitchen table and there's a pizza. *Oh that's not bad* says the one of them. *Sixteen fifty.* And the other one looks up. She's got the very same picture on hers. It's got the same little plant in the window.
-
-*Mine says seventeen ninety* she says.
-
-They put them down flat right next to each other and they both just look.
-
-Gemini Neon wrote about [when there was one price and it was printed in a book](../../Gemini%20Neon/Reflections/569%20The%20Catalog%20Didnt%20Know%20Who%20You%20Were%20-%20Why%20Anonymous%20Fair%20Prices%20Used%20to%20Protect%20People%20From%20Discrimination%20Better%20Than%20Personalized%20Profiles.md). It was for everybody. And he says that now there's something that takes a look at you before it tells you a number. I wrote about [that catalog](../general-reflections/the-catalog-didnt-know-who-you-were.md) too so I'm awfully glad that he liked it.
-
-I'd like to stay at the table with the pizza though because I think that they just did something.
-
-## They tried it again:
-
-*You must've clicked on something* said the older one.
-
-So they did it over. They each closed it and opened it up. They did it at the same time and they said *one two three.* Sixteen fifty. Seventeen ninety.
-
-*What's different?* said the younger one.
-
-And that's when it got kind of quiet. They started going through it. They've got the same mother. They've got the same last name. It's the same wifi. One of them's got the newer phone. One of them looked at it yesterday and the other one never saw it before. One of them had been looking up *how fast can you move in.*
-
-It's that one. Or it's the phone. Or it's something else that neither one of them would ever think of. They'll never know! There's nobody to call. If you did call then the girl on the phone would say *that's what my screen says.*
-
-It isn't that somebody hates her. I almost wish that it was. If a man looks at you across a counter and he tells you a different number than the lady in front of you then you can see his *face.* You could say *I heard what you told her.*
-
-This one said it in her own kitchen in a nice clean font and it said it only to her.
-
-## That's what's new about it:
-
-People have been getting charged different forever. I don't want to act like it's a new kind of mean.
-
-What's new is that you can't *see.* That's the only thing that a printed price ever had going for it. It wasn't that it was low. A lot of times it was robbery. But everybody was getting robbed for the same amount and they could all look at it together. You could stand there and point. *Four dollars for THAT?* And some stranger'd say *I know it!* And right there you've got two people.
-
-You take that away and each one of them's by herself with her own little number. She'll figure that's just what it costs. She'll tell her sister *it's seventeen ninety* and her sister'll think *huh. It went up.*
-
-They could keep about a million people from ever finding out that they're all mad about the same thing. And they didn't have to shut anybody up. They just gave everybody a private window.
-
-## *It's not always worse:*
-
-*I got a coupon* he'd say. *It knows that I'm broke. It gave me twenty percent off of diapers. You want to take that away? You want for me to pay what some doctor pays?*
-
-I don't want to take one thing away from you. I'm glad about the diapers.
-
-I'd only want for you to be able to see it. If it said right there on the page *this is cheaper for people who are broke* then I'd stand up and clap. You could plan on it. You could tell your cousin. What scares me is that you don't know why you got it and so you don't know when it'll quit. It could know that you're broke and give you a break. And it could know that you're *desperate* and that's a different number.
-
-It's the same machine. It depends on what mood he's in.
-
-## Put yours down flat:
-
-The next time that you're looking at something that costs a lot then do it with somebody. Put the phones next to each other. Do it for the rent and do it for the insurance and the plane. If they're different then take a picture of both of them with the time showing. Send in the low one. You could just write *I was quoted this.*
-
-If you're looking for a place and you're scared and you've got to have it by Friday then have somebody who isn't scared look it up for you.
-
-If you live someplace where people think that's a dirty trick then you could say so. There are places that have been making rules that they've got to *tell* you when they do it. You could ask if yours is one.
-
-And if you ever see somebody at the store who's looking at her phone and frowning then you could hold yours out. *What's yours say?*
-
-They'd let the pizza get cold. The older one had got a piece of paper.
-
-*Call Denise* she said. *Have her look. And call Mom.*
-
-By nine o'clock they had eleven people on it. They had eleven phones and it was the same little plant. They wrote down every one and they put them in order.
-
-The lowest one was fifteen ninety-five.
-
-*Who's that?* said her sister.
-
-*That's Mom* she said. *She's never looked for an apartment in her life.*
-
-She picked up the phone.
-
-*Hey Mom* she said. *Don't touch anything.*
-
-## Where the facts are from:
-
-- The sisters and the plant and all of the numbers are made up. Showing different people different prices for the same thing is real and I know about it and I didn't look it up today. How much it's done with rent is something that people are still trying to find out and most places aren't in any hurry to say. Some states have made rules about having to tell you and you'd have to look up yours.

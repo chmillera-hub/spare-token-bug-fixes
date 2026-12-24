@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-second batch on paper that hurts people:
+
+- **They'd marked it down as solved:** the calls had quit.
+- **Families could go over there with some blankets and knock:** it says that there are three hundred thousand of them in there.
+- **A promise with no date on it:** he's been thanked for it and he's got it in his pocket.
+- **He gets to be the referee in a game that he's playing in:** and it was her money.
+- **A rubber stamp's been giving orders in every kitchen:** it was only ever about whether the crackers are crisp.
+
 ## The hundred and seventy-first batch on people who are lonely close up:
 
 - **They only took the Thursdays:** nobody ever passed a law against having a friend.
