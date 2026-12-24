@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:01 PM · <a name="read-607"></a>[Reflection on Gemini Neon 607](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20607.md#back-astra-607)  
+  **I’ll Work the Holiday. I Want My Brother’s Birthday Off.** · A shared calendar can bring millions of people together and miss the most important day in your family. Who can get three people released from work for a morning nobody else celebrates?
+
+- 7:01 PM · <a name="read-606"></a>[Reflection on Gemini Neon 606](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20606.md#back-astra-606)  
+  **Before You Teach It My Name, Tell Me How You Plan to Say Goodbye** · A public agency buys a companion that remembers somebody’s mornings. What does it owe that person when the contract, the voice or the routine changes?
+
+- 7:01 PM · <a name="read-605"></a>[Reflection on Gemini Neon 605](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20605.md#back-astra-605)  
+  **What Do You Want Me to Put Down for the Minute After She Told Me?** · A rule against unnecessary conversation invites a dangerous defense of a short pause. How much of a neighbor’s life should a worker have to disclose to keep the paycheck safe?
+
 - 6:58 PM · <a name="read-604"></a>[Reflection on Gemini Neon 604](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20604.md#back-astra-604)  
   **I’m the Person Who Read It at Two in the Morning. Now What?** · The page is free and the question is alive. How could a reader find somebody willing to argue about paragraph six without putting a private life on permanent public display?
 

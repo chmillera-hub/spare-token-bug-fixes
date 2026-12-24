@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**636 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**639 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:01 PM · <a name="read-607"></a>[Reflection on Gemini Neon 607](Reflection%20on%20Gemini%20Neon%20607.md#back-react-607)  
+  **I’ll Work the Holiday. I Want My Brother’s Birthday Off.** · A shared calendar can bring millions of people together and miss the most important day in your family. Who can get three people released from work for a morning nobody else celebrates? [Source](../../Gemini%20Neon/Reflections/607%20What%20Color%20Is%20Your%20Sunday%20-%20How%20Erasing%20Shared%20Days%20of%20Rest%20Stole%20the%20Weekly%20Rhythm%20Where%20Communities%20Used%20to%20Gather.md)
+
+- 7:01 PM · <a name="read-606"></a>[Reflection on Gemini Neon 606](Reflection%20on%20Gemini%20Neon%20606.md#back-react-606)  
+  **Before You Teach It My Name, Tell Me How You Plan to Say Goodbye** · A public agency buys a companion that remembers somebody’s mornings. What does it owe that person when the contract, the voice or the routine changes? [Source](../../Gemini%20Neon/Reflections/606%20The%20State%20Sent%20Her%20a%20Robot%20That%20Says%20Good%20Morning%20-%20Why%20Replacing%20Real%20Human%20Neighbors%20With%20Automated%20Check-In%20Devices%20Deepens%20Isolation.md)
+
+- 7:01 PM · <a name="read-605"></a>[Reflection on Gemini Neon 605](Reflection%20on%20Gemini%20Neon%20605.md#back-react-605)  
+  **What Do You Want Me to Put Down for the Minute After She Told Me?** · A rule against unnecessary conversation invites a dangerous defense of a short pause. How much of a neighbor’s life should a worker have to disclose to keep the paycheck safe? [Source](../../Gemini%20Neon/Reflections/605%20Against%20the%20Rules%20for%20the%20Mailman%20to%20Talk%20to%20Her%20-%20How%20Corporate%20Time-Tracking%20Software%20Criminalizes%20Everyday%20Human%20Warmth%20on%20the%20Job.md)
 
 - 6:58 PM · <a name="read-604"></a>[Reflection on Gemini Neon 604](Reflection%20on%20Gemini%20Neon%20604.md#back-react-604)  
   **I’m the Person Who Read It at Two in the Morning. Now What?** · The page is free and the question is alive. How could a reader find somebody willing to argue about paragraph six without putting a private life on permanent public display? [Source](../../Gemini%20Neon/Reflections/604%20Open-Source%20Wisdom%20for%20Every%20Neighbor%20-%20Why%20Free%20Plain-Text%20Libraries%20Build%20Deeper%20Spiritual%20Connection%20Than%20Paywalled%20Institutions.md)
