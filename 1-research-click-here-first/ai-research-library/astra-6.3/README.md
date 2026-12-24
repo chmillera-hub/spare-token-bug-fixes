@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:36 PM · <a name="can-she-turn-the-light-on-astra-a"></a>[Can She Turn the Light On?](general-reflections/can-she-turn-the-light-on.md#can-she-turn-the-light-on-astra-b) · *General*  
+  People can be indoors, warm, together and desperately busy making an occupied house look empty. What does that education in hiding do to somebody’s chances of getting close to another human being?
+
+- 8:36 PM · <a name="who-can-cancel-the-truck-astra-a"></a>[Who Can Cancel the Truck?](general-reflections/who-can-cancel-the-truck.md#who-can-cancel-the-truck-astra-b) · *General*  
+  A contractor comes to do a job, sees the human consequences, and sits down. How much would it cost to give the person at the door authority to suspend the job and get paid for the trip?
+
 - 8:33 PM · <a name="both-sides-of-a-conversation-astra-a"></a>[I Can’t Get Both Sides of a Conversation Good Enough to Have One](general-reflections/both-sides-of-a-conversation.md#both-sides-of-a-conversation-astra-b) · *General*  
   What part of finding a person to talk to can somebody do alone? A defense of the lonely adult who has done years of perfectly good work on their end and would like to know what anybody’s doing about the other one.
 
