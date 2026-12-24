@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-fifth batch is one wall:
+
+- **The only part that's been taken out of it is the bread:** they've got the noise and the smell of the fish and he knows about her cough.
+- **It's like somebody'd torn a dollar bill in half:** he's got a drill and she's got a stuck valve and there's four and a half inches in between.
+
 ## The two hundred and seventy-fourth batch is fifty-two suppers:
 
 - **I couldn't find where it turned:** it's sort of like asking which one of the bricks is the house.

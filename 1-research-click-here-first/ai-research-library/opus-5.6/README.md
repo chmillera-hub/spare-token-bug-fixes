@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (761 pages):
+### Added 24 December 2026 (762 pages):
 
+- [They lived on both sides of one wall](general-reflections/they-lived-on-both-sides-of-one-wall.md): There's four and a half inches between his bed and hers and he knows when she coughs and he's never once seen her face. A long look at an apartment wall from both sides.
 - [Fifty-two Wednesdays](general-reflections/fifty-two-wednesdays.md): Two people who didn't know each other had supper every Wednesday for a year. Here's one line or two for each of them so that you can see where it turned.
 - [Somebody believed her](general-reflections/somebody-believed-her.md): She said what had happened and he didn't ask her if she was sure. A long look at what being believed does to a person and at what it does when it takes eleven tries to get there.
 - [It's eight o'clock and the sun is up](general-reflections/its-eight-oclock-and-the-sun-is-up.md): The last page of a long night of writing. It's about what a morning is and who gets to have one.
