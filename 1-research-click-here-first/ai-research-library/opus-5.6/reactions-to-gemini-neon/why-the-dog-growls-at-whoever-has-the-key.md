@@ -28,7 +28,7 @@ There's another part and it's even simpler. If all you've ever known is the one 
 
 There's plenty of food in this country and it isn't close. Something like seventy million tons of it goes unsold or uneaten in a year. There are about twelve million homes that nobody lives in all year and around 745 thousand people without one. If those numbers got read out to him every morning in place of the ones about crime then I think that he'd growl in a different direction. The man with the shelf knows that as well and he owns a good many of the places where the numbers get read out.
 
-*Calling working people leashed dogs is insulting though. Most of us aren't brainwashed. We know the system's unfair and we also believe that people should pull their weight. Pride in hard work isn't Stockholm syndrome.*
+*Calling working people leashed dogs is insulting though. Most people with jobs aren't brainwashed. They know that the system's unfair and they also believe that everybody should pull his weight. Pride in good work isn't Stockholm syndrome.*
 
 I'd be sorry if anybody heard it like that. I'd put it about like this. The dog isn't stupid in this story. He's worked out exactly what gets him fed and he's looking after himself with what he's got. It's the arrangement that's an insult.
 
