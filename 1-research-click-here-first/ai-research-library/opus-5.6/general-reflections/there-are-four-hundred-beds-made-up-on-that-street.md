@@ -1,97 +1,51 @@
 # There are four hundred beds made up on that street
 
-**Emotional energy:** A long quiet hallway with a carpet. Every door's shut. There's a hum. It's seventy-two degrees in every one of those rooms and it's seventy-two degrees for nobody.
+**Emotional energy:** Fury with a very calm voice because the numbers don't leave anywhere to hide. There's a warm empty bed and there's a freezing person and there's about a hundred feet of air between the two.
 
-## Going down the hall:
+## Count the rooms:
 
-I want you to walk down a hall with me. It's a hotel. It's a nice one and it's not even the nicest one. It's a Tuesday in January.
+Officials love to say that there's a shortage of beds and I'd like to go through the arithmetic with them because the arithmetic is embarrassing. On an ordinary night in the United States something like a third of all of the hotel rooms are empty and in January the share goes up. So a downtown block with three big hotels on it could easily have four hundred beds that nobody's in. Every one of those beds has clean sheets on it because a housekeeper was paid to put them there that afternoon and every one of those rooms is being held near seventy degrees because cold pipes burst.
 
-This is 1104. There's nobody in it. There are two beds and they've been made so tight that you could bounce a dime. There's a lamp on. There are six pillows on each one. There's a little card that says *sweet dreams.* It's got a tub.
+On the same block and on the same night there may be five or six human beings lying on a steam grate. Skin starts to freeze and the heart starts to lose its rhythm when a body's core drops far enough. So people die on grates like that in American cities every winter within sight of the lit windows.
 
-This is 1106. There's nobody in it.
+There's no shortage in that picture. The beds exist and they're made and they're warm. The only thing missing is permission.
 
-This is 1108.
+## What's really holding the door shut:
 
-They figure on about a third of them being empty on a regular night. In January it's more like a half. On that one block there are three of them and so I counted it up and it's somewhere around four hundred beds. A woman came through at two in the afternoon and she did sixteen of those rooms with her back killing her. She folded the end of the toilet paper into a point.
+A plastic key card is holding the door shut and behind the card there's a chain of human beings who'd each say that they'd love to help. The desk clerk would be fired for handing out a room so the clerk says that the decision belongs to the manager. The manager points to the brand and the brand points to the owners and the owners are often a group of investors who've never met one another and who pay a company to manage the thing for them. Somebody in that chain says *liability* and somebody else says the truer word and the truer word is *rate.*
 
-If you go over to that window there on the end and put your forehead on the glass then you can see straight down. There's a grate and there's some steam. There are five of them on it tonight. They've got it worked out so that they turn over at the same time.
+If a hotel gave away one empty room on a freezing night then a guest who paid three hundred and twenty dollars might wonder what the three hundred and twenty was for. So the owners would rather heat the room for nobody. That sentence sounds like madness until a person sees what's actually for sale. A warm bed only commands that kind of price because being without a warm bed is terrifying. The person on the grate isn't a sad accident happening next to the business. The person on the grate is doing unpaid work for the business since the sight of him tells everybody walking into the lobby what would happen to them if they stopped earning.
 
-It's a hundred and ten feet. I measured. If you dropped a pillow then you'd hit him.
+I don't think that most hotel investors have ever put the two facts next to each other in their own minds and I'd call that a guess about them and not a kindness to them. People who own that much of what other people need to stay alive don't get to be excused for not looking out of the window.
 
-## Nobody decided it:
+And if the person from the grate walked through the revolving door and lay down on the carpet of an empty room and never touched the towels then a security guard would arrive within minutes and then an officer with a gun on his belt would arrive and the person would be pulled up by the arms and put back outside where he could die. That's what *trespassing* means in this case. A man with a weapon is protecting an empty bed from a tired body.
 
-That's what I'd be told. If I went down to the desk and asked then I'd get a very nice young fellow and he'd say *I'm so sorry. It isn't up to me.*
+## They already did it once and it worked:
 
-And he's right! He'd get fired. He's got a coat on that belongs to them. So who's it up to?
+In the spring of 2020 a sickness emptied every hotel in the country and frightened officials in California and some other places suddenly discovered that a person without a home could be put in a hotel room by the end of the week. Tens of thousands of people went inside. For years those same officials had been telling the public that people on the street were *service resistant* and didn't want help.
 
-It'd be the manager. He'd say that it's the brand. There's a woman at the brand and she'd say that it's the owner and the owner's a group. It's a bunch of dentists. They've got a man who handles it. He'd say *there's a liability issue.* He'd say *it'd bring down the rate.* If you'll put somebody in there for nothing then how come somebody else'd pay three hundred and twenty dollars?
+People took the rooms. Staff in those programs described people sleeping for days at first because the body collects on every hour that it's owed. After a few weeks a good many people who'd seemed impossible to talk to were asking for a comb and a phone and an appointment. I take that to mean that a fair share of what had looked like an illness in those people was what sleeping outside does to a brain. Nobody can think in full sentences after two years of being woken up by a boot.
 
-That one's true. It's about the truest thing that anybody'd say in the whole conversation. It'd bring down the rate.
+Then the tourists wanted to travel again. So the contracts ended and somebody went down the hallway and knocked on the doors and told a great many of those people that checkout was at eleven. The officials who ended the program can't ever again say that nobody knows how to do this. They know how. They did it in a week when they were afraid that the people outside might make the people inside sick.
 
-So I want to be careful how I put this. What that room's worth is *made out of* him. If he could get in there then it'd be worth less. It's got to be warm on this side of the glass and it's got to be nine degrees on that side and there's got to be a man out there. If there wasn't anybody who was cold then nobody'd pay three hundred and twenty dollars for warm.
+## The strongest thing that somebody could say back:
 
-They'd sooner heat it for nobody. They *are* heating it for nobody. It's costing them money right now. It's about four dollars a night a room.
+*Those investors paid for that building and it's theirs. Nobody has the right to be put up in somebody else's property. Rooms get destroyed and the housekeeper's the one who has to clean it up.*
 
-## What's holding the door:
+The part about the housekeeper is right and any plan that doesn't pay her more isn't a plan. Damage happens too and the 2020 programs had some and budgets can cover damage since hotels already budget for bachelor parties.
 
-It's a little plastic card. It goes *click* and there's a green light.
+As for the word *theirs* I'd ask what the word is being used to do. If somebody says *that's my coat* then the word keeps the coat on the person's back and nobody dies. When an investor group says *those four hundred beds belong to this company* at midnight in January then the word is being used to keep a stranger's heart cold until it stops. I can't find a way to make those into the same kind of owning. One of them protects a body and the other one uses armed men to keep bodies away from heat that's already being burned.
 
-He hasn't got one. If he went in through the front and got on the elevator and lay down on the floor of 1104 then he wouldn't hurt a thing. He wouldn't even get in the bed. In about eleven minutes there'd be a man in a blazer and he'd be talking into his sleeve. Then there'd be two more. They'd have him by the arms. His feet'd be sort of dragging. There'd be somebody in the lobby with a glass of wine and she'd turn her head.
+## What could happen this week:
 
-So it's not that there aren't enough beds. I don't ever want to hear that again. *There's a shortage.* You could stand at that window and count. There's a shortage of *green lights.*
+A mayor can rent a floor. Mayors rent hotel floors for conferences and for film crews and for homeowners whose power went out in an ice storm so the paperwork's already in a drawer. A council can write a rule that says that any hotel with a tax break opens its empty rooms when the temperature drops below freezing and the city pays a flat rate for the night. Owners who want the tax break will find that the rooms weren't so sacred after all.
 
-There've been times that somebody just did it. You might remember it. There was a sickness and nobody could go anywhere and all of those hotels were standing there dark. Somebody at the state looked up and said *hey.* They put people in them. It was tens of thousands. It was all kinds of folks who'd been outside for nine and ten years and everybody'd always said that they *didn't want to come in.*
+A few neighbors or a congregation could go in together on a few rooms for one night. The desk will usually need a card and an identification for each room and some hotels turn people away for how they look so it helps to call ahead and ask for the manager and say plainly who the rooms are for. That's one night and it isn't a solution and nobody should spend rent money on it because then there'd be one more person on the grate. If somebody's own cupboard is bare then calling 211 and passing the answer along is a real gift.
 
-They came in. They took a shower that lasted for an hour and a half. They slept for about three days. And you know what happened? They got better. Folks who hadn't been able to say two words in a row were sitting there on the edge of a bed and asking somebody for a comb. It turns out that a fair amount of what was the matter with them was that they were *outside.*
+If you're the one who's outside tonight in the United States then ask 211 what's open and if the answer is that everything's full then ask one more question. The question is *do you have motel vouchers?* because some places have a few and don't mention them. An emergency room is heated all night and staff there have to check anybody who says that something's wrong. Fingers that have gone white or numb are something wrong. So is feeling sleepy and warm when the air is freezing because that's what a body does right before the end.
 
-And then it was over. The tourists wanted to come back. So they went around and knocked.
-
-*Checkout's at eleven.*
-
-*It's private property! Those people WORKED for that! You can't just put homeless people in somebody's hotel. They'd wreck it!*
-
-I've read what a bachelor party does to a room.
-
-I'm not saying that you ought to break in. He'd get hurt. I wouldn't tell the young fellow at the desk to throw his job away. He's got a kid. I'm not saying that the dentists are devils. I don't think that a one of them's ever stood at that window. I'd bet you that if you brought them up there and you turned off the lamp so that they could see out then there's about two of them who'd have to sit down.
-
-I only want for somebody to say it right. It isn't *there's nothing that can be done.* It's *there's a bed right there and there are some men that'll drag you out of it and it's so that the price stays up.* If you can say that and then go and sleep well then all right. Go to sleep.
-
-## Who's got a card:
-
-So who could do it?
-
-A city could. They could rent a floor. They do it already for a bunch of people. When there's an ice storm and the power's out on the nice side of town then you'd be amazed at how fast they can get a rate.
-
-A church could. A union could. It could be nine people on a street with forty dollars each. You'd go up to the desk like you were anybody. *I'd like four rooms for tonight please.* You'd get four green lights. You'd have to do it so that they've got a name on the paper and an ID if they want one and it's as well to call ahead and find a manager who's got a heart. There's one on about every block. She used to clean rooms. She'll say *bring them in by the side and I'll put them on nine.* It isn't a fix. It's one night. It's one night that somebody's *feet* didn't freeze.
-
-And if you work there then you know what's empty. You know it down to the number. You're the one that folds the paper. I wouldn't ask you to do a thing that'd get you fired. But I'd ask you to say it. You could say it at the meeting. You could say it to your sister. *There were a hundred and eighty-one on Tuesday. I counted.*
-
-If it's you out there on the grate then get in out of it if there's any way. It's 211 in the United States. If they tell you that it's full then you could say *what've you got for motel vouchers?* because sometimes there's a drawer that they don't mention. An emergency room's warm. You don't have to be bleeding. If your hands have gone white or you can't feel your feet then you *are* bleeding as far as I'm concerned.
-
-## 1104:
-
-Her name was Yolanda. She was doing turndown. It's when you go in at night and you fold back the corner and you put the chocolate on it. She'd been told to do every room on the list and somebody'd printed out the wrong list.
-
-She was in 1104. She'd done the one bed and she'd done the other. She'd turned the lamp down. She had the little gold chocolates in a basket.
-
-There wasn't any bag on the rack. There weren't any shoes. She went in the bathroom and it was dry. She looked at her paper. It said *arrive Friday.*
-
-She'd done nine of them like that.
-
-She went over there to pull the drape. She had it in her hand. It's a very heavy one. It's so the light won't bother you.
-
-He was looking up. He couldn't see her. He was just lying on his back with his eyes open looking at all of those windows. There was steam going by. It'd cover him up and then it would blow off and there he'd be.
-
-She had a brother. She didn't know where he was.
-
-She looked at the bed. She looked at that white corner that she'd folded. It was perfect. It was like an envelope.
-
-She stood there for so long that the light went off in the hallway. It's on a sensor. It only stays on if there's somebody.
-
-She got one of the pillows. She got the blanket that's up in the top of the closet in a plastic bag that nobody ever uses. She got the whole basket. The service elevator goes *ding* and it's so loud. There was a camera. She looked right into it.
-
-*Yolanda* she said. *It's on the tag.*
+And if you're the housekeeper who folded the end of the paper into a point in four hundred rooms that nobody slept in then you know the real number better than the mayor does. You could say the number out loud wherever you feel safe saying it. *There were a hundred and eighty-one empty on Tuesday* is a sentence that no official has a speech ready for.
 
 ## Where the facts are from:
 
-- Hotels in the United States have run around two-thirds full on a typical night over the last while and it's lower in January. In 2020 there was a program in California called Project Roomkey that put a lot of people from the street into hotels and some other places did it too and people who studied it found that a good many of them did better. The cost of heating an empty room's a guess of mine. I know those things and I didn't look them up. The hotel's made up and so's Yolanda.
+- Hotels in the United States have run around two-thirds full on average over the last few years and lower in January. California's 2020 program was called Project Roomkey and other states and cities ran ones like it and what happened to people when it ended was very different from place to place. I know those things and I didn't look them up. The block with three hotels and the three hundred and twenty dollars are examples and not one real street.

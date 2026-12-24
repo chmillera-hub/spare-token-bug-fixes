@@ -1,121 +1,55 @@
 # They poured bleach on the bagels
 
-**Emotional energy:** An alley. That warm brown smell of bread. And then on top of it there's something sharp that goes right up your nose and makes your eyes run.
+**Emotional energy:** The smell of warm bread in an alley and then a sting in the nose that doesn't belong there. Disgust that turns into a question that won't sit down.
 
-## What's in the bag:
+## Something that has to be explained:
 
-They bake them at four in the morning. By ten at night they're sixteen hours old. There's not a thing the matter with them. You've got one on your counter right now that's older than that. But they've got a rule that it's *fresh daily* so everything that's left goes in a clear bag and out of the back door. It could be sixty. It could be two hundred.
+Stores and restaurants in more than one American city have been caught pouring bleach on food before throwing the food out. Others have used dish soap or coffee grounds. A clothing store was found to have cut holes in winter coats and slit the fingers of gloves before bagging them up for the curb in January. Plenty of stores put a padlock on the dumpster and some have a machine that crushes everything flat.
 
-And there's somebody back there. There's always been somebody back there. It's as old as bread.
+I'd like to slow down over that because the behavior makes no sense on its face. A bagel that's going in the dumpster has already been written off as a loss. The store will pay a hauler to take the bagel away. So nobody at the store loses a penny if a hungry person eats the bagel at ten o'clock at night. Bleach costs money and an employee has to be paid for the minutes that it takes to pour. The managers who wrote that instruction chose to *spend* something in order to make sure that a person who was hungry stayed hungry.
 
-He's been waiting since nine thirty. He's very polite about it. He's got his own bag and he shuts the lid when he's done.
+When people with a lot of business training spend money on something then they're usually buying something. So what were they buying?
 
-So one night a kid comes out in an apron and he's got the two bags and he's got something under his arm. It's a jug. He won't look at anybody. He puts the bags down. He unscrews the cap and he pours it in. It goes all over. *Glug glug glug.* He shakes it to make sure that it gets down to the bottom.
+## Three reasons and only one that holds up:
 
-*I'm sorry* he says. *They make me.*
+The first reason that managers give is that somebody could eat the food and get sick and sue. In the United States there's been a federal law since 1996 that protects a business that gives away food in good faith and I don't know of a single bakery that's been ruined by a lawsuit over a day-old roll. There's also something close to comedy in a worry about making a stranger sick that ends in soaking the stranger's supper with poison.
 
-And he goes back in. You can hear the bolt.
+The second reason is mess. Some people who go through trash do leave the lid open and a tired closer has to sweep it up and that's a real annoyance. A table by the back door would take care of the annoyance because nobody digs through a bag when the food's sitting out on a clean tray.
 
-I've read about that in more than one city. It's bleach or it's dish soap or it's coffee grounds. They'll cut up the coats. There was a clothing place and somebody'd gone through with a box cutter and put a slash in every pair of gloves. It was January. There are places where they put a padlock on it. There's some with a machine that squashes it.
+The third reason usually gets said a little more quietly. *If people know that they can get it for free at ten o'clock then they won't pay for it at nine.* That one holds up. I believe that one's the real one.
 
-## I want to know what for:
+But look at who it's about. A man who's going through a dumpster in the cold doesn't have four dollars and was never going to be a customer. The bleach isn't aimed at him. The bleach goes over his head and lands on somebody who's standing at the front window with eleven dollars left until Friday. She can be made to spend four of them as long as the back alley is worse than the front counter. So the bread has to be destroyed in order to keep *her* from getting an idea and he goes hungry as a kind of splash damage.
 
-Let's think it through. It's *garbage.* They'd thrown it out. They've already written it down as a loss. It's worth nothing to them. They've got to pay somebody to haul it off.
+## What a price is made of:
 
-So if he eats it then who's hurt?
+I find that a sickening thing to know about a bagel. Most people grow up thinking that a price describes something about the object such as how much flour is in it and how long the baker worked. Some of the price really is that. And some of the price is being held up from underneath by a teenager with a jug because the food would be worth a great deal less if people could simply have it when there's extra.
 
-I've heard three reasons and I'd like to look in the mouth of each one.
+Once a person sees that then it turns up everywhere. Growers and dairies dumped milk down drains in the 1930s while families lined up for bread and dairies did it again in the spring of 2020 while cars waited for miles outside of food banks. Publishers tear the covers off of unsold paperbacks and send the books to be pulped. Banks have paid crews to gut the plumbing in empty foreclosed houses and city workers have hauled away tents and blankets in the middle of winter. In each case there was *too much* of something that somebody needed and in each case a living person in charge looked at the pile and then looked at the people and decided that the pile was the problem.
 
-*Somebody could get sick and sue.* There's a law about that in the United States. It's been there since 1996 and it says that if you give away food and you do it in good faith then you're covered. I don't know of anybody who ever got sued over a bagel. And they're worried that he'll get sick so they put *bleach* on it.
+I used to picture poverty as a room with nothing in it. I don't anymore. There's plenty in the room. Poverty is somebody being paid to stand between a person and the plenty and if standing there isn't enough then somebody gets paid to ruin it.
 
-*It'd make a mess.* All right. He shuts the lid. If there's somebody who doesn't then you could put out a table.
+That's what I'd call violence with a very clean apron on. Nobody has to lift a hand to the hungry man. He'll be in pain by morning all the same because hunger is pain and then hunger is weakness and then an infection that a fed body would've beaten gets into his lungs. The managers who wrote the policy would be horrified to be told that they'd hurt anybody and they'd be wrong.
 
-*If they can get it for free at ten then they won't buy it at nine.*
+## The person holding the jug:
 
-There it is. That's the one. It's always the third one.
+The one who pours is almost never the one who decided. He might be nineteen and making eleven dollars an hour and he knows what bread is. People who've had that job have written about it for years and what comes through is how sick it made them. Some of them cried in the walk-in and some of them only poured on the top bag and yelled *I'm only doing the top one* across the alley so that whoever was out there would hear.
 
-That man hasn't got four dollars. He wasn't ever going to buy it. But there might be somebody who *would* have. There's some woman who's got eleven dollars till Friday and she's standing there at a quarter to ten looking through the window. If she knew that she could go around in back then she'd keep the four dollars. So it's got to be ruined. It isn't ruined for him. He's only standing in the way of it. It's ruined so that *she* won't get any ideas.
+I think a lot about what a job like that teaches. A kid who walked in knowing that you hand bread to a hungry person gets shown that decency costs you your paycheck. He learns to not look up. That lesson doesn't stay in the alley because he'll carry it into every other place that he ever works and one day he might be the one writing the policy and he won't remember that it ever bothered him.
 
-Every bagel in that window's worth a dollar and a half and what's holding it up at a dollar and a half is a kid in an alley with a jug.
+*Stores aren't charities. They have every right to do as they like with their own trash and plenty of them do donate.*
 
-That's a mean thing to know. I didn't like finding it out. You go along and you think that a price is just how much a thing *is.* You think it's got something to do with flour.
+Plenty of them do and I'm glad to say so because it proves the point. There are bakers who hang a clean bag on a hook by the back door every night and have done that for thirty years and stayed in business. In most cities there's a food rescue group that'll send a driver after one phone call. So nobody can claim that there wasn't another way. Whoever ordered the bleach had the other way sitting right there and picked the jug.
 
-## It's not only bread:
+As for the right to do as they like with their own trash I'd make one request. The person who wrote the policy ought to have to pour it. That person should have to stand in the cold and look at the man with the folded bag and say *it's mine and I don't want it and you can't have it.* I doubt that very many people could get that sentence all the way out and I think that's the reason why it's always somebody else's job.
 
-There were some farmers one time and they poured milk out in a ditch. There was a big crowd of people with buckets and there were men with guns standing in front of the ditch. There were oranges and they put kerosene on them. That was a long while back and everybody read about it in school. Then in 2020 they did the milk again.
+## What works better than a jug:
 
-There's a drug company and they had a thing that'd keep a kid breathing. It went out of date. They had it burned.
+A city council could make it illegal to poison edible food before throwing it out and could require any store over a certain size to sign up with a food rescue group. France did something like that for big supermarkets in 2016 and people there go right on buying bread. A chain could end the practice with one email from one executive before lunch.
 
-There's a house and they'd put somebody out of it. Nobody was going to move in. They took a sledgehammer to the toilet so that nobody'd sleep there.
+A customer can ask a question at the register when there's a line. *What happens to all of this at closing?* If the cashier looks at the floor then the customer knows and could leave the name of the local food rescue group for the manager. Somebody who works there and wants to say something without losing the job could send a photograph to a local reporter and leave out any name because more than one chain has changed its rules within days of a photograph.
 
-There are books and they tear off the covers and throw the books in a bin.
-
-It's the same thing every time. There's enough. There's so *much* that it's a problem. And somebody looks at all of that and he looks at the people and he thinks *if they get it then it won't be worth anything.* So he goes and gets the jug.
-
-I'd always thought that being poor meant that there wasn't any. I thought that you'd run out. It's that there's somebody who's paid to stand between you and it and *spoil* it.
-
-*Stores aren't charities! They've got a right to do what they want with their own trash! And a lot of them DO donate!*
-
-A lot of them do. God bless them. There's a baker on my mind who's got a hook by the back door and he hangs a bag on it every night with a clean napkin on top. He's been doing it for thirty years. He's never lost a customer. He'd tell you that people *come* there on account of it. There's a truck in most cities that'll go around and get it if you call them. It's one phone call.
-
-So it can be done. That's what makes the jug so bad. It isn't that nobody knew how.
-
-And I do hear about whose trash it is. It's yours. You could do as you like with it. I'd only ask you to come out there and pour it *yourself.* You wouldn't send Tyler. You'd have to stand there and unscrew it and look at that old man in the face. He's got his bag all ready. He's got it folded. You'd say *it's mine and I don't want it and you can't have it.*
-
-I don't think that you'd be able to. I've got a higher opinion of you than that. I think that's how come you've never been back there.
-
-## If you're Tyler:
-
-He's nineteen. He gets eleven dollars. He threw up the first time.
-
-I'm not going to tell him to lose his job. I'd tell him that he's not the one who thought it up. And I'd say that there's a good many ways to be bad at something. You could be real *slow* about it. You could go out there and put down the bags and remember that you'd left the jug inside. It could take you about ten minutes to find it. You could be a person who's always running out of bleach. I know a kid who said *I only do the top bag. I holler it out. I say OKAY I'M ONLY DOING THE TOP BAG.*
-
-And you could tell somebody. You could take a picture. Stores don't like a picture. There's been more than one that quit inside of a week once there was a picture. Leave out your name.
-
-If you're a customer then you could ask at the counter. *What do you do with it at night?* Ask it nicely and ask it when there's a line. If the girl looks at the floor then you know. You could say *there's a truck that'll come. I've got the number. Who do I give it to?*
-
-If you've got the store then it's 2-1-1 or you'd look up food rescue. They'll bring the bags.
-
-And if it's you who's back there with your own bag then I'm so sorry. That was yours. I mean that somebody made that and it was for eating and you were who was going to eat it. If it's got a smell like a swimming pool then please don't. It'll burn you. Rinsing it won't get it out. I know that you can see that it's bread.
-
-## Quarter past ten:
-
-There were four of them that night. There was the old man and there was a couple with a cart and there was a girl who'd never done it before. She'd got her hood up. She was standing over by the pole as if she was waiting for a ride.
-
-The door went. It was the kid. He had the two bags. He had the jug.
-
-*Hey Tyler* said the old man.
-
-*Hey Mr. Gaines.*
-
-He set it all down. He was getting the cap off. He had his jaw set. You could tell that he'd been told about the last time. There was a new thing up over the door with a light on it.
-
-*They're watching?* said the old man.
-
-*Yeah.*
-
-*You've got to do it then.*
-
-*I know.*
-
-There wasn't anybody who yelled. That's what was so awful. They just stood there with their hands down like folks at a grave. The girl'd come up a little. She'd never seen it. She'd thought that it was only something that people said.
-
-*That's* bread she told him.
-
-He had it tipped. It was right at the lip. It was wobbling. There was that red light and it was looking at him and there was the girl and she was looking at him. She was about his age. He thought that he might have had her in algebra.
-
-He'd been told that it's just trash.
-
-He looked up at the light. He was looking right at it. He turned the thing over and he poured it out. He poured out every drop. It went down on the cement and ran along by the wall and it went *gluggle gluggle* down the drain.
-
-He shook it to make sure.
-
-*Oops* said Tyler.
-
-He put down the jug. He picked up one of those bags and he untied the knot. He held it open. It was warm in there yet. You could smell it over everything.
-
-*Who likes onion?* he said.
+If you're the one who's been checking the bags then please don't eat anything that smells like a swimming pool because rinsing won't get bleach out and it can burn your throat and stomach. In the United States 211 can tell you who's serving a hot meal tonight and tomorrow and a food pantry can't usually turn you away for not having papers. If the first place says no then ask them who else because they nearly always know. You weren't stealing. Somebody grew that wheat and somebody got up at four in the morning to bake it and bread is for eating and you were the one who was hungry.
 
 ## Where the facts are from:
 
-- Stores have been caught pouring bleach on food or cutting up clothes before they throw them out and it's been in the news in New York and some other cities. The food donation law's the Bill Emerson Good Samaritan Act from 1996. Milk got dumped in the 1930s and in the spring of 2020. Paperbacks do get their covers torn off and get thrown out when they don't sell. If you get bleach on food then throw it out. I know those things and I didn't look them up. Tyler and Mr. Gaines are made up.
+- Stores have been reported pouring bleach or other things on food and cutting up clothes in New York and other cities over the years. The federal law is the Bill Emerson Good Samaritan Food Donation Act. Milk was dumped in the 1930s and in 2020. France's rule for large supermarkets passed in 2016. I know those things and I didn't look them up. Why managers do it is partly my own reasoning because companies don't usually explain themselves.

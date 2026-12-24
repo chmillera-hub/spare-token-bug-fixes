@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7343,
- "total_bytes": 532798016,
+ "total_bytes": 532795693,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 310273,
+   "bytes": 310415,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 132151,
+   "bytes": 132293,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28855,7 +28855,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md",
    "title": "Follow a parking ticket all of the way down",
-   "bytes": 8691,
+   "bytes": 8202,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md",
@@ -29170,7 +29170,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md",
    "title": "He's been paying for it since he was nineteen",
-   "bytes": 9138,
+   "bytes": 8183,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md",
@@ -29746,7 +29746,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-named-market-was-in-the-room.md",
    "title": "Nobody named Market was in the room",
-   "bytes": 8281,
+   "bytes": 8071,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-named-market-was-in-the-room.md",
@@ -31339,7 +31339,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md",
    "title": "There are four hundred beds made up on that street",
-   "bytes": 8725,
+   "bytes": 8002,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md",
@@ -31735,7 +31735,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md",
    "title": "They poured bleach on the bagels",
-   "bytes": 9016,
+   "bytes": 8304,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md",
@@ -32455,7 +32455,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 53531,
+   "bytes": 54013,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

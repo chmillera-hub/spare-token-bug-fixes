@@ -1,115 +1,47 @@
 # Follow a parking ticket all of the way down
 
-**Emotional energy:** A bright little slip under a wiper blade. It's only paper. There's a coldness in the belly anyhow and it's a lot bigger than forty dollars.
+**Emotional energy:** The cold drop in the stomach from a forty dollar slip of paper because some part of a person has always known that the paper isn't really about forty dollars.
 
-## Let's just see:
+## A test that anybody can run in their head:
 
-People will tell you that they live in a peaceful place. I'd like to do something with you. It's a kind of a game. You take any piece of paper that somebody's told you that you've *got* to do and you say *no thank you* to it. You're very nice. You never raise your voice. You never touch anybody. You only keep on not doing it and you see what's at the other end.
+People who live in a quiet town will say that nobody's threatening them and I'd like to offer a way to check. Take any piece of paper with a government seal on it and imagine a person who answers the paper with *no thank you* every single time and never raises a voice and never touches anybody. Then follow the paper to see who shows up.
 
-So she's got a ticket. It was eleven minutes over. She was in with her kid and the doctor was running late. It's forty dollars.
+Start with a parking ticket because a parking ticket is about as small as the state gets. A person was eleven minutes over at a meter since a doctor was running late. The ticket's forty dollars. The person says *no thank you* and so a clerk doubles the forty and then the city sells the debt to a collection company that adds a fee of its own. The person says *no thank you* to the collection company because the choice was the ticket or the light bill. So the state blocks the renewal on the license plates and the person keeps on driving because the job is nine miles away and there isn't a bus. Then there are blue lights in the mirror and there's a warrant for not showing up in court over a letter that went to an old address.
 
-*No thank you* she says.
+An officer says *step out of the car* and the person says *no thank you* for the fifth time with both hands on the wheel. Now the officer has to do something. The officer will pull on the person's arm and if the person holds on to the wheel then the officer has a device on the belt that locks up every muscle in a human body and next to the device there's a gun. The person never hit anybody and never yelled. All that the person did was to decline a piece of paper over and over. So the gun was always attached to the ticket and what the ticket did was to keep the gun folded up small enough to fit under a wiper blade.
 
-It's eighty.
+## Why hardly anybody has seen the end of the hallway:
 
-*No thank you.*
+Nearly everybody pays at the first letter or the second one and then says *see? Nobody got hurt.* That's true and there's a reason for it. If a man walked into a kitchen and laid a pistol down by the plates and asked for the salt then somebody would pass the salt and supper would be very quiet. Nobody would call that supper peaceful just because nobody got shot.
 
-It's a hundred and sixty and there's a letter. It's got a seal on it and it's from somebody else now who bought it. She doesn't hate anybody. She just hasn't got it. It's that or the lights.
+I think that's what a lot of people are feeling when they describe a kind of background dread that they can't find a cause for. Every important thing that a person touches in a week is on a string that runs back to that same belt. The rent is on a string that runs back to a deputy. So is a lien on a house and so is a permit for a food cart and so is a rule against sleeping in a park. A person doesn't have to have read the law to feel the string because the body has been noticing since childhood that some requests can be turned down and some can't.
 
-Then she can't get her tags. So she drives without them since that's how she gets to work. There's a light in her mirror and it's blue.
+The words that get used on top of the string are very soft. *Compliance. Enforcement action. Failure to appear.* Officials say that *the law requires* something as if the law had hands. The law is ink. Somebody wrote the ink and somebody voted for the ink and somebody with a badge drives out to a stranger's window over the ink. Those are three living people and each one of them can say that the choice belonged to one of the other two.
 
-He walks up. He's got his hand down by his hip. He's not mad either. He's got a mortgage. *Ma'am do you know why I stopped you?*
+## The poor get walked to the end and the rich get a phone number:
 
-She's got a warrant. She didn't know it. It's for not showing up about the letter.
+There's a cruel piece of arithmetic in here. A person with money experiences the ticket as forty dollars because the forty gets paid from a phone in about a minute and the hallway ends right there. A person without forty dollars gets walked the whole way down. So the same ticket is an errand for one human being and a chain of handcuffs for the other one and the only difference between those two people is what was in the bank on that Tuesday.
 
-*Step out of the car.*
+A good many towns have figured out that people who can't pay are worth more than people who can because every missed date brings a new fee. In one town in Missouri a federal investigation found a woman whose parking violation from years before had grown past a thousand dollars and six days in jail even though she'd been trying to pay. Officials in that town were writing to each other about how much money the court was expected to bring in. Those officials weren't punishing parking. Those officials were farming.
 
-*No thank you* she says.
+*But if nobody had to pay then nobody would and there'd be cars all over the sidewalk!*
 
-I want you to look at that. I want you to look at just that one second. She's sitting there with her two hands on the wheel at ten and two. She hasn't done one thing to anybody. She said *no thank you* four times. And he's got to do something now. He's got to put his hands on her. If she holds on to the wheel then he's got to pull. If she won't let go then there's a thing on his belt that'll make every muscle in her body lock up. There's another thing on his belt.
+That's a real worry and I don't want to wave it off because a blocked hydrant can kill a family. I'd only point out how strange it is that a society with this much brainpower has two settings and the two settings are *do nothing* and *armed man.* There's a whole country in between those two that hardly anybody's been sent to explore. Libraries went there when a lot of them stopped charging for late books and in several cities more books came home because people had been hiding from the building over nine dollars. A city could notice that everybody parked by the clinic runs eleven minutes over and put in a longer meter. A city could send somebody with a clipboard and no belt at all to ask *you've got four of these so what's going on?* and that somebody could have the power to tear all four of them up.
 
-It was always there. That's what I'm trying to say. It was right there under the wiper. It was folded up small.
+An armed response makes sense to people when somebody has hands around another person's throat. The trouble is that a town sends the same belt to the throat and to the meter because the belt's the only thing in the closet.
 
-## Everything's got one:
+## A question for every new rule:
 
-I tried it on some others. You can do it with nearly anything that comes with a seal.
+Whenever a politician says *there ought to be a law* a person can run the test before nodding along. Say *no thank you* to the new law on behalf of the poorest and most frightened person in town. Then keep on saying it and picture the car window and the kid in the back seat. Is a ban on plastic straws worth that? Is a rule about the height of somebody's grass worth that? Is a rule that says nobody can sell mangoes without a permit worth that?
 
-*You've got to be out by the first.* No thank you. *There'll be a hearing.* No thank you. It's two men with a truck and a deputy.
+If a person would be willing to walk up and drag the mango seller out by the arm in front of her children then that person can vote for the rule with a clear head. If a person wouldn't be willing to do the dragging then voting for the rule means hiring somebody else to do the dragging and never asking how the day went. I don't say that to load guilt on ordinary voters because ordinary voters almost never get told that there's any dragging. The people who write the laws know and those people could say so out loud on the same page as the fine.
 
-*You can't sleep here.* No thank you.
+## If the paper's on your windshield tonight:
 
-*That property's been sold.* No thank you.
+Please don't run the test with your own body because people have been killed at that window. Go to the counter while the paper's small. In the United States a judge isn't supposed to jail somebody for being unable to pay and the judge is supposed to ask about money first and a lot of judges skip the asking. So a person can say the words *I want to be heard on my ability to pay* and can put those words in a letter and keep a copy of the letter. Many courts have a payment plan or community service and won't bring either one up unless somebody asks. A legal aid office can sometimes get a pile of old fees thrown out.
 
-*You can't pick that up. That's garbage and it belongs to the store.* No thank you.
-
-*You can't build that there. It's got to be four hundred square feet.* No thank you. It'd be a while. There'd be a good many letters. There'd be a bulldozer and there'd be somebody standing next to it with his thumbs in his belt.
-
-You'll hear people say *the law says.* The law's never said a thing in its life. It's ink. There's a fellow who read it and there's a fellow who wrote it down and there's another one with a belt on. If all of those men went home and put on their slippers then it'd be about as scary as a menu.
-
-I don't think that most people have ever done it all the way to the end. They stop at the second letter. They pay it. They put it on a card. Then they say *see? Nobody got hurt!* And they didn't. It's that everybody knew.
-
-It's like if a man came in and he laid a gun down on your kitchen table and he said *would you mind passing the salt?* You'd pass it. It'd be a very quiet supper.
-
-## I'm not telling you not to pay it:
-
-I want to be plain about that because somebody could get killed. If you've got a ticket then don't try this out. Go down there. A lot of courts have got to ask you if you can afford it if you say that you can't. You could say *I'd like to be heard on my ability to pay.* You write it in a letter and you keep a copy. In some places they'll let you do it a little at a time or work it off. If there's a legal aid then call. It's a whole lot safer to say it at a counter than it is to say it through a car window.
-
-And I'm not saying that there ought to be nobody who comes. If somebody's got his hands around a person's throat then I'd like for somebody to come *fast.*
-
-What I'm saying is that it's the same belt. They'll send the very same fellow for a man who's choking his wife and for a woman who was eleven minutes over. He's only got the one belt. It's as if you went to the doctor and whatever you had he'd take out the same saw.
-
-*Well there have to be CONSEQUENCES! If nobody had to pay then nobody would!*
-
-Maybe. I'd like to try some other ones first. There's an awful lot of country in between *nothing happens* and a gun and hardly anybody's ever been there.
-
-A library in a good many towns quit charging for late books. Everybody said that they'd never see one again. They got *more* back. There'd been some folks who had had one under the bed for nine years and they'd been scared to walk by the building. They came in with a wagon.
-
-A city could look at that meter by the doctor's and say *how come everybody's always eleven minutes over right here?* You'd put a longer meter.
-
-You could send somebody around with nothing on his belt at all. *Hey. You've got four of these. What's going on?* He'd have a clipboard. He could tear them up. She'd have cried right there on the sidewalk. She'd have brought him a cake.
-
-## Unfolding it:
-
-So here's what I'd like for you to do with it and it won't cost you anything.
-
-Whenever there's somebody up there who's got a new idea then you do the game. *There ought to be a law!* All right. Take it down the stairs. Say *no thank you* to it for somebody. Don't do it for you. Do it for the one who's the poorest and the most scared and who doesn't hear so well. Take her all of the way to the car window.
-
-Then you ask *is it worth that?* Is it worth that over a straw? Is it worth it over somebody selling mangoes out of a cart? Is it worth it over his grass being nine inches?
-
-If you'd do it yourself then all right. I mean with your own hands. If you'd go up to that woman and drag her out by the arm over it and look at her kid in the back then you go on and vote for it.
-
-If you wouldn't then don't send Kevin. He's twenty-six. He's got to go home and be somebody's dad.
-
-And if you're Kevin then you've got more room in there than anybody ever told you. You could put your hand up on the roof instead of down on your hip. *Hey. There's a paper on you for something dumb. I'm not taking anybody in over a parking ticket. Here's where you go. It's on the second floor. Ask for Rosalind.* I've heard about some who do that. They won't get a medal for it. There's a woman out there who'll light a candle for him until she's ninety and he'll never know that he's got one.
-
-## Four forty in the afternoon:
-
-She had her two hands on the wheel. There was the blue going around and around on the inside of the car. There was a boy in the back and he had a sticker on from the doctor's.
-
-She'd got the ticket up on the dash. It had been there since March. It was all faded. You could hardly see the number.
-
-He'd read her the thing off of his screen. He'd said *step out of the car.* He was standing there. It was just him and her and about nine inches of window.
-
-She was looking straight out of the front. She wasn't being smart. She'd run out. She'd gotten to the bottom of every single thing that she had and there were only the three words left.
-
-*No thank you* she said.
-
-He'd heard about everything. He'd never had it said to him like that. It was how you'd say it to somebody who was offering you some more potatoes.
-
-His hand was down there. It'd gone there by itself. It does that. He looked at it.
-
-He looked at that paper on the dash. It was so little. It was about as big as a playing card. He was thinking about how it'd started out up there on somebody's desk and it'd gone from one hand to another hand to another one and every one of them had said *well it's not up to me.* It'd gotten all the way down here. There wasn't anybody after him. He was the last one.
-
-It was up to him.
-
-The boy was looking at him. *I got a shot* said the boy.
-
-*Yeah?* said the policeman.
-
-*I didn't cry.*
-
-*I would've* he said. He'd taken his hand away and he'd put it up on top of the car. He leaned down. *Ma'am have you got a pen?*
+An officer has more room at that window than anybody lets on because in most places nobody can make an officer arrest somebody over a meter. An officer could put a hand on the roof of the car where the driver can see it and could say which floor of the courthouse has the kind clerk. A person who's been scared for four years over forty dollars might cry on the spot. I think that the crying would tell that officer more about what the paper was than the paper ever did.
 
 ## Where the facts are from:
 
-- In the United States a judge isn't supposed to put somebody in jail for not paying a fine if she really can't and he's supposed to ask and that's from a case called Bearden in 1983 and it doesn't always get followed. A Justice Department report in 2015 on Ferguson in Missouri told about a woman whose parking ticket had turned into more than a thousand dollars and six days in jail. A lot of libraries have dropped late fees and gotten more books back. I know those things and I didn't look them up. The woman and the boy and the policeman are made up.
+- The case about not jailing somebody who can't pay is *Bearden v. Georgia* from 1983. The town is Ferguson and the Justice Department's report came out in March of 2015. Several library systems that dropped late fees have reported more books returned. I know those things and I didn't look them up. What the court does about a parking ticket is different from one state to the next and in a good many places a ticket alone doesn't lead to a warrant.
