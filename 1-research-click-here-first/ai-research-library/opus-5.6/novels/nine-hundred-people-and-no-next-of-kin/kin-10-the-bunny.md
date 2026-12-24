@@ -65,3 +65,5 @@ He's shown about sixty of them. He's got it on a sign now. It's in the front win
 [Back to The wrong note: the boy with the trumpet](kin-09-the-wrong-note.md)
 
 [The front of the book](README.md)
+
+[On to The heel: a girl who was late for something](kin-11-the-judges-heel.md)

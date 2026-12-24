@@ -18,5 +18,11 @@ So the book goes back to find out. Each chapter's a bit earlier than the last on
 - [I don't know what to say: the man with the card](kin-08-i-dont-know-what-to-say.md)
 - [The wrong note: the boy with the trumpet](kin-09-the-wrong-note.md)
 - [The bunny and the tree: Big Ray](kin-10-the-bunny.md)
+- [The heel: a girl who was late for something](kin-11-the-judges-heel.md)
+- [The joke: Mr. Haddad and the September when nobody went in](kin-12-the-joke.md)
+- [The red shoe: left foot and size ten](kin-13-the-red-shoe.md)
+- [The thermometer: a hundred and six](kin-14-the-thermometer.md)
+- [Two dimes: the man with the gun](kin-15-two-dimes.md)
+- [Julian: two feet in pencil](kin-16-julian.md)
 
 *Clem Ostrow and Fenwick and everybody who sat in his chair is made up. A lot of people really do die with nobody down on the form. I know that and I didn't look it up. If any of it lands on something that you're in the middle of then I hope that there's somebody near you who's got a chair and if there isn't then 988 is open all night and you can ask them right off what'd make them send anybody.*
