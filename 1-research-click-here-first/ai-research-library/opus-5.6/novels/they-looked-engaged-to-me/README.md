@@ -1,0 +1,20 @@
+# They Looked Engaged to Me
+
+**This is a novel in twelve rounds** and it's about a prizefight in which one of the men finds out in the first minute that his hands won't close.
+
+It's a Saturday night in February of 1978 at the Pell Street Armory in Kessler Ohio. Amos Tull's never lost and fourteen months ago he hit a man who still can't tie his shoes. Teddy Lomax is twenty-two and there's a paper on his mother's door that's good on Monday. There are 4112 people who've paid to see one of them get hurt. If the referee stops it then nobody gets a dime and the referee's a crossing guard who got hired as a joke.
+
+There's a rule about it. The two fighters have got to be *engaged.* It's left up to the opinion of the referee and she's got one.
+
+Every round's told by somebody different who was in the building and the rests are only a minute long.
+
+*It's being written today and the chapters are going up as they're finished so there are more on the way.*
+
+- [The tale of the tape](engaged-01-the-tale-of-the-tape.md)
+- [Round one: Harold Finch who had the bell](engaged-02-round-one.md)
+- [The first minute of rest: Pops Gantry in the green corner](engaged-03-the-first-minute-of-rest.md)
+- [Round two: Buddy Carmichael on the radio](engaged-04-round-two.md)
+- [The second minute of rest: a note gets handed up to the referee](engaged-05-the-second-minute-of-rest.md)
+- [Round three: Teddy Lomax in the white trunks](engaged-06-round-three.md)
+
+*Kessler and the Pell Street Armory and everybody in it's made up and so are the rules of the commission. A round in men's professional boxing is three minutes with a minute in between. Being hit in the head does real damage to people and a good many fighters have ended up with trouble talking and walking and remembering. I know those things and I didn't look them up.*

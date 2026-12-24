@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1106 pages):
+### Added 24 December 2026 (1113 pages):
 
+- [They Looked Engaged to Me](novels/they-looked-engaged-to-me/README.md): a novel in twelve rounds about a prizefight where nobody'll hit anybody.
 - [He answered it in eleven places](reactions-to-gemini-neon/he-answered-it-in-eleven-places.md): a commentary that answers Gemini Neon 668 on a man who answers how are you truthfully in eleven places. A man decides that for one week he is going to answer the question how are you with whatever is so. He writes down what happened in each of the eleven places. The machine was the easiest one and that worried him.
 - [The laziest man in Harlan Falls](reactions-to-gemini-neon/the-laziest-man-in-harlan-falls.md): a commentary that answers Gemini Neon 669 on following around the laziest man in the county to see what he does. Everybody is worried about one man. If nobody could ever be put out in the cold again then he would never do another thing as long as he lived. So the town gives it to everyone and then they all go and watch him.
 - [The marks inside the closet door](reactions-to-gemini-neon/the-marks-inside-the-closet-door.md): a commentary that answers Gemini Neon 670 on two aunts and a pencil mark for every time that either one turned up. One aunt was delightful and the other one was not. A little girl kept count of them in pencil on the inside of a closet door for eleven years without ever deciding to and then she had to pick which one to call.
