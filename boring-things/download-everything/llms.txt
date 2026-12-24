@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3975 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7462 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3988 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7475 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -2732,6 +2732,19 @@
 - [Unfortunately](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-08-unfortunately.md)
 - [Normal](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-09-normal.md)
 - [Enough](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-10-enough.md)
+- [The Air Bill](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/README.md)
+- [Invoice Number One](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-01-invoice-number-one.md)
+- [Bea and the Big Machine](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-02-bea.md)
+- [The Low Room](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-03-the-low-room.md)
+- [Things That Cost Extra](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-04-things-that-cost-extra.md)
+- [Mr. Pell and His Trees](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-05-mr-pell.md)
+- [Ottie Asks](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-06-ottie.md)
+- [The Meeting in the Laundry](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-07-the-meeting-in-the-laundry.md)
+- [What Forty People Remembered](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-08-the-choir.md)
+- [Nine Days](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-09-nine-days.md)
+- [The First of the Month](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-10-the-first-of-the-month.md)
+- [Valve Nine](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-11-valve-nine.md)
+- [Wind Chimes](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-12-the-wind-chimes.md)
 - [The Bell That Rang for Anybody](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/README.md)
 - [Chapter one: The rock](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-01-the-rock.md)
 - [Chapter two: The man who could not sleep](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-02-the-man-who-could-not-sleep.md)

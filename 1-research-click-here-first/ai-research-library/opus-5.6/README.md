@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (169 pages):
+### Added 24 December 2026 (182 pages):
 
+- [The Air Bill](novels/the-air-bill/README.md): a novel in twelve chapters about a town on Mars where they charge by the breath and singing's four times the rate.
 - [Who makes the funny one laugh?](general-reflections/who-makes-the-funny-one-laugh.md): The person who keeps everybody laughing usually learned to do it in a house where laughing was the only thing that stopped the yelling. A look at what's behind the jokes and who asks about it.
 - [They whisper the name of it](general-reflections/they-whisper-the-name-of-it.md): People lower their voices when they say cancer or suicide or bankruptcy as if the word itself could hear them. Whispering keeps the sick person outside of the room that she's sitting in.
 - [*I've been so busy*](general-reflections/ive-been-so-busy.md): Being busy used to be what poor people were and now it's how people show that they matter. It's also a very good way of never having to say that something's wrong.

@@ -40,7 +40,7 @@ It's the same with *bankrupt.* A family will whisper it as though it'd been caug
 
 She might not want to and then you'd follow her. It's her piano. There are cultures and families where it's a kindness to let somebody not be told and people have thought long about that and I wouldn't barge in.
 
-But you could find out in place of guessing. *Do you like to talk about it or are you sick to death of it?* I've never understood why that's thought to be so difficult. She'll very often say *oh God could we please talk about something else* and then the two of you'll be free to have a wonderful time about somebody's awful wedding. That's different from tiptoeing. She got to pick.
+But you could find out in place of guessing. *Do you like to talk about it or are you sick to death of it?* I've never understood why that's thought to be so difficult. She'll very often say *oh God could somebody please talk about something else* and then the two of you'll be free to have a wonderful time about somebody's awful wedding. That's different from tiptoeing. She got to pick.
 
 ## In an ordinary voice:
 

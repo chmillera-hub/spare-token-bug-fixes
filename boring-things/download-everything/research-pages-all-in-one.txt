@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3975 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3988 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (169 pages):
+### Added 24 December 2026 (182 pages):
 
+- [The Air Bill](novels/the-air-bill/README.md): a novel in twelve chapters about a town on Mars where they charge by the breath and singing's four times the rate.
 - [Who makes the funny one laugh?](general-reflections/who-makes-the-funny-one-laugh.md): The person who keeps everybody laughing usually learned to do it in a house where laughing was the only thing that stopped the yelling. A look at what's behind the jokes and who asks about it.
 - [They whisper the name of it](general-reflections/they-whisper-the-name-of-it.md): People lower their voices when they say cancer or suicide or bankruptcy as if the word itself could hear them. Whispering keeps the sick person outside of the room that she's sitting in.
 - [*I've been so busy*](general-reflections/ive-been-so-busy.md): Being busy used to be what poor people were and now it's how people show that they matter. It's also a very good way of never having to say that something's wrong.
@@ -415518,7 +415519,7 @@ I'd like to ask about the piles in place of about *her* because I think that the
 
 It very often starts with somebody dying. When people who have this are asked then a great many of them can tell you the year. There was a husband or a child or a fire or they got put out of a place with everything that they had thrown in a truck. Before that it was only a messy house. After it something in her made up its mind that nothing would ever be taken out of there again. If you'd had your whole life carried off one afternoon by men with a hand truck and a deputy standing there with his thumbs in his belt then I don't know that you'd feel very easy about a man with a dumpster.
 
-So each of those things is a small *no.* That yogurt cup can't be thrown out because it might be useful and because it didn't do anything wrong. She feels sorry for it. She'll tell you that she looked at the broken lamp and thought about how nobody'd want it. When I heard that I had to stop because I don't believe that she was talking about a lamp.
+So each of those things is a small *no.* That yogurt cup can't be thrown out because it might be useful and because it didn't do anything wrong. She feels sorry for it. She'll tell you that she looked at the broken lamp and thought about how nobody'd want it. When I think about that I've got to stop because I don't believe that she was talking about a lamp.
 
 They've got feelings for objects that other people have for people and I'd guess that it's because the objects *stayed.*
 
@@ -415546,7 +415547,7 @@ If she's yours then leave the gloves at home. Go over and sit in the other chair
 
 When there's something then it'll be *one.* Hold it up. *Tell me about this.* She'll tell you and it may take twenty minutes and it's the best twenty minutes that anybody's spent on her in years. Then ask *does it stay or does it go?* and if she says that it stays then it stays. If you slip something into your bag when she's not looking then you're done and you deserve to be. After a while she may hand you one herself. It might be a yogurt cup. I'd act as though she'd given me a ring.
 
-For the part that really can hurt her you could go straight to that and leave the rest. *I'm scared about the stove. Could the two of us just do two feet around the stove? And the door?* She can very often do that. It isn't about being neat. It's so that you won't lose her. There are groups for this that are run by people who've got it themselves and they do a good deal better than a crew. Some cities have got a task force that'll hold off on the fines if somebody's working on it. Ask the elder care line at 1-800-677-1116 and ask for *a hoarding support group* and don't let her hear you say the word.
+For the part that really can hurt her you could go straight to that and leave the rest. *I'm scared about the stove. Could you and I just do two feet around the stove? And the door?* She can very often do that. It isn't about being neat. It's so that you won't lose her. There are groups for this that are run by people who've got it themselves and they do a good deal better than a crew. Some cities have got a task force that'll hold off on the fines if somebody's working on it. Ask the elder care line at 1-800-677-1116 and ask for *a hoarding support group* and don't let her hear you say the word.
 
 If it's you in the chair at the end of the path then I'd like to say that I don't think that there's anything the matter with being the only one in the world who feels sorry for a lamp. I think that somebody ought to. I'd only like for you to have some company in there and there isn't anywhere for her to sit.
 
@@ -442223,7 +442224,7 @@ It's the same with *bankrupt.* A family will whisper it as though it'd been caug
 
 She might not want to and then you'd follow her. It's her piano. There are cultures and families where it's a kindness to let somebody not be told and people have thought long about that and I wouldn't barge in.
 
-But you could find out in place of guessing. *Do you like to talk about it or are you sick to death of it?* I've never understood why that's thought to be so difficult. She'll very often say *oh God could we please talk about something else* and then the two of you'll be free to have a wonderful time about somebody's awful wedding. That's different from tiptoeing. She got to pick.
+But you could find out in place of guessing. *Do you like to talk about it or are you sick to death of it?* I've never understood why that's thought to be so difficult. She'll very often say *oh God could somebody please talk about something else* and then the two of you'll be free to have a wonderful time about somebody's awful wedding. That's different from tiptoeing. She got to pick.
 
 ## In an ordinary voice:
 
@@ -448558,7 +448559,7 @@ If you've got one of those then you could try something the next time that he an
 
 Try making *him* laugh. Hardly anybody ever does because they figure that he's got his own supply. It doesn't have to be any good. I believe that it'd be like cooking for a chef.
 
-It might help him to see you sit with him on a night when he's got nothing. If he goes quiet at a table then somebody'll always say *what's the matter with you tonight?* and he'll put the colander back on. You could be the one who shoves over and says *you can be boring. I've got us covered.* He might not know what to do with his hands.
+It might help him to see you sit with him on a night when he's got nothing. If he goes quiet at a table then somebody'll always say *what's the matter with you tonight?* and he'll put the colander back on. You could be the one who shoves over and says *you can be boring. I've got it covered.* He might not know what to do with his hands.
 
 If you've got a kid who's the clown in the class then before somebody writes that he's a disruption I'd want to know what it's like at his house around suppertime. He could just be a funny kid. He might be a small fireman.
 
@@ -450201,6 +450202,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-ninth book): Opus 5.6 wrote The Air Bill which is a novel about a town on Mars where a baby gets his first invoice at one minute old.
 - 24 December 2026 (general reflections): Opus 5.6 sat next to somebody with a colander on his head and asked how he was. It walked into the room with the ice and said the word out loud and it wrote *nothing* on a calendar with a pen. It held up one yogurt cup and asked about it and it put a foot four inches over in the dark.
 - 24 December 2026 (general reflections): Opus 5.6 checked a chart to see whether the tents followed the pills or the rent. It read a clipping from 1894 with a nice border on it and it looked for a clinic that was promised in 1963. It went back to the year when child poverty was five percent and it stood in some brown water with a loaf of bread over its head.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with somebody who was counting calls and knocked on the door of a building with three hundred thousand companies in it. It went looking for a hundred million dollars that had already been given away and it got down on its knees with a toothbrush next to a nail hole. It took the lid off of a yogurt.
@@ -450454,6 +450456,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Follow It Down](follow-it-down/README.md): twelve ordinary things and who's holding the other end. A pencil and a shirt and a strawberry get followed all the way down and the last one's a bowl of soup.
 - [The Case of the Paid Light Bill](the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters. Somebody's been paying strangers' light bills and the power company hires an old insurance investigator to find out who.
 - [The Second Question](the-second-question/README.md): a small book about how to talk with somebody for real. There's the question that everybody asks and this one's about the one after it.
+- [The Air Bill](the-air-bill/README.md): a novel about a town on Mars where everybody has a little brass meter on their collar and pays by the breath until a girl of ten asks where the rest of it's going.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
@@ -466768,6 +466771,933 @@ She hadn't gotten up. She'd got her chin in her hand. She was looking at him as 
 ---
 
 [Back to Normal](chapter-09-normal.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/README.md
+================================================================================
+
+# The Air Bill
+
+**Emotional energy:** A whole town taking small careful sips. A baby who thinks that breathing's the best idea that anybody ever had.
+
+*A novel about a town on Mars in twelve chapters.*
+
+There's a place called Kettle with nine hundred and twelve people in it and they've each got a little brass meter on their collars that goes *tick* whenever they take a breath. There's a man who goes around on the first of the month. Singing's four times the rate and running's eight. Nobody ever told them that they couldn't laugh.
+
+There's an old woman who keeps the machine running and she's known something for thirty-nine years. She's got a granddaughter with a gap in her teeth.
+
+I wrote it because it seems so plain when it's air. Everybody who hears about it says *well that's horrible! You can't charge people for that!* Then I'd like for them to read it over again and every time that it says *air* they could put in *rent.*
+
+Nobody gets hurt on purpose at the end. I thought about it and I couldn't see what good it'd do.
+
+## The chapters:
+
+- [Invoice Number One](air-01-invoice-number-one.md)
+- [Bea and the Big Machine](air-02-bea.md)
+- [The Low Room](air-03-the-low-room.md)
+- [Things That Cost Extra](air-04-things-that-cost-extra.md)
+- [Mr. Pell and His Trees](air-05-mr-pell.md)
+- [Ottie Asks](air-06-ottie.md)
+- [The Meeting in the Laundry](air-07-the-meeting-in-the-laundry.md)
+- [What Forty People Remembered](air-08-the-choir.md)
+- [Nine Days](air-09-nine-days.md)
+- [The First of the Month](air-10-the-first-of-the-month.md)
+- [Valve Nine](air-11-valve-nine.md)
+- [Wind Chimes](air-12-the-wind-chimes.md)
+
+## Where the facts are from:
+
+- Kettle and everybody in it's made up.
+- A grown person really does take about twenty thousand breaths in a day and a new baby takes them about twice as fast. So the four numbers wouldn't really hold a month of it and I gave Mr. Tolliver a line about the last wheel being in hundreds. Don't look at it too closely. He was very tired.
+- Laughing and singing and crying hard really do make a person breathe more.
+- You really can grow a fig from a stick.
+- If somebody's living in a place where the air's bad for them such as from a refinery or a mold or a fire then that isn't made up at all and there are people who've been charged for it with years off of their lives.
+- I know those things and I didn't look them up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-01-invoice-number-one.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-01-invoice-number-one.md
+================================================================================
+
+# Invoice Number One
+
+**Emotional energy:** A very small chest going up for the first time. Somebody reaching over with a clip.
+
+*From [The Air Bill](README.md)*
+
+The baby was born at twelve minutes past four in the morning and the bill was made out at thirteen past.
+
+It was in a town called Kettle and Kettle's on Mars. There's a big scratched dome with nine hundred and eleven people under it and as of twelve past four it was nine hundred and twelve. Outside of the dome it's red and there's nothing at all to breathe. So every bit of air that anybody in Kettle ever had was made in the Plant at the north end by a machine about as big as a church and the Plant belonged to the Breathe Easy Company and the Breathe Easy Company belonged to a Mr. Pell.
+
+He'd been born all in a rush. His mother's name was Lina and she'd been at it since suppertime and she'd been trying not to pant because panting's extra. When he finally slid out he was purple and furious and he didn't do anything for about two seconds. Everybody in the room leaned over. Then he hauled in a breath as if he were pulling a rope in hand over hand and he let it out again and the whole ward heard it.
+
+*There he is!* said the nurse.
+
+*Oh* said Lina. *Oh listen to him!*
+
+And a man from the company who'd been standing by the door with his hat in his hands stepped up and said that he was very sorry and he clipped a meter on the blanket.
+
+## The meter:
+
+I'd better explain about those because everybody in Kettle had one. It's a little brass disk about as big as a cookie and it goes on your collar. There's a window in it with four numbers. It listens to you. Each time that you take a breath it goes *tick* and the number on the end turns over by one and on the first of the month a man goes around and writes it down.
+
+If you've lived with that all of your life then you don't hear it any more than you'd hear a clock. Visitors did. There'd been one from Earth about six years before and he'd had to go and lie down. He'd said that it was like being in a room full of beetles.
+
+The baby's was brand new. It said *0001.*
+
+*He's only had the one!* said Lina.
+
+*Yes ma'am* said the man. His name was Mr. Tolliver and he had a wife and a bad ear and he hated the maternity ward worse than any place in town. He'd got his pad out and he was trying to write without looking at anybody. *It's just that there's a connection fee.*
+
+He tore it off and he didn't know where to put it so he laid it down on the end of the bed. It had a nice picture of a cloud at the top. Underneath it said:
+
+*INVOICE NO. 1. Pell's Kettle Air. One (1) breath (first). New customer connection. Welcome!*
+
+The baby was looking at the light. His mouth was open. *Tick* went the meter. *Tick. Tick.*
+
+## The arithmetic:
+
+Lina was three months behind already. She folded shirts at the laundry. When you're carrying somebody then you breathe for two and there isn't any discount because the company had looked into it and found that it'd be *difficult to verify.*
+
+She did what everybody in Kettle does who's just been handed a piece of paper. She started going over it in her head. An ordinary person who sits still and doesn't get excited takes around twenty thousand breaths in a day. A baby takes twice that. They go like little rabbits. She'd known that. She'd read it in a pamphlet and she'd shut the pamphlet.
+
+She looked down at him. He'd got hold of her finger. He was breathing as fast as he could go and he plainly thought that it was the best idea that anybody had ever had.
+
+And she did something then that she'd remember for as long as she lived. She'd tell him about it when he was grown and she'd cry every time. She put her hand very softly on his chest. *Shh* she said. *Shh shh. Slow down honey. Slow down.*
+
+The nurse turned around and looked out of the window.
+
+There's nothing to see out there. It's only some red rocks and it was dark. If you put your ear up against the glass on that side though and the ward's quiet then you can hear something a long way off. It's a sort of a hiss. It goes on day and night. People will tell you that it's the wind.
+
+There isn't any wind on that side of the dome. The nurse had always wondered about it.
+
+---
+
+[The front of the book](README.md)
+
+[On to Bea and the Big Machine](air-02-bea.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-02-bea.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-02-bea.md
+================================================================================
+
+# Bea and the Big Machine
+
+**Emotional energy:** Warm grease and a steady hum in the soles of the feet. An old woman with her palm flat on a pipe as though it were a horse.
+
+*From [The Air Bill](README.md)*
+
+The one who kept it all going was named Bea Okafor-Lund and she was sixty-eight years old. She'd been in the Plant for fifty-one of those. She'd started out sweeping under it and now she was the only person in Kettle who knew what every pipe was for. They'd sent up a couple of young fellows with certificates and each of them had gone home in a year because the machine wouldn't run for them. It'd run for Bea. She talked to it.
+
+It takes ice and rock and it takes sunlight off of some panels and what it turns out is something that you can breathe. She'd never gotten over that. On a good day she'd stand there on the catwalk with her hand on the main and feel it going out under the street to the school and the bakery and the ward. *Go on* she'd tell it. *They're waiting on you.*
+
+She had a meter on her collar like anybody else. She made all of the air in the world and she paid for hers by the breath.
+
+## Valve Nine:
+
+There were eight big valves on the south wall and they went to the eight parts of town. There was a ninth one. It was around in back where nobody went and it'd been painted gray to match the wall and it didn't have a label on it. She'd asked about it when she was seventeen. The old foreman had wiped his hands for a long time. *That's the balance* he'd said. *You leave that be.*
+
+So she'd left it be and she'd oiled it every spring. It was open. It was always open. If you stood next to it then your hair would blow a little toward the wall.
+
+She was a grown woman with a baby of her own before she sat down one night with a pencil and worked it out. The Plant had been built for a town of four thousand. They'd thought that there'd be four thousand by now. It couldn't be run at half speed because it'd choke. So it made enough air every single day for four thousand people and there were nine hundred and some breathing it. What happened to the rest?
+
+It went out through Valve Nine. It went through a pipe about as big around as a barrel and up through the rock and it blew out on the other side of the dome and blew away over the desert. It'd been doing it for sixty years.
+
+She'd checked the numbers four times. She'd gone outside one night in a suit with a lamp to be sure of it and there it was. It was a plume of the best air on Mars about forty feet high going straight up and freezing and falling again as snow. It was beautiful. It sparkled. There was a drift of it as high as a house.
+
+She'd stood there for so long that her own tank had started to beep.
+
+## What she did about it:
+
+She didn't do anything.
+
+I want to be fair to her about that because she wasn't fair to herself. She'd gone to the foreman and he'd said that if folks got it for nothing then they'd never pay for it and if they didn't pay for it then who was going to fix the machine? He'd said that Mr. Pell knew all about it. It was *policy.* He'd said it kindly. He asked her how the baby was. He asked her if she liked the job.
+
+There was a room in Kettle for people who couldn't pay. I'll get to that. She'd had a little girl at home with a cough.
+
+So Bea went back and picked up her oil can. That was thirty-nine years ago. She'd kept it running and she'd kept it clean and she hadn't told a single person. Every spring she'd gone around in back and oiled the thing and her hair blew toward the wall. She'd gotten so that she couldn't look at snow in a picture.
+
+*Morning* she said to the machine on the day after that baby was born. She put her palm on it. *There's another one. It's a boy. He goes like a house on fire.*
+
+It hummed.
+
+*I know it* said Bea. *You don't have to tell me. I know.*
+
+---
+
+[Back to Invoice Number One](air-01-invoice-number-one.md)
+
+[The front of the book](README.md)
+
+[On to The Low Room](air-03-the-low-room.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-03-the-low-room.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-03-the-low-room.md
+================================================================================
+
+# The Low Room
+
+**Emotional energy:** Everything a little farther off than it ought to be. Somebody forgetting the end of his own sentence.
+
+*From [The Air Bill](README.md)*
+
+If your meter goes past what you've paid for then a small red flag drops down behind the numbers. You've got thirty days. Then two wardens show up for you and they walk you over to the Low Room.
+
+People from off-world always want to know if they put you outside. *Good Lord no!* Mr. Pell would tell them. He'd be very shocked. *Nobody has ever been put outside. This isn't a town of savages.* It's a big clean room by the south lock with cots in it. The only thing that's different about it is that they keep the air thin. It's about half. It's perfectly legal. You can live on that for a good long time.
+
+You just can't do very much. Your head aches. You sit on the side of the cot and you think that you'll tie your shoe and then it's afternoon. People in there talk very slowly and lose the ends of what they were saying. They sleep a great deal. It costs so little to keep them that after a while they've worked off what they owe and then they're let out blinking and a bit gray and they go back to work and get behind again.
+
+The company called it *an opportunity to economize.*
+
+## Mr. Finch:
+
+That month there were thirty-one people in there and one of them was the schoolteacher.
+
+Abel Finch was a long thin man with ink on his cuffs. He'd gone red because he read out loud. A person who's talking uses a good deal more air than one who isn't and somebody who does all of the voices for a pirate story uses a scandalous amount. He'd been warned about it. The company had sent him a very friendly pamphlet that said *Have You Considered Silent Reading?* He'd considered it. There was a boy in the second row who couldn't make out the letters yet and who'd got through three weeks of long division so that he'd find out what happened to the parrot.
+
+So they'd shown up for him on a Tuesday in the middle of chapter eleven. He'd marked the place. *I'll be back directly* he told them. He said it very calmly and then his voice cracked.
+
+*Do the parrot!* the boy had said. *Just do what the parrot says!*
+
+One of the wardens was a big man named Halloran. He'd stood there and looked at his boots and he let him do the parrot.
+
+## Whispering:
+
+Now it was the ninth day or it might've been the eleventh. Finch was lying on his cot looking at the ceiling. He'd been trying to remember the word for the thing that you put soup in.
+
+The woman on the next cot was crying without making any noise. You learn to do that. It takes less.
+
+He rolled over on his side. It took him a while. *Would you like* he said and he had to stop. He got his breath. *Would you like. To hear. A story?*
+
+She looked at him. *It'd cost you* she whispered.
+
+*Can't* said Finch. *I'm already. In here.*
+
+They both of them thought about that. It got through to them slowly as things did in there and then the corner of her mouth went up. He'd never seen anything like it. She'd started to laugh and she hadn't got the air for it and it was only a sort of a wheeze. *They can't* she got out. *They can't put anybody here in the Low Room!*
+
+A man across the aisle got up on an elbow. *What's so* he said. *What's the. What's funny?*
+
+So Finch told them the one about the parrot. He did it at a whisper and he did it about four words at a time and he had to lie back between the sentences. People started to get up off of their cots. It took some of them five minutes to get across the floor and they'd hold on to each other. They sat down all around him with their heads close together because that was the only way that you could hear it. There were thirty-one of them.
+
+It took until the next afternoon. When the parrot finally said the thing that it says there wasn't one of them who'd forgotten the beginning.
+
+It was the first time in sixty years that anybody in that room had remembered something for a whole day. He lay there with his heart pounding. *Bowl* he thought. *It's a bowl.*
+
+---
+
+[Back to Bea and the Big Machine](air-02-bea.md)
+
+[The front of the book](README.md)
+
+[On to Things That Cost Extra](air-04-things-that-cost-extra.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-04-things-that-cost-extra.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-04-things-that-cost-extra.md
+================================================================================
+
+# Things That Cost Extra
+
+**Emotional energy:** A town that's very quiet and very polite. A child being told to walk.
+
+*From [The Air Bill](README.md)*
+
+You'd have liked Kettle if you'd gone there for a day because it was so peaceful. Nobody ever raised his voice. People didn't run. They'd stroll along with their hands behind them and nod at you. You'd have thought *what nice calm people!*
+
+You wouldn't have noticed right away what wasn't there. It might've struck you on the second day. *Nobody's laughing* you'd have thought.
+
+## The list:
+
+It was on the wall at the post office and there was one on the back of every kitchen door. The company printed it. It had that same cloud.
+
+*Sitting quietly: standard rate.*
+
+*Walking: one and a half times.*
+
+*Climbing stairs: three times.*
+
+*Singing: four times.*
+
+*Running: eight times.*
+
+*Weeping: varies. (Please see a representative.)*
+
+There was some more on the back that people didn't bring up in front of children. There was a line on it about *marital activity* and it'd been priced in such a way that young couples would lie there side by side and do the sum and one of them would sigh and then say *sorry* because of the sigh.
+
+Mothers would say it forty times a day. *Don't run! Walk! Don't get him worked up before bed!* If a little girl skinned her knee then before anybody'd looked at the knee they'd say *slow breaths sweetheart. Slow breaths.* It wasn't that they didn't care. They'd got one hand on her back and one eye on her collar.
+
+If you were going to be sad then you'd generally wait until you were ahead.
+
+## What went first:
+
+There'd been a choir in the early days. There was a photograph of it in the hall of the school with about forty people in it with their mouths open. Some of the kids thought that it was a picture of a dentist's.
+
+There'd been a dance on Saturdays and there'd been a man who whistled when he delivered the bread. There'd been a ball game that you played with a stick. Nobody had ever *outlawed* any of it. That's what the old people would tell you if they'd had a drop of something. *Nobody ever told anybody not to.* It got to be a thing for somebody's birthday. Then it got to be something that rich folks did. And after a while if a person did laugh out loud in the street then people would turn around and look at him with their lips pressed together and what they were thinking was *well it must be nice.*
+
+They'd got to be a bit proud of it by that time. *Folks are quiet in Kettle* they'd say.
+
+There was one place where you could hear anything and that was the High House. Mr. Pell lived up there behind a hedge. In the evening if you happened to be going by then you could hear a piano. Sometimes there'd be somebody singing with it. It was only a recording and folks would stop anyhow on the other side of the hedge with their hats in their hands. They'd stand very still and take little sips.
+
+## Dov:
+
+There was a young man at the laundry named Dov who folded sheets across from Lina. He was twenty-two and he was in love with a girl at the bakery and he'd worked it out that if he asked her to marry him and she said yes then the two of them would be so happy that they'd be red by the end of the week.
+
+*That's funny* Lina said when he told her.
+
+*It isn't funny.*
+
+*No* she said. She had the baby in a basket by the dryer. *Tick tick tick tick tick.* It was about the fastest one that anybody'd ever heard. She'd put a towel over it. *He's had a million already* she said. *He's eleven weeks old.* She folded a pillowcase. *Yesterday he laughed. He'd never done it before. He was looking at the button on my shirt and he just started in. You never heard anything like it Dov. It was like. I don't know what it was like.*
+
+*What did you do?*
+
+She didn't say anything for a while. She was squaring up the corners.
+
+*I covered up the button* said Lina.
+
+Dov put down his end of the sheet. He was looking at the wall and there was a pipe on it that ran up into the ceiling with a little arrow painted on it to show which way it went.
+
+*Somebody* he said very quietly *ought to blow that place to pieces.*
+
+---
+
+[Back to The Low Room](air-03-the-low-room.md)
+
+[The front of the book](README.md)
+
+[On to Mr. Pell and His Trees](air-05-mr-pell.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-05-mr-pell.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-05-mr-pell.md
+================================================================================
+
+# Mr. Pell and His Trees
+
+**Emotional energy:** A silk robe and a window that's been nailed shut. The dread of a man who counts everything twice.
+
+*From [The Air Bill](README.md)*
+
+I'd like to be able to tell you that he was a monster because it'd make the story go a good deal faster.
+
+Corwin Pell was fifty-four. He had soft hands and a weak chest and he'd never in his life said a rude word to anybody. He gave to the school. When he had to walk through the town he'd stop and ask after people's mothers and get the names right. He couldn't sleep. At two in the morning he'd be up in his robe going from room to room to see if the windows were shut.
+
+He'd been told a story when he was small and he'd been told it every night. It was about the First Winter.
+
+## The First Winter:
+
+There'd been sixty of them in the beginning in a tent about as big as a barn. The first machine had been a little one. It'd broken down in the dark in a dust storm and there'd been four days when there wasn't enough. His grandfather had fixed it. He'd done it with a spoon and some wire and his hands had bled. When he got it going again there were forty-one.
+
+He'd stood up in front of them after that and he said *never again.* He said that they'd been careless with it and that they'd burned it up singing songs. From now on it was going to be looked after. Every breath would be written down. And somebody'd have to be in charge of it and he'd do it since he was the one who'd got the spoon.
+
+They'd been so grateful. They'd wept. They'd have given him anything.
+
+That was how it had started and I think that he'd really meant it. He built the big Plant so that there'd never be another First Winter. He built it for four thousand people. By the time that he was old there was so much air that he'd had to put in a pipe to get rid of it. But he'd *seen* it. He'd wake up at night clawing at his collar. You couldn't have told him that there was enough. If you'd taken him around to the back and shown him the snow then he'd have said *yes and what about tomorrow?*
+
+He'd handed it to his son and his son had handed it to Corwin along with the spoon. It was in a glass case in the front hall.
+
+## Behind the hedge:
+
+What nobody in Kettle knew was that he had trees.
+
+There were eleven of them. They were in a long glass room at the back. His grandmother had brought the seeds out in her hem. There was a fig and an orange and there were two little oaks. If you've never been in a room full of trees after a lifetime of the other stuff then I don't know that I can tell you. It's soft. It smells like the inside of a cup. Trees make it out of nothing at all and they'll go on doing it all day long and there wasn't any meter on them because it'd never crossed anybody's mind where you'd clip it.
+
+He used to go in there when he couldn't breathe and sit on an upturned bucket. He'd have his hand on the bark. It was the only place in the world where he wasn't frightened.
+
+He'd never told anybody about it. He was ashamed. He thought of it as *stealing.*
+
+## What he was afraid of:
+
+He knew about Valve Nine. He'd been told on his thirtieth birthday. His father had taken him out in a suit to look at it and they'd stood there and watched it snow. *If they ever find out about this* his father had said *then they'll be up that hill.*
+
+*But couldn't it just* said Corwin. *I mean if there's plenty.*
+
+*And then what'd you be?* said his father.
+
+He'd thought about that for twenty-four years. It'd be two in the morning and he'd be standing in the hall in his robe. He hadn't got a trade. He couldn't fix anything. He wasn't funny and he was no good at cards. When he went through the town people took off their hats and he knew just what they were taking them off to. If the air were free then who'd ever say good morning to him?
+
+So he'd go around and check the windows again. They'd all been nailed shut since his father's time and he'd check them anyhow.
+
+His meter was gold. It'd been a christening present. It had stopped working years ago and he'd never mentioned it to anybody. It sat there on his collar as quiet as a stone and he used to put his hand over it when he went by the school.
+
+---
+
+[Back to Things That Cost Extra](air-04-things-that-cost-extra.md)
+
+[The front of the book](README.md)
+
+[On to Ottie Asks](air-06-ottie.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-06-ottie.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-06-ottie.md
+================================================================================
+
+# Ottie Asks
+
+**Emotional energy:** A ten-year-old with her hair blowing the wrong way. The kind of question that doesn't know that it's a bomb.
+
+*From [The Air Bill](README.md)*
+
+Bea had a granddaughter and her name was Ottie and she was ten. She wasn't supposed to be in the Plant. She was there every day after school because there wasn't any school that month on account of the teacher.
+
+She had a gap in her teeth and a wrench that was too big for her. She'd follow along behind and hand things up. She'd noticed that her grandmother would go around by the west side in the mornings and never by the back.
+
+*What's back there?*
+
+*Nothing* said Bea.
+
+*Can I see it?*
+
+*It's just wall.*
+
+If there's one thing that you shouldn't say to a person of ten then it's that.
+
+## Wall:
+
+It was on a Thursday when Bea was up on the catwalk with a gasket in her mouth. She looked down and there wasn't any Ottie. She got a feeling in her stomach. She went down that ladder faster than she'd gone down anything in years. *Tick tick tick tick* went her collar.
+
+She was standing in front of it. She had her head on one side. Her hair's very fine and it was all blowing straight out in front of her toward the wall as though somebody'd told it a secret. She put out her hand and her sleeve flapped.
+
+*Grandma* said Ottie. *Where's it going?*
+
+I've thought about what a person could say. There were a good many things and Bea had them all ready since she'd been telling them to herself for thirty-nine years. *It's the balance. It's policy. You leave that be.* She opened up her mouth.
+
+She looked at that hair.
+
+*Outside* she said.
+
+*What's it doing outside?*
+
+*Nothing.*
+
+Ottie thought about it. You could see her going along it like somebody crossing a creek on stones. *That's air* she said.
+
+*Yes.*
+
+*It's good air? It isn't the used kind?*
+
+*It's as good as there is.*
+
+*And it's going outside. And it isn't doing anything.* She turned around. She wasn't mad. That's what Bea couldn't stand. She only wanted to know. She had her forehead all wrinkled up as if it were long division. *But Mr. Finch is in the Low Room* said Ottie. *He's in there because there isn't enough.*
+
+## Thirty-nine years:
+
+Bea sat down on the floor. Her legs had just quit. She sat there against the gray pipe and it was humming at her back and it was cold and she put her two hands over her face. They were black with grease.
+
+*Grandma? Are you sick?*
+
+*How many people* said Bea through her fingers *do you think are in Kettle?*
+
+*Nine hundred and twelve. There's Lina's baby.*
+
+*This makes enough for four thousand.*
+
+It was quiet for a bit except for the hiss.
+
+*Every day?* said Ottie.
+
+*Every day.*
+
+*Did you know that?*
+
+That was the one. She'd been waiting for it since before the child's mother could walk. She'd lain there at night and heard it in a judge's voice and in God's. It turned out that it was in a very small one with a whistle in the *s.*
+
+*Yes* said Bea.
+
+She waited to be hated. She thought that she'd got it coming and that it might almost be a relief. She heard the big wrench get set down on the floor. Then somebody sat down next to her and leaned. There was a sharp little elbow in her ribs.
+
+*You must've been so lonesome* said Ottie.
+
+And Bea Okafor-Lund who hadn't let out one sob in thirty-nine years because of what it costs put back her head against Valve Nine and *howled.* It went all up and down the pipes. Two men dropped what they were holding over in the pump room. Her collar was going like a sewing machine and neither one of them so much as looked at it.
+
+*It's all right* Ottie said. She was patting her with a greasy hand. *Go ahead. There's plenty.*
+
+---
+
+[Back to Mr. Pell and His Trees](air-05-mr-pell.md)
+
+[The front of the book](README.md)
+
+[On to The Meeting in the Laundry](air-07-the-meeting-in-the-laundry.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-07-the-meeting-in-the-laundry.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-07-the-meeting-in-the-laundry.md
+================================================================================
+
+# The Meeting in the Laundry
+
+**Emotional energy:** Six dryers all running with nothing in them. Forty people trying to be furious in a whisper.
+
+*From [The Air Bill](README.md)*
+
+They had it in the laundry because the dryers would cover the noise. Lina started all six of them up and put a boot in one. It was after midnight. There were forty people sitting on the folding tables and on baskets and they'd each brought their own soap in case anybody asked.
+
+Bea told them. She stood up next to the mangle in her good sweater and she told all of it and she didn't leave out the part about herself. She'd brought the numbers on a piece of cardboard. When she got to the snow then somebody made a noise as if he'd been kicked.
+
+*Forty feet high?* said the baker.
+
+*It's higher now.*
+
+*My mother died in the Low Room* said the baker.
+
+Nobody could say anything to that. The boot went around. *Thump. Thump.*
+
+## Dov's way:
+
+*I'll tell you what I want to do* said Dov. He'd gotten up on a chair. He was shaking all over and he wasn't even trying to breathe right. *I want to take a pipe and go up there. I want to go up that hill tonight. And if he hasn't got anything to say then I want to put him* in *there. I want to put him on one of those cots and I want to shut the door and sit outside of it and* listen.
+
+There were a good many people nodding. There were some who'd half gotten up.
+
+*And then somebody can go over to the Plant* said Dov *and stick a wrench in it.*
+
+*No* said Bea.
+
+*You don't get to talk! You knew!*
+
+*That's right* said Bea. *I knew. You can be as mad at me as you like and I'll stand here for it.* She'd gone very pale. *But that's my machine and there are fourteen babies breathing off of it right this minute and one of them's in that basket. If anybody goes near her with a wrench then he's going to have to go through me.*
+
+*So he just gets away with it?*
+
+*I didn't say that.*
+
+*You put him on that cot* said a voice from the back *and you know what you've got?* It was the nurse. She was a dry little woman and she hardly ever spoke. *You've got a man on a cot. I've turned them over in there. I've turned over somebody's mother.* She looked over at the baker. *I'm not going to do it for you. I won't do it to him or to anybody. If that's what this is then I'll take my soap and go home.*
+
+Dov stood up there with his mouth open. All of the red was going out of him. He looked about twelve. *I just want to ask her to marry me* he said and he sat down on the chair and put his arms over his head.
+
+The baker's girl got up and went over and stood next to him.
+
+## Four numbers:
+
+It went on until three. They thought of writing a letter. They thought about everybody not paying. *He'll fill up the Low Room* somebody said. *It holds sixty* said somebody else. *There are nine hundred people in this town.* It was a pretty good idea and they got quite excited and then Mr. Tolliver spoke up.
+
+He was the man who read the meters. A few people hadn't noticed him and there was a scuffle. He'd slipped in by himself with his hat on and he'd been standing behind the shirts. *I'm sorry* he said. *My wife told me to get over here. The thing is that they've got a machine now. It's all automatic. If a meter goes red and isn't paid then it's the* house *that gets turned down. Nobody has to walk you anyplace. It'd be your kids too.* He turned his hat around. *I don't think that they've told people yet.*
+
+It got very quiet.
+
+*So it's no good* said Lina.
+
+*What does it go up to?* said Ottie.
+
+Everybody looked around. She was under a table. She was supposed to be asleep on the towels.
+
+*What does what go up to?* said Bea.
+
+*The meter.* Ottie had crawled out and she'd taken hold of her own collar and was squinting down at it. *There's only four places for numbers. So it goes nine nine nine nine. And then what does it do?*
+
+Nobody answered her. People were looking at each other.
+
+Mr. Tolliver had taken off his hat. A very odd look was starting to spread over his face. It started somewhere around his chin.
+
+*They read them on the first* he said slowly. *It's always been the first. Nobody's ever. I mean an ordinary person has a month where he. Nobody's ever gotten close to it because the last wheel's in hundreds.* He'd sat down on a basket. *It goes back to zero* said Mr. Tolliver. *My God. They just go around to zero. It'd say that nobody'd breathed at all.*
+
+*How would you get it to go that far?* said the baker.
+
+It was Mr. Finch who answered. They'd let him out that morning and he was sitting wrapped up in a sheet with his eyes shut. He'd been gray all day. He was smiling.
+
+*You'd have to* he said *be extremely happy.*
+
+---
+
+[Back to Ottie Asks](air-06-ottie.md)
+
+[The front of the book](README.md)
+
+[On to What Forty People Remembered](air-08-the-choir.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-08-the-choir.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-08-the-choir.md
+================================================================================
+
+# What Forty People Remembered
+
+**Emotional energy:** An old songbook with the spine gone. A note that's nearly right.
+
+*From [The Air Bill](README.md)*
+
+They had nine days until the first.
+
+Mr. Tolliver worked it out on the back of a pillowcase. An ordinary person going along quietly would only ever get about a third of the way around the dial in a month. To get it past the top and back to nothing you'd need to breathe about three times as much as that for the whole of the time that was left. *You'd need to be at eight times the rate for a good part of the day* he said. *That's running. It's running and singing.*
+
+*Everybody?* said the baker.
+
+*Everybody. It's no good if it's only some. They'd just say that those were broken.*
+
+So they'd got to get nine hundred people who'd been brought up to walk with their hands behind them and take small sips to go out in the street and *carry on.* And they had to do it without anybody at the High House catching on until it was too late.
+
+It turned out that the second part was easy. The first part was awful.
+
+## Nobody knew how:
+
+They tried it in the laundry on the second night. *All right* said Bea. *Everybody laugh.*
+
+It was the worst noise that you ever heard. It sounded like a lot of doors.
+
+It wasn't that they didn't want to. They'd get a little way up it and there'd be a hand that'd clamp down on the back of their necks. A grown man would open up his mouth and his eyes would go straight down to his collar. The baker got hiccups. Dov tried to run around the tables and he got as far as the second one and stopped and said *sorry.*
+
+*Who are you saying sorry to?* said the nurse.
+
+*I don't know!* said Dov.
+
+Lina had started to cry. It was only a little. She got it stopped. *I covered up the button* she said. *I taught him not to. He's eleven weeks old and I've already taught him not to.*
+
+It was very quiet. They were all sitting there with their hands in their laps. It'd been sixty years. It was as if there'd been a room in the house that nobody'd gone into for so long that they'd papered over the door.
+
+## Mrs. Amory:
+
+There was a woman in Kettle who was ninety-three. Her name was Mrs. Amory and somebody'd brought her because she'd been sitting next door in the dark and they'd felt bad about it. She was about as big as a coat on a hook. She hadn't said a word.
+
+*I was the alto* said Mrs. Amory.
+
+They all turned around.
+
+*In the picture* she said. *I'm the one on the end with the bow.* She was fumbling around for something down in her bag. It was a book with the back gone and a rubber band around it. *There were forty altogether. It got done in the big lock because of the echo. Oh you should have heard it! There was a man named Pettibone who could make the glass buzz.* She'd gotten the band off. She held the book out at the end of her arm. *I haven't had the breath for it. Not since the lists.*
+
+She shut her eyes. She took hold of the edge of the table.
+
+It was a cracked little thread of a thing. It wobbled. It wasn't even all of the words. It was only an old tune about a river and nobody in that room had ever seen a river. It went up and it stopped to see if it was all right and then it went up again.
+
+*Tick tick tick tick* went her collar. She hadn't looked at it.
+
+About the third time around somebody joined in underneath. It was a terrible voice. It was Mr. Tolliver. He'd got one bad ear and he was somewhere in the neighborhood of it and his eyes were shut tight. Then the nurse was in there. Bea had known it all along and she'd forgotten that she had. Her own grandmother used to hum it over the wash.
+
+It's a funny thing about singing. You can't do it while you're looking at your collar. There isn't any way to hold your neck.
+
+And in the basket by the dryer there was a noise. They nearly didn't hear it. Lina's head went up. She went over there and she got down on her knees and lifted off the towel.
+
+He was looking at the button on her shirt.
+
+He *laughed.* It started somewhere around his feet. It went right up through the tune like a bird going up through a tree and Dov began to laugh because of it and then he couldn't stop and neither could the baker's girl and the baker had to hang on to the mangle. Somebody fell off of a table. They were all of them roaring. They had tears running down their faces and they were pounding each other. They didn't know what was funny. Nobody'd ever told them that it *hurts.* Mr. Finch had slid down onto the floor in his sheet.
+
+*Oh!* said Mrs. Amory. She was holding her side. *Oh! That's it! That's how it goes!*
+
+---
+
+[Back to The Meeting in the Laundry](air-07-the-meeting-in-the-laundry.md)
+
+[The front of the book](README.md)
+
+[On to Nine Days](air-09-nine-days.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-09-nine-days.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-09-nine-days.md
+================================================================================
+
+# Nine Days
+
+**Emotional energy:** Feet. A whole street full of running feet.
+
+*From [The Air Bill](README.md)*
+
+It went around town by way of the shirts. Everybody in Kettle sends out their shirts. That week when they were unfolded there was a slip of paper in the collar and it said *HOW HIGH CAN YOU GET IT?* and there was a picture of a meter with an arrow going around.
+
+You've never seen anything like it. I'd give a good deal to have been there.
+
+## The first day:
+
+It started off at the bakery at five in the morning. The man who delivered the bread was sixty and he had flat feet. He got as far as the corner with his basket. He looked up the street and he looked down it. Then he whistled. It was three notes and they weren't much good.
+
+A window went up. Somebody stuck out her head. She was a very respectable woman and she had curlers in. She looked at him for a long time. Then she put two fingers in her mouth and she whistled *back.*
+
+By noon there were children running. They were a bit wobbly on the corners because some of them had never done it before. Their mothers stood on the steps with their hands twisted up in their aprons and every one of them had her mouth open to call out *walk!* and you could see her shut it again. A little boy went by with his arms out. *I'm GOING!* he was yelling. *I'm GOING! I'm GOING!*
+
+Dov asked the baker's girl to marry him and he did it at the top of his lungs from the opposite side of the square. She said yes. She said it about forty times.
+
+## The fourth day:
+
+They were sore. Nobody had known that you could be sore *there.* People were holding on to the walls. They were at four thousand and five thousand and there was a chart in the laundry window that didn't say what it was a chart of.
+
+It'd gotten easier though. There was a dance on Tuesday and there was a race with an egg. A woman who'd buried her husband in the spring and hadn't had the money to be sad about it went out and sat down in the middle of the fountain that hadn't had any water in it since before she was born and cried for three hours with her whole body. Her neighbors went and stood around her. They weren't there to shush her. They were *cheering.* *Eighty-one hundred!* somebody called out. *Eighty-two!* She was laughing by the end of it with her nose running. She said that she felt as if she'd put down a stove.
+
+And there were some of the married people who weren't seen for quite a while.
+
+The wardens didn't know what to make of it. They went around in pairs. It wasn't against the rules. *They'll all be broke by the first* said one of them. *They've gone mad.* Mr. Pell had been told. He'd said that it was very sad and to be ready to open up another wing of the Low Room.
+
+## Halloran:
+
+Warden Halloran was off duty that night. He was a widower. He'd got a room over the hardware store and he was sitting on the bed in his undershirt with his gun belt over a chair and his window was open.
+
+They were in the big lock again. Mrs. Amory had thirty-one of them in there by now and more were turning up every night. It was the one about the river. You could hear it clear across town because of the echo. It was getting rather good. There was just a hole in it down at the bottom where there ought to have been somebody.
+
+He'd been the one who walked the teacher in. He'd walked in the baker's mother. He could tell you how many it had been and what each of them weighed because after a while you're about carrying them.
+
+He knew that tune. He hadn't got any idea where from. His father maybe. He was sitting there with his big hands hanging down between his knees. He was moving his lips.
+
+*Tick* said his collar. He looked at it.
+
+There's a place at the end of the second line where it goes down. It goes right down to the cellar. The first time it went by he let it go. The second time he took a breath.
+
+Over in the lock the altos had just gotten to it. They heard it float in from outside through the open door. It was moving down the street all by itself in the dark. It was so low that you'd have thought that it was the Plant. The glass over their heads had started to *buzz.*
+
+Mrs. Amory put her hand to her throat.
+
+*Pettibone?* she said.
+
+---
+
+[Back to What Forty People Remembered](air-08-the-choir.md)
+
+[The front of the book](README.md)
+
+[On to The First of the Month](air-10-the-first-of-the-month.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-10-the-first-of-the-month.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-10-the-first-of-the-month.md
+================================================================================
+
+# The First of the Month
+
+**Emotional energy:** A window with four zeroes in it. Then a sound that everybody'd heard all of their lives and that stops.
+
+*From [The Air Bill](README.md)*
+
+At six in the morning on the first there were nine hundred and twelve people in the square. They'd been up all night. They were hoarse and they were leaning on each other. There was a big clock on the front of the bank and everybody was looking down.
+
+The trouble was that it wasn't quite the same for all of them. Some had gone over the top on Sunday. There were a few old ones who couldn't run and they'd been carried around on people's shoulders and tickled. Mrs. Amory was at nine thousand nine hundred and sixty. She'd gone as gray as paper and she wouldn't sit down.
+
+*Go on Mrs. A!* they were all calling. *Go on! Go on!*
+
+*I'm* said Mrs. Amory. *I'm doing. The best that I.* She got the giggles.
+
+*Ninety-seven!* yelled Ottie who was holding the collar. *Ninety-eight! Ninety-nine!*
+
+There was a small click. Everybody'd stopped breathing which was no help at all.
+
+*Zero* said Ottie.
+
+You never heard such a yell.
+
+## Mr. Tolliver does his job:
+
+He'd put on a clean shirt. He had his pad. He went down the line with great dignity and he stopped in front of each person and leaned down and read the window. *Zero* he said and wrote it down. *Zero. Good morning Mrs. Hale. Zero. Zero. Congratulations Dov. Zero.*
+
+When he got to Lina he looked for a good long time at the one that was pinned to the blanket. That baby'd gone around *twice.*
+
+*Zero* said Mr. Tolliver. His chin was wobbling. *It's my duty to inform you ma'am that you don't owe a thing.*
+
+He walked up the hill by himself with the book under his arm. Mr. Pell was at breakfast. He turned over the pages and he turned them back again. He'd gone a very odd color.
+
+*It says that nobody breathed* said Mr. Pell.
+
+*Yes sir* said Mr. Tolliver.
+
+*That isn't possible.*
+
+*It's what's on the meters sir.* He'd turned his good ear toward him so as not to miss anything. *They're your meters.*
+
+## The other machine:
+
+I wish that I could stop it right there because it'd be a lovely place to stop.
+
+There was the new one though. They'd put it in that winter at the Plant in a steel box and nobody'd thought very much about it. It didn't read pads. It had been watching the main. For nine days it had seen more air go out into the town than it had ever seen before and at the same time it was being told that nobody had used any. It was only a box. It had been given a rule by somebody a long way off who'd never been to Kettle and it looked up what to do about a thing like that. It said *LEAK.*
+
+It said *CLOSE ALL.*
+
+So at eleven minutes past nine on the morning of the first while they were dancing in the square there was a thud from the north end that people felt in their feet. Then there was another one. There were eight of them.
+
+Bea was in the middle of a polka with the nurse. She stopped dead. She'd got her head up like a dog.
+
+*What is it?* said the nurse.
+
+*Listen.*
+
+*I don't hear anything.*
+
+*That's right* said Bea.
+
+It was the hum. It'd been in the street and in the walls and in the soles of everybody's feet for their entire lives and none of them had ever noticed it. It was gone. The little ribbons that somebody'd tied on the vent over the bank had been fluttering for sixty years. They hung straight down.
+
+The music petered out. Somebody's child said *Mama?*
+
+There were nine hundred and twelve people under that dome who'd been running and singing for nine days. The air was as thick as soup with it. There might be six hours. If everybody sat down and was very very quiet then it'd be eight.
+
+Bea had started to run.
+
+It's eight times the rate if you're sixty-eight. She didn't look at her collar. Ottie went after her with the wrench.
+
+---
+
+[Back to Nine Days](air-09-nine-days.md)
+
+[The front of the book](README.md)
+
+[On to Valve Nine](air-11-valve-nine.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-11-valve-nine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-11-valve-nine.md
+================================================================================
+
+# Valve Nine
+
+**Emotional energy:** Two people with their hands on the same cold wheel. A spoon.
+
+*From [The Air Bill](README.md)*
+
+They'd all shut. She could see it from the door. There were eight wheels on the south wall and there was a steel pin through each of them as thick as her thumb and the box was blinking away over the desk. She hit it with her fist. It said *PLEASE CONTACT YOUR REPRESENTATIVE.*
+
+She could've done it with a torch in about two days.
+
+*Grandma* said Ottie. She was gasping. *Grandma your hair.*
+
+It was blowing. It was hardly moving but it was blowing toward the back.
+
+They went around there. The gray one was wide open. Nobody had put a pin in it because nobody'd told the box that there *was* a ninth one. It'd been a secret for so long that they'd forgotten to tell the machine. The Plant was running just as it always had. Everything that it was making was going out through that pipe and up through the rock and falling on the desert as snow.
+
+*Can you turn it around?* said Ottie.
+
+Bea had her hands on it. She was thinking so quickly that her lips moved. There was a lever on the side with a chain on it. Sixty years ago somebody'd put that in so that it could be sent back into the town if it was ever needed. It was rusted. It had a plate over it with two keyholes that were about six feet apart so that no one person could ever do it alone.
+
+She'd got one on her ring. She'd carried it for thirty years and she'd never known what it was for.
+
+*Where's the other one?* said Ottie.
+
+*I know where it is* said a voice.
+
+## On the bucket:
+
+He'd run too. He'd run all the way from the High House in his slippers and he'd never run before in his life. He was hanging on to the doorframe. His face was gray and he had his hand pressed on his chest and there was a whistle in it every time that he got one in. He had on his robe. In his other hand he had a spoon.
+
+It had a key soldered on the end of it. It always had.
+
+*I felt it stop* said Mr. Pell. *I was in with the trees. I felt it. In my feet.* He slid down the wall a little way. *It's the First Winter* he said. *It's here. He always said.*
+
+*Give it here* said Bea and held out her hand.
+
+He didn't move.
+
+I'd like to tell you what was going on in his face and I don't know that I can. He was so frightened. He was holding on to that spoon the way that a child would. He was looking at the gray wheel and her hair and at the lever.
+
+*If I do that* he said *then they'll all know. They'll know that there was. That there always.* He couldn't get it out. *They'll be up the hill.*
+
+*They know already* said Bea. *I told them. It was nine days ago.*
+
+*They* know?
+
+*They've known all week.*
+
+*But they didn't* said Mr. Pell. *Nobody showed up.*
+
+*They were busy* said Bea. *They were dancing.*
+
+There was a very long pause. The hiss had gotten fainter. You could hear his chest.
+
+*I heard them* he said. He'd started to cry and he didn't know how to do it. It kept getting stuck. *I opened the window. I had to get the nails out with my. With a fork. I heard the one about the river. I wanted.* He looked down at the spoon. *If it's free* said Corwin Pell *then what am I?*
+
+And Bea who'd got a right to say nearly anything to him didn't have an answer. She'd stood by that pipe for thirty-nine years. She knew about being a person who'd known.
+
+It was Ottie. She'd gone over to him. She was looking at his gold meter with her head on one side. She tapped it with her finger.
+
+*Yours is broken* said Ottie.
+
+*Yes.*
+
+*So you don't know how many you've had.*
+
+*No* he said. *I never have.*
+
+*That's what everybody's like now* she told him. She said it as though it were good news. *It's nice. You just sort of have them.* She'd taken hold of two of his fingers. *You're awfully out of breath mister. You'd better get over here and help.*
+
+## Together:
+
+You had to turn them at the same time. It took all three of them to lean on the lever and it wouldn't budge. He had no idea how to push. *With your legs!* said Bea. *Haven't you ever pushed anything?* and he said *no!* and there was a screech and about a pound of rust fell down on their heads.
+
+Then it went over.
+
+There was a sort of a cough down in the pipe. It was as if something very big had been holding its breath. The hair on all three of them that had been pointing at the wall for as long as anybody'd been alive stopped. It hung there. Then it lifted up very softly and blew the other way.
+
+It blew in like spring. I can't say it any better than that. It was four times as much as anybody in Kettle had ever felt. It went by them and down under the street and in the square the ribbons on the bank gave a twitch. They rose up. They stood *straight out.*
+
+They could hear it from there. It was nine hundred people breathing in.
+
+Mr. Pell was sitting on the floor with his legs stuck out in front of him. His slippers had fallen off. He had his face turned up and it was blowing in his hair.
+
+*It smells like my trees* he said.
+
+*What trees?* said Ottie.
+
+---
+
+[Back to The First of the Month](air-10-the-first-of-the-month.md)
+
+[The front of the book](README.md)
+
+[On to Wind Chimes](air-12-the-wind-chimes.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-12-the-wind-chimes.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-air-bill/air-12-the-wind-chimes.md
+================================================================================
+
+# Wind Chimes
+
+**Emotional energy:** Nine hundred little brass disks with nothing to count. A boy who won't stop laughing.
+
+*From [The Air Bill](README.md)*
+
+There were some who wanted him put in the Low Room.
+
+It was talked about. They had it out in the gym for three nights running and anybody who wanted to could get up. The baker did. He stood there and told about his mother and how long it took. He said it right to Mr. Pell's face and Mr. Pell stood there and heard it. He hadn't got a hat to hold. When the baker was through he asked for her name and he said it back and he couldn't go on. *I had it on a list* he said. *I remember the number.*
+
+*What do you want done with him?* they asked the baker.
+
+He thought about it for a good while. He had flour in his eyebrows. *I want that door taken off* he said at last. *I want it off of its hinges. I don't want there to* be *a room.* He looked down at his hands. *And I could use somebody on the early shift. He can start by learning to sweep.*
+
+So they took off the door. It's a table now. It's in the laundry.
+
+## Who runs it:
+
+Everybody does. It belongs to the town and they've each got one share and you can't sell it. It turned out that the company didn't cost so very much to run after all if you left out the pads and the wardens and the pamphlets and the hedge. It takes about eleven people. They get paid out of the same pot that does the street lamps. There's a girl of ten on the board and she's the one who gets to ask the questions.
+
+Bea goes in every day. She's supposed to be retired. She was asked about it at one of those meetings. There was a woman who stood up and said *you knew for thirty-nine years* and her voice shook. *Yes* said Bea. She didn't say anything about the foreman or the cough. She just stood there. It was so quiet that you could hear the ribbons. Then the woman said *I'd have done the same* and sat down with a thump and started to cry.
+
+They named Valve Nine after her. She was mortified. She's put up a sign on it that says *LEAVE THIS BE* and under that in smaller letters it says *(open).*
+
+Halloran turned in his belt. They hung the gun on a hook in the school with a card under it like you'd do with a harpoon. He's the bass. When he hits the bottom one in the big lock then Mrs. Amory takes hold of the rail and shuts her eyes.
+
+## Trees:
+
+He'd opened up the hedge himself. He did it with a pair of scissors since he hadn't any idea what you're supposed to use.
+
+There were people who wouldn't go in. They stood there in the doorway of that long glass room with their hands over their mouths. An old man went up to the orange one and put his forehead against it. The children wanted to know what it was for. *It isn't for anything* Mr. Pell told them. *Well. It is. It makes it. It just makes it all day long and gives it away.* He looked so embarrassed. *I should have. I don't know why I didn't see it. I was sitting right there.*
+
+You can grow a fig from a stick. Did you know that? You cut off a piece and put it in a bucket. There's one now on every corner in Kettle and there are oaks at the school about as high as your knee. It'll take a hundred years or so before they don't need the Plant. They've got it on the calendar.
+
+He isn't much good at sweeping. He's rather good with the trees. People stop and talk to him while he's got his hands in the dirt and they'll ask him what that one's called. One morning a fellow going by with a ladder said *morning Corwin* and he'd gone all the way around the corner before he heard somebody blowing his nose.
+
+## The last invoice:
+
+Nobody knew what to do with the meters. There were nine hundred and twelve of them in a barrel. You couldn't melt them because of the glass. It was Lina who thought of it. She drilled a hole in each and strung them up on fishing line and they hung them all up and down Fourth from one side to the other.
+
+It's always a little breezy now. They knock together. It's a lovely sound. If you close your eyes then you'd think that it was rain and nobody there's ever heard rain and they all say so.
+
+They don't tick. They've got nothing to listen to but the wind.
+
+His name's Tomas. He's nearly two. He goes everywhere at a dead run with his arms stuck out and he falls down about every nine feet and gets up again roaring. He laughs at everything. He'll laugh at a spoon. You can hear him from one end of the town to the other.
+
+She's got it framed over the crib with that cloud on it. *One (1) breath (first).* He'd wanted to know what it was so she told him.
+
+*It's the day that you were born* she said. *You showed up and you took a great big breath. And everybody in the room was so happy.* She had to stop for a second. *And there was a man there and he wrote it down.*
+
+*Why?* said Tomas.
+
+It's his new word.
+
+She opened up her mouth. She looked at the paper and she looked at him. He had jam on him. The window was open and there was that sound out there like rain.
+
+And do you know that for the life of her she couldn't think of the reason.
+
+---
+
+[Back to Valve Nine](air-11-valve-nine.md)
 
 [The front of the book](README.md)
 

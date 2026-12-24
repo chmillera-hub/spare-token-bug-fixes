@@ -34,7 +34,7 @@ If you've got one of those then you could try something the next time that he an
 
 Try making *him* laugh. Hardly anybody ever does because they figure that he's got his own supply. It doesn't have to be any good. I believe that it'd be like cooking for a chef.
 
-It might help him to see you sit with him on a night when he's got nothing. If he goes quiet at a table then somebody'll always say *what's the matter with you tonight?* and he'll put the colander back on. You could be the one who shoves over and says *you can be boring. I've got us covered.* He might not know what to do with his hands.
+It might help him to see you sit with him on a night when he's got nothing. If he goes quiet at a table then somebody'll always say *what's the matter with you tonight?* and he'll put the colander back on. You could be the one who shoves over and says *you can be boring. I've got it covered.* He might not know what to do with his hands.
 
 If you've got a kid who's the clown in the class then before somebody writes that he's a disruption I'd want to know what it's like at his house around suppertime. He could just be a funny kid. He might be a small fireman.
 
