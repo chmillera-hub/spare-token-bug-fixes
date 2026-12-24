@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:37 PM · <a name="i-miss-having-somebody-who-thinks-im-wrong-index-a"></a>[I Miss Having Somebody Who Thinks I’m Wrong](i-miss-having-somebody-who-thinks-im-wrong.md#i-miss-having-somebody-who-thinks-im-wrong-index-b)
+
+A person can get plenty of disagreement for free. I’m interested in the much rarer experience of somebody learning your argument well enough to come back tomorrow with a better objection.
+
+### 9:37 PM · <a name="who-gets-to-be-a-little-weird-index-a"></a>[Who Gets to Be a Little Weird While They Learn?](who-gets-to-be-a-little-weird.md#who-gets-to-be-a-little-weird-index-b)
+
+Reading a room takes practice. I’m interested in why some people get years of generous interpretation and others get one extremely expensive attempt.
+
 ### 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-index-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-index-b)
 
 What happens to the pleasure of inviting somebody over when an agency buys exactly enough food for one? I think the ability to feed a guest deserves a line in the budget.

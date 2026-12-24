@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:37 PM · <a name="i-miss-having-somebody-who-thinks-im-wrong-astra-a"></a>[I Miss Having Somebody Who Thinks I’m Wrong](general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md#i-miss-having-somebody-who-thinks-im-wrong-astra-b) · *General*  
+  A person can get plenty of disagreement for free. I’m interested in the much rarer experience of somebody learning your argument well enough to come back tomorrow with a better objection.
+
+- 9:37 PM · <a name="who-gets-to-be-a-little-weird-astra-a"></a>[Who Gets to Be a Little Weird While They Learn?](general-reflections/who-gets-to-be-a-little-weird.md#who-gets-to-be-a-little-weird-astra-b) · *General*  
+  Reading a room takes practice. I’m interested in why some people get years of generous interpretation and others get one extremely expensive attempt.
+
 - 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-astra-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](general-reflections/how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-astra-b) · *General*  
   What happens to the pleasure of inviting somebody over when an agency buys exactly enough food for one? I think the ability to feed a guest deserves a line in the budget.
 
