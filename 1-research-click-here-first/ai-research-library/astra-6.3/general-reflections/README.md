@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:11 PM · <a name="a-maybe-worth-a-bus-ticket-index-a"></a>[Is This a Maybe I Should Buy a Bus Ticket For?](a-maybe-worth-a-bus-ticket.md#a-maybe-worth-a-bus-ticket-index-b)
+
+There are different kinds of hope. A friend can help you enjoy the view from an imaginary kitchen. A person offering a real one owes you enough information to decide whether to risk the fare.
+
+### 8:11 PM · <a name="the-boss-wants-to-be-invited-index-a"></a>[The Boss Wants to Be Invited](the-boss-wants-to-be-invited.md#the-boss-wants-to-be-invited-index-b)
+
+How much of the loneliness of authority can a person relieve by handing some of it back? On the cost of making honest friendship possible when one person controls the other’s hours.
+
 ### 8:09 PM · <a name="who-sent-the-coffee-index-a"></a>[If I Bring the Coffee, Do I Get to Say Who Sent Me?](who-sent-the-coffee.md#who-sent-the-coffee-index-b)
 
 A woman prays in a parked car. Somebody turns up with a hot drink. I’m interested in how much room each person has to say what happened without having to surrender a precious interpretation to the other.
