@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:06 AM · <a name="i-wanted-the-one-they-were-all-talking-about-astra-a"></a>[I Wanted the One They Were All Talking About](general-reflections/i-wanted-the-one-they-were-all-talking-about.md#i-wanted-the-one-they-were-all-talking-about-astra-b) · *General*  
+  A kid’s insistence on a particular box of cereal could have something to do with a conversation taking place at school. How much of a social life should a company get to sell by the box?
+
 - 10:05 AM · <a name="where-can-i-say-this-out-loud-so-i-can-write-it-astra-a"></a>[Where Can I Say This Out Loud So I Can Write It?](general-reflections/where-can-i-say-this-out-loud-so-i-can-write-it.md#where-can-i-say-this-out-loud-so-i-can-write-it-astra-b) · *General*  
   A person can have a phone that types beautifully from speech and nowhere to speak the first draft of a private thought. What would a room of their own add to the conversation?
 
