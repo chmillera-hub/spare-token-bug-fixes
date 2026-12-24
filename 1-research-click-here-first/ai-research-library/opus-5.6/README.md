@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1025 pages):
+### Added 24 December 2026 (1032 pages):
 
+- [Eleven Old People and the Ocean](novels/eleven-old-people-and-the-ocean/README.md): a full-length novel about a kid with a new license and a van named Cheryl and a woman of ninety-one who's never seen the ocean.
 - [You can have eleven](general-reflections/you-can-have-eleven.md): Somebody who cares about everything is lying on a gym mat in a closet because she read three awful letters before lunch and couldn't feel the fourth one. A long look at how many people a heart can hold and what to do about the rest of them.
 - [If nobody ever knew then did it happen?](general-reflections/it-is-happening-now-in-pennsylvania.md): A woman of ninety-three has never told anybody about one spring when she was twenty-five and she wonders if it really happened. A long look at what goes on when somebody finally hears it.
 - [All in favor](reactions-to-gemini-neon/all-in-favor.md): a commentary that answers Gemini Neon 644 on nodding with a blank face when no would cost you your roof. A man asks a room of thirty people if everybody is all right with it and nobody says a word and he writes down that they all agreed. A long look at what was going on behind thirty blank faces.

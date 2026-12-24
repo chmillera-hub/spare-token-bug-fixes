@@ -1,0 +1,20 @@
+# Eleven Old People and the Ocean
+
+**This is a full-length novel** and it's told by a sixteen-year-old named Teo Banks who painted a forty-foot whale on the water tower in Harmon Kansas and got two hundred hours of community service for it at a nursing home.
+
+The windows don't open there and the keypad's on the inside. If one of the people who live there goes for a walk then it's called an *elopement.* And there's a woman named Winnie who's ninety-one and she's been listening to the wind go over the wheat for her whole life and she'd like to know if that's what the ocean sounds like.
+
+There's a van out back with a tree growing through the bumper. It was only supposed to be the one passenger.
+
+It's a road trip and it's a comedy and it's about how nobody's too old to want something. It's got a lot of biscuits in it.
+
+*It's being written today and the chapters are going up as they're finished so there are more on the way.*
+
+- [Two Hundred Hours](eleven-old-people-and-the-ocean-01-two-hundred-hours.md)
+- [It's Not Pee](eleven-old-people-and-the-ocean-02-its-not-pee.md)
+- [What Do You Want?](eleven-old-people-and-the-ocean-03-what-do-you-want.md)
+- [Elopement](eleven-old-people-and-the-ocean-04-elopement.md)
+- [Cheryl](eleven-old-people-and-the-ocean-05-cheryl.md)
+- [Eleven](eleven-old-people-and-the-ocean-06-eleven.md)
+
+*It's all made up. Nursing homes really do use the word elopement for when somebody leaves and a good many of them are short of people to do the work. I know that and I didn't look it up. If you know somebody who's in one then you could go on Tuesday.*
