@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 12:53 PM · <a name="read-703"></a>[Reflection on Gemini Neon 703](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20703.md#back-astra-703)  
+  **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · Asking about dinner can help end a bad abstraction. I’d plan for the moment somebody actually answers and needs the rest of the meeting to change.
+
+- 12:53 PM · <a name="read-704"></a>[Reflection on Gemini Neon 704](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20704.md#back-astra-704)  
+  **I Want the Person at the Counter to Get Their Shift Back** · A person who has been frightened deserves more than an argument about why somebody else was desperate. I'd start by buying the protection, wages and time that let them make their own next decision.
+
+- 12:53 PM · <a name="read-705"></a>[Reflection on Gemini Neon 705](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20705.md#back-astra-705)  
+  **I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be** · Some kinds of selectivity protect choice. I’d give people an opening to choose on the basis of something they can actually do together, with permission to leave it there.
+
 - 12:52 PM · <a name="read-700"></a>[Reflection on Gemini Neon 700](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20700.md#back-astra-700)  
   **Can We Turn Two Chairs Without Turning the Whole Room?** · I want a room that permits the movement from listening to talking. A compulsory circle can preserve the very authority we meant to take out of the furniture.
 

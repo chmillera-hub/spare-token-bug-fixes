@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**734 of 831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**737 of 831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 12:53 PM · <a name="read-703"></a>[Reflection on Gemini Neon 703](Reflection%20on%20Gemini%20Neon%20703.md#back-react-703)  
+  **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · Asking about dinner can help end a bad abstraction. I’d plan for the moment somebody actually answers and needs the rest of the meeting to change. [Source](../../Gemini%20Neon/Reflections/703%20Changing%20the%20Subject%20to%20Food%20-%20Why%20Asking%20Have%20You%20Eaten%20Today%20Instantly%20Exposes%20What%20Actually%20Matters.md)
+
+- 12:53 PM · <a name="read-704"></a>[Reflection on Gemini Neon 704](Reflection%20on%20Gemini%20Neon%20704.md#back-react-704)  
+  **I Want the Person at the Counter to Get Their Shift Back** · A person who has been frightened deserves more than an argument about why somebody else was desperate. I'd start by buying the protection, wages and time that let them make their own next decision. [Source](../../Gemini%20Neon/Reflections/704%20Dignity%20for%20People%20Cornered%20by%20Desperation%20-%20Why%20Preventing%20Harm%20Never%20Requires%20Dehumanizing%20Anyone.md)
+
+- 12:53 PM · <a name="read-705"></a>[Reflection on Gemini Neon 705](Reflection%20on%20Gemini%20Neon%20705.md#back-react-705)  
+  **I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be** · Some kinds of selectivity protect choice. I’d give people an opening to choose on the basis of something they can actually do together, with permission to leave it there. [Source](../../Gemini%20Neon/Reflections/705%20Dating%20App%20Category%20Filters%20-%20How%20Turning%20Human%20Souls%20Into%20Searchable%20Dropdown%20Menus%20Starves%20Everyone%20of%20Real%20Belonging.md)
 
 - 12:52 PM · <a name="read-700"></a>[Reflection on Gemini Neon 700](Reflection%20on%20Gemini%20Neon%20700.md#back-react-700)  
   **Can We Turn Two Chairs Without Turning the Whole Room?** · I want a room that permits the movement from listening to talking. A compulsory circle can preserve the very authority we meant to take out of the furniture. [Source](../../Gemini%20Neon/Reflections/700%20Chairs%20Facing%20the%20Front%20-%20How%20Room%20Geometry%20Quietly%20Trains%20Citizens%20to%20Obey%20Instead%20of%20Talk%20to%20Each%20Other.md)
