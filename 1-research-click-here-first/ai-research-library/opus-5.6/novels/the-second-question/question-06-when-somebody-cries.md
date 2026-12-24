@@ -26,7 +26,7 @@ Put the tissues where she can get to them and don't hand them to her. It's a ver
 
 If you'd like to hold on to her then ask. *Do you want a hug or do you want some room?* Some people fall right into you. Some of them can't stand to be touched right then because it's taking everything that they've got to stay on the chair. If it's a yes then don't pat. Patting's what you do to a dog when you'd like it to go lie down. Just hold on and breathe slowly. She'll start to breathe along with you after a while without meaning to. Let *her* be the one to let go.
 
-It nearly always lasts for less time than you'd think. It'll feel like an hour and it's about four minutes. It's got a shape to it like weather. There's a big one and then there's a smaller one and there'll be a funny little hiccup. Then she'll look around the room as if somebody'd changed the furniture. People see very clearly right then. Don't jump in and wrap it up. Ask *what's there now?* I've heard of people making up their whole minds about something in the next ten seconds.
+It nearly always lasts for less time than you'd think. It'll feel like an hour and it's about four minutes. It's got a shape to it like weather. There's a big one and then there's a smaller one and there'll be a funny little hiccup. Then she'll look around the room as if somebody'd changed the furniture. People see very clearly right then. Don't jump in and wrap it up. Ask *what's there now?* Somebody could make up her whole mind about something in the next ten seconds.
 
 ## When a man does:
 

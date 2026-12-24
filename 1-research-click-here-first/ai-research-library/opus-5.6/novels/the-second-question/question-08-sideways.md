@@ -38,7 +38,7 @@ And they'll do it from the bathtub. *Is Grandpa going to die?* They always ask w
 
 ## In writing:
 
-There are folks who can't say it and can put it on paper. If somebody leaves you a note then for heaven's sake don't walk in waving it and say *this needs to be discussed.* Write one back. I've heard of a father and a daughter who went through the entire divorce in a spiral notebook that they'd leave under each other's pillow. They never said a word about it out loud. She's got it in a fireproof box.
+There are folks who can't say it and can put it on paper. If somebody leaves you a note then for heaven's sake don't walk in waving it and say *this needs to be discussed.* Write one back. A father and a daughter could get through an entire divorce in a spiral notebook that they leave under each other's pillow and never say a word about it out loud. I'd expect that she'd keep that notebook in a fireproof box.
 
 People who don't use speech will use a board or a phone or their hands. Slow down and wait for it. Don't finish the word for them. It's the same seven seconds and it might be seventy.
 

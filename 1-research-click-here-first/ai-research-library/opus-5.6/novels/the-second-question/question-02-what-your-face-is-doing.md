@@ -22,7 +22,7 @@ I'd love to be able to tell you to hold your face a certain way and I can't sinc
 
 So the trick isn't in the face. The trick's to get interested. Try wondering *what was that like?* and mean it as though you'd never heard of a divorce before. You haven't heard of this one. Hers had a dog in it. If you can get yourself to want to know what happened next in the way that you would in a movie then everything above your neck will do what it ought to without being told.
 
-People can take nearly anything on another person's face as long as it's *so.* If you tear up then let it. If your jaw goes tight because of what he did to her then let her see that. She may have never seen anybody get angry on her behalf before and I've heard of people who said that it was a stranger's scowl that first made them think *oh. That wasn't all right was it?* It's only when somebody's covering up what's there with something nicer that she'll start to feel crazy.
+People can take nearly anything on another person's face as long as it's *so.* If you tear up then let it. If your jaw goes tight because of what he did to her then let her see that. She may have never seen anybody get angry on her behalf before and sometimes it's a stranger's scowl that first makes a person think *oh. That wasn't all right was it?* It's only when somebody's covering up what's there with something nicer that she'll start to feel crazy.
 
 And if your face isn't one that shows much then say it out loud. There are people whose faces don't move when they're feeling a great deal and some of them have been told for their whole lives that they look bored. *I know that I don't look like it but I'm listening to every word of this.* It takes four seconds. She'll believe you.
 

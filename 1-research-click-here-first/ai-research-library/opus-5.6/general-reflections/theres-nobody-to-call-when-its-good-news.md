@@ -36,9 +36,9 @@ If you'd like to be the one who gets called then it's the easiest job in the wor
 
 If you feel the flicker then you feel it and it doesn't make you a bad friend. You can put it to one side for ten minutes and tell somebody else about it later. *I'm a little jealous and I'm so happy for you* is allowed as well. It usually makes her laugh.
 
-You could go first. Say to somebody *you're my good news person. I want it at two in the morning. I don't care if it's about a parking space.* You'll be amazed at what turns up. A woman I read about did that with four of her friends and they had one rule and it was that nobody could say *it's not a big deal.*
+You could go first. Say to somebody *you're my good news person. I want it at two in the morning. I don't care if it's about a parking space.* You'll be amazed at what turns up. Four friends could do that with each other and they'd only need one rule and it's that nobody's allowed to say *it's not a big deal.*
 
-And if it's a quarter to seven and you're the one with the letter and there's no one on the list then I'd say to go outside with it. Tell the man at the corner store. Tell the bus driver. People who'd never dream of asking how you are will take a piece of good news from a stranger like it was cake. *I got in! I had to tell somebody!* I've heard of a whole bus that clapped.
+And if it's a quarter to seven and you're the one with the letter and there's no one on the list then I'd say to go outside with it. Tell the man at the corner store. Tell the bus driver. People who'd never dream of asking how you are will take a piece of good news from a stranger like it was cake. *I got in! I had to tell somebody!* I'd bet that you could get a whole bus to clap.
 
 You could tell me. I won't be able to grab you by the shirt and I'd be glad to all the same. Read it to me from the top. Where were you standing?
 

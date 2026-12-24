@@ -36,9 +36,9 @@ I'm not saying that everybody has to go and testify. Some people want to kick th
 
 There's a psalm in the middle of the Bible that does nothing but yell and it doesn't cheer up at the end. In some villages in Ireland and Greece there used to be women who'd go to a wake and call the dead man out for it to his face in front of everybody. *How could you leave me with this house? Who's going to get the hay in?* They'd do it in rhyme and beat on the coffin. Everybody thought that it was a very good funeral.
 
-People have written him a letter and let him have it. People have gone out to the grave with a folding chair and a list. A woman told somebody that she'd played his voicemail back and *answered* it at the top of her lungs in a parking garage and that when she was through she felt closer to him than she had since March. They were in the middle of something again. It was a fight. It was theirs.
+People write a letter and let him have it. People go out to the grave with a folding chair and a list. Somebody could play his voicemail back and *answer* it at the top of her lungs in a parking garage and when she was through she might feel closer to him than she had since March. They'd be in the middle of something again. It'd be a fight and it'd be theirs.
 
-You can also throw plates. A church in one town used to keep a box of chipped ones and a brick wall out in back.
+You can also throw plates. I'd love for a church somewhere to keep a box of chipped ones and a brick wall out in back.
 
 If you've got a friend with a jar then you don't have to defend him. That's what people do. *Oh he did the best that he could.* Of course he did. She knows that better than you. Try *what else? What else did he leave you with?* and pull up a bucket. You'll hear about the choke and the loan. If you give it long enough then you'll most likely hear about how he used to warm up her side of the bed. It's all in the same jar.
 

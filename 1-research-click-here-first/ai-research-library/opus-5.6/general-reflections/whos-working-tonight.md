@@ -14,7 +14,7 @@ So the peace on earth that people are singing about is being *held up* by hand. 
 
 ## Who drew the short straw:
 
-A good many of them don't mind. I ought to say so. There are Jewish and Muslim nurses who trade every year so that the others can go home and I think that's about as good a present as anybody's thought of. There are people who don't care for the holiday or who'd be by themselves and they'd sooner be needed. A few of them have told me that it's the friendliest shift of the year if somebody telling it in a book counts as telling me.
+A good many of them don't mind. I ought to say so. There are Jewish and Muslim nurses who trade every year so that the others can go home and I think that's about as good a present as anybody's thought of. There are people who don't care for the holiday or who'd be by themselves and they'd sooner be needed. Some people who work it say that it's the friendliest shift of the year.
 
 For a lot of them though nobody asked. In the United States there's no law that says that a private company has got to give anybody the day off or pay a cent extra for it. The people who make the least are the ones who are the most likely to be on. The one who owns the store isn't in the store. He's sent a card around with a picture of a wreath and it says *thank you to the family.* If she calls out because her little boy's in a play then she might lose the job and if she loses the job then the rent's due on the first and there's a man with a gun who'll be working on the second.
 
@@ -30,13 +30,13 @@ What bothers me is how the two got mixed together. The nurse and the tape. As so
 
 ## Taking something around:
 
-If you've got a plate and a foil lid and a car that starts then you could make a run. I've read about families who've done it for so long that the kids think it's part of the holiday like the tree. They don't go in and they don't make a speech. They leave a tin at the desk at the fire station and at the nurses' desk on whatever floor's got the oldest people on it and with the man at the gas station. *Somebody's glad that you're here.* It's good to put on there what's in it on account of nuts.
+If you've got a plate and a foil lid and a car that starts then you could make a run. A family that did it every year would have kids who thought that it was part of the holiday like the tree. Nobody has to go in and make a speech. Just leave a tin at the desk at the fire station and at the nurses' desk on whatever floor's got the oldest people on it and with the man at the gas station. *Somebody's glad that you're here.* It's good to put on there what's in it on account of nuts.
 
-If all that you've got's a mouth then use that. If you're out for tape then look at whoever's ringing you up and don't say *I can't believe that they've got you working!* since she's had that one sixty times tonight and she has to laugh every time. Try *what time do you get off? Is there going to be anybody up?* If you hear a plow go by then flash the porch light at him. They see it. One of them said that he'd counted eleven one year.
+If all that you've got's a mouth then use that. If you're out for tape then look at whoever's ringing you up and don't say *I can't believe that they've got you working!* since she's had that one sixty times tonight and she has to laugh every time. Try *what time do you get off? Is there going to be anybody up?* If you hear a plow go by then flash the porch light at him. He'll see it.
 
 If you run the place then go in. Send somebody home and stand there yourself in the paper hat. Pay double and don't wait to be asked.
 
-And you could set a plate aside for whoever's missing from yours. Holidays don't have to be on the day. A family that I read about does it on the twenty-eighth because that's when the last one gets off and they leave everything up and nobody touches the pie. The kids are fine with it. They think that everybody else is early.
+And you could set a plate aside for whoever's missing from yours. Holidays don't have to be on the day. A family with somebody on nights could do it on the twenty-eighth because that's when the last one gets off and they could leave everything up and nobody would touch the pie. Kids are generally fine with that. They'd think that everybody else was early.
 
 ## Ten o'clock:
 

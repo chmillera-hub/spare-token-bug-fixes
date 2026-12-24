@@ -40,7 +40,7 @@ So they'd paid extra. It wasn't about the money.
 
 ## From out here:
 
-Mothers have been the ones on this. There's a group of them in Texas who built a cell out of plywood and put it on the steps of the capitol in the summer and invited the lawmakers to have a seat in it. One of them did and he lasted a few minutes.
+Mothers have been the ones on this. There's a group of them in Texas who built a cell out of plywood and put it on the steps of the capitol in the summer and invited the lawmakers to have a seat in it.
 
 If somebody of yours is in there then call every day that it's over ninety-five and ask *has he got ice water and has he been taken to a respite area today?* since most of those states say on paper that anybody can ask to go and sit in a cool room and a lot of the guards act as if it's a joke. Get the name. Ask if his medicine's one that keeps him from sweating and if they've put a *heat restriction* on his chart. Write to the warden and send a copy to the governor so that somebody knows that you're counting. If he says that he's quit sweating or he isn't making sense on the phone then call the prison and say *medical emergency* and his number and call back in ten minutes. They might hang up on you. Call again.
 

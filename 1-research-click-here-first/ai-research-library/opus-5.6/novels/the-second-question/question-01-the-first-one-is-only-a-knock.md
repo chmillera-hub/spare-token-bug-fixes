@@ -16,17 +16,17 @@ It can be very short. *Are you really?* does it. So does *no how are you* said a
 
 It works better if there's something in it that shows that you were paying attention. *You've been quiet since Tuesday.* That isn't even a question and it'll open more doors than any question will. It tells her that she was *seen* on Tuesday when she thought that she'd gotten away with it. *You said that your dad was having some tests.* She'd mentioned it eleven days ago in the middle of something else and nobody'd picked it up.
 
-You can skip the first one altogether. I know people who do. They'll sit down next to somebody and say *what's been on your mind this week?* and there isn't any weather in it. Some folks will look at them as if they'd walked in with no pants on. Others look as though somebody'd finally turned on a light.
+You can skip the first one altogether. Some people do. They'll sit down next to somebody and say *what's been on your mind this week?* and there isn't any weather in it. Some folks will look at them as if they'd walked in with no pants on. Others look as though somebody'd finally turned on a light.
 
 ## Why hardly anybody asks it:
 
-People have told me why they don't and it's nearly always one of three reasons.
+When people say why they don't it's nearly always one of three reasons.
 
 One is that they're afraid of making it worse. They think that if they bring up the brother who died then they'll be reminding her. She hasn't forgotten. She was thinking about him when she put the milk back. All that you'd be reminding her of is that somebody else knows.
 
 Another is that they don't know what they'd do with the answer. *What if she starts to cry? What if it's something that I can't fix?* I'll get to that because it's most of the book. For now I'd only say that you aren't being asked to fix it. She's had it for four months without you. She knows that you haven't got a cure in your coat.
 
-And the last is time. They've got nine minutes. That's a real one because somebody's boss and somebody's bus have a hold of them and I'd never call a person cold for having to go. But it can be *said.* *I've got nine minutes and I'd like to spend them on you.* I've known people to get told more in nine plain minutes than in a whole Thanksgiving.
+And the last is time. They've got nine minutes. That's a real one because somebody's boss and somebody's bus have a hold of them and I'd never call a person cold for having to go. But it can be *said.* *I've got nine minutes and I'd like to spend them on you.* A person can get told more in nine plain minutes than in a whole Thanksgiving.
 
 ## What you're in for:
 

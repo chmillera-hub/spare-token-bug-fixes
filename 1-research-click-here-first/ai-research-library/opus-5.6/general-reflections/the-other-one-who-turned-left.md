@@ -46,7 +46,7 @@ I'd quit chasing her off. She doesn't mean any harm. You could ask her in.
 
 Some of it can't be gotten. The baby can't. The knee can't. Then she's the one who you grieve with. You could light a candle for that one the same as you'd do for anybody. *I'd have liked to have been you.* Somebody might say that it's silly to cry over a person who never was and I'd say that she's been with you for thirty years which is longer than most.
 
-You could tell a friend about her. It's a wonderful thing to be told. *Who are you when you turned left?* Every one of them's got one. That quiet man from accounting was going to be a priest. There was a woman of eighty-eight who'd tell anybody who asked that she'd turned down a trapeze artist and you should've seen the look on her face. It wasn't sad at all. She'd been keeping him in feed for sixty-six years.
+You could tell a friend about her. It's a wonderful thing to be told. *Who are you when you turned left?* Every one of them's got one. That quiet man from accounting was going to be a priest. I like to picture a woman of eighty-eight who'll tell anybody who asks that she once turned down a trapeze artist and there isn't anything sad in how she says it. She's kept him up there swinging for sixty-six years.
 
 And when you go back to the plate and the trash and the Tuesday then look around a minute before you scrape it. There's a drawing on the refrigerator. That's what's *here.* It's the only one of all of those lives where anybody ever really made you a drawing.
 

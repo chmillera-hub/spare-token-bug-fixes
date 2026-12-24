@@ -34,7 +34,7 @@ You can say back what you heard. It doesn't have to be fancy. *So he just didn't
 
 You can ask what the worst part is. It's nearly always a surprise. You'd have thought that it was the diagnosis and it's that he laughed.
 
-You can say *of course you did.* It's four small words and I've seen it do more than a year of something expensive. *I threw his guitar out of the window. Of course you did.*
+You can say *of course you did.* It's four small words and I'd guess that it can do more than a year of something expensive. *I threw his guitar out of the window. Of course you did.*
 
 And you can say *I don't know what to say.* It's allowed. If it's true then it's one of the best ones. She'll nod. She doesn't know what to say either. Now there are two of you who don't.
 

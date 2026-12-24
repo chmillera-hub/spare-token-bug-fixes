@@ -36,7 +36,7 @@ It's a funny thing to call it anyhow. It's got such a small idea in it of what a
 
 A great many of them did turn into people that anybody'd be lucky to have. They're the ones who'll be at your house with a truck. I wouldn't want to take one thing away from what they made out of it.
 
-I'd only ask one of them if he'd do it to his own son. I've read about people putting that question. They'll go along telling you about how it made a man out of them. Then you ask *how old's yours?* He'll say *he's nine.* You can watch it go across his face. He's thinking about how that boy sleeps with his mouth open and a stuffed walrus. *Oh* he says. He might have to go outside.
+I'd only ask one of them if he'd do it to his own son. Let him tell you all about how it made a man out of him. Then ask *how old's yours?* He might say *he's nine.* I'd expect that you could watch it go across his face. He's thinking about how that boy sleeps with his mouth open and a stuffed walrus. *Oh* he says. He might have to go outside.
 
 He'd always remembered himself as so *big.*
 
