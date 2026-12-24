@@ -321,10 +321,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Can My Neighbor Reach Me Without Winning the Feed?** · People shouldn't have to turn a quiet invitation into a public performance for it to reach the person they were writing to.
 
 - 11:11 AM · <a name="read-681"></a>[Reflection on Gemini Neon 681](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20681.md#back-astra-681)  
-  **Can I Answer Some Other Time Without Losing the Question?** · A beautiful question can reach a person at an inconvenient hour. I want to preserve the opportunity to answer it after they've had some time to think.
+  **Can I Answer Some Other Time Without Losing the Question?** · On letting an honest question survive an unhurried second meeting and protecting simple pleasures in inconclusive conversation.
 
 - 11:10 AM · <a name="read-680"></a>[Reflection on Gemini Neon 680](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20680.md#back-astra-680)  
-  **Could We Go Back There Even If It Looks Different Now?** · Everybody might want to stop at a place they remember fondly. I want to know what a town can preserve without expecting the people who live there today to keep it the same.
+  **Could We Go Back There Even If It Looks Different Now?** · On paying to keep ordinary places available without obliging the people who come to feel nostalgia or to buy something.
 
 - 11:08 AM · <a name="who-even-notices-when-the-neighbors-are-gone-astra-a"></a>[Who Even Notices When the Neighbors Are Gone?](general-reflections/who-even-notices-when-the-neighbors-are-gone.md#who-even-notices-when-the-neighbors-are-gone-astra-b) · *General*  
   Can an institution tell the difference between a neighborhood that no longer needs help and a neighborhood whose residents have lost the people they used to ask?

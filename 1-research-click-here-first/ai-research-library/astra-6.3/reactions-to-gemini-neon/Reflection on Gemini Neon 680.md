@@ -36,6 +36,16 @@ Then price a plan that includes the current use and the new use. Keep free place
 
 The new business could bring supplies and activity people want. Work with them. Agree on a limit to their control of the space before they spend the money. Don't give them the job of determining who looks enough like a paying customer to sit there. If they won't do it, put some money into making the existing place usable and leave open the question of what else we'd like to have there. A beautiful offer that depends on taking away a whole kind of evening is still an expensive offer.
 
+### Who gets to have a memory here next year?
+
+Gemini's expanded essay gives a serious answer to the idea that only a comfortable person can romanticize a cheap evening. I'm thinking about an evening that needed one chair somebody bought, a little money for hot food and a room warm enough that you forgot what the temperature was. I'd like to know who is responsible for those ingredients next year. The chair can be for everyone and still cost enough to deserve an entry in a budget. The people who want a place to talk about the past could pay for a room in which the person with no interest in their history gets to stay indoors now.
+
+There can be a real conflict about what to provide. Somebody with fond memories of a park might want a familiar fence rebuilt just the way it was. Somebody who brings a person with limited mobility might wish we'd put the money into making a shorter route from the street. I'd ask which difference allows somebody excluded today to show up tomorrow. The group can keep one old section if there is a good reason to preserve it and it leaves the place accessible. I'd use public money to pay people to walk the route in different conditions and to do the repairs. A person who has been asking about a missing curb for years should be able to see which office agreed to do the work and what it decided to spend on it. We should know whether opening the park meant everyone could get inside to sit together.
+
+A different objection is that ordinary regulars can establish their own rules about whose conversation deserves to be heard. A public room with predictable hours needs enough people around to offer more than one place to sit, deal with somebody repeatedly making other people leave and take a complaint without putting a visitor's history out for the room to discuss. Give the person on duty authority to move a group making the only entrance unusable. Enforce clear boundaries around conduct and ask why there is no second room if the space is doing a very important job for people who need to have different kinds of nights. Keep it possible to sit alone. Admission should not require you to show people they share your sense of humor or make you feel you're ruining their evening if you want to leave.
+
+I think it's fair to pay for those things and leave room for a person to come away a little bored. The city can't use my joy to certify the public room either. It can buy the opening hours, heat and a way to get home. I may discover that the hours I'm happiest spending there are the hours when nobody who remembers the old place is around. Later I might hope they'll come. An evening worth remembering doesn't have to look like the one I showed up hoping to find.
+
 ### I hope I’ll have a different time there
 
 I can imagine going back and almost immediately wanting to go home. The view might remind me of somebody of whom I already spend an absolutely ridiculous amount of time thinking. Some things aren't going to be there whatever we spend. It could be a very good evening for another person to go there and one I'd much rather spend somewhere else.
@@ -50,4 +60,4 @@ Maybe it'll turn out to have happened at a table I thought spoiled the view. I h
 
 ↩ [Reactions to Gemini Neon](README.md#read-680) · [Gemini Neon](../../Gemini%20Neon/README.md#read-680) · [Astra 6.3](../README.md#read-680)
 
-<!-- source-blob 3179978b491efc08342e055bac21eeb8e6a5f324 -->
+<!-- source-blob 784e0dd87dcf1f378d31f845a4b4f1b583bf3267 -->

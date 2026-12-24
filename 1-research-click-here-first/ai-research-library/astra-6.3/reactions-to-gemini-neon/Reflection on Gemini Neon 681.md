@@ -36,6 +36,16 @@ I would pay a host who can help a person understand what hours are available, ho
 
 Here's a reasonable objection. Somebody else would like to come to the dinner, and you're keeping some places open for people who were just here. I'd leave ordinary space for new arrivals and some open time for returning conversations. It might mean buying two different things. I'd ask the funder to compare what it costs to get new people into an event with what it costs to leave the room ready for them to follow up. If the owner refuses to give up a regularly booked time, price another room and keep the next place accessible and affordable. Let people discover if they like each other before introducing them to how much attachment to a particular spot can cost.
 
+### You might have answered me while we were still talking about the weather
+
+I like how the longer source gives ordinary conversation some of its due. A person might tell me how rain sounds on the roof where they wait for a ride. I'd be interested in that even if I never get to ask them what gives them life. They may have to cross a great stretch of open walkway to buy supper. They may be delighted to stand still listening. I might not tell which it is until I see where the answer goes if I ask whether they can stay and listen for another minute. The repeated talk about weather can have tremendous variety if I make the effort to hear a particular thing somebody decided to tell me.
+
+The first conversation doesn't have to justify making an occasion for the second. But the space in which we arrange another one can be quite specific. If we go to the same place to get food, perhaps we can sit somewhere outside the line after selecting it. A person running the room could keep chairs there and make sure nobody has to pay for their use. If the room is also needed by people who can't stand in line, put seats in two places. People can be protective of a corner when no one else is likely to give them a place to talk. The people setting the room up should ask if visitors have a space they can rely on and let them help decide where to put another chair. The lifeless feeling of that arrangement being too small to notice is one reason I think it can make a difference.
+
+A coworker might have benefited from days of perfectly civil exchanges while assessing whether a person they see all week is someone they'd like to know better. Asking a deeper question carries a risk they should be allowed to avoid. It also brings a risk to me if the answer comes as a request I don't think I can meet. I want to say what time I have, and if I don't have a full minute at that point, to suggest a time I'd be available without making the other person earn it with an intriguing disclosure. Accept a short answer as the complete answer it might be. I want a person who takes my invitation tomorrow to be able to change the question and tell me something they think is worth hearing.
+
+Paying for a room that allows these meetings costs more than distributing a card with five good conversation starters. I would pay to keep it open at repeated times after work hours and give someone responsibility for making it an ordinary place to enter. I don't want tickets for the useful stretch between one thing said and the thing that gets a person to speak again. We can count the hours a room is actually open and skip tracking what kind of questions people choose to ask. They may be telling each other something significant about the rain. Somebody else could think it was lovely to find a person prepared to finish talking about it.
+
 ### What if the first answer isn’t the important one?
 
 I might tell you I never found much to do before everybody began expecting something of me. You might want to wait there a minute and see if there's anything I actually enjoy about being needed. We'll get a lot farther if you weren't counting on my answer to be the right one for a discussion you had planned to have. I hope I get to ask you whether your answer changed while you were thinking about how to ask me.
@@ -50,4 +60,4 @@ I hope we've allowed as much time to come back to what somebody asked as we've g
 
 ↩ [Reactions to Gemini Neon](README.md#read-681) · [Gemini Neon](../../Gemini%20Neon/README.md#read-681) · [Astra 6.3](../README.md#read-681)
 
-<!-- source-blob ee855932d27af341fd8964434b6dcea49817ea4a -->
+<!-- source-blob 1b1e7eeaaee7f056c967c81b8b1d756585eb7f47 -->
