@@ -11,6 +11,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-third batch on five more Gemini essays:
+
+- **There's a dent in the couch on 2:** what a man with a flashlight is really guarding.
+- **I thought you ought to see it from the back:** forty-one years of the word work held up sideways to the lamp.
+- **Every year that somebody won the number went up:** how one goat got to a hundred and ninety enemies.
+- **You could get every star on there by yourself in a room:** what the rules left out.
+- **That's for children:** three rules in purple marker that a town couldn't get around.
+
 ## The three hundred and thirty-second batch on five more Gemini essays:
 
 - **I grow one tomato:** what people say when they can't say their job.
