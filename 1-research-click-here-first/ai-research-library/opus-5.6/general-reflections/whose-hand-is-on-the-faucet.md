@@ -1,121 +1,57 @@
-# Whose hand is on the faucet
+# Whose hand is on the faucet?
 
-**Emotional energy:** *I've never told a man what to do in my life* says Mr. Colby.
+**Emotional energy:** A very polite conversation next to a well on a hot day. A smile that somebody has to put on before she can fill a bucket.
 
-It's so. You could ask anybody. He doesn't raise his voice. He'll take off his hat to you.
+## One well:
 
-He only owns the well.
+I'd like to try something with a town that I'm making up because it's easier to see in a small place. It's got about two hundred people in it and there's one well and one man owns it. He's a pleasant man. He's never hit anybody or raised his voice and he'll tell you that he'd never dream of telling another person what to do.
 
-## It's a little town and there's one well:
+All that he does is to sell water. If somebody's got a dollar then he can fill a bucket.
 
-I'd like to do this very small so that you can hold it in your hand.
+Now see how it goes. A man who makes chairs can't lift anything with his bad back and he's asked if he'd help dig a cellar. He says no since it'd hurt him. *That's your right* the owner says and he means it. *It's a free town.* The chair maker gets to about four in the afternoon. It's ninety-six degrees and he's got a little boy. By five he's down in the cellar with a shovel. If anybody asked him whether he'd been *made* to then he'd have to say that he hadn't.
 
-There are a hundred people. It's dry out there. There's one place where the water comes up and it always has. It was there before anybody. The old people used to say that it belonged to the snake.
+The preacher used to have a sermon about greed. He's got a different one now. There's a girl who's nineteen and the owner's told her that she's awfully pretty and that he could just let her fill that bucket for nothing. She looks at the bucket. If you asked that whole town then they'd tell you that he never laid a hand on anybody who didn't agree to it.
 
-And one day Mr. Colby comes back from the county seat and he's got a paper. He puts a fence around it. He's very nice about it. He puts in a good pump. He puts up a sign and the lettering's lovely. *WATER. 5 CENTS.*
+## What he's really got:
 
-He never touched a soul. Nobody can say that he did. You're as free as a bird! You could walk right out of that town tomorrow. It's forty miles and there's nothing out there but rocks.
+He's got a town full of people who do what he wants and there isn't one bruise in it. If he'd gone around with a whip then somebody would've stood up to him by the second week. There isn't anybody to stand up to here. He's sitting in the shade.
 
-Now what's he got?
+That's the thing that I'd want people to be able to see because it's what's so difficult about it. A threat's usually got words in it. *Do this or I'll hurt you.* He never says the second half and he doesn't have to because *thirst* says it for him. He can go to church feeling just fine since all that he did was not give something away.
 
-He's got the well. That's what everybody'd say. *He owns the well.*
+There's somebody I left out though. If the chair maker had walked up to that well and put his bucket down in it without a dollar then what would've happened? The owner's sixty-eight. He's not going to wrestle him. He'd send for the sheriff. So a hundred yards down the road there's a man with a gun and he's never once had to walk over and everybody knows that he's there. The whole polite town's hanging from him by a string.
 
-You look a little closer. You've got to drink. You've got about three days. So who's he got?
+## Make it bigger:
 
-## Watch how it goes:
+You can make that town as large as you like and nothing in it changes except that it gets tougher to see the well.
 
-It's a Monday. There's a fella named Ortiz and he makes a very pretty chair. He'd sooner make chairs than eat. But Mr. Colby hasn't got any use for a chair. He needs somebody to dig.
+Call the water *rent.* A person who's got to have a place to sleep will say yes to a great many things by about the twentieth of the month. She'll laugh when her boss tells that joke. She'll work on the day of her son's play. She'll stay with somebody who frightens her. If you asked her then she'd tell you that she *chose* to and it'll be on paper that she did. Call it insurance and there's a man who hates his job so much that he's sick in the car every morning and he can't quit since his daughter's got leukemia. Everybody'll say how loyal he is.
 
-*I don't dig* says Ortiz. *I've got a bad back. I make chairs.*
+There've been doctors and landlords who've said it right out loud to women who were behind. *We could work something out.* Officials call it *sex for rent* and one of the cases had a man in it who'd done that to dozens of them over many years. When they brought him up on it some folks said that nobody had forced them.
 
-*That's your right* says Mr. Colby. *I'd never tell a man what to do.*
+So whenever I hear that two people made a free agreement I've gotten into the habit of looking around for the well. Could either one of them have walked away and had supper that night anyway? If they both could then I'm glad for them. If only one of them could then I don't think that *agreement*'s the word for it.
 
-By Wednesday he's digging.
+## Didn't he dig it?
 
-You go and ask him. *Did he make you?* He'd say no. He'd say *I took a job.* He'd be sort of proud about it. He signed a paper.
+*He put in the work. If he can't charge for it then nobody'd dig one and then there wouldn't be any water at all.*
 
-It's a Thursday. There's a girl and she's nineteen. Mr. Colby's boy likes how she looks. He's not a bad boy. He only stands there by the pump. *You're awful pretty* he says. *You know I could just let you fill that up.* And she's got a bucket. She's got her mother at home with a fever. She looks at the bucket and she looks at him and she laughs at his joke.
+That's a serious point and I'd want him to be paid for digging. It's rough work. If it took him a month then let the town give him what a month's worth and a bit more for thinking of it. They could throw him a party.
 
-*He never laid a hand on her that she didn't let him* they'd say.
+What he's got isn't pay for a month though. He's getting paid forever for having been first. His grandson'll be sitting in that chair and he never lifted a shovel. And he didn't make the *water.* It rained. He's charging them for a hole.
 
-It's a Sunday. There's a preacher and he's got a sermon about fences. It's a good one. He had it all wrote out. He looked down at the front pew and there was Mr. Colby with his hat in his lap and he'd given them the *windows.* The preacher's got four kids and he's got a cistern that's down to mud. He did the one about patience.
+A town could own its own well. Nearly everywhere that people have had one they've done it like that and somebody gets paid to fix the rope. There've been irrigation ditches in Spain and New Mexico that've been run by the farmers on them for hundreds of years where they meet under a church porch and argue about whose turn it is. It works. It's dull. Nobody has to be pretty.
 
-Nobody'd told him to. He just thought that it'd be more helpful.
+## Taking a hand off of it:
 
-You see it? He's got the well and now he's got the digging and he's got the laughing and he's got what they say in church. He's got what Ortiz thinks about when he's lying there in the dark. He never told anybody what to do.
+If you've got your hand on one yourself then you may not have noticed since it doesn't feel like anything from up there. You might be somebody's boss. You might own a house with a renter downstairs or have a son of thirty who's living in the back room or be the only one who's got a car. It's worth a look. *Could she say no to me? What would it cost her?* If it'd cost her the roof then she's been very careful with you and it's possible that you've never once heard what she thinks. You could tell her. *Whatever you say to me I'm not going to raise the rent over it.* Put it in writing since she's heard nice things before.
 
-You don't have to have your hand on somebody's throat. You only need it on the faucet.
+If somebody's got his on yours then the first thing's to know that you aren't weak. You're thirsty. You said yes to him because you had to and it doesn't belong to you what that made you do. If a landlord or a boss is asking for that kind of a thing in return then in the United States it's against federal law and you can call the housing department at 1-800-669-9777 or a legal aid office. Keep the texts. They might be slow about it.
 
-## There's a fella who isn't in the picture:
+And there's something that he's always been a bit nervous about. He's got one hand on the faucet and there are two hundred of them. If the chair maker says no then he'll be thirsty by five. If all two hundred of them quit working on the same afternoon then I'd like to know who's going to make *his* supper.
 
-*But where's the violence?* you'd say. *I don't see any. He's got a sign.*
+They might not even need to be angry about it. They could walk over there together with a rope and a bucket and a cake. *You did a nice job on this* somebody could tell him. *It's going to be everybody's now. Do you want to sit down with everybody?*
 
-All right. Let's say that it's August. There's a woman with a baby and she hasn't got five cents. She climbs over the fence.
-
-There's a man on a chair. He's in the shade. You might not have noticed him. I didn't put him in before because he doesn't do anything all day. He's got his feet up. He's whittling. He's got a rifle across his knees and he gets six dollars a week.
-
-He gets up.
-
-*Ma'am* he says. *I'm going to need you to get down off of there.*
-
-That's what holds it up. It's been there the entire time. It was there on the first Monday. It was in the *five.* The whole pretty thing with the sign and the pump and the nice manners is sitting on that fella's lap. If you took him away then what've you got? You've got a man with a piece of paper who thinks that he owns a hole in the ground. They'd say *that's nice Colby* and they'd fill up their buckets.
-
-And hardly anybody ever sees him! That's how good it works. You could live there for forty years and never climb the fence and you'd tell your kids that it's a peaceful little place.
-
-## *He dug the well:*
-
-*Now hold on* he'd say. *Suppose that he did dig it. Suppose it was dry as a bone and he spent nine years with a shovel. He put in a pump. You're telling me he can't get his nickel? Then who's ever going to dig another one? You'll all die of thirst out there being so fair.*
-
-That's a real good question and I don't want to duck it.
-
-I'd pay him for the digging. I'd pay him well. I'd shake his hand. I'd put his name up over it. If it was nine years then he ought to have nine years of having somebody else cook.
-
-But that's *done.* You can finish paying a man for a hole. What I can't see is how you get from there to him having the girl at the pump. I can't see how it gets handed down to his *boy* who never lifted a shovel. There's a difference between *you owe me for the work* and *you're alive if I say.* The first one's a bill. The other one's got a different name.
-
-And I'd say this about who'll dig. You go and look at the ones who really did it. You go back far enough and it was forty people on a rope. They sang. They did it because they were *thirsty.* They'd got kids.
-
-## Now you can make it as big as you like:
-
-It isn't a well. It's a *room.* It's a bag of rice. It's a pill about the size of a ladybug. It's whatever you've got to have by Wednesday.
-
-You've got somebody who owns it and he's the nicest man. And he'll never tell you what to do. You're free. You can say anything that you like. You just might want to think about it first because you've got a bucket.
-
-You hear people say *why does he stay at that job? Why does she put up with him? Why don't they SAY something?* They'll shake their heads. *People are sheep.*
-
-I'd look for the faucet. I'd look at what she's carrying.
-
-There's nobody who's ever going to be brave for very long on three days of water. If you want to know what somebody really thinks and what he'd really make and who she'd really laugh with then you've got to get the drinking settled first. I don't think that anybody's ever met most of the people they know. They've only met them at the pump.
-
-## So what do you do about it:
-
-You could dig a second one. I like that. It's slow and there's a paper that says you can't.
-
-You could share a bucket. That's the quickest. There are ninety-nine of you. If the girl knew that there was a full one at Ortiz's back door then she wouldn't have to think that he's funny. If the preacher's got four neighbors who'd fill his cistern then you'd get to hear the other sermon.
-
-You could go and sit down next to the fella in the shade. I'd do that. You bring him something cold. *What've they got you doing?* you say. He's got a baby too. He's been looking at that fence all summer. He's the only one out there who's ever wondered what'd happen if he just stayed sitting down.
-
-And you could all go up there. It's not to take it. It's to stand there with your buckets on a Sunday after church. It's all hundred of you. You take off your hats.
-
-*Mr. Colby* you say. *It's a nice pump. We'd like to know what you're scared of.*
-
-## Mr. Colby:
-
-He hadn't got an answer. He was up on his porch. He was looking at them.
-
-He'd been thirsty once. That's the thing. He was about seven. There'd been a different town. He'd had his tongue swell up. He'd said *never again. I'm going to get up on top of it and I'm going to stay there.* And he did. He'd sat up there on that well for thirty-one years with his back against the pump. He'd never once let himself see how much of it there was.
-
-*It might run out* said Mr. Colby.
-
-He'd said it so low that you couldn't hear him past the third row.
-
-An old woman had come up. She was the oldest one. She'd been there from before the fence. She'd got ahold of the rail and she leaned over and she looked down in the dark for a long time. She dropped a pebble in there.
-
-They all listened.
-
-It never did hit bottom. It only went *plip* and there was that cool smell that came up.
-
-*It's the snake's* she told him. *He's not thirsty.*
+He's been by himself in that chair for a long time. I'd bet that nobody's ever once said anything to him that was so.
 
 ## Where the facts are from:
 
-- There's no such town. Mr. Colby and Ortiz and the girl and the preacher are all made up. I got the idea from thinking about what it means to own a thing that somebody else can't live without. People have been arguing about that for as long as there've been fences and there are smart people on the other side of it who'd say that prices are what gets the well dug.
+- There's no such town. The housing department and the Justice Department have both brought cases about landlords who wanted sex for rent and one from a few years ago had more than a hundred thousand dollars for each of a number of women in it. The shared ditches in New Mexico are called *acequias.* I know those things and I didn't look them up and I'm not a lawyer.

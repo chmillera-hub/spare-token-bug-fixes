@@ -1,119 +1,59 @@
 # What it says on the tag
 
-**Emotional energy:** Scotch tape and a very long table. There are nine hundred boxes. A woman's got a black marker and she's stopped with it over a tag. *How do you spell Daddy so that it looks like his?*
+**Emotional energy:** Tape on three fingers in a church basement and a line of small careful printing. A boy reading two words over and over.
 
-## Whose handwriting is it:
+## Whose name goes on it:
 
-There's a thing that some folks do. I hadn't known about it.
+Every December in church basements all over the United States there are people wrapping presents for kids whose mother or father's in prison. They've never met any of them. Somebody bought the truck and somebody else is curling the ribbon. When they get to the tag there's a rule and it's on a sheet of paper taped to the wall. It doesn't say *from the ladies of St. Mark's* and it doesn't say *from Santa.* It says *Love Dad.*
 
-They'll send a form into the prison in about September. It asks what your kid's name is. *What size is he? What does he like?* There's a line and it's about that long and you can put down something for the card.
+The father had filled out a form in October. He'd had to put down what the boy would like and he'd stood there with the pen because the last time that he saw him he was into dinosaurs. He put down *trucks?* There was a line for the size of a shirt. He held his hand out over the floor to try to remember.
 
-And the men fill it out. They're so careful. There's a fellow who's got tattoos up his neck and he's asking somebody how you spell *stegosaurus.* There's one who's got to leave the size blank. He hasn't seen her in four years. He's holding his hand out over the floor. *She was about like that.* He's looking at the place.
+The ladies are told not to tell the child. They won't ever get a thank you note. Nobody'll ever know that it was them. I think that it may be the most elegant present that anybody's come up with because of what they've left off of it.
 
-They send it to a church. There's a lady and she goes out in the snow to the store. She gets the dinosaur. She wraps it. And on the tag she puts *Love Dad.*
+## What the boy got:
 
-She doesn't put her own name. She doesn't put the church. It's not from *them.* It's in the instructions. *Do not tell the child.* It's from *him.*
+There's a truck in there and he'll be glad about it for about a week. It isn't really what's in the box.
 
-I thought that was the smartest thing that I ever saw. I had to go and stand in another room.
+He's been going around with a sentence in him like a stone in a shoe. *Your dad's a criminal.* Somebody said it at recess. Under that one there's another that he's never told anybody and it's *he doesn't think about me.* Kids figure that. If somebody's gone then a child will decide that it's because he wasn't worth staying for.
 
-## What it is that he got:
+And here's a tag. It's got his dad's name on it and there's a *truck.* He remembered about the trucks. He's in there somewhere right now and he's got a boy's name in his head.
 
-He got a truck. All right. It's a nice one. He'll have the wheels off of it by New Year's.
+So if it'd said *from the ladies* then the boy would've gotten a toy and also a lesson. He'd have learned that there are nice people who feel sorry for him. It'd be one more thing that his father hadn't done. The ladies would have been standing there in between the two of them with their arms full. What they did was to get out of the way.
 
-But I'd like to look at what was in the *tag.*
+I'd like to ask everybody who's ever given anything to somebody poor to go over that one slowly. Did you put your name on it?
 
-He's seven. He's got it in his head that he did something. They all do. If somebody's dad's gone then there's got to be a reason and you're seven and you're the only thing that's in the room. Nobody'll talk about it. There's a boy at school who does. *Your dad's a criminal.* He's been going around with that like a rock in his shoe.
+## What's in between them:
 
-And here's a box. It's got his name on it spelled right. And it says that there's somebody and he's a long way off and he was thinking *truck.* He knew that it was trucks. He'd *remembered.*
+There are close to two million people locked up in the United States on any day and around half of the ones in state prisons have got a kid who's under eighteen. Those children didn't get a trial. Something like five million kids have had it happen at some time in their lives.
 
-You can't buy that. You couldn't get it at any store. The lady knew it. She was only the mailman.
+It'd be easy to let them talk to him. A phone call costs nearly nothing to carry. For years though the companies that had the contracts were charging as much as a dollar a minute in some jails and giving the sheriff a cut. More than one family out of three went into debt to pay for calls and visits. The prison's four hours away and there isn't any bus. When she gets there they might tell her that her skirt's too short. In a lot of jails they've done away with visits altogether and put in a screen that you can *rent.* The pictures that he draws get run through a copy machine in another state and the crayon's thrown out.
 
-I look at how most of it's done. There's a mitten tree in a bank and it says *BOY 7.* It's very kind. And he'll open it up and it says *From Santa* or it says *From your friends at First Federal.* So he got a truck and he found out that he's a *BOY 7.* His mother's standing there. She's got her arms folded. She'd wanted for it to be from her. She works for a living.
+People who study it have found that when somebody gets visits then he's less likely to end up back in there. The officials know that. So keeping a boy and his father apart doesn't even do what they say that it's for. It makes money. Somebody's got a man behind a wall with a guard and a gun and he's worked out that there's a kid on the outside who'd pay nearly anything to hear his voice.
 
-It's a hair's difference. It costs just the same. One of them's got a string on it that goes up to a bank. The other one goes to his dad.
+## Is it covering for him?
 
-## They'd sooner that there wasn't any string:
+*He did something to get in there. Why should strangers cover for him and let that kid think that he's a good father?*
 
-There's a whole lot that goes into cutting it.
+He might have done something terrible. I don't know what it was and I don't want whoever he hurt to be forgotten.
 
-He's three hundred miles off. It's not because there wasn't one closer. It's a town that'd lost its mine and it'd wanted the jobs. There's no bus. If you wanted to take your kid up there then it'd be a motel. It's eleven dollars for fifteen minutes on the phone or it was. They've been fighting about that. They took out the *visiting room* in some places. There's a screen. You pay for the screen. He put his hand up on the glass and it was only a TV.
+I'd only say that nobody's lying to that boy. It says *Love Dad.* His dad does. He stood there for ten minutes over a shirt size. A person can have done a dreadful thing and love somebody and both of those will be true on the same day. If a child's told that it's got to be one or the other then he's got a problem since he's half made out of him. He looks in the mirror and he's got the ears.
 
-You can't send in a drawing with crayon on it anymore in a good many of them. It might have something in the wax. So they'll copy it and shred it. He gets a gray one.
-
-And they'll tell you that they want for him to leave there a better man. They looked into what does that. They've got it on a chart. It's about the only thing on there that works every time. It's if there's somebody who *went to see him.*
-
-They know. It's just that somebody's got the phone contract.
-
-*He should've thought about his kids before he did what he did! What about the VICTIM'S kids?*
-
-There's a house where somebody's not at the table and it's never going to be fixed. I'd want for there to be a lady with a list for that one first. I'd want for there to be a box as big as the room.
-
-And the boy with the truck's seven. He didn't do it. I don't know who gets better if he hasn't got a dad *too.* If you've got the two kids sitting there then I can't see how you'd help the one of them by taking something out of the hands of the other one.
-
-It just gets to be two.
+If anybody wants for that boy to have a better time of it than his father did then I'd think that the last thing that you'd do is cut the string.
 
 ## Being the mailman:
 
-You could do it for anybody. That's what I love. It isn't only prison.
+What those ladies are doing has got a pattern to it and it could be used on nearly anything. They noticed that there was some love and that it was stuck. They didn't bring any of their own. They *delivered* what was already there.
 
-There's a woman and she's in the hospital and she can't get to the store. You'd say *what'd you want to get for him?* You go and get it. It's from *her.* You put it in her hands and you get out of the room.
+So if you know a kid whose mother works nights then you could put the supper on the table and say *your mom had me bring this. She said to tell you about the green ones.* If somebody's too sick to go to his daughter's recital then sit in the front row with a phone and tell her that he saw every minute. If a father's gone quiet out of shame then you could be the one who tells his boy what he said about him in the car. *You should've heard him go on about you.* It's got to be so. There's nearly always something.
 
-There's a mother who's short. Don't show up with the bags in front of the kids. Get her out in back by the cars. *I found this. I thought that you might be able to use it.* Leave the tag off. Give her the tape. Let her be the one who's up at midnight with the scissors. That's what you're giving her! It isn't the doll.
+If you've got money to give away then you could give it to the *parent* and let her be the one who hands over the bike. There are toy drives that set it up like a store so that a mother walks in and picks it out herself and pays a dollar and wraps it. They say that nobody on that street ever knows. Her kid thinks that she's magic and he's right.
 
-There's a man who's got a daughter in Manila. He's washing dishes. You could show him how to do the video. You could hold the phone.
+If you've got somebody in there then a letter with a tracing of a small hand on it will get through when most other things don't. A children's librarian can sometimes tell you about a program where he can be recorded reading a book. It's his voice with the pages turning. Not every prison has got one.
 
-If there's a dad who's gone because he's *gone* then you could be real careful. You could ask his mother. There might be something of his. *Your daddy had this in his pocket.* You're only carrying it.
+If you're the father then put it down. Put down whatever you can remember even if it's got a question mark after it. He's nine now. It might not be trucks. It really doesn't matter since he's not going to look at the truck first.
 
-You've got to be all right with nobody ever knowing. That's the job. You're going to see that kid in the store and he'll have it under his arm. You'll be standing there with a melon. You can't say one word. You'll go around the corner by the soup and you'll have to blow your nose.
-
-And if you're the fellow who's got the form and it's blank and you don't know the size then put down what you remember. *She was about like that.* You could put that on the card. She'll stand up next to it to see.
-
-If you're the kid and you're forty and you never got one then I don't know if there was somebody in there with a pen. There might've been. A lot of them get sent and they don't get given. A lot of them just never had a form. I'd have liked to be your mailman.
-
-## The table:
-
-Her name was Mrs. Okafor. She'd done two hundred and six. She'd got tape on her elbow.
-
-It was a doll. It was for a Brianna and she was five. She'd got it all wrapped and she'd done the corners. She pulled over the form so that she could copy it out.
-
-They'd give you a line for the message. It's mostly *Be good for your mama. Love Dad.* There's not much room.
-
-He'd filled it all in. He'd run out of line and he'd gone up the side. It was very small printing. It was as if he'd been pressing down with all of his weight.
-
-*I am sorry I dont know what size. I dont know if she likes dolls. If you are the lady who does this can you please look at it and pick one with a nice face. Thats all. Just a nice face. I will not see it. Thank you maam.*
-
-She'd got the doll wrapped already.
-
-She sat there. There were forty women in that basement and somebody'd got the radio on. She was looking at a green box with a bow.
-
-She'd just taken it off of the shelf. It'd been the first one.
-
-*Lorraine* she said. *Hand me the scissors.*
-
-She opened it up. She did it so as not to tear the paper. She got it out and she held it up to the light. It was a perfectly good doll. It was smiling at something that was over her shoulder.
-
-*No* said Mrs. Okafor.
-
-She'd got her coat on. It was twenty to nine and the store shut at nine. It was sleeting.
-
-They had a whole wall of them. The boy was turning off the lights. She went along the row with her nose about four inches away. She was sixty-eight and she'd buried a son. She was looking in every one of their eyes.
-
-*Ma'am? It's closing time.*
-
-*You hush* she told him. *I'm looking for somebody.*
-
-It was the last one on the bottom shelf. Its box was crushed. It'd got brown skin and there was one braid that was longer than the other. It wasn't smiling a whole lot. It had a sort of a look like it'd been waiting for you to finish what you were saying.
-
-*There you are* said Mrs. Okafor.
-
-She did the corners over. She got the tag. She'd got a very nice hand. She'd used to teach. She'd got the marker down on the paper to do it and she stopped.
-
-She put it in her left.
-
-It came out all shaky. It went up the side.
-
-*Love* it said. *Dad.*
+He's going to look at the tag. He'll put it in his pocket when nobody's watching. There's a shoe box under his bed and it's in there with a tooth and a baseball card and one of those from last year.
 
 ## Where the facts are from:
 
-- There's a program called Angel Tree that's done that since 1982 and there are others and the present's from the parent and not from whoever bought it. How often somebody gets visited does go along with if he gets in trouble again after. Some prisons and jails did stop in-person visits when they put in the video and a good many copy the mail now. What the phone companies can charge got capped by the government in 2024 and that's been put off and argued over since. I know those things and I didn't look them up. Mrs. Okafor and Brianna and her father are made up.
+- The best known one of these is called Angel Tree and it's been going since 1982 and it's run by a Christian group. The one in three who went into debt is from a report in 2015. What companies can charge for calls was capped by the government in 2024 and officials have been putting that off and changing it since. I know those things and I didn't look them up.

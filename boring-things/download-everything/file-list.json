@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7447,
- "total_bytes": 533473958,
+ "total_bytes": 533456343,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 331065,
+   "bytes": 331491,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 151092,
+   "bytes": 151518,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28792,7 +28792,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md",
    "title": "Everybody in the choir breathes at a different time",
-   "bytes": 9606,
+   "bytes": 6729,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md",
@@ -29134,7 +29134,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md",
    "title": "He planted tomatoes in the median",
-   "bytes": 7211,
+   "bytes": 6856,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md",
@@ -29647,7 +29647,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md",
    "title": "It's the first night and there's nothing in it",
-   "bytes": 7649,
+   "bytes": 6636,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md",
@@ -29889,8 +29889,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-you-have-it.md",
-   "title": "No you have it",
-   "bytes": 8990,
+   "title": "*No you have it*",
+   "bytes": 6779,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-you-have-it.md",
@@ -29908,7 +29908,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md",
    "title": "Nobody ever taught him what to do with his hands",
-   "bytes": 8648,
+   "bytes": 6585,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md",
@@ -30448,7 +30448,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md",
    "title": "She was nine and she had to tell her mother",
-   "bytes": 9154,
+   "bytes": 6858,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md",
@@ -30466,7 +30466,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-got-the-whole-thing-in-her-head.md",
    "title": "She's got the whole thing in her head",
-   "bytes": 8676,
+   "bytes": 6975,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-got-the-whole-thing-in-her-head.md",
@@ -31141,7 +31141,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-key-to-a-house-that-isnt-there.md",
    "title": "The key to a house that isn't there",
-   "bytes": 8981,
+   "bytes": 6090,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-key-to-a-house-that-isnt-there.md",
@@ -32671,7 +32671,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-it-says-on-the-tag.md",
    "title": "What it says on the tag",
-   "bytes": 8677,
+   "bytes": 6652,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-it-says-on-the-tag.md",
@@ -32931,8 +32931,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md",
-   "title": "Whose hand is on the faucet",
-   "bytes": 8321,
+   "title": "Whose hand is on the faucet?",
+   "bytes": 6946,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md",
@@ -33040,7 +33040,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 59419,
+   "bytes": 59759,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

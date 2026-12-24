@@ -1,119 +1,57 @@
 # He planted tomatoes in the median
 
-**Emotional energy:** *HONK.*
+**Emotional energy:** Warm dirt under the fingernails with buses going by on both sides. The stubbornness of putting something back in the ground after it's been mowed.
 
-*You're going to get KILLED!* yells a woman in a van.
+## Nine feet wide:
 
-He waves. He's got a hoe.
+In a lot of cities there's a strip down the middle of the road that's about nine feet wide with some brown grass on it. The city mows it. Nobody ever sits on it because there are cars on both sides and nothing about it was ever meant for anybody.
 
-It's six lanes. It's three this way and it's three that way and there's a strip down the middle. It's nine feet wide. It's supposed to be grass. There's a man out there in a straw hat about seventy years old and he's tying something up to a stick.
+Every so often there's a person who can't leave a thing like that alone. He goes out at five in the morning with a shovel and a bucket and puts in some tomatoes and a row of beans. He doesn't ask because he knows what they'd say. By July there's something red out there. Drivers who've been stuck at that light for eleven years start to roll down their windows.
 
-## It's only dirt:
+Then a truck shows up. The crew didn't pick the job and they feel bad about it. There's a paper that says that it's *unauthorized vegetation* and a problem with the line of sight and that the city could be sued. So the tomatoes get mowed and the brown grass gets put back and it costs about four hundred dollars to do it. He goes out the next morning with his bucket.
 
-He'd got no yard. He's on the third floor. He'd come from a place where you'd put your hand down anywhere and something came up. He'd had a windowsill and he'd got a pepper on it. It'd looked at him all winter.
+In 2010 it happened in Los Angeles to a man who'd planted carrots and bananas along the curb in a part of town where the closest thing to a fresh vegetable was miles off. They gave him a citation and there was a warrant for him. He'd been taking care of dirt that belonged to the city and he told people that growing your own food is like printing your own money. They ended up changing the rule because so many folks got mad about it.
 
-He goes by that strip on the bus. He'd been looking at it for six years. *Nobody's using that* he thought.
+## What the paper's protecting:
 
-He asked somebody whose it was. It's the city's. It's the Department of something. They've got it so a man comes with a mower every other Thursday. It's four thousand dollars a year to keep it so that there's nothing on it.
+I'd like to take the paper seriously for a minute because a tall plant at a corner really can hide a child who's stepping off of the curb. If somebody'd gone out there and said *those beans are too high at this end so could you put the low ones here?* then that'd be a person looking after other people and he'd have moved them.
 
-So he went out there one night with a flashlight and a bucket. He had to run. He got down on his knees in the headlights. He put his fingers in.
+That isn't what the paper says though. It says that he hadn't been *permitted.* It wouldn't matter if he'd grown them four inches tall. What got broken wasn't a rule about seeing. It was the idea that a piece of ground can have a person's hands in it without somebody having signed for it first.
 
-*Oh* he said.
+I've been trying to think about whose it is. The city's got it on a map. Before that it was a farm and before that it belonged to some people who'd never heard of a city and who were put off of it by soldiers. The dirt hasn't noticed any of that. It's done the same thing the whole time and what it does is that if somebody puts a seed in it and waters it then it'll make four hundred more. It'd do that for anybody. It's just about the most generous thing that there is and it's been sitting out there under some brown grass with a fence of paper around it.
 
-It was *good.* It was black. There was a worm. Somebody'd had a farm there once before anybody ever thought of a left turn lane.
+If he went on doing it after they'd told him to stop then there'd be a fine and if he didn't pay the fine then there'd be a warrant and at the end of that there'd be an officer with a gun. I'd like for somebody to have to say it out loud on the evening news. *Police today arrested a man for beans.*
 
-## They came with the mower:
+## Who's hungry on that street:
 
-It was the first of June and they were about up to his knee. He'd got nineteen of them.
+Within about six blocks of that median there are people who had crackers for supper. If you drew a circle around it and added up every bit of ground inside of the circle that's just lying there then it'd add up to acres. There's the strip along the railroad and the lawn at the insurance company and the lot where the school used to be. A lot of cities have got a waiting list for a garden plot that's years long and there's a chain-link fence around an empty block with nothing growing on it but bags.
 
-*Brrrrrrrrrr.*
+So it isn't that there isn't any land and it isn't that people don't want to. There's something in between. An owner's holding on to that block until the price goes up and he pays next to nothing in taxes on it as long as it's empty. He'd have to pay more if anybody did something useful there.
 
-It took about four seconds. The fella had earphones on. He never saw. There was some green on the blade and it smelled so nice.
+During the Second World War around four out of every ten vegetables in the United States were grown in somebody's yard. They tore up the grass in front of San Francisco's city hall and put in cabbages and there were beans at the zoo. Nobody was worried about the line of sight. So it can be done in about four months when the people in charge want it.
 
-There was a letter. It'd got a seal on it. *Unauthorized vegetation.* It said that it was a sight line issue and it was a liability. It said that if everybody did that.
+## What if everybody did it?
 
-He read it out loud on the back steps. He read that last part over. *If everybody did that.* He was looking at the lady from the second floor. She'd got her shoes off.
+*He could get hit by a car out there himself. And what if everybody did that? The whole city would look like a mess.*
 
-*Then what?* he said to her. *What would happen?*
+I'd rather that he had a better spot and so would he. It'd be safer along the curb or in the lot with the bags in it. If the city said *not there but here's a key to that fence* then he'd be over there by noon with his bucket and about nine other people.
 
-She thought about it.
+As for what'd happen if everybody did it I've thought it over and I believe that there'd be tomatoes. There'd be too many. People would be leaving them on each other's porches in the night the way that they do with zucchini. Somebody who hadn't spoken to her neighbor since 2014 would have to go over there and ask him what's eating her squash.
 
-*There'd be tomatoes* she said.
+And I don't know that it'd be a mess. I've got a feeling that a person who said that has never looked at a median.
 
-He put them back in on Friday.
+## What a person could do with nine feet:
 
-## I've been trying to think about whose it is:
+Get the dirt tested first since the ground beside a busy road can have lead in it from the old gasoline and the county extension office will often do it for a few dollars. If it's bad then use a box with new dirt in it. Keep anything by a corner lower than your knee so that a kid can be seen.
 
-You've got a strip of dirt. There's nobody on it and there's nobody going to be. It's all paid for. There's rain going on it for free.
+It might be worth asking before you're asked. There are cities now with a one page form for planting along the curb because of people like him and in some of them nobody at city hall remembers that it's there. If they say no then ask who owns the empty lot. A church has generally got more lawn than it's got any use for and a pastor who's sick of mowing it.
 
-You've got a man with a hoe. And there's a woman six blocks up who's got two kids and she's got a corner store and what they've got in the way of a vegetable's a pickle. It's four miles to a tomato.
+Put up a sign that says TAKE ONE. That's the whole trick to it because then it isn't *his.* It's very difficult to send a mower out for something that belongs to whoever's hungry. If the truck does show up then bring the crew some and they'll most likely find that the mower won't start that day.
 
-You put those three things down on the table. A child could do it. You'd say *well there you go.*
+If all that you've got is a windowsill then a tomato will do it in a bucket with a hole punched in the bottom. You'll get about six. I'd eat one standing up and put the other five on somebody's mat and ring the bell and run.
 
-And then you've got a man at a desk. He's not a bad man. He's got a map and it's got a color on it. If it's green then it's *median.* It isn't *food.* You'd need a form to change it and there isn't one. And he's thinking about somebody running out there and getting hit. I'd think about it too. I don't like him out there with those trucks.
-
-But there's something else that's under it. I can smell it. If you let a man grow a thing where he feels like it then somebody'll ask. They'll be looking around. They'll see that lot with the fence. They'll see the lawn at the bank and it's half an acre and there's a sprinkler on it and nobody's ever once walked on it. *How come that's nobody's supper?* they'd say.
-
-It's all just lying there. There's dirt all over the place. They've got it so you've got to buy a tomato off of a truck that came from Mexico and there's a strip of black dirt right outside of your window with a sign.
-
-I think it's the sight lines all right.
-
-## *He's going to cause a wreck:*
-
-*I drive that road every day* she'd say. *I've got my kids in the back. I came around there and there's a man STANDING there with a hoe and I about went into a bus. I don't care how good his tomatoes are. You want to garden then go to a park.*
-
-She's right about the bus. It scared me too.
-
-He'd love a park! He asked. There's a list for that. There are forty plots and there are nine hundred people on it. He's number six hundred and eleven. The fella told him that somebody'd have to die.
-
-So if she'd like him out of the road then I'm with her. I'd go down there with her. I'd bring the kids. I'd say *this man needs someplace to stand.* You'd have the whole van yelling it.
-
-It'd be a whole lot better than HONK.
-
-## What you could do with nine feet:
-
-You could look out of your window. There's a strip. There's always one. There's a place in back of the dumpster and there's a square with a dead tree in it.
-
-You might not want to do it at night in front of a truck. You could ask the lady at the church about her lawn. You'd be surprised. She's been paying somebody to mow it since 1980. *Oh would you?* she'll say.
-
-Put in one more than you need. That's the whole trick of a tomato. It never knows when to quit. You'll have nineteen of them on the windowsill and they're all going at the same time and you've got to go up and down the hall banging on doors. *Take some! Take them! I'm drowning!* I don't think there's any other vegetable that's done as much for people.
-
-And if you're the fella with the mower then take out one earphone.
-
-## The second Thursday in August:
-
-*Brrrrrrrrrr.*
-
-He was coming down from Ninth. He's twenty-four. His name's on his shirt and it's DEVIN. He'd got his music on.
-
-He saw something red.
-
-He let up on the pedal. It was still going around under there. He'd sort of leaned over.
-
-They were up to his chest. They'd got strings on them. They went all the way down the middle of that road for about a block and a half as straight as a church. There were marigolds on the ends. There was a pie tin going around and around in the sun. And it was *red.* It was red all the way down. There were trucks going by on both sides at forty-five and every time that one did then the whole row kind of bowed.
-
-There was a man at the other end in a straw hat. He'd stopped. He'd got his hoe. He was looking at the mower. He didn't run. He'd only taken off his hat.
-
-He'd got a work order. It said *Median 14. Clear.*
-
-Devin shut it off.
-
-He'd got nothing in the house but noodles. He'd got a girl who was four months along and she couldn't keep anything down. She'd cried last night. She'd said *you know what I want? I want a tomato. I want a* real *one. My granddad used to have them. You'd eat it with your shirt off.* He'd gone to three places. They were pink. They tasted like a wet sponge.
-
-He got down. He stood there in the grass with a truck going by at his back.
-
-*Hey* he yelled. *HEY! Are those anybody's?*
-
-The man in the hat thought about that. He'd got it in him to say *mine.* He'd been on his knees out there for nine weeks.
-
-He looked up the row and he looked down it.
-
-*Bring a bag!* he hollered.
-
-*HONK!* went a van. She'd got her window down. She'd slowed way up. There were two kids hanging out of the back.
-
-*How MUCH?* she yelled.
+And if you're stuck at that light sometime in August and there's something red out there in the brown grass then roll down your window. He's put them on the side where you can reach.
 
 ## Where the facts are from:
 
-- He's made up and so's Devin and the woman in the van and the four thousand dollars. There really are people who plant things on land that nobody's using and some of them call it guerrilla gardening and there really are long waiting lists for a plot in a lot of cities and I know that and I didn't look it up. Dirt by a busy road can have lead in it from the old gas so get it tested before you eat out of it.
+- The man in Los Angeles is Ron Finley and the city changed its rule about parkways in 2013. The four out of ten is for the victory gardens in about 1943. I know those things and I didn't look them up.

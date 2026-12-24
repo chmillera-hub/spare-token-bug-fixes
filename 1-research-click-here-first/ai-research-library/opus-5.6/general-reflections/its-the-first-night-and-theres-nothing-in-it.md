@@ -1,105 +1,57 @@
 # It's the first night and there's nothing in it
 
-**Emotional energy:** *Hello!* he yells. *HELLO! Hello hello hello!* He's five. He's running from the one end to the other in his socks. *Mom it's got an ECHO!*
+**Emotional energy:** An echo in an empty room and a child shouting to hear it. The click of a lock from the inside and then again just for the sound.
 
-It's got four rooms if you count the closet. There isn't one thing in it. There's a pizza and it's on a box that says *KITCHEN* and there's a lamp on the floor.
+## What a door is:
 
-*It's ours?* he says. *The whole thing?*
+Somebody who's always had a door has got no idea what one is. I don't mean that as an insult because nobody notices air either. If you ask a person who's been in a shelter or a car or on a cousin's couch for fourteen months what she did on the first night in her own place then a great many of them will tell you the same thing. She got up and locked it. Then she lay down and got up and unlocked it and locked it again.
 
-*The whole thing* she says.
+There's a mattress on the floor and a pizza box for a table and one lamp. The heat's on. She'll put her hand on the radiator every time that she goes by. The kids run from one end to the other yelling because it's got an echo. She keeps saying *shh* and then remembering that she doesn't have to say it.
 
-*Even that?* He's pointing at a doorknob.
+She'd gotten into the habit of walking around with her elbows in. *Is it all right if I use the stove? I'm sorry about the baby. He'll quit in a minute.* When somebody's living on another person's kindness then she's got to be grateful from the time that she wakes up and it uses up nearly everything that she's got. So the first thing that she gets back is her elbows.
 
-I write a lot about when they put somebody out. I'd like to write about this. It's nine o'clock at night and there's a woman sitting on a bare floor with her back up against a wall and her legs straight out and she's got sauce on her chin. She's looking at the ceiling. She's got a look on her like she's listening to music.
+## What it does to have one:
 
-## You don't know what a door is:
+It isn't easy to explain how much is on the other side of a lock because it's nearly everything that people call a personality.
 
-You've got one. You came in it. You threw your keys somewhere.
+She can put something down and it'll be there in the morning. She can be in a bad mood. She can take a bath with the door shut and cry with the water running and not have anybody ask her about it. A kid can leave a drawing on the floor. Two people can have an argument and make up. If she'd like to have a friend over then she's got an *over.* She hadn't been able to do for anybody else in fourteen months since it's impossible to give a person a cup of coffee when you haven't got a cup. That's the part that she might've missed the most and nobody ever thinks to put it in a report.
 
-She's been fourteen months without. There was her cousin's couch and there was her other cousin. There was a room at the Budget with a hot plate. There was the shelter and it was *nice* and there was a lady who came through at ten with a flashlight and counted them. She'd put the light right on his face. They'd got a shelf. If you left your shampoo on the sink then it was gone.
+People who work with folks who've been outside for years say that some of them sleep on the floor next to the bed for the first few weeks. Some of them sleep in the bathroom because it's the smallest room and it's got the best lock. They'll sleep for days. A body that's been keeping watch for two years has got to be told over and over that it can stand down. They've found that nearly everybody stays housed if they're given a place first and nobody asks them to quit drinking or see a doctor in order to get it. Once they've been asleep for a while a good many of them will go and see to the rest.
 
-She's had to ask somebody for everything. *Is it all right if I use the stove? Is it all right if he's up? I'm sorry. He's usually so quiet. I'm sorry. We'll be out of your hair.* She'd got to where she walked around with her elbows in. She'd got to where she'd hold a sneeze.
+It looks as though there's a whole list of things that people were being told to fix about themselves and what they'd really needed was to shut a door.
 
-She's sitting there with her elbows out. She's got them way out. She's got one leg up on the box.
+## Who decided that she couldn't have one:
 
-*AH-CHOO!* she goes. It bounced off of all four walls.
+The apartment was sitting there empty for all fourteen of those months. I'd like to be plain about that. Somebody had the heat on low so that the pipes wouldn't freeze.
 
-They laughed so much that she had to put down her slice.
+What kept her out was some paper. The owner wanted to see that she made three times the rent and she made two and a half. There was an eviction from six years ago that was on a list that some company sells. She'd paid fifty dollars each time to be told no and she'd done that eleven times. It wasn't that she *couldn't* pay the rent. She'd been paying more than that for a motel.
 
-## Here's what they did:
+So there was a warm empty room and a family in a car and in between there was a rule and behind the rule there was a deputy with a gun who'd have carried them out if they'd just gone in and lain down. I've tried to think of it from every side and I can't find the one where it makes sense. If a visitor from another planet were shown that then he'd ask which of them was the *prisoner.*
 
-They went around and they turned on every light. Then they went around and they turned them all off. They ran the water till it was hot. *Feel that!* she said. *It's hot! Feel it! It's just going to keep on doing that!*
+She got in on the twelfth try because somebody named something like Denise at a church office called up the landlord and said that she'd vouch for her. It took a phone call. It had always been going to take a phone call.
 
-He flushed it nine times.
+## Isn't it a dump?
 
-They put the ice cream in the freezer. It was the only thing in there. It sat there in the middle of the rack with the light on it like it was in a museum. They'd stand there and open the door and look at it. *That's our ice cream* he'd say. *That's our freezer that it's in.*
+*It's a dump. There's a stain on the ceiling and the kitchen's from 1974. She ought to hold out for something decent.*
 
-They picked where the couch would go. They haven't got a couch. She lay down on the floor where it'd be and she stretched out her arms and he said *move it over.* So she scooted.
+It could stand some paint and the landlord ought to fix that ceiling and she can ask him to and in most places he's got to do it. I'd never say that people should be thankful for something that's falling on them.
 
-And then there was the wall. He'd got a crayon. He'd been holding it in his fist for about an hour and he hadn't said a word. She saw him look at that big white wall. She saw him put the crayon behind his back.
-
-He's five. He'd got fourteen months of *don't touch that.* He'd learned it so well that nobody even had to say it.
-
-*You know what?* she said. *I think that we'd better see how tall you are.*
-
-She stood him up against the door frame. She put the crayon flat on the top of his head. *Don't cheat!* she told him. *Get your heels down.* She made a line and it was green. She put the date.
-
-He turned around and he looked at that for a long time. He put his finger on it.
-
-*It'll still be there?* he said. *When I'm six?*
-
-You've got to understand what he was asking. It isn't about a crayon. He'd never lived in the same place as his own height.
-
-## So who decided that you can't have one:
-
-It's drywall and it's some pipe. It's a hole with a lid on it. There's enough of it. You could go down any street in that town and count the ones with no lights on.
-
-And there was a man who said that she'd got to have three times the rent in her pocket every month before he'd let her in. There was another one who wanted two hundred dollars to *look* at her. He kept it. There was a thing on a computer that said she'd been put out once before and that was in back of her name like a tail. She filled out sixty-one of those. She'd fill it out on her lunch and she'd say *I'm very clean.*
-
-There wasn't any reason for it that you'd be able to say to a five-year-old. He'd asked her. They were in the car. *Why can't we go in one of THOSE?* he said. She told him that they were somebody else's. *Are they in there?* he said. She said no. He'd thought about it for about four blocks.
-
-*Do they know about us?* he'd said.
-
-They know. There are fellas who've got it on a chart. They know that if you hold on to the door then the ones outside of it will pay you more and more to get in and there are people like her out there in the snow and it's *good* for the price. If they weren't out there then who'd be scared? He'll never say that. He'll say that it's the market. But he's the one who's got his hand on the knob.
-
-## *It's a dump:*
-
-*I know that building* he'd say. *You ought to see the hallway. There's a stain on that ceiling the size of Ohio. She's paying a thousand dollars for that? She'll be out by the summer. You're writing it up like it's a palace.*
-
-I saw the stain. She saw it too.
-
-It's too much money. She did the numbers on the box with the crayon and she's going to be about ninety dollars short in April. She knows it. She's not a fool. She's sitting there on that floor with April looking in the window at her.
-
-She'd like for you to let her have tonight. He can come back tomorrow with his clipboard. She's got ice cream.
+She knows all about the stain. She was lying there looking at it and it's got the shape of a rabbit. It's *her* rabbit.
 
 ## If somebody you know just got one:
 
-Don't bring a plant. Bring a shower curtain. Bring toilet paper and a light bulb and a can opener and a roll of tape. Nobody's ever got a can opener the first night. She'll be standing there with a can of beans.
+There's a list that people never think of since they'd bring a plant. Bring toilet paper and a can opener and a shower curtain with the rings. Bring a lamp because a lot of places haven't got a light in the ceiling. Bring a plunger. A pot with a lid's worth its weight in gold. In some towns there's a furniture bank that'll outfit a whole apartment for next to nothing if somebody's got a letter from a caseworker and there's one who drives the truck on Saturdays. Ask *what haven't you got?* and then don't look surprised.
 
-Bring a chair if you've got one that you don't love. Bring *two.* It isn't a house till there's a place for somebody to come and sit.
+Bring a second chair. That's the thing that turns it from a room into a house. Then sit in it.
 
-And ring the bell. She's never had anybody ring it. *Who is it?* she'll say. She'll say it just to say it. Let her look out through the little hole. Let her unlock it. Stand there on the mat with your chair and don't put one foot over that line till she says *come in.* You don't know what you're giving her.
+Go back in about three weeks. The first night's wonderful and then there's a stretch that nobody warned her about. It's quiet. The people who she'd been scared with are all somewhere else. She might feel worse than she did in the car and she'll think that she must be crazy or ungrateful. She isn't. It's all of it finally catching up with her now that it's safe to. Eat something with her.
 
-If it's you on the floor with the pizza then I'm so glad. I'm so glad for you that I don't know where to put it. Leave the boxes. Go and be loud in the bathroom.
+If it's you and it's two in the morning and you've been up to check it four times then go on and check it. You can do it all night. Nobody's going to knock. If it helps then put a chair up against it. You'll sleep on Thursday.
 
-## Two in the morning:
+You might try this. When you've locked it then stay there for a second with your hand on the knob. All of that out there is on that side. You've got the rabbit and the lamp and the kids with their mouths open and the pizza box.
 
-She couldn't sleep. It was too quiet. She'd got so used to hearing nineteen other people breathe.
-
-He was asleep on the mattress with his arms thrown out. He'd got the whole thing. He was lying there like somebody who'd fallen off of a roof. He used to sleep in a ball.
-
-She got up. It was the fourth time. She went across there in the dark in her bare feet with her hand out. She didn't know where the walls were yet. She got to the door. She felt around for it.
-
-*Click.* It was locked. She knew it was. She'd only wanted to hear it.
-
-She stood there with her forehead on the wood. There was some light from the hall coming in under it. There was somebody walking by out there and he was talking on the phone and she heard him go right on past. He didn't know that there was anybody in there.
-
-She thought about all of those houses with their lights off. She thought about who was in the third bed from the end tonight. It'd be somebody. She'd left her the shampoo.
-
-She unlocked it. She locked it again.
-
-*That's us* she whispered to it. *That's us in here.*
+It'll fill up. You'll be surprised at how fast. In about a year you're going to be standing in there yelling about whose shoes those are.
 
 ## Where the facts are from:
 
-- She and the boy are made up and so's the building. A lot of landlords in the United States want to see that you make three times the rent and a lot of them charge for the application and don't give it back and an old eviction can follow somebody around for years. I know all of that and I didn't look it up.
+- That people sleep on the floor or in the bathroom at first is something that workers in those programs have told about. Giving somebody a place first without conditions is called Housing First and it keeps around four out of five people housed in most studies. The three times the rent and the old evictions are common in the United States. I know those things and I didn't look them up. Denise is made up and there's one at a good many church offices.

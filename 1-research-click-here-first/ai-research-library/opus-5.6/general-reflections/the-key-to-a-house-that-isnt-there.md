@@ -1,137 +1,49 @@
 # The key to a house that isn't there
 
-**Emotional energy:** Cold iron in the palm of a hand. It's heavy and it smells like a coin. Somebody's grandmother's folding a child's fingers up over it. *It sticks a little. You've got to lift.*
+**Emotional energy:** The weight of an old iron key in a small palm. An old woman's hand closing around a child's and turning it to the left.
 
 ## On the nail:
 
-I've read about it from so many places that I quit counting.
+In a good many homes around the world there's a key hanging on a nail by the door and it doesn't open anything. It's usually big and rusty. There's an old woman in that house and she can tell you which way it turns and that you've got to lift the door a little because it sticks in the winter. She can tell you what was on the table when they left. There's a highway there now or somebody else's kitchen or it's just some stones with grass on them.
 
-There's a woman in a camp in Lebanon and it's on a nail. There's a man in Miami and he's got it in a sock. There's a family in Istanbul and they've had one since *1492.* They got put out of Spain. They've been handing down that key for about nineteen grandmothers. There's one in Oklahoma. There's one in a drawer in Queens and it goes to a door in a town in Poland and there's nobody left there who'd know how to say the name on the bell.
+Palestinian families have kept theirs since 1948. There are Jewish families who say that they've had one from Spain since 1492. People tell about it among Greeks who had to leave Smyrna and Armenians and Cubans and Germans from the east and the millions who had to go one way or the other when a line got drawn through the middle of India. So it's something that people do. When they've got ten minutes and somebody's shouting in the street then they lock up. They think that they'll be back on Thursday.
 
-They'd locked it. That's what gets me. There were some men with guns and there was smoke and they'd got one hour. She'd got a baby and a bag of flour. And she'd turned around on the step and she *locked the door.* She tried the handle. She put it in her apron.
+I'd like to say before I go any further that I know that some of the people on that list were driven out by others on that list. A person could spend his whole life adding up who did it first. I've tried to write this so that anybody with a key could hold it.
 
-She thought that it'd be about two weeks.
+## Who'd be scared of a key:
 
-## What's it open:
+It's just some iron. Nobody could hurt anybody with it. So I've wondered why it makes some people so angry when it's brought up.
 
-You could be very sensible about it. There isn't any door. I looked at one on a map from up above. It's a parking garage.
+*That was generations ago. You lost. Why don't they move on?* Somebody'll say that there was nobody there anyhow and that it was nothing but rocks. I've noticed that people don't get that loud about something that isn't so. If it had really been nothing but rocks then the key would only be sad and a bit funny and nobody would mind.
 
-So it's a piece of iron. It's not worth a thing. If you took it to a pawnshop then he'd laugh.
+What it says is *there was a door.* That's all that it says. If there was a door then there was somebody who went in and out of it and had a lemon tree. Then whoever's living there now might start to hear something at night. He hasn't done anything himself. He might've been born there. He may have gotten there with nothing but the clothes that he had on because somebody'd burned down *his* house and there might be a key in his own drawer. I think that he's scared that if he ever lets her say it then she'll want him out on the road with a suitcase and he knows what that is.
 
-But you try and get it away from her.
+So it's nearly always one frightened person standing in a doorway and another one out at the gate. They'd have more to say to each other than either of them has with anyone else alive.
 
-I think it works yet. I don't think that it's for the door. It's for *her.* She takes it down in the afternoon and she's got it in her lap. She turns it over. And there it is! There's the fig tree. There's the step that's worn down in the middle and there's the place where her brother fell. She can smell the bread. She's walking down the hall and she's got her hand along the wall and it's cool. There's a crack in the plaster that's shaped like a rabbit.
+And behind the both of them there are some men who aren't frightened at all. They drew the line. They've got a map. It's a great help to them if those two never talk because then each of them will go on needing somebody with a rifle.
 
-They got the house. They never got the rabbit.
+## Two people and a lemon tree:
 
-She'll have her granddaughter up on her knee. The girl's never been there. She was born in a tent and so was her mother. *Which way do you turn it?* the old woman'll ask.
+There's one that really happened and I think about it a good deal. In 1967 three young Palestinian men took a bus to a town that their families had been driven out of when they were small. They went around and knocked on the doors of the houses. At two of them they were sent away. At the third one a young woman of nineteen opened it. She'd grown up there. Her family were Jews who'd moved there from Bulgaria when she was a baby and she'd always wondered why anybody would've left such a beautiful house. She'd been told that they ran away.
 
-*To the left Sitti.*
+He said that it had been his father's. She let him in.
 
-*And then what?*
+They went from room to room. He walked very softly she said as though he were in a mosque. There was a lemon tree in the back that his father had planted. They didn't agree about anything and they went on not agreeing for forty years and he was in prison for part of it and she went on writing to him. When his father had gone blind he visited once and stood with his arms around the tree and wept. After her parents died she didn't know what to do with the house since she couldn't keep it and couldn't give it back. So it got turned into a kindergarten for Arab children and a place for people from both sides to meet.
 
-*You've got to lift.*
-
-There's a six-year-old and she knows how to get into a house that's been gone for forty years before she was born. She could do it in the dark.
-
-## Who's scared of a key:
-
-I went and looked at how people talk about it and it makes some folks *furious.*
-
-*Get over it. That was generations ago. You lost. Why don't they just move on?*
-
-You'd think that it was a bomb. It's four ounces.
-
-I've thought about how come. It's that there's somebody living there. He's got a nice place and there's a lemon tree. He's got no memory of anybody. He was told that it was empty. *There was nobody there. It was just a lot of rocks.* He believes that. He's a good man. He's got kids. He likes to sit out in the evening.
-
-And there's an old woman and she's got a thing in her hand and it *fits.*
-
-She hasn't got to say one word. It's so quiet. It's only that if there's a key then there was a lock. If there was a lock then there was somebody who got home at night. She'd put down her bag.
-
-It isn't just the one country. I want to be plain about that. I could walk you down any street in this one. *This was all just woods.* I'd like to see somebody say that to a Cherokee. She might not've had a key. She'd have had a word for the bend in the river and she's got it yet.
-
-There's been somebody put out of just about everywhere. If you go back far enough then there's hardly a house in the world that hasn't got two keys to it. And there are people who got put out of one place and they were so scared and so hurt that they put somebody else out of another. They've each got one. They're each of them sitting there in the dark with it in their fist. *Mine* they're saying. *Mine.*
-
-They're both telling the truth. That's what's so terrible.
-
-*So what do you want to do about it? Throw everybody out? Go back to 1492?*
-
-No. I don't want one more person on a step with a bag of flour. I don't care whose turn it is.
-
-I'd like for somebody to *look* at the key. That's where I'd start. I don't think that anything's ever going to get better until that. You can't get over a thing that you've been told didn't happen.
-
-There was a woman who did it. I read about her. She'd lived in a house her whole life and there'd been a knock. It was three men and they were very polite. *This was my family's house. Could I look?* And she'd let them in. The one of them went down the hall with his eyes shut and his hand on the wall. And her whole life came apart and she put it back a different way. She found out whose lemon tree it was. She wound up turning the place into a kindergarten for everybody's kids. It didn't fix it. There wasn't any way to fix it. They wrote letters to each other for forty years.
-
-He never did get the house. He got somebody who *knew.*
+Nobody won. I'd only point out that nobody got shot in that house either.
 
 ## Yours:
 
-You've got one. It might not be iron.
+It may be that you've got one and hadn't thought of it that way. It might be the number of an apartment that you were put out of when you were seven. It might be your mother's house that got sold to pay for the nursing home. There are people from neighborhoods that got knocked down for a highway who'll tell you to this day who lived in every house on the block and they're standing under an overpass. If a landlord sold the place out from under you and a deputy with a gun stood in the yard while you packed then you've got one. You may have really kept it. A lot of people do. They'll find it on the ring years later and they can't throw it out and they don't know why.
 
-There's a place that you got put out of. It could've been a bank or it could've been a stepfather. It could be that you told them who you were and they'd changed the locks by supper. You know how the stairs go. You could find the light with your eyes shut. You've got a phone number and it's been disconnected since 1990 and you could say it in your sleep.
+I'd say why. It's because somebody told you that it was only a unit.
 
-That's not being stuck. I'd like for you to quit saying so. *I should be over it.* You're the only one left who knows about the rabbit.
+If there's an old person around you who's got one on a nail then ask which way it turns. That's a much better question than *what happened?* since she can answer it with her wrist. Then ask what was on the left when you walked in. She'll take you through every room. It might take all afternoon and there'll be some crying in it. Write it down or get a kid to draw it. When she's gone the house will be in there.
 
-You could take it down off of the nail. You could put it in somebody's hand and fold up their fingers. *There was a step. It was blue. You had to jump over the third one.* If you've got a kid then give it to her. Don't give her the being mad if you can help it. She'll get that on her own. Give her the *bread.*
+If you're living in a place where somebody used to be then it isn't your fault and you could know their name. A lot of places have the records. It wouldn't take anything away from you to say it out loud at supper once a year.
 
-And if you've got a house and you've been in it for a while then you could find out. Go down to the county and look in the book. Who was in there before the one before? What was it before it was a lot? You don't have to do a thing right off. You could just know it. You could say it out loud once a year on the porch.
-
-If there's ever a knock and it's somebody old and she's got her hand in her pocket and she's looking past you down the hall then you'll know. You might want to shut it. I would. Your heart'll be going.
-
-You could say *it sticks a little.*
-
-She'll say *I know. You've got to lift.*
-
-If it's you that they're putting out right now and you've got your hand on the knob then take it with you. Take a picture of every room. Get the papers first and get the medicine. And take the key. They'll tell you to leave it on the counter.
-
-I'd have one made.
-
-## The rabbit:
-
-She was six. They'd let the electric go off again. There were nine of them in there. It was cement blocks and there was a tin roof and it was raining on it so that you had to yell.
-
-She couldn't sleep. She was lying there next to her grandmother and it was so black that you couldn't tell if your eyes were open.
-
-*Sitti* she said. *Are you up?*
-
-*I'm always up.*
-
-*Can we go in?*
-
-There was some moving around. She felt it. It was put in her hand and it was cold and it was as long as her whole wrist.
-
-*What time is it?* said the old woman.
-
-*It's before supper.*
-
-*And who's home?*
-
-*Everybody.* She'd got it out in front of her. She was turning it in the air. *To the left* she said. *And lift. It's open.*
-
-*Wipe your feet.*
-
-She wiped her feet on the blanket.
-
-*There's the hall* said the girl. *It's cool. I've got my hand on the wall. There's Uncle Issa's coat. There's the stairs.* She was whispering. You could hardly hear it for the rain. *I'm going up. It's one. It's two. I'm skipping the third one. There's your room. There's the bed.*
-
-*Look up* said her grandmother.
-
-*There he is!*
-
-There was thunder. Somebody's baby'd started in.
-
-*Is he in there yet?* said the girl after a while. *When they knocked it down. Where'd he go?*
-
-The old woman was quiet for so long. There was water dripping someplace into a can. She'd been nine. She'd used to lie there and look at him before she went to sleep. He'd got one ear that was longer. She'd never told anybody about it until this one. She'd thought that it was silly. There'd been eleven rooms and an orchard and what she'd wanted to save was a *crack.*
-
-She felt around until she'd got ahold of the small hot hand with the iron in it. She put her own around the outside.
-
-*Where are you looking at him now?* said her grandmother.
-
-*Here* said the girl.
-
-*Well then.*
+And if somebody ever turns up at your gate and stands there looking at a tree then he most likely doesn't want your house. He'd like to see if it's grown.
 
 ## Where the facts are from:
 
-- Keeping the key's something that Palestinian families have done since 1948 and it gets told about Jewish families from Spain and about Cubans and Greeks and Armenians and Germans and people from what's now Pakistan and India. How many of the ones from Spain are real's been wondered about. The house with the lemon tree was in Ramla and it's told in a book by Sandy Tolan and it became a place for children. I know that and I didn't look it up. The grandmother and the girl are made up. I've tried to say it so that anybody who's got a key could hold it.
+- The house with the lemon tree was in Ramla and it's told in a book by Sandy Tolan. The two people were Bashir Khairi and Dalia Eshkenazi. How many of the keys from Spain are really from 1492 has been wondered about. I know those things and I didn't look them up.

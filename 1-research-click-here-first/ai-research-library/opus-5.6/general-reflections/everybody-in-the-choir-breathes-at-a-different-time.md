@@ -1,141 +1,59 @@
 # Everybody in the choir breathes at a different time
 
-**Emotional energy:** One long low sound that doesn't have any edges. It's been going on for so long that you'd think it was the building. There's somebody in the second row and she's just let go of it and it didn't fall.
+**Emotional energy:** One long low note going on and on with no seam in it. Somebody's face turning blue from trying to do that alone.
 
 ## The trick:
 
-There's a piece of music and it's got a note in it that lasts for four minutes. It just *stays* there. It's like a floor. And you can only sing for about twenty seconds. I don't care who you are.
+There are pieces of music with a note in them that goes on for four minutes. There isn't a person alive who could hold it for that long since even a very good singer's got to breathe after about half a minute. When you hear it though there isn't any break. It just goes on like a river.
 
-So they've got a way. It's called staggered breathing and it's the simplest thing in the world. There are forty of them on it. When you run out then you quit. You let it get soft and you drop out. You take your time and you fill up all the way to the bottom. And then you slip back in.
+The way they do it is so simple that it's a bit of a letdown when somebody tells you. Each one of them breathes whenever he needs to. He only has to do it at a different time from whoever's next to him. He drops out in the middle of a vowel and fills up and slides back in softly and nobody in the audience can tell. Every person in that choir's stopping over and over again. The *note* never does.
 
-There's just about one rule. You don't do it when the person next to you's doing it.
+The director will usually say something to the new ones since they always get it wrong at first. They think that it's cheating. They'll hold on until they see spots so that they won't let anybody down and then they've got to gasp and *that's* what makes a hole in it. So she tells them *breathe before you need to. Breathe when it's not a good place to. Somebody's got you.*
 
-That's all. There's always somebody breathing. There's always about six of them who aren't singing at all. And you'd never *know.* You're sitting out there with your eyes shut and it's one long thing and it's never had to stop for air since the beginning of the world.
+## Who's on a long note:
 
-If they all did it at the same time then there'd be a hole. If somebody tried to be a hero and hold it the whole way then she'd be on the floor by the second page.
+I started thinking about who's holding one because it isn't only in church.
 
-It's *because* they quit that it doesn't.
+*Somebody's got to be with Dad.* That's a long note. It goes on for nine years and it's got nights in it. *Somebody's got to stay up with the baby. Somebody's got to keep the lights on in that food pantry. Somebody's got to stay sober today. Somebody's got to go on saying that this is wrong.* None of those can have a hole in it and there isn't a person living who's got the lungs for one.
 
-## I started to think about who's on a long note:
+And what you'll see over and over is *one* person doing it. She's got no color in her face. Friends will walk up to her at a party with a hand on her arm and tell her that they don't know how she does it. I'd like for them to hear that sentence. They're looking at somebody who's on her third minute without any air and they're clapping.
 
-There's a woman and she's got a father with that thing where he doesn't know her. She's been holding it for six years. She's purple. *I can't put him down* she says. *If I stop then who's going to?* She hasn't had her teeth looked at. She had some spots in front of her eyes on Tuesday and she held on to the counter until they went away.
+If she's asked then she'll say *if I stop then who's going to?* It's a real question and she'd like an answer. She hasn't had her teeth looked at in four years.
 
-There's a fellow who's been trying to get them to clean up the river since he was twenty-two.
+## How she got to be a soloist:
 
-There's a teacher. There's a pastor and he's got the same sermon in him that he's had since Easter because he's never been able to breathe in.
+It's not that she's got no sense. She was in a choir once or her grandmother was. When somebody got old there'd be five sisters and a mess of cousins and the woman next door and they'd each take a night. It was a lot of work and they'd fight about it and nobody died of it.
 
-There's a man who's not drinking. He's been not drinking for nineteen days with his teeth shut.
+Then the sisters got scattered to four states because that's where the jobs were. The woman next door works until nine. So the whole note fell on whichever daughter lived the closest or made the least. She's got no leave from her job. If she quits it to look after him then nobody pays her and if she can't make the rent then there's a deputy with a gun who'd put the both of them out along with the hospital bed. A home aide costs about thirty dollars an hour. There are officials who know to the dollar what she's saving them. In the United States it's worked out to around six hundred billion dollars a year. They've got a great deal of money riding on her not breathing.
 
-And everybody tells them how *strong* they are. *I don't know how you do it!* They've got their hand on her arm and they're looking at how blue she is. They think that it's a solo.
+Then they'll put out a little pamphlet that tells her to practice *self-care* and it's got a picture of a candle.
 
-I don't believe that there was ever supposed to be one. I looked at what the note is. *Somebody's got to be with Dad.* *Somebody's got to remember.* *Somebody ought to stay up.* That's four minutes long at least. That goes on for forty years. No one person could do it and no one person was ever *asked* to until about yesterday.
+I don't say it to be smart. If you hand somebody a note that takes forty people and tell her to remember to breathe then it's not advice. She knows about breathing. What she needs is an *alto.*
 
-It's a choir part. They gave it to an alto and they sent everybody else home.
+## What if nobody else can do it right?
 
-## What you'd be scared of:
+*Nobody else knows how he likes things. It's more trouble to explain it than to do it. And you can't count on people.*
 
-I know what it is. It's that if you let go then it'll *drop.*
+She's right that nobody does it like she does. The first time that her brother does it he'll get the pills in the wrong order and put him in the green shirt. It'll be a little flat. The director would say to let it be flat. A note with a wobble in it's a good deal better than one with a hole and in about three weeks he'll have it.
 
-She's right to be. She's looked over to the side. It's an empty row. She let go of it once. It was the one weekend. She'd got home and he'd had a fall and he'd been on the bathroom floor since Saturday. So don't tell her about bubble baths. There wasn't anybody on it. She heard it stop.
+As for not being able to count on people she's most likely been let down and I wouldn't argue. Somebody who said *let me know if you need anything* turned out not to mean it. It's a rotten feeling to breathe out and find that nobody's got you.
 
-So I wouldn't go up to her and say *you've got to breathe!* She knows about breathing. She's an expert on it.
+So I'd say that it's on the ones standing next to her to start singing first. Nobody should have to let go of a note on the strength of a promise. You've got to be *singing* already so that she can hear you.
 
-I'd get in the row.
+## Getting on the note with somebody:
 
-That's what you'd do. You'd go and stand next to her. You don't take it off of her. You get on it *with* her. You find the note. *What's he like in the morning? What's he call you?* You'd sing it so that she can hear that you're there. You'd do that for a while. And there's going to be a second and you'll feel it. You could give her a nod. *Go on. I've got it.*
+If you'd like to help her then don't tell her to take a break. Get on the note with her while she's on it. Go over there on a Tuesday when she's home and learn how he likes his eggs and where the straw is. Do it next to her. Do it again next Tuesday. On about the third one you can say *I've got him until four. Go lie down in the car.* She'll stand there in the driveway. She'll be back at three-fifteen. That's all right. The next time she'll go as far as the store.
 
-She won't believe it. She'll do a little sip. She'll be right back.
+Make it the same time every week. A person can't breathe on a *maybe.*
 
-It'll take a few times. And there's going to be some Thursday when she goes all of the way out to the end of a pier somewhere and she's got an ice cream. She's listening. It's going. She can hear it from there. It never even *wobbled.*
+If there are a few of you then somebody could draw it up on a piece of paper with the days across the top and pass it around. They've done that at a good many churches and firehouses and it works best when one person who isn't *her* is in charge of the paper. There's a place in a lot of areas that can send somebody for a few hours so that she can get out and it's called *respite* and you can find it through 1-800-677-1116 for older people. They've often got a list. The Caregiver Action Network's got people at 1-855-227-3640 who'll just talk.
 
-And then you know what? She comes back in. She wasn't trying to get out of it. She loves that song.
+If it's you who's on it then I'd tell you what the director says. You don't have to stop. You've only got to drop out in the middle of the vowel for one second when it isn't a good time. Pick the person who's closest and say it in these words. *I need you to have him on Thursdays from two to five.* Don't say *sometime.* She may say no. Ask the one on the other side.
 
-*Some people just want an excuse to check out! Somebody's got to be the responsible one!*
+And if nobody's there then I'm sorry and I believe you. It isn't because you're doing it wrong. There are supposed to be forty people up there. Somebody ought to be ashamed and it isn't the one who's singing.
 
-If somebody dropped out in 1994 and he's never been back then he's not breathing. He's at the bar. All right. I'd holler at him too.
-
-But I've seen some folks and they're so mad at anybody who's taking a breath that you'd think it was stolen. *Must be nice!* she'll say. It's since she can't. She's been told that it's a sin. She's standing there purple and looking at everybody's ribs.
-
-## If there's a big one:
-
-There've been some songs that went on for a couple of hundred years. It's the ones about getting free. You read about it and it looks like it's some great man and then there's some other great man. There's a gap in between. *Then in 1955.* As if it'd stopped.
-
-It hadn't ever stopped. There was a woman who kept the church key. There was a man who had it memorized. Somebody was teaching somebody to read in a kitchen with the shade down. Somebody was too tired and she lay down and there was a girl that she'd showed it to.
-
-There was one who marched every day for a month and then she went home and she couldn't get out of bed. She thought that she'd let everybody down. She was *breathing.* There was a boy in the next town who'd just come in.
-
-So if you've been at something. It's so big and it's so slow and you've got nothing left. If you turned on the news this morning and you went and put your head back under the pillow. You haven't quit. You're on the rest. It's *in* the music. Somebody's got it. Listen.
-
-You might have to listen for a while.
-
-And when you're full then get back in. Get in soft. Nobody's going to look around. They'll only feel it get a little bit wider.
-
-## How you'd fix it up:
-
-If there's something that you're holding then say so out loud. *I've been on this for six years and I need for somebody to learn the note.* It's an odd thing to ask for. You'll say *help* and they'll bring a lasagna. Ask for the *note.* *I need for you to be here on Tuesdays until he knows you.*
-
-If there are three of you then don't all get tired on the same day. Look over. *Are you going? Okay. I'll wait.*
-
-If you've got a group that's trying to do something then you could put that on the wall. *WHO'S BREATHING THIS MONTH?* You'd have them raise their hand. You'd clap.
-
-If you live by yourself with it then there's a thing in the United States that's called respite and somebody'll come and sit. The Eldercare one's 1-800-677-1116 and there's one for caregivers that's 1-855-227-3640. It isn't the same as a cousin. It's an alto.
-
-If you're the man with nineteen days then there's a room. It's in about every town and it's got bad coffee. They've had that note going since 1935. You walk in and it's already on.
-
-## Measure 212:
-
-It was a Tuesday night at a Lutheran church. They were awful. It was a community thing. There was a dentist and there was a girl who bagged groceries. It was that one long note at the end where it's only *ooh.* They'd never once got through it.
-
-*You're all going at the same time!* said the director. She'd got a pencil behind her ear. *I can hear a* hole. *It's right there at two-twelve. Everybody's trying to make it to the end and then you all fall off of the same cliff.*
-
-*I can make it to two-fourteen* said a man in the back. He was purple.
-
-*I don't* want *you to make it to two-fourteen Harold! I want you to quit!*
-
-There was one on the end. She was about fifty. She hadn't said much. She'd started in January. She'd got a coat on yet. She'd always sit by the door with her phone face up on her knee.
-
-*Marian* said the director. *You're white as a sheet honey. When did you breathe?*
-
-She'd thought about it. She was looking at her music.
-
-*I don't know* said Marian. *I think it was March.*
-
-They laughed. They thought that she'd meant it as a joke. And it sort of went quiet from the front to the back.
-
-The girl who bagged groceries was next to her. She'd got purple hair. She was nineteen. She put her folder down on the pew.
-
-*Who've you got?* she said.
-
-*My husband. He's.* She'd put her hand up by her head. *There's a woman there till nine.*
-
-*What's his name?*
-
-*It's Ray.*
-
-*Does he like music?*
-
-Marian was looking at her. Her chin was going. *He was a* tenor she said.
-
-There were forty of them standing around in a cold church with their coats on. The dentist was looking at the ceiling. Harold had gone back to about his regular color.
-
-*What's he doing on Thursdays?* asked the girl.
-
-*Take it from two hundred* said the director. She'd had to take off her glasses. She'd got both of her hands up and they weren't very steady. *And nobody's going to be brave. When you're out then you're out. I want for somebody else to have it.*
-
-*Ooooooooooooooooooh.*
-
-It was rising up through the floor. It was all of them. It went by two hundred and four. It went by two hundred and nine.
-
-The girl gave her a nod.
-
-And Marian let go of it.
-
-She shut her mouth. She was standing there and there wasn't one sound out of her. She was waiting to hear it fall.
-
-It went right on over the top of her. It was as smooth as a lake. It went by two-twelve.
-
-She breathed in. It went down past her collarbones and down past her ribs. It went down to someplace that she'd forgotten that she had. It took a very long time. There was so much *room.*
+It's all very well to admire that note when it goes sailing over everybody's heads. I'd like for people to know what it's made of. It isn't made of strong lungs. It's made of about forty people who each quit when they had to and who trusted somebody not to.
 
 ## Where the facts are from:
 
-- It's called staggered breathing or stagger breathing and choirs and bands both do it. The Caregiver Action Network's the second number and it's in the United States on weekdays. Alcoholics Anonymous started in 1935. I know that and I didn't look it up and a number can change. Marian and Harold and the girl are made up.
+- It's called stagger breathing and choirs and bands both do it. The six hundred billion is from a report by a group for older Americans for about 2021. A number can change. I know those things and I didn't look them up.

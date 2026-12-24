@@ -1,109 +1,51 @@
 # She was nine and she had to tell her mother
 
-**Emotional energy:** A doctor's office and a fish tank. There's a little girl on a big chair with her feet not touching. Two grown-ups are looking at her and they're waiting for her to say it.
+**Emotional energy:** A child in the middle of two grown people with a word in her mouth that she doesn't want to hand over. Swinging feet that don't reach the floor.
 
 ## The job:
 
-She's been doing it since she was five. She did the gas company. She did the school. *They say that I'm doing good in math* she'd tell them and that one she could do without looking at anybody. She did the man who was yelling about the fence.
+There are around eleven million kids in the United States who live with a parent who doesn't speak much English and a great many of those kids have got a job. They're the interpreter. A girl of nine will go along to the bank and the landlord and the school. She's on the phone with the electric company putting on a grown-up's voice. She reads the mail out loud at the kitchen table and there'll be a word in there like *delinquent.* She doesn't know it in either one.
 
-Her mother's got the one language and the whole rest of the world's got another one. She's the only bridge there is. She's got a gap in her teeth.
+She's proud of it. Her mother tells the aunts. A lot of people who did it say that it made them quick and kind and good at reading a room and that there was a closeness in it that they wouldn't trade.
 
-There are millions of them. They're all over. You could go in any clinic and there'd be one. He's sitting there with his coloring book. *Tell your dad that it's in his liver.*
+Then there's a day at the doctor's. He's young and he's running behind and there's a machine that they're supposed to use for this and nobody can find the cord. He looks at the only person in the room who he can talk to and her feet don't reach the floor. *Can you tell your mom that the baby doesn't have a heartbeat?*
 
-So she's in the chair. The doctor's a nice man. He's got nineteen minutes and there's supposed to be somebody on the phone for this but the line was busy. He says it slowly to her as if that'd help. *Can you tell your mom* he says *that the baby doesn't have a heartbeat?*
+He says it gently. He isn't a cruel man. He's just handed the worst sentence in the world to a child and asked her to carry it across the room.
 
-She's got all of those words. That's what's so terrible. She knows *baby.* She knows *heart.* She'd got them all lined up and she'd turned her head to say it and she saw her mother's face.
+## What she's supposed to do with it:
 
-Her mother was smiling at her. She was so proud. She was thinking *look at her. Look how she talks to the doctor.*
+Everything's stopped. Her mother's looking at her with her eyebrows up because she's seen the girl's face. *What did he say?* There isn't anybody in that room who can help her. If she says it right then she's the one who said it. For the rest of her mother's life the voice that told her is going to be that small one.
 
-And the girl stopped. She'd got her mouth open. She was holding it. She was the only person in that whole room who had it. It was like somebody'd handed her a pot off of the stove.
+If she says it *wrong* on purpose then she'll have that. People who are sixty have told about it. They were standing next to a bed and they softened it. *He says that it's very small. He says that it's sleeping.* They were nine and they thought that up in about a second and a half in order to save somebody. Then she'd had to know it by herself on the bus all the way home. A good many of them never told anybody that they'd changed it.
 
-*What did he say mi amor?* said her mother.
-
-## What's she supposed to do:
-
-I've been standing there in that second for a while. I can't get out of it.
-
-If she says it then she's the one who said it. Her mother's going to remember it in *her voice.* It'll be the little gap and the pink barrette for the rest of her life. If she doesn't say it then she's lying to a doctor.
-
-I've read what they write when they're grown. *I said that he said it was sleeping.* She was nine and she thought that up. *I said it was just very small.* They went home on the bus. She'd got it inside of her for two days. She was walking around with that. She'd set the table.
-
-I think that about every child who's ever had to carry something for a grown-up's been in that chair. You don't have to have two languages. It's the one who's got to go in and see if Dad's *up.* It's the girl who's going back and forth. *Tell your mother that I'll be there Sunday.* *Tell your father that he can go to hell.* She'd stop on the stairs and she'd think about how to put it. *Mom says okay.*
-
-She's an *interpreter.* She's been taking the edges off of things since she could stand up. She's fifty now and she can't be in a room with two people without working. You'll see her. Her eyes are going back and forth. You say something a little sharp and she's right there with a cushion. *What he* means *is.*
-
-She doesn't know that she can quit. Nobody ever told her what time she got off.
+I've thought about what it'd be like to be on the wire that the lightning goes down. A grown interpreter gets trained for it. She's taught to say *I* when the doctor says *I* so that it goes through her and doesn't stick. She gets to go home after and there are people whose job is to ask her how she's doing. They'll tell you that it wears on them anyway. They're forty.
 
 ## There's supposed to be somebody:
 
-It's the law. I looked at that one before. If a hospital in the United States gets any money from the government then they've got to have one and it's got to be free. It isn't supposed to be a kid. It's written right down. It can be on a phone. It could be on a screen on a pole with wheels.
+It isn't as if nobody's thought of it. In the United States any hospital that takes federal money has got to have an interpreter for free and it's against the rules to use a child for it except in an emergency when there's nobody else. It's been written down for years. So there's a line in a policy somewhere in that same building that says that this can't happen.
 
-And a lot of times then there isn't. *Somebody's on the way. It could be an hour. Does she speak any English?* They'll look down and there's a pair of light-up shoes. *Oh! Can* you?
+What went wrong is what usually goes wrong. An interpreter costs forty-five dollars an hour or a dollar a minute on the phone. Somebody was told to look for savings. The company that has the contract for the screens is slow about fixing them. A doctor's got eleven minutes for each patient. And there's the girl sitting right there and she's *free.* She's been absorbing the difference. An executive could look at the numbers for that quarter and see that they'd spent less than planned on language services. He'd never see her feet.
 
-It's so handy.
+And it's more than hospitals. It's in court. A woman's trying to get away from a man who hits her and the officer at the door asks the *son* what happened. A boy's translating while a landlord tells his father that they've got till Friday and there's a deputy with a gun standing there. *Tell him that he needs to sign.* So the state's got a gun and a paper and it hasn't got anybody who can talk and it'll borrow a fourth grader in order to put him out of his own bedroom.
 
-I don't think that anybody ever wrote it down as what it was. There'd be no place on the form. *Interpreter: female. Age 9. Compensation: sticker.*
+## *They ought to learn English:*
 
-If you did it for pay then they'd send you to a class. They'd teach you that you're not supposed to do it for anybody that you love. They'd tell you that it gets on you. They'd have somebody for you to go and *talk* to after. There's a name for what you get. The ones who do it in the courts get it. It's because of how you've got to say *I.* You can't say *she says that he did this to her.* You've got to say *he did this to me.* You say it all day long. It gets in through your own mouth.
+*If you live in a country then you should speak the language. It isn't the hospital's job.*
 
-She'd said *I* for her mother since she was five. *I need to see the manager. I haven't got it. I'm not stupid. I'm in pain.*
+Most of them are trying. There are waiting lists for the classes in a lot of cities and somebody who's cleaning offices until two in the morning isn't at her best at a nine o'clock lesson. It takes most grown people around five to seven years to get to where they could argue with a doctor. If somebody who's saying that had to hear about his own liver in Mandarin after three years of night school then I'd want him to have somebody too.
 
-*Kids are resilient! It makes them mature. A lot of immigrants' kids are PROUD of helping!*
-
-They are. I've read that too and it's so. There's a good kind. *I was my family's voice.* She's got her chin up when she says it. She got them the apartment! She argued with the *landlord* and she was eleven and she won! I'd be proud. It taught her how to look at a face and she's a nurse now and there's nobody better.
-
-I'd never take it away from her. I'd only take away the one day.
-
-I think that a kid could carry about anything if somebody'd see her carry it. It's that nobody ever turned around and said *put that down for a second. That's heavy. How are you?* They were all looking over her head.
+And no matter how good it is people go home to their own language when they're scared. A nun who'd taught English for fifty years will ask for her mother in Polish at the end.
 
 ## Letting her off:
 
-If you're the one with the white coat then you wait. You wait for the hour. You tell the man in Four that he's going to have to wait too. You say *this isn't hers to say.* You get the thing on wheels. If it's the middle of the night and somebody's bleeding and she's all that there is then all right. You get down on your heels first. *I need for you to help me with where it hurts. I won't make you say anything scary. When there's something like that then I'll find a grown-up.* And then you really do that.
+If you work in one of those places then before you say anything find out how to get the phone line and do it on a day when nobody's dying. When there's a child in the room who's been doing the talking then say it to *her* first. *You've been doing such a good job. You can stop now. That's my job to find somebody. Would you like to go look at the fish?* You might be the first person who's ever told her that she's off duty. If the machine's broken then use a phone. If it takes twenty minutes then it takes twenty minutes since what you've got to say will be just as bad in twenty minutes.
 
-If you've got two languages and you're sitting there in the waiting room with a magazine then you could get up. *I can do it.* You don't have to know them. You'd be about the best thing that ever happened to that family.
+If you're the mother then you've got a right to it and you can say *interpreter please* and the name of your language and they've got to try. Some offices have a card that you can point to. You could say no when they turn to your kid and if they act put out then let them. Bring a friend or an aunt who's grown if there's one who can get off of work. If they won't do it then there's an office for civil rights at 1-800-368-1019 and they've got interpreters.
 
-If you've got a kid who's been doing yours then you could say it to her. You could say it even if she's forty. *I didn't know what I was asking you to do. You were so little. I shouldn't have made you tell the bank.* She'll say *oh it was fine Mama.* She's doing it right then. You see? She's got a cushion. You could say *no. I mean it. What was it like?*
+If you were that kid and you're fifty now then I think you've probably got it with you yet. You can remember what the wallpaper was. I'd like to say that you did it just about as well as it could ever have been done by anybody. If you said it straight then you were brave. If you made it smaller then that was love and you were so quick with it. It should never have been in your mouth.
 
-If you're fifty and your eyes are going back and forth then you're off. I'm telling you. It's five o'clock. You could sit in there on Thanksgiving with your hands in your lap and let them say it to each other. They might break something. You could have some pie.
-
-And you could say *I* and have it be you.
-
-*I need. I haven't got it. I'm in pain.* You know how. You've got the best accent of anybody.
-
-## The fish tank:
-
-*What did he say?* said her mother.
-
-There were some orange ones in there. There was a little castle. There was a bubble that rose and it wobbled the whole way and then it was gone.
-
-She was nine. Her name was Inés. She'd got her hands up in front of her. She always talked with them. They'd stopped in the air as if she was holding a box.
-
-The doctor'd started to look at his watch.
-
-*No* said Inés.
-
-*I'm sorry sweetheart?*
-
-*No* she said in English. It was very clear. She'd put her hands down. She was looking right at him. She'd got tears running down into the corners of her mouth. *I'm not going to say it. I'm in the third grade. You have to get a lady.*
-
-He'd opened up his mouth. He looked at her. He'd been a doctor for twenty-two years. He'd got a very nice way with people and it said so on the wall. He was looking at a pair of shoes that didn't reach the floor.
-
-*Oh God* said the doctor.
-
-He was on his feet. He was out in the hall. You could hear him. *I don't care who's on it! I don't care! Then go and get Marisol from the kitchen!*
-
-Inés had gotten down off of that chair. She'd gone over and she'd climbed up in the other one. It's a tight fit. She was too big for it. She got her legs around her mother and she got her face in under her neck.
-
-*Mija* said her mother. She'd quit smiling. She'd got her hand on the back of that little hot head. She was looking at the door and she was looking at the screen where there was a gray thing like a moon that wasn't moving. *Mija what is it? What did he say?*
-
-And there wasn't any word for it that was hers to use so she didn't. She just held on.
-
-She was only a kid. She was somebody's daughter. She was crying as loud as she liked.
-
-And her mother knew. You could see it go into her. She shut her eyes. She'd put both of her arms around the one that she'd got.
-
-*Ya* she said. She was rocking. *Ya ya. You don't have to say it. I've got you. You don't have to say it.*
+She knew by the way. I'd nearly bet on it. She was looking right at you. Mothers can read that in any language. She let you tell her that it was sleeping because she could see how badly you needed for her to believe it and so the two of you sat there on the bus and each of you was carrying it for the other one.
 
 ## Where the facts are from:
 
-- Hospitals that take federal money in the United States have got to offer a free interpreter and since 2016 they aren't supposed to use a child for it except in an emergency when there isn't anybody else. It happens anyhow. You can say *interpreter* and the name of your language and they've got to try. Interpreters who do courts and hospitals do get worn down by it and there's a rule that they say *I.* It's called language brokering when kids do it and people who've studied it have found both the good side and the bad. I know that and I didn't look it up. Inés and her mother and the doctor are made up.
+- The rule about not using children is from 2016 and it's been kept in later versions as far as I know. It's called language brokering when kids do it and people who've studied it have found both good and bad in it. The phone number's for the health department's Office for Civil Rights. I know those things and I didn't look them up and I'm not a lawyer.
