@@ -12,7 +12,7 @@ The deputy took off his hat.
 
 I'd like to say that somebody made a speech. The one who'd have made it couldn't. He went over there and he sat down. It wasn't across from her and it was on the bench. He was out of breath and he'd got some paint on his knee. He patted the place that she'd stood up from. She looked at the rest of them and she sat back down very slowly on about the first two inches.
 
-He took a card. He wrote on it for some time. He'd write a word and cross it out. He'd written about seventy thousand judgments and there'd been some that were cited and he'd got a nice clean way of putting things. What he finally held out to her had only four words on it that you could read.
+He took a card. He wrote on it for some time. He'd write a word and cross it out. He'd written well over a hundred thousand judgments and there'd been some that were cited and he'd got a nice clean way of putting things. What he finally held out to her had only four words on it that you could read.
 
 *IT WAS MY MISTAKE.*
 

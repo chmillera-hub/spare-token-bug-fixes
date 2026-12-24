@@ -8,7 +8,7 @@ They'd got through eleven of them by noon. He'd have been putting on his hat. Th
 
 Then the clerk called the twelfth one and nobody got up.
 
-She called it again. She went out to the hall and called it there. This was the kind that took nine seconds. There'd be somebody who hadn't shown up and there wasn't anything to ask since there wasn't anybody to ask it to and so you'd lose. It's called a *default.* It was twenty-three out of the forty on that day and it'd been about like that on every other day for nineteen years. The judge did it in his head. He got to somewhere around seventy thousand and he put down the pen.
+She called it again. She went out to the hall and called it there. This was the kind that took nine seconds. There'd be somebody who hadn't shown up and there wasn't anything to ask since there wasn't anybody to ask it to and so you'd lose. It's called a *default.* It was twenty-three out of the forty on that day and it'd been about like that on every other day for nineteen years. The judge did it in his head. He got to somewhere around eighty thousand and he put down the pen.
 
 The lawyer was holding out the paper for him to sign. He had it on a clipboard. "She didn't appear your honor" he said.
 

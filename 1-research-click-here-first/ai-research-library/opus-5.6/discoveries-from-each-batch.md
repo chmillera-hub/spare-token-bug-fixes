@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-second batch on what's going on in there:
+
+- **You'd thought that the thing was getting old:** being broke is a second job that runs in the background and somebody's put a nineteen-page form on top of it.
+- **You could take the head of a bank and keep him up from Monday to Thursday and by Thursday night he'd be talking to a coat:** and they'd write it down as an illness.
+- **I'd go around at suppertime and listen for the water:** if she turns it off and says *show me* then that's how he finds out that he's got an inside.
+
 ## The two hundred and thirty-first batch on families with a table in between:
 
 - **A slot at the front and a slot at the back:** he's about two and a half feet away from her and he's got hold of the edge of the table with both hands.

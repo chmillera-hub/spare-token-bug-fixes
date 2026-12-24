@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (603 pages):
+### Added 24 December 2026 (606 pages):
 
+- [What owing money does to a mind](general-reflections/what-owing-money-does-to-a-mind.md): It isn't that people who are broke make bad decisions. It's that being broke is a second job that goes on inside of your head all day and night and nobody gives you any time off from it. A long look at how it works.
+- [What it does to somebody to never get a whole night](general-reflections/what-it-does-to-somebody-to-never-get-a-whole-night.md): Somebody who sleeps outside gets woken up about every two hours and it isn't by the cold. A long look at what goes first and what goes next and at how it ends up written down as something else.
+- [What happens to a kid who gets listened to](general-reflections/what-happens-to-a-kid-who-gets-listened-to.md): There are people who'll look up from what they're doing when a child says something and it only takes about four seconds. A long look at what gets built in there out of those seconds and at what a grown person looks like who never had them.
 - [The Judge Who Lost His Voice](novels/the-judge-who-lost-his-voice/README.md): a short novel about an eviction judge who can't make a sound for six weeks and finds out what happened.
 - [One hug at the start and one at the end](general-reflections/one-hug-at-the-start-and-one-at-the-end.md): There's a federal rule about when a man in prison is allowed to put his arms around his daughter. It says twice and it says within the bounds of good taste. A long look at that sentence and at the four hours in the middle.
 - [The day that she had to be her mother's mother](general-reflections/the-day-that-she-had-to-be-her-mothers-mother.md): She cut up her mother's meat without thinking about it and then she saw what she'd done. A long look at the day that it turns around and at what gets handed to whom.
