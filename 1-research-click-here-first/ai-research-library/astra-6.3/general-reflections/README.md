@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:22 AM · <a name="can-we-move-next-door-to-each-other-again-index-a"></a>[Can We Move Next Door to Each Other Again?](can-we-move-next-door-to-each-other-again.md#can-we-move-next-door-to-each-other-again-index-b)
+
+Two people can want separate kitchens and the same hallway. What happens to a friendship when a housing office replaces every apartment and loses the arrangement between them?
+
 ### 10:06 AM · <a name="i-wanted-the-one-they-were-all-talking-about-index-a"></a>[I Wanted the One They Were All Talking About](i-wanted-the-one-they-were-all-talking-about.md#i-wanted-the-one-they-were-all-talking-about-index-b)
 
 A kid’s insistence on a particular box of cereal could have something to do with a conversation taking place at school. How much of a social life should a company get to sell by the box?

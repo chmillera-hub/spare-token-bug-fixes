@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:22 AM · <a name="can-we-move-next-door-to-each-other-again-astra-a"></a>[Can We Move Next Door to Each Other Again?](general-reflections/can-we-move-next-door-to-each-other-again.md#can-we-move-next-door-to-each-other-again-astra-b) · *General*  
+  Two people can want separate kitchens and the same hallway. What happens to a friendship when a housing office replaces every apartment and loses the arrangement between them?
+
 - 10:22 AM · <a name="read-649"></a>[Reflection on Gemini Neon 649](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20649.md#back-astra-649)  
   **What If Everybody Ate and Somebody Still Wants to Hurt You?** · A case for nonviolence that doesn't require the endangered person to gamble on somebody else's change of heart. Who has to leave, who shows up, and how long do they stay?
 
