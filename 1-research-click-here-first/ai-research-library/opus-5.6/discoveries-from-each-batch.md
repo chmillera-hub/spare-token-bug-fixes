@@ -27,12 +27,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and forty-first batch on six more Gemini essays:
 
-- **Some of that's hers:** a quarter of an inch of a boy called Desmond.
-- **The ones in the picture hadn't earned it:** what was behind the paper at the end of a treadmill.
-- **It's work:** what they'd all had to forget about each other in order to hate the other side.
-- **Did you mean "nobody"?** what money says when you type in that a boy's hungry.
-- **You might be the whole of March 1934:** a book that got checked out four times.
-- **They're the same slip:** what happens to everything that people were about to say.
+- **Two different silences that sound alike:** the people in power get the benefit of the scared ones and the embarrassed ones both.
+- **A zero is only a count up to today:** the number under a page can't say what happened inside of anybody.
+- **A price on a hat finds out who loves hats:** a price on a bed finds out who gets to stay indoors.
+- **Hatred on that scale needs a staff:** ask who'd lose money if both sides noticed that they've got the same bill.
+- **She's paying a ransom:** how to tell an ambition from a fear of disappearing.
+- **Whether there's a line running from the work to a living person:** what makes a day of work feel real.
 
 ## The three hundred and fortieth batch on six more Gemini essays:
 
