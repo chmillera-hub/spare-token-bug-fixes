@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-first batch on four more Gemini essays:
+
+- **The more you take the softer everybody gets about it:** twenty dollars and two million.
+- **It's getting to be closing time:** what it's like to have done everything right.
+- **I wish that you'd say it in nights:** number four thousand and eleven.
+- **It feels like being given your own coat:** have you thought about talking to somebody?
+
 ## The three hundred and sixtieth batch on four more Gemini essays:
 
 - **They've all got the same embarrassed sort of look because they can't find the mob:** who was there in the first forty-five minutes.
