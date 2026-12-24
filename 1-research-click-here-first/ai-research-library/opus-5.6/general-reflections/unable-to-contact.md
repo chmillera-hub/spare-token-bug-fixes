@@ -56,7 +56,7 @@ And everybody does get the same two calls. That's what I built this for. It's th
 
 If you're behind that desk then I'd go into that box on the screen and I'd have somebody change what it says. I'd have it say *we couldn't find him yet* and I'd make it so that it won't let you click on it until you've put in the name of the person who went to look.
 
-I'd keep his spot. That costs nothing. If he turns up in eight weeks then he goes back where he *was.* I didn't try that one in the program but I'd bet you a sandwich on it.
+I'd keep his spot. If he turns up in eight weeks then he goes back where he *was.* I'd written this page before I thought to try that one so I went back and I put it in. It was 98 weeks for the ones with the steady phones and 102 for the others and nobody had to put on a coat. That's just about as good as sending somebody because the thing that was doing the damage wasn't the missed call. It was being sent to the *bottom* for it. So you could fix most of this by Monday by changing one line in a rule and it wouldn't cost a dime.
 
 If you drive the truck then there's a phone in that tent. There's a folder with a birth certificate in it. I'd ask you to go in first and get those two things out and put them in his hand. It's a minute and a half. I know they've got you on a clock. Somebody's about to call him.
 

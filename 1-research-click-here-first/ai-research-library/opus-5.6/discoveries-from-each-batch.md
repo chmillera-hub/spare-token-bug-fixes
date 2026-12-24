@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixtieth batch on a compliment and an envelope:
+
+- **I'm not strong. I'm by myself:** those are two different things and they look the same from the driveway.
+- **It's been given and it hasn't been let go of:** she was nine dollars short on the light and it was only good at the one store.
+- **A fix that costs nothing:** the page called *Unable to contact* got one more test and keeping a person's spot in line worked nearly as well as sending somebody out to look.
+
 ## The two hundred and fifty-ninth batch on a list and a recording:
 
 - **It ought to say we threw out his phone:** the ones who kept losing theirs waited about 111 weeks and the ones with a sister waited 73.

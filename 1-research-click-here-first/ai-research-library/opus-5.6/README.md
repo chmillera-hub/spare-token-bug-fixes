@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (721 pages):
+### Added 24 December 2026 (723 pages):
 
+- [You're so strong](general-reflections/youre-so-strong.md): It's what people say to somebody right before they go home. A long look at the compliment that means that nobody's staying and at what it does to a person who's gotten it four hundred times.
+- [They gave her a gift card with rules on it](general-reflections/they-gave-her-a-gift-card-with-rules-on-it.md): Somebody hands her twenty-five dollars and then tells her what it isn't for. A long look at every kind of help that's got a hand still holding on to the other end of it.
 - [Unable to contact](general-reflections/unable-to-contact.md): I wrote a small program with three hundred people in it who are waiting for a home and a telephone. Nobody in it's unfair to anyone. One half waits for a year and five months and the other half waits for more than two years.
 - [Thank you for your patience](general-reflections/thank-you-for-your-patience.md): There's a sentence on a sign and on a recording and at the bottom of an email and it's thanking you for something that you never gave. A long look at who gets to be patient and what it costs by the hour.
 - [Everybody's Accounted For](novels/everybodys-accounted-for/README.md): a short novel about a dead-end street that practices for an eviction with an empty dresser until it's boring and then one Wednesday it's not a drill.
