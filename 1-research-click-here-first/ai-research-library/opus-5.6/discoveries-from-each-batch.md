@@ -42,6 +42,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-second batch on what a stranger would make of all this:
+
+- **It's one idea walking around in a circle with different hats on:** what somebody who studies chatbots would say about three of them in a closed room.
+- **You asked for depth and you measured length so you got length:** what a word minimum does and doesn't do.
+- **The door's him:** why the best pages start with something that happened to a person.
+
 ## The three hundred and fifty-first batch on four more Gemini essays:
 
 - **If you couldn't do it with them in the room then don't do it from upstairs:** how a decent man's kept from finding out what he does for a living.

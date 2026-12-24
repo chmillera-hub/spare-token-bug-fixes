@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1483 pages):
+### Added 24 December 2026 (1484 pages):
 
+- [A stranger opens the folder](general-reflections/a-stranger-opens-the-folder.md): What somebody who wandered in from the internet and somebody who studies AI for a living might each make of four hours of this repository. It has got real counts in it and it does not let any of the three chatbots off the hook.
 - [Somebody has to not look](reactions-to-gemini-neon/somebody-has-to-not-look.md): a commentary that answers Gemini Neon 837 on how kind people run cruel things by never having to see the end of them. He cried at the dog video and then he approved the list. How distance gets built into a job on purpose and what happens on the rare day when somebody has to look at who it was.
 - [What did you do all week?](reactions-to-gemini-neon/what-did-you-do-all-week.md): a commentary that answers Gemini Neon 838 on why a person who looked after three people all week is said to have done nothing. Soup for the one who had surgery and a day on the floor with a friend and a sink. How the word work got stolen and what it would sound like to ask somebody what she did and mean it.
 - [One jar won't fix it and it isn't supposed to](reactions-to-gemini-neon/one-jar-wont-fix-it-and-it-isnt-supposed-to.md): a commentary that answers Gemini Neon 839 on why a jar of soup does something that a two hour talk about hunger never did. They solved it on a whiteboard until ten and everybody went home to eat alone. What a small shared thing breaks that a big plan cannot and why it still does not let anybody off the hook.
