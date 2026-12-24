@@ -1,89 +1,49 @@
 # It's Sunday night
 
-**Emotional energy:** Light going the color of weak tea across a kitchen floor. A roast in the oven that smells wonderful and a stomach that's shut its door.
+**Emotional energy:** The light going a certain color on the kitchen wall. A cold draft in the chest when nobody's opened a window.
 
 ## Ten to six:
 
-It'd been a good day. She'd slept until nine. She'd found a radio station. She'd been out in the yard in her bare feet and there was a bug on a leaf and she'd looked at it for as long as she wanted to.
+It gets there at around ten to six. Nothing's happened. There's a roast in the oven and somebody's kid is on the rug with a bug in a jar. Then the light changes and a person who was perfectly all right a minute ago feels something slide down inside of her like a cold plate. She's got the entire evening left. She won't be able to enjoy any of it because part of her is already standing at a desk.
 
-And then it gets to be about ten to six and the light does that thing. Nobody said anything. There wasn't a phone call. Something just came in under the door like cold air and it went around her ankles.
+There are something like a hundred million people who'll feel that in one country on the same evening. If a hundred million people all got a pain in the same place every Sunday at ten to six then I'd think that somebody would send for a doctor and he'd ask what they'd all been eating. What they get in place of that is a list of tips. *Lay out your clothes. Plan something to look forward to. Have a glass of wine.* It's treated as if it were a leak in the person.
 
-*It's Sunday night* she thinks.
-
-There are about five more hours in it. They're hers. They're as good as any of the other ones. She could go back out and see how that bug's getting on. But she isn't in them anymore. She's already in tomorrow. She's got her good shoes on in her head. She's walking across a parking lot.
-
-So it isn't that they get Monday to Friday. They get Sunday from ten to six. They never paid her for that.
+I'd like to treat it as a letter and open it up and see what it says.
 
 ## What's in the cold air:
 
-People will tell you that it's called something. It's got a cute name now and there are tips. *Lay out your clothes. Plan something to look forward to.* That's all right. I'd never take away anybody's nice Monday muffin.
+If somebody asks her what she's so afraid of then she'll say that she doesn't know because there isn't any tiger. There's a meeting at nine. There's a man who says her name in a certain way. She'll be nice for eight hours to people who she's got nothing against and she'll do something that she doesn't believe is worth doing and at five she'll be let go like a dog off of a leash and she'll be so tired that she'll look at her own child and wish that he'd stop talking.
 
-But I'd like to know why a grown woman has got the same feeling in her stomach at fifty-one that she had when she was nine and there was a boy who waited by the fence. I don't think that a stomach makes things up. It's seen where she goes. It's been there every day. It went with her into that room and it heard how he talks to people. It was there when she had to ask if she could leave early for the doctor. It's sat there in that chair with her for eleven years under that light while the only life that it's ever going to get went by outside of a window that doesn't open.
+She's got five hours left before all of that starts and she can feel them going. So what's in that draft isn't really about Monday. It's that she just had two days of being a *person* and somebody's on the way to take her back. Kids know it better than anybody. A boy of seven will get a stomach ache on Sunday night and he'll be told not to be such a baby since everybody has to go. I've got a feeling that he's the only one in the house who's saying it out loud.
 
-So on Sunday it's got something to say. It says *do we have to?*
+It isn't that people don't like to work. If you watch that boy with the bug then he's been at it for three hours and he hasn't had a break. People will stay up all night over a quilt or an engine or somebody's fever. What they dread isn't the *work.* It's being someplace where nothing that they'd choose to do with their one life is what they'll be doing and where they can't leave.
 
-What does she tell it? She says *shh.* She says *don't be such a baby. Everybody has to.* She'll have a glass of wine at it. I don't think it's ever once been answered.
+## Why can't she leave:
 
-## Let me answer it then:
+*That's life. Nobody likes Mondays. Did you think that you'd get to look at bugs all week?*
 
-*Do we have to?*
+I'd like to answer that because he asked. How much bug does a person need? About a hundred years ago one of the best known economists in the world looked at how fast machines were getting better and he worked out that by about now people would only have to work fifteen hours a week. He was worried about what they'd do with themselves. He was right about the machines. A person turns out something like five times as much in an hour now as somebody did in his day. So the time was made. It's sitting somewhere. It just isn't in her house.
 
-Yes. It's because of the rent. I'd tell it the truth. If you don't go then they won't give you the paper and if you haven't got the paper then a man'll come and put you out on the street and it gets cold. That's how come. It isn't that you're lazy and it isn't because you've got a bad attitude. Somebody's got the only door to supper and he charges forty-five hours a week to go through it. He'd like for you to be there at eight.
+She goes in on Monday because the rent's due on the first. If she doesn't pay it then there's a deputy with a gun who'll see her out. If she loses the insurance then her boy loses his inhaler. I don't know what else to call something that you've got to do every week or else you'll be put outdoors by a man with a gun. It's got a nice name and there's a cake on your birthday. A part of her knows it though and that part doesn't get to talk except for once a week at ten to six when the noise dies down.
 
-I think that a stomach could stand to hear that. It'd still have a bad feeling. But it'd know that she *knew.* It's one thing to walk into a cold lake and it's another if everybody on the bank's telling you that it's warm.
-
-There's a kind of work that doesn't make the light go funny. I want to be fair about it. If somebody's going in tomorrow to finish a chair or to see how the little one with the cast is getting along then she might be sorry that it's not the weekend but there isn't any cold air. She might be thinking about it in the tub. People aren't against *doing* things. You can't stop them! They were out in the yard all day digging a hole for a tree. Nobody paid them a cent.
-
-It's when it's somebody else's hole.
-
-*Well that's LIFE. Nobody likes Mondays. Did you think that you'd get to look at bugs all week?*
-
-I don't know that anybody ever asked him that in a way where he got to answer. I'd like to. *How much bug do you need?*
-
-There's a certain amount of stuff that has got to get done. Somebody's got to grow it and somebody's got to fix the pipe. If you took everything that really needs doing and split it up between everyone who could do some of it then I don't believe that it'd be forty-five hours. It wouldn't be anywhere near. Folks have said that it could be about fifteen. The rest of it's people making a thing that nobody wanted and somebody else calling people up at supper to see if they'd like one.
-
-So it's life. It's just not the only one that there was.
+So I wouldn't call it nerves. It's more like what a canary does. She's been told to calm down about something that's quite true.
 
 ## What to do with the five hours:
 
-They're yours. I'd start there. Somebody's got his foot in the door and he hasn't got any right to be in there until eight tomorrow.
+I can't give her Monday back and I won't act as if a bath is going to do it.
 
-You could say it out loud to whoever's in the house. *It just got me. It's ten to six.* I'd bet that they'll put down the dish towel and say *me too.* There are about a hundred million people who go quiet at ten to six on a Sunday and every one of them thinks that he's just tired.
+It does help to say it to somebody. It loses a good bit of its weight as soon as it's in the air. *It just got me. It's ten to six.* She might find out that he's been standing there with a dish towel feeling the very same thing and that they've been keeping it from each other for eleven years because each of them didn't want to spoil it for the other one. The boy could be asked what color his is.
 
-If there are a couple of you then make it a night. I heard of some folks who did it on purpose. They'd have people over at six on *Sunday.* It was soup. They called it Not Monday. You had to bring something that you were dreading and say what it was and then nobody'd try to fix it and there was pie. They've been doing it for nine years. One of them told me that she'd catch herself on Thursday looking forward to it.
+People have pushed back on it by putting something *in* that hour. In some houses it's soup and whoever turns up. If the dread knows that it's got to get up the walk past six people with bowls then it often gets there late. It doesn't have to be cheerful. Somebody could just say *all right who's scared of tomorrow?* and go around.
 
-If there's only the one of you then you could go and see about the bug. Put a coat on. It's dark but you've got a flashlight. It's still out there. It's got no idea what day it is.
+And if there's one thing on Monday that's worse than all the rest then that's worth finding. It's usually got a name. It's one man or it's the nine o'clock. Ask *what'd make it a third less awful?* Sometimes there's an answer and it's that you could sit with somebody else at lunch. If it's so bad that you've thought that you'd sooner not wake up for it then that's not about Monday any more and I'd want you to tell somebody tonight and say the real words. In the United States you can call or text 988.
 
-And if you're the one who runs the place where she's got to be at eight then you're having one too I'd guess. You could do something about a whole lot of stomachs by about nine-thirty tomorrow. You could find out what it is that people are walking across that parking lot toward. You could ask. *What makes you feel sick on Sunday?* You'd have to be somebody that they could tell. If it's you then I'm sorry. That's a rotten thing to find out and you've just been handed the only thing that's ever going to fix it.
+If you're the man whose voice she's hearing then I don't suppose that you know it. You could try something. Send around a note on Friday that says *nobody's in trouble and nothing's due on Monday until noon.* You'd be handing about nineteen people their Sunday. It wouldn't cost you a cent and somebody's boy would get his mother until bedtime.
 
-## Ten to six and a half:
+It's a quarter past six. The roast's ready. The bug's got out of the jar and it's walking up the curtain and he's yelling for her to look.
 
-She'd got the oven light on. She was standing there with her arms folded and looking in at the roast.
-
-*What's the matter?* he said.
-
-*Nothing* said his wife. And then she turned around. She'd got her bare feet on that floor. *No it's not* she said. *I'm scared to go to work tomorrow. I've been scared every Sunday since we moved here. I thought it was the light.*
-
-He'd got a fork in his hand. He'd been picking at the potatoes. He sat down on the step stool.
-
-*I throw up* he said.
-
-*What?*
-
-*On Sundays. I go out in the garage.* He'd gone all red. *I run the shop vac so you won't hear.*
-
-She'd thought that he just really liked a clean garage.
-
-They looked at each other. The timer went off and neither one of them did anything about it. It was going *ding ding ding* and she'd started to laugh. She had to hang on to the stove.
-
-*Every* Sunday? *I thought you were out there vacuuming the* car!
-
-*For six YEARS* he said.
-
-There was some light left. It was kind of a dark gold. It was coming in flat through the back door and it lit up the whole floor.
-
-*Get your shoes on* she said. *No. Don't get your shoes on. I want to show you something. It's on a leaf.*
+She's got four hours and forty-five minutes. It's hers. I'd go and see.
 
 ## Where the facts are from:
 
-- They're made up and so are the people with the soup. A well-known economist guessed about a hundred years ago that people would be down to around fifteen hours a week by now and I know that and I didn't look it up. The hundred million's a guess.
+- The economist was John Maynard Keynes and it was in 1930. The hundred million's a guess and surveys have found that a large majority of American workers say that they get this. I know those things and I didn't look them up.

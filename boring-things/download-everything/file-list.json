@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7452,
- "total_bytes": 533495820,
+ "total_bytes": 533482580,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 332876,
+   "bytes": 333200,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 152803,
+   "bytes": 153127,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28729,7 +28729,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md",
    "title": "Envy has got its nose on the glass",
-   "bytes": 7814,
+   "bytes": 6362,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md",
@@ -28999,7 +28999,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/grief-for-somebody-whos-alive.md",
    "title": "Grief for somebody who's alive",
-   "bytes": 6998,
+   "bytes": 5538,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/grief-for-somebody-whos-alive.md",
@@ -29215,7 +29215,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md",
    "title": "He was never late and he was never there",
-   "bytes": 7900,
+   "bytes": 6261,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md",
@@ -29430,8 +29430,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-dont-want-to-be-a-burden.md",
-   "title": "I don't want to be a burden",
-   "bytes": 7304,
+   "title": "*I don't want to be a burden*",
+   "bytes": 6279,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-dont-want-to-be-a-burden.md",
@@ -29656,7 +29656,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-sunday-night.md",
    "title": "It's Sunday night",
-   "bytes": 7112,
+   "bytes": 5923,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-sunday-night.md",
@@ -29674,7 +29674,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-last-time-and-nobody-rang-a-bell.md",
    "title": "It was the last time and nobody rang a bell",
-   "bytes": 8727,
+   "bytes": 6013,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-last-time-and-nobody-rang-a-bell.md",
@@ -30313,7 +30313,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md",
    "title": "She had to lean back",
-   "bytes": 8479,
+   "bytes": 6103,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md",
@@ -32356,7 +32356,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md",
    "title": "They taught her nose to wrinkle",
-   "bytes": 8855,
+   "bytes": 6822,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md",

@@ -1,105 +1,55 @@
 # He was never late and he was never there
 
-**Emotional energy:** A man at the head of a table with a nice haircut. He's nodding. There's a light on in the window and nobody's home and a little girl's telling him about a snail.
+**Emotional energy:** A front row seat with a suit in it and nobody in the suit. A child on a stage who can tell.
 
 ## He made it to everything:
 
-I want to be fair to him because he did it all right. You could go down the list.
+There are fathers who've never missed one thing. He was at the recital in a clean shirt and he was at the science fair. He never raised his voice. If somebody'd kept a list then he'd have a perfect score. And his daughter who's thirty-four will tell you in a careful sort of a way that she doesn't feel as though she ever really knew him and then she'll feel guilty because he was always *there.*
 
-He went to the recital. He was in the third row. He was at the hospital for all three of them. He went to the thing with the science board. He never missed a birthday and he never missed a payment. He's never raised his hand to anybody. He's got a very good umbrella.
-
-And his daughter's thirty-one and she's sitting on a couch across from somebody with a box of tissues on the table. She's been trying to say it for about twenty minutes. *He was* there she keeps on saying. *He was always there. I don't know what I'm so.*
-
-She can't find it. There's nothing to point at. If he'd drunk or he'd hit somebody or he'd gone off to Tucson with a dental hygienist then she'd have something to put on the table. It's like she's trying to tell somebody that there was a chair missing and they're all counting and there are *five.*
-
-*It was a snail* she said.
-
-She was six. She'd found it on the step. She'd brought it in to supper in her hand. She was telling him about how it'd come all of the way out and it'd got its eyes on *sticks.* She was going on and on. *And Daddy it looked at me!*
-
-*That's great honey* he said.
-
-He'd got his face turned toward her. It was all pointed the right way. She was looking up into it. And she saw that there wasn't anybody in there. It's a thing that you can see when you're six. He was in a meeting. He was going over something that a man had said to him on Tuesday.
-
-She put the snail in her pocket. She never told him anything again. He'd never noticed. He'd have been *shocked.*
+She isn't making it up. Children can tell. There's a well known experiment where a mother plays with her baby and then she's asked to make her face go still and just look at him with nothing in it. She hasn't gone anywhere. In less than a minute that baby will try everything he's got. He'll smile and point and squeal and then he'll fall apart. So it isn't whether there's a body in the chair. A baby who's got no words can tell when somebody's gone out and left the lights on.
 
 ## Where he was:
 
-He'd have loved to be there. That's what gets me.
+I don't think that he was bored. I'd like to try to follow him because I believe that he loved her so much that he could hardly stand it and that's where he was.
 
-He was in the third row at the recital and he had his hands on his knees. He was thinking *if the Peterson account goes then it's forty people. If it's forty people then I'm one of them. If I'm one of them then it's the house.* She was up there in a yellow dress. She was a daffodil. *If it's the house then where do they go to school?* Everybody was clapping. He was clapping.
+She's up there in a yellow dress. He's got his eyes on her and his hands are ready to clap. And it's going around behind his eyes like a train. *If that account goes then it's forty people. If it's forty then I'm one of them. If I'm one of them then it's the house. If it's the house then where does she go to school?* Everybody's clapping. *That was great honey* he says.
 
-He was working on her behalf. He was standing there guarding the door with everything that he had and she's behind him pulling on his coat.
+He was guarding her. He was out on a wall somewhere in the dark with a lantern looking for whatever was going to get at her and he'd been out there since the day that she was born. If somebody'd told him that she was standing right behind him the whole time in a yellow dress pulling on his coat then I think that he'd have wept.
 
-Somebody'd got him by the back of the neck. That's what I think. He'd been told when he was little that there's a cliff. If you look away from it for one second then you're all going to go over. So he's never looked away. He's had his eyes on that thing for forty years. He's so *tired.* He didn't see one single daffodil.
+It'd be easy to say that he ought to have been more *present.* It's gotten to be a very popular word. There are classes in it and a little bell. But look at what he was afraid of since he wasn't imagining it. There *was* a meeting about forty people. If he'd lost the job then they'd have lost the house in about five months and a deputy with a gun would've been standing on the lawn. He'd seen it happen to the man next door. Somebody had a hold of him by the back of the neck the entire time. They'd let his body go to the recital.
 
-And there wasn't any cliff on Tuesday night! It was *meat loaf.* But you can't tell that to somebody's neck.
+## Who's got the rest of him:
 
-I think that there's a fair amount of money getting made off of that. You couldn't buy a man like him. He'll do it at home for nothing. You'd only pay him for the eight hours and he gives you his *supper.* He gives you his whole kid's face. He'll be in the shower and he's yours. If you'd hired a fellow to come and sit at that table and stare at his plate and think about Peterson then you'd have to pay him time and a half.
+It used to be that when a man left the mill then he'd left it. The mill was a building. They could work him half to death in there and then a whistle blew.
 
-They should've sent her a bill of sale.
+Now it's in his pocket. There's a phone and it's got a light on it and there's a person who might write to him at nine at night with a question mark and he's got to be the kind of a man who'd answer. He's paid for forty hours and what they've gotten is the inside of his head. They get him in the shower. They've got him at two in the morning and on the beach. Nobody ever wrote down that they were going to do that and there isn't any line for it on the check. I'd call it a kind of trespassing.
 
-*He provided! You know how many kids would kill for a dad who showed up? She sounds spoiled.*
+They get mothers the same way and they'd get at her with the *house* besides. She's up there in the third row going over what's in the freezer.
 
-She'd say so too. She says it to herself about nine times a day. *Other people had it so much worse.* That's how come it took her until she was thirty-one.
+So a company can have a very nice policy about family with a picture of a kite on it and it'll let him off at four for the science fair. He's there on time. They only sent the shell.
 
-There's a boy whose father's in a cell. There's one whose father used a belt. She'd never put herself in with those. I wouldn't either.
+## Isn't providing enough?
 
-But it's a strange kind of lonesome and it's got its own weather. If your dad's gone then you know that he's gone. You can put up his picture. She had to sit there across from him with the salt between them and miss him. She'd think *what's the matter with me? He's right here.*
+*You know how many kids would kill for a father who showed up at all? He put food on the table. That's how men of that age said it.*
 
-It's the difference between an empty lot and a house where somebody's painted the lamps on.
+He did say it that way and she ought to know that. A good many had fathers who weren't in the chair and who weren't on any wall either. I wouldn't want her to throw out what he did. It was enormous.
 
-## How to get back in the room:
+I just don't think that he'd have settled for it if anybody had asked. If somebody'd sat down with him at the end and said *you kept her safe and she never met you* then I don't believe that he'd have said *good.*
 
-It isn't more time. He's got plenty of time in there. It's got nothing in it.
+## Getting back in the room:
 
-If you're him then I've got something and it's about as big as a snail. You don't have to fix your whole neck. I'd just want for you to do ninety seconds. When she comes in then put your fork down. Turn your knees. Say to yourself *there's no cliff in this room.* Look at what she's got in her hand.
+If it's you and you've just noticed that somebody's been talking to you for a while then don't be too rough on yourself. You were on the wall. Here's what you might do. Say so. *I'm sorry. I went off for a second there. Say it again about the snail.* It's astonishing how fast they'll forgive that. What they can't stand is *mm-hm.*
 
-You'd ask one thing about it. It's got to be a real question. *Which one's the front?* If you ask that then you've got to have been listening. She'll know. She'll grow about an inch.
+It helps to go for something small. Look at one thing. What color are her shoelaces? Ask her a question that you couldn't have asked unless you'd been listening. *Which horns does it see with?* Ten minutes of that is worth more than a whole season of recitals and the people who study it say the same. You don't need to do it all day long since nobody can. You need to be *in* for about ten minutes and let her know that you're in.
 
-Then you can go on back to Peterson. I'm serious. Ninety seconds. You'd be amazed at how long a person can live on that.
+If the train won't quit then it might help to put it down on paper before you walk in the door. *If it's the house then.* Write the worst of it and leave it in the car. It'll be there. If you've got somebody then tell her at night in the dark what's going around in there because she's most likely lying next to you doing the same one. Turn the phone off and put it in the breadbox and if you're somebody's boss then for heaven's sake don't write to them at nine.
 
-And you'll drift. You will. You'll be right in the middle of it and you'll find out that you're in the parking garage. So say so. *Hold on. I went someplace. I was thinking about work. Tell me that part over.* I'd bet you that it'd be worth more to her than if you'd heard it. Nobody's ever gone *back* for her before.
+If you're the daughter and he's old now then you could try something. Don't ask him why he was so far away. Ask him *what were you scared of when I was little?* I've got a feeling that nobody's ever asked. It might take him a while. He'll look at his hands.
 
-If you're the one who's thirty-one then you're not spoiled. There was a chair missing. You counted right. You could bring him another snail sometime. You don't have to. It might be that he's retired and there's nothing on the cliff anymore and he's just standing there from habit. You could be pretty blunt about it. *Dad. I want to tell you something and I need for you to be in there when I do it.*
+*That I'd lose the house* he might say. *I was so scared that I'd lose the house. I used to look at you up there and think about it.* He'll shake his head. *You had on a yellow dress.*
 
-He might look at you as if you'd slapped him. He might say *where else would I be?*
-
-And if you're the one with the forty people then you could let him go home. I mean the inside part.
-
-## The step:
-
-He was sixty-eight. He'd been out on the back step since four. There wasn't anything on. They'd given him a clock and it was on the mantel and you could hear it from out there.
-
-He didn't know what you were supposed to do with it. He'd been doing the crossword. He'd done the gutters two times. He'd find himself going over the Peterson account. Peterson was dead.
-
-It'd rained. There was a thing on the cement by his shoe.
-
-He'd been going to flick it off. He'd got his finger out.
-
-It had stopped. It was gray. It was about as big as a grape. There was a bit of wet at the front of it and something was getting pushed out very slowly like somebody putting an arm through a sleeve. It'd got two of them. It'd got a *knob* on the end of each one. They were waving around. They were feeling for something.
-
-They'd turned. The both of them did. They'd turned and they were pointing straight at him.
-
-He'd leaned over. He had his elbows on his knees. He'd quit breathing.
-
-*Well look at you* he said.
-
-It was looking at him. There was a whole somebody in there about as big as a crumb. It'd come all this way.
-
-Something had gone by him. It was way in the back. It was yellow. There was a kitchen and somebody was talking and she was talking so fast and she had her hand out flat. She'd had her *hand out.*
-
-*That's great honey* he heard somebody say.
-
-He'd sat straight up. He'd gone cold right down to his socks.
-
-*Oh no* said the man.
-
-He got the phone out. He'd got to try it three times because of his thumbs. It rang. It was twenty-five years. It rang.
-
-*Dad?* she said. *What's wrong? Is it Mom?*
-
-*It's got its eyes on* sticks he said. He was crying so that he could hardly see it. *Honey. It's looking right at me. Which one's the front?*
+So he saw it. He was looking right at you the whole time. He'd just had to do it from out there.
 
 ## Where the facts are from:
 
-- People who study kids do say that it isn't how many hours that counts the most and that a baby'll get upset in about a minute if his mother's face goes blank at him and there's a well-known test of that. I know that and I didn't look it up. A garden snail's eyes are on the two long ones and he feels and smells with the short ones. The man and his daughter are made up.
+- The experiment with the baby is called the still face and it goes back to the 1970s. That how it goes when somebody's there counts for more than how many hours is something that studies of parents have mostly found and very little time isn't good for anybody. A snail sees with the two long ones. I know those things and I didn't look them up.

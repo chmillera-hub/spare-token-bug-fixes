@@ -1,117 +1,57 @@
 # It was the last time and nobody rang a bell
 
-**Emotional energy:** A warm heavy boy on a hip with one shoe off. His breath's on your neck. You're thinking about parking.
+**Emotional energy:** The weight of a sleeping child going up a flight of stairs. Looking back for the exact step and not being able to find it.
 
 ## Some Tuesday:
 
-There's something that goes around and people send it to each other and cry. It says that one day your mother put you down and she never picked you up again.
+There was a day when your mother put you down and she never picked you up again. People say that to each other and it always makes somebody go quiet. It wasn't a special day. You'd gotten a bit long and your feet were knocking against her shins and she said *oof* and set you on the floor and that was it. She didn't know. If she'd known then she might be standing there yet.
 
-I went and checked on that and it's got to be true. There was a day. She had you on her hip and she was walking in from the car. You were about six and your legs hung down past her knees. *Oof* she said. *You're getting big.* And she set you on the rug and you ran off.
+There are a great many of them and they've all gone by without a sound. There was a last time that you ran out with a bunch of kids after supper and stayed until the streetlights went on and somebody hollered *see you tomorrow!* and one time it wasn't so. There was a last bedtime story. There was a last time that you heard a certain person laugh from another room. Somebody had a favorite sweater and one day he took it off.
 
-That was it. That was the *last one.* It's over for all time. She went in and put the milk away.
+Nobody rings a bell. I used to think that somebody ought to.
 
-If there'd been a bell! If somebody'd come running in and said *hold it! Hold it right there! That's it! That's the last of them!* Do you know what she'd have done? You'd have been in there on that hip until it got dark. She'd have called up people.
+## What a bell would do:
 
-And nobody said a thing. She was thinking about supper.
+If somebody'd run in and yelled *hold it! That's the last one!* then I've tried to picture what she'd have done. She'd have grabbed that boy so tightly that he'd have said *ow.* She'd have been staring at him as if he were a painting. He'd have been frightened and he'd have started to cry.
 
-## There's a lot of them:
+So it would've been ruined. The very thing that you'd want to have back is that it was *ordinary.* She had a dish towel over her shoulder and she was thinking about the car. He had his chin on her neck and he wasn't thinking about anything. It was good because neither one of them noticed.
 
-I started going back through and there are so many that I couldn't keep up.
+I think that it's a kind of a mercy then. The last time gets to be just like all of the others. It gets to be a real one. When you look back for it you can't find it because it's in there with four thousand of them and it doesn't look any different. So in a way you didn't lose the last one. You've got all of them and one of those was it.
 
-There was the last time that all of you were out there on bikes. It was August. Somebody's mother called him in. *See you tomorrow!* And there was one time when that wasn't true and it was just that one.
+## Somebody's got a hand on the clock:
 
-There was a last time that you read it to her out loud. You skipped a page.
+That's how I feel about it when it goes by at its own speed. I feel different when somebody's been skimming.
 
-There was the last time that he laughed before he got the news. He was doing his impression of the neighbor.
+If a man gets home at seven and his little girl's in bed by eight then he's got about an hour. If he works two jobs then he's got a sleeping face and a night light. Suppose that it takes eleven years or so before she's done with being tucked in. For one father that's four thousand times. For the other one it's Sundays and it adds up to around five hundred. They'll both of them say someday that it went by so fast. For the second one it really did. He had the other thirty-five hundred *taken.*
 
-There was a time that you two danced in the kitchen. You didn't decide to quit.
+Nobody ever puts that on a pay stub. They'll put that he worked sixty hours. They don't put down that he sold somebody his daughter's bedtimes for fourteen dollars apiece and that whoever bought them has already forgotten about it. He'd never have agreed to that if it had been put to him that way. What he agreed to was the rent. There's a deputy with a gun who'll see about the rent and there isn't one who'll see about the bedtimes.
 
-There's a whole street and they used to all sit out. There was a night when everybody went in and it got a little cold and it was the World Series. And nobody came back out. They'd just meant to go in for the night.
+And there are people who had it done all at once. There are kids who were at a school and there was a man with a rifle. There are fathers who got pulled over with a taillight out. They'd said *see you tonight.* Everybody who's had that happen has gone back to that breakfast and stood in it. *I was looking for my keys. I didn't even turn around.*
 
-It's never the big ones. You'll get the big ones. There's a cake for those. You know when you're graduating. It's these little soft ones that go out by the back door and they don't even let the screen bang.
+I'd tell them the same thing if they could stand to hear it. It was a real one. You were looking for your keys. That's what love sounds like when it thinks that it'll be back by supper.
 
-## Why I don't think that it's only sad:
+## Should somebody treasure every moment?
 
-I had it down as the saddest thing in the world for a while. And then I looked at it from the other side.
+*That's why you've got to be present. Put your phone down. You never get it back.*
 
-If you *had* known then it'd be ruined. That's what I came to. If there was a bell then you'd be holding on to him so tight that he'd say *ow.* You'd be looking at him like he was already gone. He'd be scared. *What's the matter? Why are you crying?* It'd be a funeral with a kid in it.
+I'm all for putting the phone down. But I've seen what that sentence does to people. A mother who's been up since four with a screaming baby gets told by a stranger at the store to enjoy it because it goes so fast. Now she's exhausted *and* she's wasting it. Nobody can treasure every moment. Some of them are awful. Some are just a Wednesday. If you spent the whole time holding each one up to the light then you'd never get anybody's shoes on.
 
-What you did instead was that you just held him. He was heavy and you had your mind on parking. He'd got jam on your shirt. It was *regular.* You were so sure of him that you didn't even look.
-
-I think that might be what love is when nobody's got it on a card. It's when you're so far down in it that you forgot it's there. And he felt that. He felt a hip that wasn't sad. He went to sleep on it.
-
-So the last one was as good as all of the others. It wasn't any different. That's what's *right* with it.
-
-*Well that's depressing. So I'm supposed to go around thinking everything's the last time? I'd never get anything done!*
-
-Don't do that. It'd make you crazy. You'd be crying on the mailman.
-
-I'd just as soon have you do it about once a day. You'd pick one. It could be the most boring thing that you've got. She's telling you about a video game and it's got eleven levels. You could think *there's a number on this. I don't know what it is.* And then you don't say anything. You only turn your chair a little.
-
-## Somebody's got his hand on the clock:
-
-I can't leave it there though. I want to say something about who's got a lot of those and who doesn't.
-
-There's a woman who works nights. She's got a boy and he goes to bed at eight. She gets on the bus at seven. So she's got Sundays. If you figure it out then she's going to get to put him to bed about nine hundred times in her whole life. There's a lady that she cleans for. She's got a boy the same age and she's been home since he was born and she could do it four thousand times if she wanted to. She's got somebody who does it for her.
-
-That's a thing that got *taken.* It isn't on her stub. They took out for the taxes and they took out for the uniform and there's no line for *three thousand good nights.*
-
-There's a man who's in for a thing that he'd done with some weed and he got eleven years. His girl was two. You know what the last time was. She was in her pajamas with the feet and there was a flashlight. He'll get out and she'll be thirteen and she'll be too big. He's never going to know what she weighed at five.
-
-I don't think that a judge ever says that part. *I'm sentencing you to eleven years and her whole lap.*
-
-There are people who'll put a mother on a plane while he's at school. *Bye Mama.* He'd got his backpack on. There wasn't any bell for that one either. Somebody knew though. Somebody'd had it on a calendar.
-
-So when I hear anybody say *oh cherish every moment!* then I'd like to know who's got the watch. She'd love to. She's on the 7:10.
+I'd put it another way. If you'd like for there to be a good last time then all that you can do is to have a lot of *them.* It's the only thing that anybody's got a hand in.
 
 ## One more:
 
-If yours is little enough yet then go pick him up. Go do it now. He might be asleep. You could just get your arm under there. You don't have to be sad about it. *Oof.* You could think about parking.
+There's a thing that's nice to know which is that a good many last times aren't. You can go and get one. People have picked up their grown children. There've been old women of about five feet who got a hold of a man with a beard and got him two inches off of the kitchen floor with everybody screaming. He'll be embarrassed. Put him on a scale first.
 
-If he's nine and it'd kill you then get down on the floor. He could get on your back. If he's thirty-four then I'd try it anyhow. I read about somebody who did. He was a great big fellow with a beard and he'd come home for Christmas and he told his mother about that thing that goes around. She was sixty-eight. She said *well get over here.* She got him about four inches up off of the rug. She held on to him for as long as she could. They both fell in the tree.
+You could call up somebody from that street and say *do you want to go out and play?* It might be the best phone call that he's had all year. You could read a chapter to a person who's fourteen and thinks that she's too old. Do the voices.
 
-So that wasn't the last one after all. You see? You thought that it was shut. It was only that nobody'd tried the door.
+If you've got a little one and he's getting long and he puts his arms up tonight then I'd pick him up. I don't mean on account of its being the last one. You don't know that and he's only tired. I'd pick him up because you've got about three hundred more of those or it might be nine and either way that's one.
 
-If there was a street and it all went in one night because of the World Series then you could go out and sit there. Bring a chair. You might be by yourself for a week or two. Somebody's going to look out from behind a curtain and think *well what's she doing?* There's a man over there who's kept his chair. It's in the garage. He never got rid of it. He doesn't know how come.
+If yours are all grown or there wasn't ever anybody then I'd like to say that there's a floor around here somewhere with a kid on it. They're not very particular about whose arms it is.
 
-You could call up one of the ones with the bike. *I just wanted to say see you tomorrow.*
+And there's one with you in it. Somewhere back there somebody carried you up some stairs. You were asleep. You felt your head bump on a shoulder and you didn't open up your eyes because you wanted it to keep going. She knew that you were awake.
 
-And if it really was. If there isn't any way to go and get one more. If he's gone or she is. Then I'd say to go back and look at it again. You've been beating yourself up. *I didn't even say it. I didn't know. I was doing the dishes. I had my back turned.*
-
-You had your back turned because he was *there.* You could hear him in the other room. You weren't worried about a thing. He was humming.
-
-What do you think that he'd have liked better?
-
-## The rug:
-
-It's got a place on it that's worn. It's right inside of the door. She's eighty-eight and she's moving out on Saturday. There are boxes. They've got it all down to the walls and she'd asked them to leave that one rug till the end.
-
-Her boy's in the kitchen wrapping up cups. He's sixty. She can hear him. He's got a bad knee and he drops things.
-
-She's standing on it. She's got her two feet right in the place. She'd come in from the car about nine million times and she'd stop there so as to get the door with her hip.
-
-She doesn't remember the last one. She's tried. She's lain there and gone back through that whole summer. She remembers a green shirt. She's got a feeling about some milk.
-
-*Ma?* he says. *You want these in with the bowls?*
-
-*Whatever you think.*
-
-She's put her arm out. She doesn't know that she's doing it. It's gone out from her side a little and it's curved around. It's an old thin arm and there's nothing in it. She's shifted all of her weight over onto the one leg.
-
-It knows. It's got it right down to the pound.
-
-*Oof* she says.
-
-He's come to the door. He's got a cup in his hand and some newspaper. He's a big man. He's looking at how she's standing.
-
-He's never known what it was that he used to feel when he came into that house. He'd thought it was the smell.
-
-He puts down the cup. He comes over there. He gets down on his one good knee and then he gets down on the other and it takes a while. He puts his head over against her side right there under her arm. It fits.
-
-She's got her hand in what's left of his hair.
-
-*You're getting big* she says.
+She carried you the whole way anyhow.
 
 ## Where the facts are from:
 
-- The thing about your mother putting you down goes around a lot and nobody seems to know who said it first. People really have taken a picture of an old mother picking up a grown son. I know that and I didn't look it up. The arithmetic on the good nights is one a week for about eighteen years against most nights for eleven or so and it's rough. The woman on the rug's made up.
+- The thing about your mother putting you down gets passed around a lot and nobody seems to know who said it first. The arithmetic on the bedtimes is rough. I know that and I didn't look it up.

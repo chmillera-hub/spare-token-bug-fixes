@@ -1,119 +1,55 @@
 # They taught her nose to wrinkle
 
-**Emotional energy:** *Ugh* went her face.
-
-She hadn't told it to. He'd only sat down. He had a big coat on and it had some history. She'd got her purse up on her other shoulder and she'd got herself over against the window and it was all done before she'd ever thought one thing.
-
-He saw it. You always see it. He looked down at his hands.
-
-*Sorry* he said.
+**Emotional energy:** A face shutting like a window shade when a man sits down on a bus. Then the slower heat of having noticed your own face do that.
 
 ## It's for bad milk:
 
-You've got it for a reason. You get the carton out and you take off the cap and your whole face goes *NO.* It shuts your nose and it sticks out your tongue. Look at it in the mirror! It's a face that's trying to spit. You didn't have to go to school for it. It got you here. There were some people who didn't have that and they ate the fish.
+There's a certain look and everybody's got it. The nose goes up and the top lip lifts and the head pulls back. It's a very good thing to have because it's what keeps a person from swallowing something that's gone rotten. It works faster than thinking does. By the time that she's thought *that milk's off* her mouth has already spat it out.
 
-It's fast. It's about the fastest one that you've got. It doesn't check with anybody. If you're going to put your mouth on something that'll kill you then you haven't got the time to hold a meeting.
-
-And it's *dumb.* It's as dumb as a doorbell. It'll go off for whatever you hook it to.
-
-There's a fella who ate some potato salad when he was nine and he was sick for a week. He's sixty. You could bring him potato salad from the hand of God and he'd go green. He *knows* that it's fine. It doesn't matter what he knows. It got wired.
-
-So I got to wondering who's been in there with the pliers.
+What's strange is that it can be pointed at a *person.* A man with a beard and two coats sits down next to somebody on a bus and before she's had one single thought about him her whole face has gone up and she's leaning toward the window. She isn't a cruel woman. She'd have been mortified if she'd seen it. She was forty before it ever crossed her mind to wonder who'd put that in there.
 
 ## Babies haven't got it:
 
-A baby doesn't care. He'll sit on anybody. He'll put his whole hand in an old man's mouth. You hand him to a fella with no teeth and three coats and he'll grab him by the beard and *laugh.*
+It isn't there at the start and any parent could tell you so. A one-year-old will pick up a cigarette butt and a dead bug and put them in his mouth with great interest. The look turns up later on and what sets it off gets taught and it's mostly taught without a word.
 
-So it got put in. It's somewhere in between there and that seat on the bus.
+There'll be a day when a little girl waves at a man on a bench. She's got her arm all the way up. She feels her mother's hand go tight around the other one. Nobody says anything. Her mother's walking faster. She looks up and sees the face and she learns it in the way that she'd learn a tune.
 
-I'll show you. She was four. They were going along the sidewalk and there was a man in a doorway. He said *hi sweetheart* and she'd said *HI!* She'd got her arm up. And her mother's hand went *tight.* It wasn't much. It was only a squeeze. They'd started to walk faster. She looked up and she saw her mother's face.
-
-Nobody said a word. That's how it's done. You could go through your whole life and tell people that nobody ever taught you to think like that. It's so! They didn't teach you to *think* it. They taught your nose.
-
-And then it was a cartoon with stink lines on a fella. It was a boy at school who came in the same shirt. It was *eww don't touch it he touched it.* It was somebody on the news and he was talking about a *cleanup.* He said that there was *trash* down by the river and they had it all in one picture. It was the mattress and it was the needles and it was a man in a blue hat.
-
-He said it so many times that you couldn't get the hat apart from the needles.
+It gets put in at school with a song about somebody's germs. It's put in by a man on the news who says *cleanup* and *infested* about a river bank where some people are living in tents. After twenty years of it she doesn't have to be told. It feels as if it grew in her own body and so she takes it for the truth. *I can't help it. I just get a bad feeling.* She does. It was installed.
 
 ## What it's good for if you're not a nice person:
 
-I'm going to go slow because it's bad.
+If somebody wants to do something terrible to a group of people then he's got a problem since most folks won't stand for it. They'll feel sorry for them. Anger won't fix that because an angry person's at least looking at whoever he's mad at. Fear might do it for a while. The one that really does the job is disgust because nobody feels sorry for something disgusting. All that they want is for it to be *gone* and they don't care to know where.
 
-You've got a hand on a lever and you've got some land that you'd like. There are some people on it. Now most people won't hurt somebody. They really won't. You can yell at them all day. There's something in there that'll look at a fella and it says *that's a fella.* It'll lock up on you.
+The Nazis understood that as well as anybody ever has. Before they'd built one single camp they made films that cut back and forth between Jewish families and rats. They talked about lice and hygiene and they put up signs about typhus. In Rwanda the radio said *cockroaches* every night for months. In the American South they had two drinking fountains as though it could get in the water. It's always the same few words. When you hear a politician say that some people are *poisoning the blood* or that a place has got to be *cleaned out* then he isn't being colorful. He's working on noses.
 
-You could get them mad but that wears off. You could get them scared. That's better. But if you want to get it so that nobody loses any sleep then what you do is you get the *nose.* You say *vermin.* You say *infested.* You say it on the radio every night. *They're filthy. They're breeding.* You put up a poster and it's got a rat on it and it's got a hat.
-
-And then you don't have to tell anybody to do anything. They'll *want* it cleaned. They won't hate them. You don't hate what's on your shoe. You only want it off.
-
-It's been done and it was done just like that. They did it in a very nice country with a lot of music. They called it *hygiene.*
-
-So when there's a man who's standing up at the city council in a good tie and he says that they've got to *clean up* the park then you listen to that. You ask him what the dirt's name is.
+They use it on people with nothing in just the same way. Officials don't say that they're going to take away an old man's blankets in January with four officers with guns standing by. They say that it's a *sanitation* matter. The people who drive by feel their noses go up and they think *well it was filthy.* It *was.* That's what's so wicked about it.
 
 ## And he hasn't got a tub:
 
-You want to know what gets me? He *does* smell.
+The milk went bad by itself. He didn't.
 
-I won't pretend about it. He knows it. He's got a nose too. He used to be a barber! He used to use that green stuff.
+If anybody's nose had gone and asked then it would've found out that the last public bath in that city was closed in the 1980s. The shelter's got two showers for ninety people. The laundromat's got a sign up. He was put out of a gas station restroom that morning for washing his feet. He knows what he smells like. He got on at the back and he picked a seat by himself and it was only that the bus filled up. A bad tooth will do it too and he's got two of those and it can get into the blood and kill him.
 
-There's a gas station and there's a sign. *Restroom for Customers Only.* There's a library and it's got a rule about odor. There's a fountain in the park and they shut it off in October. There's a shelter with a shower and it's Tuesdays and it's four minutes. You could walk that whole town from the one end to the other and there are about nineteen thousand bathtubs in it. They're all dry. They've got a duck on the edge.
+So they've shut off every faucet in town and then they've taught her to be disgusted that he's dirty. The smell's real. It's just that she's been told that it's *his.* It belongs to whoever locked the bathroom.
 
-So they took away the water and then they held their nose. They fixed it so that he'd smell like that and then they said that they can't have him in here because of how he smells.
+*I can't help it if something smells. I've got a right to sit where I want. It might be a health problem.*
 
-And it goes right in him. That's what it does if you've seen that face enough. He gets on a bus and he picks the one seat in the back. He'll ride standing up. He'll say *sorry* before anybody's done anything. He starts to think that it's not the coat. He thinks that it's *him.*
+She does have that right and she can move and nobody ought to scold her for having a nose. It's going to go up. It's a reflex and I wouldn't tell somebody to be ashamed of a knee that jumps. What she does have is the half a second *after.*
 
-There was a fella and he had a tooth that went bad. He never went in. He told somebody after. *I didn't want to put them through that* he said. He was talking about the nurse.
+## Getting in there with the pliers:
 
-He was septic. It got in his blood. It was a *tooth.*
+It turns out that it can be taken back out and people who've done it say that it's not very complicated. It's the same thing that nurses go through. On the first day she's gagging. By the third week she's cleaning somebody up and asking about his grandchildren and she couldn't tell you when it quit. What did it was that she'd had to look at his *face.* It doesn't seem as though that look can go on for very long once there's a name and a grandson in it.
 
-That's what's at the end of a wrinkled nose. It goes a long way and you never see where it stops.
+So when your nose goes up you could try saying to yourself *there it goes.* That's all. You've seen it now and it isn't you. Then turn your head and look at his eyes in place of his coat. Say something that you'd say to anybody. *Is this thing ever going to move?* If you can stand to stay in the seat then stay and if it's too strong then you can move and nod at him first so that he knows it's the smell and not him.
 
-## *I can't help it if something smells:*
+If you've got a child by the hand then watch your hand. That's where it's done. You could let her wave. *That man waved back at you! What do you think his name is?* She'll have that in there for good.
 
-*I'm eight months pregnant* she'd say. *I threw up on a mailbox. I'm not a bigot. I can't sit there. You want me to get sick all over the man to make a point?*
+A town could open up a shower. There are some that've put them into an old bus with hot water and clean towels and a chair to sit in and it goes around to a different corner every day. The people who run them say that folks stand in there with the water going until it gets cold and that they'll step out looking around as if somebody'd changed the street. It's about the cheapest miracle that there is. You could ask your council who's got one and if nobody does then ask what became of the last public bath.
 
-No ma'am. You go and get by a window.
+He's getting off in four stops. He's been holding himself very stiff with his elbows pulled in so as not to touch you. He's been smelling his own coat and wishing that he could climb out of the window. It's the longest four stops in the world.
 
-It's a nose. She didn't put it there. If it says up then it's up. She could move and she could look right at him while she did it. *It's not you* she could say. *I'm pregnant and I can't even be around toast.* He'd laugh. He's got three.
-
-It isn't about where you sit. It's that he sat there with it all by himself and thought that it was the truth.
-
-## You can get in there with the pliers:
-
-It got wired so it can get wired over. It's slow. You can't argue with it.
-
-I'll tell you what works. It's a *name.* It's got to be something that'll go in at the eyes. You get close enough so that you can see one thing. He's got a book in his pocket. He's got the same boots as your brother. *What're you reading?* you say. It's the damnedest thing. That little doorbell'll go *dddd—* and then it kind of looks around. *Oh* it says. *That's a fella.* It goes back in the box.
-
-You've done it with a baby. You wouldn't touch what comes out of a baby if it was on the sidewalk! But it's *your* baby and you'll catch it in your hand. The smell's the same. It's only that you know who it is.
-
-You could find out where there's a shower. You could ask at your church. It's got a baptistery and it's got a boiler. There are some places that took an old bus and put showers in it and drove it around. They hand you a towel and it's a *big* one. There's a lock on the inside. Nobody knocks.
-
-And if there's a kid who's got ahold of your hand and somebody says hi to her then I'd watch what your fingers do. She's reading them.
-
-## Four more stops:
-
-She'd got her face about halfway into her scarf. She was looking out of the window. There wasn't anything out there but a tire place.
-
-She was forty and she'd been doing that since she was four. And all of a sudden she could feel it. She could feel her own mother's hand. *Squeeze.*
-
-She'd never in her life thought about it. She'd thought that was *her.*
-
-She let go of the purse. She got her chin up out of the scarf. It wasn't easy. It smelled like a wet dog and it smelled like some kind of smoke. She turned her head. She made herself look at something.
-
-He'd got the edge of his coat all pulled in so that it wouldn't touch her. He'd folded himself up like a letter. There was something on the lapel. It'd been sewed. It was a button and it was a different color and somebody'd done it so carefully with about forty tiny stitches.
-
-*Who did your button?* she said.
-
-He looked over at her. He looked like he thought that there was somebody in back of him.
-
-*I did* he said. *I've got a kit.*
-
-*It's beautiful* she said. *I can't do that. I use a stapler.*
-
-And the man laughed. He had a big old rusty laugh. He let go of the edge of his coat and it came down on the seat and it was touching her leg.
-
-She could feel her nose start. She could feel it going up.
-
-*It's okay* she told it. *He sews.*
+You've got a voice. You could make it a little shorter.
 
 ## Where the facts are from:
 
-- She and the man with the kit are made up. It's true that babies don't show much disgust and that it comes in later on and gets a lot of its shape from the people around them. It's true that the Nazis put out a film and posters that had Jewish people next to rats and that they talked about it as hygiene. It's true that a bad tooth can get in your blood and kill you. Some towns have a bus or a trailer with showers in it. I know all of that and I didn't look it up.
+- That babies don't show much disgust and that it's shaped by people around them is something that people who study children have found. The film with the rats was called *The Eternal Jew.* The buses with showers were started in San Francisco by a group called Lava Mae and there are a good many others now. I know those things and I didn't look them up.

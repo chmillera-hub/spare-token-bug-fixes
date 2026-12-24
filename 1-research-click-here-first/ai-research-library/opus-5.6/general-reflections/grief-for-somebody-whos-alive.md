@@ -1,77 +1,47 @@
 # Grief for somebody who's alive
 
-**Emotional energy:** Dialing about six of the numbers and hanging up. A seat at the table that nobody died out of.
+**Emotional energy:** Driving nine miles out of the way so as not to pass a certain house. Mourning in ordinary clothes.
 
-## There's no aisle for it at the card shop:
+## There isn't an aisle for it:
 
-If a man dies then people know what to do. There's a phone tree. Somebody brings a ham and the boss says to take a week. There's a day and there's a hole in the ground and folks stand around it so that everyone's looking at the same thing at the same time. It's awful and it's got a *shape.*
+A person could walk up and down in the card shop for an hour and she wouldn't find one. There's *sorry for your loss* and it's got a lily on it. There isn't one that says *I'm sorry that he's alive and well and nine miles away and you can't ever see him again.*
 
-And there's another kind that doesn't have a shape. He's alive. He's nine miles away. He's probably having a sandwich.
+It's a very large club and nobody in it knows who else is a member. There's a mother whose son got into something and he's walking around with his face and he isn't in there. There's a man whose wife's in the next room and she thinks that he's the plumber. Somebody's brother went to prison for thirty years. Somebody's daughter was taken by the court. There's a woman who had to cut off her own father in order to stay in one piece and she did the right thing and she misses him on Sundays like a tooth. They took somebody's husband at a traffic stop and put him on an airplane and he's on a screen the size of a playing card.
 
-It could be a brother who quit speaking. It could be a son who's using and he's got his father's eyes in there and somebody else is looking out of them. It could be a mother in a nice room with a window who says *are you the girl who does the hair?* It could be somebody who she used to tell everything to and nobody ever had a fight. It only got to be longer and longer in between and then one day she'd have had to explain why she was calling.
+I haven't got a number for it. If somebody told me that it was two out of every five grown people then I'd believe it.
 
-She misses him just exactly as much. It's the same hole. But she can't say *I'm in mourning.* Somebody'd say *who died?* and she'd have to say *nobody.* So it goes back in.
+She can't call in sick with it. If she says *I'm in mourning* then somebody'll say *oh no who died?* and she'd have to say *nobody.*
 
 ## What makes it go around and around:
 
-When there's a funeral then the hope gets put down in there with him. It's terrible to do and it's finished. This kind doesn't let you. The hope's walking around. It's got shoes on.
+When a person's died then it's a terrible thing and it's *one* thing. It happened. There's a date and there's a stone and nobody'll ever have to wonder if she ought to call.
 
-Every time that the phone rings there's a quarter of a second. She knows it isn't. She's known it for six years. And there's still something in there that jumps up and gets its coat on. That's *six years* of getting its coat on and taking it off again. I can't think of anything more tiring than that and nobody's ever going to give her a week off for it.
+This kind hasn't got a floor in it. Every morning there's the question again. *What if today he's better? What if he's waiting for me to pick up the phone? What if it's my fault?* It starts to close over and then there's a card in the mail or she sees the back of somebody's head in a store and it's right open again. She can't let go of him because he's alive and she can't hang on to him because he isn't there. People who've studied it say that it's one of the most stressful kinds of loss that there is and that the ones who are in it very often think that they're going crazy. They aren't. They've been asked to hold two things that don't go together and neither of those things will put itself down.
 
-And then there's the other voice. *You could just call. What if he's waiting for you to? What if it's you?* That one doesn't come around when somebody's dead. There's nothing to do about dead. But with this there's always one more thing that she could try and so if she isn't trying it then it's her fault and if she does and he hangs up then she's a fool. She can't be sad without somebody in there interrupting her with a *suggestion.*
+She doesn't get to be sad about it with company either. If he'd died then there'd have been two hundred people in a room with a ham.
 
-I'd like to say something to that voice. I know that it's trying to help. It thinks that if she's guilty then she's got a handle on it. If it's her fault then she can fix it. It'd sooner have it be her fault than have there be nothing that she can do. I understand that. I'd ask it to sit down for a while.
+## What gets said:
 
-## Things that get said:
+*At least he's alive.* I know that it's meant well. What she hears is that she hasn't got a right to it. *Blood's thicker than water. You only get one father.* She knew that. It's why it hurts. *You're better off without him.* It might be so and a person can be better off without a leg.
 
-*At least he's alive!* I've heard that one. As if she'd put in a complaint. She *knows* that he's alive. That's what's the matter.
+*Just reach out! Life's too short!* I'd be careful with that one because whoever's saying it hasn't usually got any idea what's at the other end. For some people that phone's got teeth in it. She worked for years to be able to not pick it up. If she's put a wall there then she knows what it's for and it isn't anybody else's business to go looking for a gate.
 
-*Blood is thicker than water.* I don't know what a person's supposed to do with that.
+And I'd like to point out who some of these belong to because it isn't all fate. When a judge sent a boy of nineteen off for thirty years over a bag of something then he handed his mother thirty years of that too and nobody mentioned it at the hearing. When officers with guns take a man out of his driveway on account of a paper then there's a family that's going to be setting a place and then not setting it. If somebody's mother has forgotten who she is in a home that's four hours away because that's the only one that took her insurance then it's a grief with a price tag. A good deal of this was *done* by people and they get to go home to theirs.
 
-*You're better off.* She could be. It could be that when he was around there were plates going past her head and she's never slept so well in her life. She could be better off and miss him like her own arm. People think that if you had a good reason to go then you oughtn't to get to be sad about it. But it's *because* it was so bad that she had to walk away from somebody that she loved. She lost him two times. She lost him the first time when he turned into that.
+## Borrowing a shape for it:
 
-*He's still your father. You only get one.* That's a man who's never had to change his locks.
+People have always known that grief needs something to do with its hands and so there's black cloth and seven days and a candle. Nobody ever made one of those for this. I don't see why a person couldn't borrow.
 
-If somebody tells you that they had to shut a door then what they did was to save their own life in some way that you might not get to hear about. It'd have been so much easier to leave it open. Nobody does that for fun. The kindest thing that I can think of to say is *I believe you. Do you miss him?* Both of those together. Hardly anybody ever says the both of them together.
+She could light one on his birthday. She could write to him in a notebook that he won't ever see and tell him what the dog did. Somebody could plant a thing. She could give it a day in the year and say to a friend *that's the day that I'm no good. Would you have lunch with me?* If it were mine then I'd say it out loud with his name in it since that's what's missing more than anything. *I miss Michael. He's alive.* They're two sentences and she's never been allowed to put the one right after the other.
 
-*But where there's life there's hope! You never know! She shouldn't just give up on him!*
+It doesn't have to get settled. That might be the most useful thing that I know about it. She's been waiting to feel one way. She can love him and not let him in the house. She can hope and quit expecting. It can be *both* for as long as it's got to be and once people let it be both then it seems to quit thrashing around so much.
 
-I'd be careful about whose hope it is. If I'm the one who can't stand it that some things don't get fixed then I might go and hang my own hope on her like a wet coat. She's got one already. It's got shoes on.
+If somebody tells you that she's got one of these then you don't need to help her decide what to do. *What's he like?* is good. *Do you want to tell me about before?* Ask in the present tense and in the past tense and let her pick. Then remember it. Put the birthday in your phone. There's a chance that you'll be the only other person on the earth who knows that it's a holiday.
 
-She doesn't have to give up. She doesn't have to not give up. There's another thing that she could do and it's to be sad *now* about what's gone *now.* What she had with him in the garage on Saturdays with the radio on is gone. It's not going to be that again even if he walked in tonight. It'd be something else. She could light a candle for the garage. That isn't giving up on *him.*
+If it's you then I'd like to be the first one to say it if nobody has. I'm so sorry for your loss.
 
-## Some shapes that a person could borrow:
-
-There ought to be a day for it and there isn't so people've had to make their own. I thought of some.
-
-You could set the place. You put out a plate on his birthday and nobody says anything clever about it. You could have the thing that he liked. If anybody asks then you say *that's for Danny. He's alive. We miss him.*
-
-You could tell somebody what he was like. I mean before and I mean the funny parts. When somebody's dead people line up to do that. When it's this then everybody gets a look on their face and changes the subject. It might be six years since anybody's said his name to her except to sigh. *He used to do this thing with a spoon.*
-
-You could write to him and keep it in a shoebox. You could put the date on them. You aren't being pitiful. You've got something to say to somebody and it's true whether or not there's a mailbox.
-
-You could call it by its name if somebody asks you how you are. *I'm grieving somebody who's alive.* I've got a feeling that about two out of every five people are going to put down what they're holding.
-
-And if you're the friend then bring the ham. I mean it. You don't need for there to be a body. You go over there on a Tuesday with a ham. *What's this for?* she'll say. *It's for your brother* you'll say. *I didn't know what you're supposed to bring.*
-
-## The one who's nine miles away:
-
-I thought about him too. He's got the sandwich.
-
-He's sitting there and it's on wheat. He has got a phone with a crack in it. He's got something that he'd have to say first and it's so big that it's got the whole hallway blocked up. He figures that they're better off. He's got a picture in his wallet and it's her at eleven with a fish. He doesn't look at it. He knows where it is.
-
-It's his birthday. Nobody knows that down at the plant.
-
-And there's a table with six people around it and there's a seventh plate. It's got meat loaf on it and there's a candle stuck in the potatoes. There's a kid who never met him and she's looking at it with her chin on her fists.
-
-*What's he like?* said the kid.
-
-Everybody looked up. Nobody'd ever asked it in the *is.*
-
-Her mother had her napkin in her lap. She'd folded it up about as small as it'd go. She picked up a spoon. She breathed on it. She hung it off of the end of her nose.
-
-*He's like this* she said.
+I mean it. I'd have sent a card.
 
 ## Where the facts are from:
 
-- They're all made up. People who study grief have written about this kind where there's a loss and nobody's died and I know that and I didn't look it up. The two out of five is only a guess.
+- People who study grief have a name for it when somebody's gone and nobody's died and it's *ambiguous loss.* The two out of five is only a guess of mine. I know that and I didn't look it up.
