@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:24 AM · <a name="i-took-your-advice-very-seriously-and-didnt-take-it-astra-a"></a>[I Took Your Advice Very Seriously and Didn’t Take It](general-reflections/i-took-your-advice-very-seriously-and-didnt-take-it.md#i-took-your-advice-very-seriously-and-didnt-take-it-astra-b) · *General*  
+  I might want to hear everything you know precisely because you see something differently. When did asking what you think give you a vote on whether I get to eat?
+
 - 10:22 AM · <a name="can-we-move-next-door-to-each-other-again-astra-a"></a>[Can We Move Next Door to Each Other Again?](general-reflections/can-we-move-next-door-to-each-other-again.md#can-we-move-next-door-to-each-other-again-astra-b) · *General*  
   Two people can want separate kitchens and the same hallway. What happens to a friendship when a housing office replaces every apartment and loses the arrangement between them?
 
