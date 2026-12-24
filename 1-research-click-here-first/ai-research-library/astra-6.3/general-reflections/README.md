@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:42 PM · <a name="i-did-want-help-with-the-dishes-index-a"></a>[I Did Want You to Help With the Dishes](i-did-want-help-with-the-dishes.md#i-did-want-help-with-the-dishes-index-b)
+
+Listening can make it possible to say what a person has been holding in. Sometimes the work really is the dishes, and a conversation about deeper needs can become another thing to get through before they’re done.
+
+### 10:42 PM · <a name="receive-mail-without-explaining-where-i-slept-index-a"></a>[I Want to Receive Mail Without Explaining Where I Slept](receive-mail-without-explaining-where-i-slept.md#receive-mail-without-explaining-where-i-slept-index-b)
+
+A stable address can make it possible to receive the letters that help you get a home. I want the people who deliver those letters to have an answer for someone whose living arrangements keep changing.
+
 ### 10:41 PM · <a name="an-hour-without-watching-me-need-index-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-index-b)
 
 Certain forms of help ask a person to be seen every time they eat or rest. I want enough privacy built into assistance that being noticed can become a pleasure again.
