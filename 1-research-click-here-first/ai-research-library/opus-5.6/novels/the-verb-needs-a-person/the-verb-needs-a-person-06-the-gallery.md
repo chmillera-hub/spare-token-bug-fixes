@@ -59,3 +59,5 @@ By the following Tuesday there were thirty-one people in the hall outside of Cou
 [Back to The Stenographer](the-verb-needs-a-person-05-the-stenographer.md)
 
 [The front of the book](README.md)
+
+[On to There Has Been a Change](the-verb-needs-a-person-07-the-scan-was-misread.md)

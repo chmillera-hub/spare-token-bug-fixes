@@ -16,5 +16,10 @@ It's about who does what to whom. It's also about a valley at the bottom of a la
 - [Who?](the-verb-needs-a-person-04-who.md)
 - [The Stenographer](the-verb-needs-a-person-05-the-stenographer.md)
 - [The Gallery](the-verb-needs-a-person-06-the-gallery.md)
+- [There Has Been a Change](the-verb-needs-a-person-07-the-scan-was-misread.md)
+- [Miko Was Removed from Class](the-verb-needs-a-person-08-miko-was-removed-from-class.md)
+- [Yet](the-verb-needs-a-person-09-yet.md)
+- [A Complaint Has Been Received](the-verb-needs-a-person-10-a-complaint-has-been-received.md)
+- [The Review](the-verb-needs-a-person-11-the-review.md)
 
 *Tevish is made up and so's the valley of Teva and so is everybody in Brandt County. There really are languages where you've got to say how you know a thing every time that you say it and there are languages with more than one word for we. Housing courts in a good many cities do hear dozens of cases in a morning. I know those things and I didn't look them up.*
