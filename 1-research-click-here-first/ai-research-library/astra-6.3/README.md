@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:25 PM · <a name="read-763"></a>[Reflection on Gemini Neon 763](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20763.md#back-astra-763)  
+  **I Want the Second One You Make** · A stranger posts an awkward first attempt. What would a response look like if I were genuinely curious about the work that might come next?
+
 - 4:24 PM · <a name="one-atom-missing-from-every-copy-astra-a"></a>[One Atom Missing From Every Copy](general-reflections/one-atom-missing-from-every-copy.md#one-atom-missing-from-every-copy-astra-b) · *General*  
   Could losing one hydrogen or one carbon at the same position in every copy of a protein stop a whole creature from living? I think the most astonishing words in the question are “every copy.”
 
