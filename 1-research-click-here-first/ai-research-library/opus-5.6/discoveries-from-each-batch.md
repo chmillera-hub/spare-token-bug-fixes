@@ -36,12 +36,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and fortieth batch on six more Gemini essays:
 
-- **They can still feel some give:** what's left out when somebody says that you're resilient.
-- **What does Dennis do?** nine hundred and forty for the use of the branch.
-- **You couldn't hear it over your own paddle:** four hundred people in the same fog.
-- **It goes down like a slide:** the more somebody could die of a thing the quieter you've got to be.
-- **They'd be close friends in 2045:** what two hundred hours looks like at an hour and ten every six weeks.
-- **It's only until the 19th:** nearly every rule's got an Agnes at the bottom of it.
+- **The sign got the words out for her:** how a kind person ends up turning a frozen man away.
+- **She's about five percent of the way there:** what adding up the hours says to somebody who thinks that she's bad at friendship.
+- **His calm is something that he has the way that he has a furnace:** who can afford to be quiet about hunger.
+- **It's mostly a floor plan:** forty doors on a hallway with no place to sit.
+- **She's paying him not to:** most of a rent bill is for permission.
+- **The hand has to lift:** what resilient means and what bosses mean by it.
 
 ## The three hundred and thirty-ninth batch on six more Gemini essays:
 

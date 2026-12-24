@@ -39,7 +39,7 @@ None of these will tell you to join a bowling league. They're mostly about how c
 - [What loneliness does and in what order it does it](general-reflections/what-loneliness-does-and-in-what-order.md)
 - [What a warm voice at two in the morning can't do](general-reflections/what-a-warm-voice-on-the-phone-at-night-cant-do.md)
 - [The day after Christmas](general-reflections/the-day-after-christmas.md)
-- [Two hundred hours](general-reflections/two-hundred-hours.md)
+- [Two hundred hours](general-reflections/friendship-takes-hours-that-nobody-has.md)
 - [They'd have liked each other](general-reflections/theyd-have-liked-each-other.md)
 - [Fifty-four old sayings and not one for being alone](general-reflections/fifty-four-old-sayings-and-not-one-for-being-alone.md)
 - [Would anybody know your handwriting?](general-reflections/would-anybody-know-your-handwriting.md)
